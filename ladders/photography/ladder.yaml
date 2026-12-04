@@ -1,0 +1,138 @@
+id: photography
+name: Photography
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: photography
+summary: >
+  Making still photographs that show people something true, useful or
+  beautiful: from a steady photo of something chosen on purpose, to a photo
+  story with controlled exposure, to portraits and events for real people, to
+  running commissioned shoots end to end, editing to a consistent style,
+  keeping a portfolio that brings in work and mentoring other photographers.
+why_it_matters: >
+  Photos are how people remember, sell, report and persuade. AI tools can now
+  generate and retouch images in seconds, so the photographers who matter are
+  the ones who can be there, see and direct real moments and people, judge and
+  finish the work, and keep it honest about what is real.
+scope: >
+  Still photography across portrait, event, documentary, product and staged
+  work: seeing and composition, exposure and cameras, light (natural, flash and
+  studio), editing and color management, printing, series and sequencing,
+  working with clients and crews, the business of commissions, and the ethics
+  that run through all of them (asking and consent, model releases with a
+  parent or guardian signing for a minor, copyright and licensing, credit,
+  honest editing in news and documentary work, labeling heavy manipulation and
+  AI). Filmmaking and video, graphic design, illustration, photojournalism as
+  reporting, and drone piloting are separate ladders; this ladder covers what
+  a master photographer needs from them. Skill ladders for photo composition
+  and photo editing will count toward rungs here. Filmmaking and Graphic Design
+  are sibling field ladders.
+  Beyond 100 (a note, not a rung): a long body of published or exhibited work,
+  leading a studio or a photo department, photo editing and direction for
+  major publications, and recognition by peers through the field's highest
+  honors.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [photojournalism, filmmaking, graphic-design, photo-composition, photo-editing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Photography, Level 1 (Photography Basics), project completed and exhibited
+    issuer: 4-H (Cooperative Extension; example, University of Illinois Extension)
+    rung: 20
+    url: https://4h.extension.illinois.edu/ways-participate/projects/photography
+    note: About this rung (camera handling, viewpoints, flash for fill, telling a story with photos, judging one's own photos). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Photography merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/photography/
+    note: About this rung (shoot hazards, aperture, shutter speed, ISO and depth of field, composition, simple editing, a planned photo story, careers). Lighter than the Graphic Arts and Moviemaking badges, which sit at 40 on their ladders; lighting is only an optional comparison of natural and artificial light, editing is one photo, and nothing is made for someone else. Reading, Woodwork, Programming and Robotics badges also sit at 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Photography, Level 2 (Next Level Photography), project completed and exhibited
+    issuer: 4-H (Cooperative Extension; example, University of Illinois Extension)
+    rung: 30
+    url: https://4h.extension.illinois.edu/ways-participate/projects/photography
+    note: About this rung (shutter speed and f-stop, depth of field, hard and soft light, composition, candid photos). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Photography, Level 3 (Mastering Photography), project completed and exhibited
+    issuer: 4-H (Cooperative Extension; example, University of Illinois Extension)
+    rung: 40
+    url: https://4h.extension.illinois.edu/ways-participate/projects/photography
+    note: About this rung (lenses, light sources, leading the eye, specialized equipment). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA Photography, state medal
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+    note: About this rung; a national medal reads closer to 60. SkillsUSA's national description sets real-world assignments in camera operation, image capture, lighting, portrait and commercial work, image editing, color correction, print production, troubleshooting and quality control; state contests follow it (some also judge prints sent in beforehand). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Photography (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    note: About rungs 55 to 65; a national medal reads closer to 70. Matches the Gold Key placement on Graphic Design and Filmmaking. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP 2-D Art and Design, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-2-d-art-and-design
+    note: About this rung. College Board calls the course introductory college-level 2-D art and design and lists photography among accepted media. Same placement as on Graphic Design. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Professional Photographer (CPP)
+    issuer: Professional Photographers of America
+    rung: 70
+    url: https://www.ppa.com/credentials/cpp
+    note: About this rung. The CPP checks technical command (exams on cameras and lenses, lighting and flash, design and composition, exposure and metering, post-production and business, plus a judged technical image evaluation), not the body of work, client practice or mentoring of rungs 80 to 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Fine Arts in photography
+    issuer: Accredited colleges and universities (Purchase College, SUNY, one example of many)
+    rung: 80
+    url: https://purchase.edu/academics/photography/about-the-program/program-learning-outcomes
+    note: About this rung for a strong graduate, matching the professional bachelor's placement on Graphic Design and Filmmaking; rung 100 adds the commissions, consistent style, business and mentoring of a few years' practice. Proposal until a maintainer confirms.
+sources:
+  - title: BFA in Photography, program learning outcomes
+    publisher: Purchase College, State University of New York
+    url: https://purchase.edu/academics/photography/about-the-program/program-learning-outcomes
+    used_for: defining rung 80 (design concepts, idea to finished work across camera, lighting, digital, darkroom and alternative processes, industry practice, history and theory, documentary and staged work, independent work)
+  - title: Certified Professional Photographer, credential overview and path to certification
+    publisher: Professional Photographers of America
+    url: https://www.ppa.com/credentials/cpp/your-path-to-certification
+    used_for: placing the CPP at rung 70 (six exam modules and a technical image evaluation judged on composition, focus, lighting, camera angle and white balance; recertification every three years)
+  - title: What Photographers Should Know about Copyright
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/engage/photographers
+    used_for: the copyright strand (the photographer owns a photo once it is taken at 30; work made for hire and licensing at 70; contracts at 90)
+  - title: Code of Ethics for Visual Journalists
+    publisher: National Press Photographers Association
+    url: https://nppa.org/resources/code-ethics
+    used_for: the honest-editing strand (accurate images; altering documentary photos in ways that mislead is wrong) at 50, 70 and 90
+  - title: Statement of principle on digital manipulation
+    publisher: National Press Photographers Association, hosted by RTDNA
+    url: https://www.rtdna.org/digital-manipulation
+    used_for: rung 50 and 70 (altering the editorial content of a news photo breaches professional ethics)
+  - title: Media Arts at a Glance (National Core Arts Standards)
+    publisher: National Coalition for Core Arts Standards
+    url: https://www.nationalartsstandards.org/sites/default/files/2021-11/Media%20Arts%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+    used_for: rungs 0 to 50 (safe use of tools early, fairness then ethics in the upper elementary grades, fair use and copyright in the middle grades at rung 30, digital identity in high school)
+  - title: Photography merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/photography/
+    used_for: placing the badge at rung 30 (hazards, exposure settings, composition, simple editing, a planned photo story, careers)
+  - title: 4-H Photography project
+    publisher: University of Illinois Extension
+    url: https://4h.extension.illinois.edu/ways-participate/projects/photography
+    used_for: rungs 20 to 40 (three levels from camera basics and storytelling, to shutter, aperture and light quality, to lenses, light sources and specialized equipment)
+  - title: Categories (Photography)
+    publisher: Alliance for Young Artists & Writers, Scholastic Art & Writing Awards
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    used_for: placing a Photography Gold Key at about rung 60 (minor touch-ups allowed; heavily manipulated work belongs in Experimental Photography; work may be checked for plagiarism or AI)
+  - title: AP 2-D Art and Design
+    publisher: College Board
+    url: https://apstudents.collegeboard.org/courses/ap-2-d-art-and-design
+    used_for: placing a score of 4 or 5 at rung 60 (introductory college-level 2-D course; photography is accepted)
+  - title: SkillsUSA Championships contest descriptions (Photography)
+    publisher: SkillsUSA
+    url: https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+    used_for: placing a SkillsUSA Photography state medal at rung 50 (real-world assignments in camera operation, lighting, portrait and commercial work, editing, color correction, print production, troubleshooting and quality control)
+license: CC-BY-4.0

@@ -34,7 +34,7 @@
 28. [~] dance (field). Across styles; ballet stays a reference skill ladder.
 29. [~] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
 30. [~] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.
-31. [~] photography (field). Icon exists; pairs with filmmaking and graphic-design (live).
+31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
 32. [ ] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
 33. [ ] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
 34. [ ] spanish (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin.
