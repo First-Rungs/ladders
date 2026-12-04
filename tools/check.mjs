@@ -17,7 +17,9 @@
 //   6 ways to learn   (offline part) 3+ distinct kinds, https only.
 //                     Whether links resolve is tools/linkcheck.mjs (nightly).
 //   7 headings        Summary, What it looks like, Evidence, Not yet
-//   8 reference       reference ladders have external_standard and no can-dos
+//   8 reference       reference ladders have external_standard (one, or a list side by side),
+//                     every mapped rung is listed, rung pages (optional) have a Summary
+//                     and no can-dos
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -136,7 +138,20 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
 
   // 8 reference ladders
   if (isRef) {
-    if (!h.external_standard) add(headerFile, 8, 'reference ladder must have external_standard (name, publisher, url, level_mapping)');
+    // external_standard is one standard or (ruled 4 Dec 2026) a list of every major standard, side by side
+    const stds = Array.isArray(h.external_standard) ? h.external_standard : (h.external_standard ? [h.external_standard] : []);
+    if (stds.length === 0) add(headerFile, 8, 'reference ladder must have external_standard (name, publisher, url, level_mapping), or a list of them');
+    const listed = new Set(Array.isArray(h.rungs) ? h.rungs : []);
+    for (const s of stds) {
+      for (const m of Array.isArray(s?.level_mapping) ? s.level_mapping : []) {
+        if (!isSkill && Number.isInteger(m?.rung) && !listed.has(m.rung)) add(headerFile, 8, `${s.name}: "${m.external_level}" maps to rung ${m.rung}, which is not in ladder.yaml rungs`);
+        if (typeof m?.note === 'string') for (const w of wordingProblems(m.note)) add(headerFile, 5, `${s.name}: note for "${m.external_level}" contains ${w}`);
+      }
+      if (typeof s?.note === 'string') for (const w of wordingProblems(s.note)) add(headerFile, 5, `${s?.name}: note contains ${w}`);
+    }
+    for (const rf of ladder.rungFiles) {
+      if (!/^##\s+Summary\s*$/m.test(rf.body)) add(rf.file, 7, 'missing heading "## Summary" (reference rung pages need at least a summary)');
+    }
     for (const rf of ladder.rungFiles) {
       if (Array.isArray(rf.data.can_dos) && rf.data.can_dos.length > 0) {
         add(rf.file, 8, `reference ladder rung has ${rf.data.can_dos.length} can-dos; reference ladders map an institution's standard and carry no authored can-dos`);
