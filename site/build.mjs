@@ -216,10 +216,11 @@ ${l.changelog ? `<h2>Changelog</h2>${md(l.changelog)}` : ''}
     const sharedCheck = checks.length === 1 && (r.can_dos || []).length > 1 ? checks[0] : null;
     write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${draftBanner(l)}<p class="tag">${l.size === 'skill' ? `Rung ${r.order} of ${rs.length}` : `Rung ${r.rung}`}</p><h1>${esc(r.title)}</h1><p class="lede">${esc(summaryOf(r))}</p>
-${standardsOf(l).length ? `<h2>Standards at this rung</h2><ul>${standardsOf(l).map((s) => { const ms = levelsAt(s, r.rung); return `<li><a href="${esc(s.url)}">${esc(s.name)}</a>: ${ms.length ? ms.map((m) => `${levelLink(s, m)}${m.note ? ` (${inline(m.note)})` : ''}`).join('; ') : 'no level here'}</li>`; }).join('')}</ul>` : ''}
+${standardsOf(l).length ? `<h2>Standards at this rung</h2><ul>${standardsOf(l).map((s) => { const ms = levelsAt(s, r.rung); return `<li><a href="${esc(s.url)}">${esc(s.name)}</a>: ${ms.length ? ms.map((m) => `${levelLink(s, m)}${m.note ? ` (${inline(m.note)})` : ''}`).join('; ') : 'no level here'}</li>`; }).join('')}</ul><p class="hint">These placements are First Rungs' own; where a publisher has not linked its levels to the others, the placement is our judgment. Read each level's description at its publisher.</p>` : ''}
 ${(r.can_dos || []).length ? '<h2>Can-dos</h2>' : ''}${(r.can_dos || []).map((c) => `<div class="cando"><span class="facet">${FACET[c.facet]}</span><p>${inline(c.text)}</p>${c.mentor_check && !sharedCheck ? `<p class="check">How a mentor checks it: ${inline(c.mentor_check)}</p>` : ''}${gates.has(c.id) ? `<p class="check"><strong>Safety Gate:</strong> ${inline(gates.get(c.id))}</p>` : ''}<code>${esc(c.id)}</code></div>`).join('')}
 ${sharedCheck ? `<h2>How a mentor checks it</h2><p>${inline(sharedCheck)}</p>` : ''}
 ${md(body)}
+${l.kind === 'reference' && (r.credentials || []).length && !/^## Credentials/m.test(body) ? `<h2>Credentials</h2><ul>${r.credentials.map((c) => `<li>${c.url ? `<a href="${esc(c.url)}">${esc(c.credential)}</a>` : esc(c.credential)} (${esc(c.issuer)})</li>`).join('')}</ul>` : ''}
 ${(r.ways_to_learn || []).length ? '<h2>Ways to learn</h2>' : ''}<ul>${(r.ways_to_learn || []).map((w) => `<li>${KIND_LABEL[w.kind] || esc(w.kind)}: ${w.url ? `<a href="${esc(w.url)}">${esc(w.title)}</a>` : esc(w.title)}${w.sponsor ? ' (sponsor)' : ''}</li>`).join('')}</ul>
 <p class="hint" style="margin-top:24px">Something wrong or missing on this rung? <a href="/contribute/suggest/?ladder=${l.id}&amp;rung=${encodeURIComponent(l.size === 'skill' ? r.title : String(r.rung))}">Suggest a change</a>, or <a href="/ladders/${l.id}/review/">review the whole ladder</a>.</p>
 <div class="pager"><span>${prev ? `← <a href="/ladders/${l.id}/${prev.key}/">${esc(prev.title)}</a>` : ''}</span><span>${next ? `<a href="/ladders/${l.id}/${next.key}/">${esc(next.title)}</a> →` : ''}</span></div>` }));
@@ -425,7 +426,7 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
       page_url: `${SITE}/ladders/${l.id}/`,
       rungs: rungsData.map((r) => {
         const { body, file, key, ...fm } = r;
-        return { ...fm, key, page_url: `${SITE}/ladders/${l.id}/${key}/`, sections: sections(body) };
+        return { ...fm, ...(Array.isArray(fm.can_dos) ? {} : { can_dos: [] }), key, page_url: `${SITE}/ladders/${l.id}/${key}/`, sections: sections(body) };
       }),
       rescale_map: readCsv(path.join(ldir, l.id, 'rescale-map.csv')),
       changelog: changelog || '',

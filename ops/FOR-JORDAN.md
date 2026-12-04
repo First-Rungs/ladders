@@ -7,7 +7,7 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
   A. No rung pages: the ladder page shows only the side-by-side table of standards.
   B. A light rung page (used in the Mandarin draft): a short summary in our own words, the standards' levels at that rung (linked, built from ladder.yaml), evidence (which tests show it), credentials and ways to learn. No can-dos, no "What it looks like" or "Not yet", since those would end up paraphrasing the standards.
   C. The full authored rung page minus can-dos.
-  Recommendation: B. It gives kids and mentors a page per rung to aim at and stays clear of rewording ACTFL, CEFR or HSK descriptions. Seen in PR #24 (queue item 6).
+  Recommendation: B. It gives kids and mentors a page per rung to aim at and stays clear of rewording ACTFL, CEFR or HSK descriptions. Seen in PR #24 (queue item 6). Independent Review also recommends B (see docs/reviews/mandarin-chinese.md).
 
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
