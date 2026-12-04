@@ -1,0 +1,142 @@
+id: skiing-field
+name: Alpine Skiing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: skiing
+summary: >
+  Alpine skiing from a first day on snow to a master skier and instructor:
+  skiing any terrain open at a major resort in any snow, teaching skiers from
+  first day to expert at the PSIA-AASI Level 3 standard, and serving the
+  mountain as a patroller, a trained backcountry partner or a coach.
+why_it_matters: >
+  Skiing well and safely is a lifelong way to be outside with family and
+  friends, and it opens real first jobs: ski school, coaching and patrol.
+  Reading snow, weather and people, and teaching others to love the mountain,
+  stays human work.
+scope: >
+  Downhill (alpine) skiing at ski areas and, from rung 60, in avalanche terrain
+  with trained partners: technique and terrain, teaching, coaching, patrol
+  knowledge, avalanche safety and mountain judgment. Rungs 0 to 40 are the
+  Skiing skill ladder's ground; its rungs match rungs 10, 20, 30, 35 and 40
+  here, and finishing Skiing meets rung 40. Snowboarding has its own ladders.
+  Avalanche courses and first aid are named as credentials; avalanche rescue
+  and emergency care are never taught here, only in AIARE (or other courses
+  the American Avalanche Association recognises), National Ski Patrol and
+  first aid courses. Winter camping and open-country travel belong to
+  Wilderness Skills; guiding clients for pay to Outdoor Leadership and Guiding.
+  Beyond 100 (a note, not a rung): PSIA-AASI trainer and examiner roles; NSP
+  Senior and Certified Patroller; professional avalanche training (AIARE Pro 1
+  and Pro 2); ski guide certification on the way to IFMGA mountain guide;
+  national and international racing; running a ski school, patrol or ski area.
+rungs: [0, 10, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [skiing, first-aid]
+  feeds: [wilderness-skills, outdoor-leadership-and-guiding]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Skiing skill ladder (finished)
+    issuer: First Rungs
+    rung: 40
+    url: https://firstrungs.org/ladders/skiing/
+    note: Finishing the Skiing skill ladder meets rung 40 in full; its First Day, Green Runs, Blue Runs and Steeper and Variable rungs match rungs 10, 20, 30 and 35.
+  - credential: Snow Sports merit badge (downhill skiing option)
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/snow-sports/
+    note: About this rung. Name only; the requirements page was not opened for this draft (it refused automated reads). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Alpine Level 1 Certified Instructor
+    issuer: PSIA-AASI
+    rung: 50
+    url: https://psia-i.org/certification/alpine/alpine-level-1/
+    note: About this rung. Entry certification for teaching beginners; e-learning plus a two-day exam, with on-snow teaching hours recommended first. Proposal until a maintainer confirms.
+  - credential: Avalanche Rescue
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 60
+    url: https://avtraining.org/aiare-avalanche-rescue/
+    note: About this rung; part of the rung 60 Safety Gate. One-day course; AIARE recommends refreshing rescue skills at least every other year. Proposal until a maintainer confirms.
+  - credential: AIARE 1
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 60
+    url: https://avtraining.org/aiare-level-1/
+    note: About this rung; part of the rung 60 Safety Gate. Three-day, 24-hour recreational course. Same rung as Avalanche Level 1 and Rescue on Wilderness Skills. Also named at 100 as one option for the second way to serve. Proposal until a maintainer confirms.
+  - credential: Alpine Level 2 Certified Instructor
+    issuer: PSIA-AASI
+    rung: 70
+    url: https://psia-i.org/certification/alpine/alpine-level-2/
+    note: About this rung. Ski, teach and technical assessments plus an online professional knowledge exam. Proposal until a maintainer confirms.
+  - credential: Children's Specialist 1 (CS1)
+    issuer: PSIA-AASI
+    rung: 70
+    url: https://psia-i.org/certification/childrens/
+    note: About this rung; needs Level 1 or higher. Proposal until a maintainer confirms.
+  - credential: Coach education (club coaching levels)
+    issuer: U.S. Ski & Snowboard
+    rung: 70
+    url: https://www.usskiandsnowboard.org/
+    note: About rungs 70 to 100 as the coaching path. The site refused automated reads, so level names were not checked for this draft; a maintainer should map each coaching level to a rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Children's Specialist 2 (CS2)
+    issuer: PSIA-AASI
+    rung: 80
+    url: https://psia-i.org/certification/childrens/
+    note: About this rung; needs Level 2 or higher and CS1. Proposal until a maintainer confirms.
+  - credential: Outdoor Emergency Care (OEC)
+    issuer: National Ski Patrol
+    rung: 80
+    url: https://www.nsp.org/NSPWebsite/Navigation/Join-Us/Ways-to-Join/START-HERE.aspx
+    note: About this rung for the patrol path (a candidate becomes a patroller after OEC). Also named at 100 as one option for the second way to serve. Proposal until the issuer or a maintainer confirms.
+  - credential: AIARE 2
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 90
+    url: https://avtraining.org/aiare-level-2/
+    note: An option at this rung for those who travel in the backcountry often; AIARE recommends a winter of practice after AIARE 1. Same rung as Avalanche Level 2 on Wilderness Skills. Proposal until a maintainer confirms.
+  - credential: Alpine Level 3 Certified Instructor
+    issuer: PSIA-AASI
+    rung: 100
+    url: https://psia-i.org/certification/alpine/alpine-level-3/
+    note: About this rung. Level 3 ski and technical assessments sit at 90; the full certificate (with the teach assessment) at 100. Proposal until a maintainer confirms.
+sources:
+  - title: Alpine Level 1, Level 2 and Level 3 certification pages
+    publisher: PSIA-AASI Intermountain (a region of PSIA-AASI)
+    url: https://psia-i.org/certification/alpine/alpine-level-3/
+    used_for: defining rungs 50, 70, 90 and 100 (assessment structure, terrain each level skis, teaching zones, recommended hours); no wording reused
+  - title: Children's Specialist certificates
+    publisher: PSIA-AASI Intermountain
+    url: https://psia-i.org/certification/childrens/
+    used_for: placing CS1 (70) and CS2 (80)
+  - title: PSIA-AASI national certification standards (The Snow Pros)
+    publisher: Professional Ski Instructors of America and American Association of Snowboard Instructors
+    url: https://www.thesnowpros.org/certification/
+    used_for: level names only (the national page refused automated reads; the regional pages link to the national standards)
+  - title: AIARE recreational and professional course pages (Avalanche Rescue, AIARE 1, AIARE 2, Pro 1)
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/aiare-level-1/
+    used_for: rung 60 Safety Gate and avalanche credentials at 60, 90 and past 100
+  - title: Recreational avalanche education
+    publisher: American Avalanche Association
+    url: https://www.americanavalancheassociation.org/recreational-avalanche-education
+    used_for: recognised recreational course standards behind the rung 60 gate
+  - title: Start here (joining the National Ski Patrol)
+    publisher: National Ski Patrol
+    url: https://www.nsp.org/NSPWebsite/Navigation/Join-Us/Ways-to-Join/START-HERE.aspx
+    used_for: the patrol path at 80 and 100 (candidate training, OEC, toboggan handling)
+  - title: Your Responsibility Code (2022)
+    publisher: National Ski Areas Association
+    url: https://www.nsaa.org/safety/
+    used_for: slope safety on rungs 10 to 40 (cited, never copied)
+  - title: U.S. Ski & Snowboard
+    publisher: U.S. Ski & Snowboard
+    url: https://www.usskiandsnowboard.org/
+    used_for: the coaching path, named only (the site refused automated reads)
+  - title: Skiing skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/skiing/
+    used_for: rungs 10 to 40 (ratified can-dos carried over word for word)
+license: CC-BY-4.0
