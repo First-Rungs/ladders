@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Nursing 1.0.0 (field ladder), PR #67 open, not merged
+- Drafted Nursing (Health & care): 11 rungs, 59 can-dos; 100 = early-career BSN RN with specialty certification (CMSRN/CCRN), charge and QI experience, moving toward MSN. Nurse aide certification at 50 (Safety Gate, added to FOR-JORDAN.md), BSN + NCLEX-RN license at 80, nurse residency at 90. No clinical procedures taught; patient care tied to supervised programs or licensure on every rung. Builds on First Aid. New icon icons/nursing.svg; catalog row re-filed to Health & care. Checks, tests, site build pass. Coordinator batch run; review by the Coordinator. Web use: 19 searches, 22 fetches, curl link checks (heart.org and redcross.org 403 to scripts).
+
 ## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
 - All-National Honor Ensembles placed at one rung (top of 60) with its all-state eligibility stated; NASM Handbook source updated to the current 2025-26 edition (same sections confirmed). Open, not blocking: ARCT at 70 or 75 for an expert reviewer; ABRSM levels confirmed only via Wikipedia's RQF table (abrsm.org refuses scripts). Review at docs/reviews/music-performance.md. Not merged. Web use: 1 fetch, curl link checks, NASM and RCM PDFs.
 
