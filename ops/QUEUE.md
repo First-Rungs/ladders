@@ -23,7 +23,7 @@
 17. [x] swimming (skill). PR https://github.com/First-Rungs/ladders/pull/36 (draft 1.0.0; Independent Review PASS WITH FIXES, see docs/reviews/swimming.md).
 18. [~] wilderness-skills (field)
 19. [~] carpentry (field)
-20. [x] electrical-trade (field). PR https://github.com/First-Rungs/ladders/pull/43 (draft; awaiting Independent Review)
+20. [x] electrical-trade (field). PR https://github.com/First-Rungs/ladders/pull/43 (draft; passed independent review with fixes, 4 Dec; merge held for Jordan's ruling on where 100 sits for licensed trades, see docs/reviews/electrical-trade.md)
 21. [~] graphic-design (field)
 22. [~] filmmaking (field)
 23. [~] robotics (field)

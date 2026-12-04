@@ -30,10 +30,12 @@ scope: >
   has de-energized and locked out. No rung teaches live-wire procedures.
   Federal and state youth-labor rules apply on every rung that involves a job
   site.
-  Placement of 100: most states require several years as a licensed
-  journeyperson before a master license, out of reach at the top of this
-  scale, so 100 is a licensed journeyperson who leads installs and mentors
-  apprentices (placement pending a maintainer ruling).
+  Placement of 100 is pending a maintainer ruling: the standard puts 100 at
+  master-license skill in the trades, and this draft puts it at a licensed
+  journeyperson who leads installs and mentors apprentices, with the master
+  license past 100. Some states offer a faster lawful route to a master
+  license (Utah: an applied science associate degree plus 4,000 hours as a
+  licensed journeyman), so the placement may move.
   Beyond 100 (a note, not a rung): a master electrician license, an electrical
   contractor license, estimating and running an electrical business,
   design-build work and power systems engineering.
@@ -131,8 +133,12 @@ sources:
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
     used_for: youth-labor safety notes at rungs 45 to 100 (no ages stated in rung text)
-  - title: NFPA 70, National Electrical Code, and NFPA 70E, Standard for Electrical Safety in the Workplace
+  - title: NFPA 70, National Electrical Code
     publisher: National Fire Protection Association
-    url: https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards
-    used_for: code and electrical-safety strand at rungs 45 to 100; cited by name only, never quoted
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
+    used_for: code strand at rungs 50 to 100; cited by name only, never quoted
+  - title: NFPA 70E, Standard for Electrical Safety in the Workplace
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e
+    used_for: electrical-safety strand at rungs 45 to 100 (energized work named at 70 and 80, never taught); cited by name only, never quoted
 license: CC-BY-4.0
