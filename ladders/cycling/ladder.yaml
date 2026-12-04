@@ -1,0 +1,183 @@
+id: cycling
+name: Cycling
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: cycling
+summary: >
+  Riding a bike well and safely, from a first glide on a balance bike, through
+  riding in traffic, long days, night rides and first races, to racing or
+  touring at a high level, keeping any bike working to a professional standard,
+  and coaching other riders.
+why_it_matters: >
+  A bike is freedom, fitness and a way to get places on your own power, and a
+  rider who can read traffic, fix their own machine and look after a group is
+  trusted with real responsibility. The judgment on the road, the feel in the
+  hands and the coaching of other riders stay human work.
+scope: >
+  Six strands run through every rung: riding skills (on road, path and trail),
+  traffic safety, maintenance and repair, fitness and training (never weight
+  or body-shape targets), racing or touring (either path counts at every rung
+  from 40), and teaching and coaching. Safety runs through every rung: helmets,
+  traffic, group riding and night riding. Riding in traffic without an adult
+  alongside opens only at the rung 35 Safety Gate. Bike repair as a trade
+  (running a shop, frame building, the business side) belongs to the Bicycle
+  Mechanics field ladder; mountain biking and bike repair also get their own
+  skill ladders that count toward rungs here. Triathlon belongs to Multisport.
+  E-bikes are covered where they share skills and laws with other bikes.
+  Beyond 100 (a note, not a rung): racing at the professional and international
+  level, USA Cycling Level 1 coaching (national team camps, athletes in
+  UCI-ranked races), and training coaches and instructors for a national body.
+rungs: [0, 10, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid]
+  feeds: [bicycle-mechanics, triathlon, outdoor-leadership-and-guiding]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Cycling merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/cycling/
+    note: About this rung (safety, bike laws, riding skills, a safety check and repairs, with a road or a trail option). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Smart Cycling Complete Course (formerly Traffic Skills 101)
+    issuer: League of American Bicyclists
+    rung: 35
+    url: https://learn.bikeleague.org/faqs
+    note: About this rung (bike handling, avoidance moves and riding in traffic, classroom plus on-bike). Good evidence toward the rung 35 Safety Gate, but the gate is the parent and mentor sign-off. Proposal until a maintainer confirms.
+  - credential: Road Category 5 and mountain bike Category 3 (entry racing categories)
+    issuer: USA Cycling
+    rung: 40
+    url: https://usacycling.org/resources/upgrades
+    note: About this rung. Every racer starts in the entry category; categories rise with results, so they show racing level, not the whole rung. Touring is an equal path. Proposal until a maintainer confirms.
+  - credential: Road Category 4 and mountain bike Category 2
+    issuer: USA Cycling
+    rung: 50
+    url: https://usacycling.org/resources/upgrades
+    note: About this rung for the racing path. Proposal until a maintainer confirms.
+  - credential: Road Category 3 and mountain bike Category 1
+    issuer: USA Cycling
+    rung: 60
+    url: https://usacycling.org/resources/upgrades
+    note: About this rung for the racing path. Proposal until a maintainer confirms.
+  - credential: League Cycling Instructor (LCI)
+    issuer: League of American Bicyclists
+    rung: 60
+    url: https://bikeleague.org/wp-content/uploads/2025/01/League-Cycling-Instructor-Certification-Seminar_description_2025b.pdf
+    note: About this rung. Candidates first pass the Smart Cycling Complete Course, then a seminar of about three days focused on teaching it. Proposal until a maintainer confirms.
+  - credential: Certified Bicycle Technician
+    issuer: United Bicycle Institute
+    rung: 70
+    url: https://bikeschool.com/classes/certification/
+    note: About this rung. Earned by passing a test after the Professional Repair and Shop Operation course; the national certification O*NET lists for bicycle repairers. Proposal until a maintainer confirms.
+  - credential: Level 3 Coach (Certified Coach)
+    issuer: USA Cycling
+    rung: 70
+    url: https://assets.usacycling.org/prod/assets/USA-Cycling-Coach-Certification-and-License-Renewal-Program-v11-FINAL.pdf
+    note: About this rung. The entry coaching license (an online course, SafeSport training, a background check and the U.S. Anti-Doping Agency coaching tutorial). Proposal until a maintainer confirms.
+  - credential: Coach License Level 2
+    issuer: National Interscholastic Cycling Association (NICA)
+    rung: 70
+    url: https://files.nationalmtb.org/hubfs/Web-Assets/National/PDF/Coach-Resources/NICA-Coach-Education-Requirements.pdf
+    note: About this rung (first aid, CPR and on-the-bike skills training for coaches of school teams). Proposal until a maintainer confirms.
+  - credential: Road Category 2
+    issuer: USA Cycling
+    rung: 80
+    url: https://usacycling.org/resources/upgrades
+    note: About this rung for the racing path. Proposal until a maintainer confirms.
+  - credential: Coach License Level 3 (head coach)
+    issuer: National Interscholastic Cycling Association (NICA)
+    rung: 80
+    url: https://files.nationalmtb.org/hubfs/Web-Assets/National/PDF/Coach-Resources/NICA-Coach-Education-Requirements.pdf
+    note: About this rung. NICA's license for head coaches and team leaders; asks for longer first aid training (or Wilderness First Aid), CPR and a leaders' summit. Proposal until a maintainer confirms.
+  - credential: Advanced certificates (Advanced Wheel Builder or Suspension Technician seminars)
+    issuer: United Bicycle Institute
+    rung: 90
+    url: https://bikeschool.com/classes/certification/
+    note: About this rung for the mechanic strand. Proposal until a maintainer confirms.
+  - credential: Road Category 1 and mountain bike Pro
+    issuer: USA Cycling
+    rung: 100
+    url: https://usacycling.org/resources/upgrades
+    note: An example for the racing path, not the definition of the rung. The can-do asks for racing in elite fields at national-level events, which is where Category 1 and Pro riders race; many master-level riders tour, coach or wrench instead and never hold either category. Regional elite racing sits at 90. Proposal until a maintainer confirms.
+  - credential: Level 2 Coach (Intermediate Certified Coach)
+    issuer: USA Cycling
+    rung: 100
+    url: https://assets.usacycling.org/prod/assets/USA-Cycling-Coach-Certification-and-License-Renewal-Program-v11-FINAL.pdf
+    note: About this rung. Asks for a year as a Level 3 coach, three specialization certificates and an athlete advanced to a USA Cycling national championship. Level 1 (national team camp, athletes in UCI-ranked races or on national podiums) sits past 100. Proposal until a maintainer confirms.
+sources:
+  - title: Cycling merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cycling/
+    used_for: rung 30 (bike laws, riding skills, lane position, safety check, flat repair, buddy system, first aid for riders)
+  - title: Smart Cycling Complete class (Learning Center FAQs)
+    publisher: League of American Bicyclists
+    url: https://learn.bikeleague.org/faqs
+    used_for: rung 35 (bike handling, avoidance moves, riding in traffic)
+  - title: League Cycling Instructor Certification Seminar description (2025)
+    publisher: League of American Bicyclists
+    url: https://bikeleague.org/wp-content/uploads/2025/01/League-Cycling-Instructor-Certification-Seminar_description_2025b.pdf
+    used_for: rung 60 (teaching safe cycling as a certified instructor)
+  - title: Race categories and upgrades
+    publisher: USA Cycling
+    url: https://usacycling.org/resources/upgrades
+    used_for: racing path at rungs 40 to 100 (road Categories 5 to 1; mountain bike Categories 3, 2, 1 and Pro; everyone starts in the entry category)
+  - title: Policy VIII, Rider Category Upgrading
+    publisher: USA Cycling
+    url: https://usacycling.org/about-us/governance/policy-viii
+    used_for: categories rise with results in permitted races, so they show racing level rather than the whole rung
+  - title: Coach Certification and License Renewal Program (v11)
+    publisher: USA Cycling
+    url: https://assets.usacycling.org/prod/assets/USA-Cycling-Coach-Certification-and-License-Renewal-Program-v11-FINAL.pdf
+    used_for: defining rung 100 (Level 2 coach), rung 70 (Level 3) and the Beyond 100 note (Level 1)
+  - title: NICA Coach Education Requirements
+    publisher: National Interscholastic Cycling Association
+    url: https://files.nationalmtb.org/hubfs/Web-Assets/National/PDF/Coach-Resources/NICA-Coach-Education-Requirements.pdf
+    used_for: rungs 70 and 80 (coach license Levels 2 and 3; first aid and CPR for youth ride leaders)
+  - title: NICA Programs Overview
+    publisher: National Interscholastic Cycling Association
+    url: https://nationalmtb.org/programs
+    used_for: rung 40 (school mountain bike teams and interscholastic racing as a first racing path)
+  - title: Certification (Certificate of Completion, Certified Bicycle Technician, advanced certificates)
+    publisher: United Bicycle Institute
+    url: https://bikeschool.com/classes/certification/
+    used_for: rungs 70 and 90 (professional mechanic standard)
+  - title: National certifications for Bicycle Repairers (49-3091.00)
+    publisher: O*NET OnLine
+    url: https://onetonline.org/link/localcert/49-3091.00
+    used_for: rung 70 (Certified Bicycle Technician as the national certification for the occupation)
+  - title: Park Tool School
+    publisher: Park Tool
+    url: https://www.parktool.com/en-us/park-tool-school
+    used_for: maintenance strand at rungs 30 to 50 (shop-taught clinics from flat repair to full overhaul)
+  - title: Bicycle Repair Training 1 (CTE course standards)
+    publisher: Utah State Board of Education
+    url: https://www.schools.utah.gov/cte/_cte/endorsements/competency/BicycleRepairTrainingSpec.pdf
+    used_for: maintenance strand at rungs 30 to 60 (tools and shop safety, wheels, drivetrain, bearings, brakes, contact points, suspension, e-bikes)
+  - title: Bicycle safety
+    publisher: U.S. National Highway Traffic Safety Administration
+    url: https://www.nhtsa.gov/road-safety/bicycle-safety
+    used_for: safety entries (helmet fit, riding with traffic, visibility, front and rear lights at night)
+  - title: Bike safety tips
+    publisher: Safe Kids Worldwide
+    url: https://www.safekids.org/tip/bike-safety-tips
+    used_for: rungs 0 to 35 (helmet fit checks; young kids on paths, not roads, until they show skill and know the rules; supervision before riding in traffic alone)
+  - title: Rules of the Trail
+    publisher: International Mountain Bicycling Association
+    url: https://www.imba.com/sites/default/files/content/resources/2020-09/IMBA_Posters_RulesoftheTrail_final.pdf
+    used_for: rung 20 (sharing the trail, riding in control)
+  - title: Bike Touring 101
+    publisher: Adventure Cycling Association
+    url: https://www.adventurecycling.org/blog/bike-touring-101/
+    used_for: touring path at rungs 40 to 60 (training with back-to-back rides, daily distances, gear, low-traffic routes)
+  - title: Before You Go, self-contained tours
+    publisher: Adventure Cycling Association
+    url: https://adventurecycling.org/guided-tours/downloads/before-you-go-self-contained
+    used_for: group touring safety at rungs 50 and 80 (single file, small groups, helmets at all times, a rider at the rear)
+license: CC-BY-4.0
