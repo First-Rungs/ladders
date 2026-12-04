@@ -1,0 +1,138 @@
+id: electrical-trade
+name: Electrical Trade
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: electrical-trade
+summary: >
+  Wiring buildings safely and to code, from staying safe around electricity
+  and building battery circuits, through a mains-voltage Safety Gate and an
+  apprenticeship, to leading residential and commercial installs as a
+  licensed journeyperson who grows apprentices.
+why_it_matters: >
+  Every home, school, clinic and data center runs on wiring someone installed
+  and keeps safe. Software and robots now help with layout, estimating and
+  code lookup, so the electricians who climb are the ones who can judge that
+  work, solve problems on site and lead a crew.
+scope: >
+  Building wiring for homes and commercial buildings: electrical theory,
+  safety, the National Electrical Code, plans, wiring methods, services and
+  panels, motor controls, troubleshooting, licensing and leading a crew.
+  Electronics, electrical engineering, power-line work, solar installation and
+  industrial maintenance are their own field ladders; this ladder touches each
+  only as far as a building electrician needs it. Skill ladders such as Basic
+  Circuits and Home Repairs count toward its lower rungs once they are drafted.
+  Rungs 0 to 40 stay with batteries, low-voltage kits and practice boards that
+  are never connected to power. Rung 45 is the mains voltage Safety Gate: from
+  there on, any work on or near building power is done under a licensed
+  electrician who is in charge, within the law, on circuits a qualified person
+  has de-energized and locked out. No rung teaches live-wire procedures.
+  Federal and state youth-labor rules apply on every rung that involves a job
+  site.
+  Placement of 100: most states require several years as a licensed
+  journeyperson before a master license, out of reach at the top of this
+  scale, so 100 is a licensed journeyperson who leads installs and mentors
+  apprentices (placement pending a maintainer ruling).
+  Beyond 100 (a note, not a rung): a master electrician license, an electrical
+  contractor license, estimating and running an electrical business,
+  design-build work and power systems engineering.
+rungs: [0, 10, 20, 30, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [electrical-engineering, solar-installation, power-line-work, construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Electricity merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/electricity/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Electronics merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/electronics/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-Hour Construction card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 45
+    url: https://www.osha.gov/training/outreach
+    note: Part of the mains voltage Safety Gate; the card alone does not open the gate. Proposal until a maintainer confirms.
+  - credential: NCCER Core and Electrical Level 1
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/electrical
+    note: About this rung. Levels 2, 3 and 4 map to rungs 60, 70 and 80. Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Electrical Construction Wiring (competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a state or national competitor. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered or licensed apprentice electrician
+    issuer: State licensing or apprenticeship agency (example, Utah Division of Professional Licensing)
+    rung: 60
+    url: https://commerce.utah.gov/dopl/electrical/exam-information/
+    note: Entry to the apprenticeship sits at about 50 to 60; the rungs from 60 to 80 follow its years. Proposal until a maintainer confirms.
+  - credential: NABCEP PV Associate
+    issuer: NABCEP
+    rung: 80
+    url: https://www.nabcep.org/
+    note: Optional, for electricians whose work includes solar. Proposal until the issuer or a maintainer confirms.
+  - credential: Certificate of completion, registered electrician (inside wireman) apprenticeship
+    issuer: electrical training ALLIANCE program sponsor with the DOL Office of Apprenticeship or a state apprenticeship agency
+    rung: 90
+    url: https://www.electricaltrainingalliance.org/
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Journeyman electrician license
+    issuer: State licensing agency (example, Utah Division of Professional Licensing)
+    rung: 90
+    url: https://commerce.utah.gov/dopl/electrical/exam-information/
+    note: About this rung; rung 100 adds leading installs and growing apprentices. Hours, schooling and exams differ by state. Proposal until a maintainer confirms.
+sources:
+  - title: Electricity merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electricity/
+    used_for: rungs 0 to 30 (home safety, circuits, breakers, meters); cited, not copied
+  - title: Electronics merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electronics/
+    used_for: rungs 20 and 30 (schematics, soldering, Ohm's law, meters); cited, not copied
+  - title: Electrical Construction Wiring project specification
+    publisher: SkillsUSA (via a school's posted contest sheet)
+    url: https://www.mbit.org/cms/lib04/PA03000116/Centricity/Domain/115/ElectricalConstruction.pdf
+    used_for: rung 50 (residential training-wall rough-in and devices)
+  - title: Electrical craft details
+    publisher: NCCER
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/electrical
+    used_for: rungs 50 to 80 (four levels aligned with the NEC, aimed at competent journeymen)
+  - title: Revised National Guidelines for Apprenticeship Standards for the electrical training ALLIANCE (Bulletin 2024-144)
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-144%20Revised%20NGS%20for%20Electrical%20Training%20Alliance.docx
+    used_for: rungs 60 to 90 (registered Electrician and Residential Wireman apprenticeships)
+  - title: Inside Wireman Electrical Apprenticeship Program
+    publisher: IBEW Local 26 JATC
+    url: https://www.ibewlocal26.org/insidewiremanelectricalprogram
+    used_for: rungs 60 to 90 (example term, on-the-job and classroom hours; curriculum set by the electrical training ALLIANCE)
+  - title: Electrical exam information
+    publisher: Utah Division of Professional Licensing
+    url: https://commerce.utah.gov/dopl/electrical/exam-information/
+    used_for: rungs 90 and 100 and the Beyond 100 note (journeyman and master experience and exams, as one state's example)
+  - title: Electricians 47-2111.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/47-2111.00
+    used_for: defining rungs 90 and 100 (tasks, including directing and training workers)
+  - title: "Fact Sheet #43: Child labor provisions for nonagricultural occupations"
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: youth-labor safety notes at rungs 45 to 100 (no ages stated in rung text)
+  - title: NFPA 70, National Electrical Code, and NFPA 70E, Standard for Electrical Safety in the Workplace
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards
+    used_for: code and electrical-safety strand at rungs 45 to 100; cited by name only, never quoted
+license: CC-BY-4.0
