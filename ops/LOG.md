@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: History 1.0.0 (field ladder), Independent Review PASS WITH FIXES, merged as Draft
+## Fri 4 Dec 2026 — Ladder Factory: History 1.0.0 (field ladder), Independent Review PASS WITH FIXES, merged as Draft (PR #97)
 - Drafted History (Heritage & history, queue item 50): 11 rungs (0 to 100 by tens), icon icons/history.svg (hourglass, green sand). 50 = an original National History Day project taken to a regional or affiliate contest; 60 = AP 4 or 5 plus an NHD National entry; 80 = bachelor's with a senior thesis against the AHA History Discipline Core; 100 = top MA in history or public history (URI, Hunter outcomes, NCPH graduate best practices; Certified Archivist for the archival strand). Interpreting oral histories as evidence at 80. AI work reframed as checking timelines and citations (60, 80, 100). No Safety Gate; nothing to FOR-JORDAN. Review fixes: DocsTeach link, official AP World History: Modern name, one can-do's wording; Coordinator replaced an unverifiable Open Library link and removed another. historians.org, ncph.org and scouting.org links return 403 to scripts (content read via fetch) and will show in the nightly link check. Follow-ups in QUEUE item 50. Web use: drafter about 20 searches and fetches; review about 12 reads plus a link sweep; Coordinator 3 searches.
 
 ## Fri 4 Dec 2026, 12:30 PM — Jordan's ruling: Climb Card records (PR #93), A now, B soon
