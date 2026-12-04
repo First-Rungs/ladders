@@ -29,7 +29,7 @@ scope: >
   Sewing Basics gate); industrial machines, steam presses and fittings with
   minors are gated at rung 50.
   Beyond 100 (a note, not a rung): head cutter of a tailoring house, a
-  national tailoring competition winner, a graduate degree in fashion or
+  graduate degree in fashion or
   apparel, and owning a house with many makers.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
@@ -82,7 +82,7 @@ credential_crosswalk:
     issuer: Custom Tailors & Designers Association
     rung: 70
     url: https://ctda.com/education
-    note: Knowledge only (measuring, fitting and alterations, fabric, business, shirts, style); it does not test making. Proposal until the issuer or a maintainer confirms.
+    note: Knowledge only (five classes with exams in measuring, fitting and alterations, fabric, business, shirts and style, plus documented years of work in the custom clothing trade); it does not test making. Proposal until the issuer or a maintainer confirms.
   - credential: Registered apprenticeship, Alteration Tailor, Custom Tailor or Dressmaker, completed
     issuer: U.S. Department of Labor and state apprenticeship agencies (titles as listed by O*NET)
     rung: 80
@@ -92,7 +92,7 @@ credential_crosswalk:
     issuer: Skills England (UK)
     rung: 80
     url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0846-v1-1
-    note: About this rung on completion (typically 24 months, entry with previous sewing experience). Proposal until a maintainer confirms.
+    note: About this rung on completion (typically 24 months, entry with previous sewing experience) for planning, making and reviewing fit against a specification; it does not show fitting and altering for customers. Proposal until a maintainer confirms.
   - credential: Trained Sewing Instructor
     issuer: Sewing & Craft Alliance
     rung: 80
@@ -102,12 +102,12 @@ credential_crosswalk:
     issuer: Skills England (UK)
     rung: 90
     url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0055-v1-2
-    note: About this rung on completion of either option (cutter or tailor), typically two years after entry with complex stitching skills. Rung 100 adds running commissions and training apprentices. Proposal until a maintainer confirms.
+    note: About this rung on completion (Level 5, typically two years after entry with complex stitching skills). The standard has two options (cutter and tailor); the cutter option shows the measuring and cutting half of this rung, the tailor option the making half; both halves together match the full rung. Rung 100 adds running commissions and training apprentices. Proposal until a maintainer confirms.
   - credential: SRBA Apprenticeship Diploma in trousers or coats
     issuer: Savile Row Bespoke Association
     rung: 90
     url: https://www.savilerowbespoke.com/training/srba-apprentice-scheme
-    note: About this rung on completion (two to three years for trousers, three to five for coats, assessed by master tailors). Proposal until a maintainer confirms.
+    note: About this rung on completion (two to three years for trousers, three to five for coats, assessed by a panel of master tailors from member houses). A maker's diploma shows the making half of this rung, not cutting; the trousers diploma shows it for trousers only, a narrower specialism than coats. Proposal until a maintainer confirms.
   - credential: SRBA Apprenticeship Diploma in cutting
     issuer: Savile Row Bespoke Association
     rung: 100
@@ -170,4 +170,8 @@ sources:
     publisher: Custom Tailors & Designers Association
     url: https://ctda.com/education
     used_for: the Certified Custom Clothier credential at rung 70 and the custom clothing trade at rung 100
+  - title: 29 CFR 570.33, occupations prohibited to the youngest working minors
+    publisher: U.S. Code of Federal Regulations (via Cornell Legal Information Institute)
+    url: https://www.law.cornell.edu/cfr/text/29/570.33
+    used_for: the youth-labor pointer on rung 60 (manufacturing workrooms and power-driven machines)
 license: CC-BY-4.0
