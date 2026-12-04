@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Software Development 1.0.0, PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Software Development 1.0.0, PR #29 open, not merged
 - Drafted the Software Development field ladder (rungs 0 to 100 by 10, 55 can-dos; 100 = senior software engineer who ships, maintains and leads; open source strand at 30, 50, 70, 80; security, privacy and ethics in every heart facet). Existing icon reused. Dossier at docs/dossiers/software-development.md. One Safety Gate (public open source at 50) added to ops/FOR-JORDAN.md. Checks, tests and site build pass. Review is the Coordinator's. Web use: 13 searches, 17 fetches (ACM Code of Ethics refused; not cited), plus curl link checks (scouting.org answers 403 to bots).
 
 ## Fri 4 Dec 2026 — Ladder Factory: Mandarin Chinese 0.1.0 (first reference ladder), PR #24 open, not merged
