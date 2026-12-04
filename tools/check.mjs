@@ -319,6 +319,15 @@ if (isMain) {
     for (const e of errors) console.log(`  x ${e.file} [check ${e.check}] ${e.msg}`);
     total += errors.length;
   }
+  // Leftover merge-conflict markers anywhere in tracked text (ops/, docs/, ladders/, site/, tools/).
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    ['node_modules', '.git', 'dist'].includes(e.name) ? [] : e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+  for (const dir of ['ops', 'docs', 'ladders', 'site', 'tools', 'catalog', 'brand']) {
+    if (!fs.existsSync(dir)) continue;
+    for (const f of walk(dir).filter((f) => /\.(md|ya?ml|csv|mjs|js|json)$/.test(f))) {
+      if (/^(<{7} |>{7} )/m.test(fs.readFileSync(f, 'utf8'))) { console.log(`  x ${f} [markers] leftover merge-conflict markers`); total++; }
+    }
+  }
   if (total) { console.log(`\n${total} problem${total === 1 ? '' : 's'} found.`); process.exit(1); }
   console.log('All checks passed.');
 }
