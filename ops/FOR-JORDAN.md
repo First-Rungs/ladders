@@ -18,4 +18,5 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).
 
 ## Safety Gates
-- Skiing/Snowboarding gates (lift; trees, powder and steeps; snowboard jumps by a qualified adult) were ratified with the ladders. Nothing new.
+- Skiing/Snowboarding gates (lift; trees, powder and steeps; snowboard jumps by a qualified adult) were ratified with the ladders.
+- **Smoothie Making (draft, PR #22): solo blender use.** At rung 2 (On My Own) a parent or mentor watches the kid make a smoothie alone, unplug before clearing a stall and clean without touching the blade, before the kid uses the blender unsupervised. Rung 4 also requires a qualified adult at any group session, and rung 3 has an adult confirm ingredients for a guest with a serious allergy. Options: (a) approve the gates as written; (b) require two watched sessions before the gate opens (matches the rung's Evidence line); (c) also gate rung 1 so kids never plug in the blender before rung 2. Recommendation: (a); the Evidence section already asks for two watched smoothies.

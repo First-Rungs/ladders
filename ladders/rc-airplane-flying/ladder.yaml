@@ -1,0 +1,82 @@
+id: rc-airplane-flying
+name: RC Airplane Flying
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: rc-aviation
+summary: Flying radio-controlled airplanes safely and well, from first flights on a simulator and a buddy box to confident solo aerobatics and good conduct at any field.
+why_it_matters: 'Flying a model teaches how real aircraft fly, rewards patient practice, and builds the habits real pilots live by: checklists, respect for shared airspace, and owning the safety of people on the ground.'
+scope: 'Flying fixed-wing RC airplanes within visual line of sight as a recreational flyer, from the first simulator session to a solo pilot flying a sport aerobatic sequence. Building and repairing models belongs to RC Aircraft Building; drones, FPV and commercial flying under the FAA Part 107 rule belong to Drone Operations; design, competition and instruction belong to the RC Aviation field ladder above it.'
+rungs:
+- slug: first-flights
+  name: First Flights
+- slug: takeoffs-and-landings
+  name: Takeoffs and Landings
+- slug: solo-pilot
+  name: Solo Pilot
+- slug: sport-aerobatics
+  name: Sport Aerobatics
+- slug: field-ready-pilot
+  name: Field-Ready Pilot
+counts_toward:
+- ladder: rc-aviation
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - rc-aviation
+  - rc-aircraft-building
+  - drone-operations
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: TRUST completion certificate (The Recreational UAS Safety Test)
+  issuer: Federal Aviation Administration (through FAA-approved test administrators)
+  rung: 3
+  url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+  note: Required by US law before flying outdoors as a recreational flyer; the Solo Pilot rung expects it passed. A proposal until a maintainer confirms it.
+- credential: Club solo pilot sign-off
+  issuer: The flyer's local model aviation club (AMA-chartered clubs set their own checkout)
+  rung: 3
+  url: https://www.amaflightschool.org/blog/how-do-i-develop-club-training-program
+  note: Checkouts vary by club; this rung is written to sit at or just above a typical solo checkout. A proposal until a club or maintainer confirms it.
+- credential: Sportsman class, RC Aerobatics (pattern)
+  issuer: Academy of Model Aeronautics and the National Society of Radio Controlled Aerobatics
+  rung: 5
+  url: https://www.modelaircraft.org/sites/default/files/events/rule-books/RC_Aerobatics_2024-2025.pdf
+  note: Ready to enter the entry class, not placed in it. A proposal until a maintainer confirms it.
+sources:
+- title: National Model Aircraft Safety Code
+  publisher: Academy of Model Aeronautics
+  url: https://www.modelaircraft.org/files/105.PDF
+  used_for: field conduct, line of sight, safety line and distance from people (cited, never copied)
+- title: AMA Member Safety Handbook
+  publisher: Academy of Model Aeronautics
+  url: https://www.modelaircraft.org/files/100.pdf
+  used_for: propeller and motor safety, LiPo battery charging and damaged packs, preflight and range checks (cited, never copied)
+- title: Introductory Pilot Program
+  publisher: Academy of Model Aeronautics
+  url: https://www.modelaircraft.org/files/917.pdf
+  used_for: mentor-supervised first flights with a buddy box (rungs 1 and 2)
+- title: How do I develop a club training program?
+  publisher: AMA Flight School
+  url: https://www.amaflightschool.org/blog/how-do-i-develop-club-training-program
+  used_for: graded training tasks and a typical solo checkout (rung 3)
+- title: Recreational Flyers and Community-Based Organizations
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/uas/recreational_flyers
+  used_for: airspace, altitude, registration, Remote ID and FRIA rules (rungs 3 and 5)
+- title: The Recreational UAS Safety Test (TRUST)
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+  used_for: the knowledge test a solo flyer passes (rung 3)
+- title: RC Aerobatics Competition Regulations 2024-2025
+  publisher: Academy of Model Aeronautics
+  url: https://www.modelaircraft.org/sites/default/files/events/rule-books/RC_Aerobatics_2024-2025.pdf
+  used_for: the class structure that anchors the top rung (Sportsman as entry class)
+license: CC-BY-4.0
