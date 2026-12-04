@@ -1,0 +1,128 @@
+id: theater-acting
+name: Theater Acting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: theater-acting
+summary: >
+  Acting for the stage: from playing pretend and acting out a story with
+  others, to holding a role through a full production and auditioning with
+  contrasting pieces, to leading roles across styles in a professional season,
+  at the level of a strong MFA acting graduate or a professional company actor
+  who can also direct scenes and coach other actors.
+why_it_matters: >
+  Acting trains a person to listen, speak so a room hears, step into another
+  life and work closely with others under pressure. AI can now generate voices
+  and faces, so live actors who bring presence, judgment and trust to a room,
+  and who guard their own likeness, matter more, not less.
+scope: >
+  Acting craft across five strands: voice, movement, text and character,
+  ensemble, and audition, with directing scenes and coaching actors added at
+  the top. Technical theater (lighting, sound, sets, costumes, stage
+  management) is its own ladder, as are musical theater singing, dance, public
+  speaking and filmmaking; this ladder touches camera and microphone work only
+  as an actor needs it. Stage combat appears only as an actor's skill, always
+  taught and staged by a qualified fight director.
+  Beyond 100 (a note, not a rung): a body of leading work in professional
+  theater, film or television over years, directing full productions, heading
+  an actor-training program, or becoming a certified fight or voice teacher.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [technical-theater, musical-theater, directing, filmmaking, public-speaking]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Drama and Theater project portfolio or performance, judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, South Dakota State University Extension)
+    rung: 30
+    url: https://extension.sdstate.edu/4-h-drama-theater-project
+    note: About rungs 20 to 30, depending on the member's years in the project. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Junior Thespian (middle school)
+    issuer: International Thespian Society, Educational Theatre Association
+    rung: 30
+    url: https://schooltheatre.org/international-thespian-society/
+    note: About this rung for an acting-focused member; induction can also be earned through technical work. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Thespian induction (high school)
+    issuer: International Thespian Society, Educational Theatre Association
+    rung: 40
+    url: https://schooltheatre.org/international-thespian-society/
+    note: About this rung for an acting-focused member; higher honors later in high school read closer to 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Theater merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/theater/
+    note: About this rung when earned through the acting requirements (a major role in a full-length play or parts in one-acts, mime, play reviews); the badge also allows directing, design and technical options. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: International Thespian Excellence Awards (Thespys), Acting, Superior rating
+    issuer: Educational Theatre Association
+    rung: 50
+    url: https://thespys.secure-platform.com/a/page/how-to-enter
+    note: About rungs 50 to 60; a Superior rating at the international festival reads closer to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: BFA in acting from a NAST-accredited program (for example, Utah State University)
+    issuer: NAST-accredited colleges and universities
+    rung: 80
+    url: https://artsci.usu.edu/theatre-arts/assessments/acting-emphasis
+    note: About this rung for a strong graduate (acting, voice and speech, movement including basic stage combat, dramatic literature and history, professional practice and a showcase). Proposal until a maintainer confirms.
+  - credential: Actor Combatant (Skills Proficiency Tests passed in three disciplines, one of them unarmed)
+    issuer: Society of American Fight Directors (SAFD)
+    rung: 80
+    url: https://safd.org/
+    note: About this rung for the stage combat can-do only; it says nothing about the rest of the actor's craft. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MFA in acting from a NAST-accredited program (for example, Yale or Kent State)
+    issuer: NAST-accredited universities and conservatories
+    rung: 100
+    url: https://www.drama.yale.edu/training/acting/plan-of-study
+    note: About this rung for a strong graduate who also directs scenes and coaches; the degree alone is not the rung. Proposal until a maintainer confirms.
+  - credential: Actors' Equity Association membership
+    issuer: Actors' Equity Association
+    rung: 100
+    url: https://actorsequity.org/join
+    note: About this rung. Membership comes from professional work under an Equity contract, through a sister union, or through Open Access with proof of paid work; it shows professional standing, not this rung by itself. Proposal until a maintainer confirms.
+sources:
+  - title: Theatre at a Glance (National Core Arts Standards)
+    publisher: National Coalition for Core Arts Standards
+    url: https://www.nationalartsstandards.org/sites/default/files/Theatre%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+    used_for: rungs 0 to 60 (creating, performing, responding and connecting from pre-K through high school advanced; objectives and tactics in the middle grades, researched acting techniques at high school proficient, a range of acting skills at advanced)
+  - title: International Thespian Society
+    publisher: Educational Theatre Association
+    url: https://schooltheatre.org/international-thespian-society/
+    used_for: placing Junior Thespian (middle school) at about 30 and Thespian induction (high school) at about 40
+  - title: International Thespian Excellence Awards (Thespys), how to enter
+    publisher: Educational Theatre Association
+    url: https://thespys.secure-platform.com/a/page/how-to-enter
+    used_for: placing a Superior rating in Acting at about 50 to 60 (open to inducted Thespians and Junior Thespians; chapter qualifiers feed regional rounds and a final round at the International Thespian Festival; a Superior rating advances an entry)
+  - title: Theater merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/theater/
+    used_for: placing the badge at rung 40 (a major role or parts in one-acts, a mime scenario, reviewing three full-length plays seen live or read, writing a one-act, optional directing of a short play, theater safety)
+  - title: 4-H Drama and Theater project
+    publisher: South Dakota State University Extension
+    url: https://extension.sdstate.edu/4-h-drama-theater-project
+    used_for: rungs 10 to 30 (pantomime, movement, voice, characterization, character sketches and monologues; older members write, improvise and direct scenes; portfolios and community performances)
+  - title: BFA Acting Emphasis, program overview and learning outcomes
+    publisher: Utah State University, Theatre Arts (NAST-accredited)
+    url: https://artsci.usu.edu/theatre-arts/assessments/acting-emphasis
+    used_for: defining rungs 70 and 80 (acting across styles, voice and speech with dialects and verse, movement including basic stage combat, dramatic literature and history, professional practice, auditions, unions and a showcase; designed to reflect NAST standards for the professional BFA)
+  - title: Acting MFA, plan of study
+    publisher: David Geffen School of Drama at Yale University
+    url: https://www.drama.yale.edu/training/acting/plan-of-study
+    used_for: defining rungs 90 and 100 (text analysis; voice, speech and accents through independent dialect work; Alexander Technique and movement; verse, Greek and heightened text; clown and commedia; stage combat and intimacy; a solo verbatim project and self-generated work; on-camera and microphone work; audition preparation and showcase)
+  - title: Acting MFA, program description and learning outcomes
+    publisher: Kent State University (NAST-accredited)
+    url: https://catalog.kent.edu/colleges/ca/thea/acting-mfa/
+    used_for: rungs 90 and 100 (plays of different styles and periods, advanced voice, speech and movement, and sound teaching practice in acting)
+  - title: Society of American Fight Directors (Actor Combatant and training pages, read 4 Dec 2026)
+    publisher: Society of American Fight Directors
+    url: https://safd.org/
+    used_for: placing Actor Combatant at rung 80 (Skills Proficiency Tests in three disciplines, one unarmed) and Safety entries at 70 and 80 (only Certified Stage Combat Instructors teach skills proficiency classes; only Fight Masters adjudicate the test). The two inner pages no longer answer to scripts, so the home page is linked.
+  - title: How to join
+    publisher: Actors' Equity Association
+    url: https://actorsequity.org/join
+    used_for: the Actors' Equity note at rung 100 (an Equity contract, a sister union, or Open Access with proof of professional work)
+license: CC-BY-4.0
