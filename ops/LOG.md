@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Family History 1.1.0, PR #21 open, not merged
+- Three new can-dos (61 to 64): 100 head-2 (oral histories interpreted as evidence; Columbia OHMA mapping kept at 100), 70 head-2 (family story tested against records), 90 hands-4 (interview in the region's language, indexed; Safety entry). No ID or wording changes. Checks, tests and site build pass. Independent Review: PASS WITH FIXES (docs/reviews/family-history-1-1.md). Web use: 1 fetch, 3 lookups/link checks.
+
 ## Fri 4 Dec 2026 — Ladder Factory: Reading 1.1.0 (minor), PR open, not merged
 - Added four new can-dos so rungs 0–30 cover all five National Reading Panel components: rhyme at 0 (reading-00-head-2), phonemic segmenting and blending by ear at 10 (reading-10-hands-2, not a fluency can-do), new words heard at 10 (reading-10-heart-2), meaning from the sentence at 20 (reading-20-head-3; rung 30 was full at six). No ID or wording changes. Checks, tests and site build pass. Review is the Coordinator's. Web use: 2 fetches, link checks.
 
