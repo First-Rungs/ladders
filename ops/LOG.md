@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: First Aid 1.0.0 (skill), PR open, not merged
+- Drafted the First Aid skill ladder: four rungs (Call for Help, Everyday First Aid, Certified First Aid, CPR and AED, Wilderness First Aid), 21 can-dos. Can-dos describe what a learner can do and point to the certifying course for the how; mentor checks at rungs 3 and 4 defer to the certifying instructor. Grounded in Nemours KidsHealth (911), Scouting America First Aid merit badge and First Class rank, Red Cross and AHA (Heartsaver, BLS, Hands-Only CPR, CPR in Schools), NOLS and WMA Wilderness First Aid; cited, never copied. Merit badge proposed at rung 2, BLS crosswalked to rung 3 only with a first aid certificate. Safety Gates added to ops/FOR-JORDAN.md. counts_toward empty until Wilderness Skills lands. Existing icon reused; dossier at docs/dossiers/first-aid.md. Checks, tests and site build pass. needs review. Web use: 12 searches, 14 fetches, curl link checks.
+
 ## Fri 4 Dec 2026 — Ladder Factory: Writing 1.0.0, PR #31 open, not merged
 - Drafted the Writing field ladder (11 rungs, 0 to 100 by tens, 60 can-dos; 100 = MFA-level craft or a working writer and editor with published work in more than one form). End-of-high-school standards at about 50; AP English Language and first-year composition at 60; Poynter ACES editing certificates at 70, 80 and 90. Reading listed as builds_on; literary-analysis essays left to Reading. Existing icon reused. Dossier at docs/dossiers/writing.md. Checks, tests and site build pass. Independent Review: PASS WITH FIXES (docs/reviews/writing.md; rung 100 trimmed to a credible 24-year-old master, Editors Canada five-year advice corrected). Web use: 9 searches, 13 fetches, curl link checks.
 

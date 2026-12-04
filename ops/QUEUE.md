@@ -19,7 +19,7 @@
 13. [~] entrepreneurship (field)
 14. [~] personal-finance (field)
 15. [~] public-speaking (field)
-16. [~] first-aid (skill)
+16. [x] first-aid (skill). PR PRLINK (draft; awaiting independent review).
 17. [~] swimming (skill)
 18. [ ] wilderness-skills (field)
 19. [ ] carpentry (field)
