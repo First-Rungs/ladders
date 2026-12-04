@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Hand them a seedling lifted from its pot and ask what each part does and what it needs.
 - id: gardening-1-head-2
   facet: head
-  text: Can read a seed packet and say how deep to sow, how far apart and about how long until the seeds sprout.
+  text: Can find the sowing depth, the spacing and the days until the seeds come up on a seed packet they have not seen before.
   mentor_check: Give them a seed packet they have not seen and ask the three answers.
 - id: gardening-1-hands-1
   facet: hands
@@ -22,7 +22,7 @@ can_dos:
   mentor_check: Ask them to check two pots, one dry and one moist, and say which to water and why.
 - id: gardening-1-heart-1
   facet: heart
-  text: Can look after their pot every day or two for weeks without being reminded, until the plant flowers or gives something to eat.
+  text: Can tend their pot every day or two, unprompted, for all the weeks it takes the plant to flower or give something to eat.
   mentor_check: Ask the parent whether reminders were needed, and look at the plant.
 prerequisites: []
 next:

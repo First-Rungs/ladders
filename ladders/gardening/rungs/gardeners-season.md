@@ -10,23 +10,23 @@ can_dos:
   mentor_check: Walk the garden together and ask them to name a problem plant and what they would try first and second.
 - id: gardening-3-head-2
   facet: head
-  text: Can name the hazards of a garden (cuts, stings, heat, sun, poisonous plants and garden products) and how to prevent and respond to each.
+  text: Can explain how to avoid each garden hazard (cuts, stings, heat, sun, poisonous plants and garden products) and what to do first when someone is hurt by one.
   mentor_check: Ask what they would do if a friend were stung, cut or overheated in the garden.
 - id: gardening-3-head-3
   facet: head
-  text: Can read a garden product label and point out the signal word, the protective gear and the days to wait before harvest.
-  mentor_check: Hand them a product (sealed) and ask for the three items on the label.
+  text: Can find the signal word, the protective gear and the wait before harvest on a garden product label an adult shows them, and say why the product itself stays with the adult.
+  mentor_check: Show them a label (a printed or online copy, or a sealed container the adult holds) and ask for the three items and who uses the product.
 - id: gardening-3-hands-1
   facet: hands
   text: Can raise transplants from seed under a lamp or in a bright window, toughen them up outdoors a little longer each day, and move them into the bed so they keep growing without wilting.
   mentor_check: Look at the seedlings before and a week after transplanting, and ask how they hardened them off.
 - id: gardening-3-hands-2
   facet: hands
-  text: Can build and turn a compost pile from garden and kitchen scraps, balancing green and brown material, and dig the finished compost into the bed.
+  text: Can start a compost pile from garden and kitchen scraps with enough dry brown material for the green, turn it until it is dark and crumbly, and dig it into the bed.
   mentor_check: Look at the pile and ask what went in, what stays out and how they know it is ready.
 - id: gardening-3-heart-1
   facet: heart
-  text: Can choose plants and habits that feed pollinators and spare helpful insects, and leave the garden tidy and safe for others.
+  text: Can grow flowers and herbs that bees and other pollinators visit, leave ladybugs, spiders and other helpers alone, and leave the garden tidy and safe for others.
   mentor_check: Ask what they planted or changed for pollinators and which insects they leave alone.
 prerequisites:
 - ladder: gardening
@@ -38,7 +38,7 @@ safety:
 - can_do: gardening-3-head-1
   why: Kids choose and use non-chemical controls (hand-picking, row covers, a spray of water, removing sick leaves). Mixing or applying any pesticide or fertilizer, organic ones included, is done by an adult who follows the label.
 - can_do: gardening-3-head-3
-  why: Reading a label is not permission to use the product. Kids never handle products labelled Danger or Warning, or any restricted use pesticide; garden products stay in their original containers, out of reach of younger kids.
+  why: Reading only. Reading a label is not permission to use the product; kids do not handle, mix or apply any garden product, organic ones included, and never anything labelled Danger or Warning or any restricted use pesticide. Adults keep products in their original containers, out of reach of kids.
 - can_do: gardening-3-hands-1
   why: An adult sets up grow lights and heat mats and keeps cords and plugs away from water.
 - can_do: gardening-3-hands-2
@@ -57,7 +57,7 @@ ways_to_learn:
   sponsor: false
 - kind: article
   title: Understanding the Pesticide Label (Utah State University Extension)
-  url: https://extension.usu.edu/vegetableguide/pesticide/understanding-pesticide-label.php
+  url: https://extension.usu.edu/vegetableguide/pesticide/understanding-pesticide-label
   sponsor: false
 - kind: website
   title: Pollinator Conservation (Xerces Society)
@@ -71,7 +71,7 @@ ways_to_learn:
 
 ## Summary
 
-Runs a garden through a full season with real gardener's habits: starts seedlings indoors, makes compost, manages pests without chemicals and looks after pollinators. Knows the hazards and reads labels, while adults keep every product.
+Runs a garden through a full season with real gardener's habits: starts seedlings indoors, makes compost, manages pests without chemicals and looks after pollinators. Knows the hazards and can read a product label, while adults keep and use every product.
 
 ## What it looks like
 

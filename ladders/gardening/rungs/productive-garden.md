@@ -10,11 +10,11 @@ can_dos:
   mentor_check: Ask them to walk you through the plan and explain one choice of crop, spot and sowing date.
 - id: gardening-4-head-2
   facet: head
-  text: Can explain which crops come true from saved seed, such as open-pollinated beans, peas, lettuce and tomatoes, and why seed from hybrids or crops that cross easily may not.
+  text: Can explain which crops come true from saved seed, such as open-pollinated beans, peas, peppers and tomatoes, and why seed from hybrids or from crops that cross easily, like squash and corn, may not.
   mentor_check: Show them two seed packets, one hybrid and one open-pollinated, and ask which is worth saving from and why.
 - id: gardening-4-hands-1
   facet: hands
-  text: Can grow and harvest a productive garden from their plan, keeping a journal of planting dates, weather, problems and harvests and using it to plan next season.
+  text: Can grow and harvest a productive garden from their plan, writing down what was sown when, the weather, what went wrong and what came in, and point to the notes that change next year's plan.
   mentor_check: Read the journal and ask what they will change next year because of it.
 - id: gardening-4-hands-2
   facet: hands
@@ -22,7 +22,7 @@ can_dos:
   mentor_check: Look at a stored seed packet or jar they made and ask how they dried and stored it.
 - id: gardening-4-hands-3
   facet: hands
-  text: Can run a germination test on a batch of seeds, work out how many in each ten sprouted, suggest why some did not, and decide how thickly to sow them.
+  text: Can sprout a sample of ten seeds on a damp paper towel, count how many came up, give a likely reason for the ones that did not, and set how thickly to sow the rest of the batch.
   mentor_check: Ask to see the test and what they decided about sowing.
 - id: gardening-4-heart-1
   facet: heart
@@ -56,6 +56,10 @@ ways_to_learn:
 - kind: website
   title: Yard and Garden (Utah State University Extension; use your own state's land-grant Extension)
   url: https://extension.usu.edu/yardandgarden/
+  sponsor: false
+- kind: article
+  title: Saving Vegetable Seeds (University of Minnesota Extension)
+  url: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds
   sponsor: false
 - kind: tool
   title: USDA Plant Hardiness Zone Map (USDA Agricultural Research Service)

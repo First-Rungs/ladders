@@ -10,7 +10,7 @@
 3. **A Gardener's Season**: weekly scouting with non-chemical controls first, garden hazards, reading a product label, seedlings started indoors and hardened off, compost, pollinators (most of field rung 30).
 4. **Productive Garden and Saved Seeds**: a site and frost-date plan with spread harvests, which crops come true from seed, a season's journal, seed saving, a germination test, storing and sharing the harvest (the rest of field rung 30).
 
-**Seed saving.** The rung 4 can-dos follow common Extension teaching (open-pollinated, self-pollinating crops such as beans, peas, lettuce and tomatoes come true; hybrids and easily crossed crops may not; seed picked ripe, dried and stored labelled). No Extension seed-saving page was opened in this run (web fetching was blocked mid-run), so ladder.yaml cites none; a reviewer or the next run should add one Extension seed-saving guide to sources and to rung 4's ways to learn.
+**Seed saving.** The rung 4 can-dos follow University of Minnesota Extension's "Saving vegetable seeds" (opened by Independent Review): self-pollinating, open-pollinated crops such as tomatoes, peppers, beans and peas come true from seed; hybrids give unpredictable plants, and insect- or wind-crossed crops (squash, cucumbers, melons, corn) do not stay pure; seed is picked fully ripe, dried, stored cool and dry in sealed containers and labelled with name, variety and date. Lettuce, named in the first draft, is not on that page and was replaced with peppers. Cited in `sources` and in rung 4's ways to learn.
 
 **Safety.** Consistent with the field ladder: adults choose seeds and potting mix and keep treated seeds and bagged products (rung 1); hand tools only, sun and heat habits, adults handle every fertilizer and spray, organic ones included (rung 2); non-chemical pest control by the kid, a label can-do that is explicitly not permission to use the product, no Danger or Warning products and no restricted use pesticides ever, adults set up grow lights and heat mats, compost hygiene, sting allergy plans (rung 3, following the field ladder's rung 30 and 35 entries and Utah State University Extension's label guide); home canning only with an adult and a tested recipe, treated seeds never saved, and power equipment left to the field ladder's rung 35 gate (rung 4). No new Safety Gate is created, so no ruling is needed.
 
@@ -18,9 +18,10 @@
 
 **Automation check.** Planting calendars, garden planner apps and plant ID apps do some of the lookup work. The can-dos ask for what stays human at this scale: feeling the soil, scouting the beds, deciding what to try first, keeping the garden going for a season, and judging which seed is worth saving.
 
-**Placement decisions a reviewer should check hardest.** (1) counts_toward rung 30, not 20 or 35: does rung 4 plus its prerequisites fully meet every field rung 30 can-do? (2) The label-reading can-do sits at rung 3, below the field ladder's rung 35 gate, as reading only. (3) Four rungs rather than five. (4) The missing seed-saving citation.
+**Placement decisions checked hardest by review.** (1) counts_toward rung 30: rung 3 and rung 4 together cover every field rung 30 can-do (see docs/reviews/gardening.md). (2) The label-reading can-do sits at rung 3, below the field ladder's rung 35 gate, as reading only. (3) Four rungs rather than five. (4) Seed-saving citation added in review.
 
 ## Sources opened
 - NC State Extension (Grow For It), Junior Master Gardener: https://growforit.ces.ncsu.edu/curriculum/junior-master-gardener
 - University of Minnesota Extension, 4-H Horticulture Project: https://extension.umn.edu/projects-and-more/4-h-gardening-project
+- University of Minnesota Extension, Saving vegetable seeds (opened in review): https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds
 - Relied on through the Horticulture and Gardening dossier (opened in that run, not re-opened here): Scouting America Gardening merit badge; Utah State University Extension, Understanding the Pesticide Label.

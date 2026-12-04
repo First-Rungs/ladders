@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Hand them two soil samples and ask which is which and how each would need watering.
 - id: gardening-2-hands-1
   facet: hands
-  text: Can plant a small bed of a few vegetables or herbs from seeds and transplants at the spacing on the packet or tag, and keep it weeded, watered and mulched through a season.
+  text: Can lay out a vegetable or herb bed from seeds and transplants at the spacing on the packet or tag, and keep it weeded, watered and mulched from planting to the last harvest.
   mentor_check: Visit the bed early, mid and late in the season and look at spacing, weeds, mulch and soil moisture.
 - id: gardening-2-hands-2
   facet: hands
@@ -26,7 +26,7 @@ can_dos:
   mentor_check: Watch a weeding session from tools out to tools away.
 - id: gardening-2-heart-1
   facet: heart
-  text: Can keep watering and weeding through the dull, hot weeks of midsummer, and share the harvest with family or neighbours.
+  text: Can keep the bed going through the dull, hot weeks of midsummer, and give some of what it grows to family or neighbours.
   mentor_check: Ask who got some of the harvest and how the bed fared in the hottest weeks.
 prerequisites:
 - ladder: gardening
