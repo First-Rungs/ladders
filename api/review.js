@@ -1,0 +1,110 @@
+// Vercel serverless function: turns a website ladder review into a GitHub issue,
+// so experts never need a GitHub account.
+// Public issue (First-Rungs/ladders): the review itself, credited by name if the reviewer agreed.
+// Private issue (INTAKE_REPO, maintainers only): contact details, linked to the public issue.
+// Env: GITHUB_TOKEN (fine-grained, Issues read/write on both repos), INTAKE_REPO (default First-Rungs/intake).
+// Apache-2.0.
+
+const PUBLIC_REPO = 'First-Rungs/ladders';
+const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
+const MAX_BYTES = 60000;
+const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const CANDO = /^[a-z0-9]+(-[a-z0-9]+)*-(head|hands|heart)-[1-9][0-9]*$/;
+const VERDICTS = new Set(['keep', 'change', 'remove']);
+const PITCH = { easy: 'pitched too low', right: 'about right', hard: 'pitched too high' };
+
+const clean = (s, max = 4000) => String(s ?? '').replace(/\r/g, '').slice(0, max).trim();
+// Neutralise mentions and HTML so a submission can't ping people or inject markup.
+const safe = (s, max) => clean(s, max).replace(/@/g, '@​').replace(/</g, '&lt;');
+const quote = (s) => safe(s).split('\n').map((l) => `> ${l}`).join('\n');
+
+async function gh(path, body) {
+  const r = await fetch(`https://api.github.com${path}`, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'Content-Type': 'application/json',
+      'User-Agent': 'firstrungs.org',
+    },
+    body: JSON.stringify(body),
+  });
+  if (!r.ok) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 300)}`);
+  return r.json();
+}
+
+export default async function handler(req, res) {
+  if (req.method !== 'POST') return res.status(405).json({ ok: false, error: 'Use POST.' });
+  if (!process.env.GITHUB_TOKEN) return res.status(503).json({ ok: false, error: 'Reviews are not switched on yet. Please try again soon.' });
+
+  let d = req.body;
+  try { if (typeof d === 'string') d = JSON.parse(d); } catch { return res.status(400).json({ ok: false, error: 'Bad request.' }); }
+  if (!d || typeof d !== 'object') return res.status(400).json({ ok: false, error: 'Bad request.' });
+  if (JSON.stringify(d).length > MAX_BYTES) return res.status(413).json({ ok: false, error: 'That review is too long to send in one go.' });
+
+  // Spam guards: a hidden field people never fill, and a minimum time on the page.
+  if (clean(d.website)) return res.status(200).json({ ok: true });
+  if (!(Number(d.elapsedSeconds) >= 20)) return res.status(400).json({ ok: false, error: 'Please take a moment with the ladder before sending.' });
+
+  const ladder = clean(d.ladder, 80);
+  const ladderName = clean(d.ladderName, 120) || ladder;
+  if (!ID.test(ladder)) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
+  const name = clean(d.name, 120);
+  const expertise = clean(d.expertise, 3000);
+  const email = clean(d.email, 200);
+  const credit = d.credit !== false;
+  if (!name || !expertise) return res.status(400).json({ ok: false, error: 'Please add your name and your experience in this field.' });
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ ok: false, error: 'That email address looks incomplete.' });
+
+  const rungs = Array.isArray(d.rungs) ? d.rungs.slice(0, 40) : [];
+  let kept = 0, changed = 0, removed = 0;
+  const sections = [];
+  for (const r of rungs) {
+    const lines = [];
+    const cds = Array.isArray(r.canDos) ? r.canDos.slice(0, 12) : [];
+    for (const c of cds) {
+      if (!CANDO.test(clean(c.id, 120)) || !VERDICTS.has(c.verdict)) continue;
+      const note = clean(c.note, 2000);
+      if (c.verdict === 'keep') kept++; else if (c.verdict === 'change') changed++; else removed++;
+      if (c.verdict === 'keep' && !note) continue;
+      lines.push(`- **${c.verdict.toUpperCase()}** \`${c.id}\`: ${safe(c.text, 400)}${note ? `\n${quote(note)}` : ''}`);
+    }
+    const pitch = PITCH[r.pitch];
+    const missing = clean(r.missing, 2000);
+    if (!lines.length && !missing && (!pitch || r.pitch === 'right')) continue;
+    sections.push(`### ${safe(r.label, 40)} — ${safe(r.title, 160)}\n${pitch ? `Rung is **${pitch}**.\n` : ''}${lines.join('\n')}${missing ? `\n\n**Missing at this rung:**\n${quote(missing)}` : ''}`);
+  }
+  const overall = clean(d.overall, 6000);
+  const shownName = credit ? safe(name, 120) : 'An expert reviewer (asked not to be named)';
+
+  const body = [
+    `**Reviewer:** ${shownName}`,
+    `**Experience in this field:**\n${quote(expertise)}`,
+    `**Summary:** ${kept} kept, ${changed} to change, ${removed} to remove.`,
+    sections.length ? `## By rung\n\n${sections.join('\n\n')}` : '_No rung-level changes suggested._',
+    overall ? `## Overall\n\n${quote(overall)}` : '',
+    `---\nSent through the review form on firstrungs.org. Maintainers: reply here; the reviewer's contact details, if they left any, are in the private intake repo. ${credit ? 'They agreed to be credited by name.' : 'Do not credit them by name.'}`,
+  ].filter(Boolean).join('\n\n');
+
+  try {
+    const issue = await gh(`/repos/${PUBLIC_REPO}/issues`, {
+      title: `[Review] ${ladderName} — ${credit ? clean(name, 80) : 'expert reviewer'}`,
+      body,
+      labels: ['review', 'from-website', `ladder:${ladder}`],
+    });
+    if (email || !credit) {
+      try {
+        await gh(`/repos/${INTAKE_REPO}/issues`, {
+          title: `Contact: review of ${ladderName} (#${issue.number})`,
+          body: `Public review: ${issue.html_url}\n\nName: ${clean(name, 120)}\nEmail: ${email || '(none given)'}\nCredit by name: ${credit ? 'yes' : 'no'}`,
+          labels: ['contact', 'review'],
+        });
+      } catch (e) { console.error('intake failed', e.message); }
+    }
+    return res.status(200).json({ ok: true, url: issue.html_url });
+  } catch (e) {
+    console.error(e.message);
+    return res.status(502).json({ ok: false, error: 'Your review could not be sent just now. Your answers are saved in this browser; please try again in a minute.' });
+  }
+}
