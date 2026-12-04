@@ -130,8 +130,6 @@ const catalogFamily = (() => {
   const cols = splitCsvRow(head); const iId = cols.indexOf('id'); const iFam = cols.indexOf('family');
   return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); return [v[iId], v[iFam]]; }));
 })();
-// Display order: the families most kids start in first.
-const FAMILY_ORDER = ['Outdoors', 'Athletics', 'Arts', 'Sciences & math', 'Technology', 'Language & communication', 'Trades & making', 'Food & farming', 'Health & care', 'Business & money', 'Leadership & service', 'Heritage & history'];
 const familySlug = (name) => name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 for (const l of ladders) l.family = l.family || catalogFamily[l.id] || 'More ladders';
 // Field ladders lead; each skill ladder sits under the first live field ladder it counts toward
@@ -141,7 +139,8 @@ const liveField = (id) => (byId[id] && byId[id].size === 'field' ? byId[id] : nu
 const homeParent = (s) => { const c = (s.counts_toward || []).find((x) => liveField(x.ladder)); return c ? byId[c.ladder] : null; };
 const feedersOf = (f) => ladders.filter((s) => s.size === 'skill' && (s.counts_toward || []).some((c) => c.ladder === f.id)).sort(byName);
 const groupedUnder = (f) => ladders.filter((s) => s.size === 'skill' && homeParent(s) === f).sort(byName);
-const families = [...new Set([...FAMILY_ORDER, ...ladders.map((l) => l.family)])]
+// Categories are listed alphabetically everywhere (homepage tiles, /ladders and its jump nav).
+const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.localeCompare(b))
   .map((name) => {
     const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byName);
     const loose = ladders.filter((l) => l.family === name && l.size === 'skill' && !homeParent(l)).sort(byName);
@@ -189,7 +188,6 @@ const institutions = (() => {
   }
   return [...seen].map(([name, ids]) => ({ name, count: ids.size })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 })();
-const reviewCount = (() => { const d = path.join(root, 'docs', 'reviews'); return fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.md')).length : 0; })();
 const canDoCount = ladders.reduce((n, l) => n + l.rungsData.reduce((m, r) => m + (r.can_dos || []).length, 0), 0);
 
 // ---------- layout ----------
@@ -333,7 +331,7 @@ const demoChecks = [...new Set((demoRung.can_dos || []).map((c) => c.mentor_chec
 const seeARung = `<div class="rungdemo">
 <div class="rd-head"><span class="tile">${iconImg(demoLadder, 40)}</span><div><p class="eyebrow">${esc(demoLadder.name)} · ${demoLadder.size === 'skill' ? `rung ${demoRung.order} of ${demoLadder.rungsData.length}` : `rung ${demoRung.rung} of 100 · ${zoneOf(demoRung.rung)}`}</p><h3>${esc(demoRung.title)}</h3><p>${esc(summaryOf(demoRung))}</p></div></div>
 ${demoLadder.size === 'field' ? `<div class="rd-track">${rungTrack(demoLadder, demoRung.rung)}</div>` : ''}
-<div class="facets">${['head', 'hands', 'heart'].map((f) => `<div class="facet-col"><h4>${ui(`facet-${f}`, 24)}<span><b>${FACET[f]}</b> ${FACET_LONG[f]}</span></h4><ul>${(demoRung.can_dos || []).filter((c) => c.facet === f).map((c) => `<li>${inline(c.text)}</li>`).join('')}</ul></div>`).join('')}</div>
+<div class="facets">${['head', 'hands', 'heart'].map((f) => { const cds = (demoRung.can_dos || []).filter((c) => c.facet === f); const more = cds.length - 1; return `<div class="facet-col"><h4>${ui(`facet-${f}`, 24)}<span><b>${FACET[f]}</b> ${FACET_LONG[f]}</span></h4>${cds.length ? `<p>${inline(cds[0].text)}</p>` : ''}${more > 0 ? `<a class="fmore" href="/ladders/${demoLadder.id}/${demoRung.key}/#${esc(cds[1].id)}">+${more} more<span class="vh"> ${FACET[f].toLowerCase()} can-dos</span></a>` : ''}</div>`; }).join('')}</div>
 <details class="check"><summary>${ui('mentor-check', 20)}How a mentor checks it</summary>${demoChecks.length === 1 ? `<p>${inline(demoChecks[0])}</p>` : `<ul>${(demoRung.can_dos || []).filter((c) => c.mentor_check).map((c) => `<li>${inline(c.mentor_check)}</li>`).join('')}</ul>`}<p class="hint">Yes or not yet. No points, no grades.</p></details>
 <p class="more"><a href="/ladders/${demoLadder.id}/${demoRung.key}/">See the whole rung</a></p></div>`;
 
@@ -354,12 +352,14 @@ const MADE_STEPS = [
   ['status-draft', 'Published as Draft', 'open and clearly labelled', 'Open for anyone to read, use and question, and clearly labelled.'],
   ['status-expert-reviewed', 'Expert reviewed', 'then the Draft label comes off', 'Named experts in the field review it rung by rung. Only then does the Draft label come off.'],
 ];
-const homeInst = institutions.slice(0, 8);
+const homeInst = institutions.slice(0, 6);
+// The one accurate line about review, used wherever the site talks about how ladders are checked.
+const REVIEW_LINE = 'Every ladder is reviewed by a separate reviewer before it\'s published.';
 // The three pillars (ruled 4 Dec 2026), equal on the homepage, /how-it-works and /about.
 const PILLARS = [
   ['ladder-field', 'Ladders', 'what mastery takes', '/ladders/'],
   ['mentor-check', 'Mentor Checks', 'checked by mentors you trust', '/mentor-checks/'],
-  ['evidence', 'Portable records', 'the family keeps it, in any app', '/mentor-checks/#records'],
+  ['evidence', 'Portable records', 'the family keeps it, in any app', '/card/demo/'],
 ];
 const pillarList = (cls = 'pillars') => `<ul class="${cls}">${PILLARS.map(([icon, name, line, href]) => `<li><a href="${href}">${ui(icon, 28)}<span><b>${name}</b><small>${line}</small></span></a></li>`).join('')}</ul>`;
 // How a rung gets checked: the Mentor Checks flow in three steps (homepage strip and /mentor-checks/).
@@ -369,7 +369,6 @@ const CHECK_STEPS = [
   ['evidence', 'The record goes home', 'The signed result is saved to the family\'s record, in whatever app the family uses.'],
 ];
 const checkSteps = () => `<ol class="made checksteps">${CHECK_STEPS.map(([icon, label, line]) => `<li>${ui(icon, 32)}<span><b>${label}</b><small>${line}</small></span></li>`).join('')}</ol>`;
-const NO_KID_DATA = 'First Rungs never holds your kid\'s data. No mentor matching, no messaging \u2014 you choose who mentors your kid.';
 // Who it's for: one card per audience (messaging ruled 4 Dec 2026).
 const AUDIENCES = [
   ['ladder-skill', 'Kids', 'Your climb. Your record. Explore fields, find the one worth mastering, and keep proof of every rung you climb.', '/ladders/'],
@@ -381,50 +380,49 @@ const AUDIENCES = [
 // Why mastery, why now: numbers only where an article in articles/ cites them.
 const WHY_ARTICLE = byId.leadership && byId.leadership.article ? byId.leadership : null;
 const WHY_POINTS = [
-  ['AI and robots are taking the first rungs.', `The beginner work that used to teach people a trade or a profession is going first.${WHY_ARTICLE ? ` The U.S. Bureau of Labor Statistics expects office and administrative support jobs to shrink 4.0% by 2035, about 752,100 fewer jobs, faster than any other major job group, and points to automation tools, including AI. <a href="/ladders/${WHY_ARTICLE.id}/opportunities/">Source and more in our ${esc(WHY_ARTICLE.name)} article</a>` : ''}`],
-  ['The work left rewards real mastery.', 'Judging, directing and improving what machines do, leading people and making things well all take deep skill, not a first try.'],
-  ['Kids who explore early and commit get there sooner.', 'Try many fields on the lower rungs, choose the one worth leaning into, and climb toward master level years earlier.'],
+  ['AI and robots are taking the first rungs.', 'The beginner work that used to teach a trade or a profession is going first.'],
+  ['The work left rewards real mastery.', 'Judging, directing and improving what machines do takes deep skill, not a first try.'],
+  ['Kids who explore early and commit get there sooner.', 'Try many fields, choose the one worth leaning into, and reach master level years earlier.'],
 ];
+
+const FOUNDER_QUOTE = 'The first rungs of many careers are disappearing, and kids can\'t wait until their twenties to start climbing toward mastery.';
+const madeLine = () => `<ol class="madeline">${MADE_STEPS.map(([icon, label]) => `<li>${ui(icon, 20)}<span>${label}</span></li>`).join('')}</ol>`;
 
 write('', page({ wide: true, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
 <h1>What was your kid born to do?</h1>
 <p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">Explore widely, find the field worth mastering, and climb to the level the AI era demands, with every step checked by mentors you trust. Free and open.</p>
-${pillarList()}
-<p class="actions"><a class="btn primary" href="#browse">Find a ladder</a> <a class="btn secondary" href="/how-it-works/#zones">Explore, commit, master</a></p>
-</div><div class="hero-art" aria-hidden="true">${HERO_ICONS.map((id) => `<span class="tile">${iconImg(byId[id], 40)}</span>`).join('')}</div></section>
+<p class="lede">Open ladders show what mastery takes in every field, and mentors you trust check each step. Free to use.</p>
+<ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
+<p class="actions"><a class="btn primary" href="#browse">Find a ladder</a> <a class="btn secondary" href="/how-it-works/#explore-commit-master">Explore, commit, master</a></p>
+</div><div class="hero-art" aria-hidden="true">${HERO_ICONS.map((id) => `<span class="tile">${iconImg(byId[id], 32)}</span>`).join('')}</div></section>
 
-<section class="band" aria-labelledby="see-rung"><h2 id="see-rung">See a rung</h2>
-<p class="sub">This is rung ${demoRung.rung} of ${esc(demoLadder.name)}, on the climb toward master level. Each rung lists a few things someone can do, in head, hands and heart, so a mentor can watch and say yes or not yet.</p>
-${seeARung}
-<h3 id="checked-h" class="striphead">How a rung gets checked</h3>
-${checkSteps()}
-<p class="helpline nokid">${ui('safety', 20)}<span>${NO_KID_DATA} <a href="/mentor-checks/">How Mentor Checks work</a></span></p></section>
-
-<section class="band" aria-labelledby="why-h"><h2 id="why-h">Why mastery, why now</h2>
+<section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why mastery, why now</h2>
 <ol class="whynow">${WHY_POINTS.map(([head, text]) => `<li><b>${head}</b><span>${text}</span></li>`).join('')}</ol>
-<h3 class="striphead">Who it's for</h3>
-<ul class="paths">${AUDIENCES.map(([icon, who, line, href]) => `<li><a class="path" href="${href}">${ui(icon, 28)}<b>${who}</b><span>${line}</span></a></li>`).join('')}</ul>
-<div class="founder"><p>${FOUNDER_OPENING}</p><p class="sig">Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></p></div></section>
+${WHY_ARTICLE ? `<p class="hint whysrc">The U.S. Bureau of Labor Statistics expects office and administrative support jobs to shrink 4.0% by 2035, faster than any other major job group. <a href="/ladders/${WHY_ARTICLE.id}/opportunities/">Source</a></p>` : ''}</section>
 
-<section class="band" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
+<section class="hsec" aria-labelledby="see-rung"><h2 id="see-rung">See a rung</h2>
+<p class="sub">Rung ${demoRung.rung} of ${esc(demoLadder.name)}, on the climb toward master level. Each can-do is something a mentor can watch and say yes or not yet.</p>
+${seeARung}</section>
+
+<section class="hsec" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
 <ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`).join('')}</ul>
 <p class="hint" id="home-empty" hidden>No ladder matches that yet. <a href="/ladders/">See every ladder</a> or <a href="/contribute/new-ladder/">propose a new one</a>.</p>
 ${familyTiles('/ladders/')}
 <p><a href="/ladders/">See all ${ladders.length} ladders</a></p></section>
 
-<section class="band" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
+<section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
 <p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
 <ul class="inst">${homeInst.map((i) => `<li>${esc(i.name)}</li>`).join('')}<li class="instmore">and ${n(institutions.length - homeInst.length)} more</li></ul>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
 <h3 id="made-h">How every ladder is made</h3>
-<ol class="made">${MADE_STEPS.map(([icon, label, line]) => `<li>${ui(icon, 32)}<span><b>${label}</b><small>${line}</small></span></li>`).join('')}</ol>
-<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><span><b>${n(reviewCount)}</b> independent reviews</span><a href="/how-it-works/#made">How we make them</a></p>
-${articleList.length ? `<h3 id="articles-h">What reaching 100 opens up</h3><ul class="artlist">${articleList.map(articleItem).join('')}</ul>` : ''}
-<p class="helpline">${ui('nominate', 20)}<span>Know a field? <a href="/contribute/nominate/">Help review it, or nominate an expert</a>.</span></p></section>
+${madeLine()}
+<p class="revline">${REVIEW_LINE}</p>
+<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a href="/how-it-works/#made">How we make them</a></p>
+<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></figcaption></figure>
+<p class="helpline">${ui('nominate', 20)}<span>Know a field? <a href="/contribute/nominate/">Help review it</a></span></p></section>
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
@@ -694,7 +692,9 @@ const ZONE_DIAGRAM = `<figure class="diagram zonediagram">${zoneSvg('dg-wide', 7
 write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a>', body: `
 <h1>How First Rungs works</h1><p class="lede">First Rungs has three parts: ladders that show what mastery takes, Mentor Checks so someone you trust can confirm each step, and records the family keeps in any app.</p>
 ${pillarList()}
-<h2 id="zones">Explore, commit, master</h2><p>AI and robots are taking the first rungs of the job market, and the work that is left rewards real mastery. So every field ladder runs all the way to master level, and its 0 to 100 track has three zones.</p>
+<h2 id="for">Who it's for</h2>
+<ul class="paths">${AUDIENCES.map(([icon, who, line, href]) => `<li><a class="path" href="${href}">${ui(icon, 28)}<b>${who}</b><span>${line}</span></a></li>`).join('')}</ul>
+<h2 id="explore-commit-master"><span id="zones"></span>Explore, commit, master</h2><p>AI and robots are taking the first rungs of the job market, and the work that is left rewards real mastery. So every field ladder runs all the way to master level, and its 0 to 100 track has three zones.</p>
 ${ZONE_DIAGRAM}
 <ul class="zonelist"><li><b>Explore, 0 to 50.</b> Try many fields. Climbing the first rungs of several is how a kid finds the one worth leaning into.</li>
 <li><b>Commit, 50 to 80.</b> Choose one field and go deep, with mentors you trust checking each step.</li>
@@ -718,6 +718,7 @@ ${checkSteps()}
 <h2 id="programs">For programs, schools and app makers</h2><p>One open standard for ladders and Mentor Checks. Map your classes, badges, certificates or apprenticeship steps to rungs so families can see where your program leads (<a href="/contribute/credential/">map a credential to a rung</a>), and build Mentor Checks into your app; records stay with the family on every rung toward mastery.</p>
 <h2 id="developers">For developers</h2><p>Every ladder as JSON, with permanent can-do IDs and a clear version contract: <a href="/developers/">the ladder feed</a>. To add Mentor Checks to your product, start with <a href="/developers/mentor-checks/">Adopt Mentor Checks</a>.</p>
 <h2 id="made">How every ladder is made</h2><ol class="steps">${MADE_STEPS.map(([, label, , long]) => `<li><b>${label}.</b> ${long}</li>`).join('')}</ol>
+<p>${REVIEW_LINE} So far: ${n(ladders.length)} ladders and ${n(canDoCount)} can-dos.</p>
 ${articleList.length ? `<h2 id="articles">Articles</h2><p>What reaching 100 opens up, field by field: the jobs, pay and growth at the top of a ladder, and how AI is changing the first rungs. Every number links to its source.</p><ul class="artlist">${articleList.map(articleItem).join('')}</ul>` : ''}
 <h2>What's not in the standard</h2><p>Lessons, activities and curricula. Families, troops, co-ops, libraries and apps build those on top, which keeps First Rungs a neutral measuring stick.</p>` }));
 
