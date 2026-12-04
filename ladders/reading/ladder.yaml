@@ -1,0 +1,111 @@
+id: reading
+name: Reading
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Reading for meaning and for life: from loving stories read aloud, to reading
+  chapter books alone, to reading great literature closely, to commanding a
+  field of literature at the depth of a master's degree.
+why_it_matters: >
+  A self-supporting adult learns most new things by reading, and a reader who
+  can weigh what an author is doing is hard to fool. Reading widely also opens
+  other places, centuries and minds.
+scope: >
+  Reading and literature: learning to read, reading for understanding, reading
+  widely, and the study of literature (close reading, literary history,
+  criticism and theory, research, reading across languages). Writing as a craft,
+  public speaking, teaching, history and individual languages are separate
+  ladders; the literature can-dos here ask for writing and teaching only as ways
+  of showing what a reader understands.
+  Fluency rule (ruled 24 Nov 2026): can-dos marked (fluency) need the learner's
+  own eyes on the text. A book listened to counts toward understanding and
+  literature can-dos, never toward fluency.
+  Beyond 100 (a note, not a rung): doctoral scholarship, books of criticism,
+  scholarly editions, translating whole works, and years of work as a critic,
+  editor or teacher of literature.
+rungs: [0, 10, 20, 30, 40, 50, 55, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: Patrol Family
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [writing, history, teaching, public-speaking]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Public library summer reading program
+    issuer: Public libraries (Collaborative Summer Library Program)
+    rung: 10
+    url: https://www.cslpreads.org/
+    note: About rungs 10 to 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Reading merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/reading/
+    note: About rungs 30 to 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Critical Essay
+    issuer: Alliance for Young Artists & Writers
+    rung: 55
+    url: https://www.artandwriting.org/
+    note: About rungs 55 to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP English Literature and Composition, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition
+    note: About this rung; the old top of this ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in English, comparative literature or a literature in another language, with a senior or honors thesis
+    issuer: Accredited colleges and universities (example outcomes, University of Minnesota)
+    rung: 80
+    url: https://cla.umn.edu/english/student-learning-outcomes
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Master's degree in English, comparative literature or a national literature
+    issuer: Accredited universities (example, Boston University)
+    rung: 100
+    url: https://www.bu.edu/academics/grs/programs/english/ma/
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
+sources:
+  - title: English (MA), learning goals
+    publisher: Fordham University
+    url: https://www.fordham.edu/academics/departments/english/graduate/master-of-arts-ma/learning-goals/
+    used_for: defining rung 100 (argument within scholarly debate, research methods, breadth across periods and regions)
+  - title: MA in English, program learning outcomes
+    publisher: San José State University
+    url: https://sjsu.edu/english/graduate/ma/learning-outcomes.php
+    used_for: defining rungs 90 and 100 (literary history and theory, research, comprehensive exam)
+  - title: MA in English, requirements and outcomes
+    publisher: Boston University
+    url: https://www.bu.edu/academics/grs/programs/english/ma/
+    used_for: rungs 90 and 100 (theory or history of criticism seminar, graduate reading proficiency in a second language, communicating with general audiences)
+  - title: M.A. comprehensive exams, Comparative Literature and Cultural Studies
+    publisher: University of Arkansas
+    url: https://clcs.uark.edu/comprehensive-exams/masters.php
+    used_for: rung 100 (field and critical-approaches reading lists, written examination)
+  - title: English MA, comprehensive exam for the literary studies emphasis
+    publisher: University of Minnesota Duluth
+    url: https://cahss.d.umn.edu/majors-minors/masters-programs/english-graduate-programs/english-masters-degree-program/ma
+    used_for: rung 100 (closed-book written exam across period reading lists, then an oral)
+  - title: MA exam reading list
+    publisher: Case Western Reserve University, Department of English
+    url: https://english.case.edu/ma-reading-list/
+    used_for: rung 100 (a field list spanning medieval to contemporary, examined orally)
+  - title: English major, student learning outcomes
+    publisher: University of Minnesota
+    url: https://cla.umn.edu/english/student-learning-outcomes
+    used_for: rungs 70 and 80 (periods and movements, critical theories, finding and weighing scholarship)
+  - title: AP English Literature and Composition, course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition
+    used_for: placing the old top at 60 (described by College Board as an introductory college-level literary analysis course)
+  - title: Report of the National Reading Panel
+    publisher: National Institute of Child Health and Human Development
+    url: https://www.nichd.nih.gov/publications/pubs/nrp/intro
+    used_for: bottom rungs (letters and sounds, fluency, comprehension)
+  - title: Findings of the National Reading Panel
+    publisher: Reading Rockets
+    url: https://www.readingrockets.org/topics/curriculum-and-instruction/articles/findings-national-reading-panel
+    used_for: bottom rungs (plain-language summary of the components of early reading)
+license: CC-BY-4.0
