@@ -1,0 +1,109 @@
+id: babysitting
+name: Babysitting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: babysitting
+summary: Looking after other people's kids safely and kindly, from helping a parent with a younger brother or sister, through a babysitting course and first jobs alone with older kids, to an experienced sitter trusted with babies and several kids at once.
+why_it_matters: Babysitting is one of the most common first jobs, and the trust it needs is earned one job at a time. It teaches a kid to stay calm, plan for emergencies, read what a younger kid needs, and run a small business of their own.
+scope: 'Caring for kids in a family home while their parents or guardians are away or busy: safety and emergency plans, feeding, diapering, play, behavior, bedtime, and the business side of babysitting. This ladder says what a sitter can do and points to babysitting courses (American Red Cross, Safe Sitter) and first aid and CPR courses for the how; it never teaches a procedure. First aid, CPR and AED skills belong to the First Aid skill ladder, which is a prerequisite here. Work in licensed day care, nannying as a career, teaching and early childhood education belong to the Early Childhood and Childcare field ladder; running a household belongs to Family Life.'
+rungs:
+- slug: sibling-helper
+  name: Sibling Helper
+- slug: parents-helper
+  name: Parent's Helper
+- slug: certified-babysitter
+  name: Certified Babysitter
+- slug: trusted-sitter
+  name: Trusted Sitter
+counts_toward:
+- ladder: early-childhood-and-childcare
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - first-aid
+  feeds:
+  - early-childhood-and-childcare
+  - family-life
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Safe@Home (home-alone safety and first aid for younger students)
+  issuer: Safe Sitter
+  rung: 1
+  url: https://safesitter.org/course/safe-at-home/
+  note: Covers staying safe at home and responding to injuries, not caring for other kids; it supports the rung rather than completing it. A proposal until Safe Sitter or a maintainer confirms it.
+- credential: Intro to Safe Babysitting
+  issuer: Safe Sitter
+  rung: 2
+  url: https://safesitter.org/course/intro-to-safe-babysitting/
+  note: A one-hour introduction (stages of development, child care basics, diapering practice, behavior, preventing injuries). A proposal until Safe Sitter or a maintainer confirms it.
+- credential: Babysitting Basics (online) certificate of completion
+  issuer: American Red Cross
+  rung: 3
+  url: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-preparation/babysitting-basics
+  note: The Red Cross gives the certificate a two-year life. Either this, Babysitter's Training or Safe Sitter Essentials meets the course can-do on rung 3. A proposal until the Red Cross or a maintainer confirms it.
+- credential: Babysitter's Training (in person)
+  issuer: American Red Cross
+  rung: 3
+  url: https://www.redcross.org/take-a-class/classes/babysitters-training/LP-00021300.html
+  note: Hands-on version with feeding, diapering, holding and emergency response practice. A proposal until the Red Cross or a maintainer confirms it.
+- credential: Safe Sitter Essentials (the Safe Sitter Babysitting Course)
+  issuer: Safe Sitter
+  rung: 3
+  url: https://safesitter.org/course/safe-sitter-essentials/
+  note: Required core covers safety, child care, first aid and choking rescue, and life and business skills; CPR and newborn and infant care are optional modules, which count toward rung 4. A proposal until Safe Sitter or a maintainer confirms it.
+- credential: Adult and Pediatric First Aid/CPR/AED certificate
+  issuer: American Red Cross
+  rung: 4
+  url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+  note: Valid two years and must be current. Includes CPR for kids and babies, which this rung requires. A proposal until a maintainer confirms it.
+- credential: Heartsaver First Aid CPR AED with the child and infant CPR modules
+  issuer: American Heart Association
+  rung: 4
+  url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+  note: Child and baby CPR are optional modules in Heartsaver; the card meets this rung only when they were taken. Valid two years. A proposal until a maintainer confirms it.
+- credential: Advanced Child Care Training (online)
+  issuer: American Red Cross
+  rung: 4
+  url: https://www.redcross.org/take-a-class/classes/advanced-child-care-training-online/LP-00016900.html
+  note: Written for nannies, family members, camp counselors and child care providers; supports the rung but does not replace the pediatric first aid and CPR certificate. The Red Cross says it is not certification for state-licensed child care. A proposal until a maintainer confirms it.
+sources:
+- title: Babysitting Basics (online)
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-preparation/babysitting-basics
+  used_for: the certified-babysitter rung (topics, two-year certificate; named and cited, never copied)
+- title: Babysitting and Child Care classes; Babysitting and Advanced Child Care Certification
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-training/babysitting-classes
+  used_for: the side-by-side map of Babysitting Basics, Babysitter's Training and Advanced Child Care (rungs 3 and 4)
+- title: Advanced Child Care Training Online
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/classes/advanced-child-care-training-online/LP-00016900.html
+  used_for: the trusted-sitter rung (leadership, behavior, professionalism, infant feeding and holding)
+- title: Safe Sitter Babysitting Course (Safe Sitter Essentials)
+  publisher: Safe Sitter
+  url: https://safesitter.org/course/safe-sitter-essentials/
+  used_for: the certified-babysitter rung (required core modules) and rung 4 (optional CPR and newborn and infant care modules)
+- title: Safe Sitter programs (Safe@Home, Intro to Safe Babysitting, compare programs)
+  publisher: Safe Sitter
+  url: https://safesitter.org/compare-programs/
+  used_for: the bottom rungs (home-alone safety, a first introduction to babysitting)
+- title: A Parent's Guide to Safe Sleep
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx
+  used_for: infant safe sleep on rungs 2 to 4 (back to sleep, firm flat surface, nothing soft in the sleep space, move a sleeping baby out of a car seat or swing)
+- title: Water Safety and Young Children
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
+  used_for: water safety on every rung (arm's-reach supervision, never leaving a kid in a bath, a young sibling never supervising a bath, emptying containers, no phone while watching)
+- title: Adult and Pediatric First Aid/CPR/AED
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+  used_for: the pediatric first aid and CPR certificate at the top rung
+license: CC-BY-4.0
