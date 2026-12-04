@@ -211,3 +211,26 @@ test('the viewer script fetches nothing but the public feed', async () => {
   for (const u of fetched) assert.ok(u.startsWith(feed) || u.startsWith('https://firstrungs.org/icons/'), u);
   assert.ok(!fetched.some((u) => u.includes('Bear') || u.includes(card.card_id)));
 });
+
+test('expiry is required, and checks no summary lists are flagged, not silently dropped', async () => {
+  const e = clone(card); delete e.expires_at;
+  assert.equal(validCard(e), false, 'schema requires expires_at');
+  assert.ok(FR._climbCard.shapeProblems(e).includes('expires_at'));
+  const u = clone(card); u.ladders[0].record_ids = u.ladders[0].record_ids.slice(1);
+  const r = await FR.verifyClimbCard(u);
+  assert.equal(r.unlisted, 1);
+  assert.equal((await FR.verifyClimbCard(card)).unlisted, 0);
+});
+
+test('badge SVG escapes ladder names and rung titles, and never draws the nickname', async () => {
+  const result = await FR.verifyClimbCard(card);
+  const l = result.ladders[0];
+  const evil = '"><script>alert(1)</script><x a="';
+  const lj = feedLadder(l.summary.ladder.id);
+  lj.rungs = lj.rungs.map((r) => ({ ...r, title: evil }));
+  const view = { summary: l.summary, records: l.records, name: evil, size: lj.ladder.size, calc: FR._climbCard.computeLadder(l.summary, l.records, lj) };
+  const svg = FR.climbCardBadge(view, 'https://firstrungs.org/card/#c="><script>');
+  assert.ok(!svg.includes('<script'), 'no script element');
+  assert.ok(!svg.includes(evil) && svg.includes('&quot;&gt;&lt;script&gt;'), 'names are escaped, so no attribute break-out');
+  assert.ok(!svg.includes(card.kid_nickname), 'no nickname on the badge');
+});

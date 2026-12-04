@@ -5,7 +5,7 @@
   "description": "A portable display of a kid's mentor-checked climb, assembled and signed by the parent (or the parent's app). Carries the signed check records the parent chose, a summary per ladder, and a nickname. No names beyond the nickname, no photos, no location. Travels in a link fragment or as a file; First Rungs never receives it. See docs/MENTOR-CHECKS.md section 12.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["protocol", "type", "card_id", "kid_nickname", "issuer", "created_at", "ladders", "records", "proof"],
+  "required": ["protocol", "type", "card_id", "kid_nickname", "issuer", "created_at", "expires_at", "ladders", "records", "proof"],
   "properties": {
     "protocol": { "const": "first-rungs-climb-card/0.1" },
     "type": { "const": "climb-card" },

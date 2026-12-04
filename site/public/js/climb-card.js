@@ -123,7 +123,7 @@
     need(str(c.kid_nickname, 1, 24), 'kid_nickname (1 to 24 characters)');
     need(c.issuer && (c.issuer.kind === 'parent-app' || c.issuer.kind === 'parent') && str(c.issuer.name, 1, 60) && key(c.issuer.public_key), 'issuer');
     need(DT.test(c.created_at), 'created_at');
-    need(c.expires_at === undefined || DT.test(c.expires_at), 'expires_at');
+    need(DT.test(c.expires_at), 'expires_at');
     need(Array.isArray(c.ladders) && c.ladders.length >= 1 && c.ladders.length <= 50 && c.ladders.every(function (s) {
       return s && ladderRef(s.ladder) && (s.rung_reached === null || (typeof s.rung_reached === 'string' && LID.test(s.rung_reached))) &&
         Number.isInteger(s.can_dos_checked) && Number.isInteger(s.can_dos_total) && Array.isArray(s.record_ids) && s.record_ids.length > 0;
@@ -191,8 +191,10 @@
     return Promise.all([verifyDoc(card, card.issuer.public_key)].concat(card.records.map(function (r) { return verifyDoc(r, r.mentor.public_key); })))
       .then(function (sigs) {
         var recs = card.records.map(function (r, i) { return { record: r, sig: sigs[i + 1] }; });
+        // Records no ladder summary lists (or listed under another ladder) are never counted; say so.
+        var unlisted = recs.filter(function (x) { return !card.ladders.some(function (s) { return x.record.ladder.id === s.ladder.id && s.record_ids.indexOf(x.record.record_id) > -1; }); }).length;
         return {
-          card: card, problems: [], cardSig: sigs[0],
+          card: card, problems: [], cardSig: sigs[0], unlisted: unlisted,
           expired: !!(card.expires_at && Date.parse(card.expires_at) < at.getTime()),
           ladders: card.ladders.map(function (s) {
             return { summary: s, records: recs.filter(function (x) { return x.record.ladder.id === s.ladder.id && s.record_ids.indexOf(x.record.record_id) > -1; }) };
@@ -281,12 +283,13 @@
       '<p class="lt-count"><b>' + checked + '</b> of ' + total + ' can-dos mentor-checked</p>' +
       (last ? '<p class="lt-date">Last checked ' + esc(fmtDate(last)) + '</p>' : '') +
       '<div class="lt-foot">' + (notes.length ? '<details class="nc"><summary>' + (c.notCounted.length ? 'Not counted (' + c.notCounted.length + ')' : 'Notes') + '</summary><ul>' + notes.join('') + '</ul></details>' : '<span></span>') +
-      (view.feed ? '<button type="button" class="bd" data-badge="' + i + '" aria-label="Download ' + esc(name) + ' badge (SVG)">' + icon('evidence') + 'Download badge</button>' : '') + '</div></li>';
+      (view.feed && result.cardSig === true && !result.expired ? '<button type="button" class="bd" data-badge="' + i + '" aria-label="Download ' + esc(name) + ' badge (SVG)">' + icon('evidence') + 'Download badge</button>' : '') + '</div></li>';
   }
   function cardHtml(result, views) {
     var c = result.card, banners = [];
     if (result.cardSig === false) banners.push('<div class="cc-banner err" role="alert"><p><strong>Not verified.</strong> This card was changed after it was signed, or the signature is wrong. Don\'t rely on it.</p></div>');
     if (result.cardSig === null) banners.push('<div class="cc-banner warn"><p><strong>Not checked.</strong> This browser can\'t check the signatures (Ed25519). Try an up-to-date browser.</p></div>');
+    if (result.unlisted) banners.push('<div class="cc-banner warn"><p><strong>' + result.unlisted + (result.unlisted === 1 ? ' check isn\'t' : ' checks aren\'t') + ' listed</strong> under its ladder on this card, so ' + (result.unlisted === 1 ? 'it was' : 'they were') + ' not counted.</p></div>');
     if (result.expired) banners.push('<div class="cc-banner warn"><p><strong>Expired</strong> on ' + esc(fmtDate(c.expires_at)) + '. Ask the family for a fresh card.</p></div>');
     var ok = result.cardSig === true && !result.expired;
     return '<article class="cc" aria-labelledby="cc-name"><header class="cc-head"><div><p class="cc-eyebrow">Climb card</p><h2 class="cc-name" id="cc-name">' + esc(c.kid_nickname) + '</h2>' +
