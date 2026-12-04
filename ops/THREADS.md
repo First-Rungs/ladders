@@ -18,6 +18,7 @@ Schedules are Mountain time. Ruled by Jordan, 4 Dec 2026: full speed, using the 
 ## Shared rules for every run
 - Read `ops/PACKET.md`, `ops/FOR-JORDAN.md` and the newest `ops/LOG.md` entries first. Skip work an open pull request already covers.
 - Threads run often and side by side. Before pushing, `git fetch origin main && git rebase origin/main`; if `ops/LOG.md` or `ops/QUEUE.md` conflict, keep both sides' entries (newest first) and continue. Never force-push main.
+- If a run cannot start a separate review subagent (no Agent tool), it still pushes the branch and opens the pull request, does NOT merge, and logs `needs review: #<n>` in ops/LOG.md. The next run of any thread that can start a subagent reviews and merges open `needs review` pull requests first, before its own work.
 - Every new ladder ships with its icon, drawn to `brand/ICONS.md` (or shares its skill/field partner's icon via `icon:` in ladder.yaml).
 - Work on a branch named `<thread>/<topic>`. `gh pr …` commands do not work from these sessions (no GraphQL); use the REST API through `gh api`:
   - open: `gh api repos/First-Rungs/ladders/pulls -f title='…' -f head='<branch>' -f base='main' -f body='…' --jq .number`
