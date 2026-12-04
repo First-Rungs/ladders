@@ -183,7 +183,7 @@ const REVIEW_JS = `
 (function(){
   var f=document.getElementById('rv'); if(!f) return;
   var key='fr-review-'+f.dataset.ladder, t0=Date.now();
-  function save(){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='website')o[k]=v});localStorage.setItem(key,JSON.stringify(o))}catch(e){}}
+  function save(){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='website')o[k]=v});o.credit=f.elements.credit.checked?'1':'';localStorage.setItem(key,JSON.stringify(o))}catch(e){}}
   try{var saved=JSON.parse(localStorage.getItem(key)||'null');if(saved){Object.keys(saved).forEach(function(k){var els=f.querySelectorAll('[name="'+k+'"]');els.forEach(function(el){if(el.type==='radio'){el.checked=(el.value===saved[k])}else if(el.type==='checkbox'){el.checked=!!saved[k]}else{el.value=saved[k]}})})}}catch(e){}
   f.addEventListener('input',save);f.addEventListener('change',save);
   f.addEventListener('submit',function(ev){
@@ -224,7 +224,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <p class="hint">Your review goes to this ladder's maintainers as a public note, credited by name if you agree. Your email, if you give it, is never published: only maintainers see it, to follow up with you. Your answers are saved in this browser as you go.</p>
 <form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
-<label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
+<label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
 <label class="f" for="rv-email">Email (optional, never published)</label><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
 <label style="display:block;margin:4px 0 12px"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">

@@ -8,14 +8,17 @@
 const PUBLIC_REPO = 'First-Rungs/ladders';
 const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
 const MAX_BYTES = 60000;
-const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/; // ladder IDs; capped at 43 chars so `ladder:<id>` fits GitHub's 50-char label limit
 const CANDO = /^[a-z0-9]+(-[a-z0-9]+)*-(head|hands|heart)-[1-9][0-9]*$/;
 const VERDICTS = new Set(['keep', 'change', 'remove']);
 const PITCH = { easy: 'pitched too low', right: 'about right', hard: 'pitched too high' };
 
-const clean = (s, max = 4000) => String(s ?? '').replace(/\r/g, '').slice(0, max).trim();
+const str = (s) => (typeof s === 'string' || typeof s === 'number' ? String(s) : '');
+const clean = (s, max = 4000) => str(s).replace(/\r/g, '').slice(0, max).trim();
 // Neutralise mentions and HTML so a submission can't ping people or inject markup.
 const safe = (s, max) => clean(s, max).replace(/@/g, '@​').replace(/</g, '&lt;');
+// Issue titles are plain text: just drop characters that could mention or mark up.
+const plain = (s, max) => clean(s, max).replace(/[@<>\n]/g, '');
 const quote = (s) => safe(s).split('\n').map((l) => `> ${l}`).join('\n');
 
 async function gh(path, body) {
@@ -48,8 +51,8 @@ export default async function handler(req, res) {
   if (!(Number(d.elapsedSeconds) >= 20)) return res.status(400).json({ ok: false, error: 'Please take a moment with the ladder before sending.' });
 
   const ladder = clean(d.ladder, 80);
-  const ladderName = clean(d.ladderName, 120) || ladder;
-  if (!ID.test(ladder)) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
+  const ladderName = plain(d.ladderName, 120) || ladder;
+  if (ladder.length > 43 || !ID.test(ladder)) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
   const name = clean(d.name, 120);
   const expertise = clean(d.expertise, 3000);
   const email = clean(d.email, 200);
@@ -61,9 +64,11 @@ export default async function handler(req, res) {
   let kept = 0, changed = 0, removed = 0;
   const sections = [];
   for (const r of rungs) {
+    if (!r || typeof r !== 'object') continue;
     const lines = [];
     const cds = Array.isArray(r.canDos) ? r.canDos.slice(0, 12) : [];
     for (const c of cds) {
+      if (!c || typeof c !== 'object') continue;
       if (!CANDO.test(clean(c.id, 120)) || !VERDICTS.has(c.verdict)) continue;
       const note = clean(c.note, 2000);
       if (c.verdict === 'keep') kept++; else if (c.verdict === 'change') changed++; else removed++;
@@ -89,7 +94,7 @@ export default async function handler(req, res) {
 
   try {
     const issue = await gh(`/repos/${PUBLIC_REPO}/issues`, {
-      title: `[Review] ${ladderName} — ${credit ? clean(name, 80) : 'expert reviewer'}`,
+      title: `[Review] ${ladderName} — ${credit ? plain(name, 80) : 'expert reviewer'}`,
       body,
       labels: ['review', 'from-website', `ladder:${ladder}`],
     });

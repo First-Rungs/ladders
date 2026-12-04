@@ -42,6 +42,13 @@ test('rejects bots and incomplete reviews', async () => {
   assert.equal((await call({ ...base, name: '' })).code, 400);
   assert.equal((await call({ ...base, ladder: '../x' })).code, 400);
 });
+test('survives odd shapes and keeps labels and titles safe', async () => {
+  assert.equal((await call({ ...base, rungs: [null, { canDos: [null, 5] }] })).code, 200);
+  assert.equal((await call({ ...base, name: { toString: null } })).code, 400);
+  assert.equal((await call({ ...base, ladder: 'a'.repeat(44) })).code, 400, 'label would pass GitHub 50-char limit');
+  const t = (await call({ ...base, ladderName: '@octocat <img>' })).calls[0].body.title;
+  assert.ok(!t.includes('@') && !t.includes('<'));
+});
 test('says when reviews are not switched on', async () => {
   delete process.env.GITHUB_TOKEN;
   const r = await call(base, {});
