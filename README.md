@@ -5,17 +5,17 @@ Explore every field, master one.
 
 ---
 
-First Rungs is an open standard for kids, their parents and their mentors, with three pillars:
+First Rungs is an open standard of capability ladders for children and teens, their parents and caregivers, and their mentors. It has three pillars:
 
 1. **Ladders: what mastery takes.** Capability ladders for every field, rung by rung.
 2. **Mentor Checks: someone you trust confirms it.** An open protocol that lets a family's app ask a mentor the parent chooses to check can-dos, and get back a signed result. See [docs/MENTOR-CHECKS.md](docs/MENTOR-CHECKS.md) and the [adoption guide](https://firstrungs.org/developers/mentor-checks/).
-3. **Portable records: the family keeps it, in any app.** Results are signed files the family owns, can move between apps and can delete. First Rungs never holds them, and holds no kid data.
+3. **Portable records: the family keeps it, in any app.** Results are signed files the family owns, can move between apps and can delete. First Rungs never holds them, and holds no data about children.
 
 Each ladder shows what a person can do at every step of a field, from **0** (knows nothing) to **100** (master level: what a highly capable 24-year-old professional can do, with master's-degree depth in a knowledge field or master-craftsperson skill in a trade). Learners can keep climbing past 100.
 
-Every field ladder's track has three zones: rungs 0–50 are for **exploring** many fields to find the one worth leaning into, 50–80 is where a kid **commits** to one, and 90–100 is **master** level. Skill ladders are short tasters that count toward a field's path to mastery.
+Every field ladder's track has three zones: rungs 0–50 are for **exploring** many fields to find the one worth leaning into, 50–80 is where the learner **commits** to one, and 90–100 is **master** level. Skill ladders are short tasters that count toward a field's path to mastery.
 
-AI and robots are taking the first rungs of more careers every year. The work that is left rewards real mastery. First Rungs helps kids explore early, find what they were born to do and climb toward master level sooner. Any school, college, apprenticeship or training program can use the ladders as a shared measuring stick.
+AI and robots are taking the first rungs of more careers every year. The work that is left rewards real mastery. First Rungs helps young people explore early, find what they were born to do and climb toward master level sooner. Any school, college, apprenticeship or training program can use the ladders as a shared measuring stick.
 
 Read the ladders at **[firstrungs.org](https://firstrungs.org)**.
 
@@ -26,7 +26,7 @@ Read the ladders at **[firstrungs.org](https://firstrungs.org)**.
    - *Reference* ladders point to a leading institution's own standard and map its levels onto 0 to 100. We never rewrite or copy that standard, and we add no can-dos of our own.
 2. **Size: field or skill.**
    - A *field ladder* covers a working life: always 0 to 100, with a rung at least every 10 and finer rungs where a step is too big.
-   - A *skill ladder* is badge-sized: 3 to 5 named rungs that count toward rungs of a field ladder.
+   - A *skill ladder* is short: 3 to 5 named rungs that count toward rungs of a field ladder.
 
 Many skills have both.
 
@@ -71,7 +71,7 @@ npm run check
 
 When you contribute, you agree your contribution is licensed the same way.
 
-We point to leading institutions and cite them. We never copy their text or take credit for their work. Sponsors are credited, and never control content. There is no kid data anywhere in First Rungs.
+We point to leading institutions and cite them. We never copy their text or take credit for their work. Sponsors are credited, and never control content. First Rungs holds no data about children.
 
 ## Community
 

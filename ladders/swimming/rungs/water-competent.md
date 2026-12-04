@@ -40,7 +40,7 @@ safety:
 - can_do: swimming-2-hands-3
   why: 'Jumps go only into water a lifeguard or instructor has checked for depth and clear of other swimmers, with that adult watching.'
 - can_do: swimming-2-head-1
-  why: 'Kids are taught to help from the side and get an adult. Swimming out to someone in trouble drowns many would-be rescuers.'
+  why: 'Learners are taught to help from the side and get an adult. Swimming out to someone in trouble drowns many would-be rescuers.'
 credentials:
 - credential: Learn-to-Swim Level 3
   issuer: American Red Cross

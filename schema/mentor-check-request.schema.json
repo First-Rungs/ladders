@@ -2,14 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://firstrungs.org/schema/mentor-check-request.schema.json",
   "title": "First Rungs Mentor Check request (Draft v0.1, open for comment)",
-  "description": "A signed request, made by a parent's app, asking one mentor to check specific can-dos on one ladder version. Carries no kid data beyond a nickname the parent chooses. See docs/MENTOR-CHECKS.md.",
+  "description": "A signed request, made by a parent's app, asking one mentor to check specific can-dos on one ladder version. Carries no data about the child beyond a nickname the parent chooses. See docs/MENTOR-CHECKS.md.",
   "type": "object",
   "additionalProperties": false,
   "required": ["protocol", "type", "request_id", "issuer_app", "ladder", "can_do_ids", "kid_nickname", "created_at", "expires_at", "return", "proof"],
   "properties": {
     "protocol": { "const": "first-rungs-mentor-check/0.1" },
     "type": { "const": "mentor-check-request" },
-    "request_id": { "type": "string", "format": "uuid", "description": "Random UUID made by the parent's app. Never derived from anything about the kid." },
+    "request_id": { "type": "string", "format": "uuid", "description": "Random UUID made by the parent's app. Never derived from anything about the child." },
     "issuer_app": {
       "type": "object",
       "additionalProperties": false,
@@ -47,7 +47,7 @@
           "uniqueItems": true,
           "items": { "enum": ["https", "qr", "file"] }
         },
-        "url": { "type": "string", "format": "uri", "pattern": "^https://[^?#\\s]+$", "description": "Where the mentor's app POSTs the signed record. Single use; the parent's app rejects a second record for the same request_id. No query string or fragment, and nothing about the kid in the path." }
+        "url": { "type": "string", "format": "uri", "pattern": "^https://[^?#\\s]+$", "description": "Where the mentor's app POSTs the signed record. Single use; the parent's app rejects a second record for the same request_id. No query string or fragment, and nothing about the child in the path." }
       },
       "if": { "properties": { "methods": { "contains": { "const": "https" } } } },
       "then": { "required": ["url"] }

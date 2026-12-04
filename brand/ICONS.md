@@ -9,7 +9,7 @@ Every ladder has its own icon, drawn for First Rungs in one style (ruled by Jord
 - **One accent:** the single element that says what is special about the field is drawn in Rung Green `#0B7A53` (the skis, the flag, the bookmark, the family's nodes). Never more than one green idea per icon.
 - **Secondary elements** may use `opacity=".35"` to `".55"` (a second person, upper rungs).
 - **Reads at 24 px:** two or three shapes at most. If it doesn't read on a phone, simplify.
-- **Plain, literal, kind:** the thing a kid would draw for the field. No weapons pointed at anyone, no brand logos, no copyrighted characters, no religious symbols unless the field is about them, no flags of countries.
+- **Plain, literal, kind:** the thing a child would draw for the field. No weapons pointed at anyone, no brand logos, no copyrighted characters, no religious symbols unless the field is about them, no flags of countries.
 - `<title>` holds the ladder name.
 
 ## Field families
@@ -19,7 +19,7 @@ Each of the twelve field families (Athletics split from Outdoors & movement, rul
 ## When a skill shares and when it gets its own
 
 - A skill **shares** its field's icon when the skill is the field's natural first step and the same picture fits both (Bread Baking uses Baking and Pastry's loaf; Sewing Basics uses Tailoring and Sewing's needle; Tutoring and Teaching a Skill use Teaching's board).
-- A skill gets **its own** icon when it is a distinct activity a kid would draw differently, or when it counts toward several fields and belongs to none of them (RC Aircraft Building is a plane and a screwdriver, not RC Aviation's plane in flight).
+- A skill gets **its own** icon when it is a distinct activity a child would draw differently, or when it counts toward several fields and belongs to none of them (RC Aircraft Building is a plane and a screwdriver, not RC Aviation's plane in flight).
 - Every pairing is recorded in `brand/ICON-MAP.csv` as `ladder_id,icon`.
 
 ## Rendering a contact sheet

@@ -3,7 +3,7 @@ name: Chemistry
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: chemistry
 summary: >
   Understanding what matter is made of and how it changes, from noticing what
@@ -51,7 +51,7 @@ credential_crosswalk:
     issuer: Chemical Educational Foundation
     rung: 20
     url: https://www.chemed.org/programs/challenge/
-    note: A team challenge for kids in grades 5 to 8 (teams of 3 to 4) with timed science questions at regional events, while each team also makes a start-up video on a sustainability problem. About this rung. Readiness, not requirement; a proposal until a maintainer confirms.
+    note: A team challenge for children in grades 5 to 8 (teams of 3 to 4) with timed science questions at regional events, while each team also makes a start-up video on a sustainability problem. About this rung. Readiness, not requirement; a proposal until a maintainer confirms.
   - credential: Chemistry merit badge
     issuer: Scouting America
     rung: 30

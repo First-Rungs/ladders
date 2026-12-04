@@ -36,7 +36,7 @@ next:
   rung: certified-first-aid-cpr-aed
 safety:
 - can_do: first-aid-2-hands-2
-  why: Kids give only care they have been taught, and always tell an adult; anything more than a small injury means calling emergency services.
+  why: Learners give only care they have been taught, and always tell an adult; anything more than a small injury means calling emergency services.
 - can_do: first-aid-2-hands-3
   why: CPR is practised only on training manikins under a trained instructor, never on a person who is not in cardiac arrest.
 credentials:
@@ -64,11 +64,11 @@ ways_to_learn:
 
 ## Summary
 
-Ready for the bumps and scrapes of everyday life and alert to the signs of something serious. The kid knows the order every response follows, keeps a kit ready and gives only the care a class has taught.
+Ready for the bumps and scrapes of everyday life and alert to the signs of something serious. The learner knows the order every response follows, keeps a kit ready and gives only the care a class has taught.
 
 ## What it looks like
 
-At a park, a friend's nose starts bleeding. The kid checks there's no traffic, sends someone for an adult, gets tissues from the kit in their pack and does what their class taught while the adult comes over.
+At a park, a friend's nose starts bleeding. The learner checks there's no traffic, sends someone for an adult, gets tissues from the kit in their pack and does what their class taught while the adult comes over.
 
 ## Evidence
 
@@ -80,7 +80,7 @@ Rushes in before checking for danger, guesses at care they were never taught, or
 
 ## Safety
 
-Kids always call for adult or emergency help first. Care on this rung is limited to what a class taught, and CPR practice happens only on manikins.
+Learners always call for adult or emergency help first. Care on this rung is limited to what a class taught, and CPR practice happens only on manikins.
 
 ## Credentials
 

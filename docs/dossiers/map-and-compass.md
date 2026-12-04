@@ -21,7 +21,7 @@
 
 **Safety.** Every rung has safety entries. Rungs 1 to 3: an adult nearby, a whistle, stop and stay put if lost, buddy or adult on courses, check in at the finish. Rung 4: off-trail only with a qualified adult on the route, never alone, route and return time left at home, a turn-back time kept. Rung 5 carries the Safety Gate: the first rung where off-trail navigation without a qualified adult is allowed, and only after the first fog and after-dark routes were done with one; while a minor, a parent or guardian and a qualified adult approve each route plan, never alone, a way to call for help that works where they go, route, turn-back time and return time left at home. The gate's wording follows the Wilderness Skills rung 60 gate and the additions Independent Review proposed for it, which are waiting on Jordan's ruling; if he rules differently there, this gate should follow. No fire building anywhere. Avalanche terrain is out of scope and named as such.
 
-**Automation check.** Phone apps now show position and draw routes on request. The ladder never asks a kid to produce a route an app could draw; it asks them to judge an app's position against the map and the land, plan on paper, and keep going when the device fails.
+**Automation check.** Phone apps now show position and draw routes on request. The ladder never asks a young person to produce a route an app could draw; it asks them to judge an app's position against the map and the land, plan on paper, and keep going when the device fails.
 
 ## Sources opened
 - Scouting America, Orienteering merit badge: https://www.scouting.org/merit-badges/orienteering/

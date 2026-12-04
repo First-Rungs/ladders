@@ -3,7 +3,7 @@ name: Nursing
 kind: authored
 size: field
 status: draft
-version: 2.0.0
+version: 2.0.1
 summary: >
   Caring for people who are sick, hurt or recovering, from noticing when someone
   at home is unwell, through certified first aid and work as a nursing
@@ -151,7 +151,7 @@ sources:
   - title: About hand hygiene as a family activity
     publisher: Centers for Disease Control and Prevention
     url: https://www.cdc.gov/clean-hands/prevention/index.html
-    used_for: when kids wash their hands (rung 0)
+    used_for: when children wash their hands (rung 0)
   - title: 42 CFR 483.152, Requirements for approval of a nurse aide training and competency evaluation program
     publisher: Legal Information Institute, Cornell Law School
     url: https://www.law.cornell.edu/cfr/text/42/483.152

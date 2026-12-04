@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { runChecks } from '../tools/check.mjs';
+import { runChecks, voiceProblems, checkVoiceFiles } from '../tools/check.mjs';
 
 const FIX = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures');
 const checksFired = (errors) => new Set(errors.map((e) => e.check));
@@ -31,7 +31,7 @@ const cases = [
   ['banned-wording', 5, /must start with "Can "/],
   ['banned-wording', 5, /percentage/],
   ['banned-wording', 5, /an age/],
-  ['banned-wording', 5, /"child"\/"children"/],
+  ['banned-wording', 9, /"kid"\/"kids"/],
   ['too-few-kinds', 6, /1 distinct kind/],
   ['too-few-kinds', 6, /not https/],
   ['missing-heading', 7, /missing heading "## What it looks like"/],
@@ -147,4 +147,60 @@ test('check 4 allows changed IDs when the major version goes up', () => {
   fs.writeFileSync(lp, fs.readFileSync(lp, 'utf8').replace('version: 1.0.0', 'version: 2.0.0'));
   const { errors } = runChecks('ladders', { baseRef: 'HEAD', cwd: dir });
   assert.deepEqual(errors, []);
+});
+
+// ---------- check 9: the formal First Rungs voice (brand/VOICE.md, ruled 4 Dec 2026) ----------
+test('check 5 no longer bans "child"/"children" (the valid fixture uses "children")', () => {
+  const { errors } = runChecks(path.join(FIX, 'valid'));
+  assert.deepEqual(errors, []);
+  assert.deepEqual(voiceProblems('Can help younger children at the child\'s own pace.'), []);
+});
+
+test('check 9 flags "kid"/"kids" in every form', () => {
+  for (const t of ['a kid', 'Kids always', "the kid's turn", "the kids' room", 'a kiddo']) {
+    assert.ok(voiceProblems(t).some((w) => /"kid"/.test(w)), t);
+  }
+});
+
+test('check 9 flags Patrol Family idiom and hype words', () => {
+  for (const [t, re] of [['our next mission', /mission/], ['a patrol of four', /patrol/], ['a troop meeting', /troop/], ['lead expeditions', /expedition/],
+    ['an adventure', /adventure/], ['a quest', /quest/], ['bold agency', /bold agency/], ['a powerful tool', /hype/], ['an awesome result', /hype/], ['super easy', /hype/]]) {
+    assert.ok(voiceProblems(t).some((w) => re.test(w)), `${t} -> ${voiceProblems(t)}`);
+  }
+});
+
+test('check 9 allows quotations, code, URLs and proper names', () => {
+  for (const t of [
+    'Never "kid" or "kids" in rung text.',
+    'The field `kid_nickname` keeps its name.',
+    'See https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons for details.',
+    "PSIA-AASI Children's Specialist 2 (CS2).",
+    'Outdoor Emergency Care (OEC), National Ski Patrol, for the ski patrol path; talk with the patrol director.',
+    'Patrol leader, Scouts BSA (Scouting America), about this rung.',
+    'Adventure Cycling Association, Bike Touring 101.',
+    "America's Test Kitchen Kids and Crash Course Kids.",
+  ]) assert.deepEqual(voiceProblems(t), [], t);
+  // JS and JSON are copy: their string literals are not exempt.
+  assert.ok(voiceProblems("const x = 'Help your kid';", { kind: 'code' }).length > 0);
+});
+
+test('check 9 runs over site copy, docs and templates, and the repository passes', () => {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  assert.deepEqual(checkVoiceFiles(root), []);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-voice-'));
+  fs.mkdirSync(path.join(dir, 'docs'));
+  fs.writeFileSync(path.join(dir, 'docs', 'X.md'), 'Fine line.\nOur kids love this expedition.\n');
+  fs.writeFileSync(path.join(dir, 'README.md'), 'Founded and maintained by Jordan Clive. Founding supporter: Patrol Family (credit only).\nPatrol Family again.\n');
+  const errs = checkVoiceFiles(dir);
+  assert.deepEqual(errs.map((e) => e.file).sort(), ['README.md:2', 'docs/X.md:2', 'docs/X.md:2'].sort());
+});
+
+test('site/build.mjs names Patrol Family only inside the /about page', () => {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const src = fs.readFileSync(path.join(root, 'site', 'build.mjs'), 'utf8');
+  const start = src.indexOf("write('about'");
+  const end = src.indexOf('}));', start);
+  assert.ok(start > 0 && end > start);
+  const outside = src.slice(0, start) + src.slice(end);
+  assert.equal(/Patrol Family|patrolfamily\.com/i.test(outside), false);
 });

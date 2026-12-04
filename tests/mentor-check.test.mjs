@@ -1,5 +1,5 @@
 // npm test: the Mentor Check examples (Draft v0.1) match their schemas, their signatures verify,
-// the record is bound to the request, and the schemas refuse kid data they should never carry.
+// the record is bound to the request, and the schemas refuse data about the child they should never carry.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -77,7 +77,7 @@ test('example can-do IDs exist on the named ladder', () => {
   for (const id of request.can_do_ids) assert.match(text, new RegExp(`id: ${id}\\b`));
 });
 
-test('schemas refuse kid data and other evidence levels', () => {
+test('schemas refuse data about the child and other evidence levels', () => {
   const r1 = clone(request); r1.kid_birthdate = '2015-01-01';
   assert.equal(validRequest(r1), false);
   const r2 = clone(request); r2.kid_nickname = 'A'.repeat(25);

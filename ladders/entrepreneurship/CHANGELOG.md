@@ -1,5 +1,8 @@
 # Changelog — Entrepreneurship
 
+## 1.0.1 — 4 Dec 2026
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 — 4 Dec 2026
 
 - First version, a field ladder on the master scale: 0 to 100 with a rung every 10 and one finer rung, 55 (Makes it real), where a practice venture becomes a legal one with its own books, taxes and customers beyond family and friends. 63 can-dos. Drafted with AI by the Ladder Factory; status draft until an entrepreneurship educator or experienced founder reviews it.

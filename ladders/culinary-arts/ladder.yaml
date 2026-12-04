@@ -3,7 +3,7 @@ name: Culinary Arts
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: culinary-arts
 summary: >
   Cooking savory food well and safely, from helping in a home kitchen, to
@@ -59,7 +59,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 40
     url: https://www.scouting.org/merit-badges/cooking
-    note: About this rung (home, camp and trail cooking, including a meal for a patrol). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (home, camp and trail cooking, including a meal for a group). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ServSafe Food Handler
     issuer: National Restaurant Association
     rung: 40

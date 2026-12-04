@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable illustrator with an MFA in illustration, or a working professional illustrator with a commissioned, published body of work, can do at the start of a career.
 - Eleven rungs, 0 to 100 by tens, 58 can-dos. Rung titles: 0 Makes marks that mean something; 10 Draws people, places and things; 20 Draws what they see; 30 Tells a story in pictures; 40 Plans a picture for a reader; 50 Illustrates to a brief; 60 Builds a body of work with a point of view; 70 Gets work chosen and published; 80 Works as a professional illustrator; 90 Leads long, complex image projects; 100 Authors images with an original voice.

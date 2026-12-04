@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, at master level from the start: 100 is a highly capable journeyperson carpenter who runs a crew on a residential build and teaches apprentices, anchored on a completed registered carpenter apprenticeship (about rung 80), OSHA 30 and crew-leadership training (90) and years of leading crews.
 - Thirteen rungs: every multiple of 10 plus two finer Safety Gate rungs, 15 (drill/driver and sander) and 35 (circular saw, miter saw and jigsaw under a qualified adult).

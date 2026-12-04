@@ -3,10 +3,10 @@ name: First Aid
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: first-aid
 summary: Helping in an emergency, from knowing when and how to call for help, through certified first aid, CPR and AED use, to first aid far from help on a wilderness trip.
-why_it_matters: Most emergencies start with whoever is standing closest. A kid who stays calm, keeps themselves safe, gets help fast and knows what their training allows can change how an emergency ends, and learns to act for other people when it counts.
+why_it_matters: Most emergencies start with whoever is standing closest. A young person who stays calm, keeps themselves safe, gets help fast and knows what their training allows can change how an emergency ends, and learns to act for other people when it counts.
 scope: 'What a trained layperson does until professional help takes over: recognising an emergency, keeping the scene safe, calling emergency services and a trusted adult, everyday first aid, certified first aid, CPR and AED use, and wilderness first aid. This ladder says what a learner can do; the how of every procedure belongs to the certifying course (American Red Cross, American Heart Association, NOLS, Wilderness Medical Associates International and others) and its instructor, and is never taught here. Emergency medical technician and nursing work, wilderness first responder and above, and the outdoor skills of travel and camping belong to future field ladders (Wilderness Skills and Health & care).'
 rungs:
 - slug: call-for-help
@@ -42,7 +42,7 @@ credential_crosswalk:
   issuer: American Heart Association
   rung: 3
   url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
-  note: Valid two years; CPR and AED for younger kids and CPR for babies are optional modules. Either this or the Red Cross certificate meets rung 3.
+  note: Valid two years; CPR and AED for younger children and CPR for babies are optional modules. Either this or the Red Cross certificate meets rung 3.
 - credential: BLS Provider course completion card
   issuer: American Heart Association
   rung: 3

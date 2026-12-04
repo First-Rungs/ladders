@@ -1,6 +1,6 @@
 # Smoothie Making: source dossier (1.0.0)
 
-**What finishing means.** A skill ladder, not a career. The top rung is a kid who can design and test an original smoothie, write it as a recipe someone else can follow, teach it, run a small group session safely, and judge any recipe (from a book, a person or an app) for balance, allergens and safe steps. The written-recipe parts follow the Institute of Child Nutrition's account of a standardized recipe (tested, repeatable, with amounts, steps, yield, serving size and equipment); the group session draws on Michigan 4-H's leader activity, which pairs group blending with adult supervision and an allergy caution. ServSafe Food Handler (National Restaurant Association) is proposed as the matching credential.
+**What finishing means.** A skill ladder, not a career. The top rung is a young person who can design and test an original smoothie, write it as a recipe someone else can follow, teach it, run a small group session safely, and judge any recipe (from a book, a person or an app) for balance, allergens and safe steps. The written-recipe parts follow the Institute of Child Nutrition's account of a standardized recipe (tested, repeatable, with amounts, steps, yield, serving size and equipment); the group session draws on Michigan 4-H's leader activity, which pairs group blending with adult supervision and an allergy caution. ServSafe Food Handler (National Restaurant Association) is proposed as the matching credential.
 
 **The bottom.** Wisconsin 4-H's Cooking 101 starts with germ prevention, measuring and MyPlate; rung 1 (First Blend) sits there, with an adult running the blender. Rung 2 (On My Own) is the safety step: solo blender use behind a Safety Gate, clearing a stall only after unplugging, and cleaning without touching the blade (Penn State Extension's blend-soapy-water method). Blender rules (lid secured, liquid first, fill line, wait for a full stop, unplug before removing the jar) are the common rules found in maker manuals; KitchenAid's is cited as one example.
 
@@ -10,7 +10,7 @@
 
 **Counts toward.** Culinary Arts rung 10 and Nutrition rung 10. Both field ladders are being drafted in parallel, so these are proposals; the checker does not require the target ladders to exist (Skiing already points at `skiing-field`). Reconcile once those drafts land.
 
-**Automation check.** AI now writes recipes on request. Rung 4 asks the kid to judge and test recipes from any source and improve them after real feedback, not to produce recipe text.
+**Automation check.** AI now writes recipes on request. Rung 4 asks the learner to judge and test recipes from any source and improve them after real feedback, not to produce recipe text.
 
 ## Sources opened
 - Penn State Extension, Smoothies, a great blend of flavor, convenience and nutrition: https://extension.psu.edu/smoothies-a-great-blend-of-flavor-convenience-and-nutrition

@@ -3,11 +3,11 @@ name: Gardening
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: horticulture-and-gardening
 summary: Growing plants for food at home, from seeds in a pot kept alive for weeks, to a small vegetable bed through a season, to planning, growing and harvesting a productive garden and saving seeds for next year.
-why_it_matters: A kid who can grow food knows where it comes from, eats more of it, and learns patience, care and planning from something alive that depends on them. It is the first rung of horticulture, farming and plant science work.
-scope: 'Home, school and community gardening with hand tools: pots and containers, a small vegetable bed, seed starting, compost, watering, weeding, pests managed without chemicals, harvest, storage and seed saving. Walk-behind tillers and mowers, riding equipment and chainsaws stay out of this skill ladder; they belong to the Horticulture and Gardening field ladder''s rung 35 Safety Gate and above. Soil tests, fertilizer rates, propagation by cuttings, irrigation design, greenhouse growing and growing for sale also belong to the field ladder (rung 40 and up). Garden products: kids read labels but never mix or apply fertilizer or pesticides of any kind, including organic ones, without an adult.'
+why_it_matters: A young person who can grow food knows where it comes from, eats more of it, and learns patience, care and planning from something alive that depends on them. It is the first rung of horticulture, farming and plant science work.
+scope: 'Home, school and community gardening with hand tools: pots and containers, a small vegetable bed, seed starting, compost, watering, weeding, pests managed without chemicals, harvest, storage and seed saving. Walk-behind tillers and mowers, riding equipment and chainsaws stay out of this skill ladder; they belong to the Horticulture and Gardening field ladder''s rung 35 Safety Gate and above. Soil tests, fertilizer rates, propagation by cuttings, irrigation design, greenhouse growing and growing for sale also belong to the field ladder (rung 40 and up). Garden products: children read labels but never mix or apply fertilizer or pesticides of any kind, including organic ones, without an adult.'
 rungs:
 - slug: seed-in-a-pot
   name: Seed in a Pot

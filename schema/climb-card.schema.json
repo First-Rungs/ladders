@@ -2,14 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://firstrungs.org/schema/climb-card.schema.json",
   "title": "First Rungs Climb Card (Draft v0.1, open for comment)",
-  "description": "A portable display of a kid's mentor-checked climb, assembled and signed by the parent (or the parent's app). Carries the signed check records the parent chose, a summary per ladder, and a nickname. No names beyond the nickname, no photos, no location. Travels in a link fragment or as a file; First Rungs never receives it. See docs/MENTOR-CHECKS.md section 12.",
+  "description": "A portable display of a child's mentor-checked climb, assembled and signed by the parent (or the parent's app). Carries the signed check records the parent chose, a summary per ladder, and a nickname. No names beyond the nickname, no photos, no location. Travels in a link fragment or as a file; First Rungs never receives it. See docs/MENTOR-CHECKS.md section 12.",
   "type": "object",
   "additionalProperties": false,
   "required": ["protocol", "type", "card_id", "kid_nickname", "issuer", "created_at", "expires_at", "ladders", "records", "proof"],
   "properties": {
     "protocol": { "const": "first-rungs-climb-card/0.1" },
     "type": { "const": "climb-card" },
-    "card_id": { "type": "string", "format": "uuid", "description": "Random UUID. Never derived from anything about the kid." },
+    "card_id": { "type": "string", "format": "uuid", "description": "Random UUID. Never derived from anything about the child." },
     "kid_nickname": { "type": "string", "minLength": 1, "maxLength": 24, "description": "The only name on the card. Chosen by the parent for this card. A record counts on the card only when its own signed kid_nickname is exactly this string (docs/MENTOR-CHECKS.md section 12); others are shown as not this card's." },
     "issuer": {
       "type": "object",
@@ -18,7 +18,7 @@
       "properties": {
         "kind": { "enum": ["parent-app", "parent"], "description": "parent-app: signed by the family's app with its key. parent: signed by a key the parent holds." },
         "id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$", "description": "Reverse-domain app ID when kind is parent-app." },
-        "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The app's name, or a word the parent chooses (e.g. 'Family'). Never the parent's or the kid's full name." },
+        "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The app's name, or a word the parent chooses (e.g. 'Family'). Never the parent's or the child's full name." },
         "public_key": { "$ref": "mentor-check-request.schema.json#/$defs/ed25519Jwk" }
       }
     },

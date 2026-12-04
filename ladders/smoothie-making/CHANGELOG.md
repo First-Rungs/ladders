@@ -1,5 +1,8 @@
 # Changelog — Smoothie Making
 
+## 1.0.2 — 4 Dec 2026
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.1 — 4 Dec 2026
 
 - ServSafe Food Handler is no longer listed as a credential for Own Recipe, Taught to Others: Culinary Arts places it at rung 40, well above the rung 10 this ladder counts toward. It stays under ways to learn as a next step. No can-dos changed.

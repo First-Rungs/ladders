@@ -3,21 +3,21 @@ name: Alpine Skiing
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: skiing
 summary: >
   Alpine skiing from a first day on snow to a master skier and instructor:
   skiing any terrain open at a major resort in any snow, teaching skiers from
   first day to expert at the PSIA-AASI Level 3 standard, and serving the
-  mountain as a patroller, a trained backcountry partner or a coach.
+  mountain as a ski patroller, a trained backcountry partner or a coach.
 why_it_matters: >
   Skiing well and safely is a lifelong way to be outside with family and
-  friends, and it opens real first jobs: ski school, coaching and patrol.
+  friends, and it opens real first jobs: ski school, coaching and ski patrol.
   Reading snow, weather and people, and teaching others to love the mountain,
   stays human work.
 scope: >
   Downhill (alpine) skiing at ski areas and, from rung 60, in avalanche terrain
-  with trained partners: technique and terrain, teaching, coaching, patrol
+  with trained partners: technique and terrain, teaching, coaching, ski patrol
   knowledge, avalanche safety and mountain judgment. Rungs 0 to 40 are the
   Skiing skill ladder's ground; its rungs match rungs 10, 20, 30, 35 and 40
   here, and finishing Skiing meets rung 40. Snowboarding has its own ladders.
@@ -29,7 +29,7 @@ scope: >
   Beyond 100 (a note, not a rung): PSIA-AASI trainer and examiner roles; NSP
   Senior and Certified Patroller; professional avalanche training (AIARE Pro 1
   and Pro 2); ski guide certification on the way to IFMGA mountain guide;
-  national and international racing; running a ski school, patrol or ski area.
+  national and international racing; running a ski school, ski patrol or ski area.
 rungs: [0, 10, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -86,7 +86,7 @@ credential_crosswalk:
     issuer: National Ski Patrol
     rung: 80
     url: https://www.nsp.org/NSPWebsite/Navigation/Join-Us/Ways-to-Join/START-HERE.aspx
-    note: About this rung for the patrol path (a candidate becomes a patroller after OEC). Also named at 100 as one option for the second way to serve. Proposal until the issuer or a maintainer confirms.
+    note: About this rung for the ski patrol path (a candidate becomes a ski patroller after OEC). Also named at 100 as one option for the second way to serve. Proposal until the issuer or a maintainer confirms.
   - credential: AIARE 2
     issuer: American Institute for Avalanche Research and Education (AIARE)
     rung: 90
@@ -121,7 +121,7 @@ sources:
   - title: Start here (joining the National Ski Patrol)
     publisher: National Ski Patrol
     url: https://www.nsp.org/NSPWebsite/Navigation/Join-Us/Ways-to-Join/START-HERE.aspx
-    used_for: the patrol path at 80 and 100 (candidate training, OEC, toboggan handling)
+    used_for: the ski patrol path at 80 and 100 (candidate training, OEC, toboggan handling)
   - title: Your Responsibility Code (2022)
     publisher: National Ski Areas Association
     url: https://www.nsaa.org/safety/

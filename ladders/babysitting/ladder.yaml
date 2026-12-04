@@ -3,11 +3,11 @@ name: Babysitting
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: babysitting
-summary: Looking after other people's kids safely and kindly, from helping a parent with a younger brother or sister, through a babysitting course and first jobs alone with older kids, to an experienced sitter trusted with babies and several kids at once.
-why_it_matters: Babysitting is one of the most common first jobs, and the trust it needs is earned one job at a time. It teaches a kid to stay calm, plan for emergencies, read what a younger kid needs, and run a small business of their own.
-scope: 'Caring for kids in a family home while their parents or guardians are away or busy: safety and emergency plans, feeding, diapering, play, behavior, bedtime, and the business side of babysitting. This ladder says what a sitter can do and points to babysitting courses (American Red Cross, Safe Sitter) and first aid and CPR courses for the how; it never teaches a procedure. First aid, CPR and AED skills belong to the First Aid skill ladder, which is a prerequisite here. Work in licensed day care, nannying as a career, teaching and early childhood education belong to the Early Childhood and Childcare field ladder; running a household belongs to Family Life.'
+summary: Looking after other people's children safely and kindly, from helping a parent with a younger brother or sister, through a babysitting course and first jobs alone with older children, to an experienced sitter trusted with babies and several children at once.
+why_it_matters: Babysitting is one of the most common first jobs, and the trust it needs is earned one job at a time. It teaches a young person to stay calm, plan for emergencies, read what a younger child needs, and run a small business of their own.
+scope: 'Caring for children in a family home while their parents or guardians are away or busy: safety and emergency plans, feeding, diapering, play, behavior, bedtime, and the business side of babysitting. This ladder says what a sitter can do and points to babysitting courses (American Red Cross, Safe Sitter) and first aid and CPR courses for the how; it never teaches a procedure. First aid, CPR and AED skills belong to the First Aid skill ladder, which is a prerequisite here. Work in licensed day care, nannying as a career, teaching and early childhood education belong to the Early Childhood and Childcare field ladder; running a household belongs to Family Life.'
 rungs:
 - slug: sibling-helper
   name: Sibling Helper
@@ -37,7 +37,7 @@ credential_crosswalk:
   issuer: Safe Sitter
   rung: 1
   url: https://safesitter.org/course/safe-at-home/
-  note: Covers staying safe at home and responding to injuries, not caring for other kids; it supports the rung rather than completing it. A proposal until Safe Sitter or a maintainer confirms it.
+  note: Covers staying safe at home and responding to injuries, not caring for other children; it supports the rung rather than completing it. A proposal until Safe Sitter or a maintainer confirms it.
 - credential: Intro to Safe Babysitting
   issuer: Safe Sitter
   rung: 2
@@ -62,7 +62,7 @@ credential_crosswalk:
   issuer: American Red Cross
   rung: 4
   url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
-  note: Valid two years and must be current. Includes CPR for kids and babies, which this rung requires. A proposal until a maintainer confirms it.
+  note: Valid two years and must be current. Includes CPR for children and babies, which this rung requires. A proposal until a maintainer confirms it.
 - credential: Heartsaver First Aid CPR AED with the child and infant CPR modules
   issuer: American Heart Association
   rung: 4
@@ -101,7 +101,7 @@ sources:
 - title: Water Safety and Young Children
   publisher: American Academy of Pediatrics (HealthyChildren.org)
   url: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
-  used_for: water safety on every rung (arm's-reach supervision, never leaving a kid in a bath, a young sibling never supervising a bath, emptying containers, no phone while watching)
+  used_for: water safety on every rung (arm's-reach supervision, never leaving a child in a bath, a young sibling never supervising a bath, emptying containers, no phone while watching)
 - title: Adult and Pediatric First Aid/CPR/AED
   publisher: American Red Cross
   url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html

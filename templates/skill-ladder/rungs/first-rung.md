@@ -6,7 +6,7 @@ order: 1                       # position in ladder.yaml rungs, starting at 1
 title: First Rung
 # 3 to 6 can-dos. Head, hands and heart must each appear at least once.
 # Each starts with "Can", uses a concrete verb, and is yes/no observable.
-# No ages, points or percentages. Say "kids", never "children".
+# No ages, points or percentages. Refer to the person climbing as "the learner"; never "kid" or "kids". See brand/VOICE.md.
 # ID = <ladder>-<rung order 1–5>-<facet>-<n>. IDs are permanent: never reuse or rename one without a major version.
 can_dos:
   - id: your-ladder-id-1-head-1
@@ -40,7 +40,7 @@ ways_to_learn:                 # 3+ different kinds: book, video, course, progra
     sponsor: false
 ---
 
-<!-- Body: keep these four headings exactly. Plain words a beginner and a master can both read. -->
+<!-- Body: keep these four headings exactly. Formal, plain wording, third person ("the learner"), as brand/VOICE.md describes. -->
 
 ## Summary
 Two or three sentences on what someone at this rung can do.

@@ -419,3 +419,13 @@ pre.code code{font-size:inherit}
   .insttable td.rank{display:none}.insttable tbody th{font-size:var(--font-size-md)}.insttable tbody th::before{display:none}.insttable tbody th{grid-template-columns:1fr}
   .famjump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:var(--space-1);-webkit-overflow-scrolling:touch}.famjump a{flex-shrink:0}
 }
+
+/* Ladder version line, citation and glossary (formal voice, 4 Dec 2026). */
+.lver{margin:var(--space-2) 0 var(--space-4)}
+.cite{background:var(--surface-sunken);border:var(--border-hairline) solid var(--border);border-radius:var(--radius-xl);padding:var(--space-3) var(--space-4);font-size:var(--font-size-sm);overflow-wrap:anywhere}
+.forprog li{margin-bottom:var(--space-2)}
+.glossjump{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-4);margin:0 0 var(--space-6);font-size:var(--font-size-sm)}
+.gloss{margin:0;border-top:var(--border-hairline) solid var(--border)}
+.gloss>div{padding:var(--space-4) 0;border-bottom:var(--border-hairline) solid var(--border);scroll-margin-top:var(--space-6)}
+.gloss dt{font-weight:var(--font-weight-bold);font-size:var(--font-size-lg);margin:0 0 var(--space-1)}
+.gloss dd{margin:0}

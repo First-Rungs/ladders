@@ -3,7 +3,7 @@ name: Snowboarding
 kind: authored
 size: field
 status: draft
-version: 2.0.0
+version: 2.0.1
 icon: snowboarding
 summary: >
   Snowboarding from a first day on the beginner slope, through riding the
@@ -71,11 +71,11 @@ credential_crosswalk:
     rung: 60
     url: https://avtraining.org/aiare-level-1/
     note: About this rung; part of the rung 60 Safety Gate, the same rung as on Alpine Skiing and as Avalanche Level 1 and Rescue on Wilderness Skills. The Level 1 and Avalanche Rescue courses are the two foundational courses of the U.S. recreational progression endorsed by the American Avalanche Association (avalanche.org); other providers' Level 1 courses count the same. Held from 60 through 100.
-  - credential: Freestyle Specialist 1 (FS 1) and CS 1 (specialist certificate for teaching kids)
+  - credential: Freestyle Specialist 1 (FS 1) and Children's Specialist 1 (CS 1)
     issuer: PSIA-AASI
     rung: 70
     url: https://thesnowpros.org/get-certified/freestyle-specialist/
-    note: About this rung. FS 1 covers extra small to small park features and beginner-zone freestyle; CS 1 covers teaching kids on green and blue terrain; both need Level I first. Names confirmed on the PSIA-AASI course catalog; feature sizes, terrain and prerequisites from the issuer pages, which refused automated reads at review (unverified). Proposal until a maintainer confirms.
+    note: About this rung. FS 1 covers extra small to small park features and beginner-zone freestyle; CS 1 covers teaching children on green and blue terrain; both need Level I first. Names confirmed on the PSIA-AASI course catalog; feature sizes, terrain and prerequisites from the issuer pages, which refused automated reads at review (unverified). Proposal until a maintainer confirms.
   - credential: Certified Snowboard Instructor, Level II
     issuer: PSIA-AASI
     rung: 70
@@ -91,11 +91,11 @@ credential_crosswalk:
     rung: 80
     url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
     note: About this rung, for backcountry trips away from help; the First Aid ladder's Wilderness First Aid rung is a prerequisite here.
-  - credential: CS 2 (specialist certificate for teaching kids)
+  - credential: Children's Specialist 2 (CS 2)
     issuer: PSIA-AASI
     rung: 80
     url: https://thesnowpros.org/get-certified/childrens-specialist/
-    note: About this rung, the same rung as CS2 on Alpine Skiing; it needs Level II and CS 1 (teaching kids through the advanced zone and on black terrain; scope unverified at review, name confirmed on the PSIA-AASI course catalog). Proposal until a maintainer confirms.
+    note: About this rung, the same rung as CS2 on Alpine Skiing; it needs Level II and CS 1 (teaching children through the advanced zone and on black terrain; scope unverified at review, name confirmed on the PSIA-AASI course catalog). Proposal until a maintainer confirms.
   - credential: AIARE 2
     issuer: American Institute for Avalanche Research and Education
     rung: 90
@@ -129,10 +129,10 @@ sources:
     publisher: PSIA-AASI
     url: https://thesnowpros.org/get-certified/freestyle-specialist/
     used_for: park and freestyle placement at rungs 70, 80 and 100
-  - title: CS 1 and CS 2, specialist certificates for teaching kids
+  - title: Children's Specialist 1 and 2 (CS 1, CS 2)
     publisher: PSIA-AASI
     url: https://thesnowpros.org/get-certified/childrens-specialist/
-    used_for: teaching kids at rungs 70 and 80
+    used_for: teaching children at rungs 70 and 80
   - title: AIARE 1, Avalanche Rescue and AIARE 2
     publisher: American Institute for Avalanche Research and Education
     url: https://avtraining.org/aiare-level-1/

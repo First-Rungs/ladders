@@ -3,10 +3,10 @@ name: Swimming
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: swimming
 summary: Swimming safely and well, from first comfort in shallow water and the skills that can save your own life, through strong strokes in deep water, to being ready to train as a lifeguard.
-why_it_matters: Many people who say they can swim cannot get themselves out of deep water, and no kid is ever drown-proof. Swimming well protects a kid for life, opens every other water sport, and at the top leads to one of the most common first jobs, watching over other people's safety.
+why_it_matters: Many people who say they can swim cannot get themselves out of deep water, and no child is ever drown-proof. Swimming well protects a young person for life, opens every other water sport, and at the top leads to one of the most common first jobs, watching over other people's safety.
 scope: 'Swimming in pools and guarded open water, from first water comfort to meeting the swimming entry standard of a lifeguard course. Rescue skills appear only as far as a strong swimmer should know them (reaching and throwing assists, a practice tow, CPR from a recognised course). Full rescue training, lifeguard certification, instructing, competitive swimming and coaching belong to the Lifesaving and Lifeguarding skill ladders and the Swimming and Aquatics field ladder above it. Boating, paddling and diving with gear have their own ladders.'
 rungs:
 - slug: water-comfort
@@ -142,5 +142,5 @@ sources:
 - title: USA Swimming Foundation learn-to-swim
   publisher: USA Swimming
   url: https://www.usaswimming.org/makeasplash
-  used_for: water safety messages for families (no kid is ever water safe; small lesson groups; watch every lesson) and the step from lessons into club swimming (rung 4)
+  used_for: water safety messages for families (no child is ever water safe; small lesson groups; watch every lesson) and the step from lessons into club swimming (rung 4)
 license: CC-BY-4.0

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable dancer can do at the start of a professional career: dance at professional company standard, make major work and teach, at the depth of a strong MFA graduate or professional company artist who choreographs and teaches.
 - Eleven rungs, 0 to 100 by tens, 64 can-dos across five strands (technique, performance, choreography and creating, history and styles, care of the body), with etiquette, collaboration, credit, respect for cultural sources and teaching in the heart facet. Rung titles: 0 Moves to music and copies simple moves; 10 Keeps the beat and makes up a short dance; 20 Learns steps in a class and remembers a short dance; 30 Performs a short dance with a group in one style; 40 Builds clean technique in one style and tries others; 50 Performs with control and makes dances for others; 60 Dances at an advanced school standard and choreographs a full piece; 70 Trains at pre-professional depth across styles; 80 Performs and choreographs at professional entry standard; 90 Dances in a company setting and teaches regular classes; 100 Dances at professional company standard, choreographs and teaches.

@@ -32,7 +32,7 @@ safety:
 - can_do: first-aid-1-hands-1
   why: Practice calls are role-plays only. Never dial the real emergency number to practise; a prank or test call can delay help for someone else and is against the law in many places.
 - can_do: first-aid-1-hands-2
-  why: An adult is beside the kid for any care at this rung, and is told about every injury, however small.
+  why: An adult is beside the learner for any care at this rung, and is told about every injury, however small.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -51,7 +51,7 @@ ways_to_learn:
 
 ## Summary
 
-The first and most important rung: knowing when something is an emergency, getting safe, and getting help fast. Care at this rung is small and always done with an adult beside the kid.
+The first and most important rung: knowing when something is an emergency, getting safe, and getting help fast. Care at this rung is small and always done with an adult beside the learner.
 
 ## What it looks like
 
@@ -67,7 +67,7 @@ Freezes or hides when someone is hurt, can't give the address, thinks calling th
 
 ## Safety
 
-Kids always get an adult and, in an emergency, call for emergency help. Nothing on this rung replaces either. Practise calls without dialling.
+Learners always get an adult and, in an emergency, call for emergency help. Nothing on this rung replaces either. Practise calls without dialling.
 
 ## Credentials
 

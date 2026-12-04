@@ -18,7 +18,7 @@
 
 **Automation check.** AI tools now draft cases, find evidence, generate counterarguments and write persuasive text at scale. The ladder never makes producing a case the top skill. It asks for checking sources (40), checking every AI-supplied claim and citation against the original (90), live argument, judging and coaching that only a person in the room can do (50 to 100), and at 100 explaining how AI persuasion changes public argument and proposing rules for honest argument.
 
-**Safety.** No Safety Gates. Debate carries no physical risk. Adults who coach or judge kids follow their school's or tournament's youth-protection rules (the NFHS credential includes a course on protecting students from abuse); where a round is recorded or streamed, a parent or mentor decides where it is shared. Both are ordinary care, noted on each rung page.
+**Safety.** No Safety Gates. Debate carries no physical risk. Adults who coach or judge children follow their school's or tournament's youth-protection rules (the NFHS credential includes a course on protecting students from abuse); where a round is recorded or streamed, a parent or mentor decides where it is shared. Both are ordinary care, noted on each rung page.
 
 ## Sources opened
 - Carnegie Mellon University, MA in Rhetoric: https://www.cmu.edu/dietrich/english/academic-programs/ma-rhetoric/index.html

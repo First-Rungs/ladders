@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.1.1 (4 Dec 2026)
 - Calibration note on the Scholastic Critical Essay listing (55 here): any regional award in that category, a lower bar than the regional Gold Key that Writing places at 60. No can-dos changed.
 

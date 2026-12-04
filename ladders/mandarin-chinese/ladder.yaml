@@ -3,7 +3,7 @@ name: Mandarin Chinese
 kind: reference
 size: field
 status: draft
-version: 0.1.0
+version: 0.1.1
 icon: mandarin-chinese
 summary: >
   Using Mandarin Chinese, from a first greeting to the Chinese a top graduate of
@@ -20,7 +20,7 @@ scope: >
   traditional characters, plus translating and interpreting at the top rungs.
   Classical Chinese, Chinese literature as a field of study, calligraphy and
   other Chinese languages (Cantonese, Hokkien and others) belong to their own
-  ladders. Kids who grow up speaking Mandarin at home can place higher in
+  ladders. Children who grow up speaking Mandarin at home can place higher in
   listening and speaking than in reading and writing; place each skill on its
   own, as the standards do.
   Beyond 100 (a note, not a rung): Chinese that educated native speakers would take
@@ -139,7 +139,7 @@ credential_crosswalk:
     issuer: Chinese Testing International
     rung: 20
     url: https://www.chinesetest.cn/yct
-    note: A test for kids; its levels spread across rungs 10 to 30. Proposal until a maintainer confirms.
+    note: A test for children; its levels spread across rungs 10 to 30. Proposal until a maintainer confirms.
   - credential: AP Chinese Language and Culture exam
     issuer: College Board
     rung: 50

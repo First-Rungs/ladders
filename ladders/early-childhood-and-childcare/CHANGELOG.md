@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.1.0 (4 Dec 2026)
 Applies Jordan's ruling of 4 Dec 2026: licensed fields put master level at 100 (option B). Done as a minor version: no can-do ID changed or moved, so existing credits stand.
 - Rung 100 is now master's-level practice: a master's in early childhood education or early childhood leadership (finished or in its final term) shown in program leadership, coaching teachers and curriculum design. Retitled "Leads early learning at master's depth".

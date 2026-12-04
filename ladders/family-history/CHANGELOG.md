@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.1.0 (4 Dec 2026)
 - Oral history now reaches 100. New can-do `family-history-100-head-2`: interpreting a collection of oral histories as historical evidence, weighed against the documents. Columbia's MA in Oral History stays mapped to 100 and now matches a can-do on that rung (follow-up from the 1.0.0 independent review).
 - The 60 to 100 step is thicker, and the oral history strand no longer skips rungs 70 and 90. New can-dos: `family-history-70-head-2` (testing each part of a remembered family story against the records and explaining how the story grew) and `family-history-90-hands-4` (interviewing a narrator in their region's language or through an interpreter, and indexing the recording), with a Safety entry for the new 90 can-do.

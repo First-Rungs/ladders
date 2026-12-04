@@ -13,13 +13,19 @@
 //                     skill: 3-5 rungs, one file per rung
 //   3 can-do set      3-6 can-dos, head, hands and heart each present
 //   4 can-do IDs      pattern, unique, match ladder/rung/facet; stable vs BASE_REF
-//   5 wording         "Can ..." openers; no percentages, points, ages, "children"
+//   5 wording         "Can ..." openers; no percentages, points, ages
 //   6 ways to learn   (offline part) 3+ distinct kinds, https only.
 //                     Whether links resolve is tools/linkcheck.mjs (nightly).
 //   7 headings        Summary, What it looks like, Evidence, Not yet
 //   8 reference       reference ladders have external_standard (one, or a list side by side),
 //                     every mapped rung is listed, rung pages (optional) have a Summary
 //                     and no can-dos
+//   9 voice           the formal First Rungs voice (brand/VOICE.md): no "kid"/"kids",
+//                     no Patrol Family idiom (missions, patrol, troop, expedition,
+//                     adventure, quest, bold agency) and no hype words (powerful,
+//                     amazing, game-changing, epic, awesome, super), in ladders and,
+//                     from the command line, in site copy, docs, schemas and templates.
+//                     Quoted text, code, URLs and the proper names in VOICE_ALLOW pass.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -103,11 +109,86 @@ const BANNED = [
   { re: /\bper\s?cent\b|\bpercentage\b/i, why: 'a percentage ("percent")' },
   { re: /year-old|years?\s+old/i, why: 'an age ("year-old" / "years old")' },
   { re: /\bage\s/i, why: 'an age ("age ")' },
-  { re: /\bchild(ren)?\b/i, why: '"child"/"children" (say "kid"/"kids")' },
 ];
 
 function wordingProblems(text) {
   return BANNED.filter((b) => b.re.test(text)).map((b) => b.why);
+}
+
+// ---------- voice (check 9) ----------
+// "child"/"children" are allowed (Jordan, 4 Dec 2026). The standard says "the learner";
+// parent pages say "your child", "children and teens", "parents and caregivers".
+export const VOICE_BANNED = [
+  { re: /\bkid(?:s|'s|s'|dos?)?\b|\bkiddos?\b/i, why: '"kid"/"kids" (say "the learner", "your child", "children" or "young people")' },
+  { re: /\bmissions?\b/i, why: 'Patrol Family idiom "mission"' },
+  { re: /\bpatrol(?:s|led|ling|ler|lers)?\b/i, why: 'Patrol Family idiom "patrol"' },
+  { re: /\btroops?\b/i, why: 'Patrol Family idiom "troop"' },
+  { re: /\bexpeditions?\b/i, why: 'Patrol Family idiom "expedition"' },
+  { re: /\badventures?\b/i, why: 'Patrol Family idiom "adventure"' },
+  { re: /\bquests?\b/i, why: 'Patrol Family idiom "quest"' },
+  { re: /\bbold agency\b/i, why: 'Patrol Family idiom "bold agency"' },
+  { re: /\b(?:powerful|amazing|game-changing|epic|awesome)\b/i, why: 'a hype word' },
+  { re: /\bsuper\b/, why: 'a hype word ("super")' },
+];
+// Proper names and credential titles that contain a word above. Quote anything else.
+export const VOICE_ALLOW = [
+  /\bski patrol\w*/gi, /\bNational Ski Patrol\b/g, /\b(?:ski )?patrol director\b/gi, /\bSenior and Certified Patroller\b/g, /\bYoung Adult Patroller\b/g,
+  /\b(?:senior )?patrol leader(?:, Scouts BSA)?/gi, /\bScouts BSA patrols\b/g, /\bTroop leadership positions\b/g,
+  /\bAdventure Cycling Association\b/g, /\bSuper Intelligence\b/g,
+  /America's Test Kitchen Kids/g, /\bCrash Course Kids\b/g, /\bSafe Kids Worldwide\b/g, /\bSciShow Kids\b/g, /\bTate Kids\b/g,
+  /\bArt for Kids Hub\b/g, /\bPBS KIDS\b/g, /\bKids Eat Right\b/g, /\bMachine Learning for Kids\b/g, /\bKids Workshops\b/g,
+  /\bWoodshop for Kids\b/g, /\bPublic Speaking for Kids\b/g, /\bSwim Lessons for Kids\b/g, /\bKids sewing projects\b/g,
+];
+// kind: 'prose' (Markdown, YAML: quoted text passes) or 'code' (JS, JSON: string literals are copy, so quotes don't exempt).
+// Patrol Family is named only in the README credit line and on /about (Origins, Supporters).
+// tests/check.test.mjs also checks that site/build.mjs names it only inside the /about page.
+export const VOICE_FILE_ALLOW = {
+  'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: Patrol Family\b/g],
+  'site/build.mjs': [/\bPatrol Family\b/g, /patrolfamily\.com/g],
+};
+export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
+  let t = String(text ?? '')
+    .replace(/https?:\/\/\S+/g, ' ')
+    .replace(/\]\([^)]*\)/g, ']')
+    .replace(/[\w.-]*\/[\w./-]*kids?[\w./-]*/gi, ' ');
+  if (kind === 'prose') t = t.replace(/`[^`\n]*`/g, ' ').replace(/"[^"\n]*"|“[^”\n]*”/g, ' ');
+  for (const re of [...allow, ...VOICE_ALLOW]) t = t.replace(re, ' ');
+  return VOICE_BANNED.filter((b) => b.re.test(t)).map((b) => b.why);
+}
+// Copy outside ladders/ that speaks for First Rungs. brand/VOICE.md is exempt: it lists the words to avoid.
+export const VOICE_FILES = {
+  prose: ['README.md', 'CONTRIBUTING.md', 'GOVERNANCE.md', 'CODE_OF_CONDUCT.md', 'docs/*.md', 'docs/dossiers/*.md', 'articles/*.md', 'templates/**', 'ladders/README.md', 'ladders/*/CHANGELOG.md'],
+  code: ['site/build.mjs', 'api/_forms.js', 'site/public/js/*.js', 'schema/*.json'],
+};
+function expand(repoRoot, pattern) {
+  const parts = pattern.split('/');
+  let dirs = [''];
+  for (let i = 0; i < parts.length; i++) {
+    const part = parts[i]; const last = i === parts.length - 1; const next = [];
+    for (const d of dirs) {
+      const abs = path.join(repoRoot, d);
+      if (!fs.existsSync(abs) || !fs.statSync(abs).isDirectory()) continue;
+      if (part === '**') {
+        const walk = (rel) => fs.readdirSync(path.join(repoRoot, rel), { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(rel, e.name)) : [path.join(rel, e.name)]);
+        next.push(...walk(d)); continue;
+      }
+      const re = new RegExp(`^${part.replace(/\./g, '\\.').replace(/\*/g, '[^/]*')}$`);
+      for (const e of fs.readdirSync(abs, { withFileTypes: true })) if (re.test(e.name) && (last ? e.isFile() : e.isDirectory())) next.push(path.join(d, e.name));
+    }
+    dirs = next;
+  }
+  return dirs;
+}
+export function checkVoiceFiles(repoRoot = process.cwd(), files = VOICE_FILES) {
+  const errs = [];
+  for (const [kind, patterns] of Object.entries(files)) {
+    for (const rel of [...new Set(patterns.flatMap((p) => expand(repoRoot, p)))].sort()) {
+      const lines = fs.readFileSync(path.join(repoRoot, rel), 'utf8').split('\n');
+      const allow = VOICE_FILE_ALLOW[rel.split(path.sep).join('/')] || [];
+      lines.forEach((ln, i) => { for (const w of voiceProblems(ln, { kind, allow })) errs.push({ file: `${rel}:${i + 1}`, check: 9, msg: `contains ${w}` }); });
+    }
+  }
+  return errs;
 }
 
 // ---------- the checks ----------
@@ -134,6 +215,14 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
   // ladder-level wording
   for (const key of ['name', 'summary', 'why_it_matters', 'scope']) {
     if (typeof h[key] === 'string') for (const w of wordingProblems(h[key])) add(headerFile, 5, `${key} contains ${w}`);
+    if (typeof h[key] === 'string') for (const w of voiceProblems(h[key])) add(headerFile, 9, `${key} contains ${w}`);
+  }
+  // 9 voice in the rest of the header's own words (not the titles of outside works or credentials)
+  for (const c of Array.isArray(h.credential_crosswalk) ? h.credential_crosswalk : []) {
+    if (c && typeof c.note === 'string') for (const w of voiceProblems(c.note)) add(headerFile, 9, `credential_crosswalk note for "${c.credential}" contains ${w}`);
+  }
+  for (const s of Array.isArray(h.sources) ? h.sources : []) {
+    if (s && typeof s.used_for === 'string') for (const w of voiceProblems(s.used_for)) add(headerFile, 9, `sources used_for of "${s.title}" contains ${w}`);
   }
 
   // 8 reference ladders
@@ -146,8 +235,10 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
       for (const m of Array.isArray(s?.level_mapping) ? s.level_mapping : []) {
         if (!isSkill && Number.isInteger(m?.rung) && !listed.has(m.rung)) add(headerFile, 8, `${s.name}: "${m.external_level}" maps to rung ${m.rung}, which is not in ladder.yaml rungs`);
         if (typeof m?.note === 'string') for (const w of wordingProblems(m.note)) add(headerFile, 5, `${s.name}: note for "${m.external_level}" contains ${w}`);
+        if (typeof m?.note === 'string') for (const w of voiceProblems(m.note)) add(headerFile, 9, `${s.name}: note for "${m.external_level}" contains ${w}`);
       }
       if (typeof s?.note === 'string') for (const w of wordingProblems(s.note)) add(headerFile, 5, `${s?.name}: note contains ${w}`);
+      if (typeof s?.note === 'string') for (const w of voiceProblems(s.note)) add(headerFile, 9, `${s?.name}: note contains ${w}`);
     }
     for (const rf of ladder.rungFiles) {
       if (!/^##\s+Summary\s*$/m.test(rf.body)) add(rf.file, 7, 'missing heading "## Summary" (reference rung pages need at least a summary)');
@@ -232,13 +323,18 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
       if (!/^Can\s/.test(c.text)) add(rf.file, 5, `${c.id}: can-do must start with "Can " (found "${c.text.slice(0, 30)}")`);
       for (const w of wordingProblems(c.text)) add(rf.file, 5, `${c.id}: can-do text contains ${w}`);
       if (typeof c.mentor_check === 'string') for (const w of wordingProblems(c.mentor_check)) add(rf.file, 5, `${c.id}: mentor_check contains ${w}`);
+      for (const w of voiceProblems(c.text)) add(rf.file, 9, `${c.id}: can-do text contains ${w}`);
+      if (typeof c.mentor_check === 'string') for (const w of voiceProblems(c.mentor_check)) add(rf.file, 9, `${c.id}: mentor_check contains ${w}`);
     }
     if (typeof d.title === 'string') for (const w of wordingProblems(d.title)) add(rf.file, 5, `title contains ${w}`);
+    if (typeof d.title === 'string') for (const w of voiceProblems(d.title)) add(rf.file, 9, `title contains ${w}`);
     for (const s of Array.isArray(d.safety) ? d.safety : []) {
       if (s && typeof s.why === 'string') for (const w of wordingProblems(s.why)) add(rf.file, 5, `safety note for ${s.can_do} contains ${w}`);
+      if (s && typeof s.why === 'string') for (const w of voiceProblems(s.why)) add(rf.file, 9, `safety note for ${s.can_do} contains ${w}`);
     }
     const bodyNoLinks = rf.body.replace(/\]\([^)]*\)/g, ']').replace(/https?:\/\/\S+/g, '');
     for (const w of wordingProblems(bodyNoLinks)) add(rf.file, 5, `page text contains ${w}`);
+    for (const w of voiceProblems(bodyNoLinks)) add(rf.file, 9, `page text contains ${w}`);
   }
 
   return errs;
@@ -318,6 +414,13 @@ if (isMain) {
     console.log(`First Rungs checks: ${root} (${ladders.length} ladder${ladders.length === 1 ? '' : 's'}${baseRef ? `, IDs compared with ${baseRef}` : ''})`);
     for (const e of errors) console.log(`  x ${e.file} [check ${e.check}] ${e.msg}`);
     total += errors.length;
+  }
+  // 9 voice in site copy, docs, schemas and templates (only when checking this repository's own ladders).
+  if (process.argv.length <= 2) {
+    const verrs = checkVoiceFiles(process.cwd());
+    if (verrs.length) console.log(`First Rungs voice: site copy, docs, schemas and templates`);
+    for (const e of verrs) console.log(`  x ${e.file} [check ${e.check}] ${e.msg}`);
+    total += verrs.length;
   }
   // Leftover merge-conflict markers anywhere in tracked text (ops/, docs/, ladders/, site/, tools/).
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>

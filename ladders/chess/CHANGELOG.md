@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 0.1.0 (4 Dec 2026)
 - First draft. The third reference ladder, built to the same structure as Mandarin Chinese and Spanish: it maps the chess world's own standards side by side onto 0 to 100 and authors no can-dos.
 - US Chess rating classes (Class J to Expert, Master and Life Master), US Chess norm titles (Fourth Category to Candidate Master), FIDE ratings and titles (CM, FM, WCM, WFM, WIM, WGM), each named and linked to its publisher.

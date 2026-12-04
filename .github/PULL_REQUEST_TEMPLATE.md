@@ -17,5 +17,5 @@
 ## Checklist
 - [ ] `npm run check` passes
 - [ ] Every can-do starts with "Can", is yes/no observable, and has a mentor check
-- [ ] No ages, points or percentages; "kids", not "children"
+- [ ] No ages, points or percentages; the formal voice (brand/VOICE.md): "the learner" in the standard, never "kid" or "kids"
 - [ ] Status stays `draft` unless maintainers have agreed to promote it

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft at master level: 100 = a highly capable climber who leads multi-pitch trad and sport routes safely (a record meeting the AMGA Rock Guide Course entry standard), builds and checks anchors and rescues a partner to a certified guide's or instructor's standard, and instructs at about the level of the AMGA Climbing Wall Instructor (Lead) and Single Pitch Instructor, ready to begin the rock guide track (the course itself sits at or just past 100).
 - Fourteen rungs (0 to 100 by tens, plus finer rungs 25, 35 and 55, each holding a Safety Gate), 68 can-dos.

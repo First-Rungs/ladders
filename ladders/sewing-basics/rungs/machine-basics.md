@@ -36,7 +36,7 @@ next:
   rung: first-garment
 safety:
 - can_do: sewing-basics-3-heart-1
-  why: Safety Gate. A parent or mentor watches the kid sew at the machine (speed they control, fingers to the side of the presser foot, foot off the pedal when not sewing) and press with a hot iron (iron stood on its heel, cord out of the way, unplugged by the plug after) before the kid uses either alone.
+  why: Safety Gate. A parent or mentor watches the learner sew at the machine (speed they control, fingers to the side of the presser foot, foot off the pedal when not sewing) and press with a hot iron (iron stood on its heel, cord out of the way, unplugged by the plug after) before the learner uses either alone.
 - can_do: sewing-basics-3-hands-1
   why: The machine is switched off, and unplugged for anything more than threading, before hands go near the needle or bobbin area, so a bumped pedal can't run the needle.
 credentials: []
@@ -73,4 +73,4 @@ Floors the pedal and loses control of the seam, guides fabric with fingers in fr
 
 ## Safety
 
-Safety Gate: a parent or mentor confirms safe machine and iron use before the kid sews or presses alone. Keep cords out of walkways and never leave a hot iron face down or within reach of younger kids.
+Safety Gate: a parent or mentor confirms safe machine and iron use before the learner sews or presses alone. Keep cords out of walkways and never leave a hot iron face down or within reach of younger children.

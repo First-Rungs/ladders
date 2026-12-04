@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 0.1.0 (4 Dec 2026)
 - First draft. The first reference ladder: it maps three standards side by side onto 0 to 100 and authors no can-dos.
 - HSK 3.0 (nine levels), CEFR (A1 to C2) and the ACTFL Proficiency Guidelines 2024 (Novice Low to Distinguished), each level named and linked to its publisher, never its descriptor text.
