@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Coordinator: ruling on sponsorship
+- Jordan (10:27 AM): once Patrol Family is a legal entity, he is happy for it to sponsor First Rungs. Recorded in PACKET.md guardrails: credit and disclosure like any sponsor, never content control or a private channel.
+
 ## Fri 4 Dec 2026 — Independent Review: snow field alignment (Snowboarding field 2.0.0, Alpine Skiing field 1.0.1), PR #83: PASS WITH FIXES
 - Rescale map checked by script against origin/main: all 61 old IDs once, every new ID exists and is targeted, `unchanged` rows identical, two `retired` with reasons; check.mjs (BASE_REF=origin/main) passes and the feed JSON carries the 61-row map. PSIA-AASI levels, CS 1/2, AIARE 1/Rescue/2 on the same rungs on both; gate at 60 on both; ratified Skiing and Snowboarding skill ladders unchanged, counts_toward rung 40 holds. Merged FOR-JORDAN backcountry entry well framed and tied to Wilderness Skills rung 60. Fixed: AIARE 2 prerequisite notes (a winter of experience is recommended, not required) on both. Merged main. Not merged. Web use: curl only. See docs/reviews/snow-field-alignment-review.md.
 

@@ -20,7 +20,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 - **Evidence levels:** parent-attested, mentor-attested, credentialed.
 - **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is mentioned only once, as "founding maintainer", in the README; ladder credits name "First Rungs".
 - **Licenses:** CC BY 4.0 (ladders), Apache 2.0 (schemas, code).
-- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no kid data anywhere; sponsors get credit, never content control.
+- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no kid data anywhere; sponsors get credit, never content control. Ruled 4 Dec 2026: once Patrol Family is a legal entity it may become a sponsor on exactly these terms (credited and disclosed like any sponsor, no special say, uses the public feed and contribution forms like any adopter). Sponsorship goes to First Rungs' own legal home once it has one, not to Jordan personally.
 
 ## Repo file format (ruled by Jordan, 4 Dec 2026)
 The Template leaves "YAML or Markdown with front matter" open. Default until Jordan rules: **one folder per ladder, YAML header plus one Markdown file per rung with YAML front matter.**
