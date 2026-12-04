@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Swimming 1.0.0, PR #36 open, not merged
+- Drafted the Swimming skill ladder (five rungs, 30 can-dos: Water Comfort, Water Competent, Deep-Water Swimmer, Strong Strokes, Lifeguard-Ready; counts toward aquatics 30). Anchors: Red Cross water competency (rung 2), Scouting America swimmer test (rung 3), Swimming merit badge and Red Cross Levels 5–6 / YMCA Stages Five–Six (rung 4), Red Cross Lifeguarding swimming evaluation (rung 5). Safety on every rung (never alone; deep and open water only with a lifeguard or qualified adult; reach or throw, never go); water-skill mentor checks by a certified instructor or lifeguard. Safety Gate added to ops/FOR-JORDAN.md. Dossier docs/dossiers/swimming.md; existing icon. Checks, tests and site build pass. needs review: #36. Web use: 8 searches, 9 fetches, plus curl link checks (scouting.org and ymca.org answer 403 to scripts).
+
 ## Fri 4 Dec 2026 — Ladder Factory: Artificial Intelligence 1.0.0, PR #30 open, not merged
 - Drafted the Artificial Intelligence field ladder (11 rungs, 46 can-dos; 100 = master's-depth ML practitioner who builds, evaluates and deploys AI responsibly). Low rungs from AI4K12 Five Big Ideas, CSTA/AI4K12 priorities and 2026 CSTA standards; using-AI-wisely strand from rung 0 (UNESCO); top from CMU and UMD master's curricula and NIST AI RMF. Safety Gates at 0, 10 (parent-set-up chatbot use) and 80 (red-teaming only with written permission). Dossier at docs/dossiers/artificial-intelligence.md; existing icon. Checks, tests, site build and link check pass. Independent Review: PASS WITH FIXES (docs/reviews/artificial-intelligence.md). Web use: 9 searches, 12 fetches, plus curl link checks.
 

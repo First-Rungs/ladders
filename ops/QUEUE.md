@@ -20,7 +20,7 @@
 14. [~] personal-finance (field)
 15. [~] public-speaking (field)
 16. [~] first-aid (skill)
-17. [~] swimming (skill)
+17. [x] swimming (skill). PR https://github.com/First-Rungs/ladders/pull/36 (draft 1.0.0; needs Independent Review).
 18. [ ] wilderness-skills (field)
 19. [ ] carpentry (field)
 20. [ ] electrical-trade (field)
