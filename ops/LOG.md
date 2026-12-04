@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Electrical Trade 1.0.0 (field ladder), PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Electrical Trade 1.0.0 (field ladder), PR #43 open, not merged
 - Drafted at master level: 100 = a highly capable licensed journeyperson who leads residential and commercial installs and mentors apprentices; journeyman license and completed apprenticeship at 90; master license Beyond 100 (ruling raised in FOR-JORDAN.md). Twelve rungs (0–100 by tens plus 45, the mains voltage Safety Gate), 57 can-dos. Rungs 0–40 batteries, low voltage and an unpowered practice board only; no live-wire procedures anywhere. Electricity and Electronics merit badges at 30, OSHA 10 at 45, NCCER Core/Level 1 and SkillsUSA ECW at 50, NCCER Levels 2–4 and apprenticeship years at 60–80. Youth-labor notes on job-site rungs. Dossier at docs/dossiers/electrical-trade.md; existing icon reused. Checks, tests and site build pass. Independent Review: pending (Coordinator). Web use: 13 searches, 14 fetches (SkillsUSA, NFPA pages not reachable), plus curl link checks.
 
 ## Fri 4 Dec 2026 — Ladder Factory: Swimming 1.0.0, PR #36 open (reviewed, PASS WITH FIXES), not merged
