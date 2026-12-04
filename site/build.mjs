@@ -21,14 +21,14 @@ const inline = (s) => esc(s)
   .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
   .replace(/\*([^*]+)\*/g, '<em>$1</em>')
   .replace(/`([^`]+)`/g, '<code>$1</code>');
-function md(text) {
+function md(text, shift = 1) {
   const blocks = []; let list = null; let para = [];
   const flush = () => { if (para.length) { blocks.push(`<p>${inline(para.join(' '))}</p>`); para = []; } if (list) { blocks.push(`<ul>${list.map((l) => `<li>${inline(l)}</li>`).join('')}</ul>`); list = null; } };
   for (const raw of String(text || '').split('\n')) {
     const line = raw.trimEnd();
     if (!line.trim()) { flush(); continue; }
     const h = line.match(/^(#{2,4})\s+(.*)$/);
-    if (h) { flush(); const lv = Math.min(h[1].length + 1, 4); blocks.push(`<h${lv}>${inline(h[2])}</h${lv}>`); continue; }
+    if (h) { flush(); const lv = Math.min(h[1].length + shift, 4); blocks.push(`<h${lv}>${inline(h[2])}</h${lv}>`); continue; }
     if (/^\|.*\|$/.test(line.trim())) { flush(); (md._t ||= []).push(line.trim()); continue; }
     if (md._t) { blocks.push(table(md._t)); md._t = null; }
     const li = line.match(/^\s*[-*]\s+(.*)$/);
@@ -70,7 +70,9 @@ for (const id of fs.readdirSync(ldir)) {
   else rungs.sort((a, b) => a.rung - b.rung);
   for (const r of rungs) r.key = h.size === 'skill' ? r.slug : String(r.rung);
   const cl = path.join(ldir, id, 'CHANGELOG.md');
-  ladders.push({ ...h, rungsData: rungs, changelog: fs.existsSync(cl) ? fs.readFileSync(cl, 'utf8').replace(/^# .*\n/, '') : '' });
+  const af = path.join(root, 'articles', `${id}.md`);
+  const article = fs.existsSync(af) ? matter(fs.readFileSync(af, 'utf8')) : null;
+  ladders.push({ ...h, article, rungsData: rungs, changelog: fs.existsSync(cl) ? fs.readFileSync(cl, 'utf8').replace(/^# .*\n/, '') : '' });
 }
 // Icons: icons/<name>.svg, shared by a skill ladder and its field ladder (ladder.yaml `icon`), else the ladder id.
 const iconDir = path.join(root, 'icons');
@@ -133,6 +135,7 @@ button.send{background:var(--green);color:#fff;border:0;border-radius:999px;padd
 .crumbs{font-size:14px;color:var(--muted);margin:0 0 16px}.crumbs a{color:var(--muted)}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:24px 0 40px}footer a{color:var(--muted)}
+figure.chart{margin:20px 0;max-width:560px}figure.chart svg{display:block;width:100%;height:auto}.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.tablewrap table{min-width:640px}.article p em,.article figcaption{color:var(--muted);font-size:14px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){nav.top{display:none}.mnav{display:block}}
 @media(max-width:640px){.grid2{grid-template-columns:1fr}body{font-size:16px}h1{font-size:30px}h2{font-size:21px;margin-top:32px}.lede{font-size:18px}main{padding:28px 0 48px}.wrap{padding:0 18px}.card{padding:16px}.tag{font-size:12px;padding:2px 8px}.cando{padding:10px 12px}footer{font-size:13px}}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}`;
@@ -183,6 +186,7 @@ for (const l of ladders) {
   write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a>`, body: `
 ${draftBanner(l)}<div class="lhead"><span class="tile big">${iconImg(l, 56)}</span><div><div>${tags(l)}</div><h1>${esc(l.name)}</h1></div></div><p class="lede">${esc(l.summary)}</p>
 ${scaleNote}<p><strong>Why it matters.</strong> ${esc(l.why_it_matters)}</p>
+${l.article ? `<p><a href="/ladders/${l.id}/opportunities/"><strong>What ${l.size === 'skill' ? 'finishing' : 'reaching 100 on'} this ladder opens up</strong></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</p>` : ''}
 <h2>The rungs</h2><ol class="rungs">${rs.map((r) => `<li><span class="num">${rungLabel(l, r)}</span><a href="/ladders/${l.id}/${r.key}/">${esc(r.title)}</a><p class="sum">${esc(summaryOf(r))}</p></li>`).join('')}</ol>
 ${rs.some((r) => (r.safety || []).length) ? `<h2>Safety Gates</h2><p>Some can-dos need a parent, instructor or other qualified adult to confirm them. They're marked on each rung.</p>` : ''}
 <h2>About this ladder</h2><p><strong>Scope.</strong> ${esc(l.scope)}</p>
@@ -191,6 +195,23 @@ ${(l.sources || []).length ? `<p><strong>Sources consulted</strong> (cited, neve
 <h2>Help improve it</h2><p><a href="/ladders/${l.id}/review/">Review this ladder</a> · <a href="/contribute/suggest/?ladder=${l.id}">Suggest a change</a> · <a href="/contribute/nominate/?ladder=${l.id}">Nominate an expert</a></p>
 ${l.changelog ? `<h2>Changelog</h2>${md(l.changelog)}` : ''}
 <p class="hint">Developers: <a href="${REPO}/tree/main/ladders/${l.id}">source files</a> and <a href="/developers/">file format</a>.</p>` }));
+
+  if (l.article) {
+    // articles/<id>.md → /ladders/<id>/opportunities/. Chart lines `![alt](data/<id>/<chart>.svg)` are inlined as SVG.
+    const src = String(l.article.content).replace(/^# .*\n/m, '');
+    const figs = [];
+    const text = src.replace(/^!\[([^\]]*)\]\((data\/[a-z0-9-]+\/[a-z0-9-]+\.svg)\)\s*$/gm, (m, alt, rel) => {
+      const f = path.join(root, 'articles', rel);
+      if (!fs.existsSync(f)) throw new Error(`articles/${l.id}.md: missing chart ${rel}`);
+      figs.push(`<figure class="chart" aria-label="${esc(alt)}">${fs.readFileSync(f, 'utf8')}</figure>`);
+      return `\n@@FIG${figs.length - 1}@@\n`;
+    });
+    const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]).replace(/<table>/g, '<div class="tablewrap"><table>').replace(/<\/table>/g, '</table></div>');
+    const title = l.article.data.title || `What ${l.name} opens up`;
+    write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
+${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. <a href="${REPO}/blob/main/articles/${l.id}.md">Source and data</a>.</div>` : ''}<h1>${esc(title)}</h1><div class="article">${html}</div>
+<p class="hint"><a href="/ladders/${l.id}/">Back to the ${esc(l.name)} ladder</a> · <a href="${REPO}/tree/main/articles/data/${l.id}">Chart data (CSV)</a></p>` }));
+  }
 
   rs.forEach((r, i) => {
     const prev = rs[i - 1], next = rs[i + 1];
