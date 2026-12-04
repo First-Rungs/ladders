@@ -1,0 +1,65 @@
+# First Rungs voice
+
+How First Rungs sounds, on the site, in the repo and anywhere else it speaks. Status: draft by the Brand thread, 4 Dec 2026. The lockup and rallying line are ruled by Jordan; everything else here can change by pull request.
+
+## The fixed lines
+
+- **Wordmark:** first rungs (lowercase, in the mark only). In sentences it is First Rungs.
+- **Tagline:** Climb the first rungs early.
+- **Descriptor:** Open capability ladders for youth, from 0 to 100, in every field.
+- **Rallying line:** Find what you were born to do.
+
+Use them word for word. Don't stack all four in one place; the tagline and descriptor travel together, the rallying line stands alone.
+
+## Who we're talking to
+
+Kids first, then the adults beside them: parents, mentors, coaches, teachers. Behind them, the schools, colleges, apprenticeships and training programs that might use a ladder as a measuring stick. Write so a 12-year-old can follow it and a master in the field doesn't wince.
+
+## How we sound
+
+- **Plain.** Short sentences, everyday words. If a word needs a glossary, use a different word or explain it once.
+- **Concrete.** Say what someone can do, not how they feel about it. "Can plane a board flat and square" beats "develops woodworking confidence".
+- **Steady about the future.** AI and robots are taking the first rungs of many careers; we say so calmly and move straight to what a kid can do about it. No fear, no hype.
+- **Generous with credit.** Leading institutions set the bar in their fields. We name them, link to them and never borrow their words.
+- **Open.** Anyone can read, use, fix or add to a ladder. Say how, and make it sound doable.
+- **Warm, not cute.** Encouraging without exclamation marks, mascots or jokes at anyone's expense.
+
+## Word list
+
+| Say | Not |
+|---|---|
+| kids | children, youngsters, users |
+| ladder, rung, can-do | level, tier, stage, milestone |
+| field ladder, skill ladder | course, curriculum, track |
+| master level (100) | expert, mastery achieved, finished |
+| climb, reach, take the next rung | level up, unlock, earn, grind |
+| mentor | instructor (unless it's the institution's own word) |
+| draft, under review, expert-reviewed | beta, certified, approved, official |
+| point to, map to, cite | partner with, endorsed by (unless it's true and written down) |
+| find what you're good at, find what you were born to do | discover your passion, unlock your potential, be your best self |
+| open, free to use | free trial, sign up, join |
+
+More rules:
+
+- **Can-dos start with "Can".** Concrete verbs. No points, percentages or ages in rung text.
+- **Numbers:** "0 to 100", "rung 40", "the 40 rung" (numerals, no "level"). Past 100 is "past 100", not "110%".
+- **We don't grade kids.** Ladders describe what someone can do; they never rank people, label them gifted or behind, or say what anyone should be.
+- **No kid data.** Never invite a kid to share their name, age, school or photo. Contribution copy speaks to adults.
+- **No missions, badges we award, streaks or rewards.** First Rungs is a standard, not a program or a game.
+- **Sponsors** are named as sponsors and never shape what a rung says.
+
+## Separation
+
+First Rungs has its own name, words, colors and accounts. Its founding maintainer is named once, in the README, and nowhere else. None of that organization's words, programs, colors or marks appear in First Rungs copy, and First Rungs copy doesn't refer readers there.
+
+## Look, in one line
+
+White page, ink #14181F, Rung Green #0B7A53 for the one thing that matters, set in Atkinson Hyperlegible Next. Icons follow `brand/ICONS.md`.
+
+## Before you publish copy
+
+1. Read it aloud. If you'd stumble, rewrite it.
+2. Would a 12-year-old understand every sentence? Would a master in the field agree with it?
+3. Is every claim true today, and every number cited?
+4. Did you credit the institutions you leaned on, in your own words?
+5. Did you say "kids"?
