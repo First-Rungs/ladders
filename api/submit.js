@@ -1,0 +1,105 @@
+// Vercel serverless function for the website contribution forms (suggest a
+// change, nominate an expert, propose a new ladder, map a credential), so no one
+// needs a GitHub account. Each submission becomes a public issue on
+// First-Rungs/ladders; anything private (email, a nominee's name and contact)
+// goes only to the private intake repo, linked to the public issue.
+// Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake). Apache-2.0.
+import { FORMS, COMMON } from './_forms.js';
+
+const PUBLIC_REPO = 'First-Rungs/ladders';
+const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
+const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+// Only strings and numbers count as text: an object such as {"toString":1} would throw in String().
+const str = (v) => (typeof v === 'string' || typeof v === 'number' ? String(v) : '');
+const clean = (v, max = 4000) => str(v).replace(/\r/g, '').slice(0, max).trim();
+const safe = (v, max) => clean(v, max).replace(/@/g, '@​').replace(/</g, '&lt;');
+const quote = (v) => safe(v).split('\n').map((l) => `> ${l}`).join('\n');
+const titleSafe = (v, max = 80) => clean(v, max).replace(/[@<>]/g, '').replace(/\s+/g, ' ');
+
+async function gh(method, path, body) {
+  const r = await fetch(`https://api.github.com${path}`, {
+    method,
+    headers: {
+      Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'Content-Type': 'application/json',
+      'User-Agent': 'firstrungs.org',
+    },
+    body: JSON.stringify(body),
+  });
+  if (!r.ok) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 300)}`);
+  return r.json();
+}
+
+export default async function handler(req, res) {
+  if (req.method !== 'POST') return res.status(405).json({ ok: false, error: 'Use POST.' });
+  if (!process.env.GITHUB_TOKEN) return res.status(503).json({ ok: false, error: 'This form is not switched on yet. Please try again soon.' });
+
+  let d = req.body;
+  try { if (typeof d === 'string') d = JSON.parse(d); } catch { return res.status(400).json({ ok: false, error: 'Bad request.' }); }
+  if (!d || typeof d !== 'object' || Array.isArray(d)) return res.status(400).json({ ok: false, error: 'Bad request.' });
+  if (JSON.stringify(d).length > 40000) return res.status(413).json({ ok: false, error: 'That is too long to send in one go.' });
+  if (clean(d.website)) return res.status(200).json({ ok: true }); // hidden field people never fill
+  if (!(Number(str(d.elapsedSeconds)) >= 8)) return res.status(400).json({ ok: false, error: 'Please take a moment before sending.' });
+
+  const form = Object.hasOwn(FORMS, str(d.kind)) ? FORMS[d.kind] : null;
+  if (!form) return res.status(400).json({ ok: false, error: 'Unknown form.' });
+
+  const values = {};
+  for (const [key, f] of Object.entries(form.fields)) {
+    const v = clean(d[key], f.max || 200);
+    if (f.required && !v) return res.status(400).json({ ok: false, error: `Please fill in "${f.label}".` });
+    if (f.type === 'ladder' && v && (!ID.test(v) || v.length > 43)) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
+    if (f.type === 'select' && v && !f.options.includes(v)) return res.status(400).json({ ok: false, error: `Please choose an option for "${f.label}".` });
+    if (f.type === 'url' && v && !/^https?:\/\/\S+$/.test(v)) return res.status(400).json({ ok: false, error: 'That link should start with https://' });
+    values[key] = v;
+  }
+  const name = clean(d.name, COMMON.name.max);
+  const email = clean(d.email, COMMON.email.max);
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ ok: false, error: 'That email address looks incomplete.' });
+  const credit = Boolean(name) && d.credit !== false;
+  const ladderName = titleSafe(d.ladderName || values.ladder || '', 80);
+
+  const publicParts = [`**From:** ${credit ? safe(name, 120) : 'A contributor (not named)'}`];
+  const privateParts = [];
+  for (const [key, f] of Object.entries(form.fields)) {
+    const v = values[key];
+    if (!v) continue;
+    if (f.private) privateParts.push(`**${f.label}:** ${v}`);
+    else publicParts.push(`**${f.label}:**\n${f.type === 'ladder' ? `> ${safe(ladderName)} (\`${v}\`)` : quote(v)}`);
+  }
+  if (privateParts.length) publicParts.push('_Private details are with the maintainers._');
+  publicParts.push(`---\nSent through the ${form.title.toLowerCase()} form on firstrungs.org. ${credit ? 'They agreed to be credited by name.' : 'Do not credit them by name.'}`);
+
+  const labels = [...form.labels, 'from-website'];
+  if (values.ladder) labels.push(`ladder:${values.ladder}`);
+  const title = form.issueTitle({ ...Object.fromEntries(Object.entries(values).map(([k, v]) => [k, titleSafe(v)])), ladderName });
+
+  let issue;
+  try {
+    issue = await gh('POST', `/repos/${PUBLIC_REPO}/issues`, { title: titleSafe(title, 200), body: publicParts.join('\n\n'), labels });
+  } catch (e) {
+    console.error(e.message);
+    return res.status(502).json({ ok: false, error: 'This could not be sent just now. Please try again in a minute.' });
+  }
+
+  if (privateParts.length || email || (name && !credit)) {
+    try {
+      await gh('POST', `/repos/${INTAKE_REPO}/issues`, {
+        title: `Contact: ${titleSafe(title, 150)} (#${issue.number})`,
+        body: [`Public issue: ${issue.html_url}`, `Name: ${name || '(none given)'}`, `Email: ${email || '(none given)'}`, `Credit by name: ${credit ? 'yes' : 'no'}`, ...privateParts].join('\n\n'),
+        labels: ['contact', ...form.labels],
+      });
+    } catch (e) {
+      console.error('intake failed', e.message);
+      if (privateParts.length) {
+        // The private part is the point of this submission: don't leave a public issue without it.
+        try { await gh('PATCH', `/repos/${PUBLIC_REPO}/issues/${issue.number}`, { state: 'closed', state_reason: 'not_planned' }); } catch {}
+        return res.status(502).json({ ok: false, error: 'This could not be saved privately just now. Please try again in a minute.' });
+      }
+    }
+  }
+  return res.status(200).json({ ok: true, url: issue.html_url });
+}

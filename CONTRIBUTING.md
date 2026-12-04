@@ -2,23 +2,21 @@
 
 Thank you for helping kids find their first rungs. You do not need to be a developer to help.
 
-## Two doors in
+## How to help (no account needed)
 
-**1. The website (no account needed).** Go to [firstrungs.org/contribute](https://firstrungs.org/contribute). Each form turns into a labelled issue on GitHub that maintainers review. You can leave your name for credit or stay anonymous.
-
-**2. GitHub.** Open an issue with one of the forms:
+Everything happens on [firstrungs.org](https://firstrungs.org/contribute/). Each form goes to the First Rungs team, and to that ladder's maintainers once it has them, who review it in the open. Leave your name for credit or stay anonymous; your email, if you give it, is never published.
 
 | Form | Use it to |
 |---|---|
-| Suggest a change | Fix wording, a can-do, a link or anything wrong on a rung |
-| Propose a new ladder | Ask for a field or skill that has no ladder yet |
-| Map a credential | Say which rung a certificate, license, badge or degree matches |
-| Nominate an expert | Suggest someone (or yourself) to review or maintain a ladder |
-| Review a ladder | Read a whole ladder as an expert and say what to fix |
+| [Review a ladder](https://firstrungs.org/contribute/#review) | Go through a whole ladder as an expert, rung by rung: keep, change or remove each can-do |
+| [Suggest a change](https://firstrungs.org/contribute/suggest/) | Fix wording, a can-do, a link or anything wrong on a rung |
+| [Nominate an expert](https://firstrungs.org/contribute/nominate/) | Suggest someone, or yourself, to review or maintain a ladder (their name and contact stay private) |
+| [Propose a new ladder](https://firstrungs.org/contribute/new-ladder/) | Ask for a field or skill that has no ladder yet |
+| [Map a credential](https://firstrungs.org/contribute/credential/) | Say which rung a certificate, license, badge or degree matches |
 
-Every form asks the same few things: which ladder, which rung, what is wrong, your proposed wording, and your expertise. Your name and email are optional and only used for credit and follow-up questions. A nomination asks for the ladder, the expert, and how to reach them.
+## For developers
 
-Or send a pull request directly. The pull request template asks which ladder and rungs, what changed, why, your sources, and the version bump.
+Behind the website, every contribution becomes an issue in the [First Rungs repository](https://github.com/First-Rungs/ladders), where ladders live as plain files. If you work with GitHub, you can open an issue there with the same forms, or send a pull request directly. The pull request template asks which ladder and rungs, what changed, why, your sources, and the version bump.
 
 ## Writing rules
 
