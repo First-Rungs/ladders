@@ -39,3 +39,30 @@
 18. **graphic-design** (field): the arts field most exposed to AI; tests the automation reframing rule.
 19. **filmmaking** (field): strong youth on-ramp; links to the action-camera skill.
 20. **robotics** (field): points kids at designing and directing robots rather than being replaced by them.
+
+## Ladder Factory queue: items 24–43 (second pass, 4 Dec 2026)
+Chosen for breadth (families with no live ladder first), pairing with live ladders, and ladders families most often want for kids. The catalog still lists nine families; the two new ones (ruling 2, 4 Dec) are noted where they apply until the Catalog refresh re-files rows.
+24. **aquatics** (field): gives the live swimming skill its parent field; shares the swimming icon.
+25. **mathematics** (field): no math ladder yet; the most-requested school subject.
+26. **music-performance** (field): first music ladder; Arts has no performing ladder live.
+27. **theater-acting** (field): first theater ladder; strong youth on-ramp, low AI exposure.
+28. **dance** (field): first dance ladder; rounds out the performing arts.
+29. **biology** (field): first natural-science field; parent of many nature skill ladders (birding, insect study).
+30. **chemistry** (field): second core science; parent of lab-safety-and-technique.
+31. **photography** (field): priority 1, AI-exposed, icon already drawn.
+32. **horticulture-and-gardening** (field): Food & farming has nothing beyond culinary-arts; gardening is what families start with.
+33. **nursing** (field): Health & care has only nutrition and first-aid; RN licensure gives clean anchors at 100.
+34. **spanish** (field, reference): the most-asked second language in US families; tests side-by-side mapping (ruling 4).
+35. **babysitting** (skill, reference): priority 1, icon drawn; a first paid job for many kids.
+36. **sewing-basics** (skill): families ask for it; icon shared with tailoring-and-sewing.
+37. **map-and-compass** (skill): first skill ladder under the live wilderness-skills field.
+38. **oral-history** (skill): first skill ladder under the live family-history field.
+39. **cycling** (field): the bicycle ladder families ask for; parent of bike-repair and mountain-biking.
+40. **climbing** (field): popular youth sport with clear instructor certifications; parent of rock-climbing-basics.
+41. **outdoor-leadership-and-guiding** (field): joins two live ladders (wilderness-skills, leadership).
+42. **debate-and-rhetoric** (field): extends live public-speaking and writing into argument.
+43. **chess** (field, reference): rating systems map to 0–100 cheaply; often requested.
+
+**Icons for the Brand thread:** already have one: aquatics (swimming), photography, babysitting, sewing-basics (tailoring-and-sewing). Need icons: mathematics, music-performance, theater-acting, dance, biology, chemistry, horticulture-and-gardening, nursing, spanish, map-and-compass, oral-history, cycling, climbing, outdoor-leadership-and-guiding, debate-and-rhetoric, chess.
+
+**For the next Catalog refresh:** re-file rows into Health & care and Food & farming (ruling 2), and rename `skiing-alpine` to `skiing-field` (ruling 3).

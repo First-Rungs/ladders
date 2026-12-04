@@ -27,5 +27,25 @@
 21. [x] graphic-design (field). PR https://github.com/First-Rungs/ladders/pull/45 (draft; Independent Review PASS WITH FIXES)
 22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; Independent Review: PASS WITH FIXES)
+24. [ ] aquatics (field). Field parent for swimming (live); water safety through lifeguard, instructor and aquatics-director level.
+25. [ ] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach.
+26. [ ] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
+27. [ ] theater-acting (field). Acting craft; technical theater stays its own ladder.
+28. [ ] dance (field). Across styles; ballet stays a reference skill ladder.
+29. [ ] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
+30. [ ] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.
+31. [ ] photography (field). Icon exists; pairs with filmmaking and graphic-design (live).
+32. [ ] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
+33. [ ] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
+34. [ ] spanish (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin.
+35. [ ] babysitting (skill, reference: map Red Cross and Safe Sitter courses). Icon exists; counts toward early-childhood-and-childcare and family-life.
+36. [ ] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment.
+37. [ ] map-and-compass (skill). Counts toward wilderness-skills (live).
+38. [ ] oral-history (skill). Counts toward family-history (live); interview, record, preserve.
+39. [ ] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it.
+40. [ ] climbing (field). Gym to multi-pitch and instructor level; belay and anchor checks are Safety Gates.
+41. [ ] outdoor-leadership-and-guiding (field). Builds on wilderness-skills and leadership (live); guide and instructor certifications anchor the top.
+42. [ ] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric.
+43. [ ] chess (field, reference: map US Chess and FIDE ratings and titles; no authored can-dos). Cheap reference ladder families often ask for.
 
-Items 4–23 come from the catalog's first pass (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
+Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
