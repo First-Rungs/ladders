@@ -1,0 +1,211 @@
+id: wilderness-skills
+name: Wilderness Skills
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: wilderness-skills
+summary: >
+  Living, travelling and leading in wild country: from a prepared day hike, to
+  camping and backpacking with a crew, to finding the way off-trail in any
+  season, to leading multi-day expeditions for others and training the next
+  outdoor leaders.
+why_it_matters: >
+  Wild places teach self-reliance, judgment and care for other people and the
+  land, and no machine can carry a pack, read a sky or turn a tired group around
+  for you. People who can lead safely outdoors are trusted with others' lives.
+scope: >
+  Trip planning, navigation, campcraft (shelter, sleep, food and water),
+  weather, Leave No Trace, group travel, staying found and surviving an
+  unplanned night, emergency response in the backcountry, and leading and
+  teaching groups on multi-day trips in varied terrain and seasons without
+  ropes. First aid itself is the First Aid skill ladder (and a future
+  Wilderness Medicine field ladder); this ladder only says when a medical
+  certificate is needed. Technical terrain that needs ropes, glacier travel or
+  ski touring belongs to the Climbing, Mountaineering and Backcountry Skiing
+  ladders; paddling to Paddlesports; guiding as a career (clients, business,
+  guide certification in technical disciplines) to Outdoor Leadership and
+  Guiding. Building open fires is not taught here: rungs use camp stoves, and
+  any future fire-building skill ladder carries its own Safety Gate and local
+  fire rules. Beyond 100 (a note, not a rung): directing an outdoor program or
+  school, leading in the greater ranges, and examining leaders for a national
+  qualification body.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid]
+  feeds: [outdoor-leadership-and-guiding, wilderness-medicine, mountaineering, climbing, backcountry-skiing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Tenderfoot and Second Class ranks (outdoor requirements)
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/programs/scouts-bsa/
+    note: About this rung for first campouts, tents, food storage and safe water. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: First Class rank (outdoor requirements)
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/wp-content/uploads/2025/12/First-Class.pdf
+    note: About this rung for the map-and-compass course, weather signs and camp cooking. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Orienteering merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/orienteering/
+    note: About this rung; its course-setting work reaches toward 40. Proposal until the issuer or a maintainer confirms.
+  - credential: Camping merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/camping/
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Backpacking merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/backpacking/
+    note: About this rung; its long-trek planning requirement points toward 50. Proposal until the issuer or a maintainer confirms.
+  - credential: Wilderness Survival merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/wilderness-survival/
+    note: About this rung for survival priorities, shelter, signals and water. Its fire-building requirement is not mirrored on this ladder. Proposal until the issuer or a maintainer confirms.
+  - credential: Leave No Trace Level 1 Instructor (formerly Trainer)
+    issuer: Leave No Trace
+    rung: 50
+    url: https://lnt.org/learn/master-educator
+    note: About this rung. A two-day course; graduates can teach Leave No Trace skills courses and workshops. Proposal until a maintainer confirms.
+  - credential: Wilderness First Aid
+    issuer: NOLS
+    rung: 60
+    url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+    note: Required by rung 60 (First Aid skill ladder, Wilderness First Aid rung). Wilderness Medical Associates International and others offer equivalents.
+  - credential: Avalanche Level 1 and Avalanche Rescue (recreation track)
+    issuer: American Avalanche Association course providers (such as AIARE)
+    rung: 60
+    url: https://avalanche.org/avalanche-courses/
+    note: Needed before travelling in avalanche terrain at rung 60 and above. Proposal until a maintainer confirms.
+  - credential: Wilderness First Responder
+    issuer: NOLS
+    rung: 70
+    url: https://www.nols.edu/wmi/courses/wfr.shtml
+    note: An 80-hour course for outdoor leaders and guides, valid two years. Wilderness Medical Associates International and others offer equivalents. Required by rung 70 for leading others.
+  - credential: Mountain Leader
+    issuer: Mountain Training (UK and Ireland)
+    rung: 80
+    url: https://www.mountain-training.org/qualifications/walking/mountain-leader
+    note: About this rung (leading groups on single- or multi-day trips in wild mountain terrain in summer conditions). Proposal until a maintainer confirms.
+  - credential: Leave No Trace Level 2 Instructor (formerly Master Educator)
+    issuer: Leave No Trace
+    rung: 80
+    url: https://lnt.org/learn/master-educator
+    note: About this rung. A five-day field course; graduates can teach Level 1 instructor courses. Proposal until a maintainer confirms.
+  - credential: Outdoor Educator course
+    issuer: NOLS
+    rung: 90
+    url: https://www.nols.edu/courses/exp/rocky-mountain-outdoor-educator-oec/
+    note: About this rung for teaching and facilitating outdoors; graduates also earn the Leave No Trace Level 2 certificate. Proposal until a maintainer confirms.
+  - credential: Avalanche Level 2 (recreation track)
+    issuer: American Avalanche Association course providers (such as AIARE)
+    rung: 90
+    url: https://avalanche.org/avalanche-courses/
+    note: About this rung for choosing complex snow terrain. Professional avalanche courses belong to Backcountry Skiing and Ski Patrol ladders. Proposal until a maintainer confirms.
+  - credential: International Mountain Leader
+    issuer: Union of International Mountain Leader Associations (UIMLA)
+    rung: 100
+    url: https://uimla.org/about-us/what-is-an-international-mountain-leader/
+    note: About this rung (leading groups in mountains worldwide, including snowshoe and high trekking, but not on glaciers or where ropes are needed). Proposal until a maintainer confirms.
+  - credential: NOLS Instructor Course
+    issuer: NOLS
+    rung: 100
+    url: https://www.nols.edu/about/our-team/employment/field-instructor-courses/
+    note: About this rung. Entry asks for a Wilderness First Responder, expedition experience and a record of leading groups; completing it makes a graduate eligible to be considered as a field instructor. Proposal until a maintainer confirms.
+  - credential: Single Pitch Instructor
+    issuer: American Mountain Guides Association (AMGA)
+    rung: 100
+    url: https://amga.com/single-pitch-instructor/
+    note: Not required. A rope-work credential for the Climbing ladder, listed here because many expedition leaders at 100 add it to lead rock days. The AMGA guide programs sit on the Climbing, Mountaineering and Outdoor Leadership and Guiding ladders.
+sources:
+  - title: Wilderness Survival merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/wilderness-survival/
+    used_for: rung 40 (survival priorities, staying calm, shelter, signals, water); fire building deliberately not mirrored
+  - title: Camping merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/camping/
+    used_for: rungs 20 and 40 (campsite choice, food protection, stoves, Leave No Trace)
+  - title: Backpacking merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/backpacking/
+    used_for: rungs 40 and 50 (multi-day treks, trek planning, weather, group impact)
+  - title: Orienteering merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/orienteering/
+    used_for: rung 30 (contours, orienting the map, bearings, declination, pace counting)
+  - title: First Class rank requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/wp-content/uploads/2025/12/First-Class.pdf
+    used_for: rungs 20 and 30 (campouts, map and compass course, GPS, weather signs, camp cooking)
+  - title: Guide to Safe Scouting, camping section
+    publisher: Scouting America
+    url: https://www.scouting.org/health-and-safety/gss/gss03
+    used_for: safety entries (qualified adult leaders for camping, hazard trees, lightning)
+  - title: The 7 Principles
+    publisher: Leave No Trace
+    url: https://lnt.org/7-principles
+    used_for: Leave No Trace can-dos at rungs 0, 30 and 50; stove over fire
+  - title: Instructor courses (Level 1 and Level 2)
+    publisher: Leave No Trace
+    url: https://lnt.org/learn/master-educator
+    used_for: teaching rungs 50 and 80
+  - title: Rocky Mountain Outdoor Educator
+    publisher: NOLS
+    url: https://www.nols.edu/courses/exp/rocky-mountain-outdoor-educator-oec/
+    used_for: rung 90 (teaching, facilitating, risk management, feedback)
+  - title: Field instructor courses
+    publisher: NOLS
+    url: https://www.nols.edu/about/our-team/employment/field-instructor-courses/
+    used_for: defining rung 100 (entry standard for expedition instructors)
+  - title: Wilderness First Responder
+    publisher: NOLS
+    url: https://www.nols.edu/wmi/courses/wfr.shtml
+    used_for: rung 70 (who the course is for; evacuation decisions as a leader skill)
+  - title: Mountain Leader qualification
+    publisher: Mountain Training
+    url: https://www.mountain-training.org/qualifications/walking/mountain-leader
+    used_for: rung 80 (leading groups on multi-day trips in wild mountain terrain; logged experience and first aid)
+  - title: What is an International Mountain Leader?
+    publisher: Union of International Mountain Leader Associations
+    url: https://uimla.org/about-us/what-is-an-international-mountain-leader/
+    used_for: defining rung 100 (non-technical mountain leading worldwide; the limits at glaciers and ropes)
+  - title: Single Pitch Instructor
+    publisher: American Mountain Guides Association
+    url: https://amga.com/single-pitch-instructor/
+    used_for: the boundary with the Climbing ladder at rung 100
+  - title: U.S. avalanche course progression
+    publisher: American Avalanche Association (avalanche.org)
+    url: https://avalanche.org/avalanche-courses/
+    used_for: rungs 60 and 90 (avalanche Level 1, Rescue and Level 2)
+  - title: Backcountry lightning risk reduction
+    publisher: National Weather Service
+    url: https://www.weather.gov/media/owlie/backcountry_lightning.pdf
+    used_for: rung 50 lightning can-do and safety entry
+  - title: Water treatment options when hiking, camping or traveling
+    publisher: Centers for Disease Control and Prevention
+    url: https://cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html
+    used_for: water can-dos at rungs 20 and 40
+  - title: Trip Planning Guide
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/healthandsafety/trip-planning-guide.htm
+    used_for: rung 10 (Ten Essentials, trip plan left with someone, check-in)
+  - title: What is orienteering?
+    publisher: Orienteering USA
+    url: https://orienteeringusa.org/what-is-orienteering
+    used_for: rung 30 (orienteering as a way to learn navigation)
+  - title: Philmont treks
+    publisher: Philmont Scout Ranch (Scouting America)
+    url: https://www.philmontscoutranch.org/treks
+    used_for: rung 50 (youth-led backpacking crews with adults along)
+license: CC-BY-4.0
