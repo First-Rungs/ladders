@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Horticulture and Gardening 1.0.0 (field ladder), PR PRNUM open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Horticulture and Gardening 1.0.0 (field ladder), PR #66 open, not merged
 - Drafted at master level: 100 = master grower at horticulture MS depth who runs a productive market garden, orchard, nursery or greenhouse operation over several seasons, diagnoses plant problems, runs original trials and teaches growers. Twelve rungs (0–100 by tens plus a Safety Gate at 35: tiller or mower, cutting tools, reading product labels), 61 can-dos. Junior Master Gardener, 4-H and Gardening merit badge at 30; Plant Science merit badge 40; FFA Nursery/Landscape and Floriculture CDEs (state) and RHS Level 2 at 50; Extension Master Gardener and FFA national team 60; RHS Level 3 and ASHS APH 70; horticulture BS, PSA Grower Training, certified applicator and Harmonized GAP 80; ASHS Certified Horticulturist and RHS MHort 90; Wisconsin MS (example) 100. Kids never handle restricted use or Danger/Warning pesticides; WPS and DOL farm youth rules cited. Safety Gate added to FOR-JORDAN.md. New icon icons/horticulture-and-gardening.svg (seedling in a pot). Checks, tests, site build pass; calibration no drift. Coordinator batch run; review by the Coordinator. Web use: 14 searches, 22 fetches, curl link checks (scouting.org, CDC, DOL, Texas 4-H 403 to curl).
 
 ## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
