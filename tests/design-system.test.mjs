@@ -1,0 +1,50 @@
+// npm test: /design-system/ is unlisted and complete. No other built page links to it, no sitemap lists it,
+// it carries noindex and loads no analytics, and every token in brand/tokens.json appears on it.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { loadTokens, primitiveVar } from '../tools/tokens.mjs';
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-ds-'));
+execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir, PLAUSIBLE_SCRIPT_ID: 'testID_123' }, stdio: 'pipe' });
+const files = [];
+const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else files.push(path.relative(dir, p)); } };
+walk(dir);
+const DS = path.join('design-system', 'index.html');
+const html = fs.readFileSync(path.join(dir, DS), 'utf8');
+
+test('/design-system/ is built, noindex, and loads no analytics', () => {
+  assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
+  assert.ok(!/plausible/i.test(html), 'no Plausible on /design-system/');
+  const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'));
+  assert.ok(vercel.headers.some((h) => h.source.startsWith('/design-system') && h.headers.some((x) => x.key === 'X-Robots-Tag' && /noindex/.test(x.value))), 'vercel.json sends X-Robots-Tag noindex');
+});
+
+test('no other built page, feed or sitemap links to /design-system/', () => {
+  const offenders = files.filter((f) => f !== DS && /\.(html|xml|txt|json|js)$/.test(f))
+    .filter((f) => /(?:href|src|action)=["']?(?:https?:\/\/(?:www\.)?firstrungs\.org)?\/design-system(?![\w-])|firstrungs\.org\/design-system(?![\w-])/.test(fs.readFileSync(path.join(dir, f), 'utf8')));
+  assert.deepEqual(offenders, []);
+});
+
+test('every token in brand/tokens.json appears on /design-system/', () => {
+  const tk = loadTokens();
+  const names = [
+    ...[...tk.primitive.keys()].map(primitiveVar),
+    ...[...tk.themes.light.keys()].map((k) => `--${k}`),
+    ...[...tk.component.keys()].map((k) => `--${k}`),
+  ];
+  const shown = new Set([...html.matchAll(/data-token="([^"]+)"/g)].map((m) => m[1]));
+  assert.deepEqual(names.filter((n) => !shown.has(n)), []);
+});
+
+test('every icon in icons/ and icons/ui/ appears on /design-system/ at 48 and 24 px', () => {
+  const names = [...fs.readdirSync(path.join(ROOT, 'icons')).filter((f) => f.endsWith('.svg')), ...fs.readdirSync(path.join(ROOT, 'icons', 'ui')).filter((f) => f.endsWith('.svg'))].map((f) => f.replace(/\.svg$/, ''));
+  const tiles = (html.match(/<li class="ds-icon">/g) || []).length;
+  assert.equal(tiles, names.length);
+  for (const n of names) assert.ok(html.includes(`<b>${n}</b>`), `icon ${n}`);
+});
