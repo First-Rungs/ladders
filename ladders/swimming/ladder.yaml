@@ -1,0 +1,146 @@
+id: swimming
+name: Swimming
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: swimming
+summary: Swimming safely and well, from first comfort in shallow water and the skills that can save your own life, through strong strokes in deep water, to being ready to train as a lifeguard.
+why_it_matters: Many people who say they can swim cannot get themselves out of deep water, and no kid is ever drown-proof. Swimming well protects a kid for life, opens every other water sport, and at the top leads to one of the most common first jobs, watching over other people's safety.
+scope: 'Swimming in pools and guarded open water, from first water comfort to meeting the swimming entry standard of a lifeguard course. Rescue skills appear only as far as a strong swimmer should know them (reaching and throwing assists, a practice tow, CPR from a recognised course). Full rescue training, lifeguard certification, instructing, competitive swimming and coaching belong to the Lifesaving and Lifeguarding skill ladders and the Swimming and Aquatics field ladder above it. Boating, paddling and diving with gear have their own ladders.'
+rungs:
+- slug: water-comfort
+  name: Water Comfort
+- slug: water-competent
+  name: Water Competent
+- slug: deep-water-swimmer
+  name: Deep-Water Swimmer
+- slug: strong-strokes
+  name: Strong Strokes
+- slug: lifeguard-ready
+  name: Lifeguard-Ready
+counts_toward:
+- ladder: aquatics
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - aquatics
+  - lifesaving
+  - lifeguarding
+  - triathlon
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Learn-to-Swim Levels 1 and 2 (Introduction to Water Skills; Fundamentals of Aquatic Skills)
+  issuer: American Red Cross
+  rung: 1
+  url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+  note: A proposal until the Red Cross or a maintainer confirms it.
+- credential: Learn-to-Swim Level 3 (Stroke Development) and the Red Cross water competency skills
+  issuer: American Red Cross
+  rung: 2
+  url: https://www.redcross.org/content/dam/redcross/get-help/water-safety/Water_Safety_Skills_Infographic.pdf
+  note: A proposal until the Red Cross or a maintainer confirms it.
+- credential: Learn-to-Swim Level 4 (Stroke Improvement)
+  issuer: American Red Cross
+  rung: 3
+  url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+  note: A proposal until the Red Cross or a maintainer confirms it.
+- credential: Learn-to-Swim Levels 5 and 6 (Stroke Refinement; Swimming and Skill Proficiency)
+  issuer: American Red Cross
+  rung: 4
+  url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+  note: A proposal until the Red Cross or a maintainer confirms it.
+- credential: Swim lessons Stages A and B, One (Water Acclimation) and Two (Water Movement)
+  issuer: YMCA
+  rung: 1
+  url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
+  note: Stage names as published by YMCA associations; a proposal until a YMCA or a maintainer confirms it.
+- credential: Swim lessons Stage Three (Water Stamina)
+  issuer: YMCA
+  rung: 2
+  url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
+  note: A proposal until a YMCA or a maintainer confirms it.
+- credential: Swim lessons Stage Four (Stroke Introduction)
+  issuer: YMCA
+  rung: 3
+  url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
+  note: A proposal until a YMCA or a maintainer confirms it.
+- credential: Swim lessons Stages Five (Stroke Development) and Six (Stroke Mechanics)
+  issuer: YMCA
+  rung: 4
+  url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
+  note: A proposal until a YMCA or a maintainer confirms it.
+- credential: Beginner swim classification (Safe Swim Defense)
+  issuer: Scouting America
+  rung: 2
+  url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multisport/safe_swim_defense.pdf
+  note: Renewed every year under Safe Swim Defense. A proposal until a maintainer confirms it.
+- credential: Swimmer classification (Scouting America swimmer test)
+  issuer: Scouting America
+  rung: 3
+  url: https://www.scouting.org/cub-scout-activities/swimmers-test
+  note: Renewed every year under Safe Swim Defense. A proposal until a maintainer confirms it.
+- credential: Swimming merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/2024_Updates/(24)_Swimming_REQ.pdf
+  note: A proposal until a maintainer confirms it.
+- credential: Lifesaving merit badge
+  issuer: Scouting America
+  rung: 5
+  url: https://www.scouting.org/merit-badges/lifesaving
+  note: Its rescue work goes further than this rung asks; the rung sits at or just below it. A proposal until a maintainer confirms it.
+- credential: CPR certificate (for example Red Cross Adult and Pediatric First Aid/CPR/AED)
+  issuer: American Red Cross, American Heart Association or another recognised provider
+  rung: 5
+  url: https://www.redcross.org/take-a-class/cpr
+  note: Must be current. A proposal until a maintainer confirms it.
+- credential: Passing the swimming evaluation that opens the Red Cross Lifeguarding course
+  issuer: American Red Cross
+  rung: 5
+  url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+  note: Lifeguard certification itself is the next step, not part of this ladder; the course also has a minimum age set by the Red Cross. A proposal until a maintainer confirms it.
+sources:
+- title: Swim Lessons for Kids (Learn-to-Swim levels)
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+  used_for: the six-level progression from water comfort to proficiency (rungs 1 to 4; level names only, cited, never copied)
+- title: Water Safety Skills (water competency)
+  publisher: American Red Cross
+  url: https://www.redcross.org/content/dam/redcross/get-help/water-safety/Water_Safety_Skills_Infographic.pdf
+  used_for: the water competency sequence that anchors rung 2
+- title: Lifeguard Preparation (course prerequisites)
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+  used_for: the swimming entry standard that defines the top rung
+- title: Group Swim Lesson Stages
+  publisher: YMCA of Greater Seattle (publishing the YMCA swim lessons stages)
+  url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
+  used_for: the YMCA stage progression (rungs 1 to 4; stage names only)
+- title: Safe Swim Defense
+  publisher: Scouting America
+  url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multisport/safe_swim_defense.pdf
+  used_for: qualified supervision, ability groups (nonswimmer, beginner, swimmer), swimming areas and the buddy system (safety on every rung)
+- title: Swimmer Test
+  publisher: Scouting America
+  url: https://www.scouting.org/cub-scout-activities/swimmers-test
+  used_for: the deep-water test that anchors rung 3
+- title: Swimming merit badge requirements (2024)
+  publisher: Scouting America
+  url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/2024_Updates/(24)_Swimming_REQ.pdf
+  used_for: strokes, survival floating, surface dives and reaching and throwing assists (rungs 3 and 4; cited, never copied)
+- title: Lifesaving merit badge requirements
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/lifesaving
+  used_for: escapes, tows with buoyant aids, deep-water retrieval and CPR (rung 5; cited, never copied)
+- title: USA Swimming Foundation learn-to-swim
+  publisher: USA Swimming
+  url: https://www.usaswimming.org/makeasplash
+  used_for: water safety messages for families (no kid is ever water safe; small lesson groups; watch every lesson) and the step from lessons into club swimming (rung 4)
+license: CC-BY-4.0
