@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Mandarin Chinese 0.1.0 (first reference ladder), PR open, not merged
+- Mapped HSK 3.0 (nine levels), CEFR (A1 to C2) and ACTFL 2024 (Novice Low to Distinguished) side by side onto 0 to 100; no can-dos; level names linked, no descriptor text. ACTFL is the spine (Distinguished = 100); CEFR placed through ACTFL's official one-way crosswalk (speaking/writing column); HSK placement is First Rungs' judgment (no official link exists). Eleven rung pages, dossier at docs/dossiers/mandarin-chinese.md, icon reused. Schema, check 8, template and site now take `external_standard` as a list (ruling 4 of 4 Dec); reference rung-page format proposed in FOR-JORDAN.md. Checks, tests and site build pass; link check passes except coe.int (403 to bots). Independent Review: pending (Coordinator). Web use: 6 searches, 8 fetches, plus curl link checks.
+
 ## Fri 4 Dec 2026 — Ladder Factory: Reading 1.1.0 (minor), PR open, not merged
 - Added four new can-dos so rungs 0–30 cover all five National Reading Panel components: rhyme at 0 (reading-00-head-2), phonemic segmenting and blending by ear at 10 (reading-10-hands-2, not a fluency can-do), new words heard at 10 (reading-10-heart-2), meaning from the sentence at 20 (reading-20-head-3; rung 30 was full at six). No ID or wording changes. Checks, tests and site build pass. Review is the Coordinator's. Web use: 2 fetches, link checks.
 
