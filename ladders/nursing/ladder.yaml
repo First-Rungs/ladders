@@ -1,0 +1,200 @@
+id: nursing
+name: Nursing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Caring for people who are sick, hurt or recovering, from noticing when someone
+  at home is unwell, through certified first aid and work as a nursing
+  assistant, to practice as a licensed registered nurse with a bachelor's degree,
+  specialty certification and a record of making a unit safer, ready for
+  graduate study toward an advanced role.
+why_it_matters: >
+  Every family meets illness, and someone has to notice, stay and help. Nurses
+  are the people who stay at the bedside around the clock, and the skills start
+  at home long before any license.
+scope: >
+  Caring for people's health as nurses do: noticing illness, comfort and daily
+  care, infection prevention, medicine safety, clinical judgment, patient
+  teaching, safety and quality, delegation and leading care on a unit. This
+  ladder says what a learner can do and points to the licensed programs that
+  teach it; it never teaches a clinical procedure. Hands-on patient care happens
+  only inside a state-approved training program, under a licensed nurse's
+  supervision, or under the learner's own certification or license, and each
+  state's board of nursing sets the rules. Bystander first aid belongs to the
+  First Aid skill ladder; emergency medical services, medicine, pharmacy and
+  other health professions are separate ladders. Rung 100 is a highly capable
+  early-career registered nurse with a bachelor's degree, moving toward a
+  master's; the bachelor's-level (entry-level) AACN Essentials sit at 80 to 100.
+  Beyond 100 (a note, not a rung): a master's or doctoral degree in nursing and
+  advanced practice registered nurse roles (nurse practitioner, clinical nurse
+  specialist, nurse anesthetist, nurse-midwife) with their own license or
+  certification, AACN's advanced-level Essentials, and nursing leadership,
+  education and research.
+icon: nursing
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: First Aid merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/first-aid
+    note: About this rung, through the First Aid ladder's Everyday First Aid rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Health Care Professions merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    note: Replaced the Medicine merit badge in 2021; a career-awareness badge across the health professions. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Emergency Preparedness merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/emergency-preparedness
+    note: Requires the First Aid merit badge; family emergency plan and kit. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Either this or the AHA Heartsaver card meets the rung's certificate can-do (same as the First Aid ladder's rung 3).
+  - credential: Heartsaver First Aid CPR AED course completion card
+    issuer: American Heart Association
+    rung: 30
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+    note: Either this or the Red Cross certificate meets the rung's certificate can-do.
+  - credential: BLS Provider course completion card
+    issuer: American Heart Association
+    rung: 50
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+    note: The professional CPR and AED card most nurse aide jobs and nursing programs expect. About this rung.
+  - credential: Nurse aide certification (state nurse aide registry)
+    issuer: Each state, under federal minimums in 42 CFR 483.152
+    rung: 50
+    url: https://www.law.cornell.edu/cfr/text/42/483.152
+    note: Federal rules for nursing homes set a floor of 75 clock hours of training, including at least 16 hours of supervised practical training under a nurse, then a state competency exam; many states require more, and states set their own eligibility rules. Required at this rung.
+  - credential: Registered nurse license (NCLEX-RN)
+    issuer: State boards of nursing (exam by NCSBN)
+    rung: 80
+    url: https://www.ncsbn.org/npa
+    note: Required at this rung, with a bachelor's degree in nursing from an accredited program. The 2026 NCLEX-RN test plan took effect on 1 April 2026. A multistate license under the Nurse Licensure Compact is an option in member states.
+  - credential: Vizient/AACN Nurse Residency Program (completion)
+    issuer: AACN and Vizient
+    rung: 90
+    url: https://www.aacnnursing.org/Nurse-Residency-Program
+    note: One widely used residency for new nurses; any comparable employer residency or transition-to-practice program meets the can-do. Proposal until a maintainer confirms.
+  - credential: Certified Medical-Surgical Registered Nurse (CMSRN)
+    issuer: Medical-Surgical Nursing Certification Board
+    rung: 100
+    url: https://www.msncb.org/CMSRN/Certification
+    note: Needs a current, unrestricted RN license and 2,000 medical-surgical practice hours within the past three years (MSNCB recommends about two years of practice). One example of the specialty certification at this rung.
+  - credential: CCRN (Adult), direct care
+    issuer: AACN Certification Corporation
+    rung: 100
+    url: https://www.aacn.org/ccrn
+    note: Needs a current, unencumbered RN or APRN license and verified hours of direct care to acutely or critically ill adults (two-year or five-year option). One example of the specialty certification at this rung.
+sources:
+  - title: Health Care Professions merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    used_for: career awareness across the health professions (rung 30); cited, never copied
+  - title: Health Care Professions merit badge debuts, replacing the Medicine merit badge
+    publisher: Scouting magazine (Bryan on Scouting)
+    url: https://blog.scoutingmagazine.org/2021/11/22/health-care-professions-merit-badge-debuts-replacing-the-medicine-merit-badge
+    used_for: confirming the Medicine merit badge was replaced by Health Care Professions (rung 30)
+  - title: Emergency Preparedness merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/emergency-preparedness
+    used_for: family emergency plan and kit, First Aid as a prerequisite (rung 30); cited, never copied
+  - title: First Aid (First Rungs skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/first-aid/
+    used_for: everyday and certified first aid at rungs 20 and 30 (builds_on)
+  - title: About membership
+    publisher: HOSA-Future Health Professionals
+    url: https://hosa.org/?p=1213
+    used_for: middle school and secondary health science students (rung 40)
+  - title: Health Care Career Exploring
+    publisher: Exploring
+    url: https://www.exploring.org/health-care/
+    used_for: hands-on health career programs for youth led by professionals (rung 40)
+  - title: As they grow, teaching your children how to use medicines safely
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/drugs/tips-parents/they-grow-teaching-your-children-how-use-medicines-safely
+    used_for: medicine safety by stage, from adults giving medicine to reading labels (rungs 0 to 20)
+  - title: About hand hygiene as a family activity
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/clean-hands/prevention/index.html
+    used_for: when kids wash their hands (rung 0)
+  - title: 42 CFR 483.152, Requirements for approval of a nurse aide training and competency evaluation program
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/42/483.152
+    used_for: nurse aide training minimums and topics before resident contact (rung 50)
+  - title: Certified Nurse Assistant (CNA) training
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/cna/program-info
+    used_for: state-approved course, written and skills exam, nurse aide registry (rung 50)
+  - title: Basic Life Support (BLS) Training
+    publisher: American Heart Association
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+    used_for: credential crosswalk (rung 50)
+  - title: The Essentials, frequently asked questions
+    publisher: American Association of Colleges of Nursing
+    url: https://www.aacnnursing.org/essentials/faqs
+    used_for: the ten domains and eight concepts of entry-level (bachelor's) nursing education placed at 60 to 100, and advanced-level competencies placed beyond 100; cited, never copied
+  - title: Next Generation NCLEX
+    publisher: NCSBN
+    url: https://www.nclex.com/next-generation-nclex
+    used_for: clinical judgment as what the licensure exam measures (rungs 70 and 80)
+  - title: Integrating the NCSBN Clinical Judgment Model into nursing educational frameworks
+    publisher: NCSBN
+    url: https://www.ncsbn.org/publications/integrating-the-ncsbn-ncmm-into-nursing-educational-frameworks
+    used_for: clinical judgment model in nursing education (rung 70)
+  - title: 2026 NCLEX-RN Test Plan
+    publisher: NCSBN
+    url: https://www.ncsbn.org/publications/2026-nclex-rn-test-plan
+    used_for: the licensure exam at rung 80
+  - title: 2026 NCLEX test plan, what actually changed on April 1
+    publisher: Lecturio
+    url: https://www.lecturio.com/blog/2026-nclex-test-plan-what-actually-changed-on-april-1/
+    used_for: effective date and client needs categories of the 2026 test plan (rung 80; the NCSBN PDF could not be opened)
+  - title: Find your nurse practice act
+    publisher: NCSBN
+    url: https://www.ncsbn.org/npa
+    used_for: each state's nurse practice act and board of nursing as the legal basis for a license (rungs 50 and 80)
+  - title: National guidelines for nursing delegation
+    publisher: NCSBN
+    url: https://www.ncsbn.org/delegation
+    used_for: delegation responsibilities and state differences (rung 80)
+  - title: About the Nurse Licensure Compact
+    publisher: Nurse Licensure Compact
+    url: https://www.nursecompact.com/about
+    used_for: multistate licensure note (rung 80)
+  - title: Code of Ethics for Nurses, about
+    publisher: American Nurses Association
+    url: https://codeofethics.ana.org/about
+    used_for: ethics and self-care at rungs 60 and 90; cited, never copied
+  - title: Nurse Residency Program
+    publisher: American Association of Colleges of Nursing
+    url: https://www.aacnnursing.org/Nurse-Residency-Program
+    used_for: transition to practice for new nurses (rung 90)
+  - title: CMSRN certification eligibility
+    publisher: Medical-Surgical Nursing Certification Board
+    url: https://www.msncb.org/CMSRN/Certification
+    used_for: defining rung 100 (specialty certification after about two years of practice)
+  - title: CCRN (Adult), direct care eligibility pathway
+    publisher: AACN Certification Corporation
+    url: https://www.aacn.org/ccrn
+    used_for: defining rung 100 (specialty certification in critical care)
+  - title: OpenStax Nursing
+    publisher: OpenStax, Rice University
+    url: https://www2.openstax.org/nursing
+    used_for: free nursing textbooks listed as ways to learn (rungs 50 to 100)
+license: CC-BY-4.0
