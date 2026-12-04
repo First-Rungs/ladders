@@ -16,7 +16,7 @@
 10. [x] writing (field). PR https://github.com/First-Rungs/ladders/pull/31 (draft; Independent Review PASS WITH FIXES).
 11. [x] software-development (field). PR https://github.com/First-Rungs/ladders/pull/29 (draft; Independent Review PASS WITH FIXES)
 12. [~] artificial-intelligence (field)
-13. [~] entrepreneurship (field)
+13. [x] entrepreneurship (field). PR https://github.com/First-Rungs/ladders/pull/33 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 14. [~] personal-finance (field)
 15. [~] public-speaking (field)
 16. [~] first-aid (skill)
