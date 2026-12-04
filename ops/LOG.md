@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Babysitting 1.0.0 (skill ladder), PR #62 open, not merged
+- Authored skill ladder, four rungs (Sibling Helper, Parent's Helper, Certified Babysitter, Trusted Sitter), 22 can-dos. Red Cross Babysitting Basics, Babysitter's Training and Safe Sitter Essentials at rung 3; Safe@Home (support) at 1; Intro to Safe Babysitting at 2; pediatric first aid/CPR covering babies (Red Cross, AHA Heartsaver with infant module) plus Red Cross Advanced Child Care Training (support) at 4. First Aid prerequisites at rungs 3 and 4. AAP safe sleep and water safety on every rung; no solo care of babies before rung 4; no new Safety Gate. Counts toward early-childhood-and-childcare 20. Reuses icons/babysitting.svg. Dossier docs/dossiers/babysitting.md. Checks, tests, site build pass. Coordinator batch run; review by the Coordinator. Web use: 5 searches, 12 fetches (1 blocked by permission timeout), curl link checks.
+
 ## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
 - All-National Honor Ensembles placed at one rung (top of 60) with its all-state eligibility stated; NASM Handbook source updated to the current 2025-26 edition (same sections confirmed). Open, not blocking: ARCT at 70 or 75 for an expert reviewer; ABRSM levels confirmed only via Wikipedia's RQF table (abrsm.org refuses scripts). Review at docs/reviews/music-performance.md. Not merged. Web use: 1 fetch, curl link checks, NASM and RCM PDFs.
 
