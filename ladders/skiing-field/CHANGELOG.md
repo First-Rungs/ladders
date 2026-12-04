@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Notes only, no can-do changes: crosswalk notes and the rung 60 Safety Gate now say they sit at the same rungs as the Snowboarding field ladder 2.0.0 (Level 1 at 50, AIARE 1, Avalanche Rescue and the backcountry gate at 60, Level 2 and CS1 at 70, CS2 at 80, AIARE 2 an option at 90, Level 3 split 90/100). See docs/reviews/snow-field-alignment.md.
+- AIARE 2 crosswalk note corrected to match AIARE's page: Level 1 and Avalanche Rescue are required first; a winter of practical experience is highly recommended, not required (Independent Review).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft of the Alpine Skiing field ladder: 12 rungs (0 to 100 by tens, plus a finer rung at 35), 56 can-dos. 100 = a highly capable young expert skier and instructor: skis any terrain open at a major resort in any snow, teaches from first day to expert at PSIA-AASI Alpine Level 3 (or a matching U.S. Ski & Snowboard coaching level), and serves the mountain in one more way (OEC patroller, AIARE 2 trained backcountry partner, or coach).
 - Rungs 10, 20, 30, 35 and 40 carry the ratified Skiing skill ladder's can-dos word for word (First Day, Green Runs, Blue Runs, Steeper and Variable, Whole Mountain); rung 40 matches Skiing's top rung, and finishing Skiing meets it. The Skiing skill ladder itself is unchanged.

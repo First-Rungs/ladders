@@ -3,7 +3,7 @@ name: Alpine Skiing
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: skiing
 summary: >
   Alpine skiing from a first day on snow to a master skier and instructor:
@@ -51,7 +51,7 @@ credential_crosswalk:
     issuer: PSIA-AASI
     rung: 50
     url: https://psia-i.org/certification/alpine/alpine-level-1/
-    note: About this rung. Entry certification for teaching beginners; e-learning plus a two-day exam, with on-snow teaching hours recommended first. Proposal until a maintainer confirms.
+    note: About this rung, the same rung as Snowboard Level I on the Snowboarding field ladder (PSIA-AASI runs both on one level structure). Entry certification for teaching beginners; e-learning plus a two-day exam, with on-snow teaching hours recommended first. Proposal until a maintainer confirms.
   - credential: Avalanche Rescue
     issuer: American Institute for Avalanche Research and Education (AIARE)
     rung: 60
@@ -61,12 +61,12 @@ credential_crosswalk:
     issuer: American Institute for Avalanche Research and Education (AIARE)
     rung: 60
     url: https://avtraining.org/aiare-level-1/
-    note: About this rung; part of the rung 60 Safety Gate. Three-day, 24-hour recreational course. Same rung as Avalanche Level 1 and Rescue on Wilderness Skills. Required by the rung 60 Safety Gate, so it is not one of the rung 100 options. Proposal until a maintainer confirms.
+    note: About this rung; part of the rung 60 Safety Gate. Three-day, 24-hour recreational course. Same rung as on the Snowboarding field ladder and as Avalanche Level 1 and Rescue on Wilderness Skills. Required by the rung 60 Safety Gate, so it is not one of the rung 100 options. Proposal until a maintainer confirms.
   - credential: Alpine Level 2 Certified Instructor
     issuer: PSIA-AASI
     rung: 70
     url: https://psia-i.org/certification/alpine/alpine-level-2/
-    note: About this rung. Ski, teach and technical assessments plus an online professional knowledge exam. Proposal until a maintainer confirms.
+    note: About this rung, the same rung as Snowboard Level II on the Snowboarding field ladder. Ski, teach and technical assessments plus an online professional knowledge exam. Proposal until a maintainer confirms.
   - credential: Children's Specialist 1 (CS1)
     issuer: PSIA-AASI
     rung: 70
@@ -81,7 +81,7 @@ credential_crosswalk:
     issuer: PSIA-AASI
     rung: 80
     url: https://psia-i.org/certification/childrens/
-    note: About this rung; needs Level 2 or higher and CS1. Proposal until a maintainer confirms.
+    note: About this rung, the same rung as CS 2 on the Snowboarding field ladder; needs Level 2 or higher and CS1. Proposal until a maintainer confirms.
   - credential: Outdoor Emergency Care (OEC)
     issuer: National Ski Patrol
     rung: 80
@@ -91,7 +91,7 @@ credential_crosswalk:
     issuer: American Institute for Avalanche Research and Education (AIARE)
     rung: 90
     url: https://avtraining.org/aiare-level-2/
-    note: An option at this rung for those who travel in the backcountry often; AIARE asks for AIARE 1, Avalanche Rescue and at least a year of backcountry travel first. Same rung as Avalanche Level 2 on Wilderness Skills. Also named at 100 as one option for the second way to serve (the backcountry partner). Proposal until a maintainer confirms.
+    note: An option at this rung for those who travel in the backcountry often; AIARE requires AIARE 1 (or equivalent Level 1 training) and an approved Avalanche Rescue course first, and highly recommends a winter of practical experience after Level 1. Same rung as Avalanche Level 2 on Wilderness Skills. Also named at 100 as one option for the second way to serve (the backcountry partner). Proposal until a maintainer confirms.
   - credential: Alpine Level 3 Certified Instructor
     issuer: PSIA-AASI
     rung: 100
