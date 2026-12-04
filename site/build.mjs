@@ -85,9 +85,17 @@ body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Atkinson Hyperlegi
 a{color:var(--green);text-underline-offset:2px}a:hover{text-decoration-thickness:2px}
 .wrap{max-width:880px;margin:0 auto;padding:0 20px}
 header.site{border-bottom:1px solid var(--line)}header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;flex-shrink:0;color:var(--ink);text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.01em}
 .mark{width:22px;height:28px;color:var(--ink)}
 nav.top a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:15px}nav.top a:hover{color:var(--green)}
+header.site{position:relative}.mnav{display:none}
+.mnav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-weight:700;user-select:none}
+.mnav summary::-webkit-details-marker{display:none}
+.bars,.bars::before,.bars::after{display:block;width:16px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:transform .15s}
+.bars::before,.bars::after{content:"";position:absolute;left:0}.bars::before{top:-5px}.bars::after{top:5px}
+.mnav[open] .bars{background:transparent}.mnav[open] .bars::before{top:0;transform:rotate(45deg)}.mnav[open] .bars::after{top:0;transform:rotate(-45deg)}
+.mnav nav{position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(20,24,31,.08);padding:8px 20px 16px;z-index:10}
+.mnav nav a{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:18px;font-weight:700}.mnav nav a:last-child{border-bottom:0}
 main{padding:40px 0 64px}
 h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}h2{font-size:24px;margin:40px 0 12px}h3{font-size:19px;margin:28px 0 8px}
 .lede{font-size:20px;color:var(--muted);margin:0 0 28px;max-width:640px}
@@ -119,7 +127,8 @@ button.send{background:var(--green);color:#fff;border:0;border-radius:999px;padd
 .crumbs{font-size:14px;color:var(--muted);margin:0 0 16px}.crumbs a{color:var(--muted)}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:24px 0 40px}footer a{color:var(--muted)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:640px){.grid2{grid-template-columns:1fr}h1{font-size:32px}nav.top a{margin-left:12px}}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){nav.top{display:none}.mnav{display:block}}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}body{font-size:16px}h1{font-size:30px}h2{font-size:21px;margin-top:32px}.lede{font-size:18px}main{padding:28px 0 48px}.wrap{padding:0 18px}.card{padding:16px}.tag{font-size:12px;padding:2px 8px}.cando{padding:10px 12px}footer{font-size:13px}}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}`;
 function page({ title, desc, body, crumbs }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -128,7 +137,9 @@ function page({ title, desc, body, crumbs }) {
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(MARK.replace('class="mark"', 'xmlns="http://www.w3.org/2000/svg"').replace(/currentColor/g, '#14181F'))}">
 <style>${CSS}</style></head><body>
 <header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
-<nav class="top"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a></nav></div></header>
+<nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a></nav>
+<details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
+<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></header>
 <main><div class="wrap">${crumbs ? `<p class="crumbs">${crumbs}</p>` : ''}${body}</div></main>
 <footer><div class="wrap">First Rungs · open capability ladders for youth · Ladders <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/about/">About</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></div></footer>
 </body></html>`;
