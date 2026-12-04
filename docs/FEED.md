@@ -35,3 +35,7 @@ Every ladder follows semantic versioning, and can-do IDs are permanent within a 
 ## Stability
 
 The `v1` path will not change shape in a way that breaks a reader. New fields may be added; read what you need and ignore the rest. A breaking change would ship as `/feed/v2/` alongside `v1`.
+
+## Mentor checks
+
+Apps that want a trusted adult to confirm can-dos can use the open [Mentor Check protocol](MENTOR-CHECKS.md) (Draft v0.1 — open for comment). Requests and records name can-dos by the IDs in this feed and pin the ladder's `version` and `content_hash`; records survive major versions through `rescale_map`.

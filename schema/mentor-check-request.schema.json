@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://firstrungs.org/schema/mentor-check-request.schema.json",
+  "title": "First Rungs Mentor Check request (Draft v0.1, open for comment)",
+  "description": "A signed request, made by a parent's app, asking one mentor to check specific can-dos on one ladder version. Carries no kid data beyond a nickname the parent chooses. See docs/MENTOR-CHECKS.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol", "type", "request_id", "issuer_app", "ladder", "can_do_ids", "kid_nickname", "created_at", "expires_at", "return", "proof"],
+  "properties": {
+    "protocol": { "const": "first-rungs-mentor-check/0.1" },
+    "type": { "const": "mentor-check-request" },
+    "request_id": { "type": "string", "format": "uuid", "description": "Random UUID made by the parent's app. Never derived from anything about the kid." },
+    "issuer_app": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "public_key"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$", "description": "Reverse-domain app ID, e.g. org.example.family-app." },
+        "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "public_key": { "$ref": "#/$defs/ed25519Jwk" }
+      }
+    },
+    "ladder": { "$ref": "#/$defs/ladderRef" },
+    "can_do_ids": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/canDoId" }
+    },
+    "kid_nickname": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 24,
+      "description": "A nickname the parent chooses for this request. Never a full name."
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "expires_at": { "type": "string", "format": "date-time", "description": "No more than 30 days after created_at." },
+    "return": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["methods"],
+      "properties": {
+        "methods": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["https", "qr", "file"] }
+        },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://", "description": "Where the mentor's app POSTs the signed record. Single use; the parent's app rejects a second record for the same request_id." }
+      },
+      "if": { "properties": { "methods": { "contains": { "const": "https" } } } },
+      "then": { "required": ["url"] }
+    },
+    "proof": { "$ref": "#/$defs/proof" }
+  },
+  "$defs": {
+    "canDoId": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-(head|hands|heart)-[1-9][0-9]*$" },
+    "ladderRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version", "content_hash"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "version": { "type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$" },
+        "content_hash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "The ladder's content_hash from the feed index when the request was made." }
+      }
+    },
+    "ed25519Jwk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kty", "crv", "x"],
+      "properties": {
+        "kty": { "const": "OKP" },
+        "crv": { "const": "Ed25519" },
+        "x": { "type": "string", "pattern": "^[A-Za-z0-9_-]{43}$" }
+      }
+    },
+    "proof": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["alg", "created", "signature"],
+      "properties": {
+        "alg": { "const": "Ed25519" },
+        "created": { "type": "string", "format": "date-time" },
+        "signature": { "type": "string", "pattern": "^[A-Za-z0-9_-]{86}$", "description": "base64url Ed25519 signature over the canonical JSON (sorted keys, no whitespace) of the whole object without its proof member." }
+      }
+    }
+  }
+}

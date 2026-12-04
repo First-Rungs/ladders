@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Site & Repo: Mentor Check protocol, Draft v0.1, PR open, not merged
+- docs/MENTOR-CHECKS.md (roles, flow, signing, versioning via rescale_map, Safety Gates, revocation, privacy MUSTs, conformance, open questions); schema/mentor-check-request and -record schemas; really-signed Ed25519 examples in docs/examples/; tests/mentor-check.test.mjs (schemas, signatures, binding, refuses kid data). Public page /mentor-checks/ (no Patrol Family named), linked from /developers, /how-it-works and docs/FEED.md; homepage untouched. Checks, tests, build pass. Web use: opened W3C VC 2.0, 1EdTech Open Badges 3.0 and the FTC COPPA page to cite. needs review.
+
 ## Fri 4 Dec 2026 — Brand: UI icon set (40 icons in icons/ui/), PR open, not merged
 - Facets (head, hands, heart), twelve rung-section icons, eight ways-to-learn kinds, ladder kind and status, and site chrome, in the brand/ICONS.md style with only #14181F and #0B7A53 so the build can swap them for currentColor and an accent variable. Listed in brand/UI-ICONS.csv; ICONS.md has a UI icons section; contact sheet brand/sheets/ui-icons.png checked at 64 and 24 px and redrawn where unclear. site/build.mjs untouched. Checks and tests pass. No web use. needs review.
 
