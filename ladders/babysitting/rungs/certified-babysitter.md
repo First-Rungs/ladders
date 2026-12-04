@@ -38,7 +38,7 @@ next:
   rung: trusted-sitter
 safety:
 - can_do: babysitting-3-hands-1
-  why: 'Alone only with kids past babyhood, only as many as the sitter can keep in sight or hearing, and only with a parent reachable the whole time and a backup adult nearby. No baths, pools, hot tubs or trips near water unless the parent agreed it beforehand, and then within arm''s reach of any kid who can''t swim, as the American Academy of Pediatrics advises. Medicine only if the parent left written instructions.'
+  why: 'Alone only with kids past babyhood, only as many as the sitter can keep in sight or hearing, and only with a parent reachable the whole time and a backup adult nearby. A bath only if the parent agreed it beforehand, with the sitter within arm''s reach the whole time, as the American Academy of Pediatrics advises; no pools, hot tubs or trips near open water at this rung (those wait for Trusted Sitter, and then only with a lifeguard or another qualified adult there). Medicine only if the parent left written instructions.'
 - can_do: babysitting-3-hands-2
   why: Choking rescue and first aid are learned and judged in the babysitting or first aid course, never from this page, and practised only on manikins. In a real emergency the sitter calls emergency services, then the parent.
 - can_do: babysitting-3-hands-3
@@ -101,7 +101,7 @@ Course skills are judged by the course instructor; job skills by the families th
 
 ## Safety
 
-A parent is reachable for the whole job, and a backup adult is nearby. Never leave the kids alone, even for a minute, and never open the door to someone the parents didn't name. No babies alone yet: caring for a baby on your own waits for the Trusted Sitter rung and a pediatric CPR certificate. Water only with the parent's prior agreement and arm's-reach supervision of any kid who can't swim; empty the tub straight after use. Medicine only with the parent's written instructions. In an emergency, call emergency services first, then the parent. Procedures come from the babysitting and first aid courses, never from this page.
+A parent is reachable for the whole job, and a backup adult is nearby. Never leave the kids alone, even for a minute, and never open the door to someone the parents didn't name. No babies alone yet: caring for a baby on your own waits for the Trusted Sitter rung and a pediatric CPR certificate. A bath only with the parent's prior agreement and arm's-reach supervision the whole time; empty the tub straight after use. No pools, hot tubs or open water at this rung. Medicine only with the parent's written instructions. In an emergency, call emergency services first, then the parent. Procedures come from the babysitting and first aid courses, never from this page.
 
 ## Credentials
 
