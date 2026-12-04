@@ -197,7 +197,7 @@ const REVIEW_JS = `
     var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',
       credit:!!fd.get('credit'),overall:fd.get('overall')||'',website:fd.get('website')||'',elapsedSeconds:Math.round((Date.now()-t0)/1000),rungs:rungs};
     btn.disabled=true;msg.className='notice';msg.textContent='Sending…';
-    fetch('/api/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+    fetch('/api/review/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
       .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok,j:j}})})
       .then(function(x){
         if(x.ok){try{localStorage.removeItem(key)}catch(e){}msg.className='notice ok';msg.innerHTML='<strong>Thank you.</strong> Your review is in, and the ladder\\'s maintainers will work through it. '+(x.j.url?'You can follow it <a href="'+x.j.url+'">here</a> (no account needed to read it).':'');f.querySelectorAll('input,textarea,button').forEach(function(e){e.disabled=true})}
