@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Artificial Intelligence 1.0.0, PR #30 open, not merged
+- Drafted the Artificial Intelligence field ladder (11 rungs, 46 can-dos; 100 = master's-depth ML practitioner who builds, evaluates and deploys AI responsibly). Low rungs from AI4K12 Five Big Ideas, CSTA/AI4K12 priorities and 2026 CSTA standards; using-AI-wisely strand from rung 0 (UNESCO); top from CMU and UMD master's curricula and NIST AI RMF. Safety Gates at 0, 10 (parent-set-up chatbot use) and 80 (red-teaming only with written permission). Dossier at docs/dossiers/artificial-intelligence.md; existing icon. Checks, tests, site build and link check pass. Independent Review: PASS WITH FIXES (docs/reviews/artificial-intelligence.md). Web use: 9 searches, 12 fetches, plus curl link checks.
+
 ## Fri 4 Dec 2026 — Ladder Factory: Software Development 1.0.0, PR #29 open, not merged
 - Drafted the Software Development field ladder (rungs 0 to 100 by 10, 55 can-dos; 100 = senior software engineer who ships, maintains and leads; open source strand at 30, 50, 70, 80; security, privacy and ethics in every heart facet). Existing icon reused. Dossier at docs/dossiers/software-development.md. One Safety Gate (public open source at 50) added to ops/FOR-JORDAN.md. Checks, tests and site build pass. Independent Review: PASS WITH FIXES (docs/reviews/software-development.md; tightened the rung 50 safety text and gate to keep contact with strangers on public channels, fixed 60 heart-2's mentor check, clarified the apprenticeship note; secure coding stays at 60). Web use: 13 searches, 17 fetches (ACM Code of Ethics refused; not cited), plus curl link checks (scouting.org answers 403 to bots).
 
