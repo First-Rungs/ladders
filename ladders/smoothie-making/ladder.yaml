@@ -1,0 +1,82 @@
+id: smoothie-making
+name: Smoothie Making
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: smoothie-making
+summary: Making smoothies safely and well, from a first blend with help to building balanced smoothies from what's on hand, designing a tested recipe and teaching others to make it.
+why_it_matters: A smoothie is often the first thing a kid makes in the kitchen on their own. It teaches safe tool use, clean food handling, care about other people's allergies and a feel for what goes into a balanced snack, all in a few minutes with almost nothing to go wrong.
+scope: 'Cold blended drinks and bowls made in a home or classroom blender: picking and washing produce, measuring, blending, adjusting, serving and cleaning up. Knife skills beyond soft fruit, cooking with heat, menu planning and nutrition science belong to the Culinary Arts and Nutrition field ladders. No energy counts or body goals: this ladder is about food groups, flavour and safety.'
+rungs:
+- slug: first-blend
+  name: First Blend
+- slug: on-my-own
+  name: On My Own
+- slug: from-whats-on-hand
+  name: From What's on Hand
+- slug: own-recipe
+  name: Own Recipe, Taught to Others
+counts_toward:
+- ladder: culinary-arts
+  rung: 10
+- ladder: nutrition
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - culinary-arts
+  - nutrition
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Smoothies, a great blend of flavor, convenience and nutrition
+  publisher: Penn State Extension
+  url: https://extension.psu.edu/smoothies-a-great-blend-of-flavor-convenience-and-nutrition
+  used_for: build-a-smoothie parts (produce, liquid, extras), washing produce, serving within two hours, safe blender cleaning (cited, never copied)
+- title: Create a Smoothie
+  publisher: Utah State University Extension, Create Better Health (SNAP-Ed)
+  url: https://extension.usu.edu/fscreate/files/2023-26-staff/CBH-AD-Create-a-Smoothie.pdf
+  used_for: building from fresh, frozen or canned produce on hand (rung 3)
+- title: How to Build a Healthy Smoothie
+  publisher: Mississippi State University Extension
+  url: https://extension.msstate.edu/blog/how-build-healthy-smoothie
+  used_for: adding a protein food and flavour without sweeteners (rung 3)
+- title: Are blended smoothies good for my child?
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/Are-blended-smoothies-good-for-my-child.aspx
+  used_for: whole fruit over juice, vegetables in the mix, no added sweeteners or supplement powders, a portion no bigger than the food eaten whole (rung 3 and 4)
+- title: 7 Tips for Cleaning Fruits, Vegetables
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables
+  used_for: hand washing and produce washing can-dos
+- title: 'Food Allergies: What You Need to Know'
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
+  used_for: the nine major allergens and reading "Contains" statements on labels
+- title: How to Use the KitchenAid Blender
+  publisher: KitchenAid
+  url: https://producthelp.kitchenaid.com/Countertop_Appliances/Blenders_and_Hand_Blender/K150_Series_Blender/Operation/How_to_Use_the_KitchenAid_Blender
+  used_for: blender safety (lid secured, liquids first, fill line, wait for a full stop, unplug before removing the jar); one maker's manual, used as an example of the common rules
+- title: 'Healthy Youth: Healthy Smoothies, Healthy Drinks'
+  publisher: Michigan State University Extension, Michigan 4-H Youth Development
+  url: https://www.canr.msu.edu/uploads/resources/pdfs/healthy_youth_smoothie_activity_web_aa.pdf
+  used_for: group smoothie making with adult supervision and allergy care (rung 4)
+- title: 4-H Cooking Project Curriculum
+  publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+  url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+  used_for: youth kitchen-skill progression (germ prevention, measuring, MyPlate) for the bottom rungs
+- title: Why Use Standardized Recipes
+  publisher: Institute of Child Nutrition
+  url: https://theicn.org/resources/527/food-service-management-skills/107291/why-use-standardized-recipes.pdf
+  used_for: what a tested, written recipe includes (rung 4)
+- title: ServSafe Food Handler
+  publisher: National Restaurant Association
+  url: https://www.servsafe.com/ServSafe-Food-Handler
+  used_for: credential matching rung 4 (a proposal)
+license: CC-BY-4.0
