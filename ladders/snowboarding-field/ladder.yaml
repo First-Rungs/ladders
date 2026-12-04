@@ -64,7 +64,7 @@ credential_crosswalk:
     issuer: PSIA-AASI
     rung: 60
     url: https://thesnowpros.org/get-certified/snowboard/
-    note: About this rung. Level I covers teaching beginner and novice guests mostly on green terrain; open only to working instructors who are PSIA-AASI members. Proposal until a maintainer confirms.
+    note: About this rung. The AASI Snowboard Certification Standards (2025) qualify Level I to teach beginner and novice students on green and easiest blue terrain and extra small to small freestyle features. Certification goes through PSIA-AASI membership (membership terms on the issuer page, unverified at review). Proposal until a maintainer confirms.
   - credential: AIARE 1 and AIARE Avalanche Rescue
     issuer: American Institute for Avalanche Research and Education
     rung: 65
@@ -74,17 +74,17 @@ credential_crosswalk:
     issuer: PSIA-AASI
     rung: 70
     url: https://thesnowpros.org/get-certified/freestyle-specialist/
-    note: About this rung. FS 1 covers extra small to small park features and beginner-zone freestyle; CS 1 covers teaching kids on green and blue terrain. Both need Level I first. Proposal until a maintainer confirms.
+    note: About this rung. FS 1 covers extra small to small park features and beginner-zone freestyle; CS 1 covers teaching kids on green and blue terrain; both need Level I first. Names confirmed on the PSIA-AASI course catalog; feature sizes, terrain and prerequisites from the issuer pages, which refused automated reads at review (unverified). Proposal until a maintainer confirms.
   - credential: Certified Snowboard Instructor, Level II
     issuer: PSIA-AASI
     rung: 80
     url: https://thesnowpros.org/get-certified/snowboard/
-    note: About this rung. Level II covers teaching through the intermediate zone, mostly on blue terrain. Proposal until a maintainer confirms.
+    note: About this rung. The AASI standards qualify Level II to teach intermediate students on blue terrain, some advanced black terrain and small freestyle features. Proposal until a maintainer confirms.
   - credential: Freestyle Specialist 2 (FS 2)
     issuer: PSIA-AASI
     rung: 80
     url: https://thesnowpros.org/get-certified/freestyle-specialist/
-    note: About this rung (extra small to medium features, beginner to intermediate zones). Proposal until a maintainer confirms.
+    note: About this rung (extra small to medium features, beginner to intermediate zones; sizes unverified at review). Proposal until a maintainer confirms.
   - credential: Wilderness First Aid
     issuer: NOLS Wilderness Medicine (or another recognised provider)
     rung: 80
@@ -94,22 +94,22 @@ credential_crosswalk:
     issuer: PSIA-AASI
     rung: 90
     url: https://thesnowpros.org/get-certified/childrens-specialist/
-    note: About this rung (teaching kids through the advanced zone and on black terrain). Proposal until a maintainer confirms.
+    note: About this rung (teaching kids through the advanced zone and on black terrain; scope unverified at review, name confirmed on the PSIA-AASI course catalog). Proposal until a maintainer confirms.
   - credential: Certified Snowboard Instructor, Level III
     issuer: PSIA-AASI
     rung: 100
     url: https://thesnowpros.org/get-certified/snowboard/
-    note: About this rung. Level III covers teaching all students on expert terrain; its standards ask for riding on all terrain and medium freestyle features. The riding or movement analysis modules may be passed at 90. Proposal until a maintainer confirms.
+    note: About this rung. The AASI standards qualify Level III to teach advanced students on expert black and double black terrain and medium freestyle features, and ask for riding on all terrain. Some divisions assess it in parts, which may be passed at 90 (unverified at review). Proposal until a maintainer confirms.
   - credential: Freestyle Specialist 3 (FS 3)
     issuer: PSIA-AASI
     rung: 100
     url: https://thesnowpros.org/get-certified/freestyle-specialist/
-    note: About this rung (extra small to large features, all zones). Proposal until a maintainer confirms.
+    note: About this rung (extra small to large features, all zones; sizes unverified at review, name confirmed on the PSIA-AASI course catalog). Level III itself asks only for medium features, so FS 3 is the park bar for a master. Proposal until a maintainer confirms.
   - credential: Snowboard coach education (club coach certification)
     issuer: U.S. Ski & Snowboard
     rung: 100
     url: https://www.usskiandsnowboard.org/
-    note: About this rung. The issuer's site blocked our automated reads, so the coach levels were not opened or mapped one by one; a maintainer should confirm which level sits at 100 (and whether an entry level belongs at 80). Proposal until confirmed.
+    note: About this rung. The issuer's site blocked our automated reads, so the coach levels were not opened or mapped one by one; PSIA-AASI course pages refer to U.S. Ski & Snowboard Level 100 and Level 300 coaches, so numbered coach levels exist. A maintainer should confirm which level sits at 100 (and whether an entry level belongs at 80). Proposal until confirmed.
 sources:
   - title: Snowboard instructor certification (Levels I, II and III)
     publisher: PSIA-AASI (Professional Ski Instructors of America and American Association of Snowboard Instructors)
