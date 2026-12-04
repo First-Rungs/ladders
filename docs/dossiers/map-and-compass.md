@@ -1,0 +1,39 @@
+# Map and Compass: source dossier (1.0.0 draft)
+
+**Kind and size.** An authored skill ladder with five named rungs, as the catalog and queue item 37 list it. It is the navigation strand of Wilderness Skills pulled out as a merit-badge-sized climb, so families can work on it on day walks and at orienteering events without camping.
+
+**What finishing means.** Any Conditions: a learner who navigates off-trail in fog or after dark, keeps going by map, compass and terrain when a phone fails, sets a short orienteering course and teaches a beginner, and calls a halt or turns back when the conditions say so. This is the navigation part of Wilderness Skills rung 60 (`wilderness-skills-60-head-1`, device fails; `wilderness-skills-60-hands-1`, off-trail in fog or dark) without that rung's winter camping, avalanche and stream-crossing work. Course setting and teaching come from the Orienteering merit badge's later requirements (cited by topic only).
+
+**The rungs and where they meet Wilderness Skills.**
+- Finds North (1): simple map, turning it to the land, finding north, STOP and stay put, telling someone the route. Matches `wilderness-skills-10-head-2` and `wilderness-skills-10-heart-1`; the stay-put and travel-plan advice follows the USDA Forest Service's If You Get Lost page and NOLS's lost-in-the-woods article.
+- Map and Compass (2): compass parts, scale, orienting the map, a bearing with a pace count, direction from sun and stars, and Orienteering USA's White and Yellow courses. Matches Scouting America's Second Class navigation requirements (how a compass works, orienting a map, symbols, direction without a compass).
+- Topo Maps and Bearings (3): contours, declination, bearings both ways, a position fix from landmarks, an Orange course with route choice, and a phone map as a check. Matches Scouting America's First Class navigation requirements (a map-and-compass orienteering course; a GPS or phone route) and the core of the Orienteering merit badge (topographic maps, declination, bearings, pace course, events). This is the whole navigation content of `wilderness-skills-30-head-1` and `wilderness-skills-30-hands-1`, which also carries the badge at rung 30.
+- Off-Trail with an Adult (4): handrails, attack points, catching features and aiming off (merit badge vocabulary and Orienteering USA's basic techniques), relocation, catching a wrong app position, a turn-back time, and an advanced course (Green, or Brown to Blue). Sits between Wilderness Skills 40 and 60; always with a qualified adult.
+- Any Conditions (5): see above. Its `next` points to Wilderness Skills 60.
+
+**Counts toward: Wilderness Skills rung 30 (the decision to check hardest).** Finishing the whole ladder covers the navigation can-dos of rung 60, so 60 was the other candidate. It was not chosen because `counts_toward` reads as "finishing this skill earns that rung", and rung 60 is mostly winter camping, avalanche awareness, stream crossings and adult-free overnights, none of which this ladder touches. Rung 30, "Finds the way with map and compass", is fully met by rung 3 here and is where the Wilderness Skills ladder already places the Orienteering merit badge. The rung 60 link is carried as `next` on Any Conditions and named in the CHANGELOG instead. A reviewer who reads `counts_toward` as "the highest field rung this skill fully feeds" would choose 60.
+
+**Orienteering USA course levels (names only).** The Orienteering USA Rules (2023) name White for novices, Yellow for advanced beginners, Orange for intermediates, and Brown, Green, Red and Blue as technically advanced, with the same expert technical difficulty and only physical differences; the progression from White upward adds length and technical difficulty. The ladder places White and Yellow at rung 2, Orange at 3 and Green (or any of Brown to Blue) at 4, and lists them in `credential_crosswalk` as course results, not credentials. Orienteering USA's How to Orienteer page supplies the event safety habits used at rungs 2 to 4: whistle, phone for emergencies only, always check in at the finish within the time limit. Orienteering USA also runs an Orienteering Skills Recognition Program (four patches); its requirement document was not opened, so it is not mapped.
+
+**USGS and NOLS.** USGS publishes free topographic maps (topoView, The National Map download client, the US Topo series) and a Topographic Map Symbols booklet; rung 3 names USGS maps and links the booklet. NOLS Wilderness Navigation (Darran Wells) is the book for rungs 3 to 5 and NOLS's lost-in-the-woods article backs the stop-and-stay-put, relocate-from-the-last-known-point and phone-as-last-resort lines. Neither is quoted or closely reworded.
+
+**GPS and phone: backup, not crutch.** First Class asks a Scout to use a GPS or phone to find a location and follow a route, so phones are part of the skill, not banned. The ladder places them in order: rung 3 plans on paper and uses the phone only to check; rung 4 catches an app that is wrong; rung 5 carries on when the phone dies.
+
+**Safety.** Every rung has safety entries. Rungs 1 to 3: an adult nearby, a whistle, stop and stay put if lost, buddy or adult on courses, check in at the finish. Rung 4: off-trail only with a qualified adult on the route, never alone, route and return time left at home, a turn-back time kept. Rung 5 carries the Safety Gate: the first rung where off-trail navigation without a qualified adult is allowed, and only after the first fog and after-dark routes were done with one; while a minor, a parent or guardian and a qualified adult approve each route plan, never alone, a way to call for help that works where they go, route, turn-back time and return time left at home. The gate's wording follows the Wilderness Skills rung 60 gate and the additions Independent Review proposed for it, which are waiting on Jordan's ruling; if he rules differently there, this gate should follow. No fire building anywhere. Avalanche terrain is out of scope and named as such.
+
+**Automation check.** Phone apps now show position and draw routes on request. The ladder never asks a kid to produce a route an app could draw; it asks them to judge an app's position against the map and the land, plan on paper, and keep going when the device fails.
+
+## Sources opened
+- Scouting America, Orienteering merit badge: https://www.scouting.org/merit-badges/orienteering/
+- Scouting America, Second Class rank requirements: https://www.scouting.org/wp-content/uploads/2025/12/Second-Class-v2.pdf
+- Scouting America, First Class rank requirements: https://www.scouting.org/wp-content/uploads/2025/12/First-Class.pdf
+- Orienteering USA, Rules (2023), sections A.10 and A.17: https://orienteeringusa.org/wp-content/uploads/2023/03/OUSARules2023.pdf
+- Orienteering USA, How to Orienteer: https://orienteeringusa.org/explore/how-to-orienteer/
+- Orienteering USA, Training (basic and advanced techniques): https://orienteeringusa.org/improve/training/
+- Orienteering USA, Scouting Resources: https://orienteeringusa.org/scouting-resources/
+- Orienteering USA, What is Orienteering: https://orienteeringusa.org/what-is-orienteering
+- U.S. Geological Survey, How do I find and download topographic maps?: https://www.usgs.gov/faqs/how-do-i-find-and-download-topographic-maps
+- NOLS, What To Do When You're Lost in the Woods: https://www.nols.edu/blog/what-to-do-when-youre-lost-in-the-woods/
+- USDA Forest Service, If You Get Lost: https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost
+
+Link check note: usgs.gov pages and nols.edu answer 403 to scripted requests but loaded through a fetch tool on 4 Dec 2026; they appear only in `sources`, not in ways to learn. scouting.org PDFs likewise. The USGS symbols booklet (pubs.usgs.gov) and all ways-to-learn links returned 200, except openlibrary.org, which timed out from this session but is already used by Wilderness Skills.

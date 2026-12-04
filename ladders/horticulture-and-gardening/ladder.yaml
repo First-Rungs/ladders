@@ -1,0 +1,229 @@
+id: horticulture-and-gardening
+name: Horticulture and Gardening
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: horticulture-and-gardening
+summary: >
+  Growing plants for food, beauty and use, from watering a first seed in a
+  pot, to keeping a garden through a season, to planning and running a
+  productive market garden, orchard, nursery or greenhouse operation,
+  diagnosing plant problems and teaching other growers at the depth of a
+  strong horticulture master's graduate.
+why_it_matters: >
+  Fresh food, green neighbourhoods and healthy soil all depend on people who
+  know how to grow plants well. Greenhouse controllers, plant ID apps and
+  robotic weeders now do routine work; growers who can read the plants,
+  diagnose what is wrong, plan a whole season and teach others are the ones
+  who keep a growing operation productive.
+scope: >
+  Horticulture: vegetables, fruit, herbs, flowers, nursery and landscape
+  plants, grown in gardens, market gardens, orchards, nurseries and
+  greenhouses. Covers plant knowledge, soils and water, propagation, plant
+  health and integrated pest management, season and site planning,
+  harvest and post-harvest handling, the business of a small growing
+  operation, safety, and teaching. Neighbouring ladders: Crop Farming
+  (field-scale grain and row crops and farm machinery), Botany and Plant
+  Science (plant science as research), Floral Design, Landscape
+  Architecture, Arboriculture (tree climbing and chainsaw work), Biology and
+  Nutrition. A Gardening skill ladder will count toward the lower rungs when
+  it is written. A finer rung, 35, is a Safety Gate for garden power tools
+  (tiller, mower), cutting tools and reading garden product labels.
+  Pesticides appear throughout only as labelled use: kids never handle
+  restricted use pesticides or products labelled Danger or Warning.
+  Beyond 100 (a note, not a rung): leading horticultural research as a
+  doctoral scientist, directing a large commercial operation or public
+  garden, or setting a region's growing practice as an Extension specialist.
+rungs: [0, 10, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, reading]
+  feeds: [crop-farming, botany-and-plant-science, floral-design, culinary-arts, nutrition, entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Junior Master Gardener certification
+    issuer: Junior Master Gardener program (Cooperative Extension, Texas A&M AgriLife)
+    rung: 30
+    url: https://texas4-h.tamu.edu/project_page_jmg
+    note: About this rung for the intermediate and middle school curricula (plant growth and propagation, soil and water), earned with a service project; the preschool and elementary curricula sit at 10 to 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H horticulture or gardening project, county or state fair exhibit
+    issuer: National 4-H Council and land-grant university Extension
+    rung: 30
+    url: https://extension.umn.edu/projects-and-more/4-h-gardening-project
+    note: About this rung for a member who grows and keeps records for a full project year; projects run by county and vary by state (Minnesota's page is one example). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Gardening merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/gardening/
+    note: About this rung (growing and caring for a garden, seed germination, pollinators, garden pests with organic options, garden hazards). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Plant Science merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/plant-science/
+    note: About this rung (plant structure, photosynthesis, growing conditions and soil fertility, propagation, invasive plants). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Nursery/Landscape CDE (state-level placing)
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/nursery-landscape/
+    note: About this rung for plant, pest and equipment identification, garden plan and pruning practicums and a written exam (Oklahoma's state event is one example of the format). The practical can-dos still need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Floriculture CDE (state-level placing)
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/floriculture/
+    note: About this rung for plant identification, greenhouse and garden center knowledge and practicums. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: RHS Level 2 Certificate in the Principles and Practices of Horticulture
+    issuer: Royal Horticultural Society
+    rung: 50
+    url: https://www.rhs.org.uk/education-learning/qualifications-and-training/rhs-qualifications/level-two
+    note: About this rung when both the practical and the principles certificates are held (planting, pruning, propagation, plant, pest and disorder identification, plant science theory). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Nursery/Landscape or Floriculture CDE (national event team member)
+    issuer: National FFA Organization
+    rung: 60
+    url: https://www.ffa.org/participate/cdes/floriculture/
+    note: About this rung for knowledge and identification at a state champion team's depth. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Extension Master Gardener (certified after training and volunteer hours)
+    issuer: Land-grant university Extension (example, Utah State University)
+    rung: 60
+    url: https://extension.usu.edu/mastergardener/
+    note: About this rung. Programs pair a long college-level course (botany, soils, fruits and vegetables, pests and IPM, pesticides, diagnosis, landscape) with dozens of hours teaching the public from research-based sources; Utah State and Virginia Tech are two examples. Most programs enroll adults; local entry rules vary, so a teen may show the same rung through other evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: RHS Level 3 Certificate in Practical Horticulture, or in the Principles of Plant Growth, Garden Planning and Applied Propagation
+    issuer: Royal Horticultural Society
+    rung: 70
+    url: https://www.rhs.org.uk/education-learning/qualifications-and-training/rhs-qualifications/level-three
+    note: About this rung; aimed at people moving toward supervisory roles, and the usual step before the RHS Master of Horticulture. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Associate Professional Horticulturist (APH)
+    issuer: American Society for Horticultural Science
+    rung: 70
+    url: https://onetonline.org/link/certinfo/8943-A
+    note: About this rung; the exam-based ASHS credential for people who have not yet reached the work experience the full Certified Horticulturist needs. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in horticulture (example, University of Wisconsin–Madison)
+    issuer: Accredited universities (example, University of Wisconsin–Madison)
+    rung: 80
+    url: https://guide.wisc.edu/undergraduate/agricultural-life-sciences/plant-agroecosystem-sciences/horticulture-bs/
+    note: About this rung for the knowledge can-dos when paired with real production experience (an internship or a season running a plot); a degree alone does not show the operation can-dos. Wisconsin's published outcomes are one example. Proposal until a maintainer confirms.
+  - credential: Produce Safety Alliance Grower Training
+    issuer: Produce Safety Alliance (Cornell University)
+    rung: 80
+    url: https://cals.cornell.edu/produce-safety-alliance/training
+    note: About this rung's produce safety can-do only; the standardized course that prepares fresh produce growers for the FSMA Produce Safety Rule. Proposal until a maintainer confirms.
+  - credential: Certified pesticide applicator, private or commercial
+    issuer: State, territorial or tribal lead agency under US EPA certification standards
+    rung: 80
+    url: https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators
+    note: About this rung's safety and pest management can-dos only; certification is for adults (federal minimum of 18). Not needed by growers who use no restricted use pesticides. Proposal until a maintainer confirms.
+  - credential: USDA Harmonized GAP audit, passed by an operation the learner runs
+    issuer: USDA Agricultural Marketing Service
+    rung: 80
+    url: https://www.ams.usda.gov/services/auditing/gap-ghp/harmonized
+    note: About this rung's produce safety and record-keeping can-dos; a voluntary audit buyers often ask for. Proposal until a maintainer confirms.
+  - credential: Certified Horticulturist (CH)
+    issuer: American Society for Horticultural Science
+    rung: 90
+    url: https://www.onetonline.org/link/certinfo/11502-B
+    note: About this rung; for practising horticulturists, needing more than two years of education after high school, more than two years of work and an exam, renewed with continuing education. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master of Horticulture, MHort (RHS)
+    issuer: Royal Horticultural Society
+    rung: 90
+    url: https://rhs.org.uk/mhort
+    note: About this rung. The RHS describes it as a degree-level award, with an original dissertation and professional practice exams, open to people with years of horticultural work including supervision. Placed at 90, not 100, because its academic level is a degree rather than a master's; holders with a strong research dissertation may show rung 100 can-dos. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Science in Horticulture (example, University of Wisconsin–Madison)
+    issuer: Accredited universities (example, University of Wisconsin–Madison)
+    rung: 100
+    url: https://guide.wisc.edu/graduate/plant-agroecosystem-sciences/horticulture-ms/
+    note: About this rung for the knowledge and research can-dos of a thesis master's, when paired with real production experience; course-only master's degrees sit lower. Wisconsin's published outcomes are one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Horticulture MS, learning outcomes
+    publisher: University of Wisconsin–Madison
+    url: https://guide.wisc.edu/graduate/plant-agroecosystem-sciences/horticulture-ms/
+    used_for: one worked example, not the standard, of thesis master's outcomes used to check rung 100 (limits of current knowledge, new methods, original research, context, communication, professional ethics); no wording reused
+  - title: Horticulture BS, learning outcomes
+    publisher: University of Wisconsin–Madison
+    url: https://guide.wisc.edu/undergraduate/agricultural-life-sciences/plant-agroecosystem-sciences/horticulture-bs/
+    used_for: rung 80 (plant science applied to horticultural systems, managing and improving them, professional conduct and practical skill)
+  - title: Certified Horticulturist (CH) and Associate Professional Horticulturist (APH) listings
+    publisher: O*NET (US Department of Labor), for the American Society for Horticultural Science
+    url: https://www.onetonline.org/link/certinfo/11502-B
+    used_for: placing the ASHS credentials at 70 and 90 (education, work experience, exam, renewal)
+  - title: Master of Horticulture (MHort)
+    publisher: Royal Horticultural Society
+    url: https://rhs.org.uk/mhort
+    used_for: placing MHort at 90 (degree-level award, entry by years of work with supervision and a Level 3 qualification, dissertation and viva)
+  - title: RHS Level 2 and Level 3 qualifications
+    publisher: Royal Horticultural Society
+    url: https://www.rhs.org.uk/education-learning/qualifications-and-training/rhs-qualifications/level-two
+    used_for: placing RHS Level 2 at 50 and Level 3 at 70 (practical and principles certificates, guided learning hours, progression to supervisory roles)
+  - title: Become a Master Gardener
+    publisher: Virginia Cooperative Extension (Virginia Tech)
+    url: https://ext.vt.edu/lawn-garden/master-gardener/Become-a-Master-Gardener.html
+    used_for: placing Extension Master Gardener at 60 (training topics including diagnosis, pesticides and IPM; volunteer teaching hours; yearly continuing education)
+  - title: Extension Master Gardener program
+    publisher: Utah State University Extension
+    url: https://extension.usu.edu/mastergardener/
+    used_for: placing Extension Master Gardener at 60 (college-level course from Extension specialists, then volunteer service before certification)
+  - title: Junior Master Gardener project page
+    publisher: Texas A&M AgriLife Extension (Texas 4-H)
+    url: https://texas4-h.tamu.edu/project_page_jmg
+    used_for: rungs 0 to 30 (curricula by grade band, service-learning before certification)
+  - title: 4-H Horticulture Project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/projects-and-more/4-h-gardening-project
+    used_for: rungs 10 to 30 (growing a garden, tools, soils, watering, propagation, pest management, fair exhibits)
+  - title: Gardening merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/gardening/
+    used_for: rung 30 (germination testing, pollinators, garden pests with organic options, garden hazards including heat and chemicals); no wording reused
+  - title: Plant Science merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/plant-science/
+    used_for: rung 40 (plant structure, photosynthesis, growing conditions and soil fertility, propagation, invasive plants); no wording reused
+  - title: Nursery/Landscape CDE
+    publisher: Oklahoma State University (Oklahoma FFA)
+    url: https://agriculture.okstate.edu/students/ffa/cde/nursery-landscape-cde.html
+    used_for: rung 50 (plant, pest and equipment identification, garden plan and pruning practicums, written exam)
+  - title: Floriculture CDE
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/floriculture/
+    used_for: rungs 50 and 60 (greenhouse and field production, plant identification, garden center knowledge)
+  - title: "EPA Explains: How to Read a Pesticide Product Label"
+    publisher: US Environmental Protection Agency
+    url: https://epa.gov/earthday/epa-explainshow-read-pesticide-product-label
+    used_for: rung 35 (the label is the law; read the whole label; protective equipment)
+  - title: Understanding the Pesticide Label
+    publisher: Utah State University Extension
+    url: https://extension.usu.edu/vegetableguide/pesticide/understanding-pesticide-label.php
+    used_for: rung 35 (signal words, restricted use pesticides, pre-harvest interval, protective equipment)
+  - title: Agricultural Worker Protection Standard, frequently asked questions
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/sites/default/files/2016-04/documents/wps-faq.pdf
+    used_for: rungs 70 and 80 safety (handlers must be adults; the immediate family exemption)
+  - title: Certification Standards for Pesticide Applicators
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators
+    used_for: rungs 35, 70 and 80 safety and the applicator crosswalk (restricted use pesticides only by or under certified adult applicators)
+  - title: "Fact Sheet #40: Child Labor Provisions for Agricultural Occupations"
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/40-child-labor-farms
+    used_for: rungs 35 and 80 safety (hazardous farm tasks barred to hired youth, parent-owned farm exemption, 4-H and vocational training exemptions)
+  - title: "29 CFR 570.33: occupations that minors 14 and 15 years of age may not be employed in"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: rungs 35 and 80 safety (in non-farm jobs, younger teens may not run any power-driven machinery, including lawn mowers, trimmers, edgers and cutters)
+  - title: Heat and Outdoor Workers
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
+    used_for: heat safety at rungs 10, 50 and 90 (water, breaks, cooler hours, hats and light clothing, acclimatization)
+  - title: Produce Safety Alliance Training
+    publisher: Cornell University
+    url: https://cals.cornell.edu/produce-safety-alliance/training
+    used_for: rung 80 produce safety can-do and crosswalk
+  - title: USDA Harmonized GAP Audit Program
+    publisher: USDA Agricultural Marketing Service
+    url: https://www.ams.usda.gov/services/auditing/gap-ghp/harmonized
+    used_for: rung 80 crosswalk (voluntary food safety audit for specialty crop growers)
+license: CC-BY-4.0
