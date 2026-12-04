@@ -36,7 +36,7 @@
 30. [x] chemistry (field). PR https://github.com/First-Rungs/ladders/pull/53 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/chemistry.md))
 31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
 32. [x] horticulture-and-gardening (field). PR https://github.com/First-Rungs/ladders/pull/66 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/horticulture-and-gardening.md)). Food & farming: first patch to master grower; gardening skill ladder can follow.
-33. [~] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
+33. [x] nursing (field). PR https://github.com/First-Rungs/ladders/pull/67 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/nursing.md); rung 100 placement ruling open in FOR-JORDAN).
 34. [x] **spanish** (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin. PR https://github.com/First-Rungs/ladders/pull/61 (draft 0.1.0; Independent Review: PASS WITH FIXES).
 35. [x] babysitting (skill, authored with Red Cross and Safe Sitter courses mapped side by side). PR https://github.com/First-Rungs/ladders/pull/62 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/babysitting.md). Counts toward early-childhood-and-childcare 20; family-life listed under feeds.
 36. [x] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment. PR #63 https://github.com/First-Rungs/ladders/pull/63
