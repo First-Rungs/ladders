@@ -67,6 +67,7 @@ ladders.sort((a, b) => (FEATURED.indexOf(a.id) + 1 || 99) - (FEATURED.indexOf(b.
 // ---------- layout ----------
 const MARK = `<svg class="mark" viewBox="0 0 32 40" aria-hidden="true"><path d="M8 2v36M24 2v36" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M8 33h16M8 25h16" stroke="#0B7A53" stroke-width="4" stroke-linecap="round"/><path d="M8 17h16M8 9h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".3"/></svg>`;
 const CSS = `
+@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:400;font-display:swap;src:url(/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:700;font-display:swap;src:url(/fonts/atkinson-hyperlegible-next-latin-700-normal.woff2) format('woff2')}
 :root{--ink:#14181F;--green:#0B7A53;--muted:#5b6370;--line:#e4e7eb;--wash:#f4f7f5}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif}
@@ -196,6 +197,7 @@ write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <p><a href="${REPO}">First Rungs on GitHub</a> · <a href="${REPO}/blob/main/GOVERNANCE.md">Governance</a></p>` }));
 
 fs.mkdirSync(out, { recursive: true });
+fs.cpSync(path.join(here, 'public'), out, { recursive: true });
 fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }));
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);
 console.log(`Built ${ladders.length} ladders, ${count} rung pages → site/dist`);
