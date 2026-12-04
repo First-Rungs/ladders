@@ -38,7 +38,7 @@ safety:
 - can_do: swimming-5-hands-1
   why: 'The deep-water retrieval and the timed swim are practised and tested only with a lifeguard watching. Never practise breath-holding or deep dives alone: blackout underwater can happen without warning.'
 - can_do: swimming-5-hands-2
-  why: 'Rescue practice is run by a certified lifeguard or lifeguard instructor with a willing practice victim. Until certified, a learner helps in a real emergency only by calling for help, reaching or throwing.'
+  why: 'This ladder names the tow and the escape; it does not teach them. They are learned in the American Red Cross Lifeguarding course (or the Scouting America Lifesaving merit badge), with practice run by a certified lifeguard or lifeguard instructor and a willing practice victim. Until certified, a learner helps in a real emergency only by calling for help, reaching or throwing.'
 - can_do: swimming-5-hands-3
   why: 'CPR is learned and certified in a course from a recognised provider; this ladder only points to it.'
 - can_do: swimming-5-heart-1
@@ -59,8 +59,8 @@ ways_to_learn:
   url: https://www.redcross.org/take-a-class/cpr
   sponsor: false
 - kind: course
-  title: Junior Lifeguarding (American Red Cross)
-  url: https://www.redcross.org/take-a-class/classes/junior-lifeguarding/a65KV0000017Xb1.html
+  title: Lifeguarding course (American Red Cross), where tows, escapes and rescues are taught
+  url: https://www.redcross.org/take-a-class/lifeguarding
   sponsor: false
 - kind: website
   title: Lifeguard Preparation, course prerequisites (American Red Cross)
@@ -101,7 +101,7 @@ Water skills are checked by a certified lifeguard instructor or lifeguard; CPR b
 
 ## Safety
 
-Never swim alone; train with a lifeguard on duty. Deep dives, timed swims and rescue drills only with a certified lifeguard or instructor present. Being lifeguard-ready is not being a lifeguard: until certified, help in a real emergency by calling for help, reaching and throwing. A lookout supports the lifeguard or qualified adult; it does not replace them.
+Never swim alone; train with a lifeguard on duty. Deep dives, timed swims and rescue drills only with a certified lifeguard or instructor present. Tows and escapes are learned in the American Red Cross Lifeguarding course (https://www.redcross.org/take-a-class/lifeguarding), never from this page. Being lifeguard-ready is not being a lifeguard: until certified, help in a real emergency by calling for help, reaching and throwing. A lookout supports the lifeguard or qualified adult; it does not replace them.
 
 ## Credentials
 
