@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Climbing 1.0.0 (field ladder), PR #73 open, not merged
+- Drafted Climbing (Outdoors & movement): 14 rungs (finer 25, 35, 55 hold the belay, lead belay and anchor Safety Gates, added to FOR-JORDAN.md), 68 can-dos; 100 = multi-pitch trad and sport leader with Rock Guide Course entry record, anchors and partner rescue assessed by a certified guide or instructor, instructing at AMGA CWI Lead and SPI level. No rope procedures taught; certified instructors check every belay, lead, anchor and rescue skill. Builds on First Aid and Wilderness Skills. New icon icons/climbing.svg. Checks, tests, site build pass. Coordinator batch run; needs Independent Review. Web use: 9 searches, 13 fetches, curl link checks (Open Library unreachable; search budget ran out).
+
 ## Fri 4 Dec 2026 — Independent Review: Nursing 1.0.0, PR #67: PASS WITH FIXES
 - No procedures taught; every rung carries the patient-care note; rung 50 CNA Safety Gate well framed (42 CFR 483.152 checked). Sources confirmed: CMSRN, CCRN, AACN Essentials levels, Health Care Professions merit badge (replaced Medicine, Nov 2021). Fixed: Scouting magazine link (moved to onscouting.org), Red Cross CNA entries now say the Red Cross no longer runs the course. Ruling added to FOR-JORDAN: rung 100 at BSN RN plus two years (A) or master's-depth nursing (B, recommended, cross-referenced to the trades ruling). Ladder not restructured. Not merged. Web use: 7 fetches, curl link checks.
 
