@@ -1,0 +1,39 @@
+old_id,new_id,wording
+reading-00-head-1,reading-00-head-1,unchanged
+reading-00-hands-1,reading-00-hands-1,unchanged
+reading-00-heart-1,reading-00-heart-1,unchanged
+reading-10-head-1,reading-10-head-1,unchanged
+reading-10-hands-1,reading-10-hands-1,unchanged (fluency)
+reading-10-heart-1,reading-10-heart-1,unchanged
+reading-20-head-1,reading-20-head-1,unchanged
+reading-20-hands-1,reading-20-hands-1,unchanged (fluency)
+reading-20-hands-2,reading-20-hands-2,unchanged
+reading-20-heart-1,reading-20-heart-1,unchanged
+reading-30-head-1,reading-20-head-2,unchanged (moved down to new 20)
+reading-30-hands-1,reading-30-hands-1,unchanged (fluency)
+reading-30-heart-1,reading-30-heart-1,unchanged
+reading-40-head-1,reading-30-head-1,unchanged (old rung 40 merged into new 30)
+reading-40-head-2,reading-30-head-2,unchanged (old rung 40 merged into new 30)
+reading-40-hands-1,reading-30-hands-2,unchanged (fluency; old rung 40 merged into new 30)
+reading-40-heart-1,reading-30-heart-2,unchanged (old rung 40 merged into new 30)
+reading-50-head-1,reading-40-head-1,unchanged (old rung 50 is new 40)
+reading-50-hands-1,reading-40-hands-1,unchanged (old rung 50 is new 40)
+reading-50-heart-1,reading-40-heart-1,unchanged (old rung 50 is new 40)
+reading-60-head-1,reading-50-head-3,unchanged (moved up to new 50)
+reading-60-head-2,reading-40-head-2,unchanged (old rung 60 merged into new 40)
+reading-60-hands-1,reading-40-hands-2,unchanged (old rung 60 merged into new 40)
+reading-60-heart-1,reading-40-heart-2,unchanged (old rung 60 merged into new 40)
+reading-70-head-1,reading-50-head-1,unchanged (old rung 70 is new 50)
+reading-70-head-2,reading-50-head-2,unchanged (old rung 70 is new 50)
+reading-70-hands-1,reading-50-hands-1,unchanged (old rung 70 is new 50)
+reading-70-heart-1,reading-50-heart-1,unchanged (old rung 70 is new 50)
+reading-80-head-1,reading-55-head-1,unchanged (old rung 80 merged into new 55)
+reading-80-hands-1,reading-55-hands-1,unchanged (old rung 80 merged into new 55)
+reading-80-heart-1,reading-55-heart-1,unchanged (old rung 80 merged into new 55)
+reading-90-head-1,reading-55-head-2,unchanged (old rung 90 merged into new 55)
+reading-90-hands-1,reading-55-hands-2,unchanged (old rung 90 merged into new 55)
+reading-90-hands-2,reading-60-hands-2,unchanged (moved up to new 60)
+reading-90-heart-1,reading-55-heart-2,unchanged (old rung 90 merged into new 55)
+reading-100-head-1,reading-60-head-1,unchanged (old rung 100 is new 60)
+reading-100-hands-1,reading-60-hands-1,unchanged (old rung 100 is new 60)
+reading-100-heart-1,reading-60-heart-1,unchanged (old rung 100 is new 60)

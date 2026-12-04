@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Reading 1.0.0 (master level), PR open, not merged
+- Reading re-scaled to master level (100 = MA in English or comparative literature): old top (AP Literature 4–5) lands at 60; new rungs 70 Reads across periods and traditions, 80 Joins the critical conversation, 90 Reads as a scholar, 100 Commands a field of literature. All 38 old IDs mapped, none reworded; fluency rule kept. Dossier at docs/dossiers/reading.md.
+- Independent Review NOT run: this session had no subagent tool, so no separate reviewer could be started. PR left open, unmerged, and queue item 2 left unticked until a separate Independent Review passes it. Checks, tests and site build pass; link check passes except one source page that refuses bots (UMN Duluth, 403).
+- Web use: 5 searches, 14 fetches (2 Open Library API lookups and curl link checks besides).
+
 ## Fri 4 Dec 2026 — Brand: icons batch 1
 - Drew 25 icons (culinary-arts, nutrition, smoothie-making, writing, software-development, artificial-intelligence, entrepreneurship, personal-finance, public-speaking, first-aid, swimming, wilderness-skills, carpentry, electrical-trade, graphic-design, filmmaking, robotics, illustration, photography, web-development, data-science, cybersecurity, babysitting, running-a-meeting, planning-a-service-project). Icons drawn so far: 32 / 416 catalog ladders; 44 catalog ladders covered once shared pairs in `brand/ICON-MAP.csv` are counted. Contact sheet: `brand/sheets/batch-1.png`. Independent Review pending (Brand thread could not start a reviewer subagent); PR left unmerged until `docs/reviews/icons-batch-1.md` exists.
 
