@@ -1,0 +1,78 @@
+id: sewing-basics
+name: Sewing Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: tailoring-and-sewing
+summary: Sewing by hand and by machine, from threading a needle and sewing on a button to a finished garment made from a pattern and everyday mending and alterations.
+why_it_matters: A kid who can sew can fix what they own instead of throwing it away, make things that fit, and see how the clothes they wear are put together. It is patient, careful hand work with sharp tools, and it is the first rung of tailoring, costume and fashion work.
+scope: 'Home sewing with a hand needle, a household sewing machine and an iron: tools, hand stitches, buttons, seams, hems, a simple garment from a commercial pattern, patching and simple alterations. Tailored jackets, fitting complex garments, drafting patterns, sergers and industrial machines belong to the Tailoring and Sewing field ladder above it; design belongs to Fashion Design. Fibre and fabric science is shared with the Textile merit badge and is touched only where a sewer needs it.'
+rungs:
+- slug: needle-and-button
+  name: Needle and Button
+- slug: hand-sewing
+  name: Hand Sewing
+- slug: machine-basics
+  name: Machine Basics
+- slug: first-garment
+  name: First Garment from a Pattern
+- slug: mend-and-alter
+  name: Mending and Alterations
+counts_toward:
+- ladder: tailoring-and-sewing
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - tailoring-and-sewing
+  - fashion-design
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Sewing Expressions, Level 1 Under Construction skills checklist
+  publisher: University of Idaho Extension 4-H
+  url: https://www.uidaho.edu/-/media/UIdaho-Responsive/Files/Extension/4-H/Projects/Sewing-Expressions-Under-Construction-Skills-Checklist.pdf
+  used_for: the beginner machine, hand-sewing, pattern and seam skills behind rungs 1, 3 and 4 (cited, never copied)
+- title: Sewing Skills and Techniques list
+  publisher: Purdue University Extension, Indiana 4-H Youth Development
+  url: https://extension.purdue.edu/county/montgomery/4-h/_docs/sewing-skills-and-techniques-list.pdf
+  used_for: where buttons, hems, buttonholes and zippers sit in a youth progression (rungs 2, 4 and 5)
+- title: Sewing project
+  publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+  url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+  used_for: beginner scope (machine basics, seams, hems, casings, reading patterns) and where intermediate fitting starts
+- title: Sewing safety rules (Safety First)
+  publisher: Ohio State University Extension
+  url: https://wayne.osu.edu/sites/wayne/files/imce/Safety%20rules.pdf
+  used_for: pin, needle, scissors, machine and iron safety can-dos and safety entries
+- title: Basic Sewing Supplies
+  publisher: Utah State University Extension
+  url: https://extension.usu.edu/sewing/research/basic-sewing-supplies
+  used_for: the beginner tool kit (rung 1) and rotary cutter care (rung 4)
+- title: 'Activity 10: Repair Your Clothes'
+  publisher: University of Tennessee Extension (4-H)
+  url: https://4h.tennessee.edu/wp-content/uploads/sites/47/2022/08/Activity-10.pdf
+  used_for: deciding whether a repair is worth it, split seams by backstitch, hems and patches (rungs 2 and 5)
+- title: Making Perfect Garment Hems (Guide C-314)
+  publisher: New Mexico State University Cooperative Extension Service
+  url: https://pubs.nmsu.edu/_c/C314/
+  used_for: marking a hem while the garment is worn, hand and machine hems (rungs 2, 4 and 5)
+- title: Pattern Alteration (Guide C-228)
+  publisher: New Mexico State University Cooperative Extension Service
+  url: https://pubs.nmsu.edu/_c/C228/
+  used_for: body measurements compared with the pattern and length changes before cutting (rung 4)
+- title: Guidelines for Sewing
+  publisher: Sewing & Craft Alliance (sewing.org)
+  url: https://www.sewing.org/html/guidelines.html
+  used_for: the range of home-sewing topics, including fitting and alterations (rung 5)
+- title: Textile merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/textile
+  used_for: scope boundary only; it covers fibres and fabric making, not sewing, so no rung maps to it
+license: CC-BY-4.0

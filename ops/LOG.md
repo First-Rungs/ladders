@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Sewing Basics 1.0.0 (skill ladder), PR open, not merged
+- Five named rungs (Needle and Button, Hand Sewing, Machine Basics, First Garment from a Pattern, Mending and Alterations), 30 can-dos. Grounded in 4-H sewing (Idaho Level 1 checklist, Purdue skills list, Wisconsin project), OSU Extension safety rules, USU, UT, NMSU extension guides and the Sewing & Craft Alliance (sewing.org); Textile merit badge cited as scope boundary only (it has no sewing). Safety Gate at Machine Basics (solo machine and iron use); rotary cutter with a mentor at rung 4. Counts toward tailoring-and-sewing rung 30 (proposal); shares icons/tailoring-and-sewing.svg. Dossier docs/dossiers/sewing-basics.md. Checks, tests and site build pass. Coordinator batch run; review by the Coordinator. Web use: 7 searches, 15 fetches (1 blocked by permission timeout), curl link checks.
+
 ## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
 - All-National Honor Ensembles placed at one rung (top of 60) with its all-state eligibility stated; NASM Handbook source updated to the current 2025-26 edition (same sections confirmed). Open, not blocking: ARCT at 70 or 75 for an expert reviewer; ABRSM levels confirmed only via Wikipedia's RQF table (abrsm.org refuses scripts). Review at docs/reviews/music-performance.md. Not merged. Web use: 1 fetch, curl link checks, NASM and RCM PDFs.
 
