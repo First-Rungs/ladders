@@ -392,9 +392,11 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
   };
   const readCsv = (file) => {
     if (!fs.existsSync(file)) return null;
+    // RFC 4180 fields: quoted values may hold commas and doubled quotes ("").
+    const splitRow = (r) => [...r.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map((m) => (m[1] !== undefined ? m[1].replace(/""/g, '"') : m[2]).trim());
     const [head, ...rows] = fs.readFileSync(file, 'utf8').trim().split(/\r?\n/);
-    const cols = head.split(',').map((c) => c.trim());
-    return rows.filter(Boolean).map((r) => { const v = r.split(','); return Object.fromEntries(cols.map((c, i) => [c, (v[i] ?? '').trim()])); });
+    const cols = splitRow(head);
+    return rows.filter(Boolean).map((r) => { const v = splitRow(r); return Object.fromEntries(cols.map((c, i) => [c, v[i] ?? ''])); });
   };
   const index = [];
   for (const l of ladders) {

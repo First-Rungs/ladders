@@ -28,9 +28,9 @@ Every ladder follows semantic versioning, and can-do IDs are permanent within a 
 |---|---|---|
 | **Patch** (1.0.0 → 1.0.1) | Wording made clearer | Update the text. No credit changes. |
 | **Minor** (1.0.0 → 1.1.0) | A new can-do or a new rung | Add them. Existing credits stand. Map your own activities to the new can-dos when you're ready. |
-| **Major** (1.x → 2.0.0) | The ladder is re-scaled, or can-do IDs change | Migrate credits with `rescale_map`: each row is `old_id`, `new_id`, `wording` (`unchanged` or `reworded`). Move credit from `old_id` to `new_id`. A `new_id` of `retired` means the can-do is gone; keep the credit on record but stop showing it. |
+| **Major** (1.x → 2.0.0) | The ladder is re-scaled, or can-do IDs change | Migrate credits with `rescale_map`: each row is `old_id`, `new_id`, `wording`. `wording` is a short note for people, not a code: it usually starts with `unchanged` or `reworded` and may add detail, such as `unchanged (old rung 80 is new 55)`. Move credit from `old_id` to `new_id`. A `new_id` of `retired` means the can-do is gone; keep the credit on record but stop showing it. |
 
-`status` is `draft`, `under-review` or `expert-reviewed`. Show it honestly; a draft has been checked but not yet reviewed by named experts. `ladder.icon` (or `icon_url`) gives the ladder's icon; a skill ladder and the field ladder above it share one.
+`status` is `draft`, `under-review` or `expert-reviewed`. Show it honestly; a draft has been checked but not yet reviewed by named experts. `icon_url` gives the ladder's icon; a skill ladder and the field ladder above it may share one. `rescale_map` is `null` for a ladder that has never been re-scaled. Skill ladder rungs are ordered by `order` and keyed by `slug`; field ladder rungs by their `rung` number (0 to 100). `key` holds whichever applies. `sections` keys are the rung page's headings in lower case with underscores (`summary`, `what_it_looks_like`, `evidence`, `not_yet`, and others a ladder adds, such as `safety`).
 
 ## Stability
 
