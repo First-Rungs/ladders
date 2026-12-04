@@ -55,7 +55,7 @@ credential_crosswalk:
     issuer: Mathematical Association of America
     rung: 40
     url: https://maa.org/student-programs/amc/
-    note: About this rung (problem-solving strand). MAA's pages block automated fetching; award names to be confirmed by review. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (problem-solving strand). Honor Roll is one of MAA's AMC 8 result lists. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: AP Precalculus, score of 4 or 5
     issuer: College Board
     rung: 50
@@ -75,13 +75,13 @@ credential_crosswalk:
     issuer: College Board
     rung: 60
     url: https://apcentral.collegeboard.org/courses/ap-calculus-bc
-    note: About rungs 60 to 65; BC covers more calculus than AB but is still introductory college calculus with no proof-based course. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung; BC covers more calculus than AB, but College Board calls both introductory college-level calculus, and neither includes a proof-based course. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: AP Statistics, score of 4 or 5
     issuer: College Board
     rung: 60
     url: https://apcentral.collegeboard.org/courses/ap-statistics
     note: About this rung for the data and probability strand; College Board aligns it to introductory college statistics. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: AIME qualifier
+  - credential: AIME qualifier (invited to the AIME)
     issuer: Mathematical Association of America
     rung: 60
     url: https://maa.org/student-programs/amc/
@@ -101,11 +101,11 @@ credential_crosswalk:
     rung: 80
     url: https://www.contest.comap.com/undergraduate/contests/
     note: About this rung for the modeling strand only. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: William Lowell Putnam Mathematical Competition, ranked individual result
+  - credential: William Lowell Putnam Mathematical Competition, individual result recognized by MAA
     issuer: Mathematical Association of America
     rung: 80
     url: https://maa.org/putnam/
-    note: About rungs 80 to 90 for the problem-solving and proof strands only. MAA's pages block automated fetching. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About rungs 80 to 90 for the problem-solving and proof strands only. Every participant receives a rank, so a rank alone does not show this rung; MAA's published recognition tiers were not confirmed in review and should be named once checked. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Master's written comprehensive exam in mathematics, at least one part passed
     issuer: Accredited universities (example, UC Davis)
     rung: 90
