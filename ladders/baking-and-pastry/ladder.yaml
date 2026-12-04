@@ -1,0 +1,131 @@
+id: baking-and-pastry
+name: Baking and Pastry
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: baking-and-pastry
+summary: >
+  Baking breads, cakes and pastries well and safely, from helping at home, to
+  baking for a crowd, to holding a station in a bakery or pastry kitchen, to
+  designing products and running a pastry kitchen at sous-chef level.
+why_it_matters: >
+  Bread and sweets mark nearly every celebration, and a good baker can feed a
+  family, a fundraiser or a whole town. Machines already mix, sheet and bake at
+  scale, so the bakers who climb are the ones who can judge, design, fix and
+  teach.
+scope: >
+  Baking and pastry at home and in bakeries, pastry kitchens and restaurants:
+  oven, mixer and knife safety, food safety and allergens, breads and
+  viennoiserie, cakes and cookies, pies and tarts, creams, custards and frozen
+  desserts, chocolate and sugar work, production, product design, costing and
+  leading a pastry team. Savory cooking is the Culinary Arts ladder (its rungs
+  15, 40 and 50 sit beside the same rungs here, with the same food-safety and
+  ProStart placements); nutrition, food science and bakery business ownership
+  are their own ladders. The Bread Baking skill ladder is expected to count
+  toward rungs 20 to 30 once drafted. Ovens and mixers are gated at rung 15;
+  commercial mixers, sheeters and other power-driven bakery machines, and
+  baking work itself, are subject to federal youth-labor rules on every rung
+  where they appear.
+  Beyond 100 (a note, not a rung): leading a pastry department as executive
+  pastry chef, the higher ACF pastry certifications (Certified Executive Pastry
+  Chef, Certified Master Pastry Chef), national and international pastry
+  competitions, and opening or owning a bakery.
+rungs: [0, 10, 15, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [food-science, nutrition, entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Cooking 101
+    issuer: Wisconsin 4-H (UW–Madison Extension)
+    rung: 10
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    note: About this rung (measuring, mixing and testing baked goods for doneness); the baking itself reaches into the rung 15 gate. Same placement as Culinary Arts. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Cooking 301 and 401
+    issuer: Wisconsin 4-H (UW–Madison Extension)
+    rung: 30
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    note: About this rung (301 covers yeast bread, gluten and fats; 401 covers cakes, pies and pastries). Same placement as Culinary Arts. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cooking merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/cooking
+    note: Same rung as Culinary Arts. The badge touches baking only lightly (baking is one optional method and a dessert is part of the meals), so here it supports rung 40 rather than showing it; the baking can-dos still need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ServSafe Food Handler
+    issuer: National Restaurant Association
+    rung: 40
+    url: https://www.servsafe.com/ServSafe-Food-Handler
+    note: About this rung for food-safety knowledge only, as on Culinary Arts. Most bakeries ask for it before a new hire starts, which rung 50 assumes. Proposal until a maintainer confirms.
+  - credential: ProStart National Certificate of Achievement
+    issuer: National Restaurant Association Educational Foundation
+    rung: 50
+    url: https://chooserestaurants.org/prostart
+    note: About this rung, as on Culinary Arts. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Fundamentals Pastry Cook (CFPC)
+    issuer: American Culinary Federation
+    rung: 60
+    url: https://www.acfchefs.org/ACF/Certify/Levels/Pastry/CFPC/ACF/Certify/Levels/CFPC/
+    note: About this rung; the pastry counterpart of Certified Fundamentals Cook, which Culinary Arts places at 60. Proposal until the issuer or a maintainer confirms.
+  - credential: ACFEF Fundamentals Cook apprenticeship (pastry track)
+    issuer: American Culinary Federation Education Foundation
+    rung: 60
+    url: https://www.acfchefs.org/Apprentice
+    note: About this rung (1,000 hours on the job, leading to the pastry credential CFPC). Proposal until a maintainer confirms.
+  - credential: Certified Pastry Culinarian (CPC)
+    issuer: American Culinary Federation
+    rung: 70
+    url: https://www.acfchefs.org/ACF/Certify/Levels/Pastry/CPC/ACF/Certify/Levels/CPC/
+    note: About this rung; the pastry counterpart of Certified Culinarian, which Culinary Arts places at 70. Proposal until the issuer or a maintainer confirms.
+  - credential: ACFEF Culinarian apprenticeship (pastry track)
+    issuer: American Culinary Federation Education Foundation
+    rung: 70
+    url: https://www.acfchefs.org/Apprentice
+    note: About this rung (2,000 hours on the job, leading to CPC). Proposal until a maintainer confirms.
+  - credential: ServSafe Manager
+    issuer: National Restaurant Association
+    rung: 80
+    url: https://www.servsafe.com/ServSafe-Manager
+    note: About this rung for food-safety knowledge at person-in-charge level, as on Culinary Arts. Proposal until a maintainer confirms.
+  - credential: Certified Working Pastry Chef (CWPC)
+    issuer: American Culinary Federation
+    rung: 100
+    url: https://www.acfchefs.org/ACF/Certify/Levels/Pastry/CWPC/ACF/Certify/Levels/CWPC/
+    note: About this rung; the pastry credential of the ACFEF Sous Chef level, parallel to Certified Sous Chef at Culinary Arts 100. Rung 100 also needs the demonstrated practice on its page. Proposal until the issuer or a maintainer confirms.
+  - credential: ACFEF Sous Chef apprenticeship (pastry track)
+    issuer: American Culinary Federation Education Foundation
+    rung: 100
+    url: https://www.acfchefs.org/Apprentice
+    note: About this rung (4,000 hours on the job, leading to CWPC). Proposal until a maintainer confirms.
+sources:
+  - title: ACFEF apprenticeship levels and the pastry credentials they lead to
+    publisher: American Culinary Federation Education Foundation
+    url: https://www.acfchefs.org/Apprentice
+    used_for: rungs 60, 70 and 100 (Fundamentals Cook, Culinarian and Sous Chef levels, their on-the-job and classroom hours, and the pastry credentials CFPC, CPC and CWPC)
+  - title: Certified Sous Chef page, with ACF's list of pastry certification levels
+    publisher: American Culinary Federation
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CSC
+    used_for: the ACF pastry level list (CFPC, CPC, CWPC, CEPC, CMPC) and the Beyond 100 note
+  - title: Bakers (51-3011.00), tasks and sample job titles
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-3011.00
+    used_for: rungs 40 to 90 (weighing and scaling, setting ovens, checking quality and equipment, decorating, ordering, developing recipes)
+  - title: 4-H Cooking project curriculum (Cooking 101 to 401)
+    publisher: Wisconsin 4-H, UW–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    used_for: rungs 10 to 30 (measuring, mixing and doneness; yeast bread, gluten and fats; cakes, pies and pastries)
+  - title: Cooking merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cooking
+    used_for: placing the badge at rung 40, as on Culinary Arts (baking is one of its cooking methods); no wording reused
+  - title: Fact Sheet #58, child labor rules for cooking and baking
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
+    used_for: Safety notes on baking work, ovens, commercial mixers and dough sheeters (rungs 15, 50 and 60)
+license: CC-BY-4.0
