@@ -29,7 +29,7 @@ prerequisites:
   rung: sport-aerobatics
 next:
 - ladder: rc-aviation
-  rung: 30
+  rung: 40
 safety:
 - can_do: rc-airplane-flying-5-hands-2
   why: 'First flights of new or repaired airplanes carry the most risk of a failure in the air. A qualified adult pilot approves the airplane and the range check before the flight, and stays at the pilot station.'
