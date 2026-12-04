@@ -1,0 +1,152 @@
+id: entrepreneurship
+name: Entrepreneurship
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: entrepreneurship
+summary: >
+  Starting and growing ventures that people pay for: from spotting a need and
+  making a first sale, to running a team company, testing ideas with evidence,
+  making a venture real, finding what customers keep paying for, building a
+  team, growing the venture and teaching other founders.
+why_it_matters: >
+  As AI and robots take more entry-level jobs, work a kid starts for themselves
+  becomes a first rung of its own. Ventures that solve real problems for real
+  customers, run honestly, build communities and livelihoods.
+scope: >
+  Creating and running a venture with paying customers: spotting needs,
+  testing ideas with customers, pricing and selling, the venture's own money
+  and books, legal setup, hiring and leading a team, raising money, growing,
+  and ending or handing over a venture well. Social ventures that sell what
+  they make count. Household money (earning, saving, budgeting, investing) is
+  the Personal Finance ladder. Marketing, sales, accounting, management and
+  leadership as whole fields are their own ladders; this ladder asks for only
+  what a founder needs of each. Skill ladders such as Starting a Small
+  Business, Selling, Bookkeeping and Inventing count toward rungs here. Risky
+  work a venture does (cooking, tools, driving, outdoor work) belongs to that
+  activity's own ladder and its Safety Gates. No ladder rung sets an income or
+  revenue target.
+  Beyond 100 (a note, not a rung): building several ventures over many years,
+  growing one into a large organization led through other leaders, and
+  investing in or governing other people's ventures.
+rungs: [0, 10, 20, 30, 40, 50, 55, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [personal-finance, leadership, public-speaking, writing]
+  feeds: [management, marketing, sales, accounting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Lemonade Day (taking part, stand run start to finish)
+    issuer: Lemonade Day
+    rung: 10
+    url: https://lemonadeday.org/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Entrepreneurship merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/entrepreneurship
+    note: About this rung (a written plan, not yet a venture run). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: American Business merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/american-business
+    note: About this rung for knowledge (financial statements, how businesses raise money); the rung also needs a venture run. Proposal until the issuer or a maintainer confirms.
+  - credential: JA Company Program
+    issuer: Junior Achievement
+    rung: 40
+    url: https://jausa.ja.org/programs/ja-company-program
+    note: About this rung when the student company is run from launch to close. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: DECA Innovation Plan or other entrepreneurship event (competed)
+    issuer: DECA
+    rung: 50
+    url: https://www.decaplus.org/competitive-events/innovation-plan
+    note: About this rung; a pitch tested by a judge, strongest when backed by real customer evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: FBLA Entrepreneurship or Business Plan event (competed)
+    issuer: Future Business Leaders of America
+    rung: 50
+    url: https://www.fbla.org/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: "ESB: Entrepreneurship and Small Business"
+    issuer: Certiport (Pearson VUE)
+    rung: 50
+    url: https://certiport.pearsonvue.com/Certifications/ESB/Certification/Overview
+    note: About this rung for knowledge; a foundation-level exam, not proof of a venture run. Proposal until the issuer or a maintainer confirms.
+  - credential: Kauffman FastTrac (completed)
+    issuer: Ewing Marion Kauffman Foundation
+    rung: 60
+    url: https://www.kauffman.org/operating-programs/
+    note: About this rung; training for working entrepreneurs, not proof of results. Proposal until the issuer or a maintainer confirms.
+  - credential: NSF I-Corps Teams (completed)
+    issuer: U.S. National Science Foundation
+    rung: 70
+    url: https://www.nsf.gov/funding/initiatives/i-corps/about-teams
+    note: About this rung for customer discovery; open to teams with research-based technology, so most climbers reach 70 another way. Proposal until a maintainer confirms.
+  - credential: Master's degree in entrepreneurship or entrepreneurial leadership
+    issuer: Accredited universities (example, Babson College)
+    rung: 100
+    url: https://www.babson.edu/academics/graduate-school/ms-in-entrepreneurial-leadership/
+    note: About this rung for knowledge depth; rung 100 also needs the venture started, run and grown on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Learning goals (MS in Management in Entrepreneurial Leadership; MS in Business Creation)
+    publisher: Babson College
+    url: https://graduatecatalog.babson.edu/node/789
+    used_for: defining rung 100 (acting on opportunities, ethics and stakeholders, testing and adjusting ideas, showing a venture's value with evidence)
+  - title: Igniting the Mindset (Entrepreneurial Mindset framework)
+    publisher: Network for Teaching Entrepreneurship (NFTE)
+    url: https://nfte.com/entrepreneurial-mindset
+    used_for: checking that the ladder covers NFTE's eight mindset domains across its rungs; no wording reused
+  - title: "Entrepreneurial Mindset: On-Ramp to Opportunity (white paper, 2017)"
+    publisher: Network for Teaching Entrepreneurship (NFTE)
+    url: https://nfte.com/wp-content/uploads/2024/01/NFTE-Whitepaper-Entrepreneurial-Mindset-On-Ramp-to-Opportunity-December-2017.pdf
+    used_for: background on the mindset as teachable through real projects, pitching and mentors
+  - title: For educators
+    publisher: Network for Teaching Entrepreneurship (NFTE)
+    url: https://nfte.com/for-educators/
+    used_for: "rung 100's teaching strand (coaching others); NFTE competitions as middle-rung evidence"
+  - title: Operating programs (Kauffman FastTrac, 1 Million Cups, Real World Learning)
+    publisher: Ewing Marion Kauffman Foundation
+    url: https://www.kauffman.org/operating-programs/
+    used_for: rungs 60 to 90 (programs for working founders) and ways to learn
+  - title: About I-Corps Teams
+    publisher: U.S. National Science Foundation
+    url: https://www.nsf.gov/funding/initiatives/i-corps/about-teams
+    used_for: rung 70 (customer discovery as a discipline)
+  - title: Innovation Plan (competitive event)
+    publisher: DECA
+    url: https://www.decaplus.org/competitive-events/innovation-plan
+    used_for: rung 50 (a plan pitched to a judge playing an investor)
+  - title: High school competitive events
+    publisher: Future Business Leaders of America
+    url: https://www.fbla.org/?p=3126
+    used_for: rung 50 (entrepreneurship and business plan events)
+  - title: "ESB: Entrepreneurship and Small Business v.2.1 (badge description)"
+    publisher: Certiport
+    url: https://www.credly.com/org/certiport/badge/esb-entrepreneurship-and-small-business-v-2-1
+    used_for: rung 50 (foundation-level knowledge of opportunities, planning, marketing, funding, financial management)
+  - title: JA Company Program
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-company-program
+    used_for: rung 40 (a student-run company that is funded, run and closed)
+  - title: Entrepreneurship merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/entrepreneurship
+    used_for: rung 30 (ideas compared, a written plan, ethics); no wording reused
+  - title: American Business merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/american-business
+    used_for: rung 40 (financial statements, how businesses raise money, ethics)
+  - title: Lemonade Day
+    publisher: Lemonade Day
+    url: https://lemonadeday.org/
+    used_for: rung 10 (a kid-run stand from goal to plan to selling day)
+  - title: Entrepreneurship Curriculum, Be the E
+    publisher: National 4-H Council
+    url: https://shop4-h.org/products/entrepreneurship-curriculum-be-the-e-digital-download
+    used_for: rungs 0 to 30 (youth practice, pricing, marketing and a first plan)
+license: CC-BY-4.0
