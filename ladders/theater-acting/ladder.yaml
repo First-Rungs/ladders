@@ -64,16 +64,21 @@ credential_crosswalk:
     rung: 50
     url: https://thespys.secure-platform.com/a/page/how-to-enter
     note: About rungs 50 to 60; a Superior rating at the international festival reads closer to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: International Thespian Excellence Awards (Thespys), Acting, Superior rating in the final round at the International Thespian Festival
+    issuer: Educational Theatre Association
+    rung: 60
+    url: https://thespys.secure-platform.com/a/page/how-to-enter
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: BFA in acting from a NAST-accredited program (for example, Utah State University)
     issuer: NAST-accredited colleges and universities
     rung: 80
     url: https://artsci.usu.edu/theatre-arts/assessments/acting-emphasis
     note: About this rung for a strong graduate (acting, voice and speech, movement including basic stage combat, dramatic literature and history, professional practice and a showcase). Proposal until a maintainer confirms.
-  - credential: Actor Combatant (Skills Proficiency Tests passed in three disciplines, one of them unarmed)
+  - credential: "Actor Combatant (Skills Proficiency Tests passed in three disciplines: unarmed, single sword or rapier and dagger, and one more)"
     issuer: Society of American Fight Directors (SAFD)
     rung: 80
-    url: https://safd.org/
-    note: About this rung for the stage combat can-do only; it says nothing about the rest of the actor's craft. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    url: https://safd.org/faq/
+    note: About this rung for the stage combat can-do only (an active SAFD member; each test follows at least 30 hours of training with an SAFD Certified Teacher); it says nothing about the rest of the actor's craft. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: MFA in acting from a NAST-accredited program (for example, Yale or Kent State)
     issuer: NAST-accredited universities and conservatories
     rung: 100
@@ -117,10 +122,10 @@ sources:
     publisher: Kent State University (NAST-accredited)
     url: https://catalog.kent.edu/colleges/ca/thea/acting-mfa/
     used_for: rungs 90 and 100 (plays of different styles and periods, advanced voice, speech and movement, and sound teaching practice in acting)
-  - title: Society of American Fight Directors (Actor Combatant and training pages, read 4 Dec 2026)
+  - title: Society of American Fight Directors, frequently asked questions
     publisher: Society of American Fight Directors
-    url: https://safd.org/
-    used_for: placing Actor Combatant at rung 80 (Skills Proficiency Tests in three disciplines, one unarmed) and Safety entries at 70 and 80 (only Certified Stage Combat Instructors teach skills proficiency classes; only Fight Masters adjudicate the test). The two inner pages no longer answer to scripts, so the home page is linked.
+    url: https://safd.org/faq/
+    used_for: placing Actor Combatant at rung 80 (active members with Skills Proficiency Tests passed in unarmed, single sword or rapier and dagger, and one more discipline) and Safety entries at 70 and 80 (a Skills Proficiency Test follows at least 30 hours of training with an SAFD Certified Teacher, whose students alone may test, and is judged by an SAFD adjudicator)
   - title: How to join
     publisher: Actors' Equity Association
     url: https://actorsequity.org/join

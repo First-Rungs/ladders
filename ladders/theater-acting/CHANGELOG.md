@@ -7,4 +7,5 @@
 - Safety: stage combat only as taught by a certified stage combat teacher and staged by a qualified fight director (the Society of American Fight Directors, SAFD, named as the example) on rungs 40, 50, 60, 70, 80, 90 and 100; stage hazards checked by an adult (20, 40); consent for scene contact (50, 60) and intimacy (90, 100); youth protection when teaching kids (90). Raised as a Safety Gate in ops/FOR-JORDAN.md.
 - Automation check: AI likeness and voice consent at 80 (refuse any recording or AI use of face or voice not agreed in writing); live presence, directing and coaching carry the top.
 - New icon `icons/theater-acting.svg` (two masks, the front one in Rung Green), drawn to brand/ICONS.md.
-- Status: draft. Not yet independently reviewed.
+- Independent Review (4 Dec 2026, PASS WITH FIXES): SAFD links moved to working pages (FAQ, Training) and wording matched to them (Certified Teacher; an SAFD adjudicator judges tests; Actor Combatant needs unarmed, single sword or rapier and dagger, and one more discipline); final-round Thespys Superior added to the crosswalk at 60; rung 50 safety entry attached to the scene-partner can-do; rung 40 play-review wording. See `docs/reviews/theater-acting.md`.
+- Status: draft.
