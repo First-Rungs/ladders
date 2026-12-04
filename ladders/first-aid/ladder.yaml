@@ -1,0 +1,106 @@
+id: first-aid
+name: First Aid
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: first-aid
+summary: Helping in an emergency, from knowing when and how to call for help, through certified first aid, CPR and AED use, to first aid far from help on a wilderness trip.
+why_it_matters: Most emergencies start with whoever is standing closest. A kid who stays calm, keeps themselves safe, gets help fast and knows what their training allows can change how an emergency ends, and learns to act for other people when it counts.
+scope: 'What a trained layperson does until professional help takes over: recognising an emergency, keeping the scene safe, calling emergency services and a trusted adult, everyday first aid, certified first aid, CPR and AED use, and wilderness first aid. This ladder says what a learner can do; the how of every procedure belongs to the certifying course (American Red Cross, American Heart Association, NOLS, Wilderness Medical Associates International and others) and its instructor, and is never taught here. Emergency medical technician and nursing work, wilderness first responder and above, and the outdoor skills of travel and camping belong to future field ladders (Wilderness Skills and Health & care).'
+rungs:
+- slug: call-for-help
+  name: Call for Help
+- slug: everyday-first-aid
+  name: Everyday First Aid
+- slug: certified-first-aid-cpr-aed
+  name: Certified First Aid, CPR and AED
+- slug: wilderness-first-aid
+  name: Wilderness First Aid
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: First Aid merit badge
+  issuer: Scouting America
+  rung: 2
+  url: https://www.scouting.org/merit-badges/first-aid
+  note: Its topics (emergency response, first-aid kits, common injuries and conditions, moving a patient, teaching a skill) match the Everyday First Aid rung. A proposal until a maintainer confirms it.
+- credential: Adult and Pediatric First Aid/CPR/AED certificate
+  issuer: American Red Cross
+  rung: 3
+  url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+  note: Valid two years. A current certificate is required at rung 3.
+- credential: Heartsaver First Aid CPR AED course completion card
+  issuer: American Heart Association
+  rung: 3
+  url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+  note: Valid two years; CPR and AED for younger kids and CPR for babies are optional modules. Either this or the Red Cross certificate meets rung 3.
+- credential: BLS Provider course completion card
+  issuer: American Heart Association
+  rung: 3
+  url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+  note: A professional-level CPR and AED card, valid two years. It covers the rung's CPR and AED can-dos but not its first aid can-dos, so it meets rung 3 only alongside a first aid certificate.
+- credential: Wilderness First Aid certification
+  issuer: NOLS
+  rung: 4
+  url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+  note: Sixteen hours, valid two years. A current wilderness first aid certificate is required at rung 4.
+- credential: Wilderness First Aid certification
+  issuer: Wilderness Medical Associates International
+  rung: 4
+  url: https://www.wildmed.com/?p=24720
+  note: At least sixteen hours in the United States, valid three years; WMA sets a minimum student age (16 when checked, Dec 2026), so check before enrolling. NOLS sets its own in its course policies.
+sources:
+- title: Teaching Your Child How to Use 911
+  publisher: Nemours KidsHealth
+  url: https://kidshealth.org/en/parents/911.html
+  used_for: what counts as an emergency, getting safe before calling, knowing the address, answering the dispatcher, no prank calls (rung 1)
+- title: First Aid merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/first-aid
+  used_for: topic range of everyday first aid and teaching a first-aid skill (rung 2); cited, never copied (the pamphlet is Scouting America's copyright)
+- title: First Class rank requirements
+  publisher: Scouting America
+  url: https://www.scouting.org/wp-content/uploads/2025/12/First-Class.pdf
+  used_for: heart attack signs, moving a person out of danger, a home emergency plan (rung 2); cited, never copied
+- title: Babysitting classes
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-training/babysitting-classes
+  used_for: emergency response and basic first aid taught to younger teens before certification (rungs 1 and 2)
+- title: Hands-Only CPR
+  publisher: American Heart Association
+  url: https://international.heart.org/en/courses/hands-only-cpr
+  used_for: the two actions every bystander can take (call, then push on the chest), learned in a class (rung 2)
+- title: Adult and Pediatric First Aid/CPR/AED
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+  used_for: what a certified layperson responds to, two-year certificate (rung 3)
+- title: Heartsaver First Aid CPR AED Training
+  publisher: American Heart Association
+  url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+  used_for: audience and topics of layperson certification, including opioid emergencies; two-year card (rung 3)
+- title: Basic Life Support (BLS) Training
+  publisher: American Heart Association
+  url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+  used_for: credential crosswalk (rung 3)
+- title: CPR in Schools
+  publisher: American Heart Association
+  url: https://cpr.heart.org/en/training-programs/community-programs/cpr-in-schools
+  used_for: CPR, AED and first aid taught to students in a class period (rungs 2 and 3)
+- title: Wilderness First Aid (WFA)
+  publisher: NOLS
+  url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+  used_for: what a wilderness first aid course covers (patient assessment, evacuation decisions, environmental illness, first aid kits) and when help may be hours away (rung 4); cited, never copied
+- title: Wilderness First Aid
+  publisher: Wilderness Medical Associates International
+  url: https://www.wildmed.com/?p=24720
+  used_for: course topics, length, validity and minimum age (rung 4); cited, never copied
+license: CC-BY-4.0
