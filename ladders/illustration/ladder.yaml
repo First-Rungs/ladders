@@ -1,0 +1,158 @@
+id: illustration
+name: Illustration
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: illustration
+summary: >
+  Making images that communicate: from drawing a picture and telling what it
+  shows, to illustrating to a brief for a real reader, to commissioned and
+  published work, to authoring original projects and directing other artists at
+  the depth of an MFA in illustration or a working professional illustrator.
+why_it_matters: >
+  Pictures explain, persuade and tell stories faster than words, in books,
+  journalism, science, games and film. AI tools now turn out routine stock and
+  spot images in seconds, so the illustrators who matter are the ones who draw
+  from observation and research, have a vision of their own, can judge and
+  direct generated work, and handle originality and rights honestly.
+scope: >
+  Drawing and image-making that communicates, traditional and digital: editorial,
+  picture books and other books for kids, comics and sequential art, concept art,
+  character design, and scientific, medical and technical illustration, plus the
+  business of illustration (briefs, licensing, contracts, pricing, art direction)
+  and the ethics of references, originality and AI image tools.
+  Typography, layout and brand identity systems belong to the Graphic Design
+  ladder; moving images belong to Animation; photography to Photography. Fine-art
+  painting and drawing for its own sake, and gallery practice, belong to Drawing
+  and Painting, and the study of art's past to Art History; this ladder touches
+  them only where an illustrator needs them. Sketching and Digital Illustration
+  are skill ladders that count toward this one.
+  Beyond 100 (a note, not a rung): years of commissioned work across many clients,
+  several authored books or a long-running comic, major professional awards such
+  as Society of Illustrators medals or the Caldecott, board certification as a
+  medical illustrator, and years of teaching illustration.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [graphic-design, animation, game-development]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Visual Arts project exhibit, judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, Colorado State University Extension)
+    rung: 30
+    url: https://co4h.colostate.edu/4h-project/4-h-visual-arts-project
+    note: About rungs 30 to 40, depending on the judging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Art merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/art/
+    note: About this rung (elements and principles, four media, a picture that tells a story, a design for a real use, an art outing). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Drawing portfolio, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-drawing
+    note: About this rung; the sustained investigation matches rung 60's documented series. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, art categories (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/
+    note: About rungs 55 to 65; a national medal reads closer to 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: YoungArts award in Visual Arts
+    issuer: National YoungArts Foundation
+    rung: 70
+    url: https://youngarts.org/discipline/visual-arts/
+    note: About this rung for the image-making; a juried national award for high school artists. Rung 70 also asks for published work and a first commission. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in illustration (BFA), with a professional portfolio
+    issuer: Accredited art and design colleges (example outcomes, Otis College of Art and Design)
+    rung: 80
+    url: https://www.otis.edu/catalog/2024/programs/illustration.html
+    note: About this rung when the graduate also has paid commissions. Proposal until a maintainer confirms.
+  - credential: Society of Illustrators Student Scholarship Competition, work selected for the exhibition
+    issuer: Society of Illustrators
+    rung: 80
+    url: https://societyillustrators.org/student-scholarship/
+    note: About this rung; juried by working illustrators and art directors from thousands of college entries. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Science Illustration certificate
+    issuer: California State University, Monterey Bay
+    rung: 90
+    url: https://csumb.edu/scienceillustration/
+    note: About rungs 80 to 90 for scientific illustration. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MFA in illustration (for example, Illustration as Visual Essay or Illustration Practice)
+    issuer: Accredited art schools (examples, School of Visual Arts; Maryland Institute College of Art)
+    rung: 100
+    url: https://sva.edu/academics/graduate/mfa-illustration-as-visual-essay
+    note: About this rung for authored depth; rung 100 also needs the commissioned, published body of work on its page. Proposal until a maintainer confirms.
+  - credential: MA in Medical and Biological Illustration
+    issuer: Johns Hopkins University School of Medicine
+    rung: 100
+    url: https://e-catalogue.jhu.edu/medicine/graduate-programs/medical-biological-illustration-ma/
+    note: About this rung for the scientific and medical specialty. Proposal until a maintainer confirms.
+sources:
+  - title: MFA Illustration as Visual Essay
+    publisher: School of Visual Arts
+    url: https://sva.edu/academics/graduate/mfa-illustration-as-visual-essay
+    used_for: defining rung 100 (a personal vision distinct from a style; authored books, comics and editorial work; adapting to a field changed by AI)
+  - title: Illustration Practice (MFA)
+    publisher: Maryland Institute College of Art
+    url: https://www.mica.edu/graduate-programs/illustration-practice-mfa/
+    used_for: rungs 90 and 100 (independent thesis with exhibition and case study; research and writing on illustration's contexts; entrepreneurship)
+  - title: BFA Illustration program learning outcomes
+    publisher: Otis College of Art and Design
+    url: https://www.otis.edu/catalog/2024/programs/illustration.html
+    used_for: defining rung 80 (observation, storytelling, color and composition applied to briefs; professional workflows; ethics; budgets, timelines and portfolios)
+  - title: BFA Illustration learning outcomes
+    publisher: College for Creative Studies
+    url: https://campus.collegeforcreativestudies.edu/academic-affairs/?p=3083
+    used_for: rungs 50 to 80 (research, rough, refined sketch and final; figure and perspective; critique; a market-specific portfolio)
+  - title: Medical and Biological Illustration, MA
+    publisher: Johns Hopkins University School of Medicine
+    url: https://e-catalogue.jhu.edu/medicine/graduate-programs/medical-biological-illustration-ma/
+    used_for: rung 100 for the scientific and medical specialty
+  - title: Student Scholarship Competition
+    publisher: Society of Illustrators
+    url: https://societyillustrators.org/student-scholarship/
+    used_for: placing a juried student selection at rung 80
+  - title: Graphic Artists Guild Handbook, Pricing & Ethical Guidelines
+    publisher: Graphic Artists Guild
+    url: https://graphicartistsguild.org/product/the-graphic-artists-guild-handbook-pricing-ethical-guidelines/
+    used_for: rungs 70 to 90 (licensing by use, work for hire, pricing, contracts); cited, never copied
+  - title: Statement of concern with AI image generators
+    publisher: Graphic Artists Guild
+    url: https://graphicartistsguild.org/graphic-artists-guild-issues-statement-of-concern-with-ai-image-generators/
+    used_for: automation check (training without consent, style imitation, lost licensing income)
+  - title: Copyright and Artificial Intelligence, Part 2, Copyrightability (announcement)
+    publisher: U.S. Copyright Office
+    url: https://copyright.gov/newsnet/2025/1060.html
+    used_for: rungs 60, 80 and 100 (human authorship required; prompts alone are not authorship; AI-assisted work can be protected)
+  - title: Portfolio Awards for illustrators
+    publisher: Society of Children's Book Writers and Illustrators
+    url: https://www.scbwi.org/awards-and-grants/for-illustrators/portfolio-awards
+    used_for: rung 90 (a consistent illustrative voice across a portfolio of picture-book work)
+  - title: AP Drawing, portfolio overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-drawing/portfolio
+    used_for: defining rung 60 (sustained investigation with practice, experiment and revision; selected works)
+  - title: National Core Arts Standards, anchor standards
+    publisher: National Coalition for Core Arts Standards
+    url: https://nationalartsstandards.org/node/425
+    used_for: rungs 0 to 50 (creating, presenting, responding and connecting)
+  - title: Art merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/art/
+    used_for: placing the badge at rung 40
+  - title: 4-H Visual Arts project
+    publisher: Colorado State University Extension
+    url: https://co4h.colostate.edu/4h-project/4-h-visual-arts-project
+    used_for: rungs 20 to 40 (elements and principles, judging own and others' work, judged exhibits)
+  - title: YoungArts Visual Arts
+    publisher: National YoungArts Foundation
+    url: https://youngarts.org/discipline/visual-arts/
+    used_for: placing a YoungArts award at rung 70
+license: CC-BY-4.0
