@@ -6,6 +6,12 @@
 ## Fri 4 Dec 2026 — Ladder Factory: Chess 0.1.0 (reference field ladder), PR #71 open, not merged
 - Drafted Chess as the third reference ladder (Mandarin/Spanish structure, no can-dos): US Chess classes (spine), US Chess norm titles, FIDE ratings and titles, US Chess national state invitationals, side by side on 0–100. 100 = master strength (US Chess 2200+/National Master, FIDE CM–FM); Senior Master, IM and GM past 100. Icon icons/chess.svg drawn (knight). Independent Review: PASS WITH FIXES (docs/reviews/chess.md). Web use: 3 searches, 9 fetches, curl link checks.
 
+## Fri 4 Dec 2026 — Independent Review: Catalog third pass, PR #70: PASS WITH FIXES
+- 416 rows on main and branch, ids identical bar skiing-alpine → skiing-field, no duplicates, all parents resolve; exactly 38 rows re-filed (19 Health & care, 19 Food & farming), 10 spot-checked and sensible. No skiing-alpine left outside history; skiing/snowboarding counts_toward and site build fine. Queue 45–64 continuous after 44, all ids in catalog, none live or already queued. Fixed: two stale "pending family ruling" notes (medicine, crop-farming). Checks, tests, build pass. Not merged. Review: docs/reviews/catalog-pass-3.md. Web use: none.
+
+## Fri 4 Dec 2026 — Catalog & Taxonomy: third pass, queue items 45–64 (branch catalog/queue-44-63)
+- Re-filed 38 catalog rows into the eleven families (Health & care 20, Food & farming 19); renamed skiing-alpine to skiing-field ("Alpine Skiing") across catalog, reference standards, PACKET example and ICON-MAP (live skiing/snowboarding already pointed at the -field IDs). Appended queue items 45–64 (44 was taken by illustration) with reasons in catalog/NOTES.md; 9 need icons (emergency-medical-services, history, piano, technical-theater, french, american-sign-language, medicine, veterinary-medicine, physics). Checks and tests pass. needs review. Web use: none.
+
 ## Fri 4 Dec 2026 — Independent Review: Nursing 1.0.0, PR #67: PASS WITH FIXES
 - No procedures taught; every rung carries the patient-care note; rung 50 CNA Safety Gate well framed (42 CFR 483.152 checked). Sources confirmed: CMSRN, CCRN, AACN Essentials levels, Health Care Professions merit badge (replaced Medicine, Nov 2021). Fixed: Scouting magazine link (moved to onscouting.org), Red Cross CNA entries now say the Red Cross no longer runs the course. Ruling added to FOR-JORDAN: rung 100 at BSN RN plus two years (A) or master's-depth nursing (B, recommended, cross-referenced to the trades ruling). Ladder not restructured. Not merged. Web use: 7 fetches, curl link checks.
 

@@ -48,5 +48,25 @@
 42. [~] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric.
 43. [x] chess (field, reference: map US Chess and FIDE ratings and titles; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/71 (draft 0.1.0; Independent Review PASS WITH FIXES, see docs/reviews/chess.md).
 44. [x] illustration (field; catalog priority 1, added by the Coordinator's batch 4 Dec). PR https://github.com/First-Rungs/ladders/pull/59 (draft; Independent Review PASS WITH FIXES, see docs/reviews/illustration.md).
+45. [ ] skiing-field (field, display name "Alpine Skiing"). Parent of the ratified skiing skill ladder (counts toward rung 40); PSIA-AASI levels as credentials; shares the skiing icon.
+46. [ ] snowboarding-field (field). Parent of the ratified snowboarding skill ladder (counts toward rung 40); shares the snowboarding icon.
+47. [ ] tailoring-and-sewing (field). Parent for sewing-basics (live); icon exists.
+48. [ ] early-childhood-and-childcare (field, Health & care). Parent for babysitting (counts toward rung 20); can share the babysitting icon.
+49. [ ] emergency-medical-services (field, Health & care). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
+50. [ ] history (field). Heritage & history; parent of oral-history and local-history.
+51. [ ] baking-and-pastry (field, Food & farming). Parent of bread-baking; icon exists.
+52. [ ] gardening (skill). Counts toward horticulture-and-gardening (live); shares its icon.
+53. [ ] piano (field, reference: RCM, ABRSM and other graded systems side by side; no authored can-dos). Under music-performance.
+54. [ ] technical-theater (field). Lighting, sound, sets and stage management; pairs with theater-acting (live).
+55. [ ] french (field, reference: CEFR, ACTFL, DELF/DALF side by side; no authored can-dos).
+56. [ ] american-sign-language (field, reference: ASLPI/SLPI and ACTFL side by side; no authored can-dos).
+57. [ ] medicine (field, Health & care). No procedures taught; licensure gates follow the nursing pattern.
+58. [ ] veterinary-medicine (field, Health & care). Pet care through DVM-depth practice.
+59. [ ] physics (field). Completes the core sciences.
+60. [ ] web-development (field). Builds on software-development (live); icon exists.
+61. [ ] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates.
+62. [ ] data-science (field). Parent of statistics-basics; icon exists.
+63. [ ] welding (field). AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
+64. [ ] teaching (field). Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
 
-Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
+Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec); items 45–64 from the third pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
