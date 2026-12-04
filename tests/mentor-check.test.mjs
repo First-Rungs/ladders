@@ -49,6 +49,20 @@ test('signatures verify, and fail when content changes', () => {
   assert.equal(verify(tampered, record.mentor.public_key), false);
 });
 
+test('example record carries a card_proof over its notes-free card form, and no future dates', () => {
+  const { proof, card_proof, ...body } = record;
+  assert.ok(card_proof, 'the record has a note, so it carries card_proof');
+  const form = { ...body, results: body.results.map(({ note, ...r }) => r) };
+  assert.ok(verify({ ...form, proof: card_proof }, record.mentor.public_key), 'card_proof verifies over the card form');
+  assert.equal(verify({ ...form, proof }, record.mentor.public_key), false, 'proof covers the full record, not the card form');
+  const changed = clone(form); changed.results[0].result = 'not-yet';
+  assert.equal(verify({ ...changed, proof: card_proof }, record.mentor.public_key), false);
+  const clock = Date.parse('2026-12-04T17:00:00Z');
+  for (const d of JSON.stringify([request, record]).match(/\d{4}-\d{2}-\d{2}T[\d:]+Z/g).filter((x) => x !== request.expires_at)) {
+    assert.ok(Date.parse(d) <= clock, `future date ${d}`);
+  }
+});
+
 test('record is bound to its request', () => {
   assert.equal(record.request_hash, 'sha256:' + crypto.createHash('sha256').update(canon(request)).digest('hex'));
   assert.equal(record.request_id, request.request_id);
@@ -143,7 +157,7 @@ test('reference checks accept the example and refuse replays, late records and u
   const other = clone(request); other.request_id = crypto.randomUUID();
   assert.equal(checkRecord(record, [other]), 'unknown request', 'a record fits one request only');
   const mentor = keys();
-  const extra = clone(record); extra.mentor.public_key = mentor.jwk; extra.results.push({ can_do_id: 'skiing-3-head-1', result: 'yes', checked_at: '2026-12-06T18:41:00Z' });
+  const extra = clone(record); extra.mentor.public_key = mentor.jwk; extra.results.push({ can_do_id: 'skiing-3-head-1', result: 'yes', checked_at: '2026-12-04T15:41:00Z' });
   assert.equal(checkRecord(sign(extra, mentor.privateKey), [request]), 'not requested');
 });
 
@@ -156,8 +170,8 @@ test('a gated can-do without an affirmed Safety Gate is refused', () => {
   const signedReq = sign(req, parent.privateKey);
   assert.ok(validRequest(signedReq), JSON.stringify(validRequest.errors));
   const base = { ...clone(record), request_id: signedReq.request_id, request_hash: sha(signedReq), mentor: { display_name: 'Coach Dana', public_key: mentor.jwk } };
-  const noGate = sign({ ...base, results: [{ can_do_id: 'skiing-2-hands-2', result: 'yes', checked_at: '2026-12-06T18:20:00Z' }] }, mentor.privateKey);
+  const noGate = sign({ ...base, results: [{ can_do_id: 'skiing-2-hands-2', result: 'yes', checked_at: '2026-12-04T15:20:00Z' }] }, mentor.privateKey);
   assert.equal(checkRecord(noGate, [signedReq]), 'safety gate');
-  const withGate = sign({ ...base, results: [{ can_do_id: 'skiing-2-hands-2', result: 'yes', checked_at: '2026-12-06T18:20:00Z', safety_gate: { affirmed: true, statement: 'I am a parent or instructor and watched them ride the lift.' } }] }, mentor.privateKey);
+  const withGate = sign({ ...base, results: [{ can_do_id: 'skiing-2-hands-2', result: 'yes', checked_at: '2026-12-04T15:20:00Z', safety_gate: { affirmed: true, statement: 'I am a parent or instructor and watched them ride the lift.' } }] }, mentor.privateKey);
   assert.equal(checkRecord(withGate, [signedReq]), 'ok');
 });

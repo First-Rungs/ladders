@@ -9,6 +9,8 @@ import { loadTokens, definedVars, applyPlaceholders } from './tokens.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const SITE_CSS = path.join(root, 'site', 'styles.css');
 export const BUILD = path.join(root, 'site', 'build.mjs');
+// Other site style sheets held to the same rule (the Climb Card widget's sheet).
+export const EXTRA_CSS = [path.join(root, 'site', 'climb-card.css')];
 
 const RAW = [
   [/#[0-9a-fA-F]{3,8}\b/g, 'raw hex color'],
@@ -34,6 +36,7 @@ export function scanCss(css, label, { tokens = loadTokens(), allowVars = LOCAL_V
 export function checkTokens({ cssFile = SITE_CSS, buildFile = BUILD } = {}) {
   const tokens = loadTokens();
   const errors = scanCss(fs.readFileSync(cssFile, 'utf8'), path.relative(root, cssFile), { tokens });
+  if (cssFile === SITE_CSS) for (const f of EXTRA_CSS) if (fs.existsSync(f)) errors.push(...scanCss(fs.readFileSync(f, 'utf8'), path.relative(root, f), { tokens }));
   // Inline style="…" attributes and <style> blocks written by the build count as site CSS too.
   const build = fs.readFileSync(buildFile, 'utf8');
   for (const m of build.matchAll(/style="([^"]*)"/g)) {

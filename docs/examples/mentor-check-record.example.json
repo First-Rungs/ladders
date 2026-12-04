@@ -3,7 +3,7 @@
   "type": "mentor-check-record",
   "record_id": "c3e1f2a4-8b7d-4e6f-a1b2-0c9d8e7f6a5b",
   "request_id": "5b0c7a8e-2f4d-4c1a-9e3b-7d6f1a2b3c4d",
-  "request_hash": "sha256:4ba3778d86cec87d73478408580f238c24208848332fce74c83ad45c84b0da3e",
+  "request_hash": "sha256:7e574c9ddd56b690c734a3a850927492dacd2d4d8a2ed0a8856e27bb21ea8214",
   "issuer_app_id": "org.example.family-app",
   "ladder": {
     "id": "skiing",
@@ -16,32 +16,37 @@
     "public_key": {
       "kty": "OKP",
       "crv": "Ed25519",
-      "x": "WOKSDGXxue0G8MT1Xzk4vAN-NfE0qXSEE_8jK3QJw1A"
+      "x": "axbSFrO2i5SfzdgyZo1V9lQOkk5iTfQf_XiOg6uuCYs"
     }
   },
   "results": [
     {
       "can_do_id": "skiing-3-hands-1",
       "result": "yes",
-      "checked_at": "2026-12-06T18:20:00Z"
+      "checked_at": "2026-12-04T15:20:00Z"
     },
     {
       "can_do_id": "skiing-3-hands-2",
       "result": "not-yet",
       "note": "Clean hockey stop to the left; still skidding long to the right. Try again next week.",
-      "checked_at": "2026-12-06T18:25:00Z"
+      "checked_at": "2026-12-04T15:25:00Z"
     },
     {
       "can_do_id": "skiing-3-heart-1",
       "result": "yes",
-      "checked_at": "2026-12-06T18:40:00Z"
+      "checked_at": "2026-12-04T15:40:00Z"
     }
   ],
   "evidence_level": "mentor-attested",
-  "created_at": "2026-12-06T18:45:00Z",
+  "created_at": "2026-12-04T15:45:00Z",
+  "card_proof": {
+    "alg": "Ed25519",
+    "created": "2026-12-04T15:45:00Z",
+    "signature": "oKAJIMvhNr4jYs3XfXuYkumLpQ-Yoo95V0Z_RdIR2Js5Uq1qx8VvHSwEMNAd11JWdOQGMWWyUkUQ-6mC6PWzCw"
+  },
   "proof": {
     "alg": "Ed25519",
-    "created": "2026-12-06T18:45:00Z",
-    "signature": "Z5HKUoxI5h2uuSlFBmeeMqg5JkKAC091i8QJQ5CPa_zFhKNgk0QRsTHmHV82bb_F9cZalLRrqQMoz_wJZT0pAg"
+    "created": "2026-12-04T15:45:00Z",
+    "signature": "7z6OTL_CHgiTVkUzNOwQVFZPiC3-Og8QvqixcbCIwzYFYwfEfxFVgZZAGRrjufGQa3yJPhKkv4gRfb1CRG0LBQ"
   }
 }
