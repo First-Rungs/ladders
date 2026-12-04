@@ -27,14 +27,14 @@
 21. [x] graphic-design (field). PR https://github.com/First-Rungs/ladders/pull/45 (draft; Independent Review PASS WITH FIXES)
 22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; Independent Review: PASS WITH FIXES)
-24. [~] aquatics (field). Field parent for swimming (live); water safety through lifeguard, instructor and aquatics-director level.
-25. [~] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach.
+24. [x] aquatics (field). PR https://github.com/First-Rungs/ladders/pull/55 (draft 1.0.0; Independent Review: PASS WITH FIXES)
+25. [x] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach. PR https://github.com/First-Rungs/ladders/pull/54 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 26. [~] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
-27. [~] theater-acting (field). Acting craft; technical theater stays its own ladder.
-28. [~] dance (field). Across styles; ballet stays a reference skill ladder.
+27. [x] theater-acting (field). PR https://github.com/First-Rungs/ladders/pull/56 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/theater-acting.md).
+28. [x] dance (field). PR https://github.com/First-Rungs/ladders/pull/52 (draft 1.0.0; awaiting Independent Review).
 29. [x] biology (field). PR https://github.com/First-Rungs/ladders/pull/57 (draft 1.0.0; Independent Review PASS WITH FIXES)
-30. [~] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.
-31. [~] photography (field). Icon exists; pairs with filmmaking and graphic-design (live).
+30. [x] chemistry (field). PR https://github.com/First-Rungs/ladders/pull/53 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/chemistry.md))
+31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
 32. [ ] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
 33. [ ] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
 34. [ ] spanish (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin.
