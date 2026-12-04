@@ -25,7 +25,7 @@
 19. [~] carpentry (field)
 20. [~] electrical-trade (field)
 21. [~] graphic-design (field)
-22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; awaiting independent review)
+22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 23. [~] robotics (field)
 
 Items 4–23 come from the catalog's first pass (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.

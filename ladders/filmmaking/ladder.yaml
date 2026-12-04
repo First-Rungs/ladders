@@ -57,10 +57,10 @@ credential_crosswalk:
     rung: 50
     url: https://www.hsfilmfest.com/rulesandcategories
     note: About rungs 50 to 60; a category award reads closer to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: SkillsUSA Television (Video) Production, state medal
+  - credential: SkillsUSA Video Production (formerly Television Video Production), state medal
     issuer: SkillsUSA
     rung: 50
-    url: https://skillsusa.org/competitions/skillsusa-championships/
+    url: https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
     note: About this rung; a national medal reads closer to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: All American High School Film Festival, category award
     issuer: All American High School Film Festival
@@ -119,17 +119,17 @@ sources:
   - title: Rules and categories
     publisher: All American High School Film Festival
     url: https://hsfilmfest.com/rulesandcategories
-    used_for: rungs 50 and 60 (fiction and documentary categories; licensed music, people and location releases a festival can ask to see)
+    used_for: rungs 50 and 60 (fiction and documentary categories; all music and other copyrighted material must be licensed, and an entry must not infringe anyone's rights of privacy or publicity)
   - title: Categories (Film & Animation)
     publisher: Alliance for Young Artists & Writers, Scholastic Art & Writing Awards
     url: https://www.artandwriting.org/awards/how-to-enter/categories/
     used_for: rungs 30 to 60 (original or public domain music, permission for copyrighted music, citing sources) and placing a Gold Key at about 60
-  - title: Television Video Production (SkillsUSA contest description, school chapter page)
-    publisher: Connecticut Technical Education and Career System, Cheney Tech SkillsUSA
-    url: https://sites.google.com/cttech.org/cheneytechskillsusa/trade-contests/television-video-production
-    used_for: placing SkillsUSA Television (Video) Production at about 50 (two-person teams plan, shoot on location and edit a short video to a theme, judged for professional production, audio and video quality)
+  - title: SkillsUSA Championships contest descriptions (Video Production)
+    publisher: SkillsUSA
+    url: https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+    used_for: placing a SkillsUSA Video Production (formerly Television Video Production) state medal at about 50 (two-person teams plan and shoot a short video on location to a theme and edit it on site, judged on professional production, audio and video quality and how well it conveys the theme)
   - title: Safety bulletins, procedural guidelines and fact sheets
     publisher: Industry-Wide Labor-Management Safety Committee (Contract Services Administration Trust Fund)
-    url: https://csatf.org/all_safety_bulletins-procedural_guidelines-info_fact_sheets
+    url: https://www.csatf.org/production-safety/safety-bulletins/
     used_for: Safety entries at 60 to 100 (portable power and electrical equipment, power line distances, camera cars and free driving, urban exterior locations, firearms, the general code of safe practices)
 license: CC-BY-4.0
