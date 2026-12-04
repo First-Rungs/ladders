@@ -1,0 +1,183 @@
+id: carpentry
+name: Carpentry
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: carpentry
+summary: >
+  Building with wood and the materials around it, safely and true: from
+  helping an adult with a birdhouse, to framing and finishing houses on a
+  crew, to running the carpentry on a residential build and teaching the
+  apprentices who will run crews next.
+why_it_matters: >
+  Every house, school and shop needs carpenters, and the work is hard to
+  automate on a real site. Prefab panels, lasers and estimating software are
+  changing the trade, so the carpenters who climb are the ones who can judge
+  that work, lead a safe crew and teach.
+scope: >
+  Residential and light-commercial carpentry: hand and power tools and their
+  safety, wood and building materials, reading plans, layout, framing floors,
+  walls, roofs and stairs, the building envelope, concrete forms, interior and
+  exterior finish, jobsite safety, estimating and leading a crew. Fine
+  furniture and cabinet shops (Cabinetmaking and Furniture), running a
+  construction company or a whole project (Construction Management), and the
+  electrical and plumbing trades are their own field ladders; this ladder
+  touches each only as far as a working carpenter needs it. Skill ladders such
+  as Woodworking Basics and Home Repairs count toward its lower rungs once they
+  are drafted. Power tools are gated at rung 15 (drill/driver and sander) and
+  rung 35 (circular saw, miter saw and jigsaw); federal youth-labor rules on
+  power-driven woodworking machines and saws, roofing, trenching and lifts are
+  noted on every rung where that work appears.
+  Beyond 100 (a note, not a rung): superintendent of many crews or projects,
+  a general contractor's license where a state requires one, master builder
+  work across trades, and owning a building company.
+rungs: [0, 10, 15, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [cabinetmaking-and-furniture, construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Woodworking, Measuring Up (Level 1)
+    issuer: 4-H (Colorado State University Extension example)
+    rung: 10
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung (measuring, marking, hand saw, hand drill, butt joint). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Woodworking, Making the Cut (Level 2)
+    issuer: 4-H (Colorado State University Extension example)
+    rung: 20
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung (choosing wood, planning, miter and curved cuts, sander). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Woodwork merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/woodwork/
+    note: About this rung (wood and lumber, sharpening, hand tools, a designed project with drawings, time and cost, a joinery technique). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Woodworking, Nailing It Together (Level 3)
+    issuer: 4-H (Colorado State University Extension example)
+    rung: 35
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung (powered circular saw and radial arm saw), when done under a qualified adult. Proposal until the issuer or a maintainer confirms.
+  - credential: 4-H Woodworking, Finishing Up (Level 4)
+    issuer: 4-H (Colorado State University Extension example)
+    rung: 40
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung for tool skill (router, jointer, planer, dovetails); it is shop work, not framing, so it reaches 40 only alongside the framing can-dos. Proposal until a maintainer confirms.
+  - credential: OSHA 10-hour Construction Outreach card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety awareness. OSHA describes the 10-hour course as for entry-level workers and says outreach training is not a certification. Proposal until a maintainer confirms.
+  - credential: NCCER General Carpentry
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/carpentry
+    note: About this rung (orientation, materials, plans, layout, floors, walls, roofs, basic stairs, building envelope). A high school program that finishes it is about rung 50 to 60 depending on the site work done. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, Carpenter (first year)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 60
+    url: https://www.apprenticeship.gov/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: NCCER Advanced Carpentry, Frame & Finish
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/carpentry
+    note: About this rung (steel framing, drywall, interior finish, cabinets, doors, finished stairs, exterior trim, introduction to leadership). Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Carpentry contest (strong state or national showing)
+    issuer: SkillsUSA
+    rung: 70
+    url: https://www.skillsusa.org/
+    note: About this rung for a medal-level showing; the contest (walls, rafters, fascia, soffit, sheathing or siding, stairs) is a good target from rung 50. Proposal until a maintainer confirms.
+  - credential: NCCER Form Carpentry
+    issuer: NCCER
+    rung: 80
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/carpentry
+    note: About this rung (concrete, reinforcing, foundations, vertical and horizontal formwork, trenching safety). Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, Carpenter, completed (journeyperson)
+    issuer: U.S. Department of Labor and state apprenticeship agencies (examples, Massachusetts and the Western States Carpenters JATC, about 8,000 hours over four years)
+    rung: 80
+    url: https://www.apprenticeship.gov/
+    note: About this rung on completion. Proposal until a maintainer confirms.
+  - credential: UBC apprenticeship, completed
+    issuer: Carpenters International Training Fund and local training centers
+    rung: 80
+    url: https://www.carpenters.org/citf-training/
+    note: About this rung on completion. Proposal until a maintainer confirms.
+  - credential: OSHA 30-hour Construction Outreach card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 90
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety knowledge (OSHA aims the 30-hour course at workers with some safety responsibility). Proposal until a maintainer confirms.
+  - credential: Fundamentals of Crew Leadership
+    issuer: NCCER
+    rung: 90
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/fundamentals-of-crew-leadership
+    note: About this rung (for new crew leaders and foremen). Rung 100 needs years of demonstrated crew leadership on top. Proposal until a maintainer confirms.
+sources:
+  - title: Woodwork merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/woodwork/
+    used_for: rungs 15 to 30 (shop safety and first aid, wood and lumber, sharpening, hand tools, a designed project with drawings, time and cost, joinery); no wording reused
+  - title: 4-H Woodworking project (Measuring Up, Making the Cut, Nailing It Together, Finishing Up)
+    publisher: Colorado State University Extension 4-H
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    used_for: rungs 10 to 40 (tool order from hand saw and drill to circular saw, router, jointer and planer)
+  - title: SkillsUSA Carpentry contest description
+    publisher: Salt Lake Community College (SkillsUSA contest categories)
+    url: https://slcc.edu/skillsusa/contest-categories/building-construction-trades.aspx
+    used_for: rungs 50 to 70 (walls, rafters, fascia and soffit, sheathing and siding, stairs; judged on accuracy, plan reading, workmanship and safe tool use)
+  - title: NAHB support for SkillsUSA carpentry students
+    publisher: National Association of Home Builders
+    url: https://www.nahb.org/blog/2022/02/nahb-announces-support-for-skillsusa-carpentry-students
+    used_for: confirming the national Carpentry contest content
+  - title: Carpentry curriculum (General Carpentry, Advanced Carpentry Frame & Finish, Form Carpentry)
+    publisher: NCCER
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/carpentry
+    used_for: rungs 50 to 80 (module topics by tier); module names cited only
+  - title: Fundamentals of Crew Leadership
+    publisher: NCCER
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/fundamentals-of-crew-leadership
+    used_for: rungs 90 and 100 (crew leadership, safety role, planning and estimating)
+  - title: Carpenter apprenticeship standards (Western States Carpenters Training Fund JATC)
+    publisher: Oregon Bureau of Labor and Industries
+    url: https://www.oregon.gov/boli/apprenticeship/Standards/1057_0067.0.pdf
+    used_for: rungs 60 to 80 (8,000-hour term; form building, framing and outside finishing, inside finishing, layout)
+  - title: Carpenter apprenticeship
+    publisher: Commonwealth of Massachusetts, Division of Apprentice Standards
+    url: https://www.mass.gov/info-details/carpenter-apprenticeship
+    used_for: rungs 60 to 80 (8,000 hours over four years; work processes from foundations to interior finish)
+  - title: Our Training
+    publisher: Carpenters International Training Fund (UBC)
+    url: https://www.carpenters.org/citf-training/
+    used_for: the UBC training path and Superintendent Career Training (Beyond 100 note)
+  - title: Carpenters (47-2031.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-2031.00
+    used_for: "rungs 50 to 100 (core tasks: measuring, cutting, ordering materials, installing, checking true and level)"
+  - title: Carpenters, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/construction-and-extraction/carpenters.htm
+    used_for: rungs 50 to 100 (apprentice instruction topics, OSHA 10 for carpenters, advancement to lead carpenter and supervisor)
+  - title: Carpentry technical standards (adopted from NCCER)
+    publisher: Arizona Department of Education, Career and Technical Education
+    url: https://www.azed.gov/sites/default/files/2025/07/CarpentryTS.pdf
+    used_for: rung 50 (what a high school carpentry program covers)
+  - title: Outreach Training Program overview (10-hour and 30-hour)
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach/overview
+    used_for: placing OSHA 10 at rung 50 and OSHA 30 at rung 90
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes in Safety (woodworking machines, power saws, roofing, trenching, lifts, demolition)
+  - title: "Fact Sheet #55, power-driven woodworking machines and exempt youth"
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/55-child-labor-wood-working
+    used_for: the definition of power-driven woodworking machines in the youth-labor notes
+license: CC-BY-4.0

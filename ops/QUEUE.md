@@ -22,7 +22,7 @@
 16. [~] first-aid (skill)
 17. [~] swimming (skill)
 18. [~] wilderness-skills (field)
-19. [~] carpentry (field)
+19. [x] carpentry (field). PR PENDING (draft 1.0.0; awaiting independent review by the Coordinator)
 20. [~] electrical-trade (field)
 21. [~] graphic-design (field)
 22. [ ] filmmaking (field)
