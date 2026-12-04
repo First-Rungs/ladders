@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026, about 1:15 AM
+- Website review form live (/ladders/{id}/review): experts review rung by rung with no GitHub account; a Vercel function files a public issue (labels review, from-website, ladder:<id>) and puts contact details in the private repo First-Rungs/intake. Passed independent review with fixes. Jordan created the intake repo and the GITHUB_TOKEN (Vercel env).
+- Next for Site & Repo: a server-side rate limit on /api/review, and restricting `ladder:` labels to known ladder IDs.
+
 ## Fri 4 Dec 2026, 12:40 AM — Jordan's rulings
 1. Repo file format: one folder per ladder (`ladder.yaml` + one page per rung), as built.
 2. Field families: add **Health & care** and **Food & farming** (eleven families).
