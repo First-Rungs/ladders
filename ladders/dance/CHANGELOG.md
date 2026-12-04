@@ -8,4 +8,4 @@
 - No body-size or weight language anywhere: the ladder describes what a dancer can do, not how a dancer looks.
 - Automation check: AI-related can-do at 90 (judge AI-generated movement, motion capture and edited dance video; get dancers' consent before capturing or reusing their movement or likeness).
 - New icon `icons/dance.svg` (a dancer in arabesque with a green motion line).
-- Status: draft. Not yet independently reviewed.
+- Status: draft. Independent Review 4 Dec 2026: PASS WITH FIXES (RAD crosswalk rows confirmed against RAD's 2023 Specifications and relinked).

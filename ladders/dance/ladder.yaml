@@ -69,8 +69,8 @@ credential_crosswalk:
   - credential: RAD Intermediate (vocational graded exam)
     issuer: Royal Academy of Dance
     rung: 60
-    url: https://www.royalacademyofdance.org/
-    note: Ballet technique only; about rungs 55 to 65. RAD's exam pages were not opened in this draft (see the dossier); check at review. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    note: Ballet technique only; about rungs 55 to 65. The second of RAD's five vocational graded exams (Intermediate Foundation, Intermediate, Advanced Foundation, Advanced 1, Advanced 2), confirmed in RAD's 2023 Specifications at review. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: YoungArts award winner, dance or choreography
     issuer: National YoungArts Foundation
     rung: 70
@@ -84,8 +84,8 @@ credential_crosswalk:
   - credential: RAD Advanced 2 (vocational graded exam)
     issuer: Royal Academy of Dance
     rung: 80
-    url: https://www.royalacademyofdance.org/
-    note: Ballet technique only; about rungs 75 to 85. Not opened in this draft; check at review. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    note: Ballet technique only; about rungs 75 to 85. The last of RAD's vocational graded exams (confirmed in RAD's 2023 Specifications at review). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: BFA in dance (performance or choreography) from an NASD-accredited program
     issuer: Accredited colleges and universities
     rung: 80
@@ -94,8 +94,8 @@ credential_crosswalk:
   - credential: RAD Solo Seal Award
     issuer: Royal Academy of Dance
     rung: 90
-    url: https://www.royalacademyofdance.org/
-    note: Ballet only; about rungs 85 to 95. Not opened in this draft; check at review. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    note: Ballet only; about rungs 85 to 95. A separate award judged by a panel, open only after Advanced 2 with Distinction (confirmed in RAD's 2023 Specifications at review). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Cecchetti Diploma examination
     issuer: Cecchetti Council of America
     rung: 90
@@ -128,6 +128,10 @@ sources:
     publisher: Cecchetti Council of America
     url: https://www.cecchetti.org/students/syllabus-overview/
     used_for: level names only, for rough ballet-technique markers at 40 to 90
+  - title: Specifications (graded and vocational graded examinations, Solo Seal Award), 2023
+    publisher: Royal Academy of Dance
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    used_for: exam names and order only, for rough ballet-technique markers at 60, 80 and 90 (opened at review)
   - title: Teacher examination information
     publisher: Cecchetti Council of America
     url: https://www.cecchetti.org/wp-content/uploads/2026/02/CCA-Teacher-exam-info.pdf
