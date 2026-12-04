@@ -1,0 +1,4 @@
+{
+  "$comment": "Plausible Analytics (cookieless, no personal data). plausibleScriptId is the pa-<id> part of the site-specific script from Plausible: Site settings > General > Site installation. null switches analytics off. The PLAUSIBLE_SCRIPT_ID environment variable overrides it. Never loaded on /card/ pages.",
+  "plausibleScriptId": "j1q_V_ZmdryRtiVP33oSX"
+}
