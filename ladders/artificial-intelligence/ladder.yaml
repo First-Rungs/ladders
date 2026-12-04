@@ -58,7 +58,7 @@ credential_crosswalk:
     issuer: Google Cloud
     rung: 80
     url: https://cloud.google.com/learn/certification/machine-learning-engineer
-    note: About this rung for building, serving and monitoring models; Google recommends years of industry experience first. Vendor-specific. Proposal until the issuer or a maintainer confirms.
+    note: About this rung for building, serving and monitoring models; Google recommends three or more years of industry experience first, so a learner may reach the rung's skills before the certificate. Vendor-specific. Proposal until the issuer or a maintainer confirms.
   - credential: Master's degree in machine learning or AI
     issuer: Accredited universities (examples, Carnegie Mellon University and University of Maryland)
     rung: 100
