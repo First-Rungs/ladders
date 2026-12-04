@@ -65,7 +65,7 @@ The learner leaves the trail and still knows where they are. They plan legs with
 
 ## What it looks like
 
-On a day trip with a scout leader, the learner picks a small lake on the far side of a forested ridge. They follow a stream as a handrail, aim off to the left of the lake so they know which way to turn at the shore, and count paces from a trail bend they use as an attack point. The adult walks behind and says nothing. When the phone shows them two hundred steps east of where the map and the stream say they are, they trust the map.
+On a day trip with a qualified adult, the learner picks a small lake on the far side of a forested ridge. They follow a stream as a handrail, aim off to the left of the lake so they know which way to turn at the shore, and count paces from a trail bend they use as an attack point. The adult walks behind and says nothing. When the phone shows them two hundred steps east of where the map and the stream say they are, they trust the map.
 
 ## Evidence
 

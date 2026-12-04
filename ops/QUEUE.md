@@ -31,7 +31,7 @@
 25. [x] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach. PR https://github.com/First-Rungs/ladders/pull/54 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 26. [x] music-performance (field). PR https://github.com/First-Rungs/ladders/pull/58 (draft 1.0.0; Independent Review: PASS WITH FIXES). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
 27. [x] theater-acting (field). PR https://github.com/First-Rungs/ladders/pull/56 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/theater-acting.md).
-28. [x] dance (field). PR https://github.com/First-Rungs/ladders/pull/52 (draft 1.0.0; awaiting Independent Review).
+28. [x] dance (field). PR https://github.com/First-Rungs/ladders/pull/52 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/map-and-compass.md).
 29. [x] biology (field). PR https://github.com/First-Rungs/ladders/pull/57 (draft 1.0.0; Independent Review PASS WITH FIXES)
 30. [x] chemistry (field). PR https://github.com/First-Rungs/ladders/pull/53 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/chemistry.md))
 31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
@@ -40,7 +40,7 @@
 34. [~] spanish (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin.
 35. [~] babysitting (skill, reference: map Red Cross and Safe Sitter courses). Icon exists; counts toward early-childhood-and-childcare and family-life.
 36. [~] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment.
-37. [x] map-and-compass (skill). Counts toward wilderness-skills (live). PR https://github.com/First-Rungs/ladders/pull/64 (draft 1.0.0; awaiting Independent Review).
+37. [x] map-and-compass (skill). Counts toward wilderness-skills (live). PR https://github.com/First-Rungs/ladders/pull/64 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/map-and-compass.md).
 38. [~] oral-history (skill). Counts toward family-history (live); interview, record, preserve.
 39. [~] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it.
 40. [ ] climbing (field). Gym to multi-pitch and instructor level; belay and anchor checks are Safety Gates.
