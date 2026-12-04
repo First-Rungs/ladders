@@ -3,7 +3,7 @@ name: RC Airplane Flying
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: rc-aviation
 summary: Flying radio-controlled airplanes safely and well, from first flights on a simulator and a buddy box to confident solo aerobatics and good conduct at any field.
 why_it_matters: 'Flying a model teaches how real aircraft fly, rewards patient practice, and builds the habits real pilots live by: checklists, respect for shared airspace, and owning the safety of people on the ground.'
@@ -49,7 +49,7 @@ credential_crosswalk:
   issuer: Academy of Model Aeronautics and the National Society of Radio Controlled Aerobatics
   rung: 5
   url: https://www.modelaircraft.org/sites/default/files/events/rule-books/RC_Aerobatics_2024-2025.pdf
-  note: Ready to enter the entry class, not placed in it. A proposal until a maintainer confirms it.
+  note: Calibration, RC Aviation puts flying the Sportsman class at 50 while this ladder counts toward 40, because this listing means ready to enter the entry class, not placed in it. A proposal until a maintainer confirms it.
 sources:
 - title: National Model Aircraft Safety Code
   publisher: Academy of Model Aeronautics
