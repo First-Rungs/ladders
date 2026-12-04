@@ -1,0 +1,213 @@
+id: rc-aviation
+name: RC Aviation
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: rc-aviation
+summary: >
+  Designing, building, flying and teaching radio-controlled aircraft, from a
+  trimmed paper plane to original aircraft proven with test data, competition
+  flying at international standard, and training programs that run without
+  their founder.
+why_it_matters: >
+  Model aircraft are where many pilots, aerospace engineers and drone
+  professionals first learn that a design either flies or it doesn't. The field
+  joins engineering, hand skill, steady nerves and teaching, and it rewards
+  people who test their ideas in the open air.
+scope: >
+  Radio-controlled fixed-wing aircraft and gliders, with helicopters and
+  multirotors where the same design, setup and flying skills apply: design,
+  building, setup and tuning, flying for sport and competition, safety and the
+  rules for model aircraft, and teaching others to fly. Learning to fly a model
+  airplane is the RC Airplane Flying skill ladder; first builds are RC Aircraft
+  Building; FPV flying is its own skill ladder; flying drones for work (photos,
+  mapping, inspection) is Drone Operations; full-size aircraft design as a
+  profession is Aerospace Engineering.
+  Beyond 100 (a note, not a rung): winning world championships, decades of
+  design work with kits and records, and leading national programs or a
+  professional design team for small uncrewed aircraft.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [rc-airplane-flying, rc-aircraft-building, fpv-flying, soldering]
+  feeds: [aerospace-engineering, drone-operations, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: The Recreational UAS Safety Test (TRUST) completion certificate
+    issuer: Federal Aviation Administration
+    rung: 20
+    url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+    note: About this rung. US law requires it of every recreational flyer before flying; pass it before any solo flight. Proposal until a maintainer confirms.
+  - credential: Introductory Pilot Program, as a learner flying with a mentor
+    issuer: Academy of Model Aeronautics
+    rung: 20
+    url: https://www.modelaircraft.org/programs/introductory-pilot-program
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Aviation merit badge (model aircraft or drone option)
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/aviation
+    note: About this rung; the option asks for TRUST and a successful takeoff and landing, which covers part of solo flying. Proposal until the issuer or a maintainer confirms.
+  - credential: RC aerobatics (pattern), Sportsman class
+    issuer: Academy of Model Aeronautics
+    rung: 50
+    url: https://www.amaflightschool.org/blog/what-pattern
+    note: Competing in the class, about this rung. Pattern classes run Club, Sportsman, Intermediate, Advanced, Masters and FAI (F3A). Proposal until a maintainer confirms.
+  - credential: LSF Soaring Accomplishment Program, Level I
+    issuer: League of Silent Flight
+    rung: 40
+    url: https://library.modelaviation.com/article/radio-control-soaring-200305
+    note: About this rung for soaring pilots. Level I asks for short thermal or slope flights and spot landings, which a confident solo sport pilot can fly; contest results come in from Level II. Proposal until the issuer or a maintainer confirms.
+  - credential: RC aerobatics (pattern), Intermediate class
+    issuer: Academy of Model Aeronautics
+    rung: 60
+    url: https://www.amaflightschool.org/blog/what-pattern
+    note: Competing in the class, about this rung. Proposal until a maintainer confirms.
+  - credential: LSF Soaring Accomplishment Program, Level II
+    issuer: League of Silent Flight
+    rung: 60
+    url: https://library.modelaviation.com/article/radio-control-soaring-200305
+    note: About this rung for soaring pilots. Proposal until the issuer or a maintainer confirms.
+  - credential: Introductory Pilot Program mentor
+    issuer: Academy of Model Aeronautics
+    rung: 60
+    url: https://www.modelaircraft.org/programs/introductory-pilot-program
+    note: About this rung (teaching a beginner to solo). Proposal until the issuer or a maintainer confirms.
+  - credential: Remote Pilot Certificate (Part 107)
+    issuer: Federal Aviation Administration
+    rung: 60
+    url: https://www.faa.gov/uas/commercial_operators
+    note: About this rung for rules knowledge; needed only to fly for work. The FAA sets a minimum age. Drone Operations places it on its own ladder. Proposal until a maintainer confirms.
+  - credential: RC aerobatics (pattern), Advanced class
+    issuer: Academy of Model Aeronautics
+    rung: 70
+    url: https://www.amaflightschool.org/blog/what-pattern
+    note: Competing in the class, about this rung. Proposal until a maintainer confirms.
+  - credential: LSF Soaring Accomplishment Program, Level III
+    issuer: League of Silent Flight
+    rung: 70
+    url: https://library.modelaviation.com/article/radio-control-soaring-200305
+    note: About this rung for soaring pilots. Proposal until the issuer or a maintainer confirms.
+  - credential: SAE Aero Design, competing team member
+    issuer: SAE International
+    rung: 70
+    url: https://www.sae.org/attend/student-events/sae-aero-design-east
+    note: About this rung. A university competition; participation signals the engineering strand, not proof of every can-do. Proposal until a maintainer confirms.
+  - credential: Design/Build/Fly student competition, competing team member
+    issuer: AIAA
+    rung: 70
+    url: https://aiaa.org/dbf
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: RC aerobatics (pattern), Masters class
+    issuer: Academy of Model Aeronautics
+    rung: 80
+    url: https://www.amaflightschool.org/blog/what-pattern
+    note: Competing in the class, about this rung. Proposal until a maintainer confirms.
+  - credential: LSF Soaring Accomplishment Program, Level IV
+    issuer: League of Silent Flight
+    rung: 80
+    url: https://library.modelaviation.com/article/radio-control-soaring-200305
+    note: About this rung for soaring pilots. Proposal until the issuer or a maintainer confirms.
+  - credential: Contest Director
+    issuer: Academy of Model Aeronautics
+    rung: 80
+    url: https://modelaircraft.org/contest-director
+    note: About this rung; AMA requires adult membership held for several years and an exam. Proposal until the issuer or a maintainer confirms.
+  - credential: Design/Build/Fly student competition, as lead designer of a team that completes its flight tasks
+    issuer: AIAA
+    rung: 80
+    url: https://aiaa.org/dbf
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Gas turbine waiver
+    issuer: Academy of Model Aeronautics
+    rung: 80
+    url: https://www.modelaircraft.org/turbine-waiver-holders
+    note: Only for those who fly turbine-powered models; not needed to reach the rung. Proposal until the issuer or a maintainer confirms.
+  - credential: RC aerobatics (pattern), FAI class (F3A)
+    issuer: Academy of Model Aeronautics
+    rung: 90
+    url: https://www.amaflightschool.org/blog/what-pattern
+    note: Competing in the class at a consistent standard, about this rung. Proposal until a maintainer confirms.
+  - credential: LSF Soaring Accomplishment Program, Level V
+    issuer: League of Silent Flight
+    rung: 90
+    url: https://library.modelaviation.com/article/radio-control-soaring-200305
+    note: About this rung for soaring pilots. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in aerospace engineering (for example, M.S. in Aerospace Engineering)
+    issuer: Accredited universities (example, Embry-Riddle Aeronautical University)
+    rung: 100
+    url: https://catalog.erau.edu/programs/graduate/masters/aerospace-engineering/
+    note: About this rung for design knowledge depth; rung 100 also needs the flying and teaching on its page. Proposal until a maintainer confirms.
+  - credential: National team trials or World Championship entry in an FAI F3 or F5 class
+    issuer: FAI Aeromodelling Commission (CIAM)
+    rung: 100
+    url: https://cia.fai.org/commission/ciam
+    note: About this rung for the flying strand. Open World Cup entry alone is not enough; national team trials or a World Championship place is the signal. Winning international events is past 100. Proposal until a maintainer confirms.
+sources:
+  - title: Recreational Flyers and Community-Based Organizations
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/recreational_flyers
+    used_for: the rules recreational flyers follow (rung 20) and when Part 107 applies instead (rung 60)
+  - title: The Recreational UAS Safety Test (TRUST)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+    used_for: rung 20 knowledge test and credential
+  - title: Certificated Remote Pilots, Part 107
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators
+    used_for: rung 60 (rules for flying for work) and the autonomous-flight Safety Gate at 90
+  - title: National Model Aircraft Safety Code
+    publisher: Academy of Model Aeronautics
+    url: https://www.modelaircraft.org/sites/default/files/105.PDF
+    used_for: Safety Gates (spectators, line of sight, large model and gas turbine programs) at rungs 20 to 90; no wording reused
+  - title: Youth programs
+    publisher: Academy of Model Aeronautics
+    url: https://www.modelaircraft.org/Youth
+    used_for: bottom rungs (youth membership, clubs, flight school)
+  - title: Introductory Pilot Program
+    publisher: Academy of Model Aeronautics
+    url: https://www.modelaircraft.org/programs/introductory-pilot-program
+    used_for: rungs 20 and 30 (learning with a mentor) and rung 60 (mentoring)
+  - title: Become a Contest Director or Event Manager
+    publisher: Academy of Model Aeronautics
+    url: https://modelaircraft.org/contest-director
+    used_for: rung 80 (running a contest)
+  - title: Turbine waiver holders
+    publisher: Academy of Model Aeronautics
+    url: https://www.modelaircraft.org/turbine-waiver-holders
+    used_for: rung 80 Safety Gate and credential note
+  - title: What is pattern?
+    publisher: AMA Flight School (Academy of Model Aeronautics)
+    url: https://www.amaflightschool.org/blog/what-pattern
+    used_for: the competition flying strand (pattern classes Sportsman to FAI mapped to rungs 50 to 90)
+  - title: RC Soaring column on the LSF Soaring Accomplishment Program (Model Aviation, May 2003)
+    publisher: Academy of Model Aeronautics
+    url: https://library.modelaviation.com/article/radio-control-soaring-200305
+    used_for: the soaring flying strand (LSF Level I mapped to rung 40, Levels II to V to rungs 60 to 90)
+  - title: FAI Aeromodelling Commission (CIAM)
+    publisher: Fédération Aéronautique Internationale
+    url: https://cia.fai.org/commission/ciam
+    used_for: defining the top of the flying strand (F3 and F5 World Cup and championship classes) at rungs 90 and 100
+  - title: SAE Aerodesign
+    publisher: Wikipedia (describing SAE International's competition)
+    url: https://en.wikipedia.org/wiki/SAE_Aerodesign
+    used_for: rung 70 (team design, written report, oral presentation and flight)
+  - title: Design/Build/Fly
+    publisher: AIAA
+    url: https://aiaa.org/dbf
+    used_for: rungs 70 and 80 (team design to a yearly brief, proposal and design report, fly-off)
+  - title: M.S. in Aerospace Engineering, program learning outcomes
+    publisher: Embry-Riddle Aeronautical University
+    url: https://catalog.erau.edu/programs/graduate/masters/aerospace-engineering/
+    used_for: defining rung 100 (analytical, numerical and experimental methods; research; written and oral communication)
+  - title: Aviation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/aviation
+    used_for: bottom rungs (principles of flight, glider and rubber models, TRUST and a first takeoff and landing); no wording reused
+license: CC-BY-4.0
