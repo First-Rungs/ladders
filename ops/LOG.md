@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Independent Review: Chess 0.1.0, PR #71: PASS WITH FIXES
+- 100 at US Chess 2200+/FIDE CM–FM kept (credible; IM/GM past 100). US Chess class names and bands confirmed (archived chart); FIDE same-number placement labelled as approximation. Norm titles confirmed on US Chess's own Title System PDF (Wikipedia replaced; Life Master by norms added at 100). State-champion invitationals demoted from rungs to a scope note (no rating bar, no strength data). Broken 2025 specs link replaced with April 2026 edition. National Master still Wikipedia-only (minor). Not merged. Web use: ~6 fetches, curl link checks.
+
+## Fri 4 Dec 2026 — Ladder Factory: Chess 0.1.0 (reference field ladder), PR #71 open, not merged
+- Drafted Chess as the third reference ladder (Mandarin/Spanish structure, no can-dos): US Chess classes (spine), US Chess norm titles, FIDE ratings and titles, US Chess national state invitationals, side by side on 0–100. 100 = master strength (US Chess 2200+/National Master, FIDE CM–FM); Senior Master, IM and GM past 100. Icon icons/chess.svg drawn (knight). Independent Review: PASS WITH FIXES (docs/reviews/chess.md). Web use: 3 searches, 9 fetches, curl link checks.
+
 ## Fri 4 Dec 2026 — Independent Review: Catalog third pass, PR #70: PASS WITH FIXES
 - 416 rows on main and branch, ids identical bar skiing-alpine → skiing-field, no duplicates, all parents resolve; exactly 38 rows re-filed (19 Health & care, 19 Food & farming), 10 spot-checked and sensible. No skiing-alpine left outside history; skiing/snowboarding counts_toward and site build fine. Queue 45–64 continuous after 44, all ids in catalog, none live or already queued. Fixed: two stale "pending family ruling" notes (medicine, crop-farming). Checks, tests, build pass. Not merged. Review: docs/reviews/catalog-pass-3.md. Web use: none.
 
