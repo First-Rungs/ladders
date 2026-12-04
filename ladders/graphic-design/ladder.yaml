@@ -1,0 +1,123 @@
+id: graphic-design
+name: Graphic Design
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: graphic-design
+summary: >
+  Designing with type, image, color and layout so people understand and act:
+  from a picture that tells someone something, to a poster read at a glance, to
+  printed and on-screen work for real clients, to leading brand identity and
+  interface projects end to end, building design systems and mentoring other
+  designers.
+why_it_matters: >
+  Almost everything people read, use or choose comes through a design someone
+  made. AI tools now produce layouts and images in seconds, so the designers
+  who matter are the ones who understand the people a design is for, judge what
+  works, make it accessible and honest, and lead the system the work lives in.
+scope: >
+  Graphic and communication design for print and screen: typography, layout
+  and grids, color, image-making for design, visual identity and branding,
+  publication design, interface design for screens, data graphics, production
+  for print and screen, accessibility, design systems, research and testing,
+  and professional ethics (licensing, credit, not copying others' work,
+  honesty with users). Illustration, photography, animation and motion,
+  filmmaking, web development (writing the code), user experience research as
+  its own field, printing and bookbinding as a trade, and fine art are separate
+  ladders; this ladder covers what a master graphic designer does with them.
+  Beyond 100 (a note, not a rung): art direction and creative direction over
+  many years, leading a design studio or in-house design organization, design
+  systems used across a whole company or government, and the body of work
+  recognized by peers through the field's highest honors.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [illustration, photography, animation, web-development, user-experience-design, printing-and-bookbinding, filmmaking]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Graphic Arts merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/graphic-arts/
+    note: About this rung (designing a printed piece, choosing type and layout, printing processes, printing a run). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA Advertising Design, state competition medal
+    issuer: SkillsUSA
+    rung: 50
+    url: https://skillsusa.org/competitions/skillsusa-championships/categories-and-descriptions
+    note: About this rung; a national medal reads closer to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP 2-D Art and Design, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-2-d-art-and-design
+    note: About this rung. College Board calls the course introductory college-level 2-D design and lists graphic design among accepted work. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Graphic Design category (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/the-awards/categories/
+    note: About rungs 55 to 65; a national medal reads closer to 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Fine Arts in graphic or communication design from a NASAD-accredited program
+    issuer: Accredited colleges and universities (National Association of Schools of Art and Design accreditation)
+    rung: 80
+    url: https://www.aiga.org/resources/degree-programs-and-professional-preparation
+    note: About this rung. AIGA and NASAD treat the four-year professional degree as the entry to the profession; rung 100 adds the led projects, design system and mentoring of a few years' practice. Proposal until a maintainer confirms.
+sources:
+  - title: Current undergraduate competencies for NASAD-accredited professional design degree programs (excerpt from the NASAD Handbook, communication design)
+    publisher: National Association of Schools of Art and Design, posted by AIGA Design Educators Community
+    url: https://educators.aiga.org/wp-content/uploads/2017/08/NASAD-COMPETENCIES.pdf
+    used_for: defining rungs 80 to 100 (visual communication systems; typography, image, color, motion and sequence; research and evidence; judging usefulness, usability, desirability, feasibility, viability and sustainability; teams; ethics and intellectual property)
+  - title: Degree programs and professional preparation
+    publisher: AIGA
+    url: https://www.aiga.org/resources/degree-programs-and-professional-preparation
+    used_for: placing the professional four-year degree at rung 80 (entry to the profession) and two-year technical preparation below it
+  - title: AIGA Designer 2025 (summary of competencies)
+    publisher: AIGA Design Educators Community
+    url: https://educators.aiga.org/wp-content/uploads/2017/08/DESIGNER-2025-SUMMARY.pdf
+    used_for: rungs 80 to 100 (systems thinking, human-centered research, user journeys, workflow planning and teams, ethical responsibility, showing data several ways and what each hides)
+  - title: AIGA Standards of Professional Practice
+    publisher: AIGA
+    url: https://www.aiga.org/resources/aiga-standards-of-professional-practice
+    used_for: the ethics strand from rung 70 (confidentiality, respecting others' property and crediting collaborators, honest communication, portraying people without stereotypes, weighing social and environmental effects)
+  - title: AIGA Statement on AI
+    publisher: AIGA
+    url: https://www.aiga.org/aiga-statement-on-ai
+    used_for: the AI strand (disclosure at 30, judging AI images at 60, directing AI tools at 90, team AI standards at 100)
+  - title: Visual Arts at a Glance (National Core Arts Standards)
+    publisher: National Coalition for Core Arts Standards
+    url: https://www.nationalartsstandards.org/sites/default/files/Visual%20Arts%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+    used_for: rungs 0 to 50 (creating, presenting, responding and connecting; copyright, fair use and Creative Commons in the middle grades at rung 30; ethics of making and distributing work in high school)
+  - title: Graphic Arts merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/graphic-arts/
+    used_for: placing the badge at rung 40 (printing processes, raster and line art, designing a printed piece and justifying type and layout, printing a run)
+  - title: AP 2-D Art and Design, course and assessment
+    publisher: College Board
+    url: https://apstudents.collegeboard.org/courses/ap-2-d-art-and-design
+    used_for: rung 60 (sustained investigation through practice, experimentation and revision; citing sources of ideas and existing works)
+  - title: Scholastic Art & Writing Awards, categories
+    publisher: Alliance for Young Artists & Writers
+    url: https://www.artandwriting.org/the-awards/categories/
+    used_for: placing a Graphic Design Gold Key at about rung 60 (applied work with a defined use; work on existing brands must be original)
+  - title: SkillsUSA competitions, visual arts and advertising
+    publisher: Salt Lake Community College (SkillsUSA host)
+    url: https://slcc.edu/skillsusa/contest-categories/visual-arts-and-advertising.aspx
+    used_for: placing SkillsUSA Advertising Design at rung 50 (recreating a given ad in industry software against the clock, plus a creative design problem)
+  - title: Understanding SC 1.4.3 Contrast (Minimum)
+    publisher: W3C Web Accessibility Initiative
+    url: https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum
+    used_for: the accessibility strand (contrast checks at 40, WCAG AA on screens at 70)
+  - title: Design Systems 101
+    publisher: Nielsen Norman Group
+    url: https://www.nngroup.com/articles/design-systems-101/
+    used_for: rungs 80 and 100 (style guide, component library and pattern library)
+  - title: BFA in Graphic Design, learning outcomes
+    publisher: Boston University College of Fine Arts
+    url: https://www.bu.edu/academics/cfa/programs/graphic-design/bfa
+    used_for: rung 80 (a body of original work, history and theory, flexible systems across media, professional portfolio)
+license: CC-BY-4.0
