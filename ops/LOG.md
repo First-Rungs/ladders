@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: snow field alignment (Snowboarding field 2.0.0, Alpine Skiing field 1.0.1), PR open, not merged
+- One structure on both: Level 1 at 50, backcountry gate with AIARE 1 and Avalanche Rescue at 60 (same as Wilderness Skills), Level 2 and CS 1 at 70, CS 2 at 80, AIARE 2 an option at 90, Level 3 split 90/100. Snowboarding moved (rung 65 removed, teaching first-timers to 50; rescale-map.csv covers all 61 old IDs, two retired); Skiing notes only. Reasoning in docs/reviews/snow-field-alignment.md. FOR-JORDAN: the two backcountry gate entries merged into one. Checks (with IDs against origin/main), tests, site build pass; calibration AIARE drift gone. needs review. No web use.
+
 ## Fri 4 Dec 2026 — Independent Review: Alpine Skiing (skiing-field) 1.0.0, PR #82: PASS WITH FIXES
 - Rungs 10 to 40 match the ratified Skiing can-dos word for word (23 of 23, by script); skill ladder unchanged against main. PSIA-AASI level names, CS1/CS2, AIARE 1/2/Rescue, A3 and NSP OEC confirmed by curl. Fixed: rung 100 backcountry option AIARE 1 to AIARE 2 (AIARE 1 already required at 60); unverified Snow Sports merit badge mapping removed; age phrase removed; unverified sources labelled. Review's view added to the rung 60 gate (agree (b); WFA note). Mismatches with Snowboarding field (#79) listed for the Coordinator. Not merged. Web use: 0 searches; curl page reads and link checks.
 

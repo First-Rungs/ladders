@@ -3,7 +3,7 @@ name: Snowboarding
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 2.0.0
 icon: snowboarding
 summary: >
   Snowboarding from a first day on the beginner slope, through riding the
@@ -25,15 +25,16 @@ scope: >
   or avalanche rescue procedures; those are learned from certified
   instructors, coaches and avalanche educators. Safety Gates: lift riding
   (10), jumps (30), trees, powder and steeps (40), carried from the ratified
-  skill ladder; and the backcountry gate on its own finer rung (65). Skiing
+  skill ladder; and the backcountry gate at rung 60, the same rung as on
+  Alpine Skiing and the Wilderness Skills avalanche line. Skiing
   belongs to the Skiing field ladder; first aid to First Aid; snow camping and
   winter travel to Wilderness Skills; ski patrol, racing (snowboardcross,
   alpine) and judging are optional paths not covered rung by rung here.
   Beyond 100 (a note, not a rung): PSIA-AASI trainer, examiner and
-  education staff roles; AIARE 2 and the professional avalanche track;
+  education staff roles; the professional avalanche track (AIARE Pro);
   splitboard guiding certification; national or international
   competition; coaching national-level athletes.
-rungs: [0, 10, 20, 30, 40, 50, 60, 65, 70, 80, 90, 100]
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
 contributors_and_reviewers:
@@ -62,14 +63,14 @@ credential_crosswalk:
     note: About this rung for first amateur competition; competing is optional on this ladder. Proposal until a maintainer confirms.
   - credential: Certified Snowboard Instructor, Level I
     issuer: PSIA-AASI
-    rung: 60
+    rung: 50
     url: https://thesnowpros.org/get-certified/snowboard/
-    note: About this rung. The AASI Snowboard Certification Standards (2025) qualify Level I to teach beginner and novice students on green and easiest blue terrain and extra small to small freestyle features. Certification goes through PSIA-AASI membership (membership terms on the issuer page, unverified at review). Proposal until a maintainer confirms.
+    note: About this rung, the same rung as Alpine Level 1 on Alpine Skiing (PSIA-AASI runs both on one level structure). The AASI Snowboard Certification Standards (2025) qualify Level I to teach beginner and novice students on green and easiest blue terrain and extra small to small freestyle features. Certification goes through PSIA-AASI membership (membership terms on the issuer page, unverified at review). Proposal until a maintainer confirms.
   - credential: AIARE 1 and AIARE Avalanche Rescue
     issuer: American Institute for Avalanche Research and Education
-    rung: 65
+    rung: 60
     url: https://avtraining.org/aiare-level-1/
-    note: About this rung. The Level 1 and Avalanche Rescue courses are the two foundational courses of the U.S. recreational progression endorsed by the American Avalanche Association (avalanche.org); other providers' Level 1 courses count the same. Held from 65 through 100.
+    note: About this rung; part of the rung 60 Safety Gate, the same rung as on Alpine Skiing and as Avalanche Level 1 and Rescue on Wilderness Skills. The Level 1 and Avalanche Rescue courses are the two foundational courses of the U.S. recreational progression endorsed by the American Avalanche Association (avalanche.org); other providers' Level 1 courses count the same. Held from 60 through 100.
   - credential: Freestyle Specialist 1 (FS 1) and CS 1 (specialist certificate for teaching kids)
     issuer: PSIA-AASI
     rung: 70
@@ -77,9 +78,9 @@ credential_crosswalk:
     note: About this rung. FS 1 covers extra small to small park features and beginner-zone freestyle; CS 1 covers teaching kids on green and blue terrain; both need Level I first. Names confirmed on the PSIA-AASI course catalog; feature sizes, terrain and prerequisites from the issuer pages, which refused automated reads at review (unverified). Proposal until a maintainer confirms.
   - credential: Certified Snowboard Instructor, Level II
     issuer: PSIA-AASI
-    rung: 80
+    rung: 70
     url: https://thesnowpros.org/get-certified/snowboard/
-    note: About this rung. The AASI standards qualify Level II to teach intermediate students on blue terrain, some advanced black terrain and small freestyle features. Proposal until a maintainer confirms.
+    note: About this rung, the same rung as Alpine Level 2 on Alpine Skiing. The AASI standards qualify Level II to teach intermediate students on blue terrain, some advanced black terrain and small freestyle features. Proposal until a maintainer confirms.
   - credential: Freestyle Specialist 2 (FS 2)
     issuer: PSIA-AASI
     rung: 80
@@ -92,9 +93,14 @@ credential_crosswalk:
     note: About this rung, for backcountry trips away from help; the First Aid ladder's Wilderness First Aid rung is a prerequisite here.
   - credential: CS 2 (specialist certificate for teaching kids)
     issuer: PSIA-AASI
-    rung: 90
+    rung: 80
     url: https://thesnowpros.org/get-certified/childrens-specialist/
-    note: About this rung (teaching kids through the advanced zone and on black terrain; scope unverified at review, name confirmed on the PSIA-AASI course catalog). Proposal until a maintainer confirms.
+    note: About this rung, the same rung as CS2 on Alpine Skiing; it needs Level II and CS 1 (teaching kids through the advanced zone and on black terrain; scope unverified at review, name confirmed on the PSIA-AASI course catalog). Proposal until a maintainer confirms.
+  - credential: AIARE 2
+    issuer: American Institute for Avalanche Research and Education
+    rung: 90
+    url: https://avtraining.org/aiare-level-2/
+    note: An option at this rung for those who travel in the backcountry often; AIARE asks for AIARE 1, Avalanche Rescue and at least a year of backcountry travel first. The same rung as on Alpine Skiing and as Avalanche Level 2 on Wilderness Skills. Not required at 100. Proposal until a maintainer confirms.
   - credential: Certified Snowboard Instructor, Level III
     issuer: PSIA-AASI
     rung: 100
@@ -114,11 +120,11 @@ sources:
   - title: Snowboard instructor certification (Levels I, II and III)
     publisher: PSIA-AASI (Professional Ski Instructors of America and American Association of Snowboard Instructors)
     url: https://thesnowpros.org/get-certified/snowboard/
-    used_for: defining rungs 60, 80 and 100 (level names and the terrain each level covers)
+    used_for: defining rungs 50, 70 and 100 (level names and the terrain each level covers)
   - title: AASI Snowboard Certification Standards (all levels)
     publisher: PSIA-AASI
     url: https://thesnowpros.org/wp-content/uploads/2025/10/AASI_Snowboard_Standards0224_updated_100325_v3.pdf
-    used_for: calibrating rungs 70 to 100 (riding, technical understanding, movement analysis and teaching at each level); cited, never copied
+    used_for: calibrating rungs 50 to 100 (riding, technical understanding, movement analysis and teaching at each level); cited, never copied
   - title: Freestyle Specialist (FS 1 to FS 3)
     publisher: PSIA-AASI
     url: https://thesnowpros.org/get-certified/freestyle-specialist/
@@ -126,11 +132,11 @@ sources:
   - title: CS 1 and CS 2, specialist certificates for teaching kids
     publisher: PSIA-AASI
     url: https://thesnowpros.org/get-certified/childrens-specialist/
-    used_for: teaching kids at rungs 70 and 90
+    used_for: teaching kids at rungs 70 and 80
   - title: AIARE 1, Avalanche Rescue and AIARE 2
     publisher: American Institute for Avalanche Research and Education
     url: https://avtraining.org/aiare-level-1/
-    used_for: the backcountry Safety Gate at rung 65 and avalanche decisions at 100; AIARE 2 in the Beyond 100 note
+    used_for: the backcountry Safety Gate at rung 60, AIARE 2 as an option at 90, and avalanche decisions at 100
   - title: U.S. avalanche course progression
     publisher: American Avalanche Association (avalanche.org)
     url: https://avalanche.org/avalanche-courses/
