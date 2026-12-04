@@ -9,7 +9,7 @@ How First Rungs sounds, on the site, in the repo and anywhere else it speaks. St
 - **Descriptor:** Open capability ladders for youth, from 0 to 100, in every field.
 - **Rallying line:** Find what you were born to do.
 
-Use them word for word. Don't stack all four in one place; the tagline and descriptor travel together, the rallying line stands alone.
+Use them word for word. The ruled lockup is: first rungs · Climb the first rungs early. · Open capability ladders for youth, from 0 to 100, in every field. The tagline and descriptor travel together; the rallying line stands alone and is never added to the lockup.
 
 ## Who we're talking to
 
@@ -29,7 +29,7 @@ Kids first, then the adults beside them: parents, mentors, coaches, teachers. Be
 | Say | Not |
 |---|---|
 | kids | children, youngsters, users |
-| ladder, rung, can-do | level, tier, stage, milestone |
+| ladder, rung, can-do | level (except "master level" and an institution's own levels), tier, stage, milestone |
 | field ladder, skill ladder | course, curriculum, track |
 | master level (100) | expert, mastery achieved, finished |
 | climb, reach, take the next rung | level up, unlock, earn, grind |
@@ -50,7 +50,7 @@ More rules:
 
 ## Separation
 
-First Rungs has its own name, words, colors and accounts. Its founding maintainer is named once, in the README, and nowhere else. None of that organization's words, programs, colors or marks appear in First Rungs copy, and First Rungs copy doesn't refer readers there.
+First Rungs has its own name, words, colors and accounts. Its founding maintainer is credited only as "founding maintainer": in the README (mirrored on the site's About page) and in each ladder's contributor credits, and nowhere else. None of that organization's words, programs, colors or marks appear in First Rungs copy, and First Rungs copy doesn't refer readers there.
 
 ## Look, in one line
 

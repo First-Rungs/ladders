@@ -3,10 +3,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
 // Playwright is not a project dependency; it resolves from the global install.
 const { chromium } = createRequire(import.meta.url)('playwright');
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const [out, ...names] = process.argv.slice(2);
 if (!out) { console.error('usage: node tools/icon-sheet.mjs <out.png> [names...]'); process.exit(1); }
 const all = fs.readdirSync(path.join(root, 'icons')).filter(f => f.endsWith('.svg')).map(f => f.slice(0, -4)).sort();
