@@ -47,11 +47,6 @@ credential_crosswalk:
     rung: 40
     url: https://firstrungs.org/ladders/skiing/
     note: Finishing the Skiing skill ladder meets rung 40 in full; its First Day, Green Runs, Blue Runs and Steeper and Variable rungs match rungs 10, 20, 30 and 35.
-  - credential: Snow Sports merit badge (downhill skiing option)
-    issuer: Scouting America
-    rung: 30
-    url: https://www.scouting.org/merit-badges/snow-sports/
-    note: About this rung. Name only; the requirements page was not opened for this draft (it refused automated reads). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Alpine Level 1 Certified Instructor
     issuer: PSIA-AASI
     rung: 50
@@ -66,7 +61,7 @@ credential_crosswalk:
     issuer: American Institute for Avalanche Research and Education (AIARE)
     rung: 60
     url: https://avtraining.org/aiare-level-1/
-    note: About this rung; part of the rung 60 Safety Gate. Three-day, 24-hour recreational course. Same rung as Avalanche Level 1 and Rescue on Wilderness Skills. Also named at 100 as one option for the second way to serve. Proposal until a maintainer confirms.
+    note: About this rung; part of the rung 60 Safety Gate. Three-day, 24-hour recreational course. Same rung as Avalanche Level 1 and Rescue on Wilderness Skills. Required by the rung 60 Safety Gate, so it is not one of the rung 100 options. Proposal until a maintainer confirms.
   - credential: Alpine Level 2 Certified Instructor
     issuer: PSIA-AASI
     rung: 70
@@ -96,7 +91,7 @@ credential_crosswalk:
     issuer: American Institute for Avalanche Research and Education (AIARE)
     rung: 90
     url: https://avtraining.org/aiare-level-2/
-    note: An option at this rung for those who travel in the backcountry often; AIARE recommends a winter of practice after AIARE 1. Same rung as Avalanche Level 2 on Wilderness Skills. Proposal until a maintainer confirms.
+    note: An option at this rung for those who travel in the backcountry often; AIARE asks for AIARE 1, Avalanche Rescue and at least a year of backcountry travel first. Same rung as Avalanche Level 2 on Wilderness Skills. Also named at 100 as one option for the second way to serve (the backcountry partner). Proposal until a maintainer confirms.
   - credential: Alpine Level 3 Certified Instructor
     issuer: PSIA-AASI
     rung: 100
@@ -114,7 +109,7 @@ sources:
   - title: PSIA-AASI national certification standards (The Snow Pros)
     publisher: Professional Ski Instructors of America and American Association of Snowboard Instructors
     url: https://www.thesnowpros.org/certification/
-    used_for: level names only (the national page refused automated reads; the regional pages link to the national standards)
+    used_for: named only; unverified (the national page refused automated reads). Level names checked on the PSIA-AASI Intermountain pages, which link to the national standards
   - title: AIARE recreational and professional course pages (Avalanche Rescue, AIARE 1, AIARE 2, Pro 1)
     publisher: American Institute for Avalanche Research and Education
     url: https://avtraining.org/aiare-level-1/
@@ -134,7 +129,7 @@ sources:
   - title: U.S. Ski & Snowboard
     publisher: U.S. Ski & Snowboard
     url: https://www.usskiandsnowboard.org/
-    used_for: the coaching path, named only (the site refused automated reads)
+    used_for: the coaching path, named only; unverified on the issuer's site (it refused automated reads). That it runs coach education is confirmed only by a secondary source (Wikipedia)
   - title: Skiing skill ladder
     publisher: First Rungs
     url: https://firstrungs.org/ladders/skiing/

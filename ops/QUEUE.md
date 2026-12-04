@@ -48,7 +48,7 @@
 42. [x] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric. PR https://github.com/First-Rungs/ladders/pull/72 (draft 1.0.0; Independent Review: PASS WITH FIXES).
 43. [x] chess (field, reference: map US Chess and FIDE ratings and titles; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/71 (draft 0.1.0; Independent Review PASS WITH FIXES, see docs/reviews/chess.md).
 44. [x] illustration (field; catalog priority 1, added by the Coordinator's batch 4 Dec). PR https://github.com/First-Rungs/ladders/pull/59 (draft; Independent Review PASS WITH FIXES, see docs/reviews/illustration.md).
-45. [x] skiing-field (field, display name "Alpine Skiing"). Parent of the ratified skiing skill ladder (counts toward rung 40); PSIA-AASI levels as credentials; shares the skiing icon. PR https://github.com/First-Rungs/ladders/pull/82 (draft; awaiting Independent Review)
+45. [x] skiing-field (field, display name "Alpine Skiing"). Parent of the ratified skiing skill ladder (counts toward rung 40); PSIA-AASI levels as credentials; shares the skiing icon. PR https://github.com/First-Rungs/ladders/pull/82 (draft; Independent Review PASS WITH FIXES, see docs/reviews/skiing-field.md)
 46. [~] snowboarding-field (field). Parent of the ratified snowboarding skill ladder (counts toward rung 40); shares the snowboarding icon.
 47. [~] tailoring-and-sewing (field). Parent for sewing-basics (live); icon exists.
 48. [~] early-childhood-and-childcare (field, Health & care). Parent for babysitting (counts toward rung 20); can share the babysitting icon.
