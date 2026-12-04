@@ -1,0 +1,230 @@
+id: chess
+name: Chess
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: chess
+summary: >
+  Playing chess, from learning how the pieces move to the strength of a
+  master: a US Chess rating of 2200 or more, or a FIDE Master. The levels are
+  set by the rating systems and titles of US Chess and FIDE; First Rungs only
+  places them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  Chess trains planning, calculation, patience and taking a loss well, and a
+  rating tells a learner honestly where they stand. Engines now play far
+  better than any person, so the people who stand out are the ones who can
+  understand, judge and explain positions, and teach others to do the same.
+scope: >
+  Over-the-board standard (slow) chess, measured by US Chess regular ratings
+  and FIDE standard ratings and titles. Quick, blitz, rapid and online ratings
+  run on their own scales and are not mapped here; correspondence chess,
+  chess problems and composition, chess coaching, arbiting and tournament
+  directing belong to their own ladders (a Chess Play skill ladder can follow).
+  US Chess and FIDE ratings are separate systems with no official conversion,
+  so a player can sit on a different rung in each; place each on its own.
+  Beyond 100 (a note, not a rung): US Chess Senior Master (2400 and up), the
+  FIDE International Master title (a 2400 rating plus norms) and the FIDE
+  Grandmaster title (a 2500 rating plus norms), the strength of professional
+  players (https://handbook.fide.com/chapter/B012024).
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard:
+  - name: US Chess ratings and rating classes
+    publisher: US Chess Federation
+    url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2025-07-26.pdf
+    note: >
+      The spine of this ladder. US Chess names rating classes in 200-point
+      bands, from Class J (below 200) up through Classes I to A, Expert
+      (2000 to 2199), Master (2200 to 2399) and Senior Master (2400 and up),
+      as listed on its rating distribution chart. First Rungs puts one class
+      on each rung from Class F up, and two classes on each of rungs 10 and
+      20, where beginners move fast. The lowest possible rating is 100. The
+      class bands and the placements on rungs are First Rungs' own reading of
+      them, not US Chess's.
+    level_mapping:
+      - external_level: Class J (below 200)
+        rung: 10
+        note: shares rung 10 with Class I (First Rungs' placement)
+      - external_level: Class I (200 to 399)
+        rung: 10
+      - external_level: Class H (400 to 599)
+        rung: 20
+        note: shares rung 20 with Class G (First Rungs' placement)
+      - external_level: Class G (600 to 799)
+        rung: 20
+      - external_level: Class F (800 to 999)
+        rung: 30
+      - external_level: Class E (1000 to 1199)
+        rung: 40
+      - external_level: Class D (1200 to 1399)
+        rung: 50
+      - external_level: Class C (1400 to 1599)
+        rung: 60
+      - external_level: Class B (1600 to 1799)
+        rung: 70
+      - external_level: Class A (1800 to 1999)
+        rung: 80
+      - external_level: Expert (2000 to 2199)
+        rung: 90
+      - external_level: Master (2200 to 2399), the National Master title
+        rung: 100
+        note: the National Master title is earned on reaching 2200 and kept for life
+      - external_level: Life Master (above 2200 for 300 rated games)
+        rung: 100
+        note: brings a rating floor of 2200 under US Chess's rating rules
+  - name: US Chess norm titles
+    publisher: US Chess Federation
+    url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2025-07-26.pdf
+    note: >
+      Titles held for life, earned by playing at a set strength over a number
+      of games (norms). Their levels here come from a secondary summary, not
+      US Chess's own title rules, which were not opened for this draft; a
+      maintainer should confirm them. Each sits on the rung of the rating
+      class it matches.
+    level_mapping:
+      - external_level: Fourth Category (1200)
+        rung: 50
+      - external_level: Third Category (1400)
+        rung: 60
+      - external_level: Second Category (1600)
+        rung: 70
+      - external_level: First Category (1800)
+        rung: 80
+      - external_level: Candidate Master (above 2000, plus norms)
+        rung: 90
+  - name: FIDE ratings and titles
+    publisher: FIDE (International Chess Federation)
+    url: https://handbook.fide.com/chapter/B012024
+    note: >
+      FIDE's lowest published standard rating is 1400, reached after five
+      games against rated players, so FIDE starts at rung 60. Titles are
+      placed by the rating they need: CM, FM, WCM and WFM need only the
+      rating (and enough rated games); IM, GM, WIM and WGM need the rating
+      plus norms earned in strong tournaments. Women's titles (WCM, WFM, WIM,
+      WGM) are open to women and sit where their rating bars sit. Some
+      championships, including some youth events, award titles directly. FIDE
+      and US Chess ratings are not the same scale, so placing a FIDE number
+      on the rung with the same US Chess number is First Rungs' approximation.
+    level_mapping:
+      - external_level: First FIDE rating (1400 to 1599)
+        rung: 60
+      - external_level: FIDE rating 1600 to 1799
+        rung: 70
+      - external_level: FIDE rating 1800 to 1999
+        rung: 80
+      - external_level: Woman Candidate Master (WCM, rating 2000)
+        rung: 90
+      - external_level: Woman FIDE Master (WFM, rating 2100)
+        rung: 90
+      - external_level: Candidate Master (CM, rating 2200)
+        rung: 100
+      - external_level: Woman International Master (WIM, rating 2200 plus norms)
+        rung: 100
+      - external_level: FIDE Master (FM, rating 2300)
+        rung: 100
+        note: the top of rung 100; FIDE's next open title, International Master, is past 100
+      - external_level: Woman Grandmaster (WGM, rating 2300 plus norms)
+        rung: 100
+        note: same rating bar as FIDE Master, so the top of rung 100
+  - name: US Chess national state invitationals (scholastic)
+    publisher: US Chess Federation
+    url: https://new.uschess.org/invitational-information
+    note: >
+      Yearly national tournaments of state champions, by school stage: Ashley
+      (kindergarten to third grade), Rockefeller (elementary), Barber
+      (middle school), Denker (high school) and Haring (girls). A spot is a
+      selection by state, not a level, and the strength of state champions
+      varies a great deal from state to state and year to year, so every
+      placement here is a rough proposal by First Rungs, never US Chess's.
+      The player's rating is always the better guide.
+    level_mapping:
+      - external_level: Ashley state champion (kindergarten to third grade)
+        rung: 50
+        url: https://new.uschess.org/ashley
+        note: rough proposal; varies widely by state
+      - external_level: Rockefeller state champion (elementary)
+        rung: 70
+        url: https://new.uschess.org/rockefeller
+        note: rough proposal; varies widely by state
+      - external_level: Barber state champion (middle school)
+        rung: 80
+        url: https://new.uschess.org/barber
+        note: rough proposal; varies widely by state
+      - external_level: Haring state champion (girls)
+        rung: 80
+        url: https://new.uschess.org/haring
+        note: rough proposal; varies widely by state
+      - external_level: Denker state champion (high school)
+        rung: 90
+        url: https://new.uschess.org/denker
+        note: rough proposal; varies widely by state, and some champions are already masters
+credential_crosswalk:
+  - credential: First US Chess rating
+    issuer: US Chess Federation
+    rung: 10
+    url: https://new.uschess.org/upcoming-tournaments
+    note: Any rated tournament gives a first rating; it starts provisional and becomes established after more than 25 games.
+  - credential: Chess merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/chess/
+    note: Moves, notation, opening principles, tactics and some tournament play; about this rung. Proposal until a maintainer confirms.
+  - credential: First FIDE rating
+    issuer: FIDE
+    rung: 60
+    url: https://ratings.fide.com/
+    note: FIDE publishes no rating below 1400.
+  - credential: US Chess Candidate Master title
+    issuer: US Chess Federation
+    rung: 90
+    url: https://new.uschess.org/
+    note: Level from a secondary summary; confirm against US Chess's title rules.
+  - credential: US Chess National Master title
+    issuer: US Chess Federation
+    rung: 100
+    url: https://new.uschess.org/
+    note: Earned on reaching a 2200 regular rating; kept for life.
+  - credential: FIDE Master (FM) title
+    issuer: FIDE
+    rung: 100
+    url: https://handbook.fide.com/chapter/B012024
+    note: Earned with a 2300 FIDE rating and enough rated games; no norms.
+sources:
+  - title: US Chess Rating System specifications (July 2025)
+    publisher: US Chess Federation
+    url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2025-07-26.pdf
+    used_for: the rating floor of 100, provisional and established ratings, and the Life Master rating floor
+  - title: USCF rating distribution chart (archived page, data from November 2004)
+    publisher: US Chess Federation
+    url: https://uschess.org/archive/ratings/ratedist.php
+    used_for: the rating class names and bands (Class J to Senior Master), and how rare 2200 and up is (defining rung 100)
+  - title: FIDE Title Regulations, effective 1 January 2024
+    publisher: FIDE
+    url: https://handbook.fide.com/chapter/B012024
+    used_for: the rating bars and norm rules for CM, FM, IM, GM, WCM, WFM, WIM and WGM (defining rung 100 and what lies past it)
+  - title: FIDE Rating Regulations (2024 edition)
+    publisher: FIDE
+    url: https://handbook.fide.com/chapter/B022024
+    used_for: FIDE's rating floor of 1400 and the games needed for a first rating
+  - title: Invitational Information
+    publisher: US Chess Federation
+    url: https://new.uschess.org/invitational-information
+    used_for: the national state invitationals and their school stages
+  - title: Chess merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/chess/
+    used_for: placing the merit badge near the bottom of the ladder
+  - title: Chess title
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/Chess_title
+    used_for: a secondary summary of US Chess title levels (National Master kept for life, Candidate Master, category titles), to be confirmed against US Chess's own rules
+license: CC-BY-4.0

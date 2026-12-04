@@ -1,0 +1,7 @@
+# Changelog
+
+## 0.1.0 (4 Dec 2026)
+- First draft. The third reference ladder, built to the same structure as Mandarin Chinese and Spanish: it maps the chess world's own standards side by side onto 0 to 100 and authors no can-dos.
+- US Chess rating classes (Class J to Expert, Master and Life Master), US Chess norm titles (Fourth Category to Candidate Master), FIDE ratings and titles (CM, FM, WCM, WFM, WIM, WGM) and US Chess's national state invitationals for scholastic players, each named and linked to its publisher.
+- US Chess rating classes are the spine. 100 = master strength: US Chess 2200 and up (National Master) or FIDE CM and FM. Senior Master, International Master and Grandmaster are past 100.
+- Every rung has a page with a summary, the standards at that rung, evidence, credentials and ways to learn.
