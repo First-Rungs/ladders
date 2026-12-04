@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Site & Repo: design tokens, dark mode, field vs skill hierarchy, PR open (preview, do not merge)
+- brand/tokens.json is now the single source of truth (169 primitive, 61 semantic with light and dark values, 112 component tokens); tools/tokens.mjs generates the site's custom properties at build; site CSS moved to site/styles.css and uses tokens only (tools/check-tokens.mjs, in npm test, fails on raw hex or px). Contrast test covers semantic pairs in both themes (AA text, 3:1 UI). Header sun/moon toggle (follows the system by default, saved choice, no flash). Icons and article charts inlined and theme-aware (ink → currentColor, Rung Green → --accent-icon; works for icons/ui/ too). Field ladders get larger cards with a 0–100 rung bar and a rung track on their pages; skill ladders are lighter chips grouped under the field rung they count toward. Founder note opening updated to Jordan's revision. Checks, tests, build pass; screenshots at 380 and 1280 in both themes reviewed. No web use.
+
 ## Fri 4 Dec 2026 — Brand: UI icon set (40 icons in icons/ui/), PR open, not merged
 - Facets (head, hands, heart), twelve rung-section icons, eight ways-to-learn kinds, ladder kind and status, and site chrome, in the brand/ICONS.md style with only #14181F and #0B7A53 so the build can swap them for currentColor and an accent variable. Listed in brand/UI-ICONS.csv; ICONS.md has a UI icons section; contact sheet brand/sheets/ui-icons.png checked at 64 and 24 px and redrawn where unclear. site/build.mjs untouched. Checks and tests pass. No web use. needs review.
 
