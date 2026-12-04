@@ -261,7 +261,7 @@ const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" d
 const fieldCard = (f) => {
   const feeders = feedersOf(f);
   return `<a class="fcard" href="/ladders/${f.id}/" data-text="${searchText(f)}" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span>${kindChip(f, { link: false })}<span class="fname">${esc(f.name)}</span></span></span>
-<span class="fline">${esc(plainLine(f))}</span>${rungBar(f)}
+<span class="fline" title="${esc(plainLine(f))}">${esc(plainLine(f))}</span>${rungBar(f)}
 <span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span></a>`;
 };
 const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
@@ -351,7 +351,7 @@ write('', page({ wide: true, body: `
 <p class="sub">Each rung lists a few things a kid can do, in head, hands and heart, so a mentor can watch and say yes or not yet.</p>
 ${seeARung}</section>
 
-<section class="band" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by family</h2>
+<section class="band" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
 <ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`).join('')}</ul>
 <p class="hint" id="home-empty" hidden>No ladder matches that yet. <a href="/ladders/">See every ladder</a> or <a href="/contribute/new-ladder/">propose a new one</a>.</p>
@@ -372,10 +372,10 @@ ${familyTiles('/ladders/')}
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
-<p class="lede">${ladders.length} ladders in ${families.length} families so far, and hundreds more catalogued.</p>
+<p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued.</p>
 <p class="legend">${kindChip({ size: 'field' })} a lifelong path from 0, knowing nothing, to 100, master level. ${kindChip({ size: 'skill' })} a few rungs you can finish; each counts toward a field ladder rung.</p>
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/' })}
-<nav class="famjump" aria-label="Families">${families.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
+<nav class="famjump" aria-label="Categories">${families.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
 <div id="all-ladders">${families.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : ''].filter(Boolean).join(' · ')}</span></h2>
 ${familyBody(f)}</section>`).join('')}</div>

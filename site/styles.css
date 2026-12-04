@@ -72,7 +72,7 @@ code{font-family:var(--font-family-mono);font-size:.9em}
 .fcard .tile svg{width:var(--field-card-icon);height:var(--field-card-icon)}
 .fkind{display:block;font-size:var(--font-size-3xs);font-weight:var(--font-weight-bold);letter-spacing:var(--font-letter-spacing-wider);text-transform:uppercase;color:var(--eyebrow)}
 .fname{display:block;font-weight:var(--font-weight-bold);font-size:var(--field-card-name-size);line-height:var(--font-line-height-snug)}
-.fline{color:var(--text-muted);font-size:var(--font-size-sm)}
+.fline{color:var(--text-muted);font-size:var(--font-size-sm);line-height:var(--page-line-height);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;min-height:calc(2em * var(--page-line-height))}
 .fpath{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--text)}
 .fmeta{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-3);color:var(--text-muted);font-size:var(--font-size-2xs);margin-top:auto}
 .fmeta b{color:var(--text)}
