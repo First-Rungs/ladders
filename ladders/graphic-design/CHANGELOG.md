@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable professional graphic designer can do a few years into a career, with the depth of a strong professional design degree: leading brand identity and interface projects end to end, building and keeping up a design system a team uses, and mentoring other designers.
 - Eleven rungs, 0 to 100 by tens, 59 can-dos. Rung titles: 0 Makes pictures that say something; 10 Puts words and pictures together; 20 Designs a page someone can read at a glance; 30 Makes design choices on purpose; 40 Designs and prints for a real person; 50 Builds a small identity and a portfolio; 60 Designs with research and a system; 70 Works as a junior designer; 80 Designs at professional-degree level; 90 Leads a design project with a client; 100 Leads brand and interface work as a master designer.

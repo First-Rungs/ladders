@@ -1,5 +1,8 @@
 # Changelog — Swimming
 
+## 1.0.2 — 4 Dec 2026
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.1 — 4 Dec 2026
 
 - Fixed a dead link: the 2024 Swimming merit badge requirements PDF now returns 404; the ladder's source, crosswalk entry and Strong Strokes credential now point to Scouting America's Swimming merit badge page, which carries the current requirements. No can-do changes.

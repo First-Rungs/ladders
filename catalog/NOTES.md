@@ -38,10 +38,10 @@
 17. **electrical-trade** (field): clean license anchors (apprentice, journeyman, master) to test trade calibration.
 18. **graphic-design** (field): the arts field most exposed to AI; tests the automation reframing rule.
 19. **filmmaking** (field): strong youth on-ramp; links to the action-camera skill.
-20. **robotics** (field): points kids at designing and directing robots rather than being replaced by them.
+20. **robotics** (field): points young people at designing and directing robots rather than being replaced by them.
 
 ## Ladder Factory queue: items 24–43 (second pass, 4 Dec 2026)
-Chosen for breadth (families with no live ladder first), pairing with live ladders, and ladders families most often want for kids. The catalog still lists nine families; the two new ones (ruling 2, 4 Dec) are noted where they apply until the Catalog refresh re-files rows.
+Chosen for breadth (families with no live ladder first), pairing with live ladders, and ladders families most often want for their children. The catalog still lists nine families; the two new ones (ruling 2, 4 Dec) are noted where they apply until the Catalog refresh re-files rows.
 24. **aquatics** (field): gives the live swimming skill its parent field; shares the swimming icon.
 25. **mathematics** (field): no math ladder yet; the most-requested school subject.
 26. **music-performance** (field): first music ladder; Arts has no performing ladder live.
@@ -53,7 +53,7 @@ Chosen for breadth (families with no live ladder first), pairing with live ladde
 32. **horticulture-and-gardening** (field): Food & farming has nothing beyond culinary-arts; gardening is what families start with.
 33. **nursing** (field): Health & care has only nutrition and first-aid; RN licensure gives clean anchors at 100.
 34. **spanish** (field, reference): the most-asked second language in US families; tests side-by-side mapping (ruling 4).
-35. **babysitting** (skill, reference): priority 1, icon drawn; a first paid job for many kids.
+35. **babysitting** (skill, reference): priority 1, icon drawn; a first paid job for many young people.
 36. **sewing-basics** (skill): families ask for it; icon shared with tailoring-and-sewing.
 37. **map-and-compass** (skill): first skill ladder under the live wilderness-skills field.
 38. **oral-history** (skill): first skill ladder under the live family-history field.
@@ -91,7 +91,7 @@ Item 44 was already taken (illustration, added by the Coordinator), so this pass
 55. **french** (field, reference): third language reference after Mandarin and Spanish; CEFR, ACTFL, DELF/DALF side by side.
 56. **american-sign-language** (field, reference): Language family; ASLPI/SLPI and ACTFL-style proficiency side by side; families ask for it.
 57. **medicine** (field): Health & care; the career families ask about most; MD-track anchors at the top.
-58. **veterinary-medicine** (field): Health & care; very high kid demand; pet-care and animal skills feed it.
+58. **veterinary-medicine** (field): Health & care; very high demand among young people; pet-care and animal skills feed it.
 59. **physics** (field): completes the core sciences beside biology, chemistry and mathematics.
 60. **web-development** (field): priority 1, AI-exposed, icon exists; builds on software-development.
 61. **cybersecurity** (field): priority 1, strong youth on-ramp (CTFs, CyberPatriot), icon exists.

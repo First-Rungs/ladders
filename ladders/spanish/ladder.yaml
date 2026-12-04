@@ -3,7 +3,7 @@ name: Spanish
 kind: reference
 size: field
 status: draft
-version: 0.1.0
+version: 0.1.1
 icon: spanish
 summary: >
   Using Spanish, from a first greeting to the Spanish a top graduate of a
@@ -22,7 +22,7 @@ scope: >
   States and elsewhere), plus translating and interpreting at the top rungs.
   Spanish and Latin American literature as a field of study, Portuguese,
   Catalan, Galician, Basque and other languages of Spain and Latin America
-  belong to their own ladders. Kids who grow up speaking Spanish at home can
+  belong to their own ladders. Children who grow up speaking Spanish at home can
   place higher in listening and speaking than in reading and writing; place
   each skill on its own, as the standards do.
   Beyond 100 (a note, not a rung): Spanish that educated native speakers would take
@@ -170,7 +170,7 @@ credential_crosswalk:
     issuer: Instituto Cervantes
     rung: 20
     url: https://cervantes.org/es/examenes/dele-escolares
-    note: Exams for kids in their teens, placed where their CEFR level sits; listed here at A1 (rung 20). A2/B1 sits at 30 to 50 and B2/C1 at 60 to 80, by the level awarded.
+    note: Exams for teenagers, placed where their CEFR level sits; listed here at A1 (rung 20). A2/B1 sits at 30 to 50 and B2/C1 at 60 to 80, by the level awarded.
   - credential: Seal of Biliteracy
     issuer: Awarded by a US school, district or state
     rung: 40

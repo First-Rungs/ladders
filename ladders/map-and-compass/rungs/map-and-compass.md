@@ -68,7 +68,7 @@ The learner uses a compass and map together: they orient the map, follow a beari
 
 ## What it looks like
 
-At a club event the kid picks up a White course map, orients it with the compass at the start and runs from control to control along the trails. A month later they try Yellow, where the controls sit a little way off the paths, take a bearing across a meadow, count paces and find the flag on the far side.
+At a club event the learner picks up a White course map, orients it with the compass at the start and runs from control to control along the trails. A month later they try Yellow, where the controls sit a little way off the paths, take a bearing across a meadow, count paces and find the flag on the far side.
 
 ## Evidence
 

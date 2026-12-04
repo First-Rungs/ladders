@@ -1,71 +1,120 @@
 # First Rungs voice
 
-How First Rungs sounds, on the site, in the repo and anywhere else it speaks. Status: draft by the Brand thread, 4 Dec 2026. The lockup and rallying line are ruled by Jordan; everything else here can change by pull request.
+How First Rungs sounds on the site, in the ladders, in the specifications and anywhere else it speaks. Status: ruled by Jordan Clive, 4 Dec 2026 (15:39); this guide writes the ruling down. The fixed lines and the rules marked **ruled** change only by a new ruling; examples and wording tips can change by pull request.
+
+First Rungs is a standard. It speaks more formally than a family brand, and it is its own best self: nothing in its voice is borrowed from Patrol Family or any other project. It is still written for parents, and for the mentors, schools and programs beside them.
 
 ## The fixed lines
 
+Use them word for word.
+
 - **Wordmark:** first rungs (lowercase, in the mark only). In sentences it is First Rungs.
+- **Headline (ruled):** What was your child born to do?
 - **Tagline:** Climb the first rungs early.
-- **Descriptor:** Explore every field, master one. (Approved by Jordan 4 Dec 2026; replaces "Open ladders for every field, checked by mentors you trust.", which lives on as supporting copy in the homepage hero and the Mentor Checks pillar.)
-- **Rallying line:** Find what you were born to do.
+- **Descriptor:** Explore every field, master one.
+- **Rallying line:** Find what you were born to do. (About page only; never added to the lockup.)
 
-Use them word for word. The ruled lockup is: first rungs · Climb the first rungs early. · Explore every field, master one. The tagline and descriptor travel together; the rallying line stands alone and is never added to the lockup.
+The lockup is: first rungs · Climb the first rungs early. · Explore every field, master one. The tagline and descriptor travel together.
 
-## The three pillars
+## Register (ruled)
 
-Ruled 4 Dec 2026; equal on the homepage. **Ladders** (what mastery takes) · **Mentor Checks** (checked by mentors you trust) · **Portable records** (the family keeps it, in any app). The feature is always "Mentor Checks", capitalised; one is "a Mentor Check".
+Formal, but plain.
 
-Lines by audience, to reuse word for word:
+- **Short declarative sentences.** One idea per sentence. Prefer "A Safety Gate marks a can-do that carries real risk." to "Some can-dos are a bit risky, so we flag them!"
+- **No exclamation marks, slang, emoji or hype words.** Not "powerful", "amazing", "game-changing", "epic", "awesome" or "super".
+- **Calm, precise claims.** Say only what is true today, date facts ("as of 4 Dec 2026"), cite sources, and show Draft status wherever a ladder appears.
+- **Person.** The standard is written in the third person ("the learner"). "You" appears only in guidance addressed to parents, caregivers or mentors. "We" is used sparingly: on About, in the founder's note, and where First Rungs states its own commitments ("We point to leading institutions...").
+- **Few contractions.** Prefer "does not", "is not" and "it is" in the standard, specifications and institution pages. The founder's note keeps its own voice.
+- **Generous with credit.** Leading institutions set the bar in their fields. Name them, link to them, never borrow their words and never imply endorsement.
 
-- **Parents:** Help your kid explore widely, find the field worth mastering, and ask someone you trust to confirm each step.
-- **Mentors:** A clear rubric for every step — and your checks matter most on the climb to mastery. Watch, ask, tap yes.
-- **Programs and app makers:** One open standard for ladders and Mentor Checks. Build it into your app; records stay with the family on every rung toward mastery.
-- **Kids:** Your climb. Your record.
+## Who is named, and how (ruled)
 
-## Explore, commit, master
+"Child" and "children" are allowed. "Kid" and "kids" are retired everywhere in First Rungs: site, docs, ladders, specifications, templates and check messages.
 
-First Rungs is about the first rungs of the job market, which AI and robots are taking; the work left rewards mastery. Every field ladder's 0 to 100 track has three zones: **Explore** (0–50, try many fields), **Commit** (50–80, choose one and go deep) and **Master** (90–100). Say "explore", "commit" and "master" for them, never "beginner" or "baby steps". Skill ladders are "a taste of the field" that counts toward its path to mastery. (Jordan, 4 Dec 2026.)
+| Context | Say | Example |
+|---|---|---|
+| The standard (rung pages, can-dos, mentor checks, safety notes, protocol) | **the learner** | "Ask a parent or instructor how the learner handles a scary moment." |
+| Other children a learner cares for, teaches or leads | **child, children** | "Can help a fearful child get comfortable in the water at the child's own pace." |
+| Parent-facing pages | **your child**, **children and teens** | "Help your child explore widely, find the field worth mastering, and ask someone you trust to confirm each step." |
+| The adults beside them | **parents and caregivers**, **mentors** | "For parents and caregivers" |
+| The mission broadly; ladder "why it matters" lines | **young people**, **a young person** | "First Rungs helps young people explore early, find what they were born to do and climb toward master level sooner." |
 
-## Who we're talking to
+Proper names keep their own words: "PBS KIDS", "SciShow Kids", "Nemours KidsHealth" and similar titles of outside works stay as their publishers write them. The PSIA-AASI credentials are **Children's Specialist 1 (CS1)** and **Children's Specialist 2 (CS2)**. The protocol field `kid_nickname` keeps its name so existing records stay valid; prose around it says "the child's nickname".
 
-Kids first, then the adults beside them: parents, mentors, coaches, teachers. Behind them, the schools, colleges, apprenticeships and training programs that might use a ladder as a measuring stick. Write so a 12-year-old can follow it and a master in the field doesn't wince.
+## No Patrol Family idiom (ruled)
 
-## How we sound
+First Rungs has its own name, words, colors and accounts. None of these appear in First Rungs copy: **missions**, **patrol**, **troop**, **expedition**, **adventure**, **quest**, **bold agency**.
 
-- **Plain.** Short sentences, everyday words. If a word needs a glossary, use a different word or explain it once.
-- **Concrete.** Say what someone can do, not how they feel about it. "Can plane a board flat and square" beats "develops woodworking confidence".
-- **Steady about the future.** AI and robots are taking the first rungs of many careers; we say so calmly and move straight to what a kid can do about it. No fear, no hype.
-- **Generous with credit.** Leading institutions set the bar in their fields. We name them, link to them and never borrow their words.
-- **Open.** Anyone can read, use, fix or add to a ladder. Say how, and make it sound doable.
-- **Warm, not cute.** Encouraging without exclamation marks, mascots or jokes at anyone's expense.
+- Where a field's own vocabulary uses one of these words, use the field's precise term instead: "ski patrol" and "ski patroller" (the profession), "backcountry trip" or "extended trip" (not "expedition"), "self-supported tour" (cycling), "club meeting" (not "troop meeting").
+- Scouting America appears only as a cited credential issuer: "Eagle Scout (Scouting America)", "Patrol leader, Scouts BSA" as a credential name. Do not describe ladders as "merit-badge sized"; say "short" or "about the size of a single badge or course".
+- Patrol Family itself is named only on /about (Origins and Supporters, as founding supporter: credit only, no say) and in the README credit line. Never in ladders, rung pages, ladder credits or the homepage. Ladder credits name "First Rungs".
+- First Rungs is a standard, not a program or a game: no badges it awards, streaks, points or rewards.
+
+## Defined terms
+
+Use the terms of the glossary (firstrungs.org/glossary/) exactly, every time, with the same capitals:
+
+rung · can-do · field ladder · skill ladder · reference ladder (and authored ladder) · facet: **Head · Hands · Heart** · Mentor Check · Safety Gate · Climb Card · mastery (master level) · Explore, Commit and Master zones · Draft, Under review, Expert reviewed · version (patch, minor, major).
+
+The facet names stay **Head · Hands · Heart** (ruled). Their formal subtitles are "what they know", "what they can do" and "how they carry it".
+
+Specifications (docs/MENTOR-CHECKS.md, docs/FEED.md) use MUST, MUST NOT, SHOULD, SHOULD NOT and MAY as defined in RFC 2119 and RFC 8174, in capitals, and only for requirements. Lowercase "must" or "should" in a specification states no requirement; rewrite it if one is meant.
+
+## How the voice changes by surface
+
+| Surface | Reader | Voice | Example |
+|---|---|---|---|
+| **Standard text** (rung pages, can-dos, mentor checks, safety notes) | Parents, mentors, institutions | Third person, present tense, observable. Can-dos start with "Can". No ages, points or percentages. | "Can lead extended backcountry trips in at least three kinds of terrain and season." |
+| **Parent pages** (home, How it works, Mentor Checks, Safety) | Parents and caregivers | Plain and direct; "you" and "your child" are allowed. | "Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next." |
+| **Specifications** (protocol, feed, schemas) | Engineers | Normative keywords, defined terms, no marketing. | "A parent app MUST NOT make a card until the parent asks for one." |
+| **Institution pages** (For schools and programs, Institutions, ladder citations) | Schools, colleges, apprenticeships, training programs | Precise and citable: version, date, license, status. | "First Rungs. Leadership (field ladder), version 1.0.1. 2026. https://firstrungs.org/ladders/leadership/. CC BY 4.0." |
+| **About and founder's note** | Everyone | The only place for "we" as a group of people, and for the founder's own voice. | "We parents need to know what mastery takes in the things our children love." |
+
+## Do and don't (from the site and ladders)
+
+| Don't (before 4 Dec 2026) | Do |
+|---|---|
+| What was your kid born to do? | What was your child born to do? |
+| Ask a parent or instructor how the kid handles a scary moment. | Ask a parent or instructor how the learner handles a scary moment. |
+| A clear rubric for every step — and your checks matter most on the climb to mastery. Watch, ask, tap yes. | A clear rubric for every step. Mentor Checks matter most on the climb to mastery: watch, ask, then record yes or not yet. |
+| Kids: Your climb. Your record. | Children and teens: a clear picture of each field, rung by rung, and a record of every rung a mentor has confirmed, kept by the family. |
+| First Rungs holds no kid data. | First Rungs holds no data about children. |
+| It teaches a kid to stay calm, plan for emergencies... | It teaches a young person to stay calm, plan for emergencies... |
+| CS 1, specialist certificate for teaching kids | Children's Specialist 1 (CS 1) |
+| Can lead extended expeditions in at least three kinds of terrain and season. | Can lead extended backcountry trips in at least three kinds of terrain and season. |
+| For a troop meeting they research the history of their town's railroad. | For a club meeting they research the history of their town's railroad. |
+| A young Level 3 instructor ... patrols on weekends with their OEC card. | A young Level 3 instructor ... works ski patrol on weekends with their OEC card. |
+| A skill ladder is a short, merit-badge-sized taste of a field. | A skill ladder is a short taste of a field, about the size of a single badge or course. |
+| Any app may implement the protocol. | Any app MAY implement the protocol. |
 
 ## Word list
 
-| Say | Not |
+| Use | Avoid |
 |---|---|
-| kids | children, youngsters, users |
+| the learner (standard); your child, children and teens (parent pages); young people (mission) | kid, kids, kiddo, youngsters, users |
+| parents and caregivers | moms and dads, families (when you mean the adults) |
 | ladder, rung, can-do | level (except "master level" and an institution's own levels), tier, stage, milestone |
-| field ladder, skill ladder | course, curriculum, track |
+| field ladder, skill ladder, reference ladder | course, curriculum, track |
 | master level (100) | expert, mastery achieved, finished |
 | climb, reach, take the next rung | level up, unlock, earn, grind |
-| mentor | instructor (unless it's the institution's own word) |
-| draft, under review, expert-reviewed | beta, certified, approved, official |
-| point to, map to, cite | partner with, endorsed by (unless it's true and written down) |
-| find what you're good at, find what you were born to do | discover your passion, unlock your potential, be your best self |
-| open, free to use | free trial, sign up, join |
+| Mentor Check, mentor | instructor (unless it is the institution's own word) |
+| Draft, Under review, Expert reviewed | beta, certified, approved, official |
+| point to, map to, cite | partner with, endorsed by (unless it is true and written down) |
+| backcountry trip, extended trip, club, group | expedition, adventure, quest, mission, troop, patrol (except "ski patrol") |
+| clear, useful, open, free to use | powerful, amazing, game-changing, epic, awesome, super |
+| find what they were born to do | discover your passion, unlock your potential, be your best self |
 
-More rules:
+## Checked automatically
+
+`node tools/check.mjs` runs check 9 (voice) on every ladder's own words and, from the command line, on the site copy (site/build.mjs, api/_forms.js), docs, dossiers, articles, schemas and templates. It flags "kid"/"kids", the Patrol Family idiom above and the hype words. Quoted text, code, URLs and the proper names listed in `VOICE_ALLOW` in tools/check.mjs pass. This file is exempt, because it lists the words to avoid.
+
+## Other rules
 
 - **Can-dos start with "Can".** Concrete verbs. No points, percentages or ages in rung text.
-- **Numbers:** "0 to 100", "rung 40", "the 40 rung" (numerals, no "level"). Past 100 is "past 100", not "110%".
-- **We don't grade kids.** Ladders describe what someone can do; they never rank people, label them gifted or behind, or say what anyone should be.
-- **No kid data.** Never invite a kid to share their name, age, school or photo. Contribution copy speaks to adults.
-- **No missions, badges we award, streaks or rewards.** First Rungs is a standard, not a program or a game.
+- **Numbers:** "0 to 100", "rung 40" (numerals, no "level"). Past 100 is "past 100", not "110%".
+- **Ladders do not grade people.** They describe what someone can do; they never rank people, label them gifted or behind, or say what anyone should be.
+- **No data about children.** Never invite anyone to share a child's name, age, school or photo. Contribution copy speaks to adults.
 - **Sponsors** are named as sponsors and never shape what a rung says.
-
-## Separation
-
-First Rungs has its own name, words, colors and accounts. It was founded by Jordan Clive, named as founder and maintainer in his personal capacity (footer, About, homepage founder note). Patrol Family is named only on the About page (Origins and Supporters, as founding supporter: credit only, no say) and in the README credit line; never in ladders, rung pages, ladder credits or the homepage. None of its words, programs, colors or marks appear in First Rungs copy.
 
 ## Look, in one line
 
@@ -73,8 +122,8 @@ White page, ink #14181F, Rung Green #0B7A53 for the one thing that matters, set 
 
 ## Before you publish copy
 
-1. Read it aloud. If you'd stumble, rewrite it.
-2. Would a 12-year-old understand every sentence? Would a master in the field agree with it?
-3. Is every claim true today, and every number cited?
-4. Did you credit the institutions you leaned on, in your own words?
-5. Did you say "kids"?
+1. Read it aloud. Would a master in the field accept every sentence, and could a young reader follow it?
+2. Is every term the glossary's term, with the same capitals?
+3. Is every claim true today, dated where it can change, and cited?
+4. Did you credit the institutions you relied on, in your own words?
+5. Did `node tools/check.mjs` pass?

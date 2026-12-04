@@ -12,7 +12,7 @@
 
 **Automation check.** Budgeting apps already categorize spending, robo-advisors already build portfolios, and tax software fills returns. The ladder asks for checking and directing that work: 70 check an app's or AI tool's categories and forecasts against real records; 80 judge a robo-advisor's or AI planner's recommendation against a household's goals, costs and comfort with risk; 100 set the rules for AI planning tools and say where a planner's judgment must decide. Listening, counseling, ethics and mentoring (80 to 100) are human work.
 
-**Safety.** No Safety Gates. Personal finance carries no physical risk. Accounts in a kid's name are opened and overseen by a parent or guardian, and keeping account details private is ordinary care. Supervised counseling at 90 is written into the can-do itself.
+**Safety.** No Safety Gates. Personal finance carries no physical risk. Accounts in a child's name are opened and overseen by a parent or guardian, and keeping account details private is ordinary care. Supervised counseling at 90 is written into the can-do itself.
 
 ## Sources opened
 - CFP Board, what you'll learn in a Registered Program: https://www.cfp.net/certification-process/education-requirement/certification-coursework-requirement/what-youll-learn

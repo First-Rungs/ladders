@@ -34,7 +34,7 @@ Not built yet. This page is the plan.
 | `/news` | Short updates (Markdown in `docs/news/`) |
 | `/license` | CC BY 4.0 for content, Apache 2.0 for code, how to credit |
 | `/trademark` | How the First Rungs name and mark may be used |
-| `/privacy` | No accounts, no kid data, what the forms collect and why |
+| `/privacy` | No accounts, no data about children, what the forms collect and why |
 | `/conduct` | Code of Conduct (Contributor Covenant 2.1) and how to report |
 
 ## Forms
@@ -50,7 +50,7 @@ The function authenticates with a GitHub App installed only on `First-Rungs/ladd
 ## Rules the site keeps
 
 - **No accounts.** Nobody signs in to read or suggest.
-- **No kid data.** No progress tracking, no profiles, no analytics that identify anyone. Cookie-free, privacy-first page counts at most.
+- **No data about children.** No progress tracking, no profiles, no analytics that identify anyone. Cookie-free, privacy-first page counts at most.
 - Links out to institutions are cited, never copied.
 - Sponsors are labelled wherever they appear.
 

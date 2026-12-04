@@ -3,10 +3,10 @@ name: Snowboarding
 kind: authored
 size: skill
 status: draft
-version: 0.1.0
+version: 0.1.1
 summary: Riding resort terrain with control and judgment, from first day to the whole mountain.
 why_it_matters: Moving well and safely in the mountains is a lifelong source of health, friendship and confidence, and judging terrain, weather and your own limits is practice for judgment everywhere.
-scope: 'In-bounds resort snowboarding, first day to the whole mountain: where most people stop. Instruction, patrol, racing and backcountry belong to the Snowboarding field ladder above it (rung 40 and up).'
+scope: 'In-bounds resort snowboarding, first day to the whole mountain: where most people stop. Instruction, ski patrol, racing and backcountry belong to the Snowboarding field ladder above it (rung 40 and up).'
 rungs:
 - slug: first-day
   name: First Day

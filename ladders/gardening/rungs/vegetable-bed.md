@@ -40,7 +40,7 @@ safety:
 - can_do: gardening-2-heart-1
   why: "Sun and heat: a hat, sunscreen, water to drink and garden time in the cooler part of the day, with an adult nearby."
 - can_do: gardening-2-hands-1
-  why: An adult handles all fertilizer and every weed or bug spray, organic ones included, and checks any raised bed edge, hose reel or step stool the kid uses.
+  why: An adult handles all fertilizer and every weed or bug spray, organic ones included, and checks any raised bed edge, hose reel or step stool the learner uses.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -48,7 +48,7 @@ ways_to_learn:
   url: https://4-h.org/
   sponsor: false
 - kind: website
-  title: KidsGardening (nonprofit lessons and garden ideas for kids)
+  title: KidsGardening (nonprofit lessons and garden ideas for children)
   url: https://kidsgardening.org/
   sponsor: false
 - kind: tool

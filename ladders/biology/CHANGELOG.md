@@ -1,5 +1,8 @@
 # Changelog — Biology
 
+## 1.0.1 — 4 Dec 2026
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 — 4 Dec 2026
 
 - First draft of the Biology field ladder, rungs 0 to 100 in steps of 10 plus a finer rung 35 (a Safety Gate for lab chemicals, sharps and microbes, with the biosafety levels by name), 63 can-dos. 100 is a highly capable biologist at the start of a career, at research master's depth, who designs and runs experiments or field studies, analyzes the data and writes it up as a thesis fit for a peer-reviewed journal. Status draft until a working biologist and an experienced high school biology teacher review it.

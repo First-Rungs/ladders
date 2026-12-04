@@ -3,7 +3,7 @@ name: Cycling
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: cycling
 summary: >
   Riding a bike well and safely, from a first glide on a balance bike, through
@@ -167,7 +167,7 @@ sources:
   - title: Bike safety tips
     publisher: Safe Kids Worldwide
     url: https://www.safekids.org/tip/bike-safety-tips
-    used_for: rungs 0 to 35 (helmet fit checks; young kids on paths, not roads, until they show skill and know the rules; supervision before riding in traffic alone)
+    used_for: rungs 0 to 35 (helmet fit checks; young children on paths, not roads, until they show skill and know the rules; supervision before riding in traffic alone)
   - title: Rules of the Trail
     publisher: International Mountain Bicycling Association
     url: https://www.imba.com/sites/default/files/content/resources/2020-09/IMBA_Posters_RulesoftheTrail_final.pdf

@@ -3,12 +3,12 @@ name: Wilderness Skills
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: wilderness-skills
 summary: >
   Living, travelling and leading in wild country: from a prepared day hike, to
   camping and backpacking with a crew, to finding the way off-trail in any
-  season, to leading multi-day expeditions for others and training the next
+  season, to leading multi-day backcountry trips for others and training the next
   outdoor leaders.
 why_it_matters: >
   Wild places teach self-reliance, judgment and care for other people and the
@@ -121,12 +121,12 @@ credential_crosswalk:
     issuer: NOLS
     rung: 100
     url: https://www.nols.edu/about/our-team/employment/field-instructor-courses/
-    note: About this rung. Entry (from 21) asks for a Wilderness First Responder, expedition experience and a record of leading groups, and NOLS says it is not an entry-level role; completing it makes a graduate eligible to be considered as a field instructor. Proposal until a maintainer confirms.
+    note: About this rung. Entry (from 21) asks for a Wilderness First Responder, extended field experience and a record of leading groups, and NOLS says it is not an entry-level role; completing it makes a graduate eligible to be considered as a field instructor. Proposal until a maintainer confirms.
   - credential: Single Pitch Instructor
     issuer: American Mountain Guides Association (AMGA)
     rung: 100
     url: https://amga.com/single-pitch-instructor/
-    note: Not required. A rope-work credential for the Climbing ladder, listed here because many expedition leaders at 100 add it to lead rock days. The AMGA guide programs sit on the Climbing, Mountaineering and Outdoor Leadership and Guiding ladders.
+    note: Not required. A rope-work credential for the Climbing ladder, listed here because many trip leaders at 100 add it to lead rock days. The AMGA guide programs sit on the Climbing, Mountaineering and Outdoor Leadership and Guiding ladders.
 sources:
   - title: Wilderness Survival merit badge
     publisher: Scouting America
@@ -167,7 +167,7 @@ sources:
   - title: Field instructor courses
     publisher: NOLS
     url: https://www.nols.edu/about/our-team/employment/field-instructor-courses/
-    used_for: defining rung 100 (entry standard for expedition instructors)
+    used_for: defining rung 100 (entry standard for NOLS field instructors)
   - title: Wilderness First Responder
     publisher: NOLS
     url: https://www.nols.edu/wmi/courses/wfr.shtml

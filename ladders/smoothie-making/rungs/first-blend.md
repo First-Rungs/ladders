@@ -49,7 +49,7 @@ ways_to_learn:
 
 ## Summary
 
-A first smoothie made side by side with an adult. The kid washes up, measures and fills the jar; the adult runs the blender.
+A first smoothie made side by side with an adult. The learner washes up, measures and fills the jar; the adult runs the blender.
 
 ## What it looks like
 

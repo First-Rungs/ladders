@@ -63,7 +63,7 @@ The learner finds the way off-trail when they cannot see far: in fog, in snow an
 
 ## What it looks like
 
-On a spring day hike with two friends, low cloud drops onto the plateau. The learner switches to short legs along the edge of a ridge, counts paces and checks the time at each bend, and when the phone dies they keep to the bearing they set. They reach the saddle on time. The week before, they set a small course in the park behind the school and taught two younger kids to run it.
+On a spring day hike with two friends, low cloud drops onto the plateau. The learner switches to short legs along the edge of a ridge, counts paces and checks the time at each bend, and when the phone dies they keep to the bearing they set. They reach the saddle on time. The week before, they set a small course in the park behind the school and taught two younger children to run it.
 
 ## Evidence
 

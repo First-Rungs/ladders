@@ -30,7 +30,7 @@ prerequisites:
 next: []
 safety:
 - can_do: first-aid-4-hands-1
-  why: Wilderness assessment and care are taught and judged by the certifying course's instructor, not by this ladder. On a real trip a kid reports to the adult leader, and the leader, not the kid, decides on care beyond the course, evacuation and calling rescuers.
+  why: Wilderness assessment and care are taught and judged by the certifying course's instructor, not by this ladder. On a real trip a learner reports to the adult leader, and the leader, not the learner, decides on care beyond the course, evacuation and calling rescuers.
 - can_do: first-aid-4-hands-2
   why: Medicines in a group kit are chosen and handed out by the adult leader under the group's rules and each family's consent.
 credentials:
@@ -61,11 +61,11 @@ ways_to_learn:
 
 ## Summary
 
-First aid where help may be hours away. The kid holds a wilderness first aid certificate, helps plan for emergencies before a trip, and supports the adult leader with the assessment and care their course taught.
+First aid where help may be hours away. The learner holds a wilderness first aid certificate, helps plan for emergencies before a trip, and supports the adult leader with the assessment and care their course taught.
 
 ## What it looks like
 
-Before a two-night trip, the kid checks the group kit against the plan and knows where the nearest road and signal are. When someone twists an ankle on day two, they tell the leader at once, help with the assessment they were trained in, and write down what they found for the leader's decision.
+Before a two-night trip, the learner checks the group kit against the plan and knows where the nearest road and signal are. When someone twists an ankle on day two, they tell the leader at once, help with the assessment they were trained in, and write down what they found for the leader's decision.
 
 ## Evidence
 
@@ -77,7 +77,7 @@ Treats a backcountry injury as if an ambulance is minutes away; keeps an injury 
 
 ## Safety
 
-Kids always tell the adult leader and, when there is any way to, call for emergency help. Every wilderness skill is taught and judged by the certifying course, not this ladder.
+Learners always tell the adult leader and, when there is any way to, call for emergency help. Every wilderness skill is taught and judged by the certifying course, not this ladder.
 
 ## Credentials
 

@@ -3,10 +3,10 @@ name: Oral History
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: oral-history
 summary: Recording the memories of real people so they last, from asking a grandparent good questions to running a small oral history project whose interviews, release forms and indexes are kept by a library or archive.
-why_it_matters: Every family and town holds memories that exist nowhere else and leave with the people who carry them. A kid who can ask good questions, listen well and keep a narrator's trust makes a primary source that historians, families and communities will use long after the interview, and learns the honest care with other people's stories that every field needs.
+why_it_matters: Every family and town holds memories that exist nowhere else and leave with the people who carry them. A young person who can ask good questions, listen well and keep a narrator's trust makes a primary source that historians, families and communities will use long after the interview, and learns the honest care with other people's stories that every field needs.
 scope: 'Planning, recording, documenting and preserving interviews with living narrators, and the ethics that go with them: informed consent, release forms (signed by a parent or guardian when the narrator or interviewer is a minor), the narrator''s right to restrict or withdraw, and care with sensitive topics. Searching records, proving relationships, DNA and writing family history belong to the Family History field ladder; interpreting oral histories as historical evidence, oral history as a profession and audio or video production belong to Family History rung 90 and up, a future History ladder and Filmmaking. Finishing this ladder counts toward Family History rung 30, the highest rung it meets whole. Its top rung also meets the oral history can-dos of Family History rungs 60 (family-history-60-hands-2, -heart-1) and 80 (family-history-80-head-1, -hands-1, -heart-1), but not the records, evidence, DNA, archive and writing can-dos on those rungs, so it does not count toward 60 or 80.'
 rungs:
 - slug: first-questions

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, at master level from the start: 100 is a highly capable professional cook ready to be a sous chef, anchored on ACF Certified Sous Chef and the ACFEF Sous Chef apprenticeship.
 - Twelve rungs: every multiple of 10 plus a finer rung 15, the knife and heat Safety Gate between cold food and real cooking.

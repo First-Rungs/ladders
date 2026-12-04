@@ -2,7 +2,7 @@
 // docs/examples/climb-card.mismatched.example.json: the same card with a check made for another nickname.
 // Usage: node site/build.mjs && node tools/climb-card-example.mjs
 // Like the Mentor Check examples, every key here is a throwaway: made fresh on each run, used to
-// sign, then discarded. No private key is written anywhere. Made-up data only: a kid nicknamed Bear
+// sign, then discarded. No private key is written anywhere. Made-up data only: a child nicknamed Bear
 // who is high on one field ladder (Software Development) and lower on two others (Reading, and the
 // Skiing skill ladder finished). Each mentor signs the full record (notes included) and, because one
 // record has a note, its card form too (section 12); the card carries card forms only, never notes.

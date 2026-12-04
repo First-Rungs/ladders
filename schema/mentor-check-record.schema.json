@@ -35,7 +35,7 @@
         "properties": {
           "can_do_id": { "$ref": "mentor-check-request.schema.json#/$defs/canDoId" },
           "result": { "enum": ["yes", "not-yet"] },
-          "note": { "type": "string", "maxLength": 280, "description": "Optional short note for the parent. Never a kid's full name, school, location or photo." },
+          "note": { "type": "string", "maxLength": 280, "description": "Optional short note for the parent. Never a child's full name, school, location or photo." },
           "checked_at": { "type": "string", "format": "date-time" },
           "safety_gate": {
             "type": "object",

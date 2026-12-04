@@ -7,7 +7,7 @@ can_dos:
 - id: swimming-1-head-1
   facet: head
   text: Can say who has to be watching before they get in the water (a lifeguard on duty, or a parent close enough to reach them) and why nobody ever swims alone.
-  mentor_check: Ask before the lesson who needs to be watching and why; listen for a named grown-up and "never alone".
+  mentor_check: Ask before the lesson who needs to be watching and why; listen for a named adult and "never alone".
 - id: swimming-1-head-2
   facet: head
   text: Can point out the shallow end, the deep end and the depth markings, and show where they are allowed to be.
@@ -34,7 +34,7 @@ next:
   rung: water-competent
 safety:
 - can_do: swimming-1-hands-2
-  why: 'At this rung all water time is in shallow water with an adult within arm''s reach, or in a lesson run by a certified swim instructor. A kid who can float in shallow water is not safe in deep water.'
+  why: 'At this rung all water time is in shallow water with an adult within arm''s reach, or in a lesson run by a certified swim instructor. A learner who can float in shallow water is not safe in deep water.'
 - can_do: swimming-1-hands-3
   why: 'An adult checks every life jacket: it must be approved for use (in the US, US Coast Guard-approved), the right size and snug. Arm floats and pool toys are not life jackets.'
 - can_do: swimming-1-head-1
@@ -63,11 +63,11 @@ ways_to_learn:
 
 ## Summary
 
-The learner is at home in shallow water. They put their face in, float and glide a little on their own, and know the rules that keep them safe: a grown-up is watching, and they stay where they are allowed.
+The learner is at home in shallow water. They put their face in, float and glide a little on their own, and know the rules that keep them safe: an adult is watching, and they stay where they are allowed.
 
 ## What it looks like
 
-At the pool the learner waits on the deck until a grown-up says go, climbs in at the side, blows bubbles, floats on their back with ears in the water and stands up again without grabbing anyone. They can tell you which end is deep and stay away from it.
+At the pool the learner waits on the deck until an adult says go, climbs in at the side, blows bubbles, floats on their back with ears in the water and stands up again without grabbing anyone. They can tell you which end is deep and stay away from it.
 
 ## Evidence
 
@@ -90,7 +90,7 @@ Water skills are checked by a certified swim instructor or lifeguard; the rules 
 
 ## Safety
 
-Shallow water only, with an adult within arm's reach or in a lesson led by a certified instructor. Never swim alone, and never near water (pools, bathtubs, ponds, ditches, buckets) without a watching adult. Life jackets must be approved and fitted; floating toys are not safety gear. Lessons make kids safer, never drown-proof.
+Shallow water only, with an adult within arm's reach or in a lesson led by a certified instructor. Never swim alone, and never near water (pools, bathtubs, ponds, ditches, buckets) without a watching adult. Life jackets must be approved and fitted; floating toys are not safety gear. Lessons make children safer, never drown-proof.
 
 ## Credentials
 

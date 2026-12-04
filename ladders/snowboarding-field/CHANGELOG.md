@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 2.0.0 (4 Dec 2026)
 Aligned with the parallel Alpine Skiing field ladder (skiing-field), so one PSIA-AASI level and one backcountry gate sit at the same rung on both. See docs/reviews/snow-field-alignment.md. Can-do IDs changed, so this is a major version; `rescale-map.csv` maps every 1.0.0 ID.
 - Backcountry Safety Gate moved from finer rung 65 to rung 60, the same rung as Alpine Skiing and the Wilderness Skills avalanche line. Rung 65 is removed; its four can-dos move to rung 60 unchanged in wording, under new IDs. The gate's conditions now match Alpine Skiing's word for word in substance (gear practised with, Level 1 avalanche training or higher for the accompanying adult, plan left at home, rescue practice on buried transceivers only).

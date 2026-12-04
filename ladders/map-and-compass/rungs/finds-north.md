@@ -23,14 +23,14 @@ can_dos:
 - id: map-and-compass-1-heart-1
   facet: heart
   text: Can tell a trusted adult where they are going and when they will be back before a walk, and stay with their group on the way.
-  mentor_check: Ask the adult who stayed home whether they were told the route and return time; ask the walk leader whether the kid stayed with the group.
+  mentor_check: Ask the adult who stayed home whether they were told the route and return time; ask the walk leader whether the learner stayed with the group.
 prerequisites: []
 next:
 - ladder: map-and-compass
   rung: map-and-compass
 safety:
 - can_do: map-and-compass-1-hands-1
-  why: At this rung map practice happens on trails, in parks and on school grounds with an adult nearby. Every kid carries a whistle and knows to stop and stay put if they lose the group.
+  why: At this rung map practice happens on trails, in parks and on school grounds with an adult nearby. Every learner carries a whistle and knows to stop and stay put if they lose the group.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -57,11 +57,11 @@ The learner can read a simple park or trail map, turn it to match the land and f
 
 ## What it looks like
 
-At a state park the kid tells their grandma the loop they are walking and when they will be back. At the first junction they turn the map so the lake on the paper lines up with the lake through the trees, point to the dot where they stand, and use a compass to show which way is north.
+At a state park the learner tells their grandma the loop they are walking and when they will be back. At the first junction they turn the map so the lake on the paper lines up with the lake through the trees, point to the dot where they stand, and use a compass to show which way is north.
 
 ## Evidence
 
-A walk on a marked trail or in a park where the kid turns the map at two junctions and finds north on request, signed off by a parent or mentor (parent-attested or mentor-attested).
+A walk on a marked trail or in a park where the learner turns the map at two junctions and finds north on request, signed off by a parent or mentor (parent-attested or mentor-attested).
 
 ## Not yet
 
@@ -73,11 +73,11 @@ Holds the map the way it was handed to them; thinks the top of the map is always
 - `map-and-compass-1-head-2`: Ask what they would do if they looked up and could not see the group; check they have a whistle on them.
 - `map-and-compass-1-hands-1`: Stop at a junction or a building and ask them to turn the map and show you where you are.
 - `map-and-compass-1-hands-2`: Hand them a compass in an open spot and ask them to face north, then point to the other three directions.
-- `map-and-compass-1-heart-1`: Ask the adult who stayed home whether they were told the route and return time; ask the walk leader whether the kid stayed with the group.
+- `map-and-compass-1-heart-1`: Ask the adult who stayed home whether they were told the route and return time; ask the walk leader whether the learner stayed with the group.
 
 ## Safety
 
-- `map-and-compass-1-hands-1`: At this rung map practice happens on trails, in parks and on school grounds with an adult nearby. Every kid carries a whistle and knows to stop and stay put if they lose the group.
+- `map-and-compass-1-hands-1`: At this rung map practice happens on trails, in parks and on school grounds with an adult nearby. Every learner carries a whistle and knows to stop and stay put if they lose the group.
 
 ## Credentials
 

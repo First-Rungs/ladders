@@ -29,4 +29,4 @@ Schedules are Mountain time. Ruled by Jordan, 4 Dec 2026: full speed, using the 
 - Add one dated line to `ops/LOG.md` per run: what shipped, review verdict, web use.
 - Economical: targeted searches, fetch only what you cite, stop when the job is done.
 - Never message anyone, sign up for anything, spend money, or post publicly. Accounts and money go to `ops/FOR-JORDAN.md` with click-by-click steps.
-- No kid data anywhere; nothing copied from sources; point to leading institutions, never take their credit.
+- No data about children anywhere; nothing copied from sources; point to leading institutions, never take their credit.

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable young planner who has finished CFP Board Registered Program coursework, or a master's in personal financial planning, can do at the start of a career while running their own household's money expertly.
 - Eleven rungs, 0 to 100 by tens, 59 can-dos. Rung titles: 0 Knows money buys things; 10 Saves for something they want; 20 Earns, shares, saves and spends on a plan; 30 Runs a monthly budget and a bank account; 40 Knows the tools and checks the numbers; 50 Ready to run their own money; 60 Runs their own household's money; 70 Plans across the years; 80 Helps another household with its money; 90 Counsels and teaches others about money; 100 Plans a whole financial life.

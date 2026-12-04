@@ -76,7 +76,7 @@ BLS now writes the effects of AI into its ten-year forecasts. Here is what its n
 - **The longer trend.** A peer-reviewed study found that from 1980 to 2012, U.S. jobs needing a lot of social interaction grew by nearly 12 percentage points as a share of all jobs, while math-heavy jobs with little social interaction shrank by 3.3 points ([Deming, *Quarterly Journal of Economics*, 2017](https://www.nber.org/papers/w21473)).
 - **Look up any job.** Alongside its 2025–35 forecasts, BLS published exposure categories that sort each job it forecasts into four levels (low, moderate, high and very high) of exposure to what it calls Super Intelligence, "also known as artificial intelligence or AI." BLS says exposure does not by itself mean jobs will be lost ([BLS AI exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm)).
 
-None of this says what any one kid should do. Forecasts like these change every year, and this page will be updated when BLS publishes new ones.
+None of this says what any one young person should do. Forecasts like these change every year, and this page will be updated when BLS publishes new ones.
 
 ## Sources
 

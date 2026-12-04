@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 2.0.0 (4 Dec 2026)
 Re-scaled to Jordan's ruling of 4 Dec 2026: licensed fields put master level at 100 (option B). Can-do IDs changed rung, so this is a major version; `rescale-map.csv` maps all 59 1.0.0 IDs (none retired, no wording changed).
 - Rung 100 is new: master's-level nursing. A master's in nursing (finished or in its final term) in a role such as clinical nurse leader, nurse educator or nurse leader, or preparing for an advanced practice role, with AACN's advanced-level competencies: turning research into practice, policy and payment, leading care for a patient group or a team, judging new tools before adoption, and guiding ethical conflicts. Six new can-dos. CNL and CNE are crosswalked as examples of role certification open to new master's graduates.

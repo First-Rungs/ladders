@@ -18,7 +18,7 @@ export const FORMS = {
   change: {
     path: 'suggest',
     title: 'Suggest a change',
-    lede: 'Spotted something wrong, unclear, unsafe or out of date on a rung? Tell us, and suggest better wording if you have it.',
+    lede: 'Report anything wrong, unclear, unsafe or out of date on a rung, and suggest better wording where you can.',
     issueTitle: (d) => `[Change] ${d.ladderName} rung ${d.rung}`,
     labels: ['suggest-a-change'],
     fields: {
@@ -32,7 +32,7 @@ export const FORMS = {
   nominate: {
     path: 'nominate',
     title: 'Nominate an expert',
-    lede: "Know someone who should review or help maintain a ladder? You may nominate yourself. Maintainers make the invitation; we never add anyone without asking them.",
+    lede: "Nominate someone who should review or help maintain a ladder. You may nominate yourself. Maintainers make the invitation; no one is added without being asked.",
     issueTitle: (d) => `[Nomination] An expert for ${d.ladderName}`,
     labels: ['nomination'],
     fields: {
@@ -46,12 +46,12 @@ export const FORMS = {
   'new-ladder': {
     path: 'new-ladder',
     title: 'Propose a new ladder',
-    lede: 'Is there a field or skill with no ladder yet? Tell us what it is, why it matters, and who could help write it.',
+    lede: 'Propose a field or skill that has no ladder yet: what it is, why it matters, and who could help write it.',
     issueTitle: (d) => `[New ladder] ${d.field}`,
     labels: ['new-ladder'],
     fields: {
       field: { label: 'Field or skill', type: 'text', required: true, max: 120, hint: 'For example "Welding" or "Knife skills".' },
-      size: { label: 'Size', type: 'select', required: true, options: ['Field ladder (a working life, 0 to 100)', 'Skill ladder (badge-sized, 3 to 5 named rungs)', 'Not sure'] },
+      size: { label: 'Size', type: 'select', required: true, options: ['Field ladder (a working life, 0 to 100)', 'Skill ladder (short, 3 to 5 named rungs)', 'Not sure'] },
       whats_missing: { label: 'Why it needs a ladder', type: 'textarea', required: true, max: 4000, hint: 'What would mastery look like at the top?' },
       proposed: { label: 'First ideas', type: 'textarea', max: 4000, hint: 'Scope, rungs, or the leading standards and programs in this field.' },
       expertise: { label: 'Your experience in this field', type: 'textarea', required: true, max: 3000, hint: 'Plain words are fine. Published with your proposal.' },
@@ -60,7 +60,7 @@ export const FORMS = {
   credential: {
     path: 'credential',
     title: 'Map a credential',
-    lede: 'Run a program, badge, certificate or license? Tell us which rung earning it matches, so families and programs can line them up.',
+    lede: 'Map a program, badge, certificate or license to the rung that earning it matches, so families and programs can line them up.',
     issueTitle: (d) => `[Credential] ${d.credential} → ${d.ladderName} rung ${d.rung}`,
     labels: ['credential-mapping'],
     fields: {

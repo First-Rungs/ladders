@@ -10,7 +10,7 @@
 
 **Automation check.** AI now writes training code, tunes settings, drafts prompts and summarizes papers. No can-do asks for those as the skill. Instead: review AI-written analysis code and catch a leak (50), build a test set that picks between prompts or models (70), reproduce a paper rather than summarize it (90), direct AI tools and catch the errors they introduce (100).
 
-**Safety Gates.** Rungs 0 and 10: a parent sets up chatbots and assistants and stays beside the kid (chat services keep what is said and many require a parent's permission for younger users). Rung 80: attacking an AI application only on systems the learner owns or has written permission to test, confirmed by a supervisor, because unauthorized testing can break the law.
+**Safety Gates.** Rungs 0 and 10: a parent sets up chatbots and assistants and stays beside the learner (chat services keep what is said and many require a parent's permission for younger users). Rung 80: attacking an AI application only on systems the learner owns or has written permission to test, confirmed by a supervisor, because unauthorized testing can break the law.
 
 ## Sources opened
 - AI4K12, Grade band progression charts (Five Big Ideas): https://ai4k12.org/gradeband-progression-charts/ (the AI4K12 home page was not reachable from this run)

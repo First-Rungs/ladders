@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft at master level: 100 = what a highly capable new registered dietitian nutritionist (RDN) with a graduate degree can do at the start of a career.
 - Eleven rungs (0 to 100 by tens), 48 can-dos, each with a mentor check. No finer rungs: the steps from label reading (30) to evidence (50) to the didactic program (80) to supervised practice (90) are each about one stage of study.

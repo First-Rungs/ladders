@@ -166,7 +166,7 @@ test('link fragments round-trip with standard deflate-raw', async () => {
   assert.ok(frag.length < 8000, `demo link fragment is ${frag.length} characters`);
 });
 
-test('schema refuses kid data and loose objects', () => {
+test('schema refuses data about the child and loose objects', () => {
   const a = clone(card); a.kid_photo = 'https://example.org/p.jpg';
   assert.equal(validCard(a), false);
   const b = clone(card); b.kid_nickname = 'A'.repeat(25);

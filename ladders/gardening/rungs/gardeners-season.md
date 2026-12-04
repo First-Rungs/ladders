@@ -36,15 +36,15 @@ next:
   rung: productive-garden
 safety:
 - can_do: gardening-3-head-1
-  why: Kids choose and use non-chemical controls (hand-picking, row covers, a spray of water, removing sick leaves). Mixing or applying any pesticide or fertilizer, organic ones included, is done by an adult who follows the label.
+  why: Learners choose and use non-chemical controls (hand-picking, row covers, a spray of water, removing sick leaves). Mixing or applying any pesticide or fertilizer, organic ones included, is done by an adult who follows the label.
 - can_do: gardening-3-head-3
-  why: Reading only. Reading a label is not permission to use the product; kids do not handle, mix or apply any garden product, organic ones included, and never anything labelled Danger or Warning or any restricted use pesticide. Adults keep products in their original containers, out of reach of kids.
+  why: Reading only. Reading a label is not permission to use the product; children do not handle, mix or apply any garden product, organic ones included, and never anything labelled Danger or Warning or any restricted use pesticide. Adults keep products in their original containers, out of reach of children.
 - can_do: gardening-3-hands-1
   why: An adult sets up grow lights and heat mats and keeps cords and plugs away from water.
 - can_do: gardening-3-hands-2
   why: Meat, dairy, pet waste and diseased plants stay out of a home compost pile; gloves when turning it and hands washed after.
 - can_do: gardening-3-head-2
-  why: A kid with a known sting allergy gardens only with an adult who knows the plan and has the prescribed medicine on hand.
+  why: A learner with a known sting allergy gardens only with an adult who knows the plan and has the prescribed medicine on hand.
 credentials: []
 ways_to_learn:
 - kind: website

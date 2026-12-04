@@ -34,7 +34,7 @@ safety:
 - can_do: first-aid-3-hands-1
   why: CPR and AED skills are taught and judged only by a certified instructor in a recognised course, and practised only on manikins and training AEDs. The certificate must be kept current.
 - can_do: first-aid-3-hands-2
-  why: Scenarios are practice. In a real emergency a certified kid still calls emergency services and gets an adult first, and gives only the care their course covers.
+  why: Scenarios are practice. In a real emergency a certified learner still calls emergency services and gets an adult first, and gives only the care their course covers.
 credentials:
 - credential: Adult and Pediatric First Aid/CPR/AED certificate
   issuer: American Red Cross
@@ -66,11 +66,11 @@ ways_to_learn:
 
 ## Summary
 
-Certified. The kid has passed a recognised first aid, CPR and AED course and keeps the certificate current. The course and its instructor teach and judge every skill; this rung asks the kid to know their limits and lead calmly until help takes over.
+Certified. The learner has passed a recognised first aid, CPR and AED course and keeps the certificate current. The course and its instructor teach and judge every skill; this rung asks the learner to know their limits and lead calmly until help takes over.
 
 ## What it looks like
 
-In a practice scenario at a class, someone collapses. The kid checks the scene, points at one person to call and another to fetch the AED and an adult, starts the care their course taught, and hands over clearly when the instructor playing the responder arrives.
+In a practice scenario at a class, someone collapses. The learner checks the scene, points at one person to call and another to fetch the AED and an adult, starts the care their course taught, and hands over clearly when the instructor playing the responder arrives.
 
 ## Evidence
 
@@ -82,7 +82,7 @@ The certificate has lapsed; tries care beyond the course; does everything alone 
 
 ## Safety
 
-Kids always call for emergency help and get an adult, certificate or not. The certifying instructor, not this ladder, teaches and judges how to give CPR and use an AED.
+Learners always call for emergency help and get an adult, certificate or not. The certifying instructor, not this ladder, teaches and judges how to give CPR and use an AED.
 
 ## Credentials
 

@@ -1,6 +1,6 @@
 # Contributing to First Rungs
 
-Thank you for helping kids find their first rungs. You do not need to be a developer to help.
+Thank you for helping young people find their first rungs. You do not need to be a developer to help.
 
 ## How to help (no account needed)
 
@@ -23,10 +23,12 @@ Behind the website, every contribution becomes an issue in the [First Rungs repo
 - Every can-do starts with **"Can"**, uses a concrete verb, and can be answered yes or no by watching.
 - Every rung has head, hands and heart can-dos (3 to 6 in all).
 - No points, percentages or ages in rung text.
-- Plain words a 12-year-old and a master can both read.
-- Say "kids", never "children".
+- Formal, plain wording that a young reader can follow and a master in the field would accept. Short declarative sentences; no exclamation marks, slang or hype words.
+- In the standard, refer to the person climbing as **"the learner"**, in the third person. Use "child" and "children" where the text means other children (for example, the children a sitter cares for). Never "kid" or "kids".
+- Use the defined terms of the [glossary](https://firstrungs.org/glossary/) (rung, can-do, field ladder, skill ladder, Safety Gate, Mentor Check) consistently.
 - Cite leading institutions. Never copy or closely reword their text.
-- No kid data, ever.
+- No data about children, ever.
+- The full voice guide is [brand/VOICE.md](brand/VOICE.md).
 - Anything written with AI is marked `draft` until people review it.
 
 The file format is described in [ladders/README.md](ladders/README.md), and `templates/` has copyable starting points.
@@ -41,7 +43,7 @@ Each ladder has its own version in `ladder.yaml`, and a `CHANGELOG.md`.
 
 ## Automatic checks
 
-Every pull request runs `npm run check`. It checks the file format, that field ladders have every rung from 0 to 100 in steps of 10, that each rung has head, hands and heart can-dos with correct IDs, the writing rules, the four required headings, and that reference ladders carry no can-dos. A nightly job checks every link still works.
+Every pull request runs `npm run check`. It checks the file format, that field ladders have every rung from 0 to 100 in steps of 10, that each rung has head, hands and heart can-dos with correct IDs, the writing rules and the voice rules, the four required headings, and that reference ladders carry no can-dos. A nightly job checks every link still works.
 
 ## How changes are reviewed
 

@@ -14,7 +14,7 @@ can_dos:
     mentor_check: Watch the learner do it once.
   - id: example-skill-1-heart-1
     facet: heart
-    text: Can help younger children like a 12-year-old would.
+    text: Can help younger kids like a 12-year-old would.
     mentor_check: Watch the learner do it once.
 prerequisites: []
 next: []

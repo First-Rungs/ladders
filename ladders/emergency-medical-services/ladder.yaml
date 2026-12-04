@@ -3,7 +3,7 @@ name: Emergency Medical Services
 kind: authored
 size: field
 status: draft
-version: 2.0.0
+version: 2.0.1
 summary: >
   Caring for sick and injured people before they reach the hospital, from
   knowing who comes when someone calls for help, through certified first aid
@@ -187,7 +187,7 @@ sources:
     publisher: Explore Health Careers
     url: https://explorehealthcareers.org/career/allied-health-professions/emergency-medical-technician-paramedic/
     used_for: the four categories of EMS practitioner in plain words (rungs 20 and 30)
-  - title: Calling 911 (for kids) and the companion page for parents on teaching kids to use 911
+  - title: Calling 911 (for children) and the companion page for parents on teaching children to use 911
     publisher: Nemours KidsHealth
     url: https://kidshealth.org/en/kids/911.html
     used_for: who emergency workers are and when to call (rungs 0 to 20)

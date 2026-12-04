@@ -11,7 +11,7 @@
 **Placement decisions to check hardest.**
 1. Journeyperson completion at 80, not 100. The item's 100 is a journeyperson who runs a crew and teaches, so the card alone is placed below it, with lead carpenter at 90.
 2. Rung 50 = a high school or pre-apprenticeship carpentry graduate with OSHA 10, and the first apprentice year at 60. This keeps the top half for paid site work, matching Culinary Arts (ProStart at 50) and Leadership.
-3. Two Safety Gate rungs (15 and 35) rather than one: the jump from drills to blade saws is the biggest risk step for kids, and the 4-H tool order supports it. The Woodwork merit badge at 30 sits below the saw gate because its required tools are hand tools.
+3. Two Safety Gate rungs (15 and 35) rather than one: the jump from drills to blade saws is the biggest risk step for children, and the 4-H tool order supports it. The Woodwork merit badge at 30 sits below the saw gate because its required tools are hand tools.
 4. NCCER mapped by its current three tiers, not the "Levels 1 to 4" the queue named.
 
 **Automation check.** Prefab wall panels and trusses, laser layout and total stations, estimating and takeoff software, and AI scheduling already do or speed up much layout, cutting and planning. The ladder never asks for those as the skill: rung 80 asks the carpenter to judge a laser layout, software takeoff or prefab panel set against the plans and the site; rung 100 asks them to judge a schedule, estimate or plan change from a builder, software or AI against what the crew can actually do. Teaching apprentices (80, 100), leading a crew (90, 100) and keeping people safe (35, 60, 90) stay human.

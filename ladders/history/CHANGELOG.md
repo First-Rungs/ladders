@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (4 Dec 2026)
+- Voice: formal wording (no change in meaning).
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, written on the master scale (100 = what a highly capable early-career historian with master's-degree depth has actually done).
 - Eleven rungs, 0 to 100 in steps of ten. Anchors: rung 50 is a finished, judged original project (National History Day regional or affiliate level), rung 60 is introductory college level (AP history exams), rung 80 is a graduating history major with a thesis (AHA History Discipline Core), rung 100 is a master's graduate in history or public history.

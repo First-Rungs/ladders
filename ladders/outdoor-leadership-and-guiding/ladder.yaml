@@ -3,7 +3,7 @@ name: Outdoor Leadership and Guiding
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: outdoor-leadership-and-guiding
 summary: >
   Leading other people's outdoor experiences for an organization or for clients:
@@ -27,7 +27,7 @@ scope: >
   accreditation. The outdoor skill itself comes from the discipline's own
   ladder: Wilderness Skills for hiking and backpacking trips, and Climbing,
   Paddlesports, Backcountry Skiing or Cycling for those trips. Wilderness Skills
-  rungs 70 to 100 (co-leading and leading expeditions, field emergency
+  rungs 70 to 100 (co-leading and leading extended trips, field emergency
   response, route design, training leaders in the field) are shared ground:
   this ladder lists them as prerequisites and does not repeat their can-dos.
   Wilderness medicine is the First Aid skill ladder and a future Wilderness
@@ -88,7 +88,7 @@ credential_crosswalk:
     issuer: American Mountain Guides Association (AMGA)
     rung: 70
     url: https://amga.com/programs/climbing-instructor-programs/single-pitch-instructor-program
-    note: Calibration, sits at 70 here but 100 on Wilderness Skills because here it is the first guiding credential for a climbing guide, while Wilderness Skills lists it as an optional add-on for expedition leaders; the rope standard belongs to the Climbing ladder. Proposal until a maintainer confirms.
+    note: Calibration, sits at 70 here but 100 on Wilderness Skills because here it is the first guiding credential for a climbing guide, while Wilderness Skills lists it as an optional add-on for trip leaders; the rope standard belongs to the Climbing ladder. Proposal until a maintainer confirms.
   - credential: Outdoor Educator course
     issuer: NOLS
     rung: 70
@@ -202,7 +202,7 @@ sources:
   - title: AEE Accreditation Program
     publisher: Association for Experiential Education
     url: https://www.aee.org/accreditation
-    used_for: rung 100 (program accreditation for safety and quality across adventure programs)
+    used_for: rung 100 (program accreditation for safety and quality across outdoor programs)
   - title: Practitioner certification
     publisher: Association for Challenge Course Technology
     url: https://www.acctinfo.org/practitioner-certification

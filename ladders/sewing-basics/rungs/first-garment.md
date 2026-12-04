@@ -36,7 +36,7 @@ next:
   rung: mend-and-alter
 safety:
 - can_do: sewing-basics-4-hands-1
-  why: Fabric shears are kept sharp and stay on the table, not in a lap. A rotary cutter, if used, is closed every time it is put down and used first with a mentor beside the kid, on a cutting mat with a ruler.
+  why: Fabric shears are kept sharp and stay on the table, not in a lap. A rotary cutter, if used, is closed every time it is put down and used first with a mentor beside the learner, on a cutting mat with a ruler.
 credentials: []
 ways_to_learn:
 - kind: article
@@ -75,4 +75,4 @@ Picks a size from shop clothing sizes instead of measurements, cuts off grain so
 
 ## Safety
 
-The machine and iron Safety Gate from Machine Basics still applies. Rotary cutters only with a mentor until the kid closes the blade every time without reminders.
+The machine and iron Safety Gate from Machine Basics still applies. Rotary cutters only with a mentor until the learner closes the blade every time without reminders.

@@ -3,10 +3,10 @@ name: Map and Compass
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: map-and-compass
 summary: Finding the way with a map and compass, from turning a park map to match the land and finding north, through topographic maps and bearings, to navigating off-trail in fog or dark and setting orienteering courses for others.
-why_it_matters: A kid who can find the way without a screen is safer outdoors and freer in it. Reading land against a map builds a habit of checking what you are told against what you can see, and knowing when to stop and turn back.
+why_it_matters: A young person who can find the way without a screen is safer outdoors and freer in it. Reading land against a map builds a habit of checking what you are told against what you can see, and knowing when to stop and turn back.
 scope: 'Land navigation on foot: maps, compass, pace and time, natural direction, orienteering courses from White to Green, and GPS or phone apps as a check, never the only tool. Camping, trip planning and leading groups belong to the Wilderness Skills field ladder; geocaching to its own skill ladder; making maps and GIS to Geography and GIS and Mapping. Snow and avalanche terrain need their own courses. This ladder runs on day routes; overnight trips follow the Wilderness Skills rungs and their safety gates.'
 rungs:
 - slug: finds-north

@@ -30,13 +30,13 @@ next:
   rung: vegetable-bed
 safety:
 - can_do: gardening-1-hands-1
-  why: An adult picks the seeds and the potting mix. Treated seeds (often brightly coloured) and mixes or bags with added fertilizer or other chemicals stay in adult hands. Kids wash their hands after handling soil.
+  why: An adult picks the seeds and the potting mix. Treated seeds (often brightly coloured) and mixes or bags with added fertilizer or other chemicals stay in adult hands. Learners wash their hands after handling soil.
 - can_do: gardening-1-heart-1
-  why: Kids never taste a leaf, berry, seed or mushroom an adult has not named as safe; some garden and house plants are poisonous.
+  why: Learners never taste a leaf, berry, seed or mushroom an adult has not named as safe; some garden and house plants are poisonous.
 credentials: []
 ways_to_learn:
 - kind: website
-  title: KidsGardening (nonprofit lessons and garden ideas for kids)
+  title: KidsGardening (nonprofit lessons and garden ideas for children)
   url: https://kidsgardening.org/
   sponsor: false
 - kind: video
