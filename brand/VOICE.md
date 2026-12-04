@@ -50,7 +50,7 @@ More rules:
 
 ## Separation
 
-First Rungs has its own name, words, colors and accounts. Its founding maintainer is credited only as "founding maintainer": in the README (mirrored on the site's About page) and in each ladder's contributor credits, and nowhere else. None of that organization's words, programs, colors or marks appear in First Rungs copy, and First Rungs copy doesn't refer readers there.
+First Rungs has its own name, words, colors and accounts. It was founded by Jordan Clive, named as founder and maintainer in his personal capacity (footer, About, homepage founder note). Patrol Family is named only on the About page (Origins and Supporters, as founding supporter: credit only, no say) and in the README credit line; never in ladders, rung pages, ladder credits or the homepage. None of its words, programs, colors or marks appear in First Rungs copy.
 
 ## Look, in one line
 
