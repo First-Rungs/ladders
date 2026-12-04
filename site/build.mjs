@@ -104,8 +104,6 @@ function page({ title, desc, body, crumbs }) {
 <title>${esc(title ? `${title} · First Rungs` : 'First Rungs · Climb the first rungs early')}</title>
 <meta name="description" content="${esc(desc || 'Open capability ladders for youth, from 0 to 100, in every field.')}">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(MARK.replace('class="mark"', 'xmlns="http://www.w3.org/2000/svg"').replace(/currentColor/g, '#14181F'))}">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap" rel="stylesheet">
 <style>${CSS}</style></head><body>
 <header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
 <nav class="top"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a></nav></div></header>
@@ -179,15 +177,15 @@ write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a
 <h2>Authored and reference</h2><p>Where no one has defined a field well, First Rungs writes the ladder. Where a leading institution already has a strong standard, we map our scale to theirs and point to them. We never rewrite or copy their work.</p>
 <h2>Head, hands and heart</h2><p>Every rung has three to six can-dos covering what a learner knows, what they can do, and how they carry it: character, judgment and care for others.</p>
 <h2>Evidence and status</h2><p>A rung can be parent-attested, mentor-attested or credentialed, and adopters show which honestly. Every ladder is labelled <em>draft</em>, <em>under review</em> or <em>expert-reviewed</em>, and stays a draft until named experts review it.</p>
-<h2>What's not in the standard</h2><p>Missions, lessons and curricula. Families, troops, co-ops, libraries and apps build those on top, which keeps First Rungs a neutral measuring stick.</p>` }));
+<h2>What's not in the standard</h2><p>Lessons, activities and curricula. Families, troops, co-ops, libraries and apps build those on top, which keeps First Rungs a neutral measuring stick.</p>` }));
 
 write('contribute', page({ title: 'Contribute', crumbs: '<a href="/">Home</a>', body: `
 <h1>Help build First Rungs</h1><p class="lede">Everything is public and open, and every contributor is credited by name.</p>
-<h2 id="review">Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward expert-reviewed status, credited by name. <a href="${REPO}/issues/new?template=review-a-ladder.yml">Start a review</a>.</p>
-<h2 id="nominate">Nominate an expert</h2><p>Know someone who should review a ladder? <a href="${REPO}/issues/new?template=nominate-an-expert.yml">Nominate them</a>. Maintainers make the invitation.</p>
-<h2>Suggest a change</h2><p>Spotted something wrong on a rung? <a href="${REPO}/issues/new?template=suggest-a-change.yml">Suggest a change</a>.</p>
-<h2>Propose a new ladder</h2><p><a href="${REPO}/issues/new?template=new-ladder.yml">Tell us the field</a>, why it matters, and who could maintain it.</p>
-<h2>Map a credential</h2><p>Run a program or badge? <a href="${REPO}/issues/new?template=credential-mapping.yml">Map it to a rung</a>.</p>
+<h2 id="review">Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward expert-reviewed status, credited by name. <a href="${REPO}/issues/new?template=5-review-a-ladder.yml">Start a review</a>.</p>
+<h2 id="nominate">Nominate an expert</h2><p>Know someone who should review a ladder? <a href="${REPO}/issues/new?template=4-nominate-an-expert.yml">Nominate them</a>. Maintainers make the invitation.</p>
+<h2>Suggest a change</h2><p>Spotted something wrong on a rung? <a href="${REPO}/issues/new?template=1-suggest-a-change.yml">Suggest a change</a>.</p>
+<h2>Propose a new ladder</h2><p><a href="${REPO}/issues/new?template=2-new-ladder.yml">Tell us the field</a>, why it matters, and who could maintain it.</p>
+<h2>Map a credential</h2><p>Run a program or badge? <a href="${REPO}/issues/new?template=3-credential-mapping.yml">Map it to a rung</a>.</p>
 <p>Simple forms that don't need a GitHub account are coming soon. Read the <a href="${REPO}/blob/main/CONTRIBUTING.md">contributing guide</a> and <a href="${REPO}/blob/main/CODE_OF_CONDUCT.md">code of conduct</a>.</p>` }));
 
 write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
