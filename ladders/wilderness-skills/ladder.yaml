@@ -121,7 +121,7 @@ credential_crosswalk:
     issuer: NOLS
     rung: 100
     url: https://www.nols.edu/about/our-team/employment/field-instructor-courses/
-    note: About this rung. Entry asks for a Wilderness First Responder, expedition experience and a record of leading groups; completing it makes a graduate eligible to be considered as a field instructor. Proposal until a maintainer confirms.
+    note: About this rung. Entry (from 21) asks for a Wilderness First Responder, expedition experience and a record of leading groups, and NOLS says it is not an entry-level role; completing it makes a graduate eligible to be considered as a field instructor. Proposal until a maintainer confirms.
   - credential: Single Pitch Instructor
     issuer: American Mountain Guides Association (AMGA)
     rung: 100
@@ -155,7 +155,7 @@ sources:
   - title: The 7 Principles
     publisher: Leave No Trace
     url: https://lnt.org/7-principles
-    used_for: Leave No Trace can-dos at rungs 0, 30 and 50; stove over fire
+    used_for: Leave No Trace can-dos at rungs 0, 30 and 50; stove over fire (principle 5, Minimize Campfire Impacts, asks for a stove when you can and only small, legal fires)
   - title: Instructor courses (Level 1 and Level 2)
     publisher: Leave No Trace
     url: https://lnt.org/learn/master-educator
