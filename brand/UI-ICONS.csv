@@ -1,0 +1,41 @@
+name,file,meaning,use
+facet-head,icons/ui/facet-head.svg,Head: what they know,Can-dos tagged head (knowledge)
+facet-hands,icons/ui/facet-hands.svg,Hands: what they can do,Can-dos tagged hands (skill)
+facet-heart,icons/ui/facet-heart.svg,Heart: how they carry it,Can-dos tagged heart (character and care)
+summary,icons/ui/summary.svg,Summary,The rung's one-line summary
+can-dos,icons/ui/can-dos.svg,Can-dos,The can-dos list on a rung page
+evidence,icons/ui/evidence.svg,Evidence,How a rung is shown: parent- or mentor-attested or credentialed
+looks-like,icons/ui/looks-like.svg,What it looks like,The scene of someone working at this rung
+not-yet,icons/ui/not-yet.svg,Not yet,What a learner at this rung does not do yet
+prerequisites,icons/ui/prerequisites.svg,Prerequisites,What leads into this rung
+next,icons/ui/next.svg,Next,The rung above and how to climb to it
+mentor-check,icons/ui/mentor-check.svg,How a mentor checks it,The mentor's one-line check
+safety,icons/ui/safety.svg,Safety,The Safety section on a rung page
+safety-gate,icons/ui/safety-gate.svg,Safety Gate,A can-do a qualified adult must confirm first
+credentials,icons/ui/credentials.svg,Credentials,Credentials mapped to a rung
+ways-to-learn,icons/ui/ways-to-learn.svg,Ways to learn,The ways-to-learn list
+kind-book,icons/ui/kind-book.svg,Book,Ways to learn of kind book
+kind-video,icons/ui/kind-video.svg,Video,Ways to learn of kind video
+kind-course,icons/ui/kind-course.svg,Course,Ways to learn of kind course
+kind-program,icons/ui/kind-program.svg,Program,Ways to learn of kind program
+kind-tool,icons/ui/kind-tool.svg,Tool,Ways to learn of kind tool
+kind-website,icons/ui/kind-website.svg,Website,Ways to learn of kind website
+kind-article,icons/ui/kind-article.svg,Article,Ways to learn of kind article
+kind-audio,icons/ui/kind-audio.svg,Audio,Ways to learn of kind audio
+ladder-field,icons/ui/ladder-field.svg,Field ladder,A field ladder (0 to 100)
+ladder-skill,icons/ui/ladder-skill.svg,Skill ladder,A skill ladder (short and finishable)
+ladder-reference,icons/ui/ladder-reference.svg,Reference ladder,A ladder mapped to another institution's standards
+status-draft,icons/ui/status-draft.svg,Draft,Status label: draft
+status-under-review,icons/ui/status-under-review.svg,Under review,Status label: under review
+status-expert-reviewed,icons/ui/status-expert-reviewed.svg,Expert reviewed,Status label: expert-reviewed
+search,icons/ui/search.svg,Search,Search box and search button
+menu,icons/ui/menu.svg,Menu,Open the site menu on small screens
+close,icons/ui/close.svg,Close,Close a menu or panel
+sun,icons/ui/sun.svg,Light mode,Theme toggle when switching to light
+moon,icons/ui/moon.svg,Dark mode,Theme toggle when switching to dark
+external-link,icons/ui/external-link.svg,External link,After a link that leaves firstrungs.org
+chevron-down,icons/ui/chevron-down.svg,Expand,Open a collapsed section
+chevron-right,icons/ui/chevron-right.svg,Go,Row and card links into a page
+contribute,icons/ui/contribute.svg,Suggest a change,Suggest-a-change and review links
+nominate,icons/ui/nominate.svg,Nominate an expert,Nominate-an-expert links
+feed,icons/ui/feed.svg,Feed for developers,The JSON feed and developer pages
