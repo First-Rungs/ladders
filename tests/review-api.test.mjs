@@ -1,0 +1,56 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import handler from '../api/review.js';
+
+function call(body, env = { GITHUB_TOKEN: 'x' }) {
+  Object.assign(process.env, env);
+  const calls = [];
+  globalThis.fetch = async (url, opts) => { calls.push({ url, body: JSON.parse(opts.body) }); return { ok: true, json: async () => ({ number: 7, html_url: 'https://github.com/First-Rungs/ladders/issues/7' }) }; };
+  return new Promise((resolve) => {
+    const res = { code: 200, status(c) { this.code = c; return this; }, json(j) { resolve({ code: this.code, j, calls }); } };
+    handler({ method: 'POST', body }, res);
+  });
+}
+const base = { ladder: 'skiing', ladderName: 'Skiing', name: 'Pat Instructor', expertise: 'PSIA Level 3, 20 years', email: 'pat@example.org', credit: true, elapsedSeconds: 300,
+  rungs: [{ label: 'Rung 2', title: 'Green Runs', pitch: 'hard', missing: 'Traversing', canDos: [
+    { id: 'skiing-2-hands-1', text: 'Can link wedge turns', verdict: 'change', note: 'Say @someone <b>parallel</b>' },
+    { id: 'skiing-2-head-1', text: 'Can read trail signs', verdict: 'keep', note: '' }] }] };
+
+test('creates a public issue and a private contact issue', async () => {
+  const r = await call(base);
+  assert.equal(r.code, 200); assert.equal(r.j.ok, true);
+  assert.equal(r.calls.length, 2);
+  assert.match(r.calls[0].url, /First-Rungs\/ladders\/issues$/);
+  assert.match(r.calls[1].url, /First-Rungs\/intake\/issues$/);
+  const pub = r.calls[0].body.body;
+  assert.ok(!pub.includes('pat@example.org'), 'email must not be public');
+  assert.ok(!pub.includes('@someone'), 'mentions neutralised');
+  assert.ok(!pub.includes('<b>'), 'html neutralised');
+  assert.match(pub, /1 kept, 1 to change, 0 to remove/);
+  assert.match(pub, /pitched too high/);
+  assert.deepEqual(r.calls[0].body.labels, ['review', 'from-website', 'ladder:skiing']);
+});
+test('honours "do not credit me"', async () => {
+  const r = await call({ ...base, credit: false, email: '' });
+  assert.ok(!r.calls[0].body.body.includes('Pat Instructor'));
+  assert.ok(!r.calls[0].body.title.includes('Pat'));
+  assert.equal(r.calls.length, 2, 'name kept privately');
+});
+test('rejects bots and incomplete reviews', async () => {
+  assert.equal((await call({ ...base, website: 'spam' })).calls.length, 0);
+  assert.equal((await call({ ...base, elapsedSeconds: 3 })).code, 400);
+  assert.equal((await call({ ...base, name: '' })).code, 400);
+  assert.equal((await call({ ...base, ladder: '../x' })).code, 400);
+});
+test('survives odd shapes and keeps labels and titles safe', async () => {
+  assert.equal((await call({ ...base, rungs: [null, { canDos: [null, 5] }] })).code, 200);
+  assert.equal((await call({ ...base, name: { toString: null } })).code, 400);
+  assert.equal((await call({ ...base, ladder: 'a'.repeat(44) })).code, 400, 'label would pass GitHub 50-char limit');
+  const t = (await call({ ...base, ladderName: '@octocat <img>' })).calls[0].body.title;
+  assert.ok(!t.includes('@') && !t.includes('<'));
+});
+test('says when reviews are not switched on', async () => {
+  delete process.env.GITHUB_TOKEN;
+  const r = await call(base, {});
+  assert.equal(r.code, 503);
+});

@@ -88,6 +88,15 @@ h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}h2{font
 .hero{padding:24px 0 8px}.hero .tagline{color:var(--green);font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 10px}
 .rungs{list-style:none;padding:0;margin:16px 0;counter-reset:r}
 .rungs li{border-left:4px solid var(--line);padding:10px 0 10px 18px;margin:0}
+.rv-rung{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+.rv-cd{border-top:1px solid var(--line);padding:12px 0}.rv-cd:first-of-type{border-top:0}
+.rv-opts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.rv-opts label{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;cursor:pointer}
+.rv-opts input{margin-right:6px}.rv-opts label:has(input:checked){border-color:var(--green);background:var(--wash)}
+textarea,input[type=text],input[type=email]{width:100%;font:inherit;font-size:15px;border:1px solid #c9ced6;border-radius:10px;padding:8px 10px;margin:4px 0 10px}
+textarea{min-height:64px;resize:vertical}label.f{display:block;font-weight:700;font-size:15px;margin-top:8px}
+.hint{color:var(--muted);font-size:14px;margin:0}.hp{position:absolute;left:-9999px}
+button.send{background:var(--green);color:#fff;border:0;border-radius:999px;padding:12px 24px;font:inherit;font-weight:700;cursor:pointer}button.send:disabled{opacity:.5}
+.notice{border-radius:12px;padding:12px 16px;margin:16px 0}.notice.ok{background:var(--wash);border:1px solid #b9dccb}.notice.err{background:#fdf0ee;border:1px solid #efc2bb}
 .rungs li:hover{border-left-color:var(--green)}.rungs a{font-weight:700;text-decoration:none}.rungs .sum{color:var(--muted);font-size:15px;margin:2px 0 0}
 .num{display:inline-block;min-width:28px;color:var(--muted);font-weight:700}
 .cando{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
@@ -112,7 +121,7 @@ function page({ title, desc, body, crumbs }) {
 <footer><div class="wrap">First Rungs · open capability ladders for youth · Ladders <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="${REPO}">GitHub</a> · <a href="/about/">About</a></div></footer>
 </body></html>`;
 }
-const draftBanner = (l) => l.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Written and checked, but not yet reviewed by named experts in ${esc(l.name.toLowerCase())}. <a href="/contribute/#review">Help review this ladder</a> or <a href="/contribute/#nominate">nominate an expert</a>.</div>` : '';
+const draftBanner = (l) => l.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Written and checked, but not yet reviewed by named experts in ${esc(l.name.toLowerCase())}. <a href="/ladders/${l.id}/review/">Help review this ladder</a> or <a href="/contribute/#nominate">nominate an expert</a>.</div>` : '';
 const tags = (l) => `<span class="tag">${l.size === 'skill' ? 'Skill ladder' : 'Field ladder'}</span><span class="tag">${l.kind === 'reference' ? 'Reference' : 'Authored'}</span>${l.status === 'draft' ? '<span class="tag draft">Draft</span>' : ''}<span class="tag">v${esc(l.version)}</span>`;
 const rungLabel = (l, r) => l.size === 'skill' ? `${r.order}` : `${r.rung}`;
 const summaryOf = (r) => { const m = String(r.body).match(/## Summary\s+([\s\S]*?)(?=\n## |$)/); return m ? m[1].trim().split('\n')[0] : ''; };
@@ -168,6 +177,63 @@ ${md(body)}
   });
 }
 
+
+// ---------- review pages (no GitHub account needed) ----------
+const REVIEW_JS = `
+(function(){
+  var f=document.getElementById('rv'); if(!f) return;
+  var key='fr-review-'+f.dataset.ladder, t0=Date.now();
+  function save(){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='website')o[k]=v});o.credit=f.elements.credit.checked?'1':'';localStorage.setItem(key,JSON.stringify(o))}catch(e){}}
+  try{var saved=JSON.parse(localStorage.getItem(key)||'null');if(saved){Object.keys(saved).forEach(function(k){var els=f.querySelectorAll('[name="'+k+'"]');els.forEach(function(el){if(el.type==='radio'){el.checked=(el.value===saved[k])}else if(el.type==='checkbox'){el.checked=!!saved[k]}else{el.value=saved[k]}})})}}catch(e){}
+  f.addEventListener('input',save);f.addEventListener('change',save);
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var fd=new FormData(f), msg=document.getElementById('rv-msg'), btn=f.querySelector('button.send');
+    var rungs=[].map.call(f.querySelectorAll('.rv-rung'),function(r){
+      var k=r.dataset.key;
+      return {label:r.dataset.label,title:r.dataset.title,pitch:fd.get('pitch-'+k)||'',missing:fd.get('missing-'+k)||'',
+        canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'keep',note:fd.get('n-'+id)||''}})};
+    });
+    var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',
+      credit:!!fd.get('credit'),overall:fd.get('overall')||'',website:fd.get('website')||'',elapsedSeconds:Math.round((Date.now()-t0)/1000),rungs:rungs};
+    btn.disabled=true;msg.className='notice';msg.textContent='Sending…';
+    fetch('/api/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok,j:j}})})
+      .then(function(x){
+        if(x.ok){try{localStorage.removeItem(key)}catch(e){}msg.className='notice ok';msg.innerHTML='<strong>Thank you.</strong> Your review is in, and the ladder\\'s maintainers will work through it. '+(x.j.url?'You can follow it <a href="'+x.j.url+'">here</a> (no account needed to read it).':'');f.querySelectorAll('input,textarea,button').forEach(function(e){e.disabled=true})}
+        else{btn.disabled=false;msg.className='notice err';msg.textContent=(x.j&&x.j.error)||'Something went wrong. Your answers are saved in this browser; please try again.'}
+      }).catch(function(){btn.disabled=false;msg.className='notice err';msg.textContent='Could not reach the server. Your answers are saved in this browser; please try again.'});
+  });
+})();`;
+for (const l of ladders) {
+  const rs = l.rungsData;
+  const rungHtml = rs.map((r) => {
+    const label = l.size === 'skill' ? `Rung ${r.order}` : `Rung ${r.rung}`;
+    return `<fieldset class="rv-rung" data-key="${esc(r.key)}" data-label="${esc(label)}" data-title="${esc(r.title)}" style="border:1px solid var(--line)">
+<legend class="tag">${esc(label)}</legend><h3 style="margin-top:0">${esc(r.title)}</h3><p class="hint">${esc(summaryOf(r))} <a href="/ladders/${l.id}/${r.key}/" target="_blank" rel="noopener">See the full rung</a></p>
+${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-text="${esc(c.text)}"><span class="facet" style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green)">${FACET[c.facet]}</span><p style="margin:4px 0">${inline(c.text)}</p>
+<div class="rv-opts">${['keep', 'change', 'remove'].map((v) => `<label><input type="radio" name="v-${esc(c.id)}" value="${v}"${v === 'keep' ? ' checked' : ''}>${v[0].toUpperCase() + v.slice(1)}</label>`).join('')}</div>
+<textarea name="n-${esc(c.id)}" placeholder="Suggested wording, or why (optional)" rows="2"></textarea></div>`).join('')}
+<p class="hint" style="margin-top:8px"><strong>Is this rung pitched right?</strong></p>
+<div class="rv-opts">${[['easy', 'Too easy for its place'], ['right', 'About right'], ['hard', 'Too hard for its place']].map(([v, t]) => `<label><input type="radio" name="pitch-${esc(r.key)}" value="${v}">${t}</label>`).join('')}</div>
+<textarea name="missing-${esc(r.key)}" placeholder="Anything missing at this rung? (optional)" rows="2"></textarea></fieldset>`;
+  }).join('');
+  write(`ladders/${l.id}/review`, page({ title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
+<h1>Review ${esc(l.name)}</h1>
+<p class="lede">Know ${esc(l.name.toLowerCase())} well? Go through the ladder rung by rung. For each can-do, keep it, change it or remove it, and tell us what's missing. It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
+<p class="hint">Your review goes to this ladder's maintainers as a public note, credited by name if you agree. Your email, if you give it, is never published: only maintainers see it, to follow up with you. Your answers are saved in this browser as you go.</p>
+<form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
+<label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
+<label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
+<label class="f" for="rv-email">Email (optional, never published)</label><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
+<label style="display:block;margin:4px 0 12px"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<h2>The rungs</h2>${rungHtml}
+<h2>Overall</h2><textarea name="overall" placeholder="Anything else: rungs missing between these, better sources, safety, how the whole ladder reads. (optional)" rows="4"></textarea>
+<p><button class="send" type="submit">Send my review</button></p><div id="rv-msg" role="status"></div></form>
+<script>${REVIEW_JS}</script>` }));
+}
+
 write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a>', body: `
 <h1>How First Rungs works</h1><p class="lede">Every ladder makes two choices, and every rung is written so an observer can answer yes or no.</p>
 <table><tr><th></th><th>Authored</th><th>Reference</th></tr>
@@ -182,12 +248,12 @@ write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a
 
 write('contribute', page({ title: 'Contribute', crumbs: '<a href="/">Home</a>', body: `
 <h1>Help build First Rungs</h1><p class="lede">Everything is public and open, and every contributor is credited by name.</p>
-<h2 id="review">Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward expert-reviewed status, credited by name. <a href="${REPO}/issues/new?template=5-review-a-ladder.yml">Start a review</a>.</p>
+<h2 id="review">Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward expert-reviewed status, credited by name. Review on this site, no account needed: ${ladders.map((l) => `<a href="/ladders/${l.id}/review/">${esc(l.name)}</a>`).join(', ')}. Or <a href="${REPO}/issues/new?template=5-review-a-ladder.yml">review on GitHub</a>.</p>
 <h2 id="nominate">Nominate an expert</h2><p>Know someone who should review a ladder? <a href="${REPO}/issues/new?template=4-nominate-an-expert.yml">Nominate them</a>. Maintainers make the invitation.</p>
 <h2>Suggest a change</h2><p>Spotted something wrong on a rung? <a href="${REPO}/issues/new?template=1-suggest-a-change.yml">Suggest a change</a>.</p>
 <h2>Propose a new ladder</h2><p><a href="${REPO}/issues/new?template=2-new-ladder.yml">Tell us the field</a>, why it matters, and who could maintain it.</p>
 <h2>Map a credential</h2><p>Run a program or badge? <a href="${REPO}/issues/new?template=3-credential-mapping.yml">Map it to a rung</a>.</p>
-<p>Simple forms that don't need a GitHub account are coming soon. Read the <a href="${REPO}/blob/main/CONTRIBUTING.md">contributing guide</a> and <a href="${REPO}/blob/main/CODE_OF_CONDUCT.md">code of conduct</a>.</p>` }));
+<p>Simple forms for the rest that don't need a GitHub account are coming soon. Read the <a href="${REPO}/blob/main/CONTRIBUTING.md">contributing guide</a> and <a href="${REPO}/blob/main/CODE_OF_CONDUCT.md">code of conduct</a>.</p>` }));
 
 write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
