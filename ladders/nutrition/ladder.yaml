@@ -49,16 +49,16 @@ credential_crosswalk:
     rung: 40
     url: https://www.scouting.org/merit-badges/cooking/
     note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement. First Rungs sets no calorie tracking, which the badge includes.
+  - credential: Nutrition and Dietetics Technician, Registered (NDTR)
+    issuer: Commission on Dietetic Registration
+    rung: 70
+    url: https://www.cdrnet.org/NDTReligibility
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement. Two routes qualify for the exam (an associate degree with an ACEND-accredited dietetic technician program and supervised practice, or a bachelor's degree with an ACEND-accredited didactic program); the shorter route sets the rung, so a didactic program graduate at 80 is already eligible.
   - credential: Verification statement from an ACEND-accredited didactic program in nutrition and dietetics
     issuer: Accreditation Council for Education in Nutrition and Dietetics (ACEND)
     rung: 80
-    url: https://www.cdrnet.org/RDN
+    url: https://www.cdrnet.org/RDNeligibility
     note: About this rung for knowledge. Proposal until a maintainer confirms.
-  - credential: Nutrition and Dietetics Technician, Registered (NDTR)
-    issuer: Commission on Dietetic Registration
-    rung: 80
-    url: https://www.cdrnet.org/NDTR
-    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Registered Dietitian Nutritionist (RDN), which since 1 January 2024 requires a graduate degree for new candidates
     issuer: Commission on Dietetic Registration
     rung: 100
@@ -74,6 +74,10 @@ sources:
     publisher: Commission on Dietetic Registration
     url: https://www.cdrnet.org/graduatedegree
     used_for: defining rung 100 (a graduate degree is now required of new RDN candidates)
+  - title: NDTR eligibility requirements
+    publisher: Commission on Dietetic Registration
+    url: https://www.cdrnet.org/NDTReligibility
+    used_for: placing the NDTR at rung 70 (two routes to the exam)
   - title: 2022 Accreditation Standards for Nutrition and Dietetics Didactic Programs (core knowledge, KRDN)
     publisher: Accreditation Council for Education in Nutrition and Dietetics (ACEND)
     url: https://www.eatrightpro.org/-/media/files/eatrightpro/acend/accreditation-standards-fees-and-policies/2022-standards-and-templates/2022-accreditation-standards-for-nutrition-and-dietetics-didactic-programs.pdf
