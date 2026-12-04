@@ -22,7 +22,7 @@
 16. [x] first-aid (skill). PR https://github.com/First-Rungs/ladders/pull/35 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 17. [x] swimming (skill). PR https://github.com/First-Rungs/ladders/pull/36 (draft 1.0.0; Independent Review PASS WITH FIXES, see docs/reviews/swimming.md).
 18. [~] wilderness-skills (field)
-19. [x] carpentry (field). PR https://github.com/First-Rungs/ladders/pull/44 (draft 1.0.0; awaiting independent review by the Coordinator)
+19. [x] carpentry (field). PR https://github.com/First-Rungs/ladders/pull/44 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/carpentry.md)
 20. [~] electrical-trade (field)
 21. [~] graphic-design (field)
 22. [~] filmmaking (field)

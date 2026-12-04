@@ -84,21 +84,21 @@ credential_crosswalk:
     rung: 60
     url: https://www.apprenticeship.gov/
     note: About this rung. Proposal until a maintainer confirms.
+  - credential: SkillsUSA Carpentry contest (strong state or national showing)
+    issuer: SkillsUSA
+    rung: 60
+    url: https://www.skillsusa.org/
+    note: About this rung for skill only, for a medal-level showing; the contest (walls, rafters, fascia, soffit, sheathing or siding, stairs) tests what rung 50 asks on a practice structure, so a strong showing shows rung 60 accuracy and pace but not site work, envelope or scaffold can-dos. Not rung 70, whose stairs-to-code, hips and valleys, steel and finish work go past the contest. Proposal until a maintainer confirms.
   - credential: NCCER Advanced Carpentry, Frame & Finish
     issuer: NCCER
     rung: 70
     url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/carpentry
     note: About this rung (steel framing, drywall, interior finish, cabinets, doors, finished stairs, exterior trim, introduction to leadership). Proposal until the issuer or a maintainer confirms.
-  - credential: SkillsUSA Carpentry contest (strong state or national showing)
-    issuer: SkillsUSA
-    rung: 70
-    url: https://www.skillsusa.org/
-    note: About this rung for a medal-level showing; the contest (walls, rafters, fascia, soffit, sheathing or siding, stairs) is a good target from rung 50. Proposal until a maintainer confirms.
   - credential: NCCER Form Carpentry
     issuer: NCCER
     rung: 80
     url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/carpentry
-    note: About this rung (concrete, reinforcing, foundations, vertical and horizontal formwork, trenching safety). Proposal until the issuer or a maintainer confirms.
+    note: About this rung (concrete, reinforcing, foundations, vertical and horizontal formwork, trenching safety) when it completes the full three-tier sequence, as in a four-year apprenticeship. NCCER also offers it as a shorter form-carpenter path; taken alone it shows the rung 80 forms can-do, not journey level. Proposal until the issuer or a maintainer confirms.
   - credential: Registered apprenticeship, Carpenter, completed (journeyperson)
     issuer: U.S. Department of Labor and state apprenticeship agencies (examples, Massachusetts and the Western States Carpenters JATC, about 8,000 hours over four years)
     rung: 80
@@ -131,7 +131,7 @@ sources:
   - title: SkillsUSA Carpentry contest description
     publisher: Salt Lake Community College (SkillsUSA contest categories)
     url: https://slcc.edu/skillsusa/contest-categories/building-construction-trades.aspx
-    used_for: rungs 50 to 70 (walls, rafters, fascia and soffit, sheathing and siding, stairs; judged on accuracy, plan reading, workmanship and safe tool use)
+    used_for: rungs 50 and 60 (walls, rafters, fascia and soffit, sheathing and siding, stairs; judged on accuracy, plan reading, workmanship and safe tool use)
   - title: NAHB support for SkillsUSA carpentry students
     publisher: National Association of Home Builders
     url: https://www.nahb.org/blog/2022/02/nahb-announces-support-for-skillsusa-carpentry-students
