@@ -15,7 +15,7 @@
 9. [x] smoothie-making (skill; counts toward culinary-arts and nutrition). PR https://github.com/First-Rungs/ladders/pull/22
 10. [~] writing (field)
 11. [~] software-development (field)
-12. [~] artificial-intelligence (field)
+12. [x] artificial-intelligence (field). PR https://github.com/First-Rungs/ladders/pull/30 (draft; needs independent review)
 13. [~] entrepreneurship (field)
 14. [ ] personal-finance (field)
 15. [ ] public-speaking (field)
