@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Family History 1.1.0, PR #21 open, not merged
+- Three new can-dos (61 to 64): 100 head-2 (oral histories interpreted as evidence; Columbia OHMA mapping kept at 100), 70 head-2 (family story tested against records), 90 hands-4 (interview in the region's language, indexed; Safety entry). No ID or wording changes. Checks, tests and site build pass. needs review: #21. Web use: 1 fetch, 3 lookups/link checks.
+
 ## Fri 4 Dec 2026 — Brand: icons batch 2 + VOICE.md
 - Drew 25 icons: the eleven field-family icons (icons/family-<slug>.svg) and 14 ladder icons (rc-aircraft-building, drone-operations, teaching, plumbing, welding, machining, construction-management, automotive-technology, aviation-maintenance, cabinetmaking-and-furniture, tailoring-and-sewing, baking-and-pastry, manufacturing-technology, 3d-fabrication). Icons drawn so far: 46 ladder icons + 11 family icons; 64 / 416 catalog ladders covered with pairings. Added brand/VOICE.md, tools/icon-sheet.mjs, sheet brand/sheets/batch-2.png. Independent Review: PASS WITH FIXES (docs/reviews/icons-batch-2.md). For the Coordinator: PACKET.md says Patrol Family is mentioned once, but every ladder.yaml and the About page credit it as founding maintainer, so the rule's wording needs to match; Health & care and Food & farming families have icons but no catalog rows yet. Web use: none.
 
