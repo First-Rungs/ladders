@@ -8,4 +8,4 @@
 - Automation check: AI-related can-dos at 30 (say when AI made any part), 60 (judge an AI image against the brief and its terms), 90 (direct AI tools, then choose, correct and finish) and 100 (write the team's AI, licensing and credit standards).
 - Safety entries at rung 40 (print shop cutters, inks and presses; a parent knows any client outside the family).
 - Icon: reuses `icons/graphic-design.svg`.
-- Status: draft. Not yet independently reviewed.
+- Status: draft. Independent Review: PASS WITH FIXES (docs/reviews/graphic-design.md).
