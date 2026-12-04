@@ -1,0 +1,171 @@
+id: culinary-arts
+name: Culinary Arts
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: culinary-arts
+summary: >
+  Cooking savory food well and safely, from helping in a home kitchen, to
+  feeding a household and a crew, to holding a station in a professional
+  kitchen, to running that kitchen as a sous chef.
+why_it_matters: >
+  Everyone eats, and someone who can cook can feed a family, a camp or a
+  whole dining room. Machines are taking over the most repetitive line work,
+  so the cooks who climb are the ones who can taste, judge, teach and lead.
+scope: >
+  Savory cooking at home, outdoors and in professional kitchens: knife and heat
+  safety, food safety, cooking methods, stations and service, menus and food
+  cost, and leading a kitchen crew. Baking and pastry, nutrition and dietetics,
+  food science, and restaurant or hospitality management are their own field
+  ladders; this ladder touches each only as far as a working cook needs it.
+  Skill ladders such as Smoothie Making (about rung 10), Knife Skills, Meal
+  Planning, Outdoor Cooking and Food Preservation count toward its lower rungs
+  once they are drafted. Knife and stove use is gated at rung 15; commercial
+  power equipment (slicers, grinders, mixers, band saws) is subject to federal
+  youth-labor rules on every rung where it appears.
+  Beyond 100 (a note, not a rung): running a kitchen as chef de cuisine or
+  executive chef over years, the higher ACF certifications (Certified Chef de
+  Cuisine, Certified Executive Chef, Certified Master Chef) and opening or
+  owning restaurants.
+rungs: [0, 10, 15, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [baking-and-pastry, nutrition, food-science, hospitality-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Cooking 101
+    issuer: Wisconsin 4-H (UW–Madison Extension)
+    rung: 10
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    note: About this rung; Cooking 101 also has some adult-helped stove and oven work (browning meat, baking), so it reaches into the rung 15 gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Cooking 201
+    issuer: Wisconsin 4-H (UW–Madison Extension)
+    rung: 20
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Cooking 301 and 401
+    issuer: Wisconsin 4-H (UW–Madison Extension)
+    rung: 30
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cooking merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/cooking
+    note: About this rung (home, camp and trail cooking, including a meal for a patrol). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ServSafe Food Handler
+    issuer: National Restaurant Association
+    rung: 40
+    url: https://www.servsafe.com/ServSafe-Food-Handler
+    note: About this rung for food-safety knowledge only (hygiene, cross-contact, cooking, cooling and holding temperatures, the content of rungs 20 to 40). It is a short course with no prerequisite; most kitchens ask for it before a cook starts, which rung 50 assumes. Proposal until a maintainer confirms.
+  - credential: ProStart National Certificate of Achievement
+    issuer: National Restaurant Association Educational Foundation
+    rung: 50
+    url: https://chooserestaurants.org/prostart
+    note: About this rung (two-year high school program, two national exams and mentored work hours). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Fundamentals Cook (CFC)
+    issuer: American Culinary Federation
+    rung: 60
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CFC
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: ACFEF Fundamentals Cook apprenticeship
+    issuer: American Culinary Federation Education Foundation
+    rung: 60
+    url: https://www.acfchefs.org/Apprentice
+    note: About this rung (the shortest ACFEF apprenticeship term). Proposal until a maintainer confirms.
+  - credential: Certified Culinarian (CC)
+    issuer: American Culinary Federation
+    rung: 70
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CC
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Associate degree in culinary arts (for example, the CIA Culinary Arts AOS)
+    issuer: The Culinary Institute of America, one example of many accredited programs
+    rung: 70
+    url: https://catalog.ciachef.edu/node/1273
+    note: About this rung on graduation, including the externship. Proposal until a maintainer confirms.
+  - credential: ACFEF Culinarian apprenticeship
+    issuer: American Culinary Federation Education Foundation
+    rung: 70
+    url: https://www.acfchefs.org/Apprentice
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: ServSafe Manager
+    issuer: National Restaurant Association
+    rung: 80
+    url: https://www.servsafe.com/ServSafe-Manager
+    note: About this rung for food-safety knowledge at person-in-charge level. Proposal until a maintainer confirms.
+  - credential: Registered apprenticeship, Cook (Chef), completed
+    issuer: U.S. Department of Labor and state apprenticeship agencies (example, New York State three-year outline)
+    rung: 90
+    url: https://dol.ny.gov/cook-chef-3-years-time
+    note: About this rung on completion of a three-year term that includes supervisory work processes. Proposal until a maintainer confirms.
+  - credential: Certified Sous Chef (CSC)
+    issuer: American Culinary Federation
+    rung: 100
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CSC
+    note: About this rung; rung 100 also needs the demonstrated practice on its page. Proposal until the issuer or a maintainer confirms.
+  - credential: ACFEF Sous Chef apprenticeship
+    issuer: American Culinary Federation Education Foundation
+    rung: 100
+    url: https://www.acfchefs.org/Apprentice
+    note: About this rung. Proposal until a maintainer confirms.
+sources:
+  - title: Certified Sous Chef (CSC) requirements
+    publisher: American Culinary Federation
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CSC
+    used_for: defining rung 100 (supervising a shift or station, nutrition, food safety and supervisory management) and the ACF level list
+  - title: Certified Culinarian (CC) requirements
+    publisher: American Culinary Federation
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CC
+    used_for: placing the CC at rung 70
+  - title: Certified Chef de Cuisine (CCC) requirements
+    publisher: American Culinary Federation
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CCC/
+    used_for: placing chef de cuisine and above in the Beyond 100 note
+  - title: ACFEF apprenticeship (Fundamentals Cook, Culinarian, Sous Chef)
+    publisher: American Culinary Federation Education Foundation
+    url: https://www.acfchefs.org/Apprentice
+    used_for: rungs 60, 70 and 100 (on-the-job hours and certifications at each apprenticeship level)
+  - title: Culinary Arts (AOS), program learning outcomes and structure
+    publisher: The Culinary Institute of America
+    url: https://catalog.ciachef.edu/node/1273
+    used_for: rungs 50 to 70 (methods, mise en place, cuisines, food safety, nutrition, externship)
+  - title: Chefs and Head Cooks (35-1011.00), tasks
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/35-1011.00
+    used_for: rungs 80 to 100 (supervising, menus, costing, ordering, training, sanitation)
+  - title: Cook (Chef), three-year apprenticeship training outline
+    publisher: New York State Department of Labor
+    url: https://dol.ny.gov/cook-chef-3-years-time
+    used_for: rungs 60 to 90 (work processes by station; supervisory and management skills)
+  - title: Cook (Chef - Hotel and Restaurant) apprenticeship
+    publisher: Commonwealth of Massachusetts, Division of Apprentice Standards
+    url: https://www.mass.gov/info-details/cook-chef-hotel-and-restaurant-apprenticeship
+    used_for: rungs 60 to 90 (work processes including purchasing, menus and legal inspection requirements)
+  - title: ServSafe Manager and Food Handler, the difference
+    publisher: National Restaurant Association
+    url: https://www.servsafe.com/ServSafe-Manager/FAQs/ServSafe-Manager-Food-Handler-Difference
+    used_for: placing Food Handler at rung 40 and Manager at rung 80
+  - title: ProStart
+    publisher: Pennsylvania Restaurant and Lodging Association (state ProStart program)
+    url: https://prla.org/prostart/
+    used_for: placing the ProStart Certificate of Achievement at rung 50
+  - title: Cooking merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cooking
+    used_for: rungs 20 to 40 (first aid for cuts and burns, food safety, home, camp and trail meals); no wording reused
+  - title: 4-H Cooking project curriculum (Cooking 101 to 401)
+    publisher: Wisconsin 4-H, UW–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    used_for: rungs 0 to 30 (measuring, germs, knife techniques, foodborne illness, methods)
+  - title: Fact Sheet #58, child labor rules for cooking and baking
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
+    used_for: Safety notes on fryers and power-driven slicers, grinders, mixers and saws (rungs 50 to 70)
+license: CC-BY-4.0
