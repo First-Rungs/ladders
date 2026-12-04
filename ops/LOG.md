@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Spanish 0.1.0 (field reference ladder), PR #61 open, not merged
+- Second reference ladder, built to Mandarin's structure: DELE (A1–C2), SIELE (A1–C1, its top), CEFR via ACTFL's official crosswalk and ACTFL 2024 (spine, Distinguished = 100) side by side, no can-dos; B1/B2 split across two rungs each is our placement. Credential proposals: DELE para escolares, Seal of Biliteracy, AP Spanish Language and Literature, OPI, Middlebury MA Spanish T&I at 100. New icon icons/spanish.svg (bubble with ñ). Dossier docs/dossiers/spanish.md. Checks, tests, site build pass. Coordinator batch run; review by the Coordinator. Web use: 3 searches, 3 fetches (others blocked by permission timeout), curl reads and link checks.
+
 ## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
 - All-National Honor Ensembles placed at one rung (top of 60) with its all-state eligibility stated; NASM Handbook source updated to the current 2025-26 edition (same sections confirmed). Open, not blocking: ARCT at 70 or 75 for an expert reviewer; ABRSM levels confirmed only via Wikipedia's RQF table (abrsm.org refuses scripts). Review at docs/reviews/music-performance.md. Not merged. Web use: 1 fetch, curl link checks, NASM and RCM PDFs.
 
