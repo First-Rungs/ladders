@@ -11,7 +11,7 @@
   "scripts": {
     "check": "node tools/check.mjs",
     "linkcheck": "node tools/linkcheck.mjs",
-    "test": "node --test tests/check.test.mjs tests/review-api.test.mjs",
+    "test": "node --test tests/check.test.mjs tests/review-api.test.mjs tests/submit-api.test.mjs",
     "build:site": "node site/build.mjs"
   },
   "dependencies": {

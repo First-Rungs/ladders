@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import matter from 'gray-matter';
+import { FORMS, COMMON } from '../api/_forms.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
@@ -16,7 +17,7 @@ const FEATURED = ['skiing', 'snowboarding'];
 // ---------- helpers ----------
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const inline = (s) => esc(s)
-  .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>')
+  .replace(/\[([^\]]+)\]\(((?:https:\/\/|\/)[^)\s]*)\)/g, '<a href="$2">$1</a>')
   .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
   .replace(/\*([^*]+)\*/g, '<em>$1</em>')
   .replace(/`([^`]+)`/g, '<code>$1</code>');
@@ -28,13 +29,22 @@ function md(text) {
     if (!line.trim()) { flush(); continue; }
     const h = line.match(/^(#{2,4})\s+(.*)$/);
     if (h) { flush(); const lv = Math.min(h[1].length + 1, 4); blocks.push(`<h${lv}>${inline(h[2])}</h${lv}>`); continue; }
+    if (/^\|.*\|$/.test(line.trim())) { flush(); (md._t ||= []).push(line.trim()); continue; }
+    if (md._t) { blocks.push(table(md._t)); md._t = null; }
     const li = line.match(/^\s*[-*]\s+(.*)$/);
     if (li) { if (para.length) { blocks.push(`<p>${inline(para.join(' '))}</p>`); para = []; } (list ||= []).push(li[1]); continue; }
     if (list) flush();
     para.push(line.trim());
   }
   flush();
+  if (md._t) { blocks.push(table(md._t)); md._t = null; }
   return blocks.join('\n');
+}
+function table(rows) {
+  const cells = (r) => r.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+  const body = rows.filter((r) => !/^\|[\s:|-]+\|$/.test(r));
+  const [head, ...rest] = body;
+  return `<table><tr>${cells(head).map((c) => `<th>${inline(c)}</th>`).join('')}</tr>${rest.map((r) => `<tr>${cells(r).map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table>`;
 }
 function write(rel, html) {
   const file = path.join(out, rel, 'index.html');
@@ -59,7 +69,8 @@ for (const id of fs.readdirSync(ldir)) {
   if (h.size === 'skill') rungs.sort((a, b) => a.order - b.order);
   else rungs.sort((a, b) => a.rung - b.rung);
   for (const r of rungs) r.key = h.size === 'skill' ? r.slug : String(r.rung);
-  ladders.push({ ...h, rungsData: rungs });
+  const cl = path.join(ldir, id, 'CHANGELOG.md');
+  ladders.push({ ...h, rungsData: rungs, changelog: fs.existsSync(cl) ? fs.readFileSync(cl, 'utf8').replace(/^# .*\n/, '') : '' });
 }
 const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
 ladders.sort((a, b) => (FEATURED.indexOf(a.id) + 1 || 99) - (FEATURED.indexOf(b.id) + 1 || 99) || a.name.localeCompare(b.name));
@@ -88,6 +99,7 @@ h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}h2{font
 .hero{padding:24px 0 8px}.hero .tagline{color:var(--green);font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 10px}
 .rungs{list-style:none;padding:0;margin:16px 0;counter-reset:r}
 .rungs li{border-left:4px solid var(--line);padding:10px 0 10px 18px;margin:0}
+.notice a{color:var(--green)}input[type=url]{width:100%;font:inherit;font-size:15px;border:1px solid #c9ced6;border-radius:10px;padding:8px 10px;margin:4px 0 10px}
 .rv-rung{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
 .rv-cd{border-top:1px solid var(--line);padding:12px 0}.rv-cd:first-of-type{border-top:0}
 .rv-opts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.rv-opts label{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;cursor:pointer}
@@ -118,7 +130,7 @@ function page({ title, desc, body, crumbs }) {
 <header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
 <nav class="top"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a></nav></div></header>
 <main><div class="wrap">${crumbs ? `<p class="crumbs">${crumbs}</p>` : ''}${body}</div></main>
-<footer><div class="wrap">First Rungs · open capability ladders for youth · Ladders <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="${REPO}">GitHub</a> · <a href="/about/">About</a></div></footer>
+<footer><div class="wrap">First Rungs · open capability ladders for youth · Ladders <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/about/">About</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></div></footer>
 </body></html>`;
 }
 const draftBanner = (l) => l.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Written and checked, but not yet reviewed by named experts in ${esc(l.name.toLowerCase())}. <a href="/ladders/${l.id}/review/">Help review this ladder</a> or <a href="/contribute/#nominate">nominate an expert</a>.</div>` : '';
@@ -159,7 +171,9 @@ ${rs.some((r) => (r.safety || []).length) ? `<h2>Safety Gates</h2><p>Some can-do
 <h2>About this ladder</h2><p><strong>Scope.</strong> ${esc(l.scope)}</p>
 ${(l.sources || []).length ? `<p><strong>Sources consulted</strong> (cited, never copied): ${l.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.title)}</a> (${esc(s.publisher)})`).join('; ')}.</p>` : ''}
 <p><strong>Contributors.</strong> ${(l.contributors_and_reviewers || []).map((c) => `${esc(c.name)}, ${esc(c.role)}`).join('; ')}. <strong>Maintainers:</strong> ${(l.maintainers || []).length ? l.maintainers.map(esc).join(', ') : 'none yet; we are looking for them.'}</p>
-<p><a href="${REPO}/tree/main/ladders/${l.id}">See the source files</a> · <a href="${REPO}/blob/main/ladders/${l.id}/CHANGELOG.md">Changelog</a></p>` }));
+<h2>Help improve it</h2><p><a href="/ladders/${l.id}/review/">Review this ladder</a> · <a href="/contribute/suggest/?ladder=${l.id}">Suggest a change</a> · <a href="/contribute/nominate/?ladder=${l.id}">Nominate an expert</a></p>
+${l.changelog ? `<h2>Changelog</h2>${md(l.changelog.replace(/^## /gm, '### '))}` : ''}
+<p class="hint">Developers: <a href="${REPO}/tree/main/ladders/${l.id}">source files</a> and <a href="/developers/">file format</a>.</p>` }));
 
   rs.forEach((r, i) => {
     const prev = rs[i - 1], next = rs[i + 1];
@@ -173,6 +187,7 @@ ${draftBanner(l)}<p class="tag">${l.size === 'skill' ? `Rung ${r.order} of ${rs.
 ${sharedCheck ? `<h2>How a mentor checks it</h2><p>${inline(sharedCheck)}</p>` : ''}
 ${md(body)}
 <h2>Ways to learn</h2><ul>${(r.ways_to_learn || []).map((w) => `<li>${KIND_LABEL[w.kind] || esc(w.kind)}: ${w.url ? `<a href="${esc(w.url)}">${esc(w.title)}</a>` : esc(w.title)}${w.sponsor ? ' (sponsor)' : ''}</li>`).join('')}</ul>
+<p class="hint" style="margin-top:24px">Something wrong or missing on this rung? <a href="/contribute/suggest/?ladder=${l.id}&amp;rung=${encodeURIComponent(l.size === 'skill' ? r.title : String(r.rung))}">Suggest a change</a>, or <a href="/ladders/${l.id}/review/">review the whole ladder</a>.</p>
 <div class="pager"><span>${prev ? `← <a href="/ladders/${l.id}/${prev.key}/">${esc(prev.title)}</a>` : ''}</span><span>${next ? `<a href="/ladders/${l.id}/${next.key}/">${esc(next.title)}</a> →` : ''}</span></div>` }));
   });
 }
@@ -246,21 +261,98 @@ write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a
 <h2>Evidence and status</h2><p>A rung can be parent-attested, mentor-attested or credentialed, and adopters show which honestly. Every ladder is labelled <em>draft</em>, <em>under review</em> or <em>expert-reviewed</em>, and stays a draft until named experts review it.</p>
 <h2>What's not in the standard</h2><p>Lessons, activities and curricula. Families, troops, co-ops, libraries and apps build those on top, which keeps First Rungs a neutral measuring stick.</p>` }));
 
+// ---------- contribute: hub, forms (no account needed), and docs pages ----------
+const ladderOpts = ladders.map((l) => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join('');
+const FORM_JS = `
+(function(){
+  var f=document.getElementById('cf'); if(!f) return; var t0=Date.now(), key='fr-form-'+f.dataset.kind;
+  var q=new URLSearchParams(location.search);
+  try{var saved=JSON.parse(localStorage.getItem(key)||'null');if(saved)Object.keys(saved).forEach(function(k){var el=f.elements[k];if(el&&el.type!=='checkbox')el.value=saved[k];else if(el)el.checked=!!saved[k]})}catch(e){}
+  ['ladder','rung'].forEach(function(k){if(q.get(k)&&f.elements[k])f.elements[k].value=q.get(k)});
+  function save(){try{var o={};[].forEach.call(f.elements,function(el){if(el.name&&el.name!=='website')o[el.name]=el.type==='checkbox'?el.checked:el.value});localStorage.setItem(key,JSON.stringify(o))}catch(e){}}
+  f.addEventListener('input',save);f.addEventListener('change',save);
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();var msg=document.getElementById('cf-msg'),btn=f.querySelector('button.send');
+    var body={kind:f.dataset.kind,elapsedSeconds:Math.round((Date.now()-t0)/1000)};
+    [].forEach.call(f.elements,function(el){if(el.name)body[el.name]=el.type==='checkbox'?el.checked:el.value});
+    var sel=f.elements.ladder; if(sel&&sel.selectedOptions&&sel.selectedOptions[0])body.ladderName=sel.selectedOptions[0].text;
+    btn.disabled=true;msg.className='notice';msg.textContent='Sending…';
+    fetch('/api/submit/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok,j:j}})})
+      .then(function(x){
+        if(x.ok){try{localStorage.removeItem(key)}catch(e){}msg.className='notice ok';msg.innerHTML='<strong>Thank you.</strong> It\\'s with the maintainers now.'+(x.j.url?' You can follow it <a href="'+x.j.url+'">here</a> (no account needed to read it).':'');[].forEach.call(f.elements,function(e){e.disabled=true})}
+        else{btn.disabled=false;msg.className='notice err';msg.textContent=(x.j&&x.j.error)||'Something went wrong. Your answers are saved in this browser; please try again.'}
+      }).catch(function(){btn.disabled=false;msg.className='notice err';msg.textContent='Could not reach the server. Your answers are saved in this browser; please try again.'});
+  });
+})();`;
+function field(key, f) {
+  const req = f.required ? ' required' : '';
+  const hint = f.hint ? `<p class="hint">${esc(f.hint)}</p>` : '';
+  const id = `cf-${key}`;
+  let input;
+  if (f.type === 'textarea') input = `<textarea id="${id}" name="${key}" maxlength="${f.max || 4000}" rows="4"${req}></textarea>`;
+  else if (f.type === 'ladder') input = `<select id="${id}" name="${key}"${req} style="width:100%;font:inherit;padding:8px;border:1px solid #c9ced6;border-radius:10px;margin:4px 0 10px"><option value="">Choose a ladder</option>${ladderOpts}</select>`;
+  else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} style="width:100%;font:inherit;padding:8px;border:1px solid #c9ced6;border-radius:10px;margin:4px 0 10px">${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
+  else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
+  return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ' <span class="hint" style="font-weight:400">(optional)</span>'}</label>${hint}${input}`;
+}
+for (const [kind, form] of Object.entries(FORMS)) {
+  write(`contribute/${form.path}`, page({ title: form.title, crumbs: '<a href="/">Home</a> / <a href="/contribute/">Contribute</a>', body: `
+<h1>${esc(form.title)}</h1><p class="lede">${esc(form.lede)}</p>
+<p class="hint">No account needed. What you write here is published for the ladder's maintainers to act on, credited by name if you leave one. Anything marked private, and your email, is never published. Your answers are saved in this browser as you go.</p>
+<form id="cf" data-kind="${esc(kind)}">
+${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
+<h2 style="font-size:19px">About you</h2>
+${field('name', COMMON.name)}${field('email', COMMON.email)}
+<label style="display:block;margin:4px 0 12px"><input type="checkbox" name="credit" checked> Credit me by name if I left one</label>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p><button class="send" type="submit">Send</button></p><div id="cf-msg" role="status"></div></form>
+<p class="hint">By taking part you agree to the <a href="/conduct/">code of conduct</a>.</p>
+<script>${FORM_JS}</script>` }));
+}
+
 write('contribute', page({ title: 'Contribute', crumbs: '<a href="/">Home</a>', body: `
-<h1>Help build First Rungs</h1><p class="lede">Everything is public and open, and every contributor is credited by name.</p>
-<h2 id="review">Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward expert-reviewed status, credited by name. Review on this site, no account needed: ${ladders.map((l) => `<a href="/ladders/${l.id}/review/">${esc(l.name)}</a>`).join(', ')}. Or <a href="${REPO}/issues/new?template=5-review-a-ladder.yml">review on GitHub</a>.</p>
-<h2 id="nominate">Nominate an expert</h2><p>Know someone who should review a ladder? <a href="${REPO}/issues/new?template=4-nominate-an-expert.yml">Nominate them</a>. Maintainers make the invitation.</p>
-<h2>Suggest a change</h2><p>Spotted something wrong on a rung? <a href="${REPO}/issues/new?template=1-suggest-a-change.yml">Suggest a change</a>.</p>
-<h2>Propose a new ladder</h2><p><a href="${REPO}/issues/new?template=2-new-ladder.yml">Tell us the field</a>, why it matters, and who could maintain it.</p>
-<h2>Map a credential</h2><p>Run a program or badge? <a href="${REPO}/issues/new?template=3-credential-mapping.yml">Map it to a rung</a>.</p>
-<p>Simple forms for the rest that don't need a GitHub account are coming soon. Read the <a href="${REPO}/blob/main/CONTRIBUTING.md">contributing guide</a> and <a href="${REPO}/blob/main/CODE_OF_CONDUCT.md">code of conduct</a>.</p>` }));
+<h1>Help build First Rungs</h1><p class="lede">Everything is public and open, every contributor is credited by name, and you don't need an account for any of it.</p>
+<h2 id="review">Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward a ladder becoming expert-reviewed.</p>
+<div class="cards">${ladders.map((l) => `<a class="card" href="/ladders/${l.id}/review/"><h3>Review ${esc(l.name)}</h3><p>${l.rungsData.length} rungs · about ${Math.max(10, l.rungsData.length * 4)} minutes</p></a>`).join('')}</div>
+<h2 id="nominate">Nominate an expert</h2><p>Know someone who should review or help maintain a ladder, or want to put yourself forward? <a href="/contribute/nominate/">Nominate them</a>. Maintainers make the invitation.</p>
+<h2>Suggest a change</h2><p>Spotted something wrong on a rung? <a href="/contribute/suggest/">Suggest a change</a>. There's a link at the bottom of every rung page too.</p>
+<h2>Propose a new ladder</h2><p>Is there a field or skill with no ladder yet? <a href="/contribute/new-ladder/">Propose it</a>.</p>
+<h2>Map a credential</h2><p>Run a program, badge, certificate or license? <a href="/contribute/credential/">Map it to a rung</a>.</p>
+<h2>How it works</h2><p>Every contribution goes to the maintainers of that ladder, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
+<p class="hint">Developers can also work directly in the <a href="${REPO}">source repository</a>.</p>` }));
+
+// Docs pages, built from the repo's own files so the site and the repo never drift apart.
+const docLinks = (t) => t
+  .replace(/\]\((?:\.\/)?CONTRIBUTING\.md\)/g, '](/contribute/guide/)')
+  .replace(/\]\((?:\.\/)?CODE_OF_CONDUCT\.md\)/g, '](/conduct/)')
+  .replace(/\]\((?:\.\/)?GOVERNANCE\.md\)/g, '](/governance/)')
+  .replace(/\]\(https:\/\/firstrungs\.org(\/[^)]*)?\)/g, (m, p1) => `](${p1 || '/'})`)
+  .replace(/\]\((?!https?:|\/|#)([^)]+)\)/g, `](${REPO}/blob/main/$1)`);
+const docPage = (rel, file, title, crumbs) => {
+  const raw = fs.readFileSync(path.join(root, file), 'utf8').replace(/^# .*\n/, '');
+  write(rel, page({ title, crumbs, body: `<h1>${esc(title)}</h1>${md(docLinks(raw))}<p class="hint" style="margin-top:32px">This page is built from <a href="${REPO}/blob/main/${file}">${file}</a> in the First Rungs repository.</p>` }));
+};
+docPage('contribute/guide', 'CONTRIBUTING.md', 'Contributing guide', '<a href="/">Home</a> / <a href="/contribute/">Contribute</a>');
+docPage('conduct', 'CODE_OF_CONDUCT.md', 'Code of conduct', '<a href="/">Home</a>');
+docPage('governance', 'GOVERNANCE.md', 'Governance', '<a href="/">Home</a>');
+
+write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', body: `
+<h1>Developers</h1><p class="lede">Every ladder is plain files in an open repository, licensed for reuse.</p>
+<p>Each ladder is a folder with a <code>ladder.yaml</code> header and one Markdown page per rung, checked against open JSON Schemas on every change. Ladders are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. Can-do IDs are permanent within a major version, so apps and programs can rely on them.</p>
+<p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
+
+write('maintainers', page({ title: 'Maintainers', crumbs: '<a href="/">Home</a> / <a href="/governance/">Governance</a>', body: `
+<h1>Maintainers</h1><p class="lede">Each field has two or three maintainers, who are peers. Being a maintainer is a status kept by staying active.</p>
+<table><tr><th>Ladder</th><th>Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map(esc).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>
+<p>Emeritus maintainers are thanked here by name once there are any. Read <a href="/governance/">how maintainers are chosen</a>.</p>` }));
 
 write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
 <p>AI and robots are taking the first rungs of more careers every year, and climbing higher as they grow more capable. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for kids, their parents and mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
 <p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts and no data about kids are collected on this site.</p>
 <p>Patrol Family is the founding maintainer.</p>
-<p><a href="${REPO}">First Rungs on GitHub</a> · <a href="${REPO}/blob/main/GOVERNANCE.md">Governance</a></p>` }));
+<p><a href="/governance/">Governance</a> · <a href="/maintainers/">Maintainers</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></p>` }));
 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
