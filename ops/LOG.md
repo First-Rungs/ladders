@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Site & Repo: homepage and browse redesign, PR open (preview, do not merge)
+- Home rebuilt for parents: hero, a real rung (Skiing, Blue Runs) from data, browse by eleven families with search, most-cited institutions (sources, not endorsements), how ladders are made with live counts, review call to action, four paths, founder excerpt. /ladders grouped by family with search; cards say skill or field in plain words, badges kept on ladder pages. New /safety and /terms (Draft, pending legal review), linked in the footer and every rung's Safety section. /about: founder note (approved), Origins and Supporters (pending Jordan approval). README credit line and PACKET guardrail updated per Jordan's 4 Dec decision. Checks, tests, build pass. No web use.
+
 ## Fri 4 Dec 2026 — Coordinator: ruling on sponsorship
 - Jordan (10:27 AM): once Patrol Family is a legal entity, he is happy for it to sponsor First Rungs. Recorded in PACKET.md guardrails: credit and disclosure like any sponsor, never content control or a private channel.
 
