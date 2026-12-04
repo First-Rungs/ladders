@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Independent Review: Mentor Check protocol (PR #91) — PASS WITH FIXES
+- docs/reviews/mentor-check-protocol.md. Fixed: build clash with the tokens branch (`ui` renamed `stepIcon`); return URL can no longer carry a query or fragment; honest wording on what signatures prove; tighter record checks (request_id, receive-before-expiry, failures shown to the parent); key loss and mentor binding; fragment hygiene; Safety Gates matched to the feed's `{can_do, why}` and checked in the record's version or the current feed; rescale_map rules matched to FEED.md; QR size. Tests: schema walker for additionalProperties false, reference record checks incl. a gated can-do. Sources: VC 2.0, Open Badges 3.0, RFC 8785, eCFR 16 CFR 312 verified by curl; FTC COPPA page unverified (bot block). Stays Draft. Not merged.
+
 ## Fri 4 Dec 2026 — Site & Repo: Mentor Check protocol, Draft v0.1, PR open, not merged
 - docs/MENTOR-CHECKS.md (roles, flow, signing, versioning via rescale_map, Safety Gates, revocation, privacy MUSTs, conformance, open questions); schema/mentor-check-request and -record schemas; really-signed Ed25519 examples in docs/examples/; tests/mentor-check.test.mjs (schemas, signatures, binding, refuses kid data). Public page /mentor-checks/ (no Patrol Family named), linked from /developers, /how-it-works and docs/FEED.md; homepage untouched. Checks, tests, build pass. Web use: opened W3C VC 2.0, 1EdTech Open Badges 3.0 and the FTC COPPA page to cite. needs review.
 

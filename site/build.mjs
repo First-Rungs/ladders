@@ -605,16 +605,17 @@ write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', 
 <h2>Mentor checks</h2><p>An open protocol lets any app ask a trusted adult to check can-dos and get back a signed record the family keeps. First Rungs holds no kid data. <a href="/mentor-checks/">How mentor checks work</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">Read the draft spec</a> (Draft v0.1, open for comment).</p>
 <p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
 
-const ui = (name, size = 40) => `<img src="/icons/ui/${name}.svg" width="${size}" height="${size}" alt="">`;
+// Named stepIcon, not ui: the tokens branch adds its own ui() helper (inline SVG); switch to it once that lands.
+const stepIcon = (name, size = 40) => `<img src="/icons/ui/${name}.svg" width="${size}" height="${size}" alt="">`;
 write('mentor-checks', page({ title: 'Mentor checks', desc: 'How a trusted adult a parent chooses can check a kid\'s can-dos, with the result kept by the family.', crumbs: '<a href="/">Home</a> / <a href="/how-it-works/">How it works</a>', body: `
 <h1>Mentor checks</h1><p class="lede">A trusted adult you choose watches and confirms a can-do.</p>
 <p class="notice ok"><strong>Draft v0.1 — open for comment.</strong> This is a first draft. <a href="/contribute/suggest/">Suggest a change</a>.</p>
 <h2>What a mentor check is</h2><p>Every can-do has a one-line "how a mentor checks it". A mentor check is a coach, teacher, neighbour, relative or another parent, chosen by a kid's parent, using that line to watch or ask, then saying <strong>yes</strong> or <strong>not yet</strong>. The result is a mentor-attested record that belongs to the family.</p>
 <h2>How it works</h2>
 <div class="cards">
-<div class="card">${ui('can-dos')}<h3>1. The parent asks</h3><p>In the family's app, the parent picks the can-dos and a mentor they know, and sends a link or QR code.</p></div>
-<div class="card">${ui('mentor-check')}<h3>2. The mentor checks</h3><p>With a simple app, the mentor sees each can-do and its "how a mentor checks it" line, then marks yes or not yet.</p></div>
-<div class="card">${ui('evidence')}<h3>3. The result goes home</h3><p>The signed result goes back to the family's app. The parent confirms it and keeps it.</p></div>
+<div class="card">${stepIcon('can-dos')}<h3>1. The parent asks</h3><p>In the family's app, the parent picks the can-dos and a mentor they know, and sends a link or QR code.</p></div>
+<div class="card">${stepIcon('mentor-check')}<h3>2. The mentor checks</h3><p>With a simple app, the mentor sees each can-do and its "how a mentor checks it" line, then marks yes or not yet.</p></div>
+<div class="card">${stepIcon('evidence')}<h3>3. The result goes home</h3><p>The signed result goes back to the family's app. The parent confirms it and keeps it.</p></div>
 </div>
 <h2>What First Rungs never does</h2>
 <ul><li>Find, list or vet mentors. <strong>Parents choose who mentors their kid, and are responsible for that choice.</strong></li>
