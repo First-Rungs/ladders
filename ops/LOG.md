@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Music Performance 1.0.0 (field ladder), PR open, not merged
+- Drafted the instrument-neutral Music Performance field ladder (any instrument or voice): 11 rungs, 0 to 100 by tens, 60 can-dos across technique, musicianship, repertoire and performance, ensemble and creating; 100 = strong MM in performance, professional-audition-ready, teaches at every stage (NASM Handbook, UTA and Duquesne MM outcomes). Music merit badge at 30; NCAS levels novice 30 to advanced 60; district honor ensemble 50; all-state, ABRSM Grade 8 and RCM Level 10 at 60; All-National Honor Ensembles 60 to 70; ARCT and ARSM 70; BM and LRSM 80; MM and FRSM 100 (graded exams by name only). Safety entries at 40, 60, 80, 100; no new Safety Gate. New icon icons/music-performance.svg. Dossier docs/dossiers/music-performance.md. Checks, tests and site build pass. Coordinator batch run; review by the Coordinator. Web use: 10 searches, 17 fetches (1 blocked by permission timeout), curl link checks.
+
 ## Fri 4 Dec 2026 — Catalog & Taxonomy: queue items 24–43 (second pass), PR open, not merged
 - Appended 20 queue items (aquatics, mathematics, music-performance, theater-acting, dance, biology, chemistry, photography, horticulture-and-gardening, nursing, spanish, babysitting, sewing-basics, map-and-compass, oral-history, cycling, climbing, outdoor-leadership-and-guiding, debate-and-rhetoric, chess), one-line reasons in catalog/NOTES.md. 16 need icons from Brand (listed in NOTES.md). Catalog rows not yet re-filed into Health & care and Food & farming; skiing-alpine still needs renaming to skiing-field. Coordinator batch run; review by the Coordinator. Web use: none.
 
