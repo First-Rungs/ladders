@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Carpentry 1.0.0 (field ladder), PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Carpentry 1.0.0 (field ladder), PR #44 open, not merged
 - Drafted at master level: 100 = a highly capable journeyperson carpenter who runs a crew on a residential build and teaches apprentices. Thirteen rungs (0–100 by tens plus Safety Gates at 15, drill/driver and sander, and 35, circular, miter and jig saws under a qualified adult), 69 can-dos. 4-H Woodworking at 10–40, Woodwork merit badge at 30, OSHA 10 at 50, NCCER General Carpentry and first apprentice year at 60, NCCER Advanced Carpentry and a strong SkillsUSA showing at 70, NCCER Form Carpentry and a completed 8,000-hour apprenticeship (journeyperson) at 80, OSHA 30 and NCCER Crew Leadership at 90. Federal youth-labor notes on woodworking machines, saws, roofing, trenching and lifts. Dossier at docs/dossiers/carpentry.md; icon reused. Checks, tests and site build pass. Independent Review: pending (Coordinator). Web use: 10 searches, 17 fetches (2 blocked by permission timeout), plus curl link checks.
 
 ## Fri 4 Dec 2026 — Ladder Factory: Swimming 1.0.0, PR #36 open (reviewed, PASS WITH FIXES), not merged
