@@ -1,0 +1,223 @@
+id: aquatics
+name: Swimming and Aquatics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: swimming
+summary: >
+  Keeping people safe in and around water, from first comfort in a pool and the
+  skills that save your own life, through lifeguarding and teaching kids to
+  swim, to running an aquatic facility and training the people who train
+  lifeguards and swim instructors.
+why_it_matters: >
+  Drowning is quick and quiet, and no kid is ever drown-proof. Someone who can
+  swim well, watch over others, teach and run safe water has a first job open in
+  almost every town and a lifelong way to protect the people around them.
+scope: >
+  Swimming, water safety, lifeguarding, teaching swimming, aquatic facility
+  operation (water quality, circulation, safety equipment) and aquatics
+  leadership at pools, waterfronts and water parks. Rungs 0 to 30 are the
+  Swimming skill ladder's ground; finishing Swimming meets rung 30. Paddling and
+  snorkeling appear only lightly, as the water sports a lifeguard and instructor
+  should handle safely; canoe, kayak and whitewater skill belong to the
+  Paddlesports field ladder, diving with gear to Scuba and Diving, swim-team
+  coaching to Coaching, and CPR and first aid to the First Aid and CPR and AED
+  ladders. Rescues are never taught here: every rescue skill is learned in a
+  certifying course (American Red Cross, YMCA, Ellis & Associates, StarGuard
+  Elite or another recognised agency) and judged by its instructor.
+  Beyond 100 (a note, not a rung): leading aquatics for a large city or
+  national organization over many years, writing pool codes or lifeguarding
+  standards, and research on drowning prevention.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [swimming]
+  feeds: [lifesaving, lifeguarding, paddlesports, scuba-and-diving, coaching, first-aid, cpr]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Learn-to-Swim Levels 1 to 3
+    issuer: American Red Cross
+    rung: 10
+    url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+    note: Matches Swimming rungs 1 and 2. A proposal until the Red Cross or a maintainer confirms it.
+  - credential: Learn-to-Swim Level 4
+    issuer: American Red Cross
+    rung: 20
+    url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+    note: Matches Swimming rung 3. A proposal until the Red Cross or a maintainer confirms it.
+  - credential: Learn-to-Swim Levels 5 and 6
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+    note: Matches Swimming rung 4; rung 30 also asks for the Lifeguard-Ready skills. A proposal until the Red Cross or a maintainer confirms it.
+  - credential: Swim lessons Stages One to Three
+    issuer: YMCA
+    rung: 10
+    url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
+    note: Stage names as published by a YMCA association. A proposal until a YMCA or a maintainer confirms it.
+  - credential: Swim lessons Stage Four
+    issuer: YMCA
+    rung: 20
+    url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
+    note: A proposal until a YMCA or a maintainer confirms it.
+  - credential: Swim lessons Stages Five and Six
+    issuer: YMCA
+    rung: 30
+    url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
+    note: Rung 30 also asks for the Lifeguard-Ready skills. A proposal until a YMCA or a maintainer confirms it.
+  - credential: Swimmer classification (Scouting America swimmer test)
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/cub-scout-activities/swimmers-test
+    note: Renewed every year under Safe Swim Defense. A proposal until a maintainer confirms it.
+  - credential: Swimming merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/swimming
+    note: A proposal until a maintainer confirms it.
+  - credential: Lifesaving merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/lifesaving
+    note: Its rescue work goes further than rung 30 asks; it sits at or just above this rung, as on the Swimming ladder. A proposal until a maintainer confirms it.
+  - credential: CPR certificate (for example Red Cross Adult and Pediatric First Aid/CPR/AED)
+    issuer: American Red Cross, American Heart Association or another recognised provider
+    rung: 30
+    url: https://www.redcross.org/take-a-class/cpr
+    note: Must be current. A proposal until a maintainer confirms it.
+  - credential: Safety Training for Swim Coaches
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/safety-training-for-swim-coaches
+    note: A coach's water safety course, required with current CPR for USA Swimming coach members; coaching itself belongs to the Coaching ladder. Its in-water assists go a little past rung 30, like the Lifesaving merit badge. A proposal until a maintainer confirms it.
+  - credential: Lifeguarding (with First Aid, CPR and AED)
+    issuer: American Red Cross
+    rung: 40
+    url: https://www.redcross.org/take-a-class/lifeguarding
+    note: Valid for two years; the course has a minimum age set by the Red Cross. A proposal until the Red Cross or a maintainer confirms it.
+  - credential: Lifeguard certification from another recognised agency (YMCA, Ellis & Associates, StarGuard Elite)
+    issuer: YMCA, Ellis & Associates, StarGuard Elite
+    rung: 40
+    url: https://www.scouting.org/trail-to-adventure-blog/bsa-lifeguard-certification-program-retiring-effective-december-31-2024
+    note: The agencies Scouting America named when it retired BSA Lifeguard (31 Dec 2024). Which one counts depends on the local pool code. A proposal until a maintainer confirms it.
+  - credential: Kayaking merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/kayaking/
+    note: Covers the light paddling can-do at this rung; paddling skill beyond it belongs to Paddlesports. A proposal until a maintainer confirms it.
+  - credential: Canoeing merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/canoeing/
+    note: Opened in review. Needs the swimmer test first and covers Safety Afloat, capsize and re-entry and paddling strokes, plus canoe rescues of other paddlers that go past the light paddling can-do at this rung. A proposal until a maintainer confirms it.
+  - credential: Mile Swim BSA award
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/awards/awards-central/mile-swim
+    note: Opened in review. A swim of a mile or more, trained for and supervised by a qualified Scouting aquatics instructor; fits the endurance a working lifeguard keeps. A proposal until a maintainer confirms it.
+  - credential: Water Safety Instructor (WSI)
+    issuer: American Red Cross
+    rung: 50
+    url: https://www.redcross.org/take-a-class/swimming/water-safety/water-safety-instructor-certification
+    note: Valid for two years; the course has a minimum age and a stroke prerequisite. A proposal until the Red Cross or a maintainer confirms it.
+  - credential: Lifeguard Management
+    issuer: American Red Cross
+    rung: 60
+    url: https://www.redcross.org/take-a-class/classes/lifeguard-management---online-course/a6R0V0000015FVD.html
+    note: A short online course for aquatic professionals who manage lifeguards. A proposal until the Red Cross or a maintainer confirms it.
+  - credential: Certified Pool & Spa Operator (CPO)
+    issuer: Pool & Hot Tub Alliance (PHTA)
+    rung: 70
+    url: https://www.phta.org/certification/
+    note: Many local pool codes require a certified operator at public pools. A proposal until PHTA or a maintainer confirms it.
+  - credential: Lifeguarding Instructor
+    issuer: American Red Cross
+    rung: 80
+    url: https://www.redcross.org/content/dam/redcross/training-services/course-fact-sheets/Lifeguarding-Instructor-Course-Fact-Sheet.pdf
+    note: Requires current Lifeguarding certification; valid for two years; has its own minimum age. A proposal until the Red Cross or a maintainer confirms it.
+  - credential: First Aid, CPR and AED Instructor
+    issuer: American Red Cross
+    rung: 80
+    url: https://www.redcross.org/take-a-class/instructor-training
+    note: A YMCA association lists it with Lifeguard Instructor among its aquatic certification classes. A proposal until a maintainer confirms it.
+  - credential: Instructor Trainer (Lifeguarding or Water Safety)
+    issuer: American Red Cross
+    rung: 100
+    url: https://www.redcross.org/take-a-class/instructor-training
+    note: Opened in review; the page says Red Cross Instructor Trainers teach and certify other instructors. Selection and prerequisites are set by the Red Cross. A proposal until the Red Cross or a maintainer confirms it.
+sources:
+  - title: Lifeguarding classes and certification
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/lifeguarding
+    used_for: rung 40 (lifeguard certification, its two-year term) and the instructor paths above it
+  - title: Water Safety Instructor Course Fact Sheet
+    publisher: American Red Cross
+    url: https://www.redcross.org/content/dam/redcross/training-services/course-fact-sheets/Water-Safety-Instructor-Course-Fact-Sheet.pdf
+    used_for: rung 50 (what a swim instructor certificate lets someone teach; cited, never copied)
+  - title: Lifeguarding Instructor Course Fact Sheet
+    publisher: American Red Cross
+    url: https://www.redcross.org/content/dam/redcross/training-services/course-fact-sheets/Lifeguarding-Instructor-Course-Fact-Sheet.pdf
+    used_for: rung 80 (teaching and certifying lifeguards; cited, never copied)
+  - title: Pool & Spa Operator (CPO) Certification
+    publisher: Pool & Hot Tub Alliance
+    url: https://www.phta.org/certification/
+    used_for: rung 70 (water chemistry, circulation, entrapment rules, illness prevention and inspection as the operator's field of knowledge)
+  - title: About the Model Aquatic Health Code
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/model-aquatic-health-code/php/about/index.html
+    used_for: rungs 70 to 100 (the voluntary model that local pool codes build on for design, lifeguard training, water testing and operations)
+  - title: Coach Safety Requirements
+    publisher: USA Swimming
+    url: https://www.usaswimming.org/coaches-leaders/coaches/coach-safety-requirements
+    used_for: the Safety Training for Swim Coaches crosswalk entry at rung 30 (required with current CPR for coach members)
+  - title: Lifeguard Management (online course)
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/classes/lifeguard-management---online-course/a6R0V0000015FVD.html
+    used_for: rung 60 (managing a lifeguard team)
+  - title: Training and Certification Classes (Start your aquatics career with the Y)
+    publisher: YMCA of Greater Seattle
+    url: https://www.seattleymca.org/programs/swim/training-certification-classes
+    used_for: rungs 40 and 80 (the lifeguard, lifeguard instructor and first aid instructor steps of a YMCA aquatics career)
+  - title: BSA Lifeguard certification program retiring effective December 31, 2024
+    publisher: Scouting America
+    url: https://www.scouting.org/trail-to-adventure-blog/bsa-lifeguard-certification-program-retiring-effective-december-31-2024
+    used_for: rung 40 (BSA Lifeguard is retired; the recognised lifeguard agencies Scouting now works with)
+  - title: Aquatics programs and policies
+    publisher: Scouting America
+    url: https://www.scouting.org/outdoor-programs/aquatics/
+    used_for: Safety Afloat for paddling (rung 40) and the life jacket and supervision rules on every rung
+  - title: Kayaking merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/kayaking/
+    used_for: rung 40 (the light paddling can-do; cited, never copied)
+  - title: Swim Lessons for Kids (Learn-to-Swim levels)
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+    used_for: rungs 0 to 30 (level names only; opened for the Swimming ladder and reused)
+  - title: Water Safety Skills (water competency)
+    publisher: American Red Cross
+    url: https://www.redcross.org/content/dam/redcross/get-help/water-safety/Water_Safety_Skills_Infographic.pdf
+    used_for: rung 10 (opened for the Swimming ladder and reused)
+  - title: Lifeguard Preparation (course prerequisites)
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+    used_for: rung 30 (the swimming entry standard; opened for the Swimming ladder and reused)
+  - title: Safe Swim Defense
+    publisher: Scouting America
+    url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multisport/safe_swim_defense.pdf
+    used_for: the supervision model on every rung (qualified supervision, ability groups, lookout, buddy system; opened for the Swimming ladder and reused)
+  - title: Swimmer Test
+    publisher: Scouting America
+    url: https://www.scouting.org/cub-scout-activities/swimmers-test
+    used_for: rung 20 (opened for the Swimming ladder and reused)
+  - title: USA Swimming Foundation learn-to-swim
+    publisher: USA Swimming
+    url: https://www.usaswimming.org/makeasplash
+    used_for: family water safety messages at the bottom rungs and at rung 50 (opened for the Swimming ladder and reused)
+license: CC-BY-4.0
