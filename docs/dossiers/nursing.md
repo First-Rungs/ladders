@@ -28,7 +28,7 @@
 
 ## Sources opened
 - Scouting America, Health Care Professions merit badge: https://www.scouting.org/merit-badges/health-care-professions
-- Scouting magazine, Health Care Professions merit badge debuts, replacing the Medicine merit badge: https://blog.scoutingmagazine.org/2021/11/22/health-care-professions-merit-badge-debuts-replacing-the-medicine-merit-badge
+- Scouting magazine, Health Care Professions merit badge debuts, replacing the Medicine merit badge: https://onscouting.org/2021/11/22/health-care-professions-merit-badge-debuts-replacing-the-medicine-merit-badge/
 - Scouting America, Emergency Preparedness merit badge: https://www.scouting.org/merit-badges/emergency-preparedness
 - HOSA, About membership: https://hosa.org/?p=1213
 - Exploring, Health Care Career Exploring: https://www.exploring.org/health-care/
