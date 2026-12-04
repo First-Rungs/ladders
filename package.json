@@ -11,7 +11,7 @@
   "scripts": {
     "check": "node tools/check.mjs",
     "linkcheck": "node tools/linkcheck.mjs",
-    "test": "node --test tests/check.test.mjs tests/calibration.test.mjs tests/review-api.test.mjs tests/submit-api.test.mjs tests/tokens.test.mjs tests/mentor-check.test.mjs tests/climb-card.test.mjs",
+    "test": "node --test tests/check.test.mjs tests/calibration.test.mjs tests/review-api.test.mjs tests/submit-api.test.mjs tests/tokens.test.mjs tests/mentor-check.test.mjs tests/mentor-check-quickstart.test.mjs tests/climb-card.test.mjs",
     "build:site": "node site/build.mjs",
     "calibration": "node tools/calibration.mjs",
     "check:tokens": "node tools/check-tokens.mjs"
