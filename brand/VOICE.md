@@ -6,10 +6,21 @@ How First Rungs sounds, on the site, in the repo and anywhere else it speaks. St
 
 - **Wordmark:** first rungs (lowercase, in the mark only). In sentences it is First Rungs.
 - **Tagline:** Climb the first rungs early.
-- **Descriptor:** Open capability ladders for youth, from 0 to 100, in every field.
+- **Descriptor:** Open ladders for every field, checked by mentors you trust. (Ruled 4 Dec 2026; replaces "Open capability ladders for youth, from 0 to 100, in every field.")
 - **Rallying line:** Find what you were born to do.
 
-Use them word for word. The ruled lockup is: first rungs · Climb the first rungs early. · Open capability ladders for youth, from 0 to 100, in every field. The tagline and descriptor travel together; the rallying line stands alone and is never added to the lockup.
+Use them word for word. The ruled lockup is: first rungs · Climb the first rungs early. · Open ladders for every field, checked by mentors you trust. The tagline and descriptor travel together; the rallying line stands alone and is never added to the lockup.
+
+## The three pillars
+
+Ruled 4 Dec 2026; equal on the homepage. **Ladders** (what mastery takes) · **Mentor Checks** (someone you trust confirms it) · **Portable records** (the family keeps it, in any app). The feature is always "Mentor Checks", capitalised; one is "a Mentor Check".
+
+Lines by audience, to reuse word for word:
+
+- **Parents:** Know what mastery takes in what your kid loves, and ask someone you trust to confirm each step.
+- **Mentors:** A clear rubric for every step. Watch, ask, tap yes. No feeds, no strangers, no hassle.
+- **Programs and app makers:** One open standard for ladders and Mentor Checks. Build it into your app; records stay with the family.
+- **Kids:** Your climb. Your record.
 
 ## Who we're talking to
 

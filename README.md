@@ -1,11 +1,17 @@
 # first rungs
 
 **Climb the first rungs early.**
-Open capability ladders for youth, from 0 to 100, in every field.
+Open ladders for every field, checked by mentors you trust.
 
 ---
 
-First Rungs is an open standard of capability ladders for kids, their parents and their mentors. Each ladder shows what a person can do at every step of a field, from **0** (knows nothing) to **100** (master level: what a highly capable 24-year-old professional can do, with master's-degree depth in a knowledge field or master-craftsperson skill in a trade). Learners can keep climbing past 100.
+First Rungs is an open standard for kids, their parents and their mentors, with three pillars:
+
+1. **Ladders: what mastery takes.** Capability ladders for every field, rung by rung.
+2. **Mentor Checks: someone you trust confirms it.** An open protocol that lets a family's app ask a mentor the parent chooses to check can-dos, and get back a signed result. See [docs/MENTOR-CHECKS.md](docs/MENTOR-CHECKS.md) and the [adoption guide](https://firstrungs.org/developers/mentor-checks/).
+3. **Portable records: the family keeps it, in any app.** Results are signed files the family owns, can move between apps and can delete. First Rungs never holds them, and holds no kid data.
+
+Each ladder shows what a person can do at every step of a field, from **0** (knows nothing) to **100** (master level: what a highly capable 24-year-old professional can do, with master's-degree depth in a knowledge field or master-craftsperson skill in a trade). Learners can keep climbing past 100.
 
 AI and robots are taking the first rungs of more careers every year. First Rungs helps kids find what they were born to do and climb its first rungs early. Any school, college, apprenticeship or training program can use the ladders as a shared measuring stick.
 
@@ -33,11 +39,11 @@ Everything starts as **draft**, moves to **under review**, and becomes **expert-
 | Folder | What is in it |
 |---|---|
 | `ladders/` | The ladders. One folder per ladder. See [ladders/README.md](ladders/README.md). |
-| `schema/` | JSON Schemas for `ladder.yaml` and rung files. |
+| `schema/` | JSON Schemas for `ladder.yaml`, rung files, and Mentor Check requests and records. |
 | `templates/` | Copyable starting points for a field, skill or reference ladder. |
 | `tools/` | The automatic checks (`npm run check`) and the link check (`npm run linkcheck`). |
 | `tests/` | Tests proving each check works (`npm test`). |
-| `docs/` | Plans, including the website plan. |
+| `docs/` | The [feed guide](docs/FEED.md), the [Mentor Checks spec](docs/MENTOR-CHECKS.md) with signed examples and quickstart code, and plans. |
 
 ## How to contribute
 
