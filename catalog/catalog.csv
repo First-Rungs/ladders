@@ -32,9 +32,9 @@ leatherwork,Leatherwork,field,authored,Trades & making,,51-6041.00,48,n,merit ba
 blacksmithing-and-metalsmithing,Blacksmithing and Metalsmithing,field,authored,Trades & making,,51-4022.00,48,n,merit badge: Metalwork,,3,No exact O*NET match; forging code used
 jewelry-making,Jewelry Making,field,authored,Trades & making,,51-9071.00,48,n,,,3,
 glassworking,Glassworking,field,authored,Trades & making,,51-9195.04,50;48,n,,,3,
-culinary-arts,Culinary Arts,field,authored,Trades & making,,35-1011.00;35-2014.00,12,y: Cook (Any Ind) (RAPIDS 0090),merit badge: Cooking; 4-H: Foods,,1,Deep-domain parent (smoothie-making counts toward it); strong youth on-ramp; kitchen automation pressures entry line-cook work
-baking-and-pastry,Baking and Pastry,field,authored,Trades & making,,51-3011.00,12,y: Baker (Bake Produce) (RAPIDS 0028),merit badge: Cooking; 4-H: Foods,,2,
-butchery,Butchery and Meat Cutting,field,authored,Trades & making,,51-3021.00,12,n,,,3,
+culinary-arts,Culinary Arts,field,authored,Food & farming,,35-1011.00;35-2014.00,12,y: Cook (Any Ind) (RAPIDS 0090),merit badge: Cooking; 4-H: Foods,,1,Deep-domain parent (smoothie-making counts toward it); strong youth on-ramp; kitchen automation pressures entry line-cook work
+baking-and-pastry,Baking and Pastry,field,authored,Food & farming,,51-3011.00,12,y: Baker (Bake Produce) (RAPIDS 0028),merit badge: Cooking; 4-H: Foods,,2,
+butchery,Butchery and Meat Cutting,field,authored,Food & farming,,51-3021.00,12,n,,,3,
 printing-and-bookbinding,Printing and Bookbinding,field,authored,Trades & making,,51-5112.00;51-5113.00,10;48,n,merit badge: Graphic Arts,,3,
 locksmithing,Locksmithing,field,authored,Trades & making,,49-9094.00,47,y: Locksmith (RAPIDS 0289),,,3,
 instrument-making-and-repair,Musical Instrument Making and Repair,field,authored,Trades & making,,49-9063.00,47;50,n,,,3,
@@ -80,8 +80,8 @@ genetics-and-molecular-biology,Genetics and Molecular Biology,field,authored,Sci
 microbiology,Microbiology,field,authored,Sciences & math,,19-1022.00,26,n,,,3,
 ecology-and-wildlife-biology,Ecology and Wildlife Biology,field,authored,Sciences & math,,19-1023.00,26;03,n,merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management,,2,
 botany-and-plant-science,Botany and Plant Science,field,authored,Sciences & math,,19-1013.00,01;26,n,merit badge: Plant Science; 4-H: Gardens and Plants,,3,
-animal-science,Animal Science,field,authored,Sciences & math,,19-1011.00,01,n,merit badge: Animal Science; 4-H: Animals,,2,
-food-science,Food Science,field,authored,Sciences & math,,19-1012.00;19-4013.00,01,n,4-H: Foods,,3,
+animal-science,Animal Science,field,authored,Food & farming,,19-1011.00,01,n,merit badge: Animal Science; 4-H: Animals,,2,
+food-science,Food Science,field,authored,Food & farming,,19-1012.00;19-4013.00,01,n,4-H: Foods,,3,
 astronomy,Astronomy,field,authored,Sciences & math,,19-2011.00,40,n,merit badge: Astronomy; merit badge: Space Exploration,,2,
 earth-science-and-geology,Earth Science and Geology,field,authored,Sciences & math,,19-2042.00;19-4043.00,40,n,merit badge: Geology; 4-H: Physical Sciences,,2,
 meteorology,Meteorology,field,authored,Sciences & math,,19-2021.00,40,n,merit badge: Weather,,3,
@@ -91,18 +91,18 @@ geography,Geography,field,authored,Sciences & math,,19-3092.00,45,n,merit badge:
 psychology,Psychology,field,authored,Sciences & math,,19-3033.00;19-3039.00,42,n,4-H: Health and Wellness,,2,
 sociology-and-anthropology,Sociology and Anthropology,field,authored,Sciences & math,,19-3041.00;19-3091.00,45,n,4-H: Social Science,,3,
 forensic-science,Forensic Science,field,authored,Sciences & math,,19-4092.00,43;40,n,merit badge: Fingerprinting; merit badge: Crime Prevention,,3,
-medicine,Medicine,field,authored,Sciences & math,,29-1215.00;29-1216.00,51,n,merit badge: Health Care Professions,,2,Health fields placed here pending family ruling
+medicine,Medicine,field,authored,Health & care,,29-1215.00;29-1216.00,51,n,merit badge: Health Care Professions,,2,Re-filed into Health & care (eleven families ruled 4 Dec 2026)
 nursing,Nursing,field,authored,Health & care,,29-1141.00;29-2061.00,51,n,merit badge: Health Care Professions,,2,Re-filed into Health & care (eleven families ruled 4 Dec 2026)
-dentistry,Dentistry,field,authored,Sciences & math,,29-1021.00;29-1292.00,51,n,merit badge: Dentistry,,3,
-pharmacy,Pharmacy,field,authored,Sciences & math,,29-1051.00;29-2052.00,51,n,,,3,Pharmacy technician entry work automating
-veterinary-medicine,Veterinary Medicine,field,authored,Sciences & math,,29-1131.00;29-2056.00,01;51,n,merit badge: Veterinary Medicine; 4-H: Biological Sciences,,2,
-nutrition,Nutrition and Dietetics,field,authored,Sciences & math,,29-1031.00;29-2051.00,19;51,n,4-H: Foods; merit badge: Cooking,,2,Deep-domain parent (smoothie-making counts toward it)
-physical-therapy-and-rehabilitation,Physical and Occupational Therapy,field,authored,Sciences & math,,29-1123.00;29-1122.00;31-2021.00,51,n,,,3,
-public-health,Public Health,field,authored,Sciences & math,,21-1091.00;19-1041.00,51,n,merit badge: Public Health,,3,
-medical-laboratory-science,Medical Laboratory Science,field,authored,Sciences & math,,29-2011.00;29-2012.00,51,n,,,3,Lab automation high
-medical-imaging,Medical Imaging,field,authored,Sciences & math,,29-2034.00;29-2032.00,51,n,,,3,
-medical-assisting,Medical Assisting,field,authored,Sciences & math,,31-9092.00,51,y: Medical Assistant (RAPIDS 1085),,,3,
-speech-language-pathology,Speech-Language Pathology,field,authored,Sciences & math,,29-1127.00,51,n,,,3,
+dentistry,Dentistry,field,authored,Health & care,,29-1021.00;29-1292.00,51,n,merit badge: Dentistry,,3,
+pharmacy,Pharmacy,field,authored,Health & care,,29-1051.00;29-2052.00,51,n,,,3,Pharmacy technician entry work automating
+veterinary-medicine,Veterinary Medicine,field,authored,Health & care,,29-1131.00;29-2056.00,01;51,n,merit badge: Veterinary Medicine; 4-H: Biological Sciences,,2,
+nutrition,Nutrition and Dietetics,field,authored,Health & care,,29-1031.00;29-2051.00,19;51,n,4-H: Foods; merit badge: Cooking,,2,Deep-domain parent (smoothie-making counts toward it)
+physical-therapy-and-rehabilitation,Physical and Occupational Therapy,field,authored,Health & care,,29-1123.00;29-1122.00;31-2021.00,51,n,,,3,
+public-health,Public Health,field,authored,Health & care,,21-1091.00;19-1041.00,51,n,merit badge: Public Health,,3,
+medical-laboratory-science,Medical Laboratory Science,field,authored,Health & care,,29-2011.00;29-2012.00,51,n,,,3,Lab automation high
+medical-imaging,Medical Imaging,field,authored,Health & care,,29-2034.00;29-2032.00,51,n,,,3,
+medical-assisting,Medical Assisting,field,authored,Health & care,,31-9092.00,51,y: Medical Assistant (RAPIDS 1085),,,3,
+speech-language-pathology,Speech-Language Pathology,field,authored,Health & care,,29-1127.00,51,n,,,3,
 chess,Chess,field,reference,Sciences & math,,,36,n,merit badge: Chess,US Chess ratings; FIDE ratings and titles,3,"Rating systems already define the ladder; map, do not author"
 reading,Reading,field,authored,Language & communication,,,23;32,n,merit badge: Reading,,1,Deep domain; universal on-ramp; existing 18-yr draft to re-scale
 writing,Writing,field,authored,Language & communication,,27-3043.00,23,n,merit badge: Communication; merit badge: Journalism,,1,"Strong youth on-ramp; entry content writing highly AI-exposed; reframe toward judgment, voice, editing"
@@ -181,7 +181,7 @@ event-planning,Event Planning,field,authored,Business & money,,13-1121.00,52,n,,
 retail-and-customer-service,Retail and Customer Service,field,authored,Business & money,,41-2031.00;43-4051.00,52,n,,,3,A common first job; customer-service work highly AI-exposed
 office-administration,Office Administration,field,authored,Business & money,,43-6014.00;43-9061.00,52,n,,,3,Highly AI-exposed
 e-commerce,E-commerce,field,authored,Business & money,,13-1199.06,52,n,,,3,
-skiing-alpine,Skiing (alpine),field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,1,Deep domain; field ladder paired with skiing skill ladder; crosswalk to PSIA-AASI and US Ski & Snowboard
+skiing-field,Alpine Skiing,field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,1,"Deep domain; field ladder paired with skiing skill ladder; crosswalk to PSIA-AASI and US Ski & Snowboard; renamed from skiing-alpine (field-ladder ID ruling, 4 Dec 2026)"
 snowboarding-field,Snowboarding,field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,1,Deep domain; field ladder paired with snowboarding skill ladder
 cross-country-skiing,Cross-country Skiing,field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,3,
 backcountry-skiing,Backcountry Skiing and Ski Mountaineering,field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,3,Safety Gate field (avalanche terrain); AIARE crosswalk
@@ -189,7 +189,7 @@ ski-patrol-and-mountain-rescue,Ski Patrol and Mountain Rescue,field,authored,Out
 aquatics,Swimming and Aquatics,field,authored,Outdoors & movement,,33-9092.00,31,n,merit badge: Swimming; merit badge: Lifesaving,,2,Safety Gate field; Red Cross levels and lifeguarding map
 wilderness-skills,"Wilderness Skills (camping, backpacking, navigation)",field,authored,Outdoors & movement,,,31;36,n,merit badge: Camping; merit badge: Hiking; merit badge: Backpacking; merit badge: Wilderness Survival; 4-H: Natural Resources,,2,Low AI exposure; huge youth on-ramp
 outdoor-leadership-and-guiding,Outdoor Leadership and Guiding,field,authored,Outdoors & movement,,39-7012.00;39-9032.00,31,n,merit badge: Exploration,,3,
-wilderness-medicine,Wilderness Medicine,field,authored,Outdoors & movement,,29-2042.00,51;31,n,merit badge: First Aid,,3,Safety Gate field; WFA/WFR/WEMT crosswalk
+wilderness-medicine,Wilderness Medicine,field,authored,Health & care,,29-2042.00,51;31,n,merit badge: First Aid,,3,Safety Gate field; WFA/WFR/WEMT crosswalk
 climbing,Rock Climbing,field,authored,Outdoors & movement,,,31;36,n,merit badge: Climbing,,3,Safety Gate; AMGA crosswalk
 mountaineering,Mountaineering,field,authored,Outdoors & movement,,,31;36,n,,,3,Safety Gate
 paddlesports,"Paddlesports (canoe, kayak, whitewater)",field,authored,Outdoors & movement,,,31;36,n,merit badge: Canoeing; merit badge: Kayaking; merit badge: Whitewater; merit badge: Rowing,,3,ACA crosswalk
@@ -208,9 +208,9 @@ team-sports,"Team Sports (soccer, basketball, baseball, volleyball, hockey)",fie
 tennis,Tennis,field,reference,Outdoors & movement,,,36,n,,USTA NTRP,3,
 golf,Golf,field,reference,Outdoors & movement,,,36,n,merit badge: Golf,World Handicap System,3,
 coaching,Coaching,field,authored,Outdoors & movement,,27-2022.00,31,n,merit badge: Sports,,3,
-crop-farming,Crop Farming,field,authored,Outdoors & movement,,11-9013.00;45-2092.00;19-4012.01,01,y: Agricultural Service Worker (RAPIDS 0703),4-H: Agriculture; merit badge: Farm Mechanics,,3,Agriculture placed in Outdoors pending family ruling; precision-ag automation high
-livestock-and-ranching,Livestock and Ranching,field,authored,Outdoors & movement,,11-9013.00;45-2093.00,01,n,4-H: Animals: Large Livestock; 4-H: Animals: Small Animals; merit badge: Animal Science,,3,
-horticulture-and-gardening,Horticulture and Gardening,field,authored,Outdoors & movement,,37-3011.00;45-2092.00,01,n,merit badge: Gardening; 4-H: Gardens and Plants,,2,Extension Master Gardener crosswalk
+crop-farming,Crop Farming,field,authored,Food & farming,,11-9013.00;45-2092.00;19-4012.01,01,y: Agricultural Service Worker (RAPIDS 0703),4-H: Agriculture; merit badge: Farm Mechanics,,3,Re-filed into Food & farming (eleven families ruled 4 Dec 2026); precision-ag automation high
+livestock-and-ranching,Livestock and Ranching,field,authored,Food & farming,,11-9013.00;45-2093.00,01,n,4-H: Animals: Large Livestock; 4-H: Animals: Small Animals; merit badge: Animal Science,,3,
+horticulture-and-gardening,Horticulture and Gardening,field,authored,Food & farming,,37-3011.00;45-2092.00,01,n,merit badge: Gardening; 4-H: Gardens and Plants,,2,Extension Master Gardener crosswalk
 landscaping,Landscaping and Grounds,field,authored,Outdoors & movement,,37-3011.00;37-3013.00,01,n,,,3,
 forestry,Forestry,field,authored,Outdoors & movement,,19-1032.00;45-4011.00;19-4071.00,03,n,merit badge: Forestry,,3,
 conservation-and-natural-resources,Conservation and Natural Resources,field,authored,Outdoors & movement,,19-1031.00;19-1031.03;33-3031.00,03,n,merit badge: Soil and Water Conservation; merit badge: Fish and Wildlife Management; 4-H: Natural Resources,,3,
@@ -218,10 +218,10 @@ animal-training-and-care,Animal Training and Care,field,authored,Outdoors & move
 scuba-and-diving,Scuba and Diving,field,reference,Outdoors & movement,,49-9092.00,36,n,merit badge: Scuba Diving,PADI / RSTC diver levels,3,Safety Gate
 leadership,Leadership,field,authored,Leadership & service,,11-1021.00,52;28,n,4-H: Leadership Development; merit badge: Communication,,1,Deep domain; existing 18-yr draft to re-scale
 teaching,Teaching and Tutoring,field,authored,Leadership & service,,25-2021.00;25-2031.00;25-3041.00,13,n,4-H: Leadership Development,,2,Tutoring is a youth on-ramp; AI tutoring reshapes entry roles
-early-childhood-and-childcare,Early Childhood and Childcare,field,authored,Leadership & service,,39-9011.00;25-2011.00,13;19,y: Child Care Development Specialist (RAPIDS 0840),4-H: Family and Consumer Science,,2,Babysitting is a youth on-ramp
+early-childhood-and-childcare,Early Childhood and Childcare,field,authored,Health & care,,39-9011.00;25-2011.00,13;19,y: Child Care Development Specialist (RAPIDS 0840),4-H: Family and Consumer Science,,2,Babysitting is a youth on-ramp
 family-life,Family Life and Home Management,field,authored,Leadership & service,,25-9021.00,19,n,merit badge: Family Life; 4-H: Family and Consumer Science,,2,
-counseling-and-social-work,Counseling and Social Work,field,authored,Leadership & service,,21-1014.00;21-1021.00,44;42,n,merit badge: Disabilities Awareness,,3,
-emergency-medical-services,Emergency Medical Services,field,authored,Leadership & service,,29-2042.00;29-2043.00,51,y: Ambulance Attendant (Emt) (RAPIDS 0724),merit badge: First Aid; merit badge: Emergency Preparedness,,2,Safety Gate field
+counseling-and-social-work,Counseling and Social Work,field,authored,Health & care,,21-1014.00;21-1021.00,44;42,n,merit badge: Disabilities Awareness,,3,
+emergency-medical-services,Emergency Medical Services,field,authored,Health & care,,29-2042.00;29-2043.00,51,y: Ambulance Attendant (Emt) (RAPIDS 0724),merit badge: First Aid; merit badge: Emergency Preparedness,,2,Safety Gate field
 firefighting,Firefighting,field,authored,Leadership & service,,33-2011.00;33-2021.00,43,y: Fire Fighter (RAPIDS 0195),merit badge: Fire Safety,,3,Safety Gate field
 wildland-fire,Wildland Fire,field,authored,Leadership & service,,33-2022.00;33-2011.00,43;03,n,merit badge: Wildland Fire Management,,3,Safety Gate field
 law-enforcement,Law Enforcement,field,authored,Leadership & service,,33-3051.00;33-3021.00,43,n,merit badge: Crime Prevention,,3,
@@ -245,15 +245,15 @@ philosophy-and-religious-studies,Philosophy and Religious Studies,field,authored
 cultural-studies,Cultural Studies,field,authored,Heritage & history,,25-1062.00,05,n,merit badge: American Cultures; merit badge: Indian Lore; 4-H: Culture,,3,
 heritage-crafts,Heritage Crafts,field,authored,Heritage & history,,27-1012.00,50,n,merit badge: Basketry; merit badge: Pioneering; merit badge: Leatherwork,,3,
 historic-preservation,Historic Preservation,field,authored,Heritage & history,,25-4013.00,04;54,n,,,3,
-skiing,Skiing,skill,authored,Outdoors & movement,skiing-alpine,,,n,merit badge: Snow Sports,,1,Deep domain; skill ladder paired with skiing-alpine field
+skiing,Skiing,skill,authored,Outdoors & movement,skiing-field,,,n,merit badge: Snow Sports,,1,Deep domain; skill ladder paired with skiing-field
 snowboarding,Snowboarding (skill),skill,authored,Outdoors & movement,snowboarding-field,,,n,merit badge: Snow Sports,,1,Deep domain; id kept plain per existing project doc; field uses snowboarding-field
-smoothie-making,Smoothie Making,skill,authored,Trades & making,culinary-arts;nutrition,,,n,4-H: Foods,,1,Deep domain; first kitchen skill ladder
-knife-skills,Knife Skills,skill,authored,Trades & making,culinary-arts,,,n,merit badge: Cooking,,2,Safety step needs its own rung
-bread-baking,Bread Baking,skill,authored,Trades & making,baking-and-pastry;culinary-arts,,,n,4-H: Foods,,2,
-food-preservation,"Food Preservation (canning, drying, freezing)",skill,authored,Trades & making,culinary-arts;nutrition;food-science,,,n,4-H: Foods,,3,
-meal-planning,Meal Planning,skill,authored,Trades & making,nutrition;culinary-arts;family-life,,,n,merit badge: Cooking,,2,
-outdoor-cooking,Outdoor Cooking,skill,authored,Trades & making,culinary-arts;wilderness-skills,,,n,merit badge: Cooking; merit badge: Camping,,3,
-food-handling,Food Safety and Handling,skill,reference,Trades & making,culinary-arts;hospitality-management,,,n,4-H: Foods,ServSafe Food Handler / ANSI-accredited food handler,2,Food handler card is a common first-job credential
+smoothie-making,Smoothie Making,skill,authored,Food & farming,culinary-arts;nutrition,,,n,4-H: Foods,,1,Deep domain; first kitchen skill ladder
+knife-skills,Knife Skills,skill,authored,Food & farming,culinary-arts,,,n,merit badge: Cooking,,2,Safety step needs its own rung
+bread-baking,Bread Baking,skill,authored,Food & farming,baking-and-pastry;culinary-arts,,,n,4-H: Foods,,2,
+food-preservation,"Food Preservation (canning, drying, freezing)",skill,authored,Food & farming,culinary-arts;nutrition;food-science,,,n,4-H: Foods,,3,
+meal-planning,Meal Planning,skill,authored,Food & farming,nutrition;culinary-arts;family-life,,,n,merit badge: Cooking,,2,
+outdoor-cooking,Outdoor Cooking,skill,authored,Food & farming,culinary-arts;wilderness-skills,,,n,merit badge: Cooking; merit badge: Camping,,3,
+food-handling,Food Safety and Handling,skill,reference,Food & farming,culinary-arts;hospitality-management,,,n,4-H: Foods,ServSafe Food Handler / ANSI-accredited food handler,2,Food handler card is a common first-job credential
 woodworking-basics,Woodworking Basics,skill,authored,Trades & making,carpentry;cabinetmaking-and-furniture,,,n,merit badge: Woodwork,,2,
 wood-carving,Wood Carving,skill,authored,Trades & making,cabinetmaking-and-furniture;heritage-crafts,,,n,merit badge: Wood Carving,,3,
 woodturning,Woodturning,skill,authored,Trades & making,cabinetmaking-and-furniture,,,n,,,3,
@@ -316,7 +316,7 @@ calligraphy-and-lettering,Calligraphy and Lettering,skill,authored,Arts,graphic-
 photo-composition,Photo Composition,skill,authored,Arts,photography;filmmaking,,,n,merit badge: Photography,,2,
 photo-editing,Photo Editing,skill,authored,Arts,photography;graphic-design,,,n,merit badge: Photography,,3,
 video-editing,Video Editing,skill,authored,Arts,filmmaking,,,n,merit badge: Moviemaking,,2,
-action-camera-filming,Action Camera Filming,skill,authored,Arts,filmmaking;skiing-alpine,,,n,merit badge: Moviemaking,,2,
+action-camera-filming,Action Camera Filming,skill,authored,Arts,filmmaking;skiing-field,,,n,merit badge: Moviemaking,,2,
 stop-motion-animation,Stop-motion Animation,skill,authored,Arts,animation;filmmaking,,,n,merit badge: Animation,,3,
 logo-and-poster-design,Logo and Poster Design,skill,authored,Arts,graphic-design,,,n,merit badge: Graphic Arts,,3,
 music-reading,Music Reading,skill,authored,Arts,music-performance;music-composition;piano,,,n,merit badge: Music,,2,
@@ -350,9 +350,9 @@ starting-a-small-business,Starting a Small Business,skill,authored,Business & mo
 selling,Selling,skill,authored,Business & money,sales;entrepreneurship,,,n,merit badge: Salesmanship,,2,
 negotiation,Negotiation,skill,authored,Business & money,sales;law;mediation,,,n,,,3,
 inventing,Inventing,skill,authored,Business & money,entrepreneurship;industrial-design,,,n,merit badge: Inventing,,2,
-first-aid,First Aid,skill,reference,Leadership & service,emergency-medical-services;wilderness-medicine,,,n,merit badge: First Aid,American Red Cross First Aid/CPR/AED; AHA Heartsaver,1,Safety Gate; everyone needs it
-cpr,CPR and AED,skill,reference,Leadership & service,emergency-medical-services;aquatics,,,n,merit badge: First Aid,American Red Cross First Aid/CPR/AED; AHA Heartsaver,2,Safety Gate
-wilderness-first-aid,Wilderness First Aid,skill,reference,Outdoors & movement,wilderness-medicine;wilderness-skills,,,n,merit badge: First Aid,"WFA / WFR (NOLS, WMA and others)",2,Safety Gate
+first-aid,First Aid,skill,reference,Health & care,emergency-medical-services;wilderness-medicine,,,n,merit badge: First Aid,American Red Cross First Aid/CPR/AED; AHA Heartsaver,1,Safety Gate; everyone needs it
+cpr,CPR and AED,skill,reference,Health & care,emergency-medical-services;aquatics,,,n,merit badge: First Aid,American Red Cross First Aid/CPR/AED; AHA Heartsaver,2,Safety Gate
+wilderness-first-aid,Wilderness First Aid,skill,reference,Health & care,wilderness-medicine;wilderness-skills,,,n,merit badge: First Aid,"WFA / WFR (NOLS, WMA and others)",2,Safety Gate
 swimming,Swimming,skill,authored,Outdoors & movement,aquatics,,,n,merit badge: Swimming,American Red Cross Learn-to-Swim levels,1,Safety Gate; drowning prevention; authored skill ladder with Red Cross / YMCA / Scouting levels mapped in credential_crosswalk (no single standard reaches lifeguard-ready)
 lifesaving,Lifesaving,skill,authored,Outdoors & movement,aquatics,,,n,merit badge: Lifesaving,,2,Safety Gate
 lifeguarding,Lifeguarding,skill,reference,Outdoors & movement,aquatics;emergency-medical-services,,,n,,American Red Cross Lifeguarding,2,Common first job; Safety Gate
@@ -362,7 +362,7 @@ search-and-rescue-basics,Search and Rescue Basics,skill,authored,Leadership & se
 fingerprinting,Fingerprinting,skill,authored,Sciences & math,forensic-science;law-enforcement,,,n,merit badge: Fingerprinting,,3,
 safe-driving,Safe Driving,skill,authored,Leadership & service,occupational-safety,,,n,merit badge: Traffic Safety,,2,
 osha-10,Workplace Safety Card (OSHA 10),skill,reference,Leadership & service,occupational-safety;construction-management,,,n,merit badge: Safety,OSHA Outreach Training (10/30-hour),2,Common first-job credential
-babysitting,Babysitting,skill,authored,Leadership & service,early-childhood-and-childcare;family-life,,,n,4-H: Family and Consumer Science,American Red Cross Babysitting Basics,1,Classic youth first job; Safety Gate; authored skill ladder with Red Cross and Safe Sitter courses mapped in credential_crosswalk (no single course covers helping at home through solo infant care)
+babysitting,Babysitting,skill,authored,Health & care,early-childhood-and-childcare;family-life,,,n,4-H: Family and Consumer Science,American Red Cross Babysitting Basics,1,Classic youth first job; Safety Gate; authored skill ladder with Red Cross and Safe Sitter courses mapped in credential_crosswalk (no single course covers helping at home through solo infant care)
 tutoring,Tutoring,skill,authored,Leadership & service,teaching,,,n,4-H: Leadership Development,,2,
 running-a-meeting,Running a Meeting,skill,authored,Leadership & service,leadership;civics-and-government,,,n,4-H: Leadership Development,,1,Feeds Leadership rungs
 planning-a-service-project,Planning a Service Project,skill,authored,Leadership & service,leadership;nonprofit-and-community-service,,,n,4-H: Service,,1,Feeds Leadership rungs
@@ -389,7 +389,7 @@ water-skiing-and-wakeboarding,Water Skiing and Wakeboarding,skill,authored,Outdo
 fishing,Fishing,skill,authored,Outdoors & movement,fishing-and-angling,,,n,merit badge: Fishing,,3,
 fly-fishing,Fly Fishing,skill,authored,Outdoors & movement,fishing-and-angling,,,n,merit badge: Fly-Fishing,,3,
 avalanche-safety,Avalanche Safety,skill,reference,Outdoors & movement,backcountry-skiing;ski-patrol-and-mountain-rescue,,,n,,AIARE avalanche courses,2,Safety Gate before any backcountry rung
-terrain-park,Terrain Park Riding,skill,authored,Outdoors & movement,skiing-alpine;snowboarding-field,,,n,merit badge: Snow Sports,,2,Supports deep domains
+terrain-park,Terrain Park Riding,skill,authored,Outdoors & movement,skiing-field;snowboarding-field,,,n,merit badge: Snow Sports,,2,Supports deep domains
 archery,Archery,skill,authored,Outdoors & movement,shooting-sports,,,n,merit badge: Archery; 4-H: Shooting Sports,,3,Safety Gate
 rifle-shooting,Rifle Shooting,skill,authored,Outdoors & movement,shooting-sports,,,n,merit badge: Rifle Shooting; 4-H: Shooting Sports,,3,Safety Gate
 shotgun-shooting,Shotgun Shooting,skill,authored,Outdoors & movement,shooting-sports,,,n,merit badge: Shotgun Shooting; 4-H: Shooting Sports,,3,Safety Gate
@@ -398,12 +398,12 @@ mountain-biking,Mountain Biking,skill,authored,Outdoors & movement,cycling,,,n,m
 ice-skating,Ice Skating,skill,authored,Outdoors & movement,figure-skating,,,n,merit badge: Skating,,3,
 triathlon,Multisport,skill,authored,Outdoors & movement,running-and-athletics;cycling;aquatics,,,n,merit badge: Multisport,,3,
 strength-training,Strength Training,skill,authored,Outdoors & movement,fitness-and-strength,,,n,merit badge: Personal Fitness,,3,
-gardening,Gardening,skill,authored,Outdoors & movement,horticulture-and-gardening,,,n,merit badge: Gardening; 4-H: Gardens and Plants,,2,
-beekeeping,Beekeeping,skill,authored,Outdoors & movement,crop-farming;biology,,,n,4-H: Biological Sciences,,3,
-raising-poultry,Raising Poultry,skill,authored,Outdoors & movement,livestock-and-ranching,,,n,4-H: Animals: Small Animals,,3,
+gardening,Gardening,skill,authored,Food & farming,horticulture-and-gardening,,,n,merit badge: Gardening; 4-H: Gardens and Plants,,2,
+beekeeping,Beekeeping,skill,authored,Food & farming,crop-farming;biology,,,n,4-H: Biological Sciences,,3,
+raising-poultry,Raising Poultry,skill,authored,Food & farming,livestock-and-ranching,,,n,4-H: Animals: Small Animals,,3,
 dog-care,Dog Care and Training,skill,authored,Outdoors & movement,animal-training-and-care,,,n,merit badge: Dog Care; 4-H: Animals: Companions,,3,
 pet-care,Pet Care,skill,authored,Outdoors & movement,animal-training-and-care;veterinary-medicine,,,n,merit badge: Pets,,3,
-farm-mechanics,Farm Mechanics,skill,authored,Trades & making,diesel-and-heavy-equipment-mechanics;crop-farming,,,n,merit badge: Farm Mechanics,,3,
+farm-mechanics,Farm Mechanics,skill,authored,Food & farming,diesel-and-heavy-equipment-mechanics;crop-farming,,,n,merit badge: Farm Mechanics,,3,
 tree-identification,Tree Identification,skill,authored,Outdoors & movement,forestry;botany-and-plant-science,,,n,merit badge: Forestry,,3,
 scuba-certification,Scuba Diving,skill,reference,Outdoors & movement,scuba-and-diving,,,n,merit badge: Scuba Diving,PADI / RSTC diver levels,3,Safety Gate
 building-a-family-tree,Building a Family Tree,skill,authored,Heritage & history,family-history,,,n,merit badge: Genealogy,,1,Feeds family-history rungs
