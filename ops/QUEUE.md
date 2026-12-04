@@ -29,7 +29,7 @@
 23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 24. [~] aquatics (field). Field parent for swimming (live); water safety through lifeguard, instructor and aquatics-director level.
 25. [~] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach.
-26. [x] music-performance (field). PR https://github.com/First-Rungs/ladders/pull/58 (draft 1.0.0; awaiting Independent Review). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
+26. [x] music-performance (field). PR https://github.com/First-Rungs/ladders/pull/58 (draft 1.0.0; Independent Review: PASS WITH FIXES). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
 27. [~] theater-acting (field). Acting craft; technical theater stays its own ladder.
 28. [~] dance (field). Across styles; ballet stays a reference skill ladder.
 29. [~] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.

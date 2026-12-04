@@ -124,7 +124,7 @@ credential_crosswalk:
     issuer: National Association for Music Education (NAfME)
     rung: 60
     url: https://nafme.org/540-students-from-45-states-and-territories-to-perform-in-the-all-national-honor-ensembles/
-    note: About rungs 60 to 70; selection by audition, usually after an all-state seat. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: The top of this rung, above an all-state seat; selection is by national audition among students who have already won a state honor ensemble seat (guitar and modern band excepted). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: RCM ARCT in Performance
     issuer: The Royal Conservatory
     rung: 70
@@ -175,7 +175,7 @@ sources:
   - title: 540 students from 45 states and territories to perform in the All-National Honor Ensembles
     publisher: National Association for Music Education (NAfME)
     url: https://nafme.org/540-students-from-45-states-and-territories-to-perform-in-the-all-national-honor-ensembles/
-    used_for: placing All-National Honor Ensembles (selection by audition after district or all-state) at about 60 to 70
+    used_for: placing All-National Honor Ensembles (six ensembles; national audition, open to students who have already won a state honor ensemble seat, except guitar and modern band) at the top of rung 60
   - title: Music merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/music
@@ -183,15 +183,15 @@ sources:
   - title: ABRSM (qualification levels and their RQF equivalents)
     publisher: Wikipedia
     url: https://en.wikipedia.org/wiki/ABRSM
-    used_for: placing ABRSM grades and diplomas by name (ARSM at first-year bachelor's, LRSM at bachelor's, FRSM at master's level); ABRSM's own site refused scripted fetches
+    used_for: placing ABRSM grades and diplomas by name (ARSM at first-year bachelor's, LRSM at bachelor's, FRSM at master's level); Wikipedia's RQF table re-checked in review; ABRSM's own site refused scripted fetches in drafting and review, so confirm against abrsm.org before promotion
   - title: RCM USA Guide to Examinations
     publisher: The Royal Conservatory
     url: https://files.rcmusic.com/sites/default/files/RCM_USA_Guide-to-Examinations_Online.pdf
     used_for: placing RCM levels by name (Preparatory, Levels 1 to 10, ARCT)
-  - title: NASM Handbook 2009-10 (sections VIII.B, IX.A, XIV.B.6), copy hosted by the University of Houston
+  - title: NASM Handbook 2025-26 (sections VIII.B, IX.A, XIV.B.6)
     publisher: National Association of Schools of Music
-    url: https://www.uh.edu/musicfaculty/NASM_HANDBOOK_2009-10.pdf
-    used_for: rungs 70 to 100 (common body of knowledge for professional degrees; senior recital and basic pedagogy for the BM in performance; an hour-long solo culminating recital for the master's); an older edition, the current handbook was not opened
+    url: https://nasm.arts-accredit.org/wp-content/uploads/sites/2/2026/02/M-2025-26-Handbook-Final-02-24-2026.pdf
+    used_for: rungs 70 to 100 (common body of knowledge for professional degrees; senior recital and basic pedagogy for the BM in performance; a culminating public recital, normally at least sixty minutes as soloist, for the master's in performance); current edition, linked from NASM's handbook page
   - title: Master of Music (Instrumental and Vocal Performance)
     publisher: University of Texas at Arlington
     url: https://catalog.uta.edu/liberalarts/music/graduate/performance-mm

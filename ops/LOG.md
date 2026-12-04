@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
+- All-National Honor Ensembles placed at one rung (top of 60) with its all-state eligibility stated; NASM Handbook source updated to the current 2025-26 edition (same sections confirmed). Open, not blocking: ARCT at 70 or 75 for an expert reviewer; ABRSM levels confirmed only via Wikipedia's RQF table (abrsm.org refuses scripts). Review at docs/reviews/music-performance.md. Not merged. Web use: 1 fetch, curl link checks, NASM and RCM PDFs.
+
 ## Fri 4 Dec 2026 — Ladder Factory: Music Performance 1.0.0 (field ladder), PR #58 open, not merged
 - Drafted the instrument-neutral Music Performance field ladder (any instrument or voice): 11 rungs, 0 to 100 by tens, 60 can-dos across technique, musicianship, repertoire and performance, ensemble and creating; 100 = strong MM in performance, professional-audition-ready, teaches at every stage (NASM Handbook, UTA and Duquesne MM outcomes). Music merit badge at 30; NCAS levels novice 30 to advanced 60; district honor ensemble 50; all-state, ABRSM Grade 8 and RCM Level 10 at 60; All-National Honor Ensembles 60 to 70; ARCT and ARSM 70; BM and LRSM 80; MM and FRSM 100 (graded exams by name only). Safety entries at 40, 60, 80, 100; no new Safety Gate. New icon icons/music-performance.svg. Dossier docs/dossiers/music-performance.md. Checks, tests and site build pass. Coordinator batch run; review by the Coordinator. Web use: 10 searches, 17 fetches (1 blocked by permission timeout), curl link checks.
 
