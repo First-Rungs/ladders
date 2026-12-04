@@ -1006,6 +1006,8 @@ fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
   const cardCrumbs = '<a href="/">Home</a> / <a href="/mentor-checks/">Mentor checks</a>';
   const example = JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', 'climb-card.example.json'), 'utf8'));
   const demoFragment = `c=${zlib.deflateRawSync(Buffer.from(JSON.stringify(example)), { level: 9 }).toString('base64url')}`;
+  const mismatched = JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', 'climb-card.mismatched.example.json'), 'utf8'));
+  const mismatchedFragment = `c=${zlib.deflateRawSync(Buffer.from(JSON.stringify(mismatched)), { level: 9 }).toString('base64url')}`;
   const SPEC = `${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display`;
   const scriptTag = '<script src="/js/climb-card.js"></script>';
   write('card', page({ title: 'Climb card', desc: 'A kid\'s mentor-checked rungs, shared by their parent and checked in your browser.', crumbs: cardCrumbs, head: cardHead, body: `
@@ -1024,13 +1026,21 @@ f.addEventListener('change',function(){var file=f.files&&f.files[0];if(file)file
 <h1>Demo climb card</h1><p class="lede">Made-up checks for a kid nicknamed Bear, signed with throwaway keys.</p>
 <div id="climb-card"></div>
 <script type="application/json" id="card-data">${JSON.stringify(example).replace(/</g, '\\u003c')}</script>
-<p class="mt-m"><a class="btn secondary" href="/card/#${demoFragment}">Open it as a link</a></p>
+<p class="mt-m"><a class="btn secondary" href="/card/#${demoFragment}">Open it as a link</a> <a href="/card/demo/mismatched/">See a card with a check that isn't Bear's</a></p>
 <h2>For app makers</h2><p>Show a climb card in your app or site with one script and one call. It checks every signature in the browser, reads only the public <a href="/developers/">ladder feed</a>, and tracks nothing.</p>
 <pre><code>&lt;script src="https://firstrungs.org/js/climb-card.js"&gt;&lt;/script&gt;
 &lt;div id="climb"&gt;&lt;/div&gt;
 &lt;script&gt;FirstRungs.renderClimbCard(document.getElementById('climb'), cardJson)&lt;/script&gt;</code></pre>
 <p><a href="${SPEC}">Read the spec</a> · <a href="${REPO}/blob/main/schema/climb-card.schema.json">Schema</a> · <a href="${REPO}/blob/main/docs/examples/climb-card.example.json">This example</a></p>
 ${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-card'),JSON.parse(document.getElementById('card-data').textContent),{theme:'inherit',fragment:${JSON.stringify(demoFragment)}});</script>` }));
+  write('card/demo/mismatched', page({ title: 'Demo: a check that isn\'t this card\'s', desc: 'A demo climb card carrying a check made for a different nickname, which the viewer refuses to count.', crumbs: `${cardCrumbs} / <a href="/card/demo/">Demo climb card</a>`, head: cardHead, body: `
+<h1>A check that isn't this card's</h1><p class="lede">Bear's demo card, with one real, mentor-signed Reading check slipped in that was made for a kid nicknamed Otter. Every signature checks out.</p>
+<p>A check counts on a card only when the nickname in its signed record matches the card's. So the viewer shows Otter's check as not this card's, leaves it out of the rung reached and the counts, and flags the card's summary, which claims more than Bear's own checks support.</p>
+<div id="climb-card"></div>
+<script type="application/json" id="card-data">${JSON.stringify(mismatched).replace(/</g, '\\u003c')}</script>
+<p class="mt-m"><a class="btn secondary" href="/card/#${mismatchedFragment}">Open it as a link</a> <a href="/card/demo/">Back to the demo card</a></p>
+<p><a href="${SPEC}">Read the spec</a> · <a href="${REPO}/blob/main/docs/examples/climb-card.mismatched.example.json">This example</a></p>
+${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-card'),JSON.parse(document.getElementById('card-data').textContent),{theme:'inherit',fragment:${JSON.stringify(mismatchedFragment)}});</script>` }));
   fs.mkdirSync(path.dirname(jsFile), { recursive: true });
   fs.writeFileSync(jsFile, js);
 }

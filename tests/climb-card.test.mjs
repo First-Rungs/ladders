@@ -234,3 +234,55 @@ test('badge SVG escapes ladder names and rung titles, and never draws the nickna
   assert.ok(!svg.includes(evil) && svg.includes('&quot;&gt;&lt;script&gt;'), 'names are escaped, so no attribute break-out');
   assert.ok(!svg.includes(card.kid_nickname), 'no nickname on the badge');
 });
+
+// Ruled 4 Dec 2026 (option A): a check counts on a card only when the nickname bound in its signed
+// record matches the card's. Mismatched checks show as "Not this card's" and count toward nothing.
+test('every record on the demo card carries the card\'s own nickname', () => {
+  for (const r of card.records) assert.equal(r.kid_nickname, card.kid_nickname, r.record_id);
+});
+
+test('a check made for another nickname is "Not this card\'s": shown, never counted, not on the badge', async () => {
+  const mm = load('docs/examples/climb-card.mismatched.example.json');
+  assert.ok(validCard(mm), JSON.stringify(validCard.errors));
+  assert.ok(verify(mm, mm.issuer.public_key), 'card signature verifies');
+  for (const r of mm.records) assert.ok(verify(r, r.mentor.public_key), `record ${r.record_id} verifies`);
+  const other = mm.records.filter((r) => r.kid_nickname !== mm.kid_nickname);
+  assert.equal(other.length, 1, 'exactly one record made for another nickname');
+  assert.equal(other[0].ladder.id, 'reading');
+
+  const result = await FR.verifyClimbCard(mm);
+  assert.equal(result.cardSig, true);
+  assert.equal(result.notMine, 1);
+  assert.equal((await FR.verifyClimbCard(card)).notMine, 0);
+  const rd = result.ladders.find((l) => l.summary.ladder.id === 'reading');
+  const otherX = rd.records.find((x) => x.record.record_id === other[0].record_id);
+  assert.equal(otherX.sig, true, 'its mentor signature is fine');
+  assert.equal(otherX.mine, false);
+
+  const calc = FR._climbCard.computeLadder(rd.summary, rd.records, feedLadder('reading'));
+  const honest = card.ladders.find((s) => s.ladder.id === 'reading');
+  assert.equal(calc.reached.key, honest.rung_reached, 'rung reached comes from Bear\'s own checks');
+  assert.equal(calc.checked, honest.can_dos_checked, 'counts exclude the other nickname\'s check');
+  assert.notEqual(rd.summary.rung_reached, calc.reached.key, 'the card\'s summary claims more, and is flagged');
+  const yesIds = other[0].results.filter((x) => x.result === 'yes').map((x) => x.can_do_id);
+  for (const id of yesIds) assert.ok(calc.notCounted.some((n) => n.id === id && /^Not this card's/.test(n.why)), `${id} shown as not this card's`);
+
+  const svg = FR.climbCardBadge({ summary: rd.summary, records: rd.records, name: 'Reading', size: 'field', calc }, 'https://firstrungs.org/card/#c=x');
+  assert.ok(svg.includes(`Rung ${honest.rung_reached} · Explore`), 'badge shows the rung Bear\'s checks support');
+  assert.ok(svg.includes(`${honest.can_dos_checked} of ${calc.total} can-dos`), 'badge counts exclude it');
+});
+
+test('re-labelling a record to the card\'s nickname breaks the mentor\'s signature', async () => {
+  const mm = load('docs/examples/climb-card.mismatched.example.json');
+  const i = mm.records.findIndex((r) => r.kid_nickname !== mm.kid_nickname);
+  const t = clone(mm); t.records[i].kid_nickname = mm.kid_nickname;
+  assert.equal(verify(t.records[i], t.records[i].mentor.public_key), false);
+  const r = await FR.verifyClimbCard(t);
+  const x = r.ladders.flatMap((l) => l.records).find((y) => y.record.record_id === t.records[i].record_id);
+  assert.equal(x.mine, true);
+  assert.equal(x.sig, false, 'so it still does not count');
+});
+
+test('field ladder rung lines name the zone, as on the site', () => {
+  assert.deepEqual([0, 49, 50, 80, 89, 90, 100].map(FR._climbCard.zoneOf), ['Explore', 'Explore', 'Commit', 'Commit', 'Commit', 'Master', 'Master']);
+});

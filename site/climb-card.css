@@ -43,7 +43,8 @@ svg{display:block;flex-shrink:0}
 .rt-ends{position:relative;display:flex;justify-content:space-between;margin:0 var(--space-2) var(--space-1);font-size:var(--font-size-3xs);font-weight:var(--font-weight-bold);color:var(--text-muted)}
 .rt-at{position:absolute;top:0;left:var(--at);transform:translateX(-50%);color:var(--link)}
 .rt-hide{visibility:hidden}
-/* Zone hook: .rt[data-size="field"] li[data-rung] can take Explore / Commit / Master styling once the tokens exist. */
+/* Field tracks: the site's zones (site/styles.css) as tinted bands of the rail, explore 0–50, commit 50–80, master 90–100; the fill rides on top at half height. Zones are named in words in the rung line. */
+.rt[data-size="field"]{height:var(--rung-track-height-lg);background:linear-gradient(90deg,var(--rung-track-fill),var(--rung-track-fill)) no-repeat 0 50% / var(--fill,0%) 50%,linear-gradient(90deg,var(--rung-track-zone-explore) 0 50%,var(--rung-track-zone-commit) 50% 80%,var(--rung-track-zone-master) 90% 100%)}
 .lt-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-2);margin-top:var(--space-3)}
 button.bd{display:inline-flex;align-items:center;gap:var(--space-1-5);min-height:var(--size-touch);font:inherit;font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--button-secondary-text);background:var(--button-secondary-bg);border:var(--border-thick) solid var(--button-border);border-radius:var(--button-radius);padding:0 var(--space-4);cursor:pointer}
 button.bd:hover{background:var(--button-secondary-bg-hover)}

@@ -10,7 +10,7 @@
     "protocol": { "const": "first-rungs-climb-card/0.1" },
     "type": { "const": "climb-card" },
     "card_id": { "type": "string", "format": "uuid", "description": "Random UUID. Never derived from anything about the kid." },
-    "kid_nickname": { "type": "string", "minLength": 1, "maxLength": 24, "description": "The only name on the card. Chosen by the parent for this card." },
+    "kid_nickname": { "type": "string", "minLength": 1, "maxLength": 24, "description": "The only name on the card. Chosen by the parent for this card. A record counts on the card only when its own signed kid_nickname is exactly this string (docs/MENTOR-CHECKS.md section 12); others are shown as not this card's." },
     "issuer": {
       "type": "object",
       "additionalProperties": false,

@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026, 12:30 PM — Jordan's ruling: Climb Card records (PR #93), A now, B soon
+- **A (now, in PR #93):** a check counts on a Climb Card only when the nickname signed into its record (and its `card_proof`) matches the card's nickname. Mismatched checks show as "Not this card's" and are left out of rung reached, counts and badges. Spec section 12, schema description, viewer, badge and tests updated; tampered demo added (`docs/examples/climb-card.mismatched.example.json`, `/card/demo/mismatched/`: a real check made for "Otter" slipped into Bear's card). Field tracks on the card now use main's Explore / Commit / Master zone bands, with the zone named in the rung line.
+- **B (soon, protocol v0.2):** tie each check to the requesting family app's key so only that family can put it on a card. Written into docs/MENTOR-CHECKS.md section 17 as the decided direction; queued in ops/QUEUE.md under Protocol work. Open question 5 closed.
+
 ## Fri 4 Dec 2026 — Independent Review: Mentor Check protocol (PR #91) — PASS WITH FIXES
 - docs/reviews/mentor-check-protocol.md. Fixed: build clash with the tokens branch (`ui` renamed `stepIcon`); return URL can no longer carry a query or fragment; honest wording on what signatures prove; tighter record checks (request_id, receive-before-expiry, failures shown to the parent); key loss and mentor binding; fragment hygiene; Safety Gates matched to the feed's `{can_do, why}` and checked in the record's version or the current feed; rescale_map rules matched to FEED.md; QR size. Tests: schema walker for additionalProperties false, reference record checks incl. a gated can-do. Sources: VC 2.0, Open Badges 3.0, RFC 8785, eCFR 16 CFR 312 verified by curl; FTC COPPA page unverified (bot block). Stays Draft. Not merged.
 

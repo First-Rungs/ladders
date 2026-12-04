@@ -1,4 +1,5 @@
-// Makes docs/examples/climb-card.example.json: a really signed example Climb Card (Draft v0.1).
+// Makes docs/examples/climb-card.example.json: a really signed example Climb Card (Draft v0.1), and
+// docs/examples/climb-card.mismatched.example.json: the same card with a check made for another nickname.
 // Usage: node site/build.mjs && node tools/climb-card-example.mjs
 // Like the Mentor Check examples, every key here is a throwaway: made fresh on each run, used to
 // sign, then discarded. No private key is written anywhere. Made-up data only: a kid nicknamed Bear
@@ -15,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FEED = path.join(ROOT, 'site', 'dist', 'feed', 'v1');
 const OUT = path.join(ROOT, 'docs', 'examples', 'climb-card.example.json');
+const OUT_MISMATCHED = path.join(ROOT, 'docs', 'examples', 'climb-card.mismatched.example.json');
 if (!fs.existsSync(path.join(FEED, 'index.json'))) { console.error('Build the site first: node site/build.mjs'); process.exit(1); }
 const load = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const index = load(path.join(FEED, 'index.json'));
@@ -42,9 +44,9 @@ const plusMin = (t, m) => new Date(Date.parse(t) + m * 6e4).toISOString().replac
 const parentApp = keys();
 const ISSUER_APP = { id: 'org.example.family-app', name: 'Example Family App' };
 const NICK = 'Bear';
-const request = (ladder, ids, created) => sign({
+const request = (ladder, ids, created, nick = NICK) => sign({
   protocol: 'first-rungs-mentor-check/0.1', type: 'mentor-check-request', request_id: crypto.randomUUID(),
-  issuer_app: { ...ISSUER_APP, public_key: parentApp.jwk }, ladder: ref(ladder), can_do_ids: ids, kid_nickname: NICK,
+  issuer_app: { ...ISSUER_APP, public_key: parentApp.jwk }, ladder: ref(ladder), can_do_ids: ids, kid_nickname: nick,
   created_at: created, expires_at: new Date(Date.parse(created) + 14 * 864e5).toISOString().replace('.000Z', 'Z'),
   return: { methods: ['qr', 'file'] },
 }, parentApp.privateKey, created);
@@ -110,7 +112,7 @@ const skiRec = checked(ski, skiReq, 'Coach Sam', at(270, '17:00'));
 // rung_reached is the highest reached rung.
 const full = [sdLowRec, sdHighRec, rdRec, skiRec];
 const records = full.map(forCard);
-const summary = (l) => {
+const summary = (l, records) => {
   const recs = records.filter((r) => r.ladder.id === l.ladder.id);
   const yes = new Map();
   for (const r of recs) for (const x of r.results) if (x.result === 'yes') yes.set(x.can_do_id, x.checked_at > (yes.get(x.can_do_id) || '') ? x.checked_at : yes.get(x.can_do_id));
@@ -127,16 +129,32 @@ const card = sign({
   protocol: 'first-rungs-climb-card/0.1', type: 'climb-card', card_id: crypto.randomUUID(), kid_nickname: NICK,
   issuer: { kind: 'parent-app', ...ISSUER_APP, public_key: parentApp.jwk },
   created_at: CLOCK, expires_at: new Date(Date.parse(CLOCK) + CARD_DAYS * 864e5).toISOString().replace('.000Z', 'Z'),
-  ladders: [summary(sd), summary(rd), summary(ski)], records,
+  ladders: [summary(sd, records), summary(rd, records), summary(ski, records)], records,
 }, parentApp.privateKey, CLOCK);
+
+// The tampered demo (section 12, ruled 4 Dec 2026): Bear's card with a real, mentor-signed Reading check
+// that was made for a different nickname (Otter) slipped in, and a summary that claims it. The signatures
+// all verify, so only the nickname rule catches it: a viewer shows that check as "Not this card's" and
+// keeps Reading at the rung Bear's own checks support.
+const otterReq = request('reading', idsOn(rd, ['50']), at(30, '15:00'), 'Otter');
+const otterRec = checked(rd, otterReq, 'Mr. Haddad', at(25, '16:00'));
+const mixed = [...records, forCard(otterRec)];
+const mismatched = sign({
+  protocol: 'first-rungs-climb-card/0.1', type: 'climb-card', card_id: crypto.randomUUID(), kid_nickname: NICK,
+  issuer: { kind: 'parent-app', ...ISSUER_APP, public_key: parentApp.jwk },
+  created_at: CLOCK, expires_at: card.expires_at,
+  ladders: [summary(sd, mixed), summary(rd, mixed), summary(ski, mixed)], records: mixed,
+}, parentApp.privateKey, CLOCK);
+if (mismatched.ladders[1].rung_reached === card.ladders[1].rung_reached) throw new Error('the tampered demo should claim a higher Reading rung');
 
 // Self-checks before writing: no future dates, every signature verifies, no notes on the card.
 const verifies = (doc, jwk) => { const { proof, ...b } = doc; return crypto.verify(null, Buffer.from(canon(b)), crypto.createPublicKey({ key: jwk, format: 'jwk' }), Buffer.from(proof.signature, 'base64url')); };
-for (const r of full) if (!verifies(r, r.mentor.public_key)) throw new Error('full record does not verify');
+for (const r of [...full, otterRec]) if (!verifies(r, r.mentor.public_key)) throw new Error('full record does not verify');
 for (const r of records) if (!verifies(r, r.mentor.public_key) || hasNotes(r) || 'card_proof' in r) throw new Error('card record is wrong');
 const dates = JSON.stringify([card, full]).match(/\d{4}-\d{2}-\d{2}T[\d:]+Z/g).filter((d) => d !== card.expires_at);
 if (dates.some((d) => Date.parse(d) > Date.parse(CLOCK))) throw new Error('future date in the example');
 
 fs.writeFileSync(OUT, JSON.stringify(card, null, 2) + '\n');
+fs.writeFileSync(OUT_MISMATCHED, JSON.stringify(mismatched, null, 2) + '\n');
 const b64 = (await import('node:zlib')).deflateRawSync(Buffer.from(JSON.stringify(card)), { level: 9 }).toString('base64url');
-console.log(`Wrote ${path.relative(ROOT, OUT)}: ${card.ladders.map((s) => `${s.ladder.id} rung ${s.rung_reached}, ${s.can_dos_checked}/${s.can_dos_total}`).join('; ')}. Link fragment: ${b64.length + 3} characters.`);
+console.log(`Wrote ${path.relative(ROOT, OUT)}: ${card.ladders.map((s) => `${s.ladder.id} rung ${s.rung_reached}, ${s.can_dos_checked}/${s.can_dos_total}`).join('; ')}. Link fragment: ${b64.length + 3} characters. Also wrote ${path.relative(ROOT, OUT_MISMATCHED)} (one Reading check made for Otter; its summary claims rung ${mismatched.ladders[1].rung_reached}).`);

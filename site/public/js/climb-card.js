@@ -130,7 +130,7 @@
     }), 'ladders');
     need(Array.isArray(c.records) && c.records.length >= 1 && c.records.length <= 100 && c.records.every(function (r) {
       return r && r.protocol === RECORD_PROTOCOL && r.type === 'mentor-check-record' && UUID.test(r.record_id) && ladderRef(r.ladder) &&
-        r.mentor && key(r.mentor.public_key) && Array.isArray(r.results) && r.results.length >= 1 && r.results.length <= 30 &&
+        str(r.kid_nickname, 1, 24) && r.mentor && key(r.mentor.public_key) && Array.isArray(r.results) && r.results.length >= 1 && r.results.length <= 30 &&
         r.results.every(function (x) { return x && typeof x.can_do_id === 'string' && (x.result === 'yes' || x.result === 'not-yet') && DT.test(x.checked_at); }) &&
         r.evidence_level === 'mentor-attested' && proof(r.proof);
     }), 'records');
@@ -142,6 +142,9 @@
 
   // ---------- what the checks support (section 12: rung reached) ----------
   var major = function (v) { return String(v).split('.')[0]; };
+  // A check counts on a card only when the nickname in its signed record is the card's own (section 12, ruled 4 Dec 2026).
+  var NOT_MINE = 'Not this card\'s: made for a different nickname';
+  var isMine = function (card, rec) { return rec.kid_nickname === card.kid_nickname; };
   function rungsOf(feedLadder) {
     var rungs = (feedLadder && feedLadder.rungs) || [];
     var field = feedLadder && feedLadder.ladder && feedLadder.ladder.size === 'field';
@@ -163,6 +166,7 @@
         var why = null;
         if (x.sig === false) why = 'signature does not check';
         else if (x.sig === null) why = 'signature could not be checked in this browser';
+        else if (x.mine === false) why = NOT_MINE;
         else if (!feedLadder) why = 'ladder not in the feed';
         else if (major(rec.ladder.version) !== major(feedVersion)) why = 'checked on version ' + rec.ladder.version + ', before a re-scale';
         else if (!known[res.can_do_id]) why = 'no longer on the ladder (retired)';
@@ -190,11 +194,11 @@
     var at = now ? new Date(now) : new Date();
     return Promise.all([verifyDoc(card, card.issuer.public_key)].concat(card.records.map(function (r) { return verifyDoc(r, r.mentor.public_key); })))
       .then(function (sigs) {
-        var recs = card.records.map(function (r, i) { return { record: r, sig: sigs[i + 1] }; });
+        var recs = card.records.map(function (r, i) { return { record: r, sig: sigs[i + 1], mine: isMine(card, r) }; });
         // Records no ladder summary lists (or listed under another ladder) are never counted; say so.
         var unlisted = recs.filter(function (x) { return !card.ladders.some(function (s) { return x.record.ladder.id === s.ladder.id && s.record_ids.indexOf(x.record.record_id) > -1; }); }).length;
         return {
-          card: card, problems: [], cardSig: sigs[0], unlisted: unlisted,
+          card: card, problems: [], cardSig: sigs[0], unlisted: unlisted, notMine: recs.filter(function (x) { return !x.mine; }).length,
           expired: !!(card.expires_at && Date.parse(card.expires_at) < at.getTime()),
           ladders: card.ladders.map(function (s) {
             return { summary: s, records: recs.filter(function (x) { return x.record.ladder.id === s.ladder.id && s.record_ids.indexOf(x.record.record_id) > -1; }) };
@@ -213,11 +217,13 @@
       .replace(/(fill|stroke)="#14181f"/gi, '$1="currentColor"').replace(/(fill|stroke)="#0b7a53"/gi, 'style="$1:var(--accent-icon)"')
       .replace('<svg', '<svg aria-hidden="true" focusable="false"');
   }
+  // Zones on every 0 to 100 field track, as on the site: explore 0 to 50, commit 50 to 80, master 90 to 100.
+  var zoneOf = function (n) { n = Number(n); return n >= 90 ? 'Master' : n >= 50 ? 'Commit' : 'Explore'; };
   function rungLine(view) {
     var r = view.calc.reached, field = view.size === 'field';
     if (!view.feed) return view.summary.rung_reached ? 'Rung ' + esc(view.summary.rung_reached) : 'No rung fully checked yet';
     if (!r) return 'No rung fully checked yet';
-    return (field ? 'Rung ' + r.number : 'Rung ' + r.number + ' of ' + view.calc.rungs.length) + ' <span>· ' + esc(r.title) + '</span>';
+    return (field ? 'Rung ' + esc(r.number) + ' · ' + zoneOf(r.number) : 'Rung ' + r.number + ' of ' + view.calc.rungs.length) + ' <span>· ' + esc(r.title) + '</span>';
   }
   // Where each dot sits on the track, 0 to 100. A field ladder places rungs by their number, so uneven
   // rungs (50, 55) keep their real spacing. Runs of dots closer than `gap` are spread out around their
@@ -248,7 +254,7 @@
     if (!rs.length) return '';
     var at = trackPositions(rs, field, TRACK_GAP);
     var top = view.calc.reached ? rs.indexOf(view.calc.reached) : -1;
-    // data-rung on each dot and data-size on the track are hooks for Explore / Commit / Master zone styling.
+    // Field tracks take the site's Explore / Commit / Master zone bands (site/climb-card.css), named in words in the rung line.
     var ends = field ? ['0', '100'] : ['Rung 1', 'Rung ' + rs.length];
     var topLabel = top > -1 && field ? '<span class="rt-at" style="--at:' + at[top] + '%">' + esc(rs[top].number) + '</span>' : '';
     var hideStart = topLabel && at[top] < 12, hideEnd = topLabel && at[top] > 88;
@@ -261,7 +267,7 @@
     if (result.cardSig === false) return ['err', 'Not verified'];
     if (result.cardSig === null) return ['warn', 'Not checked in this browser'];
     if (result.expired) return ['warn', 'Expired'];
-    if (view.records.some(function (x) { return x.sig !== true; })) return ['warn', 'Partly verified'];
+    if (view.records.some(function (x) { return x.sig !== true || x.mine === false; })) return ['warn', 'Partly verified'];
     if (!view.records.length) return ['warn', 'No checks included'];
     return ['ok', 'Verified'];
   }
@@ -289,6 +295,7 @@
     var c = result.card, banners = [];
     if (result.cardSig === false) banners.push('<div class="cc-banner err" role="alert"><p><strong>Not verified.</strong> This card was changed after it was signed, or the signature is wrong. Don\'t rely on it.</p></div>');
     if (result.cardSig === null) banners.push('<div class="cc-banner warn"><p><strong>Not checked.</strong> This browser can\'t check the signatures (Ed25519). Try an up-to-date browser.</p></div>');
+    if (result.notMine) banners.push('<div class="cc-banner warn"><p><strong>' + result.notMine + (result.notMine === 1 ? ' check isn\'t' : ' checks aren\'t') + ' this card\'s.</strong> ' + (result.notMine === 1 ? 'It was' : 'They were') + ' made for a different nickname, so ' + (result.notMine === 1 ? 'it doesn\'t' : 'they don\'t') + ' count here.</p></div>');
     if (result.unlisted) banners.push('<div class="cc-banner warn"><p><strong>' + result.unlisted + (result.unlisted === 1 ? ' check isn\'t' : ' checks aren\'t') + ' listed</strong> under its ladder on this card, so ' + (result.unlisted === 1 ? 'it was' : 'they were') + ' not counted.</p></div>');
     if (result.expired) banners.push('<div class="cc-banner warn"><p><strong>Expired</strong> on ' + esc(fmtDate(c.expires_at)) + '. Ask the family for a fresh card.</p></div>');
     var ok = result.cardSig === true && !result.expired;
@@ -302,7 +309,7 @@
   function climbCardBadge(view, link) {
     var C = BADGE_COLORS, W = 360, H = 96, c = view.calc, r = c.reached, field = view.size === 'field';
     var cut = function (s, n) { s = String(s); return s.length > n ? s.slice(0, n - 1) + '…' : s; };
-    var line2 = r ? (field ? 'Rung ' + r.number : 'Rung ' + r.number + ' of ' + c.rungs.length) + ' · ' + r.title : 'No rung fully checked yet';
+    var line2 = r ? (field ? 'Rung ' + r.number + ' · ' + zoneOf(r.number) : 'Rung ' + r.number + ' of ' + c.rungs.length) + ' · ' + r.title : 'No rung fully checked yet';
     var line3 = c.checked + ' of ' + c.total + ' can-dos mentor-checked';
     var alt = view.name + ': ' + line2 + '. ' + line3 + '. First Rungs climb card.';
     var x0 = 92, x1 = W - 20, rs = c.rungs, at = trackPositions(rs, field, 5);
@@ -319,7 +326,7 @@
       '<text x="' + x0 + '" y="30" font-size="17" font-weight="700" fill="' + C.text + '">' + esc(cut(view.name, 26)) + '</text>' +
       '<text x="' + x0 + '" y="50" font-size="13" fill="' + C.text + '">' + esc(cut(line2, 38)) + '</text>' +
       '<text x="' + x0 + '" y="67" font-size="12" fill="' + C.muted + '">' + esc(line3) + '</text>' +
-      '<text x="' + (W - 16) + '" y="26" font-size="10" font-weight="700" text-anchor="end" fill="' + C.muted + '">FIRST RUNGS</text></g>' +
+      '<text x="' + (W - 16) + '" y="15" font-size="10" font-weight="700" text-anchor="end" fill="' + C.muted + '">FIRST RUNGS</text></g>' +
       '<rect x="' + x0 + '" y="78" width="' + (x1 - x0) + '" height="4" rx="2" fill="' + C.rail + '"/>' +
       (fillTo ? '<rect x="' + x0 + '" y="78" width="' + (fillTo * (x1 - x0)).toFixed(1) + '" height="4" rx="2" fill="' + C.accent + '"/>' : '') + dots + '</a></svg>';
   }
@@ -390,5 +397,5 @@
   root.FirstRungs.encodeClimbCard = encodeClimbCard;
   root.FirstRungs.verifyClimbCard = verifyClimbCard;
   root.FirstRungs.climbCardBadge = climbCardBadge;
-  root.FirstRungs._climbCard = { canon: canon, shapeProblems: shapeProblems, computeLadder: computeLadder, feedUrl: feedUrl, trackPositions: trackPositions };
+  root.FirstRungs._climbCard = { canon: canon, shapeProblems: shapeProblems, computeLadder: computeLadder, isMine: isMine, zoneOf: zoneOf, feedUrl: feedUrl, trackPositions: trackPositions };
 })(typeof window !== 'undefined' ? window : globalThis);

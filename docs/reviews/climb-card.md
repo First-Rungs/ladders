@@ -37,3 +37,5 @@ Reviewer: Independent Review thread (did not write the change). Date: 4 Dec 2026
 ## Ruling for Jordan
 
 - **Open question 5: tie card records to the family?** (a) Count a record only when its nickname matches the card's. This is simple and stops re-labelling records to another kid, but each kid then needs one nickname for every check. (b) In v0.2, tie records to the parent app's key. This is strongest, but it breaks if that key is lost or the parent signs cards with a key of their own. (c) Keep cards as copies and say so, as the spec now does. Recommendation: (a) now, then (b) with the v0.2 credential work.
+
+**Ruled by Jordan, 4 Dec 2026, 12:30: A now, B soon.** (a) is in this PR: records count on a card only under the card's own nickname, mismatched checks show as "Not this card's", with a tampered demo (`docs/examples/climb-card.mismatched.example.json`, `/card/demo/mismatched/`) and tests. (b) is written into the spec as the decided direction for protocol v0.2 (section 17) and queued in `ops/QUEUE.md` under Protocol work.

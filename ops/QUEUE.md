@@ -70,3 +70,7 @@
 64. [ ] teaching (field). Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
 
 Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec); items 45–64 from the third pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
+
+## Protocol work
+
+1. [ ] **Mentor Checks v0.2:** bind checks to the family app key (Jordan ruled 4 Dec); align records with Open Badges 3.0 / W3C VC 2.0. Direction in docs/MENTOR-CHECKS.md section 17.
