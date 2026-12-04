@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Fri 4 Dec 2026 (Ladder Factory)
-- Family History 1.0.0 drafted at master level (old top placed at 60, old 80 at 55; new rungs 70, 80, 90, 100; all 41 old IDs mapped in rescale-map.csv; dossier at docs/dossiers/family-history.md). Checks, tests and site build pass. **Independent Review not run**: this session had no subagent tool, so the PR is open and unmerged and queue item 3 stays unticked until a separate review passes it. Web use: about 25 searches/fetches.
+- Family History 1.0.0 drafted at master level (old top placed at 60, old 80 at 55; new rungs 70, 80, 90, 100; all 41 old IDs mapped in rescale-map.csv; dossier at docs/dossiers/family-history.md). Checks, tests and site build pass. Independent Review passed with fixes (4 Dec; docs/reviews/family-history.md): one duplicate mentor check fixed at 55; follow-up queued for an oral history can-do at 100. Queue item 3 ticked; PR open, not merged. Web use: about 25 searches/fetches.
 
 ## Fri 4 Dec 2026 — Ladder Factory: Reading 1.0.0 (master level), PR open, not merged
 - Reading re-scaled to master level (100 = MA in English or comparative literature): old top (AP Literature 4–5) lands at 60; new rungs 70 Reads across periods and traditions, 80 Joins the critical conversation, 90 Reads as a scholar, 100 Commands a field of literature. All 38 old IDs mapped, none reworded; fluency rule kept. Dossier at docs/dossiers/reading.md.
