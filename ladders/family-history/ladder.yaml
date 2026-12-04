@@ -3,7 +3,7 @@ name: Family History
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.1.0
 summary: >
   Recovering, proving, preserving and passing on a family's history: drawing
   out living memory, finding ancestors in the records they left, turning
@@ -77,7 +77,7 @@ credential_crosswalk:
     issuer: Columbia University
     rung: 100
     url: https://oralhistory.columbia.edu/why-ohma
-    note: About this rung for the oral history strand only. Proposal until a maintainer confirms.
+    note: About this rung for the oral history strand only; matches rung 100's oral history can-do (interpreting a collection of oral histories as evidence, as in a thesis or capstone). Proposal until a maintainer confirms.
 sources:
   - title: Understanding the Genealogical Proof Standard
     publisher: FamilySearch
@@ -114,7 +114,7 @@ sources:
   - title: Oral History Master of Arts, about the program
     publisher: Columbia University
     url: https://oralhistory.columbia.edu/why-ohma
-    used_for: rungs 80 and 100 (oral history project design, archiving, thesis)
+    used_for: rungs 80 and 100 (oral history project design, archiving, analysis, and a thesis or capstone in forms such as documentaries, exhibits and websites)
   - title: Principles and Best Practices for Oral History
     publisher: Oral History Association
     url: https://oralhistory.org/principles-and-best-practices-revised-2018/
