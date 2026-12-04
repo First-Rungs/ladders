@@ -51,7 +51,7 @@ credential_crosswalk:
     issuer: Chemical Educational Foundation
     rung: 20
     url: https://www.chemed.org/programs/challenge/
-    note: A team challenge for kids in grades 5 to 8 with timed science questions. About this rung. Readiness, not requirement; a proposal until a maintainer confirms.
+    note: A team challenge for kids in grades 5 to 8 (teams of 3 to 4) with timed science questions at regional events, while each team also makes a start-up video on a sustainability problem. About this rung. Readiness, not requirement; a proposal until a maintainer confirms.
   - credential: Chemistry merit badge
     issuer: Scouting America
     rung: 30
@@ -71,12 +71,12 @@ credential_crosswalk:
     issuer: American Chemical Society
     rung: 60
     url: https://www.acs.org/education/olympiad.html
-    note: Local ACS sections send their top scorers on the local exam to the National Exam, which has multiple-choice, free-response and lab practical parts. About this rung. A proposal until a maintainer confirms.
+    note: Local ACS sections send their top scorers on the local exam to the National Exam, which has multiple-choice, free-response and lab practical parts. These exam facts come from Wikipedia; acs.org refuses scripted requests and they are not yet confirmed on an ACS page. About this rung. A proposal until a maintainer confirms.
   - credential: U.S. National Chemistry Olympiad Study Camp invitation
     issuer: American Chemical Society
     rung: 70
     url: https://www.acs.org/education/olympiad.html
-    note: The top National Exam scorers attend a study camp that selects the International Chemistry Olympiad team. Their problem solving reaches past rung 70, but their lab and research work usually sits about here. A proposal until a maintainer confirms.
+    note: About twenty top National Exam scorers attend a two-week study camp that selects the team for the International Chemistry Olympiad (confirmed by the 2026 host, University of Maryland). Their problem solving reaches past rung 70, but their lab and research work usually sits about here. A proposal until a maintainer confirms.
   - credential: ACS-certified bachelor's degree in chemistry
     issuer: ACS-approved colleges and universities (American Chemical Society approval program)
     rung: 80
@@ -111,7 +111,11 @@ sources:
   - title: United States National Chemistry Olympiad
     publisher: Wikipedia
     url: https://en.wikipedia.org/wiki/United_States_National_Chemistry_Olympiad
-    used_for: rungs 50 to 70 (local exam, National Exam with a lab practical, study camp, team selection); the ACS pages refuse scripted requests, so this summary was read instead and the credential links point to ACS
+    used_for: rungs 50 to 70 (local exam, National Exam with a lab practical, study camp, team selection); the ACS pages refuse scripted requests, so this summary was read instead and the credential links point to ACS; the study camp facts are confirmed by the University of Maryland page, the local and National Exam facts are not yet confirmed on a primary page
+  - title: UMD Hosts 2026 Chemistry Olympiad Study Camp
+    publisher: University of Maryland, Department of Chemistry and Biochemistry
+    url: https://chem.umd.edu/news/umd-hosts-2026-chemistry-olympiad-study-camp
+    used_for: rung 70 (twenty finalists at the ACS study camp compete for the International Chemistry Olympiad team); a host university's page, read because acs.org refuses scripted requests
   - title: AP Chemistry
     publisher: College Board
     url: https://apstudents.collegeboard.org/courses/ap-chemistry
@@ -123,7 +127,7 @@ sources:
   - title: Guidelines for Chemical Laboratory Safety in Academic Institutions (2016)
     publisher: American Chemical Society, Committee on Chemical Safety
     url: https://www.jmu.edu/chemistry/_files/acs-safety-guidelines-academic.pdf
-    used_for: rungs 70 to 100 (research lab safety culture, hazard assessment before new work); a free copy hosted by James Madison University; cited, never copied
+    used_for: rungs 70 to 100 (research lab safety culture, hazard assessment before new work); a free copy hosted by James Madison University, because acs.org refuses scripted requests and no acs.org copy could be confirmed; swap to ACS's own link once a maintainer opens one in a browser; cited, never copied
   - title: Safety resources
     publisher: National Science Teaching Association
     url: https://www.nsta.org/safety
