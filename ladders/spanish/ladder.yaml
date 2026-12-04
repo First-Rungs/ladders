@@ -46,7 +46,8 @@ external_standard:
       Six diplomas named for the CEFR levels they certify (A1 to C2), so DELE
       sits where the CEFR sits. Each exam tests one level and is passed or
       not, so a diploma shows at least the lower rung of its level; B1 and B2
-      each span two rungs. School versions (DELE para escolares, A1, A2/B1 and
+      each span two rungs (First Rungs' placement, not the Instituto
+      Cervantes'). School versions (DELE para escolares, A1, A2/B1 and
       B2/C1) award the level reached.
     level_mapping:
       - external_level: DELE A1
@@ -55,16 +56,16 @@ external_standard:
         rung: 30
       - external_level: DELE B1
         rung: 40
-        note: lower B1
+        note: lower B1 (First Rungs' split; a diploma shows the level, not which half)
       - external_level: DELE B1
         rung: 50
-        note: upper B1
+        note: upper B1 (First Rungs' split; a diploma shows the level, not which half)
       - external_level: DELE B2
         rung: 60
-        note: lower B2
+        note: lower B2 (First Rungs' split; a diploma shows the level, not which half)
       - external_level: DELE B2
         rung: 70
-        note: upper B2
+        note: upper B2 (First Rungs' split; a diploma shows the level, not which half)
       - external_level: DELE C1
         rung: 80
       - external_level: DELE C2
@@ -88,16 +89,16 @@ external_standard:
         rung: 30
       - external_level: SIELE B1
         rung: 40
-        note: lower B1
+        note: lower B1 (First Rungs' split of the band; SIELE reports only the level)
       - external_level: SIELE B1
         rung: 50
-        note: upper B1
+        note: upper B1 (First Rungs' split of the band; SIELE reports only the level)
       - external_level: SIELE B2
         rung: 60
-        note: lower B2
+        note: lower B2 (First Rungs' split of the band; SIELE reports only the level)
       - external_level: SIELE B2
         rung: 70
-        note: upper B2
+        note: upper B2 (First Rungs' split of the band; SIELE reports only the level)
       - external_level: SIELE C1
         rung: 80
         note: top of the SIELE scale
@@ -189,7 +190,7 @@ credential_crosswalk:
     issuer: College Board
     rung: 70
     url: https://apstudents.collegeboard.org/courses/ap-spanish-literature-and-culture
-    note: About this rung for a strong score, for reading and writing about literature. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: Calibration, sits above the 60 that strong AP scores get on other ladders because this ladder measures language proficiency and College Board's own course description places AP Spanish Literature at ACTFL Intermediate High to Advanced Mid (rungs 50 to 70); a strong score is read at the top of that range, for reading and writing about literature. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: MA in Translation and Interpretation (Spanish)
     issuer: Middlebury Institute of International Studies at Monterey
     rung: 100
@@ -236,4 +237,8 @@ sources:
     publisher: Middlebury Institute of International Studies at Monterey
     url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/how-to-apply
     used_for: defining rung 100 (near-native command of both working languages at entry)
+  - title: AP Spanish Literature and Culture Course and Exam Description
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/pdf/ap-spanish-literature-and-culture-course-and-exam-description.pdf
+    used_for: placing the AP Spanish Literature exam (the course's stated ACTFL range)
 license: CC-BY-4.0

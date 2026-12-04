@@ -37,7 +37,7 @@
 31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
 32. [~] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
 33. [~] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
-34. [x] **spanish** (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin. PR https://github.com/First-Rungs/ladders/pull/61 (draft 0.1.0; awaiting review).
+34. [x] **spanish** (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin. PR https://github.com/First-Rungs/ladders/pull/61 (draft 0.1.0; Independent Review: PASS WITH FIXES).
 35. [~] babysitting (skill, reference: map Red Cross and Safe Sitter courses). Icon exists; counts toward early-childhood-and-childcare and family-life.
 36. [~] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment.
 37. [~] map-and-compass (skill). Counts toward wilderness-skills (live).
