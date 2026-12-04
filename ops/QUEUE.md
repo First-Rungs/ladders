@@ -27,14 +27,14 @@
 21. [x] graphic-design (field). PR https://github.com/First-Rungs/ladders/pull/45 (draft; Independent Review PASS WITH FIXES)
 22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; Independent Review: PASS WITH FIXES)
-24. [ ] aquatics (field). Field parent for swimming (live); water safety through lifeguard, instructor and aquatics-director level.
-25. [ ] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach.
-26. [ ] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
-27. [ ] theater-acting (field). Acting craft; technical theater stays its own ladder.
-28. [ ] dance (field). Across styles; ballet stays a reference skill ladder.
-29. [ ] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
-30. [ ] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.
-31. [ ] photography (field). Icon exists; pairs with filmmaking and graphic-design (live).
+24. [~] aquatics (field). Field parent for swimming (live); water safety through lifeguard, instructor and aquatics-director level.
+25. [~] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach.
+26. [~] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
+27. [~] theater-acting (field). Acting craft; technical theater stays its own ladder.
+28. [~] dance (field). Across styles; ballet stays a reference skill ladder.
+29. [~] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
+30. [~] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.
+31. [~] photography (field). Icon exists; pairs with filmmaking and graphic-design (live).
 32. [ ] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
 33. [ ] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
 34. [ ] spanish (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin.
