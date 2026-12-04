@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Brand: icons batch 1
+- Drew 25 icons (culinary-arts, nutrition, smoothie-making, writing, software-development, artificial-intelligence, entrepreneurship, personal-finance, public-speaking, first-aid, swimming, wilderness-skills, carpentry, electrical-trade, graphic-design, filmmaking, robotics, illustration, photography, web-development, data-science, cybersecurity, babysitting, running-a-meeting, planning-a-service-project). Icons drawn so far: 32 / 416 catalog ladders; 44 catalog ladders covered once shared pairs in `brand/ICON-MAP.csv` are counted. Contact sheet: `brand/sheets/batch-1.png`. Independent Review pending (Brand thread could not start a reviewer subagent); PR left unmerged until `docs/reviews/icons-batch-1.md` exists.
+
 ## Fri 4 Dec 2026, 3:00 AM — Jordan: full speed
 - Use the weekly budget for autonomous growth of firstrungs.org; start now, no waiting for the reset. Ladder runs 4×/day, Site & Repo, Brand (icons) and Opportunity Research daily; Experts & Community paused; no reminders about recruiting reviewers.
 - Also live tonight: phone menu, custom icon style + first seven icons, on-site contribution forms (no GitHub needed), docs pages.
