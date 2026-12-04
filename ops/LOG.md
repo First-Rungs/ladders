@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Nutrition and Dietetics 1.0.0, PR #28 open, not merged
+- Drafted the Nutrition and Dietetics field ladder (11 rungs, 48 can-dos; 100 = new RDN with a graduate degree; ACEND didactic knowledge at 80, supervised practice at 90; Cooking merit badge at 40; no weight, calorie or body-size goals; Safety notes at 20, 40, 70, 90, 100). Dossier at docs/dossiers/nutrition.md, existing icon reused. Checks, tests and site build pass; ACEND, Scouting and FoodSafety.gov pages refuse scripted link checks but load in a browser. Independent Review: not run in this run (left to the Coordinator). Web use: 4 searches, 13 fetches, plus curl link checks.
+
 ## Fri 4 Dec 2026 — Ladder Factory: Mandarin Chinese 0.1.0 (first reference ladder), PR #24 open, not merged
 - Mapped HSK 3.0 (nine levels), CEFR (A1 to C2) and ACTFL 2024 (Novice Low to Distinguished) side by side onto 0 to 100; no can-dos; level names linked, no descriptor text. ACTFL is the spine (Distinguished = 100); CEFR placed through ACTFL's official one-way crosswalk (speaking/writing column); HSK placement is First Rungs' judgment (no official link exists). Eleven rung pages, dossier at docs/dossiers/mandarin-chinese.md, icon reused. Schema, check 8, template and site now take `external_standard` as a list (ruling 4 of 4 Dec); reference rung-page format proposed in FOR-JORDAN.md. Checks, tests and site build pass; link check passes except coe.int (403 to bots). Independent Review: PASS WITH FIXES (docs/reviews/mandarin-chinese.md). Web use: 6 searches, 8 fetches, plus curl link checks.
 ## Fri 4 Dec 2026 — Ladder Factory: RC Airplane Flying 1.0.0, PR open, not merged
