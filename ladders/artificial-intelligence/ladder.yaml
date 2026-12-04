@@ -1,0 +1,112 @@
+id: artificial-intelligence
+name: Artificial Intelligence
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: artificial-intelligence
+summary: >
+  Understanding, using, building, testing and deploying AI, from noticing the
+  smart machines at home and checking what they say, to building, evaluating
+  and deploying machine learning systems people rely on, safely and fairly.
+why_it_matters: >
+  AI now does part of the work in almost every field, and it is taking many of
+  the first rungs of careers. Everyone needs to use it wisely and check it; the
+  people who can build it, judge it and keep it safe decide how it changes
+  everyone else's work.
+scope: >
+  How AI works (sensing, representing, reasoning, learning, interacting), using
+  AI tools wisely and critically (checking outputs, privacy, honest use),
+  building and evaluating machine learning models, deploying and monitoring
+  them, and the ethics, safety and risk management of AI systems. General
+  programming and software engineering belong to the Software Development
+  ladder; the mathematics and statistics underneath belong to their own
+  ladders; data analysis for decisions belongs to Data Science and Analytics;
+  physical robots belong to Robotics; securing systems in general belongs to
+  Cybersecurity. Writing with AI help is also covered by the Writing ladder.
+  Beyond 100 (a note, not a rung): leading AI research that sets a field's
+  direction, building and running AI platforms or teams over many years, and
+  shaping AI standards, law or policy.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [software-development, mathematics, statistics]
+  feeds: [data-science, robotics, cybersecurity]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Artificial Intelligence merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/artificial-intelligence
+    note: About this rung (AI basics, ethics, deepfakes, prompting, a small project). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Computer Science Principles (exam score of 3 or higher)
+    issuer: College Board
+    rung: 30
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles
+    note: About this rung for data and the impact of computing; the course is not AI-specific. Proposal until a maintainer confirms.
+  - credential: AP Computer Science A (exam score of 3 or higher)
+    issuer: College Board
+    rung: 40
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-a
+    note: Programming foundation for this rung, not AI; it maps more fully to the Software Development ladder. Proposal until a maintainer confirms.
+  - credential: Professional Machine Learning Engineer
+    issuer: Google Cloud
+    rung: 80
+    url: https://cloud.google.com/learn/certification/machine-learning-engineer
+    note: About this rung for building, serving and monitoring models; Google recommends years of industry experience first. Vendor-specific. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in machine learning or AI
+    issuer: Accredited universities (examples, Carnegie Mellon University and University of Maryland)
+    rung: 100
+    url: https://www.ml.cmu.edu/academics/primary-ms-machine-learning-masters.html
+    note: About this rung for knowledge depth; rung 100 also needs the deployed, governed practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Grade band progression charts (Five Big Ideas in AI)
+    publisher: AI4K12 (AAAI and CSTA)
+    url: https://ai4k12.org/gradeband-progression-charts/
+    used_for: rungs 0 to 40 (perception, representation and reasoning, learning, natural interaction, societal impact)
+  - title: AI Priorities for All K-12 Students (2025)
+    publisher: CSTA and AI4K12
+    url: https://csteachers.org/AI-Priorities-for-All-K-12-Students-Report-from-CSTA-AI4K12
+    used_for: rungs 0 to 40, especially deciding when AI use is appropriate and evaluating AI critically
+  - title: AI as part of computer science (2026 CSTA PK-12 Standards)
+    publisher: Computer Science Teachers Association
+    url: https://csteachers.org/pk12standards/about/artificial-intelligence-as-part-of-computer-science/
+    used_for: rungs 20 to 50 (rule-based versus data-driven, evaluating AI-generated code, data fluency)
+  - title: AI competency framework for students (2024)
+    publisher: UNESCO
+    url: https://www.unesco.org/en/articles/ai-competency-framework-students
+    used_for: the using-AI-wisely strand and the understand, apply, create progression across rungs 0 to 60
+  - title: AP Computer Science Principles course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles
+    used_for: rung 30 (data and the impact of computing)
+  - title: Artificial Intelligence merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/artificial-intelligence
+    used_for: rungs 20 and 30 (AI or not, deepfakes, ethics, prompting)
+  - title: Master's in Machine Learning curriculum
+    publisher: Carnegie Mellon University
+    url: https://ml.cmu.edu/academics/machine-learning-masters-curriculum
+    used_for: defining rung 100 and rungs 60 to 90 (core learning theory, deep learning, optimization, statistics, machine learning in practice, practicum)
+  - title: Applied Machine Learning (MS)
+    publisher: University of Maryland
+    url: https://academiccatalog.umd.edu/graduate/programs/applied-machine-learning-saml/applied-machine-learning-ms/
+    used_for: defining rung 100 (probability, optimization, computing systems for machine learning)
+  - title: Professional Machine Learning Engineer certification
+    publisher: Google Cloud
+    url: https://cloud.google.com/learn/certification/machine-learning-engineer
+    used_for: rungs 70 and 80 (serving, scaling, pipelines, monitoring)
+  - title: Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1
+    publisher: National Institute of Standards and Technology
+    url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+    used_for: rungs 70 to 100 (trustworthy characteristics; mapping, measuring and managing risk; governance at rung 100)
+  - title: AI RMF Core
+    publisher: National Institute of Standards and Technology
+    url: https://airc.nist.gov/airmf-resources/airmf/5-sec-core/
+    used_for: rungs 80 and 100 (govern, map, measure, manage), cited as inspiration; no wording reused
+license: CC-BY-4.0
