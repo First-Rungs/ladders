@@ -14,7 +14,7 @@ Every ladder has its own icon, drawn for First Rungs in one style (ruled by Jord
 
 ## Field families
 
-Each of the eleven field families has its own icon at `icons/family-<slug>.svg` (for example `family-trades-and-making.svg`, `family-food-and-farming.svg`), drawn in the same style. A family icon is broader than any one ladder's icon: it names the whole group (palette for Arts, flask for Sciences & math, two speech bubbles for Language & communication), so no ladder may reuse it. Its `<title>` is the family name as the catalog writes it (Trades & making, escaped as `&amp;` in the SVG). Family icons are not ladders and are not listed in `brand/ICON-MAP.csv`.
+Each of the twelve field families (Athletics split from Outdoors & movement, ruled 4 Dec 2026) has its own icon at `icons/family-<slug>.svg` (for example `family-trades-and-making.svg`, `family-food-and-farming.svg`), drawn in the same style. A family icon is broader than any one ladder's icon: it names the whole group (palette for Arts, flask for Sciences & math, two speech bubbles for Language & communication, a medal for Athletics, a sunrise over a trail for Outdoors), so no ladder may reuse it. Its `<title>` is the family name as the catalog writes it (Trades & making, escaped as `&amp;` in the SVG). Family icons are not ladders and are not listed in `brand/ICON-MAP.csv`. The family contact sheet is `brand/sheets/families.png`.
 
 ## When a skill shares and when it gets its own
 

@@ -38,6 +38,8 @@ const PAIRS = [
   ['ink-icon', 'bg', UI], ['ink-icon', 'bg-wash', UI],
   ['track-fill', 'bg', UI], ['track-fill', 'field-ladder-bg', UI], ['track-tick', 'field-ladder-bg', UI], ['track-tick', 'bg', UI],
   ['field-ladder-accent', 'field-ladder-bg', UI], ['chart-axis', 'surface', UI],
+  ['zone-label', 'field-ladder-bg', TEXT], ['zone-label-master', 'field-ladder-bg', TEXT], ['zone-label', 'surface', TEXT], ['zone-label-master', 'surface', TEXT],
+  ['track-fill', 'zone-explore', UI], ['track-tick', 'zone-explore', UI], ['track-fill', 'zone-commit', UI],
 ];
 
 for (const theme of ['light', 'dark']) {
