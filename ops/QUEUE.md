@@ -28,7 +28,7 @@
 22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 24. [x] aquatics (field). PR https://github.com/First-Rungs/ladders/pull/55 (draft 1.0.0; Independent Review: PASS WITH FIXES)
-25. [~] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach.
+25. [x] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach. PR https://github.com/First-Rungs/ladders/pull/54 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 26. [~] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
 27. [~] theater-acting (field). Acting craft; technical theater stays its own ladder.
 28. [x] dance (field). PR https://github.com/First-Rungs/ladders/pull/52 (draft 1.0.0; awaiting Independent Review).
