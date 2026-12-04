@@ -1,5 +1,15 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026, 12:40 AM — Jordan's rulings
+1. Repo file format: one folder per ladder (`ladder.yaml` + one page per rung), as built.
+2. Field families: add **Health & care** and **Food & farming** (eleven families).
+3. Field-ladder IDs: a field ladder takes `-field` only when a skill ladder holds the plain name (`skiing-field`, `snowboarding-field`; display names "Alpine Skiing", "Snowboarding"); others stay plain.
+4. Competing level systems: a reference ladder maps every major standard side by side onto 0–100; `external_standard` becomes a list (schema change for Site & Repo).
+5. Leadership youth credentials: ship the Scouting America mappings as proposals; add other programs as reviewers confirm.
+6. Site build: keep the custom static build script (`site/build.mjs`), not Astro.
+7. Leadership stays on firstrungs.org, labelled Draft.
+- Branch protection on main confirmed (pull request + `checks`, no approvals).
+
 ## Fri 4 Dec 2026, 12:26 AM
 - **firstrungs.org is live** on Vercel (Jordan's personal team, project `ladders`, deploys from main; DNS at Namecheap). Every merge to main redeploys the site. Live: Skiing, Snowboarding (ratified skill ladders) and Leadership (draft field ladder).
 
