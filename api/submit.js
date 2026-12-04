@@ -10,7 +10,8 @@ const PUBLIC_REPO = 'First-Rungs/ladders';
 const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
-const str = (v) => (typeof v === 'string' ? v : v == null ? '' : String(v));
+// Only strings and numbers count as text: an object such as {"toString":1} would throw in String().
+const str = (v) => (typeof v === 'string' || typeof v === 'number' ? String(v) : '');
 const clean = (v, max = 4000) => str(v).replace(/\r/g, '').slice(0, max).trim();
 const safe = (v, max) => clean(v, max).replace(/@/g, '@​').replace(/</g, '&lt;');
 const quote = (v) => safe(v).split('\n').map((l) => `> ${l}`).join('\n');
@@ -41,7 +42,7 @@ export default async function handler(req, res) {
   if (!d || typeof d !== 'object' || Array.isArray(d)) return res.status(400).json({ ok: false, error: 'Bad request.' });
   if (JSON.stringify(d).length > 40000) return res.status(413).json({ ok: false, error: 'That is too long to send in one go.' });
   if (clean(d.website)) return res.status(200).json({ ok: true }); // hidden field people never fill
-  if (!(Number(d.elapsedSeconds) >= 8)) return res.status(400).json({ ok: false, error: 'Please take a moment before sending.' });
+  if (!(Number(str(d.elapsedSeconds)) >= 8)) return res.status(400).json({ ok: false, error: 'Please take a moment before sending.' });
 
   const form = Object.hasOwn(FORMS, str(d.kind)) ? FORMS[d.kind] : null;
   if (!form) return res.status(400).json({ ok: false, error: 'Unknown form.' });

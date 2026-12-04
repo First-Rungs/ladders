@@ -53,6 +53,9 @@ test('rejects unknown forms, bots and odd input', async () => {
   assert.equal((await call({ kind: 'hack', elapsedSeconds: 30 })).code, 400);
   assert.equal((await call({ ...nom, website: 'x' })).calls.length, 0);
   assert.equal((await call({ ...nom, elapsedSeconds: 1 })).code, 400);
-  assert.equal((await call({ ...nom, why: { a: 1 } })).j.ok, true); // coerced to text, no crash
+  assert.equal((await call({ ...nom, why: { a: 1 } })).code, 400); // not text: treated as empty, no crash
+  assert.equal((await call({ ...nom, why: JSON.parse('{"toString":1}') })).code, 400);
+  assert.equal((await call({ ...nom, elapsedSeconds: JSON.parse('{"valueOf":1,"toString":1}') })).code, 400);
+  assert.equal((await call({ ...nom, kind: JSON.parse('{"toString":1}') })).code, 400);
   assert.equal((await call({ kind: '__proto__', elapsedSeconds: 30 })).code, 400);
 });

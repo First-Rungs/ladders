@@ -172,7 +172,7 @@ ${rs.some((r) => (r.safety || []).length) ? `<h2>Safety Gates</h2><p>Some can-do
 ${(l.sources || []).length ? `<p><strong>Sources consulted</strong> (cited, never copied): ${l.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.title)}</a> (${esc(s.publisher)})`).join('; ')}.</p>` : ''}
 <p><strong>Contributors.</strong> ${(l.contributors_and_reviewers || []).map((c) => `${esc(c.name)}, ${esc(c.role)}`).join('; ')}. <strong>Maintainers:</strong> ${(l.maintainers || []).length ? l.maintainers.map(esc).join(', ') : 'none yet; we are looking for them.'}</p>
 <h2>Help improve it</h2><p><a href="/ladders/${l.id}/review/">Review this ladder</a> · <a href="/contribute/suggest/?ladder=${l.id}">Suggest a change</a> · <a href="/contribute/nominate/?ladder=${l.id}">Nominate an expert</a></p>
-${l.changelog ? `<h2>Changelog</h2>${md(l.changelog.replace(/^## /gm, '### '))}` : ''}
+${l.changelog ? `<h2>Changelog</h2>${md(l.changelog)}` : ''}
 <p class="hint">Developers: <a href="${REPO}/tree/main/ladders/${l.id}">source files</a> and <a href="/developers/">file format</a>.</p>` }));
 
   rs.forEach((r, i) => {
@@ -292,7 +292,7 @@ function field(key, f) {
   let input;
   if (f.type === 'textarea') input = `<textarea id="${id}" name="${key}" maxlength="${f.max || 4000}" rows="4"${req}></textarea>`;
   else if (f.type === 'ladder') input = `<select id="${id}" name="${key}"${req} style="width:100%;font:inherit;padding:8px;border:1px solid #c9ced6;border-radius:10px;margin:4px 0 10px"><option value="">Choose a ladder</option>${ladderOpts}</select>`;
-  else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} style="width:100%;font:inherit;padding:8px;border:1px solid #c9ced6;border-radius:10px;margin:4px 0 10px">${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
+  else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} style="width:100%;font:inherit;padding:8px;border:1px solid #c9ced6;border-radius:10px;margin:4px 0 10px"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
   return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ' <span class="hint" style="font-weight:400">(optional)</span>'}</label>${hint}${input}`;
 }
@@ -327,7 +327,7 @@ const docLinks = (t) => t
   .replace(/\]\((?:\.\/)?CONTRIBUTING\.md\)/g, '](/contribute/guide/)')
   .replace(/\]\((?:\.\/)?CODE_OF_CONDUCT\.md\)/g, '](/conduct/)')
   .replace(/\]\((?:\.\/)?GOVERNANCE\.md\)/g, '](/governance/)')
-  .replace(/\]\(https:\/\/firstrungs\.org(\/[^)]*)?\)/g, (m, p1) => `](${p1 || '/'})`)
+  .replace(/\]\(https:\/\/firstrungs\.org(\/[^)#?]*)?([#?][^)]*)?\)/g, (m, p1 = '/', rest = '') => `](${p1.endsWith('/') ? p1 : `${p1}/`}${rest})`)
   .replace(/\]\((?!https?:|\/|#)([^)]+)\)/g, `](${REPO}/blob/main/$1)`);
 const docPage = (rel, file, title, crumbs) => {
   const raw = fs.readFileSync(path.join(root, file), 'utf8').replace(/^# .*\n/, '');
