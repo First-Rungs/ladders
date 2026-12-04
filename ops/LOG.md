@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Early Childhood and Childcare 1.0.0 (field ladder), PR open, not merged
+- Drafted Early Childhood and Childcare (Health & care): 11 rungs (0 to 100 by tens), 55 can-dos; rung 20 matches Babysitting's Trusted Sitter; CDA Credential at 50, associate depth 60, student teaching 70, bachelor's and lead-teacher qualification 80; 100 = bachelor's plus lead-teacher experience leading a room or program and mentoring staff, toward a master's (ties to the open Nursing 100 ruling). Shares the babysitting icon. Web use: none possible (search budget spent, fetch refused); no source opened, every URL and fact flagged for Independent Review to verify (see the dossier). needs review.
+
 ## Fri 4 Dec 2026 — Independent Review: Outdoor Leadership and Guiding 1.0.0, PR #74: PASS WITH FIXES
 - Boundary holds: Wilderness Skills 60 to 90 and Leadership 30 to 90 as prerequisites, keys exact (first-aid slugs `certified-first-aid-cpr-aed`, `wilderness-first-aid`). Two near-duplicates reworded (rung 0 head-1 vs leadership-00-head-1; rung 100 hands-2 vs leadership-100-hands-1). Calibration: NYLT 40, SPI 70 and NOLS Instructor Course 80 notes honest; Outdoor Educator note misstated Wilderness Skills' reason, rewritten and flagged for alignment. Rung 100 accreditation can-do now a person leading the self-study. UNH M.S. (admissions paused) replaced by Western Carolina University M.S. in Experiential and Outdoor Education. No outwardboundwilderness.org link. Review's view added to the rung 50 Safety Gate. Not merged. Web use: 1 fetch, curl page reads and link checks.
 
