@@ -4,7 +4,7 @@ Thank you for helping kids find their first rungs. You do not need to be a devel
 
 ## How to help (no account needed)
 
-Everything happens on [firstrungs.org](https://firstrungs.org/contribute/). Each form goes to the maintainers of that ladder, who review it in the open. Leave your name for credit or stay anonymous; your email, if you give it, is never published.
+Everything happens on [firstrungs.org](https://firstrungs.org/contribute/). Each form goes to the First Rungs team, and to that ladder's maintainers once it has them, who review it in the open. Leave your name for credit or stay anonymous; your email, if you give it, is never published.
 
 | Form | Use it to |
 |---|---|

@@ -215,7 +215,7 @@ const REVIEW_JS = `
     fetch('/api/review/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
       .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok,j:j}})})
       .then(function(x){
-        if(x.ok){try{localStorage.removeItem(key)}catch(e){}msg.className='notice ok';msg.innerHTML='<strong>Thank you.</strong> Your review is in, and the ladder\\'s maintainers will work through it. '+(x.j.url?'You can follow it <a href="'+x.j.url+'">here</a> (no account needed to read it).':'');f.querySelectorAll('input,textarea,button').forEach(function(e){e.disabled=true})}
+        if(x.ok){try{localStorage.removeItem(key)}catch(e){}msg.className='notice ok';msg.innerHTML='<strong>Thank you.</strong> Your review is in, and the First Rungs team will work through it. '+(x.j.url?'You can follow it <a href="'+x.j.url+'">here</a> (no account needed to read it).':'');f.querySelectorAll('input,textarea,button').forEach(function(e){e.disabled=true})}
         else{btn.disabled=false;msg.className='notice err';msg.textContent=(x.j&&x.j.error)||'Something went wrong. Your answers are saved in this browser; please try again.'}
       }).catch(function(){btn.disabled=false;msg.className='notice err';msg.textContent='Could not reach the server. Your answers are saved in this browser; please try again.'});
   });
@@ -236,7 +236,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
   write(`ladders/${l.id}/review`, page({ title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 <h1>Review ${esc(l.name)}</h1>
 <p class="lede">Know ${esc(l.name.toLowerCase())} well? Go through the ladder rung by rung. For each can-do, keep it, change it or remove it, and tell us what's missing. It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
-<p class="hint">Your review goes to this ladder's maintainers as a public note, credited by name if you agree. Your email, if you give it, is never published: only maintainers see it, to follow up with you. Your answers are saved in this browser as you go.</p>
+<p class="hint">Your review goes to the First Rungs team as a public note, credited by name if you agree. Your email, if you give it, is never published: only maintainers see it, to follow up with you. Your answers are saved in this browser as you go.</p>
 <form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
 <label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
@@ -299,7 +299,7 @@ function field(key, f) {
 for (const [kind, form] of Object.entries(FORMS)) {
   write(`contribute/${form.path}`, page({ title: form.title, crumbs: '<a href="/">Home</a> / <a href="/contribute/">Contribute</a>', body: `
 <h1>${esc(form.title)}</h1><p class="lede">${esc(form.lede)}</p>
-<p class="hint">No account needed. What you write here is published for the ladder's maintainers to act on, credited by name if you leave one. Anything marked private, and your email, is never published. Your answers are saved in this browser as you go.</p>
+<p class="hint">No account needed. What you write here is published for the First Rungs team to act on, credited by name if you leave one. Anything marked private, and your email, is never published. Your answers are saved in this browser as you go.</p>
 <form id="cf" data-kind="${esc(kind)}">
 ${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
 <h2 style="font-size:19px">About you</h2>
@@ -319,7 +319,7 @@ write('contribute', page({ title: 'Contribute', crumbs: '<a href="/">Home</a>', 
 <h2>Suggest a change</h2><p>Spotted something wrong on a rung? <a href="/contribute/suggest/">Suggest a change</a>. There's a link at the bottom of every rung page too.</p>
 <h2>Propose a new ladder</h2><p>Is there a field or skill with no ladder yet? <a href="/contribute/new-ladder/">Propose it</a>.</p>
 <h2>Map a credential</h2><p>Run a program, badge, certificate or license? <a href="/contribute/credential/">Map it to a rung</a>.</p>
-<h2>How it works</h2><p>Every contribution goes to the maintainers of that ladder, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
+<h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to that ladder's maintainers once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <p class="hint">Developers can also work directly in the <a href="${REPO}">source repository</a>.</p>` }));
 
 // Docs pages, built from the repo's own files so the site and the repo never drift apart.
