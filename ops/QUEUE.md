@@ -10,7 +10,7 @@
 4. [x] rc-aviation (field). PR https://github.com/First-Rungs/ladders/pull/25 (draft, passed independent review with fixes, 4 Dec; see docs/reviews/rc-aviation.md). RC Airplane Flying now counts toward rung 40 (1.0.1).
 5. [x] rc-airplane-flying (skill). PR https://github.com/First-Rungs/ladders/pull/23 (draft, passed independent review with fixes, 4 Dec; counts toward rc-aviation 40 since 1.0.1, reconciled in the rc-aviation review).
 6. [x] **mandarin-chinese** (field, reference: map HSK 3.0 / CEFR / ACTFL; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/24 (draft 0.1.0; independent review PASS WITH FIXES).
-7. [~] culinary-arts (field)
+7. [x] culinary-arts (field). PR https://github.com/First-Rungs/ladders/pull/27 (draft 1.0.0; independent review PASS WITH FIXES)
 8. [x] nutrition (field). PR https://github.com/First-Rungs/ladders/pull/28
 9. [x] smoothie-making (skill; counts toward culinary-arts and nutrition). PR https://github.com/First-Rungs/ladders/pull/22
 10. [x] writing (field). PR https://github.com/First-Rungs/ladders/pull/31 (draft; Independent Review PASS WITH FIXES).
