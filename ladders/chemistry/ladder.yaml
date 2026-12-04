@@ -1,0 +1,143 @@
+id: chemistry
+name: Chemistry
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: chemistry
+summary: >
+  Understanding what matter is made of and how it changes, from noticing what
+  happens when sugar dissolves in the kitchen, to designing and running
+  syntheses and analyses safely in a research lab, proving the results from
+  instrument data and writing them up for other chemists.
+why_it_matters: >
+  Medicines, batteries, food, clean water and new materials all start with
+  chemistry. As software and automated labs take over routine measurements and
+  suggest reactions, the chemists who matter are the ones who design the work,
+  judge whether the data can be trusted and keep people safe around hazardous
+  substances.
+scope: >
+  Four strands run through every rung: ideas (particles, bonding, reactions,
+  energy, rates and equilibrium, then the five areas of analytical,
+  biochemistry, inorganic, organic and physical chemistry), lab work
+  (measuring, separating, making and purifying), data (instruments, spectra,
+  error and records) and safety and responsibility (labels, safety data sheets,
+  risk assessment, waste, honesty with data). Kitchen chemistry with an adult is
+  the lab at rungs 0 to 20; a finer rung, 25, is a Safety Gate before any lab
+  chemicals, and no lab chemicals are used at home at any rung while a minor.
+  No rung page gives a procedure for a hazardous reaction: the how belongs to
+  the learner's teacher, course or lab and its written, approved procedures.
+  Living things' chemistry in depth belongs to Biology and future biochemistry
+  ladders; scaling reactions up into plants belongs to Chemical Engineering;
+  materials design to Materials Science; pollution and water to Environmental
+  Science; a future Lab Safety and Technique skill ladder will count toward
+  rung 25.
+  Beyond 100 (a note, not a rung): leading original doctoral research that
+  sets a field's direction, directing an industrial research group, and
+  shaping chemical safety standards.
+rungs: [0, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [biology, chemical-engineering, materials-science, environmental-science, culinary-arts]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: CEF You Be The Solution Challenge (formerly You Be The Chemist Challenge), team entry at a regional event
+    issuer: Chemical Educational Foundation
+    rung: 20
+    url: https://www.chemed.org/programs/challenge/
+    note: A team challenge for kids in grades 5 to 8 with timed science questions. About this rung. Readiness, not requirement; a proposal until a maintainer confirms.
+  - credential: Chemistry merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/chemistry/
+    note: Its topics (chemistry in first aid, cooking and camping; branches of chemistry; agencies that regulate chemicals; sustainability; a visit or careers) match this rung. A proposal until a maintainer confirms.
+  - credential: Science Olympiad Chem Lab (Division C), placing at a regional or state tournament
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/chemistry-lab-c
+    note: A high school team event of lab tasks and questions (stoichiometry and equilibrium in 2025). About this rung. A proposal until a maintainer confirms.
+  - credential: AP Chemistry, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-chemistry
+    note: Equivalent to a one-year introductory college general chemistry course. Placed at 60 to match the other AP exams on First Rungs ladders (AP English Literature, AP English Language and AP 2-D Art and Design at 60, score of 4 or 5).
+  - credential: U.S. National Chemistry Olympiad, National Exam qualifier
+    issuer: American Chemical Society
+    rung: 60
+    url: https://www.acs.org/education/olympiad.html
+    note: Local ACS sections send their top scorers on the local exam to the National Exam, which has multiple-choice, free-response and lab practical parts. About this rung. A proposal until a maintainer confirms.
+  - credential: U.S. National Chemistry Olympiad Study Camp invitation
+    issuer: American Chemical Society
+    rung: 70
+    url: https://www.acs.org/education/olympiad.html
+    note: The top National Exam scorers attend a study camp that selects the International Chemistry Olympiad team. Their problem solving reaches past rung 70, but their lab and research work usually sits about here. A proposal until a maintainer confirms.
+  - credential: ACS-certified bachelor's degree in chemistry
+    issuer: ACS-approved colleges and universities (American Chemical Society approval program)
+    rung: 80
+    url: https://www.acs.org/education/policies/acs-approval-program/guidelines.html
+    note: Foundation courses in all five areas, in-depth courses, and 400 hours of lab work beyond introductory chemistry covering at least four areas (as summarized in Harvey Mudd College's 2026 requirements page). An uncertified chemistry degree with comparable labs and research sits about here too. A proposal until a maintainer confirms.
+  - credential: Master's degree in chemistry with a thesis or research project (example, University of Iowa)
+    issuer: Accredited universities
+    rung: 100
+    url: https://catalog.registrar.uiowa.edu/liberal-arts-sciences/chemistry/chemistry-ms/
+    note: Learning outcomes include advanced principles, modern experimental techniques and instruments, rigorous safety and ethics, and written and spoken communication. Reaches 100 with demonstrated independent, safe lab work. A proposal until a maintainer confirms.
+sources:
+  - title: MS-PS1 Matter and its Interactions
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/node/1143
+    used_for: rungs 10 and 20 (properties before and after an interaction show whether a reaction happened; particle models; conservation of mass); cited, never copied
+  - title: HS-PS1 Matter and its Interactions
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://nextgenscience.org/dci-arrangement/hs-ps1-matter-and-its-interactions
+    used_for: rungs 40 and 50 (periodic table patterns and outer electrons, bonding, conservation in equations, reaction rates and equilibrium); cited, never copied
+  - title: Chemistry merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/chemistry/
+    used_for: placing rung 30 (chemistry in first aid, cooking and camping; branches of chemistry; regulating agencies; sustainability; careers); cited, never copied (the pamphlet is Scouting America's copyright)
+  - title: The Challenge (CEF You Be The Solution Challenge, formerly You Be The Chemist Challenge)
+    publisher: Chemical Educational Foundation
+    url: https://www.chemed.org/programs/challenge/
+    used_for: rung 20 (team challenge for grades 5 to 8, timed science questions, regional events)
+  - title: Chem Lab (Division C)
+    publisher: Science Olympiad
+    url: https://www.soinc.org/chemistry-lab-c
+    used_for: rung 50 (lab tasks and questions; stoichiometry and equilibrium topics)
+  - title: United States National Chemistry Olympiad
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/United_States_National_Chemistry_Olympiad
+    used_for: rungs 50 to 70 (local exam, National Exam with a lab practical, study camp, team selection); the ACS pages refuse scripted requests, so this summary was read instead and the credential links point to ACS
+  - title: AP Chemistry
+    publisher: College Board
+    url: https://apstudents.collegeboard.org/courses/ap-chemistry
+    used_for: rung 60 (one-year college general chemistry equivalent; designing experiments, models, particle structure and properties, equations and quantities, claims with evidence; unit topics)
+  - title: Guidelines for Chemical Laboratory Safety in Secondary Schools (2016)
+    publisher: American Chemical Society, Committee on Chemical Safety
+    url: https://schoolsafety.idaho.gov/wp-content/uploads/2021/01/acs-secondary-Lab-safety-guidelines.pdf
+    used_for: rung 25 Safety Gate (hazard versus risk, hazard pictograms, labels and safety data sheets, safety equipment, the RAMP steps, emergencies); a free copy hosted by the Idaho Office of School Safety and Security, since acs.org refuses scripted requests; ACS's own guidance page is https://www.acs.org/education/policies/middle-and-high-school-chemistry/safety.html; cited, never copied
+  - title: Guidelines for Chemical Laboratory Safety in Academic Institutions (2016)
+    publisher: American Chemical Society, Committee on Chemical Safety
+    url: https://www.jmu.edu/chemistry/_files/acs-safety-guidelines-academic.pdf
+    used_for: rungs 70 to 100 (research lab safety culture, hazard assessment before new work); a free copy hosted by James Madison University; cited, never copied
+  - title: Safety resources
+    publisher: National Science Teaching Association
+    url: https://www.nsta.org/safety
+    used_for: rung 25 (school safety programs, chemical management, teacher training)
+  - title: ACS Certified Degree Requirements 2026
+    publisher: Harvey Mudd College, Department of Chemistry
+    url: https://www.hmc.edu/chemistry/wp-content/uploads/sites/24/2026/02/ACS-Certified-Degree-Requirements-2026.pdf
+    used_for: rung 80 (foundation courses in the five areas, four in-depth courses, 400 lab hours beyond introductory chemistry, research as in-depth work), as one college's summary of the ACS guidelines
+  - title: Chemistry, MS, learning outcomes
+    publisher: University of Iowa
+    url: https://catalog.registrar.uiowa.edu/liberal-arts-sciences/chemistry/chemistry-ms/
+    used_for: defining rungs 90 and 100 (advanced principles, modern techniques and instruments, safety and ethics in handling chemicals, communicating findings, research, ethics course)
+  - title: Chemistry Laboratory Techniques (5.301)
+    publisher: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/
+    used_for: rungs 60 and 70 (an intensive introduction to basic lab techniques before research work)
+license: CC-BY-4.0
