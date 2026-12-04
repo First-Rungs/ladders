@@ -4,15 +4,15 @@ slug: steady
 order: 2
 title: Steady level
 can_dos:
-  - id: example-skill-steady-head-1
+  - id: example-skill-2-head-1
     facet: head
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.
-  - id: example-skill-steady-hands-2
+  - id: example-skill-2-hands-2
     facet: hands
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.
-  - id: example-skill-steady-hands-3
+  - id: example-skill-2-hands-3
     facet: hands
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.

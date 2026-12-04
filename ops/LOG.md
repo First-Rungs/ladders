@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026, about 12:30 AM
+- Jordan asked for firstrungs.org live tonight with the ski ladders. Skiing and Snowboarding converted to repo format (IDs and wording unchanged); checker now uses the rung order in skill-ladder can-do IDs; static site generator in site/ (Vercel config in vercel.json; site build added to CI).
+
 ## Fri 4 Dec 2026, about 12:00 AM (Mountain)
 - Repo pushed to github.com/First-Rungs/ladders: schemas, checks (19 tests), templates, docs, licenses; first-pass catalog (416 ladders, 41 reference standards); Leadership 1.0.0 (draft, passed independent review with fixes).
 - Ops files added: PACKET, QUEUE, FOR-JORDAN, this log; old-scale sources for Reading and Family History; ratified Skiing and Snowboarding sources.

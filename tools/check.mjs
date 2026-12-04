@@ -180,7 +180,7 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
   const seenIds = new Map();
   for (const rf of ladder.rungFiles) {
     const d = rf.data;
-    const segment = isSkill ? d.slug : (Number.isInteger(d.rung) ? rungSegment(d.rung) : null);
+    const segment = isSkill ? (Number.isInteger(d.order) ? String(d.order) : null) : (Number.isInteger(d.rung) ? rungSegment(d.rung) : null);
     const cds = Array.isArray(d.can_dos) ? d.can_dos : [];
 
     if (!isRef) {

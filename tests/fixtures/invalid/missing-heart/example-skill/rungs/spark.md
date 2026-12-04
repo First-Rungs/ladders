@@ -4,15 +4,15 @@ slug: spark
 order: 1
 title: Spark level
 can_dos:
-  - id: example-skill-spark-head-1
+  - id: example-skill-1-head-1
     facet: head
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.
-  - id: example-skill-spark-hands-2
+  - id: example-skill-1-hands-2
     facet: hands
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.
-  - id: example-skill-spark-hands-3
+  - id: example-skill-1-hands-3
     facet: hands
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.

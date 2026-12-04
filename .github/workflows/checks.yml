@@ -23,3 +23,5 @@ jobs:
         run: npm run check
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+      - name: Build the site
+        run: node site/build.mjs
