@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Cycling 1.0.0 (field ladder), PR #68 open, not merged
+- Drafted the Cycling field ladder: 12 rungs (0 to 100 by tens plus a finer rung 35), 68 can-dos across riding skills, traffic safety, maintenance, fitness and training (no weight targets), racing or touring, and teaching; 100 = races or tours at a high level, repairs any bike, coaches at about USA Cycling Level 2 (Level 1 past 100). Cycling merit badge 30; Smart Cycling Complete 35; USA Cycling categories 40 to 100; LCI 60; UBI Certified Bicycle Technician, USA Cycling Level 3, NICA Level 2 at 70; NICA Level 3 at 80. New Safety Gate at rung 35 (riding in traffic alone, in ops/FOR-JORDAN.md). New icon icons/cycling.svg. Checks, tests and site build pass. Coordinator batch run; review by the Coordinator. Web use: 16 searches/fetches, curl link checks.
+
 ## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
 - All-National Honor Ensembles placed at one rung (top of 60) with its all-state eligibility stated; NASM Handbook source updated to the current 2025-26 edition (same sections confirmed). Open, not blocking: ARCT at 70 or 75 for an expert reviewer; ABRSM levels confirmed only via Wikipedia's RQF table (abrsm.org refuses scripts). Review at docs/reviews/music-performance.md. Not merged. Web use: 1 fetch, curl link checks, NASM and RCM PDFs.
 

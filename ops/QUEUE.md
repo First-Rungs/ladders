@@ -42,7 +42,7 @@
 36. [~] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment.
 37. [~] map-and-compass (skill). Counts toward wilderness-skills (live).
 38. [~] oral-history (skill). Counts toward family-history (live); interview, record, preserve.
-39. [~] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it.
+39. [x] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it. PR https://github.com/First-Rungs/ladders/pull/68 (draft 1.0.0; awaiting Independent Review).
 40. [ ] climbing (field). Gym to multi-pitch and instructor level; belay and anchor checks are Safety Gates.
 41. [ ] outdoor-leadership-and-guiding (field). Builds on wilderness-skills and leadership (live); guide and instructor certifications anchor the top.
 42. [ ] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric.
