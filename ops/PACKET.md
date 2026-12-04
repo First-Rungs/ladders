@@ -1,0 +1,120 @@
+# First Rungs — thread packet (read this first)
+
+Written Thu 3 Dec 2026 by the Coordinator. Every First Rungs thread works from this page.
+Authoritative sources (read only if you need more than this page):
+- Project doc "FIRST RUNGS — Context (read first).md" (Projects tool, project_read)
+- Project Brief: https://claude.ai/artifact/LPSgqLFSnb3qZ4vZg8eeTt (Claude Docs connector; node 994f13d5-4bd4, container 9cffd3d8-6cf7-4ffa-aa14-6b8df8fdc263)
+- Ladder Template & Authoring Process: https://claude.ai/artifact/8uN3cJfGtLCzo3QWUrP3AY (node 87f9f0cd-36f9, container 3fff9db7-f3d9-4018-9ef0-5ba961dd4491)
+
+## What First Rungs is
+Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of capability ladders for every field, 0 to 100, for K–12-age kids, their parents and mentors; usable as a measuring stick for any school, college, apprenticeship or training program. Thesis: AI and robots are taking the first rungs of more careers every year; First Rungs helps kids find what they were born to do and climb its first rungs early.
+
+## The model (all ruled by Jordan)
+- **Scale:** 0 = knows nothing. **100 = master level**: what a highly capable 24-year-old can do — master's-degree depth in knowledge fields, master-craftsperson (master's license) skill in the trades. Learners can climb past 100.
+- **Kind:** authored (First Rungs writes it) or reference (a leading institution's standard, mapped to 0–100, never rewritten or copied; no authored can-dos).
+- **Size:** field ladder (working-life sized, always 0–100, a rung at least every 10, finer where needed) or skill ladder (merit-badge sized, 3–5 named rungs, counts toward field-ladder rungs). Many skills have both.
+- **Every rung has its own page:** number and title · summary (2–3 sentences) · 3–6 can-dos, head, hands and heart each present, each yes/no observable, each with a stable ID · evidence · what it looks like · not-yet signs · prerequisites and next · how a mentor checks it (one line per can-do) · safety (can-dos needing a qualified adult, and why) · credentials matching the rung · ways to learn (3+ kinds: book, video, course, program, tool; checked links; sponsors labelled).
+- **Writing rules:** every can-do starts with "Can"; concrete verbs; no points, percentages or ages in rung text; plain words a 12-year-old and a master can both read; say "kids", never "children".
+- **Authoring order:** scope the field → research the top first (define 100 concretely from master's program outcomes, professional competency frameworks, licensing/apprenticeship standards, top instructor certifications; youth programs for the bottom) → anchor 100, 50, 0 → then 20 and 80 → then the rest → finer rungs where a leap is too big or a safety step needs its own gate → quality checks (originality vs sources; calibration vs neighbouring fields; automation check: any can-do AI or robots now do routinely is reframed toward directing, judging or improving that work).
+- **Status:** draft → under review → expert-reviewed. Everything an AI writes is `draft`.
+- **Evidence levels:** parent-attested, mentor-attested, credentialed.
+- **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is mentioned only once, as "founding maintainer".
+- **Licenses:** CC BY 4.0 (ladders), Apache 2.0 (schemas, code).
+- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no kid data anywhere; sponsors get credit, never content control.
+
+## Repo file format (Coordinator default, flagged to Jordan for ruling)
+The Template leaves "YAML or Markdown with front matter" open. Default until Jordan rules: **one folder per ladder, YAML header plus one Markdown file per rung with YAML front matter.**
+
+```
+ladders/
+  <ladder-id>/
+    ladder.yaml            # header
+    rungs/
+      000.md  010.md  020.md … 100.md   # field ladders (finer rungs e.g. 035.md)
+      <rung-slug>.md                    # skill ladders, one per named rung, ordered by `order`
+    CHANGELOG.md
+schema/
+  ladder.schema.json
+  rung.schema.json
+```
+
+### ladder.yaml
+```yaml
+id: leadership                 # permanent slug, lowercase-hyphen
+name: Leadership
+kind: authored                 # authored | reference
+size: field                    # field | skill
+status: draft                  # draft | under-review | expert-reviewed
+version: 1.0.0                 # semver
+summary: >                     # 1–2 sentences: what mastery means
+why_it_matters: >              # 1–2 sentences
+scope: >                       # boundaries; what belongs to neighbouring ladders
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]   # field: numbers; skill: list of {slug, name}
+counts_toward: []              # skill only: [{ladder: culinary-arts, rung: 20}]
+maintainers: []
+contributors_and_reviewers:
+  - name: Patrol Family
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []        # [{ladder: skiing-alpine, rung: 40}]
+external_standard: null        # reference only: {name, publisher, url, level_mapping: [{external_level, rung}]}
+credential_crosswalk: []       # [{credential, issuer, rung, url, note}]
+sources:                       # cited, never copied
+  - title: …
+    publisher: …
+    url: …
+    used_for: defining rung 100
+license: CC-BY-4.0
+```
+
+### rungs/NNN.md
+```markdown
+---
+ladder: leadership
+rung: 50                       # field: number; skill: also `slug` and `order`
+title: Runs something people come back to
+can_dos:
+  - id: leadership-50-head-1   # <ladder>-<rung, at least 2 digits: 00, 05, 10, 100>-<head|hands|heart>-<n>
+    facet: head
+    text: Can …
+    mentor_check: Ask … / Watch …
+prerequisites: [{ladder: leadership, rung: 40}]
+next: [{ladder: leadership, rung: 60}]
+safety: []                     # [{can_do: id, why: …}] or empty
+credentials: []                # [{credential, issuer, url}]
+ways_to_learn:                 # 3+ distinct kinds
+  - kind: book                 # book | video | course | program | tool | website | article
+    title: …
+    url: …                     # checked
+    sponsor: false
+---
+
+## Summary
+## What it looks like
+## Evidence
+## Not yet
+```
+
+### Automatic checks (run on every pull request)
+1. ladder.yaml and every rung file match their schemas.
+2. Field ladders: rungs include 0 and 100 and every multiple of 10; each listed rung has a file; skill ladders have 3–5 rungs.
+3. Every rung has 3–6 can-dos with head, hands and heart each present.
+4. Can-do IDs follow the pattern, are unique, and match file ladder/rung/facet; IDs present on the base branch are unchanged unless the version's major number went up.
+5. Every can-do starts with "Can"; no digits followed by "%" or "points", no "percent", no ages ("year-old", "years old", "age ") in rung text; no "children"/"child".
+6. ways_to_learn has 3+ distinct kinds; every URL is https and resolves (link check, may run nightly rather than per-PR).
+7. Required body headings present: Summary, What it looks like, Evidence, Not yet.
+8. Reference ladders have external_standard and no can_dos.
+
+## How threads hand off
+- The repo `First-Rungs/ladders` is the single source of truth (pushed 4 Dec 2026). Every thread reads `ops/` first and delivers work as a pull request on a branch; nothing goes straight to main.
+- Scheduled runs cannot read the claude.ai Project. Everything a run needs lives in this repo: `ops/PACKET.md` (this file), `ops/QUEUE.md`, `ops/FOR-JORDAN.md`, `ops/LOG.md`, `ops/old-scale/`, `ops/ratified/`, `catalog/`.
+- No thread approves its own work; Independent Review checks every draft.
+- Only five things reach Jordan, batched in the morning digest: rulings; promotion beyond Draft; anything sent in his name; money and accounts; Safety Gates. Add anything of those kinds to `ops/FOR-JORDAN.md` (concrete question, 2–3 options, a recommendation) — never message anyone.
+- Usage is budgeted to the weekly limit: one ladder per nightly run until the Coordinator raises it. Be economical: targeted searches, fetch only pages you will cite, no exploratory browsing.
+
+## Rulings since this packet was first written (3 Dec 2026, late)
+- Skiing and Snowboarding skill ladders ratified; their can-do IDs are final and use the rung's position: `skiing-1-head-1`. **Skill-ladder can-do IDs therefore use the rung order number (`<ladder>-<order>-<facet>-<n>`), not the rung slug.** tools/check.mjs must accept this.
+- Leadership: old top sits at about 55–60 on the master scale; a rung for leading adults with real stakes added; 100 = a top master's graduate at 24.
+- Field-ladder IDs for skiing/snowboarding are open (proposal: `skiing-field`, `snowboarding-field`).

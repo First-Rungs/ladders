@@ -1,0 +1,29 @@
+# Ladder Factory queue
+
+The nightly batch takes the first unchecked item, drafts it, has it independently reviewed, and opens a pull request labelled Draft. Tick the item (and add the PR link) in the same pull request. One item per night until the Coordinator raises the batch size.
+
+1. [ ] **Skiing and Snowboarding skill ladders → repo format.** Source: `ops/ratified/`. Ratified: change no can-do ID or wording; only restructure into `ladders/skiing/` and `ladders/snowboarding/` per PACKET.md. Update tools/check.mjs and the skill-ladder schema/tests so skill can-do IDs use the rung order number (`skiing-1-head-1`). No web research needed except re-checking links.
+2. [ ] **Reading → master level.** Source: `ops/old-scale/reading-v0.1.md`. Old 100 = a strong AP English Literature student; decide the new placement from research (the Leadership precedent put its old top at 55–60) and say why. Keep the fluency rule. Ship `rescale-map.csv`.
+3. [ ] **Family History → master level.** Source: `ops/old-scale/family-history-v0.1.md`. 100 at master level should reach toward the Genealogical Proof Standard at the level of BCG/ICAPGen credential portfolios (cited, never copied). Ship `rescale-map.csv`.
+4. [ ] rc-aviation (field)
+5. [ ] rc-airplane-flying (skill)
+6. [ ] mandarin-chinese (field, reference: map HSK 3.0 / CEFR / ACTFL; no authored can-dos)
+7. [ ] culinary-arts (field)
+8. [ ] nutrition (field)
+9. [ ] smoothie-making (skill; counts toward culinary-arts and nutrition)
+10. [ ] writing (field)
+11. [ ] software-development (field)
+12. [ ] artificial-intelligence (field)
+13. [ ] entrepreneurship (field)
+14. [ ] personal-finance (field)
+15. [ ] public-speaking (field)
+16. [ ] first-aid (skill)
+17. [ ] swimming (skill)
+18. [ ] wilderness-skills (field)
+19. [ ] carpentry (field)
+20. [ ] electrical-trade (field)
+21. [ ] graphic-design (field)
+22. [ ] filmmaking (field)
+23. [ ] robotics (field)
+
+Items 4–23 come from the catalog's first pass (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.

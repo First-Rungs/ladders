@@ -1,0 +1,10 @@
+# Operations log (newest first)
+
+## Fri 4 Dec 2026, about 12:00 AM (Mountain)
+- Repo pushed to github.com/First-Rungs/ladders: schemas, checks (19 tests), templates, docs, licenses; first-pass catalog (416 ladders, 41 reference standards); Leadership 1.0.0 (draft, passed independent review with fixes).
+- Ops files added: PACKET, QUEUE, FOR-JORDAN, this log; old-scale sources for Reading and Family History; ratified Skiing and Snowboarding sources.
+
+## Thu 3 Dec 2026, late — Jordan's rulings
+- Skiing and Snowboarding skill ladders ratified as drafted (11:35 PM). Skill IDs final: `skiing`, `snowboarding`, can-do IDs by rung position.
+- Leadership: old top at about 55–60; add a rung for leading adults with real stakes; 100 sized to a top master's graduate at 24 (11:40 PM).
+- Schedules: morning digest and nightly batch to run from this repo once connected.
