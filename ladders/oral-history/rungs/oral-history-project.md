@@ -29,7 +29,7 @@ prerequisites:
   rung: hard-stories
 next:
 - ladder: family-history
-  rung: 90
+  rung: 40
 safety:
 - can_do: oral-history-5-hands-1
   why: An adult sponsor (a parent, teacher, historical society or library) stands behind a project run by kids. Narrators outside the family are contacted through that sponsor, interviews happen where a trusted adult knows the time and place, and a parent or guardian signs for any minor narrator or interviewer.
@@ -90,4 +90,4 @@ Starts recording before knowing where the interviews will be kept; narrators all
 
 ## Credentials
 
-None matched yet. Finishing this ladder counts toward the oral history strand of Family History rung 80.
+None matched yet. Finishing this ladder counts toward Family History rung 30. This rung also meets the oral history can-dos of Family History 80; the rest of Family History (records, evidence, DNA, archives, writing) is climbed on that ladder, and interviewing in a narrator's own language and indexing for researchers come at its rung 90.

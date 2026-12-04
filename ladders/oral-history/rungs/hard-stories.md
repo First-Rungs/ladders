@@ -22,8 +22,8 @@ can_dos:
   mentor_check: Listen to the recording around a hard moment and hear how they responded.
 - id: oral-history-4-heart-2
   facet: heart
-  text: Can accept a narrator's decision to restrict or withdraw an interview, even after the work is done, and carry it out.
-  mentor_check: Ask how they would handle a withdrawal after submission, step by step, and whom they would tell.
+  text: Can accept a narrator's decision to restrict or withdraw an interview, even after the work is done, carry it out as far as the release and the repository allow, and tell the narrator plainly what can no longer be undone.
+  mentor_check: Ask how they would handle a withdrawal after submission, step by step, whom they would tell, and what they would say if part of it is already public.
 prerequisites:
 - ladder: oral-history
   rung: documented-interview
@@ -81,7 +81,7 @@ Promises that nothing will ever be made public; asks "how did it feel to see peo
 - `oral-history-4-head-2`: Read the outline and the plan for a narrator who is upset.
 - `oral-history-4-hands-1`: Check the submission against the collection's checklist.
 - `oral-history-4-heart-1`: Listen around a hard moment.
-- `oral-history-4-heart-2`: Walk through a withdrawal after submission.
+- `oral-history-4-heart-2`: Walk through a withdrawal after submission, including what cannot be undone.
 
 ## Safety
 
