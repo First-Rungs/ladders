@@ -312,7 +312,7 @@ const SEARCH_JS = `
 const searchBox = ({ mode, scope, empty, status, label, action }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}" data-empty="${empty}" data-status="${status}" action="${action}" method="get">
 <label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="Try skiing, cooking, robots, writing"><button type="submit">Search</button></div><p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
-const familyTiles = (hrefBase) => `<ul class="famgrid">${families.map((f) => `<li><a class="fam" href="${hrefBase}#${f.slug}">${familyImg(f, 40)}<span><b>${esc(f.name)}</b>${f.fields.length ? `<span class="fc">${plural(f.fields.length, 'field ladder', 'field ladders')}</span>` : ''}${f.skillCount ? `<span class="sc">${f.fields.length ? '+ ' : ''}${plural(f.skillCount, 'skill ladder', 'skill ladders')}</span>` : ''}</span></a></li>`).join('')}</ul>`;
+const familyTiles = (hrefBase) => `<ul class="famgrid">${families.map((f) => { const counts = [f.fields.length ? `${f.fields.length} field` : '', f.skillCount ? `${f.skillCount} skill` : ''].filter(Boolean).join(' \u00b7 '); const full = [f.fields.length ? plural(f.fields.length, 'field ladder', 'field ladders') : '', f.skillCount ? plural(f.skillCount, 'skill ladder', 'skill ladders') : ''].filter(Boolean).join(' and '); return `<li><a class="fam" href="${hrefBase}#${f.slug}">${familyImg(f, 40)}<span class="ft"><b>${esc(f.name)}</b><span class="fc" aria-hidden="true">${counts}</span>${vh(full)}</span></a></li>`; }).join('')}</ul>`;
 
 // ---------- pages ----------
 fs.rmSync(out, { recursive: true, force: true });
@@ -362,10 +362,10 @@ const checkSteps = () => `<ol class="made checksteps">${CHECK_STEPS.map(([icon, 
 const NO_KID_DATA = 'First Rungs never holds your kid\'s data. No mentor matching, no messaging \u2014 you choose who mentors your kid.';
 // Who it's for: one card per audience (messaging ruled 4 Dec 2026).
 const AUDIENCES = [
+  ['ladder-skill', 'Kids', 'Your climb. Your record. Explore fields, find the one worth mastering, and keep proof of every rung you climb.', '/ladders/'],
   ['facet-heart', 'Parents', 'Know what mastery takes in what your kid loves, and ask someone you trust to confirm each step.', '/how-it-works/#parents'],
   ['mentor-check', 'Mentors', 'A clear rubric for every step. Watch, ask, tap yes. No feeds, no strangers, no hassle.', '/how-it-works/#mentors'],
   ['feed', 'Programs and app makers', 'One open standard for ladders and Mentor Checks. Build it into your app; records stay with the family.', '/developers/mentor-checks/'],
-  ['ladder-skill', 'Kids', 'Your climb. Your record.', '/ladders/'],
 ];
 
 write('', page({ wide: true, body: `
