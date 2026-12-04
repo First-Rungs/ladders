@@ -12,6 +12,20 @@ Every ladder has its own icon, drawn for First Rungs in one style (ruled by Jord
 - **Plain, literal, kind:** the thing a kid would draw for the field. No weapons pointed at anyone, no brand logos, no copyrighted characters, no religious symbols unless the field is about them, no flags of countries.
 - `<title>` holds the ladder name.
 
+## Field families
+
+Each of the eleven field families has its own icon at `icons/family-<slug>.svg` (for example `family-trades-and-making.svg`, `family-food-and-farming.svg`), drawn in the same style. A family icon is broader than any one ladder's icon: it names the whole group (palette for Arts, flask for Sciences & math, two speech bubbles for Language & communication), so no ladder may reuse it. Its `<title>` is the family name as the catalog writes it (Trades & making, escaped as `&amp;` in the SVG). Family icons are not ladders and are not listed in `brand/ICON-MAP.csv`.
+
+## When a skill shares and when it gets its own
+
+- A skill **shares** its field's icon when the skill is the field's natural first step and the same picture fits both (Bread Baking uses Baking and Pastry's loaf; Sewing Basics uses Tailoring and Sewing's needle; Tutoring and Teaching a Skill use Teaching's board).
+- A skill gets **its own** icon when it is a distinct activity a kid would draw differently, or when it counts toward several fields and belongs to none of them (RC Aircraft Building is a plane and a screwdriver, not RC Aviation's plane in flight).
+- Every pairing is recorded in `brand/ICON-MAP.csv` as `ladder_id,icon`.
+
+## Rendering a contact sheet
+
+`node tools/icon-sheet.mjs brand/sheets/<name>.png [icon names…]` renders 64 px and 24 px rows (all icons when no names are given) with the Playwright that ships with the build environment.
+
 ## Process
 
 1. Draw in batches of about 25, highest-priority catalog ladders first (`catalog/catalog.csv`, priority 1, then 2, then 3), plus every ladder about to publish.
