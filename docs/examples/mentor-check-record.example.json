@@ -3,12 +3,12 @@
   "type": "mentor-check-record",
   "record_id": "c3e1f2a4-8b7d-4e6f-a1b2-0c9d8e7f6a5b",
   "request_id": "5b0c7a8e-2f4d-4c1a-9e3b-7d6f1a2b3c4d",
-  "request_hash": "sha256:7e574c9ddd56b690c734a3a850927492dacd2d4d8a2ed0a8856e27bb21ea8214",
+  "request_hash": "sha256:28a52cbfa628b7edf288bb78de269bf8529cc159236a578e27c31d8edbc9700a",
   "issuer_app_id": "org.example.family-app",
   "ladder": {
     "id": "skiing",
-    "version": "0.1.0",
-    "content_hash": "sha256:ee28a287627bf93786fe8b0361a826895baff458814955046805e0f4115a07e2"
+    "version": "0.1.1",
+    "content_hash": "sha256:464fa1eecc01d86dbfc06436b0c631bbd769f32e806b4b81f44dc56777067c94"
   },
   "kid_nickname": "Bear",
   "mentor": {
@@ -16,7 +16,7 @@
     "public_key": {
       "kty": "OKP",
       "crv": "Ed25519",
-      "x": "axbSFrO2i5SfzdgyZo1V9lQOkk5iTfQf_XiOg6uuCYs"
+      "x": "FmqjkMjSrWnj1Ra6L2PLdcv95pkwEBKCPIZUXsi2Org"
     }
   },
   "results": [
@@ -42,11 +42,11 @@
   "card_proof": {
     "alg": "Ed25519",
     "created": "2026-12-04T15:45:00Z",
-    "signature": "oKAJIMvhNr4jYs3XfXuYkumLpQ-Yoo95V0Z_RdIR2Js5Uq1qx8VvHSwEMNAd11JWdOQGMWWyUkUQ-6mC6PWzCw"
+    "signature": "3aJTrvYlJPMpmJ7NXCn3Uk0wKWVknCmrCErec266yaWpP_tPd1Me9mzcJDxMNwhIgFGW8WDgCOAi5uSxvCUGDQ"
   },
   "proof": {
     "alg": "Ed25519",
     "created": "2026-12-04T15:45:00Z",
-    "signature": "7z6OTL_CHgiTVkUzNOwQVFZPiC3-Og8QvqixcbCIwzYFYwfEfxFVgZZAGRrjufGQa3yJPhKkv4gRfb1CRG0LBQ"
+    "signature": "i1xvuyU-557MP5OtJMhltsCoxs7dPYp5nz0iasaxGihPsBnmCkHikC6Z3PiZggahDMbCAqH_Kzxo36P-UltBBg"
   }
 }
