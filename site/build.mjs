@@ -1,6 +1,6 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
-// Apache-2.0. No accounts, no tracking, no kid data.
+// Apache-2.0. No accounts, no kid data. Cookieless Plausible analytics (site/analytics.json), never on /card/.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,10 +8,12 @@ import YAML from 'yaml';
 import matter from 'gray-matter';
 import { FORMS, COMMON } from '../api/_forms.js';
 import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
+import { institutionTable } from '../tools/institutions.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
-const out = path.join(here, 'dist');
+// FR_SITE_OUT lets tests build into a temporary folder.
+const out = process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : path.join(here, 'dist');
 const REPO = 'https://github.com/First-Rungs/ladders';
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
@@ -54,10 +56,31 @@ function table(rows) {
   const [head, ...rest] = body;
   return `<table><tr>${cells(head).map((c) => `<th>${inline(c)}</th>`).join('')}</tr>${rest.map((r) => `<tr>${cells(r).map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table>`;
 }
+// ---------- analytics: Plausible (cookieless, no personal data), off when no script ID ----------
+// site/analytics.json {"plausibleScriptId": "<id>" | null}; the PLAUSIBLE_SCRIPT_ID env var overrides it.
+// The snippet is Plausible's site-specific script plus its init stub, exactly as Plausible documents it:
+// https://plausible.io/docs/plausible-script and https://plausible.io/docs/proxy/guides/nextjs (snippet shape).
+// Climb Card pages (/card/ and below) never load it, nor any other third-party script.
+const ANALYTICS = (() => {
+  let id = null;
+  try { id = JSON.parse(fs.readFileSync(path.join(here, 'analytics.json'), 'utf8')).plausibleScriptId || null; } catch { id = null; }
+  if (process.env.PLAUSIBLE_SCRIPT_ID !== undefined) id = process.env.PLAUSIBLE_SCRIPT_ID.trim() || null;
+  if (id && !/^[A-Za-z0-9_-]+$/.test(id)) throw new Error(`analytics: bad Plausible script ID "${id}"`);
+  return id;
+})();
+const PLAUSIBLE_SNIPPET = ANALYTICS ? `
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-${ANALYTICS}.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>` : '';
+const ANALYTICS_MARK = '<!--@ANALYTICS-->';
+const isCardPath = (rel) => rel === 'card' || rel.startsWith('card/');
 function write(rel, html) {
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html);
+  fs.writeFileSync(file, html.replace(ANALYTICS_MARK, () => (isCardPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -159,35 +182,9 @@ const plainLine = (l) => {
   return first.length < 140 ? first : `${first.split(/,\s/)[0].replace(/[,.;:]+$/, '')}.`;
 };
 
-// ---------- institutions the ladders point to (sources, credential issuers, reference standards) ----------
-const INSTITUTION_ALIASES = [
-  [/^O\*NET/i, 'O*NET OnLine (U.S. Department of Labor)'],
-  [/^U\.S\. Department of Labor/i, 'U.S. Department of Labor'],
-  [/^National Restaurant Association/i, 'National Restaurant Association'],
-  [/^American Culinary Federation/i, 'American Culinary Federation'],
-  [/^Wisconsin 4-H|^National 4-H|^4-H/i, '4-H'],
-  [/^Professional Ski Instructors|^PSIA/i, 'PSIA-AASI (Professional Ski Instructors of America and American Association of Snowboard Instructors)'],
-  [/^American Academy of Pediatrics/i, 'American Academy of Pediatrics'],
-];
-const NOT_AN_INSTITUTION = /^(First Rungs|Wikipedia|Accredited|Most |Various|Any |Local |Community|State |Your )|example|or another/i;
-const institutions = (() => {
-  const seen = new Map();
-  const add = (raw, id) => {
-    if (!raw) return;
-    let name = String(raw).replace(/\s*\([^)]*\)\s*$/, '').split(/,\s| or /)[0].trim();
-    if (!name || NOT_AN_INSTITUTION.test(String(raw))) return;
-    for (const [re, to] of INSTITUTION_ALIASES) if (re.test(name)) { name = to; break; }
-    if (!seen.has(name)) seen.set(name, new Set());
-    seen.get(name).add(id);
-  };
-  for (const l of ladders) {
-    (l.sources || []).forEach((s) => add(s.publisher, l.id));
-    (l.credential_crosswalk || []).forEach((c) => add(c.issuer, l.id));
-    (Array.isArray(l.external_standard) ? l.external_standard : (l.external_standard ? [l.external_standard] : [])).forEach((s) => add(s.publisher, l.id));
-    l.rungsData.forEach((r) => (r.credentials || []).forEach((c) => add(c.issuer, l.id)));
-  }
-  return [...seen].map(([name, ids]) => ({ name, count: ids.size })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
-})();
+// ---------- institutions the ladders point to: every credential issuer, ranked (tools/institutions.mjs, catalog/institutions.csv) ----------
+const INST = institutionTable(root);
+const institutions = INST.rows;
 const canDoCount = ladders.reduce((n, l) => n + l.rungsData.reduce((m, r) => m + (r.can_dos || []).length, 0), 0);
 
 // ---------- layout ----------
@@ -220,7 +217,7 @@ function page({ title, desc, body, crumbs, wide, head = '' }) {
 <meta property="og:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}">
 <meta property="og:description" content="${esc(desc || DESCRIPTOR)}">
 <meta name="twitter:card" content="summary">
-<meta name="color-scheme" content="light dark">${head}
+<meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
 <style>${CSS}</style></head><body>
@@ -231,7 +228,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
 <main id="main"><div class="wrap${wide ? ' wide' : ''}">${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}</div></main>
-<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
+<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
 <script>${THEME_JS}</script>
 </body></html>`;
 }
@@ -377,8 +374,7 @@ const AUDIENCES = [
   ['feed', 'Programs and app makers', 'One open standard for ladders and Mentor Checks. Build it into your app; records stay with the family on every rung toward mastery.', '/developers/mentor-checks/'],
 ];
 
-// Why mastery, why now: numbers only where an article in articles/ cites them.
-const WHY_ARTICLE = byId.leadership && byId.leadership.article ? byId.leadership : null;
+// Why mastery, why now.
 const WHY_POINTS = [
   ['AI and robots are taking the first rungs.', 'The beginner work that used to teach a trade or a profession is going first.'],
   ['The work left rewards real mastery.', 'Judging, directing and improving what machines do takes deep skill, not a first try.'],
@@ -400,7 +396,7 @@ write('', page({ wide: true, body: `
 
 <section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why mastery, why now</h2>
 <ol class="whynow">${WHY_POINTS.map(([head, text]) => `<li><b>${head}</b><span>${text}</span></li>`).join('')}</ol>
-${WHY_ARTICLE ? `<p class="hint whysrc">The U.S. Bureau of Labor Statistics expects office and administrative support jobs to shrink 4.0% by 2035, faster than any other major job group. <a href="/ladders/${WHY_ARTICLE.id}/opportunities/">Source</a></p>` : ''}</section>
+</section>
 
 <section class="hsec" aria-labelledby="see-rung"><h2 id="see-rung">See a rung</h2>
 <p class="sub">Rung ${demoRung.rung} of ${esc(demoLadder.name)}, on the climb toward master level. Each can-do is something a mentor can watch and say yes or not yet.</p>
@@ -415,7 +411,8 @@ ${familyTiles('/ladders/')}
 
 <section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
 <p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
-<ul class="inst">${homeInst.map((i) => `<li>${esc(i.name)}</li>`).join('')}<li class="instmore">and ${n(institutions.length - homeInst.length)} more</li></ul>
+<ul class="inst">${homeInst.map((i) => `<li><a href="${esc(i.url)}">${esc(i.name)}</a></li>`).join('')}<li class="instmore"><a href="/institutions/">and ${n(institutions.length - homeInst.length)} more</a></li></ul>
+<p><a href="/institutions/">See all ${n(institutions.length)} institutions</a></p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
 <h3 id="made-h">How every ladder is made</h3>
 ${madeLine()}
@@ -706,7 +703,7 @@ ${ZONE_DIAGRAM}
 <tr><th>Skill ladder</th><td>First Rungs writes it, 3 to 5 named rungs</td><td>An existing short credential, mapped to a field rung</td></tr></table>
 <h2 id="sizes">Field ladders and skill ladders</h2><p><strong>Field ladders</strong> are the size of a working life. They always run from 0, knowing nothing, to 100, master level: what a highly capable 24-year-old can do, with master's-degree depth in knowledge fields or master-craftsperson skill in the trades. A 70 means the same depth of mastery in every field.</p>
 <p><strong>Skill ladders</strong> are the size of a merit badge: a taste of the field, in a few named rungs, like skiing the whole mountain. Each counts toward a rung of a field ladder, its path to mastery, so nothing is climbed twice.</p>
-<h2 id="kinds">Authored and reference</h2><p>Where no one has defined a field well, First Rungs writes the ladder. Where a leading institution already has a strong standard, we map our scale to theirs and point to them. We never rewrite or copy their work.</p>
+<h2 id="kinds">Authored and reference</h2><p>Where no one has defined a field well, First Rungs writes the ladder. Where a leading institution already has a strong standard, we map our scale to theirs and point to them. We never rewrite or copy their work. See <a href="/institutions/">every institution our ladders point to</a>.</p>
 <h2 id="facets">Head, hands and heart</h2><p>Every rung has three to six can-dos covering what a learner knows, what they can do, and how they carry it: character, judgment and care for others.</p>
 <ul class="legendlist">${['head', 'hands', 'heart'].map((f) => `<li>${ui(`facet-${f}`, 28)}<span><b>${FACET[f]}</b> ${FACET_LONG[f]}</span></li>`).join('')}</ul>
 <h2 id="status">Evidence and status</h2><p>A rung can be parent-attested, mentor-attested or credentialed, and adopters show which honestly. Every ladder is labelled <em>draft</em>, <em>under review</em> or <em>expert-reviewed</em>, and stays a draft until named experts review it.</p>
@@ -940,7 +937,7 @@ write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
 <p>AI and robots are taking the first rungs of more careers every year, and climbing higher as they grow more capable. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for kids, their parents and mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
 <p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds no kid data: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
-<p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts and no data about kids are collected on this site.</p>
+<p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts and no data about kids are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on climb card pages.</p>
 <h2 id="founder">A note from the founder</h2>
 <div class="founder">${FOUNDER_NOTE}${FOUNDER_SIG}</div>
 
@@ -950,6 +947,76 @@ write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <p><a href="https://patrolfamily.com">Patrol Family</a>: founding supporter (in kind: the founding work and hosting costs).</p>
 <p>Supporters get credit, never a say in what the ladders contain. Patrol Family uses the same public feed and suggestion forms as every adopter.</p>
 <p><a href="/governance/">Governance</a> · <a href="/maintainers/">Maintainers</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></p>` }));
+
+// ---------- /institutions/: every institution that issues a credential our ladders point to ----------
+// Ranked by distinct credentials pointed to, then ladders, then name. Facts from catalog/institutions.csv
+// ("—" where unconfirmed). A plain table without JS; the script adds sorting and search.
+const INST_JS = `
+(function(){
+  var t=document.getElementById('inst-table'); if(!t) return;
+  var body=t.tBodies[0], rows=[].slice.call(body.rows), heads=[].slice.call(t.tHead.rows[0].cells);
+  var input=document.getElementById('inst-q'), status=document.getElementById('inst-status'), empty=document.getElementById('inst-empty');
+  var rank=function(r){return +r.getAttribute('data-rank')};
+  var pick=document.createElement('p'); pick.className='instsort';
+  pick.innerHTML='<label for="inst-sort">Sort by</label> <select id="inst-sort"></select>';
+  var sel=pick.querySelector('select'); input.form.appendChild(pick);
+  function sortBy(key,dir){
+    var th=t.tHead.querySelector('[data-key="'+key+'"]'), num=!!th.getAttribute('data-num'), m=dir==='ascending'?1:-1;
+    heads.forEach(function(h){h.removeAttribute('aria-sort')}); th.setAttribute('aria-sort',dir);
+    rows.sort(function(a,b){var x=a.getAttribute('data-'+key), y=b.getAttribute('data-'+key);
+      if(!x&&y) return 1; if(x&&!y) return -1; if(!x&&!y) return rank(a)-rank(b);
+      return (num?(x-y):x.localeCompare(y))*m||rank(a)-rank(b)});
+    rows.forEach(function(r){body.appendChild(r)});
+    sel.value=key+' '+dir;
+  }
+  heads.forEach(function(th){
+    var key=th.getAttribute('data-key'); if(!key) return;
+    var label=th.textContent, num=!!th.getAttribute('data-num');
+    var first=key==='rank'||!num?'ascending':'descending', second=first==='ascending'?'descending':'ascending';
+    [[first,''],[second,' (reversed)']].forEach(function(o){var op=document.createElement('option');op.value=key+' '+o[0];op.textContent=(key==='rank'?'Rank':label)+o[1];sel.appendChild(op)});
+    var b=document.createElement('button'); b.type='button'; b.className='sortbtn'; b.textContent=label; th.textContent=''; th.appendChild(b);
+    b.addEventListener('click',function(){var cur=th.getAttribute('aria-sort'); sortBy(key,cur===first?second:first)});
+  });
+  sel.addEventListener('change',function(){var v=sel.value.split(' ');sortBy(v[0],v[1])});
+  sel.value='rank ascending';
+  function run(){var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean),n=0;
+    rows.forEach(function(r){var t=r.getAttribute('data-text');var hit=words.every(function(w){return t.indexOf(w)>-1});r.hidden=!hit;if(hit)n++});
+    status.textContent=words.length?(n+(n===1?' institution matches':' institutions match')):''; empty.hidden=!(words.length&&!n)}
+  var q0=new URLSearchParams(location.search).get('q'); if(q0) input.value=q0;
+  input.addEventListener('input',run); input.form.addEventListener('submit',function(e){e.preventDefault();run()}); run();
+})();`;
+{
+  const dash = '—';
+  const cell = (v) => (v && v !== dash ? esc(v) : `<span class="muted" title="Not confirmed yet">${dash}</span>`);
+  const yearOf = (v) => { const m = String(v || '').match(/\d{4}/); return m ? m[0] : ''; };
+  const ladderList = (ids) => ids.map((id) => byId[id]).filter(Boolean).sort(byName);
+  const totalCreds = INST.credentialCount; // distinct credentials; one issued jointly counts once
+  const rowHtml = (r, i) => {
+    const ls = ladderList(r.ladders);
+    const text = esc(`${r.name} ${r.aliases.join(' ')} ${r.headquarters} ${r.type} ${ls.map((l) => l.name).join(' ')}`.toLowerCase().replace(/\s+/g, ' '));
+    return `<tr data-rank="${i + 1}" data-name="${esc(r.name.toLowerCase())}" data-credentials="${r.credentials}" data-ladders="${ls.length}" data-founded="${yearOf(r.founded)}" data-hq="${esc(r.headquarters && r.headquarters !== dash ? r.headquarters.toLowerCase() : '')}" data-type="${esc(r.type && r.type !== dash ? r.type.toLowerCase() : '')}" data-text="${text}">
+<td data-label="Rank" class="num rank">${i + 1}</td>
+<th scope="row" data-label="Institution"><a href="${esc(r.url)}">${esc(r.name)}</a></th>
+<td data-label="Credentials pointed to" class="num">${r.credentials}</td>
+<td data-label="Ladders" class="lads"><details><summary><span class="num">${ls.length}</span>${vh(` ${ls.length === 1 ? 'ladder' : 'ladders'}: show`)}</summary><ul>${ls.map((l) => `<li><a href="/ladders/${l.id}/">${esc(l.name)}</a></li>`).join('')}</ul></details></td>
+<td data-label="Founded" class="num">${cell(r.founded)}</td>
+<td data-label="Headquarters">${cell(r.headquarters)}</td>
+<td data-label="Type">${cell(r.type)}</td></tr>`;
+  };
+  write('institutions', page({ title: 'Institutions our ladders point to', desc: `The ${institutions.length} institutions that issue the credentials First Rungs ladders point to, ranked by how many credentials we point to.`, crumbs: '<a href="/">Home</a>', wide: true, body: `
+<h1>Institutions our ladders point to</h1>
+<p class="lede">Leading institutions already set the bar in their fields. Our ladders point to ${n(totalCreds)} credentials from ${n(institutions.length)} of them: badges, certificates, exams and awards a kid can earn along the climb.</p>
+<p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
+<form class="search" role="search" action="/institutions/" method="get"><label for="inst-q">Search the institutions</label><div class="sbox"><input id="inst-q" type="search" name="q" autocomplete="off" placeholder="Try Scouting, chess, Utah, university"><button type="submit">Search</button></div><p class="hint" id="inst-status" role="status" aria-live="polite"></p></form>
+<div class="insttable"><table id="inst-table"><caption class="vh">Institutions ranked by credentials pointed to. Select a column heading to sort.</caption>
+<thead><tr><th scope="col" data-key="rank" data-num="1" aria-sort="ascending">#</th><th scope="col" data-key="name">Institution</th><th scope="col" data-key="credentials" data-num="1">Credentials pointed to</th><th scope="col" data-key="ladders" data-num="1">Ladders</th><th scope="col" data-key="founded" data-num="1">Founded</th><th scope="col" data-key="hq">Headquarters</th><th scope="col" data-key="type">Type</th></tr></thead>
+<tbody>${institutions.map(rowHtml).join('')}</tbody></table></div>
+<p class="hint" id="inst-empty" hidden>No institution matches that. Try a shorter word.</p>
+<h2 id="how-counted">How we count</h2>
+<p>Every credential a ladder lists names the institution that issues it. One credential listed on several ladders counts once. Where a ladder names a whole group, such as accredited universities or each state, there is no single institution to count, so it isn't in the table. Founded, headquarters and type come from each institution's own site or Wikipedia; a dash means we haven't confirmed it yet.</p>
+<p>The data lives in the repo: <a href="${REPO}/blob/main/catalog/institutions.csv">catalog/institutions.csv</a>. Spot a mistake, or an institution that should be here? <a href="/contribute/suggest/">Suggest a change</a> or <a href="/contribute/credential/">map a credential to a rung</a>.</p>
+<script>${INST_JS}</script>` }));
+}
 
 // ---------- safety and terms ----------
 const gated = ladders.map((l) => ({ l, rungs: l.rungsData.filter((r) => (r.safety || []).length) })).filter((x) => x.rungs.length).sort((a, b) => a.l.name.localeCompare(b.l.name) || (a.l.size === 'skill' ? -1 : 1));
@@ -976,7 +1043,10 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 <h2>Adopters run their own programs</h2><p>Schools, clubs, companies, apps and anyone else who uses a ladder are responsible for their own programs, activities, staff, safety rules, insurance and claims. Using a ladder does not mean First Rungs has reviewed, approved or endorsed you, and you may not say that it has.</p>
 <h2>Links to others</h2><p>We point to institutions, books, videos, courses and tools that we don't control. Their content and terms are their own. Naming an institution is not an endorsement by it, or of it.</p>
 <h2>Using the ladders</h2><p>Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may copy, adapt and share them if you credit First Rungs and link to firstrungs.org. Code and schemas are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p>
-<h2>No accounts, no kid data</h2><p>You don't need an account to use this site, and it collects no data about kids. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>` }));
+<h2>No accounts, no kid data</h2><p>You don't need an account to use this site, and it holds no data about kids. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>
+<h2 id="privacy">Privacy and analytics</h2><p>To see which pages people find useful, First Rungs counts visits with <a href="https://plausible.io/data-policy">Plausible Analytics</a>. Plausible uses no cookies and collects no personal data: it doesn't identify you, follow you to other sites, or store your IP address. We see only totals, such as how many people opened a page and which site sent them.</p>
+<ul><li><strong>Climb card pages are never tracked.</strong> Pages under /card/ load no analytics and no other outside script, so a kid's card link is never recorded.</li>
+<li><strong>The site holds no kid data.</strong> Mentor Checks and climb cards stay with the family and their apps, never with First Rungs.</li></ul>` }));
 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
@@ -1045,7 +1115,8 @@ ${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-ca
   fs.mkdirSync(path.dirname(jsFile), { recursive: true });
   fs.writeFileSync(jsFile, js);
 }
-fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }));
+// No analytics on the 404 page: a mistyped /card/ link would land here.
+fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(ANALYTICS_MARK, ''));
 // ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
 // Adopters poll index.json, compare version + content_hash, and fetch changed ladders.
 // Contract (docs/FEED.md): can-do IDs never change within a major version; a major
