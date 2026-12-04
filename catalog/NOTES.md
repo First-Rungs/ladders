@@ -4,7 +4,7 @@
 
 **How it was built.** I parsed the full O*NET-SOC 2019 list (1,016 occupations), the CIP 2020 two-digit families, the DOL apprenticeable-occupations list and the Scouting America merit badge index, then a 4-H project-area list. I wrote the fields by hand, family by family, using O*NET clusters and CIP families as a coverage check. Skill ladders come mostly from merit badge and 4-H titles, each pointed at one or more fields. A script (`/home/claude/fr_scripts/build.py`) rejects any O*NET or CIP code not on the source page, any apprenticeship title not on the OA list, any parent id that doesn't exist, duplicate ids, bad slugs, and the word "children". All checks pass. Codes are the nearest occupation by judgment. Blank means no honest match, not "unknown to O*NET".
 
-**Placement choices to know.** Health fields sit in Sciences & math, and emergency and protective services sit in Leadership & service. Agriculture sits in Outdoors & movement. Engineering sits in Technology. Chess sits in Sciences & math. Economics sits in Business & money. Ruling 1 in FOR-JORDAN.md covers the health and agriculture placement.
+**Placement choices to know.** (Superseded 4 Dec by the eleven-family re-file below.) Health fields sat in Sciences & math, and emergency and protective services sit in Leadership & service. Agriculture sat in Outdoors & movement. Engineering sits in Technology. Chess sits in Sciences & math. Economics sits in Business & money. Ruling 1 in FOR-JORDAN.md covers the health and agriculture placement.
 
 **Priority 1 (39 ids):** the deep domains plus fields and skills with a strong youth on-ramp *and* high exposure to AI or robots taking entry-level work (illustration, photography, filmmaking, graphic design, writing, software, web, data, AI, cybersecurity, robotics, culinary arts, entrepreneurship). Universal on-ramp skills that feed Leadership and Family History are also priority 1. The notes column flags each AI-exposure reason.
 
@@ -65,4 +65,40 @@ Chosen for breadth (families with no live ladder first), pairing with live ladde
 
 **Icons for the Brand thread:** already have one: aquatics (swimming), photography, babysitting, sewing-basics (tailoring-and-sewing). Need icons: mathematics, music-performance, theater-acting, dance, biology, chemistry, horticulture-and-gardening, nursing, spanish, map-and-compass, oral-history, cycling, climbing, outdoor-leadership-and-guiding, debate-and-rhetoric, chess.
 
-**For the next Catalog refresh:** re-file rows into Health & care and Food & farming (ruling 2), and rename `skiing-alpine` to `skiing-field` (ruling 3).
+**For the next Catalog refresh:** done in the third pass below.
+
+## Third pass (4 Dec 2026): eleven families, skiing-field, queue items 45–64
+
+**Re-filed into the eleven families (ruling 2, 4 Dec).** 38 rows moved; nursing had already moved.
+- **Health & care (20):** medicine, nursing, dentistry, pharmacy, veterinary-medicine, nutrition, physical-therapy-and-rehabilitation, public-health, medical-laboratory-science, medical-imaging, medical-assisting, speech-language-pathology, emergency-medical-services, wilderness-medicine, early-childhood-and-childcare, counseling-and-social-work; skills first-aid, cpr, wilderness-first-aid, babysitting. Rule used: clinical health work, emergency care and caring for people (childcare, counseling). Fire, law enforcement and emergency management stay in Leadership & service; psychology and biomedical engineering stay put.
+- **Food & farming (19):** culinary-arts, baking-and-pastry, butchery, food-science, animal-science, crop-farming, livestock-and-ranching, horticulture-and-gardening; skills smoothie-making, knife-skills, bread-baking, food-preservation, meal-planning, outdoor-cooking, food-handling, gardening, beekeeping, raising-poultry, farm-mechanics. Rule used: growing, raising and preparing food. Landscaping, forestry, floral design, hospitality management and animal-training-and-care stay where they were. A reviewer may want landscaping here too.
+- Counts now: Outdoors & movement 69, Trades & making 57, Technology 54, Arts 50, Language & communication 38, Sciences & math 36, Business & money 26, Leadership & service 26, Heritage & history 21, Health & care 20, Food & farming 19 (416 rows).
+
+**skiing-alpine renamed skiing-field (ruling 3),** display name "Alpine Skiing". Updated: its catalog row, the parent_field of skiing, action-camera-filming and terrain-park, both snowsports rows in reference-standards.csv, the PACKET.md example, and the stale `skiing-alpine` row in brand/ICON-MAP.csv was removed (skiing-field was already mapped). The live skiing and snowboarding ladder.yaml files already count toward skiing-field 40 and snowboarding-field 40; no change needed.
+
+## Ladder Factory queue: items 45–64 (third pass, 4 Dec 2026)
+Item 44 was already taken (illustration, added by the Coordinator), so this pass starts at 45. Chosen to give live skill ladders their field parents, fill thin families (Heritage, Language, Health & care, Food & farming, Arts) and meet high family demand.
+45. **skiing-field** (field): parent of the ratified skiing skill ladder, which already counts toward its rung 40; a deep domain.
+46. **snowboarding-field** (field): parent of the ratified snowboarding skill ladder, which already counts toward its rung 40.
+47. **tailoring-and-sewing** (field): parent for the live sewing-basics; icon exists.
+48. **early-childhood-and-childcare** (field): parent for the live babysitting (counts toward rung 20); Health & care; CDA credential anchors the middle.
+49. **emergency-medical-services** (field): parent for the live first-aid; Health & care; EMR/EMT/paramedic licensure gives clean anchors.
+50. **history** (field): Heritage & history has only family-history live; parent of oral-history and local-history.
+51. **baking-and-pastry** (field): Food & farming breadth; parent of bread-baking; icon exists.
+52. **gardening** (skill): first skill ladder under the live horticulture-and-gardening; what families start with.
+53. **piano** (field, reference): the instrument reference ladder music-performance promised; map RCM, ABRSM and others side by side.
+54. **technical-theater** (field): Arts; pairs with live theater-acting (lighting, sound, sets); strong youth on-ramp.
+55. **french** (field, reference): third language reference after Mandarin and Spanish; CEFR, ACTFL, DELF/DALF side by side.
+56. **american-sign-language** (field, reference): Language family; ASLPI/SLPI and ACTFL-style proficiency side by side; families ask for it.
+57. **medicine** (field): Health & care; the career families ask about most; MD-track anchors at the top.
+58. **veterinary-medicine** (field): Health & care; very high kid demand; pet-care and animal skills feed it.
+59. **physics** (field): completes the core sciences beside biology, chemistry and mathematics.
+60. **web-development** (field): priority 1, AI-exposed, icon exists; builds on software-development.
+61. **cybersecurity** (field): priority 1, strong youth on-ramp (CTFs, CyberPatriot), icon exists.
+62. **data-science** (field): priority 1, AI-exposed, icon exists; parent of statistics-basics.
+63. **welding** (field): second-wave trade with clean certification anchors (AWS); icon exists; parent of welding-basics.
+64. **teaching** (field): parent of tutoring and teaching-a-skill; a universal on-ramp that feeds Leadership; icon exists.
+
+Next candidates for the fourth pass: automotive-technology, 3d-fabrication, astronomy, earth-science-and-geology, archery, fishing, kayaking, canoeing, japanese, guitar, heritage-crafts, crop-farming, hunter education (no catalog row yet; add under shooting-sports or wilderness-skills).
+
+**Icons for the Brand thread:** already have one or share a partner's: skiing-field (skiing), snowboarding-field (snowboarding), tailoring-and-sewing, early-childhood-and-childcare (shares babysitting; mapped), baking-and-pastry, gardening (shares horticulture-and-gardening; mapped), web-development, cybersecurity, data-science, welding, teaching. Need icons: emergency-medical-services, history, piano, technical-theater, french, american-sign-language, medicine, veterinary-medicine, physics.

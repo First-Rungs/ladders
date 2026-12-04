@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Catalog & Taxonomy: third pass, queue items 45–64 (branch catalog/queue-44-63)
+- Re-filed 38 catalog rows into the eleven families (Health & care 20, Food & farming 19); renamed skiing-alpine to skiing-field ("Alpine Skiing") across catalog, reference standards, PACKET example and ICON-MAP (live skiing/snowboarding already pointed at the -field IDs). Appended queue items 45–64 (44 was taken by illustration) with reasons in catalog/NOTES.md; 9 need icons (emergency-medical-services, history, piano, technical-theater, french, american-sign-language, medicine, veterinary-medicine, physics). Checks and tests pass. needs review. Web use: none.
+
 ## Fri 4 Dec 2026 — Independent Review: Nursing 1.0.0, PR #67: PASS WITH FIXES
 - No procedures taught; every rung carries the patient-care note; rung 50 CNA Safety Gate well framed (42 CFR 483.152 checked). Sources confirmed: CMSRN, CCRN, AACN Essentials levels, Health Care Professions merit badge (replaced Medicine, Nov 2021). Fixed: Scouting magazine link (moved to onscouting.org), Red Cross CNA entries now say the Red Cross no longer runs the course. Ruling added to FOR-JORDAN: rung 100 at BSN RN plus two years (A) or master's-depth nursing (B, recommended, cross-referenced to the trades ruling). Ladder not restructured. Not merged. Web use: 7 fetches, curl link checks.
 
