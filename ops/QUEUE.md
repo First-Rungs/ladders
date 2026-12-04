@@ -25,7 +25,7 @@
 19. [~] carpentry (field)
 20. [~] electrical-trade (field)
 21. [~] graphic-design (field)
-22. [ ] filmmaking (field)
-23. [ ] robotics (field)
+22. [~] filmmaking (field)
+23. [~] robotics (field)
 
 Items 4–23 come from the catalog's first pass (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
