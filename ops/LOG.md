@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Gardening 1.0.0 (skill ladder), PR PRNUM open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Gardening 1.0.0 (skill ladder), PR #76 open, not merged
 - Drafted Gardening: four named rungs (Seed in a Pot, Small Vegetable Bed, A Gardener's Season, Productive Garden and Saved Seeds), 23 can-dos; counts toward Horticulture and Gardening 30; shares its icon; power equipment left to the field ladder's rung 35 gate. Web: 2 pages opened (NC State JMG, Minnesota 4-H); web search budget spent and further fetches blocked, so no seed-saving source cited yet. Needs review.
 
 ## Fri 4 Dec 2026 — Independent Review: Outdoor Leadership and Guiding 1.0.0, PR #74: PASS WITH FIXES
