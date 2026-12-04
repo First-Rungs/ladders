@@ -14,7 +14,7 @@
 
 **Placement decisions to check hardest.** (1) Open source first accepted contribution at 50, not 30 or 40: it needs a public account and dealing with maintainers, so it sits with team pull-request work and carries the Safety entry. (2) AP CSP at 40 and AP CSA at 50: both are about first-year college level, but CSA is the stronger programming signal; check against the Reading and Leadership calibration (AP-level work around 50 to 60). (3) Apprenticeship completion and a bachelor's degree both at 70: a bachelor's graduate without production work may sit nearer 60. (4) Rung 60 has six can-dos (the most); a reviewer may want the secure-coding can-do moved to 70.
 
-**Not fetched.** The ACM Code of Ethics page and its PDF refused the fetch, and two pages (Dropbox's career framework and the ACM/IEEE Software Engineering Code) were not opened, so none of these is cited; CS2023's Society, Ethics and the Profession area stands in.
+**Not fetched.** The ACM Code of Ethics page and its PDF refused the fetch, and two pages (Dropbox's career framework and the ACM/IEEE Software Engineering Code) were not opened, so none of these is cited; CS2023's Society, Ethics and the Profession area stands in. Independent Review tried the ACM Code of Ethics again; it was blocked again, so it is still not cited. Add it as a source for the heart can-dos at 60, 80 and 100 when someone can open it.
 
 ## Sources opened
 - Computer Science Teachers Association, CSTA K-12 Computer Science Standards (revised 2017): https://csteachers.org/wp-content/uploads/2025/03/csta-k-12-computer-science-standards-revised.pdf (and the overview at https://csteachers.org/k12standards/standards/)

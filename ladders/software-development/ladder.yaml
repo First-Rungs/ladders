@@ -67,7 +67,7 @@ credential_crosswalk:
     issuer: U.S. Department of Labor or a State Apprenticeship Agency
     rung: 70
     url: https://www.apprenticeship.gov/
-    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung for production work under supervision (the U.S. DOL competency-based Application Developer program is about a year); rung 70's design and open source can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Bachelor's degree in computer science or software engineering
     issuer: Accredited universities (curricula guided by ACM/IEEE-CS/AAAI CS2023)
     rung: 70
