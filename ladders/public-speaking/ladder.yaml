@@ -1,0 +1,175 @@
+id: public-speaking
+name: Public Speaking
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Speaking to an audience and listening well: from telling a familiar person
+  what happened, to giving prepared and impromptu talks, to persuading and
+  competing, to keynoting, moderating, debating in public and coaching other
+  speakers at the level of a professional speaker with a master's in
+  communication.
+why_it_matters: >
+  Ideas move when someone stands up and says them well: to a class, a council,
+  a client or a conference. AI tools can now draft a speech in seconds, so what
+  counts is the live speaker: reading a room, answering the hard question,
+  keeping a debate fair and saying something true in their own voice.
+scope: >
+  Speaking to audiences of every size, in person and on camera: conversation and
+  listening at the bottom, then prepared, impromptu and persuasive speaking,
+  demonstrations, competitive speech and debate, interviews, testimony,
+  occasion speeches, moderating, keynotes, speaking for an organization, and
+  coaching and teaching speakers.
+  Siblings: Leadership (running meetings and leading people) and Writing (writing
+  for readers) are separate ladders, and this ladder does not repeat their
+  can-dos; writing a speech here means writing for the ear and for a speaker's
+  voice. Deep competitive debate theory (Debate and Rhetoric), acting and
+  interpretation of literature (Theater and Acting) and teaching in general
+  (Teaching) have their own ladders.
+  Beyond 100 (a note, not a rung): a paid speaking career built over years (the
+  National Speakers Association's Certified Speaking Professional asks for
+  hundreds of paid presentations across several years), years of coaching speech
+  and debate teams to national titles, and leading the teaching of speaking at a
+  university.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [leadership, writing, debate-and-rhetoric, theater-acting, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H demonstration or illustrated talk, judged at a county fair
+    issuer: 4-H (Cooperative Extension; example, WSU Extension)
+    rung: 30
+    url: https://extension.wsu.edu/jefferson/4-h/presentations-2/
+    note: About rungs 30 to 40, depending on the division and judging; a state fair presentation reads closer to 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Public Speaking merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/public-speaking/
+    note: About this rung (self-introduction, prepared talk with visual aids, impromptu talk, a researched longer speech, rules of order). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Communication merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/communication/
+    note: About this rung for its speaking and listening parts (a short speech, introducing a guest speaker, reporting on a public meeting); its written and published media parts sit on the Writing ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Toastmasters Pathways, Levels 1 and 2
+    issuer: Toastmasters International
+    rung: 40
+    url: https://www.toastmasters.org/Education/Pathways/Achievement-Awards
+    note: About this rung. Level names only; Toastmasters' project content is not described here. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Speech & Debate Association Honor Society, Degree of Honor to Degree of Excellence
+    issuer: National Speech & Debate Association
+    rung: 50
+    url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
+    note: About this rung. Degrees count competition and service, so they show how much a speaker has done more than how well; read them beside ballots and results. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Toastmasters Pathways, Level 3
+    issuer: Toastmasters International
+    rung: 50
+    url: https://www.toastmasters.org/Education/Pathways/Achievement-Awards
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Speech & Debate Association Honor Society, Degree of Distinction
+    issuer: National Speech & Debate Association
+    rung: 60
+    url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Toastmasters Pathways, a completed path ("Proficient")
+    issuer: Toastmasters International
+    rung: 60
+    url: https://www.toastmasters.org/Education/Pathways/Achievement-Awards
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: First college course in public speaking
+    issuer: Accredited colleges and universities (example outcomes, Saylor Academy COMM101)
+    rung: 60
+    url: https://learn.saylor.org/mod/page/view.php?id=99256
+    note: About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: National Speech & Debate Association Honor Society, Premier Distinction
+    issuer: National Speech & Debate Association
+    rung: 70
+    url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
+    note: About rungs 60 to 70; the top degree shows a very large body of competition and service, usually including national-level rounds. Rung 70 also asks for speaking to adult decision-makers outside competition. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in communication studies, with public speaking and debate experience
+    issuer: Accredited colleges and universities
+    rung: 80
+    url: https://www.natcom.org/
+    note: About this rung when the graduate has also moderated, debated in public and coached. Proposal until a maintainer confirms.
+  - credential: Distinguished Toastmaster
+    issuer: Toastmasters International
+    rung: 80
+    url: https://www.toastmasters.org/Education/Distinguished-Toastmaster
+    note: About this rung for its speaking and mentoring parts (two completed paths, serving as a club mentor or coach); its club and district officer roles belong to the Leadership ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Graduate certificate in communication education and training
+    issuer: Accredited universities (example, University of Northern Iowa)
+    rung: 90
+    url: https://chas.uni.edu/cm/graduate-program/graduate-certificates/communication-education-training-certificate
+    note: About this rung for teaching speaking. Proposal until a maintainer confirms.
+  - credential: Master's degree in communication studies
+    issuer: Accredited universities (example outcomes, Utah State University)
+    rung: 100
+    url: https://artsci.usu.edu/communication-media/communication-studies/assessments-resources/pdfs/masters-degree-comm-studies/Masters-Communication-Studies-Learning-Objective-Outcomes.pdf
+    note: About this rung for knowledge depth; rung 100 also needs the keynote, moderating, debate and coaching shown on its page. Proposal until a maintainer confirms.
+  - credential: Certified Speaking Professional (CSP)
+    issuer: National Speakers Association
+    rung: 100
+    url: https://nsaspeaker.org/csp/
+    note: Skill is about this rung, but the designation asks for hundreds of paid presentations across at least five qualifying years, so nearly every holder sits past 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Masters in Communication Studies, learning objectives and outcomes
+    publisher: Utah State University, Communication Studies
+    url: https://artsci.usu.edu/communication-media/communication-studies/assessments-resources/pdfs/masters-degree-comm-studies/Masters-Communication-Studies-Learning-Objective-Outcomes.pdf
+    used_for: defining rung 100 (applying and critiquing communication theory, rhetorical inquiry, adapting and adjusting messages across contexts, reflecting on one's own messages)
+  - title: Communication MA, learning outcomes (Rhetorical Leadership concentration)
+    publisher: University of Wisconsin–Milwaukee
+    url: https://catalog.uwm.edu/letters-science/communication/communication-rhetorical-leadership-ma/
+    used_for: rung 100 (professional oral communication, civic engagement and ethical communication)
+  - title: Communication Education and Training Certificate
+    publisher: University of Northern Iowa, Department of Communication and Media
+    url: https://chas.uni.edu/cm/graduate-program/graduate-certificates/communication-education-training-certificate
+    used_for: rung 90 (designing and teaching speaking and training programs)
+  - title: Certified Speaking Professional (CSP)
+    publisher: National Speakers Association
+    url: https://nsaspeaker.org/csp/
+    used_for: the professional speaking bar at 100 and the Beyond 100 note (paid presentations over years, unedited keynote-length video)
+  - title: Distinguished Toastmaster
+    publisher: Toastmasters International
+    url: https://www.toastmasters.org/Education/Distinguished-Toastmaster
+    used_for: placing the award at 80 (two paths, mentoring and coaching, with officer roles noted as Leadership)
+  - title: Pathways achievement and awards
+    publisher: Toastmasters International
+    url: https://www.toastmasters.org/Education/Pathways/Achievement-Awards
+    used_for: placing Pathways levels and path completion at 40 to 60 (level names only)
+  - title: Honor Society flyer (degrees)
+    publisher: National Speech & Debate Association
+    url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
+    used_for: placing Honor Society degrees at 50 to 70
+  - title: High School Competition Events Guide
+    publisher: National Speech & Debate Association
+    url: https://www.speechanddebate.org/wp-content/uploads/High-School-Competition-Events-Guide.pdf
+    used_for: rung 50 (self-written persuasive and informative speeches, limited-preparation extemporaneous speaking, debate formats)
+  - title: COMM101 Principles of Public Speaking, course outcomes
+    publisher: Saylor Academy
+    url: https://learn.saylor.org/mod/page/view.php?id=99256
+    used_for: rung 60 (audience analysis, credible sources cited aloud, organization, delivery, visual aids, ethics, managing anxiety)
+  - title: College and Career Readiness Anchor Standards for Speaking and Listening (Common Core, as adopted in California)
+    publisher: California Department of Education
+    url: https://www.cde.ca.gov/be/st/SS/elaanchorstandards.asp
+    used_for: rungs 0 to 50 (conversations and collaboration, judging a speaker's reasoning and evidence, presenting so listeners can follow, media and visuals, adapting speech to setting)
+  - title: Public Speaking merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/public-speaking/
+    used_for: rungs 30 and 40 (self-introduction, prepared and impromptu talks, a researched longer speech, rules of order)
+  - title: Communication merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/communication/
+    used_for: placing the badge's speaking and listening parts at rung 40
+  - title: 4-H public presentations
+    publisher: Washington State University Extension, Jefferson County
+    url: https://extension.wsu.edu/jefferson/4-h/presentations-2/
+    used_for: rungs 20 to 40 (demonstrations, illustrated talks and speeches judged at club, county and state fair)
+license: CC-BY-4.0
