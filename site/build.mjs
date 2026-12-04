@@ -359,7 +359,7 @@ const REVIEW_LINE = 'Every ladder is reviewed by a separate reviewer before it\'
 const PILLARS = [
   ['ladder-field', 'Ladders', 'what mastery takes', '/ladders/'],
   ['mentor-check', 'Mentor Checks', 'checked by mentors you trust', '/mentor-checks/'],
-  ['evidence', 'Portable records', 'the family keeps it, in any app', '/mentor-checks/#records'],
+  ['evidence', 'Portable records', 'the family keeps it, in any app', '/card/demo/'],
 ];
 const pillarList = (cls = 'pillars') => `<ul class="${cls}">${PILLARS.map(([icon, name, line, href]) => `<li><a href="${href}">${ui(icon, 28)}<span><b>${name}</b><small>${line}</small></span></a></li>`).join('')}</ul>`;
 // How a rung gets checked: the Mentor Checks flow in three steps (homepage strip and /mentor-checks/).
