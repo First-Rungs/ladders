@@ -2,7 +2,7 @@
 
 The nightly batch takes the first unchecked item, drafts it, has it independently reviewed, and opens a pull request labelled Draft. Tick the item (and add the PR link) in the same pull request. One item per night until the Coordinator raises the batch size.
 
-1. [ ] **Skiing and Snowboarding skill ladders → repo format.** Source: `ops/ratified/`. Ratified: change no can-do ID or wording; only restructure into `ladders/skiing/` and `ladders/snowboarding/` per PACKET.md. Update tools/check.mjs and the skill-ladder schema/tests so skill can-do IDs use the rung order number (`skiing-1-head-1`). No web research needed except re-checking links.
+1. [x] **Skiing and Snowboarding skill ladders → repo format.** Done 4 Dec by the Coordinator, with the site launch. Source: `ops/ratified/`. Ratified: change no can-do ID or wording; only restructure into `ladders/skiing/` and `ladders/snowboarding/` per PACKET.md. Update tools/check.mjs and the skill-ladder schema/tests so skill can-do IDs use the rung order number (`skiing-1-head-1`). No web research needed except re-checking links.
 2. [ ] **Reading → master level.** Source: `ops/old-scale/reading-v0.1.md`. Old 100 = a strong AP English Literature student; decide the new placement from research (the Leadership precedent put its old top at 55–60) and say why. Keep the fluency rule. Ship `rescale-map.csv`.
 3. [ ] **Family History → master level.** Source: `ops/old-scale/family-history-v0.1.md`. 100 at master level should reach toward the Genealogical Proof Standard at the level of BCG/ICAPGen credential portfolios (cited, never copied). Ship `rescale-map.csv`.
 4. [ ] rc-aviation (field)

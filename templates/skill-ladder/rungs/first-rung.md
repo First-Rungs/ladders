@@ -7,17 +7,17 @@ title: First Rung
 # 3 to 6 can-dos. Head, hands and heart must each appear at least once.
 # Each starts with "Can", uses a concrete verb, and is yes/no observable.
 # No ages, points or percentages. Say "kids", never "children".
-# ID = <ladder>-<rung slug>-<facet>-<n>. IDs are permanent: never reuse or rename one without a major version.
+# ID = <ladder>-<rung order 1–5>-<facet>-<n>. IDs are permanent: never reuse or rename one without a major version.
 can_dos:
-  - id: your-ladder-id-first-rung-head-1
+  - id: your-ladder-id-1-head-1
     facet: head                # knows and understands
     text: Can explain ...
     mentor_check: Ask them to ...   # one line: how a mentor checks this can-do
-  - id: your-ladder-id-first-rung-hands-1
+  - id: your-ladder-id-1-hands-1
     facet: hands               # does and makes
     text: Can build ...
     mentor_check: Watch them ...
-  - id: your-ladder-id-first-rung-heart-1
+  - id: your-ladder-id-1-heart-1
     facet: heart               # character, care, judgment
     text: Can stay with ...
     mentor_check: Ask someone who has worked with them ...

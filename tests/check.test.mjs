@@ -27,7 +27,7 @@ const cases = [
   ['skill-too-many-rungs', 2, /3-5 rungs, found 6/],
   ['missing-heart', 3, /no "heart" can-do/],
   ['bad-id', 4, /duplicate can-do ID/],
-  ['bad-id', 4, /wrong-ladder-spark-heart-1: ID must be "example-skill-spark-heart-<n>"/],
+  ['bad-id', 4, /wrong-ladder-1-heart-1: ID must be "example-skill-1-heart-<n>"/],
   ['banned-wording', 5, /must start with "Can "/],
   ['banned-wording', 5, /percentage/],
   ['banned-wording', 5, /an age/],

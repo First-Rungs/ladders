@@ -4,15 +4,15 @@ slug: skilled
 order: 3
 title: Skilled level
 can_dos:
-  - id: example-skill-skilled-head-1
+  - id: example-skill-3-head-1
     facet: head
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.
-  - id: example-skill-skilled-hands-1
+  - id: example-skill-3-hands-1
     facet: hands
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.
-  - id: example-skill-skilled-heart-1
+  - id: example-skill-3-heart-1
     facet: heart
     text: Can do a placeholder thing a mentor can see.
     mentor_check: Watch the learner do it once.

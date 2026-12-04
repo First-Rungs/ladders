@@ -4,15 +4,15 @@ slug: spark
 order: 1
 title: Spark level
 can_dos:
-  - id: example-skill-spark-head-1
+  - id: example-skill-1-head-1
     facet: head
     text: Knows how to do the thing.
     mentor_check: Watch the learner do it once.
-  - id: example-skill-spark-hands-1
+  - id: example-skill-1-hands-1
     facet: hands
     text: Can score 80% on a drill.
     mentor_check: Watch the learner do it once.
-  - id: example-skill-spark-heart-1
+  - id: example-skill-1-heart-1
     facet: heart
     text: Can help younger children like a 12-year-old would.
     mentor_check: Watch the learner do it once.

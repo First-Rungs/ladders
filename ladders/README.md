@@ -15,7 +15,7 @@ ladders/
 
 Each rung file is Markdown with YAML front matter. The front matter holds the rung number (or slug and order), title, can-dos, prerequisites, next steps, safety notes, credentials and ways to learn. The body has four headings: **Summary**, **What it looks like**, **Evidence**, **Not yet**.
 
-Can-do IDs look like `<ladder>-<rung>-<facet>-<n>`, with the rung written as at least two digits: `leadership-05-head-1`, `leadership-50-hands-2`, `leadership-100-heart-1`. Skill ladders use the rung slug in place of the number: `knife-skills-steady-hands-1`.
+Can-do IDs look like `<ladder>-<rung>-<facet>-<n>`, with the rung written as at least two digits: `leadership-05-head-1`, `leadership-50-hands-2`, `leadership-100-heart-1`. Skill ladders use the rung's order (1–5) in place of the number: `skiing-2-hands-1`.
 
 Reference ladders need only `ladder.yaml` with an `external_standard` block. Rung files are optional for them and never carry can-dos.
 

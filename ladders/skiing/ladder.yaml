@@ -1,0 +1,44 @@
+id: skiing
+name: Skiing
+kind: authored
+size: skill
+status: draft
+version: 0.1.0
+summary: Skiing resort terrain with control and judgment, from first day to the whole mountain.
+why_it_matters: Moving well and safely in the mountains is a lifelong source of health, friendship and confidence, and judging terrain, weather and your own limits is practice for judgment everywhere.
+scope: 'In-bounds resort skiing, first day to the whole mountain: where most people stop. Instruction, patrol, racing and backcountry belong to the Skiing field ladder above it (rung 40 and up).'
+rungs:
+- slug: first-day
+  name: First Day
+- slug: green-runs
+  name: Green Runs
+- slug: blue-runs
+  name: Blue Runs
+- slug: steeper-and-variable
+  name: Steeper and Variable
+- slug: whole-mountain
+  name: Whole Mountain
+counts_toward:
+- ladder: skiing-field
+  rung: 40
+maintainers: []
+contributors_and_reviewers:
+- name: Patrol Family
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - skiing-field
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Your Responsibility Code
+  publisher: National Ski Areas Association
+  url: https://www.nsaa.org/safety/
+  used_for: slope safety can-dos
+- title: PSIA-AASI (The Snow Pros)
+  publisher: Professional Ski Instructors of America and American Association of Snowboard Instructors
+  url: https://thesnowpros.org/take-a-lesson/
+  used_for: fundamentals and level progressions (cited, never copied)
+license: CC-BY-4.0
