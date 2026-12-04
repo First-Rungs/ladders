@@ -1,10 +1,14 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: RC Aviation 1.0.0 (field), PR open, not merged
+- RC Aviation drafted at master level: 11 rungs, 51 can-dos across design, building, flying and teaching; pattern classes and LSF levels mapped 50 to 90, TRUST at 20, Part 107 at 60; eight Safety Gates; dossier at docs/dossiers/rc-aviation.md. Checks, tests and site build pass; link check flags faa.gov, aiaa.org and cia.fai.org (bots refused, 403). Independent Review: PASS WITH FIXES (docs/reviews/rc-aviation.md; LSF Level I moved to 40; RC Airplane Flying 1.0.1 now counts toward rung 40). Web use: 13 searches, 17 fetches.
+
 ## Fri 4 Dec 2026 — Opportunity Research: Leadership article, PR #32
 - First article: articles/leadership.md (what reaching Leadership 100 opens up: six management jobs with May 2025 pay and 2025–35 growth, first-line supervisor paths, degrees, how AI is changing the first rungs), three charts (CSV + spec + SVG, drawn by tools/article-charts.mjs), and /ladders/<id>/opportunities/ pages in site/build.mjs linked from the ladder page. Independent Review: PASS WITH FIXES (docs/reviews/leadership-article.md; every number checked against BLS, NCES, MLR and Deming 2017). Web use: about 8 searches, 15 fetches (plus the reviewer's own). Next article: Reading.
 
 ## Fri 4 Dec 2026 — Ladder Factory: Mandarin Chinese 0.1.0 (first reference ladder), PR #24 open, not merged
 - Mapped HSK 3.0 (nine levels), CEFR (A1 to C2) and ACTFL 2024 (Novice Low to Distinguished) side by side onto 0 to 100; no can-dos; level names linked, no descriptor text. ACTFL is the spine (Distinguished = 100); CEFR placed through ACTFL's official one-way crosswalk (speaking/writing column); HSK placement is First Rungs' judgment (no official link exists). Eleven rung pages, dossier at docs/dossiers/mandarin-chinese.md, icon reused. Schema, check 8, template and site now take `external_standard` as a list (ruling 4 of 4 Dec); reference rung-page format proposed in FOR-JORDAN.md. Checks, tests and site build pass; link check passes except coe.int (403 to bots). Independent Review: PASS WITH FIXES (docs/reviews/mandarin-chinese.md). Web use: 6 searches, 8 fetches, plus curl link checks.
+
 ## Fri 4 Dec 2026 — Ladder Factory: RC Airplane Flying 1.0.0, PR open, not merged
 - Drafted the RC Airplane Flying skill ladder (five rungs, 25 can-dos; shares the rc-aviation icon; counts toward rc-aviation 30, drafted in parallel). Dossier at docs/dossiers/rc-airplane-flying.md. Checks, tests and site build pass; FAA links answer 403 to linkcheck but load in a browser. Independent Review: PASS WITH FIXES (docs/reviews/rc-airplane-flying.md; version set to 1.0.0 per PACKET). Web use: 7 searches, 8 fetches, plus curl link checks.
 
