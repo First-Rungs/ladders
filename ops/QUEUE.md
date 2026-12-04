@@ -52,7 +52,7 @@
 46. [~] snowboarding-field (field). Parent of the ratified snowboarding skill ladder (counts toward rung 40); shares the snowboarding icon.
 47. [~] tailoring-and-sewing (field). Parent for sewing-basics (live); icon exists.
 48. [~] early-childhood-and-childcare (field, Health & care). Parent for babysitting (counts toward rung 20); can share the babysitting icon.
-49. [~] emergency-medical-services (field, Health & care). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
+49. [x] emergency-medical-services (field, Health & care). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
 50. [~] history (field). Heritage & history; parent of oral-history and local-history.
 51. [~] baking-and-pastry (field, Food & farming). Parent of bread-baking; icon exists.
 52. [~] gardening (skill). Counts toward horticulture-and-gardening (live); shares its icon.
