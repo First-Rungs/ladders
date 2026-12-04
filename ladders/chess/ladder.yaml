@@ -26,7 +26,13 @@ scope: >
   Beyond 100 (a note, not a rung): US Chess Senior Master (2400 and up), the
   FIDE International Master title (a 2400 rating plus norms) and the FIDE
   Grandmaster title (a 2500 rating plus norms), the strength of professional
-  players (https://handbook.fide.com/chapter/B012024).
+  players (https://handbook.fide.com/chapter/B012024), and US Chess's Life
+  Senior Master title.
+  US Chess's national tournaments of state champions (Ashley, Rockefeller,
+  Barber, Denker and Haring) are noted but not mapped: a place is a selection
+  by state with no rating bar, and the strength of state champions varies too
+  much by state and year for a rung to mean anything. The player's rating is
+  the guide (https://new.uschess.org/invitational-information).
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -40,7 +46,7 @@ entry_prerequisites: []
 external_standard:
   - name: US Chess ratings and rating classes
     publisher: US Chess Federation
-    url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2025-07-26.pdf
+    url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2026-04-06.pdf
     note: >
       The spine of this ladder. US Chess names rating classes in 200-point
       bands, from Class J (below 200) up through Classes I to A, Expert
@@ -48,8 +54,8 @@ external_standard:
       as listed on its rating distribution chart. First Rungs puts one class
       on each rung from Class F up, and two classes on each of rungs 10 and
       20, where beginners move fast. The lowest possible rating is 100. The
-      class bands and the placements on rungs are First Rungs' own reading of
-      them, not US Chess's.
+      class names and bands are US Chess's; the placements on rungs are First
+      Rungs' own, not US Chess's.
     level_mapping:
       - external_level: Class J (below 200)
         rung: 10
@@ -78,29 +84,34 @@ external_standard:
       - external_level: Master (2200 to 2399), the National Master title
         rung: 100
         note: the National Master title is earned on reaching 2200 and kept for life
-      - external_level: Life Master (above 2200 for 300 rated games)
+      - external_level: Original Life Master (an established rating above 2200 for 300 rated games)
         rung: 100
         note: brings a rating floor of 2200 under US Chess's rating rules
   - name: US Chess norm titles
     publisher: US Chess Federation
-    url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2025-07-26.pdf
+    url: https://new.uschess.org/sites/default/files/media/documents/us-chess-title-system-glickman-02.2016.pdf
     note: >
-      Titles held for life, earned by playing at a set strength over a number
-      of games (norms). Their levels here come from a secondary summary, not
-      US Chess's own title rules, which were not opened for this draft; a
-      maintainer should confirm them. Each sits on the rung of the rating
-      class it matches.
+      Titles held for life, each earned with five norms (strong results in
+      regular-rated events of four rounds or more) at the title's rating
+      level, as set out in The US Chess Title System (US Chess Ratings
+      Committee, February 2016). The Candidate Master, Life Master and Life
+      Senior Master titles also need an established rating at or above their
+      level at some time. Each title sits on the rung of the rating class it
+      matches; Life Senior Master (the 2400 level) is past 100.
     level_mapping:
-      - external_level: Fourth Category (1200)
+      - external_level: Fourth Category (the 1200 level)
         rung: 50
-      - external_level: Third Category (1400)
+      - external_level: Third Category (the 1400 level)
         rung: 60
-      - external_level: Second Category (1600)
+      - external_level: Second Category (the 1600 level)
         rung: 70
-      - external_level: First Category (1800)
+      - external_level: First Category (the 1800 level)
         rung: 80
-      - external_level: Candidate Master (above 2000, plus norms)
+      - external_level: Candidate Master (the 2000 level, plus an established rating of 2000 or more)
         rung: 90
+      - external_level: Life Master by norms (the 2200 level, plus an established rating of 2200 or more)
+        rung: 100
+        note: a second route to Life Master besides the original one (300 rated games above 2200)
   - name: FIDE ratings and titles
     publisher: FIDE (International Chess Federation)
     url: https://handbook.fide.com/chapter/B012024
@@ -135,38 +146,6 @@ external_standard:
       - external_level: Woman Grandmaster (WGM, rating 2300 plus norms)
         rung: 100
         note: same rating bar as FIDE Master, so the top of rung 100
-  - name: US Chess national state invitationals (scholastic)
-    publisher: US Chess Federation
-    url: https://new.uschess.org/invitational-information
-    note: >
-      Yearly national tournaments of state champions, by school stage: Ashley
-      (kindergarten to third grade), Rockefeller (elementary), Barber
-      (middle school), Denker (high school) and Haring (girls). A spot is a
-      selection by state, not a level, and the strength of state champions
-      varies a great deal from state to state and year to year, so every
-      placement here is a rough proposal by First Rungs, never US Chess's.
-      The player's rating is always the better guide.
-    level_mapping:
-      - external_level: Ashley state champion (kindergarten to third grade)
-        rung: 50
-        url: https://new.uschess.org/ashley
-        note: rough proposal; varies widely by state
-      - external_level: Rockefeller state champion (elementary)
-        rung: 70
-        url: https://new.uschess.org/rockefeller
-        note: rough proposal; varies widely by state
-      - external_level: Barber state champion (middle school)
-        rung: 80
-        url: https://new.uschess.org/barber
-        note: rough proposal; varies widely by state
-      - external_level: Haring state champion (girls)
-        rung: 80
-        url: https://new.uschess.org/haring
-        note: rough proposal; varies widely by state
-      - external_level: Denker state champion (high school)
-        rung: 90
-        url: https://new.uschess.org/denker
-        note: rough proposal; varies widely by state, and some champions are already masters
 credential_crosswalk:
   - credential: First US Chess rating
     issuer: US Chess Federation
@@ -186,8 +165,8 @@ credential_crosswalk:
   - credential: US Chess Candidate Master title
     issuer: US Chess Federation
     rung: 90
-    url: https://new.uschess.org/
-    note: Level from a secondary summary; confirm against US Chess's title rules.
+    url: https://new.uschess.org/sites/default/files/media/documents/us-chess-title-system-glickman-02.2016.pdf
+    note: Five norms at the 2000 level plus an established rating of 2000 or more at some time; held for life.
   - credential: US Chess National Master title
     issuer: US Chess Federation
     rung: 100
@@ -199,9 +178,9 @@ credential_crosswalk:
     url: https://handbook.fide.com/chapter/B012024
     note: Earned with a 2300 FIDE rating and enough rated games; no norms.
 sources:
-  - title: US Chess Rating System specifications (July 2025)
+  - title: US Chess Rating System specifications (April 2026)
     publisher: US Chess Federation
-    url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2025-07-26.pdf
+    url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2026-04-06.pdf
     used_for: the rating floor of 100, provisional and established ratings, and the Life Master rating floor
   - title: USCF rating distribution chart (archived page, data from November 2004)
     publisher: US Chess Federation
@@ -215,10 +194,14 @@ sources:
     publisher: FIDE
     url: https://handbook.fide.com/chapter/B022024
     used_for: FIDE's rating floor of 1400 and the games needed for a first rating
+  - title: The US Chess Title System (February 2016)
+    publisher: US Chess Federation (Ratings Committee)
+    url: https://new.uschess.org/sites/default/files/media/documents/us-chess-title-system-glickman-02.2016.pdf
+    used_for: the norm titles (Fourth Category to Life Senior Master), their rating levels and the five-norm rule
   - title: Invitational Information
     publisher: US Chess Federation
     url: https://new.uschess.org/invitational-information
-    used_for: the national state invitationals and their school stages
+    used_for: why the national state invitationals are noted in the scope but not mapped
   - title: Chess merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/chess/
@@ -226,5 +209,5 @@ sources:
   - title: Chess title
     publisher: Wikipedia
     url: https://en.wikipedia.org/wiki/Chess_title
-    used_for: a secondary summary of US Chess title levels (National Master kept for life, Candidate Master, category titles), to be confirmed against US Chess's own rules
+    used_for: a secondary summary for the National Master title (earned on reaching 2200, kept for life), not yet confirmed on a US Chess page
 license: CC-BY-4.0
