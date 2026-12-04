@@ -1,0 +1,130 @@
+id: software-development
+name: Software Development
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: software-development
+summary: >
+  Building software people rely on, from giving a computer exact steps, to
+  finishing projects real users use, to shipping, running and maintaining
+  production systems and leading other engineers at senior level.
+why_it_matters: >
+  Software runs nearly everything, and AI now writes much of the routine code.
+  The people who matter most are the ones who can decide what to build, judge
+  whether code is right and safe, keep systems running and teach others to do
+  the same.
+scope: >
+  Designing, writing, testing, shipping, operating and maintaining software,
+  alone, on teams and in open source, with security, privacy and ethics built
+  in. Neighbouring ladders hold their own depth: Web Development (sites and
+  front ends), Artificial Intelligence (building AI systems), Data Science,
+  Cybersecurity (attack and defence as a profession), Game Development, UX
+  Design, IT Support and Networking, and Computer Hardware Engineering.
+  Leading people beyond a technical team belongs to Leadership.
+  Beyond 100 (a note, not a rung): staff and principal engineering built over
+  years, such as setting technical direction across many teams, designing
+  systems that outlive several generations of engineers, and stewarding a
+  major open source project.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [web-development, artificial-intelligence, data-science, cybersecurity, game-development, robotics, leadership]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Computer Science project (example, Colorado 4-H)
+    issuer: 4-H (Cooperative Extension)
+    rung: 20
+    url: https://co4h.colostate.edu/4h-project/4-h-computer-science-project
+    note: About this rung for the early project levels; advanced levels reach toward 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Programming merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/programming
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Computer Science Principles (exam score of 3 or higher)
+    issuer: College Board
+    rung: 40
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles
+    note: About this rung for knowledge; rung 40 also asks for a project released to real users. Proposal until a maintainer confirms.
+  - credential: AP Computer Science A (exam score of 3 or higher)
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-a
+    note: About this rung for programming knowledge; the open source and team can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: Developing Secure Software (LFD121) certificate of completion
+    issuer: Open Source Security Foundation (OpenSSF) and the Linux Foundation
+    rung: 60
+    url: https://openssf.org/training/courses/
+    note: About this rung for the secure-coding can-do only. Proposal until a maintainer confirms.
+  - credential: Completion of a registered apprenticeship as a software or application developer
+    issuer: U.S. Department of Labor or a State Apprenticeship Agency
+    rung: 70
+    url: https://www.apprenticeship.gov/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in computer science or software engineering
+    issuer: Accredited universities (curricula guided by ACM/IEEE-CS/AAAI CS2023)
+    rung: 70
+    url: https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
+    note: About this rung for knowledge depth; rung 70 also asks for production and open source evidence. Proposal until a maintainer confirms.
+  - credential: Master's degree in software engineering (example, Carnegie Mellon University MSE)
+    issuer: Accredited universities (example, Carnegie Mellon University)
+    rung: 100
+    url: https://mse.s3d.cmu.edu/applicants/mse-as/index.html
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: CSTA K-12 Computer Science Standards (revised 2017)
+    publisher: Computer Science Teachers Association
+    url: https://csteachers.org/wp-content/uploads/2025/03/csta-k-12-computer-science-standards-revised.pdf
+    used_for: rungs 0 to 50 (Algorithms and Programming and Impacts of Computing progressions, levels 1A to 3B); no wording reused
+  - title: Programming merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/programming
+    used_for: placing rung 30 (programs that take input, decide and give output in several languages; debugging; intellectual property)
+  - title: 4-H Computer Science project
+    publisher: Colorado State University Extension (Colorado 4-H)
+    url: https://co4h.colostate.edu/4h-project/4-h-computer-science-project
+    used_for: rungs 10 to 30 (block coding fundamentals up to an original program in a text language)
+  - title: AP Computer Science Principles, course overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles/course
+    used_for: placing rung 40 (creative development, programming, impact of computing)
+  - title: AP Computer Science A, course overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-a/course
+    used_for: placing rung 50 (objects, iteration, classes, data collections, analysing code)
+  - title: Computer Science Curricula 2023 (CS2023)
+    publisher: ACM, IEEE Computer Society and AAAI
+    url: https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
+    used_for: rungs 50 to 70 (Software Development Fundamentals, Software Engineering, Security, and Society, Ethics and the Profession)
+  - title: Software Developer competency-based apprenticeship
+    publisher: New York State Department of Labor
+    url: https://dol.ny.gov/software-developer-competency
+    used_for: rungs 60 and 70 (requirements, writing and testing code, security risks, explaining to non-technical people)
+  - title: Application Developer / Software Developer competency-based work process (RAPIDS 1129CB)
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/cb-application-developer-1129-v1_0.docx
+    used_for: rung 70 (source control, CI/CD, testing, deployment and maintenance under supervision)
+  - title: Engineering Career Framework, Senior
+    publisher: GitLab
+    url: https://handbook.gitlab.com/handbook/engineering/careers/matrix/senior/
+    used_for: defining rung 100 (large, vague problems; quality for the team; coaching others; clear communication); no wording reused
+  - title: Master of Software Engineering
+    publisher: Carnegie Mellon University
+    url: https://mse.s3d.cmu.edu/applicants/mse-as/index.html
+    used_for: defining rung 100 knowledge depth (requirements, design, quality, project management, engineering with AI)
+  - title: How to Contribute to Open Source
+    publisher: Open Source Guides (GitHub and contributors)
+    url: https://opensource.guide/how-to-contribute/
+    used_for: open source strand (rungs 50, 70, 80)
+  - title: Developing Secure Software (LFD121)
+    publisher: Open Source Security Foundation
+    url: https://openssf.org/training/courses/
+    used_for: security strand (rung 60 credential)
+license: CC-BY-4.0
