@@ -33,7 +33,7 @@
 27. [~] theater-acting (field). Acting craft; technical theater stays its own ladder.
 28. [~] dance (field). Across styles; ballet stays a reference skill ladder.
 29. [~] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
-30. [~] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.
+30. [x] chemistry (field). PR https://github.com/First-Rungs/ladders/pull/53 (draft 1.0.0; needs Independent Review)
 31. [~] photography (field). Icon exists; pairs with filmmaking and graphic-design (live).
 32. [ ] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
 33. [ ] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
