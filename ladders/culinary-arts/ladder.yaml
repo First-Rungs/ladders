@@ -3,7 +3,7 @@ name: Culinary Arts
 kind: authored
 size: field
 status: draft
-version: 0.1.0
+version: 1.0.0
 icon: culinary-arts
 summary: >
   Cooking savory food well and safely, from helping in a home kitchen, to
@@ -44,7 +44,7 @@ credential_crosswalk:
     issuer: Wisconsin 4-H (UW–Madison Extension)
     rung: 10
     url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
-    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung; Cooking 101 also has some adult-helped stove and oven work (browning meat, baking), so it reaches into the rung 15 gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: 4-H Cooking 201
     issuer: Wisconsin 4-H (UW–Madison Extension)
     rung: 20
@@ -62,9 +62,9 @@ credential_crosswalk:
     note: About this rung (home, camp and trail cooking, including a meal for a patrol). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ServSafe Food Handler
     issuer: National Restaurant Association
-    rung: 50
+    rung: 40
     url: https://www.servsafe.com/ServSafe-Food-Handler
-    note: About this rung for food-safety knowledge only. Proposal until a maintainer confirms.
+    note: About this rung for food-safety knowledge only (hygiene, cross-contact, cooking, cooling and holding temperatures, the content of rungs 20 to 40). It is a short course with no prerequisite; most kitchens ask for it before a cook starts, which rung 50 assumes. Proposal until a maintainer confirms.
   - credential: ProStart National Certificate of Achievement
     issuer: National Restaurant Association Educational Foundation
     rung: 50
@@ -151,7 +151,7 @@ sources:
   - title: ServSafe Manager and Food Handler, the difference
     publisher: National Restaurant Association
     url: https://www.servsafe.com/ServSafe-Manager/FAQs/ServSafe-Manager-Food-Handler-Difference
-    used_for: placing Food Handler at rung 50 and Manager at rung 80
+    used_for: placing Food Handler at rung 40 and Manager at rung 80
   - title: ProStart
     publisher: Pennsylvania Restaurant and Lodging Association (state ProStart program)
     url: https://prla.org/prostart/
