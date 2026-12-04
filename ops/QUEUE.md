@@ -31,7 +31,7 @@
 25. [~] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach.
 26. [~] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
 27. [~] theater-acting (field). Acting craft; technical theater stays its own ladder.
-28. [~] dance (field). Across styles; ballet stays a reference skill ladder.
+28. [x] dance (field). PR https://github.com/First-Rungs/ladders/pull/52 (draft 1.0.0; awaiting Independent Review).
 29. [~] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
 30. [~] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.
 31. [~] photography (field). Icon exists; pairs with filmmaking and graphic-design (live).
