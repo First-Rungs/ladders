@@ -1,0 +1,38 @@
+# Family History: source dossier (for the 1.0.0 re-scale)
+
+**What 100 means.** 100 is what a highly capable family historian with master's-degree depth has actually done by the start of a career. Four anchors agree on the shape of that work:
+- *The Genealogical Proof Standard* (BCG's Genealogy Standards; summarized by FamilySearch) asks for reasonably exhaustive research, complete citations, analysis and correlation, resolution of conflicts, and a soundly reasoned written conclusion. Rungs 60, 70 and 100 test those as observable products, cited by name, never quoted.
+- *BCG certification* asks for a portfolio of four kinds of work: treatment of one document, a research report, a case study, and a kinship-determination project, all judged against Genealogy Standards. Rung 100's hands can-dos mirror the hardest two (a three-generation documented account; a case study solving conflicting or silent records), written fresh.
+- *ICAPGen accreditation* is regional: a four-generation project, timed written exams on a region's history, handwriting, records and methods, and an oral review. Its stress on one region's records and on independent client reports shapes rung 90.
+- *Master's programs*. Strathclyde's MSc Genealogical, Palaeographic and Heraldic Studies covers professional ethics and standards, palaeography and Latin, DNA combined with traditional methods, and ends in a 12,000 to 16,000-word dissertation on an original research project. Columbia's Oral History MA covers project design, interviewing, ethics, digital archiving and a thesis. Boston University's online program runs from the proof standard (Principles) through proof discussions and research reports on real cases (Practicum) to a certificate aimed at professional work and later BCG certification. BYU's Family History BA (undergraduate) adds placing families in historical context, palaeography, an internship and a capstone.
+So 100 = proves a family across three generations to a standard credentialed reviewers accept, solves a hard case with documents and consenting relatives' DNA as an accepted case study, completes original research at dissertation depth, critiques any proof argument (including AI drafts) against the standard, and decides wisely what to publish about living people.
+
+**Where the old 100 landed: 60 (the old 80 at 55).** The old top (one line carried to a cited proof argument; judging work against the proof standard; consent-first interviews; a talk at a gathering) is real proof work, so it sits above the midpoint. But it stops where the credentials begin. It proves one link, mostly from direct evidence, in records the learner can read. It has no work for clients, no regional depth or second-language handwriting, no project-scale oral history deposited in an archive, no three-generation kinship proof, and no case built on indirect evidence and DNA. Those are four distinct steps, each about one credential level apart: BU's courses (70), BU's certificate and BYU's BA (80), ICAPGen's AG (90), and BCG's CG or a master's (100). That puts the old top at 60, matching the Leadership precedent (55 to 60). Old 0 to 90 fit into 0 to 55 by splitting or merging four old rungs (20, 60, 70, 90); no can-do was retired.
+
+**The upper rungs.**
+- 70 (Proves what no single record states): direct, indirect and negative evidence; reasonably exhaustive search beyond the usual collections; DNA tested against a documented relationship from a consenting relative's existing results; credit and kind correction.
+- 80 (Runs an oral history project and keeps a lasting archive): project design with consent; deposit with releases and descriptions at an archive that accepts it; a family archive someone else could take over; a cited narrative set in local and historical context (BYU's context outcome; OHA and Columbia for oral history).
+- 90 (Researches for others in a region they know deeply): ICAPGen-style regional depth; reading an older script or second language and correcting machine transcription; a cited client report a stranger can check; teaching; delivering unwelcome findings.
+- 100: as above.
+
+**DNA and privacy.** BCG's ethics guidance on DNA testing: test only with the knowing consent of the person tested; a sample and its results belong to that person; don't share a relative's or match's results without permission; prepare people for unexpected findings and discuss them privately with those affected. Every DNA can-do (55, 70, 100) works from a relative's existing results with consent, and each carries a Safety entry. Rung 100's heart can-do makes the publication decision about living people and unexpected parentage explicit.
+
+**The bottom.** Kept from the ratified 0.1.0 (Scouting America's Genealogy merit badge consulted, never copied; FamilySearch Discovery and StoryCorps as ways in). Two wording fixes for the rules: "a wrong age" became "a wrong birth year"; "a young child" became "a young kid".
+
+**Automation check.** AI now indexes records, transcribes handwriting at scale (full-text search over handwritten records), suggests record hints and relationship links, estimates relationships from DNA, and drafts narratives and even proof-style write-ups. The ladder treats those as inputs to judge, not skills to perform: old 50's indexed search stays at 40 as a first step; rung 50 asks for work past the indexes; rung 90 asks the learner to correct a machine transcription in an older script; rung 100 asks them to review a proof argument "whether written by a person or drafted with AI tools" against the proof standard; DNA can-dos ask for judgments (does it support, contradict or say nothing), not for running estimators. Hand transcription stays at 50 because it is how a researcher learns to catch machine errors.
+
+**Originality.** No sentence is taken from Genealogy Standards, the BCG Application Guide, ICAPGen's guides, the OHA principles, the merit badge pamphlet or any program page. Named terms of art (Genealogical Proof Standard, reasonably exhaustive, direct/indirect/negative evidence, kinship-determination, case study) are used as names and cited.
+
+## Sources opened
+- FamilySearch, Understanding the Genealogical Proof Standard: https://www.familysearch.org/en/blog/understanding-the-genealogical-proof-standard
+- Board for Certification of Genealogists, certification process (portfolio elements): https://bcgcertification.org/ (process page opened in research; its address now redirects or is not found to scripted checks)
+- Board for Certification of Genealogists, Ethics and standards: https://bcgcertification.org/ethics-standards/
+- Board for Certification of Genealogists, Skillbuilding: the ethics of DNA testing: https://bcgcertification.org/skillbuilding-the-ethics-of-dna-testing
+- ICAPGen, Accreditation overview: https://icapgen.org/accreditation-overview/ ; Qualifications of an AG professional (opened at https://www.icapgen.org/?p=87)
+- University of Strathclyde, MSc Genealogical, Palaeographic and Heraldic Studies: https://www.strath.ac.uk/courses/postgraduatetaught/genealogicalpalaeographicheraldicstudies/
+- Boston University Center for Professional Education, Online Genealogy Studies Program: https://cpe.bu.edu/genealogy/
+- Brigham Young University, Family History - Genealogy (BA): https://catalog.byu.edu/programs/34456
+- Columbia University, Oral History MA, about the program: https://oralhistory.columbia.edu/why-ohma
+
+## Cited but not opened this run
+- Oral History Association, Principles and Best Practices (the fetch was blocked; the link resolves): https://oralhistory.org/principles-and-best-practices-revised-2018/

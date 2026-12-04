@@ -1,0 +1,126 @@
+id: family-history
+name: Family History
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Recovering, proving, preserving and passing on a family's history: drawing
+  out living memory, finding ancestors in the records they left, turning
+  documents and DNA into conclusions another researcher could check, keeping
+  the archive alive, and telling the story so the family receives it. At the
+  top, proving a family across generations to the standard credentialed
+  genealogists hold, and adding original research to the field.
+why_it_matters: >
+  A young person who knows whose shoulders they stand on carries a sense of
+  belonging and duty into adulthood. The craft also builds research, evidence
+  and writing skills that transfer to any field, and its work products (a
+  recorded interview, a cited record, a proof argument) are real primary
+  sources and real scholarship, not practice.
+scope: >
+  Six strands run through every rung: oral history, records, evidence, DNA,
+  preservation and telling. General history, writing, archival science as a
+  profession and genetics belong to their own ladders. DNA can-dos work from a
+  relative's existing results, shared with that person's consent; no kid takes
+  a DNA test without a parent's consent.
+  Beyond 100 (a note, not a rung): years of professional practice, such as
+  credentials renewed over time, a long body of client or forensic work,
+  editing a scholarly genealogy journal, or teaching at national institutes.
+rungs: [0, 10, 20, 30, 40, 50, 55, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: Patrol Family
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading]
+  feeds: [history, writing, oral-history]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Genealogy merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/genealogy/
+    note: About rungs 30 to 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Genealogical Principles and Genealogy Practicum (online courses)
+    issuer: Boston University Center for Professional Education
+    rung: 70
+    url: https://cpe.bu.edu/genealogy/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Genealogical Research certificate
+    issuer: Boston University Center for Professional Education
+    rung: 80
+    url: https://cpe.bu.edu/genealogy/
+    note: About this rung; the program describes it as preparation for professional work and later certification. Proposal until a maintainer confirms.
+  - credential: Family History - Genealogy BA
+    issuer: Brigham Young University
+    rung: 80
+    url: https://catalog.byu.edu/programs/34456
+    note: About this rung for a graduate who completed the internship and capstone. A bachelor's degree, so below master level. Proposal until a maintainer confirms.
+  - credential: Accredited Genealogist (AG)
+    issuer: International Commission for the Accreditation of Professional Genealogists (ICAPGen)
+    rung: 90
+    url: https://icapgen.org/accreditation-overview/
+    note: About this rung, for one accredited region. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Genealogist (CG)
+    issuer: Board for Certification of Genealogists
+    rung: 100
+    url: https://bcgcertification.org/
+    note: About this rung. The portfolio (one document, a research report, a case study and a kinship-determination project) matches rung 100's hands can-dos. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MSc Genealogical, Palaeographic and Heraldic Studies
+    issuer: University of Strathclyde (one example of a master's program)
+    rung: 100
+    url: https://www.strath.ac.uk/courses/postgraduatetaught/genealogicalpalaeographicheraldicstudies/
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
+  - credential: MA in Oral History
+    issuer: Columbia University
+    rung: 100
+    url: https://oralhistory.columbia.edu/why-ohma
+    note: About this rung for the oral history strand only. Proposal until a maintainer confirms.
+sources:
+  - title: Understanding the Genealogical Proof Standard
+    publisher: FamilySearch
+    url: https://www.familysearch.org/en/blog/understanding-the-genealogical-proof-standard
+    used_for: the five parts of the proof standard behind rungs 60, 70 and 100 (cited by name; no wording reused)
+  - title: Ethics and standards; Genealogy Standards (second edition)
+    publisher: Board for Certification of Genealogists
+    url: https://bcgcertification.org/ethics-standards/
+    used_for: defining rung 100 (judging work against the proof standard)
+  - title: Certification process and portfolio
+    publisher: Board for Certification of Genealogists
+    url: https://bcgcertification.org/
+    used_for: defining rung 100 (document work, research report, case study, kinship-determination project); can-dos written fresh
+  - title: Skillbuilding, the ethics of DNA testing
+    publisher: Board for Certification of Genealogists
+    url: https://bcgcertification.org/skillbuilding-the-ethics-of-dna-testing
+    used_for: DNA consent and privacy rules at rungs 55, 70 and 100
+  - title: Accreditation overview
+    publisher: ICAPGen
+    url: https://icapgen.org/accreditation-overview/
+    used_for: rung 90 (regional expertise, handwriting, independent research reports)
+  - title: MSc Genealogical, Palaeographic and Heraldic Studies
+    publisher: University of Strathclyde
+    url: https://www.strath.ac.uk/courses/postgraduatetaught/genealogicalpalaeographicheraldicstudies/
+    used_for: defining rung 100 (master's dissertation, palaeography and Latin, DNA with traditional methods, professional ethics)
+  - title: Online Genealogy Studies Program
+    publisher: Boston University Center for Professional Education
+    url: https://cpe.bu.edu/genealogy/
+    used_for: rungs 60 to 90 (proof discussions, research reports, evidence evaluation)
+  - title: Family History - Genealogy (BA), learning outcomes
+    publisher: Brigham Young University
+    url: https://catalog.byu.edu/programs/34456
+    used_for: rungs 80 and 90 (family history in historical context, palaeography, internship and capstone)
+  - title: Oral History Master of Arts, about the program
+    publisher: Columbia University
+    url: https://oralhistory.columbia.edu/why-ohma
+    used_for: rungs 80 and 100 (oral history project design, archiving, thesis)
+  - title: Principles and Best Practices for Oral History
+    publisher: Oral History Association
+    url: https://oralhistory.org/principles-and-best-practices-revised-2018/
+    used_for: consent, release agreements and narrator restrictions (rungs 60 and 80); not opened in this run's research, cited as a way to learn
+  - title: Genealogy merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/genealogy/
+    used_for: the bottom and middle rungs (consulted, never copied)
+license: CC-BY-4.0
