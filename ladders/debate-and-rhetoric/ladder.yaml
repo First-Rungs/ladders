@@ -73,16 +73,16 @@ credential_crosswalk:
     rung: 80
     url: https://www.speechanddebate.org/professional-development/
     note: About this rung for coaching. Levels 2 and 3 ask for three and five years of coaching membership (Level 3 also 1,500 coaching merit points), so they mark time in the role and sit past 100 for most holders. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Qualifying for the National Debate Tournament
+  - credential: 'Example: qualifying for the National Debate Tournament'
     issuer: American Forensic Association, NDT Committee
     rung: 90
     url: https://groups.wfu.edu/NDT/
-    note: About this rung (at most 78 teams qualify through first-round at-large, district and second-round at-large bids). Proposal until a maintainer confirms. Readiness, not requirement.
-  - credential: Elimination rounds at the National Debate Tournament, CEDA nationals or the World Universities Debating Championship
-    issuer: American Forensic Association; Cross Examination Debate Association; World Universities Debating Council
+    note: An example of evidence for the rung 90 competing can-do, not a requirement (at most 78 teams qualify through first-round at-large, district and second-round at-large bids). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 'Example: elimination rounds at the National Debate Tournament, CEDA nationals, APDA nationals or the World Universities Debating Championship'
+    issuer: American Forensic Association; Cross Examination Debate Association; American Parliamentary Debate Association; World Universities Debating Council
     rung: 100
     url: https://cedadebate.org/
-    note: About this rung for competing; rung 100 also needs the scholarship, program building and good-faith can-dos on its page. Proposal until a maintainer confirms.
+    note: An example of evidence for the rung 100 competing can-do, not a requirement (the can-do is about debating at that level, shown in recorded rounds); rung 100 also needs the scholarship, program building and good-faith can-dos on its page. Proposal until a maintainer confirms.
   - credential: Master's degree in rhetoric or rhetoric and communication
     issuer: Accredited universities (example outcomes, Carnegie Mellon University MA in Rhetoric)
     rung: 100
@@ -141,6 +141,10 @@ sources:
     publisher: National Speech & Debate Association
     url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
     used_for: a note only, not a credential mapping (degrees count points for competing and service, as Public Speaking's review ruled)
+  - title: Model UN
+    publisher: United Nations Association of the USA
+    url: https://unausa.org/programs/students/model-un/
+    used_for: rung 50 (Model UN as a simulation where students speak for another country's ambassador on UN policy questions; UNA-USA and its chapters run Model UN conferences)
   - title: College and Career Readiness Anchor Standards (Common Core, as adopted in California)
     publisher: California Department of Education
     url: https://www.cde.ca.gov/be/st/SS/elaanchorstandards.asp
