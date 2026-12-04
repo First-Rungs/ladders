@@ -30,7 +30,7 @@ next:
   rung: 10
 safety:
 - can_do: smoothie-making-4-hands-2
-  why: A qualified adult is present for any group session; with several people, allergies and a running blender need a second pair of eyes.
+  why: A qualified adult (a parent, teacher or youth leader who knows the blender rules and has collected the group's allergies beforehand) is present for any group session; with several people, allergies and a running blender need a second pair of eyes.
 credentials:
 - credential: ServSafe Food Handler (a proposal until a maintainer confirms it)
   issuer: National Restaurant Association
@@ -72,7 +72,7 @@ Recipe works only when they make it, skips the allergy check with a group, or ta
 
 ## Safety
 
-A qualified adult is present for group sessions.
+A qualified adult, one who knows the blender rules and has collected the group's allergies beforehand, is present for group sessions.
 
 ## Credentials
 

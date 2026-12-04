@@ -70,7 +70,3 @@ Pokes at a stalled blend with a spoon while it's plugged in, washes the blade by
 ## Safety
 
 Safety Gate: a parent or mentor confirms safe solo blender use before the kid blends unsupervised.
-
-## Credentials
-
-Matches the early pages of 4-H cooking projects (germ prevention, measuring). A proposal until a maintainer confirms it.
