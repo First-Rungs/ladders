@@ -52,7 +52,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/climbing/
-    note: About this rung (first aid for climbers, Leave No Trace, gear and ratings, the three styles, site safety, signals, rope care, knots, belaying, climbing and rappelling under qualified supervision; requirements updated 2025). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (first aid for climbers, Leave No Trace, gear and ratings, the three styles, site safety, signals, rope care, knots, belaying, climbing and rappelling under qualified supervision; page updated September 2025). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Climbing Wall Instructor Level 1
     issuer: Climbing Wall Association
     rung: 50
@@ -71,8 +71,8 @@ credential_crosswalk:
   - credential: Level 1 Certified Coach
     issuer: USA Climbing
     rung: 70
-    url: https://usaclimbing.org/wp-content/uploads/2021/10/Coach-Certification.pdf
-    note: About this rung for the competition path (coach membership, SafeSport training and a background check). Proposal until a maintainer confirms.
+    url: https://usaclimbing.org/wp-content/uploads/2023/10/Coach-Certification.pdf
+    note: About this rung for the competition path (coach membership, a documented coaching role, SafeSport training and a background check; current requirements PDF linked from USA Climbing's Coaches page). A role credential, not a skill test. Proposal until a maintainer confirms.
   - credential: Climbing Wall Instructor Level 3 (lead)
     issuer: Climbing Wall Association
     rung: 70
@@ -91,7 +91,7 @@ credential_crosswalk:
   - credential: Level 2 Certified Coach
     issuer: USA Climbing
     rung: 80
-    url: https://usaclimbing.org/wp-content/uploads/2021/10/Coach-Certification.pdf
+    url: https://usaclimbing.org/wp-content/uploads/2023/10/Coach-Certification.pdf
     note: About this rung for the competition path (Level 1 plus current first aid and CPR; every USA Climbing team needs one). Proposal until a maintainer confirms.
   - credential: Single Pitch Instructor (certified)
     issuer: American Mountain Guides Association
@@ -107,12 +107,12 @@ credential_crosswalk:
     issuer: American Mountain Guides Association
     rung: 100
     url: https://www.amga.com/rock-guide
-    note: About this rung ("moving toward Rock Guide"). Entry asks for years of climbing, many trad multi-pitch routes, hard trad leads, CPR and a Wilderness First Responder card. The Advanced Rock Guide Course and Assistant Exam, the Multi-Pitch Instructor and the Rock Guide Exam sit past 100. Proposal until a maintainer confirms.
+    note: Rung 100 asks for a record that meets the course's entry standard (years of climbing, many trad multi-pitch routes including long ones, harder trad leads, CPR and a Wilderness First Responder card); taking and passing the course itself (Apprentice Rock Guide level) is at or just past 100. The Advanced Rock Guide Course and Assistant Exam, the Multi-Pitch Instructor and the Rock Guide Exam sit past 100. Proposal until a maintainer confirms.
 sources:
   - title: Climbing merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/climbing/
-    used_for: rung 30 (requirements updated 2025)
+    used_for: rung 30 (page updated September 2025)
   - title: Climbing merit badge requirements (COPE and Climbing program page)
     publisher: Scouting America
     url: https://www.scouting.org/outdoor-programs/cope/mb-clim
@@ -147,10 +147,10 @@ sources:
     used_for: competition path at rungs 40 to 60 (national governing body; youth categories; local, regional, divisional and national events)
   - title: Coach Certification
     publisher: USA Climbing
-    url: https://usaclimbing.org/wp-content/uploads/2021/10/Coach-Certification.pdf
-    used_for: rungs 60 to 80 for the competition path (Level 1 and Level 2 certified coach)
+    url: https://usaclimbing.org/wp-content/uploads/2023/10/Coach-Certification.pdf
+    used_for: rungs 70 to 90 for the competition path (Level 1 and Level 2 certified coach; current version, replacing the 2021 PDF)
   - title: The Climber's Pact
     publisher: Access Fund
-    url: https://www.accessfund.org/thepact
+    url: https://www.accessfund.org/get-involved/the-climbers-pact
     used_for: stewardship can-dos at rungs 30, 40, 55 and 90 (trails, durable surfaces, chalk and tick marks, closures, local ethics, fixed anchors handled responsibly)
 license: CC-BY-4.0
