@@ -1,0 +1,156 @@
+id: climbing
+name: Climbing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: climbing
+summary: >
+  Climbing rock safely and well, from first moves on a gym wall, through
+  belaying, leading and climbing outdoors, to leading multi-pitch trad and
+  sport routes, building and checking anchors, rescuing a partner, and
+  teaching others at the level of a certified climbing instructor on the way
+  to rock guide.
+why_it_matters: >
+  Climbing teaches kids to manage real risk with care: to check every time,
+  trust a partner with their life and be trusted back, and turn around when
+  the plan says so. Judging rock, anchors and people, and teaching others to
+  climb safely, stays human work.
+scope: >
+  Rock climbing in gyms and outdoors: bouldering, top rope, sport and
+  traditional (trad) leading, multi-pitch climbing, competition climbing as
+  an optional path, rescue, instruction, and care for climbing areas. First
+  Rungs never teaches technique or rope procedures. Every knot, belay, lead,
+  anchor, rappel and rescue skill is learned from a qualified instructor and
+  checked by a certified instructor (a Climbing Wall Association or AMGA
+  instructor, or one qualified under the program's own rules, such as
+  Scouting America's Climb On Safely); can-dos say what a climber can do and
+  who checks it, never how to do it. Safety Gates sit on their own finer
+  rungs: the top-rope belay check (25), the lead belay check (35) and the
+  anchor check (55). Fitness talks about plans, rest and injury care, never
+  weight or body shape. Ice, snow, glacier and alpine climbing belong to
+  Mountaineering; open-country travel and camping to Wilderness Skills;
+  guiding as a career (clients, business, multi-pitch and mountain guide
+  certification) to Outdoor Leadership and Guiding. A Rock Climbing Basics
+  skill ladder should count toward rungs 10 to 30 here. Beyond 100 (a note,
+  not a rung): AMGA Multi-Pitch Instructor, Assistant Rock Guide and Rock
+  Guide certification on the way to IFMGA mountain guide; international
+  competition; examining instructors for a national body.
+rungs: [0, 10, 20, 25, 30, 35, 40, 50, 55, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, wilderness-skills]
+  feeds: [outdoor-leadership-and-guiding, mountaineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Climbing merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/climbing/
+    note: About this rung (first aid for climbers, Leave No Trace, gear and ratings, the three styles, site safety, signals, rope care, knots, belaying, climbing and rappelling under qualified supervision; requirements updated 2025). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Climbing Wall Instructor Level 1
+    issuer: Climbing Wall Association
+    rung: 50
+    url: https://assets.noviams.com/novi-file-uploads/cwa/pdfs-and-documents/Certifications/CWI_Certification_Standard-2c0763bc.pdf
+    note: About this rung. Orientations and monitoring of climbers at a wall; the entry level of the CWA's instructor certification (April 2024 standard). Proposal until a maintainer confirms.
+  - credential: Climbing Wall Instructor Level 2 (top rope)
+    issuer: Climbing Wall Association
+    rung: 60
+    url: https://assets.noviams.com/novi-file-uploads/cwa/pdfs-and-documents/Certifications/CWI_Certification_Standard-2c0763bc.pdf
+    note: About this rung. Adds top-rope orientations and belay checks. Proposal until a maintainer confirms.
+  - credential: Climbing Wall Instructor, Top Rope
+    issuer: American Mountain Guides Association
+    rung: 60
+    url: https://amga.com/climbing-wall-instructor/
+    note: About this rung. Teaching movement and top-rope skills on artificial walls (about two and a half days of training and assessment). Proposal until a maintainer confirms.
+  - credential: Level 1 Certified Coach
+    issuer: USA Climbing
+    rung: 70
+    url: https://usaclimbing.org/wp-content/uploads/2021/10/Coach-Certification.pdf
+    note: About this rung for the competition path (coach membership, SafeSport training and a background check). Proposal until a maintainer confirms.
+  - credential: Climbing Wall Instructor Level 3 (lead)
+    issuer: Climbing Wall Association
+    rung: 70
+    url: https://assets.noviams.com/novi-file-uploads/cwa/pdfs-and-documents/Certifications/CWI_Certification_Standard-2c0763bc.pdf
+    note: About this rung. Adds lead orientations and lead belay checks. Proposal until a maintainer confirms.
+  - credential: Climbing Wall Instructor, Lead
+    issuer: American Mountain Guides Association
+    rung: 70
+    url: https://amga.com/climbing-wall-instructor/
+    note: About this rung, and part of the instructing standard named at 100. Teaching lead climbing on single-pitch artificial walls. Proposal until a maintainer confirms.
+  - credential: Single Pitch Instructor Course
+    issuer: American Mountain Guides Association
+    rung: 80
+    url: https://amga.com/single-pitch-instructor/
+    note: About this rung. The course (about 27 hours) comes before the exam; candidates need trad lead and anchor-building experience. Proposal until a maintainer confirms.
+  - credential: Level 2 Certified Coach
+    issuer: USA Climbing
+    rung: 80
+    url: https://usaclimbing.org/wp-content/uploads/2021/10/Coach-Certification.pdf
+    note: About this rung for the competition path (Level 1 plus current first aid and CPR; every USA Climbing team needs one). Proposal until a maintainer confirms.
+  - credential: Single Pitch Instructor (certified)
+    issuer: American Mountain Guides Association
+    rung: 90
+    url: https://amga.com/single-pitch-instructor/
+    note: About this rung, and held at 100. Earned by passing the exam (at least two days) after the course and many more trad leads. Proposal until a maintainer confirms.
+  - credential: Wilderness First Responder
+    issuer: NOLS Wilderness Medicine
+    rung: 90
+    url: https://www.nols.edu/wmi/courses/wfr.shtml
+    note: About this rung. AMGA asks certified instructors to hold a medical certificate suited to where they work, and requires a Wilderness First Responder card for the Rock Guide Course. Other recognized providers count equally. Proposal until a maintainer confirms.
+  - credential: Rock Guide Course (Apprentice Rock Guide)
+    issuer: American Mountain Guides Association
+    rung: 100
+    url: https://www.amga.com/rock-guide
+    note: About this rung ("moving toward Rock Guide"). Entry asks for years of climbing, many trad multi-pitch routes, hard trad leads, CPR and a Wilderness First Responder card. The Advanced Rock Guide Course and Assistant Exam, the Multi-Pitch Instructor and the Rock Guide Exam sit past 100. Proposal until a maintainer confirms.
+sources:
+  - title: Climbing merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/climbing/
+    used_for: rung 30 (requirements updated 2025)
+  - title: Climbing merit badge requirements (COPE and Climbing program page)
+    publisher: Scouting America
+    url: https://www.scouting.org/outdoor-programs/cope/mb-clim
+    used_for: rungs 10 to 30 (first aid, Leave No Trace, gear, ratings, the three styles, site safety, signals, rope care, knots, belaying, climbing, rappelling)
+  - title: Safety moment, climbing
+    publisher: Scouting America
+    url: https://www.scouting.org/health-and-safety/safety-moments/climbing
+    used_for: safety entries at rungs 25 and 30 (Climb On Safely, supervising adult, qualified instructors, fitted helmets, checking every connection before climbing)
+  - title: Climbing Wall Instructor Certification Standards (April 2024)
+    publisher: Climbing Wall Association
+    url: https://assets.noviams.com/novi-file-uploads/cwa/pdfs-and-documents/Certifications/CWI_Certification_Standard-2c0763bc.pdf
+    used_for: rungs 25 to 70 (Levels 1 to 3; belay and auto-belay checks, ratios and supervision as instructor work)
+  - title: Climbing Wall Instructor program
+    publisher: American Mountain Guides Association
+    url: https://amga.com/climbing-wall-instructor/
+    used_for: rungs 35, 60, 70 and 100 (Top Rope and Lead levels; belaying with manual and assisted-braking devices)
+  - title: Single Pitch Instructor program
+    publisher: American Mountain Guides Association
+    url: https://amga.com/single-pitch-instructor/
+    used_for: anchor Safety Gate at 55 (who checks), rungs 80 and 90, and defining rung 100 (course and exam prerequisites, medical certification after certifying)
+  - title: Rock Guide program
+    publisher: American Mountain Guides Association
+    url: https://www.amga.com/rock-guide
+    used_for: defining rung 100 (Rock Guide Course entry standard) and the Beyond 100 note (Advanced Rock Guide Course and Assistant Exam, Rock Guide Exam to IFMGA standard)
+  - title: Multi-Pitch Instructor program
+    publisher: American Mountain Guides Association
+    url: https://www.amga.com/programs/mountain-guide-programs/multi-pitch-instructor-program
+    used_for: Beyond 100 note and the scope line at rung 100 (guiding multi-pitch routes for others needs further certification)
+  - title: USA Climbing
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/USA_Climbing
+    used_for: competition path at rungs 40 to 60 (national governing body; youth categories; local, regional, divisional and national events)
+  - title: Coach Certification
+    publisher: USA Climbing
+    url: https://usaclimbing.org/wp-content/uploads/2021/10/Coach-Certification.pdf
+    used_for: rungs 60 to 80 for the competition path (Level 1 and Level 2 certified coach)
+  - title: The Climber's Pact
+    publisher: Access Fund
+    url: https://www.accessfund.org/thepact
+    used_for: stewardship can-dos at rungs 30, 40, 55 and 90 (trails, durable surfaces, chalk and tick marks, closures, local ethics, fixed anchors handled responsibly)
+license: CC-BY-4.0
