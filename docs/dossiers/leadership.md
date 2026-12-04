@@ -1,0 +1,22 @@
+# Leadership: source dossier (for the 1.0.0 re-scale)
+
+**What 100 means.** 100 is what a top master's graduate in leadership has actually done at the start of a career, not an executive track record. Master's outcomes describe things a graduate can design and do. CU Boulder's MS in Organizational Leadership: state vision and mission, plan strategy and evaluate progress, use data, hold an ethical personal leadership philosophy. Duquesne's MS in Leadership adds designing and running leader development, ethical leadership, and working across diverse groups. Northeastern's MS in Leadership stresses leading change. In ADP 6-22's terms, a capable early-career leader is still mostly a direct leader, starting to lead through other leaders. So 100 = has set up a leader-development effort whose first leaders already coach others, has brought separate groups together to a result, can diagnose what holds an organization back, and can explain and test their own philosophy. Executive and strategic leadership built over years goes in the Beyond 100 note in ladder.yaml, not on a rung.
+
+**The upper rungs (inspiration only, no wording reused).** ADP 6-22 separates direct leaders (face to face) from organizational leaders (who lead through subordinate leaders). That distinction inspired rungs 70 (adults led face to face, with real stakes) and 80 (leading through leaders). CCL's levels (leading self, others, the organization) gave background for rung 100's organization diagnosis, which is written as a fresh test. Kotter's change work and Ganz-style organizing (every leader develops others; coalitions built on shared purpose) are cited as ways to learn at 60, 90 and 100. The rung-90 change can-do states an observed result, not anyone's steps.
+
+**The bottom.** Scouting America's troop leadership positions (patrol leader plans and leads patrol activities and knows each member; senior patrol leader runs the troop with adult guidance and plans with patrol leaders) anchor rungs 40 and 55. The 4-H Targeting Life Skills model (Norman and Jordan, UF IFAS) places leadership, teamwork and contributing to a group among youth life skills. That supports the early rungs (joins in, takes a job, leads a small piece).
+
+**Where the old 100 landed: 55–60 (Jordan's ruling, 3 Dec 2026).** The old season rung is now 55 and old 100 (grows the next leader) is now 60. Above it, rung 70 adds what no youth role gives: leading adults who answer for real results, holding them to a standard, working a performance problem to a fair end, and accounting for a budget. That keeps 70, 80, 90 and 100 as steps of comparable size. Old rungs 0–90 fit into 0–55 by merging three pairs (old 20 and 30, old 50 and 60, old 80 and 90).
+
+**Automation check.** AI now drafts plans and strategies, schedules, tracks status and summarizes progress. The re-scaled can-dos never ask for those as skills. Old 90 "track progress toward it where everyone can see" became "change course when the progress everyone can see shows it slipping" (55). Rung 80 asks the leader to judge reports against their own visits. Rung 90 asks them to judge any strategy draft, from people or AI, against real people and resources.
+
+## Sources opened
+- University of Colorado Boulder, Organizational Leadership (MS): https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/organizational-leadership-master-science-ms/
+- Duquesne University, Leadership (MS) learning outcomes: https://www.duq.edu/academics/university-catalogs/2025-2026-catalog/graduate/academic-programs/liberal-arts/leadership.php
+- Northeastern University, Leadership (MS): https://catalog.northeastern.edu/graduate/professional-studies/masters-degree-programs/leadership-ms/
+- U.S. Army, ADP 6-22 Army Leadership and the Profession (2019): https://irp.fas.org/doddir/army/adp6_22.pdf
+- Center for Creative Leadership, Leadership models for development: https://ccl.org/wp-content/uploads/2024/12/leadership-models-for-development-by-center-for-creative-leadership-ccl.pdf
+- Commons Library, What is organizing? (Ganz): https://commonslibrary.org/what-is-organizing-an-introduction-based-on-the-work-of-marshall-ganz/
+- Kotter, The 8-step process for leading change: https://kotterinc.com/8-step-process-for-leading-change/
+- Scouting America, Troop leadership positions: https://filestore.scouting.org/filestore/boyscouts/pdf/Troop_Leadership_Positions.pdf
+- Norman and Jordan, Targeting Life Skills in 4-H (UF IFAS): https://edis.ifas.ufl.edu/publication/4H242

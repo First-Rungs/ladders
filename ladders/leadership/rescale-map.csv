@@ -1,0 +1,36 @@
+old_id,new_id,wording
+leadership-00-head-1,leadership-00-head-1,unchanged
+leadership-00-hands-1,leadership-00-hands-1,unchanged
+leadership-00-heart-1,leadership-00-heart-1,unchanged
+leadership-10-head-1,leadership-10-head-1,unchanged
+leadership-10-hands-1,leadership-10-hands-1,unchanged
+leadership-10-heart-1,leadership-10-heart-1,unchanged
+leadership-20-head-1,leadership-20-head-1,unchanged
+leadership-20-hands-1,leadership-20-hands-1,unchanged
+leadership-20-heart-1,leadership-20-heart-1,unchanged
+leadership-30-head-1,leadership-20-head-2,unchanged (old rung 30 merged into new 20)
+leadership-30-hands-1,leadership-20-hands-2,unchanged (old rung 30 merged into new 20)
+leadership-30-heart-1,leadership-20-heart-2,unchanged (old rung 30 merged into new 20)
+leadership-40-head-1,leadership-30-head-1,unchanged
+leadership-40-hands-1,leadership-30-hands-1,unchanged
+leadership-40-heart-1,leadership-30-heart-1,unchanged
+leadership-40-heart-2,leadership-30-heart-2,unchanged
+leadership-50-head-1,leadership-40-head-1,unchanged
+leadership-50-hands-1,leadership-40-hands-1,unchanged
+leadership-50-heart-1,leadership-40-heart-1,unchanged
+leadership-60-head-1,leadership-40-head-2,unchanged (old rung 60 merged into new 40)
+leadership-60-hands-1,leadership-40-hands-2,unchanged (old rung 60 merged into new 40)
+leadership-60-heart-1,leadership-40-heart-2,unchanged (old rung 60 merged into new 40)
+leadership-70-head-1,leadership-50-head-1,unchanged
+leadership-70-hands-1,leadership-50-hands-1,unchanged
+leadership-70-hands-2,leadership-50-hands-2,unchanged
+leadership-70-heart-1,leadership-50-heart-1,unchanged
+leadership-80-head-1,leadership-55-head-1,unchanged (old rung 80 is new 55)
+leadership-80-hands-1,leadership-55-hands-1,"reworded (""a patrol, club or team"" became ""a crew, club or team"")"
+leadership-80-heart-1,leadership-55-heart-1,unchanged (old rung 80 is new 55)
+leadership-90-head-1,leadership-55-head-2,"reworded (automation check and single yes/no test: ""track progress toward it"" became ""change course when the progress everyone can see shows it slipping"")"
+leadership-90-hands-1,leadership-60-hands-3,unchanged (moved to new 60)
+leadership-90-heart-1,leadership-55-heart-2,split into leadership-55-heart-2 (no panic passed down) and leadership-55-heart-3 (stands between the group and unfair blame)
+leadership-100-head-1,leadership-60-hands-2,unchanged wording; facet corrected from head to hands
+leadership-100-hands-1,leadership-60-hands-1,"reworded (""a younger learner"" became ""a newer or younger member"")"
+leadership-100-heart-1,leadership-60-heart-1,unchanged (old rung 100 is new 60)

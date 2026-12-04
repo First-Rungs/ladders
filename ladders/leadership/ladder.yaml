@@ -1,0 +1,105 @@
+id: leadership
+name: Leadership
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Leading people, from taking on a job and finishing it, to leading a standing
+  group through a season, to leading adults with real stakes, leading through
+  other leaders, and developing leaders who begin developing others.
+why_it_matters: >
+  Adults who can start things build their own communities, teams and work
+  instead of waiting to be invited. People grow close to the ones they take on
+  difficult work with, and someone has to start it.
+scope: >
+  Leading people in groups, teams, organizations and communities: purpose,
+  direction, motivation, developing others, leading change and stewarding people
+  and resources. Public speaking, writing, persuasion, teaching, and management as
+  a business function (budgeting systems, operations, project management) are
+  separate ladders. Risky activities a group takes on belong to that activity's
+  own ladder and its Safety Gates.
+  Beyond 100 (a note, not a rung): executive and strategic leadership built
+  over years, such as developing several generations of leaders, running a
+  regional or national organization for many years, or leading large
+  organizations through their own senior leaders.
+rungs: [0, 10, 20, 30, 40, 50, 55, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: Patrol Family
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [public-speaking, writing, persuasion, teaching, management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Patrol leader, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/programs/scouts-bsa/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Youth Leadership Training (NYLT)
+    issuer: Scouting America
+    rung: 50
+    url: https://www.scouting.org/nylt/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Senior patrol leader, Scouts BSA
+    issuer: Scouting America
+    rung: 55
+    url: https://www.scouting.org/programs/scouts-bsa/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Eagle Scout (service project, as project leader)
+    issuer: Scouting America
+    rung: 50
+    url: https://www.scouting.org/programs/scouts-bsa/
+    note: About this rung; covers leading one project through to the end, not growing a successor. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Wood Badge
+    issuer: Scouting America
+    rung: 70
+    url: https://scouting.org/training/adult/woodbadge
+    note: About this rung. An adult volunteer course; completing it signals training toward leading adults, not proof of it. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in organizational leadership or leadership
+    issuer: Accredited universities (example, University of Colorado Boulder)
+    rung: 100
+    url: https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/organizational-leadership-master-science-ms/
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Organizational Leadership (MS), program learning outcomes
+    publisher: University of Colorado Boulder
+    url: https://catalog.colorado.edu/graduate/colleges-schools/interdisciplinary-programs/organizational-leadership-master-science-ms/
+    used_for: defining rung 100 (vision, strategy, ethics, evaluating progress)
+  - title: Leadership (MS), program learning outcomes
+    publisher: Duquesne University
+    url: https://www.duq.edu/academics/university-catalogs/2025-2026-catalog/graduate/academic-programs/liberal-arts/leadership.php
+    used_for: defining rung 100 (designing leader development, ethical leadership, working across groups)
+  - title: Leadership (MS)
+    publisher: Northeastern University
+    url: https://catalog.northeastern.edu/graduate/professional-studies/masters-degree-programs/leadership-ms/
+    used_for: rungs 90 and 100 (leading organizational change)
+  - title: ADP 6-22 Army Leadership and the Profession (2019)
+    publisher: U.S. Army
+    url: https://irp.fas.org/doddir/army/adp6_22.pdf
+    used_for: inspiration for direct versus organizational leadership (rungs 70 and 80); no wording reused
+  - title: Leadership models for development
+    publisher: Center for Creative Leadership
+    url: https://ccl.org/wp-content/uploads/2024/12/leadership-models-for-development-by-center-for-creative-leadership-ccl.pdf
+    used_for: background on leading self, others and the organization; no wording reused
+  - title: What is organizing? An introduction based on the work of Marshall Ganz
+    publisher: Commons Library
+    url: https://commonslibrary.org/what-is-organizing-an-introduction-based-on-the-work-of-marshall-ganz/
+    used_for: leaders who develop leaders; coalitions and shared strategy (rungs 70 to 100)
+  - title: The 8-step process for leading change
+    publisher: Kotter
+    url: https://kotterinc.com/8-step-process-for-leading-change/
+    used_for: background on leading change (rung 90 cites it as a way to learn; the can-do is written fresh)
+  - title: Troop leadership positions
+    publisher: Scouting America
+    url: https://filestore.scouting.org/filestore/boyscouts/pdf/Troop_Leadership_Positions.pdf
+    used_for: bottom and middle rungs (patrol and senior patrol leader roles)
+  - title: Targeting Life Skills in 4-H (Norman and Jordan)
+    publisher: University of Florida IFAS Extension
+    url: https://edis.ifas.ufl.edu/publication/4H242
+    used_for: bottom rungs (leadership, teamwork and contributing to a group as youth life skills)
+license: CC-BY-4.0
