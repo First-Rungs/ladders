@@ -357,6 +357,7 @@ docPage('governance', 'GOVERNANCE.md', 'Governance', '<a href="/">Home</a>');
 write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', body: `
 <h1>Developers</h1><p class="lede">Every ladder is plain files in an open repository, licensed for reuse.</p>
 <p>Each ladder is a folder with a <code>ladder.yaml</code> header and one Markdown page per rung, checked against open JSON Schemas on every change. Ladders are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. Can-do IDs are permanent within a major version, so apps and programs can rely on them.</p>
+<h2>Keep your app in sync</h2><p>Every published ladder is available as JSON at <a href="/feed/v1/index.json">/feed/v1/index.json</a>, rebuilt whenever a ladder changes. Poll it daily, compare each ladder's <code>content_hash</code>, and follow the version contract: patch is wording, minor adds can-dos or rungs, major re-scales and ships a map from old can-do IDs to new ones so you can move earned credit. <a href="${REPO}/blob/main/docs/FEED.md">Read the feed guide</a>.</p>
 <p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
 
 write('maintainers', page({ title: 'Maintainers', crumbs: '<a href="/">Home</a> / <a href="/governance/">Governance</a>', body: `
@@ -375,5 +376,53 @@ fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
 fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
 fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }));
+// ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
+// Adopters poll index.json, compare version + content_hash, and fetch changed ladders.
+// Contract (docs/FEED.md): can-do IDs never change within a major version; a major
+// version ships rescale_map (old ID → new ID) so adopters can migrate credits.
+{
+  const crypto = await import('node:crypto');
+  const feedDir = path.join(out, 'feed', 'v1');
+  fs.mkdirSync(path.join(feedDir, 'ladders'), { recursive: true });
+  const SITE = 'https://firstrungs.org';
+  const sections = (body) => {
+    const outS = {};
+    for (const m of String(body).matchAll(/^## (.+)\n([\s\S]*?)(?=^## |(?![\s\S]))/gm)) outS[m[1].trim().toLowerCase().replace(/[^a-z]+/g, '_').replace(/^_|_$/g, '')] = m[2].trim();
+    return outS;
+  };
+  const readCsv = (file) => {
+    if (!fs.existsSync(file)) return null;
+    const [head, ...rows] = fs.readFileSync(file, 'utf8').trim().split(/\r?\n/);
+    const cols = head.split(',').map((c) => c.trim());
+    return rows.filter(Boolean).map((r) => { const v = r.split(','); return Object.fromEntries(cols.map((c, i) => [c, (v[i] ?? '').trim()])); });
+  };
+  const index = [];
+  for (const l of ladders) {
+    const { rungsData, changelog, ...header } = l;
+    const doc = {
+      feed_version: 1,
+      ladder: header,
+      icon_url: `${SITE}/icons/${iconFor(l)}.svg`,
+      page_url: `${SITE}/ladders/${l.id}/`,
+      rungs: rungsData.map((r) => {
+        const { body, file, key, ...fm } = r;
+        return { ...fm, key, page_url: `${SITE}/ladders/${l.id}/${key}/`, sections: sections(body) };
+      }),
+      rescale_map: readCsv(path.join(ldir, l.id, 'rescale-map.csv')),
+      changelog: changelog || '',
+    };
+    const json = JSON.stringify(doc, null, 2);
+    const content_hash = 'sha256:' + crypto.createHash('sha256').update(json).digest('hex');
+    fs.writeFileSync(path.join(feedDir, 'ladders', `${l.id}.json`), json);
+    index.push({
+      id: l.id, name: l.name, size: l.size, kind: l.kind, status: l.status, version: l.version,
+      can_do_count: rungsData.reduce((n, r) => n + (r.can_dos || []).length, 0),
+      icon_url: doc.icon_url, page_url: doc.page_url,
+      json_url: `${SITE}/feed/v1/ladders/${l.id}.json`, content_hash,
+    });
+  }
+  fs.writeFileSync(path.join(feedDir, 'index.json'), JSON.stringify({ feed_version: 1, generated_at: new Date().toISOString(), docs: `${REPO}/blob/main/docs/FEED.md`, license: 'Ladders CC BY 4.0 (credit First Rungs and link firstrungs.org)', ladders: index }, null, 2));
+}
+
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);
 console.log(`Built ${ladders.length} ladders, ${count} rung pages → site/dist`);
