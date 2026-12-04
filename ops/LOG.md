@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Debate and Rhetoric 1.0.0 (field ladder), PR open, not merged
+- Drafted Debate and Rhetoric (Language & communication): 11 rungs, 55 can-dos; 100 = top collegiate debater (national/world elimination rounds) with master's-in-rhetoric depth (CMU MA objectives), a lasting debate program and good faith under pressure. Builds on Public Speaking and owns debate formats (NSDA/NCFL events 40–60, NDT/CEDA, APDA, BP/WUDC 70–100); Public Speaking's debate, moderating and coaching can-dos not repeated. Heart strand: good faith, steelmanning, changing your mind on evidence. NSDA degrees a note only. Model UN named but uncited (search budget ran out). New icon icons/debate-and-rhetoric.svg + ICON-MAP row. Checks, tests, site build pass. Needs independent review. Web use: 6 searches, 14 fetches, curl link checks.
+
 ## Fri 4 Dec 2026 — Independent Review: Nursing 1.0.0, PR #67: PASS WITH FIXES
 - No procedures taught; every rung carries the patient-care note; rung 50 CNA Safety Gate well framed (42 CFR 483.152 checked). Sources confirmed: CMSRN, CCRN, AACN Essentials levels, Health Care Professions merit badge (replaced Medicine, Nov 2021). Fixed: Scouting magazine link (moved to onscouting.org), Red Cross CNA entries now say the Red Cross no longer runs the course. Ruling added to FOR-JORDAN: rung 100 at BSN RN plus two years (A) or master's-depth nursing (B, recommended, cross-referenced to the trades ruling). Ladder not restructured. Not merged. Web use: 7 fetches, curl link checks.
 
