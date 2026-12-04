@@ -1,0 +1,143 @@
+id: personal-finance
+name: Personal Finance
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: personal-finance
+summary: >
+  Running a household's money well and helping others run theirs: from saving
+  for something wanted, to budgeting and banking, to running a household of
+  one's own, to planning across years, to counseling other households and
+  building a comprehensive financial plan at the depth of CFP Board coursework
+  or a master's in personal financial planning.
+why_it_matters: >
+  Every adult earns, spends, borrows and protects money, and the habits behind
+  those choices start early. People who can run their own money well have room
+  to choose their work, care for their families and help the people around
+  them through hard times.
+scope: >
+  A household's own money: earning income and reading pay, spending and
+  budgeting, saving, investing as a household decision, credit and debt,
+  insurance and risk, income tax for households, consumer protection, paying
+  for education, retirement and estate basics, money habits and feelings, and
+  at the top counseling and planning for other households. The ladder never
+  sets a dollar amount, income or net-worth target, and it does not give
+  investment advice: its investing can-dos ask for understanding and judgment,
+  never for a product, and its counseling can-dos are education and counseling,
+  not personalized investment advice (which is regulated and needs a
+  registration or license). Starting and running a venture is the
+  Entrepreneurship ladder. Investing and corporate finance as a career, accounting,
+  insurance and real estate as professions, and running a whole household
+  (meals, repairs, schedules) are their own ladders. Skill ladders such as
+  Budgeting and Saving and Investing count toward rungs here.
+  Beyond 100 (a note, not a rung): full CFP certification including its
+  bachelor's degree, exam, experience and ethics requirements, years of practice running a planning firm or a
+  counseling program, specialist designations in tax, estate or retirement
+  planning, and training other planners.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [entrepreneurship, finance-and-investing, accounting, insurance-and-risk, real-estate, family-life]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Consumer Education and Money Management project
+    issuer: 4-H (Cooperative Extension; University of Minnesota Extension, one example)
+    rung: 20
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    note: About this rung (needs and wants, goals, tracking money in and out). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Personal Management merit badge (Eagle-required)
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/personal-management
+    note: About this rung (a budget tracked over several months, a family savings plan, saving versus investing, credit and insurance explained). Its time-management, project and career requirements belong to other ladders. The rung's can-dos are written on different tasks, not on the badge's requirements. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: High school personal finance course required for graduation (states that guarantee one)
+    issuer: State education departments (tracked by Next Gen Personal Finance)
+    rung: 50
+    url: https://www.ngpf.org/state-of-financial-education-report/
+    note: About this rung, where the course teaches the National Standards for Personal Financial Education to their grade 12 benchmarks. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: IRS volunteer tax preparer certification (VITA/TCE, Basic level or higher)
+    issuer: Internal Revenue Service
+    rung: 70
+    url: https://www.irs.gov/individuals/irs-tax-volunteers
+    note: About this rung for the tax can-dos only. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Accredited Financial Counselor (AFC)
+    issuer: Association for Financial Counseling and Planning Education (AFCPE)
+    rung: 90
+    url: https://www.finra.org/investors/professional-designations/afc
+    note: About this rung. The AFC asks for supervised counseling experience, a proctored exam and continuing education, so many earn it after reaching this rung's skills. Proposal until the issuer or a maintainer confirms.
+  - credential: CFP Board Registered Program coursework, including the capstone financial plan (the coursework part of CFP Board's education requirement)
+    issuer: CFP Board
+    rung: 100
+    url: https://www.cfp.net/certification-process/education-requirement/certification-coursework-requirement/what-youll-learn
+    note: About this rung for knowledge depth across the eight principal knowledge domains; rung 100 also needs the counseling, ethics and mentoring on its page. Proposal until the issuer or a maintainer confirms.
+  - credential: CFP certification
+    issuer: CFP Board
+    rung: 100
+    url: https://www.cfp.net/
+    note: About this rung as readiness of knowledge and judgment. CFP Board's education requirement has two parts, the Registered Program coursework and a bachelor's degree in any field (which may be finished up to five years after the exam). Full certification also needs the CFP exam, work experience and agreement to CFP Board's ethics standards, so the full mark usually comes past 100 (see the Beyond 100 note). Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in personal financial planning
+    issuer: Accredited universities (example, University of Missouri)
+    rung: 100
+    url: https://catalog.missouri.edu/collegeofagriculturefoodandnaturalresources/personalfinancialplanning/ms-personal-financial-planning
+    note: About this rung for knowledge depth (Missouri's MS includes CFP Board coursework and a capstone). Proposal until a maintainer confirms.
+sources:
+  - title: CFP Board Registered Programs, what you'll learn (principal knowledge domains and capstone)
+    publisher: CFP Board
+    url: https://www.cfp.net/certification-process/education-requirement/certification-coursework-requirement/what-youll-learn
+    used_for: defining rung 100 (the eight domains, including psychology of financial planning and professional conduct; the capstone comprehensive plan)
+  - title: Education requirement (coursework through a Registered Program, plus a bachelor's degree)
+    publisher: CFP Board
+    url: https://www.cfp.net/certification-process/education-requirement
+    used_for: rung 100 and the Beyond 100 note (what the coursework covers and that full certification also needs a bachelor's degree, exam, experience and ethics)
+  - title: MS in Personal Financial Planning
+    publisher: University of Missouri
+    url: https://catalog.missouri.edu/collegeofagriculturefoodandnaturalresources/personalfinancialplanning/ms-personal-financial-planning
+    used_for: rung 100 (master's depth built on CFP Board coursework, household financial decision making, capstone)
+  - title: Financial Planning undergraduate certificate, program learning outcomes
+    publisher: University of Utah
+    url: https://catalog.utah.edu/programs/FNPLCRU/program-learning-outcomes-3rDSV
+    used_for: rungs 80 to 100 (assessing a household's finances and values, communicating with clients, fiduciary duty, building and monitoring plans)
+  - title: Accredited Financial Counselor (AFC)
+    publisher: FINRA (professional designations listing; designation issued by AFCPE)
+    url: https://www.finra.org/investors/professional-designations/afc
+    used_for: rung 90 (supervised counseling experience, proctored exam, continuing education)
+  - title: National Standards for Personal Financial Education (2021)
+    publisher: Council for Economic Education and Jump$tart Coalition
+    url: https://jumpstart.org/education/national-standards/
+    used_for: rungs 20 to 50 (six standard areas with benchmarks at grades 4, 8 and 12; grade 12 benchmarks anchor rung 50)
+  - title: Presentation on the new standards (2021)
+    publisher: Jump$tart Coalition
+    url: https://www.jumpstart.org/wp-content/uploads/2023/04/Presentation-on-New-Standards-2021.pdf
+    used_for: structure of the standards (knowledge paired with applied outcomes; added behavioral finance, student loans, identity theft, philanthropy) behind rungs 20 to 50
+  - title: Six core areas of personal finance
+    publisher: Council for Economic Education
+    url: https://www.councilforeconed.org/6-core-areas-of-personal-finance/
+    used_for: coverage check that every rung up to 60 touches earning, spending, saving, investing, credit and risk
+  - title: Personal Management merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/personal-management
+    used_for: placing rung 40 (budget tracked over months, family savings plan, saving versus investing, credit and insurance); no wording reused
+  - title: Money Smart for Young People, grades 9 to 12
+    publisher: FDIC
+    url: https://fdic.gov/consumer-resource-center/grades-9-12
+    used_for: rungs 30 to 60 (earning, saving and investing, borrowing, spending, protecting); the grade bands help place rungs 0 to 50
+  - title: 4-H Consumer Education and Money Management project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    used_for: rungs 10 and 20 (needs and wants, goals, tracking money in and out)
+  - title: Building blocks of financial capability
+    publisher: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/learn/
+    used_for: rungs 0 to 30 (executive function, habits and norms, then knowledge and decision-making, in that developmental order)
+  - title: State of financial education (guarantee states dashboard)
+    publisher: Next Gen Personal Finance
+    url: https://www.ngpf.org/state-of-financial-education-report/
+    used_for: rung 50 (states guaranteeing a standalone personal finance course for graduation)
+license: CC-BY-4.0

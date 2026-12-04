@@ -3,7 +3,7 @@ name: Reading
 kind: authored
 size: field
 status: draft
-version: 1.1.0
+version: 1.1.1
 summary: >
   Reading for meaning and for life: from loving stories read aloud, to reading
   chapter books alone, to reading great literature closely, to commanding a
@@ -51,7 +51,7 @@ credential_crosswalk:
     issuer: Alliance for Young Artists & Writers
     rung: 55
     url: https://www.artandwriting.org/
-    note: About rungs 55 to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: Calibration, sits at 55 here but 60 on Writing because this listing is any regional award in the Critical Essay category, while Writing's is a regional Gold Key, a higher bar. About rungs 55 to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: AP English Literature and Composition, score of 4 or 5
     issuer: College Board
     rung: 60

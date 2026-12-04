@@ -31,10 +31,7 @@ next:
 safety:
 - can_do: smoothie-making-4-hands-2
   why: A qualified adult (a parent, teacher or youth leader who knows the blender rules and has collected the group's allergies beforehand) is present for any group session; with several people, allergies and a running blender need a second pair of eyes.
-credentials:
-- credential: ServSafe Food Handler (a proposal until a maintainer confirms it)
-  issuer: National Restaurant Association
-  url: https://www.servsafe.com/ServSafe-Food-Handler
+credentials: []
 ways_to_learn:
 - kind: program
   title: 'Healthy Youth: Healthy Smoothies, Healthy Drinks, a leader activity guide (Michigan State University Extension, Michigan 4-H)'
@@ -76,4 +73,4 @@ A qualified adult, one who knows the blender rules and has collected the group's
 
 ## Credentials
 
-ServSafe Food Handler covers the same food-handling basics for food workers. A proposal until a maintainer confirms it.
+None mapped to this rung. ServSafe Food Handler, listed under ways to learn as a next step, sits at Culinary Arts rung 40, above where finishing this ladder counts.
