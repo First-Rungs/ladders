@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Mathematics 1.0.0 (field ladder), PR #54 open, not merged
+- Drafted at master level: 100 = a highly capable mathematician with a master's degree (UC Davis exam-track MA, SFSU MA outcomes). Eleven rungs (0–100 by tens), 65 can-dos, six strands (number, algebra and functions, geometry, data and probability, proof and reasoning, modeling). Common Core critical areas and NCTM process standards at 0–50; CUPM guide at 70–80. End of high school (AP Precalculus 4–5) at 50; AP Calculus AB/BC and AP Statistics 4–5 at 60, matching Reading and Writing; calibration report shows no drift. Contest credentials mapped to one strand each (MATHCOUNTS 30/40, AMC 8 40, AMC 10/12 50, AIME 60, USAMO 70, Putnam and MCM 80). No Safety Gates. New icon icons/mathematics.svg. Checks, tests and site build pass. Review: left to the Coordinator. Web use: 4 searches, 3 fetches (then fetch permission timed out), curl reads of 9 pages plus link checks; MAA pages blocked.
+
 ## Fri 4 Dec 2026 — Catalog & Taxonomy: queue items 24–43 (second pass), PR open, not merged
 - Appended 20 queue items (aquatics, mathematics, music-performance, theater-acting, dance, biology, chemistry, photography, horticulture-and-gardening, nursing, spanish, babysitting, sewing-basics, map-and-compass, oral-history, cycling, climbing, outdoor-leadership-and-guiding, debate-and-rhetoric, chess), one-line reasons in catalog/NOTES.md. 16 need icons from Brand (listed in NOTES.md). Catalog rows not yet re-filed into Health & care and Food & farming; skiing-alpine still needs renaming to skiing-field. Coordinator batch run; review by the Coordinator. Web use: none.
 
