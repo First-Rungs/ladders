@@ -47,5 +47,6 @@
 41. [ ] outdoor-leadership-and-guiding (field). Builds on wilderness-skills and leadership (live); guide and instructor certifications anchor the top.
 42. [ ] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric.
 43. [ ] chess (field, reference: map US Chess and FIDE ratings and titles; no authored can-dos). Cheap reference ladder families often ask for.
+44. [~] illustration (field; catalog priority 1, added by the Coordinator's batch 4 Dec)
 
 Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
