@@ -6,21 +6,25 @@ How First Rungs sounds, on the site, in the repo and anywhere else it speaks. St
 
 - **Wordmark:** first rungs (lowercase, in the mark only). In sentences it is First Rungs.
 - **Tagline:** Climb the first rungs early.
-- **Descriptor:** Open ladders for every field, checked by mentors you trust. (Ruled 4 Dec 2026; replaces "Open capability ladders for youth, from 0 to 100, in every field.")
+- **Descriptor:** Explore every field, master one. (Approved by Jordan 4 Dec 2026; replaces "Open ladders for every field, checked by mentors you trust.", which lives on as supporting copy in the homepage hero and the Mentor Checks pillar.)
 - **Rallying line:** Find what you were born to do.
 
-Use them word for word. The ruled lockup is: first rungs · Climb the first rungs early. · Open ladders for every field, checked by mentors you trust. The tagline and descriptor travel together; the rallying line stands alone and is never added to the lockup.
+Use them word for word. The ruled lockup is: first rungs · Climb the first rungs early. · Explore every field, master one. The tagline and descriptor travel together; the rallying line stands alone and is never added to the lockup.
 
 ## The three pillars
 
-Ruled 4 Dec 2026; equal on the homepage. **Ladders** (what mastery takes) · **Mentor Checks** (someone you trust confirms it) · **Portable records** (the family keeps it, in any app). The feature is always "Mentor Checks", capitalised; one is "a Mentor Check".
+Ruled 4 Dec 2026; equal on the homepage. **Ladders** (what mastery takes) · **Mentor Checks** (checked by mentors you trust) · **Portable records** (the family keeps it, in any app). The feature is always "Mentor Checks", capitalised; one is "a Mentor Check".
 
 Lines by audience, to reuse word for word:
 
-- **Parents:** Know what mastery takes in what your kid loves, and ask someone you trust to confirm each step.
-- **Mentors:** A clear rubric for every step. Watch, ask, tap yes. No feeds, no strangers, no hassle.
-- **Programs and app makers:** One open standard for ladders and Mentor Checks. Build it into your app; records stay with the family.
+- **Parents:** Help your kid explore widely, find the field worth mastering, and ask someone you trust to confirm each step.
+- **Mentors:** A clear rubric for every step — and your checks matter most on the climb to mastery. Watch, ask, tap yes.
+- **Programs and app makers:** One open standard for ladders and Mentor Checks. Build it into your app; records stay with the family on every rung toward mastery.
 - **Kids:** Your climb. Your record.
+
+## Explore, commit, master
+
+First Rungs is about the first rungs of the job market, which AI and robots are taking; the work left rewards mastery. Every field ladder's 0 to 100 track has three zones: **Explore** (0–50, try many fields), **Commit** (50–80, choose one and go deep) and **Master** (90–100). Say "explore", "commit" and "master" for them, never "beginner" or "baby steps". Skill ladders are "a taste of the field" that counts toward its path to mastery. (Jordan, 4 Dec 2026.)
 
 ## Who we're talking to
 

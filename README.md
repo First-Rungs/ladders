@@ -1,7 +1,7 @@
 # first rungs
 
 **Climb the first rungs early.**
-Open ladders for every field, checked by mentors you trust.
+Explore every field, master one.
 
 ---
 
@@ -13,7 +13,9 @@ First Rungs is an open standard for kids, their parents and their mentors, with 
 
 Each ladder shows what a person can do at every step of a field, from **0** (knows nothing) to **100** (master level: what a highly capable 24-year-old professional can do, with master's-degree depth in a knowledge field or master-craftsperson skill in a trade). Learners can keep climbing past 100.
 
-AI and robots are taking the first rungs of more careers every year. First Rungs helps kids find what they were born to do and climb its first rungs early. Any school, college, apprenticeship or training program can use the ladders as a shared measuring stick.
+Every field ladder's track has three zones: rungs 0–50 are for **exploring** many fields to find the one worth leaning into, 50–80 is where a kid **commits** to one, and 90–100 is **master** level. Skill ladders are short tasters that count toward a field's path to mastery.
+
+AI and robots are taking the first rungs of more careers every year. The work that is left rewards real mastery. First Rungs helps kids explore early, find what they were born to do and climb toward master level sooner. Any school, college, apprenticeship or training program can use the ladders as a shared measuring stick.
 
 Read the ladders at **[firstrungs.org](https://firstrungs.org)**.
 
