@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: RC Aviation 1.0.0 (field), PR open, not merged
+- RC Aviation drafted at master level: 11 rungs, 51 can-dos across design, building, flying and teaching; pattern classes and LSF levels mapped 50 to 90, TRUST at 20, Part 107 at 60; eight Safety Gates; dossier at docs/dossiers/rc-aviation.md. Checks, tests and site build pass; link check flags faa.gov, aiaa.org and cia.fai.org (bots refused, 403). needs review: PRNUM. Web use: 13 searches, 17 fetches.
+
 ## Fri 4 Dec 2026 — Ladder Factory: RC Airplane Flying 1.0.0, PR open, not merged
 - Drafted the RC Airplane Flying skill ladder (five rungs, 25 can-dos; shares the rc-aviation icon; counts toward rc-aviation 30, drafted in parallel). Dossier at docs/dossiers/rc-airplane-flying.md. Checks, tests and site build pass; FAA links answer 403 to linkcheck but load in a browser. Independent Review: PASS WITH FIXES (docs/reviews/rc-airplane-flying.md; version set to 1.0.0 per PACKET). Web use: 7 searches, 8 fetches, plus curl link checks.
 
