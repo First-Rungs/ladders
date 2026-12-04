@@ -3,7 +3,7 @@ name: Swimming
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: swimming
 summary: Swimming safely and well, from first comfort in shallow water and the skills that can save your own life, through strong strokes in deep water, to being ready to train as a lifeguard.
 why_it_matters: Many people who say they can swim cannot get themselves out of deep water, and no kid is ever drown-proof. Swimming well protects a kid for life, opens every other water sport, and at the top leads to one of the most common first jobs, watching over other people's safety.
@@ -89,7 +89,7 @@ credential_crosswalk:
 - credential: Swimming merit badge
   issuer: Scouting America
   rung: 4
-  url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/2024_Updates/(24)_Swimming_REQ.pdf
+  url: https://www.scouting.org/merit-badges/swimming/
   note: A proposal until a maintainer confirms it.
 - credential: Lifesaving merit badge
   issuer: Scouting America
@@ -131,9 +131,9 @@ sources:
   publisher: Scouting America
   url: https://www.scouting.org/cub-scout-activities/swimmers-test
   used_for: the deep-water test that anchors rung 3
-- title: Swimming merit badge requirements (2024)
+- title: Swimming merit badge (current requirements)
   publisher: Scouting America
-  url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/2024_Updates/(24)_Swimming_REQ.pdf
+  url: https://www.scouting.org/merit-badges/swimming/
   used_for: strokes, survival floating, surface dives and reaching and throwing assists (rungs 3 and 4; cited, never copied)
 - title: Lifesaving merit badge requirements
   publisher: Scouting America

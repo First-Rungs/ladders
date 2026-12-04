@@ -1,0 +1,8 @@
+# Changelog
+
+## 1.0.0 (4 Dec 2026)
+- First draft at master level: 100 = a highly capable aquatics professional who trains instructors for a recognised agency, reviews incidents and facility plans for drowning risk, leads community drowning prevention and grows the next aquatics leaders.
+- Eleven rungs, 0 to 100 by tens, 53 can-dos. Rungs 0 to 30 follow the Swimming skill ladder, and finishing Swimming meets rung 30 (Ready for lifeguard training). Above it: certified lifeguard (40), swim instructor (50), head guard (60), pool operator (70), lifeguard instructor and lessons program (80), aquatics director (90).
+- Paddling (rung 40) and snorkeling (rung 50) appear lightly; Paddlesports and Scuba and Diving hold those fields.
+- Safety on every rung; rescues are never taught, only pointed to certifying courses.
+- Shares the Swimming icon (`icon: swimming`).
