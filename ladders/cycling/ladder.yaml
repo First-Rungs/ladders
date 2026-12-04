@@ -80,7 +80,7 @@ credential_crosswalk:
     issuer: USA Cycling
     rung: 70
     url: https://assets.usacycling.org/prod/assets/USA-Cycling-Coach-Certification-and-License-Renewal-Program-v11-FINAL.pdf
-    note: About this rung. The entry coaching license (online course, SafeSport training, background check). Proposal until a maintainer confirms.
+    note: About this rung. The entry coaching license (an online course, SafeSport training, a background check and the U.S. Anti-Doping Agency coaching tutorial). Proposal until a maintainer confirms.
   - credential: Coach License Level 2
     issuer: National Interscholastic Cycling Association (NICA)
     rung: 70
@@ -105,7 +105,7 @@ credential_crosswalk:
     issuer: USA Cycling
     rung: 100
     url: https://usacycling.org/resources/upgrades
-    note: About this rung for the racing path; elite fields begin at 90. Proposal until a maintainer confirms.
+    note: An example for the racing path, not the definition of the rung. The can-do asks for racing in elite fields at national-level events, which is where Category 1 and Pro riders race; many master-level riders tour, coach or wrench instead and never hold either category. Regional elite racing sits at 90. Proposal until a maintainer confirms.
   - credential: Level 2 Coach (Intermediate Certified Coach)
     issuer: USA Cycling
     rung: 100
