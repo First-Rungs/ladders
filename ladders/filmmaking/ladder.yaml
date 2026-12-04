@@ -1,0 +1,135 @@
+id: filmmaking
+name: Filmmaking and Video
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: filmmaking
+summary: >
+  Telling stories with moving pictures and sound: from retelling a short film
+  and recording a first clip, to writing, directing and finishing a short film
+  with a peer crew, to writing, directing, shooting and editing a
+  festival-quality short and leading a crew, at the level of a strong MFA
+  thesis film or professional short-form work.
+why_it_matters: >
+  Video is how much of the world now explains, persuades and tells stories.
+  AI tools can already generate footage, captions and rough edits, so the
+  filmmakers who matter are the ones with a story worth telling, the craft to
+  tell it, the judgment to direct people and tools, and the ethics to treat
+  the people in front of the camera fairly.
+scope: >
+  Fiction and documentary filmmaking across five strands: story and writing,
+  camera and light, sound, editing, and directing and leading a crew, plus the
+  ethics (consent of people filmed, music licensing and copyright, credit) and
+  set safety that run through all of them. Screenwriting as a craft is shared
+  with the Writing ladder; this ladder covers writing for the screen only as
+  far as a director needs it. Graphic design, photography, animation and
+  broadcast journalism are separate ladders; stop-motion appears here only as
+  an early way to learn how shots work. Skill ladders for video editing and
+  action-camera filming will count toward rungs here. Writing and Graphic Design are sibling field ladders.
+  Beyond 100 (a note, not a rung): feature films, a body of festival or
+  broadcast work, membership in a craft guild such as the Directors Guild of
+  America, and years leading crews.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [screenwriting, cinematography, documentary-filmmaking, broadcast-journalism]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Video and Filmmaking project exhibit, judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, University of Minnesota Extension)
+    rung: 30
+    url: https://extension.umn.edu/4-h-projects/4-h-video-and-filmmaking-project
+    note: About rungs 30 to 40, depending on the judging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Moviemaking merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/moviemaking/
+    note: About this rung (treatment, storyboard, the 180-degree rule, tripod and handheld shooting, one finished program presented to a group). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: All American High School Film Festival, official selection
+    issuer: All American High School Film Festival
+    rung: 50
+    url: https://www.hsfilmfest.com/rulesandcategories
+    note: About rungs 50 to 60; a category award reads closer to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA Television (Video) Production, state medal
+    issuer: SkillsUSA
+    rung: 50
+    url: https://skillsusa.org/competitions/skillsusa-championships/
+    note: About this rung; a national medal reads closer to 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: All American High School Film Festival, category award
+    issuer: All American High School Film Festival
+    rung: 60
+    url: https://www.hsfilmfest.com/rulesandcategories
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Film & Animation (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    note: About rungs 55 to 65; a national medal reads closer to 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: BFA or BA in film production with a collaborative senior project (for example, USC School of Cinematic Arts)
+    issuer: Accredited colleges and universities (USC, one example of many)
+    rung: 80
+    url: https://cinema.usc.edu/production/learningobj.cfm
+    note: About this rung for a strong graduate (proficiency in at least two core disciplines, shown on a collaborative project). Proposal until a maintainer confirms.
+  - credential: Student Academy Awards, finalist
+    issuer: Academy of Motion Picture Arts and Sciences
+    rung: 90
+    url: https://www.oscars.org/saa/apply
+    note: About rungs 90 to 100; only films made for college coursework qualify. A winning film reads at 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MFA in film production or directing (for example, USC School of Cinematic Arts or AFI Conservatory)
+    issuer: Accredited universities and conservatories (USC and AFI, two examples of many)
+    rung: 100
+    url: https://cinema.usc.edu/production/learningobj.cfm
+    note: About this rung when the thesis film is festival quality; the degree alone is not the rung. Proposal until a maintainer confirms.
+sources:
+  - title: MFA, BFA and BA in Film and Television Production, learning objectives
+    publisher: University of Southern California, School of Cinematic Arts
+    url: https://cinema.usc.edu/production/learningobj.cfm
+    used_for: defining rungs 80 and 100 (craft across producing, directing, editing, cinematography, production design and sound; history and context; collaboration; proficiency in two disciplines with depth in one, shown on an advanced or collaborative project)
+  - title: Directing curriculum, first and second year
+    publisher: American Film Institute, AFI Conservatory
+    url: https://conservatory.afi.com/directing-curriculum/
+    used_for: rungs 90 and 100 (cycle films with director's cuts and critique, the director's book, directing actors, visual storytelling and blocking, thesis prep with a team)
+  - title: Student Academy Awards, how to apply
+    publisher: Academy of Motion Picture Arts and Sciences
+    url: https://www.oscars.org/saa/apply
+    used_for: placing a finalist film at about 90 (college coursework films only; narrative, documentary, animation and alternative categories)
+  - title: National Core Arts Standards, anchor standards
+    publisher: National Coalition for Core Arts Standards
+    url: https://nationalartsstandards.org/index.php/node/425
+    used_for: the four artistic processes (creating, producing, responding, connecting) that frame head, hands and heart at rungs 0 to 50
+  - title: Media Arts at a Glance
+    publisher: National Coalition for Core Arts Standards
+    url: https://www.nationalartsstandards.org/sites/default/files/2021-11/Media%20Arts%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+    used_for: rungs 0 to 60 (ideas, planning, constructing, production roles, presenting; fair use and copyright from the middle grades; high school proficient to advanced at about 50 to 60)
+  - title: Moviemaking merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/moviemaking/
+    used_for: placing the badge at rung 40 (visual storytelling, framing, the 180-degree rule, treatment and storyboard, tripod and handheld shooting, one finished program, careers)
+  - title: 4-H Video and Filmmaking project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-video-and-filmmaking-project
+    used_for: rungs 20 and 30 (stop-motion, documentaries, trailers, media literacy, judged fair exhibits)
+  - title: Rules and categories
+    publisher: All American High School Film Festival
+    url: https://hsfilmfest.com/rulesandcategories
+    used_for: rungs 50 and 60 (fiction and documentary categories; licensed music, people and location releases a festival can ask to see)
+  - title: Categories (Film & Animation)
+    publisher: Alliance for Young Artists & Writers, Scholastic Art & Writing Awards
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    used_for: rungs 30 to 60 (original or public domain music, permission for copyrighted music, citing sources) and placing a Gold Key at about 60
+  - title: Television Video Production (SkillsUSA contest description, school chapter page)
+    publisher: Connecticut Technical Education and Career System, Cheney Tech SkillsUSA
+    url: https://sites.google.com/cttech.org/cheneytechskillsusa/trade-contests/television-video-production
+    used_for: placing SkillsUSA Television (Video) Production at about 50 (two-person teams plan, shoot on location and edit a short video to a theme, judged for professional production, audio and video quality)
+  - title: Safety bulletins, procedural guidelines and fact sheets
+    publisher: Industry-Wide Labor-Management Safety Committee (Contract Services Administration Trust Fund)
+    url: https://csatf.org/all_safety_bulletins-procedural_guidelines-info_fact_sheets
+    used_for: Safety entries at 60 to 100 (portable power and electrical equipment, power line distances, camera cars and free driving, urban exterior locations, firearms, the general code of safe practices)
+license: CC-BY-4.0
