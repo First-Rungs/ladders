@@ -52,10 +52,10 @@
 46. [~] snowboarding-field (field). Parent of the ratified snowboarding skill ladder (counts toward rung 40); shares the snowboarding icon.
 47. [x] tailoring-and-sewing (field). Parent for sewing-basics (live); icon exists. PR https://github.com/First-Rungs/ladders/pull/81 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 48. [~] early-childhood-and-childcare (field, Health & care). Parent for babysitting (counts toward rung 20); can share the babysitting icon.
-49. [~] emergency-medical-services (field, Health & care). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
+49. [x] emergency-medical-services (field, Health & care). PR https://github.com/First-Rungs/ladders/pull/80 (draft; Independent Review PASS WITH FIXES). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
 50. [~] history (field). Heritage & history; parent of oral-history and local-history.
-51. [~] baking-and-pastry (field, Food & farming). Parent of bread-baking; icon exists.
-52. [~] gardening (skill). Counts toward horticulture-and-gardening (live); shares its icon.
+51. [x] baking-and-pastry (field, Food & farming). Parent of bread-baking. PR https://github.com/First-Rungs/ladders/pull/78 (draft 1.0.0; Independent Review PASS WITH FIXES).
+52. [x] gardening (skill). PR https://github.com/First-Rungs/ladders/pull/76 (draft 1.0.0, four rungs, counts toward horticulture-and-gardening 30). Counts toward horticulture-and-gardening (live); shares its icon.
 53. [ ] piano (field, reference: RCM, ABRSM and other graded systems side by side; no authored can-dos). Under music-performance.
 54. [ ] technical-theater (field). Lighting, sound, sets and stage management; pairs with theater-acting (live).
 55. [ ] french (field, reference: CEFR, ACTFL, DELF/DALF side by side; no authored can-dos).
