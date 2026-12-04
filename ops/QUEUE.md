@@ -32,7 +32,7 @@
 26. [~] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
 27. [x] theater-acting (field). PR https://github.com/First-Rungs/ladders/pull/56 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/theater-acting.md).
 28. [x] dance (field). PR https://github.com/First-Rungs/ladders/pull/52 (draft 1.0.0; awaiting Independent Review).
-29. [~] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
+29. [x] biology (field). PR https://github.com/First-Rungs/ladders/pull/57 (draft 1.0.0; Independent Review PASS WITH FIXES)
 30. [x] chemistry (field). PR https://github.com/First-Rungs/ladders/pull/53 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/chemistry.md))
 31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
 32. [ ] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
