@@ -91,6 +91,11 @@ credential_crosswalk:
     rung: 30
     url: https://www.redcross.org/take-a-class/cpr
     note: Must be current. A proposal until a maintainer confirms it.
+  - credential: Safety Training for Swim Coaches
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/safety-training-for-swim-coaches
+    note: A coach's water safety course, required with current CPR for USA Swimming coach members; coaching itself belongs to the Coaching ladder. Its in-water assists go a little past rung 30, like the Lifesaving merit badge. A proposal until a maintainer confirms it.
   - credential: Lifeguarding (with First Aid, CPR and AED)
     issuer: American Red Cross
     rung: 40
@@ -109,22 +114,23 @@ credential_crosswalk:
   - credential: Canoeing merit badge
     issuer: Scouting America
     rung: 40
-    url: https://scouting.org/merit-badges/canoeing
-    note: Requirements page not opened in the drafting run; placed by analogy with Kayaking. A proposal until a maintainer confirms it.
+    url: https://www.scouting.org/merit-badges/canoeing/
+    note: Opened in review. Needs the swimmer test first and covers Safety Afloat, capsize and re-entry and paddling strokes, plus canoe rescues of other paddlers that go past the light paddling can-do at this rung. A proposal until a maintainer confirms it.
   - credential: Mile Swim BSA award
     issuer: Scouting America
     rung: 40
-    note: Not opened in the drafting run; a distance-swim award that fits the endurance a working lifeguard keeps. A proposal until a maintainer confirms it.
+    url: https://www.scouting.org/awards/awards-central/mile-swim
+    note: Opened in review. A swim of a mile or more, trained for and supervised by a qualified Scouting aquatics instructor; fits the endurance a working lifeguard keeps. A proposal until a maintainer confirms it.
   - credential: Water Safety Instructor (WSI)
     issuer: American Red Cross
     rung: 50
     url: https://www.redcross.org/take-a-class/swimming/water-safety/water-safety-instructor-certification
     note: Valid for two years; the course has a minimum age and a stroke prerequisite. A proposal until the Red Cross or a maintainer confirms it.
-  - credential: Safety Training for Swim Coaches
+  - credential: Lifeguard Management
     issuer: American Red Cross
     rung: 60
-    url: https://www.redcross.org/take-a-class/safety-training-for-swim-coaches
-    note: Required, with current CPR, for USA Swimming coach members. A proposal until a maintainer confirms it.
+    url: https://www.redcross.org/take-a-class/classes/lifeguard-management---online-course/a6R0V0000015FVD.html
+    note: A short online course for aquatic professionals who manage lifeguards. A proposal until the Red Cross or a maintainer confirms it.
   - credential: Certified Pool & Spa Operator (CPO)
     issuer: Pool & Hot Tub Alliance (PHTA)
     rung: 70
@@ -138,13 +144,13 @@ credential_crosswalk:
   - credential: First Aid, CPR and AED Instructor
     issuer: American Red Cross
     rung: 80
-    url: https://www.seattleymca.org/programs/swim/training-certification-classes
-    note: Listed with Lifeguard Instructor among a YMCA association's aquatic certification classes. A proposal until a maintainer confirms it.
+    url: https://www.redcross.org/take-a-class/instructor-training
+    note: A YMCA association lists it with Lifeguard Instructor among its aquatic certification classes. A proposal until a maintainer confirms it.
   - credential: Instructor Trainer (Lifeguarding or Water Safety)
     issuer: American Red Cross
     rung: 100
     url: https://www.redcross.org/take-a-class/instructor-training
-    note: Instructor-trainer pathway page not opened in the drafting run; selection and prerequisites are set by the Red Cross. A proposal until the Red Cross or a maintainer confirms it.
+    note: Opened in review; the page says Red Cross Instructor Trainers teach and certify other instructors. Selection and prerequisites are set by the Red Cross. A proposal until the Red Cross or a maintainer confirms it.
 sources:
   - title: Lifeguarding classes and certification
     publisher: American Red Cross
@@ -169,7 +175,11 @@ sources:
   - title: Coach Safety Requirements
     publisher: USA Swimming
     url: https://www.usaswimming.org/coaches-leaders/coaches/coach-safety-requirements
-    used_for: rung 60 (Safety Training for Swim Coaches and current CPR for coaches)
+    used_for: the Safety Training for Swim Coaches crosswalk entry at rung 30 (required with current CPR for coach members)
+  - title: Lifeguard Management (online course)
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/classes/lifeguard-management---online-course/a6R0V0000015FVD.html
+    used_for: rung 60 (managing a lifeguard team)
   - title: Training and Certification Classes (Start your aquatics career with the Y)
     publisher: YMCA of Greater Seattle
     url: https://www.seattleymca.org/programs/swim/training-certification-classes
