@@ -1,0 +1,157 @@
+id: writing
+name: Writing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Writing for real readers: from telling a story for someone to write down, to
+  writing the main forms well, to writing and editing to a professional
+  standard, to a publication-ready book and published work in more than one
+  form at the depth of an MFA or a working writer and editor.
+why_it_matters: >
+  Writing is how people make a case, explain what they know and tell what
+  happened to them, to readers they will never meet. AI tools now produce
+  ordinary text in seconds, so the writers who matter are the ones with
+  something true to say, a voice of their own, and the judgment to tell good
+  writing from text that only sounds right.
+scope: >
+  Writing as a craft across forms: early writing, narrative, explanation,
+  argument, research writing, reporting, writing at work, creative writing,
+  revision and editing (structural, stylistic, copy editing and proofreading).
+  Reading and the study of literature, including essays that analyze a book,
+  belong to the Reading ladder; this ladder does not repeat its can-dos.
+  Public speaking, teaching, and handwriting and keyboarding as motor skills are
+  separate ladders. Creative writing, journalism, technical writing and editing
+  and publishing will have their own deeper ladders; this ladder covers what a
+  master writer can do across them.
+  Beyond 100 (a note, not a rung): several published books, years as a staff
+  writer, editor or editor-in-chief, full professional editing certification
+  (Editors Canada recommends at least five years of full-time editing first), and
+  years of teaching writing.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading]
+  feeds: [creative-writing, journalism, technical-writing, editing-and-publishing, public-speaking, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Creative Writing project exhibit, judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, University of Minnesota Extension)
+    rung: 30
+    url: https://extension.umn.edu/4-h-and-youth/minnesota-4-h/4-h-member-resources/4-h-projects/4-h-creative-writing-project
+    note: About rungs 30 to 40, depending on the judging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Communication merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/communication/
+    note: About this rung for its written and published media work; much of the badge is speaking and listening (Public Speaking ladder). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Journalism merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 50
+    url: https://www.scouting.org/merit-badges/journalism/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP English Language and Composition, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-english-language-and-composition
+    note: About this rung. College Board describes the course as introductory college-level composition. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: First-year college composition, in a program built on the WPA Outcomes Statement
+    issuer: Accredited colleges and universities (outcomes from the Council of Writing Program Administrators)
+    rung: 60
+    url: https://wpacouncil.org/aws/CWPA/pt/sd/news_article/243055/_PARENT/layout_details/f
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Scholastic Art & Writing Awards, writing categories (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/
+    note: About rungs 55 to 65; a national medal reads closer to 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Poynter ACES Introductory Certificate in Editing
+    issuer: ACES, The Society for Editing, and the Poynter Institute
+    rung: 70
+    url: https://aceseditors.org/aces-poynter-certificate-program/
+    note: About this rung for editing. Proposal until the issuer or a maintainer confirms.
+  - credential: Poynter ACES Intermediate Certificate in Editing
+    issuer: ACES, The Society for Editing, and the Poynter Institute
+    rung: 80
+    url: https://aceseditors.org/aces-poynter-certificate-program/
+    note: About this rung for editing. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in English, writing or journalism, with a senior writing thesis or portfolio
+    issuer: Accredited colleges and universities
+    rung: 80
+    url: https://wpacouncil.org/aws/CWPA/pt/sd/news_article/243055/_PARENT/layout_details/f
+    note: About this rung when the graduate also has published work in two forms. Proposal until a maintainer confirms.
+  - credential: Poynter ACES Advanced Certificate in Editing
+    issuer: ACES, The Society for Editing, and the Poynter Institute
+    rung: 90
+    url: https://aceseditors.org/aces-poynter-certificate-program/
+    note: About this rung for editing (includes developmental editing). Proposal until the issuer or a maintainer confirms.
+  - credential: MFA in creative writing
+    issuer: Accredited universities (example outcomes, San José State University)
+    rung: 100
+    url: https://sjsu.edu/english/graduate/mfa/learning-outcomes.php
+    note: About this rung for craft depth; rung 100 also needs the published work and editing on its page. Proposal until a maintainer confirms.
+  - credential: Editors Canada certification in one area (proofreading, copy editing, stylistic or structural editing)
+    issuer: Editors Canada
+    rung: 100
+    url: https://editors.ca/professional-development/certification
+    note: Skill for one designation is about this rung, but Editors Canada recommends at least five years of full-time editing before any of its exams, so most editors sit one past 100; full Certified Professional Editor standing (all four exams) is past 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: MFA program learning outcomes
+    publisher: San José State University, Department of English
+    url: https://sjsu.edu/english/graduate/mfa/learning-outcomes.php
+    used_for: defining rung 100 (publication-ready book-length work in a main genre, strong work in a second genre, craft knowledge) and rung 90 (second form)
+  - title: MFA learning outcomes and principles
+    publisher: University of Wyoming, Creative Writing
+    url: https://www.uwyo.edu/creativewriting/mfa-student-handbook/outcomes.html
+    used_for: rungs 90 and 100 (craft knowledge, intensive revision, publishable work; publishing as a long apprenticeship)
+  - title: Professional Editorial Standards, A. The Fundamentals of Editing
+    publisher: Editors Canada
+    url: https://editors.ca/publications/professional-editorial-standards/fundamentals-editing/
+    used_for: rungs 70 to 100 (the four levels of editing, keeping the author's voice and meaning, tactful queries, legal and ethical risks)
+  - title: Certification
+    publisher: Editors Canada
+    url: https://editors.ca/professional-development/certification
+    used_for: placing editing certification at 100 and full certification past 100
+  - title: Poynter ACES certificate program
+    publisher: ACES, The Society for Editing
+    url: https://aceseditors.org/aces-poynter-certificate-program/
+    used_for: placing the three editing certificate levels at rungs 70, 80 and 90
+  - title: WPA Outcomes Statement for First-Year Composition (3.0)
+    publisher: Council of Writing Program Administrators
+    url: https://wpacouncil.org/aws/CWPA/pt/sd/news_article/243055/_PARENT/layout_details/f
+    used_for: defining rung 60 (rhetorical knowledge, critical reading and composing, processes, conventions)
+  - title: AP English Language and Composition, course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-english-language-and-composition
+    used_for: rung 60 (rhetorical situation, claims and evidence, reasoning and organization, style)
+  - title: College and Career Readiness Anchor Standards for Writing (Common Core, as adopted in California)
+    publisher: California Department of Education
+    url: https://www.cde.ca.gov/be/st/SS/elaanchorstandards.asp
+    used_for: rungs 20 to 50 (argument, explanation and narrative; planning and revising; technology; research and sources; writing often for many readers)
+  - title: Writing Framework for the 2011 National Assessment of Educational Progress (abridged)
+    publisher: National Assessment Governing Board
+    url: https://www.nagb.gov/content/dam/nagb/en/documents/publications/frameworks/writing/2011-writing-framework-abridged.pdf
+    used_for: rungs 20 to 50 (three purposes, writing for an audience, development, organization and language)
+  - title: Stages of writing
+    publisher: Reading Rockets
+    url: https://www.readingrockets.org/classroom/looking-writing/stages-writing
+    used_for: rungs 0 and 10 (from marks and drawing, to letter-like forms, to letters and spaces, to conventional spelling)
+  - title: Communication merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/communication/
+    used_for: placing the badge at rung 40 (writing to an editor, a newsletter or blog)
+  - title: Journalism merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/journalism/
+    used_for: rung 50 (fact and opinion, covering an event, news and feature writing)
+  - title: 4-H Creative Writing project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-and-youth/minnesota-4-h/4-h-member-resources/4-h-projects/4-h-creative-writing-project
+    used_for: rungs 30 and 40 (forms young writers choose; judged fair exhibits)
+license: CC-BY-4.0
