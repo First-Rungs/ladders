@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Theater Acting 1.0.0 (field ladder), PR #56 open, not merged
+- Drafted at master level: 100 = a highly capable actor at strong MFA-acting or professional company level who also directs scenes and coaches. Eleven rungs (0–100 by tens), 57 can-dos across voice, movement, text and character, ensemble and audition; directing at 60 and 90–100, coaching from 70. 4-H drama and Junior Thespian at 30, Theater merit badge and Thespian induction at 40, Thespys Superior at 50–60, NAST BFA and SAFD Actor Combatant at 80, NAST MFA and Actors' Equity (standing, not the rung) at 100. Stage combat only under a qualified fight director (SAFD) from rung 40; Safety Gate added to ops/FOR-JORDAN.md. New icon icons/theater-acting.svg. Dossier docs/dossiers/theater-acting.md. Checks, tests, site build and link check pass. Coordinator batch run. Independent Review: PASS WITH FIXES (SAFD links moved to working FAQ and Training pages and facts corrected; finals Thespys Superior at 60; rung 50 safety entry moved; see docs/reviews/theater-acting.md). Web use: 9 searches, 13 fetches (2 blocked by permission timeout), curl link checks.
+
 ## Fri 4 Dec 2026 — Independent Review: Swimming and Aquatics PR #55, PASS WITH FIXES, not merged
 - Rungs 10 and 20 reworded so a finished Swimming ladder covers every can-do on 0 to 30; head-guard credential changed to Red Cross Lifeguard Management (coach course moved to the rung 30 crosswalk); first aid instructor link fixed; Mile Swim, Canoeing and instructor-trainer opened and confirmed. Swimming 1.0.1 fixes the dead 2024 merit badge PDF link. Web use: 2 searches, 4 fetches, curl link checks.
 

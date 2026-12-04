@@ -30,7 +30,7 @@
 24. [x] aquatics (field). PR https://github.com/First-Rungs/ladders/pull/55 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 25. [x] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach. PR https://github.com/First-Rungs/ladders/pull/54 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 26. [~] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
-27. [~] theater-acting (field). Acting craft; technical theater stays its own ladder.
+27. [x] theater-acting (field). PR https://github.com/First-Rungs/ladders/pull/56 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/theater-acting.md).
 28. [x] dance (field). PR https://github.com/First-Rungs/ladders/pull/52 (draft 1.0.0; awaiting Independent Review).
 29. [~] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
 30. [x] chemistry (field). PR https://github.com/First-Rungs/ladders/pull/53 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/chemistry.md))
