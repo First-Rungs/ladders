@@ -14,6 +14,7 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 
 ## Money and accounts
+- Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
 - **Create the mailbox conduct@firstrungs.org** (Code of Conduct reporting address) before announcing the repo.
 - **Branch protection on main** (Settings → Branches): require a pull request and the `checks` status; **do not** require approvals, so drafts that pass Independent Review can merge on their own, as ruled.
 

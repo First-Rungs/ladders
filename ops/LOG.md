@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026, 12:26 AM
+- **firstrungs.org is live** on Vercel (Jordan's personal team, project `ladders`, deploys from main; DNS at Namecheap). Every merge to main redeploys the site. Live: Skiing, Snowboarding (ratified skill ladders) and Leadership (draft field ladder).
+
 ## Fri 4 Dec 2026, about 12:30 AM
 - Jordan asked for firstrungs.org live tonight with the ski ladders. Skiing and Snowboarding converted to repo format (IDs and wording unchanged); checker now uses the rung order in skill-ladder can-do IDs; static site generator in site/ (Vercel config in vercel.json; site build added to CI).
 
