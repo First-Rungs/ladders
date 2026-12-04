@@ -24,7 +24,7 @@
 18. [~] wilderness-skills (field)
 19. [~] carpentry (field)
 20. [~] electrical-trade (field)
-21. [x] graphic-design (field). PR PRLINK (draft; awaiting independent review)
+21. [x] graphic-design (field). PR https://github.com/First-Rungs/ladders/pull/45 (draft; awaiting independent review)
 22. [~] filmmaking (field)
 23. [~] robotics (field)
 

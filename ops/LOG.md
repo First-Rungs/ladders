@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Graphic Design 1.0.0 (field ladder), PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Graphic Design 1.0.0 (field ladder), PR #45 open, not merged
 - Drafted at master level: 100 = a highly capable professional designer who leads brand identity and interface projects end to end, builds a design system a team uses and mentors others. Eleven rungs (0–100 by tens), 59 can-dos; strands for typography, layout, color, accessibility (WCAG contrast at 40, AA on screens at 70) and ethics (credit, licenses, Creative Commons, AI disclosure, refusing deceptive design). Graphic Arts merit badge at 40, SkillsUSA Advertising Design (state) at 50, AP 2-D and a Scholastic Graphic Design Gold Key at 60, NASAD-accredited BFA at 80. Safety Gate at 40 added to FOR-JORDAN.md. Dossier at docs/dossiers/graphic-design.md; icon reused. Checks, tests and site build pass; link check flags aiga.org (403 to bots) and the SLCC SkillsUSA page (404 to scripts, fetched in session). needs review. Web use: 11 searches, 15 fetches (3 refused), plus curl link checks.
 
 ## Fri 4 Dec 2026 — Ladder Factory: Swimming 1.0.0, PR #36 open (reviewed, PASS WITH FIXES), not merged
