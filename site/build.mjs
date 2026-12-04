@@ -72,6 +72,10 @@ for (const id of fs.readdirSync(ldir)) {
   const cl = path.join(ldir, id, 'CHANGELOG.md');
   ladders.push({ ...h, rungsData: rungs, changelog: fs.existsSync(cl) ? fs.readFileSync(cl, 'utf8').replace(/^# .*\n/, '') : '' });
 }
+// Icons: icons/<name>.svg, shared by a skill ladder and its field ladder (ladder.yaml `icon`), else the ladder id.
+const iconDir = path.join(root, 'icons');
+const iconFor = (l) => { const n = l.icon || l.id; return fs.existsSync(path.join(iconDir, `${n}.svg`)) ? n : 'ladder'; };
+const iconImg = (l, size = 48) => `<img class="ico" src="/icons/${iconFor(l)}.svg" width="${size}" height="${size}" alt="" loading="lazy">`;
 const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
 ladders.sort((a, b) => (FEATURED.indexOf(a.id) + 1 || 99) - (FEATURED.indexOf(b.id) + 1 || 99) || a.name.localeCompare(b.name));
 
@@ -108,6 +112,8 @@ h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}h2{font
 .rungs{list-style:none;padding:0;margin:16px 0;counter-reset:r}
 .rungs li{border-left:4px solid var(--line);padding:10px 0 10px 18px;margin:0}
 .notice a{color:var(--green)}input[type=url]{width:100%;font:inherit;font-size:15px;border:1px solid #c9ced6;border-radius:10px;padding:8px 10px;margin:4px 0 10px}
+.tile{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:16px;background:var(--wash);border:1px solid var(--line);margin-bottom:10px}.tile.big{width:84px;height:84px;border-radius:20px;margin:0}
+.lhead{display:flex;gap:18px;align-items:center;margin-bottom:8px}.lhead h1{margin:4px 0 0}@media(max-width:640px){.tile.big{width:64px;height:64px}.tile.big .ico{width:44px;height:44px}}
 .rv-rung{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
 .rv-cd{border-top:1px solid var(--line);padding:12px 0}.rv-cd:first-of-type{border-top:0}
 .rv-opts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.rv-opts label{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;cursor:pointer}
@@ -148,7 +154,7 @@ const draftBanner = (l) => l.status === 'draft' ? `<div class="banner"><strong>D
 const tags = (l) => `<span class="tag">${l.size === 'skill' ? 'Skill ladder' : 'Field ladder'}</span><span class="tag">${l.kind === 'reference' ? 'Reference' : 'Authored'}</span>${l.status === 'draft' ? '<span class="tag draft">Draft</span>' : ''}<span class="tag">v${esc(l.version)}</span>`;
 const rungLabel = (l, r) => l.size === 'skill' ? `${r.order}` : `${r.rung}`;
 const summaryOf = (r) => { const m = String(r.body).match(/## Summary\s+([\s\S]*?)(?=\n## |$)/); return m ? m[1].trim().split('\n')[0] : ''; };
-const ladderCard = (l) => `<a class="card" href="/ladders/${l.id}/"><div>${tags(l)}</div><h3>${esc(l.name)}</h3><p>${esc(l.summary)}</p></a>`;
+const ladderCard = (l) => `<a class="card" href="/ladders/${l.id}/"><span class="tile">${iconImg(l, 40)}</span><div>${tags(l)}</div><h3>${esc(l.name)}</h3><p>${esc(l.summary)}</p></a>`;
 
 // ---------- pages ----------
 fs.rmSync(out, { recursive: true, force: true });
@@ -175,7 +181,7 @@ for (const l of ladders) {
     ? `<p>A <strong>skill ladder</strong>: ${rs.length} named rungs that end where most people stop.${ct ? ` Finishing it counts toward ${ct}.` : ''}</p>`
     : `<p>A <strong>field ladder</strong>: 0 knows nothing; 100 is master level, what a highly capable 24-year-old can do.</p>`;
   write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a>`, body: `
-${draftBanner(l)}<div>${tags(l)}</div><h1>${esc(l.name)}</h1><p class="lede">${esc(l.summary)}</p>
+${draftBanner(l)}<div class="lhead"><span class="tile big">${iconImg(l, 56)}</span><div><div>${tags(l)}</div><h1>${esc(l.name)}</h1></div></div><p class="lede">${esc(l.summary)}</p>
 ${scaleNote}<p><strong>Why it matters.</strong> ${esc(l.why_it_matters)}</p>
 <h2>The rungs</h2><ol class="rungs">${rs.map((r) => `<li><span class="num">${rungLabel(l, r)}</span><a href="/ladders/${l.id}/${r.key}/">${esc(r.title)}</a><p class="sum">${esc(summaryOf(r))}</p></li>`).join('')}</ol>
 ${rs.some((r) => (r.safety || []).length) ? `<h2>Safety Gates</h2><p>Some can-dos need a parent, instructor or other qualified adult to confirm them. They're marked on each rung.</p>` : ''}
@@ -367,6 +373,7 @@ write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
+fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
 fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }));
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);
 console.log(`Built ${ladders.length} ladders, ${count} rung pages → site/dist`);
