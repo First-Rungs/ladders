@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import matter from 'gray-matter';
 import { FORMS, COMMON } from '../api/_forms.js';
+import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
@@ -77,7 +78,15 @@ for (const id of fs.readdirSync(ldir)) {
 // Icons: icons/<name>.svg, shared by a skill ladder and its field ladder (ladder.yaml `icon`), else the ladder id.
 const iconDir = path.join(root, 'icons');
 const iconFor = (l) => { const n = l.icon || l.id; return fs.existsSync(path.join(iconDir, `${n}.svg`)) ? n : 'ladder'; };
-const iconImg = (l, size = 48) => `<img class="ico" src="/icons/${iconFor(l)}.svg" width="${size}" height="${size}" alt="" loading="lazy">`;
+// Inlined so they follow the theme: ink → currentColor, Rung Green → var(--accent-icon) (tools/tokens.mjs themeSvg).
+const svgCache = new Map();
+const svgIcon = (rel, size, cls = 'ico') => {
+  if (!svgCache.has(rel)) svgCache.set(rel, themeSvg(fs.readFileSync(path.join(iconDir, rel), 'utf8')).replace(/<title>[\s\S]*?<\/title>/, '').trim());
+  return svgCache.get(rel).replace('<svg', `<svg class="${cls}" width="${size}" height="${size}" aria-hidden="true" focusable="false"`);
+};
+// UI icons (icons/ui/<name>.svg, drawn to brand/ICONS.md), with a built-in fallback until the set lands.
+const uiIcon = (name, fallback, size = 20) => fs.existsSync(path.join(iconDir, 'ui', `${name}.svg`)) ? svgIcon(`ui/${name}.svg`, size, name) : themeSvg(fallback).replace('<svg', `<svg class="${name}" width="${size}" height="${size}" aria-hidden="true" focusable="false"`);
+const iconImg = (l, size = 48) => svgIcon(`${iconFor(l)}.svg`, size);
 const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
 ladders.sort((a, b) => (FEATURED.indexOf(a.id) + 1 || 99) - (FEATURED.indexOf(b.id) + 1 || 99) || a.name.localeCompare(b.name));
 
@@ -94,10 +103,23 @@ const catalogFamily = (() => {
 const FAMILY_ORDER = ['Outdoors & movement', 'Arts', 'Sciences & math', 'Technology', 'Language & communication', 'Trades & making', 'Food & farming', 'Health & care', 'Business & money', 'Leadership & service', 'Heritage & history'];
 const familySlug = (name) => name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 for (const l of ladders) l.family = l.family || catalogFamily[l.id] || 'More ladders';
+// Field ladders lead; each skill ladder sits under the first live field ladder it counts toward
+// (counts_toward), in that field's family. Skill ladders without a live parent stay in their own family.
+const byName = (a, b) => a.name.localeCompare(b.name);
+const liveField = (id) => (byId[id] && byId[id].size === 'field' ? byId[id] : null);
+const homeParent = (s) => { const c = (s.counts_toward || []).find((x) => liveField(x.ladder)); return c ? byId[c.ladder] : null; };
+const feedersOf = (f) => ladders.filter((s) => s.size === 'skill' && (s.counts_toward || []).some((c) => c.ladder === f.id)).sort(byName);
+const groupedUnder = (f) => ladders.filter((s) => s.size === 'skill' && homeParent(s) === f).sort(byName);
 const families = [...new Set([...FAMILY_ORDER, ...ladders.map((l) => l.family)])]
-  .map((name) => ({ name, slug: familySlug(name), ladders: ladders.filter((l) => l.family === name).sort((a, b) => a.name.localeCompare(b.name) || (a.size === 'skill' ? -1 : 1)) }))
+  .map((name) => {
+    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byName);
+    const loose = ladders.filter((l) => l.family === name && l.size === 'skill' && !homeParent(l)).sort(byName);
+    const grouped = fields.flatMap(groupedUnder);
+    return { name, slug: familySlug(name), fields, loose, skillCount: grouped.length + loose.length, ladders: [...fields, ...grouped, ...loose] };
+  })
   .filter((f) => f.ladders.length);
 const familyIcon = (f) => fs.existsSync(path.join(iconDir, `family-${f.slug}.svg`)) ? `family-${f.slug}` : 'ladder';
+const familyImg = (f, size) => svgIcon(`${familyIcon(f)}.svg`, size);
 // One plain line from a ladder's summary: the part before ", from …" or ": …".
 const plainLine = (l) => {
   const s = String(l.summary || '').trim().replace(/\s+/g, ' ');
@@ -141,122 +163,46 @@ const reviewCount = (() => { const d = path.join(root, 'docs', 'reviews'); retur
 const canDoCount = ladders.reduce((n, l) => n + l.rungsData.reduce((m, r) => m + (r.can_dos || []).length, 0), 0);
 
 // ---------- layout ----------
-const MARK = `<svg class="mark" viewBox="0 0 32 40" aria-hidden="true"><path d="M8 2v36M24 2v36" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M8 33h16M8 25h16" stroke="#0B7A53" stroke-width="4" stroke-linecap="round"/><path d="M8 17h16M8 9h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".3"/></svg>`;
-const CSS = `
-@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:400;font-display:swap;src:url(/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:700;font-display:swap;src:url(/fonts/atkinson-hyperlegible-next-latin-700-normal.woff2) format('woff2')}
-:root{--ink:#14181F;--green:#0B7A53;--muted:#5b6370;--line:#e4e7eb;--wash:#f4f7f5}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif}
-a{color:var(--green);text-underline-offset:2px}a:hover{text-decoration-thickness:2px}
-.wrap{max-width:880px;margin:0 auto;padding:0 20px}
-header.site{border-bottom:1px solid var(--line)}header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;flex-shrink:0;color:var(--ink);text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.01em}
-.mark{width:22px;height:28px;color:var(--ink)}
-nav.top a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:15px}nav.top a:hover{color:var(--green)}
-header.site{position:relative}.mnav{display:none}
-.mnav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-weight:700;user-select:none}
-.mnav summary::-webkit-details-marker{display:none}
-.bars,.bars::before,.bars::after{display:block;width:16px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:transform .15s}
-.bars::before,.bars::after{content:"";position:absolute;left:0}.bars::before{top:-5px}.bars::after{top:5px}
-.mnav[open] .bars{background:transparent}.mnav[open] .bars::before{top:0;transform:rotate(45deg)}.mnav[open] .bars::after{top:0;transform:rotate(-45deg)}
-.mnav nav{position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(20,24,31,.08);padding:8px 20px 16px;z-index:10}
-.mnav nav a{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:18px;font-weight:700}.mnav nav a:last-child{border-bottom:0}
-main{padding:40px 0 64px}
-h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}h2{font-size:24px;margin:40px 0 12px}h3{font-size:19px;margin:28px 0 8px}
-.lede{font-size:20px;color:var(--muted);margin:0 0 28px;max-width:640px}
-.tag{display:inline-block;font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;color:var(--muted)}
-.tag.draft{border-color:#e9c46a;background:#fff8e6;color:#7a5a00}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
-.card{display:block;border:1px solid var(--line);border-radius:14px;padding:20px;color:var(--ink);text-decoration:none;transition:border-color .15s}
-.card:hover{border-color:var(--green)}.card h3{margin:6px 0 6px}.card p{margin:0;color:var(--muted);font-size:15px}
-.hero{padding:24px 0 8px}.hero .tagline{color:var(--green);font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 10px}
-.rungs{list-style:none;padding:0;margin:16px 0;counter-reset:r}
-.rungs li{border-left:4px solid var(--line);padding:10px 0 10px 18px;margin:0}
-.notice a{color:var(--green)}input[type=url]{width:100%;font:inherit;font-size:15px;border:1px solid #c9ced6;border-radius:10px;padding:8px 10px;margin:4px 0 10px}
-.tile{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:16px;background:var(--wash);border:1px solid var(--line);margin-bottom:10px}.tile.big{width:84px;height:84px;border-radius:20px;margin:0}
-.lhead{display:flex;gap:18px;align-items:center;margin-bottom:8px}.lhead h1{margin:4px 0 0}@media(max-width:640px){.tile.big{width:64px;height:64px}.tile.big .ico{width:44px;height:44px}}
-.rv-rung{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
-.rv-cd{border-top:1px solid var(--line);padding:12px 0}.rv-cd:first-of-type{border-top:0}
-.rv-opts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.rv-opts label{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;cursor:pointer}
-.rv-opts input{margin-right:6px}.rv-opts label:has(input:checked){border-color:var(--green);background:var(--wash)}
-textarea,input[type=text],input[type=email]{width:100%;font:inherit;font-size:15px;border:1px solid #c9ced6;border-radius:10px;padding:8px 10px;margin:4px 0 10px}
-textarea{min-height:64px;resize:vertical}label.f{display:block;font-weight:700;font-size:15px;margin-top:8px}
-.hint{color:var(--muted);font-size:14px;margin:0}.hp{position:absolute;left:-9999px}
-button.send{background:var(--green);color:#fff;border:0;border-radius:999px;padding:12px 24px;font:inherit;font-weight:700;cursor:pointer}button.send:disabled{opacity:.5}
-.notice{border-radius:12px;padding:12px 16px;margin:16px 0}.notice.ok{background:var(--wash);border:1px solid #b9dccb}.notice.err{background:#fdf0ee;border:1px solid #efc2bb}
-.rungs li:hover{border-left-color:var(--green)}.rungs a{font-weight:700;text-decoration:none}.rungs .sum{color:var(--muted);font-size:15px;margin:2px 0 0}
-.num{display:inline-block;min-width:28px;color:var(--muted);font-weight:700}
-.cando{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
-.cando .facet{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green)}
-.cando p{margin:4px 0}.cando .check{color:var(--muted);font-size:14px}.cando code{font-size:12px;color:var(--muted)}
-.banner{background:#fff8e6;border:1px solid #f0d58a;border-radius:12px;padding:12px 16px;margin:0 0 24px;font-size:15px}
-.gate{background:#fdf0ee;border:1px solid #efc2bb;border-radius:12px;padding:12px 16px;margin:12px 0;font-size:15px}
-.crumbs{font-size:14px;color:var(--muted);margin:0 0 16px}.crumbs a{color:var(--muted)}
-.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:24px 0 40px}footer a{color:var(--muted)}
-figure.chart{margin:20px 0;max-width:560px}figure.chart svg{display:block;width:100%;height:auto}.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.tablewrap table{min-width:640px}.article p em,.article figcaption{color:var(--muted);font-size:14px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){nav.top{display:none}.mnav{display:block}}
-@media(max-width:640px){.grid2{grid-template-columns:1fr}body{font-size:16px}h1{font-size:30px}h2{font-size:21px;margin-top:32px}.lede{font-size:18px}main{padding:28px 0 48px}.wrap{padding:0 18px}.card{padding:16px}.tag{font-size:12px;padding:2px 8px}.cando{padding:10px 12px}footer{font-size:13px}}
-table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}[hidden]{display:none!important}
-:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-9999px;top:8px;background:#fff;padding:8px 14px;border:2px solid var(--green);border-radius:8px;z-index:20}.skip:focus{left:12px}
-.wrap.wide{max-width:1120px}
-footer p{margin:0 0 6px}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--green);margin:0 8px 10px 0}
-.btn.primary{background:var(--green);color:#fff}.btn.primary:hover{background:#09643f}.btn.secondary{color:var(--green);background:#fff}.btn.secondary:hover{background:var(--wash)}
-.hero2{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:24px 0 32px}
-.hero2 h1{font-size:54px;margin-bottom:16px}.hero2 .tagline{color:var(--green);font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 12px}
-.hero-art{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;justify-items:center}.hero-art .tile{width:96px;height:96px;border-radius:22px;margin:0}.hero-art .ico{width:52px;height:52px}
-.band{border-top:1px solid var(--line);padding:40px 0 8px}.band>h2{margin-top:0;font-size:30px;letter-spacing:-.01em}
-.sub{color:var(--muted);font-size:18px;max-width:680px;margin:0 0 20px}
-.rungdemo{border:2px solid var(--green);border-radius:18px;padding:24px}
-.rd-head{display:flex;gap:16px;align-items:flex-start}.rd-head .tile{flex-shrink:0;margin:0}.rd-head h3{margin:2px 0 4px;font-size:26px}.rd-head p{margin:0}
-.eyebrow{color:var(--green)!important;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
-.facets{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
-.facet-col{background:var(--wash);border-radius:12px;padding:14px 16px}.facet-col h4{margin:0 0 8px;font-size:15px;color:var(--muted);font-weight:400}.facet-col h4 span{display:block;color:var(--green);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-.facet-col ul,.mcheck ul{margin:0;padding-left:18px}.facet-col li{margin:6px 0;font-size:16px}
-.mcheck{border-top:1px solid var(--line);padding-top:12px}.mcheck h4{margin:0 0 4px;font-size:16px}.mcheck p{margin:0 0 4px}.more{margin:12px 0 0;font-weight:700}
-.search{margin:0 0 16px;max-width:640px}.search label{display:block;font-weight:700;margin-bottom:6px}
-.sbox{display:flex;gap:8px}.sbox input{flex:1;min-width:0;font:inherit;border:2px solid #8a929e;border-radius:12px;padding:10px 14px}.sbox input:focus{border-color:var(--green)}
-.sbox button{font:inherit;font-weight:700;background:var(--ink);color:#fff;border:0;border-radius:12px;padding:0 18px;cursor:pointer}
-.results{list-style:none;padding:0;margin:0 0 20px;max-width:640px;border:1px solid var(--line);border-radius:12px}
-.results li{border-top:1px solid var(--line)}.results li:first-child{border-top:0}
-.results a{display:flex;gap:12px;align-items:center;padding:10px 14px;color:var(--ink);text-decoration:none}.results a:hover b{color:var(--green)}
-.famgrid{list-style:none;padding:0;margin:8px 0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-.fam{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:14px;color:var(--ink);text-decoration:none;height:100%}
-.fam:hover{border-color:var(--green)}.fam b{display:block;line-height:1.3}.fam span span{color:var(--muted);font-size:14px}.fam img{flex-shrink:0}
-.inst{columns:2;column-gap:32px;padding-left:20px;margin:0 0 12px}.inst li{break-inside:avoid;margin:0 0 8px}.inst .hint{display:block;font-size:13px}
-.steps{padding-left:22px;max-width:720px}.steps li{margin:0 0 10px;padding-left:4px}
-.stats{display:flex;flex-wrap:wrap;gap:16px;margin:20px 0}.stats div{border:1px solid var(--line);border-radius:14px;padding:14px 20px;min-width:150px}.stats b{display:block;font-size:34px;line-height:1.1;color:var(--green)}.stats span{color:var(--muted);font-size:15px}
-.cta{}.cta p{max-width:680px}
-.paths{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.paths>div{border:1px solid var(--line);border-radius:14px;padding:16px 18px}.paths h3{margin:0 0 6px}.paths p{margin:0 0 8px;font-size:16px}
-.founder{background:var(--wash);border-radius:18px;padding:20px 24px;max-width:720px}.founder p{margin:0 0 10px}.sig{font-weight:700}
-.famjump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.famjump a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 6px;color:var(--ink);text-decoration:none;font-size:14px}.famjump a:hover{border-color:var(--green)}
-.family h2{display:flex;align-items:center;gap:10px}.family .count{color:var(--muted);font-weight:400;font-size:17px}
-ul.cards{list-style:none;padding:0;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}ul.cards li{display:flex}
-.lcard{display:flex;gap:14px;align-items:flex-start;width:100%}.lcard .tile{flex-shrink:0;margin:0;width:56px;height:56px;border-radius:14px}
-.lbody{display:flex;flex-direction:column;gap:2px}.lname{font-weight:700;font-size:18px}.lline{color:var(--muted);font-size:15px}.lsize{font-size:13px;font-weight:700;color:var(--green);margin-top:4px}
-.gates li{margin:0 0 6px}
-@media(min-width:1000px){.famgrid{grid-template-columns:repeat(6,1fr)}}
-@media(max-width:900px){.paths{grid-template-columns:1fr 1fr}.hero2{grid-template-columns:1fr;gap:16px}.hero-art{display:none}}
-@media(max-width:640px){.hero2 h1{font-size:36px}.band>h2{font-size:24px}.sub{font-size:16px}.facets{grid-template-columns:1fr}.paths{grid-template-columns:1fr}.inst{columns:1}.rungdemo{padding:16px}.rd-head h3{font-size:22px}.famgrid{grid-template-columns:1fr 1fr;gap:8px}.fam{padding:10px;gap:8px}.fam img{width:32px;height:32px}.stats div{min-width:0;flex:1}.stats b{font-size:26px}.btn{padding:11px 18px}}`;
+const MARK_SVG = `<svg class="mark" viewBox="0 0 32 40" aria-hidden="true"><path d="M8 2v36M24 2v36" stroke="#14181F" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M8 33h16M8 25h16" stroke="#0B7A53" stroke-width="4" stroke-linecap="round"/><path d="M8 17h16M8 9h16" stroke="#14181F" stroke-width="2" stroke-linecap="round" opacity=".3"/></svg>`;
+const MARK = themeSvg(MARK_SVG);
+const FAVICON = `data:image/svg+xml,${encodeURIComponent(MARK_SVG.replace('class="mark"', 'xmlns="http://www.w3.org/2000/svg"'))}`;
+// Site CSS: custom properties generated from brand/tokens.json, then site/styles.css (tokens only; tools/check-tokens.mjs).
+const CSS = `${tokensCss()}\n${applyPlaceholders(fs.readFileSync(path.join(here, 'styles.css'), 'utf8'))}`.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+// Theme: set before first paint from the saved choice, else the system setting.
+const THEME_HEAD_JS = `(function(){var t;try{t=localStorage.getItem('fr-theme')}catch(e){}if(t!=='light'&&t!=='dark'){try{t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}}document.documentElement.setAttribute('data-theme',t)})();`;
+const THEME_JS = `
+(function(){
+  var d=document.documentElement, btns=document.querySelectorAll('[data-theme-toggle]');
+  function saved(){try{return localStorage.getItem('fr-theme')}catch(e){return null}}
+  function sync(){var dark=d.getAttribute('data-theme')==='dark';[].forEach.call(btns,function(b){b.setAttribute('aria-pressed',dark?'true':'false')})}
+  [].forEach.call(btns,function(b){b.addEventListener('click',function(){var t=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',t);try{localStorage.setItem('fr-theme',t)}catch(e){}sync()})});
+  try{var mq=matchMedia('(prefers-color-scheme: dark)'),follow=function(){if(!saved()){d.setAttribute('data-theme',mq.matches?'dark':'light');sync()}};if(mq.addEventListener)mq.addEventListener('change',follow);else mq.addListener(follow)}catch(e){}
+  sync();
+})();`;
+const MOON = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>`;
+const SUN = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>`;
+const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-theme-toggle>${uiIcon('moon', MOON)}${uiIcon('sun', SUN)}</button>`;
 function page({ title, desc, body, crumbs, wide }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title ? `${title} · First Rungs` : 'First Rungs · Climb the first rungs early')}</title>
 <meta name="description" content="${esc(desc || 'Open capability ladders for youth, from 0 to 100, in every field.')}">
-<link rel="icon" href="data:image/svg+xml,${encodeURIComponent(MARK.replace('class="mark"', 'xmlns="http://www.w3.org/2000/svg"').replace(/currentColor/g, '#14181F'))}">
+<meta name="color-scheme" content="light dark">
+<script>${THEME_HEAD_JS}</script>
+<link rel="icon" href="${FAVICON}">
 <style>${CSS}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap${wide ? ' wide' : ''}"><a class="brand" href="/">${MARK}first rungs</a>
-<nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
+<div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
+${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
-<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></header>
+<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
 <main id="main"><div class="wrap${wide ? ' wide' : ''}">${crumbs ? `<p class="crumbs">${crumbs}</p>` : ''}${body}</div></main>
 <footer><div class="wrap${wide ? ' wide' : ''}"><p>First Rungs · open capability ladders for youth · Founded by Jordan Clive</p><p>Ladders <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/about/">About</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
+<script>${THEME_JS}</script>
 </body></html>`;
 }
 const draftBanner = (l) => l.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Written and checked, but not yet reviewed by named experts in ${esc(l.name.toLowerCase())}. <a href="/ladders/${l.id}/review/">Help review this ladder</a> or <a href="/contribute/#nominate">nominate an expert</a>.</div>` : '';
-const tags = (l) => `<span class="tag">${l.size === 'skill' ? 'Skill ladder' : 'Field ladder'}</span><span class="tag">${l.kind === 'reference' ? 'Reference' : 'Authored'}</span>${l.status === 'draft' ? '<span class="tag draft">Draft</span>' : ''}<span class="tag">v${esc(l.version)}</span>`;
+const tags = (l) => `<span class="tag ${l.size === 'skill' ? 'skill' : 'field'}">${l.size === 'skill' ? 'Skill ladder' : 'Field ladder'}</span><span class="tag">${l.kind === 'reference' ? 'Reference' : 'Authored'}</span>${l.status === 'draft' ? '<span class="tag draft">Draft</span>' : ''}<span class="tag">v${esc(l.version)}</span>`;
 const rungLabel = (l, r) => l.size === 'skill' ? `${r.order}` : `${r.rung}`;
 const summaryOf = (r) => { const m = String(r.body).match(/## Summary\s+([\s\S]*?)(?=\n## |$)/); return m ? m[1].trim().split('\n')[0] : ''; };
 // Reference ladders: every major standard side by side (external_standard is one standard or a list).
@@ -275,7 +221,36 @@ const standardsTable = (l) => {
 ${stds.filter((s) => s.note).map((s) => `<p class="hint"><strong>${esc(s.name)}.</strong> ${inline(s.note)}</p>`).join('')}`;
 };
 const searchText = (l) => esc(`${l.name} ${plainLine(l)} ${l.summary} ${l.family}`.toLowerCase().replace(/\s+/g, ' '));
-const ladderCard = (l) => `<a class="card lcard" href="/ladders/${l.id}/" data-text="${searchText(l)}"><span class="tile">${iconImg(l, 40)}</span><span class="lbody"><span class="lname">${esc(l.name)}</span><span class="lline">${esc(plainLine(l))}</span><span class="lsize">${sizeWords(l)}</span></span></a>`;
+// Field ladders: larger cards with a 0–100 rung bar. Skill ladders: light chips, labelled with the field rung they count toward.
+const pct = (n) => `${Math.max(0, Math.min(100, Number(n)))}%`;
+const fieldRungs = (f) => (f.rungsData.length ? f.rungsData.map((r) => r.rung) : (f.rungs || [])).filter((n) => typeof n === 'number');
+const countsTowardText = (s, { links = false } = {}) => (s.counts_toward || []).map((c) => {
+  const f = liveField(c.ladder);
+  if (!f) return `the ${esc(c.ladder.replace(/-field$/, '').replace(/-/g, ' '))} field ladder, rung ${c.rung} (coming later)`;
+  const r = f.rungsData.find((x) => x.rung === c.rung);
+  return links ? `<a href="/ladders/${f.id}/${r ? `${r.key}/` : ''}">${esc(f.name)} rung ${c.rung}</a>` : `${esc(f.name)} rung ${c.rung}`;
+}).join(' and ');
+const skillMeta = (s) => { const ct = countsTowardText(s); return ct ? `Counts toward ${ct}` : `Skill ladder · ${s.rungsData.length} rungs`; };
+const rungBar = (f) => { const feeds = new Set(feedersOf(f).flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === f.id).map((c) => c.rung))); return `<span class="rbar" aria-hidden="true">${fieldRungs(f).map((n) => `<i${feeds.has(n) ? ' class="feed"' : ''} style="--at:${pct(n)}"></i>`).join('')}</span>`; };
+const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" data-text="${searchText(s)}"${attrs}>${iconImg(s, 28)}<span><b>${esc(s.name)}</b><small>${skillMeta(s)}</small></span></a>`;
+const fieldCard = (f) => {
+  const feeders = feedersOf(f);
+  return `<a class="fcard" href="/ladders/${f.id}/" data-text="${searchText(f)}" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span><span class="fkind">Field ladder · 0 to 100</span><span class="fname">${esc(f.name)}</span></span></span>
+<span class="fline">${esc(plainLine(f))}</span><span class="fpath">A path from first try to master level</span>${rungBar(f)}
+<span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span></a>`;
+};
+const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
+const familyBody = (f) => `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
+// The 0–100 track on field ladder pages (and on their rung pages, with the current rung lit).
+const rungTrack = (l, current) => {
+  const ns = fieldRungs(l);
+  const feeders = feedersOf(l);
+  const feedRungs = new Set(feeders.flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === l.id).map((c) => c.rung)));
+  return `<section class="track" aria-label="${esc(l.name)} rungs, 0 to 100"><p class="tlabel"><b>0 to 100</b><span>${current === undefined ? `A path from first try to master level · ${ns.length} rungs` : `Rung ${current} of the path to master level`}</span></p>
+<ol${current !== undefined ? ` style="--fill:${pct(current)}"` : ''}>${ns.map((n) => { const r = l.rungsData.find((x) => x.rung === n); const cls = [n === current ? 'on' : '', feedRungs.has(n) ? 'feed' : '', n % 10 ? 'minor' : '', n % 20 && n % 50 ? 'mid' : ''].filter(Boolean).join(' '); return `<li${cls ? ` class="${cls}"` : ''} style="--at:${pct(n)}">${r ? `<a href="/ladders/${l.id}/${r.key}/" aria-label="Rung ${n}: ${esc(r.title)}"${n === current ? ' aria-current="page"' : ''}></a>` : ''}<span aria-hidden="true">${n}</span></li>`; }).join('')}</ol>
+${feeders.length && current === undefined ? `<div class="feeds">${feeders.map((s) => skillChip(s)).join('')}</div>` : ''}</section>`;
+};
+const ladderCard = (l) => (l.size === 'field' ? fieldCard(l) : skillChip(l));
 const SEARCH_JS = `
 (function(){
   var boxes=document.querySelectorAll('[data-search]');
@@ -289,8 +264,10 @@ const SEARCH_JS = `
     var q0=new URLSearchParams(location.search).get('q'); if(q0&&!input.value) input.value=q0;
     function run(){
       var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n=0;
-      items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all';var li=el.closest('li')||el;li.hidden=!hit;if(hit)n++});
-      if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=![].some.call(g.querySelectorAll('[data-text]'),function(e){return !(e.closest('li')||e).hidden})})}
+      function box(el){return el.closest('[data-item]')||el}
+      function shown(g){return [].some.call(g.querySelectorAll('[data-text]'),function(e){return !box(e).hidden})}
+      items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all';box(el).hidden=!hit;if(hit)n++});
+      if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c)c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)})}
       else{scope.hidden=!words.length}
       if(empty) empty.hidden=!(words.length&&!n);
       if(status) status.textContent=words.length?(n+(n===1?' ladder matches':' ladders match')):'';
@@ -302,7 +279,8 @@ const SEARCH_JS = `
 })();`;
 const searchBox = ({ mode, scope, empty, status, label, action }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}" data-empty="${empty}" data-status="${status}" action="${action}" method="get">
 <label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="Try skiing, cooking, robots, writing"><button type="submit">Search</button></div><p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
-const familyTiles = (hrefBase) => `<ul class="famgrid">${families.map((f) => `<li><a class="fam" href="${hrefBase}#${f.slug}"><img src="/icons/${familyIcon(f)}.svg" width="40" height="40" alt=""><span><b>${esc(f.name)}</b><span>${f.ladders.length} ${f.ladders.length === 1 ? 'ladder' : 'ladders'}</span></span></a></li>`).join('')}</ul>`;
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+const familyTiles = (hrefBase) => `<ul class="famgrid">${families.map((f) => `<li><a class="fam" href="${hrefBase}#${f.slug}">${familyImg(f, 40)}<span><b>${esc(f.name)}</b>${f.fields.length ? `<span class="fc">${plural(f.fields.length, 'field ladder', 'field ladders')}</span>` : ''}${f.skillCount ? `<span class="sc">${f.fields.length ? '+ ' : ''}${plural(f.skillCount, 'skill ladder', 'skill ladders')}</span>` : ''}</span></a></li>`).join('')}</ul>`;
 
 // ---------- pages ----------
 fs.rmSync(out, { recursive: true, force: true });
@@ -318,9 +296,10 @@ const seeARung = `<div class="rungdemo">
 <div class="mcheck"><h4>How a mentor checks it</h4>${demoChecks.length === 1 ? `<p>${inline(demoChecks[0])}</p>` : `<ul>${(demoRung.can_dos || []).filter((c) => c.mentor_check).map((c) => `<li>${inline(c.mentor_check)}</li>`).join('')}</ul>`}<p class="hint">Yes or not yet. No points, no grades.</p></div>
 <p class="more"><a href="/ladders/${demoLadder.id}/${demoRung.key}/">See the whole rung: evidence, what it looks like, safety and ways to learn</a></p></div>`;
 
-const FOUNDER_NOTE = `<p>I'm a dad of four, an Eagle Scout and a designer. I started First Rungs because the first rungs of many careers are disappearing. AI and robots now do much of the beginner work that used to teach people a trade or a profession, so kids can't wait until their twenties to start climbing.</p>
-<p>I believe every kid was born to do something, and deserves a clear way to find it and start early. My hope is that by 18 a kid can stand at master level in one thing they love, and know the next rung in several more.</p>
-<p>First Rungs is my attempt to write those steps down in the open, point to the people who already set the bar in each field, and give the ladders away for anyone to use.</p>`;
+const FOUNDER_OPENING = `I'm a dad of four, an Eagle Scout, a former Lead Designer at the Linux Foundation, and an entrepreneur. I started First Rungs because the first rungs of many careers are disappearing, and kids can't wait until their twenties to start climbing. We parents need to know what mastery takes in the things our kids love, and willing mentors need a clear rubric to work from.`;
+const FOUNDER_NOTE = `<p>${FOUNDER_OPENING}</p>
+<p>AI and robots now do much of the beginner work that used to teach people a trade or a profession. I believe every kid was born to do something, and deserves a clear way to find it and start early. My hope is that by 18 a kid can stand at master level in one thing they love, and know the next rung in several more.</p>
+<p>First Rungs is my attempt to write that rubric down in the open, rung by rung, point to the people who already set the bar in each field, and give the ladders away for anyone to use.</p>`;
 const FOUNDER_SIG = `<p class="sig">Jordan Clive, founder and maintainer</p>`;
 
 const HERO_ICONS = ['skiing', 'dance', 'robotics', 'carpentry', 'chess', 'photography', 'culinary-arts', 'swimming', 'music-performance'].filter((id) => byId[id]);
@@ -343,7 +322,7 @@ ${seeARung}</section>
 <section class="band" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by family</h2>
 <p class="sub">${ladders.length} ladders in ${families.length} families so far, from snow sports to software. Pick a family, or search for what your kid already loves.</p>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
-<ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((l) => `<li hidden><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b> <span class="hint">${sizeWords(l)}</span></span></a></li>`).join('')}</ul>
+<ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b> <span class="hint">${sizeWords(l)}</span></span></a></li>`).join('')}</ul>
 <p class="hint" id="home-empty" hidden>No ladder matches that yet. <a href="/ladders/">See every ladder</a> or <a href="/contribute/new-ladder/">propose a new one</a>.</p>
 ${familyTiles('/ladders/')}
 <p><a href="/ladders/">See all ${ladders.length} ladders</a></p></section>
@@ -377,28 +356,29 @@ ${familyTiles('/ladders/')}
 </div></section>
 
 <section class="band" aria-labelledby="why-h"><h2 id="why-h">Why First Rungs</h2>
-<div class="founder"><p>I'm a dad of four, an Eagle Scout and a designer. I started First Rungs because the first rungs of many careers are disappearing, and kids can't wait until their twenties to start climbing.</p>${FOUNDER_SIG}<p><a href="/about/#founder">Read the founder's note</a></p></div></section>
+<div class="founder"><p>${FOUNDER_OPENING}</p>${FOUNDER_SIG}<p><a href="/about/#founder">Read the founder's note</a></p></div></section>
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: '<a href="/">Home</a>', body: `<h1>Ladders</h1>
-<p class="lede">${ladders.length} ladders in ${families.length} families so far, and hundreds more catalogued. A <strong>skill</strong> ladder is a few rungs you can finish. A <strong>field</strong> ladder is a lifelong path from 0, knowing nothing, to 100, master level.</p>
+<p class="lede">${ladders.length} ladders in ${families.length} families so far, and hundreds more catalogued. A <strong>field ladder</strong> is a lifelong path from 0, knowing nothing, to 100, master level. A <strong>skill ladder</strong> is a few rungs you can finish, and it counts toward a rung of a field ladder.</p>
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/' })}
-<nav class="famjump" aria-label="Families">${families.map((f) => `<a href="#${f.slug}"><img src="/icons/${familyIcon(f)}.svg" width="24" height="24" alt="">${esc(f.name)}</a>`).join('')}</nav>
+<nav class="famjump" aria-label="Families">${families.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
-<div id="all-ladders">${families.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}"><img src="/icons/${familyIcon(f)}.svg" width="36" height="36" alt="">${esc(f.name)} <span class="count">${f.ladders.length}</span></h2>
-<ul class="cards">${f.ladders.map((l) => `<li>${ladderCard(l)}</li>`).join('')}</ul></section>`).join('')}</div>
+<div id="all-ladders">${families.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : ''].filter(Boolean).join(' · ')}</span></h2>
+${familyBody(f)}</section>`).join('')}</div>
 <script>${SEARCH_JS}</script>` }));
 
 for (const l of ladders) {
   const rs = l.rungsData;
-  const ct = (l.counts_toward || []).map((c) => byId[c.ladder] ? `<a href="/ladders/${c.ladder}/">${esc(byId[c.ladder].name)}</a> rung ${c.rung}` : `the ${esc(c.ladder.replace(/-field$/, ''))} field ladder, rung ${c.rung} (coming later)`).join('; ');
+  const ct = countsTowardText(l, { links: true });
   const scaleNote = l.size === 'skill'
-    ? `<p>A <strong>skill ladder</strong>: ${rs.length} named rungs that end where most people stop.${ct ? ` Finishing it counts toward ${ct}.` : ''}</p>`
+    ? `<p>A <strong>skill ladder</strong>: ${rs.length} named rungs that end where most people stop. Finishing it counts toward the field ladder rung named above, so nothing is climbed twice.</p>`
     : `<p>A <strong>field ladder</strong>: 0 knows nothing; 100 is master level, what a highly capable 24-year-old can do.</p>`;
   const refNote = l.kind === 'reference' ? `<p>A <strong>reference ladder</strong>: First Rungs writes no can-dos here. Leading institutions already define this field well, so we place their levels on our 0 to 100 scale and point to them.</p>` : '';
   write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a>`, body: `
-${draftBanner(l)}<div class="lhead"><span class="tile big">${iconImg(l, 56)}</span><div><div>${tags(l)}</div><h1>${esc(l.name)}</h1></div></div><p class="lede">${esc(l.summary)}</p>
-${scaleNote}${refNote}<p><strong>Why it matters.</strong> ${esc(l.why_it_matters)}</p>
+${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><span class="tile big">${iconImg(l, l.size === 'skill' ? 40 : 56)}</span><div><div>${tags(l)}</div><h1>${esc(l.name)}</h1></div></div>
+${l.size === 'skill' ? `<p class="skillof"><b>Skill ladder</b> · ${ct ? `counts toward ${ct}` : `${rs.length} named rungs`}</p>` : ''}<p class="lede">${esc(l.summary)}</p>
+${l.size === 'field' ? rungTrack(l) : ''}${scaleNote}${refNote}<p><strong>Why it matters.</strong> ${esc(l.why_it_matters)}</p>
 ${l.article ? `<p><a href="/ladders/${l.id}/opportunities/"><strong>What ${l.size === 'skill' ? 'finishing' : 'reaching 100 on'} this ladder opens up</strong></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</p>` : ''}
 ${standardsTable(l)}<h2>The rungs</h2><ol class="rungs">${rs.map((r) => `<li><span class="num">${rungLabel(l, r)}</span><a href="/ladders/${l.id}/${r.key}/">${esc(r.title)}</a><p class="sum">${esc(summaryOf(r))}</p></li>`).join('')}</ol>
 ${rs.some((r) => (r.safety || []).length) ? `<h2>Safety Gates</h2><p>Some can-dos need a parent, instructor or other qualified adult to confirm them. They're marked on each rung. <a href="/safety/">What Safety Gates mean</a>.</p>` : ''}
@@ -416,7 +396,7 @@ ${l.changelog ? `<h2>Changelog</h2>${md(l.changelog)}` : ''}
     const text = src.replace(/^!\[([^\]]*)\]\((data\/[a-z0-9-]+\/[a-z0-9-]+\.svg)\)\s*$/gm, (m, alt, rel) => {
       const f = path.join(root, 'articles', rel);
       if (!fs.existsSync(f)) throw new Error(`articles/${l.id}.md: missing chart ${rel}`);
-      figs.push(`<figure class="chart" aria-label="${esc(alt)}">${fs.readFileSync(f, 'utf8')}</figure>`);
+      figs.push(`<figure class="chart" aria-label="${esc(alt)}">${themeSvg(fs.readFileSync(f, 'utf8'))}</figure>`);
       return `\n@@FIG${figs.length - 1}@@\n`;
     });
     const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]).replace(/<table>/g, '<div class="tablewrap"><table>').replace(/<\/table>/g, '</table></div>');
@@ -437,15 +417,16 @@ ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</stron
     const checks = [...new Set((r.can_dos || []).map((c) => c.mentor_check).filter(Boolean))];
     const sharedCheck = checks.length === 1 && (r.can_dos || []).length > 1 ? checks[0] : null;
     write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
-${draftBanner(l)}<p class="tag">${l.size === 'skill' ? `Rung ${r.order} of ${rs.length}` : `Rung ${r.rung}`}</p><h1>${esc(r.title)}</h1><p class="lede">${esc(summaryOf(r))}</p>
+${draftBanner(l)}<p class="tag ${l.size === 'skill' ? 'skill' : 'field'}">${l.size === 'skill' ? `Rung ${r.order} of ${rs.length}` : `Rung ${r.rung}`}</p><h1>${esc(r.title)}</h1>${l.size === 'skill' && countsTowardText(l) ? `<p class="skillof"><b>Skill ladder</b> · ${esc(l.name)} counts toward ${countsTowardText(l, { links: true })}</p>` : ''}<p class="lede">${esc(summaryOf(r))}</p>
+${l.size === 'field' ? rungTrack(l, r.rung) : ''}
 ${standardsOf(l).length ? `<h2>Standards at this rung</h2><ul>${standardsOf(l).map((s) => { const ms = levelsAt(s, r.rung); return `<li><a href="${esc(s.url)}">${esc(s.name)}</a>: ${ms.length ? ms.map((m) => `${levelLink(s, m)}${m.note ? ` (${inline(m.note)})` : ''}`).join('; ') : 'no level here'}</li>`; }).join('')}</ul><p class="hint">These placements are First Rungs' own; where a publisher has not linked its levels to the others, the placement is our judgment. Read each level's description at its publisher.</p>` : ''}
-${(r.can_dos || []).length ? '<h2>Can-dos</h2>' : ''}${(r.can_dos || []).map((c) => `<div class="cando"><span class="facet">${FACET[c.facet]}</span><p>${inline(c.text)}</p>${c.mentor_check && !sharedCheck ? `<p class="check">How a mentor checks it: ${inline(c.mentor_check)}</p>` : ''}${gates.has(c.id) ? `<p class="check"><strong>Safety Gate:</strong> ${inline(gates.get(c.id))}</p>` : ''}<code>${esc(c.id)}</code></div>`).join('')}
+${(r.can_dos || []).length ? '<h2>Can-dos</h2>' : ''}${(r.can_dos || []).map((c) => `<div class="cando"><span class="facet ${c.facet}">${FACET[c.facet]}</span><p>${inline(c.text)}</p>${c.mentor_check && !sharedCheck ? `<p class="check">How a mentor checks it: ${inline(c.mentor_check)}</p>` : ''}${gates.has(c.id) ? `<p class="check"><strong>Safety Gate:</strong> ${inline(gates.get(c.id))}</p>` : ''}<code>${esc(c.id)}</code></div>`).join('')}
 ${sharedCheck ? `<h2>How a mentor checks it</h2><p>${inline(sharedCheck)}</p>` : ''}
 ${md(bodyNoSafety)}
 ${safetySection}
 ${l.kind === 'reference' && (r.credentials || []).length && !/^## Credentials/m.test(body) ? `<h2>Credentials</h2><ul>${r.credentials.map((c) => `<li>${c.url ? `<a href="${esc(c.url)}">${esc(c.credential)}</a>` : esc(c.credential)} (${esc(c.issuer)})</li>`).join('')}</ul>` : ''}
 ${(r.ways_to_learn || []).length ? '<h2>Ways to learn</h2>' : ''}<ul>${(r.ways_to_learn || []).map((w) => `<li>${KIND_LABEL[w.kind] || esc(w.kind)}: ${w.url ? `<a href="${esc(w.url)}">${esc(w.title)}</a>` : esc(w.title)}${w.sponsor ? ' (sponsor)' : ''}</li>`).join('')}</ul>
-<p class="hint" style="margin-top:24px">Something wrong or missing on this rung? <a href="/contribute/suggest/?ladder=${l.id}&amp;rung=${encodeURIComponent(l.size === 'skill' ? r.title : String(r.rung))}">Suggest a change</a>, or <a href="/ladders/${l.id}/review/">review the whole ladder</a>.</p>
+<p class="hint mt-m">Something wrong or missing on this rung? <a href="/contribute/suggest/?ladder=${l.id}&amp;rung=${encodeURIComponent(l.size === 'skill' ? r.title : String(r.rung))}">Suggest a change</a>, or <a href="/ladders/${l.id}/review/">review the whole ladder</a>.</p>
 <div class="pager"><span>${prev ? `← <a href="/ladders/${l.id}/${prev.key}/">${esc(prev.title)}</a>` : ''}</span><span>${next ? `<a href="/ladders/${l.id}/${next.key}/">${esc(next.title)}</a> →` : ''}</span></div>` }));
   });
 }
@@ -482,12 +463,12 @@ for (const l of ladders) {
   const rs = l.rungsData;
   const rungHtml = rs.map((r) => {
     const label = l.size === 'skill' ? `Rung ${r.order}` : `Rung ${r.rung}`;
-    return `<fieldset class="rv-rung" data-key="${esc(r.key)}" data-label="${esc(label)}" data-title="${esc(r.title)}" style="border:1px solid var(--line)">
-<legend class="tag">${esc(label)}</legend><h3 style="margin-top:0">${esc(r.title)}</h3><p class="hint">${esc(summaryOf(r))} <a href="/ladders/${l.id}/${r.key}/" target="_blank" rel="noopener">See the full rung</a></p>
-${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-text="${esc(c.text)}"><span class="facet" style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green)">${FACET[c.facet]}</span><p style="margin:4px 0">${inline(c.text)}</p>
+    return `<fieldset class="rv-rung" data-key="${esc(r.key)}" data-label="${esc(label)}" data-title="${esc(r.title)}">
+<legend class="tag">${esc(label)}</legend><h3 class="mt-0">${esc(r.title)}</h3><p class="hint">${esc(summaryOf(r))} <a href="/ladders/${l.id}/${r.key}/" target="_blank" rel="noopener">See the full rung</a></p>
+${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-text="${esc(c.text)}"><span class="facet ${c.facet}">${FACET[c.facet]}</span><p>${inline(c.text)}</p>
 <div class="rv-opts">${['keep', 'change', 'remove'].map((v) => `<label><input type="radio" name="v-${esc(c.id)}" value="${v}"${v === 'keep' ? ' checked' : ''}>${v[0].toUpperCase() + v.slice(1)}</label>`).join('')}</div>
 <textarea name="n-${esc(c.id)}" placeholder="Suggested wording, or why (optional)" rows="2"></textarea></div>`).join('')}
-<p class="hint" style="margin-top:8px"><strong>Is this rung pitched right?</strong></p>
+<p class="hint mt-s"><strong>Is this rung pitched right?</strong></p>
 <div class="rv-opts">${[['easy', 'Too easy for its place'], ['right', 'About right'], ['hard', 'Too hard for its place']].map(([v, t]) => `<label><input type="radio" name="pitch-${esc(r.key)}" value="${v}">${t}</label>`).join('')}</div>
 <textarea name="missing-${esc(r.key)}" placeholder="Anything missing at this rung? (optional)" rows="2"></textarea></fieldset>`;
   }).join('');
@@ -499,7 +480,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
 <label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
 <label class="f" for="rv-email">Email (optional, never published)</label><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
-<label style="display:block;margin:4px 0 12px"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
+<label class="check"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <h2>The rungs</h2>${rungHtml}
 <h2>Overall</h2><textarea name="overall" placeholder="Anything else: rungs missing between these, better sources, safety, how the whole ladder reads. (optional)" rows="4"></textarea>
@@ -552,10 +533,10 @@ function field(key, f) {
   const id = `cf-${key}`;
   let input;
   if (f.type === 'textarea') input = `<textarea id="${id}" name="${key}" maxlength="${f.max || 4000}" rows="4"${req}></textarea>`;
-  else if (f.type === 'ladder') input = `<select id="${id}" name="${key}"${req} style="width:100%;font:inherit;padding:8px;border:1px solid #c9ced6;border-radius:10px;margin:4px 0 10px"><option value="">Choose a ladder</option>${ladderOpts}</select>`;
-  else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} style="width:100%;font:inherit;padding:8px;border:1px solid #c9ced6;border-radius:10px;margin:4px 0 10px"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
+  else if (f.type === 'ladder') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose a ladder</option>${ladderOpts}</select>`;
+  else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
-  return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ' <span class="hint" style="font-weight:400">(optional)</span>'}</label>${hint}${input}`;
+  return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ' <span class="hint opt">(optional)</span>'}</label>${hint}${input}`;
 }
 for (const [kind, form] of Object.entries(FORMS)) {
   write(`contribute/${form.path}`, page({ title: form.title, crumbs: '<a href="/">Home</a> / <a href="/contribute/">Contribute</a>', body: `
@@ -563,9 +544,9 @@ for (const [kind, form] of Object.entries(FORMS)) {
 <p class="hint">No account needed. What you write here is published for the First Rungs team to act on, credited by name if you leave one. Anything marked private, and your email, is never published. Your answers are saved in this browser as you go.</p>
 <form id="cf" data-kind="${esc(kind)}">
 ${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
-<h2 style="font-size:19px">About you</h2>
+<h2 class="h-sm">About you</h2>
 ${field('name', COMMON.name)}${field('email', COMMON.email)}
-<label style="display:block;margin:4px 0 12px"><input type="checkbox" name="credit" checked> Credit me by name if I left one</label>
+<label class="check"><input type="checkbox" name="credit" checked> Credit me by name if I left one</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <p><button class="send" type="submit">Send</button></p><div id="cf-msg" role="status"></div></form>
 <p class="hint">By taking part you agree to the <a href="/conduct/">code of conduct</a>.</p>
@@ -592,7 +573,7 @@ const docLinks = (t) => t
   .replace(/\]\((?!https?:|\/|#)([^)]+)\)/g, `](${REPO}/blob/main/$1)`);
 const docPage = (rel, file, title, crumbs) => {
   const raw = fs.readFileSync(path.join(root, file), 'utf8').replace(/^# .*\n/, '');
-  write(rel, page({ title, crumbs, body: `<h1>${esc(title)}</h1>${md(docLinks(raw))}<p class="hint" style="margin-top:32px">This page is built from <a href="${REPO}/blob/main/${file}">${file}</a> in the First Rungs repository.</p>` }));
+  write(rel, page({ title, crumbs, body: `<h1>${esc(title)}</h1>${md(docLinks(raw))}<p class="hint mt-l">This page is built from <a href="${REPO}/blob/main/${file}">${file}</a> in the First Rungs repository.</p>` }));
 };
 docPage('contribute/guide', 'CONTRIBUTING.md', 'Contributing guide', '<a href="/">Home</a> / <a href="/contribute/">Contribute</a>');
 docPage('conduct', 'CODE_OF_CONDUCT.md', 'Code of conduct', '<a href="/">Home</a>');
