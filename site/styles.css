@@ -351,7 +351,7 @@ footer .lockup{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--space-
 .dz-stop-commit{stop-color:var(--rung-track-zone-commit)}.dz-stop-master{stop-color:var(--rung-track-zone-master)}
 .dz-edge{stroke:var(--bg);stroke-width:var(--border-thick)}
 .dz-field{fill:none;stroke:var(--text-muted);stroke-width:var(--border-focus);stroke-linecap:round}.dz-dot{fill:var(--text-muted)}
-.dz-mine{fill:none;stroke:var(--accent);stroke-width:var(--space-1-5);stroke-linecap:round}.dz-top{fill:var(--accent);stroke:var(--bg);stroke-width:var(--border-focus)}
+.dz-mine{fill:none;stroke:var(--rung-track-fill);stroke-width:var(--space-1-5);stroke-linecap:round}.dz-top{fill:var(--rung-track-fill);stroke:var(--bg);stroke-width:var(--border-focus)}
 .dz-n{fill:var(--text-muted);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold)}
 .dz-z{fill:var(--text);font-size:var(--font-size-sm);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}.dz-zm{font-weight:var(--font-weight-bold)}
 .zonediagram svg{max-width:var(--max-width-content)}
