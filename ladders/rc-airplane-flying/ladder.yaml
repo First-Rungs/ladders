@@ -3,7 +3,7 @@ name: RC Airplane Flying
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: rc-aviation
 summary: Flying radio-controlled airplanes safely and well, from first flights on a simulator and a buddy box to confident solo aerobatics and good conduct at any field.
 why_it_matters: 'Flying a model teaches how real aircraft fly, rewards patient practice, and builds the habits real pilots live by: checklists, respect for shared airspace, and owning the safety of people on the ground.'
@@ -21,7 +21,7 @@ rungs:
   name: Field-Ready Pilot
 counts_toward:
 - ladder: rc-aviation
-  rung: 30
+  rung: 40
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
