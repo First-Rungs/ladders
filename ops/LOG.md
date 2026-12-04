@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026, morning
+- Published: Reading 1.0.0 and Family History 1.0.0 (master level; old tops at 60), icons batch 1 (25 icons; 44 of 416 ladders covered with pairings). All passed independent review.
+- Learned: subagents cannot start their own reviewer subagents; added the `needs review` rule to ops/THREADS.md.
+
 ## Fri 4 Dec 2026 (Ladder Factory)
 - Family History 1.0.0 drafted at master level (old top placed at 60, old 80 at 55; new rungs 70, 80, 90, 100; all 41 old IDs mapped in rescale-map.csv; dossier at docs/dossiers/family-history.md). Checks, tests and site build pass. Independent Review passed with fixes (4 Dec; docs/reviews/family-history.md): one duplicate mentor check fixed at 55; follow-up queued for an oral history can-do at 100. Queue item 3 ticked; PR open, not merged. Web use: about 25 searches/fetches.
 
