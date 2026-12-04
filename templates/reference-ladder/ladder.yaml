@@ -1,7 +1,9 @@
 # Reference ladder: a leading institution's own standard, mapped onto 0 to 100.
 # We link to it and map its levels. We never rewrite or copy its text, and we write no can-dos.
-# Copy this folder to ladders/<your-ladder-id>/. Rung files are optional; if you add one,
-# give it only a title and a "## Summary" pointing to the institution's level, with no can_dos.
+# Copy this folder to ladders/<your-ladder-id>/. Rung files are optional; if you add one, give it
+# a title, prerequisites/next, credentials and ways to learn, and a body of "## Summary" (and
+# "## Evidence"), with no can_dos. The site lists each rung's standards from this file.
+# Example: ladders/mandarin-chinese.
 id: your-ladder-id
 name: Your Ladder Name
 kind: reference
@@ -23,15 +25,18 @@ related_ladders:
   builds_on: []                # ladder IDs this one builds on
   feeds: []                    # ladder IDs this one leads into
 entry_prerequisites: []        # rungs needed before rung 0 here: [{ladder: swimming, rung: 30}]
-external_standard:
-  name: Name of the standard
-  publisher: The institution that owns it
-  url: https://example.org/replace-me
-  level_mapping:               # their level -> our rung
-    - external_level: Their Level 1
-      rung: 20
-    - external_level: Their Level 2
-      rung: 50
+external_standard:             # a list: every major standard in the field, side by side (ruled 4 Dec 2026)
+  - name: Name of the standard
+    publisher: The institution that owns it
+    url: https://example.org/replace-me
+    note: How it was placed, in our own words (optional).
+    level_mapping:             # their level -> our rung; level names and links only, never their descriptions
+      - external_level: Their Level 1
+        rung: 20
+        url: https://example.org/replace-me/level-1   # optional: the level's own page
+      - external_level: Their Level 2
+        rung: 50
+        note: Our placement note (optional).
 credential_crosswalk: []       # [{credential: ..., issuer: ..., rung: 40, url: https://..., note: ...}]
 sources:                       # cite every source; never copy or closely reword its text
   - title: Name of the standard, framework or program

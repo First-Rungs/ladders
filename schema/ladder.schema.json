@@ -31,31 +31,11 @@
     },
     "entry_prerequisites": { "type": "array", "items": { "$ref": "#/$defs/rungRef" } },
     "external_standard": {
+      "description": "Reference ladders only. One standard, or a list of every major standard in the field mapped side by side onto 0-100 (ruled 4 Dec 2026). Level names and links only, never descriptor text.",
       "oneOf": [
         { "type": "null" },
-        {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["name", "publisher", "url", "level_mapping"],
-          "properties": {
-            "name": { "type": "string", "minLength": 1 },
-            "publisher": { "type": "string", "minLength": 1 },
-            "url": { "$ref": "#/$defs/httpsUrl" },
-            "level_mapping": {
-              "type": "array",
-              "minItems": 1,
-              "items": {
-                "type": "object",
-                "additionalProperties": false,
-                "required": ["external_level", "rung"],
-                "properties": {
-                  "external_level": { "type": "string", "minLength": 1 },
-                  "rung": { "type": "integer", "minimum": 0 }
-                }
-              }
-            }
-          }
-        }
+        { "$ref": "#/$defs/externalStandard" },
+        { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/externalStandard" } }
       ]
     },
     "credential_crosswalk": {
@@ -120,12 +100,38 @@
     },
     {
       "if": { "properties": { "kind": { "const": "reference" } } },
-      "then": { "required": ["external_standard"], "properties": { "external_standard": { "type": "object" } } }
+      "then": { "required": ["external_standard"], "properties": { "external_standard": { "not": { "type": "null" } } } }
     }
   ],
   "$defs": {
     "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
     "httpsUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "externalStandard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "publisher", "url", "level_mapping"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "publisher": { "type": "string", "minLength": 1 },
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "note": { "type": "string", "description": "Optional: how this standard was placed on 0-100, in our own words." },
+        "level_mapping": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["external_level", "rung"],
+            "properties": {
+              "external_level": { "type": "string", "minLength": 1 },
+              "rung": { "type": "integer", "minimum": 0 },
+              "url": { "$ref": "#/$defs/httpsUrl", "description": "Optional: this level's own page at the publisher, where it has one." },
+              "note": { "type": "string", "description": "Optional: placement note in our own words, never the publisher's descriptor text." }
+            }
+          }
+        }
+      }
+    },
     "rungRef": {
       "type": "object",
       "additionalProperties": false,
