@@ -45,7 +45,7 @@
 39. [x] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it. PR https://github.com/First-Rungs/ladders/pull/68 (draft 1.0.0; Independent Review: PASS WITH FIXES).
 40. [~] climbing (field). Gym to multi-pitch and instructor level; belay and anchor checks are Safety Gates.
 41. [~] outdoor-leadership-and-guiding (field). Builds on wilderness-skills and leadership (live); guide and instructor certifications anchor the top.
-42. [~] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric.
+42. [x] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric.  PR https://github.com/First-Rungs/ladders/pull/72 (draft 1.0.0; needs independent review).
 43. [~] chess (field, reference: map US Chess and FIDE ratings and titles; no authored can-dos). Cheap reference ladder families often ask for.
 44. [x] illustration (field; catalog priority 1, added by the Coordinator's batch 4 Dec). PR https://github.com/First-Rungs/ladders/pull/59 (draft; Independent Review PASS WITH FIXES, see docs/reviews/illustration.md).
 
