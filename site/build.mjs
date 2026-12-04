@@ -248,12 +248,12 @@ write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a
 
 write('contribute', page({ title: 'Contribute', crumbs: '<a href="/">Home</a>', body: `
 <h1>Help build First Rungs</h1><p class="lede">Everything is public and open, and every contributor is credited by name.</p>
-<h2 id="review">Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward expert-reviewed status, credited by name. <a href="${REPO}/issues/new?template=5-review-a-ladder.yml">Start a review</a>.</p>
+<h2 id="review">Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward expert-reviewed status, credited by name. Review on this site, no account needed: ${ladders.map((l) => `<a href="/ladders/${l.id}/review/">${esc(l.name)}</a>`).join(', ')}. Or <a href="${REPO}/issues/new?template=5-review-a-ladder.yml">review on GitHub</a>.</p>
 <h2 id="nominate">Nominate an expert</h2><p>Know someone who should review a ladder? <a href="${REPO}/issues/new?template=4-nominate-an-expert.yml">Nominate them</a>. Maintainers make the invitation.</p>
 <h2>Suggest a change</h2><p>Spotted something wrong on a rung? <a href="${REPO}/issues/new?template=1-suggest-a-change.yml">Suggest a change</a>.</p>
 <h2>Propose a new ladder</h2><p><a href="${REPO}/issues/new?template=2-new-ladder.yml">Tell us the field</a>, why it matters, and who could maintain it.</p>
 <h2>Map a credential</h2><p>Run a program or badge? <a href="${REPO}/issues/new?template=3-credential-mapping.yml">Map it to a rung</a>.</p>
-<p>Simple forms that don't need a GitHub account are coming soon. Read the <a href="${REPO}/blob/main/CONTRIBUTING.md">contributing guide</a> and <a href="${REPO}/blob/main/CODE_OF_CONDUCT.md">code of conduct</a>.</p>` }));
+<p>Simple forms for the rest that don't need a GitHub account are coming soon. Read the <a href="${REPO}/blob/main/CONTRIBUTING.md">contributing guide</a> and <a href="${REPO}/blob/main/CODE_OF_CONDUCT.md">code of conduct</a>.</p>` }));
 
 write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
