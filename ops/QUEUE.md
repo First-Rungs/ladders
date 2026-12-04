@@ -44,7 +44,7 @@
 38. [x] oral-history (skill). PR https://github.com/First-Rungs/ladders/pull/65 (open, not merged). Counts toward family-history (live); interview, record, preserve.
 39. [x] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it. PR https://github.com/First-Rungs/ladders/pull/68 (draft 1.0.0; Independent Review: PASS WITH FIXES).
 40. [x] climbing (field). Gym to multi-pitch and instructor level; belay and anchor checks are Safety Gates. PR https://github.com/First-Rungs/ladders/pull/73 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/climbing.md).
-41. [~] outdoor-leadership-and-guiding (field). Builds on wilderness-skills and leadership (live); guide and instructor certifications anchor the top.
+41. [x] outdoor-leadership-and-guiding (field). Builds on wilderness-skills and leadership (live); guide and instructor certifications anchor the top. PR https://github.com/First-Rungs/ladders/pull/74 (draft 1.0.0; Independent Review: PASS WITH FIXES, see docs/reviews/outdoor-leadership-and-guiding.md).
 42. [x] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric. PR https://github.com/First-Rungs/ladders/pull/72 (draft 1.0.0; Independent Review: PASS WITH FIXES).
 43. [x] chess (field, reference: map US Chess and FIDE ratings and titles; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/71 (draft 0.1.0; Independent Review PASS WITH FIXES, see docs/reviews/chess.md).
 44. [x] illustration (field; catalog priority 1, added by the Coordinator's batch 4 Dec). PR https://github.com/First-Rungs/ladders/pull/59 (draft; Independent Review PASS WITH FIXES, see docs/reviews/illustration.md).

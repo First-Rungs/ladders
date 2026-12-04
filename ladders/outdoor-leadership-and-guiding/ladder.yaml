@@ -1,0 +1,230 @@
+id: outdoor-leadership-and-guiding
+name: Outdoor Leadership and Guiding
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: outdoor-leadership-and-guiding
+summary: >
+  Leading other people's outdoor experiences for an organization or for clients:
+  from helping an adult on a group outing, to junior and then full staff on a
+  youth program, to assistant and lead guide, to training staff, running a
+  program's field season and designing programs that guides are developed in.
+why_it_matters: >
+  Every camp, school trip, college outdoor program and guide service depends on
+  people who can keep a group safe, give it a good experience and answer for
+  both. Reading people, holding a standard and saying no when a trip should not
+  run are judgment calls no machine makes for a group in the field.
+scope: >
+  The work of leading trips for others in any outdoor discipline: participant
+  and client care, group facilitation and debriefing, youth protection and
+  participant screening, risk management systems (staff qualifications,
+  ratios, written procedures, incident reporting and review), a guide's duty of
+  care, land-manager permits (such as National Park Service Commercial Use
+  Authorizations, Forest Service outfitting and guiding permits and Bureau of
+  Land Management Special Recreation Permits), staff training and supervision,
+  trip and program design, the budget and price of a season, and program
+  accreditation. The outdoor skill itself comes from the discipline's own
+  ladder: Wilderness Skills for hiking and backpacking trips, and Climbing,
+  Paddlesports, Backcountry Skiing or Cycling for those trips. Wilderness Skills
+  rungs 70 to 100 (co-leading and leading expeditions, field emergency
+  response, route design, training leaders in the field) are shared ground:
+  this ladder lists them as prerequisites and does not repeat their can-dos.
+  Wilderness medicine is the First Aid skill ladder and a future Wilderness
+  Medicine ladder; general leadership is the Leadership ladder. Rope, water and
+  snow guiding standards (AMGA, ACMG and IFMGA technical certificates) belong
+  to the discipline ladders and are listed here only as credentials. Beyond 100
+  (a note, not a rung): the IFMGA mountain guide licence, directing an outdoor
+  school or guide service for many years, and examining guides or accrediting
+  programs for a national body.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [wilderness-skills, leadership, first-aid]
+  feeds: [wilderness-medicine, climbing, paddlesports, backcountry-skiing, teaching, entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: National Youth Leadership Training (NYLT)
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/nylt/
+    note: Calibration, sits at 40 here but 50 on Leadership because here it marks readiness for junior staff work (reflection and group skills), while Leadership counts the course's leadership itself. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Challenge course practitioner, Level I
+    issuer: Association for Challenge Course Technology (ACCT)
+    rung: 50
+    url: https://www.acctinfo.org/practitioner-certification
+    note: About this rung for facilitating team challenges on a challenge course; Level II and Challenge Course Manager sit higher. Proposal until a maintainer confirms.
+  - credential: Wilderness First Aid
+    issuer: NOLS
+    rung: 60
+    url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+    note: Required by rung 60 (First Aid skill ladder, Wilderness First Aid rung). Wilderness Medical Associates International and others offer equivalents.
+  - credential: Outdoor Leadership Training Course
+    issuer: Wilderness Education Association
+    rung: 60
+    url: https://weainfo.org/programs
+    note: About this rung. A training course, not a certification; successful participants may be given Outdoor Leader Apprentice status. Proposal until a maintainer confirms.
+  - credential: Wilderness First Responder
+    issuer: NOLS
+    rung: 70
+    url: https://www.nols.edu/wmi/courses/wfr.shtml
+    note: Required by rung 70 for leading clients (also required at Wilderness Skills rung 70). An 80-hour course valid two years; other providers offer equivalents.
+  - credential: Certified Outdoor Leader (COL)
+    issuer: Wilderness Education Association
+    rung: 70
+    url: https://weainfo.org/col
+    note: About this rung. WEA describes it as a frontline credential, ready to add activity-specific skills. Proposal until a maintainer confirms.
+  - credential: Apprentice Hiking Guide
+    issuer: Association of Canadian Mountain Guides (ACMG)
+    rung: 70
+    url: https://acmg.ca/hiking-guide-certificate/
+    note: About this rung. A nine-day course and exam; apprentices then work one to three years under supervision. Proposal until a maintainer confirms.
+  - credential: Single Pitch Instructor
+    issuer: American Mountain Guides Association (AMGA)
+    rung: 70
+    url: https://amga.com/programs/climbing-instructor-programs/single-pitch-instructor-program
+    note: Calibration, sits at 70 here but 100 on Wilderness Skills because here it is the first guiding credential for a climbing guide, while Wilderness Skills lists it as an optional add-on for expedition leaders; the rope standard belongs to the Climbing ladder. Proposal until a maintainer confirms.
+  - credential: Outdoor Educator course
+    issuer: NOLS
+    rung: 70
+    url: https://www.nols.edu/courses/exp/rocky-mountain-outdoor-educator-oec/
+    note: Calibration, sits at 70 here but 90 on Wilderness Skills. Both ladders map it for teaching and facilitating outdoors. Here it is a course taken on the way to a first lead role, so it sits with the lead guide at 70; Wilderness Skills puts it beside teaching full skills courses at 90. Not yet aligned; the Coordinator should settle one rung (Independent Review suggests 70 to 80 on both) when Wilderness Skills is next revised. Proposal until a maintainer confirms.
+  - credential: NOLS Instructor Course
+    issuer: NOLS
+    rung: 80
+    url: https://www.nols.edu/about/our-team/employment/field-instructor-courses/
+    note: Calibration, sits at 80 here but 100 on Wilderness Skills. On both ladders it marks the start of a professional instructor career; Wilderness Skills tops out there, while this ladder's 100 goes on to designing programs and developing guides, so the same course sits a rung or two lower here. Graduates become eligible to be considered as NOLS field instructors, only in the disciplines they showed competence in. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in outdoor leadership and management
+    issuer: Accredited universities (example, University of New Hampshire)
+    rung: 80
+    url: https://chhs.unh.edu/recreation-management-policy/program/bs/recreation-management-policy-major-outdoor-leadership-management-option
+    note: About this rung for knowledge depth; the rung also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+  - credential: Rock Guide Course
+    issuer: American Mountain Guides Association (AMGA)
+    rung: 80
+    url: https://amga.com/programs/mountain-guide-programs/rock-guide-program
+    note: About this rung for climbing guides; the entry course of the Rock Guide program. The rope standard belongs to the Climbing ladder. Proposal until a maintainer confirms.
+  - credential: Certified Outdoor Educator (COE)
+    issuer: Wilderness Education Association
+    rung: 90
+    url: https://weainfo.org/coe
+    note: About this rung. Trains and assesses outdoor leaders and can teach the WEA leader courses. Proposal until a maintainer confirms.
+  - credential: Hiking Guide (full certificate)
+    issuer: Association of Canadian Mountain Guides (ACMG)
+    rung: 90
+    url: https://acmg.ca/hiking-guide-certificate/
+    note: About this rung, after the apprenticeship and a six-day certificate exam. Proposal until a maintainer confirms.
+  - credential: Rock Guide certification
+    issuer: American Mountain Guides Association (AMGA)
+    rung: 90
+    url: https://amga.com/programs/mountain-guide-programs/rock-guide-program
+    note: About this rung for climbing guides; the technical standard belongs to the Climbing ladder. Proposal until a maintainer confirms.
+  - credential: Master's degree in recreation administration, outdoor or experiential education
+    issuer: Accredited universities (example, Western Carolina University M.S. in Experiential and Outdoor Education)
+    rung: 100
+    url: https://www.wcu.edu/learn/programs/experiential-outdoor-education/index.aspx
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated practice on its page. Example replaced in review because the University of New Hampshire M.S. (Recreation Administration option) paused admissions from 2025-26. Proposal until a maintainer confirms.
+  - credential: IFMGA Mountain Guide licence
+    issuer: International Federation of Mountain Guides Associations (through member associations such as AMGA and ACMG)
+    rung: 100
+    url: https://www.ifmga.info/professional-mountain-guide/become-a-professional-mountain-guide
+    note: Past 100, not required. The full licence in all four disciplines (mountaineering, ski mountaineering, rock and ice) usually takes years beyond rung 100; listed so the top of the profession is visible.
+sources:
+  - title: Programs (Outdoor Leadership Training Course, Certified Outdoor Leader, Certified Outdoor Educator)
+    publisher: Wilderness Education Association
+    url: https://weainfo.org/programs
+    used_for: rungs 60, 70 and 90 (training course, frontline certification, educator who trains and assesses leaders)
+  - title: Certified Outdoor Leader
+    publisher: Wilderness Education Association
+    url: https://weainfo.org/col
+    used_for: rung 70 (planning and delivering trips, judgment across program settings)
+  - title: WEA 6+1, Risk Management and Leadership components
+    publisher: Wilderness Education Association
+    url: https://weainfo.org/Standards-Risk-Management
+    used_for: rungs 60 to 90 (risk management as a system for clients and staff, including legal liability)
+  - title: Program accreditation
+    publisher: Wilderness Education Association
+    url: https://weainfo.org/become-accredited
+    used_for: rung 100 (self-study against an external standard)
+  - title: Field instructor courses
+    publisher: NOLS
+    url: https://www.nols.edu/about/our-team/employment/field-instructor-courses/
+    used_for: rung 80 (entry standard for field instructors; discipline-limited work)
+  - title: Rocky Mountain Outdoor Educator
+    publisher: NOLS
+    url: https://www.nols.edu/courses/exp/rocky-mountain-outdoor-educator-oec/
+    used_for: rung 70 (facilitating experiential learning, feedback, conflict)
+  - title: Wilderness First Responder
+    publisher: NOLS
+    url: https://www.nols.edu/wmi/courses/wfr.shtml
+    used_for: rung 70 (medical floor for professional guides and trip leaders)
+  - title: Single Pitch Instructor program
+    publisher: American Mountain Guides Association
+    url: https://amga.com/programs/climbing-instructor-programs/single-pitch-instructor-program
+    used_for: rung 70 (first guiding credential in climbing; boundary with the Climbing ladder)
+  - title: Rock Guide program
+    publisher: American Mountain Guides Association
+    url: https://amga.com/programs/mountain-guide-programs/rock-guide-program
+    used_for: rungs 80 and 90 (risk management and client experience in guide training; boundary with Climbing)
+  - title: Business Accreditation Program
+    publisher: American Mountain Guides Association
+    url: https://amga.com/programs/business-accreditation-program
+    used_for: rung 100 (accrediting guide services and university programs; staff training expectations)
+  - title: Hiking Guide certificate program
+    publisher: Association of Canadian Mountain Guides
+    url: https://acmg.ca/hiking-guide-certificate/
+    used_for: rungs 70 and 90 (apprentice guide, supervised apprenticeship, full certificate)
+  - title: Become a professional mountain guide
+    publisher: International Federation of Mountain Guides Associations
+    url: https://www.ifmga.info/professional-mountain-guide/become-a-professional-mountain-guide
+    used_for: the Beyond 100 note (four-discipline licence; technical and non-technical skills)
+  - title: Commercial Use Authorizations
+    publisher: National Park Service
+    url: https://www.nps.gov/aboutus/commercial-use-authorizations.htm
+    used_for: rungs 60 and 90 (a permit is needed to guide for pay in a park; CUAs last up to two years)
+  - title: Outfitting and guiding links and directives
+    publisher: USDA Forest Service
+    url: https://www.fs.usda.gov/managing-land/lands-minerals-geology/special-uses/outfitting
+    used_for: rung 90 (outfitting and guiding permits, insurance requirements, sample business plan)
+  - title: Special Recreation Permits
+    publisher: Bureau of Land Management
+    url: https://www.blm.gov/programs/recreation/permits-and-passes/special-recreation-permits
+    used_for: rung 90 (permits for organized and commercial recreation on public lands)
+  - title: Access and Permitting
+    publisher: Association of Outdoor Recreation and Education
+    url: https://aore.org/access_permitting.php
+    used_for: rung 90 (how outdoor programs work with land managers and permits)
+  - title: AEE Accreditation Program
+    publisher: Association for Experiential Education
+    url: https://www.aee.org/accreditation
+    used_for: rung 100 (program accreditation for safety and quality across adventure programs)
+  - title: Practitioner certification
+    publisher: Association for Challenge Course Technology
+    url: https://www.acctinfo.org/practitioner-certification
+    used_for: rung 50 (challenge course facilitation levels)
+  - title: Managing risk
+    publisher: Outward Bound International
+    url: https://www.outwardbound.net/about-us/risk-management/
+    used_for: rungs 60 and 80 (risk management systems overseen across schools; risk as a teaching tool)
+  - title: National Youth Leadership Training
+    publisher: Scouting America
+    url: https://www.scouting.org/nylt/
+    used_for: rung 40 (youth leadership course before junior staff roles)
+  - title: Outdoor Leadership and Management, B.S.
+    publisher: University of New Hampshire
+    url: https://chhs.unh.edu/recreation-management-policy/program/bs/recreation-management-policy-major-outdoor-leadership-management-option
+    used_for: rung 80 (bachelor's depth in leadership, business and stewardship)
+  - title: M.S. in Experiential and Outdoor Education
+    publisher: Western Carolina University
+    url: https://www.wcu.edu/learn/programs/experiential-outdoor-education/index.aspx
+    used_for: defining rung 100 (master's depth in the theory of experiential and outdoor education, program design for many groups and settings, facilitation, and a thesis or field project grounded in research methods)
+  - title: Junior Ranger program
+    publisher: National Park Service
+    url: https://www.nps.gov/kids/junior-rangers.htm
+    used_for: rungs 0 and 10 (ways to learn)
+license: CC-BY-4.0
