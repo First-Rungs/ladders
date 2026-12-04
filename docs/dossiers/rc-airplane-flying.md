@@ -1,4 +1,4 @@
-# RC Airplane Flying: source dossier (0.1.0 draft)
+# RC Airplane Flying: source dossier (1.0.0 draft)
 
 **What the top rung means.** This is a skill ladder, so its top is where most recreational pilots aim, not master level. Field-Ready Pilot is a solo pilot who flies a published entry-class aerobatic sequence cleanly, test-flies and trims new or repaired airplanes, plans a day at a new field (rules, airspace, weather), spots for others and handles trouble calmly. The AMA's RC Aerobatics rules set four classes (Sportsman, Intermediate, Advanced, Masters) plus FAI, with sequences written by the NSRCA. The top rung is "ready to enter Sportsman", not a placement in it. Design, competition above Sportsman, instruction and large or turbine models belong to the RC Aviation field ladder. Finishing this ladder is proposed to count toward **rc-aviation rung 30** (that field ladder is being drafted in parallel; the site shows it as "coming later" until it lands). Reviewer: check this against the rc-aviation draft and move it if that ladder's 30 doesn't describe a confident solo sport pilot.
 

@@ -6,7 +6,7 @@ title: Solo Pilot
 can_dos:
 - id: rc-airplane-flying-3-head-1
   facet: head
-  text: Can pass the FAA's Recreational UAS Safety Test, and explain the rules it covers (keeping the airplane in sight, staying low, keeping clear of crewed aircraft and controlled airspace).
+  text: Can pass the FAA's Recreational UAS Safety Test, and explain the rules it covers (keeping the airplane in sight, staying low, giving way to crewed aircraft, and getting FAA permission before flying in controlled airspace).
   mentor_check: See the TRUST certificate; ask them to explain the height limit and who has right of way.
 - id: rc-airplane-flying-3-head-2
   facet: head
@@ -94,7 +94,7 @@ Skips the preflight check when in a hurry; charges batteries unattended or insid
 
 ## Safety
 
-LiPo batteries: charge only with a charger made for them, in a fireproof container, on a non-flammable surface and never unattended. A swollen, punctured or crashed pack is moved outside, watched, and never charged again. Airspace: before flying anywhere new, check it is allowed, keep the airplane in sight and low, and give way to every crewed aircraft. Airplanes at or above the FAA registration weight must be registered and marked, and broadcast Remote ID unless flown at an FAA-recognized identification area (FRIA), which many club fields are.
+LiPo batteries: charge only with a charger made for them, in a fireproof container, on a non-flammable surface and never unattended. A swollen or punctured pack is moved outside, watched, and never charged again; a pack from a crash is set aside somewhere safe and watched before anyone handles or charges it. Airspace: before flying anywhere new, check it is allowed (and get FAA permission for controlled airspace), keep the airplane in sight and low, and give way to every crewed aircraft. Airplanes at or above the FAA registration weight must be registered and marked, and broadcast Remote ID unless flown at an FAA-recognized identification area (FRIA), which many club fields are.
 
 ## Credentials
 
