@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Independent Review: Debate and Rhetoric 1.0.0, PR #72: PASS WITH FIXES
+- Rung 90 and 100 competing can-dos rewritten from results (NDT qualification; national/world elimination rounds) to capability; results kept as example credentials (APDA nationals added at 100). Model UN at 50 cited to UNA-USA. No duplication with Public Speaking (50/80 debate, moderating, coaching); Public Speaking 40 prerequisite key correct; NSDA degrees notes only; heart strand (good faith, steelmanning) strong. Sources confirmed: CMU MA objectives, NDT 78-team cap, NFHS credential courses, NSDA accreditation levels. No rulings. Not merged. Web use: curl only (WebFetch approval unavailable).
+
+## Fri 4 Dec 2026 — Ladder Factory: Debate and Rhetoric 1.0.0 (field ladder), PR #72 open, not merged
+- Drafted Debate and Rhetoric (Language & communication): 11 rungs, 55 can-dos; 100 = top collegiate debater (national/world elimination rounds) with master's-in-rhetoric depth (CMU MA objectives), a lasting debate program and good faith under pressure. Builds on Public Speaking and owns debate formats (NSDA/NCFL events 40–60, NDT/CEDA, APDA, BP/WUDC 70–100); Public Speaking's debate, moderating and coaching can-dos not repeated. Heart strand: good faith, steelmanning, changing your mind on evidence. NSDA degrees a note only. Model UN named but uncited (search budget ran out). New icon icons/debate-and-rhetoric.svg + ICON-MAP row. Checks, tests, site build pass. Independent Review: PASS WITH FIXES (see docs/reviews/debate-and-rhetoric.md). Web use: 6 searches, 14 fetches, curl link checks.
+
 ## Fri 4 Dec 2026 — Independent Review: Chess 0.1.0, PR #71: PASS WITH FIXES
 - 100 at US Chess 2200+/FIDE CM–FM kept (credible; IM/GM past 100). US Chess class names and bands confirmed (archived chart); FIDE same-number placement labelled as approximation. Norm titles confirmed on US Chess's own Title System PDF (Wikipedia replaced; Life Master by norms added at 100). State-champion invitationals demoted from rungs to a scope note (no rating bar, no strength data). Broken 2025 specs link replaced with April 2026 edition. National Master still Wikipedia-only (minor). Not merged. Web use: ~6 fetches, curl link checks.
 
