@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1 (4 Dec 2026)
+- Calibration note on the Scholastic Critical Essay listing (55 here): any regional award in that category, a lower bar than the regional Gold Key that Writing places at 60. No can-dos changed.
+
 ## 1.1.0 (4 Dec 2026)
 - Added four can-dos so rungs 0 to 30 cover all five of the National Reading Panel's components of early reading. Phonemic awareness and vocabulary had none.
   - `reading-00-head-2` (phonological awareness, the on-ramp): hears whether spoken words rhyme and makes a rhyme.
