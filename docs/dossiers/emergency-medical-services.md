@@ -64,6 +64,8 @@ Web use: 0 searches (the batch search budget was used up before this run), no We
 
 **Is 100 reachable by the mid-twenties?** EMT at the earliest age the state allows, paramedic about two years later, then three to four years of practice before FP-C or CCP-C; bachelor's programs that include paramedic education exist. Tight but real for a highly capable learner.
 
+**Review change (independent review, 4 Dec 2026).** The 24-year-old test: EMT at 18, paramedic about 20, and IBSC encourages a foundational critical care course and about three years in a critical care or flight setting before FP-C or CCP-C (re-read on ibscertifications.org; bcctpc.org now redirects there). Most flight and critical care transport services also hire only after years of 911 work, so a required board certification plus a critical care team seat plus a degree and service leadership at 24 sits past what even a highly capable learner usually reaches. `emergency-medical-services-100-hands-1` now asks for critical care training past the paramedic program, a critical care paramedic course from an accredited institution or a board certification such as FP-C or CCP-C, with critical care work as the service clears them; FP-C and CCP-C stay crosswalked as examples that often come at or after 100, not required.
+
 **IDs.** Major version: all 57 1.0.0 IDs mapped in `ladders/emergency-medical-services/rescale-map.csv`; none retired, wording unchanged.
 
 **Sources opened for 2.0.0.**

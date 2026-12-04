@@ -8,9 +8,9 @@ summary: >
   Caring for sick and injured people before they reach the hospital, from
   knowing who comes when someone calls for help, through certified first aid
   and work as an emergency medical responder and EMT, through a paramedic
-  license and leading a crew, to the top of EMS practice: a board-certified
-  critical care or flight paramedic who leads part of a service, such as its
-  education or quality program, with a degree behind them.
+  license and leading a crew, to the top of EMS practice: a paramedic trained
+  in critical care who leads part of a service, such as its education or
+  quality program, with a degree behind them.
 why_it_matters: >
   When someone collapses, crashes or falls, the first people with medical
   training to reach them are usually an ambulance crew. The habits that make a
@@ -34,8 +34,9 @@ scope: >
   lifeguarding and wilderness medicine are separate ladders. Master level
   (ruled 4 Dec 2026): licensed fields put master's-level practice at 100. EMS
   has no common master's-level clinical role, so 100 is the field's top
-  practice: board certification as a critical care or flight paramedic (IBSC
-  CCP-C or FP-C) together with leading part of a service, such as its
+  practice: critical care training past the paramedic program (a critical
+  care course, or board certification such as IBSC CCP-C or FP-C, which often
+  comes at or after 100) together with leading part of a service, such as its
   education, quality or clinical operations, with a bachelor's or master's
   degree in EMS, EMS management or a related field. The paramedic license sits
   at 70, an experienced practising paramedic at 80 and crew leadership and
@@ -134,12 +135,12 @@ credential_crosswalk:
     issuer: International Board of Specialty Certification
     rung: 100
     url: https://ibscertifications.org/exam/exam-requirements
-    note: Needs a current, unrestricted paramedic license; no minimum experience, but IBSC encourages about three years in critical care, flight or a similar setting and writes the exam for experienced paramedics. Either this or CCP-C meets the rung's board certification can-do.
+    note: Needs a current, unrestricted paramedic license; no minimum experience, but IBSC encourages about three years in critical care, flight or a similar setting and writes the exam for experienced paramedics, so it often comes at or after this rung. One example that meets the rung's critical care can-do; a critical care course from an accredited institution also meets it. Not required.
   - credential: Critical Care Paramedic (CCP-C)
     issuer: International Board of Specialty Certification
     rung: 100
     url: https://ibscertifications.org/exam/exam-requirements
-    note: Same license requirement and experience recommendation as FP-C. Either this or FP-C meets the rung's board certification can-do.
+    note: Same license requirement and experience recommendation as FP-C, so it often comes at or after this rung. One example that meets the rung's critical care can-do; a critical care course from an accredited institution also meets it. Not required.
   - credential: Bachelor's or master's degree in EMS, EMS management or a related field
     issuer: Colleges and universities
     rung: 100
@@ -221,7 +222,7 @@ sources:
   - title: Exam requirements (FP-C and CCP-C)
     publisher: International Board of Specialty Certification
     url: https://ibscertifications.org/exam/exam-requirements
-    used_for: defining rung 100 (license required, about three years of critical care experience encouraged, exams written for experienced paramedics)
+    used_for: defining rung 100 (license required; a foundational critical care course and about three years of critical care experience encouraged; exams written for experienced paramedics)
   - title: Interpretations of the 2023 CAAHEP Standards
     publisher: Committee on Accreditation for the EMS Professions
     url: https://coaemsp.org/wp-content/uploads/2025/06/Interpretations-of-the-2023-CAAHEP-Standards.pdf
