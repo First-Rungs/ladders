@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Nutrition and Dietetics 1.0.0, PR #28 open, not merged
+- Drafted the Nutrition and Dietetics field ladder (11 rungs, 48 can-dos; 100 = new RDN with a graduate degree; ACEND didactic knowledge at 80, supervised practice at 90; Cooking merit badge at 40; no weight, calorie or body-size goals; Safety notes at 20, 40, 70, 90, 100). Dossier at docs/dossiers/nutrition.md, existing icon reused. Checks, tests and site build pass; ACEND, Scouting and FoodSafety.gov pages refuse scripted link checks but load in a browser. Independent Review: PASS WITH FIXES (docs/reviews/nutrition.md): NDTR moved to 70, two diet-culture books dropped from ways to learn, PACKET.md credit example now says First Rungs. Web use: 4 searches, 13 fetches, plus curl link checks.
+
 ## Fri 4 Dec 2026 — Ladder Factory: Writing 1.0.0, PR #31 open, not merged
 - Drafted the Writing field ladder (11 rungs, 0 to 100 by tens, 60 can-dos; 100 = MFA-level craft or a working writer and editor with published work in more than one form). End-of-high-school standards at about 50; AP English Language and first-year composition at 60; Poynter ACES editing certificates at 70, 80 and 90. Reading listed as builds_on; literary-analysis essays left to Reading. Existing icon reused. Dossier at docs/dossiers/writing.md. Checks, tests and site build pass. Independent Review: PASS WITH FIXES (docs/reviews/writing.md; rung 100 trimmed to a credible 24-year-old master, Editors Canada five-year advice corrected). Web use: 9 searches, 13 fetches, curl link checks.
 
