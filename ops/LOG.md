@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Filmmaking and Video 1.0.0 (field), PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Filmmaking and Video 1.0.0 (field), PR #48 open, not merged
 - Drafted the Filmmaking and Video field ladder (11 rungs, 0 to 100 by tens, 64 can-dos; 100 = writes, directs, shoots and edits a festival-quality short and leads a crew, at strong MFA thesis level). Strands: story and writing, camera and light, sound, editing, directing and crew; ethics (consent, music licensing, credit) in heart. 4-H at 30, Moviemaking merit badge at 40, high school festival selection and SkillsUSA state at 50, festival award and Scholastic Gold Key at 60, BFA at 80, Student Academy Awards finalist at 90, MFA thesis at 100 (USC, AFI). Safety entries on every rung but 20; rung 50 shoot-day gate added to ops/FOR-JORDAN.md. Existing icon; dossier docs/dossiers/filmmaking.md. Checks, tests and site build pass. Review: left to the Coordinator. Web use: 13 searches, 13 fetches (2 blocked), curl link checks.
 
 ## Fri 4 Dec 2026 — Ladder Factory: Swimming 1.0.0, PR #36 open (reviewed, PASS WITH FIXES), not merged
