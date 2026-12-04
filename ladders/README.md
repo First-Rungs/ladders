@@ -17,6 +17,6 @@ Each rung file is Markdown with YAML front matter. The front matter holds the ru
 
 Can-do IDs look like `<ladder>-<rung>-<facet>-<n>`, with the rung written as at least two digits: `leadership-05-head-1`, `leadership-50-hands-2`, `leadership-100-heart-1`. Skill ladders use the rung's order (1–5) in place of the number: `skiing-2-hands-1`.
 
-Reference ladders need only `ladder.yaml` with an `external_standard` block. Rung files are optional for them and never carry can-dos.
+Reference ladders need only `ladder.yaml` with `external_standard`: one standard, or a list of every major standard in the field mapped side by side. Level names and links only, never the publisher's descriptions. Rung files are optional for them, need a **Summary**, and never carry can-dos. Example: [`mandarin-chinese`](mandarin-chinese/).
 
 Start from a copy of a folder in [`templates/`](../templates/). The exact rules are in [`schema/`](../schema/) and are enforced by `npm run check`.

@@ -69,6 +69,56 @@ test('check 8 fires: reference ladder without external_standard', () => {
   assert.ok(errors.some((e) => e.check === 8 && /must have external_standard/.test(e.msg)));
 });
 
+const LIST_FORM = `external_standard:
+  - name: Standard One
+    publisher: Institution One
+    url: https://example.org/one
+    level_mapping:
+      - external_level: One-A
+        rung: 20
+        url: https://example.org/one/a
+      - external_level: One-B
+        rung: 100
+  - name: Standard Two
+    publisher: Institution Two
+    url: https://example.org/two
+    note: Placed by First Rungs; the publisher has not linked it to Standard One.
+    level_mapping:
+      - external_level: Two-A
+        rung: 30
+        note: Our placement.
+`;
+const withRefStandard = (yaml) => {
+  const dir = tmpCopy(path.join(FIX, 'valid'));
+  const lp = path.join(dir, 'ladders/example-reference/ladder.yaml');
+  fs.writeFileSync(lp, fs.readFileSync(lp, 'utf8').replace(/external_standard:[\s\S]*?(?=credential_crosswalk)/, yaml));
+  return dir;
+};
+
+test('reference ladder may list several standards side by side', () => {
+  const { errors } = runChecks(path.join(withRefStandard(LIST_FORM), 'ladders'));
+  assert.deepEqual(errors, []);
+});
+
+test('check 8 fires: empty list of standards', () => {
+  const { errors } = runChecks(path.join(withRefStandard('external_standard: []\n'), 'ladders'));
+  assert.ok(errors.some((e) => e.check === 8 && /must have external_standard/.test(e.msg)));
+});
+
+test('check 8 fires: a level mapped to a rung the ladder does not list', () => {
+  const { errors } = runChecks(path.join(withRefStandard(LIST_FORM.replace('rung: 30', 'rung: 35')), 'ladders'));
+  assert.ok(errors.some((e) => e.check === 8 && /rung 35, which is not in ladder.yaml rungs/.test(e.msg)));
+});
+
+test('check 7 fires: reference rung page without a Summary', () => {
+  const dir = tmpCopy(path.join(FIX, 'valid'));
+  const rd = path.join(dir, 'ladders/example-reference/rungs');
+  fs.mkdirSync(rd, { recursive: true });
+  fs.writeFileSync(path.join(rd, '050.md'), '---\nladder: example-reference\nrung: 50\ntitle: Middle\n---\n\nNo heading here.\n');
+  const { errors } = runChecks(path.join(dir, 'ladders'));
+  assert.ok(errors.some((e) => e.check === 7 && /Summary/.test(e.msg)));
+});
+
 function gitRepoWithValid() {
   const dir = tmpCopy(path.join(FIX, 'valid'));
   const g = (...a) => execFileSync('git', a, { cwd: dir, stdio: 'pipe' });
