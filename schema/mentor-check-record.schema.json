@@ -52,6 +52,7 @@
     },
     "evidence_level": { "const": "mentor-attested" },
     "created_at": { "type": "string", "format": "date-time" },
+    "card_proof": { "$ref": "mentor-check-request.schema.json#/$defs/proof", "description": "Optional; mentor apps should add it when any result has a note. The mentor's signature over the record's card form: the record without proof, card_proof and every result's note. Lets the family put the record on a Climb Card without its notes; a record with notes and no card_proof cannot go on a card (docs/MENTOR-CHECKS.md section 6 and section 12)." },
     "proof": { "$ref": "mentor-check-request.schema.json#/$defs/proof" }
   }
 }

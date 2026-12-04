@@ -45,6 +45,8 @@ h3{font-size:var(--font-size-xl);line-height:var(--font-line-height-snug);margin
 .mt-s{margin-top:var(--space-2)}.mt-m{margin-top:var(--space-6)}.mt-l{margin-top:var(--space-8)}.mt-0{margin-top:0}
 h2.h-sm{font-size:var(--font-size-xl)}
 code{font-family:var(--font-family-mono);font-size:.9em}
+label.filepick{cursor:pointer}input.vh:focus-visible+label.filepick{outline:var(--border-focus) solid var(--focus-ring);outline-offset:var(--border-focus)}
+pre{overflow-x:auto;background:var(--surface-sunken);border:var(--border-hairline) solid var(--border);border-radius:var(--radius-xl);padding:var(--space-3) var(--space-4);font-size:var(--font-size-xs);line-height:var(--font-line-height-snug)}
 
 /* chips (status and kind) */
 .tag{display:inline-block;font-size:var(--chip-font-size);font-weight:var(--font-weight-bold);border:var(--border-hairline) solid var(--chip-border);border-radius:var(--chip-radius);padding:var(--space-0-5) var(--space-2-5);margin:0 var(--space-1-5) var(--space-1-5) 0;color:var(--chip-text)}

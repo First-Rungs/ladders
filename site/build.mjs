@@ -212,7 +212,7 @@ const SUN = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width=
 const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-theme-toggle>${uiIcon('moon', MOON)}${uiIcon('sun', SUN)}</button>`;
 // Breadcrumbs drop "Home /": the logo already goes home.
 const HOME = '<a href="/">Home</a>';
-function page({ title, desc, body, crumbs, wide }) {
+function page({ title, desc, body, crumbs, wide, head = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title ? `${title} · First Rungs` : 'First Rungs · Climb the first rungs early')}</title>
 <meta name="description" content="${esc(desc || DESCRIPTOR)}">
@@ -220,7 +220,7 @@ function page({ title, desc, body, crumbs, wide }) {
 <meta property="og:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}">
 <meta property="og:description" content="${esc(desc || DESCRIPTOR)}">
 <meta name="twitter:card" content="summary">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light dark">${head}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
 <style>${CSS}</style></head><body>
@@ -809,6 +809,7 @@ write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', 
 <h2>Keep your app in sync</h2><p>Every published ladder is available as JSON at <a href="/feed/v1/index.json">/feed/v1/index.json</a>, rebuilt whenever a ladder changes. Poll it daily, compare each ladder's <code>content_hash</code>, and follow the version contract: patch is wording, minor adds can-dos or rungs, major re-scales and ships a map from old can-do IDs to new ones so you can move earned credit. <a href="${REPO}/blob/main/docs/FEED.md">Read the feed guide</a>.</p>
 <h2>Mentor Checks</h2><p>An open protocol lets any app ask a trusted adult to check can-dos and get back a signed record the family keeps. First Rungs holds no kid data and runs no server in between.</p>
 <p class="helprow"><a href="/developers/mentor-checks/">${ui('next', 20)}Adopt Mentor Checks in your product</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the spec (Draft v0.1)</a><a href="/mentor-checks/">${ui('mentor-check', 20)}How it works for families</a></p>
+<p>Climb cards show a kid's mentor-checked rungs anywhere, with one script tag. <a href="/card/demo/">Demo and widget</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display">Spec</a>.</p>
 <p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
 
 write('mentor-checks', page({ title: 'Mentor Checks', desc: 'Someone you trust confirms each step: how a mentor a parent chooses checks a kid\'s can-dos, with the signed result kept by the family.', crumbs: '<a href="/">Home</a> / <a href="/how-it-works/">How it works</a>', body: `
@@ -823,6 +824,7 @@ ${checkSteps()}
 <li>Let mentors and kids message each other. Everything goes through the parent.</li>
 <li>Hold any data about kids. Checks travel between the family's app and the mentor's app, never through First Rungs.</li>
 <li>Replace a Safety Gate. A gated can-do still needs a qualified adult, and the mentor must confirm they are one. <a href="/safety/">About Safety Gates</a>.</li></ul>
+<h2 id="climb-card">Show your climb</h2><p>A parent can turn the checks the family keeps into a climb card: one link that shows the rungs a kid has reached, checked in the browser of whoever opens it. It's off until the parent makes one, and the parent picks what goes on it and who gets the link. <a href="/card/demo/">See a demo card</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display">Spec</a></p>
 <h2>For app makers</h2><p>One open standard for ladders and Mentor Checks, free to use. Build it into your app; records stay with the family. Requests and records name can-dos by their permanent IDs in the <a href="/developers/">ladder feed</a>, are signed on the device, and carry only a nickname the parent chooses. First Rungs will also publish a free, simple mentor app that works offline, so mentors never need to learn your app.</p>
 <p class="helprow"><a href="/developers/mentor-checks/">${ui('next', 20)}Adopt Mentor Checks in your product</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the spec</a></p>` }));
 
@@ -920,7 +922,7 @@ ${codeBlock('versions')}
 <p class="hint">A Mentor Check never replaces a Safety Gate, the qualified adult it calls for, local rules or your own program's safety duties. <a href="/safety/">About Safety Gates</a>.</p>
 <h2 id="conformance">Conformance checklist (parent app)</h2>
 <ul class="conform">${CONFORM.map((c) => `<li>${ui('evidence', 20)}<span>${c}</span></li>`).join('')}</ul>
-<p>Conformance is self-declared for now. A validator in the repository will follow. See the spec's <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-conformance-levels">conformance levels</a> for reader and mentor apps.</p>
+<p>Conformance is self-declared for now. A validator in the repository will follow. See the spec's <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#13-conformance-levels">conformance levels</a> for reader and mentor apps.</p>
 <h2 id="vectors">Test vectors and schemas</h2>
 <ul><li><a href="${REPO}/blob/main/docs/examples/mentor-check-request.example.json">Signed example request</a> and <a href="${REPO}/blob/main/docs/examples/mentor-check-record.example.json">the record that answers it</a>, really signed with throwaway keys. Your <code>sha256(canon(request))</code> must equal the record's <code>request_hash</code>.</li>
 <li><a href="${REPO}/blob/main/schema/mentor-check-request.schema.json">Request schema</a> and <a href="${REPO}/blob/main/schema/mentor-check-record.schema.json">record schema</a> (JSON Schema 2020-12, Apache 2.0).</li>
@@ -979,6 +981,70 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
 fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
+// ---------- climb cards: /card/ viewer and /card/demo/ (docs/MENTOR-CHECKS.md section 12) ----------
+// The viewer runs only in the browser: noindex, no referrer, no third-party code, and the card in the
+// link fragment never reaches a server. site/public/js/climb-card.js gets its styles, icons and badge
+// colors filled in here, all from brand/tokens.json, site/climb-card.css and icons/ui/.
+{
+  const { loadTokens, semantic } = await import('../tools/tokens.mjs');
+  const zlib = await import('node:zlib');
+  const tk = loadTokens();
+  const hostTokens = tokensCss(tk).replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/:root,\[data-theme="light"\]\{/, ':host{').replace(/:root\{/g, ':host{')
+    .replace(/:root:not\(\[data-theme="light"\]\)\{/, ':host(:not([data-theme="light"])){').replace(/\n\[data-theme="dark"\]\{/, '\n:host([data-theme="dark"]){');
+  const cardCss = applyPlaceholders(fs.readFileSync(path.join(here, 'climb-card.css'), 'utf8'), tk).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+  const uiIcons = Object.fromEntries(['ladder-field', 'ladder-skill', 'status-expert-reviewed', 'status-under-review', 'not-yet', 'mentor-check']
+    .map((n) => [n, themeSvg(fs.readFileSync(path.join(iconDir, 'ui', `${n}.svg`), 'utf8')).replace(/<title>[\s\S]*?<\/title>/, '').replace(/\s+/g, ' ').trim()]));
+  const badge = Object.fromEntries(Object.entries({ bg: 'surface', text: 'text', muted: 'text-muted', accent: 'accent', border: 'border', rail: 'track-rail' }).map(([k, v]) => [k, semantic(v, 'light', tk)]));
+  const jsFile = path.join(out, 'js', 'climb-card.js');
+  const fill = (src, marker, value) => { if (!src.includes(marker)) throw new Error(`climb-card.js: missing ${marker}`); return src.replace(marker, () => value); };
+  let js = fs.readFileSync(path.join(here, 'public', 'js', 'climb-card.js'), 'utf8');
+  js = fill(js, "/*@CARD_CSS*/''", JSON.stringify(cardCss));
+  js = fill(js, "/*@HOST_TOKENS_CSS*/''", JSON.stringify(hostTokens));
+  js = fill(js, '/*@UI_ICONS*/{}', JSON.stringify(uiIcons));
+  js = fill(js, /\/\*@BADGE_COLORS\*\/\{[^}]*\}/.exec(js)?.[0] || '/*@BADGE_COLORS*/', JSON.stringify(badge));
+  const cardHead = '\n<meta name="robots" content="noindex, nofollow">\n<meta name="referrer" content="no-referrer">';
+  const cardCrumbs = '<a href="/">Home</a> / <a href="/mentor-checks/">Mentor checks</a>';
+  const example = JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', 'climb-card.example.json'), 'utf8'));
+  const demoFragment = `c=${zlib.deflateRawSync(Buffer.from(JSON.stringify(example)), { level: 9 }).toString('base64url')}`;
+  const mismatched = JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', 'climb-card.mismatched.example.json'), 'utf8'));
+  const mismatchedFragment = `c=${zlib.deflateRawSync(Buffer.from(JSON.stringify(mismatched)), { level: 9 }).toString('base64url')}`;
+  const SPEC = `${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display`;
+  const scriptTag = '<script src="/js/climb-card.js"></script>';
+  write('card', page({ title: 'Climb card', desc: 'A kid\'s mentor-checked rungs, shared by their parent and checked in your browser.', crumbs: cardCrumbs, head: cardHead, body: `
+<h1>Climb card</h1><p class="lede">A kid's mentor-checked rungs, shared by their parent and checked in your browser.</p>
+<div id="climb-card" hidden></div>
+<div id="card-intro"><p>There's no card in this link. A parent's app makes a climb card from the mentor checks the family keeps, and shares it as a link or a file.</p>
+<p><input class="vh" id="card-file" type="file" accept=".json,application/json"><label class="btn secondary filepick" for="card-file">Open a card file</label> <a href="/card/demo/">See a demo card</a></p>
+<noscript><p class="notice err">Climb cards are checked in your browser, so this page needs JavaScript.</p></noscript></div>
+<p class="hint mt-l">Off until a parent makes one. The parent picks what goes on it and who gets the link. No photos, no names beyond a nickname, nothing sent to First Rungs. <a href="/mentor-checks/#climb-card">About climb cards</a></p>
+${scriptTag}<script>(function(){var el=document.getElementById('climb-card'),intro=document.getElementById('card-intro'),f=document.getElementById('card-file');
+function show(src){intro.hidden=true;el.hidden=false;FirstRungs.renderClimbCard(el,src,{theme:'inherit'})}
+function fromHash(){if(/(^|[#&])c=/.test(location.hash))show(location.hash)}
+fromHash();addEventListener('hashchange',fromHash);
+f.addEventListener('change',function(){var file=f.files&&f.files[0];if(file)file.text().then(show)})})();</script>` }));
+  write('card/demo', page({ title: 'Demo climb card', desc: 'An example climb card with made-up checks, signed with throwaway keys.', crumbs: `${cardCrumbs} / <a href="/card/">Climb card</a>`, head: cardHead, body: `
+<h1>Demo climb card</h1><p class="lede">Made-up checks for a kid nicknamed Bear, signed with throwaway keys.</p>
+<div id="climb-card"></div>
+<script type="application/json" id="card-data">${JSON.stringify(example).replace(/</g, '\\u003c')}</script>
+<p class="mt-m"><a class="btn secondary" href="/card/#${demoFragment}">Open it as a link</a> <a href="/card/demo/mismatched/">See a card with a check that isn't Bear's</a></p>
+<h2>For app makers</h2><p>Show a climb card in your app or site with one script and one call. It checks every signature in the browser, reads only the public <a href="/developers/">ladder feed</a>, and tracks nothing.</p>
+<pre><code>&lt;script src="https://firstrungs.org/js/climb-card.js"&gt;&lt;/script&gt;
+&lt;div id="climb"&gt;&lt;/div&gt;
+&lt;script&gt;FirstRungs.renderClimbCard(document.getElementById('climb'), cardJson)&lt;/script&gt;</code></pre>
+<p><a href="${SPEC}">Read the spec</a> · <a href="${REPO}/blob/main/schema/climb-card.schema.json">Schema</a> · <a href="${REPO}/blob/main/docs/examples/climb-card.example.json">This example</a></p>
+${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-card'),JSON.parse(document.getElementById('card-data').textContent),{theme:'inherit',fragment:${JSON.stringify(demoFragment)}});</script>` }));
+  write('card/demo/mismatched', page({ title: 'Demo: a check that isn\'t this card\'s', desc: 'A demo climb card carrying a check made for a different nickname, which the viewer refuses to count.', crumbs: `${cardCrumbs} / <a href="/card/demo/">Demo climb card</a>`, head: cardHead, body: `
+<h1>A check that isn't this card's</h1><p class="lede">Bear's demo card, with one real, mentor-signed Reading check slipped in that was made for a kid nicknamed Otter. Every signature checks out.</p>
+<p>A check counts on a card only when the nickname in its signed record matches the card's. So the viewer shows Otter's check as not this card's, leaves it out of the rung reached and the counts, and flags the card's summary, which claims more than Bear's own checks support.</p>
+<div id="climb-card"></div>
+<script type="application/json" id="card-data">${JSON.stringify(mismatched).replace(/</g, '\\u003c')}</script>
+<p class="mt-m"><a class="btn secondary" href="/card/#${mismatchedFragment}">Open it as a link</a> <a href="/card/demo/">Back to the demo card</a></p>
+<p><a href="${SPEC}">Read the spec</a> · <a href="${REPO}/blob/main/docs/examples/climb-card.mismatched.example.json">This example</a></p>
+${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-card'),JSON.parse(document.getElementById('card-data').textContent),{theme:'inherit',fragment:${JSON.stringify(mismatchedFragment)}});</script>` }));
+  fs.mkdirSync(path.dirname(jsFile), { recursive: true });
+  fs.writeFileSync(jsFile, js);
+}
 fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }));
 // ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
 // Adopters poll index.json, compare version + content_hash, and fetch changed ladders.

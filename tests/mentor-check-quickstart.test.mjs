@@ -33,7 +33,7 @@ const feedDoc = (id) => {
 };
 const skiing = feedDoc('skiing');
 const context = (over = {}) => ({
-  issued: new Map(), answered: new Set(), revoked: new Set(), gated: q.gatedIds(skiing), receivedAt: '2026-12-06T19:00:00Z', ...over,
+  issued: new Map(), answered: new Set(), revoked: new Set(), gated: q.gatedIds(skiing), receivedAt: '2026-12-04T16:00:00Z', ...over,
 });
 
 test('canonical JSON and sha256 reproduce the example request_hash', async () => {
