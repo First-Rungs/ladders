@@ -1,0 +1,57 @@
+id: gardening
+name: Gardening
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: horticulture-and-gardening
+summary: Growing plants for food at home, from seeds in a pot kept alive for weeks, to a small vegetable bed through a season, to planning, growing and harvesting a productive garden and saving seeds for next year.
+why_it_matters: A kid who can grow food knows where it comes from, eats more of it, and learns patience, care and planning from something alive that depends on them. It is the first rung of horticulture, farming and plant science work.
+scope: 'Home, school and community gardening with hand tools: pots and containers, a small vegetable bed, seed starting, compost, watering, weeding, pests managed without chemicals, harvest, storage and seed saving. Walk-behind tillers and mowers, riding equipment and chainsaws stay out of this skill ladder; they belong to the Horticulture and Gardening field ladder''s rung 35 Safety Gate and above. Soil tests, fertilizer rates, propagation by cuttings, irrigation design, greenhouse growing and growing for sale also belong to the field ladder (rung 40 and up). Garden products: kids read labels but never mix or apply fertilizer or pesticides of any kind, including organic ones, without an adult.'
+rungs:
+- slug: seed-in-a-pot
+  name: Seed in a Pot
+- slug: vegetable-bed
+  name: Small Vegetable Bed
+- slug: gardeners-season
+  name: A Gardener's Season
+- slug: productive-garden
+  name: Productive Garden and Saved Seeds
+counts_toward:
+- ladder: horticulture-and-gardening
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - horticulture-and-gardening
+  - culinary-arts
+  - nutrition
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Junior Master Gardener (NC State Extension, Grow For It)
+  publisher: NC State Extension and NC Cooperative Extension, for the national Junior Master Gardener program
+  url: https://growforit.ces.ncsu.edu/curriculum/junior-master-gardener
+  used_for: the youth progression behind rungs 1 to 4 (plant growth, soils and water, insects and diseases, vegetables and herbs at Level 1; soils and water in more depth at Level 2; service learning toward certification); cited, never copied
+- title: 4-H Horticulture Project
+  publisher: University of Minnesota Extension
+  url: https://extension.umn.edu/projects-and-more/4-h-gardening-project
+  used_for: tools, planting seeds, growing and keeping a garden, pest management, record keeping and service activities such as a compost bed for a community garden (rungs 1 to 3)
+- title: Gardening merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/gardening/
+  used_for: calibration only, through the Horticulture and Gardening ladder, which places it at rung 30 (germination testing, pollinators, pests with non-chemical options, garden hazards); no wording reused
+- title: Understanding the Pesticide Label
+  publisher: Utah State University Extension
+  url: https://extension.usu.edu/vegetableguide/pesticide/understanding-pesticide-label.php
+  used_for: the label-reading can-do and safety entries at rung 3 (signal words, protective gear, days before harvest), as already used by the field ladder's rung 35
+- title: Horticulture and Gardening (field ladder)
+  publisher: First Rungs
+  url: https://github.com/First-Rungs/ladders/tree/main/ladders/horticulture-and-gardening
+  used_for: counts_toward placement (rung 30 fully met; the rung 35 Safety Gate and rung 40 left to the field ladder) and consistent safety rules
+license: CC-BY-4.0

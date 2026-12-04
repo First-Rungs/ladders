@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Gardening 1.0.0 (skill ladder), PR PRNUM open, not merged
+- Drafted Gardening: four named rungs (Seed in a Pot, Small Vegetable Bed, A Gardener's Season, Productive Garden and Saved Seeds), 23 can-dos; counts toward Horticulture and Gardening 30; shares its icon; power equipment left to the field ladder's rung 35 gate. Web: 2 pages opened (NC State JMG, Minnesota 4-H); web search budget spent and further fetches blocked, so no seed-saving source cited yet. Needs review.
+
 ## Fri 4 Dec 2026 — Independent Review: Outdoor Leadership and Guiding 1.0.0, PR #74: PASS WITH FIXES
 - Boundary holds: Wilderness Skills 60 to 90 and Leadership 30 to 90 as prerequisites, keys exact (first-aid slugs `certified-first-aid-cpr-aed`, `wilderness-first-aid`). Two near-duplicates reworded (rung 0 head-1 vs leadership-00-head-1; rung 100 hands-2 vs leadership-100-hands-1). Calibration: NYLT 40, SPI 70 and NOLS Instructor Course 80 notes honest; Outdoor Educator note misstated Wilderness Skills' reason, rewritten and flagged for alignment. Rung 100 accreditation can-do now a person leading the self-study. UNH M.S. (admissions paused) replaced by Western Carolina University M.S. in Experiential and Outdoor Education. No outwardboundwilderness.org link. Review's view added to the rung 50 Safety Gate. Not merged. Web use: 1 fetch, curl page reads and link checks.
 
