@@ -93,12 +93,12 @@ credential_crosswalk:
     issuer: NOLS
     rung: 70
     url: https://www.nols.edu/courses/exp/rocky-mountain-outdoor-educator-oec/
-    note: Calibration, sits at 70 here but 90 on Wilderness Skills because here it marks the facilitation, feedback and teaching a lead guide needs, while Wilderness Skills measures range of terrain and season. Proposal until a maintainer confirms.
+    note: Calibration, sits at 70 here but 90 on Wilderness Skills. Both ladders map it for teaching and facilitating outdoors. Here it is a course taken on the way to a first lead role, so it sits with the lead guide at 70; Wilderness Skills puts it beside teaching full skills courses at 90. Not yet aligned; the Coordinator should settle one rung (Independent Review suggests 70 to 80 on both) when Wilderness Skills is next revised. Proposal until a maintainer confirms.
   - credential: NOLS Instructor Course
     issuer: NOLS
     rung: 80
     url: https://www.nols.edu/about/our-team/employment/field-instructor-courses/
-    note: Calibration, sits at 80 here but 100 on Wilderness Skills because there it is the top field-skill bar, while here it is where a professional instructor career starts; graduates become eligible to be considered as NOLS field instructors, only in the disciplines they showed competence in. Proposal until a maintainer confirms.
+    note: Calibration, sits at 80 here but 100 on Wilderness Skills. On both ladders it marks the start of a professional instructor career; Wilderness Skills tops out there, while this ladder's 100 goes on to designing programs and developing guides, so the same course sits a rung or two lower here. Graduates become eligible to be considered as NOLS field instructors, only in the disciplines they showed competence in. Proposal until a maintainer confirms.
   - credential: Bachelor's degree in outdoor leadership and management
     issuer: Accredited universities (example, University of New Hampshire)
     rung: 80
@@ -125,10 +125,10 @@ credential_crosswalk:
     url: https://amga.com/programs/mountain-guide-programs/rock-guide-program
     note: About this rung for climbing guides; the technical standard belongs to the Climbing ladder. Proposal until a maintainer confirms.
   - credential: Master's degree in recreation administration, outdoor or experiential education
-    issuer: Accredited universities (example, University of New Hampshire M.S., Recreation Administration option)
+    issuer: Accredited universities (example, Western Carolina University M.S. in Experiential and Outdoor Education)
     rung: 100
-    url: https://chhs.unh.edu/recreation-management-policy/program/ms/recreation-management-policy-recreation-administration
-    note: About this rung for knowledge depth; rung 100 also needs the demonstrated practice on its page. The example program's page says it is not taking applications for 2026. Proposal until a maintainer confirms.
+    url: https://www.wcu.edu/learn/programs/experiential-outdoor-education/index.aspx
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated practice on its page. Example replaced in review because the University of New Hampshire M.S. (Recreation Administration option) paused admissions from 2025-26. Proposal until a maintainer confirms.
   - credential: IFMGA Mountain Guide licence
     issuer: International Federation of Mountain Guides Associations (through member associations such as AMGA and ACMG)
     rung: 100
@@ -219,10 +219,10 @@ sources:
     publisher: University of New Hampshire
     url: https://chhs.unh.edu/recreation-management-policy/program/bs/recreation-management-policy-major-outdoor-leadership-management-option
     used_for: rung 80 (bachelor's depth in leadership, business and stewardship)
-  - title: Recreation Management and Policy, Recreation Administration, M.S.
-    publisher: University of New Hampshire
-    url: https://chhs.unh.edu/recreation-management-policy/program/ms/recreation-management-policy-recreation-administration
-    used_for: defining rung 100 (master's depth in research, theory and practice, including adventure programming)
+  - title: M.S. in Experiential and Outdoor Education
+    publisher: Western Carolina University
+    url: https://www.wcu.edu/learn/programs/experiential-outdoor-education/index.aspx
+    used_for: defining rung 100 (master's depth in the theory of experiential and outdoor education, program design for many groups and settings, facilitation, and a thesis or field project grounded in research methods)
   - title: Junior Ranger program
     publisher: National Park Service
     url: https://www.nps.gov/kids/junior-rangers.htm
