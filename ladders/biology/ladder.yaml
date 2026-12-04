@@ -69,36 +69,36 @@ credential_crosswalk:
     rung: 50
     url: https://www.soinc.org/
     note: About this rung for high school team events in life science. Proposal until a maintainer confirms. Readiness, not requirement.
-  - credential: Regeneron ISEF-affiliated regional fair award, life science category
+  - credential: Regeneron ISEF-affiliated fair award, in a biology category
     issuer: Society for Science
     rung: 50
     url: https://www.societyforscience.org/isef/
     note: About this rung for a student-designed, review-approved investigation. Proposal until a maintainer confirms. Readiness, not requirement.
-  - credential: USA Biology Olympiad Open Exam, Certificate of Merit
+  - credential: USA Biology Olympiad Open Exam, Certificate of Merit or Honorable Mention
     issuer: Center for Excellence in Education
     rung: 50
     url: https://www.usabo-trc.org/node/24
-    note: About this rung for knowledge only; the investigation can-dos need their own evidence. Proposal until the issuer or a maintainer confirms.
+    note: About this rung for knowledge only; the investigation can-dos need their own evidence. The Open Exam is round 1, open to any high school biology student. Proposal until the issuer or a maintainer confirms.
   - credential: AP Biology, score of 4 or 5
     issuer: College Board
     rung: 60
     url: https://apcentral.collegeboard.org/courses/ap-biology
     note: About this rung. College Board describes the course as introductory college-level biology, built on inquiry labs and science practices including statistical tests and argumentation. Matches AP English (Reading, Writing) and AP 2-D Art and Design (Graphic Design) at 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: USA Biology Olympiad Open Exam, Honorable Mention
+  - credential: USA Biology Olympiad Semifinal Exam (qualified from the Open Exam)
     issuer: Center for Excellence in Education
     rung: 60
     url: https://www.usabo-trc.org/node/24
-    note: About this rung for knowledge; a strong Open Exam showing qualifies for the Semifinal. Proposal until the issuer or a maintainer confirms.
-  - credential: Regeneron ISEF finalist, life science category
+    note: About this rung for knowledge; round 2, for the top Open Exam scorers. The Semifinal is limited to US citizens and permanent residents, so a strong Open Exam result is equal evidence for others. Proposal until the issuer or a maintainer confirms.
+  - credential: Regeneron ISEF finalist, in a biology category
     issuer: Society for Science
     rung: 70
     url: https://www.societyforscience.org/isef/
-    note: About this rung; finalists are judged by doctoral-level scientists and many projects are done in research labs. Proposal until a maintainer confirms. Readiness, not requirement.
-  - credential: USA Biology Olympiad Semifinal Exam, national recognition or National Finalist
+    note: About this rung (ISEF categories such as Animal Sciences, Plant Sciences, Microbiology or Cellular and Molecular Biology); finalists are judged by doctoral-level scientists and many projects are done in research labs. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: USA Biology Olympiad National Finalist
     issuer: Center for Excellence in Education
     rung: 70
     url: https://www.usabo-trc.org/node/24
-    note: About this rung for knowledge depth (college-level content and practical topics); the research can-dos need their own evidence. Proposal until the issuer or a maintainer confirms.
+    note: About this rung for knowledge depth (round 3, the top Semifinal scorers invited to National Finals, with college-level content and practical topics); the research can-dos need their own evidence. Proposal until the issuer or a maintainer confirms.
   - credential: Bachelor's degree in biology
     issuer: Accredited universities
     rung: 80
@@ -108,12 +108,12 @@ credential_crosswalk:
     issuer: Accredited universities (example, University of Utah)
     rung: 100
     url: https://catalog.utah.edu/programs/BIOLMS/program-learning-outcomes-3rDSV
-    note: About this rung for a research (thesis) master's; course-only master's degrees sit lower. Proposal until a maintainer confirms.
+    note: About this rung for a research (thesis) master's; course-only master's degrees sit lower. The University of Utah's published outcomes are one example of what research master's programs ask, not the standard; any accredited research MS in biology fits. Proposal until a maintainer confirms.
 sources:
   - title: Biology MS, program learning outcomes
     publisher: University of Utah
     url: https://catalog.utah.edu/programs/BIOLMS/program-learning-outcomes-3rDSV
-    used_for: defining rungs 90 and 100 (original research designed and run, literature mastery, communication, a publishable thesis, a grant proposal); no wording reused
+    used_for: one worked example, not the standard, of research master's outcomes used to check rungs 90 and 100 (original research designed and run, literature mastery, communication, a publishable thesis, a grant proposal); no wording reused
   - title: "BioCore Guide: A Tool for Interpreting the Core Concepts of Vision and Change for Biology Majors"
     publisher: CBE—Life Sciences Education (American Society for Cell Biology)
     url: https://www.lifescied.org/doi/10.1187/cbe.13-12-0233
@@ -141,7 +141,7 @@ sources:
   - title: USABO, About the Exams
     publisher: Center for Excellence in Education
     url: https://www.usabo-trc.org/node/24
-    used_for: placing Olympiad credentials at 50 to 70 (Open Exam for any high school biology student; Semifinal for top Open scorers; National Finals)
+    used_for: placing Olympiad credentials at 50 to 70 (round 1 Open Exam certificates at 50, round 2 Semifinal at 60, National Finalist at 70)
   - title: Regeneron International Science and Engineering Fair
     publisher: Society for Science
     url: https://www.societyforscience.org/isef/

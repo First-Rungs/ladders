@@ -32,7 +32,7 @@
 26. [~] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
 27. [~] theater-acting (field). Acting craft; technical theater stays its own ladder.
 28. [~] dance (field). Across styles; ballet stays a reference skill ladder.
-29. [x] biology (field). PR https://github.com/First-Rungs/ladders/pull/57 (draft 1.0.0; awaiting independent review)
+29. [x] biology (field). PR https://github.com/First-Rungs/ladders/pull/57 (draft 1.0.0; Independent Review PASS WITH FIXES)
 30. [~] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.
 31. [~] photography (field). Icon exists; pairs with filmmaking and graphic-design (live).
 32. [ ] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
