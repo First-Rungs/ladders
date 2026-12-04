@@ -7,7 +7,7 @@ version: 1.0.0
 icon: tailoring-and-sewing
 summary: Sewing by hand and by machine, from threading a needle and sewing on a button to a finished garment made from a pattern and everyday mending and alterations.
 why_it_matters: A kid who can sew can fix what they own instead of throwing it away, make things that fit, and see how the clothes they wear are put together. It is patient, careful hand work with sharp tools, and it is the first rung of tailoring, costume and fashion work.
-scope: 'Home sewing with a hand needle, a household sewing machine and an iron: tools, hand stitches, buttons, seams, hems, a simple garment from a commercial pattern, patching and simple alterations. Tailored jackets, fitting complex garments, drafting patterns, sergers and industrial machines belong to the Tailoring and Sewing field ladder above it; design belongs to Fashion Design. Fibre and fabric science is shared with the Textile merit badge and is touched only where a sewer needs it.'
+scope: 'Home sewing with a hand needle, a household sewing machine and an iron: tools, hand stitches, buttons, seams, hems, a simple garment from a commercial pattern, patching and simple alterations. Buttonholes, zippers, tailored jackets, fitting complex garments, drafting patterns, sergers and industrial machines belong to the Tailoring and Sewing field ladder above it; design belongs to Fashion Design. Fibre and fabric science is shared with the Textile merit badge and is touched only where a sewer needs it.'
 rungs:
 - slug: needle-and-button
   name: Needle and Button
@@ -46,7 +46,7 @@ sources:
 - title: Sewing project
   publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
   url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
-  used_for: beginner scope (machine basics, seams, hems, casings, reading patterns) and where intermediate fitting starts
+  used_for: beginner scope (machine parts, seams, hems, casings, reading patterns), with body-type pattern choice at intermediate and fitting at advanced
 - title: Sewing safety rules (Safety First)
   publisher: Ohio State University Extension
   url: https://wayne.osu.edu/sites/wayne/files/imce/Safety%20rules.pdf
