@@ -1,0 +1,177 @@
+id: tailoring-and-sewing
+name: Tailoring and Sewing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: tailoring-and-sewing
+summary: >
+  Making and fitting clothes by hand and machine: from first stitches and
+  buttons, to garments with closures, collars and sleeves, to drafting
+  patterns, fitting real bodies, making tailored jackets, and running
+  commissions as a professional tailor or garment maker.
+why_it_matters: >
+  Clothes that fit and last are made and kept in use by people who can sew,
+  fit and alter them. Pattern software, 3D simulation and body scans are
+  changing the trade, so the tailors who climb are the ones who can judge
+  that work against a real person, finish by hand, and train the next maker.
+scope: >
+  Garment sewing, fitting, alteration, pattern drafting and draping, and
+  tailoring (canvassed jackets, trousers, waistcoats, coats, dresses), from
+  household machines to industrial workrooms, plus pricing and running
+  commissions. Sewing Basics (skill ladder) covers rungs 0 to 30 and counts
+  toward rung 30, which matches its top rung (a garment from a pattern plus
+  mending and simple alterations); buttonholes, zippers, collars and set-in
+  sleeves start at rung 40. Designing collections and the fashion business
+  belong to Fashion Design; stage costume to Makeup and Costume; knitting,
+  quilting and weaving to Fiber Arts; furniture covers to Upholstery; leather
+  goods to Leatherwork. Home machine and iron use is gated at rung 20 (the
+  Sewing Basics gate); industrial machines, steam presses and fittings with
+  minors are gated at rung 50.
+  Beyond 100 (a note, not a rung): head cutter of a tailoring house, a
+  graduate degree in fashion or
+  apparel, and owning a house with many makers.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [sewing-basics]
+  feeds: [fashion-design, makeup-and-costume, upholstery]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Sewing project, beginner level
+    issuer: 4-H (Wisconsin 4-H example)
+    rung: 20
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    note: About rungs 20 to 30 (machine parts, seams, a machine hem, a casing, reading and choosing a pattern). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Sewing project, intermediate level
+    issuer: 4-H (Wisconsin 4-H example)
+    rung: 40
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    note: About this rung (choosing patterns for one's body, judging fabric quality, refined technique). Indiana 4-H's skills list puts zippers, buttonholes, collars and sleeves among its choices from the earliest grades, so this is a fair but loose match. Proposal until a maintainer confirms.
+  - credential: 4-H Sewing project, advanced level
+    issuer: 4-H (Wisconsin 4-H example)
+    rung: 50
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    note: About this rung (creating one's own pattern, adapting items to fit). Proposal until a maintainer confirms.
+  - credential: Fashion Construction STAR Event (strong state or national showing)
+    issuer: FCCLA
+    rung: 50
+    url: https://fcclainc.org/compete/competitive-events/star-events
+    note: About this rung for construction skill shown on samples; it does not show fitting on a person. Proposal until a maintainer confirms.
+  - credential: Registered apprenticeship, Alteration Tailor, Custom Tailor or Dressmaker (first year)
+    issuer: U.S. Department of Labor and state apprenticeship agencies (titles as listed by O*NET)
+    rung: 60
+    url: https://www.onetonline.org/link/summary/51-6052.00
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Patternmaking certificate
+    issuer: Fashion Institute of Technology
+    rung: 70
+    url: https://www.fitnyc.edu/academics/academic-divisions/ccps/credit/certificates/patternmaking.php
+    note: About this rung for drafting, draping and sample-making; it does not show tailoring or customer fitting. Proposal until a maintainer confirms.
+  - credential: Menswear AAS
+    issuer: Fashion Institute of Technology
+    rung: 70
+    url: https://www.fitnyc.edu/academics/academic-divisions/art-and-design/menswear/
+    note: About this rung (sewing, patternmaking and advanced tailoring techniques through a final collection). Proposal until a maintainer confirms.
+  - credential: Certified Custom Clothier
+    issuer: Custom Tailors & Designers Association
+    rung: 70
+    url: https://ctda.com/education
+    note: Knowledge only (five classes with exams in measuring, fitting and alterations, fabric, business, shirts and style, plus documented years of work in the custom clothing trade); it does not test making. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, Alteration Tailor, Custom Tailor or Dressmaker, completed
+    issuer: U.S. Department of Labor and state apprenticeship agencies (titles as listed by O*NET)
+    rung: 80
+    url: https://www.onetonline.org/link/summary/51-6052.00
+    note: About this rung on completion. Proposal until a maintainer confirms.
+  - credential: Garment maker apprenticeship, Level 3 (structured garment option)
+    issuer: Skills England (UK)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0846-v1-1
+    note: About this rung on completion (typically 24 months, entry with previous sewing experience) for planning, making and reviewing fit against a specification; it does not show fitting and altering for customers. Proposal until a maintainer confirms.
+  - credential: Trained Sewing Instructor
+    issuer: Sewing & Craft Alliance
+    rung: 80
+    url: https://www.trainedsewinginstructor.com/
+    note: Teaching and business only (a three-day course for people who already sew); it does not test sewing skill. Proposal until a maintainer confirms.
+  - credential: Bespoke cutter and tailor apprenticeship, Level 5
+    issuer: Skills England (UK)
+    rung: 90
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0055-v1-2
+    note: About this rung on completion (Level 5, typically two years after entry with complex stitching skills). The standard has two options (cutter and tailor); the cutter option shows the measuring and cutting half of this rung, the tailor option the making half; both halves together match the full rung. Rung 100 adds running commissions and training apprentices. Proposal until a maintainer confirms.
+  - credential: SRBA Apprenticeship Diploma in trousers or coats
+    issuer: Savile Row Bespoke Association
+    rung: 90
+    url: https://www.savilerowbespoke.com/training/srba-apprentice-scheme
+    note: About this rung on completion (two to three years for trousers, three to five for coats, assessed by a panel of master tailors from member houses). A maker's diploma shows the making half of this rung, not cutting; the trousers diploma shows it for trousers only, a narrower specialism than coats. Proposal until a maintainer confirms.
+  - credential: SRBA Apprenticeship Diploma in cutting
+    issuer: Savile Row Bespoke Association
+    rung: 100
+    url: https://www.savilerowbespoke.com/training/srba-apprentice-scheme
+    note: About this rung on completion (four to six years), together with commission work; a very fast learner reaches it at or just past 100. Proposal until a maintainer confirms.
+sources:
+  - title: Sewing Basics (skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/sewing-basics
+    used_for: rungs 0 to 30; rung 30 matches its top rung (Mending and Alterations)
+  - title: Sewing project (beginner, intermediate and advanced levels)
+    publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    used_for: rungs 20 to 50 (beginner machine work and patterns; body-type pattern choice at intermediate; own patterns at advanced)
+  - title: Sewing Skills and Techniques list
+    publisher: Purdue University Extension, Indiana 4-H Youth Development
+    url: https://extension.purdue.edu/county/montgomery/4-h/_docs/sewing-skills-and-techniques-list.pdf
+    used_for: rungs 40 and 50 (zippers, buttonholes, collars, sleeves, linings, welt pockets, plaid matching, lapels and vents in a youth progression)
+  - title: STAR Events (Fashion Construction, Fashion Design)
+    publisher: FCCLA
+    url: https://fcclainc.org/compete/competitive-events/star-events
+    used_for: rung 50 (a construction display judged from samples of skills)
+  - title: Guidelines for Sewing
+    publisher: Sewing & Craft Alliance (sewing.org)
+    url: https://www.sewing.org/html/guidelines.html
+    used_for: the range of tools, sergers, pressing, patterns, fabrics, interfacings and notions behind rungs 20 to 50
+  - title: Trained Sewing Instructor program
+    publisher: Sewing & Craft Alliance
+    url: https://www.trainedsewinginstructor.com/
+    used_for: the teaching credential noted at rung 80
+  - title: Sewing safety rules (Safety First)
+    publisher: Ohio State University Extension
+    url: https://wayne.osu.edu/sites/wayne/files/imce/Safety%20rules.pdf
+    used_for: needle, pin, shears, machine and iron safety at rungs 0 to 30
+  - title: Pattern Alteration (Guide C-228)
+    publisher: New Mexico State University Cooperative Extension Service
+    url: https://pubs.nmsu.edu/_c/C228/
+    used_for: comparing body measurements with the pattern and altering before cutting (rungs 30 and 50)
+  - title: Tailors, Dressmakers, and Custom Sewers (51-6052.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-6052.00
+    used_for: "rungs 60 to 80 (core tasks: measuring and fitting customers, marking and tagging alterations, letting out and taking in, cost estimates, made-to-measure work) and the registered apprenticeship titles (Alteration Tailor, Custom Tailor, Dressmaker)"
+  - title: Patternmaking certificate, Menswear AAS and Technical Design BS
+    publisher: Fashion Institute of Technology
+    url: https://www.fitnyc.edu/academics/academic-divisions/art-and-design/menswear/
+    used_for: rungs 60 to 80 (patternmaking, draping, sample-making and advanced tailoring in a degree program)
+  - title: Garment maker apprenticeship standard (Level 3)
+    publisher: Skills England (UK)
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0846-v1-1
+    used_for: rung 80 (working to specifications, quality checks, machine and hand work, pressing, fit and balance review; structured and non-structured options)
+  - title: Bespoke cutter and tailor apprenticeship standard (Level 5)
+    publisher: Skills England (UK)
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0055-v1-2
+    used_for: rungs 90 and 100 (measuring and figuration, unique patterns, economical lays, basted and forward fittings, hand canvassing and hand buttonholes, cutter-tailor teamwork, customer advice)
+  - title: SRBA Apprenticeship Scheme
+    publisher: Savile Row Bespoke Association
+    url: https://www.savilerowbespoke.com/training/srba-apprentice-scheme
+    used_for: rungs 90 and 100 (apprenticeship lengths by specialism; diploma assessed by master tailors)
+  - title: Custom Tailors & Designers Association (home, education and classes)
+    publisher: Custom Tailors & Designers Association
+    url: https://ctda.com/education
+    used_for: the Certified Custom Clothier credential at rung 70 and the custom clothing trade at rung 100
+  - title: 29 CFR 570.33, occupations prohibited to the youngest working minors
+    publisher: U.S. Code of Federal Regulations (via Cornell Legal Information Institute)
+    url: https://www.law.cornell.edu/cfr/text/29/570.33
+    used_for: the youth-labor pointer on rung 60 (manufacturing workrooms and power-driven machines)
+license: CC-BY-4.0

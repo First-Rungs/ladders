@@ -1,0 +1,158 @@
+id: snowboarding-field
+name: Snowboarding
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: snowboarding
+summary: >
+  Snowboarding from a first day on the beginner slope, through riding the
+  whole mountain and the terrain park, to teaching any student on any terrain
+  at PSIA-AASI Level III, coaching athletes as a certified coach, and making
+  sound backcountry decisions with avalanche training (AIARE 1) and current
+  rescue skills.
+why_it_matters: >
+  Riding well in the mountains is a lifelong source of health, friendship and
+  confidence, and judging snow, terrain and your own limits is practice for
+  judgment everywhere. Seeing why a rider's turn works, and helping them feel
+  the change, stays human work that a camera or app can only support.
+scope: >
+  Snowboarding at resorts and in the backcountry: all-mountain and freeride
+  riding, terrain park and freestyle, teaching and coaching, and avalanche
+  awareness for riders. Rungs 10 to 40 cover the same ground as the
+  Snowboarding skill ladder, whose top rung (Whole Mountain) counts toward
+  rung 40 and matches it. First Rungs never teaches technique, park tricks
+  or avalanche rescue procedures; those are learned from certified
+  instructors, coaches and avalanche educators. Safety Gates: lift riding
+  (10), jumps (30), trees, powder and steeps (40), carried from the ratified
+  skill ladder; and the backcountry gate on its own finer rung (65). Skiing
+  belongs to the Skiing field ladder; first aid to First Aid; snow camping and
+  winter travel to Wilderness Skills; ski patrol, racing (snowboardcross,
+  alpine) and judging are optional paths not covered rung by rung here.
+  Beyond 100 (a note, not a rung): PSIA-AASI trainer, examiner and
+  education staff roles; AIARE 2 and the professional avalanche track;
+  splitboard guiding certification; national or international
+  competition; coaching national-level athletes.
+rungs: [0, 10, 20, 30, 40, 50, 60, 65, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [snowboarding, first-aid]
+  feeds: [skiing-field, wilderness-skills, outdoor-leadership-and-guiding, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Snowboarding skill ladder, Whole Mountain (top rung)
+    issuer: First Rungs
+    rung: 40
+    url: https://firstrungs.org/ladders/snowboarding/
+    note: The skill ladder counts toward this rung; rung 40's can-dos match its top rung word for word.
+  - credential: Snow Sports merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/snow-sports/
+    note: About this rung (skiing or snowboarding; requirements updated in 2025 and not reviewed line by line here). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: USASA regional series events (optional competition path)
+    issuer: United States of America Snowboard and Freeski Association
+    rung: 50
+    url: https://www.usasa.org/
+    note: About this rung for first amateur competition; competing is optional on this ladder. Proposal until a maintainer confirms.
+  - credential: Certified Snowboard Instructor, Level I
+    issuer: PSIA-AASI
+    rung: 60
+    url: https://thesnowpros.org/get-certified/snowboard/
+    note: About this rung. The AASI Snowboard Certification Standards (2025) qualify Level I to teach beginner and novice students on green and easiest blue terrain and extra small to small freestyle features. Certification goes through PSIA-AASI membership (membership terms on the issuer page, unverified at review). Proposal until a maintainer confirms.
+  - credential: AIARE 1 and AIARE Avalanche Rescue
+    issuer: American Institute for Avalanche Research and Education
+    rung: 65
+    url: https://avtraining.org/aiare-level-1/
+    note: About this rung. The Level 1 and Avalanche Rescue courses are the two foundational courses of the U.S. recreational progression endorsed by the American Avalanche Association (avalanche.org); other providers' Level 1 courses count the same. Held from 65 through 100.
+  - credential: Freestyle Specialist 1 (FS 1) and CS 1 (specialist certificate for teaching kids)
+    issuer: PSIA-AASI
+    rung: 70
+    url: https://thesnowpros.org/get-certified/freestyle-specialist/
+    note: About this rung. FS 1 covers extra small to small park features and beginner-zone freestyle; CS 1 covers teaching kids on green and blue terrain; both need Level I first. Names confirmed on the PSIA-AASI course catalog; feature sizes, terrain and prerequisites from the issuer pages, which refused automated reads at review (unverified). Proposal until a maintainer confirms.
+  - credential: Certified Snowboard Instructor, Level II
+    issuer: PSIA-AASI
+    rung: 80
+    url: https://thesnowpros.org/get-certified/snowboard/
+    note: About this rung. The AASI standards qualify Level II to teach intermediate students on blue terrain, some advanced black terrain and small freestyle features. Proposal until a maintainer confirms.
+  - credential: Freestyle Specialist 2 (FS 2)
+    issuer: PSIA-AASI
+    rung: 80
+    url: https://thesnowpros.org/get-certified/freestyle-specialist/
+    note: About this rung (extra small to medium features, beginner to intermediate zones; sizes unverified at review). Proposal until a maintainer confirms.
+  - credential: Wilderness First Aid
+    issuer: NOLS Wilderness Medicine (or another recognised provider)
+    rung: 80
+    url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+    note: About this rung, for backcountry trips away from help; the First Aid ladder's Wilderness First Aid rung is a prerequisite here.
+  - credential: CS 2 (specialist certificate for teaching kids)
+    issuer: PSIA-AASI
+    rung: 90
+    url: https://thesnowpros.org/get-certified/childrens-specialist/
+    note: About this rung (teaching kids through the advanced zone and on black terrain; scope unverified at review, name confirmed on the PSIA-AASI course catalog). Proposal until a maintainer confirms.
+  - credential: Certified Snowboard Instructor, Level III
+    issuer: PSIA-AASI
+    rung: 100
+    url: https://thesnowpros.org/get-certified/snowboard/
+    note: About this rung. The AASI standards qualify Level III to teach advanced students on expert black and double black terrain and medium freestyle features, and ask for riding on all terrain. Some divisions assess it in parts, which may be passed at 90 (unverified at review). Proposal until a maintainer confirms.
+  - credential: Freestyle Specialist 3 (FS 3)
+    issuer: PSIA-AASI
+    rung: 100
+    url: https://thesnowpros.org/get-certified/freestyle-specialist/
+    note: About this rung (extra small to large features, all zones; sizes unverified at review, name confirmed on the PSIA-AASI course catalog). Level III itself asks only for medium features, so FS 3 is the park bar for a master. Proposal until a maintainer confirms.
+  - credential: Snowboard coach education (club coach certification)
+    issuer: U.S. Ski & Snowboard
+    rung: 100
+    url: https://www.usskiandsnowboard.org/
+    note: About this rung. The issuer's site blocked our automated reads, so the coach levels were not opened or mapped one by one; PSIA-AASI course pages refer to U.S. Ski & Snowboard Level 100 and Level 300 coaches, so numbered coach levels exist. A maintainer should confirm which level sits at 100 (and whether an entry level belongs at 80). Proposal until confirmed.
+sources:
+  - title: Snowboard instructor certification (Levels I, II and III)
+    publisher: PSIA-AASI (Professional Ski Instructors of America and American Association of Snowboard Instructors)
+    url: https://thesnowpros.org/get-certified/snowboard/
+    used_for: defining rungs 60, 80 and 100 (level names and the terrain each level covers)
+  - title: AASI Snowboard Certification Standards (all levels)
+    publisher: PSIA-AASI
+    url: https://thesnowpros.org/wp-content/uploads/2025/10/AASI_Snowboard_Standards0224_updated_100325_v3.pdf
+    used_for: calibrating rungs 70 to 100 (riding, technical understanding, movement analysis and teaching at each level); cited, never copied
+  - title: Freestyle Specialist (FS 1 to FS 3)
+    publisher: PSIA-AASI
+    url: https://thesnowpros.org/get-certified/freestyle-specialist/
+    used_for: park and freestyle placement at rungs 70, 80 and 100
+  - title: CS 1 and CS 2, specialist certificates for teaching kids
+    publisher: PSIA-AASI
+    url: https://thesnowpros.org/get-certified/childrens-specialist/
+    used_for: teaching kids at rungs 70 and 90
+  - title: AIARE 1, Avalanche Rescue and AIARE 2
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/aiare-level-1/
+    used_for: the backcountry Safety Gate at rung 65 and avalanche decisions at 100; AIARE 2 in the Beyond 100 note
+  - title: U.S. avalanche course progression
+    publisher: American Avalanche Association (avalanche.org)
+    url: https://avalanche.org/avalanche-courses/
+    used_for: recreational course order (awareness, Level 1 and Avalanche Rescue, Level 2)
+  - title: Your Responsibility Code (2022)
+    publisher: National Ski Areas Association
+    url: https://www.nsaa.org/safety/
+    used_for: slope safety can-dos at rungs 10 to 40 (cited, never copied)
+  - title: Park SMART terrain park safety (the evolution of Smart Style)
+    publisher: National Ski Areas Association, with PSIA-AASI
+    url: https://nsaa.org/terrainparksafety/
+    used_for: park safety at rungs 30 and 50 and the jumps gate
+  - title: U.S. Ski & Snowboard
+    publisher: U.S. Ski & Snowboard
+    url: https://www.usskiandsnowboard.org/
+    used_for: coaching path at rung 100 (named only; the site blocked automated reads)
+  - title: United States of America Snowboard and Freeski Association
+    publisher: USASA
+    url: https://www.usasa.org/
+    used_for: optional amateur competition path from rung 50
+  - title: Snowboarding skill ladder (ratified 3 Dec 2026)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/snowboarding/
+    used_for: rungs 10 to 40 and the ratified Safety Gates (lift; trees, powder and steeps; jumps)
+license: CC-BY-4.0
