@@ -8,8 +8,9 @@ icon: electrical-trade
 summary: >
   Wiring buildings safely and to code, from staying safe around electricity
   and building battery circuits, through a mains-voltage Safety Gate and an
-  apprenticeship, to leading residential and commercial installs as a
-  licensed journeyperson who grows apprentices.
+  apprenticeship and a journeyman license, to master electrician skill:
+  designing systems, pulling permits as the responsible master, running jobs
+  and training the people who lead the next crews.
 why_it_matters: >
   Every home, school, clinic and data center runs on wiring someone installed
   and keeps safe. Software and robots now help with layout, estimating and
@@ -30,15 +31,19 @@ scope: >
   has de-energized and locked out. No rung teaches live-wire procedures.
   Federal and state youth-labor rules apply on every rung that involves a job
   site.
-  Placement of 100 is pending a maintainer ruling: the standard puts 100 at
-  master-license skill in the trades, and this draft puts it at a licensed
-  journeyperson who leads installs and mentors apprentices, with the master
-  license past 100. Some states offer a faster lawful route to a master
-  license (Utah: an applied science associate degree plus 4,000 hours as a
-  licensed journeyman), so the placement may move.
-  Beyond 100 (a note, not a rung): a master electrician license, an electrical
-  contractor license, estimating and running an electrical business,
-  design-build work and power systems engineering.
+  Placement (maintainer ruling, 4 Dec 2026): in licensed fields 100 is
+  master-level practice and the base license sits around 70 to 80. Here the
+  apprenticeship fills 50 to 80, the journeyman license sits at 80, 90 is a
+  journeyperson leading installs on the way to master, and 100 is master
+  electrician skill with the master license as its credential. On the fastest
+  lawful routes (Utah: an applied science associate degree plus 4,000 hours as
+  a licensed journeyman) a highly capable learner can hold the license at 100;
+  many states ask for more years, so 100 may be met in skill before the
+  paperwork.
+  Beyond 100 (a note, not a rung): an electrical contractor license and
+  growing a contracting business, design-build of large or complex systems,
+  inspection and plan review as a certified inspector, and power systems
+  engineering.
 rungs: [0, 10, 20, 30, 40, 45, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -70,7 +75,7 @@ credential_crosswalk:
     issuer: NCCER
     rung: 50
     url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/electrical
-    note: About this rung. Levels 2, 3 and 4 map to rungs 60, 70 and 80. Proposal until the issuer or a maintainer confirms.
+    note: About this rung. Level 2 maps to rung 60, Levels 3 and 4 to rung 70, and the Journey Level Assessment to rung 80. Proposal until the issuer or a maintainer confirms.
   - credential: SkillsUSA Electrical Construction Wiring (competitor)
     issuer: SkillsUSA
     rung: 50
@@ -88,14 +93,24 @@ credential_crosswalk:
     note: Optional, for electricians whose work includes solar. Proposal until the issuer or a maintainer confirms.
   - credential: Certificate of completion, registered electrician (inside wireman) apprenticeship
     issuer: electrical training ALLIANCE program sponsor with the DOL Office of Apprenticeship or a state apprenticeship agency
-    rung: 90
+    rung: 80
     url: https://www.electricaltrainingalliance.org/
     note: About this rung. Proposal until the issuer or a maintainer confirms.
   - credential: Journeyman electrician license
     issuer: State licensing agency (example, Utah Division of Professional Licensing)
+    rung: 80
+    url: https://commerce.utah.gov/dopl/electrical/exam-information/
+    note: About this rung; rung 90 adds leading installs, estimating and mentoring on the way to master. Hours, schooling and exams differ by state. Proposal until a maintainer confirms.
+  - credential: Associate of Applied Science in an electrical or construction program
+    issuer: Accredited community or technical college
     rung: 90
     url: https://commerce.utah.gov/dopl/electrical/exam-information/
-    note: About this rung; rung 100 adds leading installs and growing apprentices. Hours, schooling and exams differ by state. Proposal until a maintainer confirms.
+    note: About this rung when earned alongside journeyman hours; one route toward a master license in some states (Utah accepts it plus 4,000 hours as a licensed journeyman). Proposal until a maintainer confirms.
+  - credential: Master electrician license
+    issuer: State licensing agency (example, Utah Division of Professional Licensing)
+    rung: 100
+    url: https://commerce.utah.gov/dopl/electrical/exam-information/
+    note: About this rung. Many states ask for more years as a journeyperson than the fastest routes, so the rung may be met in skill before the license. Proposal until a maintainer confirms.
 sources:
   - title: Electricity merit badge
     publisher: Scouting America
@@ -116,19 +131,19 @@ sources:
   - title: Revised National Guidelines for Apprenticeship Standards for the electrical training ALLIANCE (Bulletin 2024-144)
     publisher: U.S. Department of Labor, Office of Apprenticeship
     url: https://apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-144%20Revised%20NGS%20for%20Electrical%20Training%20Alliance.docx
-    used_for: rungs 60 to 90 (registered Electrician and Residential Wireman apprenticeships)
+    used_for: rungs 60 to 80 (registered Electrician and Residential Wireman apprenticeships)
   - title: Inside Wireman Electrical Apprenticeship Program
     publisher: IBEW Local 26 JATC
     url: https://www.ibewlocal26.org/insidewiremanelectricalprogram
-    used_for: rungs 60 to 90 (example term, on-the-job and classroom hours; curriculum set by the electrical training ALLIANCE)
+    used_for: rungs 60 to 80 (example term, on-the-job and classroom hours; curriculum set by the electrical training ALLIANCE)
   - title: Electrical exam information
     publisher: Utah Division of Professional Licensing
     url: https://commerce.utah.gov/dopl/electrical/exam-information/
-    used_for: rungs 90 and 100 and the Beyond 100 note (journeyman and master experience and exams, as one state's example)
+    used_for: rungs 60, 80, 90 and 100 (apprentice, journeyman and master eligibility routes and exams, as one state's example; checked 4 Dec 2026)
   - title: Electricians 47-2111.00
     publisher: O*NET OnLine
     url: https://www.onetonline.org/link/details/47-2111.00
-    used_for: defining rungs 90 and 100 (tasks, including directing and training workers)
+    used_for: defining rungs 80 to 100 (tasks, including directing and training workers)
   - title: "Fact Sheet #43: Child labor provisions for nonagricultural occupations"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture

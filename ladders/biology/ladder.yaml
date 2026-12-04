@@ -1,0 +1,185 @@
+id: biology
+name: Biology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: biology
+summary: >
+  Understanding and investigating living things, from noticing that a beetle
+  is alive, to running fair tests and lab work, to designing, running,
+  analyzing and writing up original research in the lab or the field at the
+  depth of a strong research master's graduate.
+why_it_matters: >
+  Food, medicine, clean water and the survival of wild places all rest on
+  understanding living systems. AI and lab robots now run many routine
+  analyses; the people who ask good questions, design honest studies, judge
+  the results and care for the living things involved are the ones who move
+  the field forward.
+scope: >
+  General biology across scales: cells and molecules, genes and inheritance,
+  organisms and their bodies, ecology and evolution, and the practice of
+  biological science (observation, experiment and field study, statistics,
+  writing up, research ethics and lab and field safety). Deep specialist
+  ladders sit beside it: Ecology and Wildlife Biology, Genetics and Molecular
+  Biology, and Microbiology. Chemistry, environmental science, horticulture,
+  nursing and medicine are their own ladders. Skill ladders such as Insect
+  Study, Birding, Microscopy, Lab Safety and Technique, and Scientific
+  Investigation count toward rungs here when they are written. A finer rung,
+  35, is a Safety Gate for lab chemicals, sharps and microbes (biosafety
+  levels by name). Every rung carries the ethical treatment of animals in its
+  heart can-dos or safety entries.
+  Beyond 100 (a note, not a rung): leading an independent research program,
+  as a doctoral scientist or principal investigator does, setting a field's
+  direction, and training the next generation of researchers.
+rungs: [0, 10, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading, writing]
+  feeds: [ecology-and-wildlife-biology, genetics-and-molecular-biology, microbiology, nursing, horticulture-and-gardening]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Nature merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/nature/
+    note: About this rung (observing and identifying living things, food webs, ethical collecting with permission). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Insect Study merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/insect-study/
+    note: About this rung for one group of animals; a future Insect Study skill ladder will count toward this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Environmental Science merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/environmental-science/
+    note: About this rung (observing an ecosystem over days, simple experiments). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad, Division B life science events (regional placing)
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/
+    note: About this rung for middle school team events in life science. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad, Division C life science events (state placing)
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/
+    note: About this rung for high school team events in life science. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF-affiliated fair award, in a biology category
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/
+    note: About this rung for a student-designed, review-approved investigation. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: USA Biology Olympiad Open Exam, Certificate of Merit or Honorable Mention
+    issuer: Center for Excellence in Education
+    rung: 50
+    url: https://www.usabo-trc.org/node/24
+    note: About this rung for knowledge only; the investigation can-dos need their own evidence. The Open Exam is round 1, open to any high school biology student. Proposal until the issuer or a maintainer confirms.
+  - credential: AP Biology, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-biology
+    note: About this rung. College Board describes the course as introductory college-level biology, built on inquiry labs and science practices including statistical tests and argumentation. Matches AP English (Reading, Writing) and AP 2-D Art and Design (Graphic Design) at 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: USA Biology Olympiad Semifinal Exam (qualified from the Open Exam)
+    issuer: Center for Excellence in Education
+    rung: 60
+    url: https://www.usabo-trc.org/node/24
+    note: About this rung for knowledge; round 2, for the top Open Exam scorers. The Semifinal is limited to US citizens and permanent residents, so a strong Open Exam result is equal evidence for others. Proposal until the issuer or a maintainer confirms.
+  - credential: Regeneron ISEF finalist, in a biology category
+    issuer: Society for Science
+    rung: 70
+    url: https://www.societyforscience.org/isef/
+    note: About this rung (ISEF categories such as Animal Sciences, Plant Sciences, Microbiology or Cellular and Molecular Biology); finalists are judged by doctoral-level scientists and many projects are done in research labs. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: USA Biology Olympiad National Finalist
+    issuer: Center for Excellence in Education
+    rung: 70
+    url: https://www.usabo-trc.org/node/24
+    note: About this rung for knowledge depth (round 3, the top Semifinal scorers invited to National Finals, with college-level content and practical topics); the research can-dos need their own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in biology
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.lifescied.org/doi/10.1187/cbe.13-12-0233
+    note: About this rung when it includes an independent research project or senior thesis; the link is the BioCore Guide to the Vision and Change core concepts many programs align to. Proposal until a maintainer confirms.
+  - credential: Master of Science in Biology (example, University of Utah)
+    issuer: Accredited universities (example, University of Utah)
+    rung: 100
+    url: https://catalog.utah.edu/programs/BIOLMS/program-learning-outcomes-3rDSV
+    note: About this rung for a research (thesis) master's; course-only master's degrees sit lower. The University of Utah's published outcomes are one example of what research master's programs ask, not the standard; any accredited research MS in biology fits. Proposal until a maintainer confirms.
+sources:
+  - title: Biology MS, program learning outcomes
+    publisher: University of Utah
+    url: https://catalog.utah.edu/programs/BIOLMS/program-learning-outcomes-3rDSV
+    used_for: one worked example, not the standard, of research master's outcomes used to check rungs 90 and 100 (original research designed and run, literature mastery, communication, a publishable thesis, a grant proposal); no wording reused
+  - title: "BioCore Guide: A Tool for Interpreting the Core Concepts of Vision and Change for Biology Majors"
+    publisher: CBE—Life Sciences Education (American Society for Cell Biology)
+    url: https://www.lifescied.org/doi/10.1187/cbe.13-12-0233
+    used_for: rung 80 (the five Vision and Change core concepts across molecular, organism and ecosystem scales; core competencies including modeling, quantitative reasoning and science and society)
+  - title: AP Biology course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-biology
+    used_for: placing rung 60 (introductory college-level biology; units from chemistry of life to ecology; science practices including statistical tests and argumentation)
+  - title: "Next Generation Science Standards: K, MS and HS life science topic arrangements"
+    publisher: NGSS Lead States (Achieve)
+    url: https://www.nextgenscience.org/topic-arrangement/hsstructure-and-function
+    used_for: rungs 10 to 50 (what living things need, matter and energy in ecosystems, DNA to protein, homeostasis investigations, evidence for evolution); cited, never copied
+  - title: "NGSS MS.Matter and Energy in Organisms and Ecosystems"
+    publisher: NGSS Lead States (Achieve)
+    url: https://www.nextgenscience.org/topic-arrangement/msmatter-and-energy-organisms-and-ecosystems
+    used_for: rung 30 (photosynthesis and energy flow through food webs)
+  - title: "NGSS K.Interdependent Relationships in Ecosystems"
+    publisher: NGSS Lead States (Achieve)
+    url: https://www.nextgenscience.org/topic-arrangement/kinterdependent-relationships-ecosystems-animals-plants-and-their-environment
+    used_for: rung 10 (what plants and animals need to survive, from observation)
+  - title: "NGSS HS.Natural Selection and Evolution"
+    publisher: NGSS Lead States (Achieve)
+    url: https://www.nextgenscience.org/topic-arrangement/hsnatural-selection-and-evolution
+    used_for: rungs 40 and 50 (evidence for common ancestry and natural selection)
+  - title: USABO, About the Exams
+    publisher: Center for Excellence in Education
+    url: https://www.usabo-trc.org/node/24
+    used_for: placing Olympiad credentials at 50 to 70 (round 1 Open Exam certificates at 50, round 2 Semifinal at 60, National Finalist at 70)
+  - title: Regeneron International Science and Engineering Fair
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/
+    used_for: placing science fair credentials at 50 and 70 (affiliated fairs, finalists judged by doctoral-level scientists)
+  - title: Potentially Hazardous Biological Agents rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/potentially-hazardous-biological-agents/
+    used_for: rung 35 Safety Gate and rungs 30, 50 and 70 safety entries (BSL-1 and BSL-2 conditions, no BSL-3 or 4 for students, no home culturing, sealed unknown cultures, prior review)
+  - title: Vertebrate Animal rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/vertebrate-animals/
+    used_for: animal ethics at rungs 30, 50 and 70 (prior review, no studies causing more than momentary pain or death, students never perform euthanasia)
+  - title: Biosafety in Microbiological and Biomedical Laboratories (BMBL), 6th edition
+    publisher: CDC and NIH
+    url: https://www.cdc.gov/labs/bmbl/index.html
+    used_for: rung 35 (biosafety levels and protocol-driven risk assessment)
+  - title: Safety resources
+    publisher: National Science Teaching Association
+    url: https://www.nsta.org/topics/safety
+    used_for: rung 35 (school lab safety programs and chemical management)
+  - title: The 3Rs
+    publisher: NC3Rs
+    url: https://nc3rs.org.uk/who-we-are/3rs
+    used_for: rung 50 heart can-do (replacement, reduction, refinement); no wording reused
+  - title: Field Research Safety
+    publisher: Cornell University Environment, Health and Safety
+    url: https://ehs.cornell.edu/research-safety/general-laboratory-safety/field-research-safety
+    used_for: rung 80 field safety plan (participants and contacts, check-in schedule, hazards, permits)
+  - title: Nature, Insect Study, Bird Study and Environmental Science merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/nature/
+    used_for: bottom rungs (observing, identifying, ethical collecting with permission, simple ecosystem experiments); no wording reused
+  - title: 4-H STEM programs
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/stem/
+    used_for: bottom rungs (hands-on science projects through clubs, including veterinary science)
+  - title: Science Olympiad
+    publisher: Science Olympiad
+    url: https://www.soinc.org/
+    used_for: placing team competition credentials at 40 and 50
+license: CC-BY-4.0

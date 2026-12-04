@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://firstrungs.org/schema/mentor-check-record.schema.json",
+  "title": "First Rungs Mentor Check record (Draft v0.1, open for comment)",
+  "description": "A signed record, made by a mentor's app in answer to one Mentor Check request, saying yes or not yet for each can-do checked. Held by the family in the parent's app. See docs/MENTOR-CHECKS.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol", "type", "record_id", "request_id", "request_hash", "issuer_app_id", "ladder", "kid_nickname", "mentor", "results", "evidence_level", "created_at", "proof"],
+  "properties": {
+    "protocol": { "const": "first-rungs-mentor-check/0.1" },
+    "type": { "const": "mentor-check-record" },
+    "record_id": { "type": "string", "format": "uuid" },
+    "request_id": { "type": "string", "format": "uuid" },
+    "request_hash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "sha256 of the canonical JSON of the whole signed request, proof included. Binds the record to exactly one request." },
+    "issuer_app_id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$" },
+    "ladder": { "$ref": "mentor-check-request.schema.json#/$defs/ladderRef" },
+    "kid_nickname": { "type": "string", "minLength": 1, "maxLength": 24 },
+    "mentor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["display_name", "public_key"],
+      "properties": {
+        "display_name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "How the mentor wants to be named to the family, e.g. 'Coach Dana'." },
+        "public_key": { "$ref": "mentor-check-request.schema.json#/$defs/ed25519Jwk" }
+      }
+    },
+    "results": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["can_do_id", "result", "checked_at"],
+        "properties": {
+          "can_do_id": { "$ref": "mentor-check-request.schema.json#/$defs/canDoId" },
+          "result": { "enum": ["yes", "not-yet"] },
+          "note": { "type": "string", "maxLength": 280, "description": "Optional short note for the parent. Never a kid's full name, school, location or photo." },
+          "checked_at": { "type": "string", "format": "date-time" },
+          "safety_gate": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["affirmed", "statement"],
+            "description": "Required when the can-do has a Safety Gate on its rung. The mentor affirms they meet the gate's qualified-adult condition.",
+            "properties": {
+              "affirmed": { "const": true },
+              "statement": { "type": "string", "minLength": 1, "maxLength": 280 }
+            }
+          }
+        }
+      }
+    },
+    "evidence_level": { "const": "mentor-attested" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "card_proof": { "$ref": "mentor-check-request.schema.json#/$defs/proof", "description": "Optional; mentor apps should add it when any result has a note. The mentor's signature over the record's card form: the record without proof, card_proof and every result's note. Lets the family put the record on a Climb Card without its notes; a record with notes and no card_proof cannot go on a card (docs/MENTOR-CHECKS.md section 6 and section 12)." },
+    "proof": { "$ref": "mentor-check-request.schema.json#/$defs/proof" }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "protocol": "first-rungs-mentor-check/0.1",
+  "type": "mentor-check-request",
+  "request_id": "5b0c7a8e-2f4d-4c1a-9e3b-7d6f1a2b3c4d",
+  "issuer_app": {
+    "id": "org.example.family-app",
+    "name": "Example Family App",
+    "public_key": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "EP0Gi9axhGa_uok5usPlSodkokJTRcG5lS6C8t6OvJM"
+    }
+  },
+  "ladder": {
+    "id": "skiing",
+    "version": "0.1.0",
+    "content_hash": "sha256:ee28a287627bf93786fe8b0361a826895baff458814955046805e0f4115a07e2"
+  },
+  "can_do_ids": [
+    "skiing-3-hands-1",
+    "skiing-3-hands-2",
+    "skiing-3-heart-1"
+  ],
+  "kid_nickname": "Bear",
+  "created_at": "2026-12-02T16:00:00Z",
+  "expires_at": "2026-12-16T16:00:00Z",
+  "return": {
+    "methods": [
+      "https",
+      "qr"
+    ],
+    "url": "https://family-app.example.org/mentor-checks/return/5b0c7a8e-2f4d-4c1a-9e3b-7d6f1a2b3c4d"
+  },
+  "proof": {
+    "alg": "Ed25519",
+    "created": "2026-12-02T16:00:00Z",
+    "signature": "6LCu6PQg2F0uZGcJra52gxSL8L_fQSRnkRtwxFC-noH315nZhsJ2dgTMvnmbaPRtCSABMOrtLNip1nKYEHaVAg"
+  }
+}

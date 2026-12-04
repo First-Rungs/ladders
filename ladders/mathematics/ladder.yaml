@@ -1,0 +1,172 @@
+id: mathematics
+name: Mathematics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: mathematics
+summary: >
+  Thinking with number, shape, change and chance: from counting a handful of
+  buttons, to the full school toolkit, to writing rigorous proofs, applying
+  advanced mathematics to real problems and teaching it, at the depth of a
+  master's degree.
+why_it_matters: >
+  Mathematics is the language of science, engineering, finance and computing,
+  and a person who can reason step by step and check a claim is hard to fool.
+  As calculators and AI tools do more of the routine computing, the people
+  who set up problems, judge the answers and prove what is true matter more.
+scope: >
+  Six strands run through the ladder: number and operations, algebra and
+  functions, geometry and measurement, data and probability, proof and
+  reasoning, and modeling (using mathematics on real problems). Every rung
+  touches at least four of them; proof and modeling grow to lead the upper
+  rungs. Statistics as a full field, computer science, physics and teaching
+  as a profession are separate ladders; the can-dos here ask for statistics,
+  code and teaching only as far as a mathematician needs them.
+  Contest results (MATHCOUNTS, the AMC series, AIME, USAMO, the Putnam
+  Competition) are listed as credentials for the problem-solving and proof
+  strands only; they are one way up the ladder, never required.
+  Beyond 100 (a note, not a rung): doctoral research, published papers and
+  books, and years of work as a research mathematician, applied
+  mathematician or teacher of mathematics.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [statistics, data-science, physics, artificial-intelligence, software-development, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: MATHCOUNTS Competition Series, chapter competitor
+    issuer: MATHCOUNTS Foundation
+    rung: 30
+    url: https://www.mathcounts.org/programs/mathcounts-competition-series
+    note: About rungs 30 to 40 (problem-solving strand). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MATHCOUNTS Competition Series, state competitor
+    issuer: MATHCOUNTS Foundation
+    rung: 40
+    url: https://www.mathcounts.org/programs/mathcounts-competition-series
+    note: About this rung (problem-solving strand). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AMC 8 Honor Roll
+    issuer: Mathematical Association of America
+    rung: 40
+    url: https://maa.org/student-programs/amc/
+    note: About this rung (problem-solving strand). Honor Roll is one of MAA's AMC 8 result lists. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Precalculus, score of 4 or 5
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-precalculus
+    note: About this rung; College Board describes the course as preparation for other college-level mathematics, so it marks the end of a strong high school program. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AMC 10 or AMC 12 Honor Roll
+    issuer: Mathematical Association of America
+    rung: 50
+    url: https://maa.org/student-programs/amc/
+    note: About rungs 50 to 60 (problem-solving strand). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Calculus AB, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-calculus-ab
+    note: About this rung; an introductory college-level calculus course, placed like AP English Literature on Reading and AP English Language on Writing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Calculus BC, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-calculus-bc
+    note: About this rung; BC covers more calculus than AB, but College Board calls both introductory college-level calculus, and neither includes a proof-based course. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Statistics, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-statistics
+    note: About this rung for the data and probability strand; College Board aligns it to introductory college statistics. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AIME qualifier (invited to the AIME)
+    issuer: Mathematical Association of America
+    rung: 60
+    url: https://maa.org/student-programs/amc/
+    note: About rungs 60 to 70 for the problem-solving strand only; it does not show calculus, linear algebra or proof writing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: USAMO or USAJMO qualifier
+    issuer: Mathematical Association of America
+    rung: 70
+    url: https://maa.org/student-programs/amc/
+    note: About this rung or above for the proof and reasoning strand only (olympiad answers are full written proofs); it does not show university content. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in mathematics or applied mathematics
+    issuer: Accredited colleges and universities (program guidance, MAA CUPM Curriculum Guide)
+    rung: 80
+    url: https://www.maa.org/programs/faculty-and-departments/curriculum-department-guidelines-recommendations/cupm/2015-cupm-curriculum-guide/overview-of-majors
+    note: About this rung when the program includes analysis, algebra, an upper-level sequence and a substantial project, as CUPM recommends. Proposal until a maintainer confirms.
+  - credential: Mathematical Contest in Modeling or Interdisciplinary Contest in Modeling, Meritorious Winner or higher
+    issuer: COMAP
+    rung: 80
+    url: https://www.contest.comap.com/undergraduate/contests/
+    note: About this rung for the modeling strand only. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: William Lowell Putnam Mathematical Competition, individual result recognized by MAA
+    issuer: Mathematical Association of America
+    rung: 80
+    url: https://maa.org/putnam/
+    note: About rungs 80 to 90 for the problem-solving and proof strands only. Every participant receives a rank, so a rank alone does not show this rung; MAA's published recognition tiers were not confirmed in review and should be named once checked. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master's written comprehensive exam in mathematics, at least one part passed
+    issuer: Accredited universities (example, UC Davis)
+    rung: 90
+    url: https://www.math.ucdavis.edu/grad/prospective/ma-exam-program
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Master's degree in mathematics or applied mathematics (thesis or exam track)
+    issuer: Accredited universities (example, San Francisco State University)
+    rung: 100
+    url: https://bulletin.sfsu.edu/colleges/science-engineering/mathematics/ma-mathematics/
+    note: About this rung for knowledge depth; rung 100 also needs the applied and teaching work on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Common Core State Standards for Mathematics
+    publisher: National Governors Association Center for Best Practices and Council of Chief State School Officers (hosted by CCSSO)
+    url: https://learning.ccsso.org/wp-content/uploads/2022/11/ADA-Compliant-Math-Standards.pdf
+    used_for: rungs 0 to 50 (each grade's critical areas from Kindergarten to grade 8; the high school conceptual categories, including modeling; the Standards for Mathematical Practice)
+  - title: Principles and Standards for School Mathematics, process standards
+    publisher: National Council of Teachers of Mathematics
+    url: https://nctm.org/Standards-and-Positions/Principles-and-Standards/Process/
+    used_for: the proof and reasoning strand from rung 10 up (conjecture, argument and proof as part of school mathematics from the start), and the explaining and persisting can-dos
+  - title: MATHCOUNTS Competition Series
+    publisher: MATHCOUNTS Foundation
+    url: https://www.mathcounts.org/programs/mathcounts-competition-series
+    used_for: rungs 30 and 40 (school, chapter, state and national rounds for middle school problem solving)
+  - title: American Mathematics Competitions (local host page)
+    publisher: Sunday Morning Math Group, University of Texas at Austin
+    url: https://web.ma.utexas.edu/users/smmg/amc.html
+    used_for: rungs 40 to 70 (AMC 8, 10 and 12 as the first tier of contests leading to the USA Mathematical Olympiad; no calculators)
+  - title: AP Precalculus, course overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-precalculus
+    used_for: rung 50 (functions and modeling as preparation for college-level mathematics)
+  - title: AP Calculus AB, course overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-calculus-ab
+    used_for: rung 60 (introductory college-level calculus; definitions and theorems used to justify conclusions)
+  - title: AP Calculus BC, course overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-calculus-bc
+    used_for: rung 60 (also described as introductory college-level calculus)
+  - title: AP Statistics, course overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-statistics
+    used_for: rung 60 (revised for 2026-27 to align with introductory college statistics)
+  - title: MathCircles.org
+    publisher: National Association of Math Circles
+    url: https://mathcircles.org/
+    used_for: rungs 40 to 60 and 100 (math circles as local communities where learners meet mathematicians; proof and problem solving outside school)
+  - title: 2015 CUPM Curriculum Guide to Majors in the Mathematical Sciences, overview of majors
+    publisher: Mathematical Association of America
+    url: https://www.maa.org/programs/faculty-and-departments/curriculum-department-guidelines-recommendations/cupm/2015-cupm-curriculum-guide/overview-of-majors
+    used_for: rungs 70 and 80 (calculus and linear algebra, proof with rising difficulty, data and computing, complementary viewpoints, depth in one area, a substantial project presented in writing and orally, communicating with varied audiences)
+  - title: The Mathematical Contest in Modeling and Interdisciplinary Contest in Modeling
+    publisher: COMAP
+    url: https://www.contest.comap.com/undergraduate/contests/
+    used_for: rung 80 (team modeling of a real problem under a deadline)
+  - title: Master's Plan II (exam) program in mathematics
+    publisher: University of California, Davis
+    url: https://www.math.ucdavis.edu/grad/prospective/ma-exam-program
+    used_for: rungs 90 and 100 (graduate analysis and algebra core, a written comprehensive exam across analysis, topology and algebra, teaching assistant training)
+  - title: Master of Arts in Mathematics, program learning outcomes and culminating experience
+    publisher: San Francisco State University
+    url: https://bulletin.sfsu.edu/colleges/science-engineering/mathematics/ma-mathematics/
+    used_for: defining rung 100 (posing and proving conjectures in advanced areas, using technology, applying mathematics to models, communicating with varied audiences; a defended thesis or two exams plus an expository paper)
+license: CC-BY-4.0

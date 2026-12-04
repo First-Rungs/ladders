@@ -1,0 +1,676 @@
+{
+  "protocol": "first-rungs-climb-card/0.1",
+  "type": "climb-card",
+  "card_id": "d4b2e0f0-2684-4202-8d7c-7127fdc72b04",
+  "kid_nickname": "Bear",
+  "issuer": {
+    "kind": "parent-app",
+    "id": "org.example.family-app",
+    "name": "Example Family App",
+    "public_key": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "1kFnNQ14iodIuJjzhTaip868cAsc2znGWqtwts7_HuI"
+    }
+  },
+  "created_at": "2026-12-04T17:00:00Z",
+  "expires_at": "2027-03-04T17:00:00Z",
+  "ladders": [
+    {
+      "ladder": {
+        "id": "software-development",
+        "version": "1.0.0",
+        "content_hash": "sha256:46b321dc015584123361494df75620498c8fe20d3d22e29e3bb60bad95ac6e57"
+      },
+      "rung_reached": "70",
+      "can_dos_checked": 41,
+      "can_dos_total": 55,
+      "last_checked_at": "2026-11-22T19:34:00Z",
+      "record_ids": [
+        "50e503e0-f03d-4a5a-a889-e035d12cea21",
+        "93c76b32-f87a-4f1c-a33e-a0cc6e6168cc"
+      ]
+    },
+    {
+      "ladder": {
+        "id": "reading",
+        "version": "1.1.1",
+        "content_hash": "sha256:2e18ad3336c8a23cdb4d4fd97e96b213183a65f9eec80c203ca797aaaada1cc9"
+      },
+      "rung_reached": "40",
+      "can_dos_checked": 29,
+      "can_dos_total": 63,
+      "last_checked_at": "2026-10-27T19:16:00Z",
+      "record_ids": [
+        "5f7929b1-be28-4fe9-b42c-b2e0aabb9d23"
+      ]
+    },
+    {
+      "ladder": {
+        "id": "skiing",
+        "version": "0.1.0",
+        "content_hash": "sha256:06fbac418dfdf9fa3d5eacf249c76c428c3a10134369f3a8a04bba92ce96b4af"
+      },
+      "rung_reached": "whole-mountain",
+      "can_dos_checked": 23,
+      "can_dos_total": 23,
+      "last_checked_at": "2026-03-09T19:34:00Z",
+      "record_ids": [
+        "e43d07d9-642e-456b-9b90-fb186c18ffc9"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "protocol": "first-rungs-mentor-check/0.1",
+      "type": "mentor-check-record",
+      "record_id": "50e503e0-f03d-4a5a-a889-e035d12cea21",
+      "request_id": "c67c327c-2fe1-4e00-8e2b-09e1cadd5b3b",
+      "request_hash": "sha256:fd28081d42f37f6c2c27c6dd44bae94d865ca21cd810eb9aaeccf45163593e6f",
+      "issuer_app_id": "org.example.family-app",
+      "ladder": {
+        "id": "software-development",
+        "version": "1.0.0",
+        "content_hash": "sha256:46b321dc015584123361494df75620498c8fe20d3d22e29e3bb60bad95ac6e57"
+      },
+      "kid_nickname": "Bear",
+      "mentor": {
+        "display_name": "Mr. Okafor",
+        "public_key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "IH0bDE6AE1Y6UsfRMoSmxsYtWvmp3VggG_ANgRn4MtI"
+        }
+      },
+      "results": [
+        {
+          "can_do_id": "software-development-00-head-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:00:00Z"
+        },
+        {
+          "can_do_id": "software-development-00-hands-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:07:00Z"
+        },
+        {
+          "can_do_id": "software-development-00-hands-2",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:14:00Z"
+        },
+        {
+          "can_do_id": "software-development-00-heart-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:21:00Z"
+        },
+        {
+          "can_do_id": "software-development-10-head-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:28:00Z"
+        },
+        {
+          "can_do_id": "software-development-10-hands-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:35:00Z"
+        },
+        {
+          "can_do_id": "software-development-10-hands-2",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:42:00Z"
+        },
+        {
+          "can_do_id": "software-development-10-heart-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:49:00Z"
+        },
+        {
+          "can_do_id": "software-development-20-head-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T16:56:00Z"
+        },
+        {
+          "can_do_id": "software-development-20-hands-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:03:00Z"
+        },
+        {
+          "can_do_id": "software-development-20-hands-2",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:10:00Z"
+        },
+        {
+          "can_do_id": "software-development-20-heart-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:17:00Z"
+        },
+        {
+          "can_do_id": "software-development-20-heart-2",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:24:00Z"
+        },
+        {
+          "can_do_id": "software-development-30-head-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:31:00Z"
+        },
+        {
+          "can_do_id": "software-development-30-hands-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:38:00Z"
+        },
+        {
+          "can_do_id": "software-development-30-hands-2",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:45:00Z"
+        },
+        {
+          "can_do_id": "software-development-30-hands-3",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:52:00Z"
+        },
+        {
+          "can_do_id": "software-development-30-heart-1",
+          "result": "yes",
+          "checked_at": "2026-08-13T17:59:00Z"
+        }
+      ],
+      "evidence_level": "mentor-attested",
+      "created_at": "2026-08-13T18:14:00Z",
+      "proof": {
+        "alg": "Ed25519",
+        "created": "2026-08-13T18:14:00Z",
+        "signature": "MpnMPBdp8IDwPlbJVBwZld8tKxyh--f-zpQMgfc3GG572k0zD5kv2ZkQ2L49Q95TwDam5K4BiHnKOeWGEpbjCQ"
+      }
+    },
+    {
+      "protocol": "first-rungs-mentor-check/0.1",
+      "type": "mentor-check-record",
+      "record_id": "93c76b32-f87a-4f1c-a33e-a0cc6e6168cc",
+      "request_id": "a4e62197-a7aa-4189-8adf-37a307802e13",
+      "request_hash": "sha256:640580ee397217b8a490a0eba61078e4b652ddc990403a1049703a950aaaa820",
+      "issuer_app_id": "org.example.family-app",
+      "ladder": {
+        "id": "software-development",
+        "version": "1.0.0",
+        "content_hash": "sha256:46b321dc015584123361494df75620498c8fe20d3d22e29e3bb60bad95ac6e57"
+      },
+      "kid_nickname": "Bear",
+      "mentor": {
+        "display_name": "Ms. Chen",
+        "public_key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "u724qiwyMT86r5ZLMlvAR6WG5xyG-QYA-yHq48D2Jj0"
+        }
+      },
+      "results": [
+        {
+          "can_do_id": "software-development-40-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:00:00Z"
+        },
+        {
+          "can_do_id": "software-development-40-hands-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:07:00Z"
+        },
+        {
+          "can_do_id": "software-development-40-hands-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:14:00Z"
+        },
+        {
+          "can_do_id": "software-development-40-heart-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:21:00Z"
+        },
+        {
+          "can_do_id": "software-development-40-heart-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:28:00Z"
+        },
+        {
+          "can_do_id": "software-development-50-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:35:00Z"
+        },
+        {
+          "can_do_id": "software-development-50-head-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:42:00Z"
+        },
+        {
+          "can_do_id": "software-development-50-hands-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:49:00Z"
+        },
+        {
+          "can_do_id": "software-development-50-hands-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T17:56:00Z",
+          "safety_gate": {
+            "affirmed": true,
+            "statement": "I am a parent or qualified adult and meet this can-do's Safety Gate, as its rung page describes."
+          }
+        },
+        {
+          "can_do_id": "software-development-50-heart-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:03:00Z"
+        },
+        {
+          "can_do_id": "software-development-60-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:10:00Z"
+        },
+        {
+          "can_do_id": "software-development-60-hands-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:17:00Z"
+        },
+        {
+          "can_do_id": "software-development-60-hands-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:24:00Z"
+        },
+        {
+          "can_do_id": "software-development-60-hands-3",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:31:00Z"
+        },
+        {
+          "can_do_id": "software-development-60-heart-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:38:00Z"
+        },
+        {
+          "can_do_id": "software-development-60-heart-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:45:00Z"
+        },
+        {
+          "can_do_id": "software-development-70-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:52:00Z"
+        },
+        {
+          "can_do_id": "software-development-70-hands-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T18:59:00Z"
+        },
+        {
+          "can_do_id": "software-development-70-hands-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T19:06:00Z"
+        },
+        {
+          "can_do_id": "software-development-70-heart-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T19:13:00Z"
+        },
+        {
+          "can_do_id": "software-development-70-heart-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T19:20:00Z"
+        },
+        {
+          "can_do_id": "software-development-80-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-22T19:27:00Z"
+        },
+        {
+          "can_do_id": "software-development-80-head-2",
+          "result": "yes",
+          "checked_at": "2026-11-22T19:34:00Z"
+        },
+        {
+          "can_do_id": "software-development-80-hands-1",
+          "result": "not-yet",
+          "checked_at": "2026-11-22T19:41:00Z"
+        }
+      ],
+      "evidence_level": "mentor-attested",
+      "created_at": "2026-11-22T19:56:00Z",
+      "proof": {
+        "alg": "Ed25519",
+        "created": "2026-11-22T19:56:00Z",
+        "signature": "pd_CV3f4XY3fRXylVPK3noHTjzpHvAWdGB6hSbo48miEuSsCKiR0F6-UAMrNU5gkfpsDttFSZPfUtyFm6i7dCA"
+      }
+    },
+    {
+      "protocol": "first-rungs-mentor-check/0.1",
+      "type": "mentor-check-record",
+      "record_id": "5f7929b1-be28-4fe9-b42c-b2e0aabb9d23",
+      "request_id": "c5fab602-ebf6-4357-a087-33b2c3efe701",
+      "request_hash": "sha256:a79853f0047cb82c8724e787d890e3cc2ea1c63fdc9a0982f63d105439ce9b64",
+      "issuer_app_id": "org.example.family-app",
+      "ladder": {
+        "id": "reading",
+        "version": "1.1.1",
+        "content_hash": "sha256:2e18ad3336c8a23cdb4d4fd97e96b213183a65f9eec80c203ca797aaaada1cc9"
+      },
+      "kid_nickname": "Bear",
+      "mentor": {
+        "display_name": "Ms. Rivera",
+        "public_key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "6C7wFgtZTVUs1XfSMbBgS9YVwf7T1cJDf3DlLyXklEU"
+        }
+      },
+      "results": [
+        {
+          "can_do_id": "reading-00-head-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:00:00Z"
+        },
+        {
+          "can_do_id": "reading-00-head-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:07:00Z"
+        },
+        {
+          "can_do_id": "reading-00-hands-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:14:00Z"
+        },
+        {
+          "can_do_id": "reading-00-heart-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:21:00Z"
+        },
+        {
+          "can_do_id": "reading-10-head-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:28:00Z"
+        },
+        {
+          "can_do_id": "reading-10-hands-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:35:00Z"
+        },
+        {
+          "can_do_id": "reading-10-hands-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:42:00Z"
+        },
+        {
+          "can_do_id": "reading-10-heart-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:49:00Z"
+        },
+        {
+          "can_do_id": "reading-10-heart-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T16:56:00Z"
+        },
+        {
+          "can_do_id": "reading-20-head-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:03:00Z"
+        },
+        {
+          "can_do_id": "reading-20-head-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:10:00Z"
+        },
+        {
+          "can_do_id": "reading-20-head-3",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:17:00Z"
+        },
+        {
+          "can_do_id": "reading-20-hands-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:24:00Z"
+        },
+        {
+          "can_do_id": "reading-20-hands-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:31:00Z"
+        },
+        {
+          "can_do_id": "reading-20-heart-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:38:00Z"
+        },
+        {
+          "can_do_id": "reading-30-head-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:45:00Z"
+        },
+        {
+          "can_do_id": "reading-30-head-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:52:00Z"
+        },
+        {
+          "can_do_id": "reading-30-hands-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T17:59:00Z"
+        },
+        {
+          "can_do_id": "reading-30-hands-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T18:06:00Z"
+        },
+        {
+          "can_do_id": "reading-30-heart-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T18:13:00Z"
+        },
+        {
+          "can_do_id": "reading-30-heart-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T18:20:00Z"
+        },
+        {
+          "can_do_id": "reading-40-head-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T18:27:00Z"
+        },
+        {
+          "can_do_id": "reading-40-head-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T18:34:00Z"
+        },
+        {
+          "can_do_id": "reading-40-hands-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T18:41:00Z"
+        },
+        {
+          "can_do_id": "reading-40-hands-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T18:48:00Z"
+        },
+        {
+          "can_do_id": "reading-40-heart-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T18:55:00Z"
+        },
+        {
+          "can_do_id": "reading-40-heart-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T19:02:00Z"
+        },
+        {
+          "can_do_id": "reading-50-head-1",
+          "result": "yes",
+          "checked_at": "2026-10-27T19:09:00Z"
+        },
+        {
+          "can_do_id": "reading-50-head-2",
+          "result": "yes",
+          "checked_at": "2026-10-27T19:16:00Z"
+        }
+      ],
+      "evidence_level": "mentor-attested",
+      "created_at": "2026-10-27T19:31:00Z",
+      "proof": {
+        "alg": "Ed25519",
+        "created": "2026-10-27T19:31:00Z",
+        "signature": "Zq5OUChIdCrZsfhLnhv2cRrK4VuUiaLKgJCrUV4hUrc1kbVgMKz0pbyKFHZpHJdda4EidyS5hj026FhPaR7OBw"
+      }
+    },
+    {
+      "protocol": "first-rungs-mentor-check/0.1",
+      "type": "mentor-check-record",
+      "record_id": "e43d07d9-642e-456b-9b90-fb186c18ffc9",
+      "request_id": "a94c536e-262d-4d1d-a09c-1bb3fa43ccc1",
+      "request_hash": "sha256:1d850f44ec34ee411fff5d6fdb5e6f7bafdcaa246c274bc30ce54cc344d18f80",
+      "issuer_app_id": "org.example.family-app",
+      "ladder": {
+        "id": "skiing",
+        "version": "0.1.0",
+        "content_hash": "sha256:06fbac418dfdf9fa3d5eacf249c76c428c3a10134369f3a8a04bba92ce96b4af"
+      },
+      "kid_nickname": "Bear",
+      "mentor": {
+        "display_name": "Coach Sam",
+        "public_key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "d8EzS0HUcdy7A87DnJ9Eo5vEzTEir3hniLjs051V3TU"
+        }
+      },
+      "results": [
+        {
+          "can_do_id": "skiing-1-head-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:00:00Z"
+        },
+        {
+          "can_do_id": "skiing-1-head-2",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:07:00Z"
+        },
+        {
+          "can_do_id": "skiing-1-hands-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:14:00Z"
+        },
+        {
+          "can_do_id": "skiing-1-hands-2",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:21:00Z"
+        },
+        {
+          "can_do_id": "skiing-1-heart-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:28:00Z"
+        },
+        {
+          "can_do_id": "skiing-2-head-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:35:00Z"
+        },
+        {
+          "can_do_id": "skiing-2-head-2",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:42:00Z"
+        },
+        {
+          "can_do_id": "skiing-2-hands-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:49:00Z"
+        },
+        {
+          "can_do_id": "skiing-2-hands-2",
+          "result": "yes",
+          "checked_at": "2026-03-09T17:56:00Z",
+          "safety_gate": {
+            "affirmed": true,
+            "statement": "I am a parent or qualified adult and confirm: lift riding: a parent or instructor confirms it."
+          }
+        },
+        {
+          "can_do_id": "skiing-2-heart-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:03:00Z"
+        },
+        {
+          "can_do_id": "skiing-3-head-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:10:00Z"
+        },
+        {
+          "can_do_id": "skiing-3-head-2",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:17:00Z"
+        },
+        {
+          "can_do_id": "skiing-3-hands-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:24:00Z"
+        },
+        {
+          "can_do_id": "skiing-3-hands-2",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:31:00Z"
+        },
+        {
+          "can_do_id": "skiing-3-heart-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:38:00Z"
+        },
+        {
+          "can_do_id": "skiing-4-head-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:45:00Z"
+        },
+        {
+          "can_do_id": "skiing-4-hands-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:52:00Z"
+        },
+        {
+          "can_do_id": "skiing-4-hands-2",
+          "result": "yes",
+          "checked_at": "2026-03-09T18:59:00Z"
+        },
+        {
+          "can_do_id": "skiing-4-heart-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T19:06:00Z"
+        },
+        {
+          "can_do_id": "skiing-5-head-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T19:13:00Z"
+        },
+        {
+          "can_do_id": "skiing-5-head-2",
+          "result": "yes",
+          "checked_at": "2026-03-09T19:20:00Z"
+        },
+        {
+          "can_do_id": "skiing-5-hands-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T19:27:00Z",
+          "safety_gate": {
+            "affirmed": true,
+            "statement": "I am a parent or qualified adult and confirm: trees, powder and steeps: a parent or instructor confirms them. Backcountry is beyond this ladder and needs avalanche training."
+          }
+        },
+        {
+          "can_do_id": "skiing-5-heart-1",
+          "result": "yes",
+          "checked_at": "2026-03-09T19:34:00Z"
+        }
+      ],
+      "evidence_level": "mentor-attested",
+      "created_at": "2026-03-09T19:49:00Z",
+      "proof": {
+        "alg": "Ed25519",
+        "created": "2026-03-09T19:49:00Z",
+        "signature": "XGuzvumyGTv1W1WmUgj0fTGUTVKvoEto9lvdeI42qkC25eI36j-1oE35sFNIjMIcYrN3UHIi2REHa7vd2IzBAg"
+      }
+    }
+  ],
+  "proof": {
+    "alg": "Ed25519",
+    "created": "2026-12-04T17:00:00Z",
+    "signature": "GhxpIYVjtScimyCz6iw9HZ7UUvCuwvGQ3H-tyAl-aHz_hhfTWSm1_ZjeZMnadb1TUw5JthNjggPSW2sYdxF2Bw"
+  }
+}

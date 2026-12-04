@@ -1,0 +1,152 @@
+id: debate-and-rhetoric
+name: Debate and Rhetoric
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Arguing well and judging arguments fairly: from giving a reason with
+  "because", to building researched cases and competing in tournament formats,
+  to judging, coaching and studying persuasion at the level of a top collegiate
+  debater with a master's in rhetoric.
+why_it_matters: >
+  Every free society settles its hardest questions by argument. AI tools can now
+  produce persuasive text without end, so what counts is the person who can test
+  a claim, hear the other side at its strongest, judge fairly and change their
+  mind when the evidence says so.
+scope: >
+  Building and testing arguments, research and evidence for argument, debate
+  formats (classroom debate; NSDA and NCFL events such as Lincoln-Douglas,
+  Policy, Public Forum, Congressional Debate, World Schools and Big Questions;
+  mock legislatures and Model UN committees; collegiate policy, American
+  Parliamentary and British Parliamentary), judging, coaching and running
+  debate, designing deliberation, and rhetorical analysis and criticism.
+  This ladder owns debate formats and debate theory.
+  Siblings: Public Speaking owns delivery, speaking to audiences, its rung 50
+  structured-debate can-do, public debate before an audience (80) and moderating
+  public events; this ladder does not repeat those can-dos. Writing owns writing
+  for readers (op-eds and essays as writing); Leadership owns running meetings
+  and organizations. Formal logic and philosophy as academic fields belong to
+  their own ladders.
+  Beyond 100 (a note, not a rung): winning a national or world championship,
+  coaching teams to national titles over many years, and doctoral research and
+  teaching in rhetoric.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [public-speaking]
+  feeds: [leadership, writing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Competing at NCFL Middle School Nationals or a middle school league tournament
+    issuer: National Catholic Forensic League (or a local middle school league)
+    rung: 40
+    url: https://www.ncfl.org/
+    note: About this rung for competing; results, not attendance, show the rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Competing in an NSDA or NCFL debate event at local or district tournaments
+    issuer: National Speech & Debate Association; National Catholic Forensic League
+    rung: 50
+    url: https://www.speechanddebate.org/competition-events/
+    note: About this rung when the debater has competed through full tournaments on both sides. NSDA Honor Society degrees are not mapped (they count points for competing and service, so they show time in the activity, not skill). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Qualifying for the NSDA National Tournament or the NCFL Grand National Tournament in a debate event
+    issuer: National Speech & Debate Association; National Catholic Forensic League
+    rung: 60
+    url: https://www.ncfl.org/about.html
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NSDA Judge Accreditation (completed modules)
+    issuer: National Speech & Debate Association
+    rung: 60
+    url: https://www.speechanddebate.org/judge-training/
+    note: Supports the judging can-do at this rung (self-paced online modules); it does not show debating skill. Proposal until the issuer or a maintainer confirms.
+  - credential: NFHS Level 1 Speech and Debate Credential
+    issuer: National Federation of State High School Associations
+    rung: 80
+    url: https://nfhs.org/stories/nfhs-unveils-speech-and-debate-credential-through-learning-center
+    note: About this rung for coaching and adjudicating (eight courses, including Adjudicating Speech and Debate and Protecting Students from Abuse). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NSDA Professional Accreditation, Level 1 (Speech and Debate Coaching Endorsement)
+    issuer: National Speech & Debate Association
+    rung: 80
+    url: https://www.speechanddebate.org/professional-development/
+    note: About this rung for coaching. Levels 2 and 3 ask for three and five years of coaching membership (Level 3 also 1,500 coaching merit points), so they mark time in the role and sit past 100 for most holders. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 'Example: qualifying for the National Debate Tournament'
+    issuer: American Forensic Association, NDT Committee
+    rung: 90
+    url: https://groups.wfu.edu/NDT/
+    note: An example of evidence for the rung 90 competing can-do, not a requirement (at most 78 teams qualify through first-round at-large, district and second-round at-large bids). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 'Example: elimination rounds at the National Debate Tournament, CEDA nationals, APDA nationals or the World Universities Debating Championship'
+    issuer: American Forensic Association; Cross Examination Debate Association; American Parliamentary Debate Association; World Universities Debating Council
+    rung: 100
+    url: https://cedadebate.org/
+    note: An example of evidence for the rung 100 competing can-do, not a requirement (the can-do is about debating at that level, shown in recorded rounds); rung 100 also needs the scholarship, program building and good-faith can-dos on its page. Proposal until a maintainer confirms.
+  - credential: Master's degree in rhetoric or rhetoric and communication
+    issuer: Accredited universities (example outcomes, Carnegie Mellon University MA in Rhetoric)
+    rung: 100
+    url: https://www.cmu.edu/dietrich/english/academic-programs/ma-rhetoric/index.html
+    note: About this rung for knowledge depth; rung 100 also needs the competing, judging and coaching shown on its page. Proposal until a maintainer confirms.
+sources:
+  - title: MA in Rhetoric
+    publisher: Carnegie Mellon University, Department of English
+    url: https://www.cmu.edu/dietrich/english/academic-programs/ma-rhetoric/index.html
+    used_for: defining rung 100 (applying rhetorical theory to describe, explain and critique communication; research methods; how context shapes rhetorical forms; synthesizing evidence to support claims)
+  - title: WUDC Debating & Judging Manual (Ottawa WUDC 2027 edition page)
+    publisher: World Universities Debating Championship
+    url: https://www.worlddebating.org/wudc-manual
+    used_for: rungs 60 to 100 (British Parliamentary as the world collegiate format; the manual as the authoritative rules for debating and judging)
+  - title: WUDC Debating and Judging Manual (2021 overhaul, PDF copy hosted by the SSMU Debating Union)
+    publisher: World Universities Debating Championship
+    url: https://debatingunion.ssmu.ca/wp-content/uploads/2023/10/WUDC-Debating-and-Judging-Manual.pdf
+    used_for: rungs 60 and 80 (four teams of two, points of information, judging through an open-minded, well-informed voter who sets aside personal views, rebuttal and engagement)
+  - title: Training Resources
+    publisher: World Universities Debating Championship
+    url: https://worlddebating.org/training-resources
+    used_for: ways to learn at 80 to 100 (training videos and the judge training programme)
+  - title: About CEDA
+    publisher: Cross Examination Debate Association
+    url: https://cedadebate.org/?p=13
+    used_for: rungs 70 to 100 (the intercollegiate policy topic, chosen with the NDT Committee and the American Debate Association; the national championship of over 200 teams with elimination brackets)
+  - title: Standing Rules for the Operation of the National Debate Tournament (November 2013)
+    publisher: American Forensic Association, NDT Committee
+    url: https://groups.wfu.edu/NDT/Documents/Standing%20Rules%20for%20the%20Operation%20of%20the%20National%20Debate%20Tournament%20_%20November%202013.pdf
+    used_for: rungs 90 and 100 (at most 78 qualifying teams, bids, power-matched rounds, elimination rounds, mutual-preference judging)
+  - title: Debate styles
+    publisher: Yale Debate Association
+    url: https://www.yaledebate.org/debate-styles
+    used_for: rungs 60 and 70 (American Parliamentary and British Parliamentary formats, short preparation, points of information)
+  - title: High School Competition Events Guide
+    publisher: National Speech & Debate Association
+    url: https://www.speechanddebate.org/wp-content/uploads/High-School-Competition-Events-Guide.pdf
+    used_for: rungs 40 to 60 (Lincoln-Douglas value and criterion, Policy plans and evidence cards, Public Forum monthly topics and community judges, Congressional Debate claim-warrant-impact and refuting earlier speakers, World Schools prepared and impromptu motions; flowing; voting issues and crystallization; adapting to judges)
+  - title: Big Questions Judge Primer
+    publisher: National Speech & Debate Association
+    url: https://www.speechanddebate.org/wp-content/uploads/Big-Questions-Judge-Primer-2025-2026.pdf
+    used_for: rung 50 (Big Questions as a philosophical debate format with question segments; judges set their own views aside)
+  - title: Professional Development (Professional Accreditation and Judge Accreditation)
+    publisher: National Speech & Debate Association
+    url: https://www.speechanddebate.org/professional-development/
+    used_for: placing judge accreditation at 60 and coaching endorsement Level 1 at 80, with Levels 2 and 3 past 100 (years of coaching)
+  - title: NFHS unveils Speech and Debate Credential through Learning Center
+    publisher: National Federation of State High School Associations
+    url: https://nfhs.org/stories/nfhs-unveils-speech-and-debate-credential-through-learning-center
+    used_for: placing the credential at 80 (adjudicating, coaching, protecting students)
+  - title: About the NCFL
+    publisher: National Catholic Forensic League
+    url: https://ncfl.org/about.html
+    used_for: rungs 40 to 60 (Grand National Tournament with four debate events; Middle School Nationals)
+  - title: Honor Society flyer (degrees)
+    publisher: National Speech & Debate Association
+    url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
+    used_for: a note only, not a credential mapping (degrees count points for competing and service, as Public Speaking's review ruled)
+  - title: Model UN
+    publisher: United Nations Association of the USA
+    url: https://unausa.org/programs/students/model-un/
+    used_for: rung 50 (Model UN as a simulation where students speak for another country's ambassador on UN policy questions; UNA-USA and its chapters run Model UN conferences)
+  - title: College and Career Readiness Anchor Standards (Common Core, as adopted in California)
+    publisher: California Department of Education
+    url: https://www.cde.ca.gov/be/st/SS/elaanchorstandards.asp
+    used_for: rungs 0 to 50 (Writing 1, arguments backed by sound reasoning and relevant, sufficient evidence; Reading 8, delineating and evaluating an argument's claims, reasoning and evidence; Speaking and Listening 3, evaluating a speaker's reasoning, evidence and rhetoric)
+license: CC-BY-4.0

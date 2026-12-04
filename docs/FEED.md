@@ -1,5 +1,7 @@
 # The First Rungs ladder feed
 
+First Rungs is open ladders for every field, checked by mentors you trust. It has three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). This feed serves the first and underpins the other two: Mentor Check requests and records name can-dos by the IDs published here. First Rungs holds no kid data.
+
 Apps, programs and other adopters can keep their copy of First Rungs ladders in sync automatically. The feed is static JSON, rebuilt every time a change merges, and free to use under the ladders' license (CC BY 4.0: credit First Rungs and link firstrungs.org).
 
 ## Endpoints
@@ -35,3 +37,7 @@ Every ladder follows semantic versioning, and can-do IDs are permanent within a 
 ## Stability
 
 The `v1` path will not change shape in a way that breaks a reader. New fields may be added; read what you need and ignore the rest. A breaking change would ship as `/feed/v2/` alongside `v1`.
+
+## Mentor Checks
+
+Apps that want a trusted adult to confirm can-dos can use the open [Mentor Checks protocol](MENTOR-CHECKS.md) (Draft v0.1; core choices decided). The adoption guide with tested code is at <https://firstrungs.org/developers/mentor-checks/>. Requests and records name can-dos by the IDs in this feed and pin the ladder's `version` and `content_hash`; records survive major versions through `rescale_map`.

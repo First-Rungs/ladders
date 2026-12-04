@@ -1,0 +1,203 @@
+id: music-performance
+name: Music Performance
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: music-performance
+summary: >
+  Making music for others on any instrument or with the voice: from keeping a
+  beat and singing back a pattern, to performing solo and ensemble music with
+  style in high school, to giving a professional-quality recital, being ready
+  for professional ensemble auditions and teaching students at every stage, at
+  the level of a strong master's degree in performance.
+why_it_matters: >
+  Live music is made by people for people, and the discipline it takes
+  (daily practice, listening closely, playing your part in a group, performing
+  under pressure) carries into every other field. AI can now generate
+  recordings and accompaniments, so the musicians who matter are the ones who
+  perform live, judge and direct those tools, and teach the next musicians.
+scope: >
+  Performing music on any instrument or with the voice, in any tradition,
+  across five strands: technique, musicianship (reading and ear), repertoire
+  and performance, ensemble, and creating as a performer needs it
+  (improvising, arranging, short pieces of one's own). Teaching appears as
+  part of a performer's work from rung 60. Instrument-neutral on purpose:
+  instrument-specific reference ladders (piano, guitar, voice and others,
+  mapped to graded exams such as ABRSM and RCM) come later and will count
+  toward rungs here. Composition and songwriting, conducting, music
+  production and recording, music education as a career and music theory as
+  a research field are separate ladders. Skill ladders for music reading,
+  choir singing and bugling will count toward rungs here once drafted.
+  Beyond 100 (a note, not a rung): a tenured seat in a professional
+  orchestra or opera company, prizes at international competitions, a solo or
+  touring career, an Artist Diploma or doctorate in performance, and years of
+  teaching at a conservatory.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-composition, conducting, teaching, audio-production]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: ABRSM Initial Grade or Music Medals
+    issuer: ABRSM
+    rung: 10
+    url: https://www.abrsm.org/
+    note: Mapped by grade name only; no syllabus content is used. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: RCM Preparatory level
+    issuer: The Royal Conservatory
+    rung: 10
+    url: https://www.rcmusic.com/learning
+    note: Mapped by level name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: ABRSM Grades 1 and 2
+    issuer: ABRSM
+    rung: 20
+    url: https://www.abrsm.org/
+    note: Mapped by grade name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: RCM Levels 1 and 2
+    issuer: The Royal Conservatory
+    rung: 20
+    url: https://www.rcmusic.com/learning
+    note: Mapped by level name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Music merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/music/
+    note: About this rung (a counselor-chosen piece performed with good tone and rhythm, reading its markings, a short composition or teaching songs, music and intellectual property). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ABRSM Grade 3
+    issuer: ABRSM
+    rung: 30
+    url: https://www.abrsm.org/
+    note: Mapped by grade name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: RCM Levels 3 and 4
+    issuer: The Royal Conservatory
+    rung: 30
+    url: https://www.rcmusic.com/learning
+    note: Mapped by level name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: ABRSM Grades 4 and 5
+    issuer: ABRSM
+    rung: 40
+    url: https://www.abrsm.org/
+    note: Mapped by grade name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: RCM Levels 5 and 6
+    issuer: The Royal Conservatory
+    rung: 40
+    url: https://www.rcmusic.com/learning
+    note: Mapped by level name only (practical; RCM pairs theory exams with practical from Level 5). About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: ABRSM Grades 6 and 7
+    issuer: ABRSM
+    rung: 50
+    url: https://www.abrsm.org/
+    note: Mapped by grade name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: RCM Levels 7 and 8
+    issuer: The Royal Conservatory
+    rung: 50
+    url: https://www.rcmusic.com/learning
+    note: Mapped by level name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: District or region honor ensemble, by audition
+    issuer: State music education associations (NAfME federated state associations)
+    rung: 50
+    url: https://nafme.org/guiding-learning-audition-process/
+    note: About rungs 45 to 55, depending on the state and the chair. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: ABRSM Grade 8
+    issuer: ABRSM
+    rung: 60
+    url: https://www.abrsm.org/
+    note: Mapped by grade name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: RCM Levels 9 and 10
+    issuer: The Royal Conservatory
+    rung: 60
+    url: https://www.rcmusic.com/learning
+    note: Mapped by level name only; Level 10 reads closest to this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: All-State ensemble, by audition
+    issuer: State music education associations (NAfME federated state associations)
+    rung: 60
+    url: https://nafme.org/guiding-learning-audition-process/
+    note: About this rung; a top chair reads a little higher. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NAfME All-National Honor Ensembles
+    issuer: National Association for Music Education (NAfME)
+    rung: 60
+    url: https://nafme.org/540-students-from-45-states-and-territories-to-perform-in-the-all-national-honor-ensembles/
+    note: The top of this rung, above an all-state seat; selection is by national audition among students who have already won a state honor ensemble seat (guitar and modern band excepted). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: RCM ARCT in Performance
+    issuer: The Royal Conservatory
+    rung: 70
+    url: https://www.rcmusic.com/learning
+    note: Mapped by diploma name only. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: ABRSM ARSM diploma
+    issuer: ABRSM
+    rung: 70
+    url: https://www.abrsm.org/
+    note: Mapped by diploma name only; placed at the level of the first year of a bachelor's degree. About rungs 65 to 70. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor of Music in Performance (NASM-accredited school)
+    issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
+    rung: 80
+    url: https://nasm.arts-accredit.org/
+    note: About this rung for a strong graduate (senior recital, solo and ensemble literature, basic teaching). Proposal until a maintainer confirms.
+  - credential: ABRSM LRSM diploma
+    issuer: ABRSM
+    rung: 80
+    url: https://www.abrsm.org/
+    note: Mapped by diploma name only; placed at bachelor's degree level. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Music in Performance (NASM-accredited school)
+    issuer: Accredited universities and conservatories (example, University of Texas at Arlington)
+    rung: 100
+    url: https://catalog.uta.edu/liberalarts/music/graduate/performance-mm
+    note: About this rung for a strong graduate; rung 100 also asks for audition readiness and teaching shown on its page. Proposal until a maintainer confirms.
+  - credential: ABRSM FRSM diploma
+    issuer: ABRSM
+    rung: 100
+    url: https://www.abrsm.org/
+    note: Mapped by diploma name only; placed at master's degree level. About this rung. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: National Core Arts Standards, anchor standards and artistic processes
+    publisher: National Coalition for Core Arts Standards
+    url: https://nationalartsstandards.org/index.php/node/425
+    used_for: the four processes (creating, performing, responding, connecting) behind the head, hands and heart split; no wording reused
+  - title: National Core Music Standards, Harmonizing Instruments introduction (strands and proficiency levels)
+    publisher: National Coalition for Core Arts Standards
+    url: https://nationalartsstandards.org/node/780
+    used_for: placing the novice, intermediate, proficient, accomplished and advanced levels (rungs 30 to 60)
+  - title: 2014 Music Standards
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/my-classroom/standards/
+    used_for: the strands (general music, ensemble, composition and theory, technology, harmonizing instruments) behind the five strands here
+  - title: Guiding and learning from the audition process
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/guiding-learning-audition-process/
+    used_for: honor ensemble auditions (rungs 50 and 60)
+  - title: 540 students from 45 states and territories to perform in the All-National Honor Ensembles
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/540-students-from-45-states-and-territories-to-perform-in-the-all-national-honor-ensembles/
+    used_for: placing All-National Honor Ensembles (six ensembles; national audition, open to students who have already won a state honor ensemble seat, except guitar and modern band) at the top of rung 60
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music
+    used_for: placing the merit badge at rung 30; no requirement text reused
+  - title: ABRSM (qualification levels and their RQF equivalents)
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/ABRSM
+    used_for: placing ABRSM grades and diplomas by name (ARSM at first-year bachelor's, LRSM at bachelor's, FRSM at master's level); Wikipedia's RQF table re-checked in review; ABRSM's own site refused scripted fetches in drafting and review, so confirm against abrsm.org before promotion
+  - title: RCM USA Guide to Examinations
+    publisher: The Royal Conservatory
+    url: https://files.rcmusic.com/sites/default/files/RCM_USA_Guide-to-Examinations_Online.pdf
+    used_for: placing RCM levels by name (Preparatory, Levels 1 to 10, ARCT)
+  - title: NASM Handbook 2025-26 (sections VIII.B, IX.A, XIV.B.6)
+    publisher: National Association of Schools of Music
+    url: https://nasm.arts-accredit.org/wp-content/uploads/sites/2/2026/02/M-2025-26-Handbook-Final-02-24-2026.pdf
+    used_for: rungs 70 to 100 (common body of knowledge for professional degrees; senior recital and basic pedagogy for the BM in performance; a culminating public recital, normally at least sixty minutes as soloist, for the master's in performance); current edition, linked from NASM's handbook page
+  - title: Master of Music (Instrumental and Vocal Performance)
+    publisher: University of Texas at Arlington
+    url: https://catalog.uta.edu/liberalarts/music/graduate/performance-mm
+    used_for: defining rung 100 (entrance at senior-recital level, full public recital, literature, history and form analysis, ready to perform and teach)
+  - title: Music Performance (MM), learning outcomes
+    publisher: Duquesne University
+    url: https://duq.edu/academics/university-catalogs/2026-2027-catalog/graduate/academic-programs/music/music-performance.php
+    used_for: defining rungs 90 and 100 (performance practice, value judgments, improvisation suited to the repertoire, wide range of styles, advanced pedagogy, lecture-recital capstone)
+license: CC-BY-4.0

@@ -1,0 +1,155 @@
+id: history
+name: History
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: history
+summary: >
+  Thinking and working as a historian: from telling then from now, to reading
+  and corroborating primary sources, to researching in archives, arguing about
+  causes and meaning, and making history the public can use. At the top,
+  original research at master's-thesis depth and the judgment to weigh any
+  account of the past, including AI-drafted ones, to the profession's standard.
+why_it_matters: >
+  Every news story, family legend, monument and viral quote makes a claim
+  about the past, and people who can check those claims are hard to fool.
+  Historical thinking builds the habits every field needs: asking where a
+  claim comes from, weighing evidence, explaining causes, and being fair to
+  people who see things differently.
+scope: >
+  Historical thinking in any period or place: chronology, sourcing and
+  corroborating primary sources, context, cause and consequence, change and
+  continuity, historical significance, interpretation and historiography,
+  research in libraries and archives, historical argument and writing, and
+  public history (museums, historic sites, exhibits, tours, digital projects).
+  It also owns interpreting oral histories and other memory sources as
+  historical evidence. Recording interviews (planning, consent, release forms,
+  preservation) belongs to the Oral History skill ladder, and every interview
+  on this ladder follows its consent rules. Genealogy, proving family
+  relationships, family records and DNA belong to Family History. Writing as a
+  craft, reading literature, archival science and records management as a
+  profession, museum studies, archaeology and historic preservation as
+  professions are their own ladders. Contested topics are treated as questions
+  of evidence and interpretation; the ladder takes no political side.
+  Beyond 100 (a note, not a rung): years of practice as a historian, such as a
+  doctorate and published books, a long career in museums, archives or historic
+  preservation, editing a scholarly journal, or leading a national history
+  organization.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading, oral-history, family-history]
+  feeds: [writing, debate-and-rhetoric, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Scouting Heritage merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/scouting-heritage/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: American Heritage merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/american-heritage/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National History Day project entered at a regional or affiliate (state) contest
+    issuer: National History Day
+    rung: 50
+    url: https://www.nhd.org/contest/
+    note: About this rung; covers one finished project judged outside school. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National History Day National Contest entry
+    issuer: National History Day
+    rung: 60
+    url: https://www.nhd.org/national-contest/
+    note: About this rung; the top two entries in each category at an affiliate contest advance. Proposal until the issuer or a maintainer confirms.
+  - credential: AP United States History, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-united-states-history
+    note: About this rung, matching AP placements on Writing, Reading and Mathematics. Proposal until a maintainer confirms.
+  - credential: "AP World History: Modern, score of 4 or 5"
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-world-history
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: AP European History, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-european-history
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in history, with a senior thesis or capstone research project
+    issuer: Accredited colleges and universities
+    rung: 80
+    url: https://www.historians.org/resource/history-discipline-core/
+    note: About this rung; the AHA History Discipline Core describes what a history major can do. A degree without a thesis meets only part of the rung. Proposal until a maintainer confirms.
+  - credential: Master's degree in history
+    issuer: Accredited universities (example, University of Rhode Island)
+    rung: 100
+    url: https://web.uri.edu/history/academics/ma-history/learning-outcomes/
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
+  - credential: Master's degree in public history
+    issuer: Accredited universities (example, Northeastern University)
+    rung: 100
+    url: https://cssh.northeastern.edu/history/master-of-arts-in-history-public-history-concentration/
+    note: About this rung; NCPH's best practices for graduate public history education describe the shape (research grounding, internship, community collaboration, a culminating project). Proposal until a maintainer confirms.
+  - credential: Certified Archivist (CA)
+    issuer: Academy of Certified Archivists
+    rung: 100
+    url: https://www.certifiedarchivists.org/
+    note: About this rung for the archival strand only; earned by examination, and archival work as a profession is its own field. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: History Discipline Core (2016 revision, Tuning project)
+    publisher: American Historical Association
+    url: https://www.historians.org/resource/history-discipline-core/
+    used_for: rung 80 (what a history major can do; six core competencies paraphrased in the dossier, never copied); scripted link checks get a 403 from the site, the page was read in research
+  - title: MA in History, learning outcomes
+    publisher: University of Rhode Island
+    url: https://web.uri.edu/history/academics/ma-history/learning-outcomes/
+    used_for: defining rung 100 (judging rival interpretations, weighing evidence, depth in a specialty, original research to professional standard)
+  - title: History graduate program learning outcomes
+    publisher: Hunter College, CUNY
+    url: https://www.hunter.cuny.edu/history/graduate/graduate-program-learning-outcomes
+    used_for: defining rung 100 and 90 (original thesis approved by an adviser and second reader; context, causation, corroboration)
+  - title: Best practices in public history education, graduate programs
+    publisher: National Council on Public History
+    url: https://ncph.org/wp-content/uploads/2010/08/Grad-Best-Practice.pdf
+    used_for: rungs 90 and 100 (internships with a substantial product, community collaboration and shared authority, a culminating project); scripted link checks get a 403, the document was read in research
+  - title: Certified Archivist credential
+    publisher: Academy of Certified Archivists
+    url: https://www.certifiedarchivists.org/
+    used_for: rung 100 archival strand (credential by examination, no prerequisites to sit)
+  - title: Contest and Contest Rule Book
+    publisher: National History Day
+    url: https://www.nhd.org/contest/
+    used_for: rungs 50 and 60 (year-long original projects in five forms, judged from regional to national level, with revision between levels)
+  - title: AP United States History, course overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-united-states-history
+    used_for: rung 60 (introductory college-level source analysis, connections and argument); skills cited, never copied
+  - title: Reading Like a Historian
+    publisher: Digital Inquiry Group (formerly Stanford History Education Group)
+    url: https://inquirygroup.org/history-lessons
+    used_for: rungs 20 to 50 (sourcing, contextualizing, corroborating, close reading)
+  - title: Civic Online Reasoning
+    publisher: Digital Inquiry Group
+    url: https://cor.inquirygroup.org/
+    used_for: rung 40 (checking online claims by leaving the page); cited as a way to learn
+  - title: Historical thinking concepts
+    publisher: The Historical Thinking Project
+    url: https://historicalthinking.ca/historical-thinking-concepts
+    used_for: rungs 30 to 60 (significance, evidence, continuity and change, cause and consequence, perspectives, ethical dimension)
+  - title: American Heritage and Scouting Heritage merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/american-heritage/
+    used_for: rungs 20 and 30 (consulted, never copied; pamphlets are Scouting America's copyright)
+  - title: Document analysis worksheets and DocsTeach
+    publisher: National Archives
+    url: https://www.archives.gov/education/lessons/worksheets
+    used_for: rungs 20 and 30 (first primary source analysis); cited as a way to learn
+license: CC-BY-4.0

@@ -1,6 +1,6 @@
 # Ladder Factory queue
 
-`[~]` = claimed and in progress; skip it. The nightly batch takes the first unchecked (`[ ]`) item, drafts it, has it independently reviewed, and opens a pull request labelled Draft. Tick the item (and add the PR link) in the same pull request. One item per night until the Coordinator raises the batch size.
+`[~]` = claimed and in progress; skip it. The nightly batch takes the first unchecked (`[ ]`) item, drafts it, has it independently reviewed, and opens a pull request labelled Draft. Tick the item (and add the PR link) in the same pull request. Batch size (raised by the Coordinator, 4 Dec): up to three items per run, each drafted by its own subagent and each reviewed by a separate Independent Review subagent before merge. If the web research budget runs out mid-run, stop drafting, release unfinished claims (`[~]` back to `[ ]`), and log it.
 
 1. [x] **Skiing and Snowboarding skill ladders → repo format.** Done 4 Dec by the Coordinator, with the site launch. Source: `ops/ratified/`. Ratified: change no can-do ID or wording; only restructure into `ladders/skiing/` and `ladders/snowboarding/` per PACKET.md. Update tools/check.mjs and the skill-ladder schema/tests so skill can-do IDs use the rung order number (`skiing-1-head-1`). No web research needed except re-checking links.
 2. [x] **Reading → master level.** PR https://github.com/First-Rungs/ladders/pull/13 (passed independent review with fixes, 4 Dec; follow-up: add phonemic awareness and vocabulary can-dos, see docs/reviews/reading.md). Source: `ops/old-scale/reading-v0.1.md`. Old 100 = a strong AP English Literature student; decide the new placement from research (the Leadership precedent put its old top at 55–60) and say why. Keep the fluency rule. Ship `rescale-map.csv`.
@@ -21,11 +21,56 @@
 15. [x] public-speaking (field). PR https://github.com/First-Rungs/ladders/pull/40 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 16. [x] first-aid (skill). PR https://github.com/First-Rungs/ladders/pull/35 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 17. [x] swimming (skill). PR https://github.com/First-Rungs/ladders/pull/36 (draft 1.0.0; Independent Review PASS WITH FIXES, see docs/reviews/swimming.md).
-18. [~] wilderness-skills (field)
-19. [~] carpentry (field)
-20. [x] electrical-trade (field). PR https://github.com/First-Rungs/ladders/pull/43 (draft; passed independent review with fixes, 4 Dec; merge held for Jordan's ruling on where 100 sits for licensed trades, see docs/reviews/electrical-trade.md)
-21. [~] graphic-design (field)
-22. [~] filmmaking (field)
-23. [~] robotics (field)
+18. [x] wilderness-skills (field). PR https://github.com/First-Rungs/ladders/pull/46 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
+19. [x] carpentry (field). PR https://github.com/First-Rungs/ladders/pull/44 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/carpentry.md)
+20. [x] electrical-trade (field). PR https://github.com/First-Rungs/ladders/pull/43 (draft; passed independent review with fixes, 4 Dec; rungs 60-100 reworked 4 Dec to the licensed-fields ruling: master level at 100, journeyman license near 80; ready to merge as Draft)
+21. [x] graphic-design (field). PR https://github.com/First-Rungs/ladders/pull/45 (draft; Independent Review PASS WITH FIXES)
+22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; Independent Review: PASS WITH FIXES)
+23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; Independent Review: PASS WITH FIXES)
+24. [x] aquatics (field). PR https://github.com/First-Rungs/ladders/pull/55 (draft 1.0.0; Independent Review: PASS WITH FIXES)
+25. [x] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach. PR https://github.com/First-Rungs/ladders/pull/54 (draft 1.0.0; Independent Review: PASS WITH FIXES)
+26. [x] music-performance (field). PR https://github.com/First-Rungs/ladders/pull/58 (draft 1.0.0; Independent Review: PASS WITH FIXES). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
+27. [x] theater-acting (field). PR https://github.com/First-Rungs/ladders/pull/56 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/theater-acting.md).
+28. [x] dance (field). PR https://github.com/First-Rungs/ladders/pull/52 (draft 1.0.0; Independent Review: PASS WITH FIXES).
+29. [x] biology (field). PR https://github.com/First-Rungs/ladders/pull/57 (draft 1.0.0; Independent Review PASS WITH FIXES)
+30. [x] chemistry (field). PR https://github.com/First-Rungs/ladders/pull/53 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/chemistry.md))
+31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
+32. [x] horticulture-and-gardening (field). PR https://github.com/First-Rungs/ladders/pull/66 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/horticulture-and-gardening.md)). Food & farming: first patch to master grower; gardening skill ladder can follow.
+33. [x] nursing (field). PR https://github.com/First-Rungs/ladders/pull/67 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/nursing.md); rung 100 placement ruling open in FOR-JORDAN).
+34. [x] **spanish** (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin. PR https://github.com/First-Rungs/ladders/pull/61 (draft 0.1.0; Independent Review: PASS WITH FIXES).
+35. [x] babysitting (skill, authored with Red Cross and Safe Sitter courses mapped side by side). PR https://github.com/First-Rungs/ladders/pull/62 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/babysitting.md). Counts toward early-childhood-and-childcare 20; family-life listed under feeds.
+36. [x] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment. PR #63 https://github.com/First-Rungs/ladders/pull/63
+37. [x] map-and-compass (skill). Counts toward wilderness-skills (live). PR https://github.com/First-Rungs/ladders/pull/64 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/map-and-compass.md).
+38. [x] oral-history (skill). PR https://github.com/First-Rungs/ladders/pull/65 (open, not merged). Counts toward family-history (live); interview, record, preserve.
+39. [x] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it. PR https://github.com/First-Rungs/ladders/pull/68 (draft 1.0.0; Independent Review: PASS WITH FIXES).
+40. [x] climbing (field). Gym to multi-pitch and instructor level; belay and anchor checks are Safety Gates. PR https://github.com/First-Rungs/ladders/pull/73 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/climbing.md).
+41. [x] outdoor-leadership-and-guiding (field). Builds on wilderness-skills and leadership (live); guide and instructor certifications anchor the top. PR https://github.com/First-Rungs/ladders/pull/74 (draft 1.0.0; Independent Review: PASS WITH FIXES, see docs/reviews/outdoor-leadership-and-guiding.md).
+42. [x] debate-and-rhetoric (field). Builds on public-speaking (live); classroom argument to tournament and master's-level rhetoric. PR https://github.com/First-Rungs/ladders/pull/72 (draft 1.0.0; Independent Review: PASS WITH FIXES).
+43. [x] chess (field, reference: map US Chess and FIDE ratings and titles; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/71 (draft 0.1.0; Independent Review PASS WITH FIXES, see docs/reviews/chess.md).
+44. [x] illustration (field; catalog priority 1, added by the Coordinator's batch 4 Dec). PR https://github.com/First-Rungs/ladders/pull/59 (draft; Independent Review PASS WITH FIXES, see docs/reviews/illustration.md).
+45. [x] skiing-field (field, display name "Alpine Skiing"). Parent of the ratified skiing skill ladder (counts toward rung 40); PSIA-AASI levels as credentials; shares the skiing icon. PR https://github.com/First-Rungs/ladders/pull/82 (draft; Independent Review PASS WITH FIXES, see docs/reviews/skiing-field.md)
+46. [x] snowboarding-field (field). PR https://github.com/First-Rungs/ladders/pull/79 (draft; Independent Review PASS WITH FIXES, see docs/reviews/snowboarding-field.md). Parent of the ratified snowboarding skill ladder (counts toward rung 40); shares the snowboarding icon.
+47. [x] tailoring-and-sewing (field). Parent for sewing-basics (live); icon exists. PR https://github.com/First-Rungs/ladders/pull/81 (draft 1.0.0; Independent Review: PASS WITH FIXES)
+48. [x] early-childhood-and-childcare (field, Health & care). PR https://github.com/First-Rungs/ladders/pull/77 (draft 1.0.0; Independent Review: PASS WITH FIXES, sources verified by curl, NAEYC/CDC/Harvard unopenable and reworded out of can-dos). Parent for babysitting (counts toward rung 20); shares the babysitting icon.
+49. [x] emergency-medical-services (field, Health & care). PR https://github.com/First-Rungs/ladders/pull/80 (draft; Independent Review PASS WITH FIXES). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
+50. [x] history (field). Heritage & history; parent of oral-history and local-history. PR https://github.com/First-Rungs/ladders/pull/97 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/history.md). Follow-ups: Oral History's scope should name History rung 80; decide whether Oral History counts toward a History rung.
+51. [x] baking-and-pastry (field, Food & farming). Parent of bread-baking. PR https://github.com/First-Rungs/ladders/pull/78 (draft 1.0.0; Independent Review PASS WITH FIXES).
+52. [x] gardening (skill). PR https://github.com/First-Rungs/ladders/pull/76 (draft 1.0.0, four rungs, counts toward horticulture-and-gardening 30). Counts toward horticulture-and-gardening (live); shares its icon.
+53. [ ] piano (field, reference: RCM, ABRSM and other graded systems side by side; no authored can-dos). Under music-performance.
+54. [ ] technical-theater (field). Lighting, sound, sets and stage management; pairs with theater-acting (live).
+55. [ ] french (field, reference: CEFR, ACTFL, DELF/DALF side by side; no authored can-dos).
+56. [ ] american-sign-language (field, reference: ASLPI/SLPI and ACTFL side by side; no authored can-dos).
+57. [ ] medicine (field, Health & care). No procedures taught; licensure gates follow the nursing pattern.
+58. [ ] veterinary-medicine (field, Health & care). Pet care through DVM-depth practice.
+59. [ ] physics (field). Completes the core sciences.
+60. [ ] web-development (field). Builds on software-development (live); icon exists.
+61. [ ] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates.
+62. [ ] data-science (field). Parent of statistics-basics; icon exists.
+63. [ ] welding (field). AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
+64. [ ] teaching (field). Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
 
-Items 4–23 come from the catalog's first pass (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
+Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec); items 45–64 from the third pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
+
+## Protocol work
+
+1. [ ] **Mentor Checks v0.2:** bind checks to the family app key (Jordan ruled 4 Dec); align records with Open Badges 3.0 / W3C VC 2.0. Direction in docs/MENTOR-CHECKS.md section 17.

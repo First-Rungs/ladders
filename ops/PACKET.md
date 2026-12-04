@@ -11,6 +11,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 
 ## The model (all ruled by Jordan)
 - **Scale:** 0 = knows nothing. **100 = master level**: what a highly capable 24-year-old can do — master's-degree depth in knowledge fields, master-craftsperson (master's license) skill in the trades. Learners can climb past 100.
+  Licensed fields (ruled 4 Dec 2026): 100 = master-level practice; the base license sits around 70–80.
 - **Kind:** authored (First Rungs writes it) or reference (a leading institution's standard, mapped to 0–100, never rewritten or copied; no authored can-dos).
 - **Size:** field ladder (working-life sized, always 0–100, a rung at least every 10, finer where needed) or skill ladder (merit-badge sized, 3–5 named rungs, counts toward field-ladder rungs). Many skills have both.
 - **Every rung has its own page:** number and title · summary (2–3 sentences) · 3–6 can-dos, head, hands and heart each present, each yes/no observable, each with a stable ID · evidence · what it looks like · not-yet signs · prerequisites and next · how a mentor checks it (one line per can-do) · safety (can-dos needing a qualified adult, and why) · credentials matching the rung · ways to learn (3+ kinds: book, video, course, program, tool; checked links; sponsors labelled).
@@ -18,9 +19,9 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 - **Authoring order:** scope the field → research the top first (define 100 concretely from master's program outcomes, professional competency frameworks, licensing/apprenticeship standards, top instructor certifications; youth programs for the bottom) → anchor 100, 50, 0 → then 20 and 80 → then the rest → finer rungs where a leap is too big or a safety step needs its own gate → quality checks (originality vs sources; calibration vs neighbouring fields; automation check: any can-do AI or robots now do routinely is reframed toward directing, judging or improving that work).
 - **Status:** draft → under review → expert-reviewed. Everything an AI writes is `draft`.
 - **Evidence levels:** parent-attested, mentor-attested, credentialed.
-- **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is mentioned only once, as "founding maintainer", in the README; ladder credits name "First Rungs".
+- **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is named only on /about (Origins, Supporters) and in the README credit line; never in ladders, rung pages or the homepage; ladder credits name "First Rungs".
 - **Licenses:** CC BY 4.0 (ladders), Apache 2.0 (schemas, code).
-- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no kid data anywhere; sponsors get credit, never content control.
+- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no kid data anywhere; sponsors get credit, never content control. Ruled 4 Dec 2026: once Patrol Family is a legal entity it may become a sponsor on exactly these terms (credited and disclosed like any sponsor, no special say, uses the public feed and contribution forms like any adopter). Sponsorship goes to First Rungs' own legal home once it has one, not to Jordan personally.
 
 ## Repo file format (ruled by Jordan, 4 Dec 2026)
 The Template leaves "YAML or Markdown with front matter" open. Default until Jordan rules: **one folder per ladder, YAML header plus one Markdown file per rung with YAML front matter.**
@@ -58,7 +59,7 @@ contributors_and_reviewers:
 related_ladders:
   builds_on: []
   feeds: []
-entry_prerequisites: []        # [{ladder: skiing-alpine, rung: 40}]
+entry_prerequisites: []        # [{ladder: skiing-field, rung: 40}]
 external_standard: null        # reference only: a list of [{name, publisher, url, note?, level_mapping: [{external_level, rung, url?, note?}]}] (one object still accepted)
 credential_crosswalk: []       # [{credential, issuer, rung, url, note}]
 sources:                       # cited, never copied
@@ -118,4 +119,6 @@ ways_to_learn:                 # 3+ distinct kinds
 - Skiing and Snowboarding skill ladders ratified; their can-do IDs are final and use the rung's position: `skiing-1-head-1`. **Skill-ladder can-do IDs therefore use the rung order number (`<ladder>-<order>-<facet>-<n>`), not the rung slug.** tools/check.mjs must accept this.
 - Leadership: old top sits at about 55–60 on the master scale; a rung for leading adults with real stakes added; 100 = a top master's graduate at 24.
 - Field-ladder IDs (ruled 4 Dec): a field ladder takes `-field` only when a skill ladder holds the plain name (`skiing-field`, `snowboarding-field`); others stay plain.
-- File format ruled as above (4 Dec). Eleven field families (Health & care, Food & farming added). Reference ladders map every major standard side by side (`external_standard` is a list).
+- File format ruled as above (4 Dec). Eleven field families (Health & care, Food & farming added); twelve since the Athletics ruling below. Reference ladders map every major standard side by side (`external_standard` is a list).
+- **Twelve field families (ruled by Jordan, 4 Dec 2026):** Athletics is split from Outdoors & movement. It holds sports and athletic performance (alpine skiing, snowboarding, cross-country skiing, aquatics and swimming, climbing, cycling, running, fitness and strength, martial arts, gymnastics, skating, team sports, tennis, golf, coaching, and their skill ladders). The rest is renamed **Outdoors** (wilderness skills, map and compass, outdoor leadership and guiding, backcountry travel, water craft, fishing, shooting sports, horses, land and animals). Dance stays in Arts. The CSV column is still `family`.
+- **Mastery framing (Jordan, 4 Dec 2026):** First Rungs is about the first rungs of the job market, which AI and robots are taking; the world now demands mastery. On every field ladder, 0–50 is for **exploring** many fields, 50–80 is where a kid **commits** to one, and 90–100 is **master** level. Skill ladders are tasters that count toward a field's path to mastery. New descriptor: "Explore every field, master one."

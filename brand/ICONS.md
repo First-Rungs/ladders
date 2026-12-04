@@ -14,7 +14,7 @@ Every ladder has its own icon, drawn for First Rungs in one style (ruled by Jord
 
 ## Field families
 
-Each of the eleven field families has its own icon at `icons/family-<slug>.svg` (for example `family-trades-and-making.svg`, `family-food-and-farming.svg`), drawn in the same style. A family icon is broader than any one ladder's icon: it names the whole group (palette for Arts, flask for Sciences & math, two speech bubbles for Language & communication), so no ladder may reuse it. Its `<title>` is the family name as the catalog writes it (Trades & making, escaped as `&amp;` in the SVG). Family icons are not ladders and are not listed in `brand/ICON-MAP.csv`.
+Each of the twelve field families (Athletics split from Outdoors & movement, ruled 4 Dec 2026) has its own icon at `icons/family-<slug>.svg` (for example `family-trades-and-making.svg`, `family-food-and-farming.svg`), drawn in the same style. A family icon is broader than any one ladder's icon: it names the whole group (palette for Arts, flask for Sciences & math, two speech bubbles for Language & communication, a medal for Athletics, a sunrise over a trail for Outdoors), so no ladder may reuse it. Its `<title>` is the family name as the catalog writes it (Trades & making, escaped as `&amp;` in the SVG). Family icons are not ladders and are not listed in `brand/ICON-MAP.csv`. The family contact sheet is `brand/sheets/families.png`.
 
 ## When a skill shares and when it gets its own
 
@@ -32,3 +32,15 @@ Each of the eleven field families has its own icon at `icons/family-<slug>.svg` 
 2. Render a contact sheet at 64 px and 24 px and look at it before committing.
 3. An Independent Review subagent checks every batch against this page: style, legibility at 24 px, no two icons confusable, nothing off-limits.
 4. Pairs share: when you draw a skill ladder's icon, set `icon:` on its field ladder (and the reverse).
+
+## UI icons
+
+`icons/ui/` holds the site's interface icons, so visitors learn a picture once and stop reading labels. They follow the style above, with three differences: they carry no ladder or family meaning and are never used as a ladder's icon; site chrome (search, menu, close, sun, moon, external link, chevrons) is ink only; and an icon's green, where it has one, marks the part that changes meaning (the checks in can-dos, the arrow in next, the gate in Safety Gate). Use exactly `#14181F` and `#0B7A53` and nothing else: the build swaps them for `currentColor` and a CSS accent variable so the set works in dark mode. Every icon sits beside its words (never alone as the only label, except the menu, close, theme and search buttons, which carry an `aria-label`). Each file, its meaning and where it is used are listed in `brand/UI-ICONS.csv`; the contact sheet is `brand/sheets/ui-icons.png`.
+
+- **Facets** (`facet-head`, `facet-hands`, `facet-heart`): beside each can-do's facet tag. A head with a spark, an open hand, a plain heart: friendly, never anatomical.
+- **Rung sections** (`summary`, `can-dos`, `evidence`, `looks-like`, `not-yet`, `prerequisites`, `next`, `mentor-check`, `safety`, `safety-gate`, `credentials`, `ways-to-learn`): before each repeated heading on a rung page. `safety-gate` marks a gated can-do; `safety` is the section.
+- **Ways-to-learn kinds** (`kind-book`, `kind-video`, `kind-course`, `kind-program`, `kind-tool`, `kind-website`, `kind-article`, `kind-audio`): one per `kind` in a rung's ways to learn, in place of the text label's lead word.
+- **Ladder kind and status** (`ladder-field`, `ladder-skill`, `ladder-reference`, `status-draft`, `status-under-review`, `status-expert-reviewed`): in tags on ladder cards and ladder pages.
+- **Site chrome** (`search`, `menu`, `close`, `sun`, `moon`, `external-link`, `chevron-down`, `chevron-right`, `contribute`, `nominate`, `feed`): header, footer, links and the help-improve-it row.
+
+Render the sheet with `node tools/icon-sheet.mjs brand/sheets/ui-icons.png $(ls icons/ui | sed 's/\.svg$//; s#^#ui/#')`.
