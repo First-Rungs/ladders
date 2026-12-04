@@ -16,7 +16,7 @@
 10. [~] writing (field)
 11. [~] software-development (field)
 12. [~] artificial-intelligence (field)
-13. [~] entrepreneurship (field)
+13. [x] entrepreneurship (field). PR https://github.com/First-Rungs/ladders/pull/33 (draft, awaiting independent review, 4 Dec).
 14. [ ] personal-finance (field)
 15. [ ] public-speaking (field)
 16. [ ] first-aid (skill)
