@@ -3,6 +3,9 @@
 ## Fri 4 Dec 2026 — Site & Repo: homepage and browse redesign, PR open (preview, do not merge)
 - Home rebuilt for parents: hero, a real rung (Skiing, Blue Runs) from data, browse by eleven families with search, most-cited institutions (sources, not endorsements), how ladders are made with live counts, review call to action, four paths, founder excerpt. /ladders grouped by family with search; cards say skill or field in plain words, badges kept on ladder pages. New /safety and /terms (Draft, pending legal review), linked in the footer and every rung's Safety section. /about: founder note (approved), Origins and Supporters (pending Jordan approval). README credit line and PACKET guardrail updated per Jordan's 4 Dec decision. Checks, tests, build pass. No web use.
 
+## Fri 4 Dec 2026 — Coordinator: ruling on sponsorship
+- Jordan (10:27 AM): once Patrol Family is a legal entity, he is happy for it to sponsor First Rungs. Recorded in PACKET.md guardrails: credit and disclosure like any sponsor, never content control or a private channel.
+
 ## Fri 4 Dec 2026 — Independent Review: snow field alignment (Snowboarding field 2.0.0, Alpine Skiing field 1.0.1), PR #83: PASS WITH FIXES
 - Rescale map checked by script against origin/main: all 61 old IDs once, every new ID exists and is targeted, `unchanged` rows identical, two `retired` with reasons; check.mjs (BASE_REF=origin/main) passes and the feed JSON carries the 61-row map. PSIA-AASI levels, CS 1/2, AIARE 1/Rescue/2 on the same rungs on both; gate at 60 on both; ratified Skiing and Snowboarding skill ladders unchanged, counts_toward rung 40 holds. Merged FOR-JORDAN backcountry entry well framed and tied to Wilderness Skills rung 60. Fixed: AIARE 2 prerequisite notes (a winter of experience is recommended, not required) on both. Merged main. Not merged. Web use: curl only. See docs/reviews/snow-field-alignment-review.md.
 
