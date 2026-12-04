@@ -54,7 +54,7 @@
 48. [~] early-childhood-and-childcare (field, Health & care). Parent for babysitting (counts toward rung 20); can share the babysitting icon.
 49. [~] emergency-medical-services (field, Health & care). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
 50. [~] history (field). Heritage & history; parent of oral-history and local-history.
-51. [~] baking-and-pastry (field, Food & farming). Parent of bread-baking; icon exists.
+51. [x] baking-and-pastry (field, Food & farming). Parent of bread-baking. PR https://github.com/First-Rungs/ladders/pull/78 (draft 1.0.0; awaiting Independent Review).
 52. [~] gardening (skill). Counts toward horticulture-and-gardening (live); shares its icon.
 53. [ ] piano (field, reference: RCM, ABRSM and other graded systems side by side; no authored can-dos). Under music-performance.
 54. [ ] technical-theater (field). Lighting, sound, sets and stage management; pairs with theater-acting (live).
