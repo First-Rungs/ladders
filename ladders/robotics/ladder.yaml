@@ -1,0 +1,143 @@
+id: robotics
+name: Robotics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: robotics
+summary: >
+  Designing, building and programming robots that sense, decide and act on
+  their own, from giving a toy robot exact steps, to building competition
+  robots with a team, to engineering autonomous robots end to end and leading
+  the team that fields them.
+why_it_matters: >
+  Robots and AI are taking over more of the routine work in factories,
+  warehouses, farms and hospitals. The people who design, build, test and
+  direct those robots, and who keep the humans around them safe, are the ones
+  who shape where that work goes.
+scope: >
+  Four strands run through every rung: mechanical design (mechanisms, gearing,
+  CAD and fabrication, manipulation), electrical (circuits, wiring, batteries,
+  boards, safety systems), programming and autonomy (block code to text code,
+  sensors, control, localization, planning, perception, robot software
+  frameworks), and teamwork and the engineering process (notebooks,
+  requirements, testing, design reviews, leading and mentoring). General
+  software engineering belongs to Software Development; building AI and
+  machine learning systems in depth belongs to Artificial Intelligence;
+  wiring buildings and mains electrical work belong to Electrical Trade;
+  flying robots are shared with Drone Operations; running and maintaining
+  industrial robots on a production line belongs to Manufacturing
+  Technology. A finer rung, 35, is a Safety Gate for tools, soldering and
+  lithium batteries.
+  Beyond 100 (a note, not a rung): leading robotics research that sets a
+  field's direction, serving as chief engineer for robot products used at
+  scale, and shaping robot safety standards.
+rungs: [0, 10, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [software-development, artificial-intelligence, electrical-trade]
+  feeds: [drone-operations, manufacturing-technology]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Junk Drawer Robotics, Levels 1 and 2
+    issuer: 4-H (UC Agriculture and Natural Resources)
+    rung: 20
+    url: https://ucanr.edu/site/uc-science-connect/junk-drawer-robotics
+    note: About this rung (arms, locomotion, gears and simple power). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Junk Drawer Robotics, Level 3 (Mechatronics)
+    issuer: 4-H (UC Agriculture and Natural Resources)
+    rung: 30
+    url: https://ucanr.edu/site/uc-science-connect/junk-drawer-robotics
+    note: About this rung for circuits, sensing and feedback. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Robotics merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/robotics/
+    note: About this rung (an original robot with sensors and moving joints, an engineering notebook, safety and careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA Mobile Robotics Technology (state or national contest)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/wp-content/uploads/2023/08/Mobile-Robotics-Technology-Game-Manual-S-and-PS-2022-23.pdf
+    note: About this rung for a strong placing (notebook, design and programming interviews, autonomous and driver skills, CAD, safety). Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in robotics engineering (example, WPI, ABET-accredited)
+    issuer: Accredited universities (example, Worcester Polytechnic Institute)
+    rung: 70
+    url: https://www.wpi.edu/academics/departments/robotics-engineering/abet-accreditation
+    note: About this rung for knowledge depth and team design; mechanical, electrical or computer engineering degrees with robotics electives and a robotics capstone sit about here too. Proposal until a maintainer confirms.
+  - credential: Master of Science in Robotics (example, Carnegie Mellon University)
+    issuer: Accredited universities (example, Carnegie Mellon University Robotics Institute)
+    rung: 100
+    url: https://ri.cmu.edu/education/academic-programs/master-of-science-robotics/curriculum
+    note: About this rung for knowledge depth and research; rung 100 also asks for leading a team that fields a robot. Proposal until a maintainer confirms.
+  - credential: Master of Robotic Systems Development (example, Carnegie Mellon University)
+    issuer: Accredited universities (example, Carnegie Mellon University)
+    rung: 100
+    url: https://mrsd.ri.cmu.edu/
+    note: About this rung for systems engineering, team projects and robotics business; reaches 100 with demonstrated leadership of a fielded robot. Proposal until a maintainer confirms.
+sources:
+  - title: FIRST LEGO League
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/fll
+    used_for: rungs 10 and 20 (kit robots coded to finish set tasks on a field on their own, team values, innovation project)
+  - title: FIRST Tech Challenge
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/ftc
+    used_for: rung 40 (team-built robot on a reusable modular platform, programmed by students, documented engineering process, adult mentors)
+  - title: FIRST Robotics Competition
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/frc
+    used_for: rung 50 (high school teams designing, programming and building industrial-sized robots in alliances, with adult mentors)
+  - title: Which RECF Competition Do I Choose?
+    publisher: Robotics Education & Competition Foundation
+    url: https://kb.roboticseducation.org/hc/en-us/articles/41245156637975-Which-RECF-Competition-Do-I-Choose
+    used_for: rungs 20 to 40 and 80 (VEX IQ-based and VEX V5-based competitions, and the post-secondary program)
+  - title: Robotics merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/robotics/
+    used_for: placing rung 30 (hazards and first aid, robotics fields, an original robot with sensors and moving joints, notebook, testing, competitions, careers); no wording reused
+  - title: Junk Drawer Robotics
+    publisher: UC Agriculture and Natural Resources (UC Science Connect)
+    url: https://ucanr.edu/site/uc-science-connect/junk-drawer-robotics
+    used_for: rungs 20 and 30 (robot arms and leverage, then locomotion, motors and gears, then mechatronics with circuits, sensing and feedback; learn, do, make phases)
+  - title: Mobile Robotics Technology game manual (secondary and post-secondary, 2022-23)
+    publisher: SkillsUSA
+    url: https://www.skillsusa.org/wp-content/uploads/2023/08/Mobile-Robotics-Technology-Game-Manual-S-and-PS-2022-23.pdf
+    used_for: rung 50 (engineering notebook, design interview without notes, programming interview, autonomous and driver skills, CAD, safety score)
+  - title: Robotics Engineering ABET accreditation, objectives and student outcomes
+    publisher: Worcester Polytechnic Institute
+    url: https://www.wpi.edu/academics/departments/robotics-engineering/abet-accreditation
+    used_for: rung 70 (integrating the mechanical, electrical and computational parts of a robot; teams; ethics and wider impacts)
+  - title: ABET's new accreditation criteria for robotics and mechatronics engineering
+    publisher: IEEE Robotics and Automation Magazine
+    url: https://ramagazine.ieee.org/2025/09/10/abets-new-accreditation-criteria-for-robotics-and-mechatronics-engineering-a-summary-industry-activities/
+    used_for: rung 70 (robotics degrees now have their own accreditation program criteria)
+  - title: IGVC 2026 official rules
+    publisher: Intelligent Ground Vehicle Competition, Oakland University
+    url: https://igvc.secs.oakland.edu/2026rules.pdf
+    used_for: rung 80 (fully onboard outdoor autonomy, lanes, obstacles and GPS waypoints, hardware and wireless emergency stops, safety light, design report and presentation)
+  - title: Robotics MS program learning outcomes
+    publisher: University of Utah
+    url: https://catalog.utah.edu/programs/ROBOTMS/program-learning-outcomes-3rDSV
+    used_for: rungs 60 to 100 (mechanics, control, perception, cognition, practical project, current research, ethics)
+  - title: Master of Science in Robotics, curriculum
+    publisher: Carnegie Mellon University Robotics Institute
+    url: https://ri.cmu.edu/education/academic-programs/master-of-science-robotics/curriculum
+    used_for: defining rung 100 (sensing and perception, thinking about actions, embodiment, environment interaction; supervised research, thesis and public presentation)
+  - title: MRSD Handbook 2025-26
+    publisher: Carnegie Mellon University
+    url: https://mrsd.ri.cmu.edu/wp-content/uploads/2025/09/MRSD-Handbook_25-26.pdf
+    used_for: rungs 90 and 100 (team projects, systems engineering and management for robotics, robotics business)
+  - title: Battery Safety
+    publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+    url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+    used_for: rung 35 Safety Gate (fire-safe charging and storage, never unattended, damaged and swollen packs)
+  - title: Modern Robotics, Mechanics, Planning, and Control
+    publisher: Kevin M. Lynch and Frank C. Park (Cambridge University Press; free preprint from Northwestern University)
+    url: https://hades.mech.northwestern.edu/index.php/Modern_Robotics
+    used_for: ways to learn at rungs 60 and 100 (free textbook, video lectures, Coursera specialization)
+license: CC-BY-4.0

@@ -21,11 +21,11 @@
 15. [x] public-speaking (field). PR https://github.com/First-Rungs/ladders/pull/40 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 16. [x] first-aid (skill). PR https://github.com/First-Rungs/ladders/pull/35 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 17. [x] swimming (skill). PR https://github.com/First-Rungs/ladders/pull/36 (draft 1.0.0; Independent Review PASS WITH FIXES, see docs/reviews/swimming.md).
-18. [~] wilderness-skills (field)
+18. [x] wilderness-skills (field). PR https://github.com/First-Rungs/ladders/pull/46 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 19. [~] carpentry (field)
 20. [~] electrical-trade (field)
-21. [~] graphic-design (field)
+21. [x] graphic-design (field). PR https://github.com/First-Rungs/ladders/pull/45 (draft; Independent Review PASS WITH FIXES)
 22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; Independent Review: PASS WITH FIXES)
-23. [~] robotics (field)
+23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 
 Items 4–23 come from the catalog's first pass (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
