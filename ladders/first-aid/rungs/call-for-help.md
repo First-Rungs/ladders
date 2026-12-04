@@ -37,7 +37,7 @@ credentials: []
 ways_to_learn:
 - kind: website
   title: Teaching Your Child How to Use 911 (Nemours KidsHealth)
-  url: https://kidshealth.org/NAPNAP/en/parents/911.html
+  url: https://kidshealth.org/en/parents/911.html
   sponsor: false
 - kind: tool
   title: 'First Aid: American Red Cross (free app, step-by-step guidance and a button to call emergency services)'

@@ -12,12 +12,12 @@
 
 **Rung 4, Wilderness First Aid.** NOLS WFA (16 hours, valid two years; for settings where help may be hours away; patient assessment, evacuation decisions, environmental illness, kits) and WMA WFA (at least 16 hours in the US, valid three years, minimum student age set by WMA). The rung keeps the adult trip leader in charge of evacuation and rescue calls; the kid plans, packs the group kit, assesses as trained and reports early.
 
-**Placement calls a reviewer should test.** (1) Four rungs, not five: BLS was considered as its own "team rescuer" rung but it is a healthcare-provider course, not a step most kids take between Heartsaver and WFA, so it sits as a rung 3 crosswalk. (2) Merit badge at rung 2, before certification, since it does not require a CPR card. (3) WFA after certification, since the wilderness card assumes CPR.
+**Placement calls a reviewer should test.** (1) Four rungs, not five: BLS was considered as its own "team rescuer" rung but it is a healthcare-provider course, not a step most kids take between Heartsaver and WFA, so it sits as a rung 3 crosswalk. (2) Merit badge at rung 2, before certification, since it does not require a CPR card. (3) WFA after certification: NOLS lists no prerequisite and teaches CPR only on some courses, so the ladder asks for a current CPR certificate alongside the wilderness card.
 
 **Automation check.** Apps (including the Red Cross First Aid app) now give step-by-step guidance and can call emergency services. The ladder treats them as tools: the can-dos are the human parts no app does, such as noticing, getting safe, sending people for help, calm care as trained and a clear hand-over.
 
 ## Sources opened
-- Nemours KidsHealth, Teaching Your Child How to Use 911: https://kidshealth.org/NAPNAP/en/parents/911.html
+- Nemours KidsHealth, Teaching Your Child How to Use 911: https://kidshealth.org/en/parents/911.html
 - Scouting America, First Aid merit badge: https://www.scouting.org/merit-badges/first-aid
 - Scouting America, First Class rank requirements: https://www.scouting.org/wp-content/uploads/2025/12/First-Class.pdf
 - American Red Cross, Babysitting classes: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-training/babysitting-classes
