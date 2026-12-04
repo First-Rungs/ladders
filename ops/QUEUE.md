@@ -24,7 +24,7 @@
 18. [x] wilderness-skills (field). PR https://github.com/First-Rungs/ladders/pull/46 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 19. [~] carpentry (field)
 20. [~] electrical-trade (field)
-21. [~] graphic-design (field)
+21. [x] graphic-design (field). PR https://github.com/First-Rungs/ladders/pull/45 (draft; Independent Review PASS WITH FIXES)
 22. [~] filmmaking (field)
 23. [~] robotics (field)
 
