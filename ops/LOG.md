@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Independent Review: snow field alignment (Snowboarding field 2.0.0, Alpine Skiing field 1.0.1), PR #83: PASS WITH FIXES
+- Rescale map checked by script against origin/main: all 61 old IDs once, every new ID exists and is targeted, `unchanged` rows identical, two `retired` with reasons; check.mjs (BASE_REF=origin/main) passes and the feed JSON carries the 61-row map. PSIA-AASI levels, CS 1/2, AIARE 1/Rescue/2 on the same rungs on both; gate at 60 on both; ratified Skiing and Snowboarding skill ladders unchanged, counts_toward rung 40 holds. Merged FOR-JORDAN backcountry entry well framed and tied to Wilderness Skills rung 60. Fixed: AIARE 2 prerequisite notes (a winter of experience is recommended, not required) on both. Merged main. Not merged. Web use: curl only. See docs/reviews/snow-field-alignment-review.md.
+
 ## Fri 4 Dec 2026 — Ladder Factory: snow field alignment (Snowboarding field 2.0.0, Alpine Skiing field 1.0.1), PR open, not merged
 - One structure on both: Level 1 at 50, backcountry gate with AIARE 1 and Avalanche Rescue at 60 (same as Wilderness Skills), Level 2 and CS 1 at 70, CS 2 at 80, AIARE 2 an option at 90, Level 3 split 90/100. Snowboarding moved (rung 65 removed, teaching first-timers to 50; rescale-map.csv covers all 61 old IDs, two retired); Skiing notes only. Reasoning in docs/reviews/snow-field-alignment.md. FOR-JORDAN: the two backcountry gate entries merged into one. Checks (with IDs against origin/main), tests, site build pass; calibration AIARE drift gone. needs review. No web use.
 
