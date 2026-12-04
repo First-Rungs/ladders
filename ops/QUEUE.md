@@ -19,7 +19,7 @@
 13. [x] entrepreneurship (field). PR https://github.com/First-Rungs/ladders/pull/33 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 14. [~] personal-finance (field)
 15. [~] public-speaking (field)
-16. [x] first-aid (skill). PR PRLINK (draft; awaiting independent review).
+16. [x] first-aid (skill). PR https://github.com/First-Rungs/ladders/pull/35 (draft; awaiting independent review).
 17. [~] swimming (skill)
 18. [ ] wilderness-skills (field)
 19. [ ] carpentry (field)
