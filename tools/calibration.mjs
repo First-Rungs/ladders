@@ -19,7 +19,9 @@
 // the skill ladder would then be worth less than one credential it lists).
 //
 // A URL only joins listings when no ladder uses it for two differently named
-// credentials (one page for a whole program family is not an identity).
+// credentials (one page for a whole program family is not an identity), when it
+// has a path (a home page is not an identity), and when one name's words all
+// appear in the other's (so "Cooking 101" and "Cooking 201" never join).
 //
 // A difference is reported as "explained" (not drift) when every ladder but one
 // carries a crosswalk note for it starting "Calibration" (then a comma or
@@ -113,6 +115,23 @@ export function collectListings(root) {
   return listings;
 }
 
+// Every word of a name, parentheticals kept: used to decide whether two listings
+// that share a URL are the same credential named two ways.
+export function nameWords(n) {
+  if (typeof n !== 'string' || !n) return new Set();
+  return new Set(n.toLowerCase().replace(/[^a-z0-9&+]+/g, ' ').trim().split(' ')
+    .filter((w) => w && !['the', 'a', 'an', 'of', 'and', 'or'].includes(w)));
+}
+const subset = (a, b) => [...a].every((w) => b.has(w));
+// Two names on one URL are the same credential only when every word of one is in
+// the other ("TRUST completion certificate" and "The Recreational UAS Safety Test
+// (TRUST) completion certificate"). "Cooking 101" and "Cooking 201", or "Sportsman
+// class" and "Intermediate class", stay apart even on one shared page.
+export function sameOnUrl(a, b) {
+  const wa = nameWords(a); const wb = nameWords(b);
+  return wa.size > 0 && wb.size > 0 && (subset(wa, wb) || subset(wb, wa));
+}
+
 export function groupListings(listings) {
   const parent = listings.map((_, i) => i);
   const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
@@ -130,17 +149,31 @@ export function groupListings(listings) {
   }
   const ambiguous = new Set();
   for (const [k, names] of urlNames) if (names.size > 1) ambiguous.add(k.slice(k.indexOf('|') + 1));
+  // Same normalised name: same credential.
   const seen = new Map();
   listings.forEach((x, i) => {
-    const keys = [];
     const n = normName(x.credential);
-    if (n) keys.push(`n:${n}`);
-    const u = normUrl(x.url);
-    if (u && !GENERIC_URL.test(u) && !ambiguous.has(u)) keys.push(`u:${u}`);
-    for (const k of keys) {
-      if (seen.has(k)) union(i, seen.get(k)); else seen.set(k, i);
-    }
+    if (!n) return;
+    if (seen.has(n)) union(i, seen.get(n)); else seen.set(n, i);
   });
+  // Same specific URL: same credential only when the names are compatible
+  // (checked pair by pair, so a shared page used by two ladders for two
+  // different credentials never joins them). A bare domain (no path) is a
+  // home page, not an identity.
+  const byUrl = new Map();
+  listings.forEach((x, i) => {
+    const u = normUrl(x.url);
+    if (!u || !u.includes('/') || GENERIC_URL.test(u) || ambiguous.has(u)) return;
+    if (!byUrl.has(u)) byUrl.set(u, []);
+    byUrl.get(u).push(i);
+  });
+  for (const idx of byUrl.values()) {
+    for (let a = 0; a < idx.length; a += 1) {
+      for (let b = a + 1; b < idx.length; b += 1) {
+        if (sameOnUrl(listings[idx[a]].credential, listings[idx[b]].credential)) union(idx[a], idx[b]);
+      }
+    }
+  }
   const groups = new Map();
   listings.forEach((x, i) => {
     const r = find(i);
@@ -172,15 +205,16 @@ export function analyse(root) {
     // cross-ladder
     const ladders = new Set(g.map((x) => x.ladder));
     if (ladders.size < 2) continue;
-    // Field ladders: the rung each places it at (crosswalk first, else lowest rung page).
+    // Field ladders: the rung each places it at (lowest crosswalk entry, else lowest rung page).
     const fieldAt = new Map();
     for (const x of g.filter((y) => y.size === 'field')) {
       const r = Number(x.rung);
       if (!Number.isFinite(r)) continue;
       const cur = fieldAt.get(x.ladder);
-      if (x.source === 'crosswalk' || cur === undefined || (cur.source !== 'crosswalk' && r < cur.rung)) {
-        if (!(cur && cur.source === 'crosswalk' && x.source !== 'crosswalk')) fieldAt.set(x.ladder, { rung: r, source: x.source });
-      }
+      const xc = x.source === 'crosswalk';
+      const cc = cur && cur.source === 'crosswalk';
+      // a crosswalk entry beats a rung page; otherwise the lower rung wins
+      if (!cur || (xc && !cc) || (xc === cc && r < cur.rung)) fieldAt.set(x.ladder, { rung: r, source: x.source });
     }
     const lines = [];
     const fieldRungs = new Set([...fieldAt.values()].map((v) => v.rung));

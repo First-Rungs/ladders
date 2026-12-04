@@ -49,11 +49,6 @@ credential_crosswalk:
     rung: 30
     url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles
     note: Calibration, sits at 30 here but 40 on Software Development because the course is not AI-specific and shows only the data and impact-of-computing part of AI depth, not building a model. About this rung for data and the impact of computing. Proposal until a maintainer confirms.
-  - credential: AP Computer Science A (exam score of 3 or higher)
-    issuer: College Board
-    rung: 40
-    url: https://apcentral.collegeboard.org/courses/ap-computer-science-a
-    note: Calibration, sits at 40 here but 50 on Software Development because it shows the programming this rung needs, not machine learning, so it signals less depth in AI. Programming foundation for this rung, not AI. Proposal until a maintainer confirms.
   - credential: Professional Machine Learning Engineer
     issuer: Google Cloud
     rung: 80

@@ -71,3 +71,41 @@ test('different credentials sharing one program page are not merged', () => {
   assert.equal(r.drift.length, 0);
   assert.equal(r.internal.length, 0);
 });
+
+test('a shared page used by two ladders for two different credentials does not join them', () => {
+  const root = makeRoot([
+    field('alpha', [cw('Cooking 101', 10, 'https://example.org/cooking')]),
+    field('beta', [cw('Cooking 201', 20, 'https://example.org/cooking')]),
+    field('gamma', [cw('Pattern, Sportsman class', 50, 'https://example.org/pattern')]),
+    field('delta', [cw('Pattern, Intermediate class', 60, 'https://example.org/pattern')]),
+  ]);
+  const r = analyse(root);
+  assert.equal(r.drift.length, 0);
+  assert.equal(r.explained.length, 0);
+});
+
+test('a bare home page never joins listings', () => {
+  const root = makeRoot([
+    field('alpha', [cw('Awards, Critical Essay', 55, 'https://example.org/')]),
+    field('beta', [cw('Awards, writing categories', 60, 'https://example.org')]),
+  ]);
+  assert.equal(analyse(root).drift.length, 0);
+});
+
+test('one credential named two ways on one URL is still matched', () => {
+  const root = makeRoot([
+    field('alpha', [cw('TRUST completion certificate', 20, 'https://example.org/trust')]),
+    field('beta', [cw('The Recreational UAS Safety Test (TRUST) completion certificate', 30, 'https://example.org/trust')]),
+  ]);
+  assert.equal(analyse(root).drift.length, 1);
+});
+
+test('with two crosswalk entries on one ladder, the lower one is compared', () => {
+  const root = makeRoot([
+    field('alpha', [cw('Widget Exam', 50, 'https://example.org/widget'), cw('Widget Exam', 30, 'https://example.org/widget')]),
+    field('beta', [cw('Widget Exam', 30, 'https://example.org/widget')]),
+  ]);
+  const r = analyse(root);
+  assert.equal(r.drift.length, 0);
+  assert.equal(r.internal.length, 1);
+});
