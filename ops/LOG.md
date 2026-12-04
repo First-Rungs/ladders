@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Writing 1.0.0, PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Writing 1.0.0, PR #31 open, not merged
 - Drafted the Writing field ladder (11 rungs, 0 to 100 by tens, 60 can-dos; 100 = MFA-level craft or a working writer and editor with published work across forms). End-of-high-school standards at about 50; AP English Language and first-year composition at 60; Poynter ACES editing certificates at 70, 80 and 90. Reading listed as builds_on; literary-analysis essays left to Reading. Existing icon reused. Dossier at docs/dossiers/writing.md. Checks, tests and site build pass. Independent Review: by the Coordinator (needs review). Web use: 9 searches, 13 fetches, curl link checks.
 
 ## Fri 4 Dec 2026 — Ladder Factory: Mandarin Chinese 0.1.0 (first reference ladder), PR #24 open, not merged
