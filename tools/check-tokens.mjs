@@ -9,8 +9,8 @@ import { loadTokens, definedVars, applyPlaceholders } from './tokens.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const SITE_CSS = path.join(root, 'site', 'styles.css');
 export const BUILD = path.join(root, 'site', 'build.mjs');
-// Other site style sheets held to the same rule (the Climb Card widget's sheet).
-export const EXTRA_CSS = [path.join(root, 'site', 'climb-card.css')];
+// Other site style sheets held to the same rule (the Climb Card widget's sheet, the /design-system/ page's sheet).
+export const EXTRA_CSS = [path.join(root, 'site', 'climb-card.css'), path.join(root, 'site', 'design-system.css')];
 
 const RAW = [
   [/#[0-9a-fA-F]{3,8}\b/g, 'raw hex color'],

@@ -68,6 +68,42 @@ export const semantic = (name, theme, tokens = loadTokens()) => {
   return resolve(v, tokens, theme);
 };
 
+// WCAG 2.x relative luminance and contrast ratio.
+export const luminance = (hex) => {
+  const h = hex.replace('#', '');
+  const full = h.length === 3 ? h.split('').map((c) => c + c).join('') : h.slice(0, 6);
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(full.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+export const contrast = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
+
+// [foreground, background, minimum ratio]. 4.5 = AA body text; 3 = AA large text and UI parts.
+const TEXT = 4.5, UI = 3;
+// Every semantic text/background and UI pair held to WCAG AA in both themes (tests/tokens.test.mjs; shown on /design-system/).
+export const CONTRAST_PAIRS = [
+  ['text', 'bg', TEXT], ['text', 'surface', TEXT], ['text', 'surface-raised', TEXT], ['text', 'bg-wash', TEXT], ['text', 'surface-sunken', TEXT],
+  ['text-muted', 'bg', TEXT], ['text-muted', 'surface', TEXT], ['text-muted', 'surface-raised', TEXT], ['text-muted', 'bg-wash', TEXT],
+  ['link', 'bg', TEXT], ['link', 'surface', TEXT], ['link', 'surface-raised', TEXT], ['link', 'bg-wash', TEXT], ['link-hover', 'bg', TEXT],
+  ['eyebrow', 'bg', TEXT], ['eyebrow', 'bg-wash', TEXT], ['eyebrow', 'surface', TEXT],
+  ['facet-head', 'surface', TEXT], ['facet-hands', 'surface', TEXT], ['facet-heart', 'surface', TEXT], ['facet-head', 'bg-wash', TEXT],
+  ['accent-text', 'accent', TEXT], ['accent-text', 'accent-hover', TEXT], ['text-inverse', 'text', TEXT],
+  ['safety-text', 'safety-bg', TEXT], ['gate-text', 'gate-bg', TEXT], ['link', 'gate-bg', TEXT],
+  ['draft-text', 'draft-bg', TEXT], ['banner-text', 'banner-bg', TEXT], ['link', 'banner-bg', TEXT],
+  ['review-text', 'review-bg', TEXT], ['expert-text', 'expert-bg', TEXT],
+  ['error-text', 'error-bg', TEXT], ['success-text', 'success-bg', TEXT], ['text', 'success-bg', TEXT], ['text', 'error-bg', TEXT],
+  ['text', 'field-ladder-bg', TEXT], ['text-muted', 'field-ladder-bg', TEXT], ['link', 'field-ladder-bg', TEXT],
+  ['skill-ladder-text', 'skill-ladder-bg', TEXT], ['text', 'skill-ladder-bg', TEXT], ['text', 'accent-soft', TEXT],
+  ['border-strong', 'bg', UI], ['border-strong', 'surface', UI],
+  ['focus-ring', 'bg', UI], ['focus-ring', 'surface', UI], ['focus-ring', 'bg-wash', UI],
+  ['accent', 'bg', UI], ['accent', 'surface', UI],
+  ['accent-icon', 'bg', UI], ['accent-icon', 'surface', UI], ['accent-icon', 'bg-wash', UI], ['accent-icon', 'field-ladder-bg', UI],
+  ['ink-icon', 'bg', UI], ['ink-icon', 'bg-wash', UI],
+  ['track-fill', 'bg', UI], ['track-fill', 'field-ladder-bg', UI], ['track-tick', 'field-ladder-bg', UI], ['track-tick', 'bg', UI],
+  ['field-ladder-accent', 'field-ladder-bg', UI], ['chart-axis', 'surface', UI],
+  ['zone-label', 'field-ladder-bg', TEXT], ['zone-label-master', 'field-ladder-bg', TEXT], ['zone-label', 'surface', TEXT], ['zone-label-master', 'surface', TEXT],
+  ['track-fill', 'zone-explore', UI], ['track-tick', 'zone-explore', UI], ['track-fill', 'zone-commit', UI],
+];
+
 export function counts(tokens = loadTokens()) {
   return { primitive: tokens.primitive.size, semantic: tokens.themes.light.size, semanticValues: tokens.themes.light.size + tokens.themes.dark.size, component: tokens.component.size };
 }

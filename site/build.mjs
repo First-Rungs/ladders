@@ -1,6 +1,6 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
-// Apache-2.0. No accounts, no data about children. Cookieless Plausible analytics (site/analytics.json), never on /card/.
+// Apache-2.0. No accounts, no data about children. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -77,10 +77,12 @@ const PLAUSIBLE_SNIPPET = ANALYTICS ? `
 </script>` : '';
 const ANALYTICS_MARK = '<!--@ANALYTICS-->';
 const isCardPath = (rel) => rel === 'card' || rel.startsWith('card/');
+// /design-system/ is Jordan's own unlisted reference page: no analytics there either.
+const isDesignSystemPath = (rel) => rel === 'design-system' || rel.startsWith('design-system/');
 function write(rel, html) {
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(ANALYTICS_MARK, () => (isCardPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -209,7 +211,7 @@ const SUN = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width=
 const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-theme-toggle>${uiIcon('moon', MOON)}${uiIcon('sun', SUN)}</button>`;
 // Breadcrumbs drop "Home /": the logo already goes home.
 const HOME = '<a href="/">Home</a>';
-function page({ title, desc, body, crumbs, wide, head = '' }) {
+function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title ? `${title} · First Rungs` : 'First Rungs · Climb the first rungs early')}</title>
 <meta name="description" content="${esc(desc || DESCRIPTOR)}">
@@ -220,7 +222,7 @@ function page({ title, desc, body, crumbs, wide, head = '' }) {
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
-<style>${CSS}</style></head><body>
+<style>${CSS}${css}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap${wide ? ' wide' : ''}"><a class="brand" href="/">${MARK}first rungs</a>
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
@@ -312,7 +314,7 @@ const SEARCH_JS = `
 const searchBox = ({ mode, scope, empty, status, label, action }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}" data-empty="${empty}" data-status="${status}" action="${action}" method="get">
 <label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="Try skiing, cooking, robots, writing"><button type="submit">Search</button></div><p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
-const familyTiles = (hrefBase) => `<ul class="famgrid">${families.map((f) => { const counts = [f.fields.length ? `${f.fields.length} field` : '', f.skillCount ? `${f.skillCount} skill` : ''].filter(Boolean).join(' \u00b7 '); const full = [f.fields.length ? plural(f.fields.length, 'field ladder', 'field ladders') : '', f.skillCount ? plural(f.skillCount, 'skill ladder', 'skill ladders') : ''].filter(Boolean).join(' and '); return `<li><a class="fam" href="${hrefBase}#${f.slug}">${familyImg(f, 40)}<span class="ft"><b>${esc(f.name)}</b><span class="fc" aria-hidden="true">${counts}</span>${vh(full)}</span></a></li>`; }).join('')}</ul>`;
+const familyTiles = (hrefBase, list = families) => `<ul class="famgrid">${list.map((f) => { const counts = [f.fields.length ? `${f.fields.length} field` : '', f.skillCount ? `${f.skillCount} skill` : ''].filter(Boolean).join(' \u00b7 '); const full = [f.fields.length ? plural(f.fields.length, 'field ladder', 'field ladders') : '', f.skillCount ? plural(f.skillCount, 'skill ladder', 'skill ladders') : ''].filter(Boolean).join(' and '); return `<li><a class="fam" href="${hrefBase}#${f.slug}">${familyImg(f, 40)}<span class="ft"><b>${esc(f.name)}</b><span class="fc" aria-hidden="true">${counts}</span>${vh(full)}</span></a></li>`; }).join('')}</ul>`;
 
 // ---------- pages ----------
 // Opportunity articles (articles/<ladder-id>.md): what reaching 100 opens up, linked from the homepage, /how-it-works and each ladder.
@@ -384,6 +386,22 @@ const WHY_POINTS = [
 const FOUNDER_QUOTE = 'The first rungs of many careers are disappearing, and children can\'t wait until their twenties to start climbing toward mastery.';
 const madeLine = () => `<ol class="madeline">${MADE_STEPS.map(([icon, label]) => `<li>${ui(icon, 20)}<span>${label}</span></li>`).join('')}</ol>`;
 
+// Homepage pieces, shared with /design-system/.
+const resultItem = (l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`;
+const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a href="/how-it-works/#made">How we make them</a></p>`;
+const FOUNDER_FIGURE = `<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></figcaption></figure>`;
+const trustBand = () => `<section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
+<p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
+<ul class="inst">${homeInst.map((i) => `<li><a href="${esc(i.url)}">${esc(i.name)}</a></li>`).join('')}<li class="instmore"><a href="/institutions/">and ${n(institutions.length - homeInst.length)} more</a></li></ul>
+<p><a href="/institutions/">See all ${n(institutions.length)} institutions</a></p>
+<p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
+<h3 id="made-h">How every ladder is made</h3>
+${madeLine()}
+<p class="revline">${REVIEW_LINE}</p>
+${STAT_LINE}
+${FOUNDER_FIGURE}
+<p class="helpline">${ui('nominate', 20)}<span>Know a field? <a href="/contribute/nominate/">Help review it</a></span></p></section>`;
+
 write('', page({ wide: true, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
@@ -404,22 +422,12 @@ ${seeARung}</section>
 
 <section class="hsec" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
-<ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`).join('')}</ul>
+<ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map(resultItem).join('')}</ul>
 <p class="hint" id="home-empty" hidden>No ladder matches that yet. <a href="/ladders/">See every ladder</a> or <a href="/contribute/new-ladder/">propose a new one</a>.</p>
 ${familyTiles('/ladders/')}
 <p><a href="/ladders/">See all ${ladders.length} ladders</a></p></section>
 
-<section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
-<p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
-<ul class="inst">${homeInst.map((i) => `<li><a href="${esc(i.url)}">${esc(i.name)}</a></li>`).join('')}<li class="instmore"><a href="/institutions/">and ${n(institutions.length - homeInst.length)} more</a></li></ul>
-<p><a href="/institutions/">See all ${n(institutions.length)} institutions</a></p>
-<p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
-<h3 id="made-h">How every ladder is made</h3>
-${madeLine()}
-<p class="revline">${REVIEW_LINE}</p>
-<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a href="/how-it-works/#made">How we make them</a></p>
-<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></figcaption></figure>
-<p class="helpline">${ui('nominate', 20)}<span>Know a field? <a href="/contribute/nominate/">Help review it</a></span></p></section>
+${trustBand()}
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
@@ -496,6 +504,38 @@ const masteryBlock = (l) => {
 <p class="mtitle"><a href="/ladders/${l.id}/${top.key}/">${esc(top.title)}</a></p><p>${esc(summaryOf(top))}</p>
 ${l.article ? `<p class="mopen">${ui('next', 20)}<span><a href="/ladders/${l.id}/opportunities/"><b>What reaching 100 opens up</b></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</span></p>` : ''}</section>`;
 };
+// Rung-page pieces, shared with /design-system/ so its examples are the real markup.
+const rungNav = (l, r, prev, next) => {
+  const sameKey = (ref, x) => x && ref.ladder === l.id && (String(ref.rung) === x.key || ref.rung === x.rung);
+  const buildsOn = (r.prerequisites || []).filter((p) => !sameKey(p, prev)).map((p) => rungRef(p, l));
+  const leadsTo = (r.next || []).filter((p) => !sameKey(p, next)).map((p) => rungRef(p, l));
+  const pnLink = (x, rel) => `<a class="pn-${rel}" rel="${rel}" href="/ladders/${l.id}/${x.key}/">${ui('chevron-right', 20)}<span><small>${rel === 'prev' ? 'Back' : 'Next'} · ${rungPos(l, x)}</small>${esc(x.title)}</span></a>`;
+  return `<nav class="rnav" aria-label="Where this rung sits on the ${esc(l.name)} ladder">
+${l.size === 'field' ? rungTrack(l, r.rung) : stepTrack(l, r)}
+<div class="pn">${prev ? pnLink(prev, 'prev') : '<span></span>'}${next ? pnLink(next, 'next') : '<span></span>'}</div>
+${buildsOn.length ? `<p class="rel">${ui('prerequisites', 20)}<span><b>Builds on</b> ${buildsOn.join(' · ')}</span></p>` : ''}${leadsTo.length ? `<p class="rel">${ui('next', 20)}<span><b>Leads to</b> ${leadsTo.join(' · ')}</span></p>` : ''}</nav>`;
+};
+const canDosSection = (r) => {
+  const cds = r.can_dos || [];
+  const gates = new Map((r.safety || []).map((s) => [s.can_do, s.why]));
+  const checks = [...new Set(cds.map((c) => c.mentor_check).filter(Boolean))];
+  const sharedCheck = checks.length === 1 && cds.length > 1 ? checks[0] : null;
+  const card = (c) => `<li class="cando" id="${esc(c.id)}"><p class="cdtext">${inline(c.text)}</p><a class="cid" href="#${esc(c.id)}" data-copy="${esc(c.id)}" title="Copy can-do ID: ${esc(c.id)}"><span aria-hidden="true">#</span>${vh(`Copy can-do ID ${esc(c.id)}`)}</a>
+${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${c.mentor_check && !sharedCheck ? `<details class="check"><summary>${ui('mentor-check', 20)}How a mentor checks it</summary><p>${inline(c.mentor_check)}</p></details>` : ''}</li>`;
+  return cds.length ? `<section class="candos" aria-labelledby="cd-h">${secHead('cd-h', 'can-dos', 'Can-dos', checks.length && !sharedCheck ? `<button type="button" class="showall" data-show-checks hidden aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button>` : '')}
+${['head', 'hands', 'heart'].filter((f) => cds.some((c) => c.facet === f)).map((f) => `<div class="fblock ${f}"><h3>${ui(`facet-${f}`, 28)}<span>${FACET[f]} <small>${FACET_LONG[f]}</small></span></h3><ul class="cdlist">${cds.filter((c) => c.facet === f).map(card).join('')}</ul></div>`).join('')}
+${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks it</b> ${inline(sharedCheck)}</span></p>` : ''}</section>` : '';
+};
+const tellSection = (l, r) => {
+  const secs = bodySections(r.body);
+  const sec = (t) => (secs.find((x) => x.title === t) || {}).text || '';
+  const isRef = l.kind === 'reference';
+  let evidence = sec('Evidence');
+  if (isRef) evidence = evidence.replace(/\s*Read each level's description at its publisher[^.]*\./g, '').trim();
+  const tellRows = [['looks-like', 'What it looks like', sec('What it looks like')], ['not-yet', 'Not yet', sec('Not yet')], ['evidence', 'Evidence', evidence]].filter((x) => x[2]);
+  return tellRows.length ? `<section aria-labelledby="tell-h"><h2 id="tell-h">How to tell</h2><dl class="tell">${tellRows.map(([icon, label, text]) => `<div><dt>${ui(icon, 20)}${label}</dt><dd>${md(text, 2)}</dd></div>`).join('')}</dl></section>` : '';
+};
+const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
 for (const l of ladders) {
   const rs = l.rungsData;
   const ct = countsTowardText(l, { links: true });
@@ -543,12 +583,9 @@ ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</stron
 
   rs.forEach((r, i) => {
     const prev = rs[i - 1], next = rs[i + 1];
-    const cds = r.can_dos || [];
     const gates = new Map((r.safety || []).map((s) => [s.can_do, s.why]));
     const secs = bodySections(r.body);
     const sec = (t) => (secs.find((x) => x.title === t) || {}).text || '';
-    const checks = [...new Set(cds.map((c) => c.mentor_check).filter(Boolean))];
-    const sharedCheck = checks.length === 1 && cds.length > 1 ? checks[0] : null;
     const isRef = l.kind === 'reference';
     const stds = standardsOf(l);
 
@@ -557,21 +594,10 @@ ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</stron
     if (isRef && stds.length) lede = splitSentences(lede).filter((x) => !/\bsits? (?:about )?here\b/.test(x)).join(' ') || lede;
 
     // Navigator: position, track, prev/next, builds on, leads to.
-    const sameKey = (ref, x) => x && ref.ladder === l.id && (String(ref.rung) === x.key || ref.rung === x.rung);
-    const buildsOn = (r.prerequisites || []).filter((p) => !sameKey(p, prev)).map((p) => rungRef(p, l));
-    const leadsTo = (r.next || []).filter((p) => !sameKey(p, next)).map((p) => rungRef(p, l));
-    const pnLink = (x, rel) => `<a class="pn-${rel}" rel="${rel}" href="/ladders/${l.id}/${x.key}/">${ui('chevron-right', 20)}<span><small>${rel === 'prev' ? 'Back' : 'Next'} · ${rungPos(l, x)}</small>${esc(x.title)}</span></a>`;
-    const nav = `<nav class="rnav" aria-label="Where this rung sits on the ${esc(l.name)} ladder">
-${l.size === 'field' ? rungTrack(l, r.rung) : stepTrack(l, r)}
-<div class="pn">${prev ? pnLink(prev, 'prev') : '<span></span>'}${next ? pnLink(next, 'next') : '<span></span>'}</div>
-${buildsOn.length ? `<p class="rel">${ui('prerequisites', 20)}<span><b>Builds on</b> ${buildsOn.join(' · ')}</span></p>` : ''}${leadsTo.length ? `<p class="rel">${ui('next', 20)}<span><b>Leads to</b> ${leadsTo.join(' · ')}</span></p>` : ''}</nav>`;
+    const nav = rungNav(l, r, prev, next);
 
     // Can-dos, grouped Head / Hands / Heart.
-    const card = (c) => `<li class="cando" id="${esc(c.id)}"><p class="cdtext">${inline(c.text)}</p><a class="cid" href="#${esc(c.id)}" data-copy="${esc(c.id)}" title="Copy can-do ID: ${esc(c.id)}"><span aria-hidden="true">#</span>${vh(`Copy can-do ID ${esc(c.id)}`)}</a>
-${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${c.mentor_check && !sharedCheck ? `<details class="check"><summary>${ui('mentor-check', 20)}How a mentor checks it</summary><p>${inline(c.mentor_check)}</p></details>` : ''}</li>`;
-    const canDos = cds.length ? `<section class="candos" aria-labelledby="cd-h">${secHead('cd-h', 'can-dos', 'Can-dos', checks.length && !sharedCheck ? `<button type="button" class="showall" data-show-checks hidden aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button>` : '')}
-${['head', 'hands', 'heart'].filter((f) => cds.some((c) => c.facet === f)).map((f) => `<div class="fblock ${f}"><h3>${ui(`facet-${f}`, 28)}<span>${FACET[f]} <small>${FACET_LONG[f]}</small></span></h3><ul class="cdlist">${cds.filter((c) => c.facet === f).map(card).join('')}</ul></div>`).join('')}
-${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks it</b> ${inline(sharedCheck)}</span></p>` : ''}</section>` : '';
+    const canDos = canDosSection(r);
 
     // Reference rungs: standards and credentials in one table, the caveat once.
     const refTable = isRef && (stds.length || (r.credentials || []).length) ? `<section aria-labelledby="std-h">${secHead('std-h', 'credentials', 'Standards and credentials at this rung')}
@@ -579,10 +605,7 @@ ${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a
 <p class="hint">Placements are First Rungs' own; read each level's description at its publisher.</p></section>` : '';
 
     // How to tell: looks like, not yet, evidence, as three labelled rows.
-    let evidence = sec('Evidence');
-    if (isRef) evidence = evidence.replace(/\s*Read each level's description at its publisher[^.]*\./g, '').trim();
-    const tellRows = [['looks-like', 'What it looks like', sec('What it looks like')], ['not-yet', 'Not yet', sec('Not yet')], ['evidence', 'Evidence', evidence]].filter((x) => x[2]);
-    const tell = tellRows.length ? `<section aria-labelledby="tell-h"><h2 id="tell-h">How to tell</h2><dl class="tell">${tellRows.map(([icon, label, text]) => `<div><dt>${ui(icon, 20)}${label}</dt><dd>${md(text, 2)}</dd></div>`).join('')}</dl></section>` : '';
+    const tell = tellSection(l, r);
 
     // Any other sections the rung file carries (Beyond 100, Shared ground…), as written.
     const KNOWN = new Set(['Summary', 'What it looks like', 'Not yet', 'Evidence', 'How a mentor checks it', 'Safety', 'Credentials']);
@@ -604,7 +627,7 @@ ${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a
 
     // Credentials (authored): only when something is mapped; each item tagged as a proposal.
     const creds = isRef ? [] : credentialItems(sec('Credentials'));
-    const credentials = creds.length ? `<section aria-labelledby="cr-h">${secHead('cr-h', 'credentials', 'Credentials')}<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul></section>` : '';
+    const credentials = creds.length ? `<section aria-labelledby="cr-h">${secHead('cr-h', 'credentials', 'Credentials')}${credsList(creds)}</section>` : '';
     const ways = (r.ways_to_learn || []).length ? `<section aria-labelledby="wl-h">${secHead('wl-h', 'ways-to-learn', 'Ways to learn')}${waysList(r.ways_to_learn)}</section>` : '';
 
     write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
@@ -1000,6 +1023,8 @@ const INST_JS = `
   var q0=new URLSearchParams(location.search).get('q'); if(q0) input.value=q0;
   input.addEventListener('input',run); input.form.addEventListener('submit',function(e){e.preventDefault();run()}); run();
 })();`;
+// The institutions table's row and head, shared with /design-system/.
+let instRowHtml, instThead;
 {
   const dash = '—';
   const cell = (v) => (v && v !== dash ? esc(v) : `<span class="muted" title="Not confirmed yet">${dash}</span>`);
@@ -1018,13 +1043,15 @@ const INST_JS = `
 <td data-label="Headquarters">${cell(r.headquarters)}</td>
 <td data-label="Type">${cell(r.type)}</td></tr>`;
   };
+  instRowHtml = rowHtml;
+  instThead = `<thead><tr><th scope="col" data-key="rank" data-num="1" aria-sort="ascending">#</th><th scope="col" data-key="name">Institution</th><th scope="col" data-key="credentials" data-num="1">Credentials pointed to</th><th scope="col" data-key="ladders" data-num="1">Ladders</th><th scope="col" data-key="founded" data-num="1">Founded</th><th scope="col" data-key="hq">Headquarters</th><th scope="col" data-key="type">Type</th></tr></thead>`;
   write('institutions', page({ title: 'Institutions our ladders point to', desc: `The ${institutions.length} institutions that issue the credentials First Rungs ladders point to, ranked by how many credentials we point to.`, crumbs: '<a href="/">Home</a>', wide: true, body: `
 <h1>Institutions our ladders point to</h1>
 <p class="lede">Leading institutions already set the bar in their fields. Our ladders point to ${n(totalCreds)} credentials from ${n(institutions.length)} of them: badges, certificates, exams and awards a young person can earn along the climb.</p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
 <form class="search" role="search" action="/institutions/" method="get"><label for="inst-q">Search the institutions</label><div class="sbox"><input id="inst-q" type="search" name="q" autocomplete="off" placeholder="Try Scouting, chess, Utah, university"><button type="submit">Search</button></div><p class="hint" id="inst-status" role="status" aria-live="polite"></p></form>
 <div class="insttable"><table id="inst-table"><caption class="vh">Institutions ranked by credentials pointed to. Select a column heading to sort.</caption>
-<thead><tr><th scope="col" data-key="rank" data-num="1" aria-sort="ascending">#</th><th scope="col" data-key="name">Institution</th><th scope="col" data-key="credentials" data-num="1">Credentials pointed to</th><th scope="col" data-key="ladders" data-num="1">Ladders</th><th scope="col" data-key="founded" data-num="1">Founded</th><th scope="col" data-key="hq">Headquarters</th><th scope="col" data-key="type">Type</th></tr></thead>
+${instThead}
 <tbody>${institutions.map(rowHtml).join('')}</tbody></table></div>
 <p class="hint" id="inst-empty" hidden>No institution matches that. Try a shorter word.</p>
 <h2 id="how-counted">How we count</h2>
@@ -1204,6 +1231,25 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
     });
   }
   fs.writeFileSync(path.join(feedDir, 'index.json'), JSON.stringify({ feed_version: 1, generated_at: new Date().toISOString(), docs: `${REPO}/blob/main/docs/FEED.md`, license: 'Ladders CC BY 4.0 (credit First Rungs and link firstrungs.org)', ladders: index }, null, 2));
+}
+
+// ---------- /design-system/: unlisted reference, built from the repo's own sources (site/design-system.mjs) ----------
+// Nothing on the site links here; noindex, no analytics (write() skips it), and no sitemap lists it.
+{
+  const { designSystemBody, DS_JS } = await import('./design-system.mjs');
+  const readExample = (f) => JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', f), 'utf8'));
+  const HEADER_HTML = page({ body: '' }).match(/<header class="site">[\s\S]*?<\/header>/)[0];
+  const dsCss = applyPlaceholders(fs.readFileSync(path.join(here, 'design-system.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+  const { body } = designSystemBody({
+    esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
+    demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
+    rungNav, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
+    citation, FOUNDER_FIGURE, trustBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
+    cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
+  });
+  write('design-system', page({ title: 'Design system', desc: 'First Rungs design system reference.', wide: true,
+    head: '\n<meta name="robots" content="noindex, nofollow">', css: dsCss,
+    body: `${body}\n<script src="/js/climb-card.js"></script><script>${SEARCH_JS}</script><script>${RUNG_JS}</script><script>${DS_JS}</script>` }));
 }
 
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);
