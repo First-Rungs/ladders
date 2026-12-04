@@ -7,8 +7,8 @@ version: 1.0.0
 summary: >
   Writing for real readers: from telling a story for someone to write down, to
   writing the main forms well, to writing and editing to a professional
-  standard, to a publication-ready book and a published body of work across
-  forms at the depth of an MFA or a working writer and editor.
+  standard, to a publication-ready book and published work in more than one
+  form at the depth of an MFA or a working writer and editor.
 why_it_matters: >
   Writing is how people make a case, explain what they know and tell what
   happened to them, to readers they will never meet. AI tools now produce
@@ -27,7 +27,7 @@ scope: >
   master writer can do across them.
   Beyond 100 (a note, not a rung): several published books, years as a staff
   writer, editor or editor-in-chief, full professional editing certification
-  (which Editors Canada advises only after years of full-time editing), and
+  (Editors Canada recommends at least five years of full-time editing first), and
   years of teaching writing.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
@@ -100,7 +100,7 @@ credential_crosswalk:
     issuer: Editors Canada
     rung: 100
     url: https://editors.ca/professional-development/certification
-    note: One designation is about this rung for editing; full Certified Professional Editor standing (all four exams) usually comes past 100, since Editors Canada advises years of full-time editing first. Proposal until the issuer or a maintainer confirms.
+    note: Skill for one designation is about this rung, but Editors Canada recommends at least five years of full-time editing before any of its exams, so most editors sit one past 100; full Certified Professional Editor standing (all four exams) is past 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
 sources:
   - title: MFA program learning outcomes
     publisher: San José State University, Department of English
