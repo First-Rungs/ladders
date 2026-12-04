@@ -17,7 +17,12 @@ Schedules are Mountain time. Real work starts Mon 7 Dec 2026, after the weekly u
 
 ## Shared rules for every run
 - Read `ops/PACKET.md`, `ops/FOR-JORDAN.md` and the newest `ops/LOG.md` entries first. Skip work an open pull request already covers.
-- Work on a branch named `<thread>/<topic>`; open a pull request with `gh`; merge with `gh pr merge --squash` only after a separate Independent Review subagent passes it and the `checks` status passes. If gh can't, leave the branch pushed and log it.
+- Work on a branch named `<thread>/<topic>`. `gh pr …` commands do not work from these sessions (no GraphQL); use the REST API through `gh api`:
+  - open: `gh api repos/First-Rungs/ladders/pulls -f title='…' -f head='<branch>' -f base='main' -f body='…' --jq .number`
+  - check status: `gh api repos/First-Rungs/ladders/commits/<branch>/check-runs --jq '.check_runs[] | [.name,.status,.conclusion]'`
+  - merge (only after a separate Independent Review subagent passes it and `checks` succeeded): `gh api -X PUT repos/First-Rungs/ladders/pulls/<n>/merge -f merge_method=squash`
+  - list: `gh api 'repos/First-Rungs/ladders/pulls?state=all&per_page=20' --jq '.[] | [.number,.state,.title,.merged_at,.html_url]'`
+  If a call is refused, leave the branch pushed and log it.
 - Add one dated line to `ops/LOG.md` per run: what shipped, review verdict, web use.
 - Economical: targeted searches, fetch only what you cite, stop when the job is done.
 - Never message anyone, sign up for anything, spend money, or post publicly. Accounts and money go to `ops/FOR-JORDAN.md` with click-by-click steps.
