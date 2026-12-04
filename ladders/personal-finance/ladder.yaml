@@ -32,7 +32,7 @@ scope: >
   (meals, repairs, schedules) are their own ladders. Skill ladders such as
   Budgeting and Saving and Investing count toward rungs here.
   Beyond 100 (a note, not a rung): full CFP certification including its
-  experience requirement, years of practice running a planning firm or a
+  bachelor's degree, exam, experience and ethics requirements, years of practice running a planning firm or a
   counseling program, specialist designations in tax, estate or retirement
   planning, and training other planners.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
@@ -56,7 +56,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 40
     url: https://www.scouting.org/merit-badges/personal-management
-    note: About this rung (a budget tracked over several months, a family savings plan, saving versus investing, credit and insurance explained). Its time-management and career requirements belong to other ladders. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (a budget tracked over several months, a family savings plan, saving versus investing, credit and insurance explained). Its time-management, project and career requirements belong to other ladders. The rung's can-dos are written on different tasks, not on the badge's requirements. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: High school personal finance course required for graduation (states that guarantee one)
     issuer: State education departments (tracked by Next Gen Personal Finance)
     rung: 50
@@ -72,7 +72,7 @@ credential_crosswalk:
     rung: 90
     url: https://www.finra.org/investors/professional-designations/afc
     note: About this rung. The AFC asks for supervised counseling experience, a proctored exam and continuing education, so many earn it after reaching this rung's skills. Proposal until the issuer or a maintainer confirms.
-  - credential: CFP Board education requirement through a Registered Program, including the capstone financial plan
+  - credential: CFP Board Registered Program coursework, including the capstone financial plan (the coursework part of CFP Board's education requirement)
     issuer: CFP Board
     rung: 100
     url: https://www.cfp.net/certification-process/education-requirement/certification-coursework-requirement/what-youll-learn
@@ -81,7 +81,7 @@ credential_crosswalk:
     issuer: CFP Board
     rung: 100
     url: https://www.cfp.net/
-    note: About this rung as readiness of knowledge and judgment. Full certification also needs an exam, work experience and an ethics commitment, so the full mark usually comes past 100 (see the Beyond 100 note). Proposal until the issuer or a maintainer confirms.
+    note: About this rung as readiness of knowledge and judgment. CFP Board's education requirement has two parts, the Registered Program coursework and a bachelor's degree in any field (which may be finished up to five years after the exam). Full certification also needs the CFP exam, work experience and agreement to CFP Board's ethics standards, so the full mark usually comes past 100 (see the Beyond 100 note). Proposal until the issuer or a maintainer confirms.
   - credential: Master's degree in personal financial planning
     issuer: Accredited universities (example, University of Missouri)
     rung: 100
@@ -92,6 +92,10 @@ sources:
     publisher: CFP Board
     url: https://www.cfp.net/certification-process/education-requirement/certification-coursework-requirement/what-youll-learn
     used_for: defining rung 100 (the eight domains, including psychology of financial planning and professional conduct; the capstone comprehensive plan)
+  - title: Education requirement (coursework through a Registered Program, plus a bachelor's degree)
+    publisher: CFP Board
+    url: https://www.cfp.net/certification-process/education-requirement
+    used_for: rung 100 and the Beyond 100 note (what the coursework covers and that full certification also needs a bachelor's degree, exam, experience and ethics)
   - title: MS in Personal Financial Planning
     publisher: University of Missouri
     url: https://catalog.missouri.edu/collegeofagriculturefoodandnaturalresources/personalfinancialplanning/ms-personal-financial-planning
