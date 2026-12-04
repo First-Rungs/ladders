@@ -52,3 +52,23 @@
 - OpenStax, Nursing titles: https://www2.openstax.org/nursing (book slugs confirmed through the OpenStax catalog API)
 
 Link check: cpr.heart.org and redcross.org refuse scripted requests (403) but opened normally in a browser fetch (same as the First Aid ladder). The NCSBN Clinical Judgment Measurement Model page (ncsbn.org/14798.htm) returned 404 and is not used.
+
+## 2.0.0 re-scale: master level at 100 (4 Dec 2026)
+**Ruling.** Jordan, 4 Dec 2026, 15:19: licensed fields put master level at 100 (option B). 100 = master's-level practice, what a highly capable learner at master's depth can do; the base license sits around 70 to 80.
+
+**New placements.** 60 skills lab (unchanged) · 65 clinical rotations (was 70) · 70 registered nurse license with a bachelor's degree (was 80) · 80 competent bachelor's-level practice, residency, precepting (was 90) · 90 specialty certification, charge, unit quality project, mentoring, aiming at a master's role (was 100) · 100 master's-level nursing (new).
+
+**What 100 means now.** A master's in nursing, finished or in its final term, with AACN's advanced-level (Level 2) sub-competencies, which AACN says do not differ between master's and DNP graduates, in a role such as clinical nurse leader, nurse educator or nurse leader, or a program preparing for an advanced practice role. Two role certifications are open to new master's graduates and anchor the rung: CNL (AACN: for graduates of master's and post-master's CNL programs; a master's-educated nurse who coordinates care, puts evidence into practice and evaluates outcomes for a patient group) and CNE (NLN option A: a master's in nursing with a major emphasis in nursing education, no work experience required). APRN practice stays past 100: NCSBN's APRN Consensus Model needs graduate education, a nationally accredited certification exam and a separate APRN license.
+
+**Is 100 reachable by the mid-twenties?** On the fastest lawful route: a BSN at the usual time, then a master's (RN-to-MSN or part-time while working) finishing about two years later. Rung 90's specialty certification needs about two years of practice hours (CMSRN 2,000 hours in three years; CCRN direct-care hours over two years), which a nurse working while studying can meet in the same window; "finished or in its final term" keeps 100 honest for a learner who has done the master's-level work but not yet graduated. A reviewer should test whether 90's specialty certification should become one of several options.
+
+**IDs.** Major version: all 59 1.0.0 IDs mapped in `ladders/nursing/rescale-map.csv`; none retired, wording unchanged. The six rung 100 IDs are new and reuse the `nursing-100-*` pattern with new meanings (the old rung 100 can-dos are now `nursing-90-*`).
+
+**Automation check.** Rung 100's tool can-do is about judging a new digital or AI tool before a unit adopts it (evidence, trial, recommendation), a step above rung 90's catching a tool's bad output at the bedside.
+
+**Sources opened for 2.0.0.**
+- AACN, The Essentials FAQs (advanced-level sub-competencies; master's and DNP the same; four spheres, ten domains): https://www.aacnnursing.org/essentials/faqs
+- AACN, CNL Certification: https://aacnnursing.org/CNL-Certification
+- NLN, CNE eligibility: https://www.nln.org/awards-recognition/cne/Certification-for-Nurse-Educatorscne/cne-eligibility
+- NLN, CNE-n (novice) eligibility (read, not cited in the ladder): https://www.nln.org/certification/Certification-for-Nurse-Educatorscne-n/cne-novice-eligibility
+- NCSBN, APRN Consensus Model: https://www.ncsbn.org/nursing-regulation/practice/aprn.page

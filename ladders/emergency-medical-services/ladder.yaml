@@ -3,13 +3,14 @@ name: Emergency Medical Services
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 2.0.0
 summary: >
   Caring for sick and injured people before they reach the hospital, from
   knowing who comes when someone calls for help, through certified first aid
-  and work as an emergency medical responder and EMT, to practice as a licensed
-  paramedic who leads a crew, teaches paramedic students in the field and
-  improves how their service works.
+  and work as an emergency medical responder and EMT, through a paramedic
+  license and leading a crew, to the top of EMS practice: a board-certified
+  critical care or flight paramedic who leads part of a service, such as its
+  education or quality program, with a degree behind them.
 why_it_matters: >
   When someone collapses, crashes or falls, the first people with medical
   training to reach them are usually an ambulance crew. The habits that make a
@@ -21,7 +22,7 @@ scope: >
   care and transport, hand-over to the hospital, incidents with many patients,
   medical direction, and leading and teaching crews. The four licensure levels
   follow the National EMS Scope of Practice Model (NHTSA): emergency medical
-  responder at 50, EMT at 60, advanced EMT as an option at 70, paramedic at 80.
+  responder at 50, EMT at 60, advanced EMT as an option at 65, paramedic at 70.
   This ladder says what a learner can do and points to the state-approved
   courses, accredited programs, National Registry exams and state licenses that
   teach, check and permit it; it never teaches a clinical procedure. Hands-on
@@ -30,17 +31,19 @@ scope: >
   certification or license as a member of an agency with a medical director,
   and each state sets its own rules, including minimum ages. Bystander first aid
   belongs to the First Aid skill ladder; nursing, medicine, firefighting,
-  lifeguarding and wilderness medicine are separate ladders. Rung 100 is a
-  highly capable paramedic with strong field experience who leads a crew and
-  precepts paramedic students, drafted on the pattern of the Nursing ladder
-  (licensed practice plus experience); a ruling on whether 100 in licensed
-  fields means licensed practice plus experience or master's-level depth is
-  pending, and this ladder will be re-scaled to match it. Beyond 100 (a note,
-  not a rung): specialty certification as a critical care, flight, community
-  or tactical paramedic; a bachelor's or master's degree in EMS or a related
-  field; and EMS supervision, education, research and leadership.
+  lifeguarding and wilderness medicine are separate ladders. Master level
+  (ruled 4 Dec 2026): licensed fields put master's-level practice at 100. EMS
+  has no common master's-level clinical role, so 100 is the field's top
+  practice: board certification as a critical care or flight paramedic (IBSC
+  CCP-C or FP-C) together with leading part of a service, such as its
+  education, quality or clinical operations, with a bachelor's or master's
+  degree in EMS, EMS management or a related field. The paramedic license sits
+  at 70, an experienced practising paramedic at 80 and crew leadership and
+  precepting at 90. Beyond 100 (a note, not a rung): directing an EMS agency
+  or an accredited paramedic program, a master's or doctorate with EMS
+  research, and the community and tactical paramedic specialties.
 icon: emergency-medical-services
-rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+rungs: [0, 10, 20, 30, 40, 50, 60, 65, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
 contributors_and_reviewers:
@@ -94,52 +97,67 @@ credential_crosswalk:
     note: State-approved EMT course that meets the National EMS Education Standards, a state-approved skills check and the National Registry exam; the state grants the license. Required at this rung.
   - credential: IS-100.C and IS-700.B (Incident Command System and NIMS)
     issuer: FEMA Emergency Management Institute
-    rung: 70
+    rung: 65
     url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
     note: Free online courses most EMS agencies ask of their members. About this rung.
   - credential: EMS Vehicle Operator Safety (EVOS)
     issuer: National Association of Emergency Medical Technicians
-    rung: 70
+    rung: 65
     url: https://www.naemt.org/education/operational-education/ems-vehicle-operator-safety
     note: One example of an emergency vehicle operator course; agencies may use their own. Only for learners their agency has drive.
   - credential: Advanced Emergency Medical Technician (AEMT) certification
     issuer: National Registry of Emergency Medical Technicians
-    rung: 70
+    rung: 65
     url: https://www.nremt.org/AEMT/Certification
     note: Optional step between EMT and paramedic; needs EMT certification or license and a state-approved AEMT course. Many learners go straight from EMT to paramedic.
   - credential: Paramedic program completion (CAAHEP-accredited, or CoAEMSP Letter of Review)
     issuer: CAAHEP, on the recommendation of CoAEMSP
-    rung: 80
+    rung: 70
     url: https://www.caahep.org/students/find-an-accredited-program
     note: Required for the National Registry paramedic exam. Programs award a certificate or an associate or bachelor's degree.
   - credential: National Registry Paramedic (NRP) certification and state paramedic license
     issuer: National Registry of Emergency Medical Technicians; each state EMS office
-    rung: 80
+    rung: 70
     url: https://www.nremt.org/Paramedic/Certification
     note: Needs current EMT certification or license, an accredited paramedic program and the National Registry exam; the state grants the license. Required at this rung.
   - credential: Prehospital Trauma Life Support (PHTLS)
     issuer: National Association of Emergency Medical Technicians
-    rung: 90
+    rung: 80
     url: https://www.naemt.org/education/trauma-education/phtls
     note: Continuing education in trauma care, developed with the American College of Surgeons Committee on Trauma. About this rung.
   - credential: Advanced Medical Life Support (AMLS)
     issuer: National Association of Emergency Medical Technicians
-    rung: 90
+    rung: 80
     url: https://www.naemt.org/education/medical-education/amls
     note: Continuing education in medical emergencies, endorsed by the National Association of EMS Physicians. About this rung.
+  - credential: Certified Flight Paramedic (FP-C)
+    issuer: International Board of Specialty Certification
+    rung: 100
+    url: https://ibscertifications.org/exam/exam-requirements
+    note: Needs a current, unrestricted paramedic license; no minimum experience, but IBSC encourages about three years in critical care, flight or a similar setting and writes the exam for experienced paramedics. Either this or CCP-C meets the rung's board certification can-do.
+  - credential: Critical Care Paramedic (CCP-C)
+    issuer: International Board of Specialty Certification
+    rung: 100
+    url: https://ibscertifications.org/exam/exam-requirements
+    note: Same license requirement and experience recommendation as FP-C. Either this or FP-C meets the rung's board certification can-do.
+  - credential: Bachelor's or master's degree in EMS, EMS management or a related field
+    issuer: Colleges and universities
+    rung: 100
+    url: https://umbc.edu/academics/programs/graduate/emergency-disaster-health-systems/emergency-and-disaster-health-systems-masters/
+    note: UMBC's master's in Emergency and Disaster Health Systems (management, education and other tracks) is one example. CAAHEP's standards ask a paramedic program director to hold at least a bachelor's degree and recommend a master's. Required at this rung, with leading part of a service.
 sources:
   - title: National EMS Scope of Practice Model 2019
     publisher: National Highway Traffic Safety Administration (Office of EMS)
     url: https://www.ems.gov/assets/National_EMS_Scope_of_Practice_Model_2019.pdf
-    used_for: the four licensure levels (EMR, EMT, AEMT, paramedic) placed at 50, 60, 70 and 80; read through the National Registry's level pages, which quote it (ems.gov refuses scripted requests); cited, never copied
+    used_for: the four licensure levels (EMR, EMT, AEMT, paramedic) placed at 50, 60, 65 and 70; read through the National Registry's level pages, which quote it (ems.gov refuses scripted requests); cited, never copied
   - title: EMR, EMT, AEMT and Paramedic certification pages and full education program pathways
     publisher: National Registry of Emergency Medical Technicians
     url: https://www.nremt.org/EMT/Certification
-    used_for: what each level does, under medical oversight; eligibility (state-approved course meeting the National EMS Education Standards, state-approved skills check, exam; EMT before AEMT and paramedic; CAAHEP-accredited program for paramedic) at rungs 50 to 80
+    used_for: what each level does, under medical oversight; eligibility (state-approved course meeting the National EMS Education Standards, state-approved skills check, exam; EMT before AEMT and paramedic; CAAHEP-accredited program for paramedic) at rungs 50 to 70
   - title: Paramedic full education program pathway
     publisher: National Registry of Emergency Medical Technicians
     url: https://www.nremt.org/Document/Paramedic-Full-Education-Program-Pathway
-    used_for: CAAHEP accreditation or CoAEMSP Letter of Review and the student minimum competency requirement (rung 80)
+    used_for: CAAHEP accreditation or CoAEMSP Letter of Review and the student minimum competency requirement (rung 70)
   - title: Certification and licensure
     publisher: National Registry of Emergency Medical Technicians
     url: https://www.nremt.org/Document/certification_licensure
@@ -151,11 +169,11 @@ sources:
   - title: CoAEMSP home and CAAHEP Standards and Guidelines
     publisher: Committee on Accreditation for the EMS Professions
     url: https://coaemsp.org/
-    used_for: CAAHEP as the accreditor of paramedic and AEMT programs (rungs 80 and 100)
+    used_for: CAAHEP as the accreditor of paramedic and AEMT programs (rungs 70 and 90)
   - title: Find an accredited program
     publisher: Commission on Accreditation of Allied Health Education Programs
     url: https://www.caahep.org/students/find-an-accredited-program
-    used_for: paramedic program search (rung 80)
+    used_for: paramedic program search (rung 70)
   - title: 29 CFR 1910.1030, Bloodborne pathogens
     publisher: Legal Information Institute, Cornell Law School
     url: https://www.law.cornell.edu/cfr/text/29/1910.1030
@@ -183,21 +201,33 @@ sources:
   - title: IS-100.C and IS-700.B course overviews
     publisher: FEMA Emergency Management Institute
     url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
-    used_for: Incident Command System and NIMS for incidents with many patients (rung 70)
+    used_for: Incident Command System and NIMS for incidents with many patients (rung 65)
   - title: Operational education (EMS Vehicle Operator Safety, EMS Safety, Breaking Bad News)
     publisher: National Association of Emergency Medical Technicians
     url: https://www.naemt.org/education/operational-education/ems-vehicle-operator-safety
-    used_for: driving safety (rung 70), crew safety (70, 100), hard conversations with families (90)
+    used_for: driving safety (rung 65), crew safety (65, 90, 100), hard conversations with families (80)
   - title: PHTLS and AMLS
     publisher: National Association of Emergency Medical Technicians
     url: https://www.naemt.org/education/trauma-education/phtls
-    used_for: continuing education in trauma and medical care for practising paramedics (rung 90)
+    used_for: continuing education in trauma and medical care for practising paramedics (rung 80)
   - title: The United States EMS Compact
     publisher: Interstate Commission for EMS Personnel Practice
     url: https://www.emscompact.gov/
-    used_for: a license recognised across member states (rung 90)
+    used_for: a license recognised across member states (rung 80)
   - title: IBSC board certifications
     publisher: International Board of Specialty Certification
     url: https://www.ibscertifications.org/
-    used_for: specialty paramedic certifications (critical care, flight, community, tactical) placed beyond 100
+    used_for: specialty paramedic certifications (critical care, flight, community, tactical); FP-C and CCP-C placed at 100
+  - title: Exam requirements (FP-C and CCP-C)
+    publisher: International Board of Specialty Certification
+    url: https://ibscertifications.org/exam/exam-requirements
+    used_for: defining rung 100 (license required, about three years of critical care experience encouraged, exams written for experienced paramedics)
+  - title: Interpretations of the 2023 CAAHEP Standards
+    publisher: Committee on Accreditation for the EMS Professions
+    url: https://coaemsp.org/wp-content/uploads/2025/06/Interpretations-of-the-2023-CAAHEP-Standards.pdf
+    used_for: defining rung 100 (paramedic program director needs at least a bachelor's degree and training in how to teach; a master's is recommended)
+  - title: Emergency and Disaster Health Systems master's
+    publisher: University of Maryland, Baltimore County
+    url: https://umbc.edu/academics/programs/graduate/emergency-disaster-health-systems/emergency-and-disaster-health-systems-masters/
+    used_for: defining rung 100 (an EMS master's preparing leaders in planning, research, management and education)
 license: CC-BY-4.0

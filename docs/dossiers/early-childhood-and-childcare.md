@@ -68,3 +68,13 @@ Opened with `curl` (plain browser user agent) and, for eCFR, the eCFR content AP
 - Caring for Our Children: nrckids.org/CFOC returns 404 (the site's own menu links to it); link changed to the NRC home page, which describes CFOC; no specific CFOC standard, ratio or number is cited.
 - apprenticeship.gov occupation list loads by script; the "Child Care Development Specialist" title is not used any more.
 An expert reviewer or the nightly link check should open the NAEYC, CDC, Harvard and Teachstone pages in a browser before promotion beyond Draft.
+
+## 1.1.0: master level at 100 (4 Dec 2026)
+**Ruling.** Jordan, 4 Dec 2026, 15:19: licensed fields put master level at 100 (option B). For this ladder: 100 = master's-level practice (for example an M.Ed. in early childhood education: program leadership, coaching teachers, curriculum design); bachelor's and lead teacher at about 70 to 80; CDA at 50 (kept).
+
+**Why a minor version.** The 1.0.0 rung 100 already held program leadership to a recognised standard, coaching teachers, judging tools and policy advocacy "at the depth of master's study"; what it lacked was the master's itself and curriculum design beyond one group. Both were added without moving any can-do: one new can-do (`early-childhood-and-childcare-100-head-2`, curriculum and assessment for a whole program at master's capstone depth, with staff training), and the master's degree moved from "in progress at 100, complete past 100" to required at 100 (finished or in its final term). Bachelor's and lead-teacher qualification stay at 80, inside the ruled band; 90 (year-long curriculum for one group, deep family partnership, helping colleagues) is unchanged. No ID changed, so 1.1.0 under the feed's version contract; existing credits stand.
+
+**Sources opened for 1.1.0.**
+- University of Colorado Denver, Early Childhood Education master's student learning outcomes (development and disability, inclusive curriculum, assessment, ethics, leadership and advocacy grounded in research and policy, family partnerships): https://education.ucdenver.edu/academics/graduate/early-childhood-education/student-learning-outcomes
+- Bank Street College, Early Childhood Leadership (prepares program directors, staff developers, coaches and supervisors): https://graduate.bankstreet.edu/academics/academic-programs/early-childhood-leadership/
+- Power to the Profession framework page could not be reopened in this run; the 1.0.0 citation (ECE III covers bachelor's or initial master's programs) is carried unchanged.
