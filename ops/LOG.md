@@ -9,6 +9,9 @@
 ## Fri 4 Dec 2026 — Ladder Factory: Reading 1.1.0 (minor), PR open, not merged
 - Added four new can-dos so rungs 0–30 cover all five National Reading Panel components: rhyme at 0 (reading-00-head-2), phonemic segmenting and blending by ear at 10 (reading-10-hands-2, not a fluency can-do), new words heard at 10 (reading-10-heart-2), meaning from the sentence at 20 (reading-20-head-3; rung 30 was full at six). No ID or wording changes. Checks, tests and site build pass. Review is the Coordinator's. Web use: 2 fetches, link checks.
 
+## Fri 4 Dec 2026 — Ladder Factory: smoothie-making
+- Drafted Smoothie Making 1.0.0 (skill, 4 rungs, 19 can-dos; counts toward culinary-arts 10 and nutrition 10, proposals pending those parallel drafts), dossier, existing icon. Checks, tests and site build pass. Independent Review: PASS WITH FIXES (docs/reviews/smoothie-making.md); Safety Gate added to ops/FOR-JORDAN.md. Web use: 9 searches, 12 fetches.
+
 ## Fri 4 Dec 2026 — Brand: icons batch 2 + VOICE.md
 - Drew 25 icons: the eleven field-family icons (icons/family-<slug>.svg) and 14 ladder icons (rc-aircraft-building, drone-operations, teaching, plumbing, welding, machining, construction-management, automotive-technology, aviation-maintenance, cabinetmaking-and-furniture, tailoring-and-sewing, baking-and-pastry, manufacturing-technology, 3d-fabrication). Icons drawn so far: 46 ladder icons + 11 family icons; 64 / 416 catalog ladders covered with pairings. Added brand/VOICE.md, tools/icon-sheet.mjs, sheet brand/sheets/batch-2.png. Independent Review: PASS WITH FIXES (docs/reviews/icons-batch-2.md). For the Coordinator: PACKET.md says Patrol Family is mentioned once, but every ladder.yaml and the About page credit it as founding maintainer, so the rule's wording needs to match; Health & care and Food & farming families have icons but no catalog rows yet. Web use: none.
 

@@ -12,7 +12,7 @@
 6. [~] mandarin-chinese (field, reference: map HSK 3.0 / CEFR / ACTFL; no authored can-dos)
 7. [~] culinary-arts (field)
 8. [~] nutrition (field)
-9. [~] smoothie-making (skill; counts toward culinary-arts and nutrition)
+9. [x] smoothie-making (skill; counts toward culinary-arts and nutrition). PR https://github.com/First-Rungs/ladders/pull/22
 10. [ ] writing (field)
 11. [ ] software-development (field)
 12. [ ] artificial-intelligence (field)
