@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Emergency Medical Services 1.0.0 (field ladder), PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Emergency Medical Services 1.0.0 (field ladder), PR #80 open, not merged
 - Drafted Emergency Medical Services (Health & care): 11 rungs, 57 can-dos; 100 = a highly capable paramedic with strong field experience who leads a crew, precepts paramedic students, leads a quality change and judges field tools (Nursing pattern; the licensed-fields ruling on 100 is pending and noted in FOR-JORDAN.md). Scope of Practice levels: EMR 50 (Safety Gate, added to FOR-JORDAN.md), EMT 60, AEMT optional at 70, paramedic (CAAHEP program, NREMT, state license) 80; PHTLS/AMLS 90. No procedures taught; scene safety and bloodborne pathogens from rung 10; states set minimum ages (none stated). Builds on First Aid (10, 20, 30). New icon icons/emergency-medical-services.svg + ICON-MAP row. Checks, tests, site build pass; calibration: no EMS drift. Coordinator batch run; review pending (Coordinator). Web use: 0 searches (batch budget used up), no WebFetch, about 35 curl page reads (ems.gov and most .gov sites 403 to scripts).
 
 ## Fri 4 Dec 2026 — Independent Review: Outdoor Leadership and Guiding 1.0.0, PR #74: PASS WITH FIXES
