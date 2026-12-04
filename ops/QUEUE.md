@@ -35,7 +35,7 @@
 29. [x] biology (field). PR https://github.com/First-Rungs/ladders/pull/57 (draft 1.0.0; Independent Review PASS WITH FIXES)
 30. [x] chemistry (field). PR https://github.com/First-Rungs/ladders/pull/53 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/chemistry.md))
 31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
-32. [~] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
+32. [x] horticulture-and-gardening (field). PR https://github.com/First-Rungs/ladders/pull/66 (draft 1.0.0; Independent Review: PASS WITH FIXES (docs/reviews/horticulture-and-gardening.md)). Food & farming: first patch to master grower; gardening skill ladder can follow.
 33. [~] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
 34. [x] **spanish** (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin. PR https://github.com/First-Rungs/ladders/pull/61 (draft 0.1.0; Independent Review: PASS WITH FIXES).
 35. [x] babysitting (skill, authored with Red Cross and Safe Sitter courses mapped side by side). PR https://github.com/First-Rungs/ladders/pull/62 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/babysitting.md). Counts toward early-childhood-and-childcare 20; family-life listed under feeds.
