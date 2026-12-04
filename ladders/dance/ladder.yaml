@@ -1,0 +1,147 @@
+id: dance
+name: Dance
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: dance
+summary: >
+  Dancing, making dances and understanding them, across styles: from moving to
+  music and copying simple moves, to performing with control and choreographing
+  for others, to dancing at professional company standard, making major work
+  and teaching, at the depth of a strong MFA graduate or professional company
+  artist.
+why_it_matters: >
+  Dance is one of the oldest ways people tell stories, mark celebrations and
+  carry culture. It builds strength, coordination, discipline and the courage
+  to perform. AI can now generate movement and edit dance video, so the dancers
+  who matter are the ones who can dance live, make work with something to say,
+  teach others safely and judge what any tool produces.
+scope: >
+  Every style a dancer may train in: ballet, modern and contemporary, jazz,
+  tap, hip hop, and folk, cultural and social dance. Five strands run through
+  every rung: technique, performance, choreography and creating, history and
+  styles, and care of the body (warm-up, rest, injury prevention, safe floors).
+  The heart facet also carries etiquette, collaboration, credit, respect for
+  cultural sources and, near the top, teaching. Style-specific graded systems
+  (for example ballet's Royal Academy of Dance and Cecchetti exams) measure only
+  the technique strand of one style; they appear as rough credential markers
+  here and will be mapped properly in reference skill ladders, starting with
+  Ballet. Folk and Social Dance is a planned skill ladder that will count
+  toward rungs here. Theater and acting, music performance and fitness are
+  separate ladders. This ladder never uses body-size or weight language: it
+  describes what a dancer can do, not how a dancer looks.
+  Beyond 100 (a note, not a rung): principal roles, a body of commissioned
+  choreography, directing a company or school, and years of teaching other
+  teachers.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [ballet, folk-and-social-dance, choreography, dance-education]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Cecchetti Grade IV examination
+    issuer: Cecchetti Council of America
+    rung: 40
+    url: https://www.cecchetti.org/students/syllabus-overview/
+    note: Ballet technique only; about rungs 35 to 45 for the technique strand. The Ballet reference skill ladder will map the full syllabus. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Honor Society for Dance Arts, secondary induction
+    issuer: National Dance Education Organization
+    rung: 50
+    url: https://www.ndeo.org/nhsda/About-NHSDA
+    note: About this rung (a chapter's points for performing, choreographing, service and leadership in dance, plus academic standing). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cecchetti Elementary examination
+    issuer: Cecchetti Council of America
+    rung: 50
+    url: https://www.cecchetti.org/students/syllabus-overview/
+    note: Ballet technique only; the first professional-track level, where pointe first appears in the syllabus. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cecchetti Intermediate examination
+    issuer: Cecchetti Council of America
+    rung: 60
+    url: https://www.cecchetti.org/students/syllabus-overview/
+    note: Ballet technique only. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: RAD Intermediate (vocational graded exam)
+    issuer: Royal Academy of Dance
+    rung: 60
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    note: Ballet technique only; about rungs 55 to 65. The second of RAD's five vocational graded exams (Intermediate Foundation, Intermediate, Advanced Foundation, Advanced 1, Advanced 2), confirmed in RAD's 2023 Specifications at review. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: YoungArts award winner, dance or choreography
+    issuer: National YoungArts Foundation
+    rung: 70
+    url: https://youngarts.org/discipline/dance/
+    note: About rungs 65 to 75; a national, juried award for dancers in the last years of high school across many styles. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cecchetti Advanced examination
+    issuer: Cecchetti Council of America
+    rung: 70
+    url: https://www.cecchetti.org/students/syllabus-overview/
+    note: Ballet technique only; about rungs 70 to 80. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: RAD Advanced 2 (vocational graded exam)
+    issuer: Royal Academy of Dance
+    rung: 80
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    note: Ballet technique only; about rungs 75 to 85. The last of RAD's vocational graded exams (confirmed in RAD's 2023 Specifications at review). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: BFA in dance (performance or choreography) from an NASD-accredited program
+    issuer: Accredited colleges and universities
+    rung: 80
+    url: https://nasd.arts-accredit.org/
+    note: About this rung for a strong graduate (NASD Handbook, section VIII.B and C - technique, choreography, dance studies, teaching, a body of work). Proposal until a maintainer confirms.
+  - credential: RAD Solo Seal Award
+    issuer: Royal Academy of Dance
+    rung: 90
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    note: Ballet only; about rungs 85 to 95. A separate award judged by a panel, open only after Advanced 2 with Distinction (confirmed in RAD's 2023 Specifications at review). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cecchetti Diploma examination
+    issuer: Cecchetti Council of America
+    rung: 90
+    url: https://www.cecchetti.org/students/syllabus-overview/
+    note: Ballet technique only. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cecchetti teacher examination, Associate (ACCA) or higher
+    issuer: Cecchetti Council of America
+    rung: 90
+    url: https://www.cecchetti.org/wp-content/uploads/2026/02/CCA-Teacher-exam-info.pdf
+    note: Ballet teaching only; the teaching strand at about this rung. Teacher grades start only after teaching experience. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MFA in dance from an NASD-accredited program
+    issuer: Accredited universities
+    rung: 100
+    url: https://nasd.arts-accredit.org/
+    note: About this rung when the graduate shows a significant body of work and a defended artistic point of view (NASD Handbook, section XV.A.3); the degree alone is not the rung. Professional company artists who choreograph and teach reach it without the degree. Proposal until a maintainer confirms.
+sources:
+  - title: NASD Handbook 2025-26 (professional baccalaureate degrees in dance; Master of Fine Arts; facilities, health and safety)
+    publisher: National Association of Schools of Dance
+    url: https://nasd.arts-accredit.org/wp-content/uploads/sites/5/2025/09/D-2025-26-Handbook-Final-02-24-2026.pdf
+    used_for: defining rungs 80 and 100 (section VIII.B-C performance, choreography, dance studies with kinesiology, teaching, entry-level professional competence and a body of work; section XV.A.3 MFA - advanced professional competence, a defended personal aesthetic, history, dance science and somatics, collaboration, technology) and the safe-floor rule (section II.F, sprung or floating floors)
+  - title: Dance at a Glance (National Core Arts Standards)
+    publisher: National Coalition for Core Arts Standards
+    url: https://www.nationalartsstandards.org/sites/default/files/Dance%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+    used_for: rungs 0 to 60 (creating, performing, responding and connecting from Pre-K through high school proficient, accomplished and advanced; body, space, time and energy; healthy practice and rehearsal; criteria by genre and culture)
+  - title: Guidelines for initiating pointe training (resource paper)
+    publisher: International Association for Dance Medicine and Science
+    url: https://pubmed.ncbi.nlm.nih.gov/19754985/
+    used_for: the pointe safety entry at rung 40 (the teacher assesses readiness from strength, alignment, control and training history and explains the decision to parents; a calendar alone never decides). Full text read from the copy IADMS hosts; this URL is the journal record of the same paper
+  - title: Student syllabus overview
+    publisher: Cecchetti Council of America
+    url: https://www.cecchetti.org/students/syllabus-overview/
+    used_for: level names only, for rough ballet-technique markers at 40 to 90
+  - title: Specifications (graded and vocational graded examinations, Solo Seal Award), 2023
+    publisher: Royal Academy of Dance
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    used_for: exam names and order only, for rough ballet-technique markers at 60, 80 and 90 (opened at review)
+  - title: Teacher examination information
+    publisher: Cecchetti Council of America
+    url: https://www.cecchetti.org/wp-content/uploads/2026/02/CCA-Teacher-exam-info.pdf
+    used_for: placing a ballet teacher qualification at about 90 (teacher grades begin only after teaching experience)
+  - title: About NHSDA, and the Junior and Secondary Handbook
+    publisher: National Dance Education Organization
+    url: https://www.ndeo.org/nhsda/About-NHSDA
+    used_for: placing secondary induction at about rung 50 (points for dance activities, service and leadership; academic standing)
+  - title: YoungArts, dance
+    publisher: National YoungArts Foundation
+    url: https://youngarts.org/discipline/dance/
+    used_for: placing a YoungArts award at about rung 70 (juried national competition for high school dancers across many styles, plus choreography)
+license: CC-BY-4.0

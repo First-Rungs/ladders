@@ -1,0 +1,5 @@
+# Changelog — Chemistry
+
+## 1.0.0 — 4 Dec 2026
+
+- First version: field ladder, rungs 0 to 100 by tens plus a finer rung 25 (Safety Gate before any lab chemicals), 61 can-dos. Drafted with AI; status draft until a chemist and a chemistry teacher review it.
