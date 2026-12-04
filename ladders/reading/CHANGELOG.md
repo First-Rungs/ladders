@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 (4 Dec 2026)
+- Added four can-dos so rungs 0 to 30 cover all five of the National Reading Panel's components of early reading. Phonemic awareness and vocabulary had none.
+  - `reading-00-head-2` (phonological awareness, the on-ramp): hears whether spoken words rhyme and makes a rhyme.
+  - `reading-10-hands-2` (phonemic awareness): says the separate sounds in a short spoken word and blends sounds back into a word. It is done by ear, so it is not a (fluency) can-do.
+  - `reading-10-heart-2` (vocabulary): asks what a new word in a story means and uses it afterward.
+  - `reading-20-head-3` (vocabulary): works out a new word's meaning from the sentence around it.
+- Rung 30 already has six can-dos, the most a rung may hold, so the reading-in-context vocabulary can-do sits at 20.
+- New can-dos only. No existing can-do ID or wording changed. Rung pages 0, 10 and 20 updated (summary, what it looks like, evidence, not yet, mentor checks, ways to learn).
+
 ## 1.0.0 (4 Dec 2026)
 - Re-scaled to master level under the 3 Dec 2026 ruling: 100 now means what a highly capable reader with a master's degree in literature (MA in English or comparative literature) can do at the start of a career. It no longer means a strong AP English Literature student.
 - Placement: the old top sits at 60. College Board describes AP English Literature as an introductory college-level literary analysis course, so a 4 or 5 is one course into the subject; an undergraduate major and a master's degree lie above it (see `docs/dossiers/reading.md`). Old 80 and 90 merged into a finer rung, new 55; old 100 is new 60. Old rungs merged: 30 and 40 into new 30; 50 and 60 into new 40 (one old 60 can-do went up to new 50); one old 30 can-do moved down to new 20 and one old 90 can-do moved up to new 60.
