@@ -50,7 +50,7 @@ credentials:
   url: https://www.seattleymca.org/programs/swim/group-swim-lesson-stages
 - credential: Swimming merit badge
   issuer: Scouting America
-  url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/2024_Updates/(24)_Swimming_REQ.pdf
+  url: https://www.scouting.org/merit-badges/swimming/
 ways_to_learn:
 - kind: program
   title: Find a club team (USA Swimming)
