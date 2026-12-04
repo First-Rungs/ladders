@@ -80,6 +80,7 @@ The examples are really signed with throwaway keys; `tests/mentor-check.test.mjs
 | `mentor` | `display_name` (how the mentor wants the family to name them) and `public_key` |
 | `results` | One per can-do checked: `can_do_id`, `result` (`yes` or `not-yet`), optional `note`, `checked_at`, and `safety_gate` when the can-do is gated |
 | `evidence_level` | Always `mentor-attested` |
+| `card_proof` | When any result has a `note`: the mentor's signature over the record's card form (section 6), so the family can show the record on a Climb Card without its notes |
 | `created_at`, `proof` | When the record was signed, and the mentor's signature |
 
 A record MAY cover fewer can-dos than requested (the mentor only saw some). It MUST NOT include a can-do that was not requested.
@@ -89,6 +90,7 @@ A record MAY cover fewer can-dos than requested (the mentor only saw some). It M
 - **Keys.** Each mentor app generates an Ed25519 key pair on the device the first time it is used. The private key never leaves the device. Each parent app holds its own signing key. Keys are shown as JWKs (`kty: OKP`, `crv: Ed25519`).
 - **Format (decided for v0.1).** A simple Ed25519 signature over canonical JSON, as below. Alignment with W3C Verifiable Credentials and Open Badges 3.0 is the plan for v0.2 (see the end of this section).
 - **What is signed.** The signature covers the canonical JSON of the whole document without its `proof` member, encoded as UTF-8: object keys sorted by UTF-16 code units, no whitespace, strings escaped as ECMAScript's `JSON.stringify` does. These documents hold no numbers, so this is the same output as RFC 8785, the JSON Canonicalization Scheme (<https://www.rfc-editor.org/rfc/rfc8785>), and a JCS library can be used. (Candidate for v0.2: name RFC 8785 as the rule.)
+- **The card form of a record (decided).** Notes are for the parent and never go on a Climb Card (section 12). A record's *card form* is the record without `proof`, without `card_proof`, and with the `note` member removed from every result. When any result has a note, the mentor app SHOULD sign the card form first and put that signature in `card_proof`, then sign the whole record, `card_proof` included, as `proof` by the rule above (a record with notes and no `card_proof` stays valid, but cannot go on a Climb Card). The reference mentor app always does. When no result has a note, the card form is the record itself and `proof` already covers it, so `card_proof` is left out. A parent app SHOULD check `card_proof` when it receives a record, so a card made later never fails.
 - **Verifying a record.** The parent app MUST check that: the signature verifies with `mentor.public_key`; `request_hash` matches a request it issued and has not yet answered, and `request_id` matches that request; `issuer_app_id`, `ladder` and `kid_nickname` match that request; every `can_do_id` was requested; `created_at` falls between the request's `created_at` and `expires_at`, and the parent app itself received the record before `expires_at` (the mentor's clock is not trusted on its own); every gated can-do carries an affirmed `safety_gate` (section 8). A record that fails any check is shown to the parent with the reason, never dropped silently and never stored as valid.
 - **Knowing the mentor.** The protocol does not vouch for anyone. The parent knows who they sent the request to. A parent app SHOULD remember a mentor's public key after the first record and show a clear warning if a later record from "the same" mentor arrives with a different key. A request does not name its mentor, so anyone who gets the link can answer it; the parent sees the mentor's display name before confirming, and SHOULD be able to reject a record and send a fresh request. A parent app MAY show a short fingerprint of the mentor's key that the parent and mentor can compare in person.
 - **Lost or changed keys.** A mentor who loses or replaces their device gets a new key. Records they already signed still verify, because each carries its own public key; the parent app shows the key-change warning on the next record, and the parent confirms with the mentor in person or by a channel they already trust. A parent app that loses its signing key makes a new one for new requests; open requests can still be answered, because records are matched by `request_hash`, not by the app's key. A parent app that loses its stored requests cannot verify records for them, and sends new requests. If a mentor's key may have been stolen, the parent treats it as revoked (section 9) and decides which past records from it to keep.
@@ -164,7 +166,7 @@ Records are plain JSON, signed by the mentor, verifiable by anyone with the publ
 
 A **Climb Card** lets a kid, with their parent in control, show the mentor-checked rungs they have reached across every ladder they've worked on: to a coach, a camp, a program or a grandparent. It is a bundle the parent assembles from check records the family already keeps, signs, and shares as a link or a file. Anyone who opens it can check it in their own browser. First Rungs never receives, stores or relays a card.
 
-Schema: [`schema/climb-card.schema.json`](../schema/climb-card.schema.json). Example: [`docs/examples/climb-card.example.json`](examples/climb-card.example.json) (made-up checks, really signed with throwaway keys by `tools/climb-card-example.mjs`; it carries the section 5 example record unchanged). Viewer: <https://firstrungs.org/card/> (demo at <https://firstrungs.org/card/demo/>).
+Schema: [`schema/climb-card.schema.json`](../schema/climb-card.schema.json). Example: [`docs/examples/climb-card.example.json`](examples/climb-card.example.json) (made-up checks, really signed with throwaway keys by `tools/climb-card-example.mjs` from a fixed clock; one of its records had a note, which the card leaves out). Viewer: <https://firstrungs.org/card/> (demo at <https://firstrungs.org/card/demo/>).
 
 ### What a card holds
 
@@ -174,9 +176,9 @@ Schema: [`schema/climb-card.schema.json`](../schema/climb-card.schema.json). Exa
 | `card_id` | Random UUID, never derived from anything about the kid |
 | `kid_nickname` | 1 to 24 characters, chosen by the parent for this card. The only name on it |
 | `issuer` | Who signed: `kind` (`parent-app`, or `parent` for a key the parent holds), optional `id` (reverse-domain app ID), `name` (the app's name, or a word like "Family"; never a person's full name), `public_key` (Ed25519 JWK) |
-| `created_at`, `expires_at` | When it was made; optional expiry |
+| `created_at`, `expires_at` | When it was made, and when it expires: 90 days later by default (decided) |
 | `ladders` | One summary per ladder: `ladder` (`id`, `version`, `content_hash` from the feed), `rung_reached` (rung key or `null`), `can_dos_checked`, `can_dos_total`, `last_checked_at`, `record_ids` |
-| `records` | The check records the parent chose, exactly as the mentors signed them (1 to 100) |
+| `records` | The check records the parent chose, each in its card form (section 6) with the mentor's card signature as its `proof` (1 to 100) |
 | `proof` | The issuer's signature, made as in section 6 |
 
 The card's signature covers everything but its `proof`, canonicalised as in section 6. A card holds small non-negative integers (the counts); `JSON.stringify` writes those exactly as RFC 8785 does, so the rule is unchanged.
@@ -184,16 +186,16 @@ The card's signature covers everything but its `proof`, canonicalised as in sect
 ### Privacy rules
 
 - **Off by default.** A parent app MUST NOT make a card until the parent asks for one, and MUST NOT make one automatically or share one on the kid's behalf.
-- **The parent chooses.** The parent picks which ladders and which records go on the card, the nickname, any expiry, and who gets the link. A kid MAY ask for a card through the parent app; only the parent can make and share it.
+- **The parent chooses.** The parent picks which ladders and which records go on the card, the nickname, the expiry, and who gets the link. A kid MAY ask for a card through the parent app; only the parent can make and share it.
 - **Nothing beyond a nickname.** No photos, no full names, no birthdate, school, location or contact details, anywhere in the card. The schema allows no other fields.
-- **Signed records keep their contents.** A record cannot be trimmed without breaking its signature, so its mentor `display_name`, any `note` and its own `kid_nickname` travel with it. Before sharing, the parent app MUST show the parent everything the chosen records carry, and SHOULD offer to leave out records with notes. A viewer MUST NOT display notes, mentor names or record nicknames.
+- **Mentor names travel, notes never do (decided).** A card carries each record in its card form (section 6): the mentor's `display_name` and the record's `kid_nickname` stay, and every `note` is removed. To put a record on a card, the parent app takes its card form and uses the record's `card_proof` as the embedded record's `proof` (or the record's own `proof` when it has no notes). A record with notes but no `card_proof` cannot go on a card. A card MUST NOT carry `note` or `card_proof` anywhere; the schema refuses both. Before sharing, the parent app MUST show the parent what the chosen records carry, including mentor names. A viewer MAY show mentor display names and MUST NOT show record nicknames.
 - **No indexing, no logging.** A viewer page MUST send `noindex` (meta tag or `X-Robots-Tag`) and `Referrer-Policy: no-referrer`, MUST NOT load third-party scripts, and MUST NOT log, store or transmit the fragment or the card. Its only network requests MAY be GETs to the public ladder feed (and the icons it names), without cookies.
-- **Withdrawing.** A card is a copy: once shared, it can't be called back. That is why the parent chooses who gets it, and MAY set `expires_at`. A parent app SHOULD keep a list of the cards the parent has made, so the parent can see what is out there.
+- **Withdrawing.** A card is a copy: once shared, it can't be called back. That is why the parent chooses who gets it, and why cards expire. A parent app MUST set `expires_at`, 90 days after `created_at` unless the parent picks another date, and the parent can make a fresh card at any time (decided). A parent app SHOULD keep a list of the cards the parent has made, so the parent can see what is out there.
 
 ### Carrying it: link or file
 
 - **Link.** The card goes in the fragment: `https://firstrungs.org/card/#c=<payload>`, where the payload is the card's JSON (UTF-8) compressed with raw DEFLATE (RFC 1951, `CompressionStream('deflate-raw')` in browsers, `zlib.deflateRawSync` in Node) and encoded as base64url without padding. As in section 4, browsers never send the fragment to a server. Any conforming viewer MAY be used in place of firstrungs.org.
-- **Size.** Records are about 1 KB each before compression; the example (3 records, 2 ladders) is a 2.4 KB link. A parent app SHOULD keep links under 8,000 characters, which chat apps and email clients carry safely, and MUST offer a file when a card is larger. A viewer MUST refuse payloads over 64 KB of base64url or 256 KB once decompressed.
+- **Size.** Records are about 1 KB each before compression, and repeat well; the example (4 records, 3 ladders, 64 results) is a 4 KB link. A parent app SHOULD keep links under 8,000 characters, which chat apps and email clients carry safely, and MUST offer a file when a card is larger. A viewer MUST refuse payloads over 64 KB of base64url or 256 KB once decompressed.
 - **File.** The same JSON, uncompressed, saved as a `.json` file. The viewer's "Open a card file" reads it locally.
 - **QR.** A QR code holds under 3 KB, so only small cards fit; otherwise use the link or the file.
 
@@ -202,10 +204,10 @@ The card's signature covers everything but its `proof`, canonicalised as in sect
 A viewer MUST:
 
 1. Check the card against the schema.
-2. Verify the card's signature with `issuer.public_key`, and every embedded record's signature with its `mentor.public_key`. A failed card signature is shown as **not verified** across the whole card.
+2. Verify the card's signature with `issuer.public_key`, and every embedded record's signature (over its card form) with its `mentor.public_key`. A failed card signature is shown as **not verified** across the whole card.
 3. Count a record only toward the ladder named in its own `ladder` and listed in that summary's `record_ids`. Records are bound to the ladder `version` and `content_hash` they were made against: a record counts only when its major version matches the ladder the viewer shows (section 7); records from before a re-scale are shown as not counted unless the viewer migrates them with `rescale_map`.
 4. Apply section 8: a `yes` on a can-do that is gated in the current feed (or, where the viewer has it, in the record's version) counts only with an affirmed `safety_gate`.
-5. Show honestly, never silently drop: can-dos whose record failed to verify, can-dos no longer on the ladder (retired), results from an older major version, a missing Safety Gate, an expired card, a ladder updated since the card was made, and a card summary that doesn't match its records. When they differ, the viewer shows what the records support, not the summary.
+5. Show honestly, never silently drop: can-dos whose record failed to verify, can-dos no longer on the ladder (retired), results from an older major version, a missing Safety Gate, an expired card (shown as **Expired**, clearly, on the card and on every ladder), a ladder updated since the card was made, and a card summary that doesn't match its records. When they differ, the viewer shows what the records support, not the summary.
 
 Be honest about what this proves, as in section 11: the signatures show that nothing changed since the mentors and the issuer signed. They don't prove who the mentors are, or that the requests came from this family; the viewer can't check `request_hash` without the requests. The card is the parent's word, backed by records the mentors signed. A viewer MUST present it as mentor-attested and shared by the family, never as a credential First Rungs issued (First Rungs awards nothing).
 
@@ -213,7 +215,7 @@ Be honest about what this proves, as in section 11: the signatures show that not
 
 - A **can-do is mentor-checked** when an included record that verifies has a `yes` for it, on the ladder's current major version, with any Safety Gate affirmed.
 - A **rung is reached** when every can-do on it is mentor-checked. A rung with no can-dos is never reached.
-- **`rung_reached`** is the highest reached rung, by `order` on a skill ladder and by rung number on a field ladder. Rungs below it that are not reached stay visible on the track.
+- **`rung_reached`** is the highest reached rung, by `order` on a skill ladder and by rung number on a field ladder (decided). Rungs below it that are not reached stay visible on the track.
 - `can_dos_checked` counts distinct mentor-checked can-dos; `can_dos_total` counts every can-do on the ladder version named; `last_checked_at` is the latest `checked_at` among them.
 - A later `not yet` does not undo an earlier `yes`: a `yes` records what one adult saw on one day.
 
@@ -221,7 +223,7 @@ Adopters MAY also show partial progress (for example, "3 of 5 can-dos on the nex
 
 ### Embeddable badge
 
-A badge is an SVG made in the browser from one ladder's summary, with nothing fetched but the ladder's icon from the feed. It shows the ladder's icon and name, the rung reached, "N of M can-dos mentor-checked" and a small rung track, and wraps everything in a link to the viewer carrying the same card, so a click opens the full card and checks it. Its `<title>` and `aria-label` say the same in words. The nickname is not drawn on the badge. To embed: `<a href="CARD_LINK"><img src="skiing-climb-badge.svg" alt="Skiing: rung 2 of 5, Green Runs. 12 of 23 can-dos mentor-checked."></a>` (an `<img>` does not follow links inside an SVG, so the outer link is needed). A badge is a picture of a summary, not proof; only opening the card checks it.
+A badge is an SVG made in the browser from one ladder's summary, with nothing fetched but the ladder's icon from the feed. It shows the ladder's icon and name, the rung reached, "N of M can-dos mentor-checked" and a small rung track, and wraps everything in a link to the viewer carrying the same card, so a click opens the full card and checks it. Its `<title>` and `aria-label` say the same in words. The nickname is not drawn on the badge. To embed: `<a href="CARD_LINK"><img src="software-development-climb-badge.svg" alt="Software Development: Rung 70 · Ships changes to a production system. 41 of 55 can-dos mentor-checked."></a>` (an `<img>` does not follow links inside an SVG, so the outer link is needed). A badge is a picture of a summary, not proof; only opening the card checks it.
 
 ### Widget for app makers
 
@@ -242,12 +244,14 @@ One script tag and one call:
 
 Holding a card in a digital wallet waits for v0.2, which aligns records with W3C Verifiable Credentials 2.0 and Open Badges 3.0 (section 6). Then each `yes` can travel as its own credential, and a card can become a verifiable presentation of the ones the parent picks.
 
-### Open questions for the Climb Card
+### Decided for the Climb Card
 
-1. **Rung reached:** the highest rung with every can-do checked (this draft), or only rungs reached in an unbroken run from the first rung?
-2. **Record contents on a card:** keep whole signed records (mentor names and notes travel, as now), require records without notes, or wait for v0.2 credentials that can share single results?
-3. **Default expiry:** none (this draft), or a default such as 90 days that the parent can change?
-4. **Who may sign:** the parent app only, or also a key the parent holds outside any app (both allowed in this draft)?
+Recommended by the coordinator and adopted on 4 Dec 2026, pending the maintainer's override:
+
+1. **Rung reached:** the highest rung with every can-do mentor-checked. Unreached rungs below it stay visible.
+2. **Record contents:** cards carry mentor display names, never notes. Records travel in their card form, signed by the mentor through `card_proof` (section 6).
+3. **Expiry:** 90 days by default. The parent can make a fresh card at any time; viewers show an expired card as **Expired**.
+4. **Who may sign:** the parent's app, or a key the parent holds (`issuer.kind` `parent`).
 
 ## 13. Conformance levels
 

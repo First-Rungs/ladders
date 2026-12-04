@@ -40,7 +40,10 @@ svg{display:block;flex-shrink:0}
 .rt li.part{border-color:var(--rung-track-fill)}
 .rt li.on{background:var(--rung-track-fill);border-color:var(--rung-track-fill)}
 .rt li.top{width:var(--rung-track-dot-lg);height:var(--rung-track-dot-lg);margin:calc(var(--rung-track-dot-lg) / -2) 0 0 calc(var(--rung-track-dot-lg) / -2);box-shadow:0 0 0 var(--border-thick) var(--field-card-bg)}
-.rt-ends{display:flex;justify-content:space-between;margin:0 0 var(--space-1);font-size:var(--font-size-3xs);font-weight:var(--font-weight-bold);color:var(--text-muted)}
+.rt-ends{position:relative;display:flex;justify-content:space-between;margin:0 var(--space-2) var(--space-1);font-size:var(--font-size-3xs);font-weight:var(--font-weight-bold);color:var(--text-muted)}
+.rt-at{position:absolute;top:0;left:var(--at);transform:translateX(-50%);color:var(--link)}
+.rt-hide{visibility:hidden}
+/* Zone hook: .rt[data-size="field"] li[data-rung] can take Explore / Commit / Master styling once the tokens exist. */
 .lt-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-2);margin-top:var(--space-3)}
 button.bd{display:inline-flex;align-items:center;gap:var(--space-1-5);min-height:var(--size-touch);font:inherit;font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--button-secondary-text);background:var(--button-secondary-bg);border:var(--border-thick) solid var(--button-border);border-radius:var(--button-radius);padding:0 var(--space-4);cursor:pointer}
 button.bd:hover{background:var(--button-secondary-bg-hover)}

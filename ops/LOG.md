@@ -339,3 +339,7 @@
 - Skiing and Snowboarding skill ladders ratified as drafted (11:35 PM). Skill IDs final: `skiing`, `snowboarding`, can-do IDs by rung position.
 - Leadership: old top at about 55–60; add a rung for leading adults with real stakes; 100 sized to a top master's graduate at 24 (11:40 PM).
 - Schedules: morning digest and nightly batch to run from this repo once connected.
+
+## Fri 4 Dec 2026 — Climb Card (PR #93)
+- Coordinator's recommendations adopted pending Jordan's override: rung reached = highest fully checked rung; cards carry mentor display names, never notes (records travel in a notes-free "card form" signed by the mentor as `card_proof`); 90-day default expiry; parent app or parent-held key may sign.
+- Demo card regenerated from a fixed clock (4 Dec 2026): Bear at Software Development rung 70, Reading rung 40, Skiing complete. Field-ladder rung tracks now space uneven rungs (50/55) with a minimum gap.

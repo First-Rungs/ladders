@@ -1,10 +1,12 @@
 // Makes docs/examples/climb-card.example.json: a really signed example Climb Card (Draft v0.1).
 // Usage: node site/build.mjs && node tools/climb-card-example.mjs
 // Like the Mentor Check examples, every key here is a throwaway: made fresh on each run, used to
-// sign, then discarded. No private key is written anywhere. The card embeds the existing example
-// record (docs/examples/mentor-check-record.example.json) unchanged, plus two more records signed
-// with throwaway mentor keys, and is signed with a throwaway parent-app key. Made-up data only.
-// Ladder refs, rungs and can-dos come from the built feed (site/dist/feed/v1/). Apache-2.0.
+// sign, then discarded. No private key is written anywhere. Made-up data only: a kid nicknamed Bear
+// who is high on one field ladder (Software Development) and lower on two others (Reading, and the
+// Skiing skill ladder finished). Each mentor signs the full record (notes included) and, because one
+// record has a note, its card form too (section 12); the card carries card forms only, never notes.
+// Ladder refs, rungs and can-dos come from the built feed (site/dist/feed/v1/). Every date is
+// derived from one fixed clock, so the example never carries a future date. Apache-2.0.
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -31,6 +33,12 @@ const keys = () => {
 };
 const sign = (body, privateKey, created) => ({ ...body, proof: { alg: 'Ed25519', created, signature: crypto.sign(null, Buffer.from(canon(body)), privateKey).toString('base64url') } });
 
+// The fixed clock: the day the card is made. Everything else is dated before it.
+const CLOCK = '2026-12-04T17:00:00Z';
+const CARD_DAYS = 90; // default expiry (section 12, decided)
+const at = (days, hh = '00:00') => new Date(Date.parse(CLOCK.slice(0, 10) + 'T' + hh + ':00Z') - days * 864e5).toISOString().replace('.000Z', 'Z');
+const plusMin = (t, m) => new Date(Date.parse(t) + m * 6e4).toISOString().replace('.000Z', 'Z');
+
 const parentApp = keys();
 const ISSUER_APP = { id: 'org.example.family-app', name: 'Example Family App' };
 const NICK = 'Bear';
@@ -40,39 +48,68 @@ const request = (ladder, ids, created) => sign({
   created_at: created, expires_at: new Date(Date.parse(created) + 14 * 864e5).toISOString().replace('.000Z', 'Z'),
   return: { methods: ['qr', 'file'] },
 }, parentApp.privateKey, created);
+
+// The card form of a record (section 12): no proof, no card_proof, and no note on any result.
+const cardForm = ({ proof, card_proof, ...body }) => ({ ...body, results: body.results.map(({ note, ...r }) => r) });
+const hasNotes = (rec) => rec.results.some((r) => 'note' in r);
+// A mentor app signs the card form first (card_proof, only needed when a result has a note),
+// then the whole record, card_proof included (proof), exactly as section 6 has always said.
 const record = (req, mentorName, results, created) => {
   const mentor = keys();
-  return sign({
+  const body = {
     protocol: 'first-rungs-mentor-check/0.1', type: 'mentor-check-record', record_id: crypto.randomUUID(),
     request_id: req.request_id, request_hash: sha(req), issuer_app_id: req.issuer_app.id, ladder: req.ladder, kid_nickname: req.kid_nickname,
     mentor: { display_name: mentorName, public_key: mentor.jwk }, results, evidence_level: 'mentor-attested', created_at: created,
-  }, mentor.privateKey, created);
+  };
+  if (hasNotes(body)) body.card_proof = sign(cardForm(body), mentor.privateKey, created).proof;
+  return sign(body, mentor.privateKey, created);
 };
+// What a parent app puts on a card: the card form with the mentor's card signature as its proof.
+const forCard = (rec) => ({ ...cardForm(rec), proof: hasNotes(rec) ? rec.card_proof : rec.proof });
+
 const idsOn = (l, keysWanted) => l.rungs.filter((r) => keysWanted.includes(r.key)).flatMap((r) => r.can_dos.map((c) => c.id));
-const gatedIds = (l) => new Set(l.rungs.flatMap((r) => (r.safety || []).map((s) => s.can_do)));
+const gateOf = (l) => Object.fromEntries(l.rungs.flatMap((r) => (r.safety || []).map((s) => [s.can_do, s.why])));
+// The mentor's Safety Gate affirmation (at most 280 characters, as the record schema says).
+const gateStatement = (why) => { const s = `I am a parent or qualified adult and confirm: ${why}`; return s.length <= 280 ? s : 'I am a parent or qualified adult and meet this can-do\'s Safety Gate, as its rung page describes.'; };
+// Results for a list of can-do IDs, checked a few minutes apart from a start time; gates affirmed.
+const results = (l, ids, start, extra = {}) => {
+  const gate = gateOf(l);
+  return ids.map((id, i) => ({
+    can_do_id: id, result: 'yes', checked_at: plusMin(start, i * 7),
+    ...(gate[id] ? { safety_gate: { affirmed: true, statement: gateStatement(gate[id]) } } : {}),
+    ...(extra[id] || {}),
+  }));
+};
+const checked = (l, req, mentor, start, extra) => {
+  const res = results(l, req.can_do_ids, start, extra);
+  return record(req, mentor, res, plusMin(res[res.length - 1].checked_at, 15));
+};
 
-// Skiing: first two rungs all yes (one gated can-do, with its gate affirmed), by a throwaway coach.
-const ski = ladderJson('skiing');
-const skiIds = idsOn(ski, ['first-day', 'green-runs']);
-const skiReq = request('skiing', skiIds, '2026-11-21T16:00:00Z');
-const gate = Object.fromEntries(ski.rungs.flatMap((r) => (r.safety || []).map((s) => [s.can_do, s.why])));
-const skiRec = record(skiReq, 'Coach Sam', skiIds.map((id, i) => ({
-  can_do_id: id, result: 'yes', checked_at: `2026-11-28T${String(17 + Math.floor(i / 6)).padStart(2, '0')}:${String((i * 9) % 60).padStart(2, '0')}:00Z`,
-  ...(gatedIds(ski).has(id) ? { safety_gate: { affirmed: true, statement: `I am a parent or qualified instructor and confirm: ${gate[id]}` } } : {}),
-})), '2026-11-28T19:00:00Z');
-// Skiing rung 3: the existing example record, unchanged (two yes, one not yet).
-const exampleRec = load(path.join(ROOT, 'docs', 'examples', 'mentor-check-record.example.json'));
+// Software Development (field ladder, the one Bear has committed to): rungs 0 to 70 all yes, over
+// two requests to two mentors, plus a start on rung 80 (two yes, one not yet with a note for the parent).
+const sd = ladderJson('software-development');
+const sdLow = request('software-development', idsOn(sd, ['0', '10', '20', '30']), at(120, '15:00'));
+const sdLowRec = checked(sd, sdLow, 'Mr. Okafor', at(113, '16:00'));
+const sd80 = idsOn(sd, ['80']).slice(0, 3);
+const sdHigh = request('software-development', [...idsOn(sd, ['40', '50', '60', '70']), ...sd80], at(20, '15:00'));
+const sdHighRec = checked(sd, sdHigh, 'Ms. Chen', at(12, '17:00'), {
+  [sd80[2]]: { result: 'not-yet', note: 'Close. Walk me through the test plan again next month.' },
+});
 
-// Reading (a field ladder): rungs 0 and 10 all yes, two can-dos on rung 20, by a throwaway teacher.
+// Reading (field ladder, exploring): rungs 0 to 40 all yes, two can-dos on rung 50.
 const rd = ladderJson('reading');
-const rd20 = idsOn(rd, ['20']).slice(0, 2);
-const rdIds = [...idsOn(rd, ['0', '10']), ...rd20];
-const rdReq = request('reading', rdIds, '2026-11-14T15:00:00Z');
-const rdRec = record(rdReq, 'Ms. Rivera', rdIds.map((id, i) => ({ can_do_id: id, result: 'yes', checked_at: `2026-11-20T16:${String(i * 4).padStart(2, '0')}:00Z` })), '2026-11-20T17:00:00Z');
+const rdReq = request('reading', [...idsOn(rd, ['0', '10', '20', '30', '40']), ...idsOn(rd, ['50']).slice(0, 2)], at(45, '15:00'));
+const rdRec = checked(rd, rdReq, 'Ms. Rivera', at(38, '16:00'));
+
+// Skiing (skill ladder): all five rungs yes, gated can-dos with their gates affirmed (last season).
+const ski = ladderJson('skiing');
+const skiReq = request('skiing', ski.rungs.flatMap((r) => r.can_dos.map((c) => c.id)), at(280, '15:00'));
+const skiRec = checked(ski, skiReq, 'Coach Sam', at(270, '17:00'));
 
 // Summaries, by the rule in section 12: a rung is reached when every can-do on it has a valid yes;
 // rung_reached is the highest reached rung.
-const records = [skiRec, exampleRec, rdRec];
+const full = [sdLowRec, sdHighRec, rdRec, skiRec];
+const records = full.map(forCard);
 const summary = (l) => {
   const recs = records.filter((r) => r.ladder.id === l.ladder.id);
   const yes = new Map();
@@ -88,9 +125,17 @@ const summary = (l) => {
 };
 const card = sign({
   protocol: 'first-rungs-climb-card/0.1', type: 'climb-card', card_id: crypto.randomUUID(), kid_nickname: NICK,
-  issuer: { kind: 'parent-app', ...ISSUER_APP, public_key: parentApp.jwk }, created_at: '2026-12-06T20:00:00Z',
-  ladders: [summary(ski), summary(rd)], records,
-}, parentApp.privateKey, '2026-12-06T20:00:00Z');
+  issuer: { kind: 'parent-app', ...ISSUER_APP, public_key: parentApp.jwk },
+  created_at: CLOCK, expires_at: new Date(Date.parse(CLOCK) + CARD_DAYS * 864e5).toISOString().replace('.000Z', 'Z'),
+  ladders: [summary(sd), summary(rd), summary(ski)], records,
+}, parentApp.privateKey, CLOCK);
+
+// Self-checks before writing: no future dates, every signature verifies, no notes on the card.
+const verifies = (doc, jwk) => { const { proof, ...b } = doc; return crypto.verify(null, Buffer.from(canon(b)), crypto.createPublicKey({ key: jwk, format: 'jwk' }), Buffer.from(proof.signature, 'base64url')); };
+for (const r of full) if (!verifies(r, r.mentor.public_key)) throw new Error('full record does not verify');
+for (const r of records) if (!verifies(r, r.mentor.public_key) || hasNotes(r) || 'card_proof' in r) throw new Error('card record is wrong');
+const dates = JSON.stringify([card, full]).match(/\d{4}-\d{2}-\d{2}T[\d:]+Z/g).filter((d) => d !== card.expires_at);
+if (dates.some((d) => Date.parse(d) > Date.parse(CLOCK))) throw new Error('future date in the example');
 
 fs.writeFileSync(OUT, JSON.stringify(card, null, 2) + '\n');
 const b64 = (await import('node:zlib')).deflateRawSync(Buffer.from(JSON.stringify(card)), { level: 9 }).toString('base64url');

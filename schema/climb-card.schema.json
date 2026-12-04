@@ -23,7 +23,7 @@
       }
     },
     "created_at": { "type": "string", "format": "date-time" },
-    "expires_at": { "type": "string", "format": "date-time", "description": "Optional. After this time viewers show the card as expired." },
+    "expires_at": { "type": "string", "format": "date-time", "description": "When the card stops being shown as current. Parent apps set it 90 days after created_at unless the parent picks another date. After it, viewers show the card as expired." },
     "ladders": {
       "type": "array",
       "minItems": 1,
@@ -34,12 +34,22 @@
       "type": "array",
       "minItems": 1,
       "maxItems": 100,
-      "items": { "$ref": "mentor-check-record.schema.json" },
-      "description": "The signed check records the parent chose to include, unchanged."
+      "items": { "$ref": "#/$defs/cardRecord" },
+      "description": "The check records the parent chose to include, each in its card form: no notes and no card_proof, with proof being the mentor's signature over that form (docs/MENTOR-CHECKS.md section 12)."
     },
     "proof": { "$ref": "mentor-check-request.schema.json#/$defs/proof" }
   },
   "$defs": {
+    "cardRecord": {
+      "description": "A check record in its card form. Mentor display names travel; notes never do.",
+      "allOf": [{ "$ref": "mentor-check-record.schema.json" }],
+      "not": {
+        "anyOf": [
+          { "required": ["card_proof"] },
+          { "properties": { "results": { "contains": { "required": ["note"] } } }, "required": ["results"] }
+        ]
+      }
+    },
     "ladderSummary": {
       "type": "object",
       "additionalProperties": false,

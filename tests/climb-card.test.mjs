@@ -1,6 +1,6 @@
 // npm test: the Climb Card example (Draft v0.1) matches its schema, its signatures verify (in Node and
-// in the viewer's own code), its summaries match the rule in docs/MENTOR-CHECKS.md section 12, and the
-// viewer script talks to nothing but the public ladder feed.
+// in the viewer's own code), its summaries match the rule in docs/MENTOR-CHECKS.md section 12, cards
+// carry no notes, the demo is dated from a fixed clock, and the viewer talks to nothing but the feed.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -55,9 +55,69 @@ test('card and every embedded record verify, and fail when content changes', () 
   for (const r of card.records) assert.ok(verify(r, r.mentor.public_key), `record ${r.record_id}`);
   const t1 = clone(card); t1.ladders[0].can_dos_checked += 1;
   assert.equal(verify(t1, card.issuer.public_key), false);
-  const t2 = clone(card); t2.records[1].results[1].result = 'yes';
+  const t2 = clone(card); t2.records[1].results[1].result = 'not-yet';
   assert.equal(verify(t2.records[1], t2.records[1].mentor.public_key), false);
-  assert.deepEqual(card.records[1], load('docs/examples/mentor-check-record.example.json'), 'the Mentor Check example record travels unchanged');
+});
+
+test('cards carry mentor display names, never notes (card form, section 12)', () => {
+  for (const r of card.records) {
+    assert.ok(r.mentor.display_name, 'mentor display name travels');
+    assert.ok(!('card_proof' in r), 'no card_proof on a card');
+    for (const x of r.results) assert.ok(!('note' in x), `no note on ${x.can_do_id}`);
+  }
+  // The schema and the viewer refuse a card whose record carries a note.
+  const n = clone(card); n.records[1].results[0].note = 'Great work';
+  assert.equal(validCard(n), false);
+  assert.ok(FR._climbCard.shapeProblems(n).includes('records must not carry notes'));
+  const cp = clone(card); cp.records[0].card_proof = cp.records[0].proof;
+  assert.equal(validCard(cp), false);
+});
+
+test('a record with a note signs its card form too, and both forms verify', () => {
+  const ex = load('docs/examples/mentor-check-record.example.json');
+  const { privateKey, publicKey } = crypto.generateKeyPairSync('ed25519');
+  const { kty, crv, x } = publicKey.export({ format: 'jwk' });
+  const { proof: _p, ...body } = { ...ex, mentor: { ...ex.mentor, public_key: { kty, crv, x } } };
+  const sig = (doc) => crypto.sign(null, Buffer.from(canon(doc)), privateKey).toString('base64url');
+  const cardForm = ({ proof, card_proof, ...b }) => ({ ...b, results: b.results.map(({ note, ...r }) => r) });
+  assert.ok(body.results.some((r) => r.note), 'the example has a note');
+  const full = { ...body, card_proof: { alg: 'Ed25519', created: body.created_at, signature: sig(cardForm(body)) } };
+  const rec = { ...full, proof: { alg: 'Ed25519', created: body.created_at, signature: sig(full) } };
+  assert.ok(ajv.getSchema('mentor-check-record.schema.json')(rec), 'a record with card_proof is valid');
+  assert.ok(verify(rec, rec.mentor.public_key), 'the full record verifies by the section 6 rule');
+  const onCard = { ...cardForm(rec), proof: rec.card_proof };
+  assert.ok(verify(onCard, onCard.mentor.public_key), 'the card form verifies with card_proof');
+  const tampered = clone(onCard); tampered.results[0].result = 'not-yet';
+  assert.equal(verify(tampered, onCard.mentor.public_key), false);
+});
+
+test('the demo shows mastery, dated from a fixed clock with no future dates', () => {
+  const byId = Object.fromEntries(card.ladders.map((s) => [s.ladder.id, s]));
+  assert.ok(Number(byId['software-development'].rung_reached) >= 60, 'one field ladder high on the climb');
+  assert.equal(byId.skiing.rung_reached, 'whole-mountain', 'the skiing skill ladder complete');
+  assert.ok(Number(byId.reading.rung_reached) < Number(byId['software-development'].rung_reached));
+  assert.equal(card.created_at, '2026-12-04T17:00:00Z');
+  assert.equal(Date.parse(card.expires_at) - Date.parse(card.created_at), 90 * 864e5, '90-day default expiry');
+  const dates = JSON.stringify(card).match(/\d{4}-\d{2}-\d{2}T[\d:]+Z/g).filter((d) => d !== card.expires_at);
+  for (const d of dates) assert.ok(Date.parse(d) <= Date.parse(card.created_at), `future date ${d}`);
+});
+
+test('the viewer shows an expired card as expired', async () => {
+  const live = await FR.verifyClimbCard(card, '2026-12-05T00:00:00Z');
+  assert.equal(live.expired, false);
+  const old = await FR.verifyClimbCard(card, Date.parse(card.expires_at) + 1000);
+  assert.equal(old.expired, true);
+  assert.equal(old.cardSig, true);
+});
+
+test('field ladder dots are spaced by rung value, with a minimum gap', () => {
+  const rungs = [0, 10, 20, 30, 40, 50, 55, 60, 70, 80, 90, 100].map((n) => ({ number: n }));
+  const p = [...FR._climbCard.trackPositions(rungs, true, 6)];
+  for (let i = 1; i < p.length; i++) assert.ok(p[i] - p[i - 1] >= 5.9, `gap ${p[i - 1]} → ${p[i]}`);
+  assert.equal(p[0], 0); assert.equal(p[p.length - 1], 100);
+  assert.ok(Math.abs(p[2] - 20) < 0.01 && Math.abs(p[10] - 90) < 0.01, 'evenly spaced rungs stay where they are');
+  assert.ok(p[5] < 50 && p[6] - p[5] >= 5.9, '50 and 55 are pushed apart');
+  assert.deepEqual([...FR._climbCard.trackPositions([{}, {}, {}], false, 6)], [0, 50, 100], 'skill ladders space rungs evenly');
 });
 
 test('the viewer verifies the same signatures with Web Crypto', async () => {
@@ -65,10 +125,10 @@ test('the viewer verifies the same signatures with Web Crypto', async () => {
   assert.deepEqual([...ok.problems], []);
   assert.equal(ok.cardSig, true);
   for (const l of ok.ladders) for (const x of l.records) assert.equal(x.sig, true);
-  const t = clone(card); t.records[1].results[1].result = 'yes';
+  const t = clone(card); t.records[1].results[1].result = 'not-yet';
   const bad = await FR.verifyClimbCard(t);
   assert.equal(bad.cardSig, false);
-  assert.equal(bad.ladders[0].records.find((x) => x.record.record_id === t.records[1].record_id).sig, false);
+  assert.equal(bad.ladders.flatMap((l) => l.records).find((x) => x.record.record_id === t.records[1].record_id).sig, false);
 });
 
 test('summaries match what the records support (rung reached rule)', async () => {
@@ -87,7 +147,10 @@ test('summaries match what the records support (rung reached rule)', async () =>
   const sk = result.ladders.find((l) => l.summary.ladder.id === 'skiing');
   const noGate = sk.records.map((x) => ({ ...x, record: { ...x.record, results: x.record.results.map(({ safety_gate, ...r }) => r) } }));
   const c2 = FR._climbCard.computeLadder(sk.summary, noGate, feedLadder('skiing'));
-  assert.equal(c2.reached.key, 'first-day');
+  // Highest rung with every can-do checked (decided): rungs whose gates are missing drop out, and stay visible.
+  assert.equal(c2.reached.key, 'steeper-and-variable');
+  assert.equal(c2.states[c2.rungs.findIndex((r) => r.key === 'green-runs')], 'part');
+  assert.equal(c2.states[c2.rungs.findIndex((r) => r.key === 'whole-mountain')], 'part');
   assert.ok(c2.notCounted.some((n) => n.why === 'Safety Gate not affirmed'));
   const c3 = FR._climbCard.computeLadder(sk.summary, sk.records.map((x) => ({ ...x, sig: false })), feedLadder('skiing'));
   assert.equal(c3.checked, 0);
@@ -117,7 +180,7 @@ test('schema refuses kid data and loose objects', () => {
     if (Array.isArray(node)) return node.forEach((n, i) => walk(n, `${at}/${i}`));
     if (!node || typeof node !== 'object') return;
     if ((node.type === 'object' || node.properties) && node.additionalProperties !== false && !node.$ref) open.push(at);
-    for (const [k, v] of Object.entries(node)) walk(v, `${at}/${k}`);
+    for (const [k, v] of Object.entries(node)) if (k !== 'not') walk(v, `${at}/${k}`); // a "not" forbids; it never lets data in
   };
   walk(load('schema/climb-card.schema.json'), 'card');
   assert.deepEqual(open, []);

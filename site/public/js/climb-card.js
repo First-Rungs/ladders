@@ -134,6 +134,8 @@
         r.results.every(function (x) { return x && typeof x.can_do_id === 'string' && (x.result === 'yes' || x.result === 'not-yet') && DT.test(x.checked_at); }) &&
         r.evidence_level === 'mentor-attested' && proof(r.proof);
     }), 'records');
+    // Records travel in their card form: notes never go on a card (section 12).
+    need(!Array.isArray(c.records) || c.records.every(function (r) { return !r || (!('card_proof' in r) && !(Array.isArray(r.results) && r.results.some(function (x) { return x && 'note' in x; }))); }), 'records must not carry notes');
     need(proof(c.proof), 'proof');
     return p;
   }
@@ -215,15 +217,43 @@
     if (!r) return 'No rung fully checked yet';
     return (field ? 'Rung ' + r.number : 'Rung ' + r.number + ' of ' + view.calc.rungs.length) + ' <span>· ' + esc(r.title) + '</span>';
   }
+  // Where each dot sits on the track, 0 to 100. A field ladder places rungs by their number, so uneven
+  // rungs (50, 55) keep their real spacing. Runs of dots closer than `gap` are spread out around their
+  // centre with exactly `gap` between them (and kept inside 0 to 100), so dots never overlap and rungs
+  // away from the crowd stay put. A skill ladder spaces its rungs evenly.
+  function trackPositions(rs, field, gap) {
+    if (!field) return rs.map(function (r, i) { return rs.length > 1 ? (i / (rs.length - 1)) * 100 : 0; });
+    var g = Math.min(gap, rs.length > 1 ? 100 / (rs.length - 1) : gap);
+    var groups = [];
+    rs.forEach(function (r) {
+      var x = Math.max(0, Math.min(100, Number(r.number) || 0));
+      groups.push({ sum: x, n: 1, start: x });
+      // Merge with the group before while they would overlap, re-centring the merged run.
+      while (groups.length > 1) {
+        var b = groups[groups.length - 1], a = groups[groups.length - 2];
+        if (b.start - (a.start + (a.n - 1) * g) >= g) break;
+        a.sum += b.sum; a.n += b.n; groups.pop();
+        a.start = Math.max(0, Math.min(100 - (a.n - 1) * g, a.sum / a.n - (a.n - 1) * g / 2));
+      }
+    });
+    var out = [];
+    groups.forEach(function (gr) { for (var i = 0; i < gr.n; i++) out.push(Math.round((gr.start + i * g) * 10) / 10); });
+    return out;
+  }
+  var TRACK_GAP = 6; // per cent of the track: about two dot widths on a phone
   function trackHtml(view) {
     var rs = view.calc.rungs, field = view.size === 'field';
     if (!rs.length) return '';
-    var pos = function (r, i) { return field ? Math.max(0, Math.min(100, r.number)) : (rs.length > 1 ? (i / (rs.length - 1)) * 100 : 0); };
+    var at = trackPositions(rs, field, TRACK_GAP);
     var top = view.calc.reached ? rs.indexOf(view.calc.reached) : -1;
-    return '<ol class="rt" aria-hidden="true" style="--fill:' + (top > -1 ? pos(rs[top], top) : 0) + '%">' + rs.map(function (r, i) {
+    // data-rung on each dot and data-size on the track are hooks for Explore / Commit / Master zone styling.
+    var ends = field ? ['0', '100'] : ['Rung 1', 'Rung ' + rs.length];
+    var topLabel = top > -1 && field ? '<span class="rt-at" style="--at:' + at[top] + '%">' + esc(rs[top].number) + '</span>' : '';
+    var hideStart = topLabel && at[top] < 12, hideEnd = topLabel && at[top] > 88;
+    return '<ol class="rt" data-size="' + (field ? 'field' : 'skill') + '" aria-hidden="true" style="--fill:' + (top > -1 ? at[top] : 0) + '%">' + rs.map(function (r, i) {
       var cls = [view.calc.states[i], i === top ? 'top' : ''].filter(Boolean).join(' ');
-      return '<li' + (cls ? ' class="' + cls + '"' : '') + ' style="--at:' + pos(r, i) + '%"></li>';
-    }).join('') + '</ol><p class="rt-ends" aria-hidden="true"><span>' + (field ? '0' : 'Rung 1') + '</span><span>' + (field ? '100' : 'Rung ' + rs.length) + '</span></p>';
+      return '<li' + (cls ? ' class="' + cls + '"' : '') + ' data-rung="' + esc(field ? r.number : r.key) + '" style="--at:' + at[i] + '%"></li>';
+    }).join('') + '</ol><p class="rt-ends" aria-hidden="true"><span' + (hideStart ? ' class="rt-hide"' : '') + '>' + ends[0] + '</span>' + topLabel + '<span' + (hideEnd ? ' class="rt-hide"' : '') + '>' + ends[1] + '</span></p>';
   }
   function statusOf(result, view) {
     if (result.cardSig === false) return ['err', 'Not verified'];
@@ -272,12 +302,12 @@
     var line2 = r ? (field ? 'Rung ' + r.number : 'Rung ' + r.number + ' of ' + c.rungs.length) + ' · ' + r.title : 'No rung fully checked yet';
     var line3 = c.checked + ' of ' + c.total + ' can-dos mentor-checked';
     var alt = view.name + ': ' + line2 + '. ' + line3 + '. First Rungs climb card.';
-    var x0 = 92, x1 = W - 20, rs = c.rungs;
+    var x0 = 92, x1 = W - 20, rs = c.rungs, at = trackPositions(rs, field, 5);
     var dots = rs.map(function (rg, i) {
-      var p = field ? rg.number / 100 : (rs.length > 1 ? i / (rs.length - 1) : 0), st = c.states[i];
+      var p = at[i] / 100, st = c.states[i];
       return '<circle cx="' + (x0 + p * (x1 - x0)).toFixed(1) + '" cy="80" r="' + (rg === r ? 5 : 3.5) + '" fill="' + (st === 'on' ? C.accent : C.bg) + '" stroke="' + (st ? C.accent : C.rail) + '" stroke-width="2"/>';
     }).join('');
-    var top = r ? rs.indexOf(r) : -1, fillTo = top > -1 ? (field ? r.number / 100 : (rs.length > 1 ? top / (rs.length - 1) : 0)) : 0;
+    var top = r ? rs.indexOf(r) : -1, fillTo = top > -1 ? at[top] / 100 : 0;
     var ic = view.iconRaw ? String(view.iconRaw).replace(/<\?xml[^>]*>\s*/, '').replace(/<script[\s\S]*?<\/script>/gi, '').replace(/\son[a-z]+="[^"]*"/gi, '').replace(/<svg\b([^>]*)>/, function (m, a) { return '<svg' + a.replace(/\s(width|height|x|y)="[^"]*"/g, '') + ' x="22" y="18" width="48" height="48">'; }) : '';
     return '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(alt) + '">' +
       '<title>' + esc(alt) + '</title><a href="' + esc(link) + '" xlink:href="' + esc(link) + '" target="_blank">' +
@@ -357,5 +387,5 @@
   root.FirstRungs.encodeClimbCard = encodeClimbCard;
   root.FirstRungs.verifyClimbCard = verifyClimbCard;
   root.FirstRungs.climbCardBadge = climbCardBadge;
-  root.FirstRungs._climbCard = { canon: canon, shapeProblems: shapeProblems, computeLadder: computeLadder, feedUrl: feedUrl };
+  root.FirstRungs._climbCard = { canon: canon, shapeProblems: shapeProblems, computeLadder: computeLadder, feedUrl: feedUrl, trackPositions: trackPositions };
 })(typeof window !== 'undefined' ? window : globalThis);
