@@ -37,9 +37,9 @@
 31. [x] photography (field). PR https://github.com/First-Rungs/ladders/pull/51 (draft; Independent Review: PASS WITH FIXES).
 32. [~] horticulture-and-gardening (field). Food & farming: first patch to master grower; gardening skill ladder can follow.
 33. [~] nursing (field). Health & care: home care and first aid up to RN/MSN-level practice; clean licensure anchors.
-34. [~] spanish (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin.
-35. [~] babysitting (skill, reference: map Red Cross and Safe Sitter courses). Icon exists; counts toward early-childhood-and-childcare and family-life.
-36. [~] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment.
+34. [x] **spanish** (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin. PR https://github.com/First-Rungs/ladders/pull/61 (draft 0.1.0; Independent Review: PASS WITH FIXES).
+35. [x] babysitting (skill, authored with Red Cross and Safe Sitter courses mapped side by side). PR https://github.com/First-Rungs/ladders/pull/62 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/babysitting.md). Counts toward early-childhood-and-childcare 20; family-life listed under feeds.
+36. [x] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment. PR #63 https://github.com/First-Rungs/ladders/pull/63
 37. [x] map-and-compass (skill). Counts toward wilderness-skills (live). PR https://github.com/First-Rungs/ladders/pull/64 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/map-and-compass.md).
 38. [~] oral-history (skill). Counts toward family-history (live); interview, record, preserve.
 39. [~] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it.
