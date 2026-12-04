@@ -1,0 +1,41 @@
+# Review: RC Aviation 1.0.0 (field ladder, new draft)
+
+Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). Pull request #25, branch `ladder/rc-aviation`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm ci`, `npm test` (29/29), `node tools/check.mjs` (all pass, 8 ladders) and `node site/build.mjs` (8 ladders, 66 rung pages) pass before and after the fixes. Link check: every RC Aviation link resolves except faa.gov (five pages), aiaa.org and cia.fai.org, all 403 to scripts. These are the organisations' canonical pages; keep them (same finding as the RC Airplane Flying review).
+2. **Format.** Eleven rungs, 0 to 100 by tens, 51 can-dos (3, 4, 5, 4, 5, 4, 5, 5, 5, 5, 6), head, hands and heart on every rung. Every can-do starts with "Can", is yes/no and has a mentor check. IDs follow `rc-aviation-<rung>-<facet>-<n>` (plain id is right: no skill ladder holds the name). No ages, percentages, points, "children", Patrol Family words or kid data. Credited as "founding maintainer" like the other ladders. Version 1.0.0, matching PACKET for a new draft. Shares the `rc-aviation` icon.
+3. **Rung 100.** Master's-depth design (Embry-Riddle M.S. outcomes, applied to small aircraft and proven with data), flying an FAI class to a standard that *contends* for a national team place, a training program whose instructors solo pilots without the founder, and a written safety case. None of the four is world-class on its own: national team contender is below team selection, and world titles, decades of kit design and leading national programs sit in Beyond 100. A highly capable 24-year-old who has flown since early teens and done an aerospace master's can hold all four; young pilots do make F3K, F5J and F3A teams. It is the demanding end of the master scale because it asks for all four strands at once. Accepted; expert reviewers should confirm the flying bar (see finding 4).
+4. **Pattern classes.** Checked on AMA Flight School's "What is pattern?": Club, Sportsman, Intermediate, Advanced, Masters, FAI-F3A, each harder than the last, with points governing advancement. The names exist as stated. Sportsman 50 (first sanctioned contest, alongside the first original design), Intermediate 60, Advanced 70, Masters 80, FAI 90 is an even climb, and fits RC Airplane Flying's top rung being "ready to enter Sportsman".
+5. **LSF soaring levels.** The five-level LSF Soaring Accomplishment Program exists (Model Aviation, May 2003, checked; contest results are recorded from Level II through Level V, and Level V has a 12,000-point requirement). Level I, however, asks only for a short thermal flight, a slope flight or second thermal, and five spot landings (Top Flite manual summary of the LSF rules); it needs no contest. That is a confident solo sport pilot, not rung 50. **Fixed: Level I moved to 40.** Levels II to V stay at 60 to 90 (Level V: two-hour thermal, eight-hour slope, 10 km goal and return, plus considerable contest success, fits 90). The LSF's own site could not be opened this run, so the II–IV tasks were not checked one by one.
+6. **Placement decisions.** First solo at 30 (with preflight, range and failsafe checks and emergency judgment) is right and matches the buddy-box-then-solo club training path checked in the RC Airplane Flying review. First original design at 50 is a sensible middle. Part 107 at 60 is knowledge only (60-head-2), and the credential note says it is needed only to fly for work and that the FAA sets a minimum age, so no age appears in rung text. Contest Director at 80 is a readiness mapping; checked: AMA requires adult-class membership, three consecutive years of membership and an exam (the ladder says "several years", accurate).
+7. **FAA rules.** Rung 20 and the dossier state the recreational exception accurately: TRUST before flying, line of sight, the altitude limit in uncontrolled airspace, authorization for controlled airspace, registration and Remote ID. One error fixed at 90 (finding 2).
+8. **Safety.** Gates at 20 (buddy box), 30 (first solo; range and failsafe), 40 (LiPo: charger, fireproof spot, storage, damaged packs; propellers: disarmed, prop off on the bench), 50 (first flight of a new design), 60 (teaching), 70 (composites, carbon dust, machines), 80 (envelope testing; large models and gas turbines through AMA's programs, turbine waiver page checked) and 90 (autonomous flight). Each gives a reason. Sound.
+9. **Originality and automation.** Fresh wording throughout; no AMA, NSRCA, LSF, SAE or AIAA text reused, and no published sequence or task list reproduced. The automation check holds: 60 reads logs, 70 checks software predictions against flight data, 90 judges optimizer and AI designs and tests autopilot failsafes.
+
+## Reconciliation with RC Airplane Flying (on main)
+RC Airplane Flying counted toward rung 30, but its Sport Aerobatics rung flies loops, rolls, stall turns, inverted passes and crosswind landings, and its Field-Ready Pilot rung flies an entry-class sequence and test-flies new airplanes. RC Aviation puts loops, rolls, stall turns and crosswind landings at 40 (40-hands-2), and 30 is a first solo of a trainer.
+
+**Decision: move the skill ladder's mapping to 40; leave this ladder as is.** Moving loops and rolls down to 30 would put aerobatics on the same rung as a first solo, which is wrong: club programs and the AMA path solo a pilot on a trainer first, and aerobatics come after. RC Aviation's 30 and 40 are correctly placed; the skill ladder's mapping was a guess made before this draft existed (its own review asked for exactly this check). Finishing the skill ladder covers the flying part of 40; the building, power-system and LiPo can-dos of 40 still come from elsewhere (RC Aircraft Building), which is how a skill ladder counts toward a field rung (Skiing counts toward skiing-field 40 the same way).
+
+Made in RC Airplane Flying **1.0.1 (patch)**: `counts_toward` rung 30 → 40, Field-Ready Pilot's `next` → rc-aviation 40, CHANGELOG entry, dossier updated. Patch, because no can-do or ID changed; only a cross-ladder mapping was corrected.
+
+## Findings, ranked
+1. **LSF Level I mapped too high (fixed).** Moved from 50 to 40 in ladder.yaml, rungs 40 and 50, CHANGELOG and dossier (see check 5).
+2. **"Beyond sight needs an FAA waiver" (fixed, rung 90 Safety).** Recreational flyers may not fly beyond visual line of sight at all; a waiver exists only under Part 107. Now reads: recreational flyers must keep it in sight; beyond sight is only possible under Part 107 with an FAA waiver.
+3. **"FAI World Cup entry" at 100 was too weak a signal (fixed).** Many F3 and F5 World Cup events are open entry. The credential now reads "National team trials or World Championship entry", which matches the can-do ("contends for a national team place"). URLs added to the rung-page credentials that lacked them (DBF at 70 and 80, CIAM at 100).
+4. **Flying bar at 100 and LSF II–IV (expert review, not blocking).** An F3A or soaring competitor should confirm that "contends for a national team place" at 100 and Masters at 80 are fair for a strong 24-year-old, and check LSF Levels II to IV against the LSF's own rules.
+5. **LiPo at 40, after the first solo at 30 (not blocking).** RC Airplane Flying gates LiPo charging at its Solo Pilot rung. Here a mentor handles packs until 40, which is safe, but a later minor version could move LiPo handling to 30 so the two ladders agree.
+6. **SAE Aero Design source is Wikipedia.** Acceptable for the format facts it supports, but swap in SAE's own rules page on the next link pass.
+7. **FAA, AIAA and FAI 403s.** Consider a linkcheck allowlist for these hosts so the nightly check stays green.
+
+## Fixes made
+- `ladders/rc-aviation/`: ladder.yaml (LSF Level I → 40, CIAM credential wording, source note), rungs 040, 050 (LSF Level I moved), 070 and 080 (DBF URLs), 090 (beyond-sight wording), 100 (credential wording and URL), CHANGELOG.
+- `docs/dossiers/rc-aviation.md`: LSF mapping; RC Airplane Flying counts toward 40.
+- `ladders/rc-airplane-flying/`: 1.0.1, counts toward rc-aviation 40, Field-Ready Pilot `next` → 40, CHANGELOG; `docs/dossiers/rc-airplane-flying.md` updated.
+- `ops/LOG.md` and `ops/QUEUE.md`: "needs review: #25" replaced with this verdict.
+
+## Ready to merge
+Yes, as a Draft.

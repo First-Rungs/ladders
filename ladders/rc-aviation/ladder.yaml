@@ -61,9 +61,9 @@ credential_crosswalk:
     note: Competing in the class, about this rung. Pattern classes run Club, Sportsman, Intermediate, Advanced, Masters and FAI (F3A). Proposal until a maintainer confirms.
   - credential: LSF Soaring Accomplishment Program, Level I
     issuer: League of Silent Flight
-    rung: 50
+    rung: 40
     url: https://library.modelaviation.com/article/radio-control-soaring-200305
-    note: About this rung for soaring pilots. Proposal until the issuer or a maintainer confirms.
+    note: About this rung for soaring pilots. Level I asks for short thermal or slope flights and spot landings, which a confident solo sport pilot can fly; contest results come in from Level II. Proposal until the issuer or a maintainer confirms.
   - credential: RC aerobatics (pattern), Intermediate class
     issuer: Academy of Model Aeronautics
     rung: 60
@@ -144,11 +144,11 @@ credential_crosswalk:
     rung: 100
     url: https://catalog.erau.edu/programs/graduate/masters/aerospace-engineering/
     note: About this rung for design knowledge depth; rung 100 also needs the flying and teaching on its page. Proposal until a maintainer confirms.
-  - credential: FAI World Cup or World Championship entry in an F3 or F5 class
+  - credential: National team trials or World Championship entry in an FAI F3 or F5 class
     issuer: FAI Aeromodelling Commission (CIAM)
     rung: 100
     url: https://cia.fai.org/commission/ciam
-    note: About this rung for the flying strand; winning international events is past 100. Proposal until a maintainer confirms.
+    note: About this rung for the flying strand. Open World Cup entry alone is not enough; national team trials or a World Championship place is the signal. Winning international events is past 100. Proposal until a maintainer confirms.
 sources:
   - title: Recreational Flyers and Community-Based Organizations
     publisher: Federal Aviation Administration
@@ -189,7 +189,7 @@ sources:
   - title: RC Soaring column on the LSF Soaring Accomplishment Program (Model Aviation, May 2003)
     publisher: Academy of Model Aeronautics
     url: https://library.modelaviation.com/article/radio-control-soaring-200305
-    used_for: the soaring flying strand (LSF Levels I to V mapped to rungs 50 to 90)
+    used_for: the soaring flying strand (LSF Level I mapped to rung 40, Levels II to V to rungs 60 to 90)
   - title: FAI Aeromodelling Commission (CIAM)
     publisher: Fédération Aéronautique Internationale
     url: https://cia.fai.org/commission/ciam
