@@ -5,4 +5,5 @@
 - Twelve rungs: every multiple of 10 plus a finer rung 15, the oven, mixer and knife Safety Gate between no-bake treats and real baking (matching the Culinary Arts rung 15 gate).
 - Shared placements calibrated to Culinary Arts: 4-H Cooking 101 at 10 and 301 and 401 at 30; the Cooking merit badge and ServSafe Food Handler at 40; ProStart at 50; ServSafe Manager at 80. ACF pastry levels sit where their savory counterparts do: CFPC at 60, CPC at 70, CWPC at 100. All credential mappings are proposals.
 - Executive pastry chef, the higher ACF pastry certifications and pastry competitions sit in a Beyond 100 note in ladder.yaml.
-- Status draft; drafted with AI and not yet independently reviewed.
+- Independent Review (PASS WITH FIXES): ACF pastry level pages verified and their links shortened to ACF's own form; three can-dos that nearly repeated Culinary Arts reworded for the bakeshop (rungs 0, 15 and 100); rung 60 youth-labor safety note and the merit badge note made general.
+- Status draft; drafted with AI.

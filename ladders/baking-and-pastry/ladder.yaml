@@ -57,7 +57,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 40
     url: https://www.scouting.org/merit-badges/cooking
-    note: Same rung as Culinary Arts. The badge touches baking only lightly (baking is one optional method and a dessert is part of the meals), so here it supports rung 40 rather than showing it; the baking can-dos still need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: Same rung as Culinary Arts. It is a general cooking badge, not a baking one, so here it supports rung 40 rather than showing it; the baking can-dos still need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ServSafe Food Handler
     issuer: National Restaurant Association
     rung: 40
@@ -71,7 +71,7 @@ credential_crosswalk:
   - credential: Certified Fundamentals Pastry Cook (CFPC)
     issuer: American Culinary Federation
     rung: 60
-    url: https://www.acfchefs.org/ACF/Certify/Levels/Pastry/CFPC/ACF/Certify/Levels/CFPC/
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CFPC
     note: About this rung; the pastry counterpart of Certified Fundamentals Cook, which Culinary Arts places at 60. Proposal until the issuer or a maintainer confirms.
   - credential: ACFEF Fundamentals Cook apprenticeship (pastry track)
     issuer: American Culinary Federation Education Foundation
@@ -81,7 +81,7 @@ credential_crosswalk:
   - credential: Certified Pastry Culinarian (CPC)
     issuer: American Culinary Federation
     rung: 70
-    url: https://www.acfchefs.org/ACF/Certify/Levels/Pastry/CPC/ACF/Certify/Levels/CPC/
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CPC
     note: About this rung; the pastry counterpart of Certified Culinarian, which Culinary Arts places at 70. Proposal until the issuer or a maintainer confirms.
   - credential: ACFEF Culinarian apprenticeship (pastry track)
     issuer: American Culinary Federation Education Foundation
@@ -96,7 +96,7 @@ credential_crosswalk:
   - credential: Certified Working Pastry Chef (CWPC)
     issuer: American Culinary Federation
     rung: 100
-    url: https://www.acfchefs.org/ACF/Certify/Levels/Pastry/CWPC/ACF/Certify/Levels/CWPC/
+    url: https://www.acfchefs.org/ACF/Certify/Levels/CWPC
     note: About this rung; the pastry credential of the ACFEF Sous Chef level, parallel to Certified Sous Chef at Culinary Arts 100. Rung 100 also needs the demonstrated practice on its page. Proposal until the issuer or a maintainer confirms.
   - credential: ACFEF Sous Chef apprenticeship (pastry track)
     issuer: American Culinary Federation Education Foundation
