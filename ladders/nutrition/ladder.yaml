@@ -1,0 +1,117 @@
+id: nutrition
+name: Nutrition and Dietetics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: nutrition
+summary: >
+  Knowing what food does in the body and using that knowledge well: from
+  sorting foods into groups and reading a label, to judging nutrition claims by
+  their evidence, to giving complete nutrition care as a newly credentialed
+  registered dietitian nutritionist.
+why_it_matters: >
+  Everyone eats, and most of what people hear about food is advertising or
+  guesswork. People who can read the evidence, plan and shop for good meals,
+  and help others eat well, without shame or fads, look after their families
+  and their communities for life.
+scope: >
+  Eating well, reading labels, planning and shopping for meals, food safety
+  as it touches nutrition, nutrition science, judging evidence, community
+  nutrition, and the knowledge and supervised practice of a registered
+  dietitian nutritionist. Cooking technique belongs to culinary-arts; food
+  chemistry and processing to food-science; growing food to agriculture
+  ladders. Smoothie-making is a skill ladder that counts toward this one.
+  This ladder sets no weight targets, calorie counts or body-size goals, and
+  no can-do asks anyone to judge their own or another person's body.
+  It is not medical advice: advice about a medical condition, a food allergy
+  plan or an eating disorder belongs to a doctor or a registered dietitian
+  nutritionist, and the can-dos at 90 and 100 that care for real clients
+  need a credentialed supervisor or the credential itself (see each rung's
+  Safety section).
+  Beyond 100 (a note, not a rung): specialist board certification, doctoral
+  research, and years of leading clinical, community or food-service
+  nutrition programs.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [culinary-arts, food-science, public-health]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Cooking merit badge (nutrition and meal-planning requirements)
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/cooking/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement. First Rungs sets no calorie tracking, which the badge includes.
+  - credential: Verification statement from an ACEND-accredited didactic program in nutrition and dietetics
+    issuer: Accreditation Council for Education in Nutrition and Dietetics (ACEND)
+    rung: 80
+    url: https://www.cdrnet.org/RDN
+    note: About this rung for knowledge. Proposal until a maintainer confirms.
+  - credential: Nutrition and Dietetics Technician, Registered (NDTR)
+    issuer: Commission on Dietetic Registration
+    rung: 80
+    url: https://www.cdrnet.org/NDTR
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Registered Dietitian Nutritionist (RDN), which since 1 January 2024 requires a graduate degree for new candidates
+    issuer: Commission on Dietetic Registration
+    rung: 100
+    url: https://www.cdrnet.org/graduatedegree
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Some U.S. states also require a license to practice.
+  - credential: Master's degree in nutrition and dietetics with supervised practice (example, University of Washington MS in Nutritional Sciences with the Graduate Coordinated Program in Dietetics)
+    issuer: ACEND-accredited graduate programs
+    rung: 100
+    url: https://sph.washington.edu/program/ms-nutritional-sciences-graduate-coordinated-program-dietetics-gcpd
+    note: About this rung. Proposal until a maintainer confirms.
+sources:
+  - title: Graduate degree requirement for the registration examination for dietitians
+    publisher: Commission on Dietetic Registration
+    url: https://www.cdrnet.org/graduatedegree
+    used_for: defining rung 100 (a graduate degree is now required of new RDN candidates)
+  - title: 2022 Accreditation Standards for Nutrition and Dietetics Didactic Programs (core knowledge, KRDN)
+    publisher: Accreditation Council for Education in Nutrition and Dietetics (ACEND)
+    url: https://www.eatrightpro.org/-/media/files/eatrightpro/acend/accreditation-standards-fees-and-policies/2022-standards-and-templates/2022-accreditation-standards-for-nutrition-and-dietetics-didactic-programs.pdf
+    used_for: rungs 80 to 100 (evidence, Nutrition Care Process, scope and ethics, cultural humility, health equity, menus, food safety, program management, mentoring); no wording reused
+  - title: MS in Nutritional Sciences with the Graduate Coordinated Program in Dietetics
+    publisher: University of Washington School of Public Health
+    url: https://sph.washington.edu/program/ms-nutritional-sciences-graduate-coordinated-program-dietetics-gcpd
+    used_for: defining rungs 90 and 100 (thesis research, supervised practice, eligibility for the RD exam)
+  - title: Dietary Guidelines for Americans, 2025-2030
+    publisher: U.S. Department of Agriculture and U.S. Department of Health and Human Services
+    url: https://realfood.gov/
+    used_for: low rungs (food groups, whole versus highly processed foods); no wording reused
+  - title: USDA and HHS release the Dietary Guidelines for Americans, 2025-2030
+    publisher: USDA Food and Nutrition Service
+    url: https://www.fna.usda.gov/newsroom/usda-0003.26
+    used_for: background on the current guidelines' main points
+  - title: "Dietary Guidelines for Americans 2025-2030: progress on added sugar, protein hype, saturated fat contradictions"
+    publisher: Harvard T.H. Chan School of Public Health, The Nutrition Source
+    url: https://nutritionsource.hsph.harvard.edu/2026/01/09/dietary-guidelines-for-americans-2025-2030-progress-on-added-sugar-protein-hype-saturated-fat-contradictions/
+    used_for: rung 50 (expert guides can disagree; comparing guides); background on the move from MyPlate to a pyramid graphic
+  - title: How to understand and use the Nutrition Facts label
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label
+    used_for: rung 30 (serving size, nutrients to get more and less of, comparing products)
+  - title: 4 steps to food safety
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+    used_for: rung 20 (clean, separate, cook, chill)
+  - title: 4-H Food and Nutrition project
+    publisher: University of Wisconsin-Madison Extension
+    url: https://4h.extension.wisc.edu/opportunities/projects/family-home-health/food-and-nutrition-project/
+    used_for: bottom rungs (food guides, food safety, label reading, recipes by food group)
+  - title: Cooking merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cooking/
+    used_for: rungs 30 and 40 (food groups, labels, allergens, meal planning); no wording reused
+  - title: Know the Science
+    publisher: National Center for Complementary and Integrative Health (NIH)
+    url: https://www.nccih.nih.gov/health/know-science
+    used_for: rung 50 (judging health news and research)
+license: CC-BY-4.0
