@@ -1,0 +1,33 @@
+# Field ladder: a whole working life, always 0 to 100, a rung at least every 10.
+# Copy this folder to ladders/<your-ladder-id>/ and rename the id below to match.
+# 0 = knows nothing. 100 = master level: what a highly capable 24-year-old professional
+# can do (master's-degree depth, or master-craftsperson skill in a trade).
+id: your-ladder-id             # permanent, lowercase-hyphen, same as the folder name
+name: Your Ladder Name
+kind: authored                 # authored = First Rungs writes the can-dos
+size: field
+status: draft                  # draft -> under-review -> expert-reviewed. AI-written work stays draft.
+version: 0.1.0                 # semver: patch = wording, minor = new can-do or rung, major = re-scaled rungs or changed IDs
+summary: >
+  One or two sentences: what mastery in this field means.
+why_it_matters: >
+  One or two sentences: why a kid should climb this ladder.
+scope: >
+  What belongs here, and what belongs to neighbouring ladders.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]   # add finer rungs (e.g. 35) where a leap is too big
+maintainers: []                # people who look after this ladder: [{name: ..., github: ...}]
+contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role
+  - name: Your Name
+    role: drafted
+related_ladders:
+  builds_on: []                # ladder IDs this one builds on
+  feeds: []                    # ladder IDs this one leads into
+entry_prerequisites: []        # rungs needed before rung 0 here: [{ladder: swimming, rung: 30}]
+external_standard: null        # only for reference ladders
+credential_crosswalk: []       # [{credential: ..., issuer: ..., rung: 40, url: https://..., note: ...}]
+sources:                       # cite every source; never copy or closely reword its text
+  - title: Name of the standard, framework or program
+    publisher: Who publishes it
+    url: https://example.org/replace-me
+    used_for: defining rung 100
+license: CC-BY-4.0             # all ladders are CC BY 4.0

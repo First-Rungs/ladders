@@ -1,0 +1,51 @@
+name: Propose a new ladder
+description: Suggest a field or skill that needs a ladder.
+title: "[New ladder] "
+labels: ["new-ladder"]
+body:
+  - type: input
+    id: ladder
+    attributes:
+      label: Ladder
+      description: The field or skill, for example "Welding" or "Knife skills".
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      options:
+        - Field ladder (a working life, 0 to 100)
+        - Skill ladder (badge-sized, 3 to 5 named rungs)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: whats_wrong
+    attributes:
+      label: What's missing
+      description: Why does this field need its own ladder? What would rung 100 (master level) look like?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_wording
+    attributes:
+      label: Proposed scope or rungs
+      description: Any first ideas for scope, rungs or the leading standards and programs in this field.
+  - type: textarea
+    id: expertise
+    attributes:
+      label: Your expertise
+      description: What do you know about this field? Work, training, credentials, years of teaching or doing it. Plain words are fine.
+    validations:
+      required: true
+  - type: input
+    id: credit_name
+    attributes:
+      label: Your name for credit (optional)
+      description: Leave blank to stay anonymous. We list contributors by name in the ladder.
+  - type: input
+    id: credit_email
+    attributes:
+      label: Your email (optional)
+      description: Only so a maintainer can ask a follow-up question. Never shown publicly.

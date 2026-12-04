@@ -1,0 +1,37 @@
+id: example-skill
+name: Example Skill
+kind: authored
+size: skill
+status: draft
+summary: >
+  Placeholder summary of what mastery means in this made-up ladder.
+why_it_matters: >
+  Placeholder reason this ladder matters.
+scope: >
+  Placeholder scope. Test fixture only.
+rungs:
+  - slug: spark
+    name: Spark
+  - slug: steady
+    name: Steady
+  - slug: skilled
+    name: Skilled
+counts_toward:
+  - ladder: example-field
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs test fixtures
+    role: test data
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Example Source
+    publisher: Example Publisher
+    url: https://example.org/source
+    used_for: test fixture
+license: CC-BY-4.0

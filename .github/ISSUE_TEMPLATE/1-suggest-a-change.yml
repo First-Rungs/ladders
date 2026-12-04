@@ -1,0 +1,51 @@
+name: Suggest a change
+description: Fix wording, a can-do, a link or anything wrong on a rung.
+title: "[Change] <ladder> rung <number>: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. Point at the rung, say what is wrong, and suggest better wording if you have it.
+  - type: input
+    id: ladder
+    attributes:
+      label: Ladder
+      description: The ladder name or ID, for example "leadership".
+    validations:
+      required: true
+  - type: input
+    id: rung
+    attributes:
+      label: Rung
+      description: The rung number (for example 40) or a can-do ID (for example leadership-40-hands-2).
+    validations:
+      required: true
+  - type: textarea
+    id: whats_wrong
+    attributes:
+      label: What's wrong
+      description: What is unclear, wrong, missing, unsafe or out of date?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_wording
+    attributes:
+      label: Proposed wording
+      description: Your suggested text, if you have one. Can-dos start with "Can". No ages, points or percentages.
+  - type: textarea
+    id: expertise
+    attributes:
+      label: Your expertise
+      description: What do you know about this field? Work, training, credentials, years of teaching or doing it. Plain words are fine.
+    validations:
+      required: true
+  - type: input
+    id: credit_name
+    attributes:
+      label: Your name for credit (optional)
+      description: Leave blank to stay anonymous. We list contributors by name in the ladder.
+  - type: input
+    id: credit_email
+    attributes:
+      label: Your email (optional)
+      description: Only so a maintainer can ask a follow-up question. Never shown publicly.

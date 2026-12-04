@@ -1,0 +1,26 @@
+First Rungs ladders and written content
+Copyright the First Rungs contributors
+
+The ladders (everything in the ladders/ folder), the templates, and the
+documentation in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share (copy and redistribute in any medium or format) and
+adapt (remix, transform, and build upon) this material for any purpose, even
+commercially, as long as you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Suggested credit: "First Rungs (firstrungs.org), licensed under CC BY 4.0."
+
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code:        https://creativecommons.org/licenses/by/4.0/legalcode
+
+The full legal code at the link above is the license. This file is a pointer
+to it and does not change it.
+
+Schemas, tools, tests and other code in this repository are licensed
+separately under the Apache License 2.0. See LICENSE-CODE.
+
+Which license applies where:
+  ladders/, templates/, *.md documentation, docs/   -> CC BY 4.0 (this file)
+  schema/, tools/, tests/, .github/, package files  -> Apache 2.0 (LICENSE-CODE)

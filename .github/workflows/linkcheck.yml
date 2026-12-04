@@ -1,0 +1,31 @@
+name: linkcheck
+on:
+  schedule:
+    - cron: '17 9 * * *'   # nightly, 09:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  linkcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: npm run linkcheck
+        id: links
+        run: npm run linkcheck 2>&1 | tee linkcheck.txt
+        shell: bash -o pipefail {0}
+      - name: Open an issue when links break
+        if: failure() && steps.links.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Broken links found by the nightly link check" \
+            --label "broken-link" \
+            --body "$(printf 'The nightly link check found links that no longer resolve.\n\n```\n'; tail -c 60000 linkcheck.txt; printf '\n```\n')" \
+          || gh issue create --title "Broken links found by the nightly link check" --body-file linkcheck.txt

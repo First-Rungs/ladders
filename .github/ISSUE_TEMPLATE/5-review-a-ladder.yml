@@ -1,0 +1,48 @@
+name: Review a ladder
+description: Experts, read a whole ladder and tell us what to fix.
+title: "[Review] <ladder>"
+labels: ["review"]
+body:
+  - type: input
+    id: ladder
+    attributes:
+      label: Ladder
+      description: The ladder name or ID, for example "leadership".
+    validations:
+      required: true
+  - type: input
+    id: rung
+    attributes:
+      label: Rungs reviewed
+      description: All rungs, or the ones you read, for example "0-50".
+    validations:
+      required: true
+  - type: textarea
+    id: whats_wrong
+    attributes:
+      label: What's wrong
+      description: Rungs set too high or too low, can-dos that are not observable, missing safety steps, better sources. Name rung numbers or can-do IDs.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_wording
+    attributes:
+      label: Proposed wording
+      description: Suggested replacements, if you have them.
+  - type: textarea
+    id: expertise
+    attributes:
+      label: Your expertise
+      description: What do you know about this field? Work, training, credentials, years of teaching or doing it. Plain words are fine.
+    validations:
+      required: true
+  - type: input
+    id: credit_name
+    attributes:
+      label: Your name for credit (optional)
+      description: Leave blank to stay anonymous. We list contributors by name in the ladder.
+  - type: input
+    id: credit_email
+    attributes:
+      label: Your email (optional)
+      description: Only so a maintainer can ask a follow-up question. Never shown publicly.

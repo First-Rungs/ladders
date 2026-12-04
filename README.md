@@ -1,0 +1,72 @@
+# first rungs
+
+**Climb the first rungs early.**
+Open capability ladders for youth, from 0 to 100, in every field.
+
+---
+
+First Rungs is an open standard of capability ladders for kids, their parents and their mentors. Each ladder shows what a person can do at every step of a field, from **0** (knows nothing) to **100** (master level: what a highly capable 24-year-old professional can do, with master's-degree depth in a knowledge field or master-craftsperson skill in a trade). Learners can keep climbing past 100.
+
+AI and robots are taking the first rungs of more careers every year. First Rungs helps kids find what they were born to do and climb its first rungs early. Any school, college, apprenticeship or training program can use the ladders as a shared measuring stick.
+
+Read the ladders at **[firstrungs.org](https://firstrungs.org)**.
+
+## The two choices every ladder makes
+
+1. **Kind: authored or reference.**
+   - *Authored* ladders are written by First Rungs contributors, rung by rung.
+   - *Reference* ladders point to a leading institution's own standard and map its levels onto 0 to 100. We never rewrite or copy that standard, and we add no can-dos of our own.
+2. **Size: field or skill.**
+   - A *field ladder* covers a working life: always 0 to 100, with a rung at least every 10 and finer rungs where a step is too big.
+   - A *skill ladder* is badge-sized: 3 to 5 named rungs that count toward rungs of a field ladder.
+
+Many skills have both.
+
+## What is on every rung
+
+A number and title, a short summary, and 3 to 6 **can-dos** covering head (knows), hands (does) and heart (character and judgment). Every can-do starts with "Can", is yes/no observable, has a permanent ID, and comes with a one-line way for a mentor to check it. Each rung also lists evidence, what it looks like, signs of "not yet", prerequisites and next steps, safety notes, matching credentials, and at least three kinds of ways to learn.
+
+Everything starts as **draft**, moves to **under review**, and becomes **expert-reviewed** only when experts in the field have signed off.
+
+## How this repository is laid out
+
+| Folder | What is in it |
+|---|---|
+| `ladders/` | The ladders. One folder per ladder. See [ladders/README.md](ladders/README.md). |
+| `schema/` | JSON Schemas for `ladder.yaml` and rung files. |
+| `templates/` | Copyable starting points for a field, skill or reference ladder. |
+| `tools/` | The automatic checks (`npm run check`) and the link check (`npm run linkcheck`). |
+| `tests/` | Tests proving each check works (`npm test`). |
+| `docs/` | Plans, including the website plan. |
+
+## How to contribute
+
+There are two doors, and both lead to the same place:
+
+- **On the website:** use the forms at [firstrungs.org/contribute](https://firstrungs.org/contribute). No account needed.
+- **On GitHub:** open an issue using one of the forms, or send a pull request.
+
+You can suggest a change to a rung, propose a new ladder, map a credential to a rung, nominate an expert, or review a whole ladder. See [CONTRIBUTING.md](CONTRIBUTING.md) for how changes are reviewed, and [GOVERNANCE.md](GOVERNANCE.md) for how maintainers are chosen.
+
+To run the checks yourself (Node 20 or newer):
+
+```
+npm ci
+npm test
+npm run check
+```
+
+## Licenses
+
+- **Ladders and all written content** (everything in `ladders/`, `templates/` and the docs) are licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**. See [LICENSE](LICENSE).
+- **Schemas, tools and other code** (`schema/`, `tools/`, `tests/`, `.github/`) are licensed under the **[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)**. See [LICENSE-CODE](LICENSE-CODE).
+
+When you contribute, you agree your contribution is licensed the same way.
+
+We point to leading institutions and cite them. We never copy their text or take credit for their work. Sponsors are credited, and never control content. There is no kid data anywhere in First Rungs.
+
+## Community
+
+Everyone taking part follows our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+Patrol Family is the founding maintainer.

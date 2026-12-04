@@ -1,0 +1,39 @@
+name: Nominate an expert
+description: Suggest someone who should review or help maintain a ladder.
+title: "[Nominate] <expert> for <ladder>"
+labels: ["nomination"]
+body:
+  - type: markdown
+    attributes:
+      value: You may nominate yourself. Please only share contact details the expert would be happy for us to use.
+  - type: input
+    id: ladder
+    attributes:
+      label: Ladder
+      description: The ladder name or ID, for example "leadership".
+    validations:
+      required: true
+  - type: textarea
+    id: expert
+    attributes:
+      label: Expert
+      description: Their name and why they are a leading expert in this field.
+    validations:
+      required: true
+  - type: input
+    id: how_to_reach
+    attributes:
+      label: How to reach them
+      description: A public page, professional profile or a contact route they have agreed to.
+    validations:
+      required: true
+  - type: input
+    id: credit_name
+    attributes:
+      label: Your name for credit (optional)
+      description: Leave blank to stay anonymous. We list contributors by name in the ladder.
+  - type: input
+    id: credit_email
+    attributes:
+      label: Your email (optional)
+      description: Only so a maintainer can ask a follow-up question. Never shown publicly.

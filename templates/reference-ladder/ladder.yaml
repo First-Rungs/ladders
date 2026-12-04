@@ -1,0 +1,41 @@
+# Reference ladder: a leading institution's own standard, mapped onto 0 to 100.
+# We link to it and map its levels. We never rewrite or copy its text, and we write no can-dos.
+# Copy this folder to ladders/<your-ladder-id>/. Rung files are optional; if you add one,
+# give it only a title and a "## Summary" pointing to the institution's level, with no can_dos.
+id: your-ladder-id
+name: Your Ladder Name
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+summary: >
+  One or two sentences, in our own words, on what the standard covers.
+why_it_matters: >
+  One or two sentences.
+scope: >
+  Which part of the field this standard covers.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []                # people who look after this ladder: [{name: ..., github: ...}]
+contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role
+  - name: Your Name
+    role: drafted
+related_ladders:
+  builds_on: []                # ladder IDs this one builds on
+  feeds: []                    # ladder IDs this one leads into
+entry_prerequisites: []        # rungs needed before rung 0 here: [{ladder: swimming, rung: 30}]
+external_standard:
+  name: Name of the standard
+  publisher: The institution that owns it
+  url: https://example.org/replace-me
+  level_mapping:               # their level -> our rung
+    - external_level: Their Level 1
+      rung: 20
+    - external_level: Their Level 2
+      rung: 50
+credential_crosswalk: []       # [{credential: ..., issuer: ..., rung: 40, url: https://..., note: ...}]
+sources:                       # cite every source; never copy or closely reword its text
+  - title: Name of the standard, framework or program
+    publisher: Who publishes it
+    url: https://example.org/replace-me
+    used_for: defining rung 100
+license: CC-BY-4.0             # all ladders are CC BY 4.0

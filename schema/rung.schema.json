@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://firstrungs.org/schema/rung.schema.json",
+  "title": "First Rungs rung page (front matter of rungs/*.md)",
+  "description": "Front matter of one rung file. Field-ladder rungs carry a number; skill-ladder rungs carry slug and order. Authored rungs carry can_dos and ways_to_learn; reference-ladder rungs carry neither can_dos nor authored text beyond a summary.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ladder", "title"],
+  "properties": {
+    "ladder": { "$ref": "#/$defs/slug" },
+    "rung": { "type": "integer", "minimum": 0 },
+    "slug": { "$ref": "#/$defs/slug" },
+    "order": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "title": { "type": "string", "minLength": 1 },
+    "can_dos": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "facet", "text", "mentor_check"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-(head|hands|heart)-[1-9][0-9]*$" },
+          "facet": { "enum": ["head", "hands", "heart"] },
+          "text": { "type": "string", "minLength": 4 },
+          "mentor_check": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "prerequisites": { "type": "array", "items": { "$ref": "#/$defs/rungRef" } },
+    "next": { "type": "array", "items": { "$ref": "#/$defs/rungRef" } },
+    "safety": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["can_do", "why"],
+        "properties": {
+          "can_do": { "type": "string", "minLength": 1 },
+          "why": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "credentials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["credential", "issuer"],
+        "properties": {
+          "credential": { "type": "string", "minLength": 1 },
+          "issuer": { "type": "string", "minLength": 1 },
+          "url": { "$ref": "#/$defs/httpsUrl" }
+        }
+      }
+    },
+    "ways_to_learn": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "title", "url", "sponsor"],
+        "properties": {
+          "kind": { "enum": ["book", "video", "course", "program", "tool", "website", "article"] },
+          "title": { "type": "string", "minLength": 1 },
+          "url": { "$ref": "#/$defs/httpsUrl" },
+          "sponsor": { "type": "boolean" },
+          "sponsor_name": { "type": "string" }
+        }
+      }
+    }
+  },
+  "oneOf": [
+    { "title": "field-ladder rung", "required": ["rung"], "not": { "required": ["slug"] } },
+    { "title": "skill-ladder rung", "required": ["slug", "order"] }
+  ],
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "httpsUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "rungRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ladder", "rung"],
+      "properties": {
+        "ladder": { "$ref": "#/$defs/slug" },
+        "rung": { "oneOf": [ { "type": "integer", "minimum": 0 }, { "$ref": "#/$defs/slug" } ] }
+      }
+    }
+  }
+}

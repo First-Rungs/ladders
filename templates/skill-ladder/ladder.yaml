@@ -1,0 +1,40 @@
+# Skill ladder: merit-badge sized, 3 to 5 named rungs, counts toward rungs of a field ladder.
+# Copy this folder to ladders/<your-ladder-id>/ and rename the id below to match.
+id: your-ladder-id
+name: Your Skill Name
+kind: authored
+size: skill
+status: draft
+version: 0.1.0
+summary: >
+  One or two sentences: what someone who finishes this skill can do.
+why_it_matters: >
+  One or two sentences.
+scope: >
+  What this skill covers, and which field ladder it belongs to.
+rungs:                         # 3 to 5, in order. One file per rung: rungs/<slug>.md
+  - slug: first-rung
+    name: First Rung
+  - slug: second-rung
+    name: Second Rung
+  - slug: third-rung
+    name: Third Rung
+counts_toward:                 # which field-ladder rung finishing this skill counts toward
+  - ladder: field-ladder-id
+    rung: 20
+maintainers: []                # people who look after this ladder: [{name: ..., github: ...}]
+contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role
+  - name: Your Name
+    role: drafted
+related_ladders:
+  builds_on: []                # ladder IDs this one builds on
+  feeds: []                    # ladder IDs this one leads into
+entry_prerequisites: []        # rungs needed before rung 0 here: [{ladder: swimming, rung: 30}]
+external_standard: null
+credential_crosswalk: []       # [{credential: ..., issuer: ..., rung: 40, url: https://..., note: ...}]
+sources:                       # cite every source; never copy or closely reword its text
+  - title: Name of the standard, framework or program
+    publisher: Who publishes it
+    url: https://example.org/replace-me
+    used_for: defining rung 100
+license: CC-BY-4.0             # all ladders are CC BY 4.0
