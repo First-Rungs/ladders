@@ -54,7 +54,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/photography/
-    note: About this rung (shoot hazards, aperture, shutter speed, ISO and depth of field, composition, simple editing, a planned photo story, careers). Lighter than the Graphic Arts and Moviemaking badges, which sit at 40 on their ladders, because it asks for no lighting control, editing of a set or finished work for someone else. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (shoot hazards, aperture, shutter speed, ISO and depth of field, composition, simple editing, a planned photo story, careers). Lighter than the Graphic Arts and Moviemaking badges, which sit at 40 on their ladders; lighting is only an optional comparison of natural and artificial light, editing is one photo, and nothing is made for someone else. Reading, Woodwork, Programming and Robotics badges also sit at 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: 4-H Photography, Level 2 (Next Level Photography), project completed and exhibited
     issuer: 4-H (Cooperative Extension; example, University of Illinois Extension)
     rung: 30
@@ -68,8 +68,8 @@ credential_crosswalk:
   - credential: SkillsUSA Photography, state medal
     issuer: SkillsUSA
     rung: 50
-    url: https://skillsusa.org/competitions/skillsusa-championships/categories-and-descriptions
-    note: About this rung; a national medal reads closer to 60. The contest (as a state description modeled on the national one shows) judges color correction, compositing, troubleshooting prints, a written test, a résumé and original photos, with model releases for recognizable portraits. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    url: https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+    note: About this rung; a national medal reads closer to 60. SkillsUSA's national description sets real-world assignments in camera operation, image capture, lighting, portrait and commercial work, image editing, color correction, print production, troubleshooting and quality control; state contests follow it (some also judge prints sent in beforehand). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Scholastic Art & Writing Awards, Photography (regional Gold Key)
     issuer: Alliance for Young Artists & Writers
     rung: 60
@@ -103,9 +103,9 @@ sources:
     publisher: U.S. Copyright Office
     url: https://www.copyright.gov/engage/photographers
     used_for: the copyright strand (the photographer owns a photo once it is taken at 30; work made for hire and licensing at 70; contracts at 90)
-  - title: NPPA Code of Ethics (mirror)
-    publisher: National Press Photographers Association, hosted by the News Leaders Association
-    url: https://members.newsleaders.org/resources-ethics-nppa
+  - title: Code of Ethics for Visual Journalists
+    publisher: National Press Photographers Association
+    url: https://nppa.org/resources/code-ethics
     used_for: the honest-editing strand (accurate images; altering documentary photos in ways that mislead is wrong) at 50, 70 and 90
   - title: Statement of principle on digital manipulation
     publisher: National Press Photographers Association, hosted by RTDNA
@@ -131,8 +131,8 @@ sources:
     publisher: College Board
     url: https://apstudents.collegeboard.org/courses/ap-2-d-art-and-design
     used_for: placing a score of 4 or 5 at rung 60 (introductory college-level 2-D course; photography is accepted)
-  - title: 2021 Photography contest description (state contest modeled on the national SkillsUSA contest)
-    publisher: SkillsUSA North Carolina
-    url: https://www.skillsusanc.org/_files/ugd/6b19e9_edddf51160a64f938509bb47591ae208.pdf
-    used_for: placing a SkillsUSA Photography state medal at rung 50 (color correction to a reference, compositing, troubleshooting prints, color balance, written test, résumé, original photos with model releases for recognizable portraits)
+  - title: SkillsUSA Championships contest descriptions (Photography)
+    publisher: SkillsUSA
+    url: https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+    used_for: placing a SkillsUSA Photography state medal at rung 50 (real-world assignments in camera operation, lighting, portrait and commercial work, editing, color correction, print production, troubleshooting and quality control)
 license: CC-BY-4.0

@@ -8,4 +8,4 @@
 - Automation check: AI-related can-dos at 60 (tell and label heavy manipulation and AI), 80 (place AI images in the medium's history), 90 (direct AI culling, masking and retouching, then check and correct every image) and 100 (studio standards on AI use and disclosure).
 - Safety entries at 30 (outdoor hazards), 50 (clients outside the family while a minor), 70 (studio strobes and stands) and 90 (location shoots, permits, drones).
 - Icon: reuses `icons/photography.svg`.
-- Status: draft.
+- Status: draft. Independent Review: PASS WITH FIXES (SkillsUSA now cited from the national contest descriptions, NPPA code from nppa.org, merit badge note made exact); see `docs/reviews/photography.md`.

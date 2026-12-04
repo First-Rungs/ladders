@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Photography 1.0.0 (field ladder), PR #51 open, not merged (needs review)
+## Fri 4 Dec 2026 — Ladder Factory: Photography 1.0.0 (field ladder), PR #51 open, not merged (Independent Review: PASS WITH FIXES, docs/reviews/photography.md)
 - Drafted at master level: 100 = a highly capable professional photographer who runs commissioned shoots end to end, edits to a consistent style, keeps a portfolio and business and mentors others. Eleven rungs, 0 to 100 by tens, 60 can-dos. 4-H Photography Levels 1 to 3 at 20/30/40, Photography merit badge at 30, SkillsUSA state at 50, Scholastic Photography Gold Key and AP 2-D at 60 (calibration: no drift), PPA CPP at 70, BFA at 80. Ethics strand (consent, releases signed by a parent or guardian for minors, copyright, NPPA honest editing, AI labeling). Safety at 30/50/70/90; rung 50 client rule added to ops/FOR-JORDAN.md. Dossier docs/dossiers/photography.md; icon reused. Checks, tests and site build pass. Coordinator batch run; review by the Coordinator. Web use: 12 searches, 16 fetches (4 blocked by permission timeout), curl link checks.
 
 ## Fri 4 Dec 2026 — Ladder Factory (Coordinator batch): Illustration 1.0.0 (field ladder), PR #59 merged as Draft
