@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Independent Review: Climbing 1.0.0, PR #73: PASS WITH FIXES
+- No rope procedures taught; gates at 25, 35, 55 well framed. Fixed: certified-instructor sign-off on first outdoor sport, trad and multi-pitch leads (40, 60, 70); minor line on rung 50 outdoor leading; rung 100 asks for the Rock Guide Course entry standard and "ready to begin" the guide track (course at or just past 100); USA Climbing coach PDF updated 2021 to 2023; "mid-twenties" removed; two dead links. Verified AMGA CWI (Top Rope, Lead), CWA CWI Levels 1 to 3, SPI, Rock Guide Course entry. Review agrees with (b) on FOR-JORDAN. Not merged. Web use: 1 search (budget exhausted), direct fetches, curl link checks.
+
+## Fri 4 Dec 2026 — Ladder Factory: Climbing 1.0.0 (field ladder), PR #73 open, not merged
+- Drafted Climbing (Outdoors & movement): 14 rungs (finer 25, 35, 55 hold the belay, lead belay and anchor Safety Gates, added to FOR-JORDAN.md), 68 can-dos; 100 = multi-pitch trad and sport leader with Rock Guide Course entry record, anchors and partner rescue assessed by a certified guide or instructor, instructing at AMGA CWI Lead and SPI level. No rope procedures taught; certified instructors check every belay, lead, anchor and rescue skill. Builds on First Aid and Wilderness Skills. New icon icons/climbing.svg. Checks, tests, site build pass. Coordinator batch run; Independent Review: PASS WITH FIXES (docs/reviews/climbing.md). Web use: 9 searches, 13 fetches, curl link checks (Open Library unreachable; search budget ran out).
+
 ## Fri 4 Dec 2026 — Independent Review: Debate and Rhetoric 1.0.0, PR #72: PASS WITH FIXES
 - Rung 90 and 100 competing can-dos rewritten from results (NDT qualification; national/world elimination rounds) to capability; results kept as example credentials (APDA nationals added at 100). Model UN at 50 cited to UNA-USA. No duplication with Public Speaking (50/80 debate, moderating, coaching); Public Speaking 40 prerequisite key correct; NSDA degrees notes only; heart strand (good faith, steelmanning) strong. Sources confirmed: CMU MA objectives, NDT 78-team cap, NFHS credential courses, NSDA accreditation levels. No rulings. Not merged. Web use: curl only (WebFetch approval unavailable).
 
