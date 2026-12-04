@@ -59,7 +59,7 @@ related_ladders:
   builds_on: []
   feeds: []
 entry_prerequisites: []        # [{ladder: skiing-alpine, rung: 40}]
-external_standard: null        # reference only: {name, publisher, url, level_mapping: [{external_level, rung}]}
+external_standard: null        # reference only: a list of [{name, publisher, url, note?, level_mapping: [{external_level, rung, url?, note?}]}] (one object still accepted)
 credential_crosswalk: []       # [{credential, issuer, rung, url, note}]
 sources:                       # cited, never copied
   - title: …
