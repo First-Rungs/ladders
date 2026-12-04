@@ -22,7 +22,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 - **Licenses:** CC BY 4.0 (ladders), Apache 2.0 (schemas, code).
 - **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no kid data anywhere; sponsors get credit, never content control.
 
-## Repo file format (Coordinator default, flagged to Jordan for ruling)
+## Repo file format (ruled by Jordan, 4 Dec 2026)
 The Template leaves "YAML or Markdown with front matter" open. Default until Jordan rules: **one folder per ladder, YAML header plus one Markdown file per rung with YAML front matter.**
 
 ```
@@ -117,4 +117,5 @@ ways_to_learn:                 # 3+ distinct kinds
 ## Rulings since this packet was first written (3 Dec 2026, late)
 - Skiing and Snowboarding skill ladders ratified; their can-do IDs are final and use the rung's position: `skiing-1-head-1`. **Skill-ladder can-do IDs therefore use the rung order number (`<ladder>-<order>-<facet>-<n>`), not the rung slug.** tools/check.mjs must accept this.
 - Leadership: old top sits at about 55–60 on the master scale; a rung for leading adults with real stakes added; 100 = a top master's graduate at 24.
-- Field-ladder IDs for skiing/snowboarding are open (proposal: `skiing-field`, `snowboarding-field`).
+- Field-ladder IDs (ruled 4 Dec): a field ladder takes `-field` only when a skill ladder holds the plain name (`skiing-field`, `snowboarding-field`); others stay plain.
+- File format ruled as above (4 Dec). Eleven field families (Health & care, Food & farming added). Reference ladders map every major standard side by side (`external_standard` is a list).

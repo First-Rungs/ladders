@@ -1,5 +1,7 @@
 # Site plan: firstrungs.org
 
+> **Ruled 4 Dec 2026:** the site uses the custom static build in `site/build.mjs` (not Astro), deployed by Vercel from main. Where this plan says Astro, read that build.
+
 Not built yet. This page is the plan.
 
 ## Stack
