@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://firstrungs.org/schema/climb-card.schema.json",
+  "title": "First Rungs Climb Card (Draft v0.1, open for comment)",
+  "description": "A portable display of a kid's mentor-checked climb, assembled and signed by the parent (or the parent's app). Carries the signed check records the parent chose, a summary per ladder, and a nickname. No names beyond the nickname, no photos, no location. Travels in a link fragment or as a file; First Rungs never receives it. See docs/MENTOR-CHECKS.md section 12.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol", "type", "card_id", "kid_nickname", "issuer", "created_at", "ladders", "records", "proof"],
+  "properties": {
+    "protocol": { "const": "first-rungs-climb-card/0.1" },
+    "type": { "const": "climb-card" },
+    "card_id": { "type": "string", "format": "uuid", "description": "Random UUID. Never derived from anything about the kid." },
+    "kid_nickname": { "type": "string", "minLength": 1, "maxLength": 24, "description": "The only name on the card. Chosen by the parent for this card." },
+    "issuer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "name", "public_key"],
+      "properties": {
+        "kind": { "enum": ["parent-app", "parent"], "description": "parent-app: signed by the family's app with its key. parent: signed by a key the parent holds." },
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$", "description": "Reverse-domain app ID when kind is parent-app." },
+        "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The app's name, or a word the parent chooses (e.g. 'Family'). Never the parent's or the kid's full name." },
+        "public_key": { "$ref": "mentor-check-request.schema.json#/$defs/ed25519Jwk" }
+      }
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "expires_at": { "type": "string", "format": "date-time", "description": "Optional. After this time viewers show the card as expired." },
+    "ladders": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 50,
+      "items": { "$ref": "#/$defs/ladderSummary" }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 100,
+      "items": { "$ref": "mentor-check-record.schema.json" },
+      "description": "The signed check records the parent chose to include, unchanged."
+    },
+    "proof": { "$ref": "mentor-check-request.schema.json#/$defs/proof" }
+  },
+  "$defs": {
+    "ladderSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ladder", "rung_reached", "can_dos_checked", "can_dos_total", "record_ids"],
+      "properties": {
+        "ladder": { "$ref": "mentor-check-request.schema.json#/$defs/ladderRef", "description": "The ladder version the summary was computed against (id, version, content_hash from the feed)." },
+        "rung_reached": {
+          "type": ["string", "null"],
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "The rung key (skill ladder slug, or field ladder rung number as a string) of the highest rung whose can-dos are all mentor-checked yes, or null."
+        },
+        "can_dos_checked": { "type": "integer", "minimum": 0, "description": "Distinct can-dos on this ladder with a valid yes in the included records." },
+        "can_dos_total": { "type": "integer", "minimum": 0, "description": "Can-dos in the ladder version named." },
+        "last_checked_at": { "type": "string", "format": "date-time", "description": "The latest checked_at among the counted yes results." },
+        "record_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "format": "uuid" },
+          "description": "record_id of every included record for this ladder."
+        }
+      }
+    }
+  }
+}

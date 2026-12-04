@@ -1,0 +1,273 @@
+{
+  "protocol": "first-rungs-climb-card/0.1",
+  "type": "climb-card",
+  "card_id": "ffce27f8-5522-43e5-8933-70ecb282c264",
+  "kid_nickname": "Bear",
+  "issuer": {
+    "kind": "parent-app",
+    "id": "org.example.family-app",
+    "name": "Example Family App",
+    "public_key": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "cEoW0jlBwOcZxBXHy71m6a5xvKOIkLZV_KJK9cMoNLs"
+    }
+  },
+  "created_at": "2026-12-06T20:00:00Z",
+  "ladders": [
+    {
+      "ladder": {
+        "id": "skiing",
+        "version": "0.1.0",
+        "content_hash": "sha256:ee28a287627bf93786fe8b0361a826895baff458814955046805e0f4115a07e2"
+      },
+      "rung_reached": "green-runs",
+      "can_dos_checked": 12,
+      "can_dos_total": 23,
+      "last_checked_at": "2026-12-06T18:40:00Z",
+      "record_ids": [
+        "3fcdf226-fac8-4f2c-80a4-4107a0e4620a",
+        "c3e1f2a4-8b7d-4e6f-a1b2-0c9d8e7f6a5b"
+      ]
+    },
+    {
+      "ladder": {
+        "id": "reading",
+        "version": "1.1.1",
+        "content_hash": "sha256:2e18ad3336c8a23cdb4d4fd97e96b213183a65f9eec80c203ca797aaaada1cc9"
+      },
+      "rung_reached": "10",
+      "can_dos_checked": 11,
+      "can_dos_total": 63,
+      "last_checked_at": "2026-11-20T16:40:00Z",
+      "record_ids": [
+        "b51b6806-57bf-49a5-ab49-d888da8ac89d"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "protocol": "first-rungs-mentor-check/0.1",
+      "type": "mentor-check-record",
+      "record_id": "3fcdf226-fac8-4f2c-80a4-4107a0e4620a",
+      "request_id": "8e0d42aa-2c60-4620-b325-1bd1a8b78116",
+      "request_hash": "sha256:c85139a184f5e34536e92a9c48d2a6adbae1a49dc55853b605467582a17688e4",
+      "issuer_app_id": "org.example.family-app",
+      "ladder": {
+        "id": "skiing",
+        "version": "0.1.0",
+        "content_hash": "sha256:ee28a287627bf93786fe8b0361a826895baff458814955046805e0f4115a07e2"
+      },
+      "kid_nickname": "Bear",
+      "mentor": {
+        "display_name": "Coach Sam",
+        "public_key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "i1Py8sDeehSt5F1rdKLwURfIHQPX-u8kYbMDugqFeOA"
+        }
+      },
+      "results": [
+        {
+          "can_do_id": "skiing-1-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-28T17:00:00Z"
+        },
+        {
+          "can_do_id": "skiing-1-head-2",
+          "result": "yes",
+          "checked_at": "2026-11-28T17:09:00Z"
+        },
+        {
+          "can_do_id": "skiing-1-hands-1",
+          "result": "yes",
+          "checked_at": "2026-11-28T17:18:00Z"
+        },
+        {
+          "can_do_id": "skiing-1-hands-2",
+          "result": "yes",
+          "checked_at": "2026-11-28T17:27:00Z"
+        },
+        {
+          "can_do_id": "skiing-1-heart-1",
+          "result": "yes",
+          "checked_at": "2026-11-28T17:36:00Z"
+        },
+        {
+          "can_do_id": "skiing-2-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-28T17:45:00Z"
+        },
+        {
+          "can_do_id": "skiing-2-head-2",
+          "result": "yes",
+          "checked_at": "2026-11-28T18:54:00Z"
+        },
+        {
+          "can_do_id": "skiing-2-hands-1",
+          "result": "yes",
+          "checked_at": "2026-11-28T18:03:00Z"
+        },
+        {
+          "can_do_id": "skiing-2-hands-2",
+          "result": "yes",
+          "checked_at": "2026-11-28T18:12:00Z",
+          "safety_gate": {
+            "affirmed": true,
+            "statement": "I am a parent or qualified instructor and confirm: lift riding: a parent or instructor confirms it."
+          }
+        },
+        {
+          "can_do_id": "skiing-2-heart-1",
+          "result": "yes",
+          "checked_at": "2026-11-28T18:21:00Z"
+        }
+      ],
+      "evidence_level": "mentor-attested",
+      "created_at": "2026-11-28T19:00:00Z",
+      "proof": {
+        "alg": "Ed25519",
+        "created": "2026-11-28T19:00:00Z",
+        "signature": "ejxS4NfUg4RpRgGqU12cK8x6L5vj7fyOST-5MXCjQzeY1qRiYWEQ3SdV8Vm_VDQKhS2WgbE1mdZvm5b_MJgMCQ"
+      }
+    },
+    {
+      "protocol": "first-rungs-mentor-check/0.1",
+      "type": "mentor-check-record",
+      "record_id": "c3e1f2a4-8b7d-4e6f-a1b2-0c9d8e7f6a5b",
+      "request_id": "5b0c7a8e-2f4d-4c1a-9e3b-7d6f1a2b3c4d",
+      "request_hash": "sha256:4ba3778d86cec87d73478408580f238c24208848332fce74c83ad45c84b0da3e",
+      "issuer_app_id": "org.example.family-app",
+      "ladder": {
+        "id": "skiing",
+        "version": "0.1.0",
+        "content_hash": "sha256:ee28a287627bf93786fe8b0361a826895baff458814955046805e0f4115a07e2"
+      },
+      "kid_nickname": "Bear",
+      "mentor": {
+        "display_name": "Coach Dana",
+        "public_key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "WOKSDGXxue0G8MT1Xzk4vAN-NfE0qXSEE_8jK3QJw1A"
+        }
+      },
+      "results": [
+        {
+          "can_do_id": "skiing-3-hands-1",
+          "result": "yes",
+          "checked_at": "2026-12-06T18:20:00Z"
+        },
+        {
+          "can_do_id": "skiing-3-hands-2",
+          "result": "not-yet",
+          "note": "Clean hockey stop to the left; still skidding long to the right. Try again next week.",
+          "checked_at": "2026-12-06T18:25:00Z"
+        },
+        {
+          "can_do_id": "skiing-3-heart-1",
+          "result": "yes",
+          "checked_at": "2026-12-06T18:40:00Z"
+        }
+      ],
+      "evidence_level": "mentor-attested",
+      "created_at": "2026-12-06T18:45:00Z",
+      "proof": {
+        "alg": "Ed25519",
+        "created": "2026-12-06T18:45:00Z",
+        "signature": "Z5HKUoxI5h2uuSlFBmeeMqg5JkKAC091i8QJQ5CPa_zFhKNgk0QRsTHmHV82bb_F9cZalLRrqQMoz_wJZT0pAg"
+      }
+    },
+    {
+      "protocol": "first-rungs-mentor-check/0.1",
+      "type": "mentor-check-record",
+      "record_id": "b51b6806-57bf-49a5-ab49-d888da8ac89d",
+      "request_id": "cfbb574c-fe52-473d-b2b9-23eb7b7f0442",
+      "request_hash": "sha256:bf95b3bf57a4d2c8d76b0a4198772c3d21002f76af91c58dc0be1873ef124787",
+      "issuer_app_id": "org.example.family-app",
+      "ladder": {
+        "id": "reading",
+        "version": "1.1.1",
+        "content_hash": "sha256:2e18ad3336c8a23cdb4d4fd97e96b213183a65f9eec80c203ca797aaaada1cc9"
+      },
+      "kid_nickname": "Bear",
+      "mentor": {
+        "display_name": "Ms. Rivera",
+        "public_key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "qW7p_1gpjKmgiIa4iz7l28jl4wXcHVHPqM5x6qUT7Mc"
+        }
+      },
+      "results": [
+        {
+          "can_do_id": "reading-00-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:00:00Z"
+        },
+        {
+          "can_do_id": "reading-00-head-2",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:04:00Z"
+        },
+        {
+          "can_do_id": "reading-00-hands-1",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:08:00Z"
+        },
+        {
+          "can_do_id": "reading-00-heart-1",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:12:00Z"
+        },
+        {
+          "can_do_id": "reading-10-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:16:00Z"
+        },
+        {
+          "can_do_id": "reading-10-hands-1",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:20:00Z"
+        },
+        {
+          "can_do_id": "reading-10-hands-2",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:24:00Z"
+        },
+        {
+          "can_do_id": "reading-10-heart-1",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:28:00Z"
+        },
+        {
+          "can_do_id": "reading-10-heart-2",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:32:00Z"
+        },
+        {
+          "can_do_id": "reading-20-head-1",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:36:00Z"
+        },
+        {
+          "can_do_id": "reading-20-head-2",
+          "result": "yes",
+          "checked_at": "2026-11-20T16:40:00Z"
+        }
+      ],
+      "evidence_level": "mentor-attested",
+      "created_at": "2026-11-20T17:00:00Z",
+      "proof": {
+        "alg": "Ed25519",
+        "created": "2026-11-20T17:00:00Z",
+        "signature": "u4qJqxru7O5WtFWwMi1alTUeFi-nn3e_rh2JSEobLlBdpGJtxEa8rHCDXPZgFleIXx52ftNL8-GzhiO_5oLyDA"
+      }
+    }
+  ],
+  "proof": {
+    "alg": "Ed25519",
+    "created": "2026-12-06T20:00:00Z",
+    "signature": "Jm2UM5uNBaBWoRBvPkeiGoQTKlyGegvRuQeCAOFCFi-yOqlw_g2P9qzNMYHqoYSe0E_BZHJqcpxNK7kjwUjQDA"
+  }
+}
