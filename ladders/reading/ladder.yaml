@@ -3,7 +3,7 @@ name: Reading
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.1.0
 summary: >
   Reading for meaning and for life: from loving stories read aloud, to reading
   chapter books alone, to reading great literature closely, to commanding a
@@ -103,9 +103,13 @@ sources:
   - title: Report of the National Reading Panel
     publisher: National Institute of Child Health and Human Development
     url: https://www.nichd.nih.gov/publications/pubs/nrp/intro
-    used_for: bottom rungs (letters and sounds, fluency, comprehension)
+    used_for: bottom rungs (the five components of early reading - phonemic awareness, phonics, fluency, vocabulary, comprehension)
   - title: Findings of the National Reading Panel
     publisher: Reading Rockets
     url: https://www.readingrockets.org/topics/curriculum-and-instruction/articles/findings-national-reading-panel
     used_for: bottom rungs (plain-language summary of the components of early reading)
+  - title: Phonological and phonemic awareness
+    publisher: Reading Rockets
+    url: https://www.readingrockets.org/topics/phonological-and-phonemic-awareness
+    used_for: rungs 0 and 10 (rhyme, then saying and blending the sounds of spoken words, before print)
 license: CC-BY-4.0
