@@ -18,7 +18,7 @@
 12. [x] artificial-intelligence (field). PR https://github.com/First-Rungs/ladders/pull/30 (draft; Independent Review PASS WITH FIXES, see docs/reviews/artificial-intelligence.md)
 13. [x] entrepreneurship (field). PR https://github.com/First-Rungs/ladders/pull/33 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 14. [~] personal-finance (field)
-15. [~] public-speaking (field)
+15. [x] public-speaking (field). PR https://github.com/First-Rungs/ladders/pull/40 (draft; awaiting Independent Review).
 16. [~] first-aid (skill)
 17. [~] swimming (skill)
 18. [~] wilderness-skills (field)
