@@ -1,0 +1,109 @@
+id: map-and-compass
+name: Map and Compass
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: map-and-compass
+summary: Finding the way with a map and compass, from turning a park map to match the land and finding north, through topographic maps and bearings, to navigating off-trail in fog or dark and setting orienteering courses for others.
+why_it_matters: A kid who can find the way without a screen is safer outdoors and freer in it. Reading land against a map builds a habit of checking what you are told against what you can see, and knowing when to stop and turn back.
+scope: 'Land navigation on foot: maps, compass, pace and time, natural direction, orienteering courses from White to Green, and GPS or phone apps as a check, never the only tool. Camping, trip planning and leading groups belong to the Wilderness Skills field ladder; geocaching to its own skill ladder; making maps and GIS to Geography and GIS and Mapping. Snow and avalanche terrain need their own courses. This ladder runs on day routes; overnight trips follow the Wilderness Skills rungs and their safety gates.'
+rungs:
+- slug: finds-north
+  name: Finds North
+- slug: map-and-compass
+  name: Map and Compass
+- slug: topo-and-bearings
+  name: Topo Maps and Bearings
+- slug: off-trail
+  name: Off-Trail with an Adult
+- slug: any-conditions
+  name: Any Conditions
+counts_toward:
+- ladder: wilderness-skills
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - wilderness-skills
+  - geography
+  - gis-and-mapping
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Second Class rank (navigation requirements)
+  issuer: Scouting America
+  rung: 2
+  url: https://www.scouting.org/wp-content/uploads/2025/12/Second-Class-v2.pdf
+  note: About this rung for how a compass works, orienting a map, map symbols and finding direction without a compass. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+- credential: White and Yellow orienteering courses (finishing one, not a credential)
+  issuer: Orienteering USA
+  rung: 2
+  url: https://orienteeringusa.org/wp-content/uploads/2023/03/OUSARules2023.pdf
+  note: Course levels named in the Orienteering USA Rules (novice and advanced beginner). A proposal until a maintainer confirms it.
+- credential: First Class rank (navigation requirements)
+  issuer: Scouting America
+  rung: 3
+  url: https://www.scouting.org/wp-content/uploads/2025/12/First-Class.pdf
+  note: About this rung for the map-and-compass orienteering course and the GPS or phone route. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+- credential: Orienteering merit badge
+  issuer: Scouting America
+  rung: 3
+  url: https://www.scouting.org/merit-badges/orienteering/
+  note: About this rung for topographic maps, declination, bearings, pace and events; its course-setting and teaching requirements reach toward Any Conditions. A proposal until the issuer or a maintainer confirms it.
+- credential: Orange orienteering course (finishing one, not a credential)
+  issuer: Orienteering USA
+  rung: 3
+  url: https://orienteeringusa.org/wp-content/uploads/2023/03/OUSARules2023.pdf
+  note: Intermediate level in the Orienteering USA Rules. A proposal until a maintainer confirms it.
+- credential: Green orienteering course, or another advanced course (Brown, Red, Blue) (finishing one, not a credential)
+  issuer: Orienteering USA
+  rung: 4
+  url: https://orienteeringusa.org/wp-content/uploads/2023/03/OUSARules2023.pdf
+  note: The Orienteering USA Rules make Brown through Blue the same expert technical level, differing only in length and climb. A proposal until a maintainer confirms it.
+sources:
+- title: Orienteering merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/orienteering/
+  used_for: topics for rungs 3 to 5 (topographic maps, declination, bearings, pace course, attack points, aiming off, handrails, relocation, course setting, teaching), cited, never copied
+- title: Second Class rank requirements
+  publisher: Scouting America
+  url: https://www.scouting.org/wp-content/uploads/2025/12/Second-Class-v2.pdf
+  used_for: rung 2 (how a compass works, orienting a map, symbols, direction without a compass)
+- title: First Class rank requirements
+  publisher: Scouting America
+  url: https://www.scouting.org/wp-content/uploads/2025/12/First-Class.pdf
+  used_for: rung 3 (orienteering course; GPS or phone route as a skill beside map and compass)
+- title: Orienteering USA Rules (2023)
+  publisher: Orienteering USA
+  url: https://orienteeringusa.org/wp-content/uploads/2023/03/OUSARules2023.pdf
+  used_for: course levels White, Yellow, Orange, Green and the expert band Brown to Blue (level names only)
+- title: How to Orienteer
+  publisher: Orienteering USA
+  url: https://orienteeringusa.org/explore/how-to-orienteer/
+  used_for: whistle, phone for emergencies only, always check in at the finish
+- title: How do I find and download topographic maps?
+  publisher: U.S. Geological Survey
+  url: https://www.usgs.gov/faqs/how-do-i-find-and-download-topographic-maps
+  used_for: free USGS topographic maps (topoView, The National Map, US Topo) named on rung 3
+- title: Topographic Map Symbols
+  publisher: U.S. Geological Survey
+  url: https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf
+  used_for: contour and symbol reading at rung 3
+- title: What To Do When You're Lost in the Woods
+  publisher: NOLS
+  url: https://www.nols.edu/blog/what-to-do-when-youre-lost-in-the-woods/
+  used_for: stop and stay put, relocate from the last known point, phone as a last resort, leave a travel plan (cited, never copied)
+- title: NOLS Wilderness Navigation (Darran Wells)
+  publisher: NOLS / Stackpole Books
+  url: https://openlibrary.org/works/OL5825815W
+  used_for: off-trail technique and poor-visibility navigation at rungs 4 and 5 (cited, never copied)
+- title: If You Get Lost
+  publisher: USDA Forest Service
+  url: https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost
+  used_for: STOP when lost; tell someone where you are going and when you will be back; do not hike alone
+license: CC-BY-4.0
