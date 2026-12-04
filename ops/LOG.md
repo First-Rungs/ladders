@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Robotics 1.0.0 (field ladder), PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Robotics 1.0.0 (field ladder), PR #47 open, not merged
 - Drafted the Robotics field ladder: rungs 0 to 100 by tens plus a finer rung 35 (Safety Gate for lithium batteries, power tools, soldering and reaching into robots), 60 can-dos across mechanical, electrical, programming and autonomy, and teamwork and process strands. 100 = master's-depth robotics engineer who designs, builds and programs autonomous robots end to end and leads the team (CMU MSR and MRSD, Utah MS outcomes). FLL and Junk Drawer Robotics at 10–30, Robotics merit badge at 30, FTC and RECF VEX V5 bands at 40, FRC and SkillsUSA Mobile Robotics Technology at 50, ABET robotics BS (WPI) at 70, IGVC-style subteam leadership at 80. Safety Gate added to ops/FOR-JORDAN.md. Dossier docs/dossiers/robotics.md; existing icon. Checks, tests and site build pass. Needs Independent Review (Coordinator). Web use: 10 searches, 15 fetches, curl and linkcheck (RECF 403 and IGVC 503 to scripts; FTC flyer went 404 after reading, live FTC page cited instead).
 
 ## Fri 4 Dec 2026 — Ladder Factory: Swimming 1.0.0, PR #36 open (reviewed, PASS WITH FIXES), not merged

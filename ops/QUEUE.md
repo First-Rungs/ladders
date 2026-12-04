@@ -26,6 +26,6 @@
 20. [~] electrical-trade (field)
 21. [~] graphic-design (field)
 22. [~] filmmaking (field)
-23. [x] robotics (field). PR pending (draft 1.0.0)
+23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; needs Independent Review)
 
 Items 4–23 come from the catalog's first pass (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
