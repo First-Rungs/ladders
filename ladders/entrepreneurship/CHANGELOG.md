@@ -1,0 +1,8 @@
+# Changelog — Entrepreneurship
+
+## 1.0.0 — 4 Dec 2026
+
+- First version, a field ladder on the master scale: 0 to 100 with a rung every 10 and one finer rung, 55 (Makes it real), where a practice venture becomes a legal one with its own books, taxes and customers beyond family and friends. 63 can-dos. Drafted with AI by the Ladder Factory; status draft until an entrepreneurship educator or experienced founder reviews it.
+- 100 is a highly capable young founder who has started, run and grown a real venture with paying customers and a team, and can teach it: judge other ventures, coach a first-time founder to first paying customers, explain and test their own approach.
+- Honesty with customers, backers and team runs through the heart can-dos at every rung from 10 up. No rung sets an income or revenue target.
+- Safety entries cover selling to the public, working at other people's homes, talking with strangers for customer research, taking backers' money, legal and tax setup, hiring and raising money; they ask for a parent or guardian while the learner is a minor and a qualified adviser for legal and money terms.
