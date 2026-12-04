@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Fri 4 Dec 2026 — Ladder Factory: smoothie-making
-- Drafted Smoothie Making 1.0.0 (skill, 4 rungs, 19 can-dos; counts toward culinary-arts 10 and nutrition 10, proposals pending those parallel drafts), dossier, existing icon. Checks, tests and site build pass. needs review (Independent Review by the Coordinator). Web use: 9 searches, 12 fetches.
+- Drafted Smoothie Making 1.0.0 (skill, 4 rungs, 19 can-dos; counts toward culinary-arts 10 and nutrition 10, proposals pending those parallel drafts), dossier, existing icon. Checks, tests and site build pass. needs review: #22 (Independent Review by the Coordinator). Web use: 9 searches, 12 fetches.
 
 ## Fri 4 Dec 2026 — Brand: icons batch 2 + VOICE.md
 - Drew 25 icons: the eleven field-family icons (icons/family-<slug>.svg) and 14 ladder icons (rc-aircraft-building, drone-operations, teaching, plumbing, welding, machining, construction-management, automotive-technology, aviation-maintenance, cabinetmaking-and-furniture, tailoring-and-sewing, baking-and-pastry, manufacturing-technology, 3d-fabrication). Icons drawn so far: 46 ladder icons + 11 family icons; 64 / 416 catalog ladders covered with pairings. Added brand/VOICE.md, tools/icon-sheet.mjs, sheet brand/sheets/batch-2.png. Independent Review: PASS WITH FIXES (docs/reviews/icons-batch-2.md). For the Coordinator: PACKET.md says Patrol Family is mentioned once, but every ladder.yaml and the About page credit it as founding maintainer, so the rule's wording needs to match; Health & care and Food & farming families have icons but no catalog rows yet. Web use: none.
