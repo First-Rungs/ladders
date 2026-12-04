@@ -49,7 +49,7 @@
 43. [x] chess (field, reference: map US Chess and FIDE ratings and titles; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/71 (draft 0.1.0; Independent Review PASS WITH FIXES, see docs/reviews/chess.md).
 44. [x] illustration (field; catalog priority 1, added by the Coordinator's batch 4 Dec). PR https://github.com/First-Rungs/ladders/pull/59 (draft; Independent Review PASS WITH FIXES, see docs/reviews/illustration.md).
 45. [~] skiing-field (field, display name "Alpine Skiing"). Parent of the ratified skiing skill ladder (counts toward rung 40); PSIA-AASI levels as credentials; shares the skiing icon.
-46. [x] snowboarding-field (field). Parent of the ratified snowboarding skill ladder (counts toward rung 40); shares the snowboarding icon.
+46. [x] snowboarding-field (field). PR https://github.com/First-Rungs/ladders/pull/79 (draft; needs review). Parent of the ratified snowboarding skill ladder (counts toward rung 40); shares the snowboarding icon.
 47. [~] tailoring-and-sewing (field). Parent for sewing-basics (live); icon exists.
 48. [~] early-childhood-and-childcare (field, Health & care). Parent for babysitting (counts toward rung 20); can share the babysitting icon.
 49. [~] emergency-medical-services (field, Health & care). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
