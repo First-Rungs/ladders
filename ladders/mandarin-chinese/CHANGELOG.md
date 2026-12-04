@@ -1,0 +1,7 @@
+# Changelog
+
+## 0.1.0 (4 Dec 2026)
+- First draft. The first reference ladder: it maps three standards side by side onto 0 to 100 and authors no can-dos.
+- HSK 3.0 (nine levels), CEFR (A1 to C2) and the ACTFL Proficiency Guidelines 2024 (Novice Low to Distinguished), each level named and linked to its publisher, never its descriptor text.
+- ACTFL is the spine (Distinguished = 100). The CEFR is placed through ACTFL's published one-way correspondence for speaking and writing tests. HSK 3.0 has no official link to either, so its placement (one level per rung, 10 to 90) is First Rungs' judgment.
+- Every rung has a page with a summary, the standards at that rung, evidence, credentials and ways to learn.
