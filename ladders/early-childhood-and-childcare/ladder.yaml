@@ -3,14 +3,14 @@ name: Early Childhood and Childcare
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.1.0
 icon: babysitting
 summary: >
   Caring for and teaching young kids from birth to the early grades, from being
   gentle with a baby at home, through trusted babysitting and the CDA Credential,
-  to leading a classroom or program with a bachelor's degree: designing
-  developmentally appropriate learning, partnering with families and mentoring
-  other educators, ready for master's study.
+  and a bachelor's degree as lead teacher, to master's-level practice: leading
+  a program, coaching other teachers and designing curriculum for a whole
+  program, at the depth of a master's in early childhood education.
 why_it_matters: >
   The first years shape how kids learn, feel and get along for the rest of
   their lives, and the adults who care for them in those years are some of the
@@ -32,12 +32,13 @@ scope: >
   running a school-grade classroom and school teacher licensure belong to
   Teaching. Counseling, social work, nursing and
   therapies are separate ladders; running a household belongs to Family Life.
-  Rung 100 is a highly capable early-career early childhood educator with a
-  bachelor's degree and lead-teacher experience who leads a classroom or
-  program and mentors staff, moving toward a master's. Beyond 100 (a note, not
-  a rung): a master's or doctorate in early childhood education, program
-  direction across several sites, early childhood policy, research and teacher
-  education.
+  Master level (ruled 4 Dec 2026): rung 100 is master's-level practice, such
+  as an M.Ed. or MA in early childhood education or early childhood leadership
+  (finished or in its final term) shown in program leadership, coaching
+  teachers and designing curriculum for a whole program. The bachelor's degree
+  and lead-teacher qualification sit at 80 and the CDA Credential at 50.
+  Beyond 100 (a note, not a rung): a doctorate, program direction across
+  several sites, early childhood policy, research and teacher education.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -94,7 +95,7 @@ credential_crosswalk:
     issuer: Colleges and universities
     rung: 100
     url: https://powertotheprofession.org/unifying-framework/
-    note: In progress at 100; complete with program leadership is past 100.
+    note: Finished or in its final term, at this rung (ruled 4 Dec 2026, master level at 100 in licensed fields). Roughly the advanced end of ECE III (bachelor's or initial master's programs) in the Power to the Profession framework; leadership master's programs prepare program directors, staff developers and coaches (Bank Street). Required at this rung.
 sources:
   - title: Developmentally Appropriate Practice (position statement and resources, fourth edition)
     publisher: NAEYC
@@ -132,6 +133,14 @@ sources:
     publisher: eCFR, U.S. Government Publishing Office
     url: https://www.ecfr.gov/current/title-45/section-98.43
     used_for: background checks for child care staff as an adult-world requirement (rungs 50 and 100)
+  - title: Early Childhood Education master's, student learning outcomes
+    publisher: University of Colorado Denver, School of Education and Human Development
+    url: https://education.ucdenver.edu/academics/graduate/early-childhood-education/student-learning-outcomes
+    used_for: defining rung 100 (master's outcomes in inclusive curriculum design, assessment, ethics, and leadership and advocacy grounded in research and policy); cited, never copied
+  - title: Early Childhood Leadership (MSEd)
+    publisher: Bank Street College of Education
+    url: https://graduate.bankstreet.edu/academics/academic-programs/early-childhood-leadership/
+    used_for: defining rung 100 (master's preparation for program directors, staff developers, coaches and supervisors)
   - title: 45 CFR 98.41 and 98.44, Health and safety requirements and training (Child Care and Development Fund)
     publisher: eCFR, U.S. Government Publishing Office
     url: https://www.ecfr.gov/current/title-45/section-98.44
