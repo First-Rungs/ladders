@@ -1,0 +1,47 @@
+{
+  "protocol": "first-rungs-mentor-check/0.1",
+  "type": "mentor-check-record",
+  "record_id": "c3e1f2a4-8b7d-4e6f-a1b2-0c9d8e7f6a5b",
+  "request_id": "5b0c7a8e-2f4d-4c1a-9e3b-7d6f1a2b3c4d",
+  "request_hash": "sha256:4ba3778d86cec87d73478408580f238c24208848332fce74c83ad45c84b0da3e",
+  "issuer_app_id": "org.example.family-app",
+  "ladder": {
+    "id": "skiing",
+    "version": "0.1.0",
+    "content_hash": "sha256:ee28a287627bf93786fe8b0361a826895baff458814955046805e0f4115a07e2"
+  },
+  "kid_nickname": "Bear",
+  "mentor": {
+    "display_name": "Coach Dana",
+    "public_key": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "WOKSDGXxue0G8MT1Xzk4vAN-NfE0qXSEE_8jK3QJw1A"
+    }
+  },
+  "results": [
+    {
+      "can_do_id": "skiing-3-hands-1",
+      "result": "yes",
+      "checked_at": "2026-12-06T18:20:00Z"
+    },
+    {
+      "can_do_id": "skiing-3-hands-2",
+      "result": "not-yet",
+      "note": "Clean hockey stop to the left; still skidding long to the right. Try again next week.",
+      "checked_at": "2026-12-06T18:25:00Z"
+    },
+    {
+      "can_do_id": "skiing-3-heart-1",
+      "result": "yes",
+      "checked_at": "2026-12-06T18:40:00Z"
+    }
+  ],
+  "evidence_level": "mentor-attested",
+  "created_at": "2026-12-06T18:45:00Z",
+  "proof": {
+    "alg": "Ed25519",
+    "created": "2026-12-06T18:45:00Z",
+    "signature": "Z5HKUoxI5h2uuSlFBmeeMqg5JkKAC091i8QJQ5CPa_zFhKNgk0QRsTHmHV82bb_F9cZalLRrqQMoz_wJZT0pAg"
+  }
+}

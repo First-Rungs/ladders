@@ -621,7 +621,7 @@ write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a
 <ul class="legendlist">${['head', 'hands', 'heart'].map((f) => `<li>${ui(`facet-${f}`, 28)}<span><b>${FACET[f]}</b> ${FACET_LONG[f]}</span></li>`).join('')}</ul>
 <h2 id="status">Evidence and status</h2><p>A rung can be parent-attested, mentor-attested or credentialed, and adopters show which honestly. Every ladder is labelled <em>draft</em>, <em>under review</em> or <em>expert-reviewed</em>, and stays a draft until named experts review it.</p>
 <h2 id="parents">For parents</h2><p>Pick a ladder that fits what your kid already loves. Read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn.</p>
-<h2 id="mentors">For mentors and teachers</h2><p>A learner who can say "I'm on this rung; help me reach the next" hands you a ready plan. Each can-do has a one-line check: watch or ask, then say yes or not yet. Every ladder has a printable list of its can-dos on its rung pages.</p>
+<h2 id="mentors">For mentors and teachers</h2><p>A learner who can say "I'm on this rung; help me reach the next" hands you a ready plan. Each can-do has a one-line check: watch or ask, then say yes or not yet. Every ladder has a printable list of its can-dos on its rung pages. A family's app can also ask you for a <a href="/mentor-checks/">mentor check</a>.</p>
 <h2 id="programs">For programs and schools</h2><p>Use a ladder as a measuring stick. Map your classes, badges, certificates or apprenticeship steps to rungs so families can see where your program leads. <a href="/contribute/credential/">Map a credential to a rung</a>.</p>
 <h2 id="developers">For developers</h2><p>Every ladder as JSON, with permanent can-do IDs and a clear version contract. <a href="/developers/">The ladder feed</a>.</p>
 <h2 id="made">How every ladder is made</h2><ol class="steps">${MADE_STEPS.map(([, label, , long]) => `<li><b>${label}.</b> ${long}</li>`).join('')}</ol>
@@ -712,7 +712,28 @@ write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', 
 <h1>Developers</h1><p class="lede">Every ladder is plain files in an open repository, licensed for reuse.</p>
 <p>Each ladder is a folder with a <code>ladder.yaml</code> header and one Markdown page per rung, checked against open JSON Schemas on every change. Ladders are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. Can-do IDs are permanent within a major version, so apps and programs can rely on them.</p>
 <h2>Keep your app in sync</h2><p>Every published ladder is available as JSON at <a href="/feed/v1/index.json">/feed/v1/index.json</a>, rebuilt whenever a ladder changes. Poll it daily, compare each ladder's <code>content_hash</code>, and follow the version contract: patch is wording, minor adds can-dos or rungs, major re-scales and ships a map from old can-do IDs to new ones so you can move earned credit. <a href="${REPO}/blob/main/docs/FEED.md">Read the feed guide</a>.</p>
+<h2>Mentor checks</h2><p>An open protocol lets any app ask a trusted adult to check can-dos and get back a signed record the family keeps. First Rungs holds no kid data. <a href="/mentor-checks/">How mentor checks work</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">Read the draft spec</a> (Draft v0.1, open for comment).</p>
 <p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
+
+// Named stepIcon, not ui: the tokens branch adds its own ui() helper (inline SVG); switch to it once that lands.
+const stepIcon = (name, size = 40) => `<img src="/icons/ui/${name}.svg" width="${size}" height="${size}" alt="">`;
+write('mentor-checks', page({ title: 'Mentor checks', desc: 'How a trusted adult a parent chooses can check a kid\'s can-dos, with the result kept by the family.', crumbs: '<a href="/">Home</a> / <a href="/how-it-works/">How it works</a>', body: `
+<h1>Mentor checks</h1><p class="lede">A trusted adult you choose watches and confirms a can-do.</p>
+<p class="notice ok"><strong>Draft v0.1 — open for comment.</strong> This is a first draft. <a href="/contribute/suggest/">Suggest a change</a>.</p>
+<h2>What a mentor check is</h2><p>Every can-do has a one-line "how a mentor checks it". A mentor check is a coach, teacher, neighbour, relative or another parent, chosen by a kid's parent, using that line to watch or ask, then saying <strong>yes</strong> or <strong>not yet</strong>. The result is a mentor-attested record that belongs to the family.</p>
+<h2>How it works</h2>
+<div class="cards">
+<div class="card">${stepIcon('can-dos')}<h3>1. The parent asks</h3><p>In the family's app, the parent picks the can-dos and a mentor they know, and sends a link or QR code.</p></div>
+<div class="card">${stepIcon('mentor-check')}<h3>2. The mentor checks</h3><p>With a simple app, the mentor sees each can-do and its "how a mentor checks it" line, then marks yes or not yet.</p></div>
+<div class="card">${stepIcon('evidence')}<h3>3. The result goes home</h3><p>The signed result goes back to the family's app. The parent confirms it and keeps it.</p></div>
+</div>
+<h2>What First Rungs never does</h2>
+<ul><li>Find, list or vet mentors. <strong>Parents choose who mentors their kid, and are responsible for that choice.</strong></li>
+<li>Let mentors and kids message each other. Everything goes through the parent.</li>
+<li>Hold any data about kids. Checks travel between the family's app and the mentor's app, never through First Rungs.</li>
+<li>Replace a Safety Gate. A gated can-do still needs a qualified adult, and the mentor must confirm they are one. <a href="/safety/">About Safety Gates</a>.</li></ul>
+<h2>For app makers</h2><p>Mentor checks are an open protocol any app can build in, free to use. Requests and records name can-dos by their permanent IDs in the <a href="/developers/">ladder feed</a>, are signed on the device, and carry only a nickname the parent chooses. First Rungs will also publish a free, simple mentor app, so mentors never need to learn your app.</p>
+<p><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">Read the draft spec</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="${REPO}/tree/main/docs/examples">Examples</a></p>` }));
 
 write('maintainers', page({ title: 'Maintainers', crumbs: '<a href="/">Home</a> / <a href="/governance/">Governance</a>', body: `
 <h1>Maintainers</h1><p class="lede">Each field has two or three maintainers, who are peers. Being a maintainer is a status kept by staying active.</p>
