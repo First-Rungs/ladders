@@ -11,6 +11,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 
 ## The model (all ruled by Jordan)
 - **Scale:** 0 = knows nothing. **100 = master level**: what a highly capable 24-year-old can do — master's-degree depth in knowledge fields, master-craftsperson (master's license) skill in the trades. Learners can climb past 100.
+  Licensed fields (ruled 4 Dec 2026): 100 = master-level practice; the base license sits around 70–80.
 - **Kind:** authored (First Rungs writes it) or reference (a leading institution's standard, mapped to 0–100, never rewritten or copied; no authored can-dos).
 - **Size:** field ladder (working-life sized, always 0–100, a rung at least every 10, finer where needed) or skill ladder (merit-badge sized, 3–5 named rungs, counts toward field-ladder rungs). Many skills have both.
 - **Every rung has its own page:** number and title · summary (2–3 sentences) · 3–6 can-dos, head, hands and heart each present, each yes/no observable, each with a stable ID · evidence · what it looks like · not-yet signs · prerequisites and next · how a mentor checks it (one line per can-do) · safety (can-dos needing a qualified adult, and why) · credentials matching the rung · ways to learn (3+ kinds: book, video, course, program, tool; checked links; sponsors labelled).
