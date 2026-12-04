@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Personal Finance 1.0.0, PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Personal Finance 1.0.0, PR #41 open, not merged
 - Drafted the Personal Finance field ladder (11 rungs, 0 to 100 by tens, 59 can-dos; 100 = CFP Board Registered Program coursework and capstone plan, or a master's in personal financial planning, plus running one's own household expertly). National Standards grade 12 benchmarks and state graduation courses at about 50; Personal Management merit badge at 40; IRS VITA certification at 70; AFC at 90; full CFP certification in Beyond 100. No dollar targets, no investment advice. Feeds Entrepreneurship (listed back). Existing icon reused. Dossier at docs/dossiers/personal-finance.md. Checks, tests and site build pass; link check flags investor.gov, annualcreditreport.com, studentaid.gov and the Missouri catalog (403/503 to bots, load in a browser). Review is the Coordinator's. Web use: 9 searches, 12 fetches, curl link checks.
 
 ## Fri 4 Dec 2026 — Ladder Factory: Culinary Arts 1.0.0 (field ladder), PR #27 open, not merged
