@@ -1,0 +1,417 @@
+id,name,size,kind,family,parent_field,onet_codes,cip_codes,apprenticeship,youth_program_sources,reference_standard,priority,notes
+carpentry,Carpentry,field,authored,Trades & making,,47-2031.00,46,y: Carpenter (RAPIDS 0067),merit badge: Woodwork; merit badge: Home Repairs,,2,Licensable trade path apprentice-journeyworker; low AI exposure; calibrate 100 = master carpenter/contractor
+electrical-trade,Electrical Trade,field,authored,Trades & making,,47-2111.00,46,y: Electrician (RAPIDS 0159),merit badge: Electricity,,2,State licensing gives clean apprentice/journeyman/master anchors (NEC-based exams)
+plumbing,Plumbing and Pipefitting,field,authored,Trades & making,,47-2152.00,46,y: Plumber (RAPIDS 0432),merit badge: Plumbing,,2,Master plumber license anchors 100
+hvac-refrigeration,HVAC and Refrigeration,field,authored,Trades & making,,49-9021.00,47,n,merit badge: Energy,,3,
+welding,Welding,field,authored,Trades & making,,51-4121.00,48,"y: Welder, Combination (RAPIDS 0622)",merit badge: Welding,,2,"Robotic welding is eroding production entry roles; reframe toward fitting, inspection, robot cell setup"
+machining,Machining and CNC,field,authored,Trades & making,,51-4041.00;51-9161.00;51-9162.00,48,y: Machinist (RAPIDS 0296),merit badge: Metalwork,,2,CNC programming merged here
+masonry,Masonry,field,authored,Trades & making,,47-2021.00;47-2022.00,46,n,merit badge: Pioneering,,3,
+concrete-finishing,Concrete Finishing,field,authored,Trades & making,,47-2051.00,46,n,,,3,
+roofing,Roofing,field,authored,Trades & making,,47-2181.00,46,y: Roofer (RAPIDS 0480),,,3,
+drywall-and-plaster,Drywall and Plastering,field,authored,Trades & making,,47-2081.00;47-2161.00,46,y: Plasterer (RAPIDS 0423),,,3,
+painting-and-finishing,Painting and Finishing (trade),field,authored,Trades & making,,47-2141.00,46,y: Painter (Const) (RAPIDS 0379),,,3,
+tile-and-stone-setting,Tile and Stone Setting,field,authored,Trades & making,,47-2044.00,46,y: Tile Setter (RAPIDS 0573),,,3,
+glazing,Glazing,field,authored,Trades & making,,47-2121.00,46,y: Glazier (RAPIDS 0221),,,3,
+sheet-metal,Sheet Metal,field,authored,Trades & making,,47-2211.00,46,y: Sheet Metal Worker (RAPIDS 0510),,,3,
+ironworking,Structural Ironworking,field,authored,Trades & making,,47-2221.00,46,n,,,3,
+boilermaking,Boilermaking,field,authored,Trades & making,,47-2011.00,46,n,,,3,
+heavy-equipment-operation,Heavy Equipment Operation,field,authored,Trades & making,,47-2073.00,49,y: Operating Engineer (RAPIDS 0365HY),,,3,Autonomous equipment emerging
+construction-management,Construction Management,field,authored,Trades & making,,11-9021.00,46;52,n,,,2,
+building-inspection,Building Inspection,field,authored,Trades & making,,47-4011.00,46,n,,,3,
+automotive-technology,Automotive Technology,field,authored,Trades & making,,49-3023.00,47,n,merit badge: Automotive Maintenance,,2,ASE certifications map upper rungs
+diesel-and-heavy-equipment-mechanics,Diesel and Heavy Equipment Mechanics,field,authored,Trades & making,,49-3031.00;49-3042.00;49-3041.00,47,n,merit badge: Farm Mechanics,,3,
+collision-repair,Collision Repair,field,authored,Trades & making,,49-3021.00,47,n,,,3,
+small-engine-repair,Small Engine Repair,field,authored,Trades & making,,49-3053.00,47,n,4-H: Engineering,,3,
+aviation-maintenance,Aviation Maintenance,field,authored,Trades & making,,49-3011.00;49-2091.00,47,y: Airframe & Powerplant Mechanic (RAPIDS 0005),merit badge: Aviation,,2,FAA A&P certificate anchors upper rungs
+bicycle-mechanics,Bicycle Mechanics,field,authored,Trades & making,,49-3091.00,47,n,merit badge: Cycling,,3,
+industrial-maintenance,Industrial Maintenance and Millwright,field,authored,Trades & making,,49-9041.00;49-9044.00;49-9071.00,47,y: Millwright (RAPIDS 0335),,,3,
+cabinetmaking-and-furniture,Cabinetmaking and Furniture,field,authored,Trades & making,,51-7011.00;51-7021.00,48,y: Cabinetmaker (RAPIDS 0055),merit badge: Woodwork; merit badge: Wood Carving,,2,
+upholstery,Upholstery,field,authored,Trades & making,,51-6093.00,48,n,,,3,
+tailoring-and-sewing,Tailoring and Sewing,field,authored,Trades & making,,51-6052.00;51-6051.00,19;48,y: Alteration Tailor (RAPIDS 0007),merit badge: Textile; 4-H: Sewing,,2,
+leatherwork,Leatherwork,field,authored,Trades & making,,51-6041.00,48,n,merit badge: Leatherwork,,3,
+blacksmithing-and-metalsmithing,Blacksmithing and Metalsmithing,field,authored,Trades & making,,51-4022.00,48,n,merit badge: Metalwork,,3,No exact O*NET match; forging code used
+jewelry-making,Jewelry Making,field,authored,Trades & making,,51-9071.00,48,n,,,3,
+glassworking,Glassworking,field,authored,Trades & making,,51-9195.04,50;48,n,,,3,
+culinary-arts,Culinary Arts,field,authored,Trades & making,,35-1011.00;35-2014.00,12,y: Cook (Any Ind) (RAPIDS 0090),merit badge: Cooking; 4-H: Foods,,1,Deep-domain parent (smoothie-making counts toward it); strong youth on-ramp; kitchen automation pressures entry line-cook work
+baking-and-pastry,Baking and Pastry,field,authored,Trades & making,,51-3011.00,12,y: Baker (Bake Produce) (RAPIDS 0028),merit badge: Cooking; 4-H: Foods,,2,
+butchery,Butchery and Meat Cutting,field,authored,Trades & making,,51-3021.00,12,n,,,3,
+printing-and-bookbinding,Printing and Bookbinding,field,authored,Trades & making,,51-5112.00;51-5113.00,10;48,n,merit badge: Graphic Arts,,3,
+locksmithing,Locksmithing,field,authored,Trades & making,,49-9094.00,47,y: Locksmith (RAPIDS 0289),,,3,
+instrument-making-and-repair,Musical Instrument Making and Repair,field,authored,Trades & making,,49-9063.00,47;50,n,,,3,
+solar-installation,Solar Installation,field,authored,Trades & making,,47-2231.00,46;15,n,merit badge: Energy; merit badge: Sustainability,,3,NABCEP credentials map upper rungs
+wind-turbine-technology,Wind Turbine Technology,field,authored,Trades & making,,49-9081.00,47;15,n,,,3,
+power-line-work,Power Line Work,field,authored,Trades & making,,49-9051.00,46,y: Line Erector (Power-Line Distribution Erector) (RAPIDS 0281),,,3,
+composites-fabrication,Composites Fabrication,field,authored,Trades & making,,51-2051.00,48;15,n,merit badge: Composite Materials,,3,
+cosmetology,Cosmetology and Barbering,field,authored,Trades & making,,39-5012.00;39-5011.00,12,y: Cosmetologist (RAPIDS 0096),,,3,State license anchors
+manufacturing-technology,Manufacturing Technology,field,authored,Trades & making,,17-3026.00;51-1011.00,15,n,4-H: STEM,,2,Production roles heavily automated; reframe toward running and improving automated cells
+3d-fabrication,"Digital Fabrication (3D printing, laser, CNC router)",field,authored,Trades & making,,51-4061.00;51-9162.00,15;48,n,merit badge: Model Design and Building; 4-H: STEM,,2,Strong youth on-ramp via maker spaces
+drawing-and-painting,Drawing and Painting,field,authored,Arts,,27-1013.00,50,n,merit badge: Art; merit badge: Painting; 4-H: Fine Arts,,2,
+illustration,Illustration,field,authored,Arts,,27-1013.00;27-1024.00,50,n,merit badge: Art,,1,Strong youth on-ramp; entry commissions highly exposed to AI image generation; reframe toward art direction and originality
+sculpture,Sculpture,field,authored,Arts,,27-1013.00,50,n,merit badge: Sculpture,,3,
+ceramics,Ceramics and Pottery,field,authored,Arts,,51-9195.05;27-1012.00,50,n,merit badge: Pottery,,3,
+photography,Photography,field,authored,Arts,,27-4021.00,50,n,merit badge: Photography; 4-H: Photography and Film Making,,1,Strong youth on-ramp; stock and product photography exposed to AI generation
+filmmaking,Filmmaking and Video,field,authored,Arts,,27-2012.00;27-4031.00;27-4032.00,50;09,n,merit badge: Moviemaking; 4-H: Photography and Film Making,,1,Strong youth on-ramp; editing and B-roll increasingly AI-generated
+animation,Animation,field,authored,Arts,,27-1014.00,50;11,n,merit badge: Animation,,2,
+graphic-design,Graphic Design,field,authored,Arts,,27-1024.00,50,n,merit badge: Graphic Arts,,1,Strong youth on-ramp; entry production design highly AI-exposed
+industrial-design,Industrial and Product Design,field,authored,Arts,,27-1021.00,50,n,merit badge: Inventing; merit badge: Model Design and Building,,2,
+fashion-design,Fashion Design,field,authored,Arts,,27-1022.00,50;19,n,4-H: Sewing,,3,
+interior-design,Interior Design,field,authored,Arts,,27-1025.00,50;04,n,4-H: Family and Consumer Science,,3,
+architecture,Architecture,field,authored,Arts,,17-1011.00;17-3011.00,04,n,merit badge: Architecture,,2,
+landscape-architecture,Landscape Architecture,field,authored,Arts,,17-1012.00,04,n,merit badge: Landscape Architecture,,3,
+floral-design,Floral Design,field,authored,Arts,,27-1023.00,01;50,n,4-H: Gardens and Plants,,3,
+fiber-arts,"Fiber Arts (knitting, crochet, weaving, quilting)",field,authored,Arts,,27-1012.00,50,n,4-H: Needle Arts; merit badge: Textile,,3,
+music-performance,Music Performance,field,authored,Arts,,27-2042.00,50,n,merit badge: Music; merit badge: Bugling; 4-H: Fine Arts,,2,Field umbrella; instrument ladders map to graded exams
+piano,Piano,field,reference,Arts,,27-2042.00,50,n,merit badge: Music,ABRSM graded exams; RCM Certificate Program,2,Map to graded exams (ABRSM / RCM / Trinity) rather than author
+voice-singing,Voice and Singing,field,reference,Arts,,27-2042.00,50,n,merit badge: Music,ABRSM graded exams; RCM Certificate Program,3,
+violin-and-strings,Violin and Strings,field,reference,Arts,,27-2042.00,50,n,merit badge: Music,ABRSM graded exams; RCM Certificate Program,3,
+guitar,Guitar,field,reference,Arts,,27-2042.00,50,n,merit badge: Music,RCM Certificate Program; Trinity Rock & Pop,3,
+music-composition,Music Composition and Songwriting,field,authored,Arts,,27-2041.00,50,n,merit badge: Music,,2,Songwriting and production exposed to generative music
+audio-production,Audio and Music Production,field,authored,Arts,,27-4014.00;27-4011.00,50;10,y: Audio Operator (RAPIDS 0879),merit badge: Radio,,2,
+dance,Dance,field,authored,Arts,,27-2031.00;27-2032.00,50,n,4-H: Fine Arts,,2,
+theater-acting,Theater and Acting,field,authored,Arts,,27-2011.00,50,y: Actor (RAPIDS 0862),merit badge: Theater,,2,
+technical-theater,"Technical Theater (lighting, sound, sets)",field,authored,Arts,,27-1027.00;27-4015.00,50,n,merit badge: Theater,,3,
+makeup-and-costume,Makeup and Costume,field,authored,Arts,,39-5091.00;39-3092.00,50;12,n,,,3,
+mathematics,Mathematics,field,authored,Sciences & math,,15-2021.00,27,n,merit badge: Scholarship,,2,Lower rungs crosswalk to Common Core; upper to master's outcomes
+statistics,Statistics,field,authored,Sciences & math,,15-2041.00,27,n,,,2,
+physics,Physics,field,authored,Sciences & math,,19-2012.00,40,n,merit badge: Nuclear Science; 4-H: Physical Sciences,,2,
+chemistry,Chemistry,field,authored,Sciences & math,,19-2031.00;19-4031.00,40,n,merit badge: Chemistry; 4-H: Physical Sciences,,2,
+biology,Biology,field,authored,Sciences & math,,19-1029.04;19-4021.00,26,n,merit badge: Insect Study; 4-H: Biological Sciences,,2,
+genetics-and-molecular-biology,Genetics and Molecular Biology,field,authored,Sciences & math,,19-1029.03;19-1029.02,26,n,,,3,
+microbiology,Microbiology,field,authored,Sciences & math,,19-1022.00,26,n,,,3,
+ecology-and-wildlife-biology,Ecology and Wildlife Biology,field,authored,Sciences & math,,19-1023.00,26;03,n,merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management,,2,
+botany-and-plant-science,Botany and Plant Science,field,authored,Sciences & math,,19-1013.00,01;26,n,merit badge: Plant Science; 4-H: Gardens and Plants,,3,
+animal-science,Animal Science,field,authored,Sciences & math,,19-1011.00,01,n,merit badge: Animal Science; 4-H: Animals,,2,
+food-science,Food Science,field,authored,Sciences & math,,19-1012.00;19-4013.00,01,n,4-H: Foods,,3,
+astronomy,Astronomy,field,authored,Sciences & math,,19-2011.00,40,n,merit badge: Astronomy; merit badge: Space Exploration,,2,
+earth-science-and-geology,Earth Science and Geology,field,authored,Sciences & math,,19-2042.00;19-4043.00,40,n,merit badge: Geology; 4-H: Physical Sciences,,2,
+meteorology,Meteorology,field,authored,Sciences & math,,19-2021.00,40,n,merit badge: Weather,,3,
+oceanography,Oceanography and Hydrology,field,authored,Sciences & math,,19-2043.00,40,n,merit badge: Oceanography,,3,
+environmental-science,Environmental Science,field,authored,Sciences & math,,19-2041.00;19-4042.00,03,n,merit badge: Environmental Science; merit badge: Sustainability,,2,
+geography,Geography,field,authored,Sciences & math,,19-3092.00,45,n,merit badge: Orienteering,,3,
+psychology,Psychology,field,authored,Sciences & math,,19-3033.00;19-3039.00,42,n,4-H: Health and Wellness,,2,
+sociology-and-anthropology,Sociology and Anthropology,field,authored,Sciences & math,,19-3041.00;19-3091.00,45,n,4-H: Social Science,,3,
+forensic-science,Forensic Science,field,authored,Sciences & math,,19-4092.00,43;40,n,merit badge: Fingerprinting; merit badge: Crime Prevention,,3,
+medicine,Medicine,field,authored,Sciences & math,,29-1215.00;29-1216.00,51,n,merit badge: Health Care Professions,,2,Health fields placed here pending family ruling
+nursing,Nursing,field,authored,Sciences & math,,29-1141.00;29-2061.00,51,n,merit badge: Health Care Professions,,2,Health fields placed here pending family ruling
+dentistry,Dentistry,field,authored,Sciences & math,,29-1021.00;29-1292.00,51,n,merit badge: Dentistry,,3,
+pharmacy,Pharmacy,field,authored,Sciences & math,,29-1051.00;29-2052.00,51,n,,,3,Pharmacy technician entry work automating
+veterinary-medicine,Veterinary Medicine,field,authored,Sciences & math,,29-1131.00;29-2056.00,01;51,n,merit badge: Veterinary Medicine; 4-H: Biological Sciences,,2,
+nutrition,Nutrition and Dietetics,field,authored,Sciences & math,,29-1031.00;29-2051.00,19;51,n,4-H: Foods; merit badge: Cooking,,2,Deep-domain parent (smoothie-making counts toward it)
+physical-therapy-and-rehabilitation,Physical and Occupational Therapy,field,authored,Sciences & math,,29-1123.00;29-1122.00;31-2021.00,51,n,,,3,
+public-health,Public Health,field,authored,Sciences & math,,21-1091.00;19-1041.00,51,n,merit badge: Public Health,,3,
+medical-laboratory-science,Medical Laboratory Science,field,authored,Sciences & math,,29-2011.00;29-2012.00,51,n,,,3,Lab automation high
+medical-imaging,Medical Imaging,field,authored,Sciences & math,,29-2034.00;29-2032.00,51,n,,,3,
+medical-assisting,Medical Assisting,field,authored,Sciences & math,,31-9092.00,51,y: Medical Assistant (RAPIDS 1085),,,3,
+speech-language-pathology,Speech-Language Pathology,field,authored,Sciences & math,,29-1127.00,51,n,,,3,
+chess,Chess,field,reference,Sciences & math,,,36,n,merit badge: Chess,US Chess ratings; FIDE ratings and titles,3,"Rating systems already define the ladder; map, do not author"
+reading,Reading,field,authored,Language & communication,,,23;32,n,merit badge: Reading,,1,Deep domain; universal on-ramp; existing 18-yr draft to re-scale
+writing,Writing,field,authored,Language & communication,,27-3043.00,23,n,merit badge: Communication; merit badge: Journalism,,1,"Strong youth on-ramp; entry content writing highly AI-exposed; reframe toward judgment, voice, editing"
+creative-writing,Creative Writing,field,authored,Language & communication,,27-3043.05,23,n,4-H: Fine Arts,,2,
+literature,Literature,field,authored,Language & communication,,25-1123.00,23,n,merit badge: Reading,,3,Scope boundary with reading needs a ruling later
+journalism,Journalism,field,authored,Language & communication,,27-3023.00,09,n,merit badge: Journalism,,2,Entry reporting AI-exposed
+public-speaking,Public Speaking,field,authored,Language & communication,,,09,n,merit badge: Public Speaking; merit badge: Communication; 4-H: Leadership Development,,2,Low AI exposure; universal on-ramp
+debate-and-rhetoric,Debate and Rhetoric,field,authored,Language & communication,,,09;23,n,,,3,
+editing-and-publishing,Editing and Publishing,field,authored,Language & communication,,27-3041.00;43-9081.00,09;23,n,,,3,Proofreading highly automated
+technical-writing,Technical Writing,field,authored,Language & communication,,27-3042.00,23;09,n,,,3,High AI exposure
+translation-and-interpreting,Translation and Interpreting,field,authored,Language & communication,,27-3091.00,16,n,,,2,Machine translation pressures entry translation; interpreting and cultural mediation hold
+broadcasting-and-podcasting,Broadcasting and Podcasting,field,authored,Language & communication,,27-3011.00,09;10,n,merit badge: Radio,,3,
+linguistics,Linguistics,field,authored,Language & communication,,,16,n,,,3,
+english-as-an-additional-language,English as an Additional Language,field,reference,Language & communication,,,16;32,n,,CEFR; ACTFL Proficiency Guidelines,2,
+mandarin-chinese,Mandarin Chinese,field,reference,Language & communication,,,16,n,4-H: Culture,HSK 3.0 (Chinese Proficiency Grading Standards),1,Deep domain; map HSK 3.0 nine levels and CEFR/ACTFL to 0-100
+spanish,Spanish,field,reference,Language & communication,,,16,n,,ACTFL Proficiency Guidelines; CEFR,2,
+french,French,field,reference,Language & communication,,,16,n,,CEFR; ACTFL Proficiency Guidelines,3,
+german,German,field,reference,Language & communication,,,16,n,,CEFR,3,
+japanese,Japanese,field,reference,Language & communication,,,16,n,,JLPT; ACTFL Proficiency Guidelines,3,
+korean,Korean,field,reference,Language & communication,,,16,n,,TOPIK; ACTFL Proficiency Guidelines,3,
+arabic,Arabic,field,reference,Language & communication,,,16,n,,ACTFL Proficiency Guidelines,3,
+portuguese,Portuguese,field,reference,Language & communication,,,16,n,,CEFR,3,
+italian,Italian,field,reference,Language & communication,,,16,n,,CEFR,3,
+russian,Russian,field,reference,Language & communication,,,16,n,,ACTFL Proficiency Guidelines; CEFR,3,
+american-sign-language,American Sign Language,field,reference,Language & communication,,27-3091.00,16,n,,ACTFL Proficiency Guidelines,3,
+latin-and-classical-greek,Latin and Classical Greek,field,authored,Language & communication,,,16,n,,,3,
+software-development,Software Development,field,authored,Technology,,15-1252.00;15-1251.00,11,n,merit badge: Programming; 4-H: Engineering,,1,"Strong youth on-ramp; entry coding heavily AI-assisted; reframe toward specifying, reviewing, directing AI"
+web-development,Web Development,field,authored,Technology,,15-1254.00;15-1255.00,11,n,merit badge: Digital Technology,,1,Strong on-ramp; site building highly automated
+data-science,Data Science and Analytics,field,authored,Technology,,15-2051.00;15-2051.01,11;27,n,,,1,Entry analyst work AI-exposed
+artificial-intelligence,Artificial Intelligence,field,authored,Technology,,15-1221.00,11,n,merit badge: Artificial Intelligence,,1,The field doing the eroding; youth on-ramp now exists
+cybersecurity,Cybersecurity,field,authored,Technology,,15-1212.00;15-1299.04,11;43,n,merit badge: Cybersecurity,,1,Strong youth on-ramp (CTFs); entry SOC triage automating
+it-and-networking,IT Support and Networking,field,authored,Technology,,15-1231.00;15-1232.00;15-1244.00,11,n,merit badge: Digital Technology,,2,Help-desk entry work highly AI-exposed; CompTIA maps
+game-development,Game Development,field,authored,Technology,,15-1255.01,11;50,n,merit badge: Game Design; merit badge: Competitive Gaming,,2,
+ux-design,User Experience Design,field,authored,Technology,,15-1255.00;27-1021.00,11;50,n,,,2,
+digital-forensics,Digital Forensics,field,authored,Technology,,15-1299.06,43;11,n,,,3,
+electronics,Electronics,field,authored,Technology,,17-2072.00;17-3023.00;49-2094.00,15,n,merit badge: Electronics; merit badge: Electricity,,2,
+robotics,Robotics,field,authored,Technology,,17-2199.08;17-3024.01,14;15,n,merit badge: Robotics; 4-H: Engineering,,1,Strong youth on-ramp (competitions); ladder points kids at designing and directing robots
+mechatronics,Mechatronics and Automation,field,authored,Technology,,17-2199.05;17-3024.00,15,n,,,3,
+cad-and-drafting,CAD and Drafting,field,authored,Technology,,17-3011.00;17-3012.00;17-3013.00,15,n,merit badge: Drafting,,2,Drafting entry work AI-exposed
+gis-and-mapping,GIS and Mapping,field,authored,Technology,,15-1299.02;17-1021.00,45;11,n,merit badge: Geocaching; merit badge: Orienteering,,3,
+surveying,Surveying,field,authored,Technology,,17-1022.00;17-3031.00,15,n,merit badge: Surveying,,3,
+rc-aviation,RC Aviation,field,authored,Technology,,,36;14,n,merit badge: Aviation; merit badge: Model Design and Building,,1,Deep domain; AMA and FAA TRUST/Part 107 as credential crosswalk; no occupation code
+drone-operations,Drone Operations,field,authored,Technology,,53-2012.00,,n,,,2,FAA Part 107 anchors a mid rung
+aviation-piloting,Aviation (Piloting),field,reference,Technology,,53-2012.00;53-2011.00,49,n,merit badge: Aviation,FAA Airman Certification Standards,2,"FAA certificates (student, private, instrument, commercial, ATP) define the ladder"
+aerospace-engineering,Aerospace Engineering,field,authored,Technology,,17-2011.00;17-3021.00,14,n,merit badge: Space Exploration; merit badge: Aviation; 4-H: Engineering,,2,
+mechanical-engineering,Mechanical Engineering,field,authored,Technology,,17-2141.00;17-3027.00,14,n,merit badge: Engineering; 4-H: Engineering,,2,
+electrical-engineering,Electrical Engineering,field,authored,Technology,,17-2071.00,14,n,merit badge: Electricity,,2,
+civil-engineering,Civil Engineering,field,authored,Technology,,17-2051.00;17-3022.00,14,n,4-H: Engineering,,2,
+chemical-engineering,Chemical Engineering,field,authored,Technology,,17-2041.00,14,n,merit badge: Pulp and Paper,,3,
+biomedical-engineering,Biomedical Engineering,field,authored,Technology,,17-2031.00,14,n,,,3,
+environmental-engineering,Environmental Engineering,field,authored,Technology,,17-2081.00;17-2051.02,14,n,,,3,
+industrial-engineering,Industrial Engineering,field,authored,Technology,,17-2112.00;17-2112.03,14,n,,,3,
+materials-engineering,Materials Engineering,field,authored,Technology,,17-2131.00;19-2032.00,14,n,merit badge: Composite Materials,,3,
+nuclear-engineering,Nuclear Engineering,field,authored,Technology,,17-2161.00;19-4051.00,14,n,merit badge: Nuclear Science,,3,
+computer-hardware-engineering,Computer Hardware Engineering,field,authored,Technology,,17-2061.00,14,n,,,3,
+energy-systems,Energy Systems,field,authored,Technology,,17-2199.03;17-2199.11;17-2199.10,14;15,n,merit badge: Energy,,3,
+mining-engineering,Mining Engineering,field,authored,Technology,,17-2151.00,14,n,merit badge: Mining in Society,,3,
+marine-engineering,Marine Engineering and Naval Architecture,field,authored,Technology,,17-2121.00,14,n,,,3,
+semiconductor-technology,Semiconductor Technology,field,authored,Technology,,51-9141.00,15,n,,,3,
+personal-finance,Personal Finance,field,authored,Business & money,,,19;52,n,merit badge: Personal Management; 4-H: Family and Consumer Science,,2,Universal on-ramp
+entrepreneurship,Entrepreneurship,field,authored,Business & money,,,52,n,merit badge: Entrepreneurship; merit badge: Inventing; 4-H: Career Readiness,,1,"Strong youth on-ramp; as entry jobs erode, self-started work becomes a first rung"
+accounting,Accounting,field,authored,Business & money,,13-2011.00;43-3031.00,52,y: Accounting Technician (RAPIDS 1125HY),,,2,Bookkeeping entry work highly automated
+finance-and-investing,Finance and Investing,field,authored,Business & money,,13-2051.00;13-2052.00,52,n,,,2,
+economics,Economics,field,authored,Business & money,,19-3011.00,45,n,merit badge: American Business,,2,
+marketing,Marketing,field,authored,Business & money,,11-2021.00;13-1161.00,52,n,,,2,Entry marketing content AI-exposed
+sales,Sales,field,authored,Business & money,,41-3091.00;41-4012.00,52,n,merit badge: Salesmanship,,2,
+management,Management,field,authored,Business & money,,11-1021.00,52,n,merit badge: American Business,,2,
+project-management,Project Management,field,authored,Business & money,,13-1082.00;15-1299.09,52,n,,,2,
+human-resources,Human Resources,field,authored,Business & money,,13-1071.00;11-3121.00,52,n,,,3,
+supply-chain-and-logistics,Supply Chain and Logistics,field,authored,Business & money,,11-3071.04;13-1081.00,52,n,,,3,
+real-estate,Real Estate,field,authored,Business & money,,41-9022.00;41-9021.00,52,n,,,3,
+insurance-and-risk,Insurance and Risk,field,authored,Business & money,,13-2053.00;13-2054.00,52,n,,,3,
+actuarial-science,Actuarial Science,field,authored,Business & money,,15-2011.00,27;52,n,,,3,
+hospitality-management,Hospitality and Food Service Management,field,authored,Business & money,,11-9081.00;11-9051.00,52;12,n,,,3,
+event-planning,Event Planning,field,authored,Business & money,,13-1121.00,52,n,,,3,
+retail-and-customer-service,Retail and Customer Service,field,authored,Business & money,,41-2031.00;43-4051.00,52,n,,,3,A common first job; customer-service work highly AI-exposed
+office-administration,Office Administration,field,authored,Business & money,,43-6014.00;43-9061.00,52,n,,,3,Highly AI-exposed
+e-commerce,E-commerce,field,authored,Business & money,,13-1199.06,52,n,,,3,
+skiing-alpine,Skiing (alpine),field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,1,Deep domain; field ladder paired with skiing skill ladder; crosswalk to PSIA-AASI and US Ski & Snowboard
+snowboarding-field,Snowboarding,field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,1,Deep domain; field ladder paired with snowboarding skill ladder
+cross-country-skiing,Cross-country Skiing,field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,3,
+backcountry-skiing,Backcountry Skiing and Ski Mountaineering,field,authored,Outdoors & movement,,,31;36,n,merit badge: Snow Sports,,3,Safety Gate field (avalanche terrain); AIARE crosswalk
+ski-patrol-and-mountain-rescue,Ski Patrol and Mountain Rescue,field,authored,Outdoors & movement,,33-9092.00,43;31,n,merit badge: Search and Rescue,,3,NSP OEC crosswalk
+aquatics,Swimming and Aquatics,field,authored,Outdoors & movement,,33-9092.00,31,n,merit badge: Swimming; merit badge: Lifesaving,,2,Safety Gate field; Red Cross levels and lifeguarding map
+wilderness-skills,"Wilderness Skills (camping, backpacking, navigation)",field,authored,Outdoors & movement,,,31;36,n,merit badge: Camping; merit badge: Hiking; merit badge: Backpacking; merit badge: Wilderness Survival; 4-H: Natural Resources,,2,Low AI exposure; huge youth on-ramp
+outdoor-leadership-and-guiding,Outdoor Leadership and Guiding,field,authored,Outdoors & movement,,39-7012.00;39-9032.00,31,n,merit badge: Exploration,,3,
+wilderness-medicine,Wilderness Medicine,field,authored,Outdoors & movement,,29-2042.00,51;31,n,merit badge: First Aid,,3,Safety Gate field; WFA/WFR/WEMT crosswalk
+climbing,Rock Climbing,field,authored,Outdoors & movement,,,31;36,n,merit badge: Climbing,,3,Safety Gate; AMGA crosswalk
+mountaineering,Mountaineering,field,authored,Outdoors & movement,,,31;36,n,,,3,Safety Gate
+paddlesports,"Paddlesports (canoe, kayak, whitewater)",field,authored,Outdoors & movement,,,31;36,n,merit badge: Canoeing; merit badge: Kayaking; merit badge: Whitewater; merit badge: Rowing,,3,ACA crosswalk
+sailing,Sailing,field,authored,Outdoors & movement,,53-5011.00,36;49,n,merit badge: Small-Boat Sailing,,3,US Sailing crosswalk
+seamanship-and-boating,Seamanship and Boating,field,authored,Outdoors & movement,,53-5021.00;53-5022.00,49,n,merit badge: Motorboating; merit badge: Water Sports,,3,USCG credentials anchor upper rungs
+fishing-and-angling,Fishing and Angling,field,authored,Outdoors & movement,,45-3031.00,03;36,n,merit badge: Fishing; merit badge: Fly-Fishing; 4-H: Natural Resources,,3,
+shooting-sports,Shooting Sports and Archery,field,authored,Outdoors & movement,,,36,n,merit badge: Archery; merit badge: Rifle Shooting; merit badge: Shotgun Shooting; 4-H: Shooting Sports,,3,Safety Gate field
+equestrian,Horsemanship and Equestrian,field,authored,Outdoors & movement,,39-2011.00,01;36,n,merit badge: Horsemanship; 4-H: Animals: Horse/Pony,,3,US Pony Clubs levels may map
+cycling,Cycling,field,authored,Outdoors & movement,,,31;36,n,merit badge: Cycling,,3,
+running-and-athletics,Running and Track and Field,field,authored,Outdoors & movement,,27-2021.00,31,n,merit badge: Athletics; merit badge: Multisport,,3,
+fitness-and-strength,Fitness and Strength Training,field,authored,Outdoors & movement,,39-9031.00;29-9091.00,31,n,merit badge: Personal Fitness; 4-H: Health and Wellness,,2,
+martial-arts,Martial Arts,field,authored,Outdoors & movement,,,36,n,,,3,Belt systems vary by art; no single reference
+gymnastics,Gymnastics,field,reference,Outdoors & movement,,,31;36,n,,USA Gymnastics Development Program levels,3,
+figure-skating,Skating,field,reference,Outdoors & movement,,,36,n,merit badge: Skating,U.S. Figure Skating test structure,3,
+team-sports,"Team Sports (soccer, basketball, baseball, volleyball, hockey)",field,authored,Outdoors & movement,,27-2021.00,31,n,merit badge: Sports,,3,Split per sport later if demand appears
+tennis,Tennis,field,reference,Outdoors & movement,,,36,n,,USTA NTRP,3,
+golf,Golf,field,reference,Outdoors & movement,,,36,n,merit badge: Golf,World Handicap System,3,
+coaching,Coaching,field,authored,Outdoors & movement,,27-2022.00,31,n,merit badge: Sports,,3,
+crop-farming,Crop Farming,field,authored,Outdoors & movement,,11-9013.00;45-2092.00;19-4012.01,01,y: Agricultural Service Worker (RAPIDS 0703),4-H: Agriculture; merit badge: Farm Mechanics,,3,Agriculture placed in Outdoors pending family ruling; precision-ag automation high
+livestock-and-ranching,Livestock and Ranching,field,authored,Outdoors & movement,,11-9013.00;45-2093.00,01,n,4-H: Animals: Large Livestock; 4-H: Animals: Small Animals; merit badge: Animal Science,,3,
+horticulture-and-gardening,Horticulture and Gardening,field,authored,Outdoors & movement,,37-3011.00;45-2092.00,01,n,merit badge: Gardening; 4-H: Gardens and Plants,,2,Extension Master Gardener crosswalk
+landscaping,Landscaping and Grounds,field,authored,Outdoors & movement,,37-3011.00;37-3013.00,01,n,,,3,
+forestry,Forestry,field,authored,Outdoors & movement,,19-1032.00;45-4011.00;19-4071.00,03,n,merit badge: Forestry,,3,
+conservation-and-natural-resources,Conservation and Natural Resources,field,authored,Outdoors & movement,,19-1031.00;19-1031.03;33-3031.00,03,n,merit badge: Soil and Water Conservation; merit badge: Fish and Wildlife Management; 4-H: Natural Resources,,3,
+animal-training-and-care,Animal Training and Care,field,authored,Outdoors & movement,,39-2011.00;39-2021.00,01,y: Animal Trainer (RAPIDS 0871),merit badge: Dog Care; merit badge: Pets; 4-H: Animals: Companions,,3,
+scuba-and-diving,Scuba and Diving,field,reference,Outdoors & movement,,49-9092.00,36,n,merit badge: Scuba Diving,PADI / RSTC diver levels,3,Safety Gate
+leadership,Leadership,field,authored,Leadership & service,,11-1021.00,52;28,n,4-H: Leadership Development; merit badge: Communication,,1,Deep domain; existing 18-yr draft to re-scale
+teaching,Teaching and Tutoring,field,authored,Leadership & service,,25-2021.00;25-2031.00;25-3041.00,13,n,4-H: Leadership Development,,2,Tutoring is a youth on-ramp; AI tutoring reshapes entry roles
+early-childhood-and-childcare,Early Childhood and Childcare,field,authored,Leadership & service,,39-9011.00;25-2011.00,13;19,y: Child Care Development Specialist (RAPIDS 0840),4-H: Family and Consumer Science,,2,Babysitting is a youth on-ramp
+family-life,Family Life and Home Management,field,authored,Leadership & service,,25-9021.00,19,n,merit badge: Family Life; 4-H: Family and Consumer Science,,2,
+counseling-and-social-work,Counseling and Social Work,field,authored,Leadership & service,,21-1014.00;21-1021.00,44;42,n,merit badge: Disabilities Awareness,,3,
+emergency-medical-services,Emergency Medical Services,field,authored,Leadership & service,,29-2042.00;29-2043.00,51,y: Ambulance Attendant (Emt) (RAPIDS 0724),merit badge: First Aid; merit badge: Emergency Preparedness,,2,Safety Gate field
+firefighting,Firefighting,field,authored,Leadership & service,,33-2011.00;33-2021.00,43,y: Fire Fighter (RAPIDS 0195),merit badge: Fire Safety,,3,Safety Gate field
+wildland-fire,Wildland Fire,field,authored,Leadership & service,,33-2022.00;33-2011.00,43;03,n,merit badge: Wildland Fire Management,,3,Safety Gate field
+law-enforcement,Law Enforcement,field,authored,Leadership & service,,33-3051.00;33-3021.00,43,n,merit badge: Crime Prevention,,3,
+emergency-management,Emergency Management,field,authored,Leadership & service,,11-9161.00,43,n,merit badge: Emergency Preparedness; merit badge: Search and Rescue; 4-H: Emergency Preparedness and Personal Safety,,3,
+occupational-safety,Occupational Safety,field,authored,Leadership & service,,19-5011.00;19-5012.00,51;15,n,merit badge: Safety,,3,OSHA Outreach crosswalk
+military-service,Military Service and Leadership,field,authored,Leadership & service,,55-1016.00;55-3016.00,28;29,n,merit badge: Military Service Veterans,,3,
+law,Law,field,authored,Leadership & service,,23-1011.00;23-2011.00,22,n,merit badge: Law,,2,Paralegal and document review highly AI-exposed
+civics-and-government,Civics and Government,field,authored,Leadership & service,,11-1031.00;19-3094.00,45;33,n,merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; merit badge: Citizenship in Society; 4-H: Service,,2,
+public-administration,Public Administration,field,authored,Leadership & service,,11-9151.00,44,n,,,3,
+nonprofit-and-community-service,Nonprofit and Community Service,field,authored,Leadership & service,,11-9151.00;13-1131.00,44,n,4-H: Service,,3,
+mediation,Mediation and Conflict Resolution,field,authored,Leadership & service,,23-1022.00,22;35,n,,,3,
+religious-ministry,Religious Ministry,field,authored,Leadership & service,,21-2011.00;21-2021.00,39,n,,,3,
+family-history,Family History,field,authored,Heritage & history,,,54,n,merit badge: Genealogy,,1,Deep domain; existing 18-yr draft to re-scale; BCG certification anchors upper rungs
+history,History,field,authored,Heritage & history,,19-3093.00,54,n,merit badge: American Heritage; merit badge: Scouting Heritage,,2,
+archaeology,Archaeology,field,authored,Heritage & history,,19-3091.00,45,n,merit badge: Archaeology; 4-H: Social Science,,3,
+museum-curation,Museum Curation and Conservation,field,authored,Heritage & history,,25-4012.00;25-4013.00,30;50,n,merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting,,3,
+archives-and-records,Archives and Records,field,authored,Heritage & history,,25-4011.00,25,n,,,3,
+library-science,Library Science,field,authored,Heritage & history,,25-4022.00;25-4031.00,25,n,,,3,
+art-history,Art History,field,authored,Heritage & history,,,50,n,,,3,
+philosophy-and-religious-studies,Philosophy and Religious Studies,field,authored,Heritage & history,,,38,n,,,3,
+cultural-studies,Cultural Studies,field,authored,Heritage & history,,25-1062.00,05,n,merit badge: American Cultures; merit badge: Indian Lore; 4-H: Culture,,3,
+heritage-crafts,Heritage Crafts,field,authored,Heritage & history,,27-1012.00,50,n,merit badge: Basketry; merit badge: Pioneering; merit badge: Leatherwork,,3,
+historic-preservation,Historic Preservation,field,authored,Heritage & history,,25-4013.00,04;54,n,,,3,
+skiing,Skiing,skill,authored,Outdoors & movement,skiing-alpine,,,n,merit badge: Snow Sports,,1,Deep domain; skill ladder paired with skiing-alpine field
+snowboarding,Snowboarding (skill),skill,authored,Outdoors & movement,snowboarding-field,,,n,merit badge: Snow Sports,,1,Deep domain; id kept plain per existing project doc; field uses snowboarding-field
+smoothie-making,Smoothie Making,skill,authored,Trades & making,culinary-arts;nutrition,,,n,4-H: Foods,,1,Deep domain; first kitchen skill ladder
+knife-skills,Knife Skills,skill,authored,Trades & making,culinary-arts,,,n,merit badge: Cooking,,2,Safety step needs its own rung
+bread-baking,Bread Baking,skill,authored,Trades & making,baking-and-pastry;culinary-arts,,,n,4-H: Foods,,2,
+food-preservation,"Food Preservation (canning, drying, freezing)",skill,authored,Trades & making,culinary-arts;nutrition;food-science,,,n,4-H: Foods,,3,
+meal-planning,Meal Planning,skill,authored,Trades & making,nutrition;culinary-arts;family-life,,,n,merit badge: Cooking,,2,
+outdoor-cooking,Outdoor Cooking,skill,authored,Trades & making,culinary-arts;wilderness-skills,,,n,merit badge: Cooking; merit badge: Camping,,3,
+food-handling,Food Safety and Handling,skill,reference,Trades & making,culinary-arts;hospitality-management,,,n,4-H: Foods,ServSafe Food Handler / ANSI-accredited food handler,2,Food handler card is a common first-job credential
+woodworking-basics,Woodworking Basics,skill,authored,Trades & making,carpentry;cabinetmaking-and-furniture,,,n,merit badge: Woodwork,,2,
+wood-carving,Wood Carving,skill,authored,Trades & making,cabinetmaking-and-furniture;heritage-crafts,,,n,merit badge: Wood Carving,,3,
+woodturning,Woodturning,skill,authored,Trades & making,cabinetmaking-and-furniture,,,n,,,3,
+home-repairs,Home Repairs,skill,authored,Trades & making,carpentry;plumbing;electrical-trade;family-life,,,n,merit badge: Home Repairs,,2,
+basic-circuits,Basic Circuits,skill,authored,Technology,electronics;electrical-trade;electrical-engineering,,,n,merit badge: Electricity,,2,
+soldering,Soldering,skill,authored,Technology,electronics;rc-aviation,,,n,merit badge: Electronics,,2,Supports RC builds
+welding-basics,Welding Basics,skill,authored,Trades & making,welding,,,n,merit badge: Welding,,3,Safety Gate
+metalworking-basics,Metalworking Basics,skill,authored,Trades & making,blacksmithing-and-metalsmithing;machining,,,n,merit badge: Metalwork,,3,
+leathercraft,Leathercraft,skill,authored,Trades & making,leatherwork;heritage-crafts,,,n,merit badge: Leatherwork,,3,
+sewing-basics,Sewing Basics,skill,authored,Trades & making,tailoring-and-sewing;fashion-design,,,n,4-H: Sewing; merit badge: Textile,,2,
+knitting-and-crochet,Knitting and Crochet,skill,authored,Arts,fiber-arts,,,n,4-H: Needle Arts,,3,
+quilting,Quilting,skill,authored,Arts,fiber-arts;heritage-crafts,,,n,4-H: Sewing,,3,
+basketry,Basketry,skill,authored,Heritage & history,heritage-crafts;fiber-arts,,,n,merit badge: Basketry,,3,
+wheel-throwing,Wheel Throwing,skill,authored,Arts,ceramics,,,n,merit badge: Pottery,,3,
+3d-printing,3D Printing,skill,authored,Trades & making,3d-fabrication;industrial-design;mechanical-engineering,,,n,4-H: STEM,,2,Supports RC part printing
+3d-modeling,3D Modeling (CAD),skill,authored,Technology,cad-and-drafting;3d-fabrication;industrial-design,,,n,merit badge: Drafting,,2,
+automotive-maintenance,Car Care and Maintenance,skill,authored,Trades & making,automotive-technology,,,n,merit badge: Automotive Maintenance,,2,
+bike-repair,Bike Repair,skill,authored,Trades & making,bicycle-mechanics;cycling,,,n,merit badge: Cycling,,3,
+plumbing-basics,Plumbing Basics,skill,authored,Trades & making,plumbing,,,n,merit badge: Plumbing,,3,
+composite-layup,Composite Layup,skill,authored,Trades & making,composites-fabrication;rc-aviation,,,n,merit badge: Composite Materials,,3,
+model-building,Scale Model Building,skill,authored,Trades & making,industrial-design;rc-aviation,,,n,merit badge: Model Design and Building,,3,
+rc-airplane-flying,RC Airplane Flying,skill,authored,Technology,rc-aviation,,,n,merit badge: Aviation,,1,Core skill of the rc-aviation deep domain
+rc-aircraft-building,RC Aircraft Building,skill,authored,Technology,rc-aviation;electronics,,,n,merit badge: Model Design and Building,,1,Core skill of the rc-aviation deep domain
+fpv-flying,FPV Flying,skill,authored,Technology,rc-aviation;drone-operations,,,n,,,2,
+drone-safety-test,Recreational Drone Safety (TRUST),skill,reference,Technology,rc-aviation;drone-operations,,,n,,FAA TRUST,1,Required for US recreational flyers; one-step reference
+remote-pilot-certificate,Remote Pilot Certificate (Part 107),skill,reference,Technology,drone-operations;rc-aviation;aviation-piloting,,,n,,FAA Part 107,2,
+model-rocketry,Model Rocketry,skill,authored,Technology,aerospace-engineering,,,n,merit badge: Space Exploration,,3,NAR/Tripoli certification levels for high power
+ground-school,Aviation Ground School,skill,authored,Technology,aviation-piloting;rc-aviation,,,n,merit badge: Aviation,,2,
+amateur-radio,Amateur Radio,skill,reference,Technology,electronics;broadcasting-and-podcasting,,,n,"merit badge: Radio; merit badge: Signs, Signals, and Codes",FCC Amateur Radio license classes,3,FCC license classes map rungs
+telescope-observing,Telescope Observing,skill,authored,Sciences & math,astronomy,,,n,merit badge: Astronomy,,3,
+weather-observing,Weather Observing,skill,authored,Sciences & math,meteorology,,,n,merit badge: Weather,,3,
+rock-and-mineral-identification,Rock and Mineral Identification,skill,authored,Sciences & math,earth-science-and-geology,,,n,merit badge: Geology,,3,
+insect-study,Insect Study,skill,authored,Sciences & math,biology;ecology-and-wildlife-biology,,,n,merit badge: Insect Study,,3,
+birding,Birding,skill,authored,Sciences & math,ecology-and-wildlife-biology,,,n,merit badge: Bird Study,,3,
+mammal-tracking,Mammal Study and Tracking,skill,authored,Sciences & math,ecology-and-wildlife-biology;wilderness-skills,,,n,merit badge: Mammal Study,,3,
+herping,Reptile and Amphibian Study,skill,authored,Sciences & math,ecology-and-wildlife-biology,,,n,merit badge: Reptile and Amphibian Study,,3,
+plant-identification,Plant Identification,skill,authored,Sciences & math,botany-and-plant-science;wilderness-skills,,,n,merit badge: Plant Science,,3,
+microscopy,Microscopy,skill,authored,Sciences & math,biology;microbiology,,,n,4-H: Biological Sciences,,3,
+lab-safety-and-technique,Lab Safety and Technique,skill,authored,Sciences & math,chemistry;biology,,,n,merit badge: Chemistry,,2,Safety gate for all lab science ladders
+scientific-investigation,Scientific Investigation,skill,authored,Sciences & math,biology;chemistry;physics;environmental-science,,,n,4-H: STEM,,2,Cross-cutting
+sustainability-practices,Sustainability Practices,skill,authored,Sciences & math,environmental-science;conservation-and-natural-resources,,,n,merit badge: Sustainability,,3,
+energy-auditing,Home Energy Auditing,skill,authored,Technology,energy-systems;hvac-refrigeration,,,n,merit badge: Energy,,3,
+nuclear-science-basics,Nuclear Science Basics,skill,authored,Sciences & math,physics;nuclear-engineering,,,n,merit badge: Nuclear Science,,3,
+mental-math,Mental Math,skill,authored,Sciences & math,mathematics,,,n,merit badge: Scholarship,,2,
+statistics-basics,Data and Statistics Basics,skill,authored,Sciences & math,statistics;data-science,,,n,,,2,
+chess-play,Chess Play,skill,authored,Sciences & math,chess,,,n,merit badge: Chess,,3,
+coding-basics,Coding Basics,skill,authored,Technology,software-development,,,n,merit badge: Programming,,1,Universal tech on-ramp
+web-page-building,Web Page Building,skill,authored,Technology,web-development,,,n,merit badge: Digital Technology,,2,
+cyber-hygiene,Cyber Hygiene,skill,authored,Technology,cybersecurity;it-and-networking,,,n,merit badge: Cybersecurity,,2,
+ai-literacy,AI Literacy,skill,authored,Technology,artificial-intelligence;writing;software-development,,,n,merit badge: Artificial Intelligence,,1,Every kid needs it; directing and judging AI work
+computer-building,Computer Building,skill,authored,Technology,it-and-networking;computer-hardware-engineering,,,n,merit badge: Digital Technology,,3,
+robot-building,Robot Building,skill,authored,Technology,robotics;electronics,,,n,merit badge: Robotics,,2,
+game-design-basics,Game Design Basics,skill,authored,Technology,game-development,,,n,merit badge: Game Design,,2,
+esports,Competitive Gaming,skill,authored,Technology,game-development,,,n,merit badge: Competitive Gaming,,3,
+morse-code,Morse Code and Signals,skill,authored,Technology,electronics;broadcasting-and-podcasting,,,n,"merit badge: Signs, Signals, and Codes",,3,
+sketching,Sketching,skill,authored,Arts,drawing-and-painting;illustration;industrial-design,,,n,merit badge: Art,,2,
+watercolor,Watercolor,skill,authored,Arts,drawing-and-painting,,,n,merit badge: Painting,,3,
+digital-illustration,Digital Illustration,skill,authored,Arts,illustration;graphic-design;animation,,,n,merit badge: Art,,2,
+calligraphy-and-lettering,Calligraphy and Lettering,skill,authored,Arts,graphic-design;heritage-crafts,,,n,,,3,
+photo-composition,Photo Composition,skill,authored,Arts,photography;filmmaking,,,n,merit badge: Photography,,2,
+photo-editing,Photo Editing,skill,authored,Arts,photography;graphic-design,,,n,merit badge: Photography,,3,
+video-editing,Video Editing,skill,authored,Arts,filmmaking,,,n,merit badge: Moviemaking,,2,
+action-camera-filming,Action Camera Filming,skill,authored,Arts,filmmaking;skiing-alpine,,,n,merit badge: Moviemaking,,2,
+stop-motion-animation,Stop-motion Animation,skill,authored,Arts,animation;filmmaking,,,n,merit badge: Animation,,3,
+logo-and-poster-design,Logo and Poster Design,skill,authored,Arts,graphic-design,,,n,merit badge: Graphic Arts,,3,
+music-reading,Music Reading,skill,authored,Arts,music-performance;music-composition;piano,,,n,merit badge: Music,,2,
+bugling,Bugling,skill,authored,Arts,music-performance,,,n,merit badge: Bugling,,3,
+choir-singing,Choir Singing,skill,authored,Arts,voice-singing;music-performance,,,n,merit badge: Music,,3,
+songwriting,Songwriting,skill,authored,Arts,music-composition;creative-writing,,,n,merit badge: Music,,3,
+home-recording,Home Recording,skill,authored,Arts,audio-production;music-composition,,,n,merit badge: Radio,,3,
+ballet,Ballet,skill,reference,Arts,dance,,,n,,Royal Academy of Dance graded exams,3,
+folk-and-social-dance,Folk and Social Dance,skill,authored,Arts,dance;cultural-studies,,,n,,,3,
+acting-basics,Acting Basics,skill,authored,Arts,theater-acting,,,n,merit badge: Theater,,3,
+improv,Improv,skill,authored,Arts,theater-acting;public-speaking,,,n,,,3,
+stage-lighting-and-sound,Stage Lighting and Sound,skill,authored,Arts,technical-theater;audio-production,,,n,merit badge: Theater,,3,
+speech-giving,Giving a Speech,skill,authored,Language & communication,public-speaking;leadership,,,n,merit badge: Public Speaking,,1,"Low AI exposure, universal"
+interviewing,Interviewing,skill,authored,Language & communication,journalism;family-history,,,n,merit badge: Journalism; merit badge: Genealogy,,2,Bridges journalism and family history
+debate-basics,Debate,skill,authored,Language & communication,debate-and-rhetoric;public-speaking,,,n,,,3,
+storytelling,Storytelling,skill,authored,Language & communication,creative-writing;public-speaking;family-history,,,n,merit badge: Communication,,2,
+poetry,Poetry,skill,authored,Language & communication,creative-writing,,,n,,,3,
+essay-writing,Essay Writing,skill,authored,Language & communication,writing,,,n,merit badge: Communication,,1,Core writing skill; reframe toward argument and judgment
+research-and-citation,Research and Citation,skill,authored,Language & communication,writing;history;family-history,,,n,merit badge: Scholarship,,2,
+handwriting,Handwriting,skill,authored,Language & communication,writing,,,n,,,3,
+keyboarding,Keyboarding,skill,authored,Language & communication,writing;office-administration,,,n,,,3,
+read-aloud,Reading Aloud,skill,authored,Language & communication,reading;public-speaking,,,n,merit badge: Reading,,2,
+book-discussion,Book Discussion,skill,authored,Language & communication,reading;literature,,,n,merit badge: Reading,,2,
+chinese-characters,Chinese Characters,skill,authored,Language & communication,mandarin-chinese,,,n,4-H: Culture,,2,Authored skill counting toward a reference field; needs ruling-free check that it never restates HSK lists
+chinese-calligraphy,Chinese Calligraphy,skill,authored,Arts,mandarin-chinese;heritage-crafts,,,n,4-H: Culture,,3,
+asl-basics,ASL Basics,skill,authored,Language & communication,american-sign-language,,,n,merit badge: Disabilities Awareness,,3,
+budgeting,Budgeting,skill,authored,Business & money,personal-finance;family-life,,,n,merit badge: Personal Management,,1,Universal on-ramp
+saving-and-investing,Saving and Investing,skill,authored,Business & money,personal-finance;finance-and-investing,,,n,merit badge: Personal Management,,2,
+bookkeeping,Bookkeeping,skill,authored,Business & money,accounting;entrepreneurship,,,n,merit badge: Entrepreneurship,,3,
+starting-a-small-business,Starting a Small Business,skill,authored,Business & money,entrepreneurship;management,,,n,merit badge: Entrepreneurship; 4-H: Career Readiness,,1,
+selling,Selling,skill,authored,Business & money,sales;entrepreneurship,,,n,merit badge: Salesmanship,,2,
+negotiation,Negotiation,skill,authored,Business & money,sales;law;mediation,,,n,,,3,
+inventing,Inventing,skill,authored,Business & money,entrepreneurship;industrial-design,,,n,merit badge: Inventing,,2,
+first-aid,First Aid,skill,reference,Leadership & service,emergency-medical-services;wilderness-medicine,,,n,merit badge: First Aid,American Red Cross First Aid/CPR/AED; AHA Heartsaver,1,Safety Gate; everyone needs it
+cpr,CPR and AED,skill,reference,Leadership & service,emergency-medical-services;aquatics,,,n,merit badge: First Aid,American Red Cross First Aid/CPR/AED; AHA Heartsaver,2,Safety Gate
+wilderness-first-aid,Wilderness First Aid,skill,reference,Outdoors & movement,wilderness-medicine;wilderness-skills,,,n,merit badge: First Aid,"WFA / WFR (NOLS, WMA and others)",2,Safety Gate
+swimming,Swimming,skill,reference,Outdoors & movement,aquatics,,,n,merit badge: Swimming,American Red Cross Learn-to-Swim levels,1,Safety Gate; drowning prevention
+lifesaving,Lifesaving,skill,authored,Outdoors & movement,aquatics,,,n,merit badge: Lifesaving,,2,Safety Gate
+lifeguarding,Lifeguarding,skill,reference,Outdoors & movement,aquatics;emergency-medical-services,,,n,,American Red Cross Lifeguarding,2,Common first job; Safety Gate
+emergency-preparedness,Emergency Preparedness,skill,authored,Leadership & service,emergency-management;family-life,,,n,merit badge: Emergency Preparedness; 4-H: Emergency Preparedness and Personal Safety,,2,
+fire-safety,Fire Safety,skill,authored,Leadership & service,firefighting;family-life,,,n,merit badge: Fire Safety,,3,
+search-and-rescue-basics,Search and Rescue Basics,skill,authored,Leadership & service,emergency-management;ski-patrol-and-mountain-rescue,,,n,merit badge: Search and Rescue,,3,Safety Gate
+fingerprinting,Fingerprinting,skill,authored,Sciences & math,forensic-science;law-enforcement,,,n,merit badge: Fingerprinting,,3,
+safe-driving,Safe Driving,skill,authored,Leadership & service,occupational-safety,,,n,merit badge: Traffic Safety,,2,
+osha-10,Workplace Safety Card (OSHA 10),skill,reference,Leadership & service,occupational-safety;construction-management,,,n,merit badge: Safety,OSHA Outreach Training (10/30-hour),2,Common first-job credential
+babysitting,Babysitting,skill,reference,Leadership & service,early-childhood-and-childcare;family-life,,,n,4-H: Family and Consumer Science,American Red Cross Babysitting Basics,1,Classic youth first job; Red Cross course maps
+tutoring,Tutoring,skill,authored,Leadership & service,teaching,,,n,4-H: Leadership Development,,2,
+running-a-meeting,Running a Meeting,skill,authored,Leadership & service,leadership;civics-and-government,,,n,4-H: Leadership Development,,1,Feeds Leadership rungs
+planning-a-service-project,Planning a Service Project,skill,authored,Leadership & service,leadership;nonprofit-and-community-service,,,n,4-H: Service,,1,Feeds Leadership rungs
+teaching-a-skill,Teaching a Skill,skill,authored,Leadership & service,teaching;leadership,,,n,4-H: Leadership Development,,1,Feeds Leadership and Teaching rungs
+citizenship,Citizenship,skill,authored,Leadership & service,civics-and-government,,,n,merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; merit badge: Citizenship in Society,,2,
+disability-awareness,Disability Awareness,skill,authored,Leadership & service,counseling-and-social-work;teaching,,,n,merit badge: Disabilities Awareness,,3,
+camping,Camping,skill,authored,Outdoors & movement,wilderness-skills,,,n,merit badge: Camping,,2,
+hiking,Hiking,skill,authored,Outdoors & movement,wilderness-skills,,,n,merit badge: Hiking,,2,
+backpacking,Backpacking,skill,authored,Outdoors & movement,wilderness-skills,,,n,merit badge: Backpacking,,2,
+wilderness-survival,Wilderness Survival,skill,authored,Outdoors & movement,wilderness-skills,,,n,merit badge: Wilderness Survival,,2,Safety Gate
+map-and-compass,Map and Compass,skill,authored,Outdoors & movement,wilderness-skills;geography;gis-and-mapping,,,n,merit badge: Orienteering,,2,
+geocaching,Geocaching,skill,authored,Outdoors & movement,wilderness-skills;gis-and-mapping,,,n,merit badge: Geocaching,,3,
+knots-and-lashings,Knots and Lashings,skill,authored,Outdoors & movement,wilderness-skills;heritage-crafts;sailing,,,n,merit badge: Pioneering,,2,
+leave-no-trace,Leave No Trace,skill,authored,Outdoors & movement,wilderness-skills;conservation-and-natural-resources,,,n,merit badge: Camping,,2,
+fire-building,Fire Building,skill,authored,Outdoors & movement,wilderness-skills,,,n,merit badge: Wilderness Survival,,3,Safety Gate; local fire rules apply
+rock-climbing-basics,Rock Climbing Basics,skill,authored,Outdoors & movement,climbing,,,n,merit badge: Climbing,,3,Safety Gate
+canoeing,Canoeing,skill,authored,Outdoors & movement,paddlesports,,,n,merit badge: Canoeing,,3,
+kayaking,Kayaking,skill,authored,Outdoors & movement,paddlesports,,,n,merit badge: Kayaking,,3,
+whitewater,Whitewater,skill,authored,Outdoors & movement,paddlesports,,,n,merit badge: Whitewater,,3,Safety Gate
+rowing,Rowing,skill,authored,Outdoors & movement,paddlesports,,,n,merit badge: Rowing,,3,
+small-boat-sailing,Small-boat Sailing,skill,authored,Outdoors & movement,sailing,,,n,merit badge: Small-Boat Sailing,,3,
+motorboating,Motorboating,skill,authored,Outdoors & movement,seamanship-and-boating,,,n,merit badge: Motorboating,,3,State boater education card maps
+water-skiing-and-wakeboarding,Water Skiing and Wakeboarding,skill,authored,Outdoors & movement,seamanship-and-boating,,,n,merit badge: Water Sports,,3,
+fishing,Fishing,skill,authored,Outdoors & movement,fishing-and-angling,,,n,merit badge: Fishing,,3,
+fly-fishing,Fly Fishing,skill,authored,Outdoors & movement,fishing-and-angling,,,n,merit badge: Fly-Fishing,,3,
+avalanche-safety,Avalanche Safety,skill,reference,Outdoors & movement,backcountry-skiing;ski-patrol-and-mountain-rescue,,,n,,AIARE avalanche courses,2,Safety Gate before any backcountry rung
+terrain-park,Terrain Park Riding,skill,authored,Outdoors & movement,skiing-alpine;snowboarding-field,,,n,merit badge: Snow Sports,,2,Supports deep domains
+archery,Archery,skill,authored,Outdoors & movement,shooting-sports,,,n,merit badge: Archery; 4-H: Shooting Sports,,3,Safety Gate
+rifle-shooting,Rifle Shooting,skill,authored,Outdoors & movement,shooting-sports,,,n,merit badge: Rifle Shooting; 4-H: Shooting Sports,,3,Safety Gate
+shotgun-shooting,Shotgun Shooting,skill,authored,Outdoors & movement,shooting-sports,,,n,merit badge: Shotgun Shooting; 4-H: Shooting Sports,,3,Safety Gate
+horseback-riding,Horseback Riding,skill,authored,Outdoors & movement,equestrian,,,n,merit badge: Horsemanship; 4-H: Animals: Horse/Pony,,3,Safety Gate
+mountain-biking,Mountain Biking,skill,authored,Outdoors & movement,cycling,,,n,merit badge: Cycling,,3,
+ice-skating,Ice Skating,skill,authored,Outdoors & movement,figure-skating,,,n,merit badge: Skating,,3,
+triathlon,Multisport,skill,authored,Outdoors & movement,running-and-athletics;cycling;aquatics,,,n,merit badge: Multisport,,3,
+strength-training,Strength Training,skill,authored,Outdoors & movement,fitness-and-strength,,,n,merit badge: Personal Fitness,,3,
+gardening,Gardening,skill,authored,Outdoors & movement,horticulture-and-gardening,,,n,merit badge: Gardening; 4-H: Gardens and Plants,,2,
+beekeeping,Beekeeping,skill,authored,Outdoors & movement,crop-farming;biology,,,n,4-H: Biological Sciences,,3,
+raising-poultry,Raising Poultry,skill,authored,Outdoors & movement,livestock-and-ranching,,,n,4-H: Animals: Small Animals,,3,
+dog-care,Dog Care and Training,skill,authored,Outdoors & movement,animal-training-and-care,,,n,merit badge: Dog Care; 4-H: Animals: Companions,,3,
+pet-care,Pet Care,skill,authored,Outdoors & movement,animal-training-and-care;veterinary-medicine,,,n,merit badge: Pets,,3,
+farm-mechanics,Farm Mechanics,skill,authored,Trades & making,diesel-and-heavy-equipment-mechanics;crop-farming,,,n,merit badge: Farm Mechanics,,3,
+tree-identification,Tree Identification,skill,authored,Outdoors & movement,forestry;botany-and-plant-science,,,n,merit badge: Forestry,,3,
+scuba-certification,Scuba Diving,skill,reference,Outdoors & movement,scuba-and-diving,,,n,merit badge: Scuba Diving,PADI / RSTC diver levels,3,Safety Gate
+building-a-family-tree,Building a Family Tree,skill,authored,Heritage & history,family-history,,,n,merit badge: Genealogy,,1,Feeds family-history rungs
+oral-history,Oral History,skill,authored,Heritage & history,family-history;history;journalism,,,n,merit badge: Genealogy,,2,
+photo-and-document-preservation,Photo and Document Preservation,skill,authored,Heritage & history,family-history;archives-and-records;museum-curation,,,n,,,2,
+record-research,Record Research,skill,authored,Heritage & history,family-history;history;archives-and-records,,,n,merit badge: Genealogy,,2,
+local-history,Local History,skill,authored,Heritage & history,history,,,n,merit badge: American Heritage,,3,
+archaeology-fieldwork,Archaeology Fieldwork,skill,authored,Heritage & history,archaeology,,,n,merit badge: Archaeology,,3,
+collecting,"Collecting (coins, stamps, collections)",skill,authored,Heritage & history,museum-curation;history,,,n,merit badge: Coin Collecting; merit badge: Stamp Collecting; merit badge: Collections,,3,
+railroading,Railroading,skill,authored,Heritage & history,history,,,n,merit badge: Railroading,,3,
+heritage-of-scouting,Youth Movement History,skill,authored,Heritage & history,history,,,n,merit badge: Scouting Heritage,,3,
