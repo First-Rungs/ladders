@@ -11,12 +11,12 @@
 5. [x] rc-airplane-flying (skill). PR https://github.com/First-Rungs/ladders/pull/23 (draft, passed independent review with fixes, 4 Dec; counts toward rc-aviation 40 since 1.0.1, reconciled in the rc-aviation review).
 6. [x] **mandarin-chinese** (field, reference: map HSK 3.0 / CEFR / ACTFL; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/24 (draft 0.1.0; independent review PASS WITH FIXES).
 7. [~] culinary-arts (field)
-8. [~] nutrition (field)
+8. [x] nutrition (field). PR https://github.com/First-Rungs/ladders/pull/28
 9. [x] smoothie-making (skill; counts toward culinary-arts and nutrition). PR https://github.com/First-Rungs/ladders/pull/22
 10. [x] writing (field). PR https://github.com/First-Rungs/ladders/pull/31 (draft; Independent Review PASS WITH FIXES).
-11. [~] software-development (field)
+11. [x] software-development (field). PR https://github.com/First-Rungs/ladders/pull/29 (draft; Independent Review PASS WITH FIXES)
 12. [~] artificial-intelligence (field)
-13. [~] entrepreneurship (field)
+13. [x] entrepreneurship (field). PR https://github.com/First-Rungs/ladders/pull/33 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 14. [~] personal-finance (field)
 15. [~] public-speaking (field)
 16. [x] first-aid (skill). PR PRLINK (draft; awaiting independent review).
