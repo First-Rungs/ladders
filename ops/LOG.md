@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Writing 1.0.0, PR #31 open, not merged
+- Drafted the Writing field ladder (11 rungs, 0 to 100 by tens, 60 can-dos; 100 = MFA-level craft or a working writer and editor with published work in more than one form). End-of-high-school standards at about 50; AP English Language and first-year composition at 60; Poynter ACES editing certificates at 70, 80 and 90. Reading listed as builds_on; literary-analysis essays left to Reading. Existing icon reused. Dossier at docs/dossiers/writing.md. Checks, tests and site build pass. Independent Review: PASS WITH FIXES (docs/reviews/writing.md; rung 100 trimmed to a credible 24-year-old master, Editors Canada five-year advice corrected). Web use: 9 searches, 13 fetches, curl link checks.
+
 ## Fri 4 Dec 2026 — Ladder Factory: RC Aviation 1.0.0 (field), PR open, not merged
 - RC Aviation drafted at master level: 11 rungs, 51 can-dos across design, building, flying and teaching; pattern classes and LSF levels mapped 50 to 90, TRUST at 20, Part 107 at 60; eight Safety Gates; dossier at docs/dossiers/rc-aviation.md. Checks, tests and site build pass; link check flags faa.gov, aiaa.org and cia.fai.org (bots refused, 403). Independent Review: PASS WITH FIXES (docs/reviews/rc-aviation.md; LSF Level I moved to 40; RC Airplane Flying 1.0.1 now counts toward rung 40). Web use: 13 searches, 17 fetches.
 
