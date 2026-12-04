@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Map and Compass 1.0.0 (skill ladder), PR #64 open, not merged
+- Five named rungs (Finds North, Map and Compass, Topo Maps and Bearings, Off-Trail with an Adult, Any Conditions), 28 can-dos. Second Class at 2, First Class and Orienteering merit badge at 3; Orienteering USA White/Yellow 2, Orange 3, Green (Brown to Blue) 4. Counts toward wilderness-skills 30; top rung meets ws 60 navigation can-dos (next). Safety Gate at rung 5 (adult-free off-trail) added to FOR-JORDAN. New icon icons/map-and-compass.svg. Checks, tests, site build pass. Coordinator batch run; review by the Coordinator. Web use: 5 searches, 12 fetches, curl link checks and OUSA Rules PDF.
+
 ## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
 - All-National Honor Ensembles placed at one rung (top of 60) with its all-state eligibility stated; NASM Handbook source updated to the current 2025-26 edition (same sections confirmed). Open, not blocking: ARCT at 70 or 75 for an expert reviewer; ABRSM levels confirmed only via Wikipedia's RQF table (abrsm.org refuses scripts). Review at docs/reviews/music-performance.md. Not merged. Web use: 1 fetch, curl link checks, NASM and RCM PDFs.
 

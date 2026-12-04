@@ -40,7 +40,7 @@
 34. [~] spanish (field, reference: ACTFL, CEFR, DELE/SIELE side by side; no authored can-dos). Second language reference after Mandarin.
 35. [~] babysitting (skill, reference: map Red Cross and Safe Sitter courses). Icon exists; counts toward early-childhood-and-childcare and family-life.
 36. [~] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment.
-37. [~] map-and-compass (skill). Counts toward wilderness-skills (live).
+37. [x] map-and-compass (skill). Counts toward wilderness-skills (live). PR https://github.com/First-Rungs/ladders/pull/64 (draft 1.0.0; awaiting Independent Review).
 38. [~] oral-history (skill). Counts toward family-history (live); interview, record, preserve.
 39. [~] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it.
 40. [ ] climbing (field). Gym to multi-pitch and instructor level; belay and anchor checks are Safety Gates.
