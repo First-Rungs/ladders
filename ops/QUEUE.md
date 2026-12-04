@@ -51,9 +51,9 @@
 45. [x] skiing-field (field, display name "Alpine Skiing"). Parent of the ratified skiing skill ladder (counts toward rung 40); PSIA-AASI levels as credentials; shares the skiing icon. PR https://github.com/First-Rungs/ladders/pull/82 (draft; Independent Review PASS WITH FIXES, see docs/reviews/skiing-field.md)
 46. [x] snowboarding-field (field). PR https://github.com/First-Rungs/ladders/pull/79 (draft; Independent Review PASS WITH FIXES, see docs/reviews/snowboarding-field.md). Parent of the ratified snowboarding skill ladder (counts toward rung 40); shares the snowboarding icon.
 47. [x] tailoring-and-sewing (field). Parent for sewing-basics (live); icon exists. PR https://github.com/First-Rungs/ladders/pull/81 (draft 1.0.0; Independent Review: PASS WITH FIXES)
-48. [~] early-childhood-and-childcare (field, Health & care). Parent for babysitting (counts toward rung 20); can share the babysitting icon.
+48. [x] early-childhood-and-childcare (field, Health & care). PR https://github.com/First-Rungs/ladders/pull/77 (draft 1.0.0; Independent Review: PASS WITH FIXES, sources verified by curl, NAEYC/CDC/Harvard unopenable and reworded out of can-dos). Parent for babysitting (counts toward rung 20); shares the babysitting icon.
 49. [x] emergency-medical-services (field, Health & care). PR https://github.com/First-Rungs/ladders/pull/80 (draft; Independent Review PASS WITH FIXES). Parent for first-aid; EMR, EMT, paramedic anchors; no procedures taught (follow the nursing pattern).
-50. [~] history (field). Heritage & history; parent of oral-history and local-history.
+50. [ ] history (field). Heritage & history; parent of oral-history and local-history.
 51. [x] baking-and-pastry (field, Food & farming). Parent of bread-baking. PR https://github.com/First-Rungs/ladders/pull/78 (draft 1.0.0; Independent Review PASS WITH FIXES).
 52. [x] gardening (skill). PR https://github.com/First-Rungs/ladders/pull/76 (draft 1.0.0, four rungs, counts toward horticulture-and-gardening 30). Counts toward horticulture-and-gardening (live); shares its icon.
 53. [ ] piano (field, reference: RCM, ABRSM and other graded systems side by side; no authored can-dos). Under music-performance.

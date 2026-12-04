@@ -1,0 +1,195 @@
+id: early-childhood-and-childcare
+name: Early Childhood and Childcare
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: babysitting
+summary: >
+  Caring for and teaching young kids from birth to the early grades, from being
+  gentle with a baby at home, through trusted babysitting and the CDA Credential,
+  to leading a classroom or program with a bachelor's degree: designing
+  developmentally appropriate learning, partnering with families and mentoring
+  other educators, ready for master's study.
+why_it_matters: >
+  The first years shape how kids learn, feel and get along for the rest of
+  their lives, and the adults who care for them in those years are some of the
+  most important people a family has. The skills start at home with a younger
+  brother or sister, long before any degree.
+scope: >
+  Caring for and teaching kids from birth to about the early grades in families,
+  childcare centers, family childcare homes, Head Start and pre-K: development,
+  health and safety, play-based curriculum, observation and assessment,
+  guidance, families, inclusion, professional ethics and leading early learning
+  programs. This ladder says what a learner can do and points to the courses,
+  credentials and standards that teach and judge it (NAEYC, the Council for
+  Professional Recognition, Head Start, state licensing); it never teaches a
+  first aid procedure. Babysitting in a family home is the Babysitting skill
+  ladder, which meets rung 20 here; first aid and CPR belong to the First Aid
+  skill ladder. Teaching kids in the school grades, tutoring and teaching a
+  skill belong to the Teaching ladder; the early grades are shared: what an
+  early educator knows about kids up to about third grade is here, while
+  running a school-grade classroom and school teacher licensure belong to
+  Teaching. Counseling, social work, nursing and
+  therapies are separate ladders; running a household belongs to Family Life.
+  Rung 100 is a highly capable early-career early childhood educator with a
+  bachelor's degree and lead-teacher experience who leads a classroom or
+  program and mentors staff, moving toward a master's. Beyond 100 (a note, not
+  a rung): a master's or doctorate in early childhood education, program
+  direction across several sites, early childhood policy, research and teacher
+  education.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [babysitting, first-aid]
+  feeds: [teaching, leadership]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Intro to Safe Babysitting
+    issuer: Safe Sitter
+    rung: 10
+    url: https://safesitter.org/course/intro-to-safe-babysitting/
+    note: Through the Babysitting ladder's Parent's Helper rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Babysitting skill ladder, Trusted Sitter rung
+    issuer: First Rungs
+    rung: 20
+    url: https://firstrungs.org/ladders/babysitting/
+    note: Meets this rung in full (the Babysitting ladder counts toward rung 20).
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 20
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Must be current and cover babies. Required at this rung.
+  - credential: Advanced Child Care Training (online)
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/advanced-child-care-training-online/LP-00016900.html
+    note: Supports the rung; the Red Cross says it is not certification for state-licensed care. Proposal until a maintainer confirms.
+  - credential: Child Development Associate (CDA) Credential
+    issuer: Council for Professional Recognition
+    rung: 50
+    url: https://www.cdacouncil.org/en/
+    note: The national entry credential for early educators (formal training hours across the CDA subject areas, work experience with the age group, a professional portfolio, an exam and a verification visit that includes an observation; valid three years, then renewed). Settings are infant-toddler, preschool, birth to five, family child care and home visitor. The Council sets eligibility, including a route for high school juniors and seniors in early childhood career and technical programs; check its rules. Early Head Start center-based teachers and Head Start assistant teachers need at least a CDA or equivalent (45 CFR 1302.91). Roughly the first designation (ECE I, certificate or credential level) in the Power to the Profession framework. About this rung.
+  - credential: Early childhood education registered apprenticeship (often built around the CDA)
+    issuer: Registered Apprenticeship programs (U.S. Department of Labor and state apprenticeship agencies)
+    rung: 50
+    url: https://www.cdacouncil.org/en/ece-registered-apprenticeship-pathways/
+    note: Earn-and-learn route; the Council for Professional Recognition describes CDA-based apprenticeships, including for high school students. About this rung; proposal until a maintainer confirms.
+  - credential: Associate degree in early childhood education
+    issuer: Accredited colleges
+    rung: 60
+    url: https://powertotheprofession.org/unifying-framework/
+    note: Roughly ECE II (associate degree programs) in the Power to the Profession framework; the Head Start Program Performance Standards (45 CFR 1302.91) require center-based Head Start Preschool teachers to have at least an associate or bachelor's degree in child development or early childhood education, or equivalent coursework. An August 2026 federal proposal would change Head Start staffing requirements; recheck when it is final. About this rung.
+  - credential: Bachelor's degree in early childhood education and a state early childhood license or lead-teacher qualification
+    issuer: Accredited colleges and universities; each state
+    rung: 80
+    url: https://www.ecfr.gov/current/title-45/section-1302.91
+    note: Roughly ECE III (bachelor's or initial master's programs) in the Power to the Profession framework. Required at this rung. Licensing of pre-K and early grades teachers differs by state; Head Start sets its own teacher qualifications (45 CFR 1302.91).
+  - credential: Master's degree in early childhood education or early childhood leadership
+    issuer: Colleges and universities
+    rung: 100
+    url: https://powertotheprofession.org/unifying-framework/
+    note: In progress at 100; complete with program leadership is past 100.
+sources:
+  - title: Developmentally Appropriate Practice (position statement and resources, fourth edition)
+    publisher: NAEYC
+    url: https://www.naeyc.org/resources/dap
+    used_for: background for play-based teaching that fits stage, the individual kid and the family's culture (30 to 100); cited, never copied. Not opened in review (the site refuses automated readers); no can-do rests on its wording
+  - title: Professional Standards and Competencies for Early Childhood Educators
+    publisher: NAEYC
+    url: https://www.naeyc.org/resources/position-statements/professional-standards-competencies
+    used_for: the professional standards named at rung 80 and placed across 50 to 100 (title and role confirmed through Power to the Profession, which levels them to ECE I, II and III; NAEYC page not opened in review)
+  - title: Code of Ethical Conduct
+    publisher: NAEYC
+    url: https://www.naeyc.org/resources/position-statements/ethical-conduct
+    used_for: a way to learn at rung 50 (the ethics can-do names no specific code). Not opened in review
+  - title: Accreditation (early learning programs and higher education programs)
+    publisher: NAEYC
+    url: https://www.naeyc.org/accreditation
+    used_for: an example of national program accreditation at rungs 80 and 100 (ways to learn only). Not opened in review
+  - title: Unifying Framework for the Early Childhood Education Profession
+    publisher: Power to the Profession
+    url: https://powertotheprofession.org/unifying-framework/
+    used_for: ECE I, II and III designations (certificate or credential, associate, bachelor's or initial master's programs) mapped to rungs 50, 60 and 80
+  - title: Child Development Associate (CDA) Credential
+    publisher: Council for Professional Recognition
+    url: https://www.cdacouncil.org/en/
+    used_for: anchoring rung 50 (competency goals, training, experience, portfolio, observation, exam); cited, never copied
+  - title: 45 CFR 1302.91, Staff qualifications and competency requirements (Head Start Program Performance Standards)
+    publisher: eCFR, U.S. Government Publishing Office
+    url: https://www.ecfr.gov/current/title-45/section-1302.91
+    used_for: CDA floor for Early Head Start teachers and Head Start assistant teachers (rung 50); associate or bachelor's floor for Head Start Preschool center-based teachers (rungs 60 and 80); teacher competencies tied to the Head Start Early Learning Outcomes Framework (rung 60)
+  - title: 45 CFR Part 1302, Program Operations (Head Start Program Performance Standards)
+    publisher: eCFR, U.S. Government Publishing Office
+    url: https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-B/part-1302
+    used_for: program standards at rungs 80 and 100
+  - title: 45 CFR 98.43, Criminal background checks (Child Care and Development Fund)
+    publisher: eCFR, U.S. Government Publishing Office
+    url: https://www.ecfr.gov/current/title-45/section-98.43
+    used_for: background checks for child care staff as an adult-world requirement (rungs 50 and 100)
+  - title: 45 CFR 98.41 and 98.44, Health and safety requirements and training (Child Care and Development Fund)
+    publisher: eCFR, U.S. Government Publishing Office
+    url: https://www.ecfr.gov/current/title-45/section-98.44
+    used_for: pre-service or orientation health and safety training for child care staff (safe sleep, medicine with parent consent, emergency plans, pediatric first aid and CPR) at rung 50
+  - title: 45 CFR 1304.11, Basis for determining whether a Head Start agency will be subject to an open competition
+    publisher: eCFR, U.S. Government Publishing Office
+    url: https://www.ecfr.gov/current/title-45/section-1304.11
+    used_for: CLASS Pre-K observations as Head Start's classroom quality measure (rung 80)
+  - title: Caring for Our Children, national health and safety standards
+    publisher: National Resource Center for Health and Safety in Child Care and Early Education
+    url: https://nrckids.org/
+    used_for: health and safety standards in group care, including safe sleep (rung 50); the site's CFOC database pages did not open in review, so no specific standard is cited
+  - title: Understanding child care quality ratings; Child care licensing
+    publisher: Childcare.gov (U.S. Administration for Children and Families)
+    url: https://childcare.gov/consumer-education/find-and-choose-quality-child-care/understanding-child-care-quality-ratings
+    used_for: state quality rating systems and national accreditation as quality marks (rungs 80 and 100); licensing sets minimum health and safety rules including background checks (rung 50)
+  - title: State child care licensing and regulations
+    publisher: Childcare.gov (U.S. Administration for Children and Families)
+    url: https://childcare.gov/
+    used_for: state licensing as the legal frame for group care (rungs 40 to 80)
+  - title: Mandatory reporting of child abuse and neglect
+    publisher: Child Welfare Information Gateway
+    url: https://www.childwelfare.gov/
+    used_for: mandated reporting awareness (rung 40) and duty (rung 80)
+  - title: Learn the Signs. Act Early.
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/act-early/index.html
+    used_for: a way to learn about milestones (rungs 30 and 60). Not opened in review (cdc.gov refuses automated readers); the rung 30 can-do names no specific guide
+  - title: Center on the Developing Child
+    publisher: Harvard University
+    url: https://developingchild.harvard.edu/
+    used_for: a way to learn about early brain development (rungs 0, 30 and 60). Not opened in review
+  - title: Pyramid Model
+    publisher: National Center for Pyramid Model Innovations
+    url: https://challengingbehavior.org/
+    used_for: positive guidance and behavior support (rungs 40 and 70)
+  - title: Head Start Early Learning Outcomes Framework and resources
+    publisher: Office of Head Start
+    url: https://headstart.gov/
+    used_for: early learning standards and family engagement (rungs 60 and 90)
+  - title: Babysitting (First Rungs skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/babysitting/
+    used_for: rung 20 matches its top rung, Trusted Sitter; rungs 0 and 10 run beside its first two rungs
+  - title: A Parent's Guide to Safe Sleep
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx
+    used_for: infant safe sleep at rungs 20 and 50
+  - title: Babysitting and Child Care classes
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-training/babysitting-classes
+    used_for: the low rungs (with Safe Sitter)
+  - title: Compare programs
+    publisher: Safe Sitter
+    url: https://safesitter.org/compare-programs/
+    used_for: the low rungs (with the Red Cross)
+  - title: Preschool teachers, except special education (25-2011.00)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/25-2011.00
+    used_for: scoping the field's work at rungs 50 to 100
+license: CC-BY-4.0
