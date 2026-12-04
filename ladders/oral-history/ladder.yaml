@@ -1,0 +1,75 @@
+id: oral-history
+name: Oral History
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: oral-history
+summary: Recording the memories of real people so they last, from asking a grandparent good questions to running a small oral history project whose interviews, release forms and indexes are kept by a library or archive.
+why_it_matters: Every family and town holds memories that exist nowhere else and leave with the people who carry them. A kid who can ask good questions, listen well and keep a narrator's trust makes a primary source that historians, families and communities will use long after the interview, and learns the honest care with other people's stories that every field needs.
+scope: 'Planning, recording, documenting and preserving interviews with living narrators, and the ethics that go with them: informed consent, release forms (signed by a parent or guardian when the narrator or interviewer is a minor), the narrator''s right to restrict or withdraw, and care with sensitive topics. Searching records, proving relationships, DNA and writing family history belong to the Family History field ladder; interpreting oral histories as historical evidence, oral history as a profession and audio or video production belong to Family History rung 90 and up, a future History ladder and Filmmaking. Finishing this ladder counts toward the oral history strand of Family History rung 80 (designing a project with consent, depositing interviews with releases, honoring restrictions); the rest of that rung (a family archive, a cited ancestor''s life) is not covered here.'
+rungs:
+- slug: first-questions
+  name: First Questions
+- slug: listening-interview
+  name: A Listening Interview
+- slug: documented-interview
+  name: A Documented Interview
+- slug: hard-stories
+  name: Care With Hard Stories
+- slug: oral-history-project
+  name: An Oral History Project
+counts_toward:
+- ladder: family-history
+  rung: 80
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - family-history
+  - writing
+  - filmmaking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Principles and Best Practices (2018 suite)
+  publisher: Oral History Association
+  url: https://oralhistory.org/principles-and-best-practices-revised-2018/
+  used_for: the overall frame of the ladder (preparation, interviewing, preservation, access) and its ethics; cited, never copied
+- title: Oral History Best Practices
+  publisher: Oral History Association
+  url: https://oralhistory.org/best-practices/
+  used_for: pre-interview and informed consent, recorded lead-in, follow-up questions, release signed after the interview, redundant copies, open formats, time-tagged indexes and transcripts, depositing in a repository (rungs 2 to 5)
+- title: For Participants in Oral History Interviews
+  publisher: Oral History Association
+  url: https://oralhistory.org/for-participants-in-oral-history-interviews/
+  used_for: the narrator's rights (to skip questions, take a break, stop, review, restrict or withdraw) and the risks a narrator should hear about (rungs 2 to 5)
+- title: OHA Statement on Ethics
+  publisher: Oral History Association
+  url: https://oralhistory.org/oha-statement-on-ethics/
+  used_for: not promising what cannot be kept, power differences between interviewer and narrator, minimizing harm (rung 4)
+- title: Veterans History Project Field Kit
+  publisher: Library of Congress, American Folklife Center
+  url: https://www.loc.gov/programs/veterans-history-project/how-to-participate/vhp-field-kit/
+  used_for: a real national collection's requirements (pre-interview, interviewer and veteran release forms with a parent or guardian signing for a minor interviewer, original unedited recordings, logs, copies for the narrator), anchoring rung 4; read from a copy of the Library's Field Kit PDF because loc.gov refused scripted requests
+- title: Smithsonian Folklife and Oral History Interview Guide (Marjorie Hunt; Museum on Main Street edition)
+  publisher: Smithsonian Center for Folklife and Cultural Heritage and Smithsonian Institution Traveling Exhibition Service
+  url: https://museumonmainstreet.org/sites/default/files/Smithsonian%20oral%20history%20guide.pdf
+  used_for: tradition-bearers in family and community, planning an interview, parent permission before contacting people, logs and transcripts, sample release forms signed by a parent or guardian for a minor (rungs 1 to 3)
+- title: What questions should I ask in my interview?
+  publisher: StoryCorps
+  url: https://support.storycorps.org/help-center/what-questions-should-i-ask-in-my-interview
+  used_for: a few topics and a short question list to start, then curiosity (rungs 1 and 2)
+- title: OHMS (Oral History Metadata Synchronizer)
+  publisher: Louie B. Nunn Center for Oral History, University of Kentucky Libraries
+  url: https://www.oralhistoryonline.org/
+  used_for: time-coded indexes and transcripts linked to the recording (rungs 3 and 5)
+- title: MA in Oral History, and Family History rung 80
+  publisher: Columbia University; First Rungs
+  url: https://oralhistory.columbia.edu/why-ohma
+  used_for: checking that this skill ladder stops below master-level oral history (interpretation and theory stay on Family History 90 to 100)
+license: CC-BY-4.0
