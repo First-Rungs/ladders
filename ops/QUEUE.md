@@ -8,7 +8,7 @@
 3a. [x] **Reading 1.1.0 (minor).** PR https://github.com/First-Rungs/ladders/pull/20 (passed independent review with fixes, 4 Dec; see docs/reviews/reading-1-1.md). Add can-dos for phonemic awareness and vocabulary at rungs 0–30 (National Reading Panel's five early-reading skills); suggested wording in docs/reviews/reading.md. New can-dos only, no ID changes; bump to 1.1.0 and log it in CHANGELOG.md.
 3b. [x] **Family History 1.1.0 (minor).** PR https://github.com/First-Rungs/ladders/pull/21 (passed independent review with fixes, 4 Dec; see docs/reviews/family-history-1-1.md). The oral history strand stops at rung 80 while Columbia's MA in Oral History is mapped to 100: add an oral history can-do at 100 or move that mapping down; consider thickening the 60→100 step (see docs/reviews/family-history.md). New can-dos only, no ID changes.
 4. [~] rc-aviation (field)
-5. [~] rc-airplane-flying (skill)
+5. [x] rc-airplane-flying (skill). PR https://github.com/First-Rungs/ladders/pull/23 (draft, passed independent review with fixes, 4 Dec; counts toward rc-aviation 30, to reconcile with that draft).
 6. [~] mandarin-chinese (field, reference: map HSK 3.0 / CEFR / ACTFL; no authored can-dos)
 7. [~] culinary-arts (field)
 8. [~] nutrition (field)
