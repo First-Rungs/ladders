@@ -63,21 +63,11 @@ credential_crosswalk:
     issuer: Toastmasters International
     rung: 40
     url: https://www.toastmasters.org/Education/Pathways/Achievement-Awards
-    note: About this rung. Level names only; Toastmasters' project content is not described here. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: National Speech & Debate Association Honor Society, Degree of Honor to Degree of Excellence
-    issuer: National Speech & Debate Association
-    rung: 50
-    url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
-    note: About this rung. Degrees count competition and service, so they show how much a speaker has done more than how well; read them beside ballots and results. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Toastmasters Pathways, Level 3
+    note: About this rung. Level numbers only; Toastmasters' project content is not described here. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Toastmasters Pathways, Levels 3 and 4
     issuer: Toastmasters International
     rung: 50
     url: https://www.toastmasters.org/Education/Pathways/Achievement-Awards
-    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: National Speech & Debate Association Honor Society, Degree of Distinction
-    issuer: National Speech & Debate Association
-    rung: 60
-    url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
     note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Toastmasters Pathways, a completed path ("Proficient")
     issuer: Toastmasters International
@@ -89,11 +79,6 @@ credential_crosswalk:
     rung: 60
     url: https://learn.saylor.org/mod/page/view.php?id=99256
     note: About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
-  - credential: National Speech & Debate Association Honor Society, Premier Distinction
-    issuer: National Speech & Debate Association
-    rung: 70
-    url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
-    note: About rungs 60 to 70; the top degree shows a very large body of competition and service, usually including national-level rounds. Rung 70 also asks for speaking to adult decision-makers outside competition. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Bachelor's degree in communication studies, with public speaking and debate experience
     issuer: Accredited colleges and universities
     rung: 80
@@ -103,7 +88,7 @@ credential_crosswalk:
     issuer: Toastmasters International
     rung: 80
     url: https://www.toastmasters.org/Education/Distinguished-Toastmaster
-    note: About this rung for its speaking and mentoring parts (two completed paths, serving as a club mentor or coach); its club and district officer roles belong to the Leadership ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung for its speaking, mentoring and teaching parts (two completed paths, serving as a club mentor or coach, conducting Speechcraft or a Youth Leadership program or sponsoring a club, and a DTM project); its club officer and district leader roles belong to the Leadership ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Graduate certificate in communication education and training
     issuer: Accredited universities (example, University of Northern Iowa)
     rung: 90
@@ -113,12 +98,12 @@ credential_crosswalk:
     issuer: Accredited universities (example outcomes, Utah State University)
     rung: 100
     url: https://artsci.usu.edu/communication-media/communication-studies/assessments-resources/pdfs/masters-degree-comm-studies/Masters-Communication-Studies-Learning-Objective-Outcomes.pdf
-    note: About this rung for knowledge depth; rung 100 also needs the keynote, moderating, debate and coaching shown on its page. Proposal until a maintainer confirms.
+    note: About this rung for knowledge depth; rung 100 also needs the keynote, moderating and coaching shown on its page. Proposal until a maintainer confirms.
   - credential: Certified Speaking Professional (CSP)
     issuer: National Speakers Association
     rung: 100
     url: https://nsaspeaker.org/csp/
-    note: Skill is about this rung, but the designation asks for hundreds of paid presentations across at least five qualifying years, so nearly every holder sits past 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: Skill is about this rung, but the designation asks for 250 paid presentations and five qualifying years of speaking income, so nearly every holder sits past 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
 sources:
   - title: Masters in Communication Studies, learning objectives and outcomes
     publisher: Utah State University, Communication Studies
@@ -143,15 +128,15 @@ sources:
   - title: Pathways achievement and awards
     publisher: Toastmasters International
     url: https://www.toastmasters.org/Education/Pathways/Achievement-Awards
-    used_for: placing Pathways levels and path completion at 40 to 60 (level names only)
+    used_for: placing Pathways levels and path completion at 40 to 60 (level numbers only)
   - title: Honor Society flyer (degrees)
     publisher: National Speech & Debate Association
     url: https://www.speechanddebate.org/wp-content/uploads/honor-society-flyer.pdf
-    used_for: placing Honor Society degrees at 50 to 70
+    used_for: a note only, not a credential mapping. Degrees (Merit through Premier Distinction) count points earned for competing and for service such as judging, coaching or a public speech, so they show time in the activity rather than skill; read tournament ballots and results instead.
   - title: High School Competition Events Guide
     publisher: National Speech & Debate Association
     url: https://www.speechanddebate.org/wp-content/uploads/High-School-Competition-Events-Guide.pdf
-    used_for: rung 50 (self-written persuasive and informative speeches, limited-preparation extemporaneous speaking, debate formats)
+    used_for: rung 50 (self-written persuasive and informative speeches, extemporaneous speaking after a timed preparation, debate formats and their questioning periods, which are cross-examination in Lincoln-Douglas and Policy, crossfire in Public Forum, questioning in Congressional, points of information in World Schools)
   - title: COMM101 Principles of Public Speaking, course outcomes
     publisher: Saylor Academy
     url: https://learn.saylor.org/mod/page/view.php?id=99256
