@@ -200,7 +200,7 @@ sources:
     used_for: rung 35 (signal words, restricted use pesticides, pre-harvest interval, protective equipment)
   - title: Agricultural Worker Protection Standard, frequently asked questions
     publisher: US Environmental Protection Agency
-    url: https://Epa.gov/sites/default/files/2016-04/documents/wps-faq.pdf
+    url: https://www.epa.gov/sites/default/files/2016-04/documents/wps-faq.pdf
     used_for: rungs 70 and 80 safety (handlers must be adults; the immediate family exemption)
   - title: Certification Standards for Pesticide Applicators
     publisher: US Environmental Protection Agency
@@ -210,6 +210,10 @@ sources:
     publisher: US Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/40-child-labor-farms
     used_for: rungs 35 and 80 safety (hazardous farm tasks barred to hired youth, parent-owned farm exemption, 4-H and vocational training exemptions)
+  - title: "29 CFR 570.33: occupations that minors 14 and 15 years of age may not be employed in"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: rungs 35 and 80 safety (in non-farm jobs, younger teens may not run any power-driven machinery, including lawn mowers, trimmers, edgers and cutters)
   - title: Heat and Outdoor Workers
     publisher: Centers for Disease Control and Prevention
     url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
