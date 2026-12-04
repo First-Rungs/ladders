@@ -3,7 +3,7 @@ name: Smoothie Making
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: smoothie-making
 summary: Making smoothies safely and well, from a first blend with help to building balanced smoothies from what's on hand, designing a tested recipe and teaching others to make it.
 why_it_matters: A smoothie is often the first thing a kid makes in the kitchen on their own. It teaches safe tool use, clean food handling, care about other people's allergies and a feel for what goes into a balanced snack, all in a few minutes with almost nothing to go wrong.
@@ -78,5 +78,5 @@ sources:
 - title: ServSafe Food Handler
   publisher: National Restaurant Association
   url: https://www.servsafe.com/ServSafe-Food-Handler
-  used_for: credential matching rung 4 (a proposal)
+  used_for: a next step after rung 4 (a way to learn, not a credential for this ladder; Culinary Arts places it at rung 40)
 license: CC-BY-4.0
