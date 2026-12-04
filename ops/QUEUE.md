@@ -30,7 +30,7 @@
 24. [~] aquatics (field). Field parent for swimming (live); water safety through lifeguard, instructor and aquatics-director level.
 25. [~] mathematics (field). Counting through master's-level proof; reuse Reading's calibration approach.
 26. [~] music-performance (field). Any instrument or voice; instrument-specific reference ladders (piano, guitar) come later.
-27. [x] theater-acting (field). PR PRLINK (draft 1.0.0; awaiting independent review).
+27. [x] theater-acting (field). PR https://github.com/First-Rungs/ladders/pull/56 (draft 1.0.0; awaiting independent review).
 28. [~] dance (field). Across styles; ballet stays a reference skill ladder.
 29. [~] biology (field). Observation and living systems up to master's research; lab safety is a Safety Gate.
 30. [~] chemistry (field). Kitchen chemistry up to master's lab work; lab and chemical safety are Safety Gates.

@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Fri 4 Dec 2026 — Ladder Factory: Theater Acting 1.0.0 (field ladder), PR open, not merged
+## Fri 4 Dec 2026 — Ladder Factory: Theater Acting 1.0.0 (field ladder), PR #56 open, not merged
 - Drafted at master level: 100 = a highly capable actor at strong MFA-acting or professional company level who also directs scenes and coaches. Eleven rungs (0–100 by tens), 57 can-dos across voice, movement, text and character, ensemble and audition; directing at 60 and 90–100, coaching from 70. 4-H drama and Junior Thespian at 30, Theater merit badge and Thespian induction at 40, Thespys Superior at 50–60, NAST BFA and SAFD Actor Combatant at 80, NAST MFA and Actors' Equity (standing, not the rung) at 100. Stage combat only under a qualified fight director (SAFD) from rung 40; Safety Gate added to ops/FOR-JORDAN.md. New icon icons/theater-acting.svg. Dossier docs/dossiers/theater-acting.md. Checks, tests, site build and link check pass. Coordinator batch run; review by the Coordinator. Web use: 9 searches, 13 fetches (2 blocked by permission timeout), curl link checks.
 
 ## Fri 4 Dec 2026 — Catalog & Taxonomy: queue items 24–43 (second pass), PR open, not merged
