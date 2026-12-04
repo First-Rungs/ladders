@@ -9,7 +9,7 @@
 3b. [~] **Family History 1.1.0 (minor).** The oral history strand stops at rung 80 while Columbia's MA in Oral History is mapped to 100: add an oral history can-do at 100 or move that mapping down; consider thickening the 60→100 step (see docs/reviews/family-history.md). New can-dos only, no ID changes.
 4. [~] rc-aviation (field)
 5. [~] rc-airplane-flying (skill)
-6. [~] mandarin-chinese (field, reference: map HSK 3.0 / CEFR / ACTFL; no authored can-dos)
+6. [x] **mandarin-chinese** (field, reference: map HSK 3.0 / CEFR / ACTFL; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/24 (draft 0.1.0; independent review pending).
 7. [~] culinary-arts (field)
 8. [~] nutrition (field)
 9. [~] smoothie-making (skill; counts toward culinary-arts and nutrition)
