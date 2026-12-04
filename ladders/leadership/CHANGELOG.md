@@ -2,7 +2,7 @@
 
 ## 1.0.0 (3 Dec 2026)
 - Re-scaled to master level under the 3 Dec 2026 ruling: 100 now means what a top master's graduate in leadership, highly capable at the start of their career, has actually done. It no longer means a capable youth leader.
-- Placement ruled by Jordan (3 Dec 2026, 11:40 PM): the old top sits at about 55–60. The old season rung is now 55 (a finer rung), and the old 100 (grows the next leader) is now 60. Old rungs merged: 20 and 30 into new 20; 50 and 60 into new 40; 80 and 90 into new 55.
+- Placement ruled by the First Rungs founder (3 Dec 2026, 11:40 PM): the old top sits at about 55–60. The old season rung is now 55 (a finer rung), and the old 100 (grows the next leader) is now 60. Old rungs merged: 20 and 30 into new 20; 50 and 60 into new 40; 80 and 90 into new 55.
 - New rungs: 70 (Leads a team of adults with real stakes), 80 (Leads through other leaders), 90 (Builds and leads an initiative), 100 (Develops leaders and brings groups together).
 - Executive and strategic leadership built over years now sits in a Beyond 100 note in ladder.yaml, not on a rung.
 - Every rung has its own page in the full rung format: mentor checks, evidence, what it looks like, not yet, safety, credentials and checked ways to learn.

@@ -1,0 +1,37 @@
+# The First Rungs ladder feed
+
+Apps, programs and other adopters can keep their copy of First Rungs ladders in sync automatically. The feed is static JSON, rebuilt every time a change merges, and free to use under the ladders' license (CC BY 4.0: credit First Rungs and link firstrungs.org).
+
+## Endpoints
+
+| URL | What it holds |
+|---|---|
+| `https://firstrungs.org/feed/v1/index.json` | Every published ladder: `id`, `name`, `size`, `kind`, `status`, `version`, `can_do_count`, `icon_url`, `page_url`, `json_url`, `content_hash` |
+| `https://firstrungs.org/feed/v1/ladders/<id>.json` | One whole ladder: `ladder` (the header from `ladder.yaml`), `rungs` (every rung's front matter: can-dos with IDs, facets, text and mentor checks; prerequisites, next, safety, credentials, ways to learn; plus `sections`: summary, what it looks like, evidence, not yet), `icon_url`, `page_url`, `rescale_map`, `changelog` |
+
+Responses allow cross-origin requests and may be cached for five minutes.
+
+## How to sync
+
+1. Fetch `index.json` once a day (or more often; it's cheap).
+2. For each ladder, compare `content_hash` with the one you stored. Same hash: nothing changed. New ID or a different hash: fetch its `json_url`.
+3. Compare the new `version` with the one you stored and apply the change by its kind (below).
+4. Store the new `version` and `content_hash`.
+
+A ladder that disappears from the index has been withdrawn: hide it, and keep anyone's earned credit on record.
+
+## The version contract
+
+Every ladder follows semantic versioning, and can-do IDs are permanent within a major version.
+
+| Change | Example | What it means for you |
+|---|---|---|
+| **Patch** (1.0.0 → 1.0.1) | Wording made clearer | Update the text. No credit changes. |
+| **Minor** (1.0.0 → 1.1.0) | A new can-do or a new rung | Add them. Existing credits stand. Map your own activities to the new can-dos when you're ready. |
+| **Major** (1.x → 2.0.0) | The ladder is re-scaled, or can-do IDs change | Migrate credits with `rescale_map`: each row is `old_id`, `new_id`, `wording`. `wording` is a short note for people, not a code: it usually starts with `unchanged` or `reworded` and may add detail, such as `unchanged (old rung 80 is new 55)`. Move credit from `old_id` to `new_id`. An `old_id` can appear on more than one row when one can-do was split in two; credit every `new_id` it maps to. A `new_id` of `retired` means the can-do is gone; keep the credit on record but stop showing it. |
+
+`status` is `draft`, `under-review` or `expert-reviewed`. Show it honestly; a draft has been checked but not yet reviewed by named experts. `icon_url` gives the ladder's icon; a skill ladder and the field ladder above it may share one. `rescale_map` is `null` for a ladder that has never been re-scaled. Skill ladder rungs are ordered by `order` and keyed by `slug`; field ladder rungs by their `rung` number (0 to 100). `key` holds whichever applies. `sections` keys are the rung page's headings in lower case with underscores (`summary`, `what_it_looks_like`, `evidence`, `not_yet`, and others a ladder adds, such as `safety`).
+
+## Stability
+
+The `v1` path will not change shape in a way that breaks a reader. New fields may be added; read what you need and ignore the rest. A breaking change would ship as `/feed/v2/` alongside `v1`.
