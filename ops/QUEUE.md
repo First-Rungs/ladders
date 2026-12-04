@@ -23,7 +23,7 @@
 17. [x] swimming (skill). PR https://github.com/First-Rungs/ladders/pull/36 (draft 1.0.0; Independent Review PASS WITH FIXES, see docs/reviews/swimming.md).
 18. [x] wilderness-skills (field). PR https://github.com/First-Rungs/ladders/pull/46 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
 19. [x] carpentry (field). PR https://github.com/First-Rungs/ladders/pull/44 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/carpentry.md)
-20. [~] electrical-trade (field)
+20. [x] electrical-trade (field). PR https://github.com/First-Rungs/ladders/pull/43 (draft; passed independent review with fixes, 4 Dec; rungs 60-100 reworked 4 Dec to the licensed-fields ruling: master level at 100, journeyman license near 80; ready to merge as Draft)
 21. [x] graphic-design (field). PR https://github.com/First-Rungs/ladders/pull/45 (draft; Independent Review PASS WITH FIXES)
 22. [x] filmmaking (field). PR https://github.com/First-Rungs/ladders/pull/48 (draft 1.0.0; Independent Review: PASS WITH FIXES)
 23. [x] robotics (field). PR https://github.com/First-Rungs/ladders/pull/47 (draft 1.0.0; Independent Review: PASS WITH FIXES)
