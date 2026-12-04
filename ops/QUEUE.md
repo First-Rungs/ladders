@@ -41,7 +41,7 @@
 35. [~] babysitting (skill, reference: map Red Cross and Safe Sitter courses). Icon exists; counts toward early-childhood-and-childcare and family-life.
 36. [~] sewing-basics (skill). Shares the tailoring-and-sewing icon; hand and machine basics through a finished garment.
 37. [~] map-and-compass (skill). Counts toward wilderness-skills (live).
-38. [~] oral-history (skill). Counts toward family-history (live); interview, record, preserve.
+38. [x] oral-history (skill). PR https://github.com/First-Rungs/ladders/pull/65 (open, not merged). Counts toward family-history (live); interview, record, preserve.
 39. [~] cycling (field). Riding a bike through racing, touring and coaching; bike-repair and mountain-biking skills hang off it.
 40. [ ] climbing (field). Gym to multi-pitch and instructor level; belay and anchor checks are Safety Gates.
 41. [ ] outdoor-leadership-and-guiding (field). Builds on wilderness-skills and leadership (live); guide and instructor certifications anchor the top.

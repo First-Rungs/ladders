@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Oral History 1.0.0 (skill ladder), PR #65 open, not merged
+- Five named rungs (First Questions, A Listening Interview, A Documented Interview, Care With Hard Stories, An Oral History Project), 23 can-dos, from asking a grandparent good questions to a small project deposited with a repository. Counts toward the oral history strand of Family History rung 80. Grounded in OHA Principles and Best Practices, the VHP Field Kit, the Smithsonian Folklife and Oral History Interview Guide and StoryCorps (cited, never copied). Consent, parent or guardian signatures for minors, right to restrict or withdraw and sensitive topics on every rung; AI transcription only with the narrator's agreement. New icon icons/oral-history.svg. No Safety Gate. Checks, tests and site build pass; loc.gov 403 to the link checker. Coordinator batch run; review by the Coordinator. Web use: 4 searches, 1 fetch (then fetch permission timed out), curl reads of 12 pages.
+
 ## Fri 4 Dec 2026 — Independent Review: Music Performance 1.0.0, PR #58: PASS WITH FIXES
 - All-National Honor Ensembles placed at one rung (top of 60) with its all-state eligibility stated; NASM Handbook source updated to the current 2025-26 edition (same sections confirmed). Open, not blocking: ARCT at 70 or 75 for an expert reviewer; ABRSM levels confirmed only via Wikipedia's RQF table (abrsm.org refuses scripts). Review at docs/reviews/music-performance.md. Not merged. Web use: 1 fetch, curl link checks, NASM and RCM PDFs.
 
