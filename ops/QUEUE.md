@@ -7,20 +7,20 @@
 3. [x] **Family History → master level.** PR https://github.com/First-Rungs/ladders/pull/14 (passed independent review with fixes, 4 Dec; follow-up: an oral history can-do at 100 or move the Columbia MA mapping, see docs/reviews/family-history.md). Source: `ops/old-scale/family-history-v0.1.md`. 100 at master level should reach toward the Genealogical Proof Standard at the level of BCG/ICAPGen credential portfolios (cited, never copied). Ship `rescale-map.csv`.
 3a. [x] **Reading 1.1.0 (minor).** PR https://github.com/First-Rungs/ladders/pull/20 (passed independent review with fixes, 4 Dec; see docs/reviews/reading-1-1.md). Add can-dos for phonemic awareness and vocabulary at rungs 0–30 (National Reading Panel's five early-reading skills); suggested wording in docs/reviews/reading.md. New can-dos only, no ID changes; bump to 1.1.0 and log it in CHANGELOG.md.
 3b. [x] **Family History 1.1.0 (minor).** PR https://github.com/First-Rungs/ladders/pull/21 (passed independent review with fixes, 4 Dec; see docs/reviews/family-history-1-1.md). The oral history strand stops at rung 80 while Columbia's MA in Oral History is mapped to 100: add an oral history can-do at 100 or move that mapping down; consider thickening the 60→100 step (see docs/reviews/family-history.md). New can-dos only, no ID changes.
-4. [~] rc-aviation (field)
-5. [x] rc-airplane-flying (skill). PR https://github.com/First-Rungs/ladders/pull/23 (draft, passed independent review with fixes, 4 Dec; counts toward rc-aviation 30, to reconcile with that draft).
+4. [x] rc-aviation (field). PR https://github.com/First-Rungs/ladders/pull/25 (draft, passed independent review with fixes, 4 Dec; see docs/reviews/rc-aviation.md). RC Airplane Flying now counts toward rung 40 (1.0.1).
+5. [x] rc-airplane-flying (skill). PR https://github.com/First-Rungs/ladders/pull/23 (draft, passed independent review with fixes, 4 Dec; counts toward rc-aviation 40 since 1.0.1, reconciled in the rc-aviation review).
 6. [x] **mandarin-chinese** (field, reference: map HSK 3.0 / CEFR / ACTFL; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/24 (draft 0.1.0; independent review PASS WITH FIXES).
 7. [~] culinary-arts (field)
-8. [~] nutrition (field)
+8. [x] nutrition (field). PR https://github.com/First-Rungs/ladders/pull/28
 9. [x] smoothie-making (skill; counts toward culinary-arts and nutrition). PR https://github.com/First-Rungs/ladders/pull/22
-10. [~] writing (field)
-11. [~] software-development (field)
+10. [x] writing (field). PR https://github.com/First-Rungs/ladders/pull/31 (draft; Independent Review PASS WITH FIXES).
+11. [x] software-development (field). PR https://github.com/First-Rungs/ladders/pull/29 (draft; Independent Review PASS WITH FIXES)
 12. [~] artificial-intelligence (field)
 13. [x] entrepreneurship (field). PR https://github.com/First-Rungs/ladders/pull/33 (draft; Independent Review PASS WITH FIXES, 4 Dec; ready to merge as Draft).
-14. [ ] personal-finance (field)
-15. [ ] public-speaking (field)
-16. [ ] first-aid (skill)
-17. [ ] swimming (skill)
+14. [~] personal-finance (field)
+15. [~] public-speaking (field)
+16. [~] first-aid (skill)
+17. [~] swimming (skill)
 18. [ ] wilderness-skills (field)
 19. [ ] carpentry (field)
 20. [ ] electrical-trade (field)
