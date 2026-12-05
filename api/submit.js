@@ -6,7 +6,7 @@
 // Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake).
 // Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist). Apache-2.0.
 import { FORMS, COMMON } from './_forms.js';
-import { isKnownLadder, visitorWait, siteWideWait, tooMany } from './_guard.js';
+import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
 
 const PUBLIC_REPO = 'First-Rungs/ladders';
 const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
@@ -38,8 +38,6 @@ async function gh(method, path, body) {
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ ok: false, error: 'Use POST.' });
   if (!process.env.GITHUB_TOKEN) return res.status(503).json({ ok: false, error: 'This form is not switched on yet. Please try again soon.' });
-  const wait = visitorWait(req);
-  if (wait) return tooMany(res, wait, `You have sent several in a short time. Your answers are saved in this browser; please try again in ${Math.ceil(wait / 60)} minutes.`);
 
   let d = req.body;
   try { if (typeof d === 'string') d = JSON.parse(d); } catch { return res.status(400).json({ ok: false, error: 'Bad request.' }); }
@@ -81,8 +79,11 @@ export default async function handler(req, res) {
   if (values.ladder) labels.push(`ladder:${values.ladder}`);
   const title = form.issueTitle({ ...Object.fromEntries(Object.entries(values).map(([k, v]) => [k, titleSafe(v)])), ladderName });
 
+  // Counted only once the request is valid, so a mistake in the form doesn't use up a visitor's sends.
+  const wait = visitorWait(req);
+  if (wait) return tooMany(res, wait, `You have sent several forms in a short time. Your answers are saved in this browser; please try again in ${waitText(wait)}.`);
   const busy = await siteWideWait(PUBLIC_REPO, process.env.GITHUB_TOKEN);
-  if (busy) return tooMany(res, busy, `The forms are very busy right now. Your answers are saved in this browser; please try again in ${Math.ceil(busy / 60)} minutes.`);
+  if (busy) return tooMany(res, busy, `The forms are very busy right now. Your answers are saved in this browser; please try again in ${waitText(busy)}.`);
 
   let issue;
   try {

@@ -7,7 +7,7 @@ import path from 'node:path';
 import review from '../api/review.js';
 import submit from '../api/submit.js';
 import { LADDER_IDS } from '../api/_ladders.js';
-import { _resetVisitors, visitorWait, siteWideWait, PER_VISITOR, SITE_WIDE } from '../api/_guard.js';
+import { _resetVisitors, visitorWait, siteWideWait, ipPrefix, waitText, PER_VISITOR, SITE_WIDE } from '../api/_guard.js';
 import { ladderIds, render, OUT } from '../tools/ladder-ids.mjs';
 
 const HOUR = 3600e3;
@@ -86,4 +86,27 @@ test('site-wide count failing open still sends (per-visitor limit remains)', asy
   globalThis.fetch = async () => { throw new Error('network'); };
   const orig = console.error; console.error = () => {};
   try { assert.equal(await siteWideWait('First-Rungs/ladders', 'x'), 0); } finally { console.error = orig; }
+});
+
+test('IPv6 visitors are counted by /64; IPv4 by address', () => {
+  assert.equal(ipPrefix('203.0.113.5'), '203.0.113.5');
+  assert.equal(ipPrefix('2001:db8:a:b:1:2:3:4'), '2001:db8:a:b::/64');
+  assert.equal(ipPrefix('2001:db8::1'), '2001:db8:0:0::/64');
+  assert.equal(ipPrefix('2001:0db8:0000:000a::ffff'), '2001:db8:0:a::/64');
+  _resetVisitors();
+  for (let i = 0; i < PER_VISITOR[0].max; i++) assert.equal(visitorWait({ headers: { 'x-real-ip': `2001:db8:1:2::${i + 1}` } }, 0), 0);
+  assert.ok(visitorWait({ headers: { 'x-real-ip': '2001:db8:1:2:ffff::9' } }, 0) > 0, 'same /64, new address');
+  assert.equal(visitorWait({ headers: { 'x-real-ip': '2001:db8:1:3::1' } }, 0), 0, 'another /64');
+});
+
+test('a request the form refuses does not use up a visitor\'s sends', async () => {
+  _resetVisitors();
+  for (let i = 0; i < PER_VISITOR[0].max + 2; i++) assert.equal((await call(submit, { ...sug, ladder: 'not-a-real-ladder' })).code, 400);
+  assert.equal((await call(submit, sug)).code, 200);
+});
+
+test('waits are given in plain words', () => {
+  assert.equal(waitText(5), 'about a minute');
+  assert.equal(waitText(600), '10 minutes');
+  assert.equal(waitText(20 * 3600), 'about 20 hours');
 });

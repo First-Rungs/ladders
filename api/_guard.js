@@ -19,17 +19,32 @@ const DAY = 24 * 60 * 60 * 1000;
 const SALT = randomBytes(16);
 const seen = new Map(); // hashed visitor → send times (ms), newest last
 
+const MAX_VISITORS = 20000; // hard cap on remembered visitors per instance (a few MB at most)
+
+// One person on IPv6 usually holds a whole /64, so count the /64, not the single address.
+export function ipPrefix(ip) {
+  if (!ip.includes(':') || ip.includes('.')) return ip; // IPv4 (or IPv4-mapped): the address itself
+  const [head, tail = ''] = ip.split('::');
+  const a = head ? head.split(':') : [];
+  const b = ip.includes('::') && tail ? tail.split(':') : [];
+  const groups = [...a, ...Array(Math.max(0, 8 - a.length - b.length)).fill('0'), ...b];
+  return groups.slice(0, 4).map((g) => (parseInt(g, 16) || 0).toString(16)).join(':') + '::/64';
+}
+
 function visitorKey(req) {
   const h = (req && req.headers) || {};
   const get = (k) => (typeof h.get === 'function' ? h.get(k) : h[k]);
   // On Vercel, x-real-ip and the first x-forwarded-for entry are set by the edge to the client address.
-  const ip = String(get('x-real-ip') || String(get('x-forwarded-for') || '').split(',')[0] || 'unknown').trim();
-  return createHash('sha256').update(SALT).update(ip).digest('base64url').slice(0, 22);
+  const ip = String(get('x-real-ip') || String(get('x-forwarded-for') || '').split(',')[0] || 'unknown').trim().toLowerCase();
+  return createHash('sha256').update(SALT).update(ipPrefix(ip)).digest('base64url').slice(0, 22);
 }
 
 // Returns 0 when this visitor may send now, else the seconds to wait. Records the send when allowed.
 export function visitorWait(req, now = Date.now()) {
-  if (seen.size > 5000) for (const [k, t] of seen) if (now - t[t.length - 1] > DAY) seen.delete(k);
+  if (seen.size > 5000) for (const [k, t] of seen) if (!t.length || now - t[t.length - 1] > DAY) seen.delete(k);
+  // Still too many (e.g. someone cycling addresses): forget the earliest-seen visitors.
+  // The site-wide cap below still bounds what reaches GitHub.
+  if (seen.size >= MAX_VISITORS) for (const k of seen.keys()) { seen.delete(k); if (seen.size < MAX_VISITORS / 2) break; }
   const key = visitorKey(req);
   const times = (seen.get(key) || []).filter((t) => now - t < DAY);
   let wait = 0;
@@ -38,7 +53,7 @@ export function visitorWait(req, now = Date.now()) {
     if (inWindow.length >= max) wait = Math.max(wait, Math.ceil((inWindow[0] + windowMs - now) / 1000));
   }
   if (!wait) times.push(now);
-  seen.set(key, times);
+  if (times.length) seen.set(key, times); else seen.delete(key);
   return wait;
 }
 export const _resetVisitors = () => seen.clear(); // tests only
@@ -67,6 +82,14 @@ export async function siteWideWait(repo, token, now = Date.now()) {
     console.error('site-wide count failed', e.message);
     return 0;
   }
+}
+
+// "about a minute", "12 minutes", "about 3 hours": plain words for a wait in seconds.
+export function waitText(seconds) {
+  const m = Math.ceil(Math.max(1, seconds) / 60);
+  if (m <= 1) return 'about a minute';
+  if (m < 90) return `${m} minutes`;
+  return `about ${Math.round(m / 60)} hours`;
 }
 
 // Sends the 429 answer. `res.setHeader` is missing in the tests' fake response.
