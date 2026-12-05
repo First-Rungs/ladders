@@ -25,7 +25,7 @@ prerequisites:
   rung: myths-and-meanings
 next:
 - ladder: latin-and-classical-greek
-  rung: 10
+  rung: 5
 safety: []
 credentials: []
 ways_to_learn:
@@ -53,7 +53,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner reads ancient sources in translation, retells myths for real audiences with sources named, and shapes hard parts for the listeners.
+The learner reads ancient sources in translation, retells myths for real audiences with sources named, and shapes hard parts for the listeners. A mentor helps choose the passages, since many ancient sources include violent and cruel scenes.
 
 ## What it looks like
 

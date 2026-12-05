@@ -34,7 +34,7 @@ ways_to_learn:
   url: https://www.gutenberg.org/ebooks/1727
   sponsor: false
 - kind: book
-  title: 'Bulfinch''s Mythology: The Age of Fable (Thomas Bulfinch; free on Project Gutenberg)'
+  title: Bulfinch's Mythology (Thomas Bulfinch; its first part, The Age of Fable, retells the Greek and Roman myths; free on Project Gutenberg)
   url: https://www.gutenberg.org/ebooks/4928
   sponsor: false
 - kind: website
@@ -57,7 +57,7 @@ After reading a retelling of the Odyssey, the learner maps the stops on the way 
 
 ## Evidence
 
-Answers about a book-length retelling and a map or family tree (teacher-attested).
+Answers about a book-length retelling and a map or family tree (mentor-attested).
 
 ## Not yet
 

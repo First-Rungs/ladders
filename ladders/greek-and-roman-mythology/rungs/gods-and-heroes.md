@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Listen to the retelling.
 - id: greek-and-roman-mythology-1-hands-2
   facet: hands
-  text: Can point out names from myths in everyday life, such as planets, months, and words like echo and panic, and copy a god's name in Latin or Greek letters.
+  text: Can point out names from myths in everyday life, such as planets, months, and words like echo and panic, and copy a god's name in Greek letters.
   mentor_check: Ask for five examples and look at the copied name.
 - id: greek-and-roman-mythology-1-heart-1
   facet: heart
@@ -36,7 +36,7 @@ ways_to_learn:
   url: https://www.ted.com/talks/iseult_gillespie_the_myth_of_jason_and_the_argonauts
   sponsor: false
 - kind: book
-  title: 'Bulfinch''s Mythology: The Age of Fable (Thomas Bulfinch; free on Project Gutenberg)'
+  title: Bulfinch's Mythology (Thomas Bulfinch; its first part, The Age of Fable, retells the Greek and Roman myths; free on Project Gutenberg)
   url: https://www.gutenberg.org/ebooks/4928
   sponsor: false
 - kind: website
@@ -55,7 +55,7 @@ The learner retells the story of Persephone to a younger cousin, explains that i
 
 ## Evidence
 
-A retelling and a short list of myth names spotted around them (parent- or teacher-attested).
+A retelling and a short list of myth names spotted around them (parent-attested).
 
 ## Not yet
 

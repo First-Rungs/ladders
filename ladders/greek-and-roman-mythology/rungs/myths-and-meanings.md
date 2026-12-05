@@ -42,14 +42,14 @@ ways_to_learn:
   url: https://www.perseus.tufts.edu/hopper/
   sponsor: false
 - kind: book
-  title: 'Bulfinch''s Mythology: The Age of Fable (Thomas Bulfinch; free on Project Gutenberg)'
+  title: Bulfinch's Mythology (Thomas Bulfinch; its first part, The Age of Fable, retells the Greek and Roman myths; free on Project Gutenberg)
   url: https://www.gutenberg.org/ebooks/4928
   sponsor: false
 ---
 
 ## Summary
 
-The learner understands why myths were told, compares ancient and modern versions, finds myths in art and media, and considers voices the stories leave out.
+The learner understands why myths were told, compares ancient and modern versions, finds myths in art and media, and considers voices the stories leave out. Ancient sources include violent and cruel scenes, so a mentor helps choose which passages to read.
 
 ## What it looks like
 
