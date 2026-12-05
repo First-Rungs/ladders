@@ -1,0 +1,87 @@
+id: catapults-and-trebuchets
+name: Catapults and Trebuchets
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Building and testing small throwing machines, from a craft-stick catapult
+  that flings a pom-pom, through levers, winches and chain-reaction releases,
+  to a wooden counterweight trebuchet made with hand tools and tuned by
+  measured, one-variable tests.
+why_it_matters: >
+  A throwing machine turns stored energy into motion in a way a young person
+  can see, measure and improve. Designing, building and tuning one is a
+  complete first round of mechanical engineering: a plan, a build, a fair
+  test, a graph and a better machine.
+scope: >
+  Tabletop and backyard launchers that throw soft objects only: spoon and
+  craft-stick catapults, rubber-band and torsion catapults, mangonels and
+  counterweight trebuchets, built from card, craft sticks, dowels and wood
+  strips with hand tools. Left out: large machines with a throwing arm longer
+  than about a metre or a counterweight heavier than the learner can lift
+  with one hand, hard or sharp projectiles, launching over roads or
+  neighbours' land, and power tools (Mechanical Engineering 35). Household
+  simple machines belong to Simple Machines and chain-reaction machines for
+  their own sake to Chain-Reaction Machines; this ladder teaches what a
+  launcher needs of both, so it stands on its own. Finishing this ladder
+  counts toward Mechanical Engineering rung 20 (Measures force, energy and
+  motion): the top rung meets every rung 20 can-do, and because field rungs
+  are cumulative, rungs 1 to 4 meet the field's rungs 0, 5, 10 and 15 in
+  launcher terms (mapping in the dossier).
+rungs:
+  - slug: first-launches
+    name: First Launches
+  - slug: levers-that-throw
+    name: Levers That Throw
+  - slug: winches-and-triggers
+    name: Winches, Triggers and Chain Releases
+  - slug: building-a-trebuchet
+    name: Building a Trebuchet
+  - slug: measured-throws
+    name: Measured Throws
+counts_toward:
+  - ladder: mechanical-engineering
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - simple-machines
+  feeds:
+    - mechanical-engineering
+    - rube-goldberg-machines
+    - engineering-design-process
+    - physics
+    - woodworking-basics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Physics, section 9.3, Simple Machines
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/books/physics/pages/9-3-simple-machines
+    used_for: levers trading force for distance (rungs 2 and 5; cited, never copied)
+  - title: Projectile Motion simulation
+    publisher: PhET Interactive Simulations, University of Colorado Boulder
+    url: https://phet.colorado.edu/en/simulations/projectile-motion
+    used_for: launch angle, speed, mass and air resistance as the variables a learner compares with real throws (rung 5)
+  - title: Ball Launcher Challenge, project idea
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/science-fair-projects/project-ideas/ApMech_p052/mechanical-engineering/build-ball-launcher
+    used_for: placing a design-build-test launcher challenge in the school science-fair years (rungs 1 and 5)
+  - title: Secrets of Lost Empires, Medieval Siege (companion site)
+    publisher: NOVA, GBH and PBS
+    url: https://www.pbs.org/wgbh/nova/lostempires/trebuchet/
+    used_for: the history of the counterweight trebuchet and how a full-size one was rebuilt and tested (rung 4)
+  - title: 4-H Woodworking project
+    publisher: Colorado State University Extension
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    used_for: the youth program that teaches measuring, sawing, drilling and fastening with hand tools (rung 4)
+  - title: TeachEngineering
+    publisher: University of Colorado Boulder and partner institutions
+    url: https://www.teachengineering.org/
+    used_for: placing simple machines, fair tests and design-build-test projects in the early grades (rungs 1 to 3)
+license: CC-BY-4.0
