@@ -9,8 +9,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `scientific-investigation` Scientific Investigation (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; youth sources: 4-H: STEM) — [#126](https://github.com/First-Rungs/ladders/pull/126), review PASS WITH FIXES
 2. [x] `ecology-and-wildlife-biology` Ecology and Wildlife Biology (field, authored; Sciences & math; parent of: birding, insect-study, mammal-tracking, herping; youth sources: merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management) — [#144](https://github.com/First-Rungs/ladders/pull/144), review PASS WITH FIXES
 3. [x] `birding` Birding (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Bird Study) — [#153](https://github.com/First-Rungs/ladders/pull/153), review PASS WITH FIXES
-4. [ ] `insect-study` Insect Study (skill, authored; Sciences & math; counts toward: biology, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Insect Study; **likely Safety Gate:** stings; collecting rules)
-5. [ ] `botany-and-plant-science` Botany and Plant Science (field, authored; Sciences & math; parent of: plant-identification; youth sources: merit badge: Plant Science; 4-H: Gardens and Plants)
+4. [x] `insect-study` Insect Study (skill, authored; Sciences & math; counts toward: biology, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Insect Study; **likely Safety Gate:** stings; collecting rules) — [#166](https://github.com/First-Rungs/ladders/pull/166), review PASS WITH FIXES
+5. [x] `botany-and-plant-science` Botany and Plant Science (field, authored; Sciences & math; parent of: plant-identification; youth sources: merit badge: Plant Science; 4-H: Gardens and Plants) — [#183](https://github.com/First-Rungs/ladders/pull/183), review PASS WITH FIXES
 6. [ ] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science)
 7. [ ] `astronomy` Astronomy (field, authored; Sciences & math; parent of: telescope-observing; youth sources: merit badge: Astronomy; merit badge: Space Exploration)
 8. [ ] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter)
@@ -35,6 +35,10 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Safety Gate: Ecology and Wildlife Biology (draft, field ladder), rung 35, wild animal capture and handling. Pattern: Biology 35, with the permit holder in place of the lab supervisor.** Should a learner who is a minor ever hold or help process a wild animal (a bird at a banding station, a small mammal from a live trap, a salamander under a cover board) during a licensed project? Options: (a) approve as written: yes, but only within a licensed project, after the permit holder has watched over several sessions and signed off, only species and tasks the permit holder assigns, an adult always present, and never bats, carnivores, venomous species or animals acting strangely; (b) recording and equipment roles only while a minor: no holding any wild vertebrate until adulthood or a university project's own training; (c) as (a), but also require a current first aid certificate before the gate. Recommendation: (a). It follows the Biology 35 pattern, defers to the permit holder and the agencies that already regulate the work, and keeps the supervised banding stations and youth field programs where many wildlife biologists start; (b) is a fine tighter choice for adopters. (Independent Review agrees with (a).) Rungs 0 to 30 watch wild animals and never touch them; see docs/dossiers/ecology-and-wildlife-biology.md.
 
+- **Safety Gate: Insects and Their Lives (`insect-study`, draft, skill ladder), rung 3, collecting and killing specimens. Pattern: Chemistry 25 / Biology 35 (no hazardous lab chemicals at home).** Should a learner who is a minor kill insects for a reference collection, and how? As written, photographs are the default; specimens only where collecting is allowed, of common unprotected species, with a parent's agreement, and killed only by freezing with a parent; no chemical killing jar at home; in a 4-H, school or museum program the adult leader handles any chemical jar. Stinging insects are watched, never handled. Options: (a) approve as written; (b) photographs only while a minor; (c) as (a), but freezing only, even in adult-led programs. Recommendation: (a); it keeps hazardous chemicals out of the home, matches how extension 4-H entomology projects run, and leaves stricter choices to adopters. (Independent Review agrees with (a).)
+
+- **Safety Gate: Botany and Plant Science (draft, field ladder), rung 35, plant labs, greenhouses and field crews. Pattern: Biology 35.** Should a learner who is a minor work at a plant lab or greenhouse bench, or on a plant survey crew, without an adult beside them once a qualified adult has signed off? As written, rungs 0 to 30 never eat a wild plant on an app's identification, handle known irritant plants only with gloves and an adult, and collect only where allowed; rung 35 has a qualified adult watch bench setup, razor-blade and scalpel use, and a field plan over several sessions before signing off; no pesticide mixing or application at any rung. Options: (a) yes after sign-off, with an adult always in the lab or greenhouse and with any field crew; (b) as (a), and a minor never enters a greenhouse or plot within its pesticide re-entry period; (c) bench and greenhouse work only with an adult beside them while a minor. Recommendation: (a); it matches the Biology 35 gate, and the no-pesticide line already keeps the main greenhouse hazard away from minors. (Independent Review agrees with (a).)
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
@@ -45,6 +49,10 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `birding`: ICON-MAP row `birding,birding`; add `birding` to `related_ladders.feeds` on ecology-and-wildlife-biology.
 
+- `insect-study`: ICON-MAP row `insect-study,insect-study`; add `insect-study` to `related_ladders.feeds` on ecology-and-wildlife-biology and biology; catalog display name "Insect Study" (a merit badge title) should become "Insects and Their Lives".
+
+- `botany-and-plant-science`: ICON-MAP row `botany-and-plant-science,botany-and-plant-science`; add it to `related_ladders.feeds` on biology; institutions.csv: Botanical Society of America, American Society of Plant Biologists.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -54,3 +62,7 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `ecology-and-wildlife-biology`: [#144](https://github.com/First-Rungs/ladders/pull/144), PASS WITH FIXES; rung 35 Safety Gate held for Jordan; 29 web calls (20 draft, 9 review)
 
 - `birding`: [#153](https://github.com/First-Rungs/ladders/pull/153), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20; no Safety Gate; 14 web fetches (8 draft, 6 review)
+
+- `insect-study`: [#166](https://github.com/First-Rungs/ladders/pull/166), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20 and biology 30; rung 3 Safety Gate held; draft restarted after a usage-limit cut; about 13 web fetches
+
+- `botany-and-plant-science`: [#183](https://github.com/First-Rungs/ladders/pull/183), PASS WITH FIXES; rung 35 Safety Gate held; 21 web fetches (13 draft, 8 review)
