@@ -1,0 +1,73 @@
+id: small-boat-sailing
+name: Small-boat Sailing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: sailing
+summary: >
+  Sailing a small dinghy safely, from its parts, lines and knots ashore, through a first supervised sail and a triangle course, to rigging, sailing and landing single-handed with an instructor or safety boat watching.
+why_it_matters: >
+  A dinghy teaches a young sailor to read the wind, handle lines and make careful decisions on a boat small enough to respond to every move. Learned in order, in a life jacket and with certified instructors, it is a sound first step into sailing.
+scope: >
+  Small sailing dinghies of the Optimist, Sunfish, ILCA (Laser) and Club 420 type, on sheltered water in light wind, as taught in beginner and intermediate small-boat courses. Keelboats, cruising, racing, instructor training and licenses belong to the Sailing field ladder. Swimming belongs to the Swimming ladder. This ladder names what a learner can do and never teaches a sailing or rescue technique; capsize recovery and overboard recovery are learned only in a certified course and judged by its instructor.
+rungs:
+- slug: meet-the-dinghy
+  name: Meet the Dinghy
+- slug: first-sail
+  name: First Sail
+- slug: sail-the-triangle
+  name: Sail the Triangle
+- slug: sail-single-handed
+  name: Sail Single-Handed, Under Watch
+counts_toward:
+- ladder: sailing
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  feeds:
+  - sailing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Small-Boat Sailing merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/small-boat-sailing/
+  note: Opened in drafting and in review. Needs the swimmer test first. The badge asks for more drills than rung 4 (capsize and overboard procedures, running aground, taking a tow, a float plan, first aid for common afloat injuries), all done under its counselor, and this ladder leaves those drills to the badge or a certified course. The badge is sailed with a buddy, not single-handed, so it is evidence for rung 4 once a mentor has also seen one single-handed outing under watch. Rungs 1 to 3 are steps toward it. A proposal until Scouting America or a maintainer confirms it.
+- credential: Swimmer classification (Scouting America swimmer test)
+  issuer: Scouting America
+  rung: 3
+  url: https://www.scouting.org/cub-scout-activities/swimmers-test
+  note: Reused unchanged from the live Swimming ladder. A proposal until Scouting America or a maintainer confirms it.
+sources:
+- title: Small-Boat Sailing merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/small-boat-sailing/
+  used_for: topics of all four rungs (cited, never copied)
+- title: Youth programs (Learn to Sail, Reach)
+  publisher: US Sailing
+  url: https://ussailing.org/education/youth/
+  used_for: how beginner small-boat instruction is offered, rungs 2 to 4
+- title: Learn to Sail
+  publisher: US Sailing
+  url: https://www.ussailing.org/education/youth/learn-to-sail/
+  used_for: small-boat courses by certified instructors and the Smallboat Sailor path, rungs 2 to 4
+- title: Course books (Learn Sailing Right)
+  publisher: US Sailing
+  url: https://www.ussailing.org/education/coursebooks/
+  used_for: beginner and intermediate course books named in ways to learn
+- title: Small Boat Level 1 Instructor
+  publisher: US Sailing
+  url: https://www.ussailing.org/education/instructor/small-boat-instructor-programs/level-1-instructor/
+  used_for: instructors sign off skills, dinghy experience and water comfort checks
+- title: Wearing your life jacket
+  publisher: U.S. Coast Guard Boating Safety
+  url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+  used_for: the life jacket line on every rung
+license: CC-BY-4.0
