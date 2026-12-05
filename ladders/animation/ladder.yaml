@@ -1,0 +1,146 @@
+id: animation
+name: Animation
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: animation
+summary: >
+  Making drawings, puppets and models seem alive: from flipping a flipbook and
+  making a toy walk in a stop-motion app, to animating acting, weight and
+  dialogue, to writing, directing and finishing festival-quality animated films
+  with a voice of their own and leading a production across the pipeline, at
+  the depth of an MFA in animation or a working studio artist.
+why_it_matters: >
+  Animation tells stories, explains ideas and builds worlds in film, television,
+  games, science and advertising. Software and generative tools now fill in
+  frames and turn out routine motion, so the animators who matter are the ones
+  whose acting choices, timing and storytelling are their own, and who can
+  judge and direct the tools instead of being replaced by them.
+scope: >
+  Animation in three main techniques, hand-drawn and digital 2D, stop-motion,
+  and 3D computer animation, plus experimental forms. It covers the classic
+  principles of animation, timing and spacing, character acting and lip sync,
+  storyboarding and animatics, layout, rigging and the 3D pipeline, compositing,
+  working to notes in a production pipeline, and directing a short, together
+  with credit, copyright and the ethics of generative tools. Live-action
+  filmmaking, camera crews and editing belong to Filmmaking and Video; drawing
+  for its own sake and still images to Illustration and Drawing and Painting;
+  3D modeling for making objects to 3D Modeling; interactive work to Game
+  Development. Stop-motion Animation is a skill ladder that counts toward this
+  one. Beyond 100 (a note, not a rung): feature or series direction, a body of
+  festival work, supervising a studio department, and years of professional
+  practice in a guild such as The Animation Guild.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [illustration]
+  feeds: [filmmaking, game-development]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Video and Filmmaking or Filmmaking project exhibit with stop-motion work, judged at a county fair
+    issuer: 4-H (Cooperative Extension; examples, University of Minnesota Extension and Colorado State University Extension)
+    rung: 20
+    url: https://extension.umn.edu/4-h-projects/4-h-video-and-filmmaking-project
+    note: About rungs 20 to 30, depending on the judging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Animation merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/animation/
+    note: About rungs 30 to 40 (explaining several of the classic principles, projects in two techniques, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Film & Animation (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    note: About rungs 55 to 65; a national medal reads closer to 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: BFA in animation with a capstone film (for example, USC School of Cinematic Arts)
+    issuer: Accredited colleges and universities (USC, one example of many)
+    rung: 80
+    url: https://cinema.usc.edu/animation/
+    note: About this rung for a strong graduate with depth in one specialty. Proposal until a maintainer confirms.
+  - credential: Student Academy Awards, finalist in the animation category
+    issuer: Academy of Motion Picture Arts and Sciences
+    rung: 90
+    url: https://www.oscars.org/saa/apply
+    note: About rungs 90 to 100; only films made for college coursework qualify. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MFA in animation (for example, CalArts Experimental Animation, USC Animation and Digital Arts, UCLA Animation Workshop)
+    issuer: Accredited universities and art schools (three examples of many)
+    rung: 100
+    url: https://calarts.edu/academics/programs-and-degrees/mfa-experimental-animation
+    note: About this rung when the thesis film is festival quality; the degree alone is not the rung. Proposal until a maintainer confirms.
+  - credential: Master of Arts in Character Animation and Animated Filmmaking
+    issuer: GOBELINS Paris
+    rung: 100
+    url: https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking
+    note: About this rung for a graduate whose end-of-studies film is festival quality. Proposal until a maintainer confirms.
+sources:
+  - title: MFA Experimental Animation
+    publisher: California Institute of the Arts (CalArts)
+    url: https://calarts.edu/academics/programs-and-degrees/mfa-experimental-animation
+    used_for: defining rung 100 (a three-year program with a first-year project, thesis proposal and thesis review; technique and theory together; festival submission; careers in studio production, teaching and personal practice)
+  - title: John C. Hench Division of Animation and Digital Arts
+    publisher: University of Southern California, School of Cinematic Arts
+    url: https://cinema.usc.edu/animation/
+    used_for: rungs 80 and 100 (BFA ending in a final film; three-year MFA ending in a thesis film; storyboarding, character animation, a range of techniques and collaboration across divisions)
+  - title: Animation Workshop MFA curriculum
+    publisher: University of California, Los Angeles, School of Theater, Film and Television
+    url: https://animation.filmtv.ucla.edu/program/curriculum
+    used_for: rungs 60 to 100 (a first year in hand-crafted animation, a second in computer animation, a thesis year with a committee; writing for animation, life drawing, layout, stop-motion, character animation and directing)
+  - title: Master of Arts in Character Animation and Animated Filmmaking
+    publisher: GOBELINS Paris
+    url: https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking
+    used_for: rungs 70 to 100 (script, storyboard and complex character animation; directing; an end-of-studies film made in studio-like conditions with mixed teams; demo reel and portfolio; studio roles from layout and compositing to director)
+  - title: Committees and groups
+    publisher: The Animation Guild, IATSE Local 839
+    url: https://animationguild.org/committees/
+    used_for: rungs 70 to 100 (the union representing animation artists, writers and technicians; its AI committee, storyboard, timing and technical director committees, and education about unpaid skills tests)
+  - title: Animation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/animation/
+    used_for: placing the badge at about rung 30 (explaining a chosen set of the classic principles, projects in two techniques, careers)
+  - title: 4-H Video and Filmmaking project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-video-and-filmmaking-project
+    used_for: rungs 5 to 30 (stop-motion as a youth project, judged fair exhibits)
+  - title: 4-H Filmmaking project
+    publisher: Colorado State University Extension
+    url: https://co4h.colostate.edu/4h-project/4-h-filmmaking-project
+    used_for: rungs 10 to 30 (youth filmmaking project and fair exhibits)
+  - title: Media Arts at a Glance
+    publisher: National Coalition for Core Arts Standards
+    url: https://www.nationalartsstandards.org/sites/default/files/2021-11/Media%20Arts%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+    used_for: rungs 0 to 50 (creating, producing, responding and connecting in school media arts; planning, constructing and presenting; copyright and fair use)
+  - title: Categories (Film & Animation)
+    publisher: Alliance for Young Artists & Writers, Scholastic Art & Writing Awards
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    used_for: placing a regional Gold Key at about rung 60
+  - title: Student Academy Awards, how to apply
+    publisher: Academy of Motion Picture Arts and Sciences
+    url: https://www.oscars.org/saa/apply
+    used_for: placing a finalist film at about rung 90 (college coursework films only; an animation category)
+  - title: The Illusion of Life, Disney Animation (Frank Thomas and Ollie Johnston)
+    publisher: Disney Editions (catalogue record, Open Library)
+    url: https://openlibrary.org/works/OL2924610W
+    used_for: the classic principles of animation named at rungs 15 to 30; cited, never copied
+  - title: The Animator's Survival Kit (Richard Williams)
+    publisher: Faber and Faber (catalogue record, WorldCat)
+    url: https://search.worldcat.org/title/The-animator's-survival-kit/oclc/56213921
+    used_for: timing and spacing, walks, weight, acting and dialogue at rungs 10 to 40; cited, never copied
+  - title: Pencil2D
+    publisher: Pencil2D project
+    url: https://www.pencil2d.org/
+    used_for: a free, open source hand-drawn animation tool for rungs 10 to 30
+  - title: Copyright and Artificial Intelligence, Part 2 (announcement)
+    publisher: U.S. Copyright Office
+    url: https://copyright.gov/newsnet/2025/1060.html
+    used_for: rungs 60 and 80 (human authorship and AI-generated imagery)
+  - title: Computer workstations, good working positions
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/etools/computer-workstations/positions
+    used_for: posture and screen-break safety entries at rungs 10 and 15
+license: CC-BY-4.0
