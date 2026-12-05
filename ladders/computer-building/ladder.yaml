@@ -1,0 +1,55 @@
+id: computer-building
+name: Computer Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Knowing what is inside a computer and building one, from naming the parts and opening an old desktop safely to planning a compatible build on a budget, assembling it, installing an operating system and setting it up to last.
+why_it_matters: A young person who has built a computer understands the machines everyone depends on, can repair and upgrade instead of replacing, and has taken the first hands-on step into IT support, networking and hardware engineering.
+scope: Desktop computer parts, safe handling and static, compatibility and budgets, assembly, first start and fixing start-up problems, operating system and driver installation, accounts, updates and backups, and responsible recycling. Supporting other users, networks and administering systems belong to the IT Support and Networking field ladder above it; circuit design and soldering to Electronics.
+rungs:
+- slug: know-the-parts
+  name: Know the Parts
+- slug: inside-an-old-computer
+  name: Inside an Old Computer
+- slug: plan-a-build
+  name: Plan a Build
+- slug: build-and-set-up
+  name: Build and Set Up
+counts_toward:
+- ladder: it-and-networking
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - it-and-networking
+  - electronics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Digital Technology merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/digital-technology
+  used_for: 'youth scope: comparing computers, phones and consoles, taking apart an old device to see the parts inside, backups and responsible e-waste recycling (rungs 1 and 2; cited, never copied)'
+- title: CompTIA A+ Core 1 and Core 2
+  publisher: CompTIA
+  url: https://www.comptia.org/en-us/certifications/a/core-1-and-2-v15
+  used_for: the hardware, installation and troubleshooting topics a builder meets, set well below the A+ bar (rungs 3 and 4)
+- title: IT Support and Networking field ladder, rungs 15 and 30
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/it-and-networking/
+  used_for: calibration; rung 2 here matches the field's rung 15 and the top rung meets every can-do of its rung 30
+- title: Electronics donation and recycling
+  publisher: U.S. Environmental Protection Agency
+  url: https://www.epa.gov/recycle/electronics-donation-and-recycling
+  used_for: donating, reusing and recycling old computers and batteries (rung 1)
+- title: Cisco Networking Academy
+  publisher: Cisco
+  url: https://www.netacad.com/
+  used_for: free hardware basics and IT essentials courses (rungs 2 to 4)
+license: CC-BY-4.0
