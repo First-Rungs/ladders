@@ -1,0 +1,40 @@
+# Review: Action Camera Filming 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review (did not write the draft). Pull request #258, branch `parallel-06/action-camera-filming`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm ci`, `npm test` (0 failures), `npm run check` (188 ladders, all pass) and `node site/build.mjs` (188 ladders, 1514 rung pages) pass before and after the fixes. CI `checks` passed on the draft commit, so no merge of main was needed. The branch changes only `ladders/action-camera-filming/`, `docs/dossiers/action-camera-filming.md` and this review. No own icon (`icon: filmmaking`, allowed for a skill ladder under its field ladder).
+2. **Sources.** Opened: NSAA Your Responsibility Code (ten points confirmed, including "stop only where you are visible from above and do not restrict traffic"; nothing on cameras); Petzl helmet camera FAQ (camera mounts not authorized because glue or an attached object can change how the helmet absorbs an impact; the page names no helmet type, and Petzl makes climbing and work helmets); U.S. Center for SafeSport MAAPP locker room one-pager (no recording capability of any device used by participants in locker rooms or changing areas during in-program activities, with a narrow media exception); NSAA terrain park safety (Park SMART: look before you drop, respect the features and other users; nothing on where to stand, see fixes); IMBA Rules of the Trail (six rules confirmed); Colorado State 4-H Filmmaking project (live); StudioBinder frame rate guide (added, see fixes). Reused from live ladders and not reopened: Scouting America Moviemaking, Khan Academy Pixar in a Box, StudioBinder YouTube, UMN 4-H Video and Filmmaking, Shotcut, Free Music Archive, Creative Commons licenses, Common Sense Education. Nothing marked unverified on the safety side.
+3. **Originality.** Can-dos and bodies are First Rungs' own wording. The NSAA code and SafeSport rule are paraphrased, not quoted. The Moviemaking merit badge is cited as Scouting America's program only, never used as a rung title.
+4. **Template and voice.** Four named rungs, six can-dos each, head, hands and heart on every rung, every can-do starts with "Can", yes/no observable, mentor check on each. "The learner" throughout. No kid or kids, ages, percentages, exclamation marks, hype, Patrol Family words or dates in the ladder files.
+5. **Calibration.** Filmmaking and Video rungs 10, 20 and 30 read against the dossier's mapping: every can-do of 10 and 20 is met (rung 1 covers all of 10; 20's shot sizes, music permission, storyboard, trim and title, purposeful movement and taking turns are met at rungs 3 and 4). Rung 30's script, tripod and pan, angles and story arc are not taught, so 20 is right and matches Video Editing. The batch line's second target, Alpine Skiing (`skiing-field`), is honestly declined: even field rung 10 asks for skiing (gear, wedge, getting up), the ladder teaches no sport, and the scope, sources and dossier all say so. Rung 4's `next` to `video-editing` `cuts-and-pacing` (Video Editing order 3) is a valid slug and a sensible step after a first highlight.
+6. **Safety.** See below; one Safety Gate (rung 3, moving follow-shots), now written out in full in the dossier.
+7. **Automation check.** Rung 2 compares stabilization and horizon levelling on and off; rung 4 has the learner keep, change or reject an app's automatic highlight with reasons. Planning with the athlete, choosing a safe position, consent and music rights stay human work. Good.
+
+## Points checked hardest
+- **Safety Gate and the ratified patterns.** ops/FOR-JORDAN.md lists the Skiing and Snowboarding gates (lift; trees, powder and steeps; snowboard jumps) as ratified with the ladders, and only the shared rung 60 backcountry gate as pending. The ratified rung pages use the form "a parent or instructor confirms it" (jumps: an instructor or coach, or the parent accepts the liability). The draft described the pattern as "a qualified adult watching first" and gave no gate text in the dossier although it said "below"; the gate is now written in the FOR-JORDAN format and the rung 3 safety entries match it word for word.
+- **The camera never overrides the activity.** Rung 1 films on foot only; rung 2 only where the learner already goes safely without a camera; rung 3 defaults to a fixed position and gates moving shots; the athlete chooses what to try and either person can stop the shot.
+- **Traffic, roads, parks and changing areas.** The draft said the learner "never handles the camera while moving in traffic", which read as if riding in traffic with a running camera was fine. Now: the camera is started, stopped and checked only when stopped in a safe place, and the learner never films while riding on roads or in traffic. Terrain park run-ins are added to features and landings. The changing-area rule appeared only at rung 2, after the first filming of people; it is now on rung 1 too, with restrooms named.
+- **Water.** Swimming's supervision applies, and the filmer is now stated never to count as a swimmer's lookout (eyes on a screen are not eyes on a swimmer).
+
+## Findings, ranked
+1. **Safety: "never handles the camera while moving in traffic" implied traffic filming was allowed** (rung 2 heart-1 safety). Fixed as above, also in the scope.
+2. **Safety: Safety Gate text missing** from the dossier, and the pattern misdescribed. Fixed: gate written in FOR-JORDAN format, rung 3 yaml and page entries aligned (parent or instructor confirms; terrain a step easier; gap to stop or avoid; camera mounted or held without looking at the screen; no parks, roads or traffic; qualified adult present until the ruling).
+3. **Safety: no recording-in-changing-areas rule at rung 1.** Fixed.
+4. **Safety: a friend could jump for the camera without the jumps gate.** Fixed: rung 3 heart-1 entry now requires the friend's own sport ladder's jumps gate (as on Snowboarding).
+5. **Safety: water filming at rung 3.** Fixed: Swimming supervision named, filmer never the lookout.
+6. **Rung 2 hands-2 filmed "a short ride" without saying how.** Fixed: camera mounted and started before setting off; the example now starts the camera at the top.
+7. **Source claim overstated: NSAA terrain park page** does not say where to stand. Fixed: used_for now says the stay-out-of-landings rule is the ladder's own application of Park SMART.
+8. **Code name.** The rung pages called it the "Skiing Responsibility Code"; NSAA and the live Skiing ladders call it Your Responsibility Code. Fixed, and "not blocking the trail" now follows the code's "do not restrict traffic".
+9. **Helmet source.** Petzl is a climbing and work helmet maker and its page names no helmet type. One search found no ski-helmet maker or neutral standard statement (published evidence on helmet cameras is mixed). Kept as one maker's example, labelled as such; the rule stays "follow your own helmet maker". Not fixed further: a ski-helmet maker's manual would be a better example if a maintainer finds one.
+10. **Frame rate rested on general knowledge.** Fixed: StudioBinder's frame rate guide added as a source and rung 2 way to learn (higher frame rate played back at a normal rate gives slow motion). Stabilization still rests on general knowledge; the can-do asks the learner to compare, not to know a menu.
+11. **builds_on** listed only the field ladders, though learners at rungs 0 to 30 are far more likely to be on the Skiing or Snowboarding skill ladders. Fixed: `skiing` and `snowboarding` added.
+12. **IMBA used_for** said "leaves no trace", which the poster words as respect the landscape. Fixed.
+
+## Fixes made
+`ladder.yaml` (scope, builds_on, source notes, StudioBinder frame rate source), `rungs/first-clips.md`, `rungs/mounts-and-settings.md`, `rungs/filming-a-friend.md`, `docs/dossiers/action-camera-filming.md` (gate text, review sources, helmet note).
+
+## Ready to merge
+Yes, as a draft, once the coordinator places the rung 3 gate in ops/FOR-JORDAN.md. Follow-up for shared files: a scope note on Skiing, Snowboarding and Alpine Skiing pointing here, if consolidation wants it.

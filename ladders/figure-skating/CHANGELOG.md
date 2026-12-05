@@ -1,0 +1,10 @@
+# Changelog
+
+## 0.1.0
+- First draft. A reference field ladder built to the same structure as Piano, French and American Sign Language: it maps the leading United States skating programs side by side onto 0 to 100 and authors no can-dos.
+- Learn to Skate USA (Snowplow Sam, Basic 1 to 6, Pre-Free Skate, Free Skate 1 to 6) fills the low rungs, with finer rungs 5, 15 and 25 so each pair of Basic levels has a rung of its own; the Ice Skating skill ladder is meant to count toward these rungs.
+- The U.S. Figure Skating standard tests (skating skills and singles, Pre-Preliminary to Gold, with the former names in each note), the Bronze to Gold pairs and free dance tests, and the adult track, each level named and linked to its publisher, never its curriculum or test text. Every placement is First Rungs'.
+- PSA coach ratings and U.S. Figure Skating coach compliance listed in the credential crosswalk for reference.
+- Every rung has a light page with a summary, the standards at that rung, evidence, safety (helmets for beginners; jumps, spins, lifts and throws only from a qualified coach) and ways to learn.
+- New icon `icons/figure-skating.svg` (a skate boot on a green blade).
+- Independent Review: the renamed test levels corroborated by a second club notice and an adult-skater guide and labelled unverified against U.S. Figure Skating's own chart; the pairs and free dance names labelled unverified; PSA rating names confirmed on a member club page; three sources added.
