@@ -86,7 +86,7 @@ credential_crosswalk:
   - credential: Regeneron International Science and Engineering Fair, Animal Sciences category (finalist)
     issuer: Society for Science
     rung: 60
-    url: https://www.societyforscience.org/isef/
+    url: https://www.societyforscience.org/isef/animal-sciences/
     note: About this rung's research and analysis can-dos for a finalist with an approved animal sciences project; the ration and genetics can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: Professional Animal Scientist (PAS)
     issuer: American Registry of Professional Animal Scientists (ARPAS)
@@ -114,7 +114,7 @@ sources:
   - title: Guide for the Care and Use of Agricultural Animals in Research and Teaching
     publisher: American Society of Animal Science and partner societies
     url: https://www.asas.org/services/ag-guide
-    used_for: the animal care and use protocol at rung 70 and research ethics at 80; found by search, page not opened by the drafter
+    used_for: the animal care and use protocol at rung 70 and research ethics at 80 (the page announces the fourth edition and links the PDF and EPUB)
   - title: Vertebrate Animal Rules
     publisher: Society for Science
     url: https://www.societyforscience.org/isef/international-rules/vertebrate-animals/

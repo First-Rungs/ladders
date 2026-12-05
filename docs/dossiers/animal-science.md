@@ -30,5 +30,5 @@
 ## Reused from live ladders, not reopened
 ARPAS membership page; Colorado State M.S. Plan A; CDC animal exhibits and Healthy Pets; Temple Grandin flight zone page; FFA SAE and Livestock Evaluation CDE; 4-H; Scouting America Animal Science merit badge page; Wisconsin and Texas A&M 4-H Veterinary Science curricula; SDSU 4-H Embryology; Merck Veterinary Manual; OpenStax Biology 2e and Anatomy and Physiology 2e; Khan Academy statistics; University of Edinburgh Animal Welfare course; WOAH animal welfare; PubMed; Society for Science ISEF; Crash Course Kids, SciShow Kids and Cornell Small Farms channels.
 
-## Not opened (unverified)
-ASAS Ag Guide page (https://www.asas.org/services/ag-guide, found by search); O*NET 19-1011.00.
+## Opened at Independent Review
+ASAS Ag Guide page (fourth edition, PDF and EPUB linked); O*NET 19-1011.00 (Animal Scientists: nutrition and feed research, sharing findings, advising producers); Society for Science ISEF page and the Animal Sciences (ANIM) category; ARPAS membership page; Colorado State Plan A M.S.; FFA Veterinary Science CDE and Agriscience Fair; Oklahoma State Agriscience Fair CDE (Animal Systems); Scouting America Animal Science merit badge; Texas A&M Veterinary Science Certificate Program high school page. See docs/reviews/animal-science.md.
