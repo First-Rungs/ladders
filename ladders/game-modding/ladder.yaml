@@ -1,0 +1,54 @@
+id: game-modding
+name: Game Modding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: game-development
+summary: Changing games that already exist, from custom levels in a built-in editor and safely installed mods to new textures, data changes and scripted mods that add a whole new game mode for other players.
+why_it_matters: Modding is how many game developers start. It lets a learner change a game they already love, see how a professional game is organized and learn scripting, art and design in small steps, while learning to respect licenses, credit others and stay safe with downloads and online communities.
+scope: 'Modifying existing games where the publisher allows it: built-in level and map editors, installing mods safely, resource and texture changes, data and configuration changes, scripted mods through a game''s modding interface, testing, version control, licenses and end-user agreements, crediting and sharing mods through parent-managed accounts. Building whole games belongs to Game Development; building in sandbox worlds to Sandbox World Building; pixel art to Pixel Art. Cheats and hacks that break a game''s rules for other players, or get around copy protection, are out of scope.'
+rungs:
+- slug: level-editor
+  name: Level Editor
+- slug: safe-mods
+  name: Safe Mods
+- slug: first-mod
+  name: First Mod
+- slug: scripted-game-mode
+  name: Scripted Game Mode
+counts_toward:
+- ladder: game-development
+  rung: 25
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - block-coding
+  - python-basics
+  feeds:
+  - game-development
+  - pixel-art
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Luanti Modding Book
+  publisher: rubenwardy and the Luanti (formerly Minetest) community
+  url: https://rubenwardy.com/minetest_modding_book/en
+  used_for: the order of a first scripted mod in an open source game (folders, nodes, items, scripts, testing) for rungs 3 and 4
+- title: Minecraft Creator documentation, getting started with add-ons
+  publisher: Microsoft (Mojang Studios)
+  url: https://learn.microsoft.com/minecraft/creator/documents/gettingstarted
+  used_for: one example of a publisher's own route for installing and building add-ons such as resource and behaviour packs (rungs 2 and 3; an example, not an endorsement)
+- title: Game Design merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/game-design
+  used_for: changing rules and predicting the effect, testing and intellectual property in games (rungs 1 and 4; cited, never copied)
+- title: Game Development field ladder, rungs 10 to 25
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/game-development/
+  used_for: calibration; the top rung meets every can-do of the field's rung 25
+license: CC-BY-4.0

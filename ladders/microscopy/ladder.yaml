@@ -1,0 +1,64 @@
+id: microscopy
+name: Microscopy
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Seeing the small living world clearly and honestly, from a hand lens and stereo microscope to focusing a compound light microscope, making wet mounts of pond water, staining and comparing plant, animal and protist cells at a school lab bench, and measuring and photographing cells with an accurate scale.
+why_it_matters: The microscope is where most young people first meet cells and the crowded life in a drop of pond water. Careful looking, drawing to scale and honest images are habits every biologist, clinician, lab technician and materials scientist relies on, and they are the part an image-recognition tool cannot do for the learner.
+scope: 'Light microscopy for school and club science: hand lenses, stereo (dissecting) and handheld digital microscopes, the parts and care of a compound light microscope, focusing from low to high power, magnification, field of view and resolution, plain water wet mounts, pond-water microorganisms, simple stains (iodine, methylene blue) in a school lab, plant, animal and protist cells, mitosis on prepared slides, biological drawing to scale, measuring with an eyepiece scale and stage micrometer, digital imaging with a scale bar and honest image handling, and checking AI image identification against a key. Electron microscopy is named, not practiced. Rungs 1 to 3 can happen at home or in a club with a hand lens, a student microscope, prepared slides and plain water wet mounts, with an adult; stains, blades and lab specimens wait for rung 4, which sits behind the existing lab Safety Gate (Lab Safety and Technique rung 5, the same gate as Biology rung 35 and Chemistry rung 25), and no new gate is written here. Microbes are never cultured at home. Cell biology beyond what the microscope shows, genetics, evolution and field surveys belong to the Biology field ladder; plant tissues and keys to Botany and Plant Science; bench safety to Lab Safety and Technique. The ladder counts toward no field rung, because no single field rung is fully met: its top rung meets Biology rung 40 head-1 (cells, their parts and how they divide) and hands-1 (wet mount, low to high power, drawing to scale), but not that rung''s genetics, natural selection, field survey and dissection can-dos; rung 1 meets Biology rung 20 hands-2 and Botany and Plant Science rung 10 hands-2 (a hand lens and a sketch), which sit beside content can-dos this ladder does not teach.'
+rungs:
+- slug: looking-closer
+  name: Looking Closer
+- slug: the-compound-microscope
+  name: The Compound Microscope
+- slug: wet-mounts-and-pond-life
+  name: Wet Mounts and Pond Life
+- slug: stained-cells
+  name: Stained Cells at the Lab Bench
+- slug: measuring-and-imaging
+  name: Measuring and Imaging Cells
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - lab-safety-and-technique
+  feeds:
+  - biology
+  - botany-and-plant-science
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: K-12 education and Project MICRO
+  publisher: Microscopy Society of America
+  url: https://microscopy.org/k-12
+  used_for: the youth bottom of the ladder (hand lenses and low-power scopes before compound microscopes, pond water, crystals and fingerprints, a microscope lab journal) at rungs 1 to 3 (cited, never copied)
+- title: Molecular Expressions Microscopy Primer, K-12 resources
+  publisher: Florida State University and the National High Magnetic Field Laboratory
+  url: https://micro.magnet.fsu.edu/primer/resources/k12.html
+  used_for: pointer to youth microscopy resources and the wider primer on optics, magnification and resolution at rungs 2 and 5
+- title: DOTS Microscope Activity Plan
+  publisher: Wisconsin 4-H Youth Development, University of Wisconsin-Madison Extension
+  url: https://fyi.extension.wisc.edu/environmentaleducation/files/2024/10/DOTS-Microscope-Activity-Plan-2024.pdf
+  used_for: a handheld digital microscope used by a youth group to draw and compare both sides of a leaf at rung 1
+- title: Stanford bioengineer designs diagnostic microscope costing less than $1 (the Foldscope)
+  publisher: Stanford Medicine
+  url: https://med.stanford.edu/news/all-news/2014/03/bioengineer-designs-diagnostic-microscope-costing-less-than-1.html
+  used_for: low-cost folding paper microscopes as a way into microscopy at rungs 2 and 3
+- title: Biology 2e
+  publisher: OpenStax, Rice University
+  url: https://openstax.org/details/books/biology-2e
+  used_for: cell structure, light versus electron microscopy and mitosis at rungs 4 and 5 (book page confirmed by the Independent Review; chapter contents not checked; already cited by Biology and Botany and Plant Science)
+- title: BioInteractive
+  publisher: Howard Hughes Medical Institute
+  url: https://www.biointeractive.org/
+  used_for: cell biology and image-based classroom resources at rungs 4 and 5 (confirmed by the Independent Review; already cited by Biology)
+- title: Potentially Hazardous Biological Agents rules
+  publisher: Society for Science (Regeneron ISEF)
+  url: https://www.societyforscience.org/isef/international-rules/potentially-hazardous-biological-agents/
+  used_for: no culturing of microbes at home at rung 3 (confirmed by the Independent Review, which found no culturing at home even at BSL-1; already cited by Biology rung 35)
+license: CC-BY-4.0
