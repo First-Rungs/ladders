@@ -6,8 +6,8 @@ title: First Programs
 can_dos:
 - id: microcontrollers-1-head-1
   facet: head
-  text: Can explain that a microcontroller is a small computer on one chip that keeps one stored program, runs it over and over, reads inputs and switches outputs, and name several everyday things that have one inside.
-  mentor_check: Ask them what the board does after the program is uploaded and the cable is unplugged, and to name three things at home that contain a microcontroller.
+  text: Can explain that a microcontroller is a small computer on one chip that keeps one stored program, runs it over and over, reads inputs and switches outputs, and name several everyday things that have one inside, saying which of them run on batteries and which plug into the wall.
+  mentor_check: Ask them what the board does after the program is uploaded and the cable is unplugged, and to name three things at home that contain a microcontroller and say how each is powered.
 - id: microcontrollers-1-hands-1
   facet: hands
   text: Can write a block-based or text program that blinks a light or shows a pattern, try it in a simulator, upload it to a real board and change the timing so the change is visible.
@@ -18,8 +18,8 @@ can_dos:
   mentor_check: Press the button or tilt the board and ask them to show the part of the program that responds.
 - id: microcontrollers-1-heart-1
   facet: heart
-  text: Can power a board only from a computer's USB port or a small battery pack fitted the right way round, keep projects away from wall outlets, and hand any loose coin battery straight to an adult.
-  mentor_check: Ask how the board gets its power and what they do with a loose coin battery, then watch them set up.
+  text: Can power a board only from a computer's USB port or a small battery pack fitted the right way round, explain why projects stay away from wall outlets and cords, and hand any loose coin battery straight to an adult.
+  mentor_check: Ask how the board gets its power, why it never goes near a wall outlet and what they do with a loose coin battery, then watch them set up.
 - id: microcontrollers-1-heart-2
   facet: heart
   text: Can keep going when an upload fails by checking the cable, the board chosen in the editor and the code one at a time, and ask for help after trying.
@@ -69,10 +69,10 @@ Thinks the program runs on the laptop rather than the board; gives up when the f
 
 ## How a mentor checks it
 
-- `microcontrollers-1-head-1`: Ask what the board does after the cable is unplugged, and to name three things at home with a microcontroller inside.
+- `microcontrollers-1-head-1`: Ask what the board does after the cable is unplugged, and to name three things at home with a microcontroller inside and how each is powered.
 - `microcontrollers-1-hands-1`: Ask them to change the blink speed and upload it again while you watch.
 - `microcontrollers-1-hands-2`: Press the button or tilt the board and ask them to show the part of the program that responds.
-- `microcontrollers-1-heart-1`: Ask how the board gets its power and what they do with a loose coin battery, then watch them set up.
+- `microcontrollers-1-heart-1`: Ask how the board gets its power, why it never goes near a wall outlet and what they do with a loose coin battery, then watch them set up.
 - `microcontrollers-1-heart-2`: Ask about an upload that failed and what they checked.
 
 ## Safety
