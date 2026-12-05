@@ -1,0 +1,69 @@
+id: simple-machines
+name: Simple Machines
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: mechanical-engineering
+summary: >
+  Knowing the six simple machines (inclined plane, wedge, lever, wheel and
+  axle, pulley and screw), testing how each trades push for distance, finding
+  them at home and school, and combining two or more into a small working
+  machine.
+why_it_matters: >
+  Every machine, from a can opener to a crane, is built from a few simple
+  ones. A young person who can measure how a ramp, a lever or a pulley
+  changes the push needed has taken the first real step toward engineering.
+scope: >
+  Hands-on tests of the six simple machines with light loads and household
+  materials, measured with a ruler, a tape measure and a spring scale, and a
+  first compound machine built from them. Gears, cams and chain-reaction
+  machines belong to Mechanical Engineering rung 15 and the Chain-Reaction
+  Machines skill ladder; throwing machines to Catapults and Trebuchets; the
+  algebra of mechanical advantage and efficiency to Physics. Finishing this
+  ladder counts toward Mechanical Engineering rung 10.
+rungs:
+  - slug: ramps-and-wedges
+    name: Ramps and Wedges
+  - slug: levers-and-balance
+    name: Levers and Balance
+  - slug: wheels-pulleys-and-screws
+    name: Wheels, Pulleys and Screws
+  - slug: machine-finder
+    name: Machine Finder
+counts_toward:
+  - ladder: mechanical-engineering
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - mechanical-engineering
+    - brick-building
+    - rube-goldberg-machines
+    - catapults-and-trebuchets
+    - physics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Physics, section 9.3, Simple Machines
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/books/physics/pages/9-3-simple-machines
+    used_for: the six simple machines, the trade of force for distance, compound machines and friction losses (all rungs; cited, never copied)
+  - title: TeachEngineering
+    publisher: University of Colorado Boulder and partner institutions
+    url: https://www.teachengineering.org/
+    used_for: placing the six simple machines in the early grades as hands-on tests with light loads (rungs 1 to 4)
+  - title: Balancing Act simulation
+    publisher: PhET Interactive Simulations, University of Colorado Boulder
+    url: https://phet.colorado.edu/en/simulations/balancing-act
+    used_for: balancing a lever by moving loads and the fulcrum (rung 2)
+  - title: 4-H STEM programs (engineering and technology)
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/stem/
+    used_for: youth engineering projects where these tests are commonly run (rungs 1 to 4)
+license: CC-BY-4.0

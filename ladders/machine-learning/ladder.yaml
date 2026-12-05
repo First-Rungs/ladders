@@ -1,0 +1,110 @@
+id: machine-learning
+name: Machine Learning
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Teaching a computer to make predictions from examples and testing it
+  honestly, from training a first sorter with a no-code tool to a first model
+  in code with a held-out test, fair evaluation against a baseline, and a small
+  finished project with a model card that states its data, limits and fairness
+  checks.
+why_it_matters: >
+  Machine learning now sorts mail, reads scans, sets prices and recommends what
+  people see. AI assistants can write the code for a model in seconds, so the
+  lasting skill is knowing whether a model is any good: choosing the data,
+  testing it fairly, spotting a result that is too good to be true, and saying
+  plainly who it may fail.
+scope: >
+  A hands-on taster of the machine learning strand of the Artificial
+  Intelligence field ladder: learning from labelled examples with a no-code
+  tool; a first classifier and a first fitted line in a Python notebook with a
+  standard library; training, validation and test data; baselines,
+  overfitting, data leakage and measures that fit the problem; checking
+  model code an AI assistant wrote; and a small end-to-end project on a
+  documented public dataset or data the learner collected with permission,
+  finished with a model card. Neural network training, messy large-scale data,
+  feature engineering in depth, deploying a model as a service and monitoring
+  it belong to the Artificial Intelligence field ladder from rung 50;
+  statistical inference and experiments belong to Data Science and Analytics;
+  everyday use and judgment of AI tools belongs to AI Literacy; general
+  programming to Coding Basics and Software Development.
+rungs:
+  - slug: teach-a-sorter
+    name: Teach a Sorter
+  - slug: first-model-in-code
+    name: First Model in Code
+  - slug: test-it-honestly
+    name: Test It Honestly
+  - slug: a-model-with-a-model-card
+    name: A Model with a Model Card
+counts_toward:
+  - ladder: artificial-intelligence
+    rung: 40
+  - ladder: data-science
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [ai-literacy, coding-basics]
+  feeds: [artificial-intelligence, data-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Artificial Intelligence field ladder, rungs 10 to 50
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/artificial-intelligence/
+    used_for: calibration; the top rung, with the rungs below it, meets every can-do of the field's rung 40 and part of rung 50
+  - title: Data Science and Analytics field ladder, rungs 20 to 40
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/data-science/
+    used_for: calibration; the ladder meets every can-do of the field's rungs 25 and 30
+  - title: Five Big Ideas in AI, grade band progression charts
+    publisher: AI4K12 Initiative (AAAI and CSTA)
+    url: https://ai4k12.org/gradeband-progression-charts/
+    used_for: the learning big idea (training data, labels, how examples shape a model) at the bottom of the ladder (rung 1)
+  - title: Artificial Intelligence merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/artificial-intelligence
+    used_for: the youth bar for how AI learns from data and where it fails, and its bias and privacy concerns (rungs 1 and 4); cited, never copied; no crosswalk, because the badge sits at Artificial Intelligence rung 30 and covers chatbot use this ladder does not
+  - title: Teachable Machine
+    publisher: Google
+    url: https://teachablemachine.withgoogle.com/
+    used_for: rung 1 (training an image, sound or pose sorter by example with no code)
+  - title: Machine Learning Crash Course
+    publisher: Google
+    url: https://developers.google.com/machine-learning/crash-course
+    used_for: rungs 2 to 4 (linear and logistic regression, classification measures, datasets, generalization and overfitting, fairness), cited by topic
+  - title: Common pitfalls and recommended practices (scikit-learn user guide)
+    publisher: scikit-learn developers
+    url: https://scikit-learn.org/stable/common_pitfalls.html
+    used_for: rung 3 (data leakage, splitting before any preprocessing, never fitting on test data, reproducible results), cited by topic
+  - title: Intro to Machine Learning (Kaggle Learn)
+    publisher: Kaggle
+    url: https://www.kaggle.com/learn/intro-to-machine-learning
+    used_for: rungs 2 and 3 (a first model in code, validation), as a way to learn
+  - title: Model cards (Hugging Face Hub documentation)
+    publisher: Hugging Face
+    url: https://huggingface.co/docs/hub/model-cards
+    used_for: "rung 4 (what a model card holds: the model, intended uses and limits, training data, evaluation results, bias and ethical considerations)"
+  - title: Model Cards for Model Reporting (Mitchell and others, 2019)
+    publisher: arXiv
+    url: https://arxiv.org/abs/1810.03993
+    used_for: rung 4 (reporting results for different groups of people alongside intended use); already cited on Artificial Intelligence rung 70
+  - title: palmerpenguins
+    publisher: Allison Horst, Alison Hill and Kristen Gorman (data from Palmer Station LTER)
+    url: https://allisonhorst.github.io/palmerpenguins/
+    used_for: rung 2 example of a small, documented, openly licensed dataset with missing values (CC0)
+  - title: Practical Deep Learning for Coders
+    publisher: fast.ai
+    url: https://course.fast.ai/
+    used_for: the next step after rung 4, and the note that free notebook services exist and paid credit needs a parent's say
+  - title: Day of AI
+    publisher: MIT RAISE
+    url: https://dayofai.org/
+    used_for: free classroom lessons for rungs 1 and 4 (how AI learns, its effects on people)
+license: CC-BY-4.0
