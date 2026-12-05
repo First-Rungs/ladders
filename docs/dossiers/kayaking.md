@@ -1,0 +1,25 @@
+# Kayaking: source dossier (1.0.0 draft)
+
+**Kind and size.** The catalog lists `kayaking` as an authored skill ladder in Outdoors that counts toward `paddlesports`. Four named rungs: Meet the Kayak, First Paddle, Paddle Solo, Kayak Confidently. Four is enough because Paddlesports rungs 0 to 20 already hold the shared steps; the skill ladder follows them in kayak-only terms and models its structure on the merged Canoeing ladder.
+
+**What the top means.** Kayak Confidently is an introductory kayaking course completed: solo and paired paddling with forward, reverse, sweep and draw strokes on sheltered flatwater, controlled edging, the order of help, assisted-rescue and re-entry drills and a rescue-bag throw in a certified course, and noticing a tired or cold partner. It matches the topics of the Scouting America Kayaking merit badge and the American Canoe Association Level 1 Introduction to Kayaking (calm flat water sheltered from wind, waves and boat traffic, close enough to swim to shore). It excludes touring, overnight trips, sea or surf paddling, whitewater and rolling, which sit at ACA Level 2 and above and in the Whitewater ladder.
+
+**counts_toward: paddlesports 20.** Checked against each Paddlesports rung 20 can-do. Head 1 (capsize decisions) is kayaking 4 head 1; head 2 (order of help) is 4 head 2; hands 1 (forward, reverse, sweep, draw and steering strokes, solo and with a partner) is 4 hands 1; hands 2 (re-entry in a certified course) is 4 hands 2; hands 3 (rescue bag) is 4 hands 3; heart 1 is 4 heart 1. Paddlesports 15 is met by rung 3 (safety rules, deep-water float, solo course, guided capsize drill), 10 by rung 2 (weather checks, launch and land, turn, stop and back up; the partner items are met at rung 2 by paddling beside a partner and calling signals, and again at rung 4, which also allows a tandem kayak where the program uses one) and 5 and 0 by rungs 1 and 2. Paddlesports 25 (rowing, written trip plan, right-of-way, group day trip) and 30 (assisted rescues and tows at Essentials level, two kinds of craft) are not met. The top lands at 20. Placement to check: rung 2 does not include a partner-paced paddle in step (a tandem idea); the paired paddling at rung 4 stands in for it.
+
+**Bottom and middle.** Rung 1 is land and dock work: parts, sit-on-top versus sit-inside, life jacket fit, carrying and sitting in a held kayak. Rung 2 is a first supervised paddle on calm, shallow water with the double-bladed paddle and weather checks, after Swimming Water Competent. Rung 3 is solo paddling, sit-on-top versus sit-inside judgement and a guided capsize drill, after Deep-Water Swimmer.
+
+**Kayak-specific content.** Sit-on-top versus sit-inside (rungs 1 and 3); double-bladed paddle grip and strokes as outcomes; edging (rung 4); assisted rescue, paddle float and self-rescue gear, spray skirt and wet exit named as outcomes learned only in a certified course. The ACA Level 1 outline states spray skirts are not part of that course, so none is a can-do.
+
+**Safety.** Reuses the Paddlesports and Canoeing pattern. A fastened life jacket on every rung, never alone, an adult or certified instructor in charge, capsize drills and re-entry only in a certified course with a rescue boat or lifeguard, warm calm water, and the water rescue pattern on every rung (until certified as a lifeguard or rescuer the learner helps in a real emergency only by calling, reaching, throwing and rowing in a life jacket; never goes in). No stroke, rescue, wet-exit or self-rescue technique is described. Nobody enters ice, moving, flooded or cold water. Whitewater kayaking and rolling go to the Whitewater ladder. Safety Gates sit on `kayaking-3-hands-3` (guided capsize drill) and `kayaking-4-hands-2` (re-entry, assisted rescue and gear self-rescue).
+
+**Automation check.** No can-do is something AI or robots do routinely. Forecast reading (rung 2 head 2) asks for a judgement about conditions on the water, not for reading a feed. Paddling, rescue practice and noticing a cold partner stay human.
+
+**Icon.** Own `icons/kayaking.svg`: a long narrow hull with a green double-bladed paddle across it, distinct from the Paddlesports canoe and single paddle.
+
+**Placement decisions to check hardest.** (1) Paddlesports 20 and not 25. (2) Edging at rung 4 is a technique name used as an outcome; the reviewer should confirm no instruction is given. (3) Edging is folded into the stroke can-do at rung 4 to keep six can-dos. (4) The ACA Level 2 Essentials of Kayak Touring link is a course listing, not the outline PDF; the outline itself was not opened.
+
+**Sources opened.**
+- https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf (WebFetch)
+- https://www.scouting.org/merit-badges/kayaking/ (WebFetch)
+- https://americancanoe.org/event/level-2-essentials-of-kayak-touring-skills-course-121/ (WebFetch, found by one WebSearch)
+- Reused unchanged from live, reviewed ladders and not reopened: USCG life jacket page, ACA certified instructor policies, Red Cross swim lessons and YouTube channel, Scouting America swimmer test.
