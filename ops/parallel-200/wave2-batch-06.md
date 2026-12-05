@@ -10,8 +10,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `guitar` Guitar (field, reference; Arts; parent of: guitar-chords, electric-guitar, bass-guitar, ukulele; reference: map RCM Certificate Program; Trinity Rock & Pop side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music)
-2. [ ] `guitar-chords` Guitar Chords and Strumming (skill, authored; Arts; counts toward: guitar (this batch))
+1. [x] `guitar` Guitar (field, reference; Arts; parent of: guitar-chords, electric-guitar, bass-guitar, ukulele; reference: map RCM Certificate Program; Trinity Rock & Pop side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music) — merged [#332](https://github.com/First-Rungs/ladders/pull/332), review: PASS WITH FIXES (Trinity and ABRSM notes made honest about what is confirmed; Berklee course labeled; JustinGuitar link moved to home page)
+2. [x] `guitar-chords` Guitar Chords and Strumming (skill, authored; Arts; counts toward: guitar (this batch)) — merged [#347](https://github.com/First-Rungs/ladders/pull/347), review: PASS WITH FIXES (Music Performance 0 can-do covered; RSL Debut credential renamed and its extra asks stated; Music Will note softened)
 3. [ ] `electric-guitar` Electric Guitar (skill, authored; Arts; counts toward: guitar (this batch); **likely Safety Gate:** volume and hearing)
 4. [ ] `bass-guitar` Bass Guitar (skill, authored; Arts; counts toward: guitar (this batch))
 5. [ ] `ukulele` Ukulele (skill, authored; Arts; counts toward: guitar (this batch))
@@ -26,8 +26,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [ ] `wind-and-brass` Wind and Brass Instruments (field, reference; Arts; parent of: recorder, marching-band; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music)
 15. [ ] `recorder` Recorder (skill, authored; Arts; counts toward: wind-and-brass (this batch))
 16. [ ] `marching-band` Marching Band (skill, authored; Arts; counts toward: wind-and-brass (this batch), drums-and-percussion (this batch); **likely Safety Gate:** heat and long rehearsals)
-17. [ ] `beat-making` Beat Making (skill, authored; Arts; counts toward: music-composition, audio-production)
-18. [ ] `djing` DJing (skill, authored; Arts; counts toward: audio-production; **likely Safety Gate:** hearing; venues with adults)
+17. [x] `beat-making` Beat Making (skill, authored; Arts; counts toward: music-composition, audio-production) — merged [#335](https://github.com/First-Rungs/ladders/pull/335), review: PASS WITH FIXES (can-dos tightened so audio-production 0-20 and music-composition 0-10 are met whole; copyright wording aligned with Circular 56A)
+18. [x] `djing` DJing (skill, authored; Arts; counts toward: audio-production; **likely Safety Gate:** hearing; venues with adults) — merged [#350](https://github.com/First-Rungs/ladders/pull/350), review: PASS WITH FIXES (record pools removed; streaming and public-play claims narrowed to sources; online sharing aligned with WAVE-2; paid bookings rule added)
 19. [ ] `hip-hop-dance` Hip-Hop Dance (skill, authored; Arts; counts toward: dance)
 20. [ ] `magic-tricks` Magic Tricks (skill, authored; Arts; counts toward: theater-acting)
 
@@ -35,9 +35,28 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
+- **DJing (draft, skill ladder, PR #350, counts toward Audio and Music Production 15): no new gate; ruled with Audio and Music Production rung 35. Pattern followed: Stage Lighting and Sound (AP35).** Safe listening applies on every rung (WHO and NIOSH guidance). While a minor, the learner plays for an audience (rung 4 hands-2) only at a school, family or youth event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. That adult, or someone signed off at AP35, sets the sound system's power, speaker and cable positions and the level limit (WHO safe listening venue standard). The learner connects the controller only to the input given, wears earplugs near the speakers, and sets up or runs the system only after their own AP35 sign-off. Any paid booking needs a parent's or guardian's agreement and follows local youth-employment rules. Question: should this ladder rely on the AP35 gate as written? Options: (a) approve as written, ruled with AP35; (b) no audience play at all until the learner's own AP35 sign-off. Recommendation: (a); the adult owns every system and level decision, and (b) would rule out a student DJ at a school dance with a teacher running the PA.
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
+- guitar: ICON-MAP row `guitar,guitar` (new icon drawn); add `guitar` to music-performance `builds_on`, as for piano; music-performance's crosswalk could list Trinity Rock & Pop and RSL grades.
+- guitar: calibration flag: the Music merit badge sits at 20 on music-composition (composing option only) but 30 on music-performance and guitar; explain in the calibration tool or align.
+- guitar: before promotion, confirm ABRSM's guitar ARSM and any guitar Initial Grade, and Trinity Rock & Pop grade RQF levels from a Trinity qualification document.
+- guitar: institutions to consider: RSL Awards (Rockschool), Trinity College London Rock & Pop.
+- beat-making: add `beat-making` to `feeds` on audio-production and music-composition; ICON-MAP row `beat-making,audio-production`.
+- beat-making: institutions to consider: Interlochen Online, Carnegie Hall (Digital Music Production).
+- guitar-chords: add `guitar-chords` to `feeds` on guitar and music-performance; ICON-MAP row `guitar-chords,guitar`.
+- guitar-chords: house note needed (Coordinator): a skill ladder may count toward a reference field rung through one of that rung's parallel exam routes when it meets the rung summary and the reference ladder treats its systems as separate routes; the claim does not mean readiness for every exam mapped at that rung. This settles the same question for Electric Guitar, Bass Guitar and Ukulele.
+- guitar-chords: the guitar ladder's RSL Debut placement could cite https://www.rslawards.com/learn-acoustic-guitar/; consider adding Music Will to institutions.
+- djing: add `djing` to audio-production `feeds`; ICON-MAP row `djing,djing` (new icon drawn; glance at it on the full contact sheet, it can read as a cassette at 24 px).
+- djing: institutions to consider: Berklee Online, Point Blank Music School.
+
 ## Log
+
+- guitar: PR #332, PASS WITH FIXES, reference field ladder 0.1.0 (RCM, Trinity Rock & Pop, ABRSM, RSL side by side); about 18 drafting and 10 review web fetches.
+- beat-making: PR #335, PASS WITH FIXES, counts toward audio-production 20 and music-composition 10; about 10 drafting and 6 review web fetches.
+- guitar-chords: PR #347, PASS WITH FIXES, counts toward guitar 10 (rock and pop route) and music-performance 10; about 9 drafting and 6 review web fetches.
+- djing: PR #350, PASS WITH FIXES, counts toward audio-production 15; held entry (no new gate, under AP35); about 11 drafting and 8 review web fetches.
 
