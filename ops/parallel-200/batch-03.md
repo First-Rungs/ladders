@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `scientific-investigation` Scientific Investigation (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; youth sources: 4-H: STEM)
+1. [~] `scientific-investigation` Scientific Investigation (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; youth sources: 4-H: STEM) — PR pending
 2. [ ] `ecology-and-wildlife-biology` Ecology and Wildlife Biology (field, authored; Sciences & math; parent of: birding, insect-study, mammal-tracking, herping; youth sources: merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management)
 3. [ ] `birding` Birding (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Bird Study)
 4. [ ] `insect-study` Insect Study (skill, authored; Sciences & math; counts toward: biology, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Insect Study; **likely Safety Gate:** stings; collecting rules)
