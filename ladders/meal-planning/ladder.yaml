@@ -1,0 +1,86 @@
+id: meal-planning
+name: Meal Planning
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: meal-planning
+summary: Planning meals that are balanced, affordable and safe, from one meal for oneself to a week of meals for a household, with a shopping list, a budget, a prep schedule and a plan for leftovers.
+why_it_matters: Every household decides what to eat every day, and most food waste and food-budget strain start with no plan. A young person who can plan a week of meals that people like, that fits the budget and that respects everyone's needs takes real work off the family and keeps the skill for life.
+scope: 'Deciding what to eat and getting ready for it: balancing meals by food group, checking what is already at home, writing a shopping list, keeping to a food budget, planning around allergies and dietary needs, scheduling prep, and using leftovers safely so less food is thrown away. Cooking technique (knives, heat, cooking methods) belongs to the Culinary Arts field ladder; nutrition science belongs to Nutrition and Dietetics; household money beyond the food budget belongs to Personal Finance. No calorie counts, weight goals or body goals: this ladder is about food groups, cost, safety and the people being fed. It is not medical advice: a plan for a serious allergy or a medical diet follows the plan that person and their doctor or dietitian already have.'
+rungs:
+- slug: plans-a-meal
+  name: Plans a Meal
+- slug: plans-a-day
+  name: Plans a Day
+- slug: plans-a-household-week
+  name: Plans a Household Week
+- slug: runs-the-plan
+  name: Runs the Plan
+counts_toward:
+- ladder: nutrition
+  rung: 30
+- ladder: culinary-arts
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - nutrition
+  - culinary-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Dietary Guidelines for Americans, 2025-2030
+  publisher: U.S. Department of Agriculture and U.S. Department of Health and Human Services
+  url: https://realfood.gov/
+  used_for: food groups and whole versus highly processed foods as the basis for balance at every rung (cited, never copied)
+- title: Make a Plan (Healthy Eating on a Budget)
+  publisher: USDA MyPlate
+  url: https://www.myplate.gov/eat-healthy/healthy-eating-budget/make-plan
+  used_for: writing meals for the week, checking the freezer, cupboards and refrigerator first, a list by store section or food group, cooking extra for later meals (rungs 2 and 3)
+- title: Mastering Mealtime, How Meal Planning Can Save Time and Money
+  publisher: University of Illinois Extension, Eat.Move.Save.
+  url: https://eat-move-save.extension.illinois.edu/blog/mastering-mealtime-how-meal-planning-can-save-time-and-money
+  used_for: planning around the week's schedule, go-to meals that share ingredients, several food groups per meal, prep ahead and staying flexible (rungs 3 and 4)
+- title: Food Waste Prevention Part 2, Meal Planning
+  publisher: Utah State University Extension, Nutrition
+  url: https://extension.usu.edu/nutrition/research/food-waste-part-2.php
+  used_for: inventory before choosing meals, listing only what is missing, planning leftovers into later meals (rungs 3 and 4)
+- title: Meal Planning, Shopping and Budgeting (nutrition education materials)
+  publisher: USDA SNAP-Ed Connection
+  url: https://snaped.fns.usda.gov/resources/nutrition-education-materials/meal-planning-shopping-and-budgeting
+  used_for: the range of extension and SNAP-Ed materials on menus, unit prices and food budgets (rungs 3 and 4)
+- title: USDA Food Plans
+  publisher: USDA Food and Nutrition Administration, Center for Nutrition Policy and Promotion
+  url: https://www.fna.usda.gov/research/cnpp/usda-food-plans
+  used_for: comparing a household's weekly food spending with a published cost level (rung 4)
+- title: Safe Food Storage
+  publisher: Nutrition.gov (U.S. Department of Agriculture)
+  url: https://nutrition.gov/topics/food-safety/safe-food-storage
+  used_for: storage times, the FoodKeeper app and safe handling of leftovers (rungs 3 and 4)
+- title: 4 Steps to Food Safety
+  publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+  url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+  used_for: clean, separate, cook and chill applied to packed lunches and leftovers (rungs 2 and 4)
+- title: 'Food Allergies: What You Need to Know'
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
+  used_for: the major food allergens and "Contains" statements on labels (rungs 2 and 3)
+- title: How to Understand and Use the Nutrition Facts Label
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label
+  used_for: comparing two foods by serving size, added sugars, sodium and fiber while shopping (rung 3)
+- title: 4-H Cooking Project Curriculum
+  publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+  url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+  used_for: youth progression from food groups and kitchen hygiene to planning meals (bottom rungs)
+- title: 'merit badge: Cooking'
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/cooking/
+  used_for: youth source only, for the kinds of menu-planning and food-budget tasks young people take on; no wording or structure reused
+license: CC-BY-4.0
