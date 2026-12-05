@@ -38,7 +38,7 @@ next:
   rung: 20
 safety:
 - can_do: camping-3-hands-1
-  why: Every overnight campout at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills for that trip). Tent assignments follow the program's youth protection policy. Never bring a stove, heater, grill, charcoal or fuel lantern into a tent, even to warm up; burning fuel in a closed space can cause carbon monoxide poisoning.
+  why: Every overnight campout at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). Tent assignments follow the program's youth protection policy. Never bring a stove, heater, grill, charcoal or fuel lantern into a tent, even to warm up; burning fuel in a closed space can cause carbon monoxide poisoning.
 - can_do: camping-3-hands-2
   why: Untreated water can carry germs that cause serious illness. Follow the treatment product's directions; boiling, filtering and chemical treatment each stop different things (see the CDC guide). An adult confirms the method until a mentor signs this can-do off.
 - can_do: camping-3-head-2
@@ -87,7 +87,7 @@ Pitches the tent in the first flat spot without looking up; packs a summer bag f
 - `camping-3-heart-1`: Ask the rest of the group who pitched in and who looked out for others.
 
 ## Safety
-- `camping-3-hands-1`: Every overnight campout at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills for that trip). Tent assignments follow the program's youth protection policy. Never bring a stove, heater, grill, charcoal or fuel lantern into a tent, even to warm up; burning fuel in a closed space can cause carbon monoxide poisoning.
+- `camping-3-hands-1`: Every overnight campout at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). Tent assignments follow the program's youth protection policy. Never bring a stove, heater, grill, charcoal or fuel lantern into a tent, even to warm up; burning fuel in a closed space can cause carbon monoxide poisoning.
 - `camping-3-hands-2`: Untreated water can carry germs that cause serious illness. Follow the treatment product's directions; boiling, filtering and chemical treatment each stop different things (see the CDC guide). An adult confirms the method until a mentor signs this can-do off.
 - `camping-3-head-2`: At the first thunder, everyone leaves tents, tarps and picnic shelters and goes into a hard-roofed building or a closed vehicle, and stays until the storm has passed. A tent gives no protection from lightning. The adult in charge makes the call to move or to end the trip.
 
