@@ -6,8 +6,8 @@ title: Multi-Night Crew Member
 can_dos:
   - id: backpacking-4-head-1
     facet: head
-    text: 'Can help an adult plan a multi-night trip: the route, campsites, water sources, daily distance and climb, permits, the forecast and the trip plan left at home, checking any app''s distances against the map.'
-    mentor_check: Review the plan with them; ask where water is each day and which permit the trip needs.
+    text: 'Can help an adult plan a multi-night trip: the route, campsites, water sources, daily distance and climb, permits, the forecast and the weather signs that would turn the group back, and the trip plan left at home, checking any app''s distances against the map.'
+    mentor_check: Review the plan with them; ask where water is each day, which permit the trip needs and what weather would turn the group back.
   - id: backpacking-4-head-2
     facet: head
     text: 'Can explain what to do first if lost or stranded overnight: stop, stay calm, stay put, get sheltered and make themselves easy to find.'
@@ -84,7 +84,7 @@ Leaves planning to the adults; packs food for themselves only; does not know whi
 
 ## How a mentor checks it
 
-- `backpacking-4-head-1`: Review the plan with them; ask where water is each day and which permit the trip needs.
+- `backpacking-4-head-1`: Review the plan with them; ask where water is each day, which permit the trip needs and what weather would turn the group back.
 - `backpacking-4-head-2`: Give them a stranded-overnight scenario and ask what they would do, in order.
 - `backpacking-4-hands-1`: Ask the trip leader how they carried their share each day.
 - `backpacking-4-hands-2`: Check the menu before the trip and the leftovers after it.

@@ -40,7 +40,7 @@ safety:
   - can_do: backpacking-2-hands-3
     why: 'Untreated water can carry germs that cause serious illness. Follow the treatment product''s instructions; boiling, filtering and chemical treatment each stop different things (see the CDC guide).'
   - can_do: backpacking-2-hands-4
-    why: 'In bear country, follow the park''s storage rules exactly, keep stored food well away from the tents, and never keep food in a tent or pack overnight (National Park Service guidance).'
+    why: 'In bear country, follow the park''s storage rules exactly, store food well away from the tents, and never store food in a tent or a backpack (National Park Service guidance).'
 credentials:
   - credential: Tenderfoot and Second Class ranks (camping requirements)
     issuer: Scouting America
@@ -93,7 +93,7 @@ Carries the load on the shoulders with the hip belt loose; pitches the tent in a
 
 - `backpacking-2-hands-2`: Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). The adult checks the forecast, the plan and the gear before the group leaves.
 - `backpacking-2-hands-3`: Untreated water can carry germs that cause serious illness. Follow the treatment product's instructions; boiling, filtering and chemical treatment each stop different things (see the CDC guide).
-- `backpacking-2-hands-4`: In bear country, follow the park's storage rules exactly, keep stored food well away from the tents, and never keep food in a tent or pack overnight (National Park Service guidance).
+- `backpacking-2-hands-4`: In bear country, follow the park's storage rules exactly, store food well away from the tents, and never store food in a tent or a backpack (National Park Service guidance).
 
 ## Credentials
 

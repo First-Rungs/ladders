@@ -6,7 +6,7 @@ title: First Night Out
 can_dos:
   - id: backpacking-1-head-1
     facet: head
-    text: 'Can name the items every pack carries on a day hike and the extra gear a night out adds: a shelter, a sleeping bag, a sleeping pad, a warm layer for camp and a light.'
+    text: 'Can name the items every pack carries on a day hike and the extra gear a night out adds: a tent or other shelter to sleep in, a sleeping bag, a sleeping pad and a warm layer for camp.'
     mentor_check: Ask them to lay out their gear before packing and say what each item is for.
   - id: backpacking-1-head-2
     facet: head
@@ -29,9 +29,9 @@ next:
   - ladder: backpacking
     rung: carries-own-kit
 safety:
-  - can_do: backpacking-1-head-2
+  - can_do: backpacking-1-hands-2
     why: 'Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). The adult checks the forecast, the plan and the gear before the group leaves. A first night out stays close to the trailhead, so the trip can end early if the weather turns or the learner is cold or unwell.'
-  - can_do: backpacking-1-head-1
+  - can_do: backpacking-1-head-2
     why: 'Food storage follows the rules of the place: some campsites and parks require a bear canister, a locker or a hang. Ask the land manager before the trip.'
 credentials: []
 ways_to_learn:
@@ -79,5 +79,5 @@ An adult packs the bag for them; the pack sways and pulls them backwards; snacks
 
 ## Safety
 
-- `backpacking-1-head-2`: Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). The adult checks the forecast, the plan and the gear before the group leaves. A first night out stays close to the trailhead, so the trip can end early if the weather turns or the learner is cold or unwell.
-- `backpacking-1-head-1`: Food storage follows the rules of the place: some campsites and parks require a bear canister, a locker or a hang. Ask the land manager before the trip.
+- `backpacking-1-hands-2`: Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). The adult checks the forecast, the plan and the gear before the group leaves. A first night out stays close to the trailhead, so the trip can end early if the weather turns or the learner is cold or unwell.
+- `backpacking-1-head-2`: Food storage follows the rules of the place: some campsites and parks require a bear canister, a locker or a hang. Ask the land manager before the trip.
