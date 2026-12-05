@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `birding` Birding (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Bird Study) — [#153](https://github.com/First-Rungs/ladders/pull/153), review PASS WITH FIXES
 4. [x] `insect-study` Insect Study (skill, authored; Sciences & math; counts toward: biology, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Insect Study; **likely Safety Gate:** stings; collecting rules) — [#166](https://github.com/First-Rungs/ladders/pull/166), review PASS WITH FIXES
 5. [x] `botany-and-plant-science` Botany and Plant Science (field, authored; Sciences & math; parent of: plant-identification; youth sources: merit badge: Plant Science; 4-H: Gardens and Plants) — [#183](https://github.com/First-Rungs/ladders/pull/183), review PASS WITH FIXES
-6. [~] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science) — PR pending
+6. [x] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science) — [#197](https://github.com/First-Rungs/ladders/pull/197), review PASS WITH FIXES
 7. [ ] `astronomy` Astronomy (field, authored; Sciences & math; parent of: telescope-observing; youth sources: merit badge: Astronomy; merit badge: Space Exploration)
 8. [ ] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter)
 9. [ ] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries)
@@ -53,6 +53,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `botany-and-plant-science`: ICON-MAP row `botany-and-plant-science,botany-and-plant-science`; add it to `related_ladders.feeds` on biology; institutions.csv: Botanical Society of America, American Society of Plant Biologists.
 
+- `plant-identification`: ICON-MAP row `plant-identification,plant-identification`; add it to `related_ladders.feeds` on botany-and-plant-science; catalog row should drop wilderness-skills as a counts-toward target (its rungs 0 to 20 need trail and camp skills this ladder does not teach).
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -66,3 +68,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `insect-study`: [#166](https://github.com/First-Rungs/ladders/pull/166), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20 and biology 30; rung 3 Safety Gate held; draft restarted after a usage-limit cut; about 13 web fetches
 
 - `botany-and-plant-science`: [#183](https://github.com/First-Rungs/ladders/pull/183), PASS WITH FIXES; rung 35 Safety Gate held; 21 web fetches (13 draft, 8 review)
+
+- `plant-identification`: [#197](https://github.com/First-Rungs/ladders/pull/197), PASS WITH FIXES; counts toward botany-and-plant-science 20 (wilderness-skills not fully met, dropped); no Safety Gate; 12 web fetches
