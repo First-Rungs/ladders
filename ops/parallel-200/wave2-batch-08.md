@@ -18,7 +18,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `app-making` App Making (skill, authored; Technology; counts toward: software-development, computer-science (this batch); **likely Safety Gate:** publishing apps and data from users) · merged: [#331](https://github.com/First-Rungs/ladders/pull/331) · review: PASS WITH FIXES
 7. [x] `game-modding` Game Modding (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** online communities and downloads) · merged: [#337](https://github.com/First-Rungs/ladders/pull/337) · review: PASS WITH FIXES
 8. [x] `sandbox-world-building` Sandbox World Building (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** multiplayer servers) · merged: [#341](https://github.com/First-Rungs/ladders/pull/341) · review: PASS WITH FIXES
-9. [ ] `pixel-art` Pixel Art (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** sharing in online communities (online-activity pattern))
+9. [x] `pixel-art` Pixel Art (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** sharing in online communities (online-activity pattern)) · merged: [#348](https://github.com/First-Rungs/ladders/pull/348) · review: PASS WITH FIXES
 10. [ ] `robotics-competitions` Robotics Competitions (skill, authored; Technology; counts toward: robotics; **likely Safety Gate:** tools, batteries and moving robots (Robotics 35 pattern); travel to events)
 11. [ ] `using-ai-tools` Using AI Tools Well (skill, authored; Technology; counts toward: artificial-intelligence; **likely Safety Gate:** age terms of AI services; privacy)
 12. [ ] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting)
@@ -44,6 +44,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `app-making`: list app-making on software-development and computer-science related ladders; ICON-MAP row (shares software-development).
 - `game-modding`: game-development could list game-modding in its related ladders.
 - `sandbox-world-building`: list sandbox-world-building on game-development, game-modding and architecture related ladders.
+- `pixel-art`: game-development and animation could list pixel-art in related ladders.
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
@@ -54,3 +55,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `app-making`: [#331](https://github.com/First-Rungs/ladders/pull/331), review PASS WITH FIXES, 7 web fetches.
 - `game-modding`: [#337](https://github.com/First-Rungs/ladders/pull/337), review PASS WITH FIXES, 5 web fetches.
 - `sandbox-world-building`: [#341](https://github.com/First-Rungs/ladders/pull/341), review PASS WITH FIXES, 4 web fetches.
+- `pixel-art`: [#348](https://github.com/First-Rungs/ladders/pull/348), review PASS WITH FIXES, 4 web fetches.
