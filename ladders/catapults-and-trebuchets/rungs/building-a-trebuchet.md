@@ -32,7 +32,7 @@ next:
     rung: measured-throws
 safety:
   - can_do: catapults-and-trebuchets-4-hands-1
-    why: Hand saws and drills cut. An adult shows each tool and watches its first uses, with the work clamped and eye protection on. Power tools wait for Mechanical Engineering rung 35.
+    why: Hand saws and drills cut. An adult shows each tool and watches its first uses, with the work clamped and eye protection on. The hand drill here is turned by hand; cordless and corded drills and every other power tool wait for Mechanical Engineering rung 35.
   - can_do: catapults-and-trebuchets-4-hands-2
     why: Safety Gate (launch sessions). A raised counterweight can fall without warning and crush fingers. No one reaches under or in front of a raised counterweight or a loaded arm; the release pin is pulled with a cord from the side. The counterweight stays light enough for the learner to lift with one hand, and an adult is present at every launch session.
 credentials: []
@@ -73,7 +73,7 @@ Saws with the wood held by hand; reaches under the counterweight to free a stuck
 ## Safety
 This rung holds a Safety Gate for launch sessions with a counterweight trebuchet, continued on Measured Throws: soft projectiles only, a clear lane, an adult present every time, eye protection, and hands never under a raised counterweight. Hand tools follow the Mechanical Engineering rung 20 note; power tools wait for its rung 35 gate.
 
-- `catapults-and-trebuchets-4-hands-1`: Hand saws and drills cut. An adult shows each tool and watches its first uses, with the work clamped and eye protection on. Power tools wait for Mechanical Engineering rung 35.
+- `catapults-and-trebuchets-4-hands-1`: Hand saws and drills cut. An adult shows each tool and watches its first uses, with the work clamped and eye protection on. The hand drill here is turned by hand; cordless and corded drills and every other power tool wait for Mechanical Engineering rung 35.
 - `catapults-and-trebuchets-4-hands-2`: Safety Gate (launch sessions). A raised counterweight can fall without warning and crush fingers. No one reaches under or in front of a raised counterweight or a loaded arm; the release pin is pulled with a cord from the side. The counterweight stays light enough for the learner to lift with one hand, and an adult is present at every launch session.
 
 ## Credentials

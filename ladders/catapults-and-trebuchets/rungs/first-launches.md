@@ -14,11 +14,11 @@ can_dos:
     mentor_check: Watch the build and ask what their change does to the throw.
   - id: catapults-and-trebuchets-1-hands-2
     facet: hands
-    text: Can launch a pom-pom or soft foam ball at three or more pull-back settings, measure where it lands each time with a tape measure, and record the results in a simple table.
+    text: Can launch a pom-pom or soft foam ball at three or more pull-back settings, keeping the ball and the launcher's spot the same, measure how far it travels each time with a tape measure, and record the results in a simple table.
     mentor_check: Look at their table and watch one round of launches.
   - id: catapults-and-trebuchets-1-heart-1
     facet: heart
-    text: Can keep fingers and face away from a loaded arm, launch only toward an empty part of the room, and stop at once when an adult says stop.
+    text: Can keep fingers, face, hair and loose sleeves away from a loaded arm and anything that turns, launch only toward an empty part of the room, and stop at once when an adult says stop.
     mentor_check: Give a stop call during a launch round and watch the response.
   - id: catapults-and-trebuchets-1-heart-2
     facet: heart
@@ -32,7 +32,7 @@ safety:
   - can_do: catapults-and-trebuchets-1-hands-2
     why: Only soft, light objects are launched, such as pom-poms, foam balls or paper balls. Small items are kept from younger children, who can choke on them. Stretched rubber bands can snap, so eye protection is worn when a band is under strain.
   - can_do: catapults-and-trebuchets-1-heart-1
-    why: Launchers are never aimed at people, animals, windows or screens. An adult is present for launch rounds at this rung.
+    why: Launchers are never aimed at people, animals, windows or screens. An adult is present for every launch round, on this rung and every later one.
 credentials: []
 ways_to_learn:
   - kind: website
@@ -74,7 +74,7 @@ Changes the pull-back and the ball in the same round; launches toward a person o
 
 ## Safety
 - `catapults-and-trebuchets-1-hands-2`: Only soft, light objects are launched, such as pom-poms, foam balls or paper balls. Small items are kept from younger children, who can choke on them. Stretched rubber bands can snap, so eye protection is worn when a band is under strain.
-- `catapults-and-trebuchets-1-heart-1`: Launchers are never aimed at people, animals, windows or screens. An adult is present for launch rounds at this rung.
+- `catapults-and-trebuchets-1-heart-1`: Launchers are never aimed at people, animals, windows or screens. An adult is present for every launch round, on this rung and every later one.
 
 ## Credentials
 None mapped to this rung.

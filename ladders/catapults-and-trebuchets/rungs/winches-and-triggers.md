@@ -38,7 +38,7 @@ safety:
   - can_do: catapults-and-trebuchets-3-hands-1
     why: "Take-apart objects are unplugged, battery-free and mechanical only: no glass, no strong springs, and nothing that plugs into the wall. An adult is present."
   - can_do: catapults-and-trebuchets-3-hands-2
-    why: A cocked arm stores energy. Hands stay out of the arm's path, the trigger is pulled from the side, and the launcher is never left cocked and unattended.
+    why: A cocked arm stores energy. Hands stay out of the arm's path, the trigger is pulled from the side, and the launcher is never left cocked and unattended. An adult is present for every launch round.
   - can_do: catapults-and-trebuchets-3-hands-3
     why: Marbles, small parts and balloons are kept away from younger children, who can choke on them.
 credentials: []
@@ -83,7 +83,7 @@ Reaches across a cocked arm to adjust the ball; rebuilds the whole chain when on
 
 ## Safety
 - `catapults-and-trebuchets-3-hands-1`: Take-apart objects are unplugged, battery-free and mechanical only: no glass, no strong springs, and nothing that plugs into the wall. An adult is present.
-- `catapults-and-trebuchets-3-hands-2`: A cocked arm stores energy. Hands stay out of the arm's path, the trigger is pulled from the side, and the launcher is never left cocked and unattended.
+- `catapults-and-trebuchets-3-hands-2`: A cocked arm stores energy. Hands stay out of the arm's path, the trigger is pulled from the side, and the launcher is never left cocked and unattended. An adult is present for every launch round.
 - `catapults-and-trebuchets-3-hands-3`: Marbles, small parts and balloons are kept away from younger children, who can choke on them.
 
 ## Credentials

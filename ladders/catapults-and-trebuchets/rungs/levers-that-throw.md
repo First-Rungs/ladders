@@ -10,8 +10,8 @@ can_dos:
     mentor_check: Ask them to find each machine in a room, then point to the machines in their launcher.
   - id: catapults-and-trebuchets-2-head-2
     facet: head
-    text: "Can explain that a lever trades force for distance: a short, strong pull near the pivot makes the far end of a throwing arm travel much farther and faster."
-    mentor_check: Ask why the ball end of the arm moves faster than the end they push.
+    text: "Can explain that a lever trades force for distance both ways: a longer push arm needs less push but the push travels farther, and a short, strong push near the pivot makes the far end of a throwing arm travel much farther and faster."
+    mentor_check: Ask where to push a lever to lift a heavy load with less effort, then why the ball end of the arm moves faster than the end they push.
   - id: catapults-and-trebuchets-2-hands-1
     facet: hands
     text: Can balance a heavier object against a lighter one on a ruler-and-pencil lever by moving the pivot, and say where the pivot had to go and why.
@@ -63,7 +63,7 @@ Moves the weights instead of the pivot and cannot say why it balances; thinks a 
 
 ## How a mentor checks it
 - `catapults-and-trebuchets-2-head-1`: Ask them to find each machine in a room, then point to the machines in their launcher.
-- `catapults-and-trebuchets-2-head-2`: Ask why the ball end of the arm moves faster than the end they push.
+- `catapults-and-trebuchets-2-head-2`: Ask where to push a lever to lift a heavy load with less effort, then why the ball end of the arm moves faster than the end they push.
 - `catapults-and-trebuchets-2-hands-1`: Give them two unequal weights, a ruler and a pencil, and watch.
 - `catapults-and-trebuchets-2-hands-2`: Watch them rig both pulleys and read the scale for each.
 - `catapults-and-trebuchets-2-heart-1`: Watch the end of a group session.
