@@ -26,7 +26,7 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 
 ## Money and accounts
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
-- **Create the mailbox conduct@firstrungs.org** (Code of Conduct reporting address) before announcing the repo.
+- Mailbox conduct@firstrungs.org: done 5 Dec (Jordan created it; it forwards to his personal inbox). Nothing to do.
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).
 
 ## Safety Gates
