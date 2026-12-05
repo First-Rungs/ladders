@@ -9,7 +9,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `coding-basics` Coding Basics (skill, authored; Technology; counts toward: software-development; youth sources: merit badge: Programming) · merged: [#120](https://github.com/First-Rungs/ladders/pull/120) · review: PASS WITH FIXES
 2. [x] `ai-literacy` AI Literacy (skill, authored; Technology; counts toward: artificial-intelligence, writing, software-development; youth sources: merit badge: Artificial Intelligence) · merged: [#127](https://github.com/First-Rungs/ladders/pull/127) · review: PASS WITH FIXES
 3. [x] `cyber-hygiene` Cyber Hygiene (skill, authored; Technology; counts toward: cybersecurity; youth sources: merit badge: Cybersecurity; **likely Safety Gate:** online safety; ties to the Cybersecurity testing gate) · merged: [#128](https://github.com/First-Rungs/ladders/pull/128) · review: PASS WITH FIXES
-4. [ ] `web-page-building` Web Page Building (skill, authored; Technology; counts toward: web-development; youth sources: merit badge: Digital Technology)
+4. [x] `web-page-building` Web Page Building (skill, authored; Technology; counts toward: web-development; youth sources: merit badge: Digital Technology) · merged: [#141](https://github.com/First-Rungs/ladders/pull/141) · review: PASS WITH FIXES
 5. [ ] `it-and-networking` IT Support and Networking (field, authored; Technology; parent of: computer-building; youth sources: merit badge: Digital Technology)
 6. [ ] `computer-building` Computer Building (skill, authored; Technology; counts toward: it-and-networking (this batch); youth sources: merit badge: Digital Technology; **likely Safety Gate:** power supplies opened by no one)
 7. [ ] `game-development` Game Development (field, authored; Technology; parent of: game-design-basics, esports; youth sources: merit badge: Game Design; merit badge: Competitive Gaming)
@@ -37,6 +37,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `coding-basics`: add a `feeds`/skills back-link on software-development (counts toward rung 30); ICON-MAP row `coding-basics,software-development`.
 - `ai-literacy`: catalog parent_field for ai-literacy should be `artificial-intelligence` only (writing and software-development are feeds, not parents: it meets no rung of either); add an ai-literacy back-link on artificial-intelligence (counts toward rung 30).
 - `cyber-hygiene`: add a cyber-hygiene back-link on cybersecurity (counts toward rung 10); the GenCyber link (public.cyber.mil/gencyber) now redirects to cyber.mil/gencyber with no readable content, and the two ladders name different runners: check and replace on both cybersecurity and cyber-hygiene.
+- `web-page-building`: add a web-page-building back-link on web-development (counts toward rung 20); ICON-MAP row `web-page-building,web-development`.
 
 ## Log
 
@@ -44,3 +45,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `coding-basics`: [#120](https://github.com/First-Rungs/ladders/pull/120), review PASS WITH FIXES, 2 drafting + 5 review web fetches.
 - `ai-literacy`: [#127](https://github.com/First-Rungs/ladders/pull/127), review PASS WITH FIXES, 1 drafting + 5 review web fetches.
 - `cyber-hygiene`: [#128](https://github.com/First-Rungs/ladders/pull/128), review PASS WITH FIXES, 2 drafting + 4 review web fetches.
+- `web-page-building`: [#141](https://github.com/First-Rungs/ladders/pull/141), review PASS WITH FIXES, 1 drafting + 5 review web fetches.
