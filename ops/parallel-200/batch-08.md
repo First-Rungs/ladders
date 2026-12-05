@@ -1,0 +1,40 @@
+# Batch 08: Computing, design and teaching
+
+Owner: parallel drafting thread 08. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
+
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
+
+## Ladders
+
+1. [ ] `coding-basics` Coding Basics (skill, authored; Technology; counts toward: software-development; youth sources: merit badge: Programming)
+2. [ ] `ai-literacy` AI Literacy (skill, authored; Technology; counts toward: artificial-intelligence, writing, software-development; youth sources: merit badge: Artificial Intelligence)
+3. [ ] `cyber-hygiene` Cyber Hygiene (skill, authored; Technology; counts toward: cybersecurity; youth sources: merit badge: Cybersecurity; **likely Safety Gate:** online safety; ties to the Cybersecurity testing gate)
+4. [ ] `web-page-building` Web Page Building (skill, authored; Technology; counts toward: web-development; youth sources: merit badge: Digital Technology)
+5. [ ] `it-and-networking` IT Support and Networking (field, authored; Technology; parent of: computer-building; youth sources: merit badge: Digital Technology)
+6. [ ] `computer-building` Computer Building (skill, authored; Technology; counts toward: it-and-networking (this batch); youth sources: merit badge: Digital Technology; **likely Safety Gate:** power supplies opened by no one)
+7. [ ] `game-development` Game Development (field, authored; Technology; parent of: game-design-basics, esports; youth sources: merit badge: Game Design; merit badge: Competitive Gaming)
+8. [ ] `game-design-basics` Game Design Basics (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Game Design)
+9. [ ] `esports` Competitive Gaming (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Competitive Gaming; **likely Safety Gate:** online contact with strangers; screen time; **wording:** catalog display name copies the new "Competitive Gaming" merit badge title; name the ladder "Esports" and cite the badge as a source)
+10. [ ] `data-science` Data Science and Analytics (field, authored; Technology; parent of: statistics-basics)
+11. [ ] `statistics-basics` Data and Statistics Basics (skill, authored; Sciences & math; counts toward: data-science (this batch))
+12. [ ] `industrial-design` Industrial and Product Design (field, authored; Arts; parent of: 3d-modeling, 3d-printing, inventing; youth sources: merit badge: Inventing; merit badge: Model Design and Building)
+13. [ ] `3d-fabrication` Digital Fabrication (3D printing, laser, CNC router) (field, authored; Trades & making; parent of: 3d-modeling, 3d-printing; youth sources: merit badge: Model Design and Building; 4-H: STEM; **likely Safety Gate:** machines, resins, lasers)
+14. [ ] `3d-modeling` 3D Modeling (CAD) (skill, authored; Technology; counts toward: 3d-fabrication (this batch), industrial-design (this batch); youth sources: merit badge: Drafting)
+15. [ ] `3d-printing` 3D Printing (skill, authored; Trades & making; counts toward: 3d-fabrication (this batch), industrial-design (this batch); youth sources: 4-H: STEM; **likely Safety Gate:** hot ends, resin printers)
+16. [ ] `inventing` Inventing (skill, authored; Business & money; counts toward: entrepreneurship, industrial-design (this batch); youth sources: merit badge: Inventing)
+17. [ ] `teaching` Teaching and Tutoring (field, authored; Leadership & service; parent of: tutoring, teaching-a-skill, disability-awareness; youth sources: 4-H: Leadership Development)
+18. [ ] `tutoring` Tutoring (skill, authored; Leadership & service; counts toward: teaching (this batch); youth sources: 4-H: Leadership Development)
+19. [ ] `teaching-a-skill` Teaching a Skill (skill, authored; Leadership & service; counts toward: leadership, teaching (this batch); youth sources: 4-H: Leadership Development)
+20. [ ] `disability-awareness` Disability Awareness (skill, authored; Leadership & service; counts toward: teaching (this batch); youth sources: merit badge: Disabilities Awareness)
+
+## Held for Jordan
+
+Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
+
+## Follow-ups for the consolidation pass
+
+Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
+
+## Log
+
+One line per ladder: id, PR, review verdict, web fetches used.
