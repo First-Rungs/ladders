@@ -407,9 +407,9 @@ const trustBand = () => `<section class="hsec trust" aria-labelledby="trust-h"><
 <p><a href="/institutions/">See all ${n(institutions.length)} institutions</a></p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
 ${FOUNDER_FIGURE}</section>`;
-// Contributor cards: only people in community/contributors.yaml with consent: true. No photos, no scraped text.
+// Contributor cards: only people in community/contributors.yaml with consent: true. A photo only when they supplied one; otherwise initials. No scraped text.
 const initials = (name) => String(name).split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
-const personCard = (p, extra = '') => `<li class="pcard"><span class="avatar" aria-hidden="true">${esc(initials(p.name))}</span><b class="pname">${esc(p.name)}</b>${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+const personCard = (p, extra = '') => `<li class="pcard">${p.photo ? `<img class="avatar" src="/people/${esc(p.photo)}" alt="Photo of ${esc(p.name)}" width="56" height="56" loading="lazy" decoding="async">` : `<span class="avatar" aria-hidden="true">${esc(initials(p.name))}</span>`}<b class="pname">${esc(p.name)}</b>${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
 const joinCard = `<li class="pcard join"><span class="avatar" aria-hidden="true">+</span><b class="pname">Join them</b><p>Know a field well? Review a ladder rung by rung and be credited by name.</p><a class="plink" href="/contribute/nominate/">Help review a ladder</a></li>`;
 const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contributors" tabindex="0"><ul>${people.map((p) => personCard(p)).join('')}${joinCard}</ul></div>`;
 // How every ladder is made: its own homepage section, at the same level as the trust band.
