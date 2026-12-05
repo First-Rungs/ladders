@@ -1,0 +1,76 @@
+id: rc-aircraft-building
+name: RC Aircraft Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Building, setting up and repairing radio-controlled airplanes, from a first foam-board glider to an airplane scratch-built from plans with a radio and power system the learner chose, installed and checked.
+why_it_matters: 'Building a model that flies teaches how aircraft carry loads and stay balanced, how motors, batteries and radios work together, and the habits every aircraft maker lives by: measure, check, write it down, and fix the real cause after a failure.'
+scope: 'Building and repairing radio-controlled fixed-wing airplanes, and the airframe side of multirotors: foam-board kits and plans, balsa built-up kits, installing and setting up the radio system (binding, servos, control throws, failsafe), electric power systems (motor, speed controller, propeller and lithium polymer pack matched to the airframe), balance and trim, crash repair, and a scratch-built airplane from plans at the top. Flying belongs to RC Airplane Flying; soldering technique belongs to the Soldering skill, whose Rework and Repair rung the top rung requires; drones flown under the FAA Part 107 rule and FPV belong to Drone Operations; original aircraft design, competition and instruction belong to the RC Aviation field ladder. Fuel (glow and gas) engines and turbines are out of scope. Safety Gates: hobby knives and hot glue (rung 1), propellers and failsafe (rungs 2 and 3), lithium polymer charging (rung 3), CA glue and crash-damaged packs (rung 4), soldering and bench run-ups with a watt meter (rung 5).'
+rungs:
+- slug: first-build
+  name: First Build
+- slug: radio-and-servos
+  name: Radio and Servos
+- slug: powered-and-ready
+  name: Powered and Ready
+- slug: repairs-and-balsa
+  name: Repairs and Balsa
+- slug: scratch-build-from-plans
+  name: Scratch Build from Plans
+counts_toward:
+- ladder: rc-aviation
+  rung: 40
+- ladder: electronics
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - soldering
+  feeds:
+  - rc-aviation
+  - rc-airplane-flying
+  - electronics
+  - drone-operations
+  - aerospace-engineering
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Model Design and Building merit badge
+  issuer: Scouting America
+  rung: 5
+  url: https://www.scouting.org/merit-badges/model-design-and-building/
+  note: The badge covers tool safety and planning and building a model to scaled plans; its listed model types do not name flying aircraft, so whether an airplane built from plans fits is for the counselor to decide. Listed as a related credential, not an equivalent. A proposal until a maintainer confirms it.
+sources:
+- title: Model Design and Building merit badge (requirements, updated 2025)
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/model-design-and-building/
+  used_for: youth anchor for tool safety, planning a model in stages with approval, and building it (rungs 1, 4 and 5; cited, never copied)
+- title: AMA Member Safety Handbook
+  publisher: Academy of Model Aeronautics
+  url: https://www.modelaircraft.org/files/100.pdf
+  used_for: propeller and motor safety, lithium polymer charging, storage and damaged packs, preflight checks of new or repaired models (rungs 2 to 5; cited, never copied)
+- title: National Model Aircraft Safety Code
+  publisher: Academy of Model Aeronautics
+  url: https://www.modelaircraft.org/sites/default/files/105.PDF
+  used_for: checking models before flight and keeping clear of the propeller arc (rungs 3 and 5)
+- title: Battery Safety
+  publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+  url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+  used_for: lithium battery charging and storage gate (rung 3), the same source as Electronics rung 25
+- title: eCalc propCalc (electric drive calculator)
+  publisher: eCalc
+  url: https://www.ecalc.ch/
+  used_for: estimating current, power and thrust before buying a power system (rung 5)
+- title: Outerzone free model aircraft plans archive
+  publisher: Outerzone
+  url: https://outerzone.co.uk/
+  used_for: the kind of full-size plans a scratch builder works from (rung 5)
+- title: Beginner's Guide to Aeronautics
+  publisher: NASA Glenn Research Center
+  url: https://www.grc.nasa.gov/www/k-12/airplane/
+  used_for: forces of flight and balance (rungs 1 and 4)
+license: CC-BY-4.0
