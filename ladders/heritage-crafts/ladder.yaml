@@ -1,0 +1,146 @@
+id: heritage-crafts
+name: Heritage Crafts
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: heritage-crafts
+summary: >
+  Traditional hand crafts learned from people and carried for communities:
+  from first weaving, lacing and braiding, to sound baskets, chair seats,
+  carved wood and stitched leather, to a long apprenticeship inside one
+  living tradition, to a master craftsperson who makes work of the highest
+  standard from raw material to finish, documents the tradition at the depth
+  of a master's degree in folklore, museum studies or material culture, and
+  brings apprentices to independent practice.
+why_it_matters: >
+  Many traditional crafts now have only a handful of working makers, and each
+  one that is lost takes a community's knowledge with it. Machines and imports
+  copy the look of handmade work, so the makers who matter know the real
+  materials and methods, judge and correct what machines and AI produce, and
+  pass the craft on with credit to the people it came from.
+scope: >
+  Traditional hand crafts learned from and carried for communities: basketry
+  (plaited, coiled, ribbed, wicker, splint and willow), chair seating (cane,
+  rush, splint and bark), broom making, wood carving and whittling, leatherwork,
+  and traditional textiles shared with Fiber Arts; preparing natural materials;
+  documenting, repairing, teaching and safeguarding a craft tradition; and the
+  ethics and law of living traditions, including Indigenous and community-owned
+  forms and the Indian Arts and Crafts Act. Blacksmithing is named only as a
+  pointer to Blacksmithing and Metalsmithing; furniture and joinery belong to
+  Cabinetmaking and Furniture; leather as a trade belongs to Leatherwork;
+  knitting, weaving, quilting and dyeing go deeper in Fiber Arts; knots,
+  lashings and pioneering structures belong to Knots and Lashings and are
+  touched here only for light craft frames; museum and archive careers belong
+  to Museum Curation and Conservation and Archives and Records. Basketry,
+  Leathercraft and Wood Carving are skill ladders that count toward this one,
+  and Quilting and Calligraphy and Lettering list it as a parent.
+  Beyond 100 (a note, not a rung): a National Heritage Fellowship from the
+  National Endowment for the Arts, a Heritage Crafts award in the UK, work in
+  major museum collections, and decades of training apprenticeships that keep
+  an endangered craft alive.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Basketry merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/basketry/
+    note: About this rung (basket types, three weaves, a square and a round basket and a seat, tool safety). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Leatherwork merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/leatherwork/
+    note: About this rung (leather history and care, cutting, stitching, lacing and braiding a finished article; the cutting sits after the rung 25 Safety Gate). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Wood Carving merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/wood-carving/
+    note: Calibration, Cabinetmaking and Furniture places this badge at 20 for its one shaping can-do; in Heritage Crafts carving knives start at the rung 25 Safety Gate, so a finished carving sits at about 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Pioneering merit badge, Scouts BSA (lashing and rope-making parts)
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/pioneering/
+    note: About this rung for its lashings and three-strand rope only; its towers, bridges and anchoring belong to the Knots and Lashings skill ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Folk and traditional arts apprenticeship, completed as apprentice
+    issuer: State arts agencies (example, Pennsylvania Council on the Arts)
+    rung: 60
+    url: https://www.pa.gov/services/coa/apply-for-a-folk-and-traditional-arts-apprenticeship
+    note: About this rung (a year-long partnership with a master artist in a community tradition; programs differ by state). Proposal until a maintainer confirms.
+  - credential: MA in museum studies with material culture and collections coursework
+    issuer: Accredited universities (example, Cooperstown Graduate Program, SUNY Oneonta)
+    rung: 100
+    url: https://www.oneonta.edu/ACADEMICS/CGP/curriculum/courseworkcollections.html
+    note: About this rung for documentation depth; rung 100 also asks for master-level making. Proposal until a maintainer confirms.
+  - credential: Folk and traditional arts apprenticeship, serving as master artist
+    issuer: State arts agencies (example, Pennsylvania Council on the Arts)
+    rung: 100
+    url: https://www.pa.gov/services/coa/apply-for-a-folk-and-traditional-arts-apprenticeship
+    note: About this rung (recognized by the tradition and the agency as a master who can teach techniques, artistry and cultural context). Proposal until a maintainer confirms.
+sources:
+  - title: National Heritage Fellowships
+    publisher: National Endowment for the Arts
+    url: https://www.arts.gov/honors/heritage
+    used_for: setting the Beyond 100 note (the nation's highest honor in folk and traditional arts, for artistic excellence and lifetime achievement)
+  - title: Folk and Traditional Arts Apprenticeship
+    publisher: Pennsylvania Council on the Arts
+    url: https://www.pa.gov/services/coa/apply-for-a-folk-and-traditional-arts-apprenticeship
+    used_for: rungs 60 and 100 (a one-year master and apprentice partnership; traditions passed on in families and communities by practice with elders and masters)
+  - title: Collections and material culture coursework, Cooperstown Graduate Program
+    publisher: SUNY Oneonta
+    url: https://www.oneonta.edu/ACADEMICS/CGP/curriculum/courseworkcollections.html
+    used_for: defining rung 100 and rung 80 (collections care, close study of American objects, material culture theory and methods)
+  - title: Master of Arts in Folk Studies
+    publisher: Western Kentucky University
+    url: https://www.wku.edu/fsa/folkstudies/masters.php
+    used_for: rungs 80 to 100 (public folklore, historic preservation, museum studies and fieldwork-based thesis concentrations); WKU suspended the MA in 2022, so it is cited as a description of the field's graduate depth, not as a place to apply
+  - title: Red List of Endangered Crafts
+    publisher: Heritage Crafts (UK)
+    url: https://www.heritagecrafts.org.uk/redlist/
+    used_for: rung 90 (assessing how endangered a craft is) and the scope's Beyond 100 note
+  - title: The Indian Arts and Crafts Act of 1990
+    publisher: U.S. Department of the Interior, Indian Arts and Crafts Board
+    url: https://www.doi.gov/iacb/indian-arts-and-crafts-act-1990
+    used_for: rungs 50 and 60 (no offer or sale that falsely suggests work is Indian-made; an Indian artisan is a tribal member or certified by a tribe); linked at rung 40 for context only, since the Act governs sale claims, not which forms a community shares
+  - title: Programs (adult classes, Little/Middle Folk School, Intergenerational Week, mentorships)
+    publisher: John C. Campbell Folk School
+    url: https://www.folkschool.org/programs/
+    used_for: rungs 0 to 40 (youth craft programs) and 60 to 100 (traditional craft mentorships, teaching weeklong classes)
+  - title: Student Craft Institute, Haystack Mountain School of Crafts
+    publisher: Maine Arts Commission
+    url: https://mainearts.maine.gov/postings/blogs/detail/Maine-Students-from-Sixty-Four-High-Schools-Attend-2025-Student-Craft-Institute
+    used_for: rung 40 (a residential craft program for high school students)
+  - title: Folklife and Fieldwork, fourth edition
+    publisher: Library of Congress, American Folklife Center
+    url: https://blogs.loc.gov/folklife/2017/04/folklife-and-fieldwork-fourth-edition/
+    used_for: rungs 40 to 80 (planning, interviewing, ethics, recording and archiving cultural documentation)
+  - title: Basketry merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/basketry/
+    used_for: rungs 10 and 20 (basket types, weaves, square and round baskets and a seat, tool hazards)
+  - title: Leatherwork merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/leatherwork/
+    used_for: rungs 15 to 30 (stitching, lacing, braiding and caring for leather)
+  - title: Pioneering merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/pioneering/
+    used_for: rungs 15 and 30, lightly (three-strand rope and basic lashings; structures left to Knots and Lashings)
+  - title: Wood Carving merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/wood-carving/
+    used_for: rungs 25 and 30 (carving safety, sharpening and a simple carving)
+  - title: Oral history interviewing guide
+    publisher: Smithsonian Institution, Museum on Main Street
+    url: https://museumonmainstreet.org/sites/default/files/Smithsonian%20oral%20history%20guide.pdf
+    used_for: rungs 15 and 40 (interviewing a maker with consent)
+license: CC-BY-4.0
