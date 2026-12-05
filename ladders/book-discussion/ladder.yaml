@@ -1,0 +1,79 @@
+id: book-discussion
+name: Book Discussion
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: literature
+summary: >
+  Taking part in and leading talk about books: reading on a group's schedule,
+  preparing questions and noting passages, sharing a view with evidence from
+  the text, listening and building on other readers, disagreeing with respect,
+  taking discussion roles, keeping a reading journal, and at the top choosing
+  a book for a group and leading a club meeting in which every voice is heard.
+why_it_matters: >
+  Talking about a book with other readers tests a reading against the text and
+  against other minds. A young person who can back a view with a passage, hear
+  a different reading fairly and keep a group talking well brings that habit
+  to every seminar, team and public meeting, and can judge the summaries and
+  questions AI tools now write about books.
+scope: >
+  Book talk in pairs, small groups, literature circles and book clubs at
+  libraries, schools and homes, in person or online: choosing a book for a
+  group, reading on a schedule, preparing questions and marking passages,
+  sharing a view with evidence, listening and building on others, respectful
+  disagreement, discussion roles, a reading journal, leading a meeting,
+  including every voice, and discussing books in translation or from other
+  cultures with care. Learning to read, fluency and reading range belong to
+  the Reading field ladder; interpretation, close reading and writing about
+  literature to Literature; formal argument to Debate and Rhetoric; reading
+  aloud as a performance to Reading Aloud. Starts once the learner reads first
+  chapter books (Reading rung 20).
+rungs:
+  - slug: talking-about-a-book
+    name: Talking About a Book
+  - slug: preparing-for-a-discussion
+    name: Preparing for a Discussion
+  - slug: building-a-discussion
+    name: Building a Discussion
+  - slug: leading-a-book-club
+    name: Leading a Book Club
+counts_toward:
+  - ladder: reading
+    rung: 30
+  - ladder: literature
+    rung: 5
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading]
+  feeds: [reading, literature, read-aloud, debate-basics, public-speaking]
+entry_prerequisites:
+  - ladder: reading
+    rung: 20
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: What is Shared Inquiry?
+    publisher: Great Books Foundation
+    url: https://www.greatbooks.org/nonprofit-organization/what-is-shared-inquiry/
+    used_for: a leader who asks open questions rather than giving a reading, claims resting on the text, and readers answering one another (rungs 3 and 4; cited, never copied)
+  - title: "Literature Circles: Getting Started (lesson plan)"
+    publisher: ReadWriteThink (National Council of Teachers of English)
+    url: https://www.readwritethink.org/classroom-resources/lesson-plans/literature-circles-getting-started
+    used_for: rotating discussion roles in small reading groups (rung 3); First Rungs names its own example roles
+  - title: Reading merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/reading/
+    used_for: youth program named in the batch list (reading several kinds of books and talking about them with a counselor); cited as a related program only
+  - title: Young Adult Library Services Association (YALSA)
+    publisher: American Library Association
+    url: https://www.ala.org/yalsa
+    used_for: public library teen services and teen-chosen book lists such as Teens' Top Ten, as a setting for library book clubs (rungs 1 and 4)
+  - title: Literacy Central
+    publisher: Reading Is Fundamental
+    url: https://www.rif.org/literacy-central
+    used_for: free book-linked resources for choosing and preparing books with a group (rungs 2 and 4)
+license: CC-BY-4.0
