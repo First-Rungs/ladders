@@ -49,7 +49,8 @@ external_standard:
       TOPIK II (listening, writing and reading) awards levels 3 to 6, each by
       total score. No TOPIK level has been officially linked to ACTFL or the
       CEFR, so these placements are First Rungs' own judgment, one level per
-      rung from 20 to 50, level 5 spanning 60 and 70, and level 6 at 80.
+      rung from 20 to 50, level 5 spanning 60 and 70, and level 6 at 80. The
+      separate TOPIK speaking test is not placed on this draft.
     level_mapping:
       - external_level: TOPIK level 1
         rung: 20
@@ -138,7 +139,7 @@ credential_crosswalk:
     issuer: National Institute for International Education (Korea)
     rung: 20
     url: https://www.topik.go.kr/
-    note: Listed here at level 1 (rung 20). Level 2 sits at 30, 3 at 40, 4 at 50, 5 at 60 to 70 and 6 at 80. Places listening, reading and (TOPIK II) writing, not speaking. Proposal until a maintainer confirms.
+    note: Listed here at level 1 (rung 20). Level 2 sits at 30, 3 at 40, 4 at 50, 5 at 60 to 70 and 6 at 80 (First Rungs' placement; TOPIK publishes no CEFR or ACTFL link). Places listening, reading and (TOPIK II) writing, not speaking. Proposal until a maintainer confirms.
   - credential: Seal of Biliteracy
     issuer: Awarded by a US school, district or state
     rung: 40

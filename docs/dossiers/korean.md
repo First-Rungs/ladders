@@ -4,7 +4,7 @@
 
 **Top first: rung 100.** The Korean a top graduate of a master's program in Korean translation and interpretation brings to work (the Middlebury Institute's Korean track, the same program the other language ladders set rung 100 against). ACTFL Distinguished sits here.
 
-**The TOPIK placement.** TOPIK I (listening and reading) awards level 1 or 2; TOPIK II (listening, writing and reading) awards levels 3 to 6, each by total score. Unlike the JLPT, TOPIK publishes no CEFR reference, so, as with HSK on the Mandarin Chinese ladder, the placement is First Rungs' own judgment and says so: levels 1 to 4 at rungs 20 to 50, level 5 spanning 60 and 70, level 6 (the top) at 80. A Korean teacher reviewing it may argue level 6 reaches higher.
+**The TOPIK placement.** TOPIK I (listening and reading) awards level 1 or 2; TOPIK II (listening, writing and reading) awards levels 3 to 6, each by total score. Unlike the JLPT, TOPIK publishes no CEFR reference, so, as with HSK on the Mandarin Chinese ladder, the placement is First Rungs' own judgment and says so: levels 1 to 4 at rungs 20 to 50, level 5 spanning 60 and 70, level 6 (the top) at 80. A Korean teacher reviewing it may argue levels 4 to 6 reach a half-step higher. The result shows only the level, so a level 5 result alone places a learner at 60; 70 needs a teacher's placement or an ACTFL Advanced Mid rating. The separate TOPIK speaking test is not placed on this draft.
 
 **CEFR and ACTFL.** Same placement as the other language ladders, through ACTFL's one-way correspondence; ACTFL is the spine.
 
@@ -14,10 +14,13 @@
 
 **Safety.** None needed for a reference ladder. Online language exchange is not asked for at any rung.
 
-**Icon.** A speech bubble with a green Hangul letter ㅎ (new, icons/korean.svg). ICON-MAP row needed (follow-up).
+**Icon.** A speech bubble with a green Hangul letter ㅎ (new, icons/korean.svg; enlarged and centred in review). ICON-MAP row needed (follow-up).
 
 ## Sources opened
 - Wikipedia's TOPIK article (for the sections and pass scores; the official topik.go.kr site was not opened).
 - Web searches confirmed the Middlebury Korean track and the King Sejong Institute; the KSIF, KRDict, Talk To Me In Korean and LTI Korea URLs were not opened.
 
 Web use: five searches and one page opened while drafting.
+
+## Independent Review
+PASS WITH FIXES (docs/reviews/korean.md). Opened: KSIF (public institution supporting the King Sejong Institutes, with an online King Sejong Institute), KRDict (National Institute of Korean Language, Korean-English Learners' Dictionary), the Middlebury Korean track (Translation, Translation and Interpretation, Conference Interpretation). Tried, nothing usable returned: topik.go.kr (empty page), talktomeinkorean.com (redirects to its courses site), ltikorea.or.kr/en/ (fetch refused). Talk To Me In Korean's "free" dropped from the title as unverified.
