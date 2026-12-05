@@ -26,7 +26,7 @@ can_dos:
     mentor_check: "Watch how quickly they stop when the instructor calls it."
   - id: karate-1-heart-1
     facet: heart
-    text: "Can bow to partners and the instructor, stay with the class for the whole session, keep hands to themselves unless a drill calls for a partner, and accept a correction without arguing and try the change."
+    text: "Can bow to partners and the instructor, stay with the class for the whole session, wait for a turn, keep hands to themselves unless a drill calls for a partner, and accept a correction without arguing and try the change."
     mentor_check: "Ask the instructor how the learner behaves in class and takes corrections."
 prerequisites: []
 next:
