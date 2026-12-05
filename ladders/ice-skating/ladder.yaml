@@ -1,0 +1,103 @@
+id: ice-skating
+name: Ice Skating
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: figure-skating
+summary: >
+  Ice skating with control and care, from a first step onto the ice and
+  getting up after a fall, through gliding, stopping and skating backward,
+  to crossovers, edges, simple turns, a short routine or a game, and the
+  judgment to skate outdoor ice only after an adult has checked it.
+why_it_matters: >
+  Skating builds balance, strength and the habit of getting up and trying
+  again, and it is the shared first step into figure skating, hockey and
+  speed skating. Skating outdoors teaches a young person to respect ice and
+  cold water, which is judgment that keeps people alive.
+scope: >
+  Ice skating at a rink and on checked outdoor ice: falling and getting up,
+  marching and gliding, forward and backward skating, stops (snowplow,
+  T-stop, and the hockey stop as an option), forward and backward
+  crossovers, edges and a simple turn, a short routine or a skating game,
+  rink etiquette, skate fitting and care, and outdoor pond and lake safety.
+  Counts toward the Skating field ladder (figure-skating) at rung 15.
+  Jumps and spins belong to the Skating field ladder and are learned only
+  from a qualified coach; body checking belongs to hockey and is out of
+  scope. Roller and inline skating belong to their own ladders. Swimming,
+  water competence and rescue skills belong to Swimming and the Swimming and
+  Aquatics field ladder; no ice rescue is taught here.
+rungs:
+- slug: first-steps
+  name: First Steps on the Ice
+- slug: glide-and-stop
+  name: Glide, Stop and Go Backward
+- slug: edges-and-crossovers
+  name: Edges, Crossovers and Real Stops
+- slug: routine-and-outdoor-ice
+  name: A Short Routine and Outdoor Ice
+counts_toward:
+- ladder: figure-skating
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - figure-skating
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Learn to Skate USA Snowplow Sam, Basic 1
+  issuer: Learn to Skate USA
+  rung: 1
+  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  note: Level names only; the program's requirements are its own. A proposal until Learn to Skate USA or a maintainer confirms it.
+- credential: Learn to Skate USA Basic 2
+  issuer: Learn to Skate USA
+  rung: 2
+  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  note: A proposal until Learn to Skate USA or a maintainer confirms it.
+- credential: Learn to Skate USA Basic 3 and Basic 4
+  issuer: Learn to Skate USA
+  rung: 3
+  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  note: Basic 4 also holds a first two-foot spin, which this ladder leaves to a coach; the rung meets Basic 3 in full and Basic 4 apart from the spin. A proposal until Learn to Skate USA or a maintainer confirms it.
+- credential: Learn to Skate USA Basic 5 (in part)
+  issuer: Learn to Skate USA
+  rung: 4
+  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  note: The top rung covers backward crossovers, a simple turn and a hockey stop or T-stop, but not the spins and hops of Basic 5 and Basic 6, which belong to the Skating field ladder with a coach. A proposal until Learn to Skate USA or a maintainer confirms it.
+- credential: Skating merit badge (ice skating)
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/skating/
+  note: The badge page opened in drafting shows safety, first aid and a supervised activity; its ice skating skill requirements were not visible and are unverified. A proposal until Scouting America or a maintainer confirms it.
+sources:
+- title: Learn to Skate (the shared beginner program)
+  publisher: U.S. Figure Skating
+  url: https://www.usfigureskating.org/skate/learn-to-skate
+  used_for: Learn to Skate USA as the shared entry program of U.S. Figure Skating, USA Hockey and US Speedskating (rungs 1 to 4)
+- title: Ice skating lessons (curriculum tracks)
+  publisher: Learn to Skate USA
+  url: https://learntoskateusa.com/node/4
+  used_for: the Snowplow Sam and Basic tracks as the place a learner takes lessons (ways to learn on every rung)
+- title: Basic Skills curriculum
+  publisher: Learn to Skate USA
+  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  used_for: the order of the Basic levels for calibration and the crosswalk, the helmet and skate fit in the first equipment check, and the spins and hops in Basic 4 to 6 that set the counts_toward at 15 (level names only; skill lists cited, never copied)
+- title: Skating merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/skating/
+  used_for: hazards, first aid for cold, falls and head injuries, and supervised skating as youth-program topics (rung 4 crosswalk; cited, never copied)
+- title: Ice thickness guidelines
+  publisher: Minnesota Department of Natural Resources
+  url: https://www.dnr.state.mn.us/safety/ice/thickness.html
+  used_for: outdoor ice is never assumed safe, thickness varies across one lake, white ice is weaker than clear ice, and people check the ice themselves (rung 4 and the safety line on every rung)
+- title: Blue ice and red flags, skating on lake ice
+  publisher: Canadian Red Cross
+  url: https://www.redcross.ca/blog/2021/3/blue-ice-and-red-flags-how-to-stay-safe-when-skating-on-lake-ice
+  used_for: ice colour, warning signs, skating with others, and carrying safety gear on outdoor ice (rung 4)
+license: CC-BY-4.0
