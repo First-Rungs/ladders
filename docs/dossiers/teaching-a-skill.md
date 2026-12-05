@@ -15,4 +15,5 @@
 ## Sources opened
 - Reused and verified this run by the Teaching and Tutoring review: Deans for Impact, De Gruyter page for Make It Stick
 - Reused from live ladders: Targeting Life Skills in 4-H (UF IFAS), 4-H programs
-- Not opened: Edutopia videos
+- Not opened by the author: Edutopia videos (opened by the Independent Review: a general library of classroom-practice videos)
+- Opened by the Independent Review: De Gruyter page for Make It Stick, Deans for Impact, Edutopia videos; the UF IFAS page did not load (unverified this run)

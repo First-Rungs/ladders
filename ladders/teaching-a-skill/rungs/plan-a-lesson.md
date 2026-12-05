@@ -11,7 +11,7 @@ can_dos:
 - id: teaching-a-skill-3-hands-1
   facet: hands
   text: Can teach the lesson to a small group of family or friends and keep to the plan while adjusting when needed.
-  mentor_check: Watch the lesson or a recording.
+  mentor_check: Watch the lesson or a recording the family keeps.
 - id: teaching-a-skill-3-hands-2
   facet: hands
   text: Can prepare the materials a lesson needs before it starts.
@@ -57,9 +57,9 @@ Starts without a plan or materials; talks the whole time; never checks who learn
 
 ## How a mentor checks it
 - `teaching-a-skill-3-head-1`: Read the plan.
-- `teaching-a-skill-3-hands-1`: Watch the lesson or a recording.
+- `teaching-a-skill-3-hands-1`: Watch the lesson or a recording the family keeps.
 - `teaching-a-skill-3-hands-2`: Look at what they prepared.
 - `teaching-a-skill-3-heart-1`: Ask what they will change.
 
 ## Safety
-Lessons use materials safe for everyone in the group and happen at home or in a club with an adult in charge.
+Lessons use materials safe for everyone in the group and happen at home or in a club with an adult in charge. A recording of a lesson stays with the family and is not posted online.

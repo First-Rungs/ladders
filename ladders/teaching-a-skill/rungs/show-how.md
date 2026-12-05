@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Ask them to say the steps before showing.
 - id: teaching-a-skill-1-hands-1
   facet: hands
-  text: Can show the skill to a family member or friend slowly, facing the same way as the learner, and let them try.
+  text: Can show the skill to a family member or friend slowly, from the same side so both see it the same way, and let them try.
   mentor_check: Watch them teach it.
 - id: teaching-a-skill-1-heart-1
   facet: heart
@@ -38,7 +38,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner teaches someone a skill by breaking it into steps, showing it slowly from the learner's side and letting them try, with patience.
+The learner teaches someone a skill by breaking it into steps, showing it slowly from the other person's side and letting them try, with patience.
 
 ## What it looks like
 The learner teaches a grandparent to fold a paper crane, sits beside them so both see the paper the same way, does one fold at a time and waits while each fold is copied.
@@ -55,4 +55,4 @@ Does the task for the other person; goes too fast; laughs at mistakes.
 - `teaching-a-skill-1-heart-1`: Ask the person they taught how it felt.
 
 ## Safety
-The learner teaches only skills they are allowed to do on their own. Skills with knives, heat or tools follow that skill's own ladder and an adult's rules.
+The learner teaches in person, to family or friends the family knows, and only skills they are allowed to do on their own. Skills with knives, heat or tools follow that skill's own ladder and an adult's rules.
