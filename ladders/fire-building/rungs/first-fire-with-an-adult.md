@@ -40,7 +40,7 @@ safety:
 - can_do: fire-building-2-head-2
   why: 'Never use lighter fluid, gasoline or any other flammable liquid on a campfire, lit or unlit: the vapor can flash back onto the person pouring. Burning trash, aerosols or batteries can explode or give off poisonous smoke.'
 - can_do: fire-building-2-hands-3
-  why: A fire that looks out can hold live coals for a long time, and dirt or sand alone does not put it out. If the ashes are too hot to touch, it is too hot to leave. Know first aid for a small burn (cool running water) and when it needs an adult or a doctor.
+  why: A fire that looks out can hold live coals for a long time, and covering it with dirt or sand only hides them. The fire is not out until the back of a hand held over the wet ash feels no heat. Know first aid for a small burn (cool running water) and when it needs an adult or a doctor.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -90,7 +90,7 @@ Lights the tinder from the top and wonders why it does not catch; piles on big l
 
 - `fire-building-2-hands-2`: An adult stands beside the learner at the fire ring for every fire at this rung, holds the matches and lighter between uses, and decides whether a fire is lit at all. Fires only in an existing fire ring or fire pan, where the local fire rules of the day allow them, never during a burn ban or a red flag warning. A bucket of water and a shovel are beside the ring before the first match.
 - `fire-building-2-head-2`: Never use lighter fluid, gasoline or any other flammable liquid on a campfire, lit or unlit: the vapor can flash back onto the person pouring. Burning trash, aerosols or batteries can explode or give off poisonous smoke.
-- `fire-building-2-hands-3`: A fire that looks out can hold live coals for a long time, and dirt or sand alone does not put it out. If the ashes are too hot to touch, it is too hot to leave. Know first aid for a small burn (cool running water) and when it needs an adult or a doctor.
+- `fire-building-2-hands-3`: A fire that looks out can hold live coals for a long time, and covering it with dirt or sand only hides them. The fire is not out until the back of a hand held over the wet ash feels no heat. Know first aid for a small burn (cool running water) and when it needs an adult or a doctor.
 
 ## Credentials
 

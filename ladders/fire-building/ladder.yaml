@@ -68,7 +68,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 5
     url: https://www.scouting.org/merit-badges/wilderness-survival/
-    note: Only the badge's fire requirement (several fires lit by methods other than matches) sits here; the badge's shelter, signals and survival requirements belong to the Wilderness Survival skill ladder and Wilderness Skills rung 40. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+    note: Only the badge's fire requirement sits here. That requirement asks for three fires by three different methods other than matches; rung 5 asks for two methods, so the badge goes beyond the rung on this point and the learner adds a third method to meet it. the badge's shelter, signals and survival requirements belong to the Wilderness Survival skill ladder and Wilderness Skills rung 40. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
 sources:
   - title: Campfire safety
     publisher: Smokey Bear (USDA Forest Service, National Association of State Foresters and the Ad Council)

@@ -22,7 +22,7 @@ can_dos:
   mentor_check: Check the ring with the back of your hand and your eyes after they say the fire is out.
 - id: fire-building-3-heart-1
   facet: heart
-  text: Can stay with a lit fire for as long as it burns, or hand it to a person who will, and refuse to leave it unattended even when the group is ready to go.
+  text: Can stay with a lit fire for as long as it burns, or hand it to an adult or another learner cleared for this rung who will, and refuse to leave it unattended even when the group is ready to go.
   mentor_check: Ask the adult in camp whether the learner ever left a fire burning or smoking.
 - id: fire-building-3-heart-2
   facet: heart
@@ -38,11 +38,11 @@ next:
   rung: coals-and-grill
 safety:
 - can_do: fire-building-3-hands-1
-  why: Safety Gate. Campfires cause burns and start wildfires. A qualified adult stands beside the learner at the fire until a mentor has watched them check the day's rules, build, light, tend and put out a fire cold, safely, several times, and signs the gate off. After sign-off an adult is always in camp; the learner never lights a fire during a burn ban or a red flag warning or where the local fire rules of the day forbid it; a bucket of water and a shovel are beside the ring before the first match; and no accelerant is ever used. A fire that grows beyond the ring means calling the adult and the emergency number at once, not fighting it alone.
+  why: Safety Gate. Campfires cause burns and start wildfires. A qualified adult stands beside the learner at the fire until a mentor has watched them check the day's rules, build, light, tend and put out a fire cold, safely, several times, and signs the gate off. After sign-off an adult is always in camp; the learner never lights a fire during a burn ban or a red flag warning or where the local fire rules of the day forbid it; a bucket of water and a shovel are beside the ring before the first match; the circle around the ring is cleared, well away from tents and low branches; the fire is never left unattended; and no accelerant is ever used. A fire that grows beyond the ring means calling the adult and the emergency number at once, not fighting it alone.
 - can_do: fire-building-3-head-2
   why: 'Matches and lighters are kept in a dry, closed container with the learner''s gear and are never handed to younger children. Reporting a wildfire comes before trying to put it out: get clear, then call the emergency number with the location.'
 - can_do: fire-building-3-hands-2
-  why: If the ashes are too hot to touch, it is too hot to leave. Dirt or sand alone is not enough; use water and stir until the whole ring is cold.
+  why: Any warmth under the back of the hand means the fire is not out and nobody leaves it. Burying coals under dirt or sand only hides them; use water and stir until the whole ring is cold.
 credentials:
 - credential: Firem'n Chit
   issuer: Scouting America
@@ -93,9 +93,9 @@ Lights a fire on a gusty evening because the ring is there; leaves the fire to a
 
 ## Safety
 
-- `fire-building-3-hands-1`: Safety Gate. Campfires cause burns and start wildfires. A qualified adult stands beside the learner at the fire until a mentor has watched them check the day's rules, build, light, tend and put out a fire cold, safely, several times, and signs the gate off. After sign-off an adult is always in camp; the learner never lights a fire during a burn ban or a red flag warning or where the local fire rules of the day forbid it; a bucket of water and a shovel are beside the ring before the first match; and no accelerant is ever used. A fire that grows beyond the ring means calling the adult and the emergency number at once, not fighting it alone.
+- `fire-building-3-hands-1`: Safety Gate. Campfires cause burns and start wildfires. A qualified adult stands beside the learner at the fire until a mentor has watched them check the day's rules, build, light, tend and put out a fire cold, safely, several times, and signs the gate off. After sign-off an adult is always in camp; the learner never lights a fire during a burn ban or a red flag warning or where the local fire rules of the day forbid it; a bucket of water and a shovel are beside the ring before the first match; the circle around the ring is cleared, well away from tents and low branches; the fire is never left unattended; and no accelerant is ever used. A fire that grows beyond the ring means calling the adult and the emergency number at once, not fighting it alone.
 - `fire-building-3-head-2`: Matches and lighters are kept in a dry, closed container with the learner's gear and are never handed to younger children. Reporting a wildfire comes before trying to put it out: get clear, then call the emergency number with the location.
-- `fire-building-3-hands-2`: If the ashes are too hot to touch, it is too hot to leave. Dirt or sand alone is not enough; use water and stir until the whole ring is cold.
+- `fire-building-3-hands-2`: Any warmth under the back of the hand means the fire is not out and nobody leaves it. Burying coals under dirt or sand only hides them; use water and stir until the whole ring is cold.
 
 This rung is a Safety Gate, shaped like the Culinary Arts rung 15 gate (several watched sessions, then a mentor signs off) and joined to the local fire rules of the day. The learner keeps meeting it on every rung above. Signing off this gate does not change the Outdoor Cooking ladder, where an adult still lights every cooking fire.
 
