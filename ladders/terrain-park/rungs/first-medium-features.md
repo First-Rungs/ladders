@@ -99,7 +99,7 @@ Moves up because friends did, not because a coach confirmed it; lands medium jum
 
 ## Where it counts
 
-Finishing this ladder meets the park strand of Snowboarding field rung 30 (small jumps and side hits in control, the Park SMART cues, turning back from a feature), not that rung's switch, black-run and tree-well can-dos. The Alpine Skiing field ladder has no park can-dos at any rung, so this ladder feeds it without counting toward a rung. Medium park features appear on the Snowboarding field ladder at rung 60, together with much more than park riding.
+Finishing this ladder on a snowboard meets the park strand of Snowboarding field rung 30 (small jumps and side hits in control, the Park SMART cues, turning back from a feature), not that rung's switch, black-run and tree-well can-dos. The Alpine Skiing field ladder has no park can-dos at any rung, so for a skier this ladder feeds it without counting toward a rung. Medium park features appear on the Snowboarding field ladder at rung 60, together with much more than park riding.
 
 ## Credentials
 
