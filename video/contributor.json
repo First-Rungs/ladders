@@ -1,0 +1,65 @@
+{
+  "title": "Review a ladder: an orientation for contributors",
+  "voice": "af_heart",
+  "page": "contributor.html",
+  "poster": "scale",
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        "AI and robots are taking the first rungs of many careers.",
+        "The work that is left rewards real mastery."
+      ]
+    },
+    {
+      "id": "scale",
+      "lines": [
+        "First Rungs is an open standard that describes what mastery takes in every field.",
+        "Each ladder runs from zero, knowing nothing, to one hundred, master level.",
+        "Young people explore many fields on the lower rungs, commit to one, and climb toward mastery."
+      ]
+    },
+    {
+      "id": "rung",
+      "lines": [
+        "Each rung lists a few can-dos, across head, hands and heart.",
+        "A mentor the family trusts watches each one, and says yes, or not yet."
+      ]
+    },
+    {
+      "id": "draft",
+      "lines": [
+        "More than a hundred ladders are published, and every one is a Draft.",
+        "Each was researched, drafted and checked by a separate reviewer before it was published.",
+        "The next step is review by people who practice the field.",
+        "That step needs you."
+      ]
+    },
+    {
+      "id": "review",
+      "lines": [
+        "If you know a field well, review its ladder.",
+        "Go through it rung by rung. For each can-do, choose keep, change or remove, and say what is missing.",
+        "You do not need an account."
+      ]
+    },
+    {
+      "id": "credit",
+      "lines": [
+        "Your review is handled in the open.",
+        "If you choose, you are credited by name on the ladder.",
+        "The ladders are free and openly licensed, for any family, school or program to use."
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        {
+          "text": "Pick a ladder in your field, and start your review at firstrungs.org/contribute.",
+          "say": "Pick a ladder in your field, and start your review at first rungs dot org, slash contribute."
+        },
+        "Find what you were born to do, and help young people find theirs."
+      ]
+    }
+  ]
+}
