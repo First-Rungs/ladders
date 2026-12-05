@@ -30,7 +30,6 @@ related_ladders:
   builds_on:
   - industrial-design
   feeds:
-  - industrial-design
   - robotics
   - entrepreneurship
 entry_prerequisites: []
@@ -48,9 +47,9 @@ credential_crosswalk:
   note: entry certification covering the seven additive manufacturing technologies and basic safety
 - credential: CNC Mill Operations (Machining Level I)
   issuer: National Institute for Metalworking Skills (NIMS)
-  rung: 60
+  rung: 50
   url: https://www.nims-skills.org/machining-credentials
-  note: the CNC machining side of the field; a metalworking credential, so it is a partial match
+  note: entry-level CNC operation, the machining side of rung 50; a metalworking credential, so it is a partial match
 - credential: Certified Additive Manufacturing Technician (CAMT)
   issuer: SME
   rung: 70
@@ -67,7 +66,7 @@ sources:
 - title: Master of Engineering in Additive Manufacturing and Design
   publisher: Penn State College of Engineering
   url: https://www.amd.psu.edu/programs/master-of-engineering.aspx
-  used_for: defining rung 100 (design for additive manufacturing, materials and process science, qualification and an applied project at master's depth)
+  used_for: defining rung 100 (design for additive manufacturing, additive processes, metallic materials, a metal additive laboratory and an independent project written up as a scholarly paper); the page does not name part qualification, which rung 100 adds as the field's professional bar and leaves for expert review
 - title: Fab Academy schedule
   publisher: Fab Academy
   url: https://fabacademy.org/2027/schedule.html
