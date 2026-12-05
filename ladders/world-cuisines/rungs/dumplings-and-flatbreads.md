@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Watch them fold several dumplings, cook a batch and check one."
   - id: world-cuisines-4-hands-2
     facet: hands
-    text: "Can make a griddle flatbread such as chapati, corn tortillas from masa harina or flour tortillas, rolling or pressing it evenly and cooking it on a hot, dry skillet with the handle turned in."
+    text: "Can make a griddle flatbread such as chapati, roti or corn tortillas pressed from masa harina, rolling or pressing it evenly and cooking it on a hot, dry skillet with the handle turned in."
     mentor_check: "Watch them roll or press and cook several flatbreads, then look at the color and thickness."
   - id: world-cuisines-4-hands-3
     facet: hands
@@ -40,8 +40,12 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: book
-    title: "Asian Dumplings, by Andrea Nguyen (Open Library record)"
-    url: https://openlibrary.org/search?q=asian+dumplings+andrea+nguyen
+    title: "Asian Dumplings, by Andrea Nguyen (Ten Speed Press, Penguin Random House)"
+    url: https://penguinrandomhouse.com/books/197109/asian-dumplings-by-andrea-nguyen
+    sponsor: false
+  - kind: book
+    title: "Pati Jinich Treasures of the Mexican Table, by Pati Jinich (author's page)"
+    url: https://patijinich.com/cookbook/treasures-of-the-mexican-table/
     sponsor: false
   - kind: website
     title: "4 Steps to Food Safety (FoodSafety.gov)"

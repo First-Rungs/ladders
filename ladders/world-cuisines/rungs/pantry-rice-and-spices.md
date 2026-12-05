@@ -56,8 +56,8 @@ ways_to_learn:
     url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
     sponsor: false
   - kind: book
-    title: "An Invitation to Indian Cooking, by Madhur Jaffrey (Open Library record)"
-    url: https://openlibrary.org/search?q=an+invitation+to+indian+cooking+jaffrey
+    title: "An Invitation to Indian Cooking, by Madhur Jaffrey (Knopf, Penguin Random House)"
+    url: https://penguinrandomhouse.com/books/211913/an-invitation-to-indian-cooking-by-madhur-jaffrey
     sponsor: false
 ---
 

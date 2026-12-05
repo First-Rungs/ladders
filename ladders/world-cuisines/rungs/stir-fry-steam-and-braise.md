@@ -45,7 +45,7 @@ credentials: []
 ways_to_learn:
   - kind: book
     title: "Stir-Frying to the Sky's Edge, by Grace Young (Open Library record)"
-    url: https://openlibrary.org/search?q=stir-frying+to+the+sky%27s+edge
+    url: https://openlibrary.org/works/OL18771830W
     sponsor: false
   - kind: website
     title: "Cooking safety (National Fire Protection Association)"
@@ -79,4 +79,4 @@ Starts chopping after the oil is hot; crowds the pan so the food stews; lets oil
 
 ## Safety
 
-All three methods follow the Culinary Arts rung 15 knife-and-stove gate. High-heat stir-frying adds a supervised step: a qualified adult stays beside the learner until a mentor has watched it several times. This ladder never asks for deep-frying or a pan of hot oil deeper than a thin film; that waits for the hot-oil work of Culinary Arts rung 50.
+All three methods follow the Culinary Arts rung 15 knife-and-stove gate. High-heat stir-frying adds a supervised step: a qualified adult stays beside the learner until a mentor has watched it several times. A qualified adult here is a parent, caregiver, teacher or other adult who cooks on the stovetop often and knows what to do if a pan catches fire. This ladder never asks for deep-frying or a pan of hot oil deeper than a thin film; that waits for the hot-oil work of Culinary Arts rung 50.

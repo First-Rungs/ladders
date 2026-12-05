@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Attend or hear from a guest about the meal, and look at how the leftovers were put away."
   - id: world-cuisines-5-hands-2
     facet: hands
-    text: "Can adapt a recipe for a guest's allergy or dietary law, such as leaving out sesame, peanuts or shellfish, using no pork, or keeping meat and dairy apart, after checking with the guest or their adult, and keep that guest's food apart while cooking and serving."
+    text: "Can adapt a recipe for a guest's allergy or dietary law, such as leaving out sesame, peanuts or shellfish, cooking with no pork or alcohol for a guest who keeps halal, or serving no meat with dairy for a guest who keeps kosher, after checking with the guest or the guest's parent or caregiver, and keep that guest's food apart while cooking and serving."
     mentor_check: "Ask what they changed, who they checked with and how they kept the food apart."
   - id: world-cuisines-5-heart-1
     facet: heart
@@ -34,7 +34,7 @@ safety:
   - can_do: world-cuisines-5-hands-1
     why: "Cooking for guests adds time pressure and food that waits. The Culinary Arts rung 15 gate applies, an adult is in the home during the meal, and food is not left out longer than safe holding times allow."
   - can_do: world-cuisines-5-hands-2
-    why: "A mistake with an allergen can cause a severe reaction. The learner confirms every allergy and dietary need with the guest or the guest's parent or caregiver, reads every label, keeps separate tools for the guest's food, and serves no dish where they are unsure; a guest with a serious allergy follows the plan that guest's own family already has. Religious dietary laws are confirmed with the guest, who decides what meets their practice."
+    why: "A mistake with an allergen can cause a severe reaction. The learner confirms every allergy and dietary need with the guest or the guest's parent or caregiver, reads every label, keeps separate tools for the guest's food, and serves no dish where they are unsure; a guest with a serious allergy follows the plan that guest's own family already has. Religious dietary laws are confirmed with the guest, who decides what meets their practice. Some guests who keep halal or kosher eat only meat or food prepared under their own standards, such as certified meat or a kosher kitchen; the learner asks, never claims a dish is halal or kosher, and welcomes a guest who prefers to bring or choose their own food."
 credentials: []
 ways_to_learn:
   - kind: program
@@ -51,7 +51,7 @@ ways_to_learn:
     sponsor: false
   - kind: book
     title: "Maangchi's Real Korean Cooking, by Maangchi (Open Library record)"
-    url: https://openlibrary.org/search?q=maangchi%27s+real+korean+cooking
+    url: https://openlibrary.org/works/OL20003096W
     sponsor: false
 ---
 
@@ -73,4 +73,4 @@ Calls a dish authentic without asking anyone from its tradition; changes a recip
 
 ## Safety
 
-The Culinary Arts rung 15 knife-and-stove gate applies to all the cooking. Allergens and dietary laws are confirmed with the guest or the guest's adult, never assumed. This ladder does not ask for deep-frying, which waits for Culinary Arts rung 50.
+The Culinary Arts rung 15 knife-and-stove gate applies to all the cooking. Allergens and dietary laws are confirmed with the guest or the guest's parent or caregiver, never assumed. This ladder does not ask for deep-frying, which waits for Culinary Arts rung 50.

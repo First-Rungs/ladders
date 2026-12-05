@@ -42,6 +42,10 @@ ways_to_learn:
     url: https://folklife.si.edu/magazine/foodways-holidays-introduction
     sponsor: false
   - kind: book
+    title: "In Bibi's Kitchen: recipes and stories of grandmothers from eight African countries, by Hawa Hassan with Julia Turshen (Ten Speed Press, Penguin Random House)"
+    url: https://penguinrandomhouse.com/books/606399/in-bibis-kitchen-by-hawa-hassan-with-julia-turshen/
+    sponsor: false
+  - kind: book
     title: "The Complete Cookbook for Young Chefs (America's Test Kitchen Kids)"
     url: https://shop.americastestkitchen.com/shop-all-products/cookbooks/kids-books/young-chefs-cookbook.html
     sponsor: false
