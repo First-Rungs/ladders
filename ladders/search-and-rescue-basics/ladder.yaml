@@ -58,21 +58,25 @@ credential_crosswalk:
   issuer: CAP, the US Air Force Auxiliary (cadet program)
   rung: 5
   url: https://www.gocivilairpatrol.com/programs/emergency-services/operations-support/cadets-in-emergency-services/
-  note: One route to Team Trainee. Cadets under 18 serve only under direct supervision of a qualified senior member, and requesting agencies may set their own minimum ages. A proposal until the issuer or a maintainer confirms it.
+  note: One route to Team Trainee. A cadet who is a minor serves only under the direct supervision of a qualified senior member, and requesting agencies may set their own minimum ages. A proposal until the issuer or a maintainer confirms it.
 - credential: SARTECH III (Search and Rescue Technician III)
   issuer: National Association for Search and Rescue (NASAR)
   rung: 5
-  url: https://www.nasar.org/
-  note: The entry-level NASAR certification; studying for or passing it is a credential step beyond Team Trainee, often after the team's own training. NASAR sets its own eligibility rules. Not opened (the site refused automated requests on 5 Dec 2026); a proposal until the issuer or a maintainer confirms it.
+  url: https://www.onetonline.org/link/certinfo/7721-B
+  note: NASAR's beginning-level certification for search and rescue personnel; studying for or passing it is a credential step beyond Team Trainee, often after the team's own training. NASAR sets its own eligibility rules. Linked to its O*NET certification record because NASAR's own pages refused automated requests; a proposal until the issuer or a maintainer confirms it.
 sources:
 - title: Search and Rescue merit badge
   publisher: Scouting America
   url: https://www.scouting.org/merit-badges/search-and-rescue
   used_for: youth scope (incident command, staying found, lost person behaviour, technology, a practice search) and the bottom rungs (cited, never copied)
-- title: Hug-A-Tree and Survive, and SARTECH certifications
-  publisher: National Association for Search and Rescue (NASAR)
-  url: https://www.nasar.org/
-  used_for: the stay-put lesson for young children (rung 1) and SARTECH III as a credential step (rung 5); not opened, the site refused automated requests (cited, never copied)
+- title: Hug-a-Tree and Survive
+  publisher: San Diego Mountain Rescue Team (program carried nationally by NASAR)
+  url: https://www.sdmrt.org/safety/hug-a-tree
+  used_for: the stay-put lesson for young children (rungs 1 and 5) (cited, never copied)
+- title: SARTECH III certification record (certifying body National Association for Search and Rescue)
+  publisher: O*NET OnLine, US Department of Labor
+  url: https://www.onetonline.org/link/certinfo/7721-B
+  used_for: SARTECH III as the beginning-level search technician credential, a next step after rung 5
 - title: Mountain Rescue Association
   publisher: Mountain Rescue Association
   url: https://mra.org/

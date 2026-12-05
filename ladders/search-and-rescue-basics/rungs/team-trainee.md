@@ -40,7 +40,7 @@ next:
   rung: 20
 safety:
 - can_do: search-and-rescue-basics-5-hands-2
-  why: Field searches happen only as a trained member of an organized team, under its leaders and within its own rules and the requesting agency's rules on minimum ages and supervision. In CAP, cadets under 18 serve on a search only under the direct supervision of a qualified senior member. A learner never self-deploys to a search, even to help.
+  why: Field searches happen only as a trained member of an organized team, under its leaders and within its own rules and the requesting agency's rules on minimum ages and supervision. In CAP, a cadet who is a minor serves on a search only under the direct supervision of a qualified senior member. A learner never self-deploys to a search, even to help.
 - can_do: search-and-rescue-basics-5-hands-1
   why: First aid and CPR are taught and certified by a recognised course and its instructors, not by this ladder.
 - can_do: search-and-rescue-basics-5-heart-1
@@ -54,7 +54,7 @@ credentials:
   url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
 - credential: SARTECH III (Search and Rescue Technician III), as a next step
   issuer: National Association for Search and Rescue (NASAR)
-  url: https://www.nasar.org/
+  url: https://www.onetonline.org/link/certinfo/7721-B
 ways_to_learn:
 - kind: program
   title: Cadets in Emergency Services (CAP, the US Air Force Auxiliary)
@@ -84,7 +84,7 @@ The learner has joined an organized search and rescue team as a trainee and fini
 
 ## What it looks like
 
-The learner finishes cadet emergency services training with CAP, the US Air Force Auxiliary, and IS-700.B online, then spends a weekend field exercise on a ground team under a qualified senior member, searching a set area for a "lost" volunteer. The next month they help a team member run a stay-found lesson for a second-grade class.
+The learner finishes cadet emergency services training with CAP, the US Air Force Auxiliary, and IS-700.B online, then spends a weekend field exercise on a ground team under a qualified senior member, searching a set area for a "lost" volunteer. The next month they help a team member run a stay-found lesson for a class of younger children.
 
 ## Evidence
 

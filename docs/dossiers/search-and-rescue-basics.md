@@ -26,7 +26,7 @@
 - FEMA IS-100.C and IS-700.B course pages (links reused from the Emergency Management draft and other live ladders): https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en and https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
 
 ## Cited but not opened (unverified)
-- National Association for Search and Rescue (Hug-A-Tree and Survive; SARTECH III): https://www.nasar.org/ refused automated requests on 5 Dec 2026, as did https://www.hugatree.org/. A reviewer should open NASAR's SARTECH III page in a browser and replace the root link with it.
+- National Association for Search and Rescue: https://www.nasar.org/ and its Hug-A-Tree page refused automated requests. In review the links were replaced with the San Diego Mountain Rescue Team Hug-a-Tree page (https://www.sdmrt.org/safety/hug-a-tree) and the O*NET record for SARTECH III (https://www.onetonline.org/link/certinfo/7721-B), both opened.
 - Exploring (Learning for Life) search and rescue posts are named in text only; no link.
 
 Link check note: the agent proxy refused direct requests to most hosts on 5 Dec 2026; pages were opened with a fetch tool or the links reused from live ladders.

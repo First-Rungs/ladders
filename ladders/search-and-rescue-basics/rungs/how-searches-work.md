@@ -22,8 +22,8 @@ can_dos:
   mentor_check: Ask to see the certificate.
 - id: search-and-rescue-basics-2-hands-2
   facet: hands
-  text: Can pack a personal ready pack with the Ten Essentials and layers for the forecast, and carry it on a half-day hike.
-  mentor_check: Check the pack against the Ten Essentials and the forecast before the hike, then ask how it went.
+  text: Can pack a personal ready pack with the Ten Essentials and layers for the forecast, say what each item is for, and carry it on a half-day hike, adding or shedding a layer before getting cold or soaked in sweat.
+  mentor_check: Ask them to explain each item as you check the pack against the Ten Essentials and the forecast, then watch how they manage layers on the hike.
 - id: search-and-rescue-basics-2-heart-1
   facet: heart
   text: Can explain why phones, GPS and satellite messengers help searches but fail in the backcountry, and choose to carry a whistle and a trip plan as well.
@@ -82,7 +82,7 @@ Thinks a search is a crowd of people walking at random; cannot say who a field t
 - `search-and-rescue-basics-2-head-2`: Ask where to look first for two different lost people, and why.
 - `search-and-rescue-basics-2-head-3`: Give two cases and ask about urgency and clues.
 - `search-and-rescue-basics-2-hands-1`: Ask to see the certificate.
-- `search-and-rescue-basics-2-hands-2`: Check the pack, then ask how the hike went.
+- `search-and-rescue-basics-2-hands-2`: Have them explain each item in the pack, then watch their layering on the hike.
 - `search-and-rescue-basics-2-heart-1`: Ask what they would do if the phone died.
 
 ## Safety

@@ -46,6 +46,10 @@ ways_to_learn:
   url: https://www.scouting.org/merit-badges/wilderness-survival/
   sponsor: false
 - kind: website
+  title: Hug-a-Tree and Survive (San Diego Mountain Rescue Team)
+  url: https://www.sdmrt.org/safety/hug-a-tree
+  sponsor: false
+- kind: website
   title: Mountain safety education (Mountain Rescue Association)
   url: https://mra.org/
   sponsor: false
