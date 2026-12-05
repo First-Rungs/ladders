@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 7. [x] `handwriting` Handwriting (skill, authored; Language & communication; counts toward: writing) — [PR #206](https://github.com/First-Rungs/ladders/pull/206), review: PASS WITH FIXES
 8. [x] `fiber-arts` Fiber Arts (knitting, crochet, weaving, quilting) (field, authored; Arts; parent of: knitting-and-crochet, quilting, basketry; youth sources: 4-H: Needle Arts; merit badge: Textile) — [PR #221](https://github.com/First-Rungs/ladders/pull/221), review: PASS WITH FIXES
 9. [x] `knitting-and-crochet` Knitting and Crochet (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Needle Arts) — [PR #235](https://github.com/First-Rungs/ladders/pull/235) — [PR #235](https://github.com/First-Rungs/ladders/pull/235), review: PASS WITH FIXES
-10. [~] `quilting` Quilting (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Sewing)
+10. [~] `quilting` Quilting (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Sewing) — [PR #247](https://github.com/First-Rungs/ladders/pull/247)
 11. [ ] `heritage-crafts` Heritage Crafts (field, authored; Heritage & history; parent of: basketry, leathercraft, wood-carving; youth sources: merit badge: Basketry; merit badge: Pioneering; merit badge: Leatherwork)
 12. [ ] `basketry` Basketry (skill, authored; Heritage & history; counts toward: heritage-crafts (this batch), fiber-arts (this batch); youth sources: merit badge: Basketry)
 13. [ ] `leathercraft` Leathercraft (skill, authored; Trades & making; counts toward: heritage-crafts (this batch); youth sources: merit badge: Leatherwork; **likely Safety Gate:** knives, dyes)
@@ -62,4 +62,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - handwriting: PR #206, review pending, 4 web searches and 8 web fetches (one redirected, one not useful).
 - fiber-arts: PR #221, review pending, 9 web searches and 18 web fetches (two redirected or empty, one refused by Open Library's robots rules).
 - knitting-and-crochet: PR #235, review: PASS WITH FIXES, 3 web searches and 6 web fetches (review: 6 web fetches).
-- quilting: PR pending, review pending, 3 web searches and 5 web fetches.
+- quilting: PR #247, review pending, 3 web searches and 5 web fetches.
