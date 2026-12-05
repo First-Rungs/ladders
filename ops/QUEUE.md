@@ -1,5 +1,7 @@
 # Ladder Factory queue
 
+**Reserved for parallel drafting:** the 200 ladder ids in `ops/parallel-200/` are claimed by ten parallel drafting threads. When this queue runs out and the Factory picks from the catalog, skip every id listed there.
+
 `[~]` = claimed and in progress; skip it. The nightly batch takes the first unchecked (`[ ]`) item, drafts it, has it independently reviewed, and opens a pull request labelled Draft. Tick the item (and add the PR link) in the same pull request. Batch size (raised by the Coordinator, 4 Dec): up to three items per run, each drafted by its own subagent and each reviewed by a separate Independent Review subagent before merge. If the web research budget runs out mid-run, stop drafting, release unfinished claims (`[~]` back to `[ ]`), and log it.
 
 1. [x] **Skiing and Snowboarding skill ladders → repo format.** Done 4 Dec by the Coordinator, with the site launch. Source: `ops/ratified/`. Ratified: change no can-do ID or wording; only restructure into `ladders/skiing/` and `ladders/snowboarding/` per PACKET.md. Update tools/check.mjs and the skill-ladder schema/tests so skill can-do IDs use the rung order number (`skiing-1-head-1`). No web research needed except re-checking links.
@@ -66,9 +68,9 @@
 60. [x] web-development (field). Builds on software-development (live); icon exists. PR https://github.com/First-Rungs/ladders/pull/111 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/web-development.md; Safety Gate at 20, 40, 60 waits on Jordan).
 60a. [ ] **Web Development 1.1.0 (minor).** Independent Review follow-up 1: rewrite the senior can-dos that repeat Software Development's (all of 100; 90 mentoring and migration; 70 shipping and review; 60 full-stack) around web-specific work, or point to Software Development; also make 40 heart-1 a true heart can-do and retitle 50 away from "junior developer". Wording only, no ID changes; see docs/reviews/web-development.md.
 61. [x] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates. PR https://github.com/First-Rungs/ladders/pull/112 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/cybersecurity.md; testing-rule Safety Gate, shared with Artificial Intelligence rung 80, waits on Jordan).
-62. [ ] data-science (field). Parent of statistics-basics; icon exists.
-63. [ ] welding (field). AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
-64. [ ] teaching (field). Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
+62. [~] data-science (field). Claimed by ops/parallel-200 batch 08. Parent of statistics-basics; icon exists.
+63. [~] welding (field). Claimed by ops/parallel-200 batch 09. AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
+64. [~] teaching (field). Claimed by ops/parallel-200 batch 08. Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
 
 Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec); items 45–64 from the third pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
 
