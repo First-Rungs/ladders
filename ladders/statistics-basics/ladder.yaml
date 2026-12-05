@@ -1,0 +1,53 @@
+id: statistics-basics
+name: Data and Statistics Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: statistics
+summary: Learning from data, from counting and graphing answers to a question, through finding the typical value and the spread, to reasoning about chance and samples and running a full statistical investigation with a fair conclusion.
+why_it_matters: Numbers and graphs are in every news story, advertisement, sports page and school report. A learner who can ask a good question, collect fair data, summarise it and say how sure the answer is can judge claims for themselves and is ready for data science, research and almost any job that uses evidence.
+scope: 'Introductory statistics and probability done by hand and in simple data tools: statistical questions, counting and tallies, picture graphs, bar charts, dot plots and histograms, typical values and spread, simple chance, sampling and bias, and the full investigation cycle. Programming, machine learning, databases and formal inference belong to the Data Science field ladder above it.'
+rungs:
+- slug: count-and-graph
+  name: Count and Graph
+- slug: typical-and-spread
+  name: Typical and Spread
+- slug: chance-and-samples
+  name: Chance and Samples
+- slug: investigate-a-question
+  name: Investigate a Question
+counts_toward:
+- ladder: data-science
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - data-science
+  - ai-literacy
+  - coding-basics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: GAISE II, Guidelines for Assessment and Instruction in Statistics Education
+  publisher: American Statistical Association and National Council of Teachers of Mathematics
+  url: https://nctm.org/Standards-and-Positions/GAISE-II
+  used_for: 'the shape of the ladder: the four-part investigation cycle (formulate a question, collect or consider data, analyse, interpret) and the growth from describing one group to reasoning about samples and variation (all four rungs; cited, never copied)'
+- title: Census at School
+  publisher: American Statistical Association
+  url: https://www.amstat.org/education/census-at-school
+  used_for: real class data collected with care for privacy, and investigations a learner can join (rungs 1, 3 and 4)
+- title: Statistics and probability
+  publisher: Khan Academy
+  url: https://www.khanacademy.org/math/statistics-probability
+  used_for: the topics and order of displays, centre, spread and probability (rungs 1 to 3)
+- title: Data Science field ladder, rungs 0 to 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/data-science/
+  used_for: calibration; the top rung here meets every can-do of the field's rung 20
+license: CC-BY-4.0
