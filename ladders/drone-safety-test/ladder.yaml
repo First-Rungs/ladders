@@ -1,0 +1,129 @@
+id: drone-safety-test
+name: Recreational Drone Safety (TRUST)
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: drone-operations
+summary: >
+  Getting ready to fly a drone or model aircraft for fun in the United States:
+  learning the recreational flying rules, passing The Recreational UAS Safety
+  Test (TRUST) from the Federal Aviation Administration, and flying within the
+  law. The standard is the FAA's own single test; First Rungs only places it,
+  and the safety guidelines of FAA-recognized community-based organizations,
+  side by side on three named rungs.
+why_it_matters: >
+  Every recreational drone flight in the United States shares the sky with
+  crewed aircraft and the ground with people who did not choose to be under
+  it. A learner who knows the rules, has passed the test and flies within the
+  law keeps others safe and keeps the hobby welcome in parks and clubs.
+scope: >
+  The FAA's rules for recreational flyers and the knowledge test they must
+  pass: TRUST, the safety guidelines of an FAA-recognized community-based
+  organization (CBO), registration, Remote ID, airspace and altitude limits,
+  and visual line of sight. TRUST is free, given online by FAA-approved test
+  administrators, and ends in a completion certificate the flyer keeps and
+  shows on request; it is a single pass, not a graded series. First Rungs
+  never restates the test or its answers. Flying skill, aerial photography,
+  first-person-view flying and flying for work (the Part 107 Remote Pilot
+  Certificate) belong to the Drone Operations, RC Aviation, FPV Flying and
+  Remote Pilot Certificate ladders. Rules outside the United States are not
+  mapped yet.
+rungs:
+  - slug: recreational-rules
+    name: Knows the Recreational Rules
+  - slug: trust-certificate
+    name: TRUST Completion Certificate
+  - slug: legal-recreational-flyer
+    name: Flies as a Legal Recreational Flyer
+counts_toward:
+  - ladder: drone-operations
+    rung: 15
+  - ladder: rc-aviation
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [drone-operations, rc-aviation, rc-airplane-flying, fpv-flying, remote-pilot-certificate]
+entry_prerequisites: []
+external_standard:
+  - name: The Recreational UAS Safety Test (TRUST) and the Exception for Recreational Flyers
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+    note: >
+      The FAA writes the test content; FAA-approved test administrators,
+      among them the Academy of Model Aeronautics and Scouting America, give
+      it online at no charge. The completion certificate is not kept by the
+      administrator, so the flyer saves it and retakes the test if it is lost.
+      Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Rules for recreational flyers and the B4UFLY app (preparation)
+        rung: 1
+        url: https://www.faa.gov/uas/recreational_flyers
+        note: no test or certificate; the rules the test covers
+      - external_level: TRUST completion certificate
+        rung: 2
+        url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+      - external_level: Recreational flight under the Exception for Recreational Flyers
+        rung: 3
+        url: https://www.faa.gov/uas/recreational_flyers
+        note: TRUST passed, a CBO's safety guidelines followed, and registration and Remote ID where the drone requires them
+  - name: FAA-recognized community-based organization safety guidelines
+    publisher: Federal Aviation Administration (recognition) and each CBO (guidelines)
+    url: https://www.faa.gov/uas/recreationalfliers/faa-recognized-community-based-organizations
+    note: >
+      Recreational flyers must follow the safety guidelines of an
+      FAA-recognized CBO but need not join one. Each set of guidelines is the
+      CBO's own; any one of them meets the requirement. Placements are First
+      Rungs' own.
+    level_mapping:
+      - external_level: Academy of Model Aeronautics, National Model Aircraft Safety Code
+        rung: 3
+        url: https://www.modelaircraft.org/files/100.pdf
+      - external_level: First Person View Freedom Coalition safety guidelines
+        rung: 3
+        url: https://fpvfc.org/safety-guidelines
+      - external_level: Flite Test Community Association safety guidelines
+        rung: 3
+        url: https://ftca.flitetest.com/safety-guidelines/
+      - external_level: STEM+C safety guidelines
+        rung: 3
+        url: https://stemplusc.org/stemc-cbo/
+credential_crosswalk: []
+sources:
+  - title: The Recreational UAS Safety Test (TRUST)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+    used_for: the test, its administrators, its cost and the completion certificate (rung 2); reused from RC Aviation
+  - title: Recreational Flyers and Community-Based Organizations
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/recreational_flyers
+    used_for: the conditions of recreational flight (rungs 1 and 3); reused from RC Aviation
+  - title: FAA-Recognized Community-Based Organizations
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/recreationalfliers/faa-recognized-community-based-organizations
+    used_for: the recognized CBOs, their safety guidelines, and that membership is not required (rung 3)
+  - title: B4UFLY
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/getting_started/b4ufly
+    used_for: checking where a flight may happen (rungs 1 and 3); reused from Drone Operations
+  - title: Register Your Drone
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/getting_started/register_drone
+    used_for: registration and marking (rung 3)
+  - title: Remote Identification of Drones
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/getting_started/remote_id
+    used_for: Remote ID and FAA-Recognized Identification Areas (rung 3); reused from Drone Operations
+  - title: National Model Aircraft Safety Code
+    publisher: Academy of Model Aeronautics
+    url: https://www.modelaircraft.org/files/100.pdf
+    used_for: the most widely used CBO safety guidelines (rung 3); reused from RC Aviation
+  - title: Aviation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/aviation
+    used_for: the youth path (its model aircraft or drone option asks for TRUST); cited, never copied
+license: CC-BY-4.0
