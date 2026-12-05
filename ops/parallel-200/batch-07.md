@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `electronics` Electronics (field, authored; Technology; parent of: basic-circuits, soldering, morse-code, amateur-radio, rc-aircraft-building, robot-building; youth sources: merit badge: Electronics; merit badge: Electricity; **likely Safety Gate:** mains voltage out of scope; soldering)
+1. [x] `electronics` Electronics (field, authored; Technology; parent of: basic-circuits, soldering, morse-code, amateur-radio, rc-aircraft-building, robot-building; youth sources: merit badge: Electronics; merit badge: Electricity; **likely Safety Gate:** mains voltage out of scope; soldering) — merged: [#125](https://github.com/First-Rungs/ladders/pull/125), review PASS WITH FIXES (rung 35 added)
 2. [ ] `basic-circuits` Basic Circuits (skill, authored; Technology; counts toward: electrical-trade, electronics (this batch); youth sources: merit badge: Electricity; **likely Safety Gate:** batteries only; no mains)
 3. [ ] `soldering` Soldering (skill, authored; Technology; counts toward: rc-aviation, electronics (this batch); youth sources: merit badge: Electronics; **likely Safety Gate:** heat and fumes (Robotics 35 pattern))
 4. [ ] `broadcasting-and-podcasting` Broadcasting and Podcasting (field, authored; Language & communication; parent of: morse-code, amateur-radio; youth sources: merit badge: Radio)
@@ -30,11 +30,15 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Held for Jordan
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
+- **Electronics (draft, rungs 20 and 25): soldering heat and fumes; lithium battery packs.** Rung 20: an adult is present for early soldering (ventilation, eye protection, iron in its stand) until a mentor signs the learner off. Rung 25: lithium packs are charged only with the matching charger on a fire-safe surface and never left alone, until a mentor has watched several charges. Options: (a) approve as written; (b) merge both gates into a single rung 25; (c) move both to a rung 35, as in Robotics. Recommendation: (a), so the Soldering skill ladder can count at 20. Pattern followed: Robotics 35. (Independent Review, PR #125: agrees with (a).)
+- **Electronics (draft, rung 45): mains (wall) voltage.** Below rung 45 every circuit and measurement stays on batteries or low voltage, and the bench supply and oscilloscope at rung 35 are used on low-voltage circuits only. From rung 45, mains-powered equipment is opened or repaired only in a lab, program or workplace with a qualified person present and in charge; youth-labor rules apply, and no rung teaches live mains work. At rung 50 a board is powered up only while that person is present. Options: (a) approve as written; (b) also require a formal lab-safety certificate before rung 45; (c) cap the ladder's youth rungs at 40. Recommendation: (a). Pattern followed: Electrical Trade 45, best ruled with it. (Independent Review, PR #125: agrees with (a).)
 
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
+- electronics: add `feeds: electronics` on physics and mathematics, and `builds_on: electronics` on robotics and rc-aviation; institutions.csv rows for ETA International, IPC and NCEES; check the SkillsUSA standard cited (2021 copy) against the current edition; link-check every URL in a run where curl reaches outside hosts (the proxy refused curl here).
 
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+- electronics: PR #125, PASS WITH FIXES (rung 35 added, rung 50 power-up line tightened); about 19 drafting fetches, about 10 review fetches.
