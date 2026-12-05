@@ -10,6 +10,7 @@ import { FORMS, COMMON } from '../api/_forms.js';
 import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
+import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { contributorNames, expertContributorNames, loadPeople, domainMaintainers, nameKey } from '../tools/contributors.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -17,6 +18,9 @@ const root = path.resolve(here, '..');
 // FR_SITE_OUT lets tests build into a temporary folder.
 const out = process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : path.join(here, 'dist');
 const REPO = 'https://github.com/First-Rungs/ladders';
+const SITE_URL = 'https://firstrungs.org';
+// The one-line description of First Rungs (also the GitHub repo description): the homepage and the site share image.
+const SITE_LINE = 'Open capability ladders from 0 to 100 in every field, checked by mentors families trust.';
 // Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
 writeLadderIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
@@ -80,13 +84,26 @@ const PLAUSIBLE_SNIPPET = ANALYTICS ? `
   plausible.init()
 </script>` : '';
 const ANALYTICS_MARK = '<!--@ANALYTICS-->';
+// Social sharing (Open Graph, Twitter cards): page() leaves this mark; write() fills in the page's own URL and share image.
+const SOCIAL_MARK = '<!--@SOCIAL-->';
+const ogImages = new Map(); // ladder id → alt text, filled when the images are drawn
+function socialTags(rel) {
+  const url = `${SITE_URL}/${rel ? `${rel}/` : ''}`;
+  const m = rel.match(/^ladders\/([^/]+)/);
+  const id = m && ogImages.has(m[1]) ? m[1] : null;
+  const img = `${SITE_URL}/og/${id ? `ladders/${id}` : 'default'}.png`;
+  const alt = esc(id ? ogImages.get(id) : `First Rungs. ${TAGLINE} ${DESCRIPTOR}`);
+  return `\n<link rel="canonical" href="${url}"><meta property="og:url" content="${url}">
+<meta property="og:image" content="${img}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="${OG_W}"><meta property="og:image:height" content="${OG_H}"><meta property="og:image:alt" content="${alt}">
+<meta name="twitter:image" content="${img}"><meta name="twitter:image:alt" content="${alt}">`;
+}
 const isCardPath = (rel) => rel === 'card' || rel.startsWith('card/');
 // /design-system/ is Jordan's own unlisted reference page: no analytics there either.
 const isDesignSystemPath = (rel) => rel === 'design-system' || rel.startsWith('design-system/');
 function write(rel, html) {
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -221,14 +238,16 @@ const SUN = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width=
 const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-theme-toggle>${uiIcon('moon', MOON)}${uiIcon('sun', SUN)}</button>`;
 // Breadcrumbs drop "Home /": the logo already goes home.
 const HOME = '<a href="/">Home</a>';
+// Share previews show about two lines: cut long descriptions at a word, near 200 characters.
+const shareText = (s) => { const t = String(s).replace(/\s+/g, ' ').trim(); return t.length <= 200 ? t : `${t.slice(0, 197).replace(/\s+\S*$/, '').replace(/[,;:.]+$/, '')}…`; };
 function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title ? `${title} · First Rungs` : 'First Rungs · Climb the first rungs early')}</title>
 <meta name="description" content="${esc(desc || DESCRIPTOR)}">
 <meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}">
-<meta property="og:description" content="${esc(desc || DESCRIPTOR)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:description" content="${esc(shareText(desc || DESCRIPTOR))}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}"><meta name="twitter:description" content="${esc(shareText(desc || DESCRIPTOR))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
@@ -332,6 +351,20 @@ const articleList = ladders.filter((l) => l.article).sort(byName);
 const articleItem = (l) => `<li>${iconImg(l, 28)}<span><a href="/ladders/${l.id}/opportunities/"><b>${esc(l.article.data.title || `What ${l.name} opens up`)}</b></a><small>Jobs, pay, growth and how AI is changing the first rungs${l.article.data.status === 'draft' ? ' · Draft' : ''}${l.article.data.numbers_as_of ? ` · numbers as of ${esc(l.article.data.numbers_as_of)}` : ''}</small></span></li>`;
 fs.rmSync(out, { recursive: true, force: true });
 
+// Share images (site/og.mjs): one for the site, one per ladder, drawn fresh on every build.
+{
+  const ogDir = path.join(out, 'og', 'ladders');
+  fs.mkdirSync(ogDir, { recursive: true });
+  fs.writeFileSync(path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })));
+  for (const l of ladders) {
+    const kind = `${l.kind === 'reference' ? 'reference ' : ''}${l.size === 'skill' ? 'skill' : 'field'} ladder`;
+    const kindLabel = `${kind.charAt(0).toUpperCase()}${kind.slice(1)}${l.size === 'skill' ? '' : ' · 0 to 100'}`;
+    const iconSvg = fs.readFileSync(path.join(iconDir, `${iconFor(l)}.svg`), 'utf8');
+    fs.writeFileSync(path.join(ogDir, `${l.id}.png`), renderPng(ladderSvg(l, { iconSvg, kindLabel, line: plainLine(l), tagline: TAGLINE, descriptor: DESCRIPTOR, rungCount: l.rungsData.length })));
+    ogImages.set(l.id, `${l.name}: a First Rungs ${kind}${l.status === 'draft' ? ' (Draft)' : ''}. ${TAGLINE} ${DESCRIPTOR}`);
+  }
+}
+
 // "See a rung": one real rung, rendered from its file.
 // A high rung on a field ladder, on its full 0–100 track, so the first thing a visitor sees is the climb toward mastery.
 const demoLadder = byId['culinary-arts'] || ladders.find((l) => l.size === 'field');
@@ -419,7 +452,7 @@ ${madeLine()}
 ${STAT_LINE}
 ${peopleStrip()}</section>`;
 
-write('', page({ wide: true, body: `
+write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
 <h1>What was your child born to do?</h1>
@@ -1207,7 +1240,7 @@ ${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-ca
   fs.writeFileSync(jsFile, js);
 }
 // No analytics on the 404 page: a mistyped /card/ link would land here.
-fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(ANALYTICS_MARK, ''));
+fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(SOCIAL_MARK, '').replace(ANALYTICS_MARK, ''));
 // ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
 // Adopters poll index.json, compare version + content_hash, and fetch changed ladders.
 // Contract (docs/FEED.md): can-do IDs never change within a major version; a major
