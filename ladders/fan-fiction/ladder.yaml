@@ -1,0 +1,52 @@
+id: fan-fiction
+name: Fan Fiction
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: creative-writing
+summary: Writing new stories with the characters and worlds of books, films, shows and games, from short missing scenes that keep characters true, to stories transformed through new points of view, to complete multi-chapter stories shaped with a writing group, to sharing with readers safely and writing an original story.
+why_it_matters: Fan fiction is where many young writers first write for pleasure and for real readers. Writing within a world they already love lets a learner practise character, dialogue, plot and revision, and learn to credit others, take feedback and choose what suits an audience.
+scope: 'Fan fiction and other transformative stories: characters and worlds borrowed with credit, missing scenes, points of view, alternate universes and crossovers, dialogue, story shape, beta readers and writing groups, ratings, tags, filters and fair use, sharing with readers, comments, and moving to original fiction. Fan art and fan video belong to the art and video ladders; publishing in general to Digital Content Creation; original fiction in depth to Creative Writing. Finishing this ladder counts toward Creative Writing rung 30.'
+rungs:
+- slug: stories-from-stories
+  name: Stories from Stories
+- slug: making-it-your-own
+  name: Making It Your Own
+- slug: a-complete-story
+  name: A Complete Story
+- slug: sharing-with-readers
+  name: Sharing with Readers
+counts_toward:
+- ladder: creative-writing
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - creative-writing
+  - writing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: How fan fiction can do wonders for student writing
+  publisher: Edutopia
+  url: https://www.edutopia.org/article/how-fan-fiction-can-do-wonders-student-writing
+  used_for: fan fiction as a path into writing (rungs 1 and 3)
+- title: 'Fanfiction: what educators really need to know'
+  publisher: School Library Journal
+  url: https://www.schoollibraryjournal.com/story/fanfiction-what-educators-really-need-to-know
+  used_for: what fan fiction is, its communities and ratings (rungs 2 to 4)
+- title: Legal advocacy
+  publisher: Organization for Transformative Works
+  url: https://www.transformativeworks.org/our-projects/legal/
+  used_for: transformative works, non-commercial sharing and fair use (rungs 2 and 4)
+- title: Fair Use Index
+  publisher: U.S. Copyright Office
+  url: https://www.copyright.gov/fair-use/
+  used_for: fair use in the law (rung 4)
+license: CC-BY-4.0
