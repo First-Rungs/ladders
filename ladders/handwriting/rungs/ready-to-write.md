@@ -41,6 +41,10 @@ ways_to_learn:
   title: 'Stages of writing (Reading Rockets)'
   url: https://www.readingrockets.org/classroom/looking-writing/stages-writing
   sponsor: false
+- kind: article
+  title: 'Dysgraphia: accommodations and modifications (Reading Rockets)'
+  url: https://www.readingrockets.org/topics/learning-disabilities/articles/dysgraphia-accommodations-and-modifications
+  sponsor: false
 - kind: book
   title: 'The Palmer Method of Business Writing (A. N. Palmer, free public-domain edition, Project Gutenberg)'
   url: https://gutenberg.org/ebooks/66476
