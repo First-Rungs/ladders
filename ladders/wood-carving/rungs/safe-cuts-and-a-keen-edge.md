@@ -19,7 +19,7 @@ can_dos:
 - id: wood-carving-2-hands-2
   facet: hands
   text: Can whittle a simple figure, such as a small bird, a fish or a spatula blank, from a basswood block, cutting with the grain and using stop cuts to set clean edges.
-  mentor_check: Look at the figure for clean, uncrushed cuts and torn grain, and ask them to show where they used a stop cut.
+  mentor_check: Look at the figure for clean, uncrushed cuts with no torn grain, and ask them to show where they used a stop cut.
 - id: wood-carving-2-heart-1
   facet: heart
   text: Can stop work and tell an adult at once when the knife slips, they cut themselves or a tool is damaged, and give first aid for a small cut.
@@ -77,7 +77,7 @@ Cuts toward the holding hand or the lap; carves without the glove or thumb guard
 - `wood-carving-2-head-1`: Ask them to name each cut, show the grip with a closed or sheathed knife, and point to where the edge would go if it slipped.
 - `wood-carving-2-head-2`: Ask why a dull knife slips, have them test-cut the end grain of a basswood scrap, then watch them strop the knife.
 - `wood-carving-2-hands-1`: Watch several carving sessions on different days, checking the grip, the glove and thumb guard, where the edge travels and where the knife goes when it is put down.
-- `wood-carving-2-hands-2`: Look at the figure for clean, uncrushed cuts and torn grain, and ask them to show where they used a stop cut.
+- `wood-carving-2-hands-2`: Look at the figure for clean, uncrushed cuts with no torn grain, and ask them to show where they used a stop cut.
 - `wood-carving-2-heart-1`: Ask what they would do if the knife skidded off a knot, then have them show how they would clean and cover a small cut from the first-aid kit.
 
 ## Safety
