@@ -34,6 +34,8 @@ Four of the six sit on the top rung; the plan (rung 3) and the safe space (rung 
 - National Youth Sports Health and Safety Institute, Youth Resistance Training, an Alternative Means to Physical Activity (PDF hosted by ACSM; opened): dynamic warm-up that rehearses the session, static stretching to cool down, simple before complex and light before heavy, add resistance only once form is shown and repetitions come easily, rest between sessions for the same muscles, balanced pushing and pulling, stabilization work, a qualified professional overseeing program and equipment. Its intensity figures are given as shares of a maximum lift; the ladder does not use them, and it does not test maximums.
 - AAP news summary on resistance training, CDC activity guidelines, Scouting America Personal Fitness merit badge, USA Weightlifting coaching education, 4-H: already cited on the live field ladder; used as listed in ladder.yaml.
 
+**Supplements.** Neither AAP page opened for this ladder addresses supplements (the Strength Training page mentions only anabolic steroid misuse). Rung 4 head-2 follows the live field ladder's rung 30 can-do and its scope line that supplements and performance-enhancing drugs appear only to say no.
+
 **Not opened.** The NSCA youth resistance training position statement (the PubMed abstract page did not load), ACSM's older youth strength training bulletin, and USA Weightlifting's youth pages (found only in search results). None is cited.
 
 **Open questions for an expert reviewer.**

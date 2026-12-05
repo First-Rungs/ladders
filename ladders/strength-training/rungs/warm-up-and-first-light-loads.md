@@ -36,7 +36,7 @@ next:
     rung: a-plan-and-a-log
 safety:
   - can_do: strength-training-2-hands-2
-    why: "Any external load (bands, a medicine ball, light dumbbells or kettlebells) is used only with a qualified adult present, such as a PE teacher, a school or team coach, or a certified trainer, who chooses the load. Bands are anchored to something that cannot move. The medicine ball is thrown to a solid wall, never to a person who is not ready. No barbells and no maximal lifts. Anyone with a health condition or a recent injury has a health professional's clearance first."
+    why: "Any external load (bands, a medicine ball, light dumbbells or kettlebells) is used only with a qualified adult present, such as a PE teacher, a school or team coach, or a certified trainer, who chooses the load. Bands are anchored to something that cannot move. The medicine ball is thrown only to a solid wall with clear space around it, never at a person. No barbells and no maximal lifts. Anyone with a health condition or a recent injury has a health professional's clearance first."
   - can_do: strength-training-2-hands-3
     why: "Damaged equipment (a nicked or worn band, a cracked handle, a loose dumbbell collar) is set aside and reported to the adult in charge, never used."
   - can_do: strength-training-2-head-2
@@ -88,7 +88,7 @@ Starts lifting cold; holds the breath and goes red in the face; drops dumbbells 
 
 ## Safety
 
-- `strength-training-2-hands-2`: Any external load (bands, a medicine ball, light dumbbells or kettlebells) is used only with a qualified adult present, such as a PE teacher, a school or team coach, or a certified trainer, who chooses the load. Bands are anchored to something that cannot move. The medicine ball is thrown to a solid wall, never to a person who is not ready. No barbells and no maximal lifts. Anyone with a health condition or a recent injury has a health professional's clearance first.
+- `strength-training-2-hands-2`: Any external load (bands, a medicine ball, light dumbbells or kettlebells) is used only with a qualified adult present, such as a PE teacher, a school or team coach, or a certified trainer, who chooses the load. Bands are anchored to something that cannot move. The medicine ball is thrown only to a solid wall with clear space around it, never at a person. No barbells and no maximal lifts. Anyone with a health condition or a recent injury has a health professional's clearance first.
 - `strength-training-2-hands-3`: Damaged equipment (a nicked or worn band, a cracked handle, a loose dumbbell collar) is set aside and reported to the adult in charge, never used.
 - `strength-training-2-head-2`: Holding the breath and straining can cause dizziness. Dizziness, chest pain or trouble breathing means stop, sit down and tell the adult at once.
 
