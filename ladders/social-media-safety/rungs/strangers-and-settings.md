@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Give three short sample messages and ask which are warning signs.
 - id: social-media-safety-2-hands-1
   facet: hands
-  text: Can block, mute and report an account, and turn off location sharing and messages from people they do not know.
+  text: Can block, mute and report an account, and set who can message, tag or add them so that people they do not know cannot reach them.
   mentor_check: Watch them show each step on an account they use.
 - id: social-media-safety-2-heart-1
   facet: heart
@@ -28,9 +28,11 @@ next:
   rung: kind-and-balanced
 safety:
 - can_do: social-media-safety-2-head-2
-  why: If anyone online asks for photos, secrets, money or a move to a private app, or makes a threat, the learner stops replying, keeps the messages, does not pay or send anything, and tells a trusted adult the same day; the adult can report it to the platform and to the National Center for Missing & Exploited Children CyberTipline, and Take It Down can help remove images of a minor. The learner never meets in person anyone known only from online.
+  why: If anyone online asks for photos, secrets, money or a move to a private app, or makes a threat, the learner stops replying, does not pay or send anything, blocks the account without deleting the messages or their own profile, and tells a trusted adult the same day. The learner is not to blame, even after a choice they regret. The adult can report it to the platform and to the CyberTipline of the National Center for Missing & Exploited Children, and Take It Down can help stop images taken of a minor from spreading on participating platforms. The learner never meets in person anyone known only from online.
 - can_do: social-media-safety-2-hands-1
-  why: If anyone online asks for photos, secrets, money or a move to a private app, or makes a threat, the learner stops replying, keeps the messages, does not pay or send anything, and tells a trusted adult the same day; the adult can report it to the platform and to the National Center for Missing & Exploited Children CyberTipline, and Take It Down can help remove images of a minor. The learner never meets in person anyone known only from online.
+  why: If anyone online asks for photos, secrets, money or a move to a private app, or makes a threat, the learner stops replying, does not pay or send anything, blocks the account without deleting the messages or their own profile, and tells a trusted adult the same day. The learner is not to blame, even after a choice they regret. The adult can report it to the platform and to the CyberTipline of the National Center for Missing & Exploited Children, and Take It Down can help stop images taken of a minor from spreading on participating platforms. The learner never meets in person anyone known only from online.
+- can_do: social-media-safety-2-hands-1
+  why: The learner uses social media only through an account made within the platform's own sign-up rules; below its minimum sign-up requirement, only through a parent-managed account. In every case a parent sets privacy, comment, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -38,7 +40,7 @@ ways_to_learn:
   url: https://www.missingkids.org/netsmartz
   sponsor: false
 - kind: article
-  title: 'Sextortion: what it is and how to get help (National Center for Missing & Exploited Children)'
+  title: Sextortion (National Center for Missing & Exploited Children)
   url: https://www.missingkids.org/sextortion
   sponsor: false
 - kind: tool
@@ -46,14 +48,14 @@ ways_to_learn:
   url: https://takeitdown.ncmec.org/
   sponsor: false
 - kind: tool
-  title: Internet safety lessons and the Interland game (Google)
+  title: Be Internet Awesome, online safety lessons and the Interland game (Google)
   url: https://beinternetawesome.withgoogle.com/en_us/educators
   sponsor: false
 ---
 
 ## Summary
 
-The learner understands sign-up rules and account settings, spots the warning signs of someone with harmful aims, blocks and reports, keeps location and messages locked down, and tells a trusted adult straight away.
+The learner understands sign-up rules and account settings, spots the warning signs of someone with harmful aims, blocks and reports, keeps strangers from messaging or tagging them, and tells a trusted adult straight away.
 
 ## What it looks like
 
@@ -61,7 +63,7 @@ An account the learner does not know sends compliments in a game chat and then a
 
 ## Evidence
 
-A parent- or mentor-attested demonstration of block, mute, report and privacy settings, and the sorted sample messages.
+A parent- or mentor-attested demonstration of block, mute, report and contact settings, and the sorted sample messages.
 
 ## Not yet
 
@@ -69,4 +71,6 @@ Accepts every friend request; keeps a worrying message secret.
 
 ## Safety
 
-If anyone online asks for photos, secrets, money or a move to a private app, or makes a threat, the learner stops replying, keeps the messages, does not pay or send anything, and tells a trusted adult the same day; the adult can report it to the platform and to the National Center for Missing & Exploited Children CyberTipline, and Take It Down can help remove images of a minor. The learner never meets in person anyone known only from online.
+If anyone online asks for photos, secrets, money or a move to a private app, or makes a threat, the learner stops replying, does not pay or send anything, blocks the account without deleting the messages or their own profile, and tells a trusted adult the same day. The learner is not to blame, even after a choice they regret. The adult can report it to the platform and to the CyberTipline of the National Center for Missing & Exploited Children, and Take It Down can help stop images taken of a minor from spreading on participating platforms. The learner never meets in person anyone known only from online.
+
+The learner uses social media only through an account made within the platform's own sign-up rules; below its minimum sign-up requirement, only through a parent-managed account. In every case a parent sets privacy, comment, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.

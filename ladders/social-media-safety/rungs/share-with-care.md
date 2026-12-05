@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Ask them to list the details and say why each matters.
 - id: social-media-safety-1-hands-1
   facet: hands
-  text: Can check, with a parent, who can see their posts and profile on an account they use, and set it to friends or family only.
-  mentor_check: Watch them find and change the setting.
+  text: Can go through their own profile and recent posts with a parent, remove anything that shows a private detail, and choose who will see each new post.
+  mentor_check: Watch them check the profile and say who will see their next post.
 - id: social-media-safety-1-heart-1
   facet: heart
   text: Can ask before posting a photo or video of someone else, and take it down if that person asks.
@@ -26,7 +26,7 @@ next:
   rung: strangers-and-settings
 safety:
 - can_do: social-media-safety-1-hands-1
-  why: The learner uses social media only through an account within the platform's own sign-up rules, or a parent-managed account below its minimum sign-up requirement, with a parent setting privacy, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
+  why: The learner uses social media only through an account made within the platform's own sign-up rules; below its minimum sign-up requirement, only through a parent-managed account. In every case a parent sets privacy, comment, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -38,22 +38,22 @@ ways_to_learn:
   url: https://www.commonsense.org/education/digital-citizenship
   sponsor: false
 - kind: tool
-  title: Internet safety lessons and the Interland game (Google)
+  title: Be Internet Awesome, online safety lessons and the Interland game (Google)
   url: https://beinternetawesome.withgoogle.com/en_us/educators
   sponsor: false
 ---
 
 ## Summary
 
-The learner knows that what is shared online can travel and last, keeps personal details private, checks who can see their posts with a parent, and asks before posting other people.
+The learner knows that what is shared online can travel and last, keeps personal details private, checks their profile and posts for private details with a parent, and asks before posting other people.
 
 ## What it looks like
 
-Before sending a group photo from a birthday party to the family chat, the learner asks each friend in it, crops out a house number, and checks with a parent that the account is set to family only.
+Before sending a group photo from a birthday party to the family chat, the learner asks each friend in it, crops out a house number, and checks with a parent that only the family will see it.
 
 ## Evidence
 
-A parent-attested walk-through of the account settings and the list of private details.
+A parent-attested walk-through of the profile check and the list of private details.
 
 ## Not yet
 
@@ -61,4 +61,4 @@ Posts photos of friends without asking; profile shows a school name or location.
 
 ## Safety
 
-The learner uses social media only through an account within the platform's own sign-up rules, or a parent-managed account below its minimum sign-up requirement, with a parent setting privacy, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
+The learner uses social media only through an account made within the platform's own sign-up rules; below its minimum sign-up requirement, only through a parent-managed account. In every case a parent sets privacy, comment, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.

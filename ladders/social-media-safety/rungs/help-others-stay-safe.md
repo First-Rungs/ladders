@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Ask them to explain two risks and the response to each.
 - id: social-media-safety-4-hands-1
   facet: hands
-  text: Can plan on paper and make a short guide, poster or video that teaches younger learners one safety habit, using only images and music they made or have permission to use, with credits.
+  text: Can plan on paper what comes first, next and last in a short guide or video that teaches younger learners one safety habit, make it, using only images and music they made or have permission to use, with credits.
   mentor_check: Look at the plan, the guide and its credits.
 - id: social-media-safety-4-hands-2
   facet: hands
@@ -28,7 +28,7 @@ next:
   rung: 15
 safety:
 - can_do: social-media-safety-4-hands-1
-  why: The learner uses social media only through an account within the platform's own sign-up rules, or a parent-managed account below its minimum sign-up requirement, with a parent setting privacy, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
+  why: The learner uses social media only through an account made within the platform's own sign-up rules; below its minimum sign-up requirement, only through a parent-managed account. In every case a parent sets privacy, comment, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
 credentials: []
 ways_to_learn:
 - kind: course
@@ -40,7 +40,7 @@ ways_to_learn:
   url: https://www.missingkids.org/netsmartz
   sponsor: false
 - kind: tool
-  title: Internet safety lessons and the Interland game (Google)
+  title: Be Internet Awesome, online safety lessons and the Interland game (Google)
   url: https://beinternetawesome.withgoogle.com/en_us/educators
   sponsor: false
 - kind: tool
@@ -67,4 +67,4 @@ Explains risks in a way that frightens rather than helps; uses images found onli
 
 ## Safety
 
-The learner uses social media only through an account within the platform's own sign-up rules, or a parent-managed account below its minimum sign-up requirement, with a parent setting privacy, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
+The learner uses social media only through an account made within the platform's own sign-up rules; below its minimum sign-up requirement, only through a parent-managed account. In every case a parent sets privacy, comment, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
