@@ -1,0 +1,162 @@
+id: food-handling
+name: Food Safety and Handling
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: food-handling
+summary: >
+  Keeping food safe to eat, from the four home habits of clean, separate, cook
+  and chill to the certified food protection manager who answers for a
+  kitchen's food safety. The levels are the leading public guidance, youth
+  projects and accredited certificates; First Rungs only places them side by
+  side on three named rungs.
+why_it_matters: >
+  Most food poisoning can be prevented by a few habits kept every time, and
+  the person cooking is the one who keeps them. A food handler card is also
+  one of the most common credentials asked for in a first job, so this ladder
+  is a short, practical step from the home kitchen toward work.
+scope: >
+  Safe food handling at home, in youth projects and in retail food service
+  (restaurants, cafeterias, food trucks, markets), as set out in public
+  guidance and in accredited food handler and food protection manager
+  programs. The FDA Food Code is the model rule behind those programs; states
+  and local health departments adopt it in their own versions and decide
+  which certificate a worker or a kitchen needs. First Rungs never states a
+  temperature, a time or a procedure: each is learned from the guidance and
+  the course it belongs to, and the local health department's rule comes
+  first. Cooking itself belongs to the Culinary Arts ladder; food
+  preservation, food science and food processing plants (HACCP and
+  preventive controls) belong to their own ladders.
+rungs:
+  - slug: safe-food-at-home
+    name: Safe Food at Home
+  - slug: food-handler-certificate
+    name: Food Handler Certificate
+  - slug: food-protection-manager
+    name: Certified Food Protection Manager
+counts_toward:
+  - ladder: culinary-arts
+    rung: 40
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [culinary-arts]
+entry_prerequisites: []
+external_standard:
+  - name: Four steps to food safety (clean, separate, cook, chill)
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services, with USDA, FDA and CDC)
+    url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+    note: >
+      The shared federal guidance for home cooks, used by USDA's Food Safety
+      and Inspection Service, FDA and CDC. It has no levels or card; it is
+      mapped whole to the first rung.
+    level_mapping:
+      - external_level: Clean, Separate, Cook, Chill
+        rung: 1
+  - name: 4-H Food and Nutrition project
+    publisher: Wisconsin 4-H, University of Wisconsin–Madison Division of Extension (one example of many state 4-H food projects)
+    url: https://4h.extension.wisc.edu/projects/family-home-health/food-and-nutrition-project/
+    note: >
+      Youth project work at three levels, each with food safety in it. All
+      three sit at the first rung: the advanced level goes deeper into why
+      food safety works, but it stays home and project cooking with no
+      workplace certificate. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Beginner
+        rung: 1
+      - external_level: Intermediate
+        rung: 1
+      - external_level: Advanced
+        rung: 1
+        note: the science behind the habits; the next step toward work is the food handler certificate
+  - name: ANAB food handler certificate program accreditation
+    publisher: ANSI National Accreditation Board (ANAB)
+    url: https://anab.ansi.org/certification-certificate
+    note: >
+      ANAB accredits food handler certificate programs (training with a
+      learning assessment; the certificate belongs to the learner) separately
+      from manager certification. Many states and counties that require a food
+      handler card accept any accredited program; some run their own. Placements
+      are First Rungs' own.
+    level_mapping:
+      - external_level: Accredited food handler certificate
+        rung: 2
+  - name: Food Protection Manager certification (ANAB-CFP)
+    publisher: ANSI National Accreditation Board (ANAB), under the Conference for Food Protection standards
+    url: https://anab.ansi.org/resource/food-protection-manager-certification-body-directory/
+    note: >
+      A proctored, third-party certification exam that must be renewed and can
+      be revoked, offered by several accredited certification bodies. It is the
+      certificate health departments commonly ask the person in charge of a
+      food business to hold. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Certified Food Protection Manager
+        rung: 3
+  - name: ServSafe food safety programs
+    publisher: National Restaurant Association
+    url: https://www.servsafe.com/
+    note: >
+      The most widely used program of each kind; other accredited programs
+      count the same. Placements match the Culinary Arts ladder, which puts
+      ServSafe Food Handler at about rung 40 and ServSafe Manager at about
+      rung 80.
+    level_mapping:
+      - external_level: ServSafe Food Handler
+        rung: 2
+        url: https://www.servsafe.com/ServSafe-Food-Handler
+      - external_level: ServSafe Manager
+        rung: 3
+        url: https://www.servsafe.com/ServSafe-Manager
+  - name: FDA Food Code
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/retail-food-protection/fda-food-code
+    note: >
+      The model rule for retail food service, issued in full every four years
+      and adopted by states and local health departments in their own versions.
+      It has no course or card; it names the roles the certificates train for.
+      It is mapped to those roles, the food employee and the person in charge,
+      as the basis of the two certificate rungs. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Food employee
+        rung: 2
+      - external_level: Person in charge
+        rung: 3
+credential_crosswalk: []
+sources:
+  - title: 4 steps to food safety
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+    used_for: the four home habits and the federal partners behind them (rung 1)
+  - title: Food and Nutrition project
+    publisher: Wisconsin 4-H, University of Wisconsin–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/projects/family-home-health/food-and-nutrition-project/
+    used_for: the youth project levels and their food safety content (rung 1)
+  - title: Comparison of Certification Versus Certificate in ANAB-CFP Accreditation
+    publisher: ANSI National Accreditation Board
+    url: https://anab.ansi.org/certification-certificate
+    used_for: the difference between a food handler certificate (rung 2) and manager certification (rung 3)
+  - title: Food Protection Manager Certification Body, Accreditation Directory
+    publisher: ANSI National Accreditation Board
+    url: https://anab.ansi.org/resource/food-protection-manager-certification-body-directory/
+    used_for: manager certification under the Conference for Food Protection standards (rung 3)
+  - title: FDA Food Code
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/retail-food-protection/fda-food-code
+    used_for: the model rule behind the certificates, its four-year cycle and its adoption by states (scope, rungs 2 and 3)
+  - title: ServSafe Food Handler
+    publisher: National Restaurant Association
+    url: https://www.servsafe.com/ServSafe-Food-Handler
+    used_for: the food handler level (rung 2); reused from the Culinary Arts ladder
+  - title: ServSafe Manager
+    publisher: National Restaurant Association
+    url: https://www.servsafe.com/ServSafe-Manager
+    used_for: the manager level (rung 3); reused from the Culinary Arts ladder
+  - title: ServSafe Manager and Food Handler, the difference
+    publisher: National Restaurant Association
+    url: https://www.servsafe.com/ServSafe-Manager/FAQs/ServSafe-Manager-Food-Handler-Difference
+    used_for: keeping the two ServSafe levels on separate rungs, as Culinary Arts does; reused from that ladder
+license: CC-BY-4.0
