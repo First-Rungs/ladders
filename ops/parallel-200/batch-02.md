@@ -17,7 +17,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `conservation-and-natural-resources` Conservation and Natural Resources (field, authored; Outdoors; parent of: sustainability-practices; youth sources: merit badge: Soil and Water Conservation; merit badge: Fish and Wildlife Management; 4-H: Natural Resources) · PR https://github.com/First-Rungs/ladders/pull/205 · review: PASS WITH FIXES
 10. [x] `forestry` Forestry (field, authored; Outdoors; parent of: tree-identification; youth sources: merit badge: Forestry; **likely Safety Gate:** chainsaws and felling out of scope for minors) · PR https://github.com/First-Rungs/ladders/pull/209 · review: PASS WITH FIXES
 11. [x] `tree-identification` Tree Identification (skill, authored; Outdoors; counts toward: forestry (this batch); youth sources: merit badge: Forestry) · PR https://github.com/First-Rungs/ladders/pull/217 · review: PASS WITH FIXES
-12. [ ] `sustainability-practices` Sustainability Practices (skill, authored; Sciences & math; counts toward: conservation-and-natural-resources (this batch); youth sources: merit badge: Sustainability)
+12. [x] `sustainability-practices` Sustainability Practices (skill, authored; Sciences & math; counts toward: conservation-and-natural-resources (this batch); youth sources: merit badge: Sustainability) · PR https://github.com/First-Rungs/ladders/pull/226 · review: PASS WITH FIXES
 13. [ ] `mountain-biking` Mountain Biking (skill, authored; Athletics; counts toward: cycling; youth sources: merit badge: Cycling; **likely Safety Gate:** helmet, terrain grading)
 14. [ ] `rock-climbing-basics` Rock Climbing Basics (skill, authored; Athletics; counts toward: climbing; youth sources: merit badge: Climbing; **likely Safety Gate:** belay and anchor checks (Climbing pattern))
 15. [ ] `terrain-park` Terrain Park Riding (skill, authored; Athletics; counts toward: skiing-field, snowboarding-field; youth sources: merit badge: Snow Sports; **likely Safety Gate:** jumps and rails (Skiing/Snowboarding pattern))
@@ -68,6 +68,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `tree-identification`: add `feeds` back-link on forestry; ICON-MAP row `tree-identification,tree-identification`; catalog: drop botany-and-plant-science from its counts-toward list (its rungs 10 and 15 need flowering-plant content this skill does not teach); institutions.csv candidate: EDDMapS (University of Georgia Center for Invasive Species and Ecosystem Health).
 
+- `sustainability-practices`: add to `feeds` on conservation-and-natural-resources (and environmental-science once live; that ladder should not list the Sustainability badge again); ICON-MAP row `sustainability-practices,sustainability-practices`. Suggest aligning README step 3 ("top rung fully meets") with the template's "finishing this skill", with the review's three conditions (each field can-do met in full by one can-do; none later contradicted; scope and dossier say the whole ladder meets the rung).
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -93,3 +95,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `forestry`: PR #209, PASS WITH FIXES, about 15 web fetches drafting plus 8 in review; gate held (crew, chainsaws, climbing, fire)
 
 - `tree-identification`: PR #217, PASS WITH FIXES, 6 web fetches drafting plus 6 in review; no gate
+
+- `sustainability-practices`: PR #226, PASS WITH FIXES, 6 web fetches drafting plus 4 in review; no gate
