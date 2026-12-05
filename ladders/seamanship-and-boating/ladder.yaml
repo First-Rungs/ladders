@@ -23,11 +23,12 @@ scope: >
   academy path above them. Rungs 0 to 35 are where most learners will be: a
   first ride as a passenger (5), the safety gear and lines (10), crewing and
   choosing a boater education course (15), the card and a first supervised run
-  of a small boat (20), towed water sports (25), a day trip where state law
+  of a small boat (20), towed water sports as rider and spotter (25), a day trip where state law
   allows (30) and navigation by chart (35). The Motorboating skill ladder
   (coming next) meets rung 20, including the boater education card; the Water
-  Skiing and Wakeboarding skill ladder (coming next) with Motorboating meets rung
-  25. State rules on who may run which boat differ by state; this ladder names
+  Skiing and Wakeboarding skill ladder (coming next) meets rung 25 on top of
+  Motorboating at 20. Driving a boat that tows a rider waits for rung 40, with
+  a qualified adult aboard. State rules on who may run which boat differ by state; this ladder names
   no ages and always sends the learner to the state boating agency. Sail-specific
   skill belongs to Sailing, paddling and rowing to Paddlesports, and swimming,
   lifeguarding and rescue to Swimming, Aquatics and Lifesaving. Rescue, heavy
@@ -53,12 +54,27 @@ credential_crosswalk:
     issuer: State boating agency
     rung: 20
     url: https://www.nasbla.org/education/taking-a-boat-course
-    note: Opened in drafting. NASBLA recommends a boating course and links to each state's own education page; the NASBLA course approval page was not opened. The card is the base credential most states require of operators, and the state sets who must hold it; no ages are given here. A proposal until the state agency, NASBLA or a maintainer confirms it.
+    note: Opened in drafting. NASBLA recommends a boating course and links to each state's own education page. The NASBLA course approval page (opened in review) says approved courses meet the ANSI/NASBLA basic boating knowledge standards and are approved by each state's boating agency. The card is the base credential most states require of operators, and the state sets who must hold it; no ages are given here. A proposal until the state agency, NASBLA or a maintainer confirms it.
   - credential: Motorboating merit badge
     issuer: Scouting America
     rung: 20
     url: https://www.scouting.org/merit-badges/motorboating/
     note: Opened in drafting. Covers hazards and safety, the swimmer test, motors and fuel, laws and equipment, and boat handling with an adult aboard (a course of at least a mile, anchoring, docking or beaching, knots). A proposal until Scouting America or a maintainer confirms it.
+  - credential: Second Mate endorsement, ocean or near-coastal, unlimited tonnage (46 CFR 11.406)
+    issuer: U.S. Coast Guard
+    rung: 90
+    url: https://www.law.cornell.edu/cfr/text/46/11.406
+    note: Opened in review. One year as officer in charge of a navigational watch while holding a Third Mate endorsement, or the alternative deck service the section sets; the next step for an academy Third Mate. A proposal until the Coast Guard or a maintainer confirms it.
+  - credential: Chief Mate endorsement, ocean or near-coastal, unlimited tonnage (46 CFR 11.405)
+    issuer: U.S. Coast Guard
+    rung: 100
+    url: https://www.law.cornell.edu/cfr/text/46/11.405
+    note: Opened in review. One year as officer in charge of a navigational watch while holding a Second Mate endorsement. An academy Third Mate who moves up without a break reaches it at about the rung 100 point of a highly capable career. A proposal until the Coast Guard or a maintainer confirms it.
+  - credential: Master endorsement, ocean or near-coastal, unlimited tonnage (46 CFR 11.404)
+    issuer: U.S. Coast Guard
+    rung: 100
+    url: https://www.law.cornell.edu/cfr/text/46/11.404
+    note: Opened in review. Needs a further year as Chief Mate (or the alternatives the section sets). At the top edge of rung 100 and often beyond it, as Master Instructor Trainer is on Sailing. A proposal until the Coast Guard or a maintainer confirms it.
   - credential: Swimmer classification (Scouting America swimmer test)
     issuer: Scouting America
     rung: 15
@@ -98,7 +114,7 @@ credential_crosswalk:
     issuer: U.S. Coast Guard
     rung: 90
     url: https://www.dco.uscg.mil/nmc/charter_boat_captain/
-    note: Opened in drafting. The National Maritime Center page names Master self-propelled endorsements of less than 200 or less than 100 GRT for inspected vessels with more passengers; its checklist was not opened. Master of unlimited tonnage and marine surveyor credentials were not opened and are side references at 100 only (unverified). A proposal until the Coast Guard or a maintainer confirms it.
+    note: Opened in drafting. The National Maritime Center page names Master self-propelled endorsements of less than 200 or less than 100 GRT for inspected vessels with more passengers; its checklist was not opened. Master of unlimited tonnage, Chief Mate and Second Mate are mapped from 46 CFR 11.404 to 11.406 (opened in review); marine surveyor credentials were not opened and appear in prose only (unverified). A proposal until the Coast Guard or a maintainer confirms it.
 sources:
   - title: Take a boating safety course
     publisher: NASBLA
@@ -123,7 +139,7 @@ sources:
   - title: Water Sports merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/water-sports/
-    used_for: rung 25 (topics only; cited, never copied)
+    used_for: rung 25 (topics only; cited, never copied; the requirements have the Scout ride and signal, not drive the towing boat)
   - title: Charter boat captain credentials
     publisher: U.S. Coast Guard National Maritime Center
     url: https://www.dco.uscg.mil/nmc/charter_boat_captain/
@@ -140,6 +156,22 @@ sources:
     publisher: U.S. Coast Guard
     url: https://navcen.uscg.gov/sites/default/files/pdf/navRules/Nav%20Rules%20Handbook_27OCT2022_85%20FR%2058268.pdf
     used_for: ways to learn at rungs 15 to 90 (reused unchanged from the live Sailing ladder)
+  - title: Engine cut-off switch FAQ
+    publisher: U.S. Coast Guard Boating Safety
+    url: https://uscgboating.org/recreational-boaters/engine-cut-off-switch-faq.php
+    used_for: rungs 10 to 40 (the cut-off switch and link, propeller-strike risk; opened in review)
+  - title: Carbon monoxide dangers
+    publisher: U.S. Coast Guard Boating Safety
+    url: https://uscgboating.org/recreational-boaters/carbon-monoxide-dangers.php
+    used_for: rungs 10 and 25 (sources and signs of carbon monoxide; the companion protection page warns off the swim platform and back deck while engines run; opened in review)
+  - title: NASBLA course approval
+    publisher: NASBLA
+    url: https://www.nasbla.org/education/nasbla-course-approval
+    used_for: rung 20 (approved courses meet the ANSI/NASBLA basic boating knowledge standards and are approved by each state's boating agency; opened in review)
+  - title: Service requirements for Master, Chief Mate and Second Mate of unlimited tonnage (46 CFR 11.404 to 11.406)
+    publisher: U.S. Code of Federal Regulations (Legal Information Institute)
+    url: https://www.law.cornell.edu/cfr/text/46/11.404
+    used_for: rungs 90 and 100 (opened in review)
   - title: Sea Scouts
     publisher: Scouting America
     url: https://www.seascout.org/
