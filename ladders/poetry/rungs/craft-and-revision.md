@@ -6,7 +6,7 @@ title: Craft and Revision
 can_dos:
 - id: poetry-3-head-1
   facet: head
-  text: Can explain imagery, metaphor, alliteration, assonance and stress, and find them in a published poem.
+  text: Can explain imagery, metaphor, alliteration, assonance and stressed syllables, and find each in a published poem.
   mentor_check: Give a published poem and ask them to find and explain each device.
 - id: poetry-3-hands-1
   facet: hands

@@ -20,9 +20,7 @@ can_dos:
   facet: heart
   text: Can read a poem they like aloud, or say one from memory, for family or friends.
   mentor_check: Listen to the reading or recitation.
-prerequisites:
-- ladder: creative-writing
-  rung: 10
+prerequisites: []
 next:
 - ladder: poetry
   rung: shapes-of-poems
