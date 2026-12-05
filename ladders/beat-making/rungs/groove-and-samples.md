@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Play the learner's groove with and without swing and soft hits and ask them to explain the difference.
 - id: beat-making-2-head-2
   facet: head
-  text: Can explain that a sound is made by something vibrating, and that a microphone picks up the sounds closest to it most strongly, so a fan or a television near it can spoil a sample.
+  text: Can explain that a sound is made by something vibrating and show it with a drum skin, a speaker or their own throat, and that a microphone picks up the sounds closest to it most strongly, so a fan or a television near it can spoil a sample.
   mentor_check: Ask the learner to show a vibrating drum skin or speaker and explain why a sample picked up a background noise.
 - id: beat-making-2-hands-1
   facet: hands
@@ -22,8 +22,8 @@ can_dos:
   mentor_check: Watch the learner record, compare, trim and chop a sample, then play it in the groove.
 - id: beat-making-2-heart-1
   facet: heart
-  text: Can use only sounds they recorded, royalty-free packs whose license they have read, or material they have permission to use, keep a note of where each sample came from, and leave out any sample whose rights are unclear.
-  mentor_check: Ask the learner to show the source note for every sample in a beat and say why each one may be used.
+  text: Can use only sounds they recorded, royalty-free packs whose license they have read, or material they have permission to use, keep a note of where each sample came from, credit it, and leave out any sample whose rights are unclear.
+  mentor_check: Ask the learner to show the source note and credit for every sample in a beat and say why each one may be used.
 - id: beat-making-2-heart-2
   facet: heart
   text: Can ask a person before recording their voice or sounds for a sample, and delete the recording if the person says no.
@@ -76,7 +76,7 @@ Every hit has the same loudness; samples start with silence or a click; records 
 - `beat-making-2-head-2`: Ask the learner to show a vibrating drum skin or speaker and explain why a sample picked up a background noise.
 - `beat-making-2-hands-1`: Watch the learner change the loudness of single hits and add swing, then listen to the groove.
 - `beat-making-2-hands-2`: Watch the learner record, compare, trim and chop a sample, then play it in the groove.
-- `beat-making-2-heart-1`: Ask the learner to show the source note for every sample in a beat and say why each one may be used.
+- `beat-making-2-heart-1`: Ask the learner to show the source note and credit for every sample in a beat and say why each one may be used.
 - `beat-making-2-heart-2`: Ask the learner whose voices are in their samples and how each person agreed.
 
 ## Safety

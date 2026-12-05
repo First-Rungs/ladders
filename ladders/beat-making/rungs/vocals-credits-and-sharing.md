@@ -6,16 +6,16 @@ title: Vocals, Credits and Sharing
 can_dos:
 - id: beat-making-5-head-1
   facet: head
-  text: Can explain that the music, the words and melody a vocalist adds, and the recording are each protected as the property of the people who made them, that every person who made a part shares the credit, and what changes when an AI tool made part of a track.
+  text: Can explain that a song (the music together with the words and melody a vocalist adds) and the recording of it are separate works under copyright, each belonging to the people who made it, that every person who made a part shares the credit, and what changes when an AI tool made part of a track.
   mentor_check: Ask the learner who owns each part of a finished track they made with a vocalist and how the AI tool's part is treated.
 - id: beat-making-5-hands-1
   facet: hands
-  text: Can record a vocalist, a rapper or their own voice over the beat in the quietest place available, at a steady distance from the microphone and without clipping or room noise, then cut out mistakes and long pauses and save the take with a clear file name.
+  text: Can record a vocalist, a rapper or their own voice, sung, rapped or spoken, over the beat in the quietest place available, at a steady distance from the microphone and without clipping or room noise, then cut out mistakes and long pauses and save the take with a clear file name.
   mentor_check: Listen on headphones for clipping, hum or background noise, and ask the learner to open the edited take and the original and show the cuts.
 - id: beat-making-5-hands-2
   facet: hands
-  text: Can help a vocalist fit words to the beat, such as a short hook or chant whose stressed words land on the strong beats, then balance, pan and fade the vocal and the beat into a finished, exported track.
-  mentor_check: Listen to the finished track and ask the learner to point to the beats where the hook's stressed words land.
+  text: Can make up the words of a short hook or chant, alone or with a vocalist, so that its stressed words land on the strong beats, then balance, pan and fade the vocal and the beat into a finished, exported track.
+  mentor_check: Ask the learner which words of the hook they made up or changed, then listen to the finished track and ask them to point to the beats where the stressed words land.
 - id: beat-making-5-heart-1
   facet: heart
   text: Can redo a take or a section without complaint when it has noise or a mistake, and speak to the vocalist kindly and specifically between takes.
@@ -64,7 +64,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner works with a vocalist or rapper and finishes a track. They record a clean vocal, edit it, help fit the words to the beat, mix the vocal and the beat, and agree credits and splits in writing before anything is shared, through a parent-approved account.
+The learner works with a vocalist or rapper and finishes a track. They record a clean vocal, edit it, make up or rework the hook's words so they fit the beat, mix the vocal and the beat, and agree credits and splits in writing before anything is shared, through a parent-approved account.
 
 ## What it looks like
 A friend wants to rap over the learner's beat. The learner sets up in a bedroom with the curtains closed, keeps the phone a hand's width from the friend's mouth and the meter out of the red, and asks for a second take when a door slams. Together they move one line so its stressed words fall on the snare, then the learner cuts the false starts, balances and pans the vocal over the beat, fades the ending and exports it. Before the track goes on a parent-managed account under a stage name, both write down that the beat is the learner's, the words are the friend's, the recording is shared, and any income is split evenly.
@@ -78,7 +78,7 @@ The vocal distorts or has a television behind it; mistakes stay in; the words fi
 ## How a mentor checks it
 - `beat-making-5-head-1`: Ask the learner who owns each part of a finished track they made with a vocalist and how the AI tool's part is treated.
 - `beat-making-5-hands-1`: Listen on headphones for clipping, hum or background noise, and ask the learner to open the edited take and the original and show the cuts.
-- `beat-making-5-hands-2`: Listen to the finished track and ask the learner to point to the beats where the hook's stressed words land.
+- `beat-making-5-hands-2`: Ask the learner which words of the hook they made up or changed, then listen to the finished track and ask them to point to the beats where the stressed words land.
 - `beat-making-5-heart-1`: Ask the vocalist or a mentor how the learner handled a spoiled take.
 - `beat-making-5-heart-2`: Ask the learner to show the written credit and split note and say where and how the track was shared.
 

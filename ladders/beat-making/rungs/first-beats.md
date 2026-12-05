@@ -10,8 +10,8 @@ can_dos:
   mentor_check: Ask the learner to show a bar and a beat on the grid, change the tempo, and then name the part that comes back in a song you play together.
 - id: beat-making-1-head-2
   facet: head
-  text: Can describe sounds in a drum kit as high or low, loud or quiet and near or far, and say with eyes closed whether a sound plays on the left, the right or the centre of the headphones.
-  mentor_check: Play a kick, a hi-hat and a panned clap and ask the learner, eyes closed, to describe each and say where it is.
+  text: Can describe sounds in a drum kit as high or low, loud or quiet and near or far, and with eyes closed point to where a sound in the room is coming from and say whether a sound plays on the left, the right or the centre of the headphones.
+  mentor_check: Play a kick, a hi-hat and a panned clap and ask the learner, eyes closed, to describe each and say where it is; then make a sound somewhere in the room and ask them to point to it.
 - id: beat-making-1-hands-1
   facet: hands
   text: Can program a one-bar drum pattern on a step grid with a kick, a snare and a hi-hat, loop it, and play it again the same way on request.
@@ -22,7 +22,7 @@ can_dos:
   mentor_check: Listen to both versions and ask the learner which feeling they chose, which tempo they kept and why.
 - id: beat-making-1-heart-1
   facet: heart
-  text: Can keep headphone volume low enough to hear a person talking nearby, take a break when ears feel tired, and take the headphones off and tell an adult when a sound hurts.
+  text: Can keep headphone volume low enough to hear a person talking nearby, take a break when ears feel tired, and take the headphones off or move away from a sound that hurts, and tell an adult.
   mentor_check: Ask the learner to put on headphones at their usual volume while you speak to them, and ask a parent what the learner does when a sound is too loud.
 - id: beat-making-1-heart-2
   facet: heart
@@ -69,7 +69,7 @@ Places drum hits at random and cannot repeat a pattern; cannot say what the temp
 
 ## How a mentor checks it
 - `beat-making-1-head-1`: Ask the learner to show a bar and a beat on the grid, change the tempo, and then name the part that comes back in a song you play together.
-- `beat-making-1-head-2`: Play a kick, a hi-hat and a panned clap and ask the learner, eyes closed, to describe each and say where it is.
+- `beat-making-1-head-2`: Play a kick, a hi-hat and a panned clap and ask the learner, eyes closed, to describe each and say where it is; then make a sound somewhere in the room and ask them to point to it.
 - `beat-making-1-hands-1`: Watch the learner build the pattern, then ask for it again a few minutes later.
 - `beat-making-1-hands-2`: Listen to both versions and ask the learner which feeling they chose, which tempo they kept and why.
 - `beat-making-1-heart-1`: Ask the learner to put on headphones at their usual volume while you speak to them, and ask a parent what the learner does when a sound is too loud.

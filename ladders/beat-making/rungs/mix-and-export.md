@@ -6,7 +6,7 @@ title: Mix and Export
 can_dos:
 - id: beat-making-4-head-1
   facet: head
-  text: Can explain how pitch relates to frequency and loudness to amplitude, point to each on a waveform or spectrum display, and explain what clipping is and how to spot it on a level meter.
+  text: Can explain how pitch relates to frequency and loudness to amplitude, point to each on a waveform or spectrum display, and explain what clipping is, why a sound recorded or exported too loud cannot be fixed later, and how to spot clipping on a level meter or waveform.
   mentor_check: Show the learner a waveform, a spectrum and a clipping meter and ask them to explain each.
 - id: beat-making-4-head-2
   facet: head
