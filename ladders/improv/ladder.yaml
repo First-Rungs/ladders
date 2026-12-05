@@ -23,7 +23,8 @@ scope: >
   speeches belong to Public Speaking and Giving a Speech; one teller telling a
   story belongs to Storytelling; long-form improv shows and teaching improv
   sit past the top of this skill. Physical contact stays to simple touch
-  agreed by both partners before the scene; no lifts, falls or play fighting.
+  agreed by both partners before the scene; no slaps, pushes, lifts, falls or
+  play fighting.
 rungs:
   - slug: yes-and
     name: Yes, And
@@ -52,7 +53,7 @@ sources:
   - title: Improvisation for the Theater (Viola Spolin)
     publisher: Northwestern University Press (record on Open Library)
     url: https://openlibrary.org/works/OL33003W
-    used_for: the theater-game approach behind rungs 1 and 3 (listening games, object work, the ensemble acting as one); cited, never copied
+    used_for: the theater-game approach behind rungs 1 to 3 (listening games, object work, the who, what and where of a scene, the ensemble acting as one); cited, never copied
   - title: "Impro: Improvisation and the Theatre (Keith Johnstone, 1979)"
     publisher: Open Library record
     url: https://openlibrary.org/works/OL29969W

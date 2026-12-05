@@ -30,7 +30,9 @@ prerequisites:
 next:
   - ladder: improv
     rung: perform-and-think-on-your-feet
-safety: []
+safety:
+  - can_do: improv-3-hands-1
+    why: "Scenes are played with the teacher or coach in the room. Physical action is mimed or kept to simple touch both partners agreed before the scene; no slaps, pushes, falls, lifts or play fighting, even when a scene seems to call for it, since these need a qualified fight director, as in Theater Acting."
 credentials: []
 ways_to_learn:
   - kind: book
@@ -66,3 +68,7 @@ A two-person scene and group games in a class, club or school team, watched by a
 ## Not yet
 
 Scenes start but never change or end; stops a scene to say "sorry, I messed up"; talks over the group in group games; takes over the scene for a laugh at the partner's expense.
+
+## Safety
+
+Scenes are made up on the spot, so physical action is mimed or kept to simple touch agreed before the scene, with the teacher or coach in the room; no slaps, pushes, falls, lifts or play fighting.

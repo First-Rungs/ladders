@@ -34,9 +34,9 @@ next:
     rung: 20
 safety:
   - can_do: improv-4-hands-1
-    why: "Shows for an audience run with an adult coach or teacher responsible for the group, who checks the playing space and stays present. Physical contact stays to simple touch both partners agreed before the scene (a handshake or a hand on a shoulder); no lifts, falls, carrying or play fighting, which would need a qualified fight director as in Theater Acting."
+    why: "Shows run with the program's adult coach or teacher present, on a playing space that adult has checked (edges, steps, platforms, wings). Contact stays to simple touch both partners agreed before the scene (a handshake, a hand on a shoulder); no slaps, pushes, falls, lifts, carrying or play fighting, which need a qualified fight director, as in Theater Acting."
   - can_do: improv-4-heart-1
-    why: "An adult coach sets the content limits for each audience before the show and may stop a scene; the learner's agreement on touch is checked by that adult, not left to the players alone."
+    why: "The adult coach sets the content limits for each audience before the show, checks the touch partners have agreed and may stop a scene; these limits are not left to the players alone."
 credentials: []
 ways_to_learn:
   - kind: program
@@ -75,4 +75,4 @@ Can be heard only from the front row; freezes or rambles when asked to speak wit
 
 ## Safety
 
-Shows run with an adult coach or teacher responsible for the group, who checks the playing space, sets content limits for the audience and may stop a scene. Physical contact stays to simple touch both partners agreed before the scene; no lifts, falls, carrying or play fighting.
+No can-do here needs a qualified adult beyond the program's coach or teacher, and no separate Safety Gate applies: the stage and contact rules are those of Theater Acting. Shows run with the adult coach present on a checked playing space; contact stays to simple touch agreed before the scene, with no slaps, pushes, falls, lifts, carrying or play fighting; the coach sets content limits for the audience and may stop a scene. Classes, rehearsals and shows take place in a program's spaces under its own youth protection rules; a learner does not attend a class or coaching session alone with an adult who is not a family member.
