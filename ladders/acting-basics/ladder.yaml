@@ -1,0 +1,94 @@
+id: acting-basics
+name: Acting Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: theater-acting
+summary: >
+  First acting skills for the stage: warming up voice and body, being heard
+  and understood, moving on a stage and keeping blocking, learning lines,
+  playing what a character wants while listening to a scene partner, and
+  performing a memorized monologue and a two-person scene for an audience,
+  with the manners of a good rehearsal room and audition.
+why_it_matters: >
+  Acting asks a young person to speak so a room can hear, to listen closely
+  to another person and to step into a life unlike their own. These first
+  skills are the start of theater, and they also serve every later moment of
+  speaking, presenting and working with others in front of people.
+scope: >
+  The first skills of stage acting, taught in a class, a school drama club, a
+  youth or community theater, a 4-H drama project or at home with a mentor:
+  voice and body warm-ups, projection and diction, simple character movement
+  and mime, stage areas and blocking, learning lines and cues, objectives and
+  given circumstances, listening and reacting in a two-person scene, a short
+  monologue, audition and rehearsal etiquette, giving and taking notes, and
+  performing for a small audience. Holding a role through a full production,
+  reviewing plays, acting across styles and everything above belong to the
+  Theater Acting field ladder, which this ladder counts toward. Improvisation
+  has its own skill ladder (Improv). Technical theater, musical theater
+  singing, dance, directing and public speaking have their own ladders. Stage
+  combat, slaps, falls and lifts are out of scope at every rung: they need a
+  qualified fight director.
+rungs:
+  - slug: voice-and-body
+    name: Voice and Body
+  - slug: stage-and-script
+    name: Stage and Script
+  - slug: wants-and-listening
+    name: Wants and Listening
+  - slug: monologue-and-audience
+    name: Monologue and Audience
+counts_toward:
+  - ladder: theater-acting
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [theater-acting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: LAMDA Graded Examination in Acting, Grades 1 to 3 (RQF Level 1), solo or duologue
+    issuer: London Academy of Music and Dramatic Art (LAMDA)
+    rung: 4
+    url: https://www.lamda.ac.uk/lamda-exams/our-exams/performance/acting
+    note: About the Monologue and Audience rung. At these grades the learner performs two short scenes from memory, solo or as a duologue, and answers questions on where each scene takes place, what happens and how the characters feel. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Junior Thespian (middle school)
+    issuer: International Thespian Society, Educational Theatre Association
+    rung: 4
+    url: https://schooltheatre.org/international-thespian-society/
+    note: About the Monologue and Audience rung for an acting-focused member, matching Theater Acting rung 30; induction can also be earned through technical work. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Theater merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/theater/
+    used_for: youth source; Scouting America's Theater merit badge covers theater safety, stage terms (stage areas, sightlines), pantomime and acting among its activity options, along with play reviews, playwriting and design work. It informed rungs 1, 2 and 4 (cited, never copied). Theater Acting places the badge at its rung 40, above this ladder.
+  - title: Acting graded examinations, qualification suite
+    publisher: London Academy of Music and Dramatic Art (LAMDA)
+    url: https://www.lamda.ac.uk/lamda-exams/our-exams/performance/acting
+    used_for: the levels of LAMDA's acting exams (Entry Level, then Levels 1 to 3) and solo, duologue and combined entries; calibrating rungs 3 and 4
+  - title: Graded Examinations in Performance syllabus (large print)
+    publisher: London Academy of Music and Dramatic Art (LAMDA)
+    url: https://lamda.ac.uk/sites/default/files/LARGE_FONT_Performance_2024_v2.pdf
+    used_for: mapping Grades 1 to 3 (RQF Level 1) to rung 4 (two short scenes from memory, a set scene and an own choice, and spoken questions on setting, events and feelings)
+  - title: International Thespian Society
+    publisher: Educational Theatre Association
+    url: https://schooltheatre.org/international-thespian-society/
+    used_for: the Junior Thespian crosswalk at rung 4, matching Theater Acting rung 30
+  - title: American Alliance for Theatre & Education
+    publisher: American Alliance for Theatre & Education (AATE)
+    url: https://www.aate.com/
+    used_for: the national body for theater education (networks for K-8, high school and youth theater, national standards resources, plays for young audiences), pointed to under rung 2
+  - title: 4-H Drama and Theater project
+    publisher: South Dakota State University Extension
+    url: https://extension.sdstate.edu/4-h-drama-theater-project
+    used_for: a youth program for pantomime, movement, voice, characterization and monologues (rungs 1 and 4), reused from Theater Acting
+  - title: Theater Acting field ladder, rungs 10 to 40
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/theater-acting/
+    used_for: counts_toward; every can-do of rungs 10, 20 and 30 is met by a can-do here, and rung 40 is not
+license: CC-BY-4.0
