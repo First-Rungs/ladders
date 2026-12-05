@@ -64,15 +64,15 @@ external_standard: null
 credential_crosswalk:
   - credential: Radio merit badge (Radio Broadcasting option), Scouts BSA
     issuer: Scouting America
-    rung: 30
+    rung: 25
     url: https://www.scouting.org/merit-badges/radio
-    note: About this rung when earned through the Radio Broadcasting option, which includes recording a short program with music, news and station identification; the rest of the badge covers radio science, licensing and careers. Matches the other merit badges placed at 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung when earned through the Radio Broadcasting option, which includes recording a planned radio program with music, news and station identification; the rest of the badge covers radio science, equipment safety and careers. It does not cover microphone choice, compression or reverb, which rung 30 asks for, so it sits below the merit badges placed at 30 on other ladders. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: International Thespian Excellence Awards (Thespys), Sound Design, Superior rating
     issuer: Educational Theatre Association
     rung: 50
     url: https://thespys.secure-platform.com/a/page/sound-design
     note: About this rung, matching the technical categories on Technical Theater. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Avid Certified Specialist, Pro Tools
+  - credential: 'Avid Certified Specialist: Pro Tools'
     issuer: Avid
     rung: 50
     url: https://www.avid.com/learning/certification
@@ -95,14 +95,14 @@ credential_crosswalk:
   - credential: Certified Broadcast Technologist (CBT)
     issuer: Society of Broadcast Engineers
     rung: 60
-    url: https://sbe.org/sections/cert_index.php
-    note: Mapped by name only, for the broadcast side of the field. Proposal until the issuer or a maintainer confirms.
+    url: https://sbe.org/certification/certification-levels/certified-broadcast-technologist-cbt/
+    note: Mapped by name only, for the broadcast side of the field. The exam has no experience requirement. Proposal until the issuer or a maintainer confirms.
   - credential: Registered apprenticeship as an audio operator (RAPIDS 0879), accepted
     issuer: U.S. Department of Labor registered apprenticeship sponsors
     rung: 60
     url: https://www.apprenticeship.gov/apprenticeship-job-finder
     note: About this rung for a first-year apprentice, matching first-year apprentices on Carpentry and Electrical Trade. Programs vary by sponsor. Proposal until a maintainer confirms. Readiness, not requirement.
-  - credential: Avid Certified Professional, Pro Tools (Music or Post)
+  - credential: 'Avid Certified Professional: Pro Tools | Music or Pro Tools | Post'
     issuer: Avid
     rung: 70
     url: https://www.avid.com/learning/certification
@@ -112,11 +112,11 @@ credential_crosswalk:
     rung: 70
     url: https://www.audinate.com/press/audinate-launches-completely-revamped-dante-training-program/
     note: Mapped by name only. Proposal until the issuer or a maintainer confirms.
-  - credential: Wwise-101 Certification
+  - credential: Wwise Fundamentals certification
     issuer: Audiokinetic
     rung: 70
     url: https://www.audiokinetic.com/courses/wwise101
-    note: Mapped by name only, for the game audio strand. Proposal until the issuer or a maintainer confirms.
+    note: Mapped by name only, for the game audio strand; earned by passing the exam that ends Audiokinetic's Wwise Fundamentals course. Proposal until the issuer or a maintainer confirms.
   - credential: Bachelor of Music in Music Technology (for example, NYU Steinhardt), strong graduate
     issuer: Universities and colleges
     rung: 80
@@ -127,16 +127,16 @@ credential_crosswalk:
     rung: 80
     url: https://www.apprenticeship.gov/apprenticeship-job-finder
     note: About this rung for live and broadcast operation, matching the journeyperson at 80 on other trades; it may not cover studio production or mastering. Proposal until a maintainer confirms.
-  - credential: Avid Certified Expert, Pro Tools
+  - credential: 'Avid Certified Expert: Pro Tools | Post'
     issuer: Avid
     rung: 90
     url: https://www.avid.com/learning/certification
-    note: Mapped by name only; Avid's top level for product expertise. Proposal until the issuer or a maintainer confirms.
+    note: Mapped by name only; Avid's top level for product expertise (an Expert certification for Pro Tools | S6 consoles also exists). Proposal until the issuer or a maintainer confirms.
   - credential: Certified Audio Engineer (CEA)
     issuer: Society of Broadcast Engineers
     rung: 90
-    url: https://sbe.org/sections/cert_index.php
-    note: Mapped by name only, at or past this rung; SBE's engineer-level certifications ask for documented experience, so most people earn it after 100. Proposal until the issuer or a maintainer confirms.
+    url: https://sbe.org/certification/certification-levels/certified-audio-engineer-cea-and-certified-video-engineer-cev/
+    note: Mapped by name only, at or past this rung. SBE asks for five years of experience, with a bachelor's degree counting as four, so most people earn it near or after 100. Proposal until the issuer or a maintainer confirms.
   - credential: Master of Music in Sound Recording (for example, McGill University)
     issuer: Universities and conservatories
     rung: 100
@@ -173,11 +173,11 @@ sources:
   - title: Music Technology (BM)
     publisher: NYU Steinhardt
     url: https://bulletins.nyu.edu/undergraduate/culture-education-human-development/programs/music-technology-bm
-    used_for: placing a strong bachelor's graduate at rung 80 and degree study at 70 (search result; page not opened in drafting)
+    used_for: placing a strong bachelor's graduate at rung 80 and degree study at 70 (music and music technology cores including recording, audio for video, concert recording, an internship and a capstone)
   - title: Radio merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/radio
-    used_for: placing the badge at rung 30 through its Radio Broadcasting option (recording a short program; broadcast terms such as cue, fade and playlist; streaming and podcasts) and the equipment safety note
+    used_for: placing the badge at rung 25 through its Radio Broadcasting option (recording a planned radio program; broadcast terms such as segue, fade and playlist; streaming and podcasts) and the equipment safety note
   - title: WHO global standard for safe listening venues and events (news release)
     publisher: World Health Organization
     url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
@@ -197,15 +197,15 @@ sources:
   - title: SBE certification
     publisher: Society of Broadcast Engineers
     url: https://sbe.org/sections/cert_index.php
-    used_for: mapping CBT (60) and CEA (90, at or past) by name
+    used_for: mapping CBT (60) and CEA (90, at or past) by name; each level's own page gives its eligibility (CBT, no experience needed for the exam; CEA, five years with a bachelor's degree counting as four)
   - title: The Producers & Engineers Wing
     publisher: Recording Academy
     url: https://www.grammy.com/membership/producers-engineers-wing/
     used_for: the professional body at rung 100 (technical best practices and guidelines, sound quality, education)
-  - title: Audio Engineering Society student membership
+  - title: Individual membership (including student membership)
     publisher: Audio Engineering Society
-    url: https://aes2.org/?p=28608
-    used_for: the professional body for engineers from rung 60 (student membership, sections and events)
+    url: https://aes2.org/aes-membership-overview/individual-membership/
+    used_for: the professional body for engineers from rung 60 (student membership for those enrolled in an audio program)
   - title: Thespys, Sound Design category
     publisher: Educational Theatre Association
     url: https://thespys.secure-platform.com/a/page/sound-design
