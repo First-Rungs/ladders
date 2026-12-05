@@ -1,0 +1,139 @@
+id: photo-editing
+name: Photo Editing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: photography
+summary: >
+  Editing photographs with free or school tools such as a phone editor,
+  Snapseed, GIMP, Photopea, Lightroom or Adobe Express: keeping originals safe
+  and organized, cropping and straightening, setting exposure, contrast and
+  white balance with the histogram as a guide, making local adjustments and
+  honest retouches, converting to black and white, matching a set, exporting
+  for screen and print, and keeping every edit honest about what is real.
+why_it_matters: >
+  Editing is where most photos are finished, and AI tools can now enhance,
+  remove backgrounds and invent detail in seconds. A young person who can
+  direct and judge those tools, keep the original, and label what was changed
+  is ready for the first rungs of photography and design work that people can
+  trust.
+scope: >
+  Editing still photos on a phone, tablet, Chromebook or school computer with
+  free or school-licensed software: taking a few simple photos to edit,
+  importing, naming and backing up files, cropping and straightening,
+  exposure, contrast and the histogram, white balance and color, local
+  adjustments with brushes and masks, retouching dust, stray objects and
+  temporary blemishes, black and white conversion, editing that keeps the
+  original (edit history, layers, masks), matching edits across a set,
+  resizing and exporting for screen and print, choosing and ordering the best
+  photos, the ethics of manipulation (news and documentary against art and
+  illustration, labeling composites, no misleading edits of people), consent
+  and privacy, and credit and licenses for every image used. Camera work and
+  lighting beyond simple photos to edit belong to the Photography field
+  ladder; type, layout and print design belong to Graphic Design; restoring
+  old family prints belongs to Photo and Document Preservation. AI
+  auto-enhance, background removal and generative fill appear only as tools
+  the learner directs, judges and discloses.
+rungs:
+  - slug: first-edits
+    name: First Edits
+  - slug: light-and-color
+    name: Light and Color
+  - slug: local-edits-and-retouching
+    name: Local Edits and Retouching
+  - slug: sets-and-sharing
+    name: Sets and Sharing
+  - slug: honest-edits-and-ai
+    name: Honest Edits and AI Tools
+counts_toward:
+  - ladder: photography
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - photography
+    - graphic-design
+    - digital-content-creation
+    - photo-and-document-preservation
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Adobe Certified Professional in Visual Design Using Adobe Photoshop
+    issuer: Adobe
+    rung: 5
+    url: https://certifiedprofessional.adobe.com/photoshop
+    note: >
+      About the top rung or a little above it, in Photoshop's terms. Its six
+      domains (working in the design industry, project setup and interface,
+      layers, masks and adjustments, adding content, modifying visual
+      elements, and publishing) match rungs 2 to 5 for image work; its type,
+      project setup and design-industry objectives reach into Graphic Design.
+      Adobe says it typically takes about 150 hours of hands-on experience
+      and instruction; the exam guide follows the 2025 exam version. Proposal
+      until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Photography and Graphic Design (First Rungs field ladders), rungs 10 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/photography
+    used_for: >
+      calibration; the five rungs meet every can-do of Photography rung 10,
+      and go past rungs 20 to 40 in editing, but do not teach lighting a face
+      with a window or flash (Photography 20) or exposure settings on a
+      camera (30), so the ladder counts toward Photography 10. Graphic Design
+      rung 10 asks for a poster that puts words and a picture together; type
+      and layout are outside this ladder, so Graphic Design is not claimed and
+      stays under feeds.
+  - title: Photography merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/photography/
+    used_for: >
+      youth scope (its editing requirement asks for one photo improved with
+      software, after explaining how software can enhance a photo; its photo
+      story of a planned set of images); cited, never copied; not mapped,
+      since the Photography field ladder places the badge at rung 30
+  - title: Visual Design Using Adobe Photoshop, exam guide
+    publisher: Adobe
+    url: https://certifiedprofessional.adobe.com/photoshop
+    used_for: the credential mapped at rung 5 and the layers, masks, adjustments and publishing topics of rungs 3 to 5
+  - title: Code of Ethics for Visual Journalists
+    publisher: National Press Photographers Association
+    url: https://nppa.org/resources/code-ethics
+    used_for: rung 5 (faithful depiction of the subject; editing that misleads viewers about news or documentary images is wrong); cited, never copied
+  - title: Statement of principle on digital manipulation
+    publisher: National Press Photographers Association, hosted by RTDNA
+    url: https://www.rtdna.org/digital-manipulation
+    used_for: rung 5 (altering the editorial content of a news photo breaches professional ethics)
+  - title: Certified Professional Photographer (CPP)
+    publisher: Professional Photographers of America
+    url: https://www.ppa.com/credentials/cpp
+    used_for: the professional picture above this ladder (post-production is one of the CPP exam areas); not mapped here, since the Photography field ladder places the CPP at rung 70
+  - title: 4-H Photography project
+    publisher: University of Illinois Extension
+    url: https://4h.extension.illinois.edu/ways-participate/projects/photography
+    used_for: youth scope for rungs 1 and 4 (judging one's own photos, telling a story with a set)
+  - title: Categories (Photography and Experimental Photography)
+    publisher: Alliance for Young Artists & Writers, Scholastic Art & Writing Awards
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    used_for: rung 5 (minor touch-ups belong in Photography; heavily manipulated work belongs in Experimental Photography; work may be checked for AI)
+  - title: Snapseed Help Center
+    publisher: Google
+    url: https://support.google.com/snapseed
+    used_for: rungs 2 to 4 in a free phone editor (histogram, raw editing, undoing and reverting edits, edit stacks, saving and exporting)
+  - title: Content Credentials
+    publisher: Coalition for Content Provenance and Authenticity (C2PA) and partners
+    url: https://contentcredentials.org/
+    used_for: rung 5 (a way to attach a record of how an image was made and edited, including generative AI)
+  - title: Copyright and Artificial Intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: rung 5 (generative material and authorship, as background for disclosing generative edits)
+  - title: About CC licenses
+    publisher: Creative Commons
+    url: https://creativecommons.org/share-your-work/cclicenses/
+    used_for: rung 5 (reading a license before using an image in a composite)
+license: CC-BY-4.0
