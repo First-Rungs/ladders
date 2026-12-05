@@ -9,7 +9,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `essay-writing` Essay Writing (skill, authored; Language & communication; counts toward: writing; youth sources: merit badge: Communication) · [#119](https://github.com/First-Rungs/ladders/pull/119), PASS WITH FIXES
 2. [x] `keyboarding` Keyboarding (skill, authored; Language & communication; counts toward: writing) · [#123](https://github.com/First-Rungs/ladders/pull/123), PASS WITH FIXES
 3. [x] `speech-giving` Giving a Speech (skill, authored; Language & communication; counts toward: public-speaking, leadership; youth sources: merit badge: Public Speaking) · [#132](https://github.com/First-Rungs/ladders/pull/132), PASS WITH FIXES
-4. [ ] `read-aloud` Reading Aloud (skill, authored; Language & communication; counts toward: reading, public-speaking; youth sources: merit badge: Reading)
+4. [x] `read-aloud` Reading Aloud (skill, authored; Language & communication; counts toward: reading, public-speaking; youth sources: merit badge: Reading) · [#135](https://github.com/First-Rungs/ladders/pull/135), PASS WITH FIXES
 5. [ ] `debate-basics` Debate (skill, authored; Language & communication; counts toward: debate-and-rhetoric, public-speaking)
 6. [ ] `research-and-citation` Research and Citation (skill, authored; Language & communication; counts toward: writing, history, family-history; youth sources: merit badge: Scholarship)
 7. [ ] `creative-writing` Creative Writing (field, authored; Language & communication; parent of: storytelling, poetry; youth sources: 4-H: Fine Arts)
@@ -37,6 +37,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `essay-writing`: add `essay-writing` to `feeds` on Writing; ICON-MAP row `essay-writing,writing`.
 - `keyboarding`: ICON-MAP row `keyboarding,keyboarding`; `feeds` back-link on Writing; `builds_on: [keyboarding]` on Essay Writing is optional; add `office-administration` to counts_toward once that ladder exists; Certiport to institutions.csv.
 - `speech-giving`: `feeds` back-link on Public Speaking; ICON-MAP row `speech-giving,public-speaking`; Toastmasters International to institutions.csv if absent.
+- `read-aloud`: `feeds` back-links on Reading and Public Speaking; ICON-MAP row `read-aloud,reading`.
 
 ## Log
 
@@ -44,3 +45,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `essay-writing`: #119, PASS WITH FIXES, 2 searches drafting, 6 pages at review.
 - `keyboarding`: #123, PASS WITH FIXES, 2 searches drafting, 6 pages at review.
 - `speech-giving`: #132, PASS WITH FIXES, 1 search drafting, 2 pages at review.
+- `read-aloud`: #135, PASS WITH FIXES, 2 searches drafting, 5 pages at review.
