@@ -1,0 +1,184 @@
+id: remote-pilot-certificate
+name: Remote Pilot Certificate (Part 107)
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: drone-operations
+summary: >
+  Earning and keeping the US Federal Aviation Administration's Remote Pilot
+  Certificate, the certificate a person needs to fly a small drone for work
+  under Part 107, and going on to the operations that need more than the
+  basic rules. The steps are the FAA's own; First Rungs only places them, and
+  comparable certificates in other countries, side by side on four named
+  rungs.
+why_it_matters: >
+  Photos for a builder, a roof inspection, a survey of a field: once a drone
+  flight is for work, the law treats the pilot as an airman. A learner who
+  holds the certificate and keeps it current knows the rules of the shared
+  airspace, can be trusted with paid flights, and has a real first credential
+  in a growing field.
+scope: >
+  The FAA path to the Remote Pilot Certificate with a small unmanned aircraft
+  systems rating: study to the Airman Certification Standards for Remote
+  Pilot, the Unmanned Aircraft General – Small (UAG) knowledge test at an
+  FAA-approved testing center, the application in IACRA with TSA security
+  vetting, the certificate itself, recurrent online training, and the
+  operations that need an airspace authorization, a waiver or extra
+  conditions. Comparable certificates from Transport Canada and the UK Civil
+  Aviation Authority are mapped where they were checked. First Rungs does not
+  teach the rules or flying: every level is studied, tested and issued by the
+  regulator. Recreational flying and the TRUST safety test belong to the
+  Recreational Drone Safety (TRUST) and RC Aviation ladders; client work,
+  mapping and inspection belong to the Drone Operations field ladder.
+rungs:
+  - slug: remote-pilot-knowledge-study
+    name: Remote Pilot Knowledge Study
+  - slug: remote-pilot-knowledge-test
+    name: Remote Pilot Knowledge Test
+  - slug: certificated-remote-pilot
+    name: Certificated Remote Pilot
+  - slug: advanced-part-107-operations
+    name: Advanced Part 107 Operations
+counts_toward:
+  - ladder: drone-operations
+    rung: 50
+  - ladder: rc-aviation
+    rung: 60
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [drone-safety-test, rc-aviation]
+  feeds: [drone-operations, rc-aviation, aviation-piloting]
+entry_prerequisites: []
+external_standard:
+  - name: Part 107 Remote Pilot Certificate (small UAS rating)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
+    note: >
+      The FAA sets the knowledge standard (the Remote Pilot ACS), gives the
+      UAG knowledge test through approved testing centers, issues the
+      certificate after an IACRA application and TSA vetting, and requires
+      free online recurrent training every 24 calendar months. Minimum age:
+      16. Holders of a Part 61 pilot
+      certificate with a current flight review may take the online initial
+      course (ALC-451) instead of the test. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Airman Certification Standards, Remote Pilot – Small Unmanned Aircraft Systems
+        rung: 1
+        url: https://www.faa.gov/sites/faa.gov/files/training_testing/testing/acs/uas_acs.pdf
+      - external_level: Remote Pilot Small UAS Study Guide
+        rung: 1
+        url: https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf
+      - external_level: Unmanned Aircraft General – Small (UAG) knowledge test
+        rung: 2
+        url: https://faa.psiexams.com/faa/login
+        note: taken at an FAA-approved testing center with a government photo ID, after creating an IACRA profile for an FAA Tracking Number
+      - external_level: Remote Pilot Certificate (FAA Form 8710-13 in IACRA, TSA vetting)
+        rung: 3
+        url: https://iacra.faa.gov/IACRA/
+        note: a temporary certificate is printed from IACRA after TSA vetting; the permanent card follows by mail
+      - external_level: Part 107 Small UAS Recurrent (ALC-677)
+        rung: 3
+        url: https://www.faasafety.gov/gslac/ALC/CourseLanding.aspx?cID=677
+        note: online and free, every 24 calendar months, to keep flying as remote pilot in command; holders of a current Part 61 pilot certificate take ALC-515 instead
+      - external_level: Part 107 Small UAS Initial (ALC-451), for Part 61 pilots
+        rung: 3
+        url: https://www.faasafety.gov/gslac/ALC/CourseLanding.aspx?cID=451
+        note: the alternate path for current certificated pilots, in place of the UAG test
+      - external_level: Operations over people (categories 1 to 4)
+        rung: 4
+        url: https://www.faa.gov/uas/commercial_operators/operations_over_people
+      - external_level: Part 107 airspace authorizations (LAANC and FAADroneZone)
+        rung: 4
+        url: https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations
+      - external_level: Part 107 waivers (night without anti-collision lighting, beyond visual line of sight, over people, multiple aircraft and others)
+        rung: 4
+        url: https://www.faa.gov/uas/commercial_operators/part_107_waivers
+  - name: Drone pilot certificates
+    publisher: Transport Canada
+    url: https://tc.canada.ca/en/aviation/drone-safety/drone-pilot-licensing/getting-drone-pilot-certificate
+    note: >
+      Transport Canada certificates do not expire, but pilots must keep their
+      skills current. Basic needs an online exam only and covers less than
+      the Part 107 certificate; Advanced adds an exam and a flight review;
+      Level 1 Complex adds ground school, another exam and flight review, and
+      an operator certificate for complex operations. Placements are First
+      Rungs' own.
+    level_mapping:
+      - external_level: Pilot Certificate – Basic Operations
+        rung: 2
+        note: a certificate in its own right, for basic operations only
+      - external_level: Pilot Certificate – Advanced Operations
+        rung: 3
+        url: https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/drone-operation-categories-pilot-certificates/advanced-operations
+      - external_level: Pilot Certificate – Level 1 Complex Operations
+        rung: 4
+  - name: Remote pilot qualifications (Specific category)
+    publisher: UK Civil Aviation Authority
+    url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/
+    note: >
+      The CAA names the General VLOS Certificate (GVC) and Level 1, 2 and 3
+      Remote Pilot Certificates (RPC), each assessed by a recognised
+      assessment entity, for flights that need an operational authorisation.
+      The CAA calls the GVC and RPC Level 1 broadly similar and is phasing
+      out the GVC, leaving RPC Level 1 as the entry certificate; both cover
+      visual line of sight flying. RPC Level 2 adds flight beyond visual line
+      of sight where no other air traffic is expected and needs logged
+      Specific category hours and an adult pilot. RPC Level 3 (beyond visual
+      line of sight among other traffic) is above this ladder and is not
+      mapped. The A2 Certificate of Competency is an Open category
+      qualification with a narrower role and is not mapped. Placements are
+      First Rungs' own.
+    level_mapping:
+      - external_level: General VLOS Certificate (GVC) or Remote Pilot Certificate Level 1
+        rung: 3
+        url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/level-1-2-and-3-remote-pilot-certificates-and-gvc/
+      - external_level: Remote Pilot Certificate Level 2
+        rung: 4
+        url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/level-1-2-and-3-remote-pilot-certificates-and-gvc/
+credential_crosswalk:
+  - credential: Remote Pilot Certificate with small UAS rating (Part 107)
+    issuer: Federal Aviation Administration
+    rung: 3
+    url: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
+sources:
+  - title: Become a Drone Pilot
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
+    used_for: the steps of the path (rungs 1 to 3), the minimum age, the Part 61 alternate path and recurrent training
+  - title: Airman Certification Standards, Remote Pilot – Small Unmanned Aircraft Systems
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/sites/faa.gov/files/training_testing/testing/acs/uas_acs.pdf
+    used_for: the knowledge standard the test is built on (rung 1); linked, not opened
+  - title: Remote Pilot, Small Unmanned Aircraft Systems Study Guide
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf
+    used_for: the free study path (rung 1); reused from the Drone Operations draft
+  - title: Certificated Remote Pilots, Part 107
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators
+    used_for: the overview of flying for work; reused from the RC Aviation ladder
+  - title: Part 107 Waivers
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators/part_107_waivers
+    used_for: the waivable rules and how a waiver application is judged (rung 4)
+  - title: Operations Over People General Overview
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators/operations_over_people
+    used_for: the operations-over-people categories (rung 4); reused from the Drone Operations draft
+  - title: Getting a drone pilot certificate
+    publisher: Transport Canada
+    url: https://tc.canada.ca/en/aviation/drone-safety/drone-pilot-licensing/getting-drone-pilot-certificate
+    used_for: the Canadian certificate levels and their requirements (rungs 2 to 4)
+  - title: Remote pilot qualifications
+    publisher: UK Civil Aviation Authority
+    url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/
+    used_for: the names of the UK qualifications (rungs 3 and 4)
+  - title: Level 1, 2 and 3 Remote Pilot Certificates and GVC
+    publisher: UK Civil Aviation Authority
+    url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/level-1-2-and-3-remote-pilot-certificates-and-gvc/
+    used_for: what the GVC and RPC levels allow, their entry requirements and the GVC phase-out (rungs 3 and 4)
+license: CC-BY-4.0

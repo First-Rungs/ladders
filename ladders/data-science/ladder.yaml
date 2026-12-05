@@ -1,0 +1,82 @@
+id: data-science
+name: Data Science and Analytics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: Asking questions that data can answer and answering them honestly, from counting and graphing at home to running statistical investigations, coding analyses and models, and leading data science work at master level.
+why_it_matters: Decisions in health, business, sport, science and government now run on data. Routine reports and charts are increasingly produced by AI tools, so the field rewards people who can frame the right question, judge whether an analysis is sound, and explain what the data does and does not show.
+scope: Statistical thinking, data collection, cleaning, visualization, statistical inference, programming for analysis, machine learning as a tool for prediction, experiments and causal reasoning, communication and data ethics. Building AI systems belongs to Artificial Intelligence; general programming to Software Development; mathematical statistics at research depth to Mathematics. Data and Statistics Basics (statistics-basics) is a planned skill ladder that will count toward a rung here.
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - mathematics
+  - software-development
+  feeds:
+  - artificial-intelligence
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: AP Statistics
+  issuer: College Board
+  rung: 40
+  url: https://apcentral.collegeboard.org/courses/ap-statistics
+- credential: CAP-Essentials (Certified Analytics Professional)
+  issuer: INFORMS Analytics Certification Board
+  rung: 50
+  url: https://certifiedanalytics.org/cap
+  note: the "does the work" tier; no eligibility requirements
+- credential: CAP-Pro (Certified Analytics Professional)
+  issuer: INFORMS Analytics Certification Board
+  rung: 70
+  url: https://certifiedanalytics.org/cap
+  note: the "owns the work" tier
+- credential: CAP-Expert (Certified Analytics Professional)
+  issuer: INFORMS Analytics Certification Board
+  rung: 100
+  url: https://certifiedanalytics.org/cap
+  note: the "leads the work" tier; eligibility needs a master's degree and two years of analytics experience, or a bachelor's and four, so most people earn it just past 100
+sources:
+- title: Certified Analytics Professional (CAP-Essentials, CAP-Pro, CAP-Expert)
+  publisher: INFORMS Analytics Certification Board
+  url: https://certifiedanalytics.org/cap
+  used_for: defining rungs 50, 70 and 100 (business and analytics problem framing, data, methodology, model building, deployment and lifecycle; does, owns and leads the work)
+- title: Pre-K-12 Guidelines for Assessment and Instruction in Statistics Education II (GAISE II)
+  publisher: American Statistical Association and National Council of Teachers of Mathematics
+  url: https://nctm.org/Standards-and-Positions/GAISE-II
+  used_for: the statistical problem-solving cycle (formulate questions, collect, analyze, interpret) and its three levels, which shape rungs 0 to 40
+- title: Data Science for Undergraduates, Opportunities and Options
+  publisher: National Academies of Sciences, Engineering, and Medicine
+  url: https://www.nationalacademies.org/projects/DEPS-CSTB-16-01/publication/25104
+  used_for: the data acumen expected by the end of undergraduate study (rungs 50 to 70) and the ethics thread at every level
+- title: Data Scientists (15-2051.00)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/15-2051.00
+  used_for: the tasks of professional data science work (rungs 60 to 90)
+- title: Census at School
+  publisher: American Statistical Association
+  url: https://www.amstat.org/education/census-at-school
+  used_for: a classroom survey and public sample a learner can analyse (rungs 20 and 25)
+- title: CODAP (Common Online Data Analysis Platform)
+  publisher: Concord Consortium
+  url: https://codap.concord.org/
+  used_for: a free tool for the early investigations at rungs 10 to 25
+license: CC-BY-4.0
