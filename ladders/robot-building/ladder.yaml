@@ -1,0 +1,108 @@
+id: robot-building
+name: Robot Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: robotics
+summary: >
+  Building small robots that sense and act on their own, from a first kit
+  robot and block code, to a microcontroller robot wired from parts, to a
+  robot that completes a challenge by itself and is ready for a youth
+  robotics competition.
+why_it_matters: >
+  A small robot puts mechanics, electronics and code in one object a young
+  person can hold, test and improve. It is a short, concrete way to find out
+  whether robotics, electronics or programming is worth committing to.
+scope: >
+  Building, wiring and programming small robots as a taster: kit robots
+  (such as LEGO Education SPIKE, VEX GO or VEX IQ, or micro:bit robot kits),
+  sensors and simple programs, a robot built from parts around a
+  microcontroller board (such as an Arduino or Raspberry Pi Pico) with a
+  motor driver, sensors and a battery, a robot that completes a challenge
+  autonomously, and a competition-ready small robot or a defined role on a
+  youth competition team (FIRST LEGO League, VEX IQ Robotics Competition, or
+  an entry into FIRST Tech Challenge). Leading a competition team, metal
+  fabrication with power tools, control theory and engineering depth belong
+  to the Robotics field ladder. Circuit theory and soldering in depth belong
+  to Electronics and Soldering. Mains (wall) electricity is never part of a
+  learner's robot.
+rungs:
+  - slug: first-kit-robot
+    name: First Kit Robot
+  - slug: sensors-and-simple-programs
+    name: Sensors and Simple Programs
+  - slug: robot-from-parts
+    name: Robot from Parts
+  - slug: autonomous-challenge
+    name: Autonomous Challenge
+  - slug: competition-ready-robot
+    name: Competition-Ready Robot
+counts_toward:
+  - ladder: robotics
+    rung: 30
+  - ladder: electronics
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [coding-basics, basic-circuits]
+  feeds: [robotics, electronics, soldering, 3d-fabrication]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Robotics merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/robotics/
+    note: About the Competition-Ready Robot rung (safety, an original design with two or more degrees of freedom, a notebook, programming, competitions and careers). A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Junk Drawer Robotics, Levels 1 and 2
+    issuer: 4-H (UC Agriculture and Natural Resources)
+    rung: 2
+    url: https://ucanr.edu/site/uc-science-connect/junk-drawer-robotics
+    note: About the Sensors and Simple Programs rung for arms, gears and simple power. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: 'Junk Drawer Robotics, Level 3: Mechatronics'
+    issuer: 4-H (UC Agriculture and Natural Resources)
+    rung: 3
+    url: https://ucanr.edu/site/uc-science-connect/junk-drawer-robotics
+    note: About the Robot from Parts rung for circuits, sensing and feedback. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Robotics merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/robotics/
+    used_for: topic areas of the top rung (safety, original design, notebook, programming, competitions, careers); cited, never copied
+  - title: Robotics (field ladder), rungs 10 to 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/robotics/
+    used_for: calibration of every rung and of counts_toward (rung 30), and the Robotics 35 Safety Gate pattern
+  - title: Electronics (field ladder), rungs 15 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electronics/
+    used_for: calibration of the Robot from Parts rung and of counts_toward (rung 25), the soldering and lithium gates
+  - title: Junk Drawer Robotics, 4-H curriculum
+    publisher: UC Agriculture and Natural Resources
+    url: https://ucanr.edu/site/uc-science-connect/junk-drawer-robotics
+    used_for: the progression from arms and gears to mechatronics (rungs 2 and 3)
+  - title: FIRST LEGO League and FIRST Tech Challenge
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/fll
+    used_for: competition structure, robot game and engineering notebook (rungs 4 and 5)
+  - title: VEX IQ
+    publisher: VEX Robotics
+    url: https://www.vexrobotics.com/iq
+    used_for: kit robots and the VEX IQ Robotics Competition run by the REC Foundation (rungs 1, 4 and 5)
+  - title: micro:bit
+    publisher: Micro:bit Educational Foundation
+    url: https://microbit.org/
+    used_for: a low-cost first board for kit and parts robots (rungs 1 and 3)
+  - title: Raspberry Pi microcontroller documentation (Pico series)
+    publisher: Raspberry Pi
+    url: https://www.raspberrypi.com/documentation/microcontrollers/
+    used_for: a microcontroller board for a robot from parts (rung 3)
+  - title: Battery Safety
+    publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+    url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+    used_for: lithium charging and storage gate (rung 3)
+license: CC-BY-4.0
