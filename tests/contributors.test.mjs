@@ -8,7 +8,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { contributorNames, expertContributorNames } from '../tools/contributors.mjs';
+import { contributorNames, expertContributorNames, loadPeople, peopleProblems, domainMaintainers } from '../tools/contributors.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -56,5 +56,42 @@ test('the homepage shows the contributor count from the ladder files', () => {
     const page = fs.readFileSync(path.join(dir, 'ladders', id, 'index.html'), 'utf8');
     assert.match(page, new RegExp(`<p class="xcount">.*<b>${k}</b> expert contributors?`), id);
   }
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('community/contributors.yaml is well formed, and only consented people load', () => {
+  assert.deepEqual(peopleProblems(ROOT), []);
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-people-'));
+  fs.mkdirSync(path.join(tmp, 'community'));
+  fs.writeFileSync(path.join(tmp, 'community', 'contributors.yaml'), YAML.stringify({ contributors: [
+    { name: 'Ada Example', headline: 'Chef', summary: 'Cooks.', linkedin: 'https://www.linkedin.com/in/ada-example/', consent: true },
+    { name: 'Ben Sample', headline: 'Pilot', summary: 'Flies.', consent: false },
+    { name: 'Cy Person', headline: 'x'.repeat(81), summary: 'Hi.', linkedin: 'https://example.com/cy', consent: 'yes' },
+  ] }));
+  assert.deepEqual(loadPeople(tmp).map((p) => p.name), ['Ada Example']);
+  const problems = peopleProblems(tmp).join('\n');
+  assert.match(problems, /Cy Person\): headline is over 80/);
+  assert.match(problems, /Cy Person\): linkedin must be/);
+  assert.match(problems, /Cy Person\): consent must be true or false/);
+  fs.rmSync(tmp, { recursive: true, force: true });
+});
+
+test('domain maintainers are grouped by person with the ladders they maintain', () => {
+  const ms = domainMaintainers([
+    { id: 'a', name: 'A', maintainers: [{ name: 'Ada Example', github: 'ada' }, 'First Rungs'] },
+    { id: 'b', name: 'B', maintainers: ['ada example', 'Ben Sample'] },
+  ]);
+  assert.deepEqual(ms.map((m) => [m.name, m.ladders.map((l) => l.id)]), [['Ada Example', ['a', 'b']], ['Ben Sample', ['b']]]);
+});
+
+test('homepage strip shows each consented contributor; /about puts Who we are above the founder note', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-people-site-'));
+  execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
+  const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+  const strip = home.match(/<div class="pstrip"[\s\S]*?<\/div>/)[0];
+  for (const p of loadPeople(ROOT)) assert.ok(strip.includes(`<b class="pname">${p.name}</b>`), p.name);
+  assert.ok(home.indexOf('class="statline"') < home.indexOf('class="pstrip"'), 'stat sits above the strip');
+  const about = fs.readFileSync(path.join(dir, 'about', 'index.html'), 'utf8');
+  assert.ok(about.indexOf('id="who"') > -1 && about.indexOf('id="who"') < about.indexOf('id="founder"'));
   fs.rmSync(dir, { recursive: true, force: true });
 });
