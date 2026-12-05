@@ -23,7 +23,7 @@ can_dos:
 - id: leathercraft-2-heart-1
   facet: heart
   text: Can stop work and tell an adult at once when a blade slips, they cut themselves or a tool is damaged, and give first aid for a small cut.
-  mentor_check: Ask what they would do if the knife jumped the straightedge, then ask a mentor whether they have done it in practice.
+  mentor_check: Ask what they would do if the knife jumped the straightedge, then have them show how they would clean and cover a small cut from the first-aid kit.
 prerequisites:
 - ladder: leathercraft
   rung: leather-and-stamping
@@ -74,7 +74,7 @@ Cuts freehand without a straightedge, or with fingers beside the edge of the rul
 - `leathercraft-2-head-2`: Ask why a dull knife slips, then watch them strop a blade.
 - `leathercraft-2-hands-1`: Watch several cutting sessions on different days, checking the hand position and where the blade goes after each cut, then lay a ruler along their straps.
 - `leathercraft-2-hands-2`: Watch them mark, punch and stitch a short seam, then check that the stitches are tight, even and slanted the same way on the grain side.
-- `leathercraft-2-heart-1`: Ask what they would do if the knife jumped the straightedge, then ask a mentor whether they have done it in practice.
+- `leathercraft-2-heart-1`: Ask what they would do if the knife jumped the straightedge, then have them show how they would clean and cover a small cut from the first-aid kit.
 
 ## Safety
 - `leathercraft-2-hands-1`: Safety Gate. This is the leather part of the Heritage Crafts rung 25 Safety Gate: a mentor or qualified adult shows safe cutting first and watches several sessions on different days before the learner cuts without an adult beside them. Leather is cut only on a cutting board against a steel straightedge, with the holding hand flat behind the straightedge; the blade is drawn toward the cutting board edge, never toward the body; it is closed, retracted or covered every time it is put down; and a first-aid kit is within reach. A cut-resistant glove on the holding hand is a good choice for beginners.
