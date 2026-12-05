@@ -22,9 +22,9 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `robotics-competitions` Robotics Competitions (skill, authored; Technology; counts toward: robotics; **likely Safety Gate:** tools, batteries and moving robots (Robotics 35 pattern); travel to events) · merged: [#354](https://github.com/First-Rungs/ladders/pull/354) · review: PASS WITH FIXES
 11. [x] `using-ai-tools` Using AI Tools Well (skill, authored; Technology; counts toward: artificial-intelligence; **likely Safety Gate:** age terms of AI services; privacy) · merged: [#366](https://github.com/First-Rungs/ladders/pull/366) · review: PASS WITH FIXES
 12. [x] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting) · merged: [#374](https://github.com/First-Rungs/ladders/pull/374) · review: PASS WITH FIXES
-13. [ ] `technical-sketching` Technical Sketching (skill, authored; Technology; counts toward: cad-and-drafting (this batch), industrial-design)
-14. [ ] `architecture` Architecture (field, authored; Arts; parent of: floor-plan-drawing, architectural-models, room-design; youth sources: merit badge: Architecture)
-15. [ ] `floor-plan-drawing` Floor Plan Drawing (skill, authored; Arts; counts toward: architecture (this batch), cad-and-drafting (this batch))
+13. [x] `technical-sketching` Technical Sketching (skill, authored; Technology; counts toward: cad-and-drafting (this batch), industrial-design) · merged: [#384](https://github.com/First-Rungs/ladders/pull/384) · review: PASS WITH FIXES
+14. [x] `architecture` Architecture (field, authored; Arts; parent of: floor-plan-drawing, architectural-models, room-design; youth sources: merit badge: Architecture) · merged: [#386](https://github.com/First-Rungs/ladders/pull/386) · review: PASS WITH FIXES
+15. [x] `floor-plan-drawing` Floor Plan Drawing (skill, authored; Arts; counts toward: architecture (this batch), cad-and-drafting (this batch)) · merged: [#395](https://github.com/First-Rungs/ladders/pull/395) · review: PASS WITH FIXES
 16. [ ] `architectural-models` Architectural Models (skill, authored; Arts; counts toward: architecture (this batch); **likely Safety Gate:** hobby knives)
 17. [ ] `room-design` Room Design (skill, authored; Arts; counts toward: architecture (this batch))
 18. [ ] `project-management` Project Management (field, authored; Business & money; parent of: planning-an-event, time-management)
@@ -34,6 +34,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Held for Jordan
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
+- **Architecture (draft field ladder, PR #386): construction site tours at rung 30.** Mentor programs and the Architecture merit badge offer visits to buildings under construction. As written, a learner who is a minor joins a tour only when a program or a parent arranges it with the contractor's permission and escort, wears the required protective equipment (hard hat, safety glasses, high-visibility vest, closed-toe boots) and does no work on site; site visits at rungs 60 and 70 follow the contractor's site orientation and safety rules. No approved pattern covers construction sites; the nearest is Technical Theater (supervised work areas with protective equipment). Options: (a) approve as written; (b) no tours of active sites while a minor, finished buildings only; (c) tours only after the learner holds OSHA 10 (as on the OSHA 10 ladder). Recommendation: (a); escorted, no-work tours with protective equipment are how mentor programs already run them, and (b) would cut learners off from a common and valuable part of these programs. (Independent Review, PR #386: recommends (a).)
 
 ## Follow-ups
 
@@ -48,6 +49,9 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `robotics-competitions`: robotics could list robotics-competitions and robot-building in related ladders.
 - `using-ai-tools`: artificial-intelligence and ai-literacy could list using-ai-tools in related ladders; ICON-MAP row (shares artificial-intelligence).
 - `cad-and-drafting`: 3d-modeling could add counts_toward cad-and-drafting 20; back-links on mechanical-engineering, industrial-design, 3d-modeling (and architecture, civil-engineering when live).
+- `technical-sketching`: cad-and-drafting builds_on could add technical-sketching; industrial-design builds_on lists a nonexistent sketching id, which should become technical-sketching.
+- `architecture`: civil-engineering, construction-management and industrial-design could add builds_on architecture once live.
+- `floor-plan-drawing`: architecture and cad-and-drafting could list floor-plan-drawing in related ladders.
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
@@ -62,3 +66,6 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `robotics-competitions`: [#354](https://github.com/First-Rungs/ladders/pull/354), review PASS WITH FIXES, 3 web fetches.
 - `using-ai-tools`: [#366](https://github.com/First-Rungs/ladders/pull/366), review PASS WITH FIXES, 2 web fetches.
 - `cad-and-drafting`: [#374](https://github.com/First-Rungs/ladders/pull/374), review PASS WITH FIXES, 8 web fetches.
+- `technical-sketching`: [#384](https://github.com/First-Rungs/ladders/pull/384), review PASS WITH FIXES, 1 web fetches.
+- `architecture`: [#386](https://github.com/First-Rungs/ladders/pull/386), review PASS WITH FIXES, 4 web fetches.
+- `floor-plan-drawing`: [#395](https://github.com/First-Rungs/ladders/pull/395), review PASS WITH FIXES, 4 web fetches.
