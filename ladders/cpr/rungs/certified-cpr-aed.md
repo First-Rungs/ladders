@@ -32,7 +32,7 @@ ways_to_learn:
 
 ## Summary
 
-A current lay rescuer card in CPR and AED use for adults, children and infants, from a recognised training body. This is the card a pool, a camp or a babysitting family usually asks for, and the CPR part of the certified rung of the First Aid ladder. Cards are valid for a set time, usually two years, and must be renewed.
+A current lay rescuer card in CPR and AED use for adults, children and infants, from a recognised training body. This is the card a pool, a camp or a babysitting family usually asks for, and the CPR part of the certified rung of the First Aid ladder. It meets the CPR can-do of Aquatics rung 30 and the CPR and AED part of Emergency Medical Services rung 30; the EMS rung also asks for first aid, which a combined first aid, CPR and AED card covers, and both field rungs ask for more than CPR. Cards are valid for a set time, usually two years, and must be renewed.
 
 ## Evidence
 

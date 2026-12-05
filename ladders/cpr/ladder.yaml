@@ -73,7 +73,7 @@ external_standard:
         url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
       - external_level: Heartsaver or BLS Instructor
         rung: 4
-        url: https://cpr.heart.org/en/training-programs
+        url: https://cpr.heart.org/en/resources/aha-instructors/become-an-instructor
   - name: American Red Cross CPR, AED and BLS training
     publisher: American Red Cross
     url: https://www.redcross.org/take-a-class/cpr
@@ -94,16 +94,18 @@ external_standard:
       - external_level: First Aid, CPR and AED Instructor or BLS Instructor
         rung: 4
         url: https://www.redcross.org/take-a-class/instructor-training
-  - name: HSI emergency care programs (ASHI and MEDIC First Aid)
+  - name: HSI emergency care programs (ASHI and Medic)
     publisher: Health & Safety Institute (HSI)
     url: https://www.hsi.com/cpr
     note: >
-      HSI issues cards under the ASHI and MEDIC First Aid names. It names no
-      Hands-Only CPR level. Placements are First Rungs' own.
+      HSI issues cards under its ASHI and Medic brands. It names no Hands-Only
+      CPR level and no CPR course apart from first aid. Placements are First
+      Rungs' own.
     level_mapping:
-      - external_level: CPR AED (adult, child and infant)
+      - external_level: First Aid | CPR AED (adult, child and infant)
         rung: 2
         url: https://hsi.com/solutions/cpr-aed-first-aid-training/programs
+        note: the CPR and AED parts; the first aid part meets the certified rung of the First Aid ladder
       - external_level: Basic Life Support (BLS)
         rung: 3
         url: https://hsi.com/solutions/cpr-aed-first-aid-training/programs
@@ -144,6 +146,10 @@ sources:
     publisher: American Heart Association
     url: https://international.heart.org/en/courses/hands-only-cpr
     used_for: the awareness level (rung 1); reused from the First Aid ladder
+  - title: How to Become an AHA Instructor
+    publisher: American Heart Association
+    url: https://cpr.heart.org/en/resources/aha-instructors/become-an-instructor
+    used_for: the AHA instructor path (rung 4), with a current provider card in the discipline, a Training Center, the instructor course and its monitoring
   - title: CPR and ECC Guidelines
     publisher: American Heart Association
     url: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines
@@ -163,7 +169,7 @@ sources:
   - title: CPR, AED and First Aid Training
     publisher: Health & Safety Institute (HSI)
     url: https://www.hsi.com/cpr
-    used_for: the HSI, ASHI and MEDIC First Aid program names and instructor course (rungs 2 to 4)
+    used_for: the HSI and ASHI | Medic program names and instructor course (rungs 2 to 4)
   - title: First Aid Training at a Glance
     publisher: National Safety Council
     url: https://www.nsc.org/safety-training/first-aid/courses/training-at-a-glance
