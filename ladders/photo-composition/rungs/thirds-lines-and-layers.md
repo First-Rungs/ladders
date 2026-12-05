@@ -22,8 +22,8 @@ can_dos:
     mentor_check: Look at the two photos and ask the learner to trace with a finger the layers and the line the eye follows.
   - id: photo-composition-2-heart-1
     facet: heart
-    text: 'Can study a photographer they admire, try one composition idea from that work in their own photo, and name whose idea it was without passing off anyone else''s photo as their own.'
-    mentor_check: Ask the learner to show the photo that inspired them beside their own and say what they borrowed and whose work it was.
+    text: 'Can study a photographer they admire, try one composition idea from that work in their own photo, name whose idea it was, and say who took any photo they share, never passing off anyone else''s photo as their own.'
+    mentor_check: 'Ask the learner to show the photo that inspired them beside their own, say what they borrowed and whose work it was, and say how they credit a photo they share that someone else took.'
 prerequisites:
   - ladder: photo-composition
     rung: subject-and-viewpoint
@@ -68,7 +68,7 @@ Every subject sits in the dead center whatever the scene; the horizon cuts the p
 - `photo-composition-2-head-2`: Show a photo with a small bright or red subject and ask where the eye goes first and what makes it go there.
 - `photo-composition-2-hands-1`: Ask for a thirds version and a centered version of one scene and ask which they would keep and why.
 - `photo-composition-2-hands-2`: Look at the two photos and ask the learner to trace with a finger the layers and the line the eye follows.
-- `photo-composition-2-heart-1`: Ask the learner to show the photo that inspired them beside their own and say what they borrowed and whose work it was.
+- `photo-composition-2-heart-1`: Ask the learner to show the photo that inspired them beside their own, say what they borrowed and whose work it was, and say how they credit a photo they share that someone else took.
 
 ## Safety
 None for this rung. Composing with a phone or any camera carries no special physical risk here. Photos of people follow the asking habits of rung 1; this is ordinary care, not a Safety Gate.

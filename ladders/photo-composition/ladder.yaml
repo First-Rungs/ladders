@@ -31,13 +31,16 @@ scope: >
   water. Exposure settings (aperture, shutter speed, ISO), lighting with
   flash and studio lights, and raw editing are climbed on the Photography
   field ladder; detailed editing and retouching belong to Photo Editing;
-  moving pictures, sound and editing video belong to Filmmaking and Video.
-  Finishing this ladder counts toward Photography rung 20, all of whose
+  sound, storyboards and editing video belong to Filmmaking and Video. The
+  only video here is three short framed clips of one action at rung 4, so
+  that shot sizes and steady framing carry over from stills to moving
+  pictures. Finishing this ladder counts toward Photography rung 20, all of whose
   can-dos (and those of rungs 0 and 10) are met. It also counts toward
   Filmmaking and Video rung 10 using the "part of a rung" reading: rung 4
   asks for three short steady clips of one action, but recording a voice
-  clearly (filmmaking-10-hands-3) is not taught here and is climbed on the
-  field ladder (rung 4's Credentials section lists the can-dos by ID).
+  clearly (filmmaking-10-hands-3) and retelling a film's events and a
+  character's feelings (filmmaking-00-head-1) are not taught here and are
+  climbed on the field ladder (rung 4's Credentials section lists the can-dos by ID).
 rungs:
   - slug: subject-and-viewpoint
     name: Subject and Viewpoint
@@ -78,7 +81,7 @@ sources:
       10 and 20, and the photo story and hazard can-dos of rung 30, but not
       exposure settings or copyright (30), so the ladder counts toward
       Photography 20. On Filmmaking and Video, rung 4 meets rung 10 except
-      recording a voice, and the shot-size and camera-angle can-dos of rungs
+      recording a voice (and rung 0's retelling of a film), and the shot-size and camera-angle can-dos of rungs
       20 and 30.
   - title: Photography merit badge
     publisher: Scouting America
@@ -115,7 +118,7 @@ sources:
   - title: Deepfakes, online safety and the Take It Down Act (consumer alert for parents and young people)
     publisher: U.S. Federal Trade Commission, Consumer Advice
     url: https://consumer.ftc.gov/consumer-alerts/2026/09/talking-parents-and-kids-about-deepfakes-online-safety-and-take-it-down-act
-    used_for: rung 4 safety (asking before sharing anything about someone, never making or sharing altered images of real people, telling a trusted adult, removal requests)
+    used_for: rung 4 safety (asking before sharing anything about someone, never sharing explicit images or deepfakes even as a joke, telling a trusted adult, removal requests under the Take It Down Act)
   - title: Code of Ethics for Visual Journalists
     publisher: National Press Photographers Association
     url: https://nppa.org/resources/code-ethics
