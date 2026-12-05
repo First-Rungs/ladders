@@ -1,0 +1,67 @@
+id: sketching
+name: Sketching
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: sketching
+summary: Quick drawing by hand to see, think and plan, from seeing the shapes in a real object to contour and gesture, light and tone, and a sketchbook kept on location and used to plan pictures, stories and ideas for things to make.
+why_it_matters: A sketch is the fastest way to look closely at something and to think an idea through on paper. AI tools now produce finished-looking images on demand, so the person who can sketch to see, plan and explain an idea, and judge whether an image says what they meant, keeps the thinking in their own hands.
+scope: 'Freehand sketching with dry media (graphite pencil, pen, charcoal and colored pencil) from observation and for planning: basic shapes and line, contour and gesture, proportion by sighting, value and shading, simple one-point perspective, keeping a sketchbook, sketching on location and in museums, thumbnail sequences and quick design ideas for objects. Painting and finished studio work belong to the Drawing and Painting field ladder; picture-book, editorial and comic work for a reader to Illustration; product design sketching and rendering beyond quick ideas to Industrial and Product Design; watercolor to its own skill ladder. Craft knives, solvents and spray fixatives are not part of this ladder; they wait for the Drawing and Painting rung 25 Safety Gate.'
+rungs:
+- slug: seeing-shapes
+  name: Seeing Shapes
+- slug: contour-and-gesture
+  name: Contour and Gesture
+- slug: light-and-tone
+  name: Light and Tone
+- slug: sketchbook-practice
+  name: Sketchbook Practice
+counts_toward:
+- ladder: illustration
+  rung: 20
+- ladder: drawing-and-painting
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - illustration
+  - drawing-and-painting
+  - industrial-design
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Art merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/art/
+  used_for: youth source; the badge sits at Illustration and Drawing and Painting rung 40, above where this ladder ends, so no rung maps to it (cited, never copied)
+- title: 4-H Visual Arts project
+  publisher: Colorado State University Extension
+  url: https://co4h.colostate.edu/4h-project/4-h-visual-arts-project
+  used_for: youth project setting for rungs 1 to 4 (elements of art, judging one's own work)
+- title: National Core Arts Standards, anchor standards
+  publisher: National Coalition for Core Arts Standards
+  url: https://nationalartsstandards.org/node/425
+  used_for: the create, present, respond and connect strands behind the head and heart can-dos
+- title: ID 4418 Design Sketching, course syllabus
+  publisher: Georgia Institute of Technology, School of Industrial Design
+  url: https://hg.gatech.edu/sites/default/files/attachments/id_4418_design_sketching.pdf
+  used_for: the far edge of the skill (line, perspective, light and shadow, observational drawing and ideation sketching used by designers), behind rungs 3 and 4
+- title: Urban Sketchers
+  publisher: Urban Sketchers (nonprofit)
+  url: https://urbansketchers.org/
+  used_for: sketching on location from direct observation as a record of a time and place (rung 4)
+- title: Nature Journal Tips and Tricks
+  publisher: U.S. National Park Service, Kenai Fjords National Park
+  url: https://www.nps.gov/kefj/learn/education/classrooms/upload/1-Nature-Journal-Tips-and-Tricks_508.pdf
+  used_for: date, place and weather on each page, and noticing, wondering and connecting in words and pictures (rung 4)
+- title: Sketching in the Museum
+  publisher: Utah Museum of Fine Arts, University of Utah
+  url: https://umfa.utah.edu/sketching
+  used_for: museum sketching etiquette (graphite pencil only, distance from the art, ask staff first) in rung 4
+license: CC-BY-4.0
