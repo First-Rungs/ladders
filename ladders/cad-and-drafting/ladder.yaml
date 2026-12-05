@@ -1,0 +1,100 @@
+id: cad-and-drafting
+name: CAD and Drafting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: industrial-design
+summary: Making the drawings and computer models that tell people exactly how to build something, from measuring and drawing to scale to dimensioned views, CAD models and drawing sets, tolerances and setting the drawing standards others work to.
+why_it_matters: Every bridge, house, machine and circuit board is built from drawings and models that must be exact and readable by others. AI and automation now produce routine drafts quickly, so the field rewards people who can read, check and correct drawings, apply standards and tolerances and decide what a drawing must say.
+scope: 'Technical sketching and drawing, scale, orthographic, section and pictorial views, dimensioning and tolerancing to standards (such as ASME Y14.5), 2D CAD and 3D parametric CAD, assemblies and drawing sets, discipline drafting (mechanical, architectural and civil, electrical), building information modeling, checking and revision control, and CAD standards and management. Designing what is drawn belongs to the engineering, architecture and design ladders; making parts to Digital Fabrication. Skill ladders that count toward rungs here: Technical Sketching and Floor Plan Drawing.'
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - 3d-modeling
+  feeds:
+  - mechanical-engineering
+  - architecture
+  - industrial-design
+  - civil-engineering
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Drafting merit badge
+  issuer: Scouting America
+  rung: 20
+  url: https://www.scouting.org/merit-badges/drafting
+  note: About this rung (hand and CAD drawing of a simple object, scale, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+- credential: Certified SOLIDWORKS Associate (CSWA), academic version, or Autodesk Certified User
+  issuer: Dassault Systemes SOLIDWORKS; Autodesk
+  rung: 40
+  url: https://www.solidworks.com/sw/education/cad-certification-student-program.htm
+  note: About this rung for CAD software skill; vendor-specific. Proposal until a maintainer confirms.
+- credential: SkillsUSA Technical Drafting or Architectural Drafting contest (state or national placing)
+  issuer: SkillsUSA
+  rung: 50
+  url: https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+  note: About this rung for a timed drawing set to standard. Proposal until a maintainer confirms.
+- credential: ADDA Certified Drafter (mechanical or architectural)
+  issuer: American Design Drafting Association
+  rung: 60
+  url: https://www.onetonline.org/link/certinfo/6164-A
+  note: About this rung for entry professional drafting. Proposal until the issuer or a maintainer confirms.
+- credential: Certified SOLIDWORKS Professional (CSWP) or Autodesk Certified Professional
+  issuer: Dassault Systemes SOLIDWORKS; Autodesk
+  rung: 70
+  url: https://www.solidworks.com/cswp
+  note: About this rung for advanced CAD skill; vendor-specific. Proposal until a maintainer confirms.
+- credential: GDTP (Y14.5) Technologist and Senior levels
+  issuer: ASME
+  rung: 80
+  url: https://www.asme.org/certification-accreditation/personnel-certification/gdtp-(y14-5)-geometric-dimensioning-and-tolerancing-professional-certification
+  note: Technologist near 70 to 80; Senior near 90 to 100, with the experience ASME asks for. Proposal until a maintainer confirms.
+sources:
+- title: Drafting merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/drafting
+  used_for: the youth bar for hand and CAD drawing (rungs 15 and 20; cited, never copied)
+- title: Blueprint Reading (open textbook)
+  publisher: Wisconsin Technical College System (WisTech Open)
+  url: https://www.wistechopen.org/textbook/blueprint-reading
+  used_for: lines, views, scales, dimensions and title blocks as a drafter reads them (rungs 10 to 40)
+- title: GDTP (Y14.5) Geometric Dimensioning and Tolerancing Professional certification
+  publisher: ASME
+  url: https://www.asme.org/certification-accreditation/personnel-certification/gdtp-(y14-5)-geometric-dimensioning-and-tolerancing-professional-certification
+  used_for: the tolerancing bar for rungs 70 to 100
+- title: SOLIDWORKS academic certification
+  publisher: Dassault Systemes SOLIDWORKS
+  url: https://www.solidworks.com/sw/education/cad-certification-student-program.htm
+  used_for: student CAD certification levels used at rungs 40 and 70 (an example of vendor certification)
+- title: Autodesk certification for design and manufacturing
+  publisher: Autodesk
+  url: https://www.autodesk.com/certification/design-manufacturing-certification
+  used_for: user and professional CAD levels at rungs 40 and 70 (an example of vendor certification)
+- title: Certified Drafter (ADDA), certification record
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/certinfo/6164-A
+  used_for: the entry professional drafting credential at rung 60
+- title: Mechanical Drafters (17-3013.00) and Architectural and Civil Drafters (17-3011.00)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/17-3013.00
+  used_for: the tasks of professional drafting at rungs 60 to 90
+license: CC-BY-4.0
