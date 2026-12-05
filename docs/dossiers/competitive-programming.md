@@ -15,4 +15,5 @@
 ## Sources opened
 - Drafting: search results for USACO divisions and ACSL divisions.
 - Reused: USACO, MIT OCW 6.006, Bebras, CS Unplugged, Khan Academy algorithms, CS50 Python.
-- New, not opened: Competitive Programmer's Handbook PDF (cses.fi), The Moscow Puzzles (Dover), usaco.guide.
+- Opened at review: ACSL divisions page (five divisions; Elementary and Classroom without programming), usaco.org home and Details page (four divisions; promotion by results), Competitive Programmer's Handbook PDF (cses.fi), The Moscow Puzzles (Dover).
+- Not opened: usaco.guide (already used on Computer Science), USACO's detailed contest-rules page. The ladder therefore does not state what any contest allows; the integrity can-dos ask the learner to follow each contest's own rules.

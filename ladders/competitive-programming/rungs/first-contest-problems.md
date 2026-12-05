@@ -27,8 +27,8 @@ next:
 - ladder: competitive-programming
   rung: efficient-solutions
 safety:
-- can_do: competitive-programming-2-heart-1
-  why: Contest and practice sites need accounts and have forums where strangers post; a parent or caregiver approves each site and its settings.
+- can_do: competitive-programming-2-hands-1
+  why: Contest and practice sites need accounts and have forums where strangers post. A parent or caregiver approves each site within its own sign-up rules, the profile carries no personal details, and contact with strangers stays on the site's public forums, with no private messages or off-site chats.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -68,4 +68,4 @@ Submits without running the samples; misreads the input format; asks an AI tool 
 - `competitive-programming-2-heart-1`: Ask what help the contest allows and what it does not.
 
 ## Safety
-Contest and practice sites are approved by a parent or caregiver, within each site's own sign-up rules. Profiles carry no personal details, and contact with strangers stays on public forums, with no private messages or off-site chats.
+- `competitive-programming-2-hands-1`: contest and practice sites need accounts and have forums where strangers post. A parent or caregiver approves each site within its own sign-up rules, the profile carries no personal details, and contact with strangers stays on the site's public forums, with no private messages or off-site chats.

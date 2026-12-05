@@ -26,7 +26,9 @@ prerequisites:
 next:
 - ladder: competitive-programming
   rung: algorithms-and-proofs
-safety: []
+safety:
+- can_do: competitive-programming-3-hands-1
+  why: Contest and practice sites need accounts and have forums where strangers post. A parent or caregiver approves each site within its own sign-up rules, the profile carries no personal details, and contact with strangers stays on the site's public forums, with no private messages or off-site chats.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -66,4 +68,4 @@ Codes the first idea without checking the limits; cannot explain why their solut
 - `competitive-programming-3-heart-1`: Ask to see the log and a problem they later solved.
 
 ## Safety
-As the rung before; contest and practice sites are approved by a parent or caregiver and contact with strangers stays on public forums.
+- `competitive-programming-3-hands-1`: contest and practice sites need accounts and have forums where strangers post. A parent or caregiver approves each site within its own sign-up rules, the profile carries no personal details, and contact with strangers stays on the site's public forums, with no private messages or off-site chats.

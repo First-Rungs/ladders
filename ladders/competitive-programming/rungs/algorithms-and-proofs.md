@@ -26,13 +26,15 @@ can_dos:
   mentor_check: Watch them teach an algorithm and ask the other learner to apply it.
 - id: competitive-programming-4-heart-2
   facet: heart
-  text: Can compete with integrity, without outside help or AI tools during a contest, and say so if they see a problem leaked.
-  mentor_check: Ask how they handle a contest's rules and what they would do if they saw answers posted during it.
+  text: Can compete within each contest's own rules on outside help, resources and AI tools, and report it to the organizers if they see a problem or answer shared while the contest is open.
+  mentor_check: Ask what a contest they entered allows and forbids, and what they would do if they saw answers posted during it.
 prerequisites:
 - ladder: competitive-programming
   rung: efficient-solutions
 next: []
-safety: []
+safety:
+- can_do: competitive-programming-4-hands-1
+  why: Contest and practice sites need accounts and have forums where strangers post. A parent or caregiver approves each site within its own sign-up rules, the profile carries no personal details, and contact with strangers stays on the site's public forums, with no private messages or off-site chats.
 credentials:
 - credential: USA Computing Olympiad promotion to Silver or Gold
   issuer: USACO
@@ -74,10 +76,12 @@ Memorizes code they cannot explain; claims a greedy idea works without a proof o
 - `competitive-programming-4-hands-1`: Watch them solve a contest-style problem and run it on a large test.
 - `competitive-programming-4-hands-2`: Ask them to run their tests and to find the bug in an implementation you give them.
 - `competitive-programming-4-heart-1`: Watch them teach an algorithm and ask the other learner to apply it.
-- `competitive-programming-4-heart-2`: Ask how they handle a contest's rules and what they would do if they saw answers posted during it.
+- `competitive-programming-4-heart-2`: Ask what a contest they entered allows and forbids, and what they would do if they saw answers posted during it.
 
 ## Safety
-As the rungs before. Travel to in-person contests or camps is arranged and supervised by a parent, caregiver or the organizing program.
+- `competitive-programming-4-hands-1`: contest and practice sites need accounts and have forums where strangers post. A parent or caregiver approves each site within its own sign-up rules, the profile carries no personal details, and contact with strangers stays on the site's public forums, with no private messages or off-site chats.
+
+Travel to in-person contests or camps is arranged and supervised by a parent, caregiver or the organizing program.
 
 ## Credentials
 - USA Computing Olympiad promotion to Silver or Gold (USACO), about this rung.
