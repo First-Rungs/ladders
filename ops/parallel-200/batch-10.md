@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `local-history` Local History (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: American Heritage) · [#259](https://github.com/First-Rungs/ladders/pull/259), PASS WITH FIXES
 18. [x] `railroading` Railroading (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Railroading) · [#265](https://github.com/First-Rungs/ladders/pull/265), PASS WITH FIXES
 19. [x] `archaeology` Archaeology (field, authored; Heritage & history; parent of: archaeology-fieldwork; youth sources: merit badge: Archaeology; 4-H: Social Science; **likely Safety Gate:** site law and permits) · [#274](https://github.com/First-Rungs/ladders/pull/274), PASS WITH FIXES
-20. [ ] `archaeology-fieldwork` Archaeology Fieldwork (skill, authored; Heritage & history; counts toward: archaeology (this batch); youth sources: merit badge: Archaeology; **likely Safety Gate:** permits; never dig without a licensed archaeologist)
+20. [x] `archaeology-fieldwork` Archaeology Fieldwork (skill, authored; Heritage & history; counts toward: archaeology (this batch); youth sources: merit badge: Archaeology; **likely Safety Gate:** permits; never dig without a licensed archaeologist) · [#287](https://github.com/First-Rungs/ladders/pull/287), PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -55,6 +55,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `local-history`: `feeds` back-link on History.
 - `railroading`: `feeds` back-link on History; ICON-MAP row `railroading,railroading`.
 - `archaeology`: ICON-MAP row `archaeology,archaeology`; `feeds` back-link on History; merit badge, Project Archaeology and SAA ethics pages not opened at review (unverified).
+- `archaeology-fieldwork`: ICON-MAP row `archaeology-fieldwork,archaeology`; add `archaeology-fieldwork` to `feeds` on Map and Compass; when the Archaeology gate is ruled, apply the same ruling to Archaeology Fieldwork rungs 1, 2 and 4 (recommended).
 
 ## Log
 
@@ -78,3 +79,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - local-history: drafted, Independent Review PASS WITH FIXES (three can-dos added so History 40 is met in full: tracing an online or AI claim, sequence is not cause, stating an opposing view fairly; safety note at rung 4), merged; no gate.
 - railroading: drafted, Independent Review PASS WITH FIXES (History 30 met in full with causes and source-list can-dos; icon redrawn as a train front beside a signal; track safety aligned with Operation Lifesaver, stalled-car can-do added; model wiring note aligned with Electronics), merged; no gate; new icon.
 - archaeology: drafted, Independent Review PASS WITH FIXES (Registered Professional Archaeologist moved beyond 100, rung 80 names Registered Archaeologist; rungs 90 and 100 aligned with Museum Curation and Archives; ARPA and NAGPRA scoped to federal and tribal land with state law for the rest; icon redrawn as a trowel over soil layers; field school safety at 60), merged; one Safety Gate held.
+- archaeology-fieldwork: drafted, Independent Review PASS WITH FIXES (safety wording aligned word for word with Archaeology 25 to 60, including the federal youth-labor trench rule; profile drawing safety entry; Archaeology 40 met in full), merged; falls under the Archaeology gate. Batch 10 complete: 20 of 20 merged.
