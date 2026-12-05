@@ -1,0 +1,61 @@
+id: local-history
+name: Local History
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: history
+summary: Finding and sharing the history of the place where the learner lives, from markers, old photos and neighbours' memories, to tracing a building or street through newspapers, maps and directories, to a finished local history project that compares accounts and includes missing voices, to contributing sourced history to the public record with local heritage organisations.
+why_it_matters: Every street holds history that explains why a town looks and works as it does. A young person who can find and tell it connects their own place to the wider past, learns to work from real sources, and gives their community a fuller, more honest story of itself.
+scope: 'The history of a neighbourhood, town or county: markers and monuments, then-and-now comparison, local sources (newspapers, fire insurance maps, city directories, photographs, town records, buildings), timelines, local history questions and projects, comparing accounts, missing voices, landmark recognition and contributing to public records. Historical method in general belongs to History; records about individual people belong to Record Research and Family History; collecting interviews belongs to Oral History. Finishing this ladder counts toward History rung 40.'
+rungs:
+- slug: then-and-now
+  name: Then and Now
+- slug: local-sources
+  name: Local Sources
+- slug: a-local-history-project
+  name: A Local History Project
+- slug: sharing-place-history
+  name: Sharing a Place's History
+counts_toward:
+- ladder: history
+  rung: 40
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - history
+  - museum-curation
+  - archives-and-records
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: American Heritage merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/american-heritage/
+  used_for: historic places, documents and a heritage project (rungs 1, 3 and 4)
+- title: The Historical Marker Database
+  publisher: HMdb.org
+  url: https://www.hmdb.org/
+  used_for: finding markers (rung 1) and contributing entries (rung 4)
+- title: Sanborn fire insurance maps
+  publisher: Library of Congress
+  url: https://www.loc.gov/collections/sanborn-maps/about-this-collection/
+  used_for: tracing buildings and streets (rung 2)
+- title: Chronicling America
+  publisher: Library of Congress
+  url: https://chroniclingamerica.loc.gov/
+  used_for: old local newspapers (rungs 2 and 3)
+- title: How to list a property
+  publisher: National Park Service, National Register of Historic Places
+  url: https://www.nps.gov/subjects/nationalregister/how-to-list-a-property.htm
+  used_for: how places are recognised as historic (rung 4)
+- title: National History Day contest
+  publisher: National History Day
+  url: https://www.nhd.org/contest/
+  used_for: a finished local history project (rung 3)
+license: CC-BY-4.0

@@ -1,0 +1,108 @@
+id: weather-observing
+name: Weather Observing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: meteorology
+summary: >
+  Watching and measuring the weather where the learner lives, from reading a
+  shaded thermometer and showing the wind with a streamer to running a small
+  weather station, naming the main cloud types, reading the forecast and the
+  surface weather map, keeping a daily log that is checked against the
+  forecast and shared with a community science program, and acting safely in
+  severe weather.
+why_it_matters: >
+  Weather touches every day of a young person's life, and the habit of
+  observing it carefully teaches measurement, honest records and calm safety
+  decisions. Apps and automatic stations now give readings and forecasts in
+  an instant; the learner who can site an instrument, read the sky and check
+  the app against what is really happening is the observer meteorology still
+  needs.
+scope: >
+  Observing the weather at one place: the water cycle, how the Sun's uneven
+  heating, air pressure and moisture make wind, clouds and precipitation, and
+  what highs, lows and fronts usually bring; a thermometer, rain gauge,
+  barometer, hygrometer and anemometer or wind estimate, where each belongs
+  and the units each reads in; the ten main cloud types; a daily weather log
+  and graph; reading a local forecast and a surface weather map and checking
+  them against the learner's own observations; reporting to CoCoRaHS or
+  GLOBE; severe weather watches and warnings, lightning, tornado, flood and
+  heat safety. It is the natural first step of the Meteorology field ladder,
+  and its top rung meets every can-do of that ladder's rung 20. Air masses
+  over several days, global winds, radar and satellite images, dew point and
+  forecasting belong to the field ladder (rungs 25 and up). Reporting severe
+  weather as a storm spotter and helping at weather balloon launches are not
+  part of this skill; they wait for the field ladder's rung 35 Safety Gate.
+  No rung has the learner chase storms, stay outdoors while thunder can be
+  heard, enter flood water, or climb onto a roof, ladder or mast to place an
+  instrument.
+rungs:
+- slug: sky-sun-and-wind
+  name: Sky, Sun and Wind
+- slug: instruments-and-a-weather-record
+  name: Instruments and a Weather Record
+- slug: clouds-fronts-and-forecasts
+  name: Clouds, Fronts and Forecasts
+- slug: a-weather-station-and-the-weather-map
+  name: A Weather Station and the Weather Map
+counts_toward:
+- ladder: meteorology
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - meteorology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: JetStream, an online school for weather
+  publisher: NOAA National Weather Service
+  url: https://www.noaa.gov/jetstream
+  used_for: the topics a beginning observer works through (clouds, surface maps, wind, air masses) at every rung; cited from the live Meteorology ladder and opened again for this draft
+- title: The Basic Ten (JetStream cloud types)
+  publisher: NOAA National Weather Service
+  url: https://www.noaa.gov/jetstream/clouds/ten-basic-clouds
+  used_for: the ten main cloud types in high, middle and low groups, and cumulonimbus as the thunderstorm cloud that can bring hail and tornadoes (rungs 3 and 4)
+- title: Surface Weather Maps (JetStream)
+  publisher: NOAA National Weather Service
+  url: https://www.noaa.gov/jetstream/wxmaps
+  used_for: front symbols and colors, highs and lows and precipitation symbols on a surface map (rungs 3 and 4)
+- title: CoCoRaHS, the Community Collaborative Rain, Hail and Snow Network
+  publisher: CoCoRaHS
+  url: https://www.cocorahs.org/
+  used_for: volunteer precipitation reporting open to observers of every background, with training slide shows and animations (rungs 2 and 4)
+- title: CoCoRaHS (Chicago office page)
+  publisher: National Weather Service
+  url: https://www.weather.gov/lot/cocorahs
+  used_for: the standard four-inch gauge and a daily morning report that includes zero (rungs 2 and 4); cited from the live Meteorology ladder, not reopened
+- title: The GLOBE Program
+  publisher: NASA, NOAA and partners
+  url: https://www.globe.gov/
+  used_for: school-based and public atmosphere observations (cloud cover, rain depth, temperature) and the GLOBE Observer app (rungs 3 and 4)
+- title: GLOBE Observer
+  publisher: NASA and the GLOBE Program
+  url: https://observer.globe.gov/
+  used_for: cloud observations submitted through an app (rungs 3 and 4)
+- title: Weather merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/weather/
+  used_for: cross-check of the topics youth weather programs expect (safety, instruments and a log, clouds, fronts and pressure, the water cycle); cited from the live Meteorology ladder and opened by the review (topics confirmed); cited only, never copied, not mapped as a credential and not used as a rung or ladder name
+- title: Lightning safety
+  publisher: National Weather Service
+  url: https://www.weather.gov/safety/lightning
+  used_for: safety entries at every rung; cited from the live Meteorology ladder; opened by the review (resolves; the detailed tips sit on its linked safety pages)
+- title: Turn Around Don't Drown, flood safety
+  publisher: National Weather Service
+  url: https://www.weather.gov/safety/flood-turn-around-dont-drown
+  used_for: flood safety at rungs 3 and 4 (a few inches of fast water can knock a person over, about a foot can sweep away a car, the road under the water may be gone); opened by the review
+- title: Heat safety
+  publisher: National Weather Service
+  url: https://www.weather.gov/safety/heat
+  used_for: heat safety at rungs 3 and 4 (checking on others at higher risk); opened by the review; this page links to a separate heat-illness page for the signs, which was not opened
+license: CC-BY-4.0

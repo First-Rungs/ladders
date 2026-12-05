@@ -1,0 +1,56 @@
+id: tutoring
+name: Tutoring
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: teaching
+summary: Helping one person or a small group learn school subjects, from helping a sibling with homework without doing it for them to planning sessions, tutoring inside a program and using learning science so what the tutee learns lasts.
+why_it_matters: Good tutoring is one of the best-studied ways to help someone catch up, and tutors learn their own subjects more deeply by explaining them. AI tools now explain and quiz on demand, so a human tutor matters most for noticing what someone needs, keeping them going and judging which help actually works.
+scope: 'Academic tutoring one-to-one and in small groups: helping without doing the work, finding out what a tutee knows, planning sessions, explaining and questioning, notes on progress, privacy and safeguarding in programs, learning science and judging AI explanations. Teaching whole classes and earning a license belong to the Teaching and Tutoring field ladder; teaching practical skills to a group to Teaching a Skill.'
+rungs:
+- slug: homework-helper
+  name: Homework Helper
+- slug: plan-a-session
+  name: Plan a Session
+- slug: tutor-in-a-program
+  name: Tutor in a Program
+- slug: tutoring-that-lasts
+  name: Tutoring That Lasts
+counts_toward:
+- ladder: teaching
+  rung: 25
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - teaching
+  - teaching-a-skill
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: High-Impact Tutoring tools
+  publisher: National Student Support Accelerator, Stanford University
+  url: https://nssa.stanford.edu/tools
+  used_for: tools for designing and running high-impact tutoring programs, including tutor training guidance (rungs 2 to 4)
+- title: International Tutor Training Program Certification requirements
+  publisher: College Reading and Learning Association
+  url: https://crla.net/page/ittpcrequirements
+  used_for: the content of tutor training, such as conducting a session, question-asking strategies and professional ethics (rungs 2 and 3)
+- title: The Science of Learning
+  publisher: Deans for Impact
+  url: https://www.deansforimpact.org/tools-and-resources/the-science-of-learning
+  used_for: cognitive science of learning summarised for teachers in the linked report (rung 4)
+- title: 'Make It Stick: The Science of Successful Learning'
+  publisher: Harvard University Press (Brown, Roediger and McDaniel)
+  url: https://www.degruyterbrill.com/document/doi/10.4159/9780674419377/html
+  used_for: self-testing (retrieval practice), spacing out restudy, and why rereading and highlighting give an illusion of mastery (rung 4)
+- title: Teaching and Tutoring field ladder, rungs 0 to 25
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/teaching/
+  used_for: calibration and the program safeguarding rules; the top two rungs meet every can-do of the field's rungs 20 and 25
+license: CC-BY-4.0
