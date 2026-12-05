@@ -38,7 +38,7 @@ safety:
 - can_do: ice-skating-1-hands-2
   why: Falling and getting up are learned first, in a lesson or with an adult on a supervised session, before anything else.
 credentials:
-- credential: Learn to Skate USA Snowplow Sam or Basic 1
+- credential: Learn to Skate USA Snowplow Sam
   issuer: Learn to Skate USA
   url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
 ways_to_learn:
@@ -66,7 +66,7 @@ At a lesson or on a quiet public session, the learner checks their laces with an
 
 ## Evidence
 
-A parent or instructor watches one session and records the fall, the get-up and the glide (parent-attested or mentor-attested), or a Snowplow Sam or Basic 1 record from a Learn to Skate USA program (credentialed).
+A parent or instructor watches one session and records the fall, the get-up and the glide (parent-attested or mentor-attested), or a Snowplow Sam record from a Learn to Skate USA program (credentialed).
 
 ## Not yet
 
@@ -89,4 +89,4 @@ Skating starts in a lesson or on a supervised session at a rink, with an adult p
 
 ## Credentials
 
-Learn to Skate USA Snowplow Sam or Basic 1. A proposal until the program or a maintainer confirms it.
+Learn to Skate USA Snowplow Sam. Basic 1 also holds a first stop and first backward movement, which come at the next rung, so Basic 1 is crosswalked there. A proposal until the program or a maintainer confirms it.

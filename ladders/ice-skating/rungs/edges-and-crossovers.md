@@ -14,12 +14,12 @@ can_dos:
   mentor_check: Ask the learner how they would know their blades are dull and who sharpens them.
 - id: ice-skating-3-hands-1
   facet: hands
-  text: Can skate forward crossovers around a circle in both directions, with steady speed and without touching the ice with a hand.
-  mentor_check: Watch a circle of crossovers each way around a face-off circle or a set of cones.
+  text: Can skate forward crossovers around a circle in both directions, with steady speed and without touching the ice with a hand, and turn from forward to backward on two feet while moving around the circle, each way.
+  mentor_check: Watch a circle of crossovers each way around a face-off circle or a set of cones, then a moving two-foot turn to backward in each direction.
 - id: ice-skating-3-hands-2
   facet: hands
-  text: Can glide on one foot backward, and skate a curve on a forward inside edge and a forward outside edge on each foot.
-  mentor_check: Ask for a backward one-foot glide, then a curve on each forward edge, each foot.
+  text: Can glide backward on one foot, on each foot, and skate a curve on a forward inside edge and a forward outside edge on each foot.
+  mentor_check: Ask for a backward one-foot glide on each foot, then a curve on each forward edge, each foot.
 - id: ice-skating-3-hands-3
   facet: hands
   text: Can come to a quick stop from steady forward speed with a T-stop or a hockey stop, and stop while moving backward, as the instructor teaches.
@@ -40,7 +40,7 @@ safety:
 - can_do: ice-skating-3-head-2
   why: Blade sharpening is done by a skate technician with the right machine; the learner does not sharpen blades with home tools.
 credentials:
-- credential: Learn to Skate USA Basic 3 and Basic 4
+- credential: Learn to Skate USA Basic 3
   issuer: Learn to Skate USA
   url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
 ways_to_learn:
@@ -60,7 +60,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner skates with real control: crossovers around a circle both ways, one-foot glides forward and backward, curves on inside and outside edges, and a quick stop from speed. They notice when their blades need care and help newer skaters.
+The learner skates with real control: crossovers around a circle both ways, one-foot glides forward and backward, a moving turn to backward, curves on inside and outside edges, and a quick stop from speed. They notice when their blades need care and help newer skaters.
 
 ## What it looks like
 
@@ -68,7 +68,7 @@ On a public session the learner picks up speed down the side of the rink, crosse
 
 ## Evidence
 
-An instructor's or mentor's note of crossovers both ways, edges on each foot and both stops (mentor-attested), or Basic 3 or Basic 4 records from a Learn to Skate USA program (credentialed).
+An instructor's or mentor's note of crossovers both ways, edges on each foot and both stops (mentor-attested), or a Basic 3 record from a Learn to Skate USA program (credentialed).
 
 ## Not yet
 
@@ -80,8 +80,8 @@ Skating skills are watched on the ice by a parent, mentor or instructor; knowled
 
 - `ice-skating-3-head-1`: Ask which edge is used on each foot to curve left.
 - `ice-skating-3-head-2`: Ask how dull blades feel and who sharpens them.
-- `ice-skating-3-hands-1`: Watch a circle of crossovers each way.
-- `ice-skating-3-hands-2`: Ask for a backward one-foot glide and each forward edge.
+- `ice-skating-3-hands-1`: Watch a circle of crossovers each way and a moving two-foot turn each way.
+- `ice-skating-3-hands-2`: Ask for a backward one-foot glide on each foot and each forward edge.
 - `ice-skating-3-hands-3`: Ask for a forward stop at a line and a backward stop.
 - `ice-skating-3-heart-1`: Ask whether the learner has helped a beginner; watch once.
 
@@ -91,4 +91,4 @@ Lessons or supervised sessions, with an adult present. Helmet on while learning 
 
 ## Credentials
 
-Learn to Skate USA Basic 3 and Basic 4. Basic 4 also includes a first two-foot spin, which this ladder leaves to a coach. A proposal until the program or a maintainer confirms it.
+Learn to Skate USA Basic 3. Basic 4 is crosswalked to the top rung, apart from its first two-foot spin, which this ladder leaves to a coach. A proposal until the program or a maintainer confirms it.

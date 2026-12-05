@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Ask the learner what they would do if a friend fell through, and listen for staying off the ice and calling for help first.
 - id: ice-skating-4-hands-1
   facet: hands
-  text: Can skate backward crossovers around a circle in both directions, and make a simple forward turn from forward to backward on one foot or two, as the instructor teaches.
-  mentor_check: Watch a circle of backward crossovers each way and one turn from forward to backward while moving.
+  text: Can skate backward crossovers around a circle in both directions, and make a simple turn from forward to backward on one foot while moving, as the instructor teaches.
+  mentor_check: Watch a circle of backward crossovers each way and one one-foot turn from forward to backward while moving.
 - id: ice-skating-4-hands-2
   facet: hands
   text: Can plan and skate a short routine to music, or lead a skating game such as a relay or follow-the-leader, that uses forward and backward skating, crossovers and a stop.
@@ -44,6 +44,9 @@ safety:
 - can_do: ice-skating-4-hands-2
   why: A game on the ice has an adult in charge, no body contact, and space between players; a routine uses no jumps or spins unless a qualified coach has taught them.
 credentials:
+- credential: Learn to Skate USA Basic 4 (two-foot spin excepted)
+  issuer: Learn to Skate USA
+  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
 - credential: Skating merit badge (ice skating)
   issuer: Scouting America
   url: https://www.scouting.org/merit-badges/skating/
@@ -76,7 +79,7 @@ At the rink the learner skates a short routine to a song: forward stroking, cros
 
 ## Evidence
 
-An instructor's or mentor's note of backward crossovers both ways, a turn, and a routine or game watched from start to finish, plus a parent's note of the outdoor ice talk (mentor-attested and parent-attested). A Skating merit badge record (Scouting America) is supporting evidence (credentialed).
+An instructor's or mentor's note of backward crossovers both ways, a turn, and a routine or game watched from start to finish, plus a parent's note of the outdoor ice talk (mentor-attested and parent-attested). A Basic 5 record from a Learn to Skate USA program supports the backward crossovers and the turn, and a Skating merit badge record (Scouting America) is supporting evidence (both credentialed).
 
 ## Not yet
 
@@ -98,5 +101,7 @@ Skating skills are watched on the ice by a parent, mentor or instructor; knowled
 Outdoor ice only after an adult has checked it against the land manager's or state agency's posted guidance, with that adult present, and never alone. No skating on ice over moving water, near inlets, or on ice that is grey, slushy or cracked. Nobody goes onto the ice to help someone who has fallen through: call for help, then reach or throw from shore. Ice rescue is learned only in a certified course. Helmet for beginners and while learning new skills. Jumps and spins, and body checking, are not part of this ladder; jumps and spins are learned only from a qualified coach.
 
 ## Credentials
+
+Learn to Skate USA Basic 4, apart from its first two-foot spin, which this ladder leaves to a coach, and parts of Basic 5 (no spins or hops). A proposal until the program or a maintainer confirms it.
 
 Skating merit badge (Scouting America), ice skating, as supporting evidence; its skill requirements were not checked in drafting. A proposal until Scouting America or a maintainer confirms it.

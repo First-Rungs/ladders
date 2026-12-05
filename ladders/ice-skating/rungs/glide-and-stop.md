@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Ask the learner to point out on the rink where they would stop to rest and where they would not.
 - id: ice-skating-2-hands-1
   facet: hands
-  text: Can push off one foot and glide on the other, alternating feet, around the rink without holding the boards.
-  mentor_check: Watch one lap; the learner pushes with alternate feet and glides between pushes.
+  text: Can push off one foot and glide on the other, alternating feet, around the rink without holding the boards, and weave on two feet through a short line of cones.
+  mentor_check: Watch one lap; the learner pushes with alternate feet and glides between pushes, then weaves through the cones without stepping.
 - id: ice-skating-2-hands-2
   facet: hands
   text: Can stop with a snowplow stop from a gentle forward glide, on one foot and on two, as the instructor teaches.
@@ -38,7 +38,7 @@ safety:
 - can_do: ice-skating-2-hands-3
   why: Backward skating is first practised in a lesson or a quiet corner of the rink, with an adult or instructor nearby, because the skater cannot see where they are going. Helmet on.
 credentials:
-- credential: Learn to Skate USA Basic 2
+- credential: Learn to Skate USA Basic 1 and Basic 2
   issuer: Learn to Skate USA
   url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
 ways_to_learn:
@@ -66,7 +66,7 @@ On a public session the learner pushes off one foot, glides, pushes off the othe
 
 ## Evidence
 
-An instructor's or mentor's note of one lap, three stops and a backward crossing (mentor-attested), or a Basic 2 record from a Learn to Skate USA program (credentialed).
+An instructor's or mentor's note of one lap, three stops and a backward crossing (mentor-attested), or a Basic 1 or Basic 2 record from a Learn to Skate USA program (credentialed).
 
 ## Not yet
 
@@ -78,7 +78,7 @@ Skating skills are watched on the ice by a parent, mentor or instructor; knowled
 
 - `ice-skating-2-head-1`: Ask the learner to put their skates away and explain each step.
 - `ice-skating-2-head-2`: Ask where on the rink they would stop to rest, and where not.
-- `ice-skating-2-hands-1`: Watch one lap of push and glide.
+- `ice-skating-2-hands-1`: Watch one lap of push and glide, then a two-foot weave through cones.
 - `ice-skating-2-hands-2`: Ask for three snowplow stops at a cone.
 - `ice-skating-2-hands-3`: Watch a turn in place and a backward crossing.
 - `ice-skating-2-heart-1`: Watch for a look behind before each backward move.
@@ -89,4 +89,4 @@ Lessons or supervised sessions, with an adult present. Helmet on for every begin
 
 ## Credentials
 
-Learn to Skate USA Basic 2. A proposal until the program or a maintainer confirms it.
+Learn to Skate USA Basic 1 and Basic 2. A proposal until the program or a maintainer confirms it.
