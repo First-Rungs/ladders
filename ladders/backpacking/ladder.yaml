@@ -1,0 +1,97 @@
+id: backpacking
+name: Backpacking
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: backpacking
+summary: >
+  Overnight trips on foot, carrying everything: from a first night a short walk
+  from the trailhead, through packing and carrying a full kit, to multi-night
+  trips the learner helps plan and carries a fair share of as a member of a crew.
+why_it_matters: >
+  Carrying what you need on your back teaches a young person to plan, to judge
+  what matters, and to look after the land and the people beside them. Most
+  backcountry places can only be reached this way, and no app can carry the pack.
+scope: >
+  Overnight and multi-night trips on foot with a qualified adult along: choosing
+  and fitting a pack, packing and lightening it, shelter and sleep systems, trail
+  stoves, water treatment, food storage around bears and other animals, routes
+  and permits, blisters and pacing, Leave No Trace in camp and on the trail, and
+  roles in a crew. Navigation itself belongs to the Map and Compass skill ladder;
+  day hiking to the Hiking skill ladder; camping near a car or a cabin to the
+  Camping skill ladder; trail cooking beyond boiling water to the Outdoor Cooking
+  skill ladder. No open fires: stoves only, under local fire rules. A qualified
+  adult is on every overnight trip at every rung. Backpacking with no qualified
+  adult on the trip is not part of this ladder; it is left to the Safety Gate at
+  rung 60 of the Wilderness Skills field ladder.
+rungs:
+  - slug: first-night-out
+    name: First Night Out
+  - slug: carries-own-kit
+    name: Carries Their Own Kit
+  - slug: stove-water-and-pace
+    name: Stove, Water and Pace
+  - slug: multi-night-crew
+    name: Multi-Night Crew Member
+counts_toward:
+  - ladder: wilderness-skills
+    rung: 40
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [map-and-compass, first-aid]
+  feeds: [wilderness-skills]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Tenderfoot and Second Class ranks (camping requirements)
+    issuer: Scouting America
+    rung: 2
+    url: https://www.scouting.org/programs/scouts-bsa/
+    note: About this rung for first campouts, shelter, food storage and safe water. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Backpacking merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/backpacking/
+    note: About this rung for multi-day treks, stoves, Leave No Trace and trek planning. Its longest planned trek reaches toward Wilderness Skills rung 50. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Backpacking merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/backpacking/
+    used_for: topics for rungs 2 to 4 (blisters and cold and heat, stoves and fuels, Leave No Trace, multi-day treks, trek planning); cited by topic, never copied
+  - title: Backpacking for Beginners
+    publisher: Appalachian Mountain Club
+    url: https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/backpacking-for-beginners/
+    used_for: rungs 1 and 2 (start with a night or two; shelter options and practising the pitch; carry weight on the hips; storing food well away from camp)
+  - title: How to Pack Your Backpack
+    publisher: NOLS
+    url: https://www.nols.edu/blog/how-to-pack-your-backpack-video/
+    used_for: rungs 1 and 2 (heavy items close to the back and centred; camp items at the bottom; day items last; a waterproof liner)
+  - title: Storing Food (bears)
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/bears/storingfood.htm
+    used_for: food storage can-dos at rungs 1 to 3 (scented items; canisters, lockers or hangs as each park requires; never food in the tent or pack overnight)
+  - title: Wilderness and Backcountry Camping
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/camping/backcountry-camping.htm
+    used_for: rung 4 (permits and park rules, a plan the whole group agrees to, daily distance and climb, an itinerary left at home, checking out)
+  - title: The Ten Essentials of Hiking
+    publisher: American Hiking Society
+    url: https://americanhiking.org/10essentials/
+    used_for: rung 1 (what every pack carries before overnight gear is added)
+  - title: The 7 Principles
+    publisher: Leave No Trace
+    url: https://lnt.org/7-principles
+    used_for: campsite choice, waste and stove-over-fire can-dos at rungs 2 to 4
+  - title: Water treatment options when hiking, camping or traveling
+    publisher: Centers for Disease Control and Prevention
+    url: https://cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html
+    used_for: water can-dos and safety entries at rungs 2 and 3
+  - title: Trip Planning Guide
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/healthandsafety/trip-planning-guide.htm
+    used_for: trip plan left with someone at home, at rungs 1 and 4
+license: CC-BY-4.0
