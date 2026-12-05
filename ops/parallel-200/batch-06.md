@@ -8,7 +8,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `music-reading` Music Reading (skill, authored; Arts; counts toward: music-performance, piano; youth sources: merit badge: Music) — merged [#121](https://github.com/First-Rungs/ladders/pull/121), review: PASS WITH FIXES (counts toward music-performance 10; piano removed; RCM and ABRSM grades re-placed)
 2. [x] `choir-singing` Choir Singing (skill, authored; Arts; counts toward: music-performance; youth sources: merit badge: Music) — merged [#130](https://github.com/First-Rungs/ladders/pull/130), review: PASS WITH FIXES (two rung-3 can-dos tightened; paid resource labeled; US spellings)
-3. [ ] `music-composition` Music Composition and Songwriting (field, authored; Arts; parent of: songwriting, home-recording; youth sources: merit badge: Music)
+3. [x] `music-composition` Music Composition and Songwriting (field, authored; Arts; parent of: songwriting, home-recording; youth sources: merit badge: Music) — merged [#138](https://github.com/First-Rungs/ladders/pull/138), review: PASS WITH FIXES (merit badge composition option moved to rung 20; dead or thin links replaced)
 4. [ ] `songwriting` Songwriting (skill, authored; Arts; counts toward: music-composition (this batch); youth sources: merit badge: Music)
 5. [ ] `audio-production` Audio and Music Production (field, authored; Arts; parent of: home-recording, stage-lighting-and-sound; youth sources: merit badge: Radio)
 6. [ ] `home-recording` Home Recording (skill, authored; Arts; counts toward: audio-production (this batch), music-composition (this batch); youth sources: merit badge: Radio)
@@ -43,6 +43,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - choir-singing: ICON-MAP row `choir-singing,choir-singing` (new icon drawn).
 - choir-singing: catalog names voice-singing as a parent; add it to counts_toward once a Voice and Singing field ladder is live.
 - choir-singing: institutions to consider: RSCM (Voice for Life), ACDA, NAfME, Sing Up, NIDCD.
+- music-composition: add `music-composition` to music-reading `feeds` (and consider counts_toward).
+- music-composition: institutions to consider: Boston University CFA, USC Thornton, Berklee, New York Philharmonic Very Young Composers, The ASCAP Foundation.
 
 ## Log
 
@@ -50,3 +52,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 
 - music-reading: PR #121, PASS WITH FIXES, about 7 drafting and 16 review web fetches.
 - choir-singing: PR #130, PASS WITH FIXES, counts toward music-performance 20; about 12 drafting and 15 review web fetches.
+- music-composition: PR #138, PASS WITH FIXES, field ladder with finer rungs 5, 15, 25; about 20 drafting and 40 review web fetches.
