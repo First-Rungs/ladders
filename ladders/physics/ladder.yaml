@@ -1,0 +1,203 @@
+id: physics
+name: Physics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: physics
+summary: >
+  Understanding how matter, energy, forces, fields, waves and time behave,
+  from racing toy cars down a ramp, to explaining and measuring motion,
+  electricity, light and the atom, to working the graduate core of physics and
+  carrying out and defending original research at the depth of a master's
+  degree.
+why_it_matters: >
+  Physics sits under engineering, electronics, energy, medicine, computing and
+  space, and teaches a young person to test ideas against measurement. As
+  simulations, automated instruments and AI tools take over routine
+  calculation, the physicists who matter are the ones who set up the right
+  problem, design the test that would expose an error and judge whether a
+  result can be trusted.
+scope: >
+  Four strands run through every rung: ideas (motion and forces, energy,
+  electricity and magnetism, waves and light, heat, then quantum, relativity
+  and statistical physics), mathematics in physics (graphs, equations,
+  calculus, then the methods of the graduate core), experiment and data
+  (measuring, uncertainty, instruments, error analysis) and computing and
+  judgement (simulations, checking derivations and tool output, including AI
+  tools). Safety and integrity run beside them. Everyday play with an adult is
+  the lab at rungs 0 to 30; a finer rung, 35, is a Safety Gate before lab power
+  supplies, lasers, sealed radiation sources and launchers in a school lab; no
+  mains-powered or high-voltage builds, homemade rocket motors or radioactive
+  sources are used at home at any rung while a minor.
+  Mathematics as a field is its own ladder (this ladder asks for mathematics
+  only as far as a physicist uses it); the chemistry of reactions belongs to
+  Chemistry; stars, planets and the universe as a field to a future Astronomy
+  ladder; designing and building devices to Engineering, Electronics and
+  Electrical Trade (wiring buildings for mains power is a licensed trade);
+  reactors to a future Nuclear Engineering ladder. Model rocketry appears only
+  at rung 30, as a physics activity; a future Nuclear Science Basics skill
+  ladder will count toward rung 30.
+  Beyond 100 (a note, not a rung): doctoral research that opens a new
+  question, leading a research group or a large experiment's subsystem, and
+  setting the direction of a subfield.
+rungs: [0, 10, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [mathematics]
+  feeds: [astronomy, engineering, electronics, electrical-trade, nuclear-engineering, materials-science, chemistry, robotics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Nuclear Science merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/nuclear-science/
+    note: Its topics (ionizing and non-ionizing radiation, natural sources and dose, protection by time, distance and shielding, atomic structure and isotopes, a cloud chamber or electroscope, particle accelerators, nuclear power, uses in medicine and careers) match the radiation can-do and the level of this rung. A proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Aerospace and Rocketry project (example, South Dakota State University Extension)
+    issuer: 4-H (Cooperative Extension)
+    rung: 30
+    url: https://extension.sdstate.edu/4-h-aerospace-rocketry-project
+    note: 4-H projects are run by each state's Extension service and differ by state; this is one example. Building, launching and recovering a rocket with safety practised throughout matches this rung. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad Circuit Lab (Division B), placing at a regional tournament
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/circuit-lab-b
+    note: A middle school team event on circuits (on the 2026 event list). About this rung, matching Biology's Division B placing at 40. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: PhysicsBowl, Division I (first-year physics), individual result recognized by AAPT
+    issuer: American Association of Physics Teachers
+    rung: 40
+    url: https://www.aapt.org/programs/physicsbowl/
+    note: A 40-question, 45-minute multiple-choice contest on a typical high school course; Division I is for first-year physics students. The names of AAPT's individual award tiers were not confirmed in this run and should be named once checked. About this rung. A proposal until a maintainer confirms.
+  - credential: Science Olympiad Circuit Lab (Division C), placing at a regional or state tournament
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/circuit-lab-c
+    note: A high school team event on circuits. About this rung, matching Chemistry's Chem Lab and Biology's Division C placings at 50. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: PhysicsBowl, Division II (second-year physics), individual result recognized by AAPT
+    issuer: American Association of Physics Teachers
+    rung: 50
+    url: https://www.aapt.org/programs/physicsbowl/
+    note: Division II is for second-year physics students. Award tier names not yet confirmed, as for Division I. About this rung. A proposal until a maintainer confirms.
+  - credential: "AP Physics 1: Algebra-Based, score of 4 or 5"
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-physics-1
+    note: College Board's equivalent is a first-semester introductory college course in algebra-based physics. Placed at 60 to match the other AP exams on First Rungs ladders (AP Chemistry, AP Biology, AP Calculus AB and BC at 60, score of 4 or 5). It covers only part of rung 60 (no calculus, no thermodynamics); it shows the mechanics and circuits strand. A proposal until a maintainer confirms.
+  - credential: "AP Physics 2: Algebra-Based, score of 4 or 5"
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-physics-2
+    note: College Board's equivalent is a second-semester introductory college course in algebra-based physics (fluids, thermodynamics, electricity and magnetism, optics, modern physics). Placed at 60 like the other AP exams; together with AP Physics 1 it covers the year of algebra-based college physics. A proposal until a maintainer confirms.
+  - credential: "AP Physics C: Mechanics, score of 4 or 5"
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-physics-c-mechanics
+    note: College Board's equivalent is a semester-long, introductory calculus-based college course in physics. The closest single AP match to rung 60. A proposal until a maintainer confirms.
+  - credential: "AP Physics C: Electricity and Magnetism, score of 4 or 5"
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism
+    note: College Board's equivalent is a semester-long, introductory calculus-based college course in physics, after calculus-based mechanics. With AP Physics C Mechanics it covers the core of rung 60. A proposal until a maintainer confirms.
+  - credential: USAPhO invitation (qualifying score on the F=ma exam)
+    issuer: American Association of Physics Teachers
+    rung: 60
+    url: https://aapt.org/physicsteam/PT-students.cfm
+    note: About 400 students are invited each year from the F=ma exam (25 multiple-choice mechanics questions in 75 minutes, no calculus needed) to the USAPhO, a three-hour free-response exam. Problem-solving strand only; it does not show lab work, uncertainty analysis or calculus-based electricity and magnetism. About this rung, matching the chemistry olympiad National Exam qualifier and the AIME invitation at 60. A proposal until a maintainer confirms.
+  - credential: US Physics Team training camp invitation
+    issuer: American Association of Physics Teachers
+    rung: 70
+    url: https://aapt.org/physicsteam/PT-students.cfm
+    note: About twenty students are invited from the USAPhO to a ten-day camp at the University of Maryland that selects the five-member team for the International Physics Olympiad. Their problem solving reaches past rung 70, but their research and lab work usually sits about here; problem-solving strand. Matches the chemistry olympiad Study Camp at 70. A proposal until a maintainer confirms.
+  - credential: Bachelor's degree in physics (IOP-accredited or comparable)
+    issuer: Accredited universities (Institute of Physics accreditation in the UK and Ireland)
+    rung: 80
+    url: https://www.iop.org/sites/default/files/2022-09/IOP-Degree-Accreditation-Framework-July-2022.pdf
+    note: The IOP framework asks accredited bachelor's graduates for the core (electromagnetism, classical and quantum mechanics, statistical physics and thermodynamics, waves, properties of matter), mathematics, writing code, a range of experiments with risk assessment and uncertainty, an independent open-ended investigation, communication, team work and good scientific practice. A US physics bachelor's with a senior project or thesis sits about here too. A proposal until a maintainer confirms.
+  - credential: Master's degree in physics with a thesis or research project (example, University of Massachusetts Lowell)
+    issuer: Accredited universities
+    rung: 100
+    url: https://www.uml.edu/catalog/graduate/sciences/physics/learning-outcomes/sciences-physics-ms.aspx
+    note: One example of research master's outcomes (command of foundational physics, systematic reasoning on practical problems, critical reading of the research literature, research integrity, new knowledge produced and defended). An IOP-accredited integrated master's (MPhys or MSci) with its substantial research project, or a master's of comparable depth elsewhere, sits about here too. Reaches 100 with demonstrated independent, safe research. A proposal until a maintainer confirms.
+sources:
+  - title: K-PS2, 3-PS2, MS-PS2 and HS-PS2 Motion and Stability, Forces and Interactions
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/dci-arrangement/ms-ps2-motion-and-stability-forces-and-interactions
+    used_for: rungs 0 to 50 (pushes and pulls; balanced forces and magnets; forces and motion; Newton's laws, momentum and fields); the K, grade 3 and high school pages are at the same address with k-ps2, 3-ps2 and hs-ps2; cited, never copied
+  - title: 4-PS3 and HS-PS3 Energy
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/dci-arrangement/hs-ps3-energy
+    used_for: rungs 20 to 50 (energy transfer in devices; conservation of energy; energy in fields); cited, never copied
+  - title: MS-PS4 and HS-PS4 Waves and their Applications in Technologies for Information Transfer
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/dci-arrangement/hs-ps4-waves-and-their-applications-technologies-information-transfer
+    used_for: rungs 30 and 50 (waves and signals; wave and particle models of light); cited, never copied
+  - title: Nuclear Science merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/nuclear-science/
+    used_for: placing rung 30 (radiation and dose, time, distance and shielding, atomic structure, detection, nuclear power, careers); read through a fetch tool because scouting.org refuses curl; cited, never copied (the pamphlet is Scouting America's copyright)
+  - title: 4-H Aerospace and Rocketry project
+    publisher: South Dakota State University Extension (4-H)
+    url: https://extension.sdstate.edu/4-h-aerospace-rocketry-project
+    used_for: rung 30 (building, launching and recovering rockets, safety practised and taught), as one state's example of 4-H physical science projects
+  - title: Model Rocket Safety Code
+    publisher: National Association of Rocketry
+    url: https://nar.org/ModelRocketSafetyCode
+    used_for: rung 30 safety (certified commercial motors only, never modified; electrical launch with a safety interlock; misfire wait; launch site and recovery rules); answers a fetch tool but refuses curl; cited, never copied
+  - title: Science Olympiad 2026 event slate
+    publisher: Science Olympiad
+    url: https://www.soinc.org/sites/default/files/uploaded_files/Updated_2026_Event_Slate.pdf
+    used_for: rungs 40 and 50 (Circuit Lab in Divisions B and C; other physics-related build events)
+  - title: PhysicsBowl
+    publisher: American Association of Physics Teachers
+    url: https://www.aapt.org/programs/physicsbowl/
+    used_for: rungs 40 and 50 (40 questions in 45 minutes on a typical high school course; Division I first-year, Division II second-year)
+  - title: AP Physics 1, AP Physics 2, AP Physics C Mechanics, AP Physics C Electricity and Magnetism (course pages)
+    publisher: College Board
+    url: https://apstudents.collegeboard.org/courses/ap-physics-c-mechanics
+    used_for: rung 60 (college course equivalents, first- and second-semester algebra-based; semester-long calculus-based mechanics and electricity and magnetism)
+  - title: U.S. Physics Team, for students
+    publisher: American Association of Physics Teachers
+    url: https://aapt.org/physicsteam/PT-students.cfm
+    used_for: rungs 50 to 70 (F=ma exam, USAPhO invitation of about 400, ten-day camp of about twenty, five-member IPhO team)
+  - title: Recommendations for the Undergraduate Physics Laboratory Curriculum (AAPT, 2014), as summarized in "Operationalizing the AAPT Learning Goals for the Lab"
+    publisher: American Association of Physics Teachers; summary on arXiv (Holmes and Lewandowski)
+    url: https://arxiv.org/pdf/1809.00059
+    used_for: rungs 40 to 80 lab strand (modeling, designing experiments, technical and practical skills, analyzing and visualizing data, constructing knowledge, communicating physics); cited, never copied
+  - title: "Phys21: Preparing Physics Students for 21st Century Careers"
+    publisher: Joint Task Force on Undergraduate Physics Programs (APS and AAPT), hosted by ComPADRE
+    url: https://www.compadre.org/JTUPP/report.cfm
+    used_for: rung 80 (the report's purpose, the knowledge, skills and attitudes employers want from physics graduates, most of whom work outside academia); only the report's landing page was read in this run
+  - title: GRE Physics Test, content and structure
+    publisher: ETS
+    url: https://www.ets.org/gre/test-takers/subject-tests/about/content-structure.html
+    used_for: rung 80 (about 70 questions mostly answerable from the first three years of undergraduate physics; content areas from classical mechanics to laboratory methods; the mathematical methods expected)
+  - title: IOP Degree Accreditation Framework (July 2022)
+    publisher: Institute of Physics
+    url: https://www.iop.org/sites/default/files/2022-09/IOP-Degree-Accreditation-Framework-July-2022.pdf
+    used_for: rungs 80 to 100 (core knowledge, mathematics, code, experiments with risk assessment and uncertainty, independent investigation, a substantial project and the research literature at master's level, communication, team work of four or more, scientific integrity); cited, never copied
+  - title: Physics MS, learning outcomes
+    publisher: University of Massachusetts Lowell
+    url: https://www.uml.edu/catalog/graduate/sciences/physics/learning-outcomes/sciences-physics-ms.aspx
+    used_for: rungs 90 and 100, as one worked example of research master's outcomes (foundational command, systematic reasoning, critical reading of publications, research integrity, new knowledge defended)
+  - title: Safety resources
+    publisher: National Science Teaching Association
+    url: https://www.nsta.org/safety
+    used_for: rung 35 Safety Gate (school science safety programs and teacher guidance)
+  - title: Laser products and instruments
+    publisher: US Food and Drug Administration
+    url: https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments
+    used_for: rungs 10 and 35 (laser classes and the eye hazard of laser pointers)
+  - title: Laser safety information
+    publisher: Laser Institute of America
+    url: https://www.lia.org/resources/laser-safety-information
+    used_for: rungs 70 to 100 (research laser safety programs, laser safety officers and training for higher-class lasers)
+  - title: Radiation basics
+    publisher: US Nuclear Regulatory Commission
+    url: https://www.nrc.gov/about-nrc/radiation/health-effects/radiation-basics.html
+    used_for: rungs 30 and 35 (ionizing radiation, sources and protection)
+license: CC-BY-4.0
