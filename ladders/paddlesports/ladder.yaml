@@ -16,7 +16,7 @@ why_it_matters: >
 scope: >
   Canoeing, kayaking, rowing and whitewater paddling, from first lessons to
   instructor training and trip leadership. Rungs 0 to 35 are where most learners
-  will be: a first supervised paddle (5), a swimmer test and a guided capsize
+  will be: a first supervised paddle (5), solo paddling and a guided capsize
   drill (15), rescue order and re-entry practice (20), day trips (25), group
   paddling on sheltered water (30) and first moving water (35). Swimming,
   lifeguarding and facility work belong to the Swimming and Aquatics ladder,
@@ -69,76 +69,96 @@ credential_crosswalk:
     rung: 15
     url: https://www.scouting.org/cub-scout-activities/swimmers-test
     note: Opened for the Swimming ladder and reused. A proposal until a maintainer confirms it.
-  - credential: Level 1 and Level 2 skills and beginner courses (canoe, kayak)
+  - credential: Level 1 Introduction to Canoeing or Introduction to Kayaking skills course
+    issuer: American Canoe Association
+    rung: 20
+    url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
+    note: Opened in review (kayak outline). Flat water sheltered from wind, waves and boat traffic, within swimming distance of shore; covers manoeuvres, safety and rescue and boat-based rescues; no paddling experience needed. ACA says its levels describe the paddling environment. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 2 Essentials of Canoe Touring or Essentials of Kayak Touring skills course
     issuer: American Canoe Association
     rung: 30
-    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
-    note: ACA states that its levels describe the paddling environment, not the instructor's experience. Course names (Introduction, Essentials of Canoe or Kayak Touring) are seen in the issuer's search listings, not opened page by page. Level 1 sits at rungs 10 to 20 and Level 2 at rung 30. A proposal until the ACA or a maintainer confirms it.
-  - credential: Level 3 River Canoeing or River Kayaking skills
+    url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
+    note: Named as a Level 2 next step in the Level 1 outline opened in review; the touring course outline itself was not opened. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 2 Essentials of River Canoeing or Essentials of River Kayaking skills course
+    issuer: American Canoe Association
+    rung: 35
+    url: https://americancanoe.org/download/5028/sei-courses/23186/level_2_essentials_of_river_canoeing_skills_course.pdf
+    note: Opened in review (canoe outline). Moving water up to Class I; no prior paddling experience required by the ACA, so the paddler's ladder history, not the course, carries rungs 0 to 30 here. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 3 River Canoeing or River Kayaking skills course or assessment
     issuer: American Canoe Association
     rung: 40
-    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
-    note: Seen in the issuer's course listings, not opened. A proposal until the ACA or a maintainer confirms it.
-  - credential: Entry instructor certificate (Level 1 or Level 2, canoe or kayak)
+    url: https://americancanoe.org/download/5028/sei-courses/23316/level_3_river_canoeing_skills_course.pdf
+    note: Opened in review (canoe outline). River sections up to Class I-II with manoeuvring in current. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 2 Essentials of River Safety and Rescue or Level 3 River Safety and Rescue skills course
+    issuer: American Canoe Association
+    rung: 50
+    url: https://americancanoe.org/download/5028/sei-courses/23346/level_3_river_safety__rescue_skills_course.pdf
+    note: Course titles seen in the issuer's course documents during review; contents not opened. A proposal until the ACA or a maintainer confirms it.
+  - credential: Entry instructor certificate (Level 1 Introduction or Level 2 Essentials, canoe or kayak)
     issuer: American Canoe Association
     rung: 60
     url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
     note: The policies page lists canoe, kayak, SUP, raft, packrafting and safety and rescue disciplines and says only Instructor Trainers and Instructor Trainer Educators can certify new instructors. Minimum ages and prerequisites are set by the ACA. A proposal until the ACA or a maintainer confirms it.
-  - credential: Level 3 instructor, River Canoeing or River Kayaking
+  - credential: Level 3 River Canoeing or River Kayaking instructor
     issuer: American Canoe Association
     rung: 70
     url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
-    note: The page names Level 3 River Kayaking. A proposal until the ACA or a maintainer confirms it.
-  - credential: Level 5 instructor, River Canoe and River Kayak
+    note: The policies page names Level 3 River Kayaking; the skills course is Class I-II water. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 4 Whitewater Canoeing or Whitewater Kayaking instructor
     issuer: American Canoe Association
     rung: 80
     url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
-    note: The page names Level 5 River Canoe and River Kayak. Level 4 details were not opened. A proposal until the ACA or a maintainer confirms it.
+    note: Level 4 Whitewater Kayaking instructor workshops appear in the issuer's course listings (seen in review); Level 4 criteria were not opened. It is the required step before Level 5. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 4 Swiftwater Rescue Instructor
+    issuer: American Canoe Association
+    rung: 80
+    url: https://americancanoe.org/download/5028/sei-courses/23406/level_4_swiftwater_rescue_instructor_criteria.pdf
+    note: Opened in review. River sections up to Class II-III; candidates hold the matching skills course, current first aid and CPR, meet the ACA's minimum age, and are certified at an exam run by ACA Instructor Trainers or Instructor Trainer Educators. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 5 Advanced Whitewater Canoeing or Advanced Whitewater Kayaking instructor
+    issuer: American Canoe Association
+    rung: 90
+    url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_5_Advanced_Whitewater_Canoeing_Instructor_Criteria.pdf
+    note: Opened in review (canoe criteria). Class III-IV water; needs Level 4 Whitewater instructor certification, Level 4 courses taught and an ACA Level 4 Swiftwater Rescue course, with wilderness first aid strongly suggested. A proposal until the ACA or a maintainer confirms it.
   - credential: Instructor Trainer (IT)
     issuer: American Canoe Association
     rung: 90
-    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
-    note: The page says Instructor Trainers certify new instructors and sets their yearly teaching duties. Selection is set by the ACA. A proposal until the ACA or a maintainer confirms it.
+    url: https://americancanoe.org/education/for-aca-instructors/how-to-become-an-instructor-trainer/
+    note: Opened in review. Needs time as an active ACA instructor in the discipline, reported courses at the level sought, a lead-taught instructor workshop under an Instructor Trainer Educator, letters of recommendation and approval by the ACA standards committee. Held at the highest environment level, it anchors rung 100. A proposal until the ACA or a maintainer confirms it.
   - credential: Instructor Trainer Educator (ITE)
     issuer: American Canoe Association
     rung: 100
-    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
-    note: The page names the role and says it certifies new instructors alongside Instructor Trainers; its own requirements were not opened. A proposal until the ACA or a maintainer confirms it.
-  - credential: Paddlesport Leader (sheltered water) and Paddlesport Instructor
-    issuer: British Canoeing
+    url: https://americancanoe.org/education/for-aca-instructors/how-to-become-an-instructor-trainer/
+    note: Opened in review. Needs time as an Instructor Trainer in good standing and courses at the highest certification level, including instructor workshops; ITEs oversee and mentor Instructor Trainer candidates. It sits at the top edge of rung 100 and is usually reached beyond it. A proposal until the ACA or a maintainer confirms it.
+  - credential: Paddlesport Instructor, Paddlesport Leader and Paddlesport Touring Leader awards; Coach Award (sheltered water)
+    issuer: British Canoeing Awarding Body
     rung: 60
-    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
-    note: Side reference, as listed by a UK outdoor centre; British Canoeing's own pages were not opened. A proposal until British Canoeing or a maintainer confirms it.
-  - credential: Moderate Leader and Moderate Water Coach Award
-    issuer: British Canoeing
+    url: https://www.britishcanoeingawarding.org.uk/which-qualification-is-right-for-me/
+    note: Opened in review. Side reference. Instructor for very sheltered water, Leader for sheltered water, Touring Leader for inland open water and slow rivers up to grade 1. A proposal until British Canoeing or a maintainer confirms it.
+  - credential: White Water Leader, Canoe Open Water Leader or Sea Kayak Leader; Coach Award (moderate water)
+    issuer: British Canoeing Awarding Body
     rung: 70
-    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
-    note: Side reference. A proposal until British Canoeing or a maintainer confirms it.
-  - credential: Advanced Leader and Advanced Water Coach Award
-    issuer: British Canoeing
+    url: https://www.britishcanoeingawarding.org.uk/which-qualification-is-right-for-me/
+    note: Opened in review. Side reference; environment definitions are in a separate document not opened. A proposal until British Canoeing or a maintainer confirms it.
+  - credential: Advanced White Water Leader or Advanced Sea Kayak Leader; Coach Award (advanced water)
+    issuer: British Canoeing Awarding Body
     rung: 80
-    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
-    note: Side reference. A proposal until British Canoeing or a maintainer confirms it.
-  - credential: Performance Coach Award
-    issuer: British Canoeing
-    rung: 100
-    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
-    note: Side reference. A proposal until British Canoeing or a maintainer confirms it.
+    url: https://www.britishcanoeingawarding.org.uk/which-qualification-is-right-for-me/
+    note: Opened in review. Side reference. A proposal until British Canoeing or a maintainer confirms it.
   - credential: Coach certification Level 1 (rowing)
     issuer: US Rowing
     rung: 60
     url: https://usrowing.org/the-launch/coaching-education/certification-requirements
-    note: The page says coaches must complete levels; level names and contents were not opened. A proposal until US Rowing or a maintainer confirms it.
+    note: Opened in review. Levels 1 to 3 are named; certification stays valid only while CPR and first aid, a boater safety course, a background check, SafeSport training and yearly continuing education are current. Level contents were not opened. A proposal until US Rowing or a maintainer confirms it.
   - credential: Coach certification Level 2 (rowing)
     issuer: US Rowing
     rung: 70
     url: https://usrowing.org/the-launch/coaching-education/certification-requirements
     note: Level contents not opened. A proposal until US Rowing or a maintainer confirms it.
-  - credential: Level 3 high performance coach certification (rowing)
+  - credential: Coach certification Level 3 (rowing)
     issuer: US Rowing
-    rung: 90
+    rung: 80
     url: https://usrowing.org/the-launch/coaching-education/certification-requirements
-    note: Level 3 is named in the issuer's listings; its contents were not opened. A proposal until US Rowing or a maintainer confirms it.
+    note: The top named level; contents not opened. A proposal until US Rowing or a maintainer confirms it.
 sources:
   - title: For ACA Instructors (certified instructor policies)
     publisher: American Canoe Association
@@ -164,6 +184,18 @@ sources:
     publisher: U.S. Coast Guard Boating Safety
     url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
     used_for: the life jacket line on every rung (wear it always, even on calm days; fit)
+  - title: How to become an Instructor Trainer or Trainer Educator
+    publisher: American Canoe Association
+    url: https://americancanoe.org/education/for-aca-instructors/how-to-become-an-instructor-trainer/
+    used_for: rungs 90 and 100 (Instructor Trainer and Instructor Trainer Educator requirements; opened in review)
+  - title: ACA course and instructor documents (Level 1 Introduction to Kayaking, Level 2 Essentials of River Canoeing, Level 3 River Canoeing, Level 4 Swiftwater Rescue Instructor, Level 5 Advanced Whitewater Canoeing Instructor)
+    publisher: American Canoe Association
+    url: https://americancanoe.org/download/5028/sei-courses/23316/level_3_river_canoeing_skills_course.pdf
+    used_for: rungs 20 to 90 (course environments and instructor prerequisites; opened in review)
+  - title: Which qualification is right for me
+    publisher: British Canoeing Awarding Body
+    url: https://www.britishcanoeingawarding.org.uk/which-qualification-is-right-for-me/
+    used_for: side reference for rungs 60 to 80 (award names and environments; opened in review)
   - title: Paddlesport qualification pathways
     publisher: Glenmore Lodge
     url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/

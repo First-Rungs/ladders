@@ -25,3 +25,10 @@
 - Glenmore Lodge, Paddlesport qualification pathways: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
 - US Rowing, certification requirements: https://usrowing.org/the-launch/coaching-education/certification-requirements
 - Reused unchanged from the live Aquatics and Swimming ladders: Scouting America Kayaking merit badge, Scouting America Swimmer Test, American Red Cross swim lessons, lifeguarding classes and YouTube channel.
+
+## Independent Review corrections
+- ACA levels opened in review: Level 1 Introduction is sheltered flat water (rung 20); Level 2 has a touring branch (rung 30) and a river branch, Essentials of River Canoeing or Kayaking, on Class I moving water (rung 35); Level 3 River is Class I-II (rung 40; instructor at 70); Level 4 is Whitewater (instructor at 80); Level 5 is Advanced Whitewater on Class III-IV (instructor at 90). The draft's "Level 4 and 5 River" at 80 and Class III-IV at rung 80 were corrected.
+- Swiftwater rescue instructor at 80 is the ACA Level 4 Swiftwater Rescue Instructor (criteria opened).
+- Rung 100 rests on an Instructor Trainer at the highest environment level who mentors trainer candidates; the ACA Instructor Trainer Educator needs time as an Instructor Trainer first and sits at the top edge of 100 or beyond, as the skiing field ladder keeps examiners above its top certification.
+- British Canoeing names now come from the British Canoeing Awarding Body page; Performance Coach was not found there and is no longer mapped. US Rowing Level 3 is named only as "Level 3" and moved to 80.
+- Still not opened: Paddle Canada, Rescue 3, ACA Level 2 touring and Level 4 whitewater criteria, British Canoeing environment definitions, US Rowing level contents.
