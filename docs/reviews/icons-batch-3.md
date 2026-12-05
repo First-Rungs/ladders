@@ -42,13 +42,13 @@ Four icons were redrawn and four lines of the launch copy corrected on the branc
 
 ## Launch copy (`brand/launch-copy.md`)
 
-Register is formal and plain, third person where it should be, "your child" on parent lines, no hype words, no exclamation marks, no Patrol Family idiom. Page descriptions are 130 to 145 characters. The `#status` and `#programs` anchors exist on /how-it-works. "Opened in December 2026", "every contributor is credited by name", "no account needed", "remains a Draft until named experts review it", "never matches mentors with children", "holds no data about children" and "does not certify" all match `site/build.mjs` and the Terms. The form note asks for no child's name, age, school or photo.
+Register is formal and plain, third person where it should be, "your child" on parent lines, no hype words, no exclamation marks, no borrowed idiom. Page descriptions are 130 to 145 characters. The `#status` and `#programs` anchors exist on /how-it-works. "Opened in December 2026", "every contributor is credited by name", "no account needed", "remains a Draft until named experts review it", "never matches mentors with children", "holds no data about children" and "does not certify" all match `site/build.mjs` and the Terms. The form note asks for no child's name, age, school or photo.
 
 **Findings and fixes**
 
 1. **/how-it-works description (fixed).** "field and skill ladders from 0 to 100" was wrong: skill ladders have 3 to 5 named rungs. Now "field ladders from 0 to 100, short skill ladders, can-dos a mentor can check, and records the family keeps" (130 characters).
 2. **Schools share line (fixed).** "one open standard for ladders and Mentor Checks, licensed CC BY 4.0, with permanent can-do IDs" implied everything is CC BY 4.0; code and schemas are Apache 2.0, and can-do IDs are stable within a major version. Now: "Ladders are CC BY 4.0, and can-do IDs do not change within a major version."
-3. **Patrol Family named in the file (fixed).** The closing checks list named Patrol Family while saying it was not named. Reworded to name no supporter.
+3. **Supporter named in the file (fixed).** The closing checks list named the supporter while saying it was not named. Reworded to name no supporter.
 4. **Retired word in the file (fixed).** The checks list quoted "kid" and "kids". Reworded to state the rule without the words.
 
 ## Checks run

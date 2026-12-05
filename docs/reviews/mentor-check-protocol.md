@@ -14,7 +14,7 @@ Reviewer: Independent Review thread (did not write the change). Date: 4 Dec 2026
 - Signatures: re-verified both examples; `request_hash` binds the record to one exact signed request (id, ladder version, `content_hash`, can-dos, nickname, expiry); tampering breaks verification. Single-use return URL plus "not yet answered" blocks replay.
 - Every can-do ID in the feed (2,504) matches the schema's ID pattern; the example's `content_hash` matches the current skiing feed.
 - Schemas: every object has `additionalProperties: false` (now enforced by a test that walks both schemas).
-- Public page: plain language, says "kids", never names Patrol Family, links the draft spec, says First Rungs holds no kid data and never vets mentors.
+- Public page: plain language, says "kids", never names a supporter, links the draft spec, says First Rungs holds no kid data and never vets mentors.
 
 ## Sources
 

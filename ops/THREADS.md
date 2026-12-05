@@ -13,7 +13,7 @@ Schedules are Mountain time. Ruled by Jordan, 4 Dec 2026: full speed, using the 
 | **Site & Repo** | firstrungs.org (custom static build, `site/build.mjs`, deployed by Vercel on every merge to main), schema, checks, templates, forms that open GitHub issues, releases | Content decisions | Daily 2:37 AM |
 | **Opportunity Research** | `articles/<ladder-id>.md`: data-backed articles with charts on what reaching 100 (field) or finishing (skill) opens up; every number cited and dated | Career advice or uncited claims | Daily 4:23 AM, one article |
 | **Experts & Community** | `ops/outreach/`: candidate expert reviewers and maintainers per draft ladder (public professional listings only), nomination intake, outreach drafts for Jordan to send | Sending anything as Jordan; contacting anyone | Paused |
-| **Brand** | `brand/`: launch copy, README and site copy in the First Rungs voice and visual identity (white, ink #14181F, Rung Green #0B7A53, Atkinson Hyperlegible Next) | Patrol Family words, colors or marks | Daily 3:41 AM (icons first, ~25 a run) |
+| **Brand** | `brand/`: launch copy, README and site copy in the First Rungs voice and visual identity (white, ink #14181F, Rung Green #0B7A53, Atkinson Hyperlegible Next) | Another brand's words, colors or marks | Daily 3:41 AM (icons first, ~25 a run) |
 
 ## Shared rules for every run
 - Read `ops/PACKET.md`, `ops/FOR-JORDAN.md` and the newest `ops/LOG.md` entries first. Skip work an open pull request already covers.

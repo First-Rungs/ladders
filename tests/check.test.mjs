@@ -162,7 +162,7 @@ test('check 9 flags "kid"/"kids" in every form', () => {
   }
 });
 
-test('check 9 flags Patrol Family idiom and hype words', () => {
+test('check 9 flags borrowed idiom and hype words', () => {
   for (const [t, re] of [['our next mission', /mission/], ['a patrol of four', /patrol/], ['a troop meeting', /troop/], ['lead expeditions', /expedition/],
     ['an adventure', /adventure/], ['a quest', /quest/], ['bold agency', /bold agency/], ['a powerful tool', /hype/], ['an awesome result', /hype/], ['super easy', /hype/]]) {
     assert.ok(voiceProblems(t).some((w) => re.test(w)), `${t} -> ${voiceProblems(t)}`);
@@ -190,17 +190,21 @@ test('check 9 runs over site copy, docs and templates, and the repository passes
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-voice-'));
   fs.mkdirSync(path.join(dir, 'docs'));
   fs.writeFileSync(path.join(dir, 'docs', 'X.md'), 'Fine line.\nOur kids love this expedition.\n');
-  fs.writeFileSync(path.join(dir, 'README.md'), 'Founded and maintained by Jordan Clive. Founding supporter: Patrol Family (credit only).\nPatrol Family again.\n');
+  fs.writeFileSync(path.join(dir, 'README.md'), 'Founded and maintained by Jordan Clive. Founding supporter: Example Patrol Co (credit only).\nExample Patrol Co again.\n');
   const errs = checkVoiceFiles(dir);
   assert.deepEqual(errs.map((e) => e.file).sort(), ['README.md:2', 'docs/X.md:2', 'docs/X.md:2'].sort());
 });
 
-test('site/build.mjs names Patrol Family only inside the /about page', () => {
+test('site/build.mjs names the founding supporter only inside the /about page', () => {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const src = fs.readFileSync(path.join(root, 'site', 'build.mjs'), 'utf8');
+  const credit = fs.readFileSync(path.join(root, 'README.md'), 'utf8').match(/^Founded and maintained by Jordan Clive\. Founding supporter: ([^(.]+?) \(/m);
+  assert.ok(credit, 'README credit line');
+  const name = credit[1];
   const start = src.indexOf("write('about'");
   const end = src.indexOf('}));', start);
   assert.ok(start > 0 && end > start);
   const outside = src.slice(0, start) + src.slice(end);
-  assert.equal(/Patrol Family|patrolfamily\.com/i.test(outside), false);
+  assert.equal(outside.includes(name), false);
+  assert.equal(src.split(name).length - 1, 1);
 });

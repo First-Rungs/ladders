@@ -19,7 +19,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 - **Authoring order:** scope the field → research the top first (define 100 concretely from master's program outcomes, professional competency frameworks, licensing/apprenticeship standards, top instructor certifications; youth programs for the bottom) → anchor 100, 50, 0 → then 20 and 80 → then the rest → finer rungs where a leap is too big or a safety step needs its own gate → quality checks (originality vs sources; calibration vs neighbouring fields; automation check: any can-do AI or robots now do routinely is reframed toward directing, judging or improving that work).
 - **Status:** draft → under review → expert-reviewed. Everything an AI writes is `draft`.
 - **Evidence levels:** parent-attested, mentor-attested, credentialed.
-- **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is named only on /about (Origins, Supporters) and in the README credit line; never in ladders, rung pages or the homepage; ladder credits name "First Rungs".
+- **Missions are not part of the standard.** No borrowed brand words or missions anywhere in First Rungs (brand/VOICE.md). The founding supporter is named only on /about (Supporters) and in the README credit line, and in no other file; never in ladders, rung pages or the homepage; ladder credits name "First Rungs".
 - **Licenses:** CC BY 4.0 (ladders), Apache 2.0 (schemas, code).
 - **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no data about children anywhere; sponsors get credit, never content control. Ruled 4 Dec 2026: any sponsor, the founding supporter included, is credited and disclosed like any other, gets no special say, and uses the public feed and contribution forms like any adopter. Sponsorship goes to First Rungs' own legal home once it has one, not to Jordan personally.
 
@@ -103,7 +103,7 @@ ways_to_learn:                 # 3+ distinct kinds
 2. Field ladders: rungs include 0 and 100 and every multiple of 10; each listed rung has a file; skill ladders have 3–5 rungs.
 3. Every rung has 3–6 can-dos with head, hands and heart each present.
 4. Can-do IDs follow the pattern, are unique, and match file ladder/rung/facet; IDs present on the base branch are unchanged unless the version's major number went up.
-5. Every can-do starts with "Can"; no digits followed by "%" or "points", no "percent", no ages ("year-old", "years old", "age ") in rung text. Check 9 (voice) flags "kid"/"kids", Patrol Family idiom and hype words.
+5. Every can-do starts with "Can"; no digits followed by "%" or "points", no "percent", no ages ("year-old", "years old", "age ") in rung text. Check 9 (voice) flags "kid"/"kids", borrowed idiom and hype words.
 6. ways_to_learn has 3+ distinct kinds; every URL is https and resolves (link check, may run nightly rather than per-PR).
 7. Required body headings present: Summary, What it looks like, Evidence, Not yet.
 8. Reference ladders have external_standard and no can_dos.

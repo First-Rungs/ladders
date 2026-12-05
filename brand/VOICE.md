@@ -2,7 +2,7 @@
 
 How First Rungs sounds on the site, in the ladders, in the specifications and anywhere else it speaks. Status: ruled by Jordan Clive, 4 Dec 2026 (15:39); this guide writes the ruling down. The fixed lines and the rules marked **ruled** change only by a new ruling; examples and wording tips can change by pull request.
 
-First Rungs is a standard. It speaks more formally than a family brand, and it is its own best self: nothing in its voice is borrowed from Patrol Family or any other project. It is still written for parents, and for the mentors, schools and programs beside them.
+First Rungs is a standard. It speaks more formally than a family brand, and it is its own best self: nothing in its voice is borrowed from any other project. It is still written for parents, and for the mentors, schools and programs beside them.
 
 ## The fixed lines
 
@@ -41,13 +41,13 @@ Formal, but plain.
 
 Proper names keep their own words: "PBS KIDS", "SciShow Kids", "Nemours KidsHealth" and similar titles of outside works stay as their publishers write them. The PSIA-AASI credentials are **Children's Specialist 1 (CS1)** and **Children's Specialist 2 (CS2)**. The protocol field `kid_nickname` keeps its name so existing records stay valid; prose around it says "the child's nickname".
 
-## No Patrol Family idiom (ruled)
+## No borrowed idiom (ruled)
 
 First Rungs has its own name, words, colors and accounts. None of these appear in First Rungs copy: **missions**, **patrol**, **troop**, **expedition**, **adventure**, **quest**, **bold agency**.
 
 - Where a field's own vocabulary uses one of these words, use the field's precise term instead: "ski patrol" and "ski patroller" (the profession), "backcountry trip" or "extended trip" (not "expedition"), "self-supported tour" (cycling), "club meeting" (not "troop meeting").
 - Scouting America appears only as a cited credential issuer: "Eagle Scout (Scouting America)", "Patrol leader, Scouts BSA" as a credential name. Do not describe ladders as "merit-badge sized"; say "short" or "about the size of a single badge or course".
-- Patrol Family itself is named only on /about (Origins and Supporters, as founding supporter: credit only, no say) and in the README credit line. Never in ladders, rung pages, ladder credits or the homepage. Ladder credits name "First Rungs".
+- The founding supporter is named only on /about (Supporters: credit only, no say) and in the README credit line. Never in ladders, rung pages, ladder credits, the homepage or any other file. Ladder credits name "First Rungs".
 - First Rungs is a standard, not a program or a game: no badges it awards, streaks, points or rewards.
 
 ## Defined terms
@@ -106,7 +106,7 @@ Specifications (docs/MENTOR-CHECKS.md, docs/FEED.md) use MUST, MUST NOT, SHOULD,
 
 ## Checked automatically
 
-`node tools/check.mjs` runs check 9 (voice) on every ladder's own words and, from the command line, on the site copy (site/build.mjs, api/_forms.js), docs, dossiers, articles, schemas and templates. It flags "kid"/"kids", the Patrol Family idiom above and the hype words. Quoted text, code, URLs and the proper names listed in `VOICE_ALLOW` in tools/check.mjs pass. This file is exempt, because it lists the words to avoid.
+`node tools/check.mjs` runs check 9 (voice) on every ladder's own words and, from the command line, on the site copy (site/build.mjs, api/_forms.js), docs, dossiers, articles, schemas and templates. It flags "kid"/"kids", the borrowed idiom above and the hype words. Quoted text, code, URLs and the proper names listed in `VOICE_ALLOW` in tools/check.mjs pass. This file is exempt, because it lists the words to avoid.
 
 ## Other rules
 
