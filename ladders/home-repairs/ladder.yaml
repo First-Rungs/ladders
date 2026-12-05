@@ -1,0 +1,95 @@
+id: home-repairs
+name: Home Repairs
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: home-repairs
+summary: >
+  Keeping a home in good repair with hand tools and a first power tool: changing
+  bulbs and smoke alarm batteries, patching drywall, caulking and painting,
+  fixing running toilets, blocked drains and dripping fixtures at the fixture,
+  hanging things safely on a wall, fixing doors, drafts and loose furniture,
+  and planning a repair of the learner's own.
+why_it_matters: >
+  A young person who can fix small things at home saves money, keeps a home
+  safe and dry, and learns to judge a how-to video or an AI-written answer
+  against the real house in front of them. It is a first taste of carpentry,
+  plumbing, painting and building maintenance, and of the household upkeep
+  every adult takes on.
+scope: >
+  Small repairs and upkeep in a home, done with an adult responsible for the
+  home: a basic tool kit, bulbs and smoke alarm batteries, drywall patches,
+  caulk, interior painting with water-based paint, toilet flappers, faucet
+  aerators and showerheads, plungers, finding studs and wall anchors, a
+  drill/driver behind the same Safety Gate as Carpentry rung 15, a palm or
+  random-orbit sander behind its sander gate, doors, weatherstripping, furniture
+  joints and a simple shelf. Out of scope at every rung: wiring, outlets,
+  switches and fixtures behind their covers, the electrical panel and resetting
+  breakers (an adult does this, as on Electrical Trade rung 30), gas lines and
+  gas appliances, water heaters, cutting or soldering pipe, roofs and tall or
+  extension ladders, Danger-labelled products such as drain cleaners and
+  strippers, and disturbing paint that may contain lead. Those belong to the
+  trade ladders (Electrical Trade, Plumbing and Pipefitting, Carpentry) and to
+  licensed professionals. Running a household is Family Life and Home
+  Management; deeper work on pipes and fixtures is Plumbing Basics; bench
+  woodworking is Woodworking Basics.
+rungs:
+- slug: home-care-basics
+  name: Home Care Basics
+- slug: patch-and-paint
+  name: Measure, Patch and Paint
+- slug: water-at-the-fixture
+  name: Water at the Fixture
+- slug: drill-and-hang
+  name: 'First Power Tool: Drill, Anchor and Hang'
+- slug: fix-it-project
+  name: Doors, Furniture and a Repair of Their Own
+counts_toward:
+- ladder: carpentry
+  rung: 15
+- ladder: family-life
+  rung: 5
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - carpentry
+  - family-life
+  - woodworking-basics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Home Repairs merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/home-repairs/
+  used_for: the youth finishing level of the top rung (repairs done under a parent's or counselor's supervision, grouped by kind of work); cited, never copied
+- title: Carpentry, Electrical Trade and Family Life and Home Management field ladders, rungs 0 to 30
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/carpentry/
+  used_for: calibration of every rung, the counts_toward placements (Carpentry 15, Family Life 5) and the Safety Gates, matched to Carpentry 10 and 15, Electrical Trade 30 and Family Life 15
+- title: Fix a Leak Week
+  publisher: US Environmental Protection Agency, WaterSense
+  url: https://www.epa.gov/watersense/fix-leak-week
+  used_for: the toilet dye test, flapper replacement, aerators and showerhead leaks (Water at the Fixture)
+- title: Protect your family from sources of lead
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/lead/protect-your-family-exposures-lead
+  used_for: the lead paint entries (homes built before 1978; no sanding or removal of lead paint by the learner; certified renovators)
+- title: Smoke alarms
+  publisher: National Fire Protection Association (NFPA)
+  url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+  used_for: smoke alarm testing and battery replacement (Home Care Basics)
+- title: Maintenance and Repair Workers, General (49-9071.00)
+  publisher: O*NET OnLine, US Department of Labor
+  url: https://www.onetonline.org/link/summary/49-9071.00
+  used_for: the work the skill leads toward (preventive upkeep, diagnosis, repair with hand and power tools, buying parts) and the automation check
+- title: What jobs are off-limits for youth workers
+  publisher: US Department of Labor, Wage and Hour Division
+  url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+  used_for: federal youth-labor note (power-driven woodworking machines, including sanders, in paid work)
+license: CC-BY-4.0
