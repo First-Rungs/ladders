@@ -1,0 +1,85 @@
+id: automotive-maintenance
+name: Car Care and Maintenance
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: automotive-technology
+summary: >
+  Looking after a family's own car: reading the owner's manual and the
+  dashboard, checking tires, fluids, lights and wipers, keeping the car clean,
+  changing to the spare with the car on a stand, changing the oil and filters,
+  keeping a maintenance record and budget, packing a roadside kit, and caring
+  for the 12-volt battery, with the Safety Gates of Automotive Technology.
+why_it_matters: >
+  A car that is checked and serviced on time is safer and costs less to run,
+  and a young person who can do these jobs can judge a repair video, a shop's
+  advice or an AI answer against the car in front of them. It is the first
+  step of Automotive Technology, a trade every family depends on.
+scope: >
+  The first rungs of Automotive Technology, done at home on the family's own
+  car with an adult close by: the owner's manual, dashboard warning lights,
+  naming the parts, washing and interior care, tire pressure and tread, fluid
+  levels with the engine off and cool, lights, wiper blades and bulbs the
+  manual names as owner jobs, changing to the spare on a jack stand, a
+  roadside emergency kit, an oil and filter change, engine and cabin air
+  filters, a maintenance record and a yearly budget, and 12-volt battery care
+  and jump-starting. The safety rules are those of Automotive Technology
+  rungs 0 to 25, word for word where they overlap: rung 3 here is the
+  Automotive Technology rung 15 jacks and jack stands gate, and rung 5 is its
+  rung 25 12-volt battery gate. Out of scope at every rung: vehicle lifts and
+  shop tools (Automotive Technology rung 35), other people's cars brought in
+  for work (rung 45), refrigerant, compressing springs, multi-piece or split
+  rims, opening a coolant or radiator cap, and anything on a hybrid or
+  electric car's high-voltage system: orange cables, high-voltage parts and
+  service disconnects are never touched. Brake dust is never blown off or
+  brushed dry. Driving belongs to a separate safe driving ladder; no rung
+  here asks the learner to drive. This is unpaid work on the family's own
+  car; paid car work follows Automotive Technology rungs 35 and 45, which
+  carry the federal youth-labor rules.
+rungs:
+  - slug: know-the-car
+    name: Know the Car
+  - slug: tires-fluids-and-lights
+    name: Tires, Fluids and Lights
+  - slug: changing-to-the-spare
+    name: Changing to the Spare
+  - slug: oil-filters-and-records
+    name: Oil, Filters and the Record
+  - slug: battery-care
+    name: Battery Care and Jump-Starts
+counts_toward:
+  - ladder: automotive-technology
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [automotive-technology]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Automotive Technology field ladder, rungs 0 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/automotive-technology/
+    used_for: calibration of every rung, the counts_toward placement and the Safety Gate wording at rungs 3 and 5
+  - title: Automotive Maintenance merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/automotive-maintenance/
+    used_for: youth level of the dashboard, fluids, tires, cost comparison, oil change and tire change topics (rungs 1 to 4; the badge has no jump-start requirement); cited, never copied, and its title is not used as ours
+  - title: Tires
+    publisher: U.S. National Highway Traffic Safety Administration
+    url: https://www.nhtsa.gov/equipment/tires
+    used_for: checking pressure on cold tires against the door label rather than the sidewall, checking the spare, and tread wear indicators (rungs 2 and 3)
+  - title: Car safety and emergency supplies (Ready.gov)
+    publisher: U.S. Department of Homeland Security, Federal Emergency Management Agency
+    url: https://www.ready.gov/car
+    used_for: the roadside emergency kit (rung 3)
+  - title: Managing, reusing and recycling used oil
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/recycle/managing-reusing-and-recycling-used-oil
+    used_for: storing used oil in a leak-proof, sealed container and taking oil and drained filters to a collection point (rung 4)
+license: CC-BY-4.0

@@ -1,0 +1,116 @@
+id: saving-and-investing
+name: Saving and Investing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: saving-and-investing
+summary: >
+  Keeping money safe for later and understanding how it can grow: from an
+  emergency set-aside kept apart from goal savings, to a savings account with
+  a parent and compound interest, to risk, return, inflation and time horizon
+  in a practice portfolio, to judging fees, index funds, investing tips and
+  automated suggestions without being taken in by a scam.
+why_it_matters: >
+  Money set aside early and left to grow gives a young person room to handle
+  surprises and to choose later. Knowing how interest, risk and fees work, and
+  how to spot a get-rich-quick claim, protects every saving and investing
+  choice that comes after.
+scope: >
+  Saving versus investing, safe places to keep savings, an emergency fund,
+  interest and compound growth, bank and credit union savings accounts used
+  with a parent or guardian, deposit insurance, stocks, bonds and funds as
+  ideas, risk and return, diversification, index funds versus single stocks,
+  fees, inflation, time horizon, a stock market simulation with pretend money,
+  investment fraud red flags, and judging advice from apps, robo-advisors, AI
+  tools and other people. Making and keeping a budget belongs to the Budgeting
+  skill ladder; credit, insurance, taxes and running a household belong to the
+  Personal Finance field ladder; investing as a career belongs to Finance and
+  Investing. The ladder never gives individual investment advice, never names
+  a product, fund, company or app to buy or use, never sets a dollar amount or
+  return target, and has no real trading. Any real account for a minor is
+  opened and held by an adult custodian, usually a parent or guardian.
+rungs:
+  - slug: saves-in-a-safe-place
+    name: Saves in a Safe Place
+  - slug: grows-savings-with-interest
+    name: Grows Savings with Interest
+  - slug: weighs-risk-and-return
+    name: Weighs Risk and Return
+  - slug: judges-investing-claims
+    name: Judges Investing Claims
+counts_toward:
+  - ladder: personal-finance
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [budgeting]
+  feeds: [personal-finance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Deposit Insurance
+    publisher: Federal Deposit Insurance Corporation (FDIC)
+    url: https://www.fdic.gov/resources/deposit-insurance
+    used_for: rung 2 (deposits at an insured bank are protected if the bank fails, up to a limit per depositor and ownership category; coverage is automatic)
+  - title: Share Insurance
+    publisher: National Credit Union Administration (MyCreditUnion.gov)
+    url: https://mycreditunion.gov/protect-your-money/share-insurance
+    used_for: rung 2 (the credit union counterpart of deposit insurance)
+  - title: Compound Interest Calculator
+    publisher: U.S. Securities and Exchange Commission (Investor.gov)
+    url: https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator
+    used_for: rungs 2 and 4 (showing compound growth over short and long periods, and the drag of a yearly fee)
+  - title: Investor.gov
+    publisher: U.S. Securities and Exchange Commission
+    url: https://www.investor.gov/
+    used_for: rungs 3 and 4 (investing basics, risk and return, diversification, index funds and fund fees as ideas)
+  - title: Investing Basics
+    publisher: FINRA
+    url: https://www.finra.org/investors/investing/investing-basics
+    used_for: rung 3 (stocks, bonds and funds; risk, return and costs as ideas)
+  - title: Watch for Red Flags
+    publisher: FINRA
+    url: https://www.finra.org/investors/protect-your-money/watch-red-flags
+    used_for: rung 4 (warning signs of investment fraud, such as guaranteed high returns, pressure to decide now, secrecy and unregistered sellers)
+  - title: BrokerCheck
+    publisher: FINRA
+    url: https://brokercheck.finra.org/
+    used_for: rung 4 (looking up whether a person or firm selling investments is registered)
+  - title: The Stock Market Game
+    publisher: SIFMA Foundation
+    url: https://www.stockmarketgame.org/
+    used_for: rung 3 (a practice portfolio with pretend money for school grades through adults; no real trading)
+  - title: National Standards for Personal Financial Education (2021)
+    publisher: Council for Economic Education and Jump$tart Coalition
+    url: https://jumpstart.org/education/national-standards/
+    used_for: calibration of the saving and investing can-dos against the grade 4, 8 and 12 benchmarks
+  - title: Six core areas of personal finance
+    publisher: Council for Economic Education
+    url: https://www.councilforeconed.org/6-core-areas-of-personal-finance/
+    used_for: coverage check that saving and investing are treated as separate areas
+  - title: Money as You Grow
+    publisher: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/
+    used_for: rung 1 (saving for later, keeping money in a safe place, the developmental order of early money habits)
+  - title: Money Smart for Young People
+    publisher: FDIC
+    url: https://www.fdic.gov/consumer-resource-center/grades-3-5
+    used_for: grade-band calibration of rungs 1 and 2 (saving, banks, interest)
+  - title: Roth IRAs
+    publisher: Internal Revenue Service
+    url: https://www.irs.gov/retirement-plans/roth-iras
+    used_for: a pointer only, in rung 4's Safety section (what a Roth IRA is); no advice given
+  - title: Retirement topics - IRA contribution limits
+    publisher: Internal Revenue Service
+    url: https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits
+    used_for: a pointer only, in rung 4's Safety section (IRA contributions cannot exceed the year's taxable compensation, so a learner needs earned income); no advice given
+  - title: 'merit badge: Personal Management'
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/personal-management
+    used_for: youth source only, for the kinds of saving and investing tasks young people take on; no wording or structure reused
+license: CC-BY-4.0
