@@ -1,0 +1,181 @@
+id: dog-showing-and-agility
+name: Dog Showing and Agility
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: dog-showing-and-agility
+summary: >
+  Showing and competing with the family dog in youth dog events: from
+  watching a dog show and learning how its rings work, through junior
+  showmanship (gaiting, stacking and presenting the dog to the judge), rally
+  and obedience, and agility foundations taught under a qualified instructor,
+  to a full season of a youth dog project with a training plan, records,
+  judging practice and good sportsmanship.
+why_it_matters: >
+  Dog sports give a young person and a dog a shared goal, a judge's honest
+  feedback and a community of handlers who care about animals. Showing and
+  competing build patience, precise handling, calm under pressure and
+  sportsmanship, and they are a common next step from caring for a family dog
+  toward training, handling and judging work.
+scope: >
+  Youth dog events of the kind run by 4-H dog projects, AKC junior events,
+  UKC juniors and agility organizations such as USDAA and NADAC: how a dog
+  show and a trial are organized, ring and grounds etiquette, junior
+  showmanship and junior handling (gaiting patterns, stacking, presenting the
+  bite and the exam, ring procedure, grooming for presentation), rally and
+  obedience exercises at the novice level, agility equipment and handling
+  (jumps, tunnels, the table, contact obstacles, weave poles, crosses, course
+  walking), canine sports conditioning with warm-up and cool-down, reading
+  a dog's stress in busy places, heat plans, sportsmanship, judging basics and
+  a season of a youth dog project with records. It builds on Dog Care and
+  Training, which already teaches dog body language, daily care, first cues
+  with rewards, leash walks with an adult nearby and a two-month log; those
+  are not repeated here, and the learner meets its Leash Walks and Manners
+  Safety Gate before rung 2. Rung 1 needs no dog. Rungs 2 to 5 use the
+  family's own dog, which the learner has trained with rewards; handling other
+  people's dogs waits for the Animal Training and Care rung 35 Safety Gate.
+  Training is reward-based only, as veterinary behavior organizations advise:
+  no pain, fear, force, shock, prong or choke collars, and no corrections
+  in or out of the ring. Whether and when a dog may jump, run contact
+  obstacles or take up a sport is decided with the dog's veterinarian; the
+  ladder gives no veterinary advice. Diagnosis and treatment belong to
+  Veterinary Medicine; livestock shows belong to Showing Livestock; horse
+  shows to the Equestrian ladder. Professional handling and judging careers
+  sit higher on the Animal Training and Care field ladder. The top rung fully
+  meets Animal Training and Care rung 30 (a full youth dog project year, a
+  written plan shown in a new place, the four ways consequences change
+  behavior, animal careers and knowing when a problem is beyond the learner),
+  with rung 25 already met through Dog Care and Training. The Canine Good
+  Citizen test, which that ladder places at rung 40, is a next goal and is not
+  claimed here.
+rungs:
+  - slug: at-the-dog-show
+    name: At the Dog Show
+  - slug: showmanship-and-junior-handling
+    name: Showmanship and Junior Handling
+  - slug: rally-and-obedience
+    name: Rally and Obedience
+  - slug: agility-foundations
+    name: Agility Foundations
+  - slug: a-season-of-dog-events
+    name: A Season of Dog Events
+counts_toward:
+  - ladder: animal-training-and-care
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [dog-care]
+  feeds: [animal-training-and-care]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: AKC Junior Showmanship, Novice classes
+    issuer: American Kennel Club
+    rung: 2
+    url: https://www.akc.org/sports/conformation/junior-showmanship/getting-started-in-junior-showmanship/
+    note: Open to junior handlers within AKC's eligibility rules who hold an AKC junior handler number. Judges assess the handler's presentation, not the dog. Entering a Novice class fits rung 2 of this ladder; moving up to Open after class wins is past it. Readiness, not requirement.
+  - credential: AKC Rally Novice title (earned by the dog with its handler)
+    issuer: American Kennel Club
+    rung: 3
+    url: https://www.akc.org/sports/rally/get-started/
+    note: Qualifying scores at licensed rally trials, on leash. Running a Novice course cleanly fits rung 3; the full title usually takes several trials and is a goal, not a requirement. Proposal until a maintainer confirms.
+  - credential: AKC Agility Course Test (ACT), first level
+    issuer: American Kennel Club
+    rung: 4
+    url: https://www.akc.org/sports/agility/getting-started/
+    note: A short test of basic obstacles that AKC suggests as a first agility goal. Fits rung 4 once the dog meets the event's own rules on how old and healthy it must be and its veterinarian has cleared it for the sport. Readiness, not requirement.
+  - credential: 4-H Dog Project year (showmanship, obedience, rally or agility classes)
+    issuer: 4-H (Cooperative Extension)
+    rung: 5
+    url: https://extension.umn.edu/4-h-projects/4-h-dog-project
+    note: A full project year with records and county show entries fits rung 5, which meets Animal Training and Care rung 30, where that ladder places the 4-H Dog Project. Levels vary by state. Proposal until a maintainer confirms.
+sources:
+  - title: Animal Training and Care (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/animal-training-and-care
+    used_for: counts_toward placement (rung 30 met; rung 35 Safety Gate and the Canine Good Citizen at rung 40 left to the field ladder) and the show-day safety rule this ladder keeps in step with (rung 30)
+  - title: Dog Care and Training (skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/dog-care
+    used_for: what this ladder builds on and does not repeat (body language, daily care, first cues, the leash-walk Safety Gate)
+  - title: Getting started in junior showmanship
+    publisher: American Kennel Club
+    url: https://www.akc.org/sports/conformation/junior-showmanship/getting-started-in-junior-showmanship/
+    used_for: junior handler number, Novice and Open classes and what the judge assesses (rungs 2 and 5); cited, never copied
+  - title: Junior showmanship FAQs
+    publisher: American Kennel Club
+    url: https://www.akc.org/sports/conformation/junior-showmanship/junior-showmanship-faqs/
+    used_for: how junior classes run (rung 2)
+  - title: Get started in rally
+    publisher: American Kennel Club
+    url: https://www.akc.org/sports/rally/get-started/
+    used_for: rally levels and signs (rung 3)
+  - title: Getting started in agility
+    publisher: American Kennel Club
+    url: https://www.akc.org/sports/agility/getting-started/
+    used_for: beginner classes at a local club, how old and healthy a dog must be to compete, obstacle types and the Agility Course Test as a first goal (rung 4)
+  - title: NYS 4-H dog agility classes
+    publisher: Cornell University Cooperative Extension, NYS 4-H Animal Science Programs
+    url: https://cals.cornell.edu/nys-4-h-animal-science-programs/companion-animals/dogs/agility-classes
+    used_for: youth agility class levels, jump heights set by the dog's measured height, the dog's minimum age, flat collar or none, no food or devices in the ring, handler footwear (rung 4); cited, never copied
+  - title: NYS 4-H dog rally classes
+    publisher: Cornell University Cooperative Extension, NYS 4-H Animal Science Programs
+    url: https://cals.cornell.edu/nys-4-h-animal-science-programs/companion-animals/dogs/rally-classes
+    used_for: youth rally levels, on-leash novice courses and no food in the ring (rung 3)
+  - title: 4-H dog showmanship
+    publisher: Oklahoma State University Extension, Oklahoma 4-H
+    url: https://4h.okstate.edu/projects/animal-science-companion-animals/site-files/docs/dog-files/showmanship.pdf
+    used_for: youth showmanship skills (gaiting patterns, stacking, presenting the dog) (rung 2)
+  - title: Michigan 4-H Dog Agility Manual
+    publisher: Michigan State University Extension
+    url: https://www.canr.msu.edu/outreach/uploads/2018-files/4H1647%20Michigan%204-H%20Dog%20Agility%20Manual_2024_AA.pdf
+    used_for: youth agility equipment, handling and safety (rung 4)
+  - title: 4-H Dog Project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-dog-project
+    used_for: the youth dog project year with showmanship, obedience, rally and agility (rungs 2 to 5)
+  - title: 4-H Dog project
+    publisher: Purdue Extension
+    url: https://extension.purdue.edu/4-H/projects/4-h-project-dog.html
+    used_for: the youth dog project year and records (rung 5)
+  - title: United Kennel Club
+    publisher: United Kennel Club
+    url: https://www.ukcdogs.com/
+    used_for: a second registry's junior showmanship and performance events (rungs 1 and 2)
+  - title: USDAA
+    publisher: United States Dog Agility Association
+    url: https://www.usdaa.com/
+    used_for: a second agility organization with its own junior handler program (rung 4)
+  - title: NADAC
+    publisher: North American Dog Agility Council
+    url: https://www.nadac.com/
+    used_for: a third agility organization, known for flowing courses and lower jump heights (rung 4)
+  - title: Position statements and handouts for the public
+    publisher: American Veterinary Society of Animal Behavior (AVSAB)
+    url: https://avsab.org/resources/position-statements/
+    used_for: reward-based training only, in practice and in the ring (rungs 2 to 5); cited, never copied
+  - title: AVSAB Humane Dog Training Position Statement (summary page)
+    publisher: Purdue University Center for Canine Welfare
+    url: https://caninewelfare.centers.purdue.edu/resource/humane-dog-training-position-statement/
+    used_for: why the ladder uses rewards and never pain, fear or startle (rungs 3 and 5)
+  - title: Preventing dog bites
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/pet-owners/dog-bite-prevention
+    used_for: asking before approaching dogs and the stress signs to watch at busy events (rungs 1 and 2)
+  - title: Healthy Pets, Healthy People
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/
+    used_for: handwashing and hygiene at events where many dogs gather (rungs 1 and 5)
+  - title: Canine Good Citizen and S.T.A.R. Puppy
+    publisher: American Kennel Club
+    url: https://www.akc.org/dog-owners/training/canine-good-citizen/
+    used_for: the next goal after this ladder, kept at Animal Training and Care rung 40 as that ladder and Dog Care place it
+  - title: Animal Trainers (39-2011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/39-2011.00
+    used_for: careers in dog training and handling (rung 5)
+license: CC-BY-4.0
