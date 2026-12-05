@@ -1,0 +1,93 @@
+id: judo
+name: Judo
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: judo
+summary: >
+  Judo as a beginner learns it in a club: the customs of the dojo, ukemi
+  (breakfalls) first, then grips, kuzushi (breaking balance) and first
+  throws with a cooperative partner, pins and escapes on the ground, the
+  rules of the sport, and first randori (free practice) under a qualified
+  instructor on proper mats.
+why_it_matters: >
+  Judo teaches young people to fall without getting hurt, to use balance
+  and timing rather than strength, and to look after the partner who makes
+  practice possible. Judging when a student is ready to be thrown, to throw
+  and to start randori stays human work for a qualified instructor.
+scope: >
+  Judo at the beginner and early intermediate stage, in any club: dojo
+  customs, ukemi, kumikata (gripping), stance and movement, kuzushi, first
+  nage-waza (throws) and osaekomi-waza (pins) learned with a cooperative
+  partner (uke) on mats, escapes from pins, the rules and scoring of the
+  sport, and first randori, groundwork first and then standing. First Rungs
+  teaches no technique; every fall, throw, pin and randori round is learned
+  from and checked by a qualified instructor. Shime-waza (chokes and
+  strangles) and kansetsu-waza (armlocks) are out of scope here: they are
+  learned later, only where the youth rules of USA Judo or the event allow
+  them for the learner's category, and only under that instructor. Belt
+  colors and kyu grades are labels set by each federation and club (USA
+  Judo, the USJF and the USJA each publish their own); First Rungs neither
+  fixes an order nor awards a rank. The rules of USA Judo (the national
+  governing body) and the International Judo Federation are named as labels
+  only. Kata as a competition event, shiai (tournaments) and coaching belong
+  to the Martial Arts field ladder from rung 30 up. The top rung, First
+  Randori, sits under the Martial Arts field ladder's Safety Gate at rung 25
+  (applied to randori; no separate gate). Counts toward Martial Arts rung
+  25 (see the dossier).
+rungs:
+  - slug: first-classes-and-the-dojo
+    name: First Classes and the Dojo
+  - slug: ukemi-safe-falling
+    name: "Ukemi: Safe Falling"
+  - slug: grips-kuzushi-and-first-throws
+    name: Grips, Kuzushi and First Throws
+  - slug: pins-escapes-and-the-rules
+    name: Pins, Escapes and the Rules
+  - slug: first-randori
+    name: First Randori
+counts_toward:
+  - ladder: martial-arts
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - martial-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Martial arts (parent guidance handout)
+    publisher: American Academy of Pediatrics
+    url: https://www.aap.org/globalassets/publications/coya/martial-arts.1.0.pdf
+    used_for: safety entries on every rung and the Safety Gate on the top rung (instruction suited to the child, concussion return only after a doctor); already cited on the Martial Arts field ladder, not refetched
+  - title: Youth Nationals entry packet
+    publisher: USA Judo
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt64853bcc80c13cce/698a007d70b4d99a0a54da08/2026_Youth_Nationals_Entry_Packet_2_5_2026.pdf
+    used_for: youth category names as labels and the confirmed limits on chokes and armlocks in youth competition (shime-waza only from the Juvenile category, kansetsu-waza only from the Cadet category, neither for the youngest categories); IJF contest rules as the base of youth rules; used on rungs 4 and 5 and in the dossier
+  - title: Junior rank requirements
+    publisher: United States Judo Federation
+    url: https://www.usjf.com/wp-content/uploads/2023/10/USJF-Rank-Requirements-Horizontal-Jr.-9_22_23.pdf
+    used_for: order of learning (ukemi first, then stance, the parts of a throw and first throws, then pins), kyu grades as labels, and the later, age-gated place of chokes and armlocks in a junior syllabus; never copied
+  - title: Basics and ukemi video resources
+    publisher: United States Judo Federation
+    url: https://www.usjf.com/video-resources/basics-ukemi-video-resources/
+    used_for: a way to learn on rungs 1 to 3 (tying the belt, the standing and kneeling bow, back, side and rolling breakfalls, elements of a throw)
+  - title: USA Judo (national governing body home page)
+    publisher: USA Judo
+    url: https://usajudo.com/
+    used_for: finding a registered club; already cited on the Martial Arts field ladder
+  - title: Coach Development and Education Program
+    publisher: USA Judo
+    url: https://www.usajudo.com/coaches-and-clubs/coach-development-and-education-program
+    used_for: what a qualified judo coach holds, for the Safety Gate's "qualified instructor"; already cited on the Martial Arts field ladder, not refetched
+  - title: Necessary protocol to reduce skin infections in wrestling
+    publisher: National Federation of State High School Associations
+    url: https://nfhs.org/stories/necessary-protocol-to-reduce-skin-infections-in-wrestling
+    used_for: skin and judogi hygiene on rung 1 (grappling on shared mats); already cited on the Martial Arts field ladder
+license: CC-BY-4.0
