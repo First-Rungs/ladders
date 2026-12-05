@@ -1,0 +1,140 @@
+id: collecting
+name: Collecting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Building a collection on purpose and looking after it: choosing a focus such
+  as coins, stamps, cards, postcards or natural objects, handling and storing
+  items so they last, identifying them with catalogues and the hobby's terms,
+  keeping a record of every item, researching the history behind them,
+  showing them in a small exhibit, and buying, selling and trading honestly
+  and within the law.
+why_it_matters: >
+  A collection is a small archive that a young person builds, cares for and
+  explains. Phone apps and AI tools can now name a coin or a stamp from a
+  photo, so the lasting skills are judging those answers against real
+  references, keeping honest records, researching where things came from and
+  refusing items that were looted, faked or taken from protected places.
+scope: >
+  Hobby collecting of any themed set of things: coins and paper money
+  (numismatics), stamps and covers (philately), trading cards, postcards,
+  badges, and natural objects such as shells, rocks and fossils that may be
+  legally collected. It covers choosing a focus, handling (tongs, holding
+  coins by the edge, clean dry hands), storage (stamp mounts and stock books,
+  coin holders without PVC, acid-free boxes), not cleaning coins,
+  identification (catalogues, mint marks, perforations and watermarks),
+  condition and grading terms, a catalogue record of each item, provenance
+  and the history behind items, small exhibits, and the ethics and law of
+  buying, selling and trading (a parent or guardian's agreement while a
+  minor, fair trades, spotting counterfeits, no looted antiquities, no
+  feathers or parts of protected birds). The money side is kept modest:
+  collecting for interest and learning, within a budget, not as an
+  investment. Professional grading services, dealing as a business,
+  appraisal for insurance and conservation treatment belong to Museum
+  Curation and Conservation at higher rungs and to Business ladders; rocks,
+  minerals and fossils as science belong to the Earth science ladders; the
+  historian's method beyond one item belongs to History. Finishing this
+  ladder counts toward Museum Curation and Conservation rung 30, all of whose
+  can-dos (and those of rungs 10, 20 and 25) are met. It also counts toward
+  History rung 20 using the "part of a rung" reading: every rung 20 can-do is
+  met through research on items, but three rung 10 can-dos (daily life when a
+  grandparent was young, telling a made-up story from a true account, and a
+  picture timeline of the learner's own life) are not taught here and are
+  climbed on the field ladder (rung 4's Credentials section lists them by ID).
+rungs:
+  - slug: focus-and-first-finds
+    name: Focus and First Finds
+  - slug: care-and-identification
+    name: Care and Identification
+  - slug: records-and-research
+    name: Records and Research
+  - slug: exhibit-and-trade
+    name: Exhibit and Trade
+counts_toward:
+  - ladder: museum-curation
+    rung: 30
+  - ladder: history
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - museum-curation
+    - history
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Collections merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/collections/
+    note: About the top rung, which Museum Curation and Conservation also places at its rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Coin Collecting merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/coin-collecting/
+    note: About the top rung for a coin collector. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Stamp Collecting merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/stamp-collecting/
+    note: About the top rung for a stamp collector. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Museum Curation and Conservation and History (First Rungs field ladders), rungs 10 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/museum-curation
+    used_for: >
+      calibration; the four rungs meet every can-do of Museum Curation and
+      Conservation rungs 10, 20, 25 and 30, and every can-do of History rung
+      20 and two of rung 10; History rung 30 (context, causes, a research
+      question answered from archives) is left to the field ladder
+  - title: Collections, Coin Collecting and Stamp Collecting merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/collections/
+    used_for: youth scope (a focus, care and storage, identification, records, an exhibit); cited, their titles not used as ours; mapped at rung 4
+  - title: Introduction to Stamp Collecting
+    publisher: Smithsonian National Postal Museum
+    url: https://postalmuseum.si.edu/introduction-to-stamp-collecting
+    used_for: rungs 1 and 2 (choosing a country or topic, tongs and a magnifier, soaking stamps off paper, condition terms from poor to superb, handbooks and clubs)
+  - title: Mint Marks
+    publisher: United States Mint
+    url: https://usmint.gov/learn/collecting-basics/mint-marks
+    used_for: rung 2 (what a mint mark is, the current letters and where to look)
+  - title: Get Started Collecting Coins
+    publisher: United States Mint
+    url: https://usmint.gov/learn/collecting-basics/get-started-collecting-coins
+    used_for: rungs 1 and 2 (collecting by theme; luster, damage and wear in grading; the Sheldon scale and the ANA grading standards)
+  - title: Caring for Your Coin Collection
+    publisher: United States Mint
+    url: https://usmint.gov/learn/collecting-basics/caring-for-your-coin-collection
+    used_for: rungs 1 and 2 (holding coins by the edge over a soft surface, cotton gloves, acid-free and PVC-free holders, not polishing or cleaning coins)
+  - title: Scouting and young collectors
+    publisher: American Numismatic Association
+    url: https://money.org/scouts
+    used_for: ways to learn and rung 3 and 4 programs (Young Numismatist classes, a coin club, a summer seminar); reused from Museum Curation and Conservation
+  - title: Youth in Philately (Young Philatelic Leaders Fellowship)
+    publisher: American Philatelic Society
+    url: https://stamps.org/Learn/YouthinPhilately
+    used_for: next steps beyond rung 4 (curator, exhibitor and dealer tracks with mentors at national shows)
+  - title: Current agreements and import restrictions (Cultural Heritage Center)
+    publisher: U.S. Department of State, Bureau of Educational and Cultural Affairs
+    url: https://2012-2025.eca.state.gov/cultural-heritage-center/cultural-property/current-agreements-and-import-restrictions.html
+    used_for: rung 4 (the Convention on Cultural Property Implementation Act restricts imports of archaeological and ethnological material at risk of looting)
+  - title: Migratory Bird Treaty Act of 1918
+    publisher: U.S. Fish and Wildlife Service
+    url: https://www.fws.gov/law/migratory-bird-treaty-act-1918
+    used_for: rungs 1 and 4 (feathers, nests and eggs of protected birds may not be collected or traded); reused from other live ladders
+  - title: Selling stuff online? Here's how to avoid a scam
+    publisher: U.S. Federal Trade Commission, Consumer Advice
+    url: https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam
+    used_for: rung 4 safety (overpayment and fake-payment scams when trading online); reused from other live ladders
+  - title: Care, handling and storage of collections
+    publisher: Library of Congress
+    url: https://www.loc.gov/preservation/care/
+    used_for: rungs 2 and 3 (paper and photo storage away from light, damp and heat); reused from Museum Curation and Conservation
+license: CC-BY-4.0
