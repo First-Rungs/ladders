@@ -24,7 +24,8 @@ scope: >
   endorsed by USA Hockey, is the shared first program. Rungs 0 to 30 carry
   most of the detail, because most learners climb there; their can-dos fall
   into four strands (puck skills, skating, rules and game sense, conduct and
-  care), and the puck-skills strand (stickhandling, passing and shooting) is
+  care), and the puck-skills strand (stickhandling, passing, shooting and
+  puck protection) is
   written so that a stickhandling and shooting skill ladder can fully meet it
   at rungs 10 to 30. Goaltending is a position within this ladder; where a
   can-do names a skater's skill, a goaltender meets it with the goaltending
@@ -38,8 +39,12 @@ scope: >
   competitive contact, which every classification allows; rung 40 holds the
   Safety Gate for body checking, which happens only where the governing
   body's or league's rules allow it and only after a certified coach signs
-  off. Full gear with a HECC-certified helmet and full facemask is part of
-  every rung. Roller and inline hockey, field hockey and ringette belong to
+  off. Full gear with a HECC-certified helmet and full facemask and a neck
+  laceration protector is part of every rung. Officiating sits beside the
+  playing path: USA Hockey's entry officiating level (Level 1) around rung
+  50, where the learner may first work younger players' games, Levels 2 and
+  3 around 60 to 70, Level 4 around 80, and top professional or IIHF
+  officiating beyond 100 (proposals until an officiating expert confirms). Roller and inline hockey, field hockey and ringette belong to
   their own ladders; general fitness to Fitness and Strength; coaching as a
   career across sports to a Coaching ladder. Rung 100 is a highly capable
   professional or national-team player at the start of a working life.
@@ -82,6 +87,11 @@ credential_crosswalk:
     rung: 80
     url: https://portal.usahockey.com/cx/president/hockey-devlopment/coaching_education_program_overview.pdf
     note: About rungs 80 to 100; the overview says coaches of national tournament teams complete it and need no further level clinics after it. Level 5 was not described on the page opened and is placed past 100 until confirmed. Proposal until USA Hockey or a maintainer confirms.
+  - credential: Officiating Level 1 (entry level)
+    issuer: USA Hockey
+    rung: 50
+    url: https://www.usahockey.com/page/show/902067-officiating-program-information
+    note: About this rung, beside the rung 50 can-do on working entry-level games as a registered official. The page opened shows Levels 1 to 4, Level 1 as the entry level for new officials, online education modules at Levels 2 to 4, and SafeSport training and background screening by age. It does not say which games each level may work. Levels 2 to 4 are placed in the scope (about 60 to 80). Proposal until USA Hockey or a maintainer confirms.
 sources:
   - title: Official rules (rulebook PDF, including Section Three on equipment)
     publisher: USA Hockey
@@ -107,6 +117,14 @@ sources:
     publisher: USA Hockey
     url: https://www.usahockeyrulebook.com/page/show/1084648-rule-604-body-checking
     used_for: where a learner finds the current body checking rule (ways to learn at 20, 25 and 40)
+  - title: Neck laceration protectors required (news article)
+    publisher: USA Hockey
+    url: https://www.usahockey.com/news_article/show/1314371
+    used_for: the neck laceration protector on every rung (required of youth, girls', high school and junior players in games and practices, and of on-ice officials who are minors; recommended for adult hockey)
+  - title: Officiating program information
+    publisher: USA Hockey
+    url: https://www.usahockey.com/page/show/902067-officiating-program-information
+    used_for: officiating levels in the scope and the crosswalk (Levels 1 to 4, Level 1 as the entry level)
   - title: Coaching Education Program overview
     publisher: USA Hockey
     url: https://portal.usahockey.com/cx/president/hockey-devlopment/coaching_education_program_overview.pdf
