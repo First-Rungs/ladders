@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `animal-science` Animal Science (field, authored; Food & farming; parent of: goat-raising, livestock-showing, small-animal-care; youth sources: merit badge: Animal Science; 4-H: Animals; **likely Safety Gate:** large animals, zoonoses) · merged: [PR #326](https://github.com/First-Rungs/ladders/pull/326), review: PASS WITH FIXES
-2. [ ] `goat-raising` Raising Goats (skill, authored; Food & farming; counts toward: animal-science (this batch), livestock-and-ranching; youth sources: 4-H: Goats; **likely Safety Gate:** large animals, hygiene)
+2. [x] `goat-raising` Raising Goats (skill, authored; Food & farming; counts toward: animal-science (this batch), livestock-and-ranching; youth sources: 4-H: Goats; **likely Safety Gate:** large animals, hygiene) · merged: [PR #336](https://github.com/First-Rungs/ladders/pull/336), review: PASS WITH FIXES
 3. [ ] `livestock-showing` Showing Livestock (skill, authored; Food & farming; counts toward: animal-science (this batch), livestock-and-ranching; **likely Safety Gate:** large animals in the ring)
 4. [ ] `small-animal-care` Rabbits and Small Pets (skill, authored; Food & farming; counts toward: animal-science (this batch); youth sources: 4-H: Rabbits)
 5. [ ] `world-cuisines` World Cuisines (skill, authored; Food & farming; counts toward: culinary-arts; **likely Safety Gate:** knives and heat (Culinary Arts 15 pattern); allergens)
@@ -44,6 +44,14 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - animal-science: `feeds` back-links: add `animal-science` to `feeds` on `biology` (listed in its builds_on). Livestock and Ranching and Veterinary Medicine could list `animal-science` in `builds_on` or related ladders (this ladder lists both in its `feeds`).
 - animal-science: when goat-raising, livestock-showing and small-animal-care merge, consider adding them to Animal Science's related ladders (named in scope already).
 - animal-science: institutions.csv rows if missing: Society for Science (ISEF Animal Sciences finalist, crosswalked at 60); American Society of Animal Science (Ag Guide, cited source); ARPAS (shared with Livestock and Ranching).
+- goat-raising: no new Safety Gate. The ladder reuses the Livestock and Ranching rung 35 rule (bucks, especially in the breeding season, and does with newborn young stay with adults; calm, halter-trained goats only, with an adult beside the learner). Hoof trimming (rung 4), kidding and milking (rung 5) are always done with an adult beside the learner, so they carry safety entries rather than a gate. Q fever, orf and raw milk (pasteurize, as the CDC advises) are safety entries.
+- goat-raising: `feeds` back-links: add `goat-raising` to `feeds` (or related ladders) on `livestock-and-ranching` (live) and `animal-science` (once merged; its scope already names Raising Goats).
+- goat-raising: ICON-MAP row `goat-raising,goat-raising` (own icon: goat head in ink with a Rung Green beard).
+- goat-raising: voice check. The goat term "kid" trips check 9; the ladder says "newborn young" or "newborn" and uses the term once, in curly quotes, in the life-stage vocabulary (rung 1, 1-head-1). A VOICE_ALLOW entry for goat terms ("goat kid", "doe kids") could be considered at consolidation; "kidding" passes as is.
+- goat-raising: institutions.csv rows if missing: University of Rhode Island Northeast Small Ruminant Parasite Control program (FAMACHA certificate of competence, crosswalked at rung 4); University of Minnesota Extension 4-H (goat project, rung 5).
+- goat-raising: the sources cite firstrungs.org/ladders/animal-science/, which resolves only once Animal Science merges.
+- goat-raising: (Independent Review, PR #336) agrees no new Safety Gate is needed. Institutions.csv candidate also: New York State 4-H Animal Science Programs, Cornell University (Goat Hoof Trimming fact sheet, cited at rung 4). Animal Science has now merged (#326), so its `feeds` back-link and the firstrungs.org/ladders/animal-science/ source resolve once the site rebuilds.
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
+- goat-raising: PR #336, review PASS WITH FIXES, 21 web fetches (draft and review).

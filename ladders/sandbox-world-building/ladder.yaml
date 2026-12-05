@@ -1,0 +1,57 @@
+id: sandbox-world-building
+name: Sandbox World Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: game-development
+summary: Building in open-ended block and sandbox games, from planned creative builds and in-game machines made from switches and logic to shared worlds with friends and playtested maps that other players enjoy.
+why_it_matters: Sandbox games are where many young people first plan, build and test something large. Building in them teaches design, spatial planning, logic circuits and teamwork, and making a map for others is a real step into game and level design.
+scope: 'Building in sandbox games such as block-building worlds: planned creative builds, in-game logic and machines, commands and simple scripting where the game offers them, collaborative invite-only worlds on private servers or hosted realms (public servers are outside this ladder), and designing, playtesting and sharing custom maps. Changing a game with mods belongs to Game Modding; whole games to Game Development; architecture outside games to Architecture.'
+rungs:
+- slug: planned-builds
+  name: Planned Builds
+- slug: working-machines
+  name: Working Machines
+- slug: shared-worlds
+  name: Shared Worlds
+- slug: maps-for-other-players
+  name: Maps for Other Players
+counts_toward:
+- ladder: game-development
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - game-development
+  - game-modding
+  - architecture
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Minecraft Education lessons, such as Minecraft Boolean Logic
+  publisher: Microsoft (Minecraft Education)
+  url: https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic
+  used_for: in-game logic circuits as a way into Boolean logic (rung 2; an example, not an endorsement)
+- title: Circuits
+  publisher: Khan Academy
+  url: https://www.khanacademy.org/science/physics/circuits-topic
+  used_for: the real circuits that in-game switches, wires and lamps model (rung 2)
+- title: Minecraft for parents
+  publisher: Mojang Studios
+  url: https://www.minecraft.net/en-us/parents
+  used_for: the parent-set multiplayer, chat and privacy controls named at rungs 3 and 4 (an example of a platform's own controls)
+- title: Game Design merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/game-design
+  used_for: prototyping, repeated playtests and blind tests with written instructions (rung 4; cited, never copied)
+- title: Game Development field ladder, rung 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/game-development/
+  used_for: calibration; the top rung meets every can-do of the field's rung 20
+license: CC-BY-4.0
