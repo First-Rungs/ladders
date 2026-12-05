@@ -69,7 +69,7 @@ The learner wants more broken-pattern Mini Rex for next year's fair. They draw a
 
 ## Evidence
 
-A breeding and litter record with a written plan for the young, a pedigree read aloud, a Punnett square for a real pairing, and a judging placing with spoken reasons (mentor-attested; a placing in a 4-H or ARBA youth judging contest is outside evidence of the judging can-do).
+A breeding and litter record with a written plan for the young, a pedigree read aloud, a Punnett square for a real pairing, and a judging placing with spoken reasons (mentor-attested; a placing in a 4-H or youth breed-club judging contest is outside evidence of the judging can-do).
 
 ## Not yet
 
