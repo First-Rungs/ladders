@@ -1,0 +1,58 @@
+id: debate-basics
+name: Debate
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: debate-and-rhetoric
+summary: Arguing a side of a question against an opponent under fair rules, from giving reasons and hearing the other side to researching both sides of a motion and debating a full round in a recognised format before a judge.
+why_it_matters: Debate teaches a young person to back a claim with evidence, listen closely to people who disagree, answer them fairly and accept a judge's decision. Those habits serve every field where people have to decide something together.
+scope: 'Competitive and classroom debate for beginners: claims, reasons and evidence, turns and times, note-taking on the other side''s arguments, rebuttal, research on both sides of a motion, cross-examination, and one recognised format (such as public forum, parliamentary or Lincoln-Douglas). Rhetoric, argument theory and advanced competition belong to the Debate and Rhetoric field ladder; a solo speech belongs to Giving a Speech; essays belong to Essay Writing.'
+rungs:
+- slug: two-sides
+  name: Two Sides
+- slug: classroom-debate
+  name: A Classroom Debate
+- slug: research-both-sides
+  name: Research Both Sides
+- slug: a-full-round
+  name: A Full Round
+counts_toward:
+- ladder: debate-and-rhetoric
+  rung: 30
+- ladder: public-speaking
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - debate-and-rhetoric
+  - public-speaking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Middle School Competition Events Guide
+  publisher: National Speech & Debate Association
+  url: https://www.speechanddebate.org/wp-content/uploads/Middle-School-Competition-Events-Guide.pdf
+  used_for: the debate events open to middle school students (Lincoln-Douglas, policy, public forum, Congressional and extemporaneous debate) as the range of beginner formats (rungs 2 and 4; cited, never copied)
+- title: 'Start Here: Teaching Public Forum'
+  publisher: National Speech & Debate Association
+  url: https://speechanddebate.org/wp-content/uploads/Start-Here-Teaching-Public-Forum.pdf
+  used_for: how beginners prepare cases for both sides of a resolution and take notes on a round (rungs 3 and 4)
+- title: High School Competition Events Guide
+  publisher: National Speech & Debate Association
+  url: https://www.speechanddebate.org/wp-content/uploads/High-School-Competition-Events-Guide.pdf
+  used_for: where this ladder stops and competitive high school debate in the field ladder begins
+- title: Debate styles
+  publisher: Yale Debate Association
+  url: https://www.yaledebate.org/debate-styles
+  used_for: the range of formats (policy, parliamentary, British Parliamentary) beyond the beginner formats used here
+- title: College and Career Readiness Anchor Standards for Speaking and Listening (Common Core, as adopted by California)
+  publisher: California Department of Education
+  url: https://www.cde.ca.gov/be/st/SS/elaanchorstandards.asp
+  used_for: evaluating a speaker's point of view, reasoning and use of evidence (cited, never copied)
+license: CC-BY-4.0
