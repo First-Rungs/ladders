@@ -1,0 +1,101 @@
+id: fire-building
+name: Fire Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fire-building
+summary: >
+  Building, tending and putting out small campfires in existing fire rings and
+  fire pans where fires are allowed: from checking the day's fire rules and
+  helping an adult, through lighting a first fire with an adult beside the
+  learner and tending one safely without an adult at the fire, to lighting fires
+  in damp weather, with a ferrocerium rod, and teaching others to do the same.
+why_it_matters: >
+  A small fire, well made and put out cold, warms a camp and brings a group
+  together; a careless one can burn a forest. A young person who knows when not
+  to light a fire, keeps it small and leaves it cold protects the people, the
+  land and the camps that come after.
+scope: >
+  Campfires in existing fire rings and fire pans, at campgrounds, group camps
+  and backyard fire pits where the rules allow them: finding and following the
+  day's fire rules, burn bans and fire danger; the site and a cleared safety
+  circle; water and a shovel at hand; tinder, kindling and fuel wood; laying a
+  fire and lighting it with matches and a lighter; keeping it small; putting it
+  out until it is cold to the touch; storing matches and lighters; reporting a
+  wildfire; and teaching others. A ferrocerium rod and one other match-free
+  method come only at the top rung. Accelerants (lighter fluid, gasoline, other
+  flammable liquids) are never used on this ladder. Knife and axe work are not
+  taught here: the learner uses wood that is already the right size or breaks
+  by hand. Cooking over a fire belongs to the Outdoor Cooking skill ladder
+  (Coals and Grill and Dutch Oven); camp stoves to Outdoor Cooking and
+  Wilderness Skills rung 30. Fire for warmth or signals in an emergency belongs
+  to the Wilderness Survival skill ladder (not yet drafted). New fire rings,
+  mound fires and fires outside an existing ring or pan are out of scope.
+  Camping belongs to the Camping skill ladder and the Wilderness Skills field
+  ladder; minimum-impact choices about whether to have a fire at all to the
+  Low-Impact Outdoor Ethics skill ladder. Every fire on this ladder is lit only
+  where and when the local fire rules of the day allow it, never during a burn
+  ban or a red flag warning, with an adult always in camp.
+rungs:
+  - slug: fire-safety-helper
+    name: Fire Safety Helper
+  - slug: first-fire-with-an-adult
+    name: First Fire with an Adult
+  - slug: tends-a-fire
+    name: Tends a Fire
+  - slug: fire-in-hard-conditions
+    name: Fire in Hard Conditions
+  - slug: teaches-fire-safety
+    name: Teaches Fire Safety
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [outdoor-cooking, camping, wilderness-skills]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Firem'n Chit
+    issuer: Scouting America
+    rung: 3
+    url: https://www.scouting.org/awards/awards-central/firemn-chit
+    note: About this rung. The chit lets a Scout carry fire-lighting devices and build campfires after showing a leader that they understand the fire use and safety rules (permits, existing fire sites, water or a shovel close by, never leaving a fire unattended, a cold-out test, reporting wildfire); it can be taken away. Cited as Scouting America's; First Rungs does not use its name for any rung. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Wilderness Survival merit badge (fire requirement only)
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/wilderness-survival/
+    note: Only the badge's fire requirement sits here. That requirement asks for three fires by three different methods other than matches; rung 5 asks for two methods, so the badge goes beyond the rung on this point and the learner adds a third method to meet it. the badge's shelter, signals and survival requirements belong to the Wilderness Survival skill ladder and Wilderness Skills rung 40. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Campfire safety
+    publisher: Smokey Bear (USDA Forest Service, National Association of State Foresters and the Ad Council)
+    url: https://smokeybear.com/campfire-safety
+    used_for: the backbone of rungs 1 to 3 (checking restrictions first, an existing ring, clearance from tents, branches and plants, a small fire, water, a bucket and a shovel at hand, tinder, kindling and fuel, matches or a lighter and never flammable liquids, nothing but wood in the fire, and putting out with water and stirring until cool to the back of the hand); cited by topic, never copied
+  - title: Firem'n Chit
+    publisher: Scouting America
+    url: https://www.scouting.org/awards/awards-central/firemn-chit
+    used_for: calibrating the Safety Gate at rung 3 (a youth program's own step before a Scout carries fire-lighting devices and builds fires); cited by topic, never copied, and its name is not used for any rung
+  - title: Wilderness Survival merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/wilderness-survival/
+    used_for: rung 5 (lighting fires by methods other than matches) and the hand-off of emergency fire to the Wilderness Survival skill ladder; cited by topic only
+  - title: Fire Restrictions (Yosemite National Park)
+    publisher: National Park Service
+    url: https://www.nps.gov/yose/planyourvisit/firerestrictions.htm
+    used_for: an example of how a park's fire rules work (fires only in existing rings or grates in many places, set hours, no green or wet wood or cones and needles, stoves allowed when wood fires are not, fires always attended and fully out, restrictions that start and stop with conditions); rungs 1, 3 and 4
+  - title: Leave No Trace Seven Principles
+    publisher: National Park Service
+    url: https://www.nps.gov/articles/leave-no-trace-seven-principles.htm
+    used_for: campfire impact choices (existing rings, fire pans, small fires of dead and down wood, a stove where fires are not wise) at rungs 3 and 4
+  - title: The 7 Principles
+    publisher: Leave No Trace Center for Outdoor Ethics
+    url: https://lnt.org/7-principles
+    used_for: the principle on minimizing campfire impact, cited by topic at rung 4
+  - title: First Aid online course
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/first-aid/first-aid-training/first-aid-online
+    used_for: first aid for small burns at rungs 2 and 3
+license: CC-BY-4.0
