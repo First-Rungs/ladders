@@ -35,7 +35,7 @@ ways_to_learn:
   sponsor: false
 - kind: course
   title: Day of AI lessons (MIT RAISE)
-  url: https://raise.mit.edu/resources/curricula/page/7
+  url: https://raise.mit.edu/resources/curricula/day-of-ai/
   sponsor: false
 - kind: course
   title: Learning How to Learn (Coursera, from Deep Teaching Solutions)

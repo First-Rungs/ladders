@@ -66,4 +66,4 @@ Uses AI for everything, even sums; writes one-line requests and accepts the resu
 - `using-ai-tools-4-heart-1`: Ask about a time they stopped and what they did instead.
 
 ## Safety
-None for this rung beyond everyday care.
+Every AI tool used, including a second one for comparing, is one the school provides or a parent approves, used within that service's own sign-up rules, with privacy settings chosen with a parent. Nothing private about the learner or others goes into a request.

@@ -27,6 +27,8 @@ next:
 - ladder: using-ai-tools
   rung: right-tool-good-request
 safety:
+- can_do: using-ai-tools-3-hands-1
+  why: Image and voice generators have their own sign-up rules and many do not allow younger users; the learner uses a tool the school provides or a parent approves and sets up, with nobody's face, voice or name put in without permission.
 - can_do: using-ai-tools-3-heart-1
   why: Fake images and voices of real people can be bullying and can be against the law; any such incident goes to a trusted adult the same day.
 credentials: []
@@ -45,7 +47,7 @@ ways_to_learn:
   sponsor: false
 - kind: program
   title: Day of AI (MIT RAISE)
-  url: https://raise.mit.edu/resources/curricula/page/7
+  url: https://raise.mit.edu/resources/curricula/day-of-ai/
   sponsor: false
 ---
 
