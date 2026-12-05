@@ -23,10 +23,12 @@ scope: >
   language is another one, in any variety of English, plus translating and
   interpreting at the top rungs. Reading and writing for learners who grow up
   speaking English belong to the Reading and Writing ladders; conversation
-  practice on its own is the English Conversation skill ladder. In US schools,
-  English learners are often placed on the WIDA levels and ACCESS for ELLs
-  test (https://wida.wisc.edu/), which describe academic English at school and
-  are not placed here. Place each skill on its own, as the standards do.
+  practice on its own is the English Conversation skill ladder. In many US
+  states, English learners at school are placed on the WIDA English language
+  proficiency levels through the ACCESS for ELLs test (https://wida.wisc.edu/).
+  WIDA describes the English that school subjects ask for, on its own scale
+  and for its own purpose, so this ladder does not convert WIDA levels to
+  rungs. Place each skill on its own, as the standards do.
   Beyond 100 (a note, not a rung): English that educated native speakers would
   take for their own across every setting, such as the top of the US
   government ILR scale (https://www.govtilr.org/Skills/ILRscale2.htm).
@@ -48,8 +50,10 @@ external_standard:
       Eight exams, each set by its publisher at one CEFR level: Pre A1
       Starters, A1 Movers and A2 Flyers for younger learners, then A2 Key, B1
       Preliminary and B2 First (each with a version for schools), C1 Advanced
-      and C2 Proficiency. Placed through each exam's CEFR level; B1 and B2
-      each span two rungs, and Pre A1 sits at rung 10 (First Rungs' placement).
+      and C2 Proficiency. Placed through each exam's CEFR level; a strong or
+      weak result can be certified at the level above or below, and then the
+      certified level places it. B1 and B2 each span two rungs, and Pre A1
+      sits at rung 10 (First Rungs' placement).
     level_mapping:
       - external_level: Pre A1 Starters
         rung: 10
