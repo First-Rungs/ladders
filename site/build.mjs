@@ -866,8 +866,8 @@ write('contribute/maintain', page({ title: 'Become a maintainer', desc: 'How a c
 <h1>Become a maintainer</h1><p class="lede">You have reviewed a ladder. If you practice the field at a high level, you can help look after it.</p>
 ${videoBlock('maintainer', 'Become a maintainer: a short orientation')}
 <h2>What maintainers do</h2><p>Maintainers approve changes to the ladders of one field, never their own. They keep its Safety Gates in place, check every rung, link and named credential once a year, and welcome and credit new contributors. Each field has two or three maintainers, who are peers.</p>
-<h2>Who can become one</h2><p>Someone who works, or has worked, at the top of the ladder (rung 80 or above), shown by a public professional record; who has reviewed a ladder in the field; who accepts the <a href="/conduct/">code of conduct</a> and the open license; and who declares any interest that could bias a decision.</p>
-<p>Nothing about a maintainer is published until they agree in writing. The step-by-step maintainer path is a Draft, open for comment.</p>
+<h2>Who can become one</h2><p>Someone who works, or has worked, at the top of the ladder (rung 80 or above on a field ladder, or the last rung of a skill ladder), shown by a public professional record; who has reviewed a ladder in the field; who accepts the <a href="/conduct/">code of conduct</a> and the open license; who declares any interest that could bias a decision; and who can acknowledge review requests within 14 days and take part in the six-monthly activity check.</p>
+<p>Nothing about anyone is published as a maintainer until they agree in writing. The step-by-step <a href="${REPO}/pull/124">maintainer path</a> is a Draft, open for comment.</p>
 <p class="actions"><a class="btn primary" href="/contribute/nominate/">Nominate yourself</a> <a class="btn secondary" href="/governance/">How maintainers are chosen</a></p>` }));
 
 // Docs pages, built from the repo's own files so the site and the repo never drift apart.

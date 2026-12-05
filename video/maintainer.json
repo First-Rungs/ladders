@@ -14,46 +14,56 @@
     {
       "id": "maintained",
       "lines": [
-        "A ladder is expert reviewed once named experts have reviewed it, rung by rung.",
-        "It is expert maintained once named experts look after it, and keep it current as the field, its credentials and its safety practice change."
+        "A ladder is Expert reviewed once named experts have reviewed it, rung by rung.",
+        "It is Expert maintained once named experts look after it.",
+        "They keep it current as the field, its credentials and its safety practice change."
       ]
     },
     {
       "id": "duties",
       "lines": [
         "Maintainers approve changes to the ladders of one field.",
-        "They keep its Safety Gates in place, check every rung, link and credential once a year, and welcome new contributors.",
+        "They keep its Safety Gates in place, and check every rung, link and credential once a year.",
+        "They welcome new contributors.",
         "Each field has two or three maintainers, who are peers."
       ]
     },
     {
       "id": "who",
       "lines": [
-        "A maintainer works, or has worked, at the top of the ladder: rung eighty or above.",
-        "They have reviewed a ladder in the field, accept the code of conduct and the open license, and declare any interest that could bias a decision."
+        {
+          "text": "A maintainer works, or has worked, at the top of the ladder: rung 80 or above.",
+          "say": "A maintainer works, or has worked, at the top of the ladder: rung eighty or above."
+        },
+        "They have reviewed a ladder in the field, and accept the code of conduct and the open license.",
+        "They declare any interest that could bias a decision."
       ]
     },
     {
       "id": "path",
       "lines": [
-        "The path is short. First, nominate yourself.",
-        "The field's maintainers, or the steering group, check your public professional record, and a full review of the ladder serves as your trial review.",
+        "First, nominate yourself.",
+        "The field's maintainers, or the steering group, check your public professional record.",
+        "A full review of the ladder serves as your trial review.",
+        "The field's maintainers then vote, or the steering group decides where a field has none.",
         "A person, never an automated process, sends the invitation.",
-        "Nothing about you is published until you agree in writing."
+        "Nothing about you is published as a maintainer until you agree in writing."
       ]
     },
     {
       "id": "never",
       "lines": [
-        "Maintainers never use the role to sell their services, never collect data about learners, and never arrange mentoring through First Rungs."
+        "Maintainers never use the role to sell their services.",
+        "They never collect data about learners, and never arrange mentoring through First Rungs."
       ]
     },
     {
       "id": "cta",
       "lines": [
+        "If you want to keep your field's ladder accurate and safe, nominate yourself.",
         {
-          "text": "If you want to keep your field's ladder accurate and safe, nominate yourself at firstrungs.org/contribute/nominate.",
-          "say": "If you want to keep your field's ladder accurate and safe, nominate yourself at first rungs dot org, slash contribute, slash nominate."
+          "text": "Go to firstrungs.org/contribute/nominate.",
+          "say": "Go to first rungs dot org, slash contribute, slash nominate."
         },
         "Thank you for helping young people see what mastery takes."
       ]

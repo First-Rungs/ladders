@@ -15,7 +15,10 @@
       "id": "scale",
       "lines": [
         "First Rungs is an open standard that describes what mastery takes in every field.",
-        "Each ladder runs from zero, knowing nothing, to one hundred, master level.",
+        {
+          "text": "Each field ladder runs from 0, knowing nothing, to 100, master level.",
+          "say": "Each field ladder runs from zero, knowing nothing, to one hundred, master level."
+        },
         "Young people explore many fields on the lower rungs, commit to one, and climb toward mastery."
       ]
     },
@@ -58,7 +61,7 @@
           "text": "Pick a ladder in your field, and start your review at firstrungs.org/contribute.",
           "say": "Pick a ladder in your field, and start your review at first rungs dot org, slash contribute."
         },
-        "Find what you were born to do, and help young people find theirs."
+        "Help young people see what mastery takes in your field."
       ]
     }
   ]
