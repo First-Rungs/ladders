@@ -14,16 +14,16 @@ can_dos:
   mentor_check: Give two sets of conditions, one fine and one not, and ask which they would paddle in and why.
 - id: kayaking-2-hands-1
   facet: hands
-  text: Can launch and land a sit-on-top or recreational sit-inside kayak without dragging it or dropping it, and get in and out with weight low and centred, as an adult steadies the boat.
-  mentor_check: Watch a launch and a landing and note the entries and exits.
+  text: Can launch and land a sit-on-top or recreational sit-inside kayak without dragging it or dropping it, and get in and out with weight low and centred, as an adult steadies the boat, never standing up in a floating kayak.
+  mentor_check: Watch a launch and a landing and note the entries and exits, and that the learner stays seated once afloat.
 - id: kayaking-2-hands-2
   facet: hands
-  text: Can hold a double-bladed paddle correctly (blades square to each other, hands a comfortable width apart, the right blade face forward) and paddle forward in a fairly straight line, stop, turn and back up on calm, shallow water inside the marked area, in a fastened life jacket.
+  text: Can hold a double-bladed paddle the right way up and the right way round, as the instructor shows, and paddle forward in a fairly straight line, stop, turn and back up on calm, shallow water inside the marked area, in a fastened life jacket.
   mentor_check: An instructor watches the grip and a short course of buoys and notes each move.
 - id: kayaking-2-hands-3
   facet: hands
-  text: Can sit tall in the kayak with feet on the footrests or in the foot wells and knees relaxed, and stay balanced while a partner paddles alongside and passes a water bottle, with an instructor nearby.
-  mentor_check: Watch the seated position and the pass from the side and note whether the learner stays upright and relaxed.
+  text: Can paddle beside a partner's kayak on calm water inside the marked area, keeping pace and a safe gap, and call simple signals (stop, slow down, turn back) clearly and calmly so the partner can act on them.
+  mentor_check: Watch a short paired paddle and note the spacing, and whether each signal is called clearly and answered.
 - id: kayaking-2-heart-1
   facet: heart
   text: Can tell the instructor when they are cold, tired or afraid, before being asked, and stay beside the group instead of racing ahead.
@@ -37,9 +37,9 @@ next:
 - ladder: kayaking
   rung: paddle-solo
 safety:
-- can_do: kayaking-2-head-2
-  why: Launching and landing happen on calm, shallow, warm water with a qualified adult or certified instructor in charge and an instructor or rescue boat within reach. Life jackets stay fastened. No kayak goes out alone. Capsize practice is not part of this rung. A spray skirt is not worn at this rung.
 - can_do: kayaking-2-hands-1
+  why: Launching and landing happen on calm, shallow, warm water with a qualified adult or certified instructor in charge and an instructor or rescue boat within reach. Life jackets stay fastened. No kayak goes out alone. Capsize practice is not part of this rung. A spray skirt is not worn at this rung.
+- can_do: kayaking-2-hands-2
   why: The paddle stays inside the marked calm-water area, in sight of the instructor, life jackets fastened, never alone. Wind and cold water can turn a pleasant paddle into an emergency, so the adult in charge sets the limits. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.
 credentials: []
 ways_to_learn:
@@ -63,11 +63,11 @@ ways_to_learn:
 
 ## Summary
 
-The learner launches, paddles, turns, stops and lands a sit-on-top or recreational kayak with a double-bladed paddle on calm, shallow water, in a fastened life jacket, with a qualified adult in charge. The learner checks the weather before going out and speaks up early.
+The learner launches, paddles, turns, stops and lands a sit-on-top or recreational kayak with a double-bladed paddle on calm, shallow water, in a fastened life jacket, with a qualified adult in charge. The learner paddles beside a partner, calling clear signals, checks the weather before going out and speaks up early.
 
 ## What it looks like
 
-On a pond with a rope-marked area, the learner sits tall in a sit-on-top kayak, holds the paddle with both hands evenly spaced, paddles a short course around buoys and lands without scraping the bottom. Before launching, the learner reads the sky and the wind and says whether the group should go. When a partner drifts close, the learner calls out calmly and turns away.
+On a pond with a rope-marked area, the learner sits tall in a sit-on-top kayak, holds the paddle the way the instructor showed, paddles a short course around buoys and lands without scraping the bottom. Before launching, the learner reads the sky and the wind and says whether the group should go. When a partner drifts close, the learner calls out calmly and turns away.
 
 ## Evidence
 
@@ -75,7 +75,7 @@ An instructor or qualified adult signs off a short beginner session or course on
 
 ## Not yet
 
-The learner grips the paddle with blades twisted or the wrong face forward, leans far over the side, drifts into other boats, stands up, leaves straps loose, goes past the marked area, hides being cold or afraid, or cannot say why they would stay ashore in wind or lightning.
+The learner holds the paddle upside down or back to front, paddles out of reach of the partner or too close to them, leans far over the side, drifts into other boats, stands up, leaves straps loose, goes past the marked area, hides being cold or afraid, or cannot say why they would stay ashore in wind or lightning.
 
 ## How a mentor checks it
 
@@ -83,9 +83,9 @@ Water skills are checked by a certified paddling instructor, coach or qualified 
 
 - `kayaking-2-head-1`: Ask them to repeat the area, the stop signal and the help signal before the session, then ask what they do if the kayak tips.
 - `kayaking-2-head-2`: Give two sets of conditions, one fine and one not, and ask which they would paddle in and why.
-- `kayaking-2-hands-1`: Watch a launch and a landing and note the entries and exits.
+- `kayaking-2-hands-1`: Watch a launch and a landing and note the entries and exits, and that the learner stays seated once afloat.
 - `kayaking-2-hands-2`: An instructor watches the grip and a short course of buoys and notes each move.
-- `kayaking-2-hands-3`: Watch the seated position and the pass from the side and note whether the learner stays upright and relaxed.
+- `kayaking-2-hands-3`: Watch a short paired paddle and note the spacing, and whether each signal is called clearly and answered.
 - `kayaking-2-heart-1`: Ask the instructor whether the learner spoke up and kept to the group; ask the learner what they said.
 
 ## Safety
