@@ -51,9 +51,12 @@ external_standard:
       grammar, reading and listening; no speaking or writing. Score reports
       for passing examinees now show a CEFR level for reference, set by total
       score and covering only the CEFR's linguistic and reception areas
-      (announced by the Japan Foundation). Placed through that reference and
-      this ladder's CEFR placement (First Rungs' placement, not the Japan
-      Foundation's); N3, N2 and N1 each split by the reference score.
+      (announced by the Japan Foundation). The Japan Foundation sets only the
+      CEFR reference level; every rung below is First Rungs' placement, made
+      through that reference and this ladder's CEFR placement. N3, N2 and N1
+      are each split by the reference score, and where two JLPT levels share a
+      CEFR level the higher JLPT level takes the upper rung (First Rungs'
+      choice).
     level_mapping:
       - external_level: N5
         rung: 20
@@ -149,7 +152,7 @@ credential_crosswalk:
     issuer: The Japan Foundation and Japan Educational Exchanges and Services
     rung: 20
     url: https://www.jlpt.jp/e/
-    note: Listed here at N5 (rung 20). N4 sits at 30, N3 at 30 to 40, N2 at 50 to 60 and N1 at 70 to 80, by the reference CEFR level on the score report. Places reading and listening only.
+    note: Listed here at N5 (rung 20). N4 sits at 30, N3 at 30 to 40, N2 at 50 to 60 and N1 at 70 to 80, by the reference CEFR level on the score report (First Rungs' placement). Places vocabulary, grammar, reading and listening only; the JLPT has no speaking or writing section.
   - credential: Seal of Biliteracy
     issuer: Awarded by a US school, district or state
     rung: 40
