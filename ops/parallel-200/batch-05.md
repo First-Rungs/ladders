@@ -9,7 +9,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `drawing-and-painting` Drawing and Painting (field, authored; Arts; parent of: sketching, watercolor; youth sources: merit badge: Art; merit badge: Painting; 4-H: Fine Arts) — [PR #129](https://github.com/First-Rungs/ladders/pull/129), review: PASS WITH FIXES
 2. [x] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art) — [PR #137](https://github.com/First-Rungs/ladders/pull/137), review: PASS WITH FIXES
 3. [x] `watercolor` Watercolor (skill, authored; Arts; counts toward: drawing-and-painting (this batch); youth sources: merit badge: Painting) — [PR #146](https://github.com/First-Rungs/ladders/pull/146), review: PASS WITH FIXES
-4. [~] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art)
+4. [~] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art) — [PR #164](https://github.com/First-Rungs/ladders/pull/164)
 5. [ ] `logo-and-poster-design` Logo and Poster Design (skill, authored; Arts; counts toward: graphic-design; youth sources: merit badge: Graphic Arts)
 6. [ ] `calligraphy-and-lettering` Calligraphy and Lettering (skill, authored; Arts; counts toward: graphic-design)
 7. [ ] `handwriting` Handwriting (skill, authored; Language & communication; counts toward: writing)
@@ -49,4 +49,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - drawing-and-painting: PR #129, review PASS WITH FIXES, about 19 web fetches and searches (curl blocked by the session proxy; links checked by web fetch or reused from Illustration).
 - sketching: PR #137, review pending, 4 web searches and 5 web fetches.
 - watercolor: PR #146, review pending, 2 web searches and 5 web fetches (one refused by Open Library's robots rules).
-- digital-illustration: PR pending, review pending, 1 web search and 7 web fetches.
+- digital-illustration: PR #164, review pending, 1 web search and 7 web fetches.
