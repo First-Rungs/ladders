@@ -17,7 +17,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries) — [#245](https://github.com/First-Rungs/ladders/pull/245), review PASS WITH FIXES
 10. [x] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology) — [#253](https://github.com/First-Rungs/ladders/pull/253), review PASS WITH FIXES
 11. [x] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather) — [#270](https://github.com/First-Rungs/ladders/pull/270), review PASS WITH FIXES
-12. [ ] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather)
+12. [x] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather) — [#279](https://github.com/First-Rungs/ladders/pull/279), review PASS WITH FIXES
 13. [ ] `environmental-science` Environmental Science (field, authored; Sciences & math; youth sources: merit badge: Environmental Science; merit badge: Sustainability)
 14. [ ] `mammal-tracking` Mammal Study and Tracking (skill, authored; Sciences & math; counts toward: wilderness-skills, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Mammal Study)
 15. [ ] `herping` Reptile and Amphibian Study (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Reptile and Amphibian Study; **likely Safety Gate:** venomous species; handling laws; **wording:** catalog display name copies the "Reptile and Amphibian Study" badge title; name the ladder "Reptiles and Amphibians")
@@ -71,6 +71,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `meteorology`: ICON-MAP row `meteorology,meteorology`; add it to `related_ladders.feeds` on physics.
 
+- `weather-observing`: shares `icon: meteorology` (add ICON-MAP row `weather-observing,meteorology` if missing); meteorology already lists it in `feeds`.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -96,3 +98,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `rock-and-mineral-identification`: [#253](https://github.com/First-Rungs/ladders/pull/253), PASS WITH FIXES; counts toward earth-science-and-geology 20; no new Safety Gate; 12 web calls
 
 - `meteorology`: [#270](https://github.com/First-Rungs/ladders/pull/270), PASS WITH FIXES; rung 35 Safety Gate held; 20 web calls (12 draft, 8 review)
+
+- `weather-observing`: [#279](https://github.com/First-Rungs/ladders/pull/279), PASS WITH FIXES; counts toward meteorology 20; no new Safety Gate; 12 web calls
