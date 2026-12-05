@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 2. [x] `simple-machines` Simple Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch)) — merged: [#307](https://github.com/First-Rungs/ladders/pull/307), review PASS WITH FIXES
 3. [x] `brick-building` Brick Building and Construction Sets (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **wording:** name no toy brand) — merged: [#313](https://github.com/First-Rungs/ladders/pull/313), review PASS WITH FIXES
-4. [ ] `rc-cars` RC Cars (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **likely Safety Gate:** LiPo batteries (Robotics 35 pattern); streets)
+4. [x] `rc-cars` RC Cars (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **likely Safety Gate:** LiPo batteries (Robotics 35 pattern); streets) — merged: [#322](https://github.com/First-Rungs/ladders/pull/322), review PASS WITH FIXES
 5. [ ] `rube-goldberg-machines` Chain-Reaction Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch))
 6. [ ] `catapults-and-trebuchets` Catapults and Trebuchets (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **likely Safety Gate:** launch zones; no aiming at people)
 7. [ ] `electrical-engineering` Electrical Engineering (field, authored; Technology; parent of: microcontrollers, electric-motors, solar-power-projects; youth sources: merit badge: Electricity; **likely Safety Gate:** mains voltage never; batteries)
@@ -38,6 +38,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 - **Mechanical Engineering (draft, rung 35): power tools, hot tools and lithium batteries.** As written: a mentor watches each power tool and the drill press several times (eye protection, clamped work) before the learner uses it without an adult in the room; an adult is present for hot glue gun and rotary tool use until sign-off; lithium packs are charged and stored on a fire-safe surface and never left unattended; machines are switched off or batteries disconnected before anyone reaches in; lathes and mills wait for a shop's own training at rung 60. Options: (a) approve as written; (b) also move rung 20 hand tools under the gate; (c) require a school or makerspace shop certification at 35. Recommendation: (a), ruled with the Robotics 35 and Aerospace Engineering gates. Pattern: Robotics 35.
+- **RC Cars (draft, rung 2): lithium battery charging.** As written: an adult charges and stores packs throughout this ladder; the learner unplugs and inspects packs and reports damage, and charges alone only after a mentor signs off on Mechanical Engineering rung 35; a crashed pack is watched before anyone charges it again, and swollen or damaged packs are retired and recycled. Options: (a) approve as written; (b) let the learner charge with an adult watching at rung 2; (c) move the gate to rung 4. Recommendation: (a), ruled with the Mechanical Engineering 35 gate. Pattern: Robotics 35, RC Airplane Flying.
 
 ## Follow-ups
 
@@ -47,9 +48,12 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - institutions.csv: check for SAE International (Formula SAE).
 - Robot Building still cites the old RECF article title; it is now "RECF Competition Programs".
 - ICON-MAP row: `brick-building,brick-building`.
+- ICON-MAP row: `rc-cars,rc-cars`.
+- institutions.csv: consider ROAR (Remotely Operated Auto Racers).
 
 ## Log
 - mechanical-engineering: drafted (15 rungs, 0 to 100 with 5, 15, 25, 35), Independent Review PASS WITH FIXES (rung 35 band saw contradiction, RECF title, FE discipline confirmed), merged as #300.
 - simple-machines: drafted (4 rungs, counts toward mechanical-engineering 10), Independent Review PASS WITH FIXES (movable pulley wording, moved Science Buddies link, Design Squad credit), merged as #307.
 - brick-building: drafted (5 rungs after review, counts toward mechanical-engineering 15), Independent Review PASS WITH FIXES (added a Levers, Pulleys and Ramps rung so the ladder meets field rungs 5 to 15 on its own; brand rule holds), merged as #313.
 - simple-machines: drafted (4 rungs, counts toward mechanical-engineering 10), Independent Review PASS WITH FIXES (movable pulley wording, moved Science Buddies link, Design Squad credit), merged as #307.
+- rc-cars: drafted (4 rungs, counts toward mechanical-engineering 25 with Mechanical Engineering 20 as a prerequisite of rung 4), Independent Review PASS WITH FIXES (cumulative rung claim, adult nearby on every rung, crashed-pack handling), merged as #322. The streets-and-people rule is a standing rule matching Mechanical Engineering 25, not a separate gate.
