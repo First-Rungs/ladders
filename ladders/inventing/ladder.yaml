@@ -1,0 +1,55 @@
+id: inventing
+name: Inventing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: industrial-design
+summary: Turning a problem into a working invention, from noticing what bothers people and sketching many ideas to checking whether an idea is new, building a working prototype safely and testing it with the people it is for.
+why_it_matters: Inventing teaches a learner to look at the world as something that can be improved, to test ideas instead of defending them and to respect other people's ideas and rights. It is the first step toward product design, engineering and starting a business, and the habits carry into any field.
+scope: 'Inventing at home, school and in invention programs: noticing problems, an inventor''s notebook, sketching and simple models, talking with users, checking existing products and patents, the basics of intellectual property, building and testing a working prototype, and presenting an invention. Selling an invention belongs to Entrepreneurship; professional product design and manufacture to Industrial and Product Design.'
+rungs:
+- slug: spot-a-problem
+  name: Spot a Problem
+- slug: sketch-and-model
+  name: Sketch and Model
+- slug: check-the-idea
+  name: Check the Idea
+- slug: build-and-test
+  name: Build and Test
+counts_toward:
+- ladder: industrial-design
+  rung: 20
+- ladder: entrepreneurship
+  rung: 0
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - industrial-design
+  - entrepreneurship
+  - 3d-modeling
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Inventing merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/inventing
+  used_for: 'the shape of a finished skill: improving a product with sketches, talking with users, a detailed sketch and model, a working prototype tested for cost, use, appearance and function, and intellectual property (all four rungs; cited, never copied)'
+- title: Invention Convention Worldwide
+  publisher: The Henry Ford
+  url: https://inhub.thehenryford.org/icw/home
+  used_for: a K-12 invention education program built on the steps of the invention process, from identifying a problem to solving it (rungs 1, 2 and 4)
+- title: Videos and activities for grades K-12
+  publisher: United States Patent and Trademark Office
+  url: https://www.uspto.gov/kids/videos-and-activities-grades-k-12
+  used_for: intellectual property, patents and invention for learners (rungs 3 and 4)
+- title: Industrial and Product Design field ladder, rungs 5 to 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/industrial-design/
+  used_for: calibration; the four rungs together meet every can-do of the field's rungs 5 to 20
+license: CC-BY-4.0
