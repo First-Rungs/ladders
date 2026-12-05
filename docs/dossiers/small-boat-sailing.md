@@ -8,7 +8,7 @@
 
 **Mapping to the parent (every can-do met).**
 - Sailing 5: `sailing-05-head-1` wind and boat sides = SBS 2 head 1; `-05-head-2` seat, boom, heel = SBS 2 head 2; `-05-hands-1` boarding = SBS 2 hands 1; `-05-hands-2` tiller and sheet = SBS 2 hands 2; `-05-heart-1` speaking up = SBS 2 heart 1.
-- Sailing 10 (ropework, kept natural here): `-10-head-1` lines and fittings = SBS 1 head 2; `-10-head-2` choosing a knot = SBS 1 head 2; `-10-hands-1` five knots = SBS 1 hands 1; `-10-hands-2` coil and stow = SBS 1 hands 2; `-10-heart-1` patient knots = SBS 1 heart 1.
+- Sailing 10 (ropework, kept natural here): `-10-head-1` lines and fittings = SBS 1 head 2; `-10-head-2` choosing a knot = SBS 1 head 3; `-10-hands-1` five knots = SBS 1 hands 1; `-10-hands-2` coil and stow = SBS 1 hands 2; `-10-heart-1` patient knots = SBS 1 heart 1.
 - Sailing 15: `-15-head-1` points of sail = SBS 3 head 1; `-15-head-2` tipped boat = SBS 3 head 2; `-15-head-3` boat parts = SBS 1 head 1; `-15-hands-1` steer, tack, stop = SBS 3 hands 1; `-15-hands-2` cleat hitch and stow = SBS 3 hands 2; `-15-heart-1` coaching = SBS 3 heart 1.
 - Sailing 20: `-20-head-1` right of way = SBS 4 head 1; `-20-head-2` forecast = SBS 4 head 2 (reading wind on the water is also SBS 3 head 1); `-20-hands-1` rig, sail, land = SBS 4 hands 1; `-20-hands-2` safety position, irons, tow = SBS 4 hands 2; `-20-hands-3` boat care = SBS 4 hands 3; `-20-heart-1` coming in when called = SBS 4 heart 1.
 
@@ -18,7 +18,7 @@
 
 **Icon decision.** Shares `sailing`. Small-boat sailing is the field's natural first step, a dinghy picture would repeat the sail on a hull, and the ICONS rule says to share in that case. Knots and Lashings may draw its own.
 
-**Placement decisions to check hardest.** (1) Ropework placed in rung 1 of the dinghy ladder so that Sailing 10 is met honestly without a Knots and Lashings dependency. (2) Rung 3 claims the Deep-Water Swimmer prerequisite as Sailing 15 does. (3) Similarity to the parent is highest (about 0.68 by difflib) on the named lists (boat parts, five knots, cleat hitch), which Sailing's rungs and this ladder must both name.
+**Placement decisions to check hardest.** (1) Ropework placed in rung 1 of the dinghy ladder so that Sailing 10 is met honestly without a Knots and Lashings dependency. (2) Rung 3 claims the Deep-Water Swimmer prerequisite as Sailing 15 does. (3) Similarity to the parent: the draft reached about 0.68 by difflib on the named lists (boat parts, five knots, cleat hitch) and copied several Evidence and Not yet sections nearly word for word; Independent Review rewrote them in dinghy terms, and no can-do, mentor check or body section now passes 0.6 against Sailing rungs 0 to 25.
 
 **Not opened.** The Scouting America Safety Afloat text, the Smallboat Sailor (Little Red Book) pages, and any Optimist, Sunfish, ILCA or Club 420 class pages. Boat names appear only as examples.
 

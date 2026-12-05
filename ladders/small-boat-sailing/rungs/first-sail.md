@@ -63,15 +63,15 @@ The learner takes a first sail in a dinghy with an instructor aboard, on calm, s
 
 ## What it looks like
 
-On a sheltered pond or harbor, the learner boards in a fastened life jacket, points into the wind, ducks when the boom crosses, sits where asked as the boat leans, takes the tiller for a few minutes and says when cold, tired or worried.
+From a dinghy on a sheltered pond or harbor, the learner turns to face the breeze, keeps low as the boom passes overhead, moves to the seat the instructor names when the hull heels, steers toward the buoy the instructor picks and speaks up when chilled, tired or uneasy.
 
 ## Evidence
 
-A sailing school, community sailing center or camp records a first supervised sail (mentor-attested).
+The dinghy program's lesson log or the instructor's note shows the first sail, taken with the instructor aboard (mentor-attested).
 
 ## Not yet
 
-The learner stands up in the boat, moves without a word to the instructor, hides being cold or afraid, or wants to go out when no instructor is present.
+The learner gets to the feet while the dinghy is moving, changes seat without asking, keeps quiet about cold or fear, or asks to take the dinghy out with no instructor on the water.
 
 ## How a mentor checks it
 
