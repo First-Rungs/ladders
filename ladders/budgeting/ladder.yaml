@@ -1,0 +1,106 @@
+id: budgeting
+name: Budgeting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: budgeting
+summary: >
+  Planning where money will go before it is spent, and checking afterwards
+  where it went: from writing down money in and money out, to saving toward a
+  goal, to a monthly budget for one's own money, to a budget that holds up when
+  income goes up and down, to helping a family or group plan a shared budget.
+why_it_matters: >
+  Every household and every group that handles money needs someone who can
+  plan it and keep track of it. A young person who can make a budget, follow
+  it, and fix it after a bad month has a habit that protects every money
+  choice that comes later.
+scope: >
+  Tracking money in and out, needs and wants, saving goals, spending plans
+  that include saving and giving, comparing prices on things the learner buys,
+  a monthly budget for the learner's own money, budgeting across a season of
+  uneven income with occasional costs set aside ahead of time, checking a
+  budgeting app or spreadsheet's work, and helping plan a family or group
+  budget. A food budget, grocery lists and unit prices on food belong to the
+  Meal Planning skill ladder. Bank and credit union accounts, interest,
+  credit, investing, insurance and taxes belong to the Personal Finance field
+  ladder. Bookkeeping for a business belongs to Bookkeeping and
+  Entrepreneurship. The ladder never sets a dollar amount or an income target
+  and never recommends a product, app or company. Any household figures used
+  may come from a sample household; nobody needs to share a real family's
+  numbers.
+rungs:
+  - slug: tracks-money-in-and-out
+    name: Tracks Money In and Out
+  - slug: saves-toward-a-goal
+    name: Saves Toward a Goal
+  - slug: runs-a-monthly-budget
+    name: Runs a Monthly Budget
+  - slug: budgets-uneven-income
+    name: Budgets Uneven Income
+  - slug: plans-a-shared-budget
+    name: Plans a Shared Budget
+counts_toward:
+  - ladder: personal-finance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [personal-finance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Consumer Education and Money Management project
+    issuer: 4-H (Cooperative Extension; University of Minnesota Extension, one example)
+    rung: 3
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    note: About the third rung (needs and wants, goals, tracking money in and out, a spending plan). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Money as You Grow
+    publisher: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/
+    used_for: the developmental order of the bottom rungs (choosing how to spend, setting money aside for something wanted, comparing prices and features, keeping personal information private)
+  - title: Money as You Grow, teens to young adults
+    publisher: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/teen-young-adult/
+    used_for: rungs 2 to 4 (setting a goal, finding missing facts and following through; shopping around before buying; keeping personal details private)
+  - title: Your Money, Your Goals toolkit
+    publisher: Consumer Financial Protection Bureau
+    url: https://consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/
+    used_for: rungs 3 to 5 (spending trackers, bill calendars, a cash flow budget and adjusting it, goals for large purchases, spotting red flags and protecting identity)
+  - title: Budgeting with Irregular Income
+    publisher: Penn State Extension
+    url: https://extension.psu.edu/budgeting-with-irregular-income
+    used_for: rung 4 (fixed costs first, a careful income estimate based on low or average months, saving from good periods to cover slow ones, tracking to find small leaks)
+  - title: How Do I Budget for Non-Monthly Expenses
+    publisher: Utah State University Extension, Personal Finance
+    url: https://extension.usu.edu/finance/faq/budget-for-non-monthly-expenses.php
+    used_for: rungs 4 and 5 (listing occasional costs with their due dates and setting aside a share each month until they come due)
+  - title: National Standards for Personal Financial Education (2021)
+    publisher: Council for Economic Education and Jump$tart Coalition
+    url: https://jumpstart.org/education/national-standards/
+    used_for: calibration of the spending and saving can-dos against the grade 4 and grade 8 benchmarks
+  - title: Building blocks of financial capability
+    publisher: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/learn/
+    used_for: rungs 1 and 2 (habits and self-control before knowledge and decision-making)
+  - title: Money Smart for Young People
+    publisher: FDIC
+    url: https://www.fdic.gov/consumer-resource-center/grades-3-5
+    used_for: grade-band calibration of rungs 1 to 3 (needs and wants, saving, spending plans)
+  - title: 4-H Consumer Education and Money Management project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    used_for: rung 3 (a youth project that keeps records of money in and out and plans spending)
+  - title: What's a verification code and why would someone ask me for it?
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it
+    used_for: rung 4 heart-1 (never share a verification code; anyone who asks for one is a scammer)
+  - title: 'merit badge: Personal Management'
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/personal-management
+    used_for: youth source only, for the kinds of budgeting tasks young people take on; no wording or structure reused
+license: CC-BY-4.0
