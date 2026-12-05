@@ -34,12 +34,12 @@ safety: []
 credentials: []
 ways_to_learn:
   - kind: program
-    title: School, community and children's choirs (find one through the American Choral Directors Association)
-    url: https://acda.org/welcome-to-the-acda-world-of-resources
+    title: Voice for Life (Royal School of Church Music), a training scheme for choir singers led by the choir's trainer; materials are paid
+    url: https://www.rscm.org.uk/learn-with-us/voice-for-life-and-singing-awards/
     sponsor: false
   - kind: video
-    title: Song of the Week guided singing video lessons (Sing Up)
-    url: https://singup.org/singing-schools/song-of-the-week
+    title: Sing Up free songs and teaching videos (more with a paid school membership)
+    url: https://singup.org/free-resources
     sponsor: false
   - kind: website
     title: musictheory.net (free lessons and exercises on reading and theory)
@@ -57,7 +57,7 @@ In a school choir rehearsal the learner breathes with the director's upbeat, com
 Several weeks of rehearsals in a choir, seen by its director, and a song learned by ear sung with the group (mentor-attested).
 
 ## Not yet
-Comes in late or keeps singing after the cut-off; talks when the director stops; loses the place in the music and waits for a neighbour to point; sings louder than everyone else so that the learner's own voice stands out.
+Comes in late or keeps singing after the cut-off; talks when the director stops; loses the place in the music and waits for a neighbor to point; sings louder than everyone else so that the learner's own voice stands out.
 
 ## Safety
 None for this rung.

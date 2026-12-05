@@ -42,7 +42,7 @@ ways_to_learn:
     url: https://www.musiciansway.com/
     sponsor: false
   - kind: website
-    title: American Choral Directors Association, resources for choirs and student honor choirs
+    title: American Choral Directors Association, resources for choir directors and student honor choirs
     url: https://acda.org/welcome-to-the-acda-world-of-resources
     sponsor: false
   - kind: article

@@ -10,19 +10,19 @@ can_dos:
     mentor_check: Open a two-part score and ask them to point to their line, name a few notes and count a bar.
   - id: choir-singing-3-hands-1
     facet: hands
-    text: Can hold their part in a round, a descant or a two-part song while a neighbour sings a different part.
+    text: Can hold their part in a round, a descant or a two-part song while a neighbor sings a different part.
     mentor_check: Sing the other part beside them and listen for whether they keep their own.
   - id: choir-singing-3-hands-2
     facet: hands
-    text: Can take a starting note from a piano or pitch pipe, find their own first note from it, and sing a short passage of their part from the score at a steady tempo with only a few slips.
-    mentor_check: Give the starting note and listen to them sing a short passage they have practiced.
+    text: Can take a starting note from a piano or pitch pipe, find their own first note from it, and sing their part of a short piece from the score at a steady tempo with only a few slips.
+    mentor_check: Give the starting note and listen to them sing their part of a short piece they have practiced, from the score.
   - id: choir-singing-3-hands-3
     facet: hands
     text: Can blend with the section by shaping the same vowels, matching its volume and listening so that no single voice sticks out.
     mentor_check: Listen to the section with and without them and ask what they changed to fit in.
   - id: choir-singing-3-heart-1
     facet: heart
-    text: Can practice their part at home with a simple plan, using the score, a rehearsal track or a recording of the part, and say what got better before the next rehearsal.
+    text: Can practice their part alone at home with a simple plan (a warm-up, the hard spot, then the whole part), using the score, a rehearsal track or a recording of the part, and say what got better before the next rehearsal.
     mentor_check: Ask what they practiced since the last rehearsal and listen for the passage they named.
 prerequisites:
   - ladder: choir-singing
@@ -57,7 +57,7 @@ An alto in a community youth choir takes the starting note from the piano, sings
 A two-part song or round sung with the part held, heard by the choir's director or a voice teacher, and a practice plan the learner can explain (mentor-attested).
 
 ## Not yet
-Slides onto the melody whenever another part starts; waits to hear a neighbour before coming in; cannot find their line in the score; sings the part only in rehearsal and never between.
+Slides onto the melody whenever another part starts; waits to hear a neighbor before coming in; cannot find their line in the score; sings the part only in rehearsal and never between.
 
 ## Safety
 None for this rung.

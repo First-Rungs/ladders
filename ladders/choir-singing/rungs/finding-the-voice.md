@@ -32,8 +32,8 @@ safety: []
 credentials: []
 ways_to_learn:
   - kind: video
-    title: Song of the Week guided singing video lessons (Sing Up)
-    url: https://singup.org/singing-schools/song-of-the-week
+    title: Sing Up free songs and teaching videos (more with a paid school membership)
+    url: https://singup.org/free-resources
     sponsor: false
   - kind: tool
     title: Chrome Music Lab (free music experiments in a browser)
