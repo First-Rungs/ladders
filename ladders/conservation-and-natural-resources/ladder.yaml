@@ -1,0 +1,253 @@
+id: conservation-and-natural-resources
+name: Conservation and Natural Resources
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: conservation-and-natural-resources
+summary: >
+  Caring for and managing soil, water, rangeland, fish and wildlife so they
+  last, from turning off the tap and carrying trash home, to monitoring a
+  stream and planning a property's conservation, to designing practices to
+  agency standards, leading field programs and delivering management research
+  at the depth of a strong master's graduate in natural resources.
+why_it_matters: >
+  Clean water, living soil, healthy rangeland and fish and wildlife
+  populations depend on people who manage them well. Satellites, GIS and AI
+  species identification now do much of the routine mapping and sorting; the
+  people who check those tools against the ground, design practices that work,
+  earn landowners' trust and bring opposing groups to a decision are the ones
+  the field needs.
+scope: >
+  Soil and water conservation, watersheds, rangeland management, fish and
+  wildlife management as applied practice, invasive species and habitat
+  restoration, conservation law and agencies, resource inventories and
+  conservation planning with landowners, field crew work, GIS and remote
+  sensing used for management, monitoring and the human side of resource
+  decisions, including the work of conservation officers (game wardens) up to
+  their academy and commission. Neighbouring ladders: Forestry (forest and
+  timber management, chainsaws and wildland fire as a career); Ecology and
+  Wildlife Biology (wildlife research, capture and handling of animals);
+  Environmental Science (pollution, earth systems and environmental policy as
+  a whole); Biology; Horticulture and Gardening and the Gardening skill ladder
+  (growing plants); Wilderness Skills and the Low-Impact Outdoor Ethics skill
+  ladder (travel and minimum-impact practice outdoors). The Sustainability
+  Practices skill ladder is written to count toward the lower rungs here.
+  Firearms, hunting and law enforcement tactics are outside this ladder.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. A finer rung, 35, is a Safety Gate before field crew work (water,
+  hand tools, weather, ticks, chemical labels). Rung 70 sets the rule for
+  electrofishing and prescribed fire: adult crew members only, trained, under
+  a qualified lead. Beyond 100 (a note, not a rung): the years of practice
+  full professional certification asks for, a doctorate, and leading an
+  agency program or setting resource policy.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, ecology-and-wildlife-biology, leave-no-trace, wilderness-skills, gardening]
+  feeds: [forestry, environmental-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Soil and Water Conservation merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/soil-and-water-conservation/
+    note: About this rung (soil formation and erosion, conservation practices, watersheds and the water cycle, water pollution, soil survey maps and a local conservation project). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Fish and Wildlife Management merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/fish-wildlife-management/
+    note: About this rung (management practices, a habitat project, threats and laws), the same rung Ecology and Wildlife Biology gives it. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Wildlife Habitat Education Program, junior division contest
+    issuer: National 4-H Council and land-grant university Extension (example, Mississippi State University Extension)
+    rung: 30
+    url: https://extension.msstate.edu/whep
+    note: About this rung, as on Ecology and Wildlife Biology. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Wildlife Habitat Education Program, senior division, state contest placing
+    issuer: National 4-H Council and land-grant university Extension (example, Mississippi State University Extension)
+    rung: 40
+    url: https://extension.msstate.edu/whep
+    note: About this rung's knowledge can-dos; the crew can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Youth Conservation Corps crew member, season completed
+    issuer: US Fish and Wildlife Service (and other federal land agencies)
+    rung: 40
+    url: https://fws.gov/youth-conservation-corps
+    note: About this rung. A summer employment program of about eight weeks for teens, working in teams on biological monitoring, facility upkeep and visitor services. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Wildlife Habitat Education Program, national invitational team
+    issuer: National 4-H Council and land-grant university Extension (example, Mississippi State University Extension)
+    rung: 50
+    url: https://extension.msstate.edu/whep
+    note: About this rung, as on Ecology and Wildlife Biology. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Envirothon, state or provincial competition team
+    issuer: National Conservation Foundation
+    rung: 50
+    url: https://envirothon.org/
+    note: About this rung (aquatic ecology, forestry, soils and land use, wildlife and a current issue, with an oral presentation), the same rung Ecology and Wildlife Biology gives it. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Environmental and Natural Resources CDE, state-level placing
+    issuer: National FFA Organization (example, Texas FFA)
+    rung: 50
+    url: https://www.texasffa.org/cde-enr
+    note: About this rung's knowledge can-dos; state winners go on to the national event. The planning can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NCF-Envirothon annual (international) competition team
+    issuer: National Conservation Foundation
+    rung: 60
+    url: https://envirothon.org/
+    note: About this rung for knowledge across natural resource areas; the GIS and data analysis can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: FFA Environmental and Natural Resources CDE, national event team member
+    issuer: National FFA Organization (example, Texas FFA)
+    rung: 60
+    url: https://www.texasffa.org/cde-enr
+    note: About this rung's knowledge can-dos. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Firefighter Type 2 (Crewmember), FFT2
+    issuer: National Wildfire Coordinating Group
+    rung: 70
+    url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
+    note: About this rung's prescribed fire crew can-do only; an arduous-fitness position with required training and a yearly refresher. Adult work. Forestry owns wildland fire as a career. Proposal until a maintainer confirms.
+  - credential: Electrofishing Safety course
+    issuer: US Fish and Wildlife Service, National Conservation Training Center
+    rung: 70
+    url: https://www.fws.gov/course/electrofishing-safety
+    note: About this rung's electrofishing crew can-do only, together with the crew's season orientation from the team leader. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in natural resources, conservation, wildlife or fisheries, soil or range science
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.onetonline.org/link/summary/19-1031.00
+    note: About this rung for the knowledge can-dos when paired with field seasons; O*NET lists a bachelor's degree as the usual entry for conservation scientists. Proposal until a maintainer confirms.
+  - credential: Associate Wildlife Biologist
+    issuer: The Wildlife Society
+    rung: 80
+    url: https://wildlife.org/tws-certifications/
+    note: About this rung, the same rung Ecology and Wildlife Biology gives it; granted on education and ethics before the years of experience full certification asks for. Proposal until the issuer or a maintainer confirms.
+  - credential: Associate Professional Soil Scientist (APSS)
+    issuer: Soil Science Society of America
+    rung: 80
+    url: https://soils.org/certifications/become-certified
+    note: About this rung; a bachelor's degree in soils or a related field and a passed fundamentals exam, while gaining post-degree experience. Proposal until the issuer or a maintainer confirms.
+  - credential: State conservation officer (game warden) academy graduate and commission
+    issuer: State fish and wildlife agencies
+    rung: 80
+    url: https://www.onetonline.org/link/summary/33-3031.00
+    note: About this rung for the conservation knowledge, public contact and ethics can-dos; the academy's law enforcement, firearms and defensive training are outside this ladder. Requirements differ by state. Proposal until a maintainer confirms.
+  - credential: Master of Science in Natural Resources (example, University of Wisconsin-Stevens Point)
+    issuer: Accredited universities (example, University of Wisconsin-Stevens Point)
+    rung: 100
+    url: https://catalog.uwsp.edu/programs/NRES-MS/learning-outcomes-Cp0v9
+    note: About this rung for a thesis master's paired with real field and management experience; course-only master's degrees sit lower. One worked example, not the standard. Proposal until a maintainer confirms.
+  - credential: Certified Wildlife Biologist
+    issuer: The Wildlife Society
+    rung: 100
+    url: https://wildlife.org/tws-certifications/
+    note: At or beyond this rung, as on Ecology and Wildlife Biology; it asks for years of professional experience after the degree. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Professional Soil Scientist (CPSS)
+    issuer: Soil Science Society of America
+    rung: 100
+    url: https://soils.org/certifications/become-certified
+    note: At or beyond this rung. It asks for set soils and supporting coursework, the fundamentals exam and five years of experience after a bachelor's or three after a master's or doctorate, so most holders are past 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Professional in Rangeland Management (CPRM)
+    issuer: Society for Range Management
+    rung: 100
+    url: https://www.onetonline.org/link/certinfo/3503-B
+    note: At or beyond this rung. O*NET lists more than two years of education after high school, more than two years of work, an exam and renewal every two years with continuing education. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: MS in Natural Resources, learning outcomes
+    publisher: University of Wisconsin-Stevens Point
+    url: https://catalog.uwsp.edu/programs/NRES-MS/learning-outcomes-Cp0v9
+    used_for: one worked example, not the standard, of thesis master's outcomes used to define rung 100 (graduate-level understanding, fitting research methods, combining data into management recommendations, professional communication); no wording reused
+  - title: Conservation Scientists (19-1031.00) summary
+    publisher: O*NET (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-1031.00
+    used_for: rungs 60 to 80 (planning soil and water practices, advising landowners, cost estimates and design specifications, GIS) and the bachelor's entry level
+  - title: Fish and Game Wardens (33-3031.00) summary
+    publisher: O*NET (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/33-3031.00
+    used_for: scope and rung 80 (conservation officer duties and training; law enforcement kept outside this ladder)
+  - title: Certification programs
+    publisher: The Wildlife Society
+    url: https://wildlife.org/tws-certifications/
+    used_for: placing Associate Wildlife Biologist at 80 and Certified Wildlife Biologist at or beyond 100, matching Ecology and Wildlife Biology
+  - title: Become certified (APSS and CPSS)
+    publisher: Soil Science Society of America
+    url: https://soils.org/certifications/become-certified
+    used_for: placing APSS at 80 and CPSS at or beyond 100 (degree, coursework, fundamentals exam, years of experience)
+  - title: Certified Professional in Rangeland Management (CPRM) listing
+    publisher: O*NET (US Department of Labor), for the Society for Range Management
+    url: https://www.onetonline.org/link/certinfo/3503-B
+    used_for: placing CPRM at or beyond 100 (education, experience, exam, renewal)
+  - title: Certified Professional in Rangeland Management
+    publisher: Society for Range Management
+    url: https://rangelands.org/certified-professional-in-rangeland-management-cprm
+    used_for: confirming the CPRM program, its exam references and continuing education renewal
+  - title: Conservation practice standards
+    publisher: USDA Natural Resources Conservation Service
+    url: https://nrcs.usda.gov/resources/guides-and-instructions/conservation-practice-standards
+    used_for: rung 80 (practice standards set minimum criteria; state Field Office Technical Guide versions govern real designs)
+  - title: Web Soil Survey
+    publisher: USDA Natural Resources Conservation Service
+    url: https://websoilsurvey.nrcs.usda.gov/
+    used_for: rungs 25 and 50 (soil survey reports used and interpreted by the learner)
+  - title: Soil and Water Conservation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/soil-and-water-conservation/
+    used_for: rungs 10 to 30 (soil, erosion, practices, watersheds, water cycle, soil survey maps, a conservation project); no wording reused
+  - title: Fish and Wildlife Management merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/fish-wildlife-management/
+    used_for: rung 30 (management practices, habitat project, laws); no wording reused
+  - title: 4-H Wildlife Habitat Education Program
+    publisher: Mississippi State University Extension
+    url: https://extension.msstate.edu/whep
+    used_for: rungs 30 to 50 (habitat, management practices, written and presented management plans)
+  - title: NCF-Envirothon
+    publisher: National Conservation Foundation
+    url: https://envirothon.org/
+    used_for: rungs 50 and 60 (aquatic ecology, forestry, soils and land use, wildlife, a current issue and an oral presentation)
+  - title: Environmental and Natural Resources CDE
+    publisher: Texas FFA Association
+    url: https://www.texasffa.org/cde-enr
+    used_for: rungs 50 and 60 (state event leading to the national ENR CDE)
+  - title: Youth Conservation Corps
+    publisher: US Fish and Wildlife Service
+    url: https://fws.gov/youth-conservation-corps
+    used_for: rung 40 (summer team employment in stewardship, biological monitoring and visitor services)
+  - title: Firefighter Type 2 (Crewmember) qualification requirements
+    publisher: National Wildfire Coordinating Group
+    url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
+    used_for: rung 70 prescribed fire crew can-do and safety (required training, arduous fitness, yearly refresher)
+  - title: Electrofishing Safety course
+    publisher: US Fish and Wildlife Service, National Conservation Training Center
+    url: https://www.fws.gov/course/electrofishing-safety
+    used_for: rung 70 electrofishing crew can-do and safety (crew member safety training, team leader orientation each season)
+  - title: Tickborne diseases in workers
+    publisher: Centers for Disease Control and Prevention (NIOSH)
+    url: https://www.cdc.gov/niosh/outdoor-workers/about/tick-borne-diseases.html
+    used_for: rungs 15 and 35 safety (clothing, repellent by label, daily tick checks, removal)
+  - title: Heat and outdoor workers
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
+    used_for: rung 35 safety (water, breaks, shade)
+  - title: Backcountry lightning safety
+    publisher: National Weather Service
+    url: https://www.weather.gov/media/owlie/backcountry_lightning.pdf
+    used_for: rung 35 safety (lightning)
+  - title: "EPA Explains: How to Read a Pesticide Product Label"
+    publisher: US Environmental Protection Agency
+    url: https://epa.gov/earthday/epa-explainshow-read-pesticide-product-label
+    used_for: rung 35 (the label is the law; signal word; protective equipment), following the Horticulture and Gardening rung 35 pattern
+  - title: Certification Standards for Pesticide Applicators
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators
+    used_for: rungs 35 and 70 safety (restricted use pesticides only by or under certified adult applicators)
+  - title: "Fact Sheet #43: Child Labor Provisions for Nonagricultural Occupations"
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: rungs 35 and 40 safety (federal youth employment rules for paid crew work, power-driven equipment)
+  - title: Field research safety
+    publisher: Cornell University Environment, Health and Safety
+    url: https://ehs.cornell.edu/research-safety/general-laboratory-safety/field-research-safety
+    used_for: rungs 35, 70 and 90 safety (field safety plans, check-ins)
+license: CC-BY-4.0
