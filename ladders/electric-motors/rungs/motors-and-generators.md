@@ -70,7 +70,7 @@ The learner builds a motor that spins, makes light with a generator and opens a 
 
 ## What it looks like
 
-The learner bends a coil from enamelled wire, scrapes one side of each end, rests it on two paper-clip supports over a magnet and connects a D cell. It twitches but stops, so they check the scraped ends, straighten the coil, give it a flick and it spins. Later they spin a small motor between their fingers and an LED blinks, then cranks a generator faster and the LED glows brighter. With an adult they open a broken toy car's motor and name the parts.
+The learner bends a coil from enamelled wire, bares one end fully and only half of the other (or blackens half with a marker, as the Exploratorium guide does), rests it on two paper-clip supports over a magnet and connects a D cell. It twitches but stops, so they check the scraped ends, straighten the coil, give it a flick and it spins. Later they spin a small motor between their fingers and an LED blinks, then cranks a generator faster and the LED glows brighter. With an adult they open a broken toy car's motor and name the parts.
 
 ## Evidence
 

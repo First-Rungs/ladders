@@ -21,7 +21,7 @@ scope: >
   as generators, the parts inside a small toy motor, the main kinds of motor
   (brushed DC, gear motor, hobby servo, stepper, brushless) and what each
   suits, gearing for speed or turning force, reversing with a switch,
-  measuring a motor's current running free and briefly held, and choosing a
+  measuring a motor's current running free and briefly loaded, and choosing a
   motor, gearing and battery pack for a small project. Programming a
   microcontroller to drive a motor belongs to the Microcontroller Projects
   skill ladder and Electrical Engineering rung 25; soldering, lithium pack
@@ -35,8 +35,9 @@ scope: >
   and motion into electricity). Field rungs are cumulative, so rungs 1 and 2
   also cover Electrical Engineering rungs 0 and 5, and rung 3 meets rung 10.
   Rung 4 goes beyond rung 10 and covers part of Electrical Engineering rung
-  25 (motor current, stall and the need for a driver), without the
-  microcontroller and programming that rung also asks for.
+  25 (motor current free and under load), without the motor driver,
+  microcontroller and programming that rung also asks for; those belong to
+  Microcontroller Projects.
 rungs:
   - slug: magnets-and-loops
     name: Magnets and Loops

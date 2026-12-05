@@ -18,7 +18,7 @@ can_dos:
     mentor_check: Watch the motor run both ways from the switch and read the drawing.
   - id: electric-motors-4-hands-2
     facet: hands
-    text: Can measure a small motor's current with a multimeter while it runs free and while its shaft is briefly held, and explain why the held current is much higher, why that heats the motor and the battery, and why a microcontroller pin cannot drive a motor directly.
+    text: Can measure the current of a small motor in their own switch circuit with a multimeter while it runs free and while it is briefly loaded through its wheel, drum or pulley, and explain why the loaded current is much higher and why a long stall heats the motor, the wires and the battery.
     mentor_check: Watch both readings and ask what the difference means for the battery and the wires.
   - id: electric-motors-4-hands-3
     facet: hands
@@ -38,7 +38,7 @@ next:
     rung: robot-from-parts
 safety:
   - can_do: electric-motors-4-hands-2
-    why: A held (stalled) motor draws heavy current and heats quickly; hold it for a moment only, on an alkaline or nickel-metal hydride pack, and never on a lithium pack unless an adult runs the test.
+    why: A loaded or stalled motor draws heavy current and heats quickly. Load it briefly and gently through a wheel, drum or pulley, never by gripping the bare shaft, with the motor clamped or its wheels off the ground, on an alkaline or nickel-metal hydride pack; a lithium pack only if an adult runs the test.
   - can_do: electric-motors-4-hands-3
     why: Projects run on alkaline or nickel-metal hydride packs. Lithium packs are charged, stored and connected by an adult, on a fire-safe surface and never left charging alone, until the learner passes the Safety Gate at Electrical Engineering or Robotics rung 35. Propellers and fan blades turn only behind a guard or with everyone clear, and an adult is present for the first runs. No motor that plugs into the wall is used.
   - can_do: electric-motors-4-heart-1
@@ -69,11 +69,11 @@ ways_to_learn:
 
 ## Summary
 
-The learner moves from building motors to using them: telling the main kinds apart, gearing them for speed or strength, running one both ways from a switch, measuring the current it draws, and choosing a motor and battery that suit a small project. This rung goes past Electrical Engineering rung 10 and covers part of rung 25 (motor current and why a motor needs a driver), leaving the microcontroller and programming to the Microcontroller Projects skill ladder.
+The learner moves from building motors to using them: telling the main kinds apart, gearing them for speed or strength, running one both ways from a switch, measuring the current it draws, and choosing a motor and battery that suit a small project. This rung goes past Electrical Engineering rung 10 and covers part of rung 25 (measuring motor current free and under load, and why a loaded motor draws much more), leaving motor drivers, the microcontroller and programming to the Microcontroller Projects skill ladder.
 
 ## What it looks like
 
-The learner wants a winch that lifts a toy bucket. A plain motor spins fast but stalls under the load, so they try a gear motor, work out its ratio, and the bucket rises slowly and steadily. They wire a reversing switch so the bucket goes up and down, measure the motor's current running free and when the bucket is full, and note that the held current is several times higher. After each test they unplug the battery before touching the drum.
+The learner wants a winch that lifts a toy bucket. A plain motor spins fast but stalls under the load, so they try a gear motor, work out its ratio, and the bucket rises slowly and steadily. They wire a reversing switch so the bucket goes up and down, measure the motor's current running free and when the bucket is full, and note that the loaded current is several times higher. After each test they unplug the battery before touching the drum.
 
 ## Evidence
 
@@ -81,7 +81,7 @@ A mentor or parent reads the project notes, watches the reversing switch and the
 
 ## Not yet
 
-Picks the fastest motor for every job; holds a stalled motor until it smells hot; reaches into the gears with the battery still connected; cannot say why a microcontroller pin should not power a motor.
+Picks the fastest motor for every job; holds a stalled motor until it smells hot; reaches into the gears with the battery still connected; grips a bare spinning shaft to stall it; cannot say why a loaded motor drains the battery faster.
 
 ## How a mentor checks it
 
@@ -95,7 +95,7 @@ Picks the fastest motor for every job; holds a stalled motor until it smells hot
 ## Safety
 
 Safety Gate (batteries and moving parts, following the Robotics rung 35 pattern):
-- `electric-motors-4-hands-2`: Stall the motor for a moment only, on an alkaline or nickel-metal hydride pack; lithium packs only with an adult running the test.
+- `electric-motors-4-hands-2`: Load the motor briefly through a wheel, drum or pulley, never by gripping the bare shaft, with the motor clamped or its wheels off the ground; alkaline or nickel-metal hydride packs; lithium packs only with an adult running the test.
 - `electric-motors-4-hands-3`: Alkaline or nickel-metal hydride packs. An adult charges, stores and connects lithium packs until the learner passes Electrical Engineering or Robotics rung 35. Propellers and blades behind a guard or with everyone clear; an adult present for the first runs. No plug-in motors.
 - `electric-motors-4-heart-1`: Battery disconnected before any adjustment near gears, wheels or propellers.
 - Soldering motor leads is not part of this ladder; it waits for the soldering gate at rung 35 of the parent fields.

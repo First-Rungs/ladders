@@ -6,8 +6,8 @@ title: Magnets and Loops
 can_dos:
   - id: electric-motors-1-head-1
     facet: head
-    text: Can explain that a bulb or a motor runs only when it sits in a complete loop from the battery and back, that a switch opens or closes that loop, and that electricity from a wall outlet comes through wires from power plants, wind turbines or solar farms far away.
-    mentor_check: Ask them why the motor stops when one wire is lifted off the battery, and where the electricity in the wall comes from.
+    text: Can explain that a bulb or a motor runs only when it sits in a complete loop from the battery and back, and that a switch opens or closes that loop; name several things at home that run on batteries and several that plug into the wall; and say that electricity from a wall outlet comes through wires from power plants, wind turbines or solar farms far away.
+    mentor_check: Ask them why the motor stops when one wire is lifted off the battery, which things at home use batteries and which plug in, and where the electricity in the wall comes from.
   - id: electric-motors-1-head-2
     facet: head
     text: Can show that a magnet has two poles, that like poles push apart and unlike poles pull together, and that a compass needle is itself a small magnet.
