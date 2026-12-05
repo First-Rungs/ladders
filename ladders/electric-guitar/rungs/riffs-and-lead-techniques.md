@@ -40,7 +40,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: video
-    title: "JustinGuitar, free video lessons, including electric guitar technique (optional donations)"
+    title: "JustinGuitar, free video lessons from the basics to rock and blues songs (optional donations)"
     url: https://www.justinguitar.com/
     sponsor: false
   - kind: program
