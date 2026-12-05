@@ -1,0 +1,53 @@
+id: teaching-a-skill
+name: Teaching a Skill
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: teaching
+summary: Passing on a practical skill the learner already has, such as a knot, a recipe step, a game or a craft, from showing one person step by step to coaching with useful feedback, planning a lesson and teaching a group with an adult in charge.
+why_it_matters: Teaching a skill is how families, clubs and workplaces pass on what they know, and it is one of the first ways a learner leads. Explaining a skill also shows the teacher what they really understand, and the habits of demonstrating, watching and coaching are used in every job that trains new people.
+scope: 'Teaching practical skills in person: breaking a skill into steps, demonstrating, letting people try, watching and coaching, feedback, simple lesson plans, teaching a small group and including everyone. Academic tutoring belongs to Tutoring; teaching whole classes and licensure to the Teaching and Tutoring field ladder; leading groups more broadly to Leadership.'
+rungs:
+- slug: show-how
+  name: Show How
+- slug: check-and-coach
+  name: Check and Coach
+- slug: plan-a-lesson
+  name: Plan a Lesson
+- slug: teach-a-group
+  name: Teach a Group
+counts_toward:
+- ladder: teaching
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - teaching
+  - leadership
+  - tutoring
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Targeting Life Skills in 4-H
+  publisher: University of Florida IFAS Extension
+  url: https://edis.ifas.ufl.edu/publication/4H242
+  used_for: teaching, leading and communicating as life skills learners build by doing (rungs 1 to 4)
+- title: Make It Stick, The Science of Successful Learning
+  publisher: Harvard University Press (Brown, Roediger and McDaniel)
+  url: https://www.degruyterbrill.com/document/doi/10.4159/9780674419377/html
+  used_for: why trying, recalling and varied practice beat watching and rereading (rungs 2 and 3)
+- title: The Science of Learning
+  publisher: Deans for Impact
+  url: https://www.deansforimpact.org/tools-and-resources/the-science-of-learning
+  used_for: worked examples, practice and feedback (rungs 2 to 4)
+- title: Teaching and Tutoring field ladder, rungs 0 to 15
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/teaching/
+  used_for: calibration; the top rung meets every can-do of the field's rung 15
+license: CC-BY-4.0
