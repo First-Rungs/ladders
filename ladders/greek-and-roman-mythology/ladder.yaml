@@ -1,0 +1,52 @@
+id: greek-and-roman-mythology
+name: Greek and Roman Mythology
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: latin-and-classical-greek
+summary: Knowing and retelling the myths of ancient Greece and Rome, from the Olympian gods and their Roman names, to heroes and their trials, to what myths meant and how versions differ, to reading ancient sources in translation and retelling myths for an audience.
+why_it_matters: Greek and Roman myths run through art, literature, film, science and everyday words, from the planets to the word panic. Knowing them opens up much of what a learner reads and sees, and comparing versions teaches that every story has a teller with a purpose.
+scope: 'The myths of ancient Greece and Rome: gods, heroes, monsters and origin stories, their Roman names, book-length retellings, the purposes of myths, versions by ancient and modern tellers, myths in art and media, ancient sources in translation, and retelling for an audience. Reading the myths in Latin or Greek belongs to the Latin and Classical Greek field ladder; the myths of other cultures and storytelling craft belong to their own ladders. Finishing this ladder counts toward Latin and Classical Greek rung 0.'
+rungs:
+- slug: gods-and-heroes
+  name: Gods and Heroes
+- slug: heroes-and-their-trials
+  name: Heroes and Their Trials
+- slug: myths-and-meanings
+  name: Myths and Meanings
+- slug: retelling-for-others
+  name: Retelling for Others
+counts_toward:
+- ladder: latin-and-classical-greek
+  rung: 0
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - latin-and-classical-greek
+  - storytelling
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Greek Gods and Religious Practices
+  publisher: The Metropolitan Museum of Art
+  url: https://www.metmuseum.org/essays/greek-gods-and-religious-practices
+  used_for: the gods and how they were worshipped (rungs 1 and 3)
+- title: Everything You Need to Know about Greek Mythology
+  publisher: PBS
+  url: https://www.pbs.org/articles/everything-you-need-to-know-about-greek-mythology
+  used_for: an overview of the gods and myths (rung 1)
+- title: Theoi Project
+  publisher: Theoi Project
+  url: https://www.theoi.com/
+  used_for: ancient sources for each myth in translation (rungs 2 to 4)
+- title: The Odyssey, translated by Samuel Butler
+  publisher: Project Gutenberg
+  url: https://www.gutenberg.org/ebooks/1727
+  used_for: an ancient source in translation (rungs 2 and 4)
+license: CC-BY-4.0
