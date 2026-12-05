@@ -1,0 +1,102 @@
+id: action-camera-filming
+name: Action Camera Filming
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: filmmaking
+summary: >
+  Filming sport and outdoor activity with a small action camera, or a phone
+  in a protective case: choosing and fitting mounts safely, setting frame rate
+  and stabilization, framing with a very wide lens, keeping batteries and cards
+  working in cold and wet, planning shots with the athlete, filming a friend
+  from a safe position, and cutting a short highlight with credited music and
+  the agreement of everyone in it.
+why_it_matters: >
+  Action cameras let young people record the sports and places they love and
+  share them well. Cameras and apps now do much of the stabilizing and even
+  the first edit, so what matters is the human part: planning with the athlete,
+  judging what to keep, respecting the people and places filmed, and never
+  letting the camera come before safety.
+scope: >
+  Filming skiing, snowboarding, skating, cycling, swimming, paddling, hiking
+  and similar activity with an action camera or a phone in a case: the camera
+  and its settings, mounts (helmet, chest, pole, handlebar) and their safety,
+  stabilization, frame rate and slow motion, wide-lens framing, battery and
+  card care in cold and wet, shot planning with the filmed athlete, filming a
+  friend from a safe position, a short highlight edit with credited music,
+  privacy of bystanders, and the camera rules of ski resorts, skate parks,
+  pools and trails. The camera never comes before the activity: the learner
+  films only at a level they already ride, skate, ski or swim safely without a
+  camera, on the matching sport ladder (for example Alpine Skiing or
+  Snowboarding), and follows the National Ski Areas Association's Your
+  Responsibility Code on the slope. This ladder teaches no sport skill. Drones
+  are out of scope (Drone Safety Test and Drone Operations). Story, lighting,
+  sound and directing in depth belong to the Filmmaking and Video field ladder;
+  editing in depth to the Video Editing skill ladder. Counts toward Filmmaking
+  and Video only: it meets no rung of the Alpine Skiing field ladder whole,
+  because it adds no skiing can-dos, so that ladder is listed under
+  builds_on instead. App auto-edits and automatic highlight tools appear only
+  as tools the learner directs and checks.
+rungs:
+  - slug: first-clips
+    name: First Clips
+  - slug: mounts-and-settings
+    name: Mounts and Settings
+  - slug: filming-a-friend
+    name: Filming a Friend
+  - slug: highlight-edit
+    name: Highlight Edit
+counts_toward:
+  - ladder: filmmaking
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - skiing-field
+    - snowboarding-field
+    - swimming
+  feeds:
+    - filmmaking
+    - video-editing
+    - photography
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Filmmaking and Video (First Rungs field ladder), rungs 10 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/filmmaking
+    used_for: calibration; the four rungs together meet every can-do of field rungs 10 and 20 but not the script, tripod and pan, and camera-angle can-dos of rung 30, so the ladder counts toward 20; the street and water safety entry follows field rung 10
+  - title: Alpine Skiing (First Rungs field ladder), rungs 10 to 50
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/skiing-field
+    used_for: checking the skiing-field target from the batch line; even rung 10 asks for skiing itself (gear, wedge, stopping), which this ladder does not teach, so no rung is met whole and the ladder lists it under builds_on; its stopping and lift rules and ratified gates are followed on the slope
+  - title: Moviemaking merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/moviemaking/
+    used_for: youth scope (planning shots, handheld shooting, a finished program shown to others, free editors and Creative Commons music); cited, never copied; not mapped as a credential, since Filmmaking and Video places it at rung 40
+  - title: Your Responsibility Code (2022)
+    publisher: National Ski Areas Association
+    url: https://www.nsaa.org/safety/
+    used_for: rungs 2 and 3 (keep control of speed and path, people ahead have the right of way, stop only where visible from above and not blocking the trail, look uphill before starting, obey signs and closures); the code says nothing about cameras, so the ladder applies it to filming
+  - title: Can I mount a camera, like a GoPro, on my helmet? (FAQ)
+    publisher: Petzl
+    url: https://www.petzl.com/PT/en/Professional/FAQ/Can-I-mount-a-camera-like-a-GoPro-on-my-helmet
+    used_for: rung 2 helmet mounts; one helmet maker's example of advising against a camera on its helmets, because an attached object or its adhesive can change how the helmet absorbs a fall; the ladder asks the learner to follow their own helmet maker's guidance
+  - title: Locker Rooms and Changing Areas (Minor Athlete Abuse Prevention Policies resource)
+    publisher: U.S. Center for SafeSport
+    url: https://maapp.uscenterforsafesport.org/wp-content/uploads/2023/11/MAAPP_OnePagers_LockerRoom_102623-A_v1.pdf
+    used_for: rungs 2 and 4; no recording device of any kind is used in locker rooms or changing areas during sport programs
+  - title: Terrain park safety
+    publisher: National Ski Areas Association
+    url: https://nsaa.org/terrainparksafety/
+    used_for: rung 3; filming positions stay clear of features and landings in terrain parks
+  - title: Rules of the Trail (poster)
+    publisher: International Mountain Bicycling Association
+    url: https://www.imba.com/sites/default/files/content/resources/2020-09/IMBA_Posters_RulesoftheTrail_final.pdf
+    used_for: rung 3; filming on trails keeps riders in control, yields to others and leaves no trace of the shoot
+license: CC-BY-4.0
