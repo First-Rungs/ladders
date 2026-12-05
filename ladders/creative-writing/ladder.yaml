@@ -1,0 +1,101 @@
+id: creative-writing
+name: Creative Writing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Imaginative writing for readers: fiction, poetry, creative nonfiction and
+  scripts, from making up stories aloud to finishing and sharing short work,
+  to a portfolio across genres, to a publication-ready book-length manuscript
+  at the depth of an MFA in creative writing.
+why_it_matters: >
+  Stories and poems are how people make sense of experience and pass it on.
+  Machines now produce smooth text on demand, so the writers who matter are
+  the ones with something true to say, a voice of their own and the judgment
+  to tell living writing from text that only sounds right. The same craft
+  serves screenwriting, games, advertising, teaching and every field that
+  needs a story told well.
+scope: >
+  Creative writing as an art: fiction, poetry, creative nonfiction (memoir and
+  the personal essay) and dramatic writing (scripts), including invention,
+  craft, revision, workshop critique, submission and publishing, and teaching
+  others to write. General writing across forms belongs to the Writing field
+  ladder; essays that argue a case belong to Essay Writing; telling stories
+  aloud belongs to Storytelling; Poetry has its own skill ladder; reporting
+  belongs to Journalism. Beyond 100 (a note, not a rung): several published
+  books, major prizes, and years of teaching at university level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [writing, reading]
+  feeds: [storytelling, poetry]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Creative Writing project exhibit, judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, University of Minnesota Extension)
+    rung: 30
+    url: https://extension.umn.edu/4-h-and-youth/minnesota-4-h/4-h-member-resources/4-h-projects/4-h-creative-writing-project
+    note: A judged exhibit of a finished piece.
+  - credential: Gold Key, Silver Key or national medal in a writing category
+    issuer: Scholastic Art & Writing Awards (Alliance for Young Artists & Writers)
+    rung: 50
+    url: https://www.artandwriting.org/
+    note: Juried recognition for teen writers; a regional Key is the usual first level.
+  - credential: YoungArts award in writing
+    issuer: National YoungArts Foundation
+    rung: 60
+    url: https://youngarts.org/discipline/writing/
+    note: A selective national award for writers in their final high school years.
+  - credential: Master of Fine Arts (MFA) in Creative Writing
+    issuer: Accredited universities
+    rung: 100
+    url: https://archives.awpwriter.org/guide/hallmarks_quality
+    note: The terminal degree in the field; AWP publishes hallmarks of quality for these programs (full text for members).
+sources:
+  - title: Hallmarks of a successful MFA program in creative writing
+    publisher: Association of Writers & Writing Programs (AWP)
+    url: https://archives.awpwriter.org/guide/hallmarks_quality
+    used_for: rungs 90 and 100 (AWP's hallmarks of quality for MFA programs; the full text is for AWP members, so the SJSU and Wyoming outcomes carry the concrete bar)
+  - title: MFA program learning outcomes
+    publisher: San José State University, Department of English
+    url: https://sjsu.edu/english/graduate/mfa/learning-outcomes.php
+    used_for: rung 100 (publication-ready book-length work, craft knowledge, a second genre)
+  - title: MFA learning outcomes and principles
+    publisher: University of Wyoming, Creative Writing Program
+    url: https://www.uwyo.edu/creativewriting/mfa-student-handbook/outcomes.html
+    used_for: rungs 90 and 100 (intensive revision, publishable work, publishing as a long apprenticeship)
+  - title: Iowa Writers' Workshop
+    publisher: University of Iowa
+    url: https://writersworkshop.uiowa.edu/
+    used_for: the example MFA credential at rung 100
+  - title: Iowa Young Writers' Studio
+    publisher: University of Iowa
+    url: https://iyws.program.uiowa.edu/
+    used_for: rungs 50 and 60 (selective summer workshops for high school writers)
+  - title: YoungArts National Arts Competition, writing
+    publisher: National YoungArts Foundation
+    url: https://youngarts.org/discipline/writing/
+    used_for: rung 60 (selective national recognition in fiction, nonfiction, play or script, poetry and spoken word)
+  - title: Scholastic Art & Writing Awards
+    publisher: Alliance for Young Artists & Writers
+    url: https://www.artandwriting.org/
+    used_for: rung 50 (juried regional and national recognition for teen writers)
+  - title: 4-H Creative Writing project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-and-youth/minnesota-4-h/4-h-member-resources/4-h-projects/4-h-creative-writing-project
+    used_for: rungs 20 to 30 (youth creative writing in several forms, judged fair exhibits)
+  - title: Stages of writing
+    publisher: Reading Rockets (WETA)
+    url: https://www.readingrockets.org/classroom/looking-writing/stages-writing
+    used_for: rungs 0 to 10 (from dictated stories and drawing to early written stories)
+  - title: College and Career Readiness Anchor Standards for Writing (Common Core, as adopted in California)
+    publisher: California Department of Education
+    url: https://www.cde.ca.gov/be/st/SS/elaanchorstandards.asp
+    used_for: rungs 10 to 40 (narrative writing with technique, detail and sequence; revision)
+license: CC-BY-4.0
