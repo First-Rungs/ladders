@@ -1,0 +1,60 @@
+id: fishing
+name: Fishing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fishing-and-angling
+summary: >
+  Fishing from a first look at a spincast outfit beside an adult, through a first catch, casting and tying one knot, handling a catch under the local rules, to fishing a local water with bait and lures of the learner’s own choosing.
+why_it_matters: >
+  Fishing is one of the easiest first doors into the outdoors. A young person who learns the gear, the rules and the care of the fish together keeps both a pastime and a healthy fishery.
+scope: >
+  Bait and lure fishing with spincast and spinning outfits from a bank, dock or pier in fresh water, as taught in a beginner clinic or a fishing merit badge: parts of the outfit, one or two knots named as outcomes, casting clear of others, releasing and handling fish, local rules and licenses, and cleaning a legal catch only under the Fishing and Angling rung 15 gate. Fly fishing, boat and ice fishing, wading, saltwater and guiding belong to the Fishing and Angling field ladder and the Fly Fishing skill ladder. Fishing license rules for minors differ by state; this ladder names no ages and points to the state agency that sets each rule. Swimming and water competence belong to Swimming and Aquatics. Rescue skills are never taught here; they are learned in certified courses.
+rungs:
+- slug: meet-the-outfit
+  name: Meet the Outfit
+- slug: first-catch
+  name: First Catch
+- slug: cast-and-rig
+  name: Cast and Rig
+- slug: handle-the-catch
+  name: Handle the Catch
+- slug: fish-a-local-water
+  name: Fish a Local Water
+counts_toward:
+- ladder: fishing-and-angling
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Fishing merit badge
+  issuer: Scouting America
+  rung: 5
+  url: https://www.scouting.org/merit-badges/fishing/
+  note: Opened in drafting. Its requirements cover safety, removing a hook, tackle and two kinds of gear, knots, baits and lures, catch and release, local rules, ethics, identifying a fish and cleaning one; rungs 1 to 4 are steps toward it. A proposal until Scouting America or a maintainer confirms it.
+sources:
+- title: Fishing merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/fishing/
+  used_for: the topics of rungs 3 to 5 (tackle, knots, baits and lures, catch and release, rules, ethics; topics cited, never copied)
+- title: Learn to fish and boat (state lookup)
+  publisher: Recreational Boating and Fishing Foundation (Take Me Fishing)
+  url: https://www.takemefishing.org/how-to-boat-and-fish
+  used_for: licenses and rules come first; the state lookup behind rungs 2 to 4
+- title: How to fish (beginner topics)
+  publisher: Recreational Boating and Fishing Foundation (Take Me Fishing)
+  url: https://www.takemefishing.org/how-to-fish/
+  used_for: live bait, reeling in and releasing a fish at rungs 2 and 3 (titles only)
+- title: Fishing for beginners
+  publisher: Texas Parks and Wildlife Department
+  url: https://www.tpwd.texas.gov/fishboat/fish/fishing-for-beginners/
+  used_for: one state agency beginner page covering the license, rules, tackle, safe casting and cleaning a catch at rungs 2 to 5
+license: CC-BY-4.0
