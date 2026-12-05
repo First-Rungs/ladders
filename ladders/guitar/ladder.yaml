@@ -100,8 +100,9 @@ external_standard:
       diplomas. Trinity places the diplomas on the UK framework (ATCL at
       Level 4, LTCL at Level 6, FTCL at Level 7) and likens them to first-year
       undergraduate, final-year undergraduate and master's performance
-      standards. Grades are placed in step with ABRSM's and with Trinity's
-      classical grades on Piano. Mapped by level name; proposal until the
+      standards. The Rock & Pop pages state no framework level for the
+      grades, so they are placed in step with ABRSM's and with Trinity's
+      classical grades on Piano, an assumption of First Rungs'. Mapped by level name; proposal until the
       issuer or a maintainer confirms.
     level_mapping:
       - external_level: Initial
@@ -156,9 +157,10 @@ external_standard:
       Qualifications Framework (Grades 1 to 3 at Level 1, 4 and 5 at Level 2,
       6 to 8 at Level 3, ARSM at Level 4, LRSM at Level 6, FRSM at Level 7).
       Placed exactly as on Piano. This draft did not confirm an Initial Grade
-      for guitar, so none is mapped, and it read the diplomas from ABRSM's
-      instrument-wide specification; confirm the guitar lists before
-      promotion. Mapped by grade name; proposal until the issuer or a
+      for guitar, so none is mapped. ABRSM's LRSM and FRSM specification
+      lists guitar among its string subjects; the ARSM, which those diplomas
+      progress from, is not listed by instrument there. Confirm the guitar
+      Initial Grade and ARSM before promotion. Mapped by grade name; proposal until the issuer or a
       maintainer confirms.
     level_mapping:
       - external_level: Grade 1

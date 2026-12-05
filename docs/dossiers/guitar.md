@@ -7,7 +7,7 @@
 **Anchors and placements.**
 - *RCM (classical spine).* RCM's shop page for the Classical Guitar Syllabus, 2018 Edition, gives its span as Preparatory through the Associate Diploma (ARCT). The RCM USA Guide to Examinations gives the non-piano structure (Preparatory, Levels 1 to 10, ARCT) and the theory co-requisites from Level 5. Placed two levels to a rung, exactly as Piano and Music Performance place them: Preparatory 10, Levels 1 and 2 at 20 and so on to Levels 9 and 10 at 60, ARCT 70. No Licentiate (LRCM) for guitar was confirmed, so the RCM scale stops at 70 here; the RCM link on rung pages goes to the program home page because the guitar syllabus PDF refused the fetch.
 - *Trinity Rock & Pop (rock and pop spine).* Trinity's Rock & Pop page gives Initial to Grade 8 plus diplomas, for guitar, bass, drums, keyboards and vocals. Its Rock & Pop Diplomas page lists guitar and places ATCL at framework Level 4, LTCL at Level 6 and FTCL at Level 7, likened to first-year undergraduate, final-year undergraduate and master's performance standards. So ATCL 70, LTCL 80, FTCL 90 reaching 100. Grades are placed in step with ABRSM and with Trinity's classical grades on Piano (Trinity's grades page opened here does not state RQF levels).
-- *ABRSM (classical guitar).* Grades 1 to 8 and the ARSM, LRSM and FRSM diplomas, placed by the RQF levels already confirmed for Piano from ABRSM's own specifications. This draft did not confirm an Initial Grade for guitar, so none is mapped, and it read the diplomas from ABRSM's instrument-wide specification without opening a guitar list; both are flagged for review.
+- *ABRSM (classical guitar).* Grades 1 to 8 and the ARSM, LRSM and FRSM diplomas, placed by the RQF levels already confirmed for Piano from ABRSM's own specifications. This draft did not confirm an Initial Grade for guitar, so none is mapped, and the review confirmed that ABRSM's LRSM and FRSM specification lists guitar; the ARSM is not listed by instrument there, so the guitar Initial Grade and ARSM stay flagged.
 - *RSL Rockschool.* RSL's Graded Music Exams page lists Entry Level 3 (Debut) and Grades 1 to 8. Debut is placed at 10 with ABRSM's Initial Grade (also Entry 3 on Piano); grades in step with the others. RSL's professional diplomas were not confirmed by name or level, so they are not mapped.
 - *Youth source.* Scouting America's Music merit badge is cited in the crosswalk at 30, the rung Music Performance gives it, with "Readiness, not requirement".
 - *Degrees.* A bachelor's in guitar performance at 80 (NASM link, as on Piano); a master's in guitar at 100 (Northwestern as the example).
@@ -18,7 +18,7 @@
 
 **Safety.** None on this reference ladder (no can-dos). Volume and hearing belong to the Electric Guitar skill ladder, which the batch line flags for a likely Safety Gate.
 
-**Ways to learn.** JustinGuitar (free video lessons; about page opened), Berklee's Guitar for Beginners on Coursera (found by search), musictheory.net, IMSLP, Open Music Theory, Coursera courses from Edinburgh and Berklee, NAfME's audition page, NASM, medici.tv (subscription, labelled), the program pages of RCM, Trinity and RSL, Scouting America's Music merit badge page, ABRSM's diploma specification and Northwestern's MM in Guitar. Links not specific to guitar are reused from Piano and Music Performance. No sponsors.
+**Ways to learn.** JustinGuitar (free video lessons; home page, which the review put in place of the about page), Berklee's Guitar for Beginners on Coursera (opened in review: free to enroll, materials and certificate paid, now labelled), musictheory.net, IMSLP, Open Music Theory, Coursera courses from Edinburgh and Berklee, NAfME's audition page, NASM, medici.tv (subscription, labelled), the program pages of RCM, Trinity and RSL, Scouting America's Music merit badge page, ABRSM's diploma specification and Northwestern's MM in Guitar. Links not specific to guitar are reused from Piano and Music Performance. No sponsors.
 
 ## Sources opened
 - The Royal Conservatory, Classical Guitar Syllabus, 2018 Edition (shop page): https://shop.rcmusic.com/products/classical-guitar-syllabus-2018-edition
@@ -30,5 +30,5 @@
 - Trinity College London, news item announcing the Rock & Pop diplomas: https://www.trinitycollege.com/news/viewarticle/new-rock-and-pop-diplomas-available-early-2026
 - RSL Awards, Graded Music Exams: https://www.rslawards.com/graded-music-exams/
 - Northwestern University Bienen School of Music, MM in Guitar degree requirements: https://www.music.northwestern.edu/academics/degrees/mm/strings-guitar
-- JustinGuitar, About: https://justinguitar.com/about
+- JustinGuitar, home page (replaces the about page): https://www.justinguitar.com/
 - Reused from Piano and Music Performance without reopening: ABRSM qualification specifications, Scouting America's Music merit badge, NASM, NAfME, IMSLP, musictheory.net, Open Music Theory, Coursera courses, medici.tv.
