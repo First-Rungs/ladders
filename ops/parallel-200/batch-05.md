@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `photo-composition` Photo Composition (skill, authored; Arts; counts toward: photography, filmmaking; youth sources: merit badge: Photography) — [PR #342](https://github.com/First-Rungs/ladders/pull/342), review: PASS WITH FIXES
 18. [x] `collecting` Collecting (coins, stamps, collections) (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Coin Collecting; merit badge: Stamp Collecting; merit badge: Collections; **wording:** display name has parentheses; use "Collecting") — [PR #353](https://github.com/First-Rungs/ladders/pull/353), review: PASS WITH FIXES
 19. [x] `sales` Sales (field, authored; Business & money; parent of: negotiation; youth sources: merit badge: Salesmanship) — [PR #375](https://github.com/First-Rungs/ladders/pull/375), review: PASS WITH FIXES — [PR #375](https://github.com/First-Rungs/ladders/pull/375), review: PASS WITH FIXES
-20. [~] `negotiation` Negotiation (skill, authored; Business & money; counts toward: sales (this batch))
+20. [~] `negotiation` Negotiation (skill, authored; Business & money; counts toward: sales (this batch)) — PR #391
 
 ## Held for Jordan
 
@@ -89,4 +89,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - photo-composition: PR #342, review: PASS WITH FIXES, 5 web searches and 6 web fetches (review: 6 web fetches).
 - collecting: PR #353, review: PASS WITH FIXES, 4 web searches and 7 web fetches (review: 3 web searches and 9 web fetches, 3 did not load: two State Department hosts and a CBP page).
 - sales: PR #375, review: PASS WITH FIXES, 8 web searches and 16 web fetches (two did not load: an open textbook mirror at the University of Minnesota and a Kennesaw redirect, refetched) (review: 13 web fetches, all loaded; merged origin/main into the branch).
-- negotiation: PR pending, 4 web searches and 7 web fetches (one, PON free reports, lists only program guides and is not cited).
+- negotiation: PR #391, review pending, 4 web searches and 7 web fetches (one, PON free reports, lists only program guides and is not cited).
