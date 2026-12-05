@@ -4,11 +4,11 @@
 
 **The bottom.** Rung 1 asks a question whose answers vary, tallies the answers and draws a labelled bar chart; rung 2 summarises measured data by its typical value and spread; rung 3 reasons about chance and fair samples.
 
-**Counts toward.** Data Science rung 20 ("Runs a statistical investigation"). The top rung repeats rung 20's four can-dos, with Data Science rung 15's misleading-graph can-do added, so the claim is exact. The catalog also lists a Statistics parent, which has no ladder yet; the back-link is a follow-up.
+**Counts toward.** Data Science rung 20 ("Runs a statistical investigation"). The top rung repeats rung 20's four can-dos (rung 4 head-2 now also names the bigger, fairer sample, added in review), with Data Science rung 15's misleading-graph can-do added, so the claim is exact. The catalog also lists a Statistics parent, which has no ladder yet; the back-link is a follow-up.
 
 **Automation check.** Spreadsheets and AI tools can compute summaries and draw charts instantly. This ladder trains what they cannot do alone: asking a question data can answer, judging whether a sample is fair and saying honestly how sure a conclusion is.
 
-**Safety.** Surveys stay anonymous and are approved by a parent, caregiver or teacher when they go beyond the family; chance experiments never involve money or betting (Data Science rung 20 wording). No Safety Gate.
+**Safety.** Surveys are flagged in `safety` at rung 1 (family or class only, with an adult's agreement, no names; as Data Science rung 5) and rung 4 (a responsible adult approves surveys beyond the family; anonymous, nothing sensitive, deleted afterwards; as Data Science rung 20). Chance experiments never involve money or betting. No Safety Gate: no can-do needs a qualified instructor, and the survey rules follow the approved Data Science pattern.
 
 **Icon.** Shares the Statistics icon (`icon: statistics`), as `brand/ICON-MAP.csv` already lists.
 

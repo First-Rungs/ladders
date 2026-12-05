@@ -54,7 +54,7 @@ The learner reasons about chance with words and fractions, tests predictions wit
 The learner predicts that two dice will total seven more often than any other number, rolls them a hundred times, graphs the totals and explains why a different handful of ten rolls gave a different picture.
 
 ## Evidence
-The prediction, the results table and graph, and a short explanation (parent-attested or teacher-attested).
+The prediction, the results table and graph, and a short explanation (parent-attested or mentor-attested).
 
 ## Not yet
 Thinks a coin is due for heads after several tails; trusts a survey of their own friends as the whole school's view; reports a small sample as certain.

@@ -58,7 +58,7 @@ The learner summarises measured data by its typical value and its spread, draws 
 The learner times how long the family takes to catch a dropped ruler, finds the median and range for each person, draws dot plots side by side and points out that one person is quicker on average but much less consistent.
 
 ## Evidence
-The data table, plots and written summary (parent-attested or teacher-attested).
+The data table, plots and written summary (parent-attested or mentor-attested).
 
 ## Not yet
 Always reports the mean even when one value is extreme; describes a plot only by its highest value; treats any variation as a mistake.

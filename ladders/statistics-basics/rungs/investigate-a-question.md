@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Look at the plan, the data file and the final graph.
 - id: statistics-basics-4-head-2
   facet: head
-  text: Can explain why answers vary from person to person and from sample to sample, and why the conclusion could change with a different sample.
-  mentor_check: Ask what might change with a different group.
+  text: Can explain why answers vary from person to person and from sample to sample, why a bigger, fairer sample is more trustworthy, and why the conclusion could change with a different sample.
+  mentor_check: Ask what might change with a different or bigger group, and why.
 - id: statistics-basics-4-head-3
   facet: head
   text: Can spot a misleading graph, such as one with a cut-off axis or a cherry-picked time span, and redraw it fairly.
@@ -23,12 +23,16 @@ can_dos:
 - id: statistics-basics-4-heart-1
   facet: heart
   text: Can get permission before collecting data from people, keep responses anonymous and delete what is no longer needed.
-  mentor_check: Ask how they protected the people who answered.
+  mentor_check: Ask how they got permission, how they kept answers anonymous and where the data is now.
 prerequisites:
 - ladder: statistics-basics
   rung: chance-and-samples
 next: []
-safety: []
+safety:
+- can_do: statistics-basics-4-hands-1
+  why: Collecting data from people outside the family needs a responsible adult's approval first, such as a teacher's or a parent's; the survey asks nothing sensitive.
+- can_do: statistics-basics-4-heart-1
+  why: Responses stay anonymous and private and are deleted when the work is done; a responsible adult checks this.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -60,7 +64,7 @@ The learner runs a statistical investigation from start to finish, protects the 
 The learner asks whether students at their school who walk to school sleep longer than those who are driven, gets a teacher's permission, collects anonymous answers from several classes, compares the groups in CODAP and reports a small difference that might be chance.
 
 ## Evidence
-The investigation write-up with the question, plan, data, graphs and conclusion (teacher-attested or mentor-attested).
+The investigation write-up with the question, plan, data, graphs and conclusion (mentor-attested).
 
 ## Not yet
 Starts collecting before having a question; draws a conclusion stronger than the data; keeps names with sensitive answers.
@@ -68,9 +72,9 @@ Starts collecting before having a question; draws a conclusion stronger than the
 ## How a mentor checks it
 - `statistics-basics-4-head-1`: Ask them to walk through their investigation step by step.
 - `statistics-basics-4-hands-1`: Look at the plan, the data file and the final graph.
-- `statistics-basics-4-head-2`: Ask what might change with a different group.
+- `statistics-basics-4-head-2`: Ask what might change with a different or bigger group, and why.
 - `statistics-basics-4-head-3`: Show them a misleading graph and ask them to fix it.
-- `statistics-basics-4-heart-1`: Ask how they protected the people who answered.
+- `statistics-basics-4-heart-1`: Ask how they got permission, how they kept answers anonymous and where the data is now.
 
 ## Safety
-Surveys of people outside the family are approved by a parent, caregiver or teacher first, stay anonymous, and never ask about health, money or other private matters without an adult's review.
+Surveys of people outside the family are approved first by a teacher, parent or other responsible adult. They are anonymous and ask nothing sensitive, such as health, money or family matters. The data is deleted when the investigation ends. Surveys are done in person or on paper within a class or school, never by posting to strangers online.

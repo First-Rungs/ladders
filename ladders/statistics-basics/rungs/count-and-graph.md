@@ -24,7 +24,9 @@ prerequisites: []
 next:
 - ladder: statistics-basics
   rung: typical-and-spread
-safety: []
+safety:
+- can_do: statistics-basics-1-hands-1
+  why: The learner asks only family members or a class, with a parent's, caregiver's or teacher's agreement, and writes no names next to the answers.
 credentials: []
 ways_to_learn:
 - kind: course
@@ -38,10 +40,6 @@ ways_to_learn:
 - kind: program
   title: Census at School (American Statistical Association)
   url: https://www.amstat.org/education/census-at-school
-  sponsor: false
-- kind: video
-  title: Crash Course Statistics (Crash Course)
-  url: https://thecrashcourse.com/topic/statistics/
   sponsor: false
 ---
 
@@ -64,4 +62,4 @@ Asks a question with only one answer; draws bars of uneven width or without labe
 - `statistics-basics-1-heart-1`: Ask how they asked and what surprised them.
 
 ## Safety
-The learner asks people they know, with a parent or caregiver nearby, and does not collect names with the answers.
+The learner asks only family members or a class, with a parent's, caregiver's or teacher's agreement, and does not write names next to the answers.
