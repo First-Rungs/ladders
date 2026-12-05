@@ -53,7 +53,7 @@ ways_to_learn:
   url: https://youcanfly.aopa.org/high-school/high-school-curriculum
   sponsor: false
 - kind: program
-  title: Young Eagles, with the online ground school EAA offers participants (Experimental Aircraft Association)
+  title: Young Eagles, with the Sporty's Learn to Fly course EAA points participants to next (Experimental Aircraft Association)
   url: https://www.eaa.org/eaa/youth/free-ye-flights
   sponsor: false
 ---

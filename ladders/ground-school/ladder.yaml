@@ -72,7 +72,7 @@ sources:
   publisher: Federal Aviation Administration
   url: https://www.faa.gov/training_testing/testing/acs
   used_for: locating the current ACS and the knowledge test it governs
-- title: Computer Testing Supplements (including the Airman Knowledge Testing Supplement for Sport Pilot, Recreational Pilot and Private Pilot)
+- title: Computer Testing Supplements (including the Airman Knowledge Testing Supplement for Sport Pilot, Recreational Pilot, Remote Pilot, and Private Pilot, FAA-CT-8080-2H)
   publisher: Federal Aviation Administration
   url: https://www.faa.gov/training_testing/testing/supplements
   used_for: the charts, figures and tables used on the test (rungs 2 to 4)
@@ -91,7 +91,7 @@ sources:
 - title: Young Eagles free flights
   publisher: Experimental Aircraft Association (EAA)
   url: https://www.eaa.org/eaa/youth/free-ye-flights
-  used_for: youth entry into aviation and the follow-on ground school EAA offers Young Eagles
+  used_for: youth entry into aviation (a free first flight), and the Sporty's Learn to Fly course EAA points participants to as a next step
 - title: Aerospace Education, cadets
   publisher: CAP (US Air Force Auxiliary)
   url: https://www.gocivilairpatrol.com/programs/aerospace-education/cadets/
@@ -99,5 +99,5 @@ sources:
 - title: High school aviation STEM curriculum (You Can Fly)
   publisher: Aircraft Owners and Pilots Association (AOPA)
   url: https://youcanfly.aopa.org/high-school/high-school-curriculum
-  used_for: calibrating rungs 2 to 4 against a school course that leads toward the private pilot knowledge test
+  used_for: calibrating rungs 2 to 4 against a free school course (for schools that apply) whose lessons are aligned to the FAA ACS
 license: CC-BY-4.0

@@ -23,4 +23,5 @@
 
 ## Unverified
 - The ACS PDF (https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf), the testing supplements page, the CAP cadets page, the AOPA curriculum page and the EAA free-flights page were seen as links on opened pages but not opened themselves. The agent proxy refuses faa.gov, eaa.org, aopa.org and gocivilairpatrol.com to curl, so a reviewer should open them in a browser.
-- The free online ground school that EAA offers Young Eagles (through Sporty's) is named from the drafting brief; its page was not opened, so the ladder links only EAA's Young Eagles page.
+- Review opened EAA's Young Eagles page: it offers a free first flight and names Sporty's Learn to Fly Course as a next step, but does not say the course is free; the ladder now says only that EAA points participants to it.
+- Review opened the ACS index (FAA-S-ACS-6C and its PDF link confirmed), the testing supplements page (FAA-CT-8080-2H, whose title also names Remote Pilot), the AOPA curriculum page (free to US schools that apply; lessons aligned to the FAA ACS, not billed as test prep) and the CAP cadets page (lessons, activities, STEM kits). The ACS PDF itself was not opened.
