@@ -47,12 +47,12 @@ credential_crosswalk:
     issuer: 4-H (Cooperative Extension; examples, University of Minnesota Extension and Colorado State University Extension)
     rung: 20
     url: https://extension.umn.edu/4-h-projects/4-h-video-and-filmmaking-project
-    note: About rungs 20 to 30, depending on the judging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About rungs 20 to 30, depending on the judging. Filmmaking places a judged 4-H film exhibit at 30 because it is a whole edited short; a stop-motion exhibit in one technique matches this ladder's rung 20, and rung 30 asks for two techniques and an animatic. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Animation merit badge, Scouts BSA
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/animation/
-    note: About rungs 30 to 40 (explaining several of the classic principles, projects in two techniques, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (explaining a chosen set of the classic principles, projects in two techniques chosen with a counselor, careers). It asks less production planning than the Moviemaking merit badge, which Filmmaking places at 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Scholastic Art & Writing Awards, Film & Animation (regional Gold Key)
     issuer: Alliance for Young Artists & Writers
     rung: 60
@@ -124,7 +124,7 @@ sources:
     url: https://www.oscars.org/saa/apply
     used_for: placing a finalist film at about rung 90 (college coursework films only; an animation category)
   - title: The Illusion of Life, Disney Animation (Frank Thomas and Ollie Johnston)
-    publisher: Disney Editions (catalogue record, Open Library)
+    publisher: Hyperion, 1995 edition (catalogue record, Open Library)
     url: https://openlibrary.org/works/OL2924610W
     used_for: the classic principles of animation named at rungs 15 to 30; cited, never copied
   - title: The Animator's Survival Kit (Richard Williams)
