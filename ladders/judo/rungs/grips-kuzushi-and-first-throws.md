@@ -36,7 +36,7 @@ next:
     rung: pins-escapes-and-the-rules
 safety:
   - can_do: judo-3-hands-2
-    why: "Throws are learned only from a qualified instructor, on judo mats, with a cooperative partner of similar size, and only once both partners can breakfall. Tori keeps hold of uke's sleeve and never dives head first or lands on uke."
+    why: "Throws are learned only from a qualified instructor, on judo mats, with a cooperative partner of similar size, and only once both partners can breakfall. Tori keeps hold of uke's sleeve and never dives head first or lands on uke. First throws are ones the instructor picks as safe for beginners; throws that drop straight to the knees, sacrifice throws (where tori falls first), reverse or double-sleeve throws, and grips or throws with an arm around the neck wait until the instructor and the youth rules of the club or event allow them, because they can drive uke onto the head or neck."
   - can_do: judo-3-hands-3
     why: "The learner is thrown only after the instructor has seen safe breakfalls from standing. Any fall that hurts the head or neck ends practice and is told to a parent."
 credentials: []
@@ -65,7 +65,7 @@ Two learners of similar size take a sleeve-and-lapel grip and step around the ma
 The instructor's sign-off on the throws and on safe falling as uke, or the next grading record (mentor-attested).
 
 ## Not yet
-Pulls with the arms and no kuzushi; lets go of the sleeve during a throw; falls on the partner; tries a throw at full speed before the instructor allows it; stiffens and blocks a partner in a cooperative drill.
+Pulls with the arms and no kuzushi; lets go of the sleeve during a throw; falls on the partner; tries a throw at full speed before the instructor allows it; copies a dropping, sacrifice or neck-grip throw from a video; stiffens and blocks a partner in a cooperative drill.
 
 ## How a mentor checks it
 - `judo-3-head-1`: Ask them to name and describe three techniques from class.
@@ -76,7 +76,7 @@ Pulls with the arms and no kuzushi; lets go of the sleeve during a throw; falls 
 - `judo-3-heart-1`: Ask the instructor how the learner works as a partner.
 
 ## Safety
-- `judo-3-hands-2`: Throws are learned only from a qualified instructor, on judo mats, with a cooperative partner of similar size, and only once both partners can breakfall. Tori keeps hold of uke's sleeve and never dives head first or lands on uke.
+- `judo-3-hands-2`: Throws are learned only from a qualified instructor, on judo mats, with a cooperative partner of similar size, and only once both partners can breakfall. Tori keeps hold of uke's sleeve and never dives head first or lands on uke. First throws are ones the instructor picks as safe for beginners; throws that drop straight to the knees, sacrifice throws (where tori falls first), reverse or double-sleeve throws, and grips or throws with an arm around the neck wait until the instructor and the youth rules of the club or event allow them, because they can drive uke onto the head or neck.
 - `judo-3-hands-3`: The learner is thrown only after the instructor has seen safe breakfalls from standing. Any fall that hurts the head or neck ends practice and is told to a parent.
 
 ## Credentials

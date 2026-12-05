@@ -36,7 +36,7 @@ next:
     rung: first-randori
 safety:
   - can_do: judo-4-hands-1
-    why: "Pins are learned from a qualified instructor with a cooperative partner of similar size and weight. Weight stays off the partner's head, neck and face, and the hold is let go at once on a tap or matte."
+    why: "Pins are learned from a qualified instructor with a cooperative partner of similar size and weight. Weight stays off the partner's head, neck and face, no hold or turnover bends or cranks the partner's neck, and the hold is let go at once on a tap or matte."
   - can_do: judo-4-head-2
     why: "Chokes, strangles and armlocks are not part of this rung. USA Judo's youth rules allow them only in older categories and only under a qualified instructor (see the dossier)."
 credentials: []
@@ -80,7 +80,7 @@ Holds on after a tap; leans weight on a partner's face or neck; cannot say what 
 - `judo-4-heart-1`: Ask the instructor how the learner chooses partners and treats newer students.
 
 ## Safety
-- `judo-4-hands-1`: Pins are learned from a qualified instructor with a cooperative partner of similar size and weight. Weight stays off the partner's head, neck and face, and the hold is let go at once on a tap or matte.
+- `judo-4-hands-1`: Pins are learned from a qualified instructor with a cooperative partner of similar size and weight. Weight stays off the partner's head, neck and face, no hold or turnover bends or cranks the partner's neck, and the hold is let go at once on a tap or matte.
 - `judo-4-head-2`: Chokes, strangles and armlocks are not part of this rung. USA Judo's youth rules allow them only in older categories and only under a qualified instructor (see the dossier).
 
 ## Credentials
