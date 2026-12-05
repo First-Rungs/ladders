@@ -58,7 +58,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner turns a multitrack recording into a finished piece others can play. They mix with an equalizer, compression and reverb on purpose, check against a reference, judge what automatic tools do to the sound, keep the session in order and share only what everyone heard in it agreed to.
+The learner turns a multitrack recording into a finished piece others can play. They mix with an equalizer, compression and reverb on purpose, check against a reference, judge what automatic tools do to the sound, keep the session in order and share only what everyone heard in it agreed to. The next step, running sound for a live audience at Audio and Music Production rung 35, is a Safety Gate: it needs a qualified adult present and in charge.
 
 ## What it looks like
 The learner records a classmate's song with guitar and voice, cuts the boom from the guitar, compresses the voice lightly, adds a little reverb and checks the mix against a favorite recording on a phone speaker. They try automatic noise reduction on the hiss, hear the voice turn watery, back the setting off until the hiss is lower and the voice is not, and export the file. The singer hears it and agrees before it goes to the class page.

@@ -32,7 +32,7 @@ prerequisites: [{ladder: home-recording, rung: interface-and-gain}]
 next: [{ladder: home-recording, rung: mix-and-export}]
 safety:
   - can_do: home-recording-4-hands-1
-    why: "Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance). Closed headphones used for overdubs are set to the lowest level at which the performer can follow the track."
+    why: "Mains-powered gear can shock or start a fire. An adult checks cords, plugs, power adapters and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and never chains power strips together. Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance). Closed headphones used for overdubs are set to the lowest level at which the performer can follow the track."
 credentials: []
 ways_to_learn:
   - kind: tool
@@ -78,7 +78,7 @@ Records the second part with the first playing on speakers, so it leaks in; star
 - `home-recording-4-heart-2`: Ask the learner where each sound in their project came from.
 
 ## Safety
-- `home-recording-4-hands-1`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance). Closed headphones used for overdubs are set to the lowest level at which the performer can follow the track.
+- `home-recording-4-hands-1`: Mains-powered gear can shock or start a fire. An adult checks cords, plugs, power adapters and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and never chains power strips together. Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance). Closed headphones used for overdubs are set to the lowest level at which the performer can follow the track.
 
 ## Credentials
 None for this rung.
