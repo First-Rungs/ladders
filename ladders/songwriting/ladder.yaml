@@ -44,8 +44,9 @@ scope: >
   clean printed copy, revising after feedback, naming one's own choices
   beside a tool's output) and every can-do of rungs 15, 20 and 25 below it,
   each written into a can-do here; the mapping is in the dossier. It does not
-  reach rung 40, which asks for writing for three or four players, chords
-  beyond I, IV, V and vi in minor keys, and running a reading session.
+  reach rung 40, which asks for writing for three or four players, minor
+  keys and chords beyond I, IV and V used with their effect explained, and
+  running a reading session.
 rungs:
   - slug: hooks-and-ideas
     name: Hooks and Ideas
@@ -102,7 +103,7 @@ sources:
   - title: Nashville Songwriters Association International, online video library
     publisher: Nashville Songwriters Association International (NSAI)
     url: https://www.nashvillesongwriters.com/online-video-library
-    used_for: the professional association for songwriters that the ladder points to for workshops and feedback sessions (rung 5); its library is for members
+    used_for: the professional association for songwriters that the ladder points to for workshops and feedback sessions (rung 5); the video library is members-only
   - title: Music merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/music/

@@ -34,7 +34,7 @@ safety: []
 credentials: []
 ways_to_learn:
   - kind: course
-    title: 'Songwriting: Writing the Lyrics (Berklee, on Coursera; free to audit, certificate paid)'
+    title: 'Songwriting: Writing the Lyrics (Berklee, on Coursera; enrol for free, certificate paid)'
     url: https://www.coursera.org/learn/songwriting-lyrics
     sponsor: false
   - kind: book
@@ -42,7 +42,7 @@ ways_to_learn:
     url: https://www.penguinrandomhouse.com/books/631443/writing-better-lyrics-2nd-edition-by-pat-pattison/
     sponsor: false
   - kind: program
-    title: Words and Music for Schools (Country Music Hall of Fame and Museum; classes write lyrics that professional songwriters set to music)
+    title: Words and Music for Schools (Country Music Hall of Fame and Museum; classes write lyrics that a professional songwriter helps turn into finished songs)
     url: https://www.countrymusichalloffame.org/learn/songwriting-programs
     sponsor: false
 ---
