@@ -1,0 +1,108 @@
+id: starting-a-small-business
+name: Starting a Small Business
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: entrepreneurship
+summary: >
+  Starting a small business of one's own: from spotting a need and running a
+  one-day stand, to writing a one-page plan, running a small business for a
+  season with records and kept promises, and deciding with evidence whether
+  to keep going, change or stop.
+why_it_matters: >
+  A small business a young person starts is often their first real work: they
+  find out what people will pay for, what it costs to provide it and how it
+  feels to keep a promise to a customer. As AI and robots take more entry-level
+  jobs, work a young person starts for themselves becomes a first rung of its
+  own.
+scope: >
+  Spotting a need and talking with likely customers, simple costs and pricing,
+  a one-day stand or sale, getting permission and checking permits with an
+  adult, a one-page plan, checking a business-plan template or AI-drafted plan,
+  customer service, simple records of money in and out, profit, deciding to keep
+  going, change or stop, closing out well, and spotting business opportunity
+  scams. Selling as a craft (pitching, handling objections, marketing) belongs
+  to the Selling skill ladder; full business records belong to Bookkeeping;
+  team companies, backers, registering a business, taxes, hiring and growth
+  belong to the Entrepreneurship field ladder. Selling food follows the Food
+  Safety and Handling ladder and local cottage food rules; work with tools,
+  machines, animals or cooking follows that activity's own ladder and its
+  Safety Gates. The ladder sets no income or revenue target and never
+  recommends a product, platform or company.
+rungs:
+  - slug: spots-a-need
+    name: Spots a Need
+  - slug: runs-a-one-day-stand
+    name: Runs a One-Day Stand
+  - slug: writes-a-one-page-plan
+    name: Writes a One-Page Plan
+  - slug: runs-an-ongoing-business
+    name: Runs an Ongoing Business
+  - slug: decides-what-comes-next
+    name: Decides What Comes Next
+counts_toward:
+  - ladder: entrepreneurship
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Lemonade Day (taking part, stand run start to finish)
+    issuer: Lemonade Day
+    rung: 2
+    url: https://lemonadeday.org/
+    note: About the second rung (a youth-run stand from goal and plan to selling day). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Entrepreneurship merit badge
+    issuer: Scouting America
+    rung: 3
+    url: https://www.scouting.org/merit-badges/entrepreneurship
+    note: About the third rung (a written plan, not yet a business run for a season), matching its mapping to Entrepreneurship rung 30 for the plan. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Write your business plan
+    publisher: U.S. Small Business Administration
+    url: https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan
+    used_for: rung 3 (a short, one-page plan as a first plan; a longer traditional plan left to later rungs of Entrepreneurship)
+  - title: Free small business mentoring
+    publisher: SCORE
+    url: https://www.score.org/
+    used_for: rung 5 (free mentoring for small business owners, partly funded through the SBA); a way to learn with a parent or guardian
+  - title: When a Business Offer or Coaching Program Is a Scam
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/articles/0172-bogus-business-opportunities
+    used_for: rung 5 head-2 (warning signs of business opportunity and coaching scams); restated in First Rungs' own words
+  - title: YouthRules
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/YouthRules
+    used_for: rung 5 safety note (federal and state child labor rules before anyone is paid to help); point only
+  - title: Self-employed individuals tax center
+    publisher: Internal Revenue Service
+    url: https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center
+    used_for: rung 5 safety note (self-employment income may carry tax duties; a parent or qualified adviser checks); point only
+  - title: Lemonade Day
+    publisher: Lemonade Day
+    url: https://lemonadeday.org/
+    used_for: rung 2 (a youth-run stand with goals, a plan and a selling day; saving and giving from the result)
+  - title: Entrepreneurship Curriculum, Be the E
+    publisher: National 4-H Council
+    url: https://shop4-h.org/products/entrepreneurship-curriculum-be-the-e-digital-download
+    used_for: rungs 1 to 3 (youth practice in spotting needs, pricing and a first plan)
+  - title: JA BizTown
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-biztown
+    used_for: rung 2 calibration (a younger learner's first experience of running a business in a simulated town)
+  - title: For educators
+    publisher: Network for Teaching Entrepreneurship (NFTE)
+    url: https://nfte.com/for-educators/
+    used_for: rungs 3 to 5 (a plan, a pitch and real customers as the core of youth entrepreneurship programs)
+  - title: 'merit badge: Entrepreneurship'
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/entrepreneurship
+    used_for: youth source only, for the kinds of planning tasks young people take on; no wording or structure reused
+license: CC-BY-4.0
