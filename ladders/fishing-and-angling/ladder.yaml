@@ -1,0 +1,134 @@
+id: fishing-and-angling
+name: Fishing and Angling
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Fishing well, safely and legally, from a first catch beside an adult, through
+  day trips, boats, ice and moving water, to teaching, guiding and running a
+  licensed operation, and on to master instruction, fisheries science at
+  master's depth and conservation leadership.
+why_it_matters: >
+  Fishing is one of the easiest first doors into the outdoors, and it leads
+  to real work as an instructor, guide, captain, fisheries technician or
+  conservation professional. A young person who learns the rules, the water
+  and the fish together keeps both a lifelong pastime and a healthy fishery.
+scope: >
+  Recreational and professional angling in fresh and salt water: tackle and
+  knots, casting, reading water and fish, rules and licenses, handling and
+  release, cleaning a catch, boat, ice and wading safety, teaching, guiding and
+  chartering, and the fisheries science and conservation work behind a healthy
+  fishery. Rungs 0 to 35 are where most learners will be: a first catch with an
+  adult (5), simple gear and the rules (10), the hook, knife and catch gate
+  (15), a familiar water (20), boat and ice with an adult (25), a planned day
+  trip (30) and fishing with a partner under the right licenses (35). Swimming
+  and water competence belong to Swimming and Aquatics, paddling to
+  Paddlesports, powered boats to Seamanship and Boating, and the wider science
+  to Ecology and Wildlife Biology and Conservation and Natural Resources.
+  Rescue skills are never taught here; they are learned in certified courses.
+  Fishing license and guide rules differ by state and province; this ladder
+  names no ages and points to the agency that sets each rule.
+  Beyond 100 (a note, not a rung): leading a national angler education
+  program, writing national casting or guide standards, and research careers in
+  fisheries.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [swimming, aquatics]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Fishing merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/fishing/
+    note: Opened in drafting. Covers safety, removing a hook, tackle, knots, baits and lures, catch and release, rules, ethics, identifying a fish and cleaning one. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Fly Fishing merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/fly-fishing/
+    note: Opened in drafting. Covers safety, tackle, knots, flies, casting, how fish feed, ethics and rules. The badge is called Fly Fishing, with no hyphen. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Casting Instructor (CI)
+    issuer: Fly Fishers International
+    rung: 60
+    url: https://flyfishersinternational.org/Casting/Become-Certified
+    note: The page names this as the base level of four casting instructor certifications; its requirements were not opened, so the placement is inferred. A proposal until Fly Fishers International or a maintainer confirms it.
+  - credential: State or provincial fishing guide license, where the jurisdiction requires one
+    issuer: State or provincial fish and wildlife or licensing agency
+    rung: 70
+    url: https://www.takemefishing.org/how-to-boat-and-fish
+    note: Not every state or province licenses fishing guides; rules differ by jurisdiction and were not opened for any one (unverified). The link is the state lookup for fishing rules. A proposal until an agency or a maintainer confirms it.
+  - credential: Operator of Uninspected Passenger Vessel (OUPV) officer endorsement, often called the six-pack license
+    issuer: U.S. Coast Guard (National Maritime Center)
+    rung: 70
+    url: https://www.dco.uscg.mil/nmc/charter_boat_captain/
+    note: Opened in review. The National Maritime Center's charter boat captain page names the OUPV endorsement for vessels carrying six or fewer passengers for hire, and Master endorsements for inspected small passenger vessels carrying more. "Six-pack" is a common name, not the Coast Guard's. Applies on waters under Coast Guard authority. A proposal until the Coast Guard or a maintainer confirms it.
+  - credential: Two-Hand Casting Instructor (THCI)
+    issuer: Fly Fishers International
+    rung: 80
+    url: https://flyfishersinternational.org/Casting/Become-Certified
+    note: Named on the page as the two-handed certification; requirements not opened. A proposal until Fly Fishers International or a maintainer confirms it.
+  - credential: Associate Fisheries Professional (FP-A)
+    issuer: American Fisheries Society
+    rung: 80
+    url: https://fisheries.org/membership/afs-certification/
+    note: Opened. Needs at least a bachelor's degree and coursework, with little or no experience. A proposal until the Society or a maintainer confirms it.
+  - credential: Master Casting Instructor (MCI)
+    issuer: Fly Fishers International
+    rung: 90
+    url: https://flyfishersinternational.org/Casting/Become-Certified
+    note: Named on the page as the master level of single-hand instruction; requirements not opened. A proposal until Fly Fishers International or a maintainer confirms it.
+  - credential: Certified Fisheries Professional (FP-C)
+    issuer: American Fisheries Society
+    rung: 90
+    url: https://fisheries.org/membership/afs-certification/
+    note: Opened. Needs the degree and coursework, a set number of years of qualifying experience and professional development quality points; the numbers were not on the page. A proposal until the Society or a maintainer confirms it.
+  - credential: Master Two-Hand Casting Instructor
+    issuer: Fly Fishers International
+    rung: 100
+    url: https://flyfishersinternational.org/Casting/Become-Certified
+    note: Named on the page as the advanced two-handed level; requirements not opened. A proposal until Fly Fishers International or a maintainer confirms it.
+sources:
+  - title: Fishing merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/fishing/
+    used_for: rungs 0 to 20 (topics only, never copied)
+  - title: Fly Fishing merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/fly-fishing/
+    used_for: rungs 25 to 35 (topics only, never copied)
+  - title: Become certified (casting instructor levels)
+    publisher: Fly Fishers International
+    url: https://flyfishersinternational.org/Casting/Become-Certified
+    used_for: rungs 60 to 100 (the four instructor levels named; requirements not opened)
+  - title: AFS Professional Certification
+    publisher: American Fisheries Society
+    url: https://fisheries.org/membership/afs-certification/
+    used_for: rungs 80 to 100 (Associate and Certified Fisheries Professional)
+  - title: Trout Unlimited
+    publisher: Trout Unlimited
+    url: https://www.tu.org/
+    used_for: rungs 40 to 100 (conservation and volunteer work, stream restoration)
+  - title: Learn to fish and boat (state lookup)
+    publisher: Recreational Boating and Fishing Foundation (Take Me Fishing)
+    url: https://www.takemefishing.org/how-to-boat-and-fish
+    used_for: rungs 5 to 35 (licenses and rules come first, state lookup)
+  - title: Fishing for beginners
+    publisher: Texas Parks and Wildlife Department
+    url: https://www.tpwd.texas.gov/fishboat/fish/fishing-for-beginners/
+    used_for: rungs 5 to 15 (one state agency beginner page, covering the license, rules, safe casting, cleaning a catch)
+  - title: Ice safety
+    publisher: Minnesota Department of Natural Resources
+    url: https://www.dnr.state.mn.us/safety/ice/thickness.html
+    used_for: rung 25 (ice varies across a water; the angler checks; one state agency as an example)
+  - title: Wearing your life jacket
+    publisher: U.S. Coast Guard Boating Safety
+    url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+    used_for: the life jacket lines on boat rungs (opened for Paddlesports and reused)
+license: CC-BY-4.0
