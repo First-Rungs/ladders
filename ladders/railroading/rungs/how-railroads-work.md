@@ -38,10 +38,6 @@ ways_to_learn:
   url: https://www.loc.gov/collections/railroad-maps-1828-to-1900
   sponsor: false
 - kind: article
-  title: Are you a risk taker? Safety near trains (Operation Lifesaver)
-  url: https://oli.org/safety-near-trains/are-you-risk-taker
-  sponsor: false
-- kind: article
   title: 'Beginners guide, part 1: getting started (National Model Railroad Association)'
   url: https://www.nmra.com/node/4367
   sponsor: false
@@ -61,4 +57,4 @@ A trip plan from a timetable and a traced shipment (parent- or mentor-attested).
 
 ## Not yet
 
-Cannot read a timetable; thinks trains steer themselves round each other.
+Cannot read a timetable; thinks trains steer themselves around each other.

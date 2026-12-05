@@ -8,10 +8,14 @@ can_dos:
   facet: head
   text: Can explain how railroads changed a country or region, with examples of who gained and who paid, such as land grants, the workers who built them and the towns that grew or died.
   mentor_check: Ask for one group that gained and one that paid.
+- id: railroading-3-head-2
+  facet: head
+  text: Can name more than one reason a railroad line was built where and when it was, and say which reason mattered most and why.
+  mentor_check: Ask why the line they studied was built, and press on which reason mattered most.
 - id: railroading-3-hands-1
   facet: hands
-  text: Can research the history of a railroad line or station near them using primary sources such as old maps, timetables, newspapers or photographs, and keep a list of every source.
-  mentor_check: Check two facts against the sources on the list.
+  text: Can turn the history of a railroad line or station near them into a question history can answer, find several primary sources on it such as old maps, timetables, newspapers or photographs, and keep a list of every source with enough detail that someone else could find each one again.
+  mentor_check: Ask for the question, then pick one source from the list and try to find it yourself.
 - id: railroading-3-hands-2
   facet: hands
   text: Can visit a railroad museum, heritage railway or historic station and explain one object or place in its historical setting.
@@ -53,7 +57,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner explains how railroads changed places and lives, researches a local line from primary sources, and understands people of the past in their own terms.
+The learner explains why railroads were built and how they changed places and lives, researches a local line from primary sources, and understands people of the past in their own terms.
 
 ## What it looks like
 
@@ -65,4 +69,4 @@ A short history of a local line or station with a source list, and a museum or h
 
 ## Not yet
 
-Repeats one website's account; knows the engines but not the people and places railroads changed.
+Repeats one website's account; gives one reason for everything; knows the engines but not the people and places railroads changed.

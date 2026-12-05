@@ -28,7 +28,7 @@ next:
   rung: 40
 safety:
 - can_do: railroading-4-hands-1
-  why: Model railroad wiring uses low-voltage power packs only; tools such as hobby knives and soldering irons are used with an adult.
+  why: The learner wires track and accessories only to the low-voltage output of a commercial, listed power pack or controller, and never opens the pack or wires anything to a wall outlet; mains wiring waits for the mains voltage Safety Gate at Electronics rung 45. Hobby knives, saws and soldering irons are used with an adult present.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -71,4 +71,4 @@ Runs trains in circles without a plan; leaves out the workers who built and ran 
 
 ## Safety
 
-Model railroads run on low-voltage power packs; the learner never wires to mains power. Hobby knives, saws and soldering irons are used with an adult.
+Model railroads run on the low-voltage output of a commercial power pack or controller. The learner connects only to the pack's low-voltage terminals, never opens the pack and never wires anything to a wall outlet. Hobby knives, saws and soldering irons are used with an adult present, with the work clamped, cuts made away from the body and a stand for the hot iron.
