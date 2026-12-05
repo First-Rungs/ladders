@@ -36,11 +36,11 @@ next:
     rung: leads-a-day-hike
 safety:
   - can_do: hiking-3-hands-2
-    why: Full-day hikes at this rung are with an adult who knows the route, sets the turnaround time with the learner and can call for help. Carry the Ten Essentials and a way to call for help that works where the trail goes.
+    why: Full-day hikes at this rung are with an adult who knows the route, sets the turnaround time with the learner and can call for help. Carry the Ten Essentials and a way to call for help that works where the trail goes. Cross streams only on a bridge or dry stepping stones; if the trail needs wading, turn back.
   - can_do: hiking-3-head-2
     why: At the first thunder, leave summits, ridges and open ground and head down; do not wait out a storm on high ground (see the National Weather Service lightning guide).
   - can_do: hiking-3-head-1
-    why: 'Recognizing heat and cold problems is not treating them. Confusion, fainting, hot dry skin, or shivering that stops while the hiker is still cold are emergencies: the adult calls for help at once (see the First Aid skill ladder).'
+    why: 'Recognizing heat and cold problems is not treating them. Confusion, fainting, very hot skin (dry or still sweating), or shivering that stops while the hiker is still cold are emergencies: the adult calls for help at once (see the First Aid skill ladder).'
 credentials: []
 ways_to_learn:
   - kind: website
@@ -92,9 +92,9 @@ Keeps walking on a sore heel until it blisters; drinks only when the adult hands
 
 ## Safety
 
-- `hiking-3-hands-2`: Full-day hikes at this rung are with an adult who knows the route, sets the turnaround time with the learner and can call for help. Carry the Ten Essentials and a way to call for help that works where the trail goes.
+- `hiking-3-hands-2`: Full-day hikes at this rung are with an adult who knows the route, sets the turnaround time with the learner and can call for help. Carry the Ten Essentials and a way to call for help that works where the trail goes. Cross streams only on a bridge or dry stepping stones; if the trail needs wading, turn back.
 - `hiking-3-head-2`: At the first thunder, leave summits, ridges and open ground and head down; do not wait out a storm on high ground (see the National Weather Service lightning guide).
-- `hiking-3-head-1`: Recognizing heat and cold problems is not treating them. Confusion, fainting, hot dry skin, or shivering that stops while the hiker is still cold are emergencies: the adult calls for help at once (see the First Aid skill ladder).
+- `hiking-3-head-1`: Recognizing heat and cold problems is not treating them. Confusion, fainting, very hot skin (dry or still sweating), or shivering that stops while the hiker is still cold are emergencies: the adult calls for help at once (see the First Aid skill ladder).
 
 ## Credentials
 

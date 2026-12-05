@@ -29,8 +29,9 @@ scope: >
   hiker prevents and spots early (blisters, heat, cold, thirst) and when to call
   for help. Hiking without an adult is not part of this ladder: that step is
   gated on the Wilderness Skills and Map and Compass ladders. Snow, avalanche
-  terrain, scrambling that needs hands and ropes, and stream crossings above the
-  knee are out of scope.
+  terrain, scrambling that needs hands and ropes, and wading across streams are
+  out of scope: at every rung the learner crosses water only on a bridge or dry
+  stepping stones, or turns back.
 rungs:
   - slug: first-trail
     name: First Trail Walk
@@ -49,7 +50,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [wilderness-skills, map-and-compass, camping, backpacking]
+  feeds: [wilderness-skills, map-and-compass, outdoor-leadership-and-guiding, camping, backpacking]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
@@ -57,7 +58,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 4
     url: https://www.scouting.org/merit-badges/hiking/
-    note: About this rung for written hike plans approved beforehand, clothing and gear lists, training for longer hikes and a report after each hike. The badge's series of long continuous hikes goes further in distance than this rung asks. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+    note: About this rung for written hike plans approved beforehand, clothing and gear lists, training for longer hikes and a report after each hike. The badge's series of long continuous hikes, each planned and approved by a counselor, goes further in distance than this rung asks. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
   - credential: Junior Ranger (National Park Service)
     issuer: National Park Service
     rung: 1
@@ -83,7 +84,7 @@ sources:
   - title: Safety and First Aid (resource index)
     publisher: American Hiking Society
     url: https://americanhiking.org/safety-and-first-aid
-    used_for: rung 3 topics (blisters, dehydration, hot weather hiking, sun, lightning, ticks, lost outdoors)
+    used_for: rung 3 topics (blisters, dehydration, hot weather hiking, sun, lightning, ticks, lost outdoors) and the no-wading line (its Crossing a Stream article)
   - title: Hiking Curriculum Series
     publisher: Wisconsin 4-H (University of Wisconsin-Madison Division of Extension)
     url: https://4h.extension.wisc.edu/4h-resources/hiking-curriculum-series/
