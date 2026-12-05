@@ -71,9 +71,9 @@ credential_crosswalk:
     note: Mapped by grade name only. Theory, not composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Music merit badge, Scouts BSA
     issuer: Scouting America
-    rung: 30
+    rung: 20
     url: https://www.scouting.org/merit-badges/music/
-    note: About this rung when the learner chose the badge's option of writing a short composition; the badge as a whole sits at Music Performance rung 30. No requirement text reused. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung when the learner chose the badge's option of composing a short scored piece (at least twelve bars) and playing it; that option reads between rungs 15 and 20 here, below the finished, revised and performed work of rung 30. The badge as a whole sits at Music Performance rung 30. No requirement text reused. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ABRSM Music Theory Grade 3
     issuer: ABRSM
     rung: 30
@@ -97,8 +97,8 @@ credential_crosswalk:
   - credential: ASCAP Foundation Morton Gould Young Composer Award
     issuer: The ASCAP Foundation
     rung: 60
-    url: https://newmusicusa.org/nmbx/2021-ascap-foundation-morton-gould-awards-announced/
-    note: A national prize for young concert composers, open through graduate study; an award to a high school composer reads about this rung, and an award to a graduate student reads at rungs 80 to 90. Linked through New Music USA's announcement because the Foundation's own page was not opened. Proposal until a maintainer confirms. Readiness, not requirement.
+    url: https://newmusicusa.org/nmbx/2023-ascap-foundation-morton-gould-young-composer-awards-announced/
+    note: A juried national prize for young concert composers up to thirty; an award to a high school composer reads about this rung, and an award to a graduate student reads at rungs 80 to 90. Linked through New Music USA's announcement of the 2023 recipients because the Foundation's own award page (ascapfoundation.org) refused automated fetches at review. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: Bachelor of Music in Composition or Songwriting (NASM-accredited school)
     issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
     rung: 80
@@ -142,15 +142,15 @@ sources:
   - title: Music merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/music/
-    used_for: placing the badge's short-composition option at rung 30, in step with Music Performance; no requirement text reused
+    used_for: placing the badge's short-composition option (a scored piece of at least twelve bars, played by the learner) at rung 20; the whole badge sits at Music Performance rung 30; no requirement text reused
   - title: Jon Deak First Music Program
     publisher: New York Youth Symphony
     url: https://www.nyys.org/programs/first-music/
     used_for: commissions for emerging composers (a seven-to-ten-minute work premiered by youth ensembles, with the composer working with the music directors) as a marker for rungs 60 to 90
-  - title: New York Philharmonic's Very Young Composers
-    publisher: WQXR
-    url: https://www.wqxr.org/story/new-york-philharmonics-very-young-composers-2025
-    used_for: a leading program in which young learners hear their own pieces performed by professional players (rungs 30 to 60)
+  - title: Very Young Composers
+    publisher: New York Philharmonic
+    url: https://www.nyphil.org/education/school-programs/very-young-composers/
+    used_for: a leading program in which young learners, with or without musical training, write pieces down with teaching artists' help and hear them performed by Philharmonic musicians (rungs 10 to 30)
   - title: ABRSM Music Theory
     publisher: ABRSM
     url: https://www.abrsm.org/en-gb/music-theory
@@ -166,5 +166,5 @@ sources:
   - title: Music Performance (field ladder) and Music Reading (skill ladder)
     publisher: First Rungs
     url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
-    used_for: calibration (degree audition at 60, college study at 70, bachelor's at 80, master's at 100; merit badge and ABRSM Grade 3 at 30)
+    used_for: calibration (degree audition at 60, college study at 70, bachelor's at 80, master's at 100; merit badge and ABRSM Grade 3 at 30, with the badge's composition option alone at 20 here)
 license: CC-BY-4.0
