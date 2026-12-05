@@ -1,0 +1,181 @@
+id: electrical-engineering
+name: Electrical Engineering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Designing, analyzing and testing electrical systems that make, move, control
+  and use energy and signals, from lighting a first bulb and making an
+  electromagnet, through solar projects, motor control and the electrical
+  system of a team robot, to master-level design of power, control and signal
+  systems proven by analysis and test.
+why_it_matters: >
+  Power grids, electric vehicles, renewable energy, motors and communication
+  systems all depend on electrical engineers, and the shift to electric power
+  is making that work grow. Software and AI now run many of the calculations,
+  so the engineers who climb are the ones who understand fields, circuits and
+  energy well enough to set the problem, judge the answer and keep people
+  safe.
+scope: >
+  The engineering degree path in electrical systems: electricity and
+  magnetism, circuit analysis, energy and power, motors and generators,
+  renewable energy, signals and systems, control, electromagnetics, power
+  systems and power electronics, and design, build and test. The bottom rungs
+  use batteries, magnets, small motors, solar panels and microcontrollers; the
+  middle rungs use high school physics and engineering classes and student
+  competitions (FIRST Tech Challenge, the FIRST Robotics Competition); the top
+  rungs follow accredited electrical engineering degrees, the NCEES
+  Fundamentals of Engineering exam in Electrical and Computer, and a master's
+  in electrical engineering.
+  Neighbours: Electrical Trade is the licensed electrician's path (installing
+  and maintaining building wiring through apprenticeship and the journeyperson
+  and master licenses); Electronics holds hobby and technician circuit work,
+  soldering, circuit boards and electronic product design; Robotics holds
+  robots as whole systems; Mechanical Engineering holds the machines a motor
+  drives; Physics holds the physics itself; computer hardware and software
+  belong to Computer Science and IT and Networking.
+  Skill ladders that count toward this field once drafted: Electric Motors
+  (about rungs 10 to 25), Solar Power Projects (about rung 20) and
+  Microcontroller Projects (about rung 25). Finer rungs 5, 15, 25 and 35 split
+  the early steps, where most learners are.
+  Safety Gates: rung 35 for lithium batteries, soldering and bench power (the
+  Robotics rung 35 pattern); rung 45 for mains (wall) voltage and power-lab
+  equipment (the Electrical Trade rung 45 pattern). Below rung 45 every
+  circuit a learner builds or measures is battery- or solar-powered and
+  low-voltage; nothing connects to the wall. From rung 45, mains and
+  high-energy equipment is used only in a lab, program or workplace under a
+  qualified person in charge. No rung teaches live mains work or building
+  wiring.
+  Placement: the accredited bachelor's degree and the FE exam sit at 70, and
+  engineering work reviewed by a senior or licensed engineer (a co-op,
+  internship or first job) at 80; 100 is a
+  highly capable master's graduate in electrical engineering.
+  Beyond 100 (a note, not a rung): the Professional Engineer license in
+  Electrical and Computer (Power; Electronics, Controls, and Communications;
+  or Computer Engineering), which most states grant only after years of supervised
+  experience; doctoral research that sets a specialty's direction; chief
+  engineer for a utility, plant or product line; and writing the codes and
+  standards others design to.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, mathematics, electronics, microcontrollers, electric-motors, solar-power-projects]
+  feeds: [robotics, aerospace-engineering, computer-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Electricity merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/electricity/
+    note: About this rung, as Electrical Trade places it (electromagnets, AC and DC, ways electricity is generated, meters and energy bills, hands-on projects, careers). Its home safety inspection, overloads and room wiring plan belong to Electrical Trade. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: FIRST Tech Challenge, team member who wires the robot
+    issuer: FIRST
+    rung: 40
+    url: https://www.firstinspires.org/robotics/ftc
+    note: About this rung, as Robotics and Mechanical Engineering place the competition. Proposal until a maintainer confirms.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 45
+    url: https://www.osha.gov/training/outreach
+    note: Part of the mains voltage Safety Gate where a program offers it; the card alone does not open the gate. Proposal until a maintainer confirms.
+  - credential: AP Physics C, Electricity and Magnetism exam
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism
+    note: About this rung for knowledge (a calculus-based, college-level course on fields, potential, capacitors, circuits, magnetism and induction). Proposal until a maintainer confirms.
+  - credential: FIRST Robotics Competition, team member who leads the electrical system
+    issuer: FIRST
+    rung: 50
+    url: https://www.firstinspires.org/robotics/frc
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in electrical engineering (ABET-accredited)
+    issuer: Accredited universities (accreditation by ABET)
+    rung: 70
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    note: About this rung (ABET student outcomes and the program criteria for electrical and similarly named programs, which ask for probability and statistics, calculus, differential equations, linear algebra, complex variables and discrete mathematics, and breadth and depth across the field). Proposal until a maintainer confirms.
+  - credential: Fundamentals of Engineering (FE) exam, Electrical and Computer
+    issuer: NCEES
+    rung: 70
+    url: https://ncees.org/exams/fe-exam/
+    note: About this rung; the first step toward the Professional Engineer license. Most state boards then grant an engineer intern or engineer-in-training certificate. Proposal until a maintainer confirms.
+  - credential: Master's degree in electrical engineering (example, Stanford University)
+    issuer: Accredited universities (example, Stanford University)
+    rung: 100
+    url: https://bulletin.stanford.edu/programs/graduate/electrical-engineering/master-of-science/learning-outcomes
+    note: About this rung for knowledge depth (depth in one area, breadth across several); rung 100 also asks for leading a team through design and test. Proposal until a maintainer confirms.
+sources:
+  - title: Electricity merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electricity/
+    used_for: rungs 0 to 30 (electromagnets, AC and DC, generation, energy bills, hands-on motor and circuit projects) and the rung 30 crosswalk; cited, not copied
+  - title: "EIA Energy Kids"
+    publisher: U.S. Energy Information Administration
+    url: https://www.eia.gov/kids/
+    used_for: rungs 0 to 20 (energy sources, electricity, energy use and saving)
+  - title: Faraday's Electromagnetic Lab
+    publisher: PhET Interactive Simulations, University of Colorado Boulder
+    url: https://phet.colorado.edu/en/simulations/faradays-electromagnetic-lab
+    used_for: rungs 10 and 40 (electromagnets, generators, induction, transformers)
+  - title: TryEngineering
+    publisher: IEEE
+    url: https://tryengineering.org/
+    used_for: rungs 5 to 30 (hands-on engineering lessons for school-age learners from the leading electrical engineering society)
+  - title: KidWind
+    publisher: KidWind, a program of Gale Force Education
+    url: https://www.kidwind.org/
+    used_for: rung 20 (student wind and solar design challenges, K-12 lessons on wind, solar and the grid)
+  - title: How Does Solar Energy Work?
+    publisher: U.S. Department of Energy
+    url: https://www.energy.gov/eere/solar/how-does-solar-work
+    used_for: rung 20 (photovoltaic basics and why output varies)
+  - title: Battery Safety
+    publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+    url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+    used_for: rung 25 safety note and the rung 35 Safety Gate (fire-safe charging and storage, damaged packs)
+  - title: AP Physics C, Electricity and Magnetism
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism
+    used_for: rung 50 (calculus-based fields, potential, capacitors, circuits, magnetism and induction)
+  - title: FIRST Robotics Competition
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/frc
+    used_for: rung 50 (high school teams with adult mentors building industrial-sized robots)
+  - title: 6.002 Circuits and Electronics
+    publisher: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/
+    used_for: rung 60 (college circuit analysis)
+  - title: 6.061 Introduction to Electric Power Systems
+    publisher: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/
+    used_for: rungs 70 to 90 (power systems, electromechanical energy conversion, wind, solar and small hydro generation)
+  - title: Criteria for Accrediting Engineering Programs, 2025-2026
+    publisher: ABET
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    used_for: rung 70 (student outcomes; program criteria for electrical and similarly named programs)
+  - title: FE exam
+    publisher: NCEES
+    url: https://ncees.org/exams/fe-exam/
+    used_for: rung 70 crosswalk (one FE Electrical and Computer exam covering circuits, electronics, power, electromagnetics, control, communications, digital and computer systems)
+  - title: PE exam
+    publisher: NCEES
+    url: https://ncees.org/exams/pe-exam/
+    used_for: rung 80 and the Beyond 100 note (three PE Electrical and Computer exams, Power; Electronics, Controls, and Communications; and Computer Engineering, meant for engineers with about four years of experience after college)
+  - title: NFPA 70E, Standard for Electrical Safety in the Workplace
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e
+    used_for: rungs 45 and 80 safety notes (shock and arc flash, qualified persons)
+  - title: Electrical Engineers, 17-2071.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/17-2071.00
+    used_for: rungs 60 to 100 (designing and improving electrical systems, detailed calculations, directing installation and testing to codes, inspecting installations for conformance)
+  - title: Electrical Engineering MS, learning outcomes
+    publisher: Stanford University
+    url: https://bulletin.stanford.edu/programs/graduate/electrical-engineering/master-of-science/learning-outcomes
+    used_for: defining rungs 90 and 100 (depth in one area, breadth across several)
+license: CC-BY-4.0
