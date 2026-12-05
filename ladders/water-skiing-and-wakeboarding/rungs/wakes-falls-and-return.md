@@ -14,11 +14,11 @@ can_dos:
   mentor_check: Ask why the adult drives and where the state rule on tow boat drivers is found.
 - id: water-skiing-and-wakeboarding-4-hands-1
   facet: hands
-  text: Can start from deep water and ride out from the middle, cross both wakes outside them four times and return to the middle each time, on two skis, one ski or a wakeboard, as the instructor teaches.
-  mentor_check: The instructor counts each outbound crossing and each return to the middle and notes any fall.
+  text: Can start from deep water and, in one run, ride from behind the boat out over each wake and back again, on both sides and more than once, on two skis, one ski or a wakeboard, as the instructor teaches.
+  mentor_check: The instructor watches the run from the boat and notes each crossing, each return behind the boat and any fall.
 - id: water-skiing-and-wakeboarding-4-hands-2
   facet: hands
-  text: Can fall clear of an obstacle as the instructor teaches, let go, and give the all-right signal at once after every fall.
+  text: Can take a fall that keeps clear of a hazard, as the instructor teaches, let go of the handle, and give the all-right signal at once after every fall.
   mentor_check: Watch for the fall, the let go and the signal on each of several falls.
 - id: water-skiing-and-wakeboarding-4-hands-3
   facet: hands
@@ -31,12 +31,10 @@ can_dos:
 prerequisites:
 - ladder: water-skiing-and-wakeboarding
   rung: deep-water-start
-- ladder: motorboating
-  rung: run-a-small-outboard
 next: []
 safety:
 - can_do: water-skiing-and-wakeboarding-4-hands-1
-  why: Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. The swimmer test comes first. A spotter other than the driver is always aboard. The learner never drives the towing boat on this ladder; a qualified adult drives. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  why: Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. The swimmer test comes first. A spotter other than the driver is always aboard, and the boat keeps clear of shore, docks, swimmers and other boats as the instructor sets. The learner never drives the towing boat on this ladder; a qualified adult drives. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
 - can_do: water-skiing-and-wakeboarding-4-hands-3
   why: A rider returns to the boat only after the engine is off and the spotter has called all clear; the learner never swims to a boat with a running engine.
 - can_do: water-skiing-and-wakeboarding-4-head-1
@@ -47,9 +45,6 @@ credentials:
 - credential: Water Sports merit badge
   issuer: Scouting America
   url: https://www.scouting.org/merit-badges/water-sports/
-- credential: State boater education card, earned through a NASBLA-approved course
-  issuer: State boating agency
-  url: https://www.nasbla.org/education/taking-a-boat-course
 ways_to_learn:
 - kind: website
   title: Water Sports merit badge (Scouting America)
@@ -79,15 +74,15 @@ ways_to_learn:
 
 ## Summary
 
-The learner rides on one or two skis or a wakeboard, crosses both wakes, falls safely, signals all is well, and returns to the boat only with the engine off. The learner can also spot and help. Kneeboarding and tubing are variants under the same rules. The Seamanship and Boating ladder counts this rung as meeting its rung 25, on top of the Motorboating ladder.
+The learner rides on one or two skis or a wakeboard, crosses both wakes, falls safely, signals all is well, and returns to the boat only with the engine off. The learner can also spot and help. Kneeboarding and tubing are variants under the same rules. This rung meets every can-do of Seamanship and Boating rung 25; on that field ladder, rung 25 also sits above rung 20, which the Motorboating skill ladder meets.
 
 ## What it looks like
 
-On a lake with an instructor, the learner rides out of the wake, crosses both wakes and returns to the middle several times, falls clear of a hazard, raises a hand, fetches the board, waits for the engine to stop and the all clear, and climbs aboard.
+On a lake with an instructor, the learner rides out of the wake, crosses each wake and comes back behind the boat several times, falls clear of a hazard, raises a hand, fetches the board, waits for the engine to stop and the all clear, and climbs aboard.
 
 ## Evidence
 
-The Water Sports merit badge or a water-sports clinic or program record of riding and spotting, with the Motorboating record that this rung requires (mentor-attested and credentialed).
+The Water Sports merit badge or a water-sports clinic or program record of riding and spotting, (mentor-attested and credentialed).
 
 ## Not yet
 
@@ -99,14 +94,14 @@ Water skills are checked by a certified instructor, an examiner or a qualified a
 
 - `water-skiing-and-wakeboarding-4-head-1`: Ask for the four and the rules that stay the same for all.
 - `water-skiing-and-wakeboarding-4-head-2`: Ask why the adult drives and where the state rule on tow boat drivers is found.
-- `water-skiing-and-wakeboarding-4-hands-1`: The instructor counts each outbound crossing and each return to the middle and notes any fall.
+- `water-skiing-and-wakeboarding-4-hands-1`: The instructor watches the run from the boat and notes each crossing, each return behind the boat and any fall.
 - `water-skiing-and-wakeboarding-4-hands-2`: Watch for the fall, the let go and the signal on each of several falls.
 - `water-skiing-and-wakeboarding-4-hands-3`: From the boat, see the gear recovered and hear the call that the motor is off before the rider swims in.
 - `water-skiing-and-wakeboarding-4-heart-1`: Ask the instructor for an example of the learner saying no, and for any run the learner was pushed into.
 
 ## Safety
 
-Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. The swimmer test comes first. A spotter other than the driver is always aboard. The learner never drives the towing boat on this ladder; a qualified adult drives. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. The swimmer test comes first. A spotter other than the driver is always aboard, and the boat keeps clear of shore, docks, swimmers and other boats as the instructor sets. The learner never drives the towing boat on this ladder; a qualified adult drives. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
 
 A rider returns to the boat only after the engine is off and the spotter has called all clear; the learner never swims to a boat with a running engine.
 
@@ -117,6 +112,5 @@ State law decides who may drive a boat that tows a rider; the learner and adult 
 ## Credentials
 
 - Water Sports merit badge (Scouting America).
-- State boater education card, earned through a NASBLA-approved course (State boating agency).
 
 Proposed mapping only; a credential fits only at the rung it evidences.

@@ -9,7 +9,7 @@ summary: >
 why_it_matters: >
   Towed sports teach a rider, a spotter and a driver to look after one another. Learned in order, in a life jacket made for the sport, with an instructor and a qualified adult driving, they are a lifelong way to enjoy the water and a sound step toward running a boat.
 scope: >
-  Two skis, one ski and a wakeboard behind a boat on calm water, with kneeboarding and towed tubing as variants under the same rules. The learner is a rider, spotter and boat helper only and never drives the towing boat; a qualified adult drives. Driving a boat that tows a rider belongs to the Seamanship and Boating field ladder at rung 40, only where state law allows. The Motorboating skill ladder is the entry prerequisite for the top rung. Cable parks, barefooting, slalom and trick competition, and parasailing are not covered. Rescue, heavy weather and engine repair are never taught here; each is learned in a certifying course and judged by its instructor. Sailing belongs to Sailing, paddling to Paddlesports, swimming and rescue to Swimming, Aquatics and Lifesaving.
+  Two skis, one ski and a wakeboard behind a boat on calm water, with kneeboarding and towed tubing as variants under the same rules. The learner is a rider, spotter and boat helper only and never drives the towing boat; a qualified adult drives. Driving a boat that tows a rider belongs to the Seamanship and Boating field ladder at rung 40, only where state law allows. Riding needs no driving skill, so the Motorboating skill ladder is not a prerequisite here; on the Seamanship and Boating field ladder, rung 25 sits above rung 20, which Motorboating meets, so a learner who wants that field rung climbs both. Cable parks, barefooting, slalom and trick competition, and parasailing are not covered. Rescue, heavy weather and engine repair are never taught here; each is learned in a certifying course and judged by its instructor. Sailing belongs to Sailing, paddling to Paddlesports, swimming and rescue to Swimming, Aquatics and Lifesaving.
 rungs:
 - slug: gear-and-signals
   name: Gear and Hand Signals
@@ -27,8 +27,10 @@ contributors_and_reviewers:
 - name: First Rungs
   role: founding maintainer (drafted with AI)
 related_ladders:
-  builds_on: []
-  feeds: []
+  builds_on:
+  - swimming
+  feeds:
+  - seamanship-and-boating
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
@@ -36,12 +38,7 @@ credential_crosswalk:
   issuer: Scouting America
   rung: 4
   url: https://www.scouting.org/merit-badges/water-sports/
-  note: Opened in drafting. The badge asks for the swimmer test before riding, a life jacket suited to the sport, the Water Sports Safety Code and the boat operator's precautions, the signals shown to the observer in the boat, a deep-water start on two skis, one ski or a wakeboard, crossing both wakes four times, a safe fall, dropping the handle to a stop, and fitting and recovering bindings and boards. It evidences the rider's part of rung 4 and the signals of rung 1; it does not itself ask the learner to spot or hand out the rope, so rungs 2 and 4 also need those records. A proposal until Scouting America or a maintainer confirms it.
-- credential: State boater education card, earned through a NASBLA-approved course
-  issuer: State boating agency
-  rung: 4
-  url: https://www.nasbla.org/education/taking-a-boat-course
-  note: Reused unchanged from the live Motorboating ladder, where it sits at rung 3 and is required for the Motorboating top rung that this rung needs as its entry prerequisite. Not reopened. A proposal until the state agency, NASBLA or a maintainer confirms it.
+  note: Opened in drafting. The badge asks for the swimmer test before riding, a life jacket suited to the sport, the Water Sports Safety Code and the boat operator's precautions, the signals shown to the observer in the boat, a deep-water start on two skis, one ski or a wakeboard, repeated crossings of both wakes, a safe fall, dropping the handle to a stop, and fitting and recovering bindings and boards. It evidences the rider's part of rung 4 and the signals of rung 1; it does not itself ask the learner to spot or hand out the rope, so rungs 2 and 4 also need those records. A proposal until Scouting America or a maintainer confirms it.
 sources:
 - title: Water Sports merit badge
   publisher: Scouting America

@@ -11,7 +11,7 @@ can_dos:
 - id: water-skiing-and-wakeboarding-3-head-2
   facet: head
   text: Can say the moments when a rider lets go of the handle, such as any fall, a boat, swimmer or dock ahead, a lost board and a signal from the spotter.
-  mentor_check: Ask for four moments and the reason for each.
+  mentor_check: Ask for the moments and the reason for each.
 - id: water-skiing-and-wakeboarding-3-hands-1
   facet: hands
   text: Can enter the water from a stopped boat with the engine off, in a fastened life jacket, and get ready behind the boat, with the instructor and spotter watching.
@@ -40,7 +40,7 @@ safety:
 - can_do: water-skiing-and-wakeboarding-3-hands-2
   why: Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. The swimmer test comes first. A spotter other than the driver is always aboard, and the boat keeps clear of shore, docks, swimmers and other boats as the instructor sets. The learner never drives the towing boat on this ladder; a qualified adult drives. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
 - can_do: water-skiing-and-wakeboarding-3-hands-1
-  why: The engine is off, with the cut-off lanyard on the driver, while the learner enters the water and while the rope is handed out; the learner never swims behind or beside a boat with the engine running.
+  why: The engine is off, with the cut-off lanyard on the driver, while the learner enters the water and while the rope is handed out; the learner never swims near the boat or its stern while the engine runs, and the adult driver starts the engine only once the rider is clear of the boat at the far end of the rope and the spotter and instructor agree.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -86,7 +86,7 @@ The learner holds on after a fall, wraps the rope around the body, rides without
 Water skills are checked by a certified instructor, an examiner or a qualified adult in charge; credentials by their certificates.
 
 - `water-skiing-and-wakeboarding-3-head-1`: Ask who says what before the boat moves and why the rope stays free of the body.
-- `water-skiing-and-wakeboarding-3-head-2`: Ask for four moments and the reason for each.
+- `water-skiing-and-wakeboarding-3-head-2`: Ask for the moments and the reason for each.
 - `water-skiing-and-wakeboarding-3-hands-1`: The instructor stands in the boat and confirms the motor was off and the jacket closed from entry to ready.
 - `water-skiing-and-wakeboarding-3-hands-2`: The instructor reports the starts, how many tries it took and how the run ended.
 - `water-skiing-and-wakeboarding-3-hands-3`: Watch several stops and falls and look for the let go and the raised hand each time.
@@ -96,7 +96,7 @@ Water skills are checked by a certified instructor, an examiner or a qualified a
 
 Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. The swimmer test comes first. A spotter other than the driver is always aboard, and the boat keeps clear of shore, docks, swimmers and other boats as the instructor sets. The learner never drives the towing boat on this ladder; a qualified adult drives. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
 
-The engine is off, with the cut-off lanyard on the driver, while the learner enters the water and while the rope is handed out; the learner never swims behind or beside a boat with the engine running.
+The engine is off, with the cut-off lanyard on the driver, while the learner enters the water and while the rope is handed out; the learner never swims near the boat or its stern while the engine runs, and the adult driver starts the engine only once the rider is clear of the boat at the far end of the rope and the spotter and instructor agree.
 
 ## Credentials
 
