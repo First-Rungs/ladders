@@ -98,7 +98,15 @@ sources:
   - title: Data access requests, frequently asked questions
     publisher: dbGaP, National Center for Biotechnology Information
     url: https://dbgap.ncbi.nlm.nih.gov/FAQs/data-access-requests/
-    used_for: rung 35 Safety Gate and safety entries at 40 to 100 (controlled-access data only through a qualified investigator, an institution's signing official and a data use certification)
+    used_for: rung 35 Safety Gate and safety entries at 40 to 100 (index of data access questions)
+  - title: How to Request and Access Datasets from dbGaP
+    publisher: National Institutes of Health, Grants and Funding
+    url: https://www.grants.nih.gov/node/1242
+    used_for: rung 35 Safety Gate and rungs 70 and 100 (requests come from a permanent, professor-level investigator, are co-signed by the institution's signing official under the Data Use Certification Agreement; students and trainees cannot submit requests but may work on an approved project; some data sets need local IRB approval)
+  - title: About the European Genome-phenome Archive
+    publisher: EMBL-EBI and Centre for Genomic Regulation
+    url: https://ega-archive.org/about/ega/
+    used_for: rung 35 (each data set's own Data Access Committee decides requests; a signed Data Access Agreement is required)
   - title: If DNA test kits are on your holiday shopping list
     publisher: Federal Trade Commission
     url: https://consumer.ftc.gov/2023/12/if-dna-test-kits-are-your-holiday-shopping-list
