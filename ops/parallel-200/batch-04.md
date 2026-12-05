@@ -9,8 +9,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `animal-training-and-care` Animal Training and Care (field, authored; Outdoors; parent of: pet-care, dog-care; youth sources: merit badge: Dog Care; merit badge: Pets; 4-H: Animals: Companions) · merged: [PR #131](https://github.com/First-Rungs/ladders/pull/131), review: PASS WITH FIXES
 2. [x] `pet-care` Pet Care (skill, authored; Outdoors; counts toward: veterinary-medicine, animal-training-and-care (this batch); youth sources: merit badge: Pets) · merged: [PR #140](https://github.com/First-Rungs/ladders/pull/140), review: PASS WITH FIXES
 3. [x] `dog-care` Dog Care and Training (skill, authored; Outdoors; counts toward: animal-training-and-care (this batch); youth sources: merit badge: Dog Care; 4-H: Animals: Companions; **likely Safety Gate:** bites; unfamiliar dogs) · merged: [PR #149](https://github.com/First-Rungs/ladders/pull/149), review: PASS WITH FIXES
-4. [ ] `meal-planning` Meal Planning (skill, authored; Food & farming; counts toward: nutrition, culinary-arts; youth sources: merit badge: Cooking)
-5. [ ] `bread-baking` Bread Baking (skill, authored; Food & farming; counts toward: baking-and-pastry, culinary-arts; youth sources: 4-H: Foods)
+4. [x] `meal-planning` Meal Planning (skill, authored; Food & farming; counts toward: nutrition, culinary-arts; youth sources: merit badge: Cooking) · merged: [PR #155](https://github.com/First-Rungs/ladders/pull/155), review: PASS WITH FIXES
+5. [x] `bread-baking` Bread Baking (skill, authored; Food & farming; counts toward: baking-and-pastry, culinary-arts; youth sources: 4-H: Foods) · merged: [PR #167](https://github.com/First-Rungs/ladders/pull/167), review: PASS WITH FIXES
 6. [ ] `knife-skills` Knife Skills (skill, authored; Food & farming; counts toward: culinary-arts; youth sources: merit badge: Cooking; **likely Safety Gate:** knives (Culinary rung 15 pattern))
 7. [ ] `food-handling` Food Safety and Handling (skill, reference; Food & farming; counts toward: culinary-arts; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: 4-H: Foods; **likely Safety Gate:** food handler card; reference)
 8. [ ] `food-preservation` Food Preservation (canning, drying, freezing) (skill, authored; Food & farming; counts toward: culinary-arts, nutrition; youth sources: 4-H: Foods; **likely Safety Gate:** home canning and botulism; tested recipes only)
@@ -49,6 +49,13 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - dog-care: brand/ICON-MAP.csv row `dog-care,animal-training-and-care`.
 - dog-care: no new credential issuers (Scouting America and American Kennel Club already added by the animal-training-and-care follow-up).
 - dog-care: `builds_on: [pet-care]` added in review (Pet Care is live). Still open: add `dog-care` to `next` on Pet Care's top rung (month-of-care), as noted under pet-care.
+- meal-planning: add `meal-planning` to `related_ladders.feeds` (or the matching skill list) on the parent ladders `nutrition` and `culinary-arts`, and mention it in their scope lines beside smoothie-making.
+- meal-planning: ICON-MAP row `meal-planning,meal-planning` (own icon: calendar with a plate and a green check).
+- bread-baking: add `bread-baking` to `related_ladders.feeds` (or a skill list in scope) on `baking-and-pastry` and `culinary-arts`; Baking and Pastry's scope note can now say Bread Baking counts toward rung 20.
+- bread-baking: ICON-MAP row `bread-baking,baking-and-pastry`.
+- bread-baking: no new Safety Gate; its oven, mixer and knife can-dos lean on the pending Baking and Pastry rung 15 gate (rungs 2, 3 and 5) and its stovetop flatbread and stovetop butter melting on the Culinary Arts rung 15 gate (rung 4). Mention Bread Baking when those two gates are ruled.
+- bread-baking: no new credential issuers (no institutions.csv rows needed).
+- smoothie-making (from bread-baking review): the Penguin Random House link for "The Complete Cookbook for Young Chefs" on rungs first-blend and own-recipe opens a different book (My Tiny Atlas); replace in Smoothie Making's next minor version (e.g. https://shop.americastestkitchen.com/shop-all-products/cookbooks/kids-books/young-chefs-cookbook.html or the Penguin Australia page for ISBN 9781492670025).
 
 ## Log
 
@@ -57,3 +64,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - animal-training-and-care: PR #131, review PASS WITH FIXES, 25 web fetches (draft and review).
 - pet-care: PR #140, review PASS WITH FIXES, 16 web fetches (draft and review).
 - dog-care: PR #149, review PASS WITH FIXES, 16 web fetches (draft and review).
+- meal-planning: PR #155, review PASS WITH FIXES, 16 web fetches (draft and review).
+- bread-baking: PR #167, review PASS WITH FIXES, 16 web fetches (draft and review).

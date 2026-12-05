@@ -1,0 +1,115 @@
+id: songwriting
+name: Songwriting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: music-composition
+summary: >
+  Writing original songs with words and music: catching a hook, crafting
+  lyrics with rhyme, meter, imagery and a clear point of view, setting a
+  melody over simple chords, building verses, choruses and a bridge, writing
+  a lead sheet and a rough demo, co-writing and revising from feedback, and
+  finishing a song that is performed for listeners, with the credit and
+  rights that belong to its writers.
+why_it_matters: >
+  A song is one of the oldest ways people say what matters to them, and
+  writing one teaches a young person to choose words with care, shape a tune
+  and finish what they start. Generative tools can now produce a passable
+  song in seconds, so the songwriter who matters is the one who knows what
+  the song should say, directs and judges those tools, rewrites what they
+  give, and credits every writer honestly.
+scope: >
+  Writing songs with words and music in any popular, folk, worship, theatre
+  or school style: hooks and titles, lyric craft (rhyme, stress and meter,
+  concrete images, point of view), melody over the I, IV and V chords of a
+  major key, song forms (verse, pre-chorus, chorus, bridge), a lead sheet in
+  notation software and a rough demo recording, co-writing, revising from
+  feedback, having a finished song performed, and basic song rights
+  (copyright from the moment a song is written down or recorded, credit for
+  co-writers, no copying, and what changes when a generative tool makes part
+  of a song). Performing well belongs to Music Performance and the instrument
+  ladders; the learner here needs only enough playing or singing to try a
+  song out, and another person may perform the finished song. Recording,
+  mixing and production as crafts belong to Home Recording and Audio and
+  Music Production; the demo here is a rough phone or computer recording.
+  Reading staff notation is the Music Reading skill ladder, which helps with
+  the lead sheet. Writing for ensembles, arranging and longer forms belong to
+  Music Composition and Songwriting rungs 40 and up. Poetry and lyric writing
+  apart from music belong to Creative Writing.
+  Finishing this ladder counts toward Music Composition and Songwriting
+  rung 30 ("Finishes and shares an original piece"): its five rungs together
+  meet every can-do of that rung (rights and generative tools, a finished
+  song with a lead sheet performed, notation software with playback and a
+  clean printed copy, revising after feedback, naming one's own choices
+  beside a tool's output) and every can-do of rungs 15, 20 and 25 below it,
+  each written into a can-do here; the mapping is in the dossier. It does not
+  reach rung 40, which asks for writing for three or four players, minor
+  keys and chords beyond I, IV and V used with their effect explained, and
+  running a reading session.
+rungs:
+  - slug: hooks-and-ideas
+    name: Hooks and Ideas
+  - slug: lyric-craft
+    name: Lyric Craft
+  - slug: melody-and-chords
+    name: Melody and Chords
+  - slug: song-form-and-lead-sheet
+    name: Song Form and the Lead Sheet
+  - slug: finished-song
+    name: Finishing and Sharing a Song
+counts_toward:
+  - ladder: music-composition
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [music-reading]
+  feeds: [music-composition]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Songwriting major
+    publisher: Berklee College of Music
+    url: https://college.berklee.edu/songwriting
+    used_for: the far edge of the ladder (melody, harmony and lyric writing studied together, co-writing, a portfolio of finished songs); the ladder takes only the first, youth-sized steps of each
+  - title: Writing Better Lyrics (2nd edition), by Pat Pattison
+    publisher: Writer's Digest Books (Penguin Random House listing)
+    url: https://www.penguinrandomhouse.com/books/631443/writing-better-lyrics-2nd-edition-by-pat-pattison/
+    used_for: the strands of lyric craft named at rungs 1 and 2 (titles and ideas, meter, sense-bound imagery, avoiding cliché, matching lyrics to music, form, co-writing) by a Berklee professor of lyric writing; topics only, no text reused
+  - title: 'Songwriting: Writing the Lyrics'
+    publisher: Berklee College of Music, on Coursera
+    url: https://www.coursera.org/learn/songwriting-lyrics
+    used_for: a way to learn lyric craft at rungs 2 and 3; already cited by Music Composition and Songwriting rung 25
+  - title: Songwriting programs (Words and Music for Schools, Journey of a Song, Songwriting Camp)
+    publisher: Country Music Hall of Fame and Museum
+    url: https://www.countrymusichalloffame.org/learn/songwriting-programs
+    used_for: the youth bottom of the ladder; Words and Music for Schools pairs school classes who write lyrics with a professional songwriter who turns them into finished songs, which supports starting with words and hooks at rungs 1 and 2
+  - title: What Musicians Should Know about Copyright
+    publisher: U.S. Copyright Office
+    url: https://copyright.gov/engage/musicians/
+    used_for: rung 5 head (copyright begins when a song is fixed in notation or a recording; the musical work, words and music, is separate from the sound recording; registration is optional but adds benefits)
+  - title: Copyright and Artificial Intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: the automation check at rung 5 (what changes in ownership when a generative tool makes part of a song); already cited by Music Composition and Songwriting
+  - title: Top Songwriting Workshop Questions and Their Answers
+    publisher: BMI
+    url: https://www.bmi.com/news/entry/top-songwriting-workshop-questions-and-their-answers
+    used_for: co-writing practice at rung 5 (agreeing on each writer's share before or at the session, rough demos); a songwriter-educator's Q and A hosted by a performing rights organization
+  - title: Nashville Songwriters Association International, online video library
+    publisher: Nashville Songwriters Association International (NSAI)
+    url: https://www.nashvillesongwriters.com/online-video-library
+    used_for: the professional association for songwriters that the ladder points to for workshops and feedback sessions (rung 5); the video library is members-only
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: the youth source named in the catalog; its option of composing and scoring a short piece and playing it is placed at Music Composition and Songwriting rung 20, which rungs 3 and 4 here go beyond; cited, no requirement text reused, and the badge title is not used as ours
+  - title: Music Composition and Songwriting (field ladder), rungs 15 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-composition
+    used_for: calibration; every can-do of rungs 15, 20, 25 and 30 is written into a can-do here, and rung 40 is not reached
+license: CC-BY-4.0
