@@ -66,7 +66,7 @@ Optional, each agreed separately; the maintainer MAY agree to some and not other
 
 A person who does not want to be named can still review and contribute, credited or anonymously, but cannot be a maintainer.
 
-The steering group keeps the record of consent privately, never in this public repository. A maintainer MAY withdraw consent at any time. Withdrawing consent to be named ends their role as maintainer. Their details are then removed from current files and from the next release of the site. The history of this public repository cannot be rewritten, so earlier versions keep the name.
+The steering group keeps the record of consent privately, never in this public repository. A maintainer MAY withdraw consent at any time. Withdrawing consent to an optional item removes only that item. Withdrawing consent to be named ends their role as maintainer, and all their details are then removed from current files and from the next release of the site. The history of this public repository cannot be rewritten, so earlier versions keep the name.
 
 Contributors who are credited by name follow the same rule: no name is published without consent.
 
@@ -89,7 +89,7 @@ Changing a ladder's status (draft, under review, expert-reviewed) needs two main
 
 ## Founding maintainers
 
-The first maintainers of a field have no one to vote them in, so the steering group adds them. Steps 1 to 3 MAY be combined into one conversation, but the trial review, the invitation and the written consent MUST still happen. A field MAY start with one founding maintainer. Until it has a second, a member of the steering group who did not write the change and has no declared interest in it gives the second approval wherever two are needed. This rule takes effect once GOVERNANCE.md and CONTRIBUTING.md are amended to include it. The field SHOULD reach two or three maintainers.
+The first maintainers of a field have no one to vote them in, so the steering group adds them. Steps 1 to 3 MAY be combined into one conversation, but the trial review, the invitation and the written consent, including consent to be named, MUST still happen. A field MAY start with one founding maintainer. Until it has a second, a member of the steering group who did not write the change and has no declared interest in it gives the second approval wherever two are needed. This rule takes effect once GOVERNANCE.md and CONTRIBUTING.md are amended to include it. The field SHOULD reach two or three maintainers.
 
 ## Staying a maintainer
 
