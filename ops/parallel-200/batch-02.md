@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [x] `camping` Camping (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping) · PR https://github.com/First-Rungs/ladders/pull/{"message":"Request · review: path
+1. [ ] `camping` Camping (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping)
 2. [ ] `hiking` Hiking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Hiking)
 3. [ ] `leave-no-trace` Leave No Trace (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping)
 4. [ ] `outdoor-cooking` Outdoor Cooking (skill, authored; Food & farming; counts toward: culinary-arts, wilderness-skills; youth sources: merit badge: Cooking; merit badge: Camping; **likely Safety Gate:** fire and stoves)
@@ -35,10 +35,6 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
-- `camping`: add `camping` to `feeds` on wilderness-skills; ICON-MAP row `camping,wilderness-skills`; add sibling batch-02 ladders to `related_ladders` once live.
-
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
-
-- `camping`: PR #{"message":"Request, path, could
