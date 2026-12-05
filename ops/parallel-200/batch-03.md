@@ -12,8 +12,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [x] `insect-study` Insect Study (skill, authored; Sciences & math; counts toward: biology, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Insect Study; **likely Safety Gate:** stings; collecting rules) — [#166](https://github.com/First-Rungs/ladders/pull/166), review PASS WITH FIXES
 5. [x] `botany-and-plant-science` Botany and Plant Science (field, authored; Sciences & math; parent of: plant-identification; youth sources: merit badge: Plant Science; 4-H: Gardens and Plants) — [#183](https://github.com/First-Rungs/ladders/pull/183), review PASS WITH FIXES
 6. [x] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science) — [#197](https://github.com/First-Rungs/ladders/pull/197), review PASS WITH FIXES
-7. [ ] `astronomy` Astronomy (field, authored; Sciences & math; parent of: telescope-observing; youth sources: merit badge: Astronomy; merit badge: Space Exploration)
-8. [ ] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter)
+7. [x] `astronomy` Astronomy (field, authored; Sciences & math; parent of: telescope-observing; youth sources: merit badge: Astronomy; merit badge: Space Exploration) — [#215](https://github.com/First-Rungs/ladders/pull/215), review PASS WITH FIXES
+8. [x] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter) — [#225](https://github.com/First-Rungs/ladders/pull/225), review PASS WITH FIXES
 9. [ ] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries)
 10. [ ] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology)
 11. [ ] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather)
@@ -39,6 +39,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Safety Gate: Botany and Plant Science (draft, field ladder), rung 35, plant labs, greenhouses and field crews. Pattern: Biology 35.** Should a learner who is a minor work at a plant lab or greenhouse bench, or on a plant survey crew, without an adult beside them once a qualified adult has signed off? As written, rungs 0 to 30 never eat a wild plant on an app's identification, handle known irritant plants only with gloves and an adult, and collect only where allowed; rung 35 has a qualified adult watch bench setup, razor-blade and scalpel use, and a field plan over several sessions before signing off; no pesticide mixing or application at any rung. Options: (a) yes after sign-off, with an adult always in the lab or greenhouse and with any field crew; (b) as (a), and a minor never enters a greenhouse or plot within its pesticide re-entry period; (c) bench and greenhouse work only with an adult beside them while a minor. Recommendation: (a); it matches the Biology 35 gate, and the no-pesticide line already keeps the main greenhouse hazard away from minors. (Independent Review agrees with (a).)
 
+- **Safety Gate: Astronomy (draft, field ladder), rung 35, observing the Sun through a telescope. Pattern: Physics 35 (qualified adult watches several sessions and signs off).** Rungs 0 to 30 never point any optics at the Sun; the Sun is watched only with ISO 12312-2 eclipse glasses for the eyes alone or by pinhole projection, and night observing is with an adult. Rung 35 opens solar observing through a telescope with a full-aperture filter from a reputable supplier, never an eyepiece filter, inspected before every use. As written, the rung 35 can-do asks for a second person to check the fitted filter every session while a minor. Options: (a) after sign-off the learner fits and inspects the filter alone, with an adult present at every solar session; (b) as written: as (a), plus a second person checks the fitted filter every session while a minor; (c) while a minor, only a qualified adult fits the filter. Recommendation: (b); it matches the rung text, costs a few seconds per session, and protects against the one failure (a loose or damaged filter) that causes permanent eye injury. (Independent Review recommends (b); the drafter had proposed (a).)
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
@@ -55,6 +57,10 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `plant-identification`: ICON-MAP row `plant-identification,plant-identification`; add it to `related_ladders.feeds` on botany-and-plant-science; catalog row should drop wilderness-skills as a counts-toward target (its rungs 0 to 20 need trail and camp skills this ladder does not teach).
 
+- `astronomy`: uses its existing icon (row already in ICON-MAP); physics already lists it in `feeds`. Add `telescope-observing` to astronomy `feeds` when that ladder lands (next PR in this batch does not touch astronomy, so the consolidation pass should).
+
+- `telescope-observing`: shares `icon: astronomy` (ICON-MAP row already present); add it to `related_ladders.feeds` on astronomy.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -70,3 +76,7 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `botany-and-plant-science`: [#183](https://github.com/First-Rungs/ladders/pull/183), PASS WITH FIXES; rung 35 Safety Gate held; 21 web fetches (13 draft, 8 review)
 
 - `plant-identification`: [#197](https://github.com/First-Rungs/ladders/pull/197), PASS WITH FIXES; counts toward botany-and-plant-science 20 (wilderness-skills not fully met, dropped); no Safety Gate; 12 web fetches
+
+- `astronomy`: [#215](https://github.com/First-Rungs/ladders/pull/215), PASS WITH FIXES; rung 35 solar Safety Gate held (review recommends option b); about 42 web calls (33 draft incl. link checks, 9 review), over budget
+
+- `telescope-observing`: [#225](https://github.com/First-Rungs/ladders/pull/225), PASS WITH FIXES; counts toward astronomy 20; no new Safety Gate (filtered solar viewing waits for astronomy 35); 11 web fetches

@@ -1,0 +1,97 @@
+id: sustainability-practices
+name: Sustainability Practices
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Using water, energy, food and materials carefully at home and at school,
+  measured rather than guessed: from everyday habits and sorting waste by the
+  local rules, to water, energy and food waste audits, to a family or school
+  improvement plan that the learner measures, tracks over a season, explains
+  honestly and leads with others.
+why_it_matters: >
+  Households and schools use a great deal of water, energy, food and
+  materials, and small, steady changes add up when they are measured. Smart
+  meters and carbon calculators now produce the numbers; the young person who
+  can check those numbers, weigh real trade-offs without slogans and bring a
+  group along is the one conservation and environmental work needs.
+scope: >
+  Measurable household and school sustainability: water use (meters, bills,
+  fixture flow, leaks, where water comes from and goes), energy use (meters
+  and bills read with a parent, appliance labels, a walk-through for lights,
+  standby power and drafts), getting around (comparing ways to make a regular
+  trip), food waste, waste sorting and local recycling rules, composting,
+  soil and runoff around the home and school, and a family or school
+  improvement plan tracked over time, with honest trade-offs and a group
+  project. The learner measures, compares and explains; the ladder takes no
+  side in political debates. Adults read meters inside panels or in hard
+  places, and adults take batteries, paint, electronics and other hazardous
+  household waste to a drop-off. Land and water management in the field
+  (watersheds, stewardship workdays, stream monitoring) belongs to the
+  Conservation and Natural Resources field ladder; pollution, earth systems
+  and environmental policy as a whole belong to Environmental Science; home
+  energy systems as a trade belong to Solar Installation and the building
+  trades; growing food belongs to Gardening. Finishing all five rungs meets
+  every can-do of Conservation and Natural Resources rung 10.
+rungs:
+  - slug: habits-at-home
+    name: Habits at Home
+  - slug: water-audit
+    name: Water Audit
+  - slug: energy-and-getting-around
+    name: Energy and Getting Around
+  - slug: food-waste-and-compost
+    name: Food, Waste and Compost
+  - slug: plan-track-and-lead
+    name: Plan, Track and Lead
+counts_toward:
+  - ladder: conservation-and-natural-resources
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - conservation-and-natural-resources
+    - environmental-science
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Sustainability merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/sustainability/
+    note: Readiness at the top rung (Plan, Track and Lead) for the badge's household water, energy and belongings-and-waste areas, whose options a learner who has finished rungs 2 to 5 has already measured more closely; the badge's community, food, careers and other options need their own work. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Sustainability merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/sustainability/
+    used_for: the youth range of household sustainability (household water use and where water comes from and goes, family energy use at home and on the road, belongings and waste, community, careers); cited, never copied
+  - title: Fix a Leak Week
+    publisher: US Environmental Protection Agency (WaterSense)
+    url: https://www.epa.gov/watersense/fix-leak-week
+    used_for: rung 2 (checking for leaks with a meter read before and after a period of no use, the toilet food colouring test, common causes such as worn flappers and dripping taps)
+  - title: Energy Saver
+    publisher: US Department of Energy
+    url: https://www.energy.gov/energysaver/energy-saver
+    used_for: rung 3 (home energy uses, home energy assessments looking at energy, comfort and safety before changes)
+  - title: Recycling
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/recycle
+    used_for: rungs 1 and 4 (recycling basics, composting at home, used electronics and batteries handled through their own programs)
+  - title: Food Loss and Waste
+    publisher: US Department of Agriculture
+    url: https://www.usda.gov/foodwaste
+    used_for: rung 4 (household food waste, best-quality date labels as one cause of wholesome food thrown away, schools reducing and recovering food waste)
+  - title: Eco-Schools USA
+    publisher: National Wildlife Federation
+    url: https://www.nwf.org/Eco-Schools-USA
+    used_for: rung 5 (a school framework to assess, track and benchmark environmental work); named as a program, not as First Rungs' own
+  - title: Conservation and Natural Resources rungs 0 to 20
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/conservation-and-natural-resources/
+    used_for: counts_toward; every can-do of rung 10 is met by a can-do on rungs 2 and 4 here, so finishing the ladder meets it (mapping in the dossier)
+license: CC-BY-4.0
