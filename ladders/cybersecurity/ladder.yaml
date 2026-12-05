@@ -1,0 +1,183 @@
+id: cybersecurity
+name: Cybersecurity
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: cybersecurity
+summary: >
+  Protecting systems, networks and data from people who would misuse them,
+  from keeping one's own accounts private, to hardening, monitoring and
+  testing real systems within the law, to leading an organization's security
+  and judging the automated tools that now do much of the routine work.
+why_it_matters: >
+  Every school, hospital, business and home now depends on systems that
+  someone will try to break into. Automated tools and AI already sort most
+  routine alerts, so the people who matter are the ones who can judge those
+  tools, find what they miss, lead the response when something goes wrong,
+  and keep to the law and the ethics of the field.
+scope: >
+  Security principles and cryptography, defending systems (hardening,
+  monitoring, detection and incident response), finding weaknesses on
+  practice ranges and, later, in authorized assessments, risk management and
+  security architecture, and the law, ethics and responsible disclosure that
+  govern all of it. Writing secure code as part of building software belongs
+  to the Software Development ladder; running networks, servers and user
+  support belongs to IT Support and Networking; securing and testing AI systems
+  themselves belongs to the Artificial Intelligence ladder (its rung 80 shares
+  this ladder's rule for testing others' systems); personal online safety
+  habits are also the Cyber Hygiene skill ladder, which counts toward this
+  ladder's lower rungs. The ladder describes capability as outcomes; it never
+  teaches attack techniques, and all practice of finding weaknesses stays on
+  practice ranges, competitions and systems the learner owns or has written
+  permission to test.
+  Beyond 100 (a note, not a rung): leading security for a large organization
+  over many years, original research that changes how the field attacks or
+  defends, expert-level specialist depth such as the most advanced offensive
+  or forensic certifications, and shaping security law and standards.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [software-development, it-and-networking]
+  feeds: [artificial-intelligence]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Cybersecurity merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/cybersecurity
+    note: About this rung (its topics are safety, ethics, fundamentals, threats and defences, cryptography, connected devices, a cybersecurity activity, careers; cryptography and connected devices reach into rungs 20 to 40). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified in Cybersecurity (CC)
+    issuer: ISC2
+    rung: 40
+    url: https://www.isc2.org/certifications/cc
+    note: About this rung for knowledge; ISC2 describes it as entry level with no work experience required. The rung's hands can-dos need their own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: CompTIA Security+
+    issuer: CompTIA
+    rung: 50
+    url: https://www.comptia.org/certifications/security
+    note: About this rung for knowledge of core security functions; the practice-range report and log script need their own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: GIAC Certified Incident Handler (GCIH)
+    issuer: GIAC
+    rung: 70
+    url: https://www.giac.org/certifications/certified-incident-handler-gcih/
+    note: About this rung for incident handling; real incident work in an organization needs its own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in cybersecurity or computer science from a National Center of Academic Excellence in Cyber Defense (CAE-CD)
+    issuer: Accredited universities (designation by the NCAE-C program)
+    rung: 70
+    url: https://www.caecommunity.org/
+    note: About this rung for knowledge depth; rung 70 also asks for supervised work in a real organization. Proposal until a maintainer confirms.
+  - credential: OffSec Certified Professional (OSCP)
+    issuer: OffSec
+    rung: 80
+    url: https://www.offsec.com/courses/pen-200/
+    note: About this rung for the authorized-assessment can-do, shown in a hands-on proctored exam; leading an assessment for a real client needs its own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in information security or cybersecurity (examples, Carnegie Mellon University MSIS and Johns Hopkins University MSSI)
+    issuer: Accredited universities (examples, Carnegie Mellon University and Johns Hopkins University)
+    rung: 100
+    url: https://www.cmu.edu/ini/academics/msis/
+    note: About this rung for knowledge depth; rung 100 also needs the led program and incident on its page. Proposal until a maintainer confirms.
+  - credential: Certified Information Systems Security Professional (CISSP), or Associate of ISC2 after passing the CISSP exam
+    issuer: ISC2
+    rung: 100
+    url: https://www.isc2.org/certifications/cissp
+    note: About this rung for breadth across the eight CISSP domains. ISC2 requires five years of cumulative, full-time paid experience in two or more domains before the full CISSP (a relevant degree or an approved credential can count for one year); a candidate who passes the exam without it becomes an Associate of ISC2 and has six years to earn it. A learner at 100 will usually hold the Associate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Workforce Framework for Cybersecurity (NICE Framework), NIST SP 800-181 Rev. 1 (November 2020)
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/pubs/sp/800/181/r1/final
+    used_for: defining rungs 70 to 100 (work roles across oversight and governance, design and development, implementation and operation, protection and defense, investigation); no task, knowledge or skill statement reused
+  - title: NICE Framework Components v2.2.0 (April 2026)
+    publisher: National Institute of Standards and Technology
+    url: https://www.nist.gov/news-events/news/2026/04/nice-releases-nice-framework-components-v220
+    used_for: confirming the current components (new cryptography and DevSecOps competency areas) for rungs 40 and 90
+  - title: Cybersecurity Curricular Guidelines (CSEC2017)
+    publisher: ACM, IEEE Computer Society, AIS SIGSEC and IFIP WG 11.8 (Joint Task Force on Cybersecurity Education)
+    url: https://cybered.hosting.acm.org/wp/
+    used_for: the knowledge strands across rungs 40 to 90 (data, software, component, connection, system, human, organizational and societal security) and the field's definition, which includes law, policy, ethics and risk
+  - title: National Centers of Academic Excellence in Cybersecurity (NCAE-C)
+    publisher: NCAE-C program (CAE Community)
+    url: https://www.caecommunity.org/
+    used_for: the designated bachelor's degree at rung 70 (Cyber Defense and Cyber Operations designations)
+  - title: MS in Information Security (MSIS)
+    publisher: Carnegie Mellon University, Information Networking Institute
+    url: https://www.cmu.edu/ini/academics/msis/
+    used_for: defining rung 100 and rung 90 (security of networks and software systems, risk assessment and management, trade-offs among security, policy, business and economics)
+  - title: MS in Security Informatics (MSSI)
+    publisher: Johns Hopkins University, Information Security Institute
+    url: https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/information-security-institute/security-informatics-master-science/
+    used_for: defining rung 90 and 100 (required cryptography, policy and management courses; a team capstone that must follow research ethics, including public disclosure of vulnerabilities)
+  - title: CISSP certification and experience requirements
+    publisher: ISC2
+    url: https://www.isc2.org/certifications/cissp/cissp-experience-requirements
+    used_for: rung 100 credential and its experience rule
+  - title: PEN-200 and the OSCP certification
+    publisher: OffSec
+    url: https://www.offsec.com/courses/pen-200/
+    used_for: placing rung 80 (a hands-on, proctored assessment exam)
+  - title: GIAC Certified Incident Handler (GCIH)
+    publisher: GIAC
+    url: https://www.giac.org/certifications/certified-incident-handler-gcih/
+    used_for: placing rung 70 (incident handling)
+  - title: CompTIA Security+
+    publisher: CompTIA
+    url: https://www.comptia.org/certifications/security
+    used_for: anchoring rung 50 (core security functions for a first security role)
+  - title: Certified in Cybersecurity (CC)
+    publisher: ISC2
+    url: https://www.isc2.org/certifications/cc
+    used_for: placing rung 40 (entry-level knowledge, no experience required)
+  - title: CyberPatriot National Youth Cyber Defense Competition, competition overview
+    publisher: Air & Space Forces Association
+    url: https://www.uscyberpatriot.org/competition/Competition-Overview
+    used_for: rungs 40 and 50 (school teams secure deliberately weak Windows and Linux systems; a networking strand)
+  - title: picoCTF
+    publisher: Carnegie Mellon University
+    url: https://picoctf.org/
+    used_for: rungs 20 to 50 (a free learner competition and practice range)
+  - title: Cybersecurity merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cybersecurity
+    used_for: placing rung 30 (topics only; no requirement text reused)
+  - title: K-12 Cybersecurity and AI Learning Standards (version 2.0)
+    publisher: CYBER.ORG
+    url: https://cyber.org/standards
+    used_for: rungs 0 to 40 (school-level progression from personal safety to defending systems)
+  - title: K-12 cybersecurity education resources
+    publisher: NICE, National Institute of Standards and Technology
+    url: https://www.nist.gov/itl/applied-cybersecurity/nice/resources/k12-cybersecurity-education
+    used_for: rungs 0 to 30 (youth on-ramps and programs)
+  - title: GenCyber
+    publisher: U.S. Department of Defense (with the National Science Foundation)
+    url: https://public.cyber.mil/gencyber/
+    used_for: rung 20 (summer camps introducing security principles and safe online behaviour)
+  - title: Computer Fraud and Abuse Act, charging policy (2022) and Justice Manual 9-48.000
+    publisher: U.S. Department of Justice
+    url: https://www.justice.gov/jm/jm-9-48000-computer-fraud
+    used_for: the legal limits in the safety notes and the rung 50 head can-do (good-faith security research as a charging policy, not permission)
+  - title: Computer Misuse Act 1990
+    publisher: UK legislation (The National Archives)
+    url: https://www.legislation.gov.uk/ukpga/1990/18/contents
+    used_for: the legal limits in the safety notes and the rung 50 head can-do
+  - title: Incident Response Recommendations and Considerations for Cybersecurity Risk Management, NIST SP 800-61 Rev. 3
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+    used_for: rungs 60 to 80 (incident response tied to risk management)
+  - title: NIST Cybersecurity Framework 2.0
+    publisher: National Institute of Standards and Technology
+    url: https://www.nist.gov/cyberframework
+    used_for: rungs 90 and 100 (risk assessment and governance)
+  - title: MITRE ATT&CK
+    publisher: The MITRE Corporation
+    url: https://attack.mitre.org/
+    used_for: rung 70 (mapping adversary behaviour to defences)
+  - title: security.txt (RFC 9116) and vulnerability reporting guidance
+    publisher: securitytxt.org and the UK National Cyber Security Centre
+    url: https://www.ncsc.gov.uk/information/vulnerability-reporting
+    used_for: responsible disclosure at rungs 60 and 90
+license: CC-BY-4.0

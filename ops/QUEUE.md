@@ -65,7 +65,7 @@
 59. [x] physics (field). Completes the core sciences. PR https://github.com/First-Rungs/ladders/pull/110 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/physics.md; rung 35 Safety Gate waits on Jordan).
 60. [x] web-development (field). Builds on software-development (live); icon exists. PR https://github.com/First-Rungs/ladders/pull/111 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/web-development.md; Safety Gate at 20, 40, 60 waits on Jordan).
 60a. [ ] **Web Development 1.1.0 (minor).** Independent Review follow-up 1: rewrite the senior can-dos that repeat Software Development's (all of 100; 90 mentoring and migration; 70 shipping and review; 60 full-stack) around web-specific work, or point to Software Development; also make 40 heart-1 a true heart can-do and retitle 50 away from "junior developer". Wording only, no ID changes; see docs/reviews/web-development.md.
-61. [ ] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates.
+61. [x] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates. PR https://github.com/First-Rungs/ladders/pull/112 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/cybersecurity.md; testing-rule Safety Gate, shared with Artificial Intelligence rung 80, waits on Jordan).
 62. [ ] data-science (field). Parent of statistics-basics; icon exists.
 63. [ ] welding (field). AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
 64. [ ] teaching (field). Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
