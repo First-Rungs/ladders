@@ -28,8 +28,10 @@ scope: >
   depth belongs to the Archaeology Fieldwork skill ladder; museum care of finds
   belongs to Museum Curation and Conservation; written records belong to History
   and Archives and Records; fossils belong to palaeontology, not here.
-  Beyond 100 (a note, not a rung): leading a university department, national
-  programs or major excavations, and the field's highest honours.
+  Beyond 100 (a note, not a rung): registration as a Registered Professional
+  Archaeologist (a graduate degree with a thesis and two years directing
+  fieldwork), leading a university department, national programs or major
+  excavations, and the field's highest honours.
 rungs: [0, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -47,11 +49,11 @@ credential_crosswalk:
     rung: 30
     url: https://www.scouting.org/merit-badges/archaeology/
     note: About this rung (what archaeologists do, site law and ethics, dating, a supervised dig, lab or experimental project, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Registered Professional Archaeologist
+  - credential: Registered Archaeologist
     issuer: Register of Professional Archaeologists
     rung: 80
     url: https://rpanet.org/why-register
-    note: About this rung. Registration follows a graduate degree with a thesis or equivalent and agreement to the Register's code and standards; rungs 90 and 100 add direction, publication and research leadership. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung. Registration needs a degree, two years of supervised work for a professional organisation (a field school counts for a few weeks of it), one technical report and agreement to the Register's code and standards. The Register's higher category, Registered Professional Archaeologist (a graduate degree with a thesis and two years directing fieldwork), sits past 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
 sources:
   - title: Principles of Archaeological Ethics
     publisher: Society for American Archaeology
@@ -76,11 +78,11 @@ sources:
   - title: College and CRM field schools
     publisher: Crow Canyon Archaeological Center
     url: https://crowcanyon.org/college-field-school/
-    used_for: youth and college field programs at rungs 40 and 60
+    used_for: college field schools at rungs 50 and 60
   - title: Why register
     publisher: Register of Professional Archaeologists
     url: https://rpanet.org/why-register
-    used_for: placing registration at rung 80
+    used_for: placing Registered Archaeologist at rung 80 and Registered Professional Archaeologist past 100
   - title: How to list a property
     publisher: National Park Service, National Register of Historic Places
     url: https://www.nps.gov/subjects/nationalregister/how-to-list-a-property.htm
