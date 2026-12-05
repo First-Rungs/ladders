@@ -30,7 +30,7 @@ safety:
   - can_do: starting-a-small-business-2-hands-2
     why: 'Selling to the public: a parent or trusted adult stays within sight of the stand, an adult helps keep the money safe, and the learner never goes anywhere with a customer.'
   - can_do: starting-a-small-business-2-head-1
-    why: 'Selling food: an adult checks local cottage food and bake sale rules first, and the learner follows the Food Safety and Handling ladder (Safe Food at Home) for clean hands, safe storage and allergen labels; any cutting or cooking follows that activity''s own ladder.'
+    why: 'Selling food: an adult checks local cottage food and bake sale rules first, and the learner follows the Food Safety and Handling ladder (Safe Food at Home) for clean hands and safe storage, and lists the ingredients on each item so buyers can check for allergens; any cutting or cooking follows that activity''s own ladder.'
 credentials:
   - credential: Lemonade Day (taking part, stand run start to finish)
     issuer: Lemonade Day
@@ -72,4 +72,4 @@ Lets the adult do the talking or the money; does not know what one item cost to 
 
 ## Safety
 
-No Safety Gate. A parent or trusted adult stays within sight of the stand and helps keep the money safe, and the learner never goes anywhere with a customer. Food for sale follows local cottage food and bake sale rules, checked by an adult, and the Food Safety and Handling ladder.
+No Safety Gate. A parent or trusted adult stays within sight of the stand and helps keep the money safe, and the learner never goes anywhere with a customer. Food for sale follows local cottage food and bake sale rules, checked by an adult, and the Food Safety and Handling ladder; each item lists its ingredients so buyers can check for allergens.
