@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [~] `scientific-investigation` Scientific Investigation (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; youth sources: 4-H: STEM) — PR pending
+1. [x] `scientific-investigation` Scientific Investigation (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; youth sources: 4-H: STEM) — [#126](https://github.com/First-Rungs/ladders/pull/126), review PASS WITH FIXES
 2. [ ] `ecology-and-wildlife-biology` Ecology and Wildlife Biology (field, authored; Sciences & math; parent of: birding, insect-study, mammal-tracking, herping; youth sources: merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management)
 3. [ ] `birding` Birding (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Bird Study)
 4. [ ] `insect-study` Insect Study (skill, authored; Sciences & math; counts toward: biology, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Insect Study; **likely Safety Gate:** stings; collecting rules)
@@ -31,10 +31,16 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
 
+- **Ruling: can a practice-only skill ladder count toward a field rung it only partly meets? (Scientific Investigation; also likely Lab Safety and Technique, Microscopy and Mental Math later in this batch.)** Scientific Investigation teaches the practice of science (testable questions, fair tests, measuring, data, conclusions) and meets the practice can-dos of Biology 30, Chemistry 20 and Physics 30, but none of their subject-content can-dos (food webs, physical and chemical change, forces). Independent Review held that a skill counts only toward a rung its top rung fully meets, so the ladder ships with `counts_toward: []`, as First Aid does, and names the practice can-dos it meets in its scope. Options: (a) keep the strict rule: practice skills count toward nothing and are shown as related ladders; (b) allow a partial mapping: `counts_toward` with a `note` naming which can-dos of the rung it meets (schema change for the Site & Repo thread); (c) add the practice skills as `entry_prerequisites` or `builds_on` links on the science field ladders instead. Recommendation: (b); it shows families that this skill is real progress on the science ladders without overstating it, and the rung page can list the exact can-dos it covers.
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
+- `scientific-investigation`: ICON-MAP row `scientific-investigation,scientific-investigation`. Add `scientific-investigation` to `related_ladders.feeds` (or builds_on) on biology, chemistry, physics and environmental-science once the partial-mapping ruling above is made; the catalog lists environmental-science as a target too.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+
+- `scientific-investigation`: [#126](https://github.com/First-Rungs/ladders/pull/126), PASS WITH FIXES; counts_toward left empty pending a partial-mapping ruling (Held for Jordan); 16 web fetches (8 draft, 8 review)
