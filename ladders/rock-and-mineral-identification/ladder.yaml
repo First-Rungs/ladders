@@ -1,0 +1,93 @@
+id: rock-and-mineral-identification
+name: Rock and Mineral Identification
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: rock-and-mineral-identification
+summary: >
+  Naming the rocks and minerals where the learner lives, from sorting pebbles
+  by how they look and feel to testing unknown minerals for hardness, streak,
+  luster and cleavage, keying out common minerals and local rocks, explaining
+  how each rock formed, and keeping a numbered, catalogued collection gathered
+  only where collecting is allowed and safe.
+why_it_matters: >
+  Rocks are everywhere, free and patient, so a young person who learns to
+  identify them learns to test before naming, use a key, keep honest records
+  and read the history of the ground beneath them. Apps now suggest a rock's
+  name from a photo; the learner who can check that guess with a streak plate,
+  a hardness test and a key is the one geology still needs.
+scope: >
+  Identifying rocks and minerals by their properties: the difference between a
+  mineral and a rock, color, streak, luster, hardness on the Mohs scale,
+  cleavage and fracture, crystal shape, magnetism and the vinegar fizz test;
+  simple hardness tools, a streak plate, a hand lens and a magnet; mineral
+  keys and flow charts; the three rock types and the rock cycle; common local
+  rocks; labelling and cataloguing a collection; checking an identification
+  app against tests; and collecting rules and field safety. It is the natural
+  first step of the Earth Science and Geology field ladder, and its top rung
+  meets every can-do of that ladder's rung 20. Rock layers and deep time,
+  plate tectonics, earthquakes, maps and hazards belong to the field ladder
+  (rungs 25 and up). Gem cutting and polishing are not covered. The learner
+  does not use a rock hammer or chisel without a qualified adult beside them
+  and never uses dilute hydrochloric acid in this skill: at home the fizz test
+  uses household vinegar only, and hammer and lab acid work waits for the
+  field ladder's rung 35 Safety Gate. No rung has the learner enter a mine,
+  climb or stand beneath a cliff or quarry face, or collect in a national park.
+rungs:
+- slug: first-rocks
+  name: First Rocks
+- slug: scratch-streak-and-shine
+  name: Scratch, Streak and Shine
+- slug: rock-types-and-the-rock-cycle
+  name: Rock Types and the Rock Cycle
+- slug: keys-and-a-catalogued-collection
+  name: Keys and a Catalogued Collection
+counts_toward:
+- ladder: earth-science-and-geology
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - earth-science-and-geology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: The Mineral Identification Key
+  publisher: Mineralogical Society of America
+  url: https://msaweb.org/msa/Collectors_Corner/id/mineral_id_keyi2.htm
+  used_for: the simple identification kit (fingernail, copper coin, steel, streak plate, magnet, hand lens, reference minerals) and the properties a key works through (rungs 2 and 4); its acid and flame tests are left out of this ladder
+- title: How do geologists identify minerals?
+  publisher: Utah Geological Survey
+  url: https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/how-do-geologists-identify-minerals/
+  used_for: the properties geologists test (color, streak, hardness, cleavage, specific gravity, crystal form) (rungs 2 and 4)
+- title: MS-ESS2 Earth's Systems
+  publisher: Next Generation Science Standards (NGSS Lead States)
+  url: https://www.nextgenscience.org/dci-arrangement/ms-ess2-earths-systems
+  used_for: the cycling of Earth materials behind the rock cycle (rungs 3 and 4); cited from the live Earth Science and Geology ladder, not reopened; cited, never copied
+- title: Mindat mineral and locality database
+  publisher: Mindat
+  url: https://www.mindat.org/
+  used_for: checking mineral properties and local occurrences (rungs 2 to 4); cited from the live Earth Science and Geology ladder
+- title: Physical Geology, 2nd edition
+  publisher: Steven Earle, BCcampus Open Education
+  url: https://opentextbc.ca/physicalgeology2ed/
+  used_for: minerals, the three rock types and the rock cycle at an introductory depth (rungs 3 and 4); cited from the live Earth Science and Geology ladder
+- title: Permits (Geology)
+  publisher: US National Park Service
+  url: https://www.nps.gov/subjects/geology/permits.htm
+  used_for: collecting rules (rungs 1, 3 and 4); collecting rocks, minerals and fossils is generally prohibited in national park units; cited from the live Earth Science and Geology ladder
+- title: Can I Keep This? A guide to collecting on public lands
+  publisher: Bureau of Land Management
+  url: https://www.blm.gov/sites/default/files/docs/2021-10/Can%20I%20Keep%20This%202021%20-%20508%20Final%20Version.pdf
+  used_for: collecting rules on public land (rung 4); cited from the live Earth Science and Geology ladder
+- title: Geology merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/geology/
+  used_for: cross-check of the topics youth geology programs expect (rock classes, mineral properties, identifying specimens, collecting responsibly); opened by the Independent Review; cited only, never copied, not mapped as a credential and not used as a rung or ladder name
+license: CC-BY-4.0
