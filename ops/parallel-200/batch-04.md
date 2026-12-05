@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `animal-training-and-care` Animal Training and Care (field, authored; Outdoors; parent of: pet-care, dog-care; youth sources: merit badge: Dog Care; merit badge: Pets; 4-H: Animals: Companions)
+1. [x] `animal-training-and-care` Animal Training and Care (field, authored; Outdoors; parent of: pet-care, dog-care; youth sources: merit badge: Dog Care; merit badge: Pets; 4-H: Animals: Companions) · merged: [PR #131](https://github.com/First-Rungs/ladders/pull/131), review: PASS WITH FIXES
 2. [ ] `pet-care` Pet Care (skill, authored; Outdoors; counts toward: veterinary-medicine, animal-training-and-care (this batch); youth sources: merit badge: Pets)
 3. [ ] `dog-care` Dog Care and Training (skill, authored; Outdoors; counts toward: animal-training-and-care (this batch); youth sources: merit badge: Dog Care; 4-H: Animals: Companions; **likely Safety Gate:** bites; unfamiliar dogs)
 4. [ ] `meal-planning` Meal Planning (skill, authored; Food & farming; counts toward: nutrition, culinary-arts; youth sources: merit badge: Cooking)
@@ -31,10 +31,19 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
 
+- **Animal Training and Care (draft, PR #131): rung 35 Safety Gate, caring for animals that are not the learner's own.** Rung 35 is a finer rung before shelter volunteering (40) and supervised animal care work (50). A mentor or qualified adult watches the learner meet, leash, walk and return a calm dog that is not their own, and care for another family's pet under the owner's written instructions, several times, before the learner cares for animals that are not their own without an adult beside them. The gate covers only calm, healthy pets with current vaccines and no reported bite history; one dog at a time, never one strong enough to pull the learner over, until a mentor clears more; paid pet sitting or dog walking while a minor has a parent or guardian involved in each arrangement. The learner also explains how rabies, ringworm, roundworms and Salmonella pass to people, reads the rising signs before a bite, and knows that first aid for a bite is washing and telling an adult, who decides on medical care and reports. Throughout the ladder: an adult beside the learner with animals and no strays, wild animals or bats (0, 5); bites and scratches told at once (5, 35); no medicine given by the learner (10, 20); Salmonella from reptiles, amphibians and poultry (10); training only the family's own dog and never a dog that guards or bites, and walks with an adult nearby until the gate (25); never pain, shock, prong or choke collars or force (30 and the note on every page); shelter volunteering only through an organized program within its rules, with no bite-history, isolation or large animals (40); youth labor rules, trained staff for bite-history, aggressive and large animals, grooming tools only after training under a groomer (50); aggression, fear and possible pain cases with the animal's veterinarian involved (60 to 100); euthanasia decisions rest with the owner and veterinarian (80 to 100). Options: (a) approve as written; (b) also require the learner to finish a recognized bite-prevention or pet first aid course before the gate opens; (c) drop the gate and leave pet sitting and dog walking for neighbors to the family's judgment. Recommendation: (a); it follows the Horticulture 35 and Robotics 35 pattern (a finer rung, several watched sessions before adult-free work) and keeps the animal rules in step with the Veterinary Medicine rung 40 and 50 entries (CDC Healthy Pets and Rabies). (Independent Review agrees with (a): the gate has the Horticulture 35 and Robotics 35 shape, covers only calm, vaccinated pets with no bite history, keeps one dog at a time and leaves bite-history, sick, stray and large animals to trained adults; bite prevention at rung 5 is taught as a drill with an adult and never by approaching a loose dog. (b) adds little, since rung 35 already asks for bite first aid and the rising stress signs. Review added one line at rung 50: in non-farm jobs, federal rules bar hired younger teens from power-driven machinery, which the employer applies to grooming clippers and dryers.)
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
+- `animal-training-and-care`: brand/ICON-MAP.csv row `animal-training-and-care,animal-training-and-care` (new icon, a dog's face with a Rung Green ball).
+- `animal-training-and-care`: consider a `feeds: [animal-training-and-care]` back-link on `veterinary-medicine` (sibling animal ladder; this ladder lists `feeds: [veterinary-medicine]`).
+- `animal-training-and-care`: the Dog Care merit badge sits at rung 25 here and at rung 20 on Veterinary Medicine (calibration drift; dog training is part of the badge). Confirm in the next calibration report.
+- `animal-training-and-care`: institutions.csv rows for new credential issuers if missing: Certification Council for Professional Dog Trainers (CCPDT), International Association of Animal Behavior Consultants (IAABC), Animal Behavior Society, American Kennel Club, Fear Free, Skills England.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+
+- animal-training-and-care: PR #131, review PASS WITH FIXES, 25 web fetches (draft and review).
