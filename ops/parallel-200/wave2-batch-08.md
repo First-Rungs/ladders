@@ -24,7 +24,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting) · merged: [#374](https://github.com/First-Rungs/ladders/pull/374) · review: PASS WITH FIXES
 13. [x] `technical-sketching` Technical Sketching (skill, authored; Technology; counts toward: cad-and-drafting (this batch), industrial-design) · merged: [#384](https://github.com/First-Rungs/ladders/pull/384) · review: PASS WITH FIXES
 14. [x] `architecture` Architecture (field, authored; Arts; parent of: floor-plan-drawing, architectural-models, room-design; youth sources: merit badge: Architecture) · merged: [#386](https://github.com/First-Rungs/ladders/pull/386) · review: PASS WITH FIXES
-15. [ ] `floor-plan-drawing` Floor Plan Drawing (skill, authored; Arts; counts toward: architecture (this batch), cad-and-drafting (this batch))
+15. [x] `floor-plan-drawing` Floor Plan Drawing (skill, authored; Arts; counts toward: architecture (this batch), cad-and-drafting (this batch)) · merged: [#395](https://github.com/First-Rungs/ladders/pull/395) · review: PASS WITH FIXES
 16. [ ] `architectural-models` Architectural Models (skill, authored; Arts; counts toward: architecture (this batch); **likely Safety Gate:** hobby knives)
 17. [ ] `room-design` Room Design (skill, authored; Arts; counts toward: architecture (this batch))
 18. [ ] `project-management` Project Management (field, authored; Business & money; parent of: planning-an-event, time-management)
@@ -51,6 +51,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `cad-and-drafting`: 3d-modeling could add counts_toward cad-and-drafting 20; back-links on mechanical-engineering, industrial-design, 3d-modeling (and architecture, civil-engineering when live).
 - `technical-sketching`: cad-and-drafting builds_on could add technical-sketching; industrial-design builds_on lists a nonexistent sketching id, which should become technical-sketching.
 - `architecture`: civil-engineering, construction-management and industrial-design could add builds_on architecture once live.
+- `floor-plan-drawing`: architecture and cad-and-drafting could list floor-plan-drawing in related ladders.
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
@@ -67,3 +68,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `cad-and-drafting`: [#374](https://github.com/First-Rungs/ladders/pull/374), review PASS WITH FIXES, 8 web fetches.
 - `technical-sketching`: [#384](https://github.com/First-Rungs/ladders/pull/384), review PASS WITH FIXES, 1 web fetches.
 - `architecture`: [#386](https://github.com/First-Rungs/ladders/pull/386), review PASS WITH FIXES, 4 web fetches.
+- `floor-plan-drawing`: [#395](https://github.com/First-Rungs/ladders/pull/395), review PASS WITH FIXES, 4 web fetches.
