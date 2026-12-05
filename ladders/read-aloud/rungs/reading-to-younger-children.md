@@ -48,7 +48,7 @@ ways_to_learn:
   url: https://www.readingrockets.org/topics/early-literacy-development
   sponsor: false
 - kind: program
-  title: Summer reading programs and volunteer readers at public libraries (Collaborative Summer Library Program)
+  title: Summer reading programs at public libraries (Collaborative Summer Library Program)
   url: https://www.cslpreads.org/
   sponsor: false
 ---

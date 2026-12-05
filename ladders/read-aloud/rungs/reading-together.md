@@ -10,7 +10,7 @@ can_dos:
   mentor_check: After the reading, ask what happened and which page they would read again.
 - id: read-aloud-1-hands-1
   facet: hands
-  text: Can read a short picture book or a page of an easy chapter book aloud to one listener, word by word correctly, at a pace the listener can follow.
+  text: Can read a short picture book or a page of an easy chapter book aloud to one listener, reading every word correctly, at a pace the listener can follow.
   mentor_check: Listen to a page and note any words skipped or changed and whether the pace lets you follow.
 - id: read-aloud-1-hands-2
   facet: hands
