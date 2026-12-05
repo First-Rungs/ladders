@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `gymnastics` Gymnastics (field, reference; Athletics; parent of: tumbling, trampoline, parkour; reference: map USA Gymnastics Development Program levels side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** spotting, apparatus, coach certification)
+1. [x] `gymnastics` Gymnastics (field, reference; Athletics; parent of: tumbling, trampoline, parkour; reference: map USA Gymnastics Development Program levels side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** spotting, apparatus, coach certification) · PR https://github.com/First-Rungs/ladders/pull/311 · review: PASS WITH FIXES
 2. [ ] `tumbling` Tumbling (skill, authored; Athletics; counts toward: gymnastics (this batch); **likely Safety Gate:** mats and spotting)
 3. [ ] `trampoline` Trampoline (skill, authored; Athletics; counts toward: gymnastics (this batch); **likely Safety Gate:** one jumper at a time, no flips without a coach)
 4. [ ] `parkour` Parkour (skill, authored; Athletics; counts toward: gymnastics (this batch), fitness-and-strength; **likely Safety Gate:** heights and rooftops never; coached gym first)
@@ -35,9 +35,14 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
+- **Gymnastics (draft, reference field ladder 0.1.0, PR #311): coach, mats and spotting from rung 0; flips and release moves at rung 25; injury return at rung 50.** Pattern: the approved Dance acrobatics pattern and the Skiing/Snowboarding jumps pattern. As written, from rung 0: gymnastics only in a gym with a qualified coach (for a USA Gymnastics club, a professional member meeting its safety, safeguarding and background-check requirements, which a parent can ask the club to confirm before a first class), on proper mats; skills learned in order with the coach spotting until the coach says ready; flips, handsprings and inverted skills never at home, on a backyard trampoline, furniture or hard ground, and never learned from video alone; one gymnast at a time on a trampoline or tumble track; lasting pain reported to the coach; after a blow to the head, return only with a health professional's clearance. From rung 25: release moves, saltos and twists only under a qualified coach with landing mats, a pit or a spotting belt where the coach calls for one. From rung 50: training load set with the coach, with rest; return after injury only with a health professional's clearance; coaches complete safeguarding training. Options: (a) approve as written; (b) require a parent's check of the coach's credentials before a first class, not just allow it; (c) move the flips gate down to rung 15. Recommendation: (a). (Independent Review agrees with (a) after moving the trampoline, pain, video, head-blow and parent-check lines down to rung 0.)
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
+- `gymnastics`: ICON-MAP row `gymnastics,gymnastics`; institutions.csv rows for USA Gymnastics and NFHS if missing; add `feeds` back-links to tumbling, trampoline and parkour once they merge; officiating placement left as an open question in the dossier.
+
 ## Log
 
+- `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held

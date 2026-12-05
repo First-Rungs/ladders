@@ -1,0 +1,97 @@
+id: oral-health
+name: Oral Health
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: dentistry
+summary: >
+  Looking after one's own teeth and mouth and helping others do the same:
+  brushing and cleaning between the teeth well every day, understanding what
+  food and drink do to teeth, taking part in a dental visit, protecting the
+  mouth from injury, tobacco and vaping, and explaining fluoride and sealants
+  while teaching someone else to brush better.
+why_it_matters: >
+  Tooth decay is common, painful and largely preventable, and the habits that
+  prevent it are set early. A young person who cares for their own mouth and
+  helps others do the same takes the first step toward dentistry and dental
+  hygiene.
+scope: >
+  Everyday oral health for a learner and the people they help: daily brushing
+  and cleaning between the teeth, the parts of a tooth and how decay starts,
+  food and drink habits, the dental visit and why radiographs are taken,
+  mouthguards, the first steps after a dental injury, tobacco and vaping, and
+  fluoride and sealants explained to others. It is a short taste of the
+  Dentistry field ladder and counts toward its rung 20. Diagnosis, treatment,
+  radiography and every procedure in the mouth belong to the dental team and
+  to Dentistry's higher rungs; an adult decides about toothpaste amounts and
+  any injury; first aid beyond telling an adult belongs to First Aid.
+  Nutrition as a whole belongs to the Nutrition ladder; the food and drink
+  record here is about teeth only and never about weight or body shape.
+rungs:
+  - slug: brushing-and-flossing
+    name: Brushing and Flossing Well
+  - slug: food-drink-and-teeth
+    name: Food, Drink and Teeth
+  - slug: ready-for-a-dental-visit
+    name: Ready for a Dental Visit
+  - slug: protecting-teeth
+    name: Mouthguards, Injuries and Other Harms
+  - slug: teaching-oral-health
+    name: Teaches Oral Health to Someone Else
+counts_toward:
+  - ladder: dentistry
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [dentistry]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Dentistry merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/dentistry/
+    note: The badge covers tooth anatomy, decay and gum disease, mouthguards and a knocked-out tooth, a dental visit with an examination, and dental careers; career research is not part of this skill ladder and belongs to Dentistry rung 30. A learner who has finished rung 5 is ready for most of the badge; the Dentistry field ladder places the badge at its rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Dentistry (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/dentistry
+    used_for: counts_toward placement (rungs 0 to 20 fully met; see docs/dossiers/dentistry.md) and the safety rules this ladder keeps in step with
+  - title: Dentistry merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/dentistry/
+    used_for: the youth source for the topics of all five rungs; cited, never copied
+  - title: Healthy habits for babies and children
+    publisher: MouthHealthy (American Dental Association)
+    url: https://www.mouthhealthy.org/life-stages/babies-and-kids/healthy-habits-babies-and-kids
+    used_for: brushing twice a day with fluoride toothpaste, cleaning between teeth and adult supervision (rungs 1 and 5)
+  - title: Tooth decay
+    publisher: National Institute of Dental and Craniofacial Research
+    url: https://www.nidcr.nih.gov/health-info/tooth-decay
+    used_for: how germs, sugars and acid cause decay and how fluoride and daily care prevent it (rungs 1, 2 and 5)
+  - title: How athletes can take care of their teeth
+    publisher: MouthHealthy (American Dental Association)
+    url: https://www.mouthhealthy.org/athletes-and-dental-care
+    used_for: mouthguards, fit and sports drinks (rungs 2 and 4)
+  - title: First aid for a knocked-out permanent tooth
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://healthychildren.org/English/health-issues/injuries-emergencies/Pages/First-Aid-for-a-Knocked-Out-Permanent-Tooth.aspx
+    used_for: dental injury first steps for parents and caregivers (rung 4); the ladder asks only that the learner tells an adult, keeps the tooth and gets to a dentist at once
+  - title: About dental sealants
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/oral-health/prevention/about-dental-sealants.html
+    used_for: what sealants are and who applies them (rung 5)
+  - title: About community water fluoridation
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/fluoridation/about/index.html
+    used_for: fluoride in public water (rung 5), as the page stood when checked (last reviewed May 2024)
+  - title: Brushing and flossing video
+    publisher: Health Canada
+    url: https://www.canada.ca/en/health-canada/news/media-room/video-gallery/brushing-flossing-dental-health.html
+    used_for: a way to learn at rung 1
+license: CC-BY-4.0
