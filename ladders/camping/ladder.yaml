@@ -1,0 +1,81 @@
+id: camping
+name: Camping
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: wilderness-skills
+summary: Camping out at a campground or a short walk-in site with a group and an adult, from a first night in a tent in the backyard, through sleeping warm and keeping a clean, animal-proof camp, to helping plan, set up and run a weekend group campout.
+why_it_matters: A night under canvas is many young people's first real step outdoors. Camping teaches a young person to look after their own warmth and gear, share the work of a camp, read the weather and the rules of a place, and leave it in good order for the next people.
+scope: 'Front-country camping: drive-in campgrounds, group sites and short walk-in sites, always with a qualified adult who answers for the group. Covers packing, tents and shelter, sleeping warm, choosing a tent site, campground rules, food storage and wildlife, camp hygiene and safe drinking water, keeping a camp kitchen clean, weather plans, and helping run a group campout. Camp stoves and campfires are run by an adult, in existing fire rings and under local fire rules; this ladder never asks the learner to build or light a fire or run a stove. Neighbouring skill ladders, drafted in the same batch, carry the rest: carrying camp on the back over several days (backpacking), building and putting out fires (fire-building), cooking on stoves and fires (outdoor-cooking), the seven Leave No Trace principles in depth (leave-no-trace), and an unplanned night out (wilderness-survival). Navigation belongs to Map and Compass; first aid to First Aid; swimming at camp to Swimming. The field ladder above is Wilderness Skills.'
+rungs:
+- slug: backyard-night
+  name: Backyard Night
+- slug: first-campout
+  name: First Campout
+- slug: sleeps-warm-camps-well
+  name: Sleeps Warm, Camps Well
+- slug: helps-run-a-group-camp
+  name: Helps Run a Group Camp
+counts_toward:
+- ladder: wilderness-skills
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - wilderness-skills
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Tenderfoot and Second Class ranks (camping requirements)
+  issuer: Scouting America
+  rung: 3
+  url: https://www.scouting.org/programs/scouts-bsa/
+  note: About this rung for first campouts, tents, sleeping out and food protection, as on Wilderness Skills rung 20. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+- credential: Camping merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/camping/
+  note: Working toward, not met. Helps Run a Group Camp covers the badge's group duties, gear lists and campsite work, but the badge also asks for many nights camped over time, an overnight trek planned on a topographic map, trail cooking and a conservation project. Wilderness Skills places the badge at rung 40. A proposal until the issuer or a maintainer confirms it.
+sources:
+- title: Camping merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/camping/
+  used_for: topics for rungs 3 and 4 (gear lists, group duty rosters, helping another group prepare, stove safety as an adult task, nights camped, Leave No Trace); cited by topic, never copied
+- title: Camping, Before the Trip
+  publisher: National Park Service
+  url: https://www.nps.gov/subjects/camping/before-the-trip.htm
+  used_for: rungs 1 to 3 (knowing the group's limits, checking park rules on food storage, fires and pets, leaving an itinerary, testing gear before the trip)
+- title: Camping, campgrounds and reservations
+  publisher: National Park Service
+  url: https://www.nps.gov/subjects/camping/campground.htm
+  used_for: kinds of campground (drive-in, walk-in and backcountry sites) that set this ladder's boundary
+- title: Food storage and food safety (Know Before You Go)
+  publisher: USDA Forest Service
+  url: https://www.fs.usda.gov/visit/know-before-you-go/food
+  used_for: rungs 2 and 3 (coolers and ice, raw and cooked food apart, hand washing, food lockers, vehicles and hanging food where allowed)
+- title: Camping with children, in three steps (article)
+  publisher: Recreation.gov
+  url: https://www.recreation.gov/articles/list/three-steps-for-camping-with-kids/1145
+  used_for: rung 1 (picking a first site, preparing and packing, learning while there)
+- title: 4-H tent camping risk management and best practices
+  publisher: Michigan State University Extension (4-H)
+  url: https://www.canr.msu.edu/resources/4-h-tent-camping-risk-management-best-practices
+  used_for: safety entries (tent assignments and youth and adult separation, tent placement and site hazards, night lighting and checks, weather planning)
+- title: American Camp Association
+  publisher: American Camp Association
+  url: https://www.acacamps.org/
+  used_for: a ways-to-learn program for families looking for an accredited organized camp
+- title: Water treatment options when hiking, camping or traveling
+  publisher: Centers for Disease Control and Prevention
+  url: https://cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html
+  used_for: water can-do and safety entry at rung 3
+- title: Backcountry lightning risk reduction
+  publisher: National Weather Service
+  url: https://www.weather.gov/media/owlie/backcountry_lightning.pdf
+  used_for: thunder plan at rung 3 (a hard-roofed building or a closed vehicle is the safe place at a campground)
+license: CC-BY-4.0
