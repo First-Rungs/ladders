@@ -25,7 +25,8 @@ scope: >
   an entry into FIRST Tech Challenge). Leading a competition team, metal
   fabrication with power tools, control theory and engineering depth belong
   to the Robotics field ladder. Circuit theory and soldering in depth belong
-  to Electronics and Soldering. Mains (wall) electricity is never part of a
+  to Electronics and Soldering; the top rung asks for the Soldering skill's
+  Rework and Repair rung (desoldering), so it fully meets Electronics 25. Mains (wall) electricity is never part of a
   learner's robot.
 rungs:
   - slug: first-kit-robot
@@ -88,7 +89,7 @@ sources:
   - title: FIRST LEGO League and FIRST Tech Challenge
     publisher: FIRST
     url: https://www.firstinspires.org/robotics/fll
-    used_for: competition structure, robot game and engineering notebook (rungs 4 and 5)
+    used_for: competition structure and the autonomous robot game (rungs 4 and 5); the engineering notebook comes from FIRST Tech Challenge and the merit badge
   - title: VEX IQ
     publisher: VEX Robotics
     url: https://www.vexrobotics.com/iq

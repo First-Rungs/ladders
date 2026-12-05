@@ -31,6 +31,8 @@ can_dos:
 prerequisites:
 - ladder: robot-building
   rung: autonomous-challenge
+- ladder: soldering
+  rung: rework-and-repair
 next:
 - ladder: robotics
   rung: 30
@@ -40,7 +42,7 @@ safety:
 - can_do: robot-building-5-hands-1
   why: Competition robots carry lithium or other rechargeable packs. Charging at events follows the rules the learner showed at the Robot from Parts rung, and a team mentor runs the charging station.
 - can_do: robot-building-5-hands-3
-  why: Repairs between matches are done with the robot switched off and, where tools are needed, with eye protection. Drills, saws and other power tools stay with a mentor or qualified adult until the learner passes the Robotics rung 35 gate.
+  why: Repairs between matches are done with the robot switched off and, where tools are needed, with eye protection. Drills, saws and other power tools stay with a mentor or qualified adult until the learner passes the Robotics rung 35 gate. Soldering repairs follow the Soldering skill's Rework and Repair rung, with the battery unplugged.
 credentials:
 - credential: Robotics merit badge
   issuer: Scouting America
@@ -90,7 +92,7 @@ Does not know the robot rules; arrives with flat batteries and no code backup; c
 
 ## Safety
 - `robot-building-5-hands-1`: Competition robots carry lithium or other rechargeable packs. Charging at events follows the rules the learner showed at the Robot from Parts rung, and a team mentor runs the charging station.
-- `robot-building-5-hands-3`: Repairs between matches are done with the robot switched off and, where tools are needed, with eye protection. Drills, saws and other power tools stay with a mentor or qualified adult until the learner passes the Robotics rung 35 gate.
+- `robot-building-5-hands-3`: Repairs between matches are done with the robot switched off and, where tools are needed, with eye protection. Drills, saws and other power tools stay with a mentor or qualified adult until the learner passes the Robotics rung 35 gate. Soldering repairs follow the Soldering skill's Rework and Repair rung, with the battery unplugged.
 
 ## Credentials
 - Robotics merit badge (Scouting America), about this rung.

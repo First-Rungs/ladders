@@ -6,7 +6,7 @@ title: Autonomous Challenge
 can_dos:
 - id: robot-building-4-head-1
   facet: head
-  text: Can explain what a degree of freedom is, and choose the joints, mechanisms and sensors a robot needs for a challenge it is given.
+  text: Can say how many degrees of freedom an arm or attachment has by counting its independent joints, and pick the mechanisms and sensors a set challenge calls for.
   mentor_check: Ask them to count the moving joints on their robot and say why each sensor is there.
 - id: robot-building-4-hands-1
   facet: hands
