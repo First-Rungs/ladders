@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 2. [x] `block-coding` Block Coding (skill, authored; Technology; counts toward: computer-science (this batch); **likely Safety Gate:** sharing in online communities (online-activity pattern)) · merged: [#310](https://github.com/First-Rungs/ladders/pull/310) · review: PASS WITH FIXES
 3. [x] `python-basics` Python Basics (skill, authored; Technology; counts toward: computer-science (this batch), software-development) · merged: [#319](https://github.com/First-Rungs/ladders/pull/319) · review: PASS WITH FIXES
 4. [x] `competitive-programming` Competitive Programming (skill, authored; Technology; counts toward: computer-science (this batch)) · merged: [#323](https://github.com/First-Rungs/ladders/pull/323) · review: PASS WITH FIXES
-5. [ ] `cryptography-and-codes` Codes and Ciphers (skill, authored; Technology; counts toward: computer-science (this batch), cybersecurity; youth sources: merit badge: Signs, Signals, and Codes)
+5. [x] `cryptography-and-codes` Codes and Ciphers (skill, authored; Technology; counts toward: computer-science (this batch), cybersecurity; youth sources: merit badge: Signs, Signals, and Codes) · merged: [#324](https://github.com/First-Rungs/ladders/pull/324) · review: PASS WITH FIXES
 6. [ ] `app-making` App Making (skill, authored; Technology; counts toward: software-development, computer-science (this batch); **likely Safety Gate:** publishing apps and data from users)
 7. [ ] `game-modding` Game Modding (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** online communities and downloads)
 8. [ ] `sandbox-world-building` Sandbox World Building (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** multiplayer servers)
@@ -47,3 +47,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `block-coding`: [#310](https://github.com/First-Rungs/ladders/pull/310), review PASS WITH FIXES, 4 web fetches.
 - `python-basics`: [#319](https://github.com/First-Rungs/ladders/pull/319), review PASS WITH FIXES, 2 web fetches.
 - `competitive-programming`: [#323](https://github.com/First-Rungs/ladders/pull/323), review PASS WITH FIXES, 4 web fetches.
+- `cryptography-and-codes`: [#324](https://github.com/First-Rungs/ladders/pull/324), review PASS WITH FIXES, 3 web fetches.
