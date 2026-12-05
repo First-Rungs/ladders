@@ -1,11 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import handler from '../api/review.js';
+import { _resetVisitors } from '../api/_guard.js';
 
 function call(body, env = { GITHUB_TOKEN: 'x' }) {
   Object.assign(process.env, env);
   const calls = [];
-  globalThis.fetch = async (url, opts) => { calls.push({ url, body: JSON.parse(opts.body) }); return { ok: true, json: async () => ({ number: 7, html_url: 'https://github.com/First-Rungs/ladders/issues/7' }) }; };
+  _resetVisitors();
+  globalThis.fetch = async (url, opts) => { if (opts.method === 'GET') return { ok: true, json: async () => [] }; calls.push({ url, body: JSON.parse(opts.body) }); return { ok: true, json: async () => ({ number: 7, html_url: 'https://github.com/First-Rungs/ladders/issues/7' }) }; };
   return new Promise((resolve) => {
     const res = { code: 200, status(c) { this.code = c; return this; }, json(j) { resolve({ code: this.code, j, calls }); } };
     handler({ method: 'POST', body }, res);

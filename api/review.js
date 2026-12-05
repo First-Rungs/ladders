@@ -3,7 +3,9 @@
 // Public issue (First-Rungs/ladders): the review itself, credited by name if the reviewer agreed.
 // Private issue (INTAKE_REPO, maintainers only): contact details, linked to the public issue.
 // Env: GITHUB_TOKEN (fine-grained, Issues read/write on both repos), INTAKE_REPO (default First-Rungs/intake).
+// Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist).
 // Apache-2.0.
+import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
 
 const PUBLIC_REPO = 'First-Rungs/ladders';
 const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
@@ -52,7 +54,7 @@ export default async function handler(req, res) {
 
   const ladder = clean(d.ladder, 80);
   const ladderName = plain(d.ladderName, 120) || ladder;
-  if (ladder.length > 43 || !ID.test(ladder)) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
+  if (ladder.length > 43 || !ID.test(ladder) || !isKnownLadder(ladder)) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
   const name = clean(d.name, 120);
   const expertise = clean(d.expertise, 3000);
   const email = clean(d.email, 200);
@@ -91,6 +93,12 @@ export default async function handler(req, res) {
     overall ? `## Overall\n\n${quote(overall)}` : '',
     `---\nSent through the review form on firstrungs.org. Maintainers: reply here; the reviewer's contact details, if they left any, are in the private intake repo. ${credit ? 'They agreed to be credited by name.' : 'Do not credit them by name.'}`,
   ].filter(Boolean).join('\n\n');
+
+  // Counted only once the request is valid, so a mistake in the form doesn't use up a visitor's sends.
+  const wait = visitorWait(req);
+  if (wait) return tooMany(res, wait, `You have sent several reviews in a short time. Your answers are saved in this browser; please try again in ${waitText(wait)}.`);
+  const busy = await siteWideWait(PUBLIC_REPO, process.env.GITHUB_TOKEN);
+  if (busy) return tooMany(res, busy, `The review form is very busy right now. Your answers are saved in this browser; please try again in ${waitText(busy)}.`);
 
   try {
     const issue = await gh(`/repos/${PUBLIC_REPO}/issues`, {

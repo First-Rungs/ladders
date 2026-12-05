@@ -3,8 +3,10 @@
 // needs a GitHub account. Each submission becomes a public issue on
 // First-Rungs/ladders; anything private (email, a nominee's name and contact)
 // goes only to the private intake repo, linked to the public issue.
-// Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake). Apache-2.0.
+// Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake).
+// Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist). Apache-2.0.
 import { FORMS, COMMON } from './_forms.js';
+import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
 
 const PUBLIC_REPO = 'First-Rungs/ladders';
 const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
@@ -51,7 +53,7 @@ export default async function handler(req, res) {
   for (const [key, f] of Object.entries(form.fields)) {
     const v = clean(d[key], f.max || 200);
     if (f.required && !v) return res.status(400).json({ ok: false, error: `Please fill in "${f.label}".` });
-    if (f.type === 'ladder' && v && (!ID.test(v) || v.length > 43)) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
+    if (f.type === 'ladder' && v && (!ID.test(v) || v.length > 43 || !isKnownLadder(v))) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
     if (f.type === 'select' && v && !f.options.includes(v)) return res.status(400).json({ ok: false, error: `Please choose an option for "${f.label}".` });
     if (f.type === 'url' && v && !/^https?:\/\/\S+$/.test(v)) return res.status(400).json({ ok: false, error: 'That link should start with https://' });
     values[key] = v;
@@ -76,6 +78,12 @@ export default async function handler(req, res) {
   const labels = [...form.labels, 'from-website'];
   if (values.ladder) labels.push(`ladder:${values.ladder}`);
   const title = form.issueTitle({ ...Object.fromEntries(Object.entries(values).map(([k, v]) => [k, titleSafe(v)])), ladderName });
+
+  // Counted only once the request is valid, so a mistake in the form doesn't use up a visitor's sends.
+  const wait = visitorWait(req);
+  if (wait) return tooMany(res, wait, `You have sent several forms in a short time. Your answers are saved in this browser; please try again in ${waitText(wait)}.`);
+  const busy = await siteWideWait(PUBLIC_REPO, process.env.GITHUB_TOKEN);
+  if (busy) return tooMany(res, busy, `The forms are very busy right now. Your answers are saved in this browser; please try again in ${waitText(busy)}.`);
 
   let issue;
   try {
