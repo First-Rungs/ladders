@@ -830,7 +830,7 @@ ${field('name', COMMON.name)}${field('email', COMMON.email)}
 // Get the word out: the founder's public profile (community/contributors.yaml) and a plain share row (no third-party script).
 const FOUNDER_LINKEDIN = (people.find((p) => p.name === 'Jordan Clive') || {}).linkedin || 'https://www.linkedin.com/in/jordanclive/';
 const SITE_URL = 'https://firstrungs.org/';
-const SHARE_TEXT = 'First Rungs: open capability ladders from 0 to 100 in every field, checked by mentors families trust. Explore every field, master one.';
+const SHARE_TEXT = 'First Rungs: open capability ladders from 0 to 100 in every field, checked by mentors parents trust. Explore every field, master one.';
 const SHARE_JS = `(function(){var st=document.querySelector('[data-share-status]'),c=document.querySelector('[data-share-copy]'),n=document.querySelector('[data-share-native]'),u=${JSON.stringify(SITE_URL)},t=${JSON.stringify(SHARE_TEXT)};
 if(c)c.addEventListener('click',function(){var done=function(){st.textContent='Link copied.'},fail=function(){st.textContent='Copy this link: '+u};try{navigator.clipboard.writeText(u).then(done,fail)}catch(e){fail()}});
 if(n&&navigator.share){n.hidden=false;n.addEventListener('click',function(){navigator.share({title:'First Rungs',text:t,url:u}).catch(function(){})})}})();`;
