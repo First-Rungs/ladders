@@ -18,7 +18,7 @@ can_dos:
     mentor_check: Watch the last half hour of the project day.
   - id: planning-a-service-project-1-heart-1
     facet: heart
-    text: Can ask the project leader how to help and offer something useful the leader did not have, such as an extra tool, a helper or a better way to do a task.
+    text: Can ask the project leader how to help and offer something useful the leader did not have or did not know, such as an extra tool, a helper or a better way to do a task.
     mentor_check: Ask the project leader what this learner offered beyond the assigned job.
   - id: planning-a-service-project-1-heart-2
     facet: heart

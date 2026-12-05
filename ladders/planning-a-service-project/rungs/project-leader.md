@@ -14,7 +14,7 @@ can_dos:
     mentor_check: Read the invitation and the confirmed list.
   - id: planning-a-service-project-4-hands-2
     facet: hands
-    text: Can run the project day for four or more volunteers, opening with a briefing and safety talk, giving each person a named job, keeping to the schedule and leaving the site clean.
+    text: Can run the project day for four or more volunteers, opening with a briefing and safety talk, giving each person a named job, keeping to the schedule, finishing the planned work on the day and leaving the site clean.
     mentor_check: Attend the project day, or ask the on-site adult and two volunteers how it ran.
   - id: planning-a-service-project-4-heart-1
     facet: heart

@@ -46,7 +46,7 @@ ways_to_learn:
     url: https://www.ted.com/talks/simon_sinek_why_good_leaders_make_you_feel_safe
     sponsor: false
   - kind: program
-    title: Scouts BSA patrols and youth leadership roles (Scouting America)
+    title: Scouts BSA youth leadership roles (Scouting America)
     url: https://www.scouting.org/programs/scouts-bsa/
     sponsor: false
   - kind: program

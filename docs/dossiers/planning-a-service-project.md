@@ -11,7 +11,7 @@
 - `leadership-30-hands-1` (plan and run a small activity for four or more peers, parts handed out, finished on the day) by `planning-a-service-project-4-hands-2` (runs the day for four or more volunteers, named jobs, keeps schedule, site left clean).
 - `leadership-30-heart-1` (asks "how can I help?" when someone else leads, and brings something they did not know) by `planning-a-service-project-1-heart-1`.
 - `leadership-30-heart-2` (credit by name, says when their own plan was the problem) by `planning-a-service-project-4-heart-1`.
-Leadership 40 is not met: it asks for a recurring activity people come back to at least three times and a meeting that ends with every task owned, which a single project does not show.
+Independent Review tightened two of these so the match is exact: `1-heart-1` now says "did not have or did not know" (Leadership's "something they didn't know"), and `4-hands-2` now says "finishing the planned work on the day". Leadership 40 is not met: it asks for a recurring activity people come back to at least three times and a meeting that ends with every task owned, which a single project does not show.
 
 **Nonprofit and Community Service.** Not live on main (catalog only, priority 3). No `counts_toward` entry is written; it is listed under `related_ladders.feeds`. When that field ladder is drafted, this skill probably sits around its rung 10 to 20 (volunteering in and leading a project for an organization, before any staff role).
 
@@ -35,6 +35,7 @@ Leadership 40 is not met: it asks for a recurring activity people come back to a
 - Tools: Carpentry rungs 15 and 35 (power tools), Horticulture and Gardening rung 35 (garden power tools and products), Culinary Arts 15 (knives and heat, for food projects).
 - A qualified adult approves the safety plan and is on site for the whole project day; an adult project leader is in charge on rungs 1 and 2.
 - Younger children and vulnerable people: the host organization's youth protection rules, as in Early Childhood and Childcare rungs 30 and 40; never alone with a younger child out of the adult's sight.
+- Roads, water and height: work beside traffic, in or near water, or off the ground is decided by the qualified adult and the land manager or host organization, never planned by the learner alone; water follows the Swimming and Aquatics pattern (added by Independent Review).
 - Money and strangers: Entrepreneurship entries; donations and expenses stay with a parent or the beneficiary organization's adult; contact with adults outside the family through a parent or leader; no door-to-door canvassing alone; recruiting only through approved channels with no personal details posted.
 
 **Open questions.**
