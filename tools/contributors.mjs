@@ -29,3 +29,19 @@ export function contributorNames(ladders, { founders = FOUNDERS } = {}) {
   }
   return [...seen.values()];
 }
+
+// Expert contributors on one ladder, shown at the top of its page.
+// An expert contributor is a person credited by name as the ladder's maintainer,
+// or in `contributors_and_reviewers` with a role that names expert review or
+// maintenance (the role contains "expert", "review" or "maintain"). Other credits,
+// such as a suggested wording fix, count toward the site-wide total but not here.
+export const EXPERT_ROLE = /expert|review|maintain/i;
+export function expertContributorNames(ladder) {
+  const people = [
+    ...(ladder.maintainers || []).map((m) => (typeof m === 'string' ? m : m?.name)),
+    ...(ladder.contributors_and_reviewers || [])
+      .filter((c) => c && typeof c === 'object' && EXPERT_ROLE.test(String(c.role || '')))
+      .map((c) => c.name),
+  ];
+  return contributorNames([{ maintainers: people }], { founders: [] });
+}
