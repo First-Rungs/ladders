@@ -1,0 +1,92 @@
+id: search-and-rescue-basics
+name: Search and Rescue Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: The first rungs of search and rescue, from staying found and knowing what to do when lost, through how searches are organized and the search techniques teams practise, to joining an organized search and rescue team as a trainee.
+why_it_matters: Every year people are lost in parks, woods and mountains, and most are found by trained volunteers. A young person who learns to stay found, and later to search as part of a disciplined team, gains skills that protect them outdoors and a real way to serve others.
+scope: 'What to do when lost; how searches are organized (incident command, lost person behaviour, clues, search urgency); search techniques practised in training exercises (hasty search, line or grid search, sound sweeps, tracking basics); navigation and radio protocol for searchers; team roles; personal gear and readiness; and joining an organized youth search and rescue team as a trainee. Real field searches happen only as a trained member of an organized team, under its leaders and its own rules on minimum ages. Collapsed-structure search is knowledge only here (CERT teaches light search in training). Technical rope rescue, swiftwater, avalanche and wilderness medicine belong to their own ladders. Disaster response more broadly belongs to the Emergency Management field ladder; camping and trip leading to Wilderness Skills; land navigation in depth to Map and Compass.'
+rungs:
+- slug: stays-found
+  name: Stays Found
+- slug: how-searches-work
+  name: How Searches Work
+- slug: search-techniques
+  name: Search Techniques
+- slug: navigation-and-radio
+  name: Navigation and Radio
+- slug: team-trainee
+  name: Team Trainee
+counts_toward:
+- ladder: emergency-management
+  rung: 30
+- ladder: wilderness-skills
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - map-and-compass
+  - first-aid
+  feeds:
+  - emergency-management
+  - wilderness-skills
+  - emergency-medical-services
+  - amateur-radio
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Search and Rescue merit badge
+  issuer: Scouting America
+  rung: 3
+  url: https://www.scouting.org/merit-badges/search-and-rescue
+  note: The badge covers incident command, staying found, lost person behaviour, technology and a practice search; it sits about the Search Techniques rung. A proposal until the issuer or a maintainer confirms it.
+- credential: IS-100.C, Introduction to the Incident Command System
+  issuer: FEMA Emergency Management Institute
+  rung: 2
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+  note: Free online course; expected at How Searches Work. A proposal until a maintainer confirms it.
+- credential: IS-700.B, An Introduction to the National Incident Management System
+  issuer: FEMA Emergency Management Institute
+  rung: 5
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
+  note: Free online course; expected at Team Trainee. A proposal until a maintainer confirms it.
+- credential: General Emergency Services (GES) qualification, then ground team member trainee
+  issuer: CAP, the US Air Force Auxiliary (cadet program)
+  rung: 5
+  url: https://www.gocivilairpatrol.com/programs/emergency-services/operations-support/cadets-in-emergency-services/
+  note: One route to Team Trainee. Cadets under 18 serve only under direct supervision of a qualified senior member, and requesting agencies may set their own minimum ages. A proposal until the issuer or a maintainer confirms it.
+- credential: SARTECH III (Search and Rescue Technician III)
+  issuer: National Association for Search and Rescue (NASAR)
+  rung: 5
+  url: https://www.nasar.org/
+  note: The entry-level NASAR certification; studying for or passing it is a credential step beyond Team Trainee, often after the team's own training. NASAR sets its own eligibility rules. Not opened (the site refused automated requests on 5 Dec 2026); a proposal until the issuer or a maintainer confirms it.
+sources:
+- title: Search and Rescue merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/search-and-rescue
+  used_for: youth scope (incident command, staying found, lost person behaviour, technology, a practice search) and the bottom rungs (cited, never copied)
+- title: Hug-A-Tree and Survive, and SARTECH certifications
+  publisher: National Association for Search and Rescue (NASAR)
+  url: https://www.nasar.org/
+  used_for: the stay-put lesson for young children (rung 1) and SARTECH III as a credential step (rung 5); not opened, the site refused automated requests (cited, never copied)
+- title: Mountain Rescue Association
+  publisher: Mountain Rescue Association
+  url: https://mra.org/
+  used_for: public mountain safety education and the volunteer team model (rungs 1 and 5)
+- title: Cadets in Emergency Services
+  publisher: CAP, the US Air Force Auxiliary
+  url: https://www.gocivilairpatrol.com/programs/emergency-services/operations-support/cadets-in-emergency-services/
+  used_for: how a youth member qualifies and is supervised on a real search (rung 5 and its Safety Gate)
+- title: IS-100.C, Introduction to the Incident Command System
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+  used_for: how searches are organized (rung 2)
+- title: IS-700.B, An Introduction to the National Incident Management System
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
+  used_for: matching emergency-management rung 30 (rung 5)
+license: CC-BY-4.0
