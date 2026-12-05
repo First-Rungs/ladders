@@ -30,7 +30,9 @@ can_dos:
     mentor_check: Ask the director or audition panel how the learner conducted themselves.
 prerequisites: [{ladder: acting-basics, rung: wants-and-listening}]
 next: [{ladder: theater-acting, rung: 40}]
-safety: []
+safety:
+  - can_do: acting-basics-4-hands-3
+    why: "The scene is performed on a stage the program's responsible adult has checked (edges, steps, platforms, wings), with the adult director present. Contact stays as agreed in rehearsal (a handshake, a hand on a shoulder); no slaps, pushes, falls, lifts or fights, which need a qualified fight director."
 credentials:
   - credential: LAMDA Graded Examination in Acting, Grades 1 to 3 (RQF Level 1), solo or duologue
     issuer: London Academy of Music and Dramatic Art (LAMDA)
@@ -52,8 +54,8 @@ ways_to_learn:
     url: https://schooltheatre.org/international-thespian-society/
     sponsor: false
   - kind: video
-    title: Backstage (videos on auditions and self-tapes)
-    url: https://www.youtube.com/@Backstage
+    title: Royal Shakespeare Company (videos on speaking and playing Shakespeare)
+    url: https://www.youtube.com/@theRSC
     sponsor: false
   - kind: website
     title: Folger Shakespeare Library, Shakespeare's works (free texts for monologues)
@@ -74,4 +76,4 @@ A memorized monologue and a two-person scene performed for an audience, and a mo
 Picks a monologue they cannot explain; needs a prompt to finish; plays the redirection exactly as before; stops the scene after a slip; argues with notes or gives notes such as "it was good"; arrives late or watches others with a phone out.
 
 ## Safety
-None for this rung needs a qualified adult beyond the program's director. Performances and auditions take place in a program's spaces under its own youth protection rules; a learner does not attend an audition or private coaching session alone with an adult who is not a family member.
+No can-do here needs a qualified adult beyond the program's director. The two-person scene keeps the stage and contact rules of the earlier rungs: a checked stage, the director present, and only the simple contact agreed in rehearsal. Performances and auditions take place in a program's spaces under its own youth protection rules; a learner does not attend an audition or private coaching session alone with an adult who is not a family member.

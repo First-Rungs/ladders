@@ -56,7 +56,7 @@ credential_crosswalk:
     issuer: London Academy of Music and Dramatic Art (LAMDA)
     rung: 4
     url: https://www.lamda.ac.uk/lamda-exams/our-exams/performance/acting
-    note: About the Monologue and Audience rung. At these grades the learner performs two short scenes from memory, solo or as a duologue, and answers questions on where each scene takes place, what happens and how the characters feel. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+    note: About the Monologue and Audience rung; Grade 3 may read slightly above it. At these grades the learner performs two scenes of two to three minutes each from memory (a set scene from LAMDA's list and an own choice), solo, as a duologue or combined, and answers questions on where each scene takes place and how the characters feel (Grade 1 also asks what the character would wear; Grades 2 and 3 what happens). A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
   - credential: Junior Thespian (middle school)
     issuer: International Thespian Society, Educational Theatre Association
     rung: 4
@@ -74,7 +74,7 @@ sources:
   - title: Graded Examinations in Performance syllabus (large print)
     publisher: London Academy of Music and Dramatic Art (LAMDA)
     url: https://lamda.ac.uk/sites/default/files/LARGE_FONT_Performance_2024_v2.pdf
-    used_for: mapping Grades 1 to 3 (RQF Level 1) to rung 4 (two short scenes from memory, a set scene and an own choice, and spoken questions on setting, events and feelings)
+    used_for: mapping Grades 1 to 3 (RQF Level 1) to rung 4 (two scenes of two to three minutes each from memory, a set scene and an own choice, and spoken questions on setting, events or costume, and feelings)
   - title: International Thespian Society
     publisher: Educational Theatre Association
     url: https://schooltheatre.org/international-thespian-society/

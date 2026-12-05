@@ -24,6 +24,10 @@ can_dos:
     facet: heart
     text: Can work as an equal scene partner, arriving with lines learned, sharing rehearsal time, and agreeing with the partner and the adult director on any touch before it is used.
     mentor_check: Ask the partner and the director how rehearsals went and how any contact was agreed.
+  - id: acting-basics-3-heart-2
+    facet: heart
+    text: Can offer an idea for the scene in rehearsal and try a partner's idea fully before arguing for their own.
+    mentor_check: Watch a rehearsal and see whether they offer ideas and give a partner's idea a real try.
 prerequisites: [{ladder: acting-basics, rung: stage-and-script}]
 next: [{ladder: acting-basics, rung: monologue-and-audience}]
 safety:
@@ -50,7 +54,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner plays what a character wants rather than how the character feels, and builds choices from the facts the script gives. They play a two-person scene from memory, really listening to the partner. They choose a way to learn lines that works for them and treat a scene partner as an equal.
+The learner plays what a character wants rather than how the character feels, and builds choices from the facts the script gives. They play a two-person scene from memory, really listening to the partner. They choose a way to learn lines that works for them, treat a scene partner as an equal and build on the partner's ideas.
 
 ## What it looks like
 Rehearsing a short scene in which a sister asks to borrow a bicycle, the learner says the character wants the bike before the bus leaves, the brother's refusal is in the way, and she tries first charm and then a bargain. Knowing it is early morning and she is late, she plays the lines quickly. When her partner, without warning, pauses before answering, she waits, watches him and then pushes harder.
@@ -59,7 +63,7 @@ Rehearsing a short scene in which a sister asks to borrow a bicycle, the learner
 A two-person scene run from memory in a class, club or rehearsal, with the learner's notes on wants and given circumstances, watched by a mentor or director (mentor-attested).
 
 ## Not yet
-Plays a mood ("I'm sad") instead of a want; makes choices the script contradicts; mouths the partner's lines or waits for a cue word without listening; arrives without lines learned; touches a partner without asking.
+Plays a mood ("I'm sad") instead of a want; makes choices the script contradicts; mouths the partner's lines or waits for a cue word without listening; arrives without lines learned; touches a partner without asking; turns down a partner's idea without trying it.
 
 ## Safety
 Two-person scenes are rehearsed with an adult director present and where other adults can see or hear. Any touch is agreed between the partners and the director first and can be withdrawn at any time. No slaps, pushes, falls, lifts or fights are used at any rung of this ladder: staged violence needs a qualified fight director (see the Theater Acting ladder).
