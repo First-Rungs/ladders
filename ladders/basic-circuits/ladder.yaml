@@ -1,0 +1,77 @@
+id: basic-circuits
+name: Basic Circuits
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: electronics
+summary: >
+  Building, measuring and explaining simple battery circuits, from a first
+  closed loop with a switch and a bulb, through series, parallel and
+  breadboard circuits, to Ohm's law, a multimeter, electromagnets, a simple
+  motor and a small device the learner plans, checks and fixes.
+why_it_matters: >
+  Circuits are the shared first step of electronics and the electrical trade.
+  A young person who can build a circuit, measure it and find what is wrong
+  has the habits both fields build on, and can judge a circuit plan from a
+  book, a simulator or an AI helper before trusting it.
+scope: >
+  Battery-powered and low-voltage circuits only: closed loops and switches,
+  conductors and insulators, series and parallel, LEDs and resistors on a
+  solderless breadboard, voltage, current and resistance, Ohm's law,
+  multimeter readings on battery circuits, schematics, direct and
+  alternating current in words, electromagnets and a simple motor, and
+  fault-finding. Soldering belongs to the Soldering skill ladder and
+  Electronics rung 20; microcontrollers and lithium packs to Electronics
+  rung 25 and above; home wiring, breakers and anything connected to a wall
+  outlet to Electrical Trade, which keeps mains voltage behind its rung 45
+  Safety Gate. No rung of this ladder plugs anything into the wall or opens a
+  mains-powered device. Finishing all four rungs counts toward Electronics
+  rung 15 and Electrical Trade rung 20.
+rungs:
+  - slug: closed-loop
+    name: Closed Loop
+  - slug: series-and-parallel
+    name: Series and Parallel
+  - slug: meter-and-ohms-law
+    name: Meter and Ohm's Law
+  - slug: magnets-motors-and-faults
+    name: Magnets, Motors and Faults
+counts_toward:
+  - ladder: electronics
+    rung: 15
+  - ladder: electrical-trade
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [electronics, electrical-trade, soldering, robot-building, physics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Electricity merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/electricity/
+    note: Partial overlap only. The badge's electromagnet, current types, battery and bell, terms and hands-on projects sit across rungs 2 to 4; its home safety inspection, emergency response, breakers, room diagram, meter and bill, and career parts belong to Electrical Trade rungs 0 to 30. Finishing this ladder does not earn the badge. A proposal until a maintainer confirms it.
+sources:
+  - title: Electricity merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electricity/
+    used_for: shape of rungs 2 to 4 (electromagnet, kinds of current, circuit terms, hands-on projects); cited, never copied
+  - title: "Swallowed a button battery? Battery in the nose or ear?"
+    publisher: National Capital Poison Center (Poison Control)
+    url: https://www.poison.org/battery
+    used_for: coin and button battery swallowing hazard and what to do (safety notes on rungs 1 and 4)
+  - title: Stripped-Down Motor
+    publisher: Exploratorium
+    url: https://www.exploratorium.edu/snacks/stripped-down-motor
+    used_for: the simple motor at rung 4
+  - title: How to Use a Multimeter (retired tutorial)
+    publisher: SparkFun Electronics
+    url: https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter
+    used_for: voltage, resistance and continuity settings at rung 3
+license: CC-BY-4.0
