@@ -1,0 +1,148 @@
+id: drone-operations
+name: Drone Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Flying small uncrewed aircraft safely, lawfully and usefully, from a first
+  indoor hover to leading a drone program as chief pilot: flying skill,
+  airspace and law, flight planning, mapping, inspection and public safety
+  work, maintenance, and the care for data and privacy that the public expects.
+why_it_matters: >
+  Drones now map farms, inspect bridges and power lines, film the news and help
+  search for missing people. Much of the flying is becoming automated, so the
+  people who plan the work, judge the data, keep operations lawful and safe, and
+  earn the public's trust are the ones the field needs.
+scope: >
+  Small uncrewed aircraft (multirotor, fixed-wing and VTOL drones) flown for
+  recreation and for work, in the United States first: flying skills,
+  airspace and law (FAA recreational rules, TRUST, registration, Remote ID,
+  LAANC, Part 107 and waivers), flight planning and risk, aerial photography,
+  mapping and photogrammetry, inspection, public safety support,
+  maintenance and batteries, data and privacy ethics, and fleet and program
+  management. Model airplane design, building and contest flying belong to RC
+  Aviation and RC Airplane Flying; designing aircraft as an engineer belongs to
+  Aerospace Engineering; crewed flight belongs to piloting ladders; building and
+  programming robots in general belongs to Robotics. Finer rungs 5, 15, 25
+  and 35 step the first flights carefully; 35 is a Safety Gate for batteries,
+  propellers and tools. Rules in other countries differ (see the dossier).
+  Beyond 100 (a note, not a rung): leading national drone programs, writing
+  the rules and standards others fly by, and directing research in
+  autonomous flight.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [drone-safety-test, fpv-flying, remote-pilot-certificate, rc-airplane-flying, robotics, photography]
+  feeds: [rc-aviation, aerospace-engineering, emergency-management, search-and-rescue-basics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: The Recreational UAS Safety Test (TRUST) completion certificate
+    issuer: Federal Aviation Administration (through FAA-approved test administrators)
+    rung: 15
+    url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+    note: Calibration, required by US law before any recreational flight outdoors, so it sits at the first outdoor rung here (15); RC Aviation lists it at 20, where its learners first fly outdoors. Proposal until a maintainer confirms.
+  - credential: Aviation merit badge (model aircraft or drone option)
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/aviation
+    note: Calibration, the drone option asks for TRUST and a takeoff and landing, which is part of solo recreational flying (20 here); RC Aviation places it at its own solo rung (30). Proposal until the issuer or a maintainer confirms.
+  - credential: Remote Pilot Certificate (Part 107)
+    issuer: Federal Aviation Administration
+    rung: 50
+    url: https://www.faa.gov/uas/commercial_operators
+    note: Calibration, the working credential that anchors the middle of this ladder; RC Aviation maps it at 60 for rules knowledge only. The FAA sets a minimum age. Proposal until a maintainer confirms.
+  - credential: Uncrewed Aircraft Systems Flight and Operations bachelor's degree
+    issuer: Kansas State University Salina (one example of university UAS programs)
+    rung: 70
+    url: https://www.salina.k-state.edu/academics/degree-options/uas-flight/
+    note: About this rung (crewed operations, beyond-visual-line-of-sight work, payloads, instructing). Proposal until a maintainer confirms.
+  - credential: ASPRS certification, UAS specialty (Technologist level)
+    issuer: American Society for Photogrammetry and Remote Sensing
+    rung: 80
+    url: https://www.asprs.org/certification
+    note: About this rung for the mapping strand; it requires years of professional experience, so it is readiness only. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in uncrewed systems (for example, M.S. in Uncrewed Systems)
+    issuer: Embry-Riddle Aeronautical University (one example of many accredited programs)
+    rung: 100
+    url: https://erau.edu/degrees/master/unmanned-systems
+    note: About this rung for knowledge depth; rung 100 also needs the program leadership on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Recreational Flyers and Community-Based Organizations
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/recreational_flyers
+    used_for: the recreational rules at rungs 10 to 30, including the co-located visual observer that goggles require at 30
+  - title: The Recreational UAS Safety Test (TRUST)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+    used_for: rung 15 credential and Safety Gate
+  - title: B4UFLY
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/getting_started/b4ufly
+    used_for: rung 15 (checking where a recreational flyer may fly)
+  - title: Remote Identification of Drones
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/getting_started/remote_id
+    used_for: rung 15 (Remote ID, FAA-Recognized Identification Areas) and rung 50
+  - title: UAS Data Exchange (LAANC)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/getting_started/laanc
+    used_for: rung 40 (airspace authorizations for recreational and Part 107 pilots) and rung 50
+  - title: Certificated Remote Pilots, Part 107
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators
+    used_for: anchoring rung 50 (Remote Pilot Certificate, minimum age, recurrent training)
+  - title: Operations Over People General Overview
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators/operations_over_people
+    used_for: rung 50 (the four categories) and the rung 25 Safety Gate
+  - title: Part 107 Waivers
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators/part_107_waivers
+    used_for: rungs 50 and 70 (which rules can be waived; writing a safety case)
+  - title: Remote Pilot, Small Unmanned Aircraft Systems Study Guide
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf
+    used_for: rungs 40 and 50 (charts, airspace, weather, loading, crew resource management)
+  - title: Aerial Drone Competition
+    publisher: REC Foundation
+    url: https://www.recf.org/aerial-drone-competition/
+    used_for: rungs 5 and 10 (student teams programming and piloting drones)
+  - title: Aviation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/aviation
+    used_for: bottom rungs (its drone option asks for TRUST and a takeoff and landing); no wording reused
+  - title: Battery Safety
+    publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+    url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+    used_for: rung 35 Safety Gate (fire-safe charging and storage, damaged packs), following the Robotics 35 pattern
+  - title: OpenDroneMap
+    publisher: OpenDroneMap community
+    url: https://opendronemap.org/
+    used_for: rungs 40 and 60 (turning drone photos into maps, point clouds and elevation models)
+  - title: ASPRS Certification Program
+    publisher: American Society for Photogrammetry and Remote Sensing
+    url: https://www.asprs.org/certification
+    used_for: rungs 60 and 80 (UAS as a specialty at Technologist and Scientist levels, with experience requirements)
+  - title: Uncrewed Aircraft Systems Flight and Operations
+    publisher: Kansas State University Salina
+    url: https://www.salina.k-state.edu/academics/degree-options/uas-flight/
+    used_for: rungs 60 to 80 (multirotor, fixed-wing and VTOL flying, beyond-visual-line-of-sight operations, payloads, instructing)
+  - title: Committee F38 on Unmanned Aircraft Systems
+    publisher: ASTM International
+    url: https://www.astm.org/get-involved/technical-committees/committee-f38
+    used_for: rungs 80 to 100 (consensus standards for design, performance, quality and safety oversight)
+  - title: Master of Science in Uncrewed Systems
+    publisher: Embry-Riddle Aeronautical University
+    url: https://erau.edu/degrees/master/unmanned-systems
+    used_for: defining rung 100 (law and regulation, platform and payload choice, data analysis, feasibility)
+  - title: IS-100.c, Introduction to the Incident Command System
+    publisher: FEMA Emergency Management Institute
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+    used_for: rung 70 (supporting public safety inside the incident command structure)
+license: CC-BY-4.0
