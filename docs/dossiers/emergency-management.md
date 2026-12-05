@@ -6,7 +6,7 @@
 
 **How 50 was anchored.** A regular adult volunteer response role (Red Cross disaster action team, shelter worker, CERT call-out list) plus the first college study (IS-800.D, IS-230.E, a simple hazard analysis). 60 is an intern or upper-division student drafting plan annexes and working an EOC support role; 70 is a bachelor's-level planner who owns plans, runs HSEEP-style exercises and serves in an EOC section on real activations; 80 leads one part of a program; 90 can stand in for the program head.
 
-**How 0 and the low rungs were anchored.** Ready.gov's Ready Kids pages (plans, kits, alerts for children, teens, families and educators), Nemours KidsHealth on calling 911, and the First Aid ladder (Call for Help at 10, Everyday First Aid at 20, Certified First Aid, CPR and AED at 30). Rungs 0 to 30 are stepped every five because most visitors land there: 0 drills, 5 family plan, 10 kit and practice call, 15 alerts and warnings, 20 writing the household plan for everyone in the home, 25 how a response is organized plus IS-100.C and a household tabletop, 30 community preparedness training (Teen CERT, CERT or a Red Cross youth course) with IS-700.B and a first aid certificate.
+**How 0 and the low rungs were anchored.** Ready.gov's pages for children and families (plans, kits, alerts for children, teens, families and educators), Nemours KidsHealth on calling 911, and the First Aid ladder (Call for Help at 10, Everyday First Aid at 20, Certified First Aid, CPR and AED at 30). Rungs 0 to 30 are stepped every five because most visitors land there: 0 drills, 5 family plan, 10 kit and practice call, 15 alerts and warnings, 20 writing the household plan for everyone in the home, 25 how a response is organized plus IS-100.C and a household tabletop, 30 community preparedness training (Teen CERT, CERT or a Red Cross youth course) with IS-700.B and a first aid certificate.
 
 **Youth sources.** Scouting America Emergency Preparedness merit badge (mapped at 30, as on EMS and Nursing) and Search and Rescue merit badge (page opened: ICS-100 is one of its requirements, with staying found, subject behaviour and a practice search; mapped at 30). The 4-H Emergency Preparedness and Personal Safety project is named here but not linked: no 4-H page could be opened from this environment. HOSA's CERT Skills event (opened for EMS) at 30. FEMA Youth Preparedness Council (grades 8 to 11; local and national projects; page opened) at 40. Red Cross Youth (K-12 and college; clubs; page opened) at 30 to 40.
 
@@ -21,7 +21,7 @@
 ## Sources opened
 - IAEM certification intro: https://www.iaem.org/certification/intro
 - FEMA Youth Preparedness Council: https://www.fema.gov/emergency-managers/individuals-communities/youth-preparedness-council
-- Ready Kids: https://www.ready.gov/kids
+- Ready.gov pages for children and families: https://www.ready.gov/kids
 - Scouting America Search and Rescue merit badge: https://www.scouting.org/merit-badges/search-and-rescue
 - FEMA EMI IS-200.C and IS-120.C overviews: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-200.c&lang=en , https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-120.c&lang=en
 - FEMA EMI higher education: https://training.fema.gov/hiedu/collegelist/
