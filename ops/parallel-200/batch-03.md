@@ -20,7 +20,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather) — [#279](https://github.com/First-Rungs/ladders/pull/279), review PASS WITH FIXES
 13. [x] `environmental-science` Environmental Science (field, authored; Sciences & math; youth sources: merit badge: Environmental Science; merit badge: Sustainability) — [#293](https://github.com/First-Rungs/ladders/pull/293), review PASS WITH FIXES
 14. [x] `mammal-tracking` Mammal Study and Tracking (skill, authored; Sciences & math; counts toward: wilderness-skills, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Mammal Study) — [#302](https://github.com/First-Rungs/ladders/pull/302), review PASS WITH FIXES
-15. [~] `herping` Reptile and Amphibian Study (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Reptile and Amphibian Study; **likely Safety Gate:** venomous species; handling laws; **wording:** catalog display name copies the "Reptile and Amphibian Study" badge title; name the ladder "Reptiles and Amphibians") — PR pending
+15. [x] `herping` Reptile and Amphibian Study (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Reptile and Amphibian Study; **likely Safety Gate:** venomous species; handling laws; **wording:** catalog display name copies the "Reptile and Amphibian Study" badge title; name the ladder "Reptiles and Amphibians") — [#317](https://github.com/First-Rungs/ladders/pull/317), review PASS WITH FIXES
 16. [ ] `lab-safety-and-technique` Lab Safety and Technique (skill, authored; Sciences & math; counts toward: chemistry, biology; youth sources: merit badge: Chemistry; **likely Safety Gate:** lab gate (Chemistry 25 / Biology 35 pattern))
 17. [ ] `microscopy` Microscopy (skill, authored; Sciences & math; counts toward: biology; youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stains and slides; lab gate)
 18. [ ] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship)
@@ -79,6 +79,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `mammal-tracking`: ICON-MAP row `mammal-tracking,mammal-tracking`; add it to `related_ladders.feeds` on ecology-and-wildlife-biology; catalog display name "Mammal Study and Tracking" (starts with a merit badge title) should become "Mammals and Tracking".
 
+- `herping`: ICON-MAP row `herping,herping`; add it to `related_ladders.feeds` on ecology-and-wildlife-biology; catalog display name "Reptile and Amphibian Study" (a merit badge title) should become "Reptiles and Amphibians". HerpMapper link unverified (site refused fetches).
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -110,3 +112,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `environmental-science`: [#293](https://github.com/First-Rungs/ladders/pull/293), PASS WITH FIXES; rung 25 Safety Gate held; 20 web calls (12 draft, 8 review)
 
 - `mammal-tracking`: [#302](https://github.com/First-Rungs/ladders/pull/302), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20 (wilderness-skills not fully met, dropped); no new Safety Gate; 12 web calls
+
+- `herping`: [#317](https://github.com/First-Rungs/ladders/pull/317), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20 with no handling at any rung; no Safety Gate; 12 web calls
