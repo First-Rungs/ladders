@@ -1,0 +1,61 @@
+id: essay-writing
+name: Essay Writing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: writing
+summary: Writing short essays that make one clear point and hold it up, from a single well-built paragraph to a researched argument essay that answers the other side and is revised after feedback.
+why_it_matters: The essay is how schools, colleges and many employers ask a young person to show what they think and why. Writing one well trains clear thinking, honest use of sources and the judgment to tell a strong argument from a weak one, including one a machine has drafted.
+scope: 'Short nonfiction essays for a teacher, a contest or a public reader: the paragraph, the explanatory essay, the argument essay with sources, and revision and timed writing. Stories, poems and personal letters belong to the Writing field ladder and to Creative Writing; finding and citing sources in depth belongs to Research and Citation; reporting news belongs to Journalism. Grammar is used throughout but is not taught here.'
+rungs:
+- slug: one-clear-paragraph
+  name: One Clear Paragraph
+- slug: short-essay
+  name: A Short Essay
+- slug: argument-essay
+  name: The Argument Essay
+- slug: revise-and-defend
+  name: Revise, Time and Defend
+counts_toward:
+- ladder: writing
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - writing
+  - research-and-citation
+  - debate-and-rhetoric
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: College and Career Readiness Anchor Standards for Writing (Common Core, as adopted by California)
+  publisher: California Department of Education
+  url: https://www.cde.ca.gov/be/st/SS/elaanchorstandards.asp
+  used_for: the three text types (argument, informative or explanatory, narrative), and the place of planning, revising and short timed writing (cited, never copied)
+- title: Writing Framework for the National Assessment of Educational Progress (abridged)
+  publisher: National Assessment Governing Board
+  url: https://www.nagb.gov/content/dam/nagb/en/documents/publications/frameworks/writing/2011-writing-framework-abridged.pdf
+  used_for: writing to persuade, to explain and to convey experience for a stated audience, on demand and on a computer (rung 4)
+- title: Thesis Statements (handout)
+  publisher: The Writing Center, University of North Carolina at Chapel Hill
+  url: https://writingcenter.unc.edu/handouts/thesis-statements
+  used_for: what a thesis does and how it is tested and revised (rungs 2 and 3)
+- title: Purdue Online Writing Lab
+  publisher: Purdue University
+  url: https://owl.purdue.edu/owl/purdue_owl.html
+  used_for: essay structure, argument and counterargument, and the writing process (rungs 2 to 4)
+- title: AP English Language and Composition course page
+  publisher: College Board
+  url: https://apcentral.collegeboard.org/courses/ap-english-language-and-composition
+  used_for: the far edge of the skill, where the argument essay meets the Writing field ladder above rung 40; no rung maps to the exam
+- title: Scholastic Art & Writing Awards
+  publisher: Alliance for Young Artists & Writers
+  url: https://www.artandwriting.org/
+  used_for: a juried outlet for critical and personal essays written by teens (rung 4 ways to learn)
+license: CC-BY-4.0

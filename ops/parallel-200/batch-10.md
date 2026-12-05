@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `essay-writing` Essay Writing (skill, authored; Language & communication; counts toward: writing; youth sources: merit badge: Communication)
+1. [x] `essay-writing` Essay Writing (skill, authored; Language & communication; counts toward: writing; youth sources: merit badge: Communication) · [#119](https://github.com/First-Rungs/ladders/pull/119), PASS WITH FIXES
 2. [ ] `keyboarding` Keyboarding (skill, authored; Language & communication; counts toward: writing)
 3. [ ] `speech-giving` Giving a Speech (skill, authored; Language & communication; counts toward: public-speaking, leadership; youth sources: merit badge: Public Speaking)
 4. [ ] `read-aloud` Reading Aloud (skill, authored; Language & communication; counts toward: reading, public-speaking; youth sources: merit badge: Reading)
@@ -34,7 +34,9 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
+- `essay-writing`: add `essay-writing` to `feeds` on Writing; ICON-MAP row `essay-writing,writing`.
 
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+- `essay-writing`: #119, PASS WITH FIXES, 2 searches drafting, 6 pages at review.
