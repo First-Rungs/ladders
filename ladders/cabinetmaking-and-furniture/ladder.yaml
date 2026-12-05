@@ -1,0 +1,183 @@
+id: cabinetmaking-and-furniture
+name: Cabinetmaking and Furniture
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: cabinetmaking-and-furniture
+summary: >
+  Designing, building and finishing furniture and cabinets that are strong,
+  true and good to look at: from sanding a cutting board beside an adult, to
+  building casework and fine furniture in a shop, to designing original pieces,
+  running a bench or shop safely and teaching the apprentices who come next.
+why_it_matters: >
+  Kitchens, schools, offices and homes all need cabinets and furniture, and
+  well-made pieces last for generations. CNC machines and design software now
+  cut and plan much of the work, so the makers who climb are the ones who can
+  design, judge that work, fit and finish by hand, and teach.
+scope: >
+  Fine furniture and cabinet shops: wood as a material and how it moves,
+  drawing and design, hand tools and sharpening, the shop machines and their
+  safety, joinery, casework, doors and drawers, tables and chairs, veneer,
+  shaping and carving as a furniture maker uses them, finishing and
+  refinishing, installing cabinets, estimating, and leading a bench or shop.
+  Framing, site carpentry and finish carpentry on buildings belong to
+  Carpentry; running a construction company belongs to Construction
+  Management. Woodworking Basics, Woodturning and Wood Carving are skill
+  ladders that count toward the lower rungs once drafted. Power tools are
+  gated as in Carpentry, at rung 15 (drill/driver and sander) and rung 35
+  (blade power tools and the lathe under a qualified adult), with a third
+  finer rung at 45 for the table saw, router, jointer and planer, the shop
+  machines that stay with a qualified adult every time until then. Federal
+  youth-labor rules on power-driven woodworking machines are noted on every
+  rung where that work appears.
+  Beyond 100 (a note, not a rung): owning a furniture or cabinet company,
+  museum conservation of furniture (a graduate field of its own), and a body
+  of work collected or shown at the highest level.
+rungs: [0, 10, 15, 20, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [carpentry]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Woodworking, Measuring Up (Level 1)
+    issuer: 4-H (Colorado State University Extension example)
+    rung: 10
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung (measuring, marking, hand saw, hand drill, butt joint). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Woodworking, Making the Cut (Level 2)
+    issuer: 4-H (Colorado State University Extension example)
+    rung: 20
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung (choosing wood, planning, miter and curved cuts, sander). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Wood Carving merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/wood-carving/
+    note: About this rung for the shaping can-do (carving safety, sharpening, basic cuts, a simple carving); it covers no joinery or finishing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Woodwork merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/woodwork/
+    note: About this rung (shop safety and first aid, wood and lumber, sharpening two tools, hand tools on measured stock, a designed project with drawings, time and cost, a joint, an inset lid or door). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Woodworking, Nailing It Together (Level 3)
+    issuer: 4-H (Colorado State University Extension example)
+    rung: 35
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung (powered circular saw and radial arm saw), when done under a qualified adult; it does not cover the band saw, drill press or lathe, and the radial arm saw stays with a qualified adult beside a minor every time. Proposal until the issuer or a maintainer confirms.
+  - credential: 4-H Woodworking, Finishing Up (Level 4)
+    issuer: 4-H (Colorado State University Extension example)
+    rung: 40
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung (router, jointer, planer, dovetails) when the machine work is done with a qualified adult beside the learner; signing off those machines for use without an adult beside them is rung 45. Proposal until the issuer or a maintainer confirms.
+  - credential: WCA Sawblade Certificate
+    issuer: Woodwork Career Alliance of North America
+    rung: 45
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About this rung (a basic safety and skills written test and a first set of machine operations assessed; offered to high school students). Proposal until the issuer or a maintainer confirms.
+  - credential: WCA Green Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 50
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About this rung (about six months of school or work experience and assessed machine operations). Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Cabinetmaking contest (taking part at state or national level)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung (build a small cabinet from drawings and supplied stock with machines and hand tools, judged on tolerances). A medal-level showing is about rung 60 for skill only, matching Carpentry. Proposal until a maintainer confirms.
+  - credential: WCA Blue Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 60
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About this rung (about a year of school or work experience and more assessed machine operations). Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, Cabinetmaker (first year)
+    issuer: U.S. Department of Labor and state apprenticeship agencies (example, New York State Department of Labor)
+    rung: 60
+    url: https://dol.ny.gov/cabinet-maker-time
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: WCA Red Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 70
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About this rung (about two years of experience, including work hours, assessed machine operations and a skill demonstration). Proposal until the issuer or a maintainer confirms.
+  - credential: Nine-Month Fine Woodworking Program, completed (The Krenov School, Mendocino College)
+    issuer: The Krenov School
+    rung: 70
+    url: https://thekrenovschool.org/nine-month-program/
+    note: About this rung for hand joinery, tool making and a self-designed piece; a selected second year builds toward rung 80. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, Cabinetmaker, completed (journeyperson)
+    issuer: U.S. Department of Labor and state apprenticeship agencies (example, New York State Department of Labor; up to 8,000 hours on the job)
+    rung: 80
+    url: https://dol.ny.gov/cabinet-maker-time
+    note: About this rung on completion, matching Carpentry's journeyperson placement. Proposal until a maintainer confirms.
+  - credential: Cabinet and Furniture Making, two-year program, completed
+    issuer: North Bennet Street School
+    rung: 80
+    url: https://nbss.edu/full-time-programs/cabinet-furniture-making/curriculum/
+    note: About this rung for the making (self-designed table, casework and chair, drawn, estimated and scheduled, after a timed proficiency test); client work, pricing and working every stage without close supervision are still shown on the job. Proposal until the issuer or a maintainer confirms.
+  - credential: WCA Gold Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 80
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About this rung (about three years of experience, including work hours, assessed machine operations and a skill demonstration). Proposal until the issuer or a maintainer confirms.
+  - credential: WCA Diamond Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 90
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About this rung (about four years of experience, the widest set of assessed machine operations and a Master Project). It covers the master piece and experience, not leading a bench, which is shown separately. Rung 100 adds original design, leading a bench or shop and teaching on top. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Credentialing Overview (Passport, Sawblade Certificate, Green, Blue, Red, Gold and Diamond credentials)
+    publisher: Woodwork Career Alliance of North America
+    url: https://woodworkcareer.org/credentialing-summary/
+    used_for: rungs 45 to 90 (experience and assessed machine operations at each credential level); no wording reused
+  - title: Cabinet maker apprenticeship training outline
+    publisher: New York State Department of Labor
+    url: https://dol.ny.gov/cabinet-maker-time
+    used_for: rungs 50 to 80 (work processes from materials and drawings through power equipment, layout, veneer, assembly, installation and finishing; related instruction)
+  - title: Cabinet and Furniture Making curriculum
+    publisher: North Bennet Street School
+    url: https://nbss.edu/full-time-programs/cabinet-furniture-making/curriculum/
+    used_for: rungs 70 to 100 (drafting, hand tools, machines, a timed dovetail test, self-designed table, casework and chair)
+  - title: Nine-Month Fine Woodworking Program
+    publisher: The Krenov School (Mendocino College)
+    url: https://thekrenovschool.org/nine-month-program/
+    used_for: rungs 70 to 100 (hand joinery, tool making, sawn veneer, a self-designed piece, critique)
+  - title: SkillsUSA contest categories, building construction trades (Cabinetmaking)
+    publisher: Salt Lake Community College (SkillsUSA contest categories)
+    url: https://slcc.edu/skillsusa/contest-categories/building-construction-trades.aspx
+    used_for: rungs 50 and 60 (a small cabinet from drawings, machines and hand tools, judged on tolerances)
+  - title: Woodwork merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/woodwork/
+    used_for: rungs 15 to 30 (shop safety and first aid, wood and lumber, sharpening, hand tools, a designed project, joints, inset lids or doors); no wording reused
+  - title: Wood Carving merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/wood-carving/
+    used_for: rung 20 (carving safety, sharpening, basic cuts); no wording reused
+  - title: 4-H Woodworking project (Measuring Up, Making the Cut, Nailing It Together, Finishing Up)
+    publisher: Colorado State University Extension 4-H
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    used_for: rungs 10 to 40 (tool order), as mapped in Carpentry
+  - title: Cabinetmakers and Bench Carpenters (51-7011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-7011.00
+    used_for: rungs 50 to 80 (core tasks; on-the-job and apprenticeship training)
+  - title: Woodworkers, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/production/woodworkers.htm
+    used_for: rungs 50 to 100 (CNC machines in the trade, furniture finishers and refinishing, dust, noise and fume hazards) and the automation check
+  - title: "Fact Sheet #55, power-driven woodworking machines and youth"
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/55-child-labor-wood-working
+    used_for: the definition of power-driven woodworking machines in the youth-labor notes
+  - title: Carpentry (field ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/carpentry/
+    used_for: calibration (power-tool gates at 15 and 35, journeyperson at 80, youth-labor wording)
+license: CC-BY-4.0
