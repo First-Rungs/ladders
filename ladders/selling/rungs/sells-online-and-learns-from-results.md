@@ -28,7 +28,7 @@ prerequisites: [{ladder: selling, rung: runs-a-sales-drive}]
 next: [{ladder: entrepreneurship, rung: 20}]
 safety:
   - can_do: selling-5-hands-1
-    why: 'Online selling: a parent or guardian holds any marketplace, payment or messaging account and approves each listing and message; the listing shows no name, address, school or photo of the learner. Buyers are met only in a public place, such as a police station''s exchange spot, with a parent or guardian present, never at home and never alone.'
+    why: 'Online selling: a parent or guardian holds any marketplace, payment or messaging account and approves each listing and message; the listing shows no name, address, school or photo of the learner. Buyers are met only in a public place, such as a police station''s exchange spot, with a parent or guardian present, never at home and never alone. The learner never ships an item before a parent confirms the payment has arrived, never refunds a claimed overpayment, and never reads a verification code to a buyer: these are common scams against online sellers.'
   - can_do: selling-5-head-2
     why: A parent or guardian approves any AI tool used for listings or sales copy, and the learner enters no personal or family details into it.
 credentials: []
@@ -36,6 +36,10 @@ ways_to_learn:
   - kind: website
     title: Truth In Advertising (Federal Trade Commission)
     url: https://www.ftc.gov/news-events/topics/truth-advertising
+    sponsor: false
+  - kind: article
+    title: "Selling stuff online? Here's how to avoid a scam (Federal Trade Commission)"
+    url: https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam
     sponsor: false
   - kind: program
     title: DECA (Professional Selling and other competitive events)
@@ -65,8 +69,8 @@ One honest listing and sale made with a parent, a piece of sales copy marked up 
 
 ## Not yet
 
-Posts listings that hide flaws; copies AI-written or borrowed copy without checking it; meets buyers or shares contact details without a parent; argues with an unhappy buyer; draws conclusions about what works without looking at the records.
+Posts listings that hide flaws; copies AI-written or borrowed copy without checking it; meets buyers or shares contact details without a parent; ships before the payment is confirmed or sends back an "overpayment"; argues with an unhappy buyer; draws conclusions about what works without looking at the records.
 
 ## Safety
 
-No Safety Gate. A parent or guardian holds every online account, approves each listing and message, and is present at every hand-over, which happens only in a public place. No personal details appear in a listing or go into an AI tool.
+No Safety Gate. A parent or guardian holds every online account, approves each listing and message, and is present at every hand-over, which happens only in a public place. Nothing ships until a parent confirms the payment, and no one gets a refund of a claimed overpayment or a verification code. No personal details appear in a listing or go into an AI tool.

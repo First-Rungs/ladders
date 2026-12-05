@@ -79,12 +79,16 @@ sources:
     publisher: Federal Trade Commission
     url: https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help
     used_for: rung 4 head-2 (some sales made at a buyer's home can be cancelled within a few days); point only, no thresholds restated
+  - title: Selling stuff online? Here's how to avoid a scam
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam
+    used_for: rung 5 safety (fake payment notices, overpayment refunds and verification-code requests aimed at online sellers); point only, restated in First Rungs' own words
   - title: JA Company Program
     publisher: Junior Achievement USA
     url: https://jausa.ja.org/programs/ja-company-program
-    used_for: rungs 3 to 5 (a student company that markets and sells a real product)
+    used_for: rungs 3 to 5 (a student-led company that meets a community need, with volunteer mentors)
   - title: 4-H Consumer Education and Money Management project
     publisher: University of Minnesota Extension
     url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
-    used_for: "rungs 1 and 5 (the buyer's side of a sale: judging claims and value)"
+    used_for: "rungs 1 and 2 (the buyer's side of a sale: wants versus needs, becoming an informed consumer)"
 license: CC-BY-4.0
