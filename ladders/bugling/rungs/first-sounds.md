@@ -44,8 +44,8 @@ ways_to_learn:
     url: https://www.army.mil/article/265219/from_the_historian_bugle_calls_the_origins_of_army_music
     sponsor: false
   - kind: tool
-    title: Chrome Music Lab (free music experiments in a browser, including sound waves and harmonics)
-    url: https://musiclab.chromeexperiments.com/
+    title: Chrome Music Lab Harmonics (free browser experiment showing the overtone series a bugle's open notes come from)
+    url: https://musiclab.chromeexperiments.com/Harmonics/
     sponsor: false
 ---
 

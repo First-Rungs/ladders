@@ -42,7 +42,7 @@ ways_to_learn:
     url: https://www.musictheory.net/
     sponsor: false
   - kind: tool
-    title: TonalEnergy (tuner, metronome and practice recorder app)
+    title: TonalEnergy (tuner, metronome and practice recorder app; paid)
     url: https://www.tonalenergy.com/
     sponsor: false
   - kind: book

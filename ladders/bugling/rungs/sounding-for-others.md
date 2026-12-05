@@ -6,7 +6,7 @@ title: Sounding for Others
 can_dos:
   - id: bugling-4-head-1
     facet: head
-    text: Can tell the history of Taps in brief and explain the protocol for a ceremonial call, including when it is sounded, where the bugler stands, and how the bugler and those present show respect.
+    text: Can tell the history of Taps in brief and explain the protocol for sounding it at a ceremony, including when it is sounded, where the bugler stands, how the bugler shows respect before and after, and that people in uniform salute while others remove a hat that is not religious and place a hand over the heart.
     mentor_check: Ask them to tell the story of Taps and to walk through what they and the people present do before, during and after it.
   - id: bugling-4-hands-1
     facet: hands
@@ -47,6 +47,10 @@ ways_to_learn:
   - kind: website
     title: Bugles Across America (volunteer live buglers for military funerals; adult volunteers pass an audition on Taps)
     url: https://buglesacrossamerica.org/
+    sponsor: false
+  - kind: article
+    title: Customs and courtesies for the playing of Reveille, Retreat and Taps (U.S. Air Force Materiel Command)
+    url: https://www.afmc.af.mil/News/Article-Display/Article/2736837/customs-and-courtesies-for-playing-of-reveille-retreat-and-taps/
     sponsor: false
   - kind: article
     title: Taps anniversary honors national song of remembrance (U.S. Army)
