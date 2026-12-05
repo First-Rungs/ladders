@@ -12,14 +12,14 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [ ] `digital-content-creation` Digital Content Creation (field, authored; Language & communication; parent of: online-video-making, social-media-safety, blogging; **likely Safety Gate:** online publishing by minors: COPPA ages, privacy, comments, money)
 2. [ ] `online-video-making` Online Video Making (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), filmmaking; **likely Safety Gate:** posting only through a parent-managed account)
-3. [ ] `social-media-safety` Social Media Safety (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), cyber-hygiene)
+3. [ ] `social-media-safety` Social Media Safety (skill, authored; Language & communication; counts toward: digital-content-creation (this batch))
 4. [ ] `blogging` Blogging (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), writing; **likely Safety Gate:** personal details never posted)
 5. [ ] `japanese` Japanese (field, reference; Language & communication; parent of: hiragana-and-katakana; reference: map JLPT; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
 6. [ ] `hiragana-and-katakana` Hiragana and Katakana (skill, authored; Language & communication; counts toward: japanese (this batch))
 7. [ ] `korean` Korean (field, reference; Language & communication; parent of: hangul; reference: map TOPIK; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
 8. [ ] `hangul` Hangul (skill, authored; Language & communication; counts toward: korean (this batch))
 9. [ ] `english-as-an-additional-language` English as an Additional Language (field, reference; Language & communication; parent of: english-conversation; reference: map CEFR; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
-10. [ ] `english-conversation` English Conversation (skill, authored; Language & communication; counts toward: english-as-an-additional-language (this batch))
+10. [ ] `english-conversation` English Conversation (skill, authored; Language & communication; counts toward: english-as-an-additional-language (this batch); **likely Safety Gate:** online language-exchange partners)
 11. [ ] `latin-and-classical-greek` Latin and Classical Greek (field, authored; Language & communication; parent of: greek-and-roman-mythology, latin-roots)
 12. [ ] `greek-and-roman-mythology` Greek and Roman Mythology (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch))
 13. [ ] `latin-roots` Latin and Greek Word Roots (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch), reading)
@@ -29,7 +29,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [ ] `word-games` Crosswords and Word Games (skill, authored; Language & communication; counts toward: reading)
 18. [ ] `letter-writing` Letter Writing and Pen Pals (skill, authored; Language & communication; counts toward: writing; **likely Safety Gate:** pen pals only through vetted programs)
 19. [ ] `screenwriting` Screenwriting (skill, authored; Language & communication; counts toward: filmmaking, creative-writing)
-20. [ ] `slam-poetry` Spoken Word Poetry (skill, authored; Language & communication; counts toward: poetry, public-speaking)
+20. [ ] `slam-poetry` Spoken Word Poetry (skill, authored; Language & communication; counts toward: public-speaking; **likely Safety Gate:** open mics at adult venues)
 
 ## Held for Jordan
 

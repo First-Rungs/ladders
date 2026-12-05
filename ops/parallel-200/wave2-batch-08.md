@@ -4,29 +4,29 @@ Owner: parallel drafting thread 08, the same thread that owns `batch-08.md` (Com
 
 Why these: Technology and computers draw 9% of intended majors and engineering 17% (NSHSS 2026); 85% of teens play video games (Pew, 2024), and making games, worlds and apps is the on-ramp. Thread 08 already owns computing, game development and design.
 
-5 field ladders and 15 skill ladders. Follow the brief in `ops/parallel-200/WAVE-2.md` (the same loop as `README.md`, with the wave-two notes).
+4 field ladders and 16 skill ladders. Follow the brief in `ops/parallel-200/WAVE-2.md` (the same loop as `README.md`, with the wave-two notes).
 
 Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
 
 ## Ladders
 
 1. [ ] `computer-science` Computer Science (field, authored; Technology; parent of: block-coding, python-basics, competitive-programming, cryptography-and-codes, app-making)
-2. [ ] `block-coding` Block Coding (skill, authored; Technology; counts toward: computer-science (this batch), coding-basics)
+2. [ ] `block-coding` Block Coding (skill, authored; Technology; counts toward: computer-science (this batch); **likely Safety Gate:** sharing in online communities (online-activity pattern))
 3. [ ] `python-basics` Python Basics (skill, authored; Technology; counts toward: computer-science (this batch), software-development)
 4. [ ] `competitive-programming` Competitive Programming (skill, authored; Technology; counts toward: computer-science (this batch))
 5. [ ] `cryptography-and-codes` Codes and Ciphers (skill, authored; Technology; counts toward: computer-science (this batch), cybersecurity; youth sources: merit badge: Signs, Signals, and Codes)
 6. [ ] `app-making` App Making (skill, authored; Technology; counts toward: software-development, computer-science (this batch); **likely Safety Gate:** publishing apps and data from users)
 7. [ ] `game-modding` Game Modding (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** online communities and downloads)
-8. [ ] `sandbox-world-building` Sandbox World Building (skill, authored; Technology; counts toward: game-development, game-design-basics; **likely Safety Gate:** multiplayer servers)
-9. [ ] `pixel-art` Pixel Art (skill, authored; Technology; counts toward: game-development, digital-illustration)
-10. [ ] `using-ai-tools` Using AI Tools Well (skill, authored; Technology; counts toward: ai-literacy, artificial-intelligence; **likely Safety Gate:** age terms of AI services; privacy)
-11. [ ] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting)
-12. [ ] `technical-sketching` Technical Sketching (skill, authored; Technology; counts toward: cad-and-drafting (this batch), industrial-design)
-13. [ ] `architecture` Architecture (field, authored; Arts; parent of: floor-plan-drawing, architectural-models; youth sources: merit badge: Architecture)
-14. [ ] `floor-plan-drawing` Floor Plan Drawing (skill, authored; Arts; counts toward: architecture (this batch), cad-and-drafting (this batch))
-15. [ ] `architectural-models` Architectural Models (skill, authored; Arts; counts toward: architecture (this batch), model-building; **likely Safety Gate:** hobby knives)
-16. [ ] `interior-design` Interior Design (field, authored; Arts; parent of: room-design)
-17. [ ] `room-design` Room Design (skill, authored; Arts; counts toward: interior-design (this batch))
+8. [ ] `sandbox-world-building` Sandbox World Building (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** multiplayer servers)
+9. [ ] `pixel-art` Pixel Art (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** sharing in online communities (online-activity pattern))
+10. [ ] `robotics-competitions` Robotics Competitions (skill, authored; Technology; counts toward: robotics; **likely Safety Gate:** tools, batteries and moving robots (Robotics 35 pattern); travel to events)
+11. [ ] `using-ai-tools` Using AI Tools Well (skill, authored; Technology; counts toward: artificial-intelligence; **likely Safety Gate:** age terms of AI services; privacy)
+12. [ ] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting)
+13. [ ] `technical-sketching` Technical Sketching (skill, authored; Technology; counts toward: cad-and-drafting (this batch), industrial-design)
+14. [ ] `architecture` Architecture (field, authored; Arts; parent of: floor-plan-drawing, architectural-models, room-design; youth sources: merit badge: Architecture)
+15. [ ] `floor-plan-drawing` Floor Plan Drawing (skill, authored; Arts; counts toward: architecture (this batch), cad-and-drafting (this batch))
+16. [ ] `architectural-models` Architectural Models (skill, authored; Arts; counts toward: architecture (this batch); **likely Safety Gate:** hobby knives)
+17. [ ] `room-design` Room Design (skill, authored; Arts; counts toward: architecture (this batch))
 18. [ ] `project-management` Project Management (field, authored; Business & money; parent of: planning-an-event, time-management)
 19. [ ] `planning-an-event` Planning an Event (skill, authored; Business & money; counts toward: project-management (this batch))
 20. [ ] `time-management` Time Management (skill, authored; Business & money; counts toward: project-management (this batch))
