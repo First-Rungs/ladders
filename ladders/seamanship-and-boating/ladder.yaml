@@ -1,0 +1,151 @@
+id: seamanship-and-boating
+name: Seamanship and Boating
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Operating powerboats safely and well, from a first ride as a passenger,
+  through the state boater education card, running a small boat under
+  supervision, navigating by chart and towing riders, to the Coast Guard
+  captain's licenses and the depth of a master mariner.
+why_it_matters: >
+  Powerboating teaches judgement about weather, water and people, and care for
+  everyone aboard. A young person who learns it in order, with a recognised
+  boating course and a qualified adult, gains a lifelong pastime, a first job
+  afloat and a path to a captain's license and a maritime career.
+scope: >
+  Powered recreational boating and general seamanship: passenger safety, life
+  jackets, boat parts, the state boater education course and card, engine
+  cut-off switch, propeller, carbon monoxide and fueling safety, navigation
+  rules, aids to navigation, charts, anchoring, docking, weather, float and
+  trip plans, towed water sports, and the Coast Guard licenses and maritime
+  academy path above them. Rungs 0 to 35 are where most learners will be: a
+  first ride as a passenger (5), the safety gear and lines (10), crewing and
+  choosing a boater education course (15), the card and a first supervised run
+  of a small boat (20), towed water sports (25), a day trip where state law
+  allows (30) and navigation by chart (35). The Motorboating skill ladder
+  (coming next) meets rung 20, including the boater education card; the Water
+  Skiing and Wakeboarding skill ladder (coming next) with Motorboating meets rung
+  25. State rules on who may run which boat differ by state; this ladder names
+  no ages and always sends the learner to the state boating agency. Sail-specific
+  skill belongs to Sailing, paddling and rowing to Paddlesports, and swimming,
+  lifeguarding and rescue to Swimming, Aquatics and Lifesaving. Rescue, heavy
+  weather and engine repair are never taught here: each is learned in a
+  certifying course and judged by its instructor.
+  Beyond 100 (a note, not a rung): commanding ships of unlimited tonnage as a
+  senior master, pilotage, and writing national or international standards.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites:
+  - ladder: swimming
+    rung: water-competent
+external_standard: null
+credential_crosswalk:
+  - credential: State boater education card, earned through a NASBLA-approved course
+    issuer: State boating agency
+    rung: 20
+    url: https://www.nasbla.org/education/taking-a-boat-course
+    note: Opened in drafting. NASBLA recommends a boating course and links to each state's own education page; the NASBLA course approval page was not opened. The card is the base credential most states require of operators, and the state sets who must hold it; no ages are given here. A proposal until the state agency, NASBLA or a maintainer confirms it.
+  - credential: Motorboating merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/motorboating/
+    note: Opened in drafting. Covers hazards and safety, the swimmer test, motors and fuel, laws and equipment, and boat handling with an adult aboard (a course of at least a mile, anchoring, docking or beaching, knots). A proposal until Scouting America or a maintainer confirms it.
+  - credential: Swimmer classification (Scouting America swimmer test)
+    issuer: Scouting America
+    rung: 15
+    url: https://www.scouting.org/cub-scout-activities/swimmers-test
+    note: Reused unchanged from the live Swimming and Sailing ladders. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Water Sports merit badge
+    issuer: Scouting America
+    rung: 25
+    url: https://www.scouting.org/merit-badges/water-sports/
+    note: Opened in drafting. Needs the swimmer test; covers life jackets, the Water Sports Safety Code, the boat operator's precautions for towing, skier signals and skiing or wakeboarding skills. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Boating Skills and Seamanship course
+    issuer: U.S. Coast Guard Auxiliary
+    rung: 35
+    url: https://www.cgaux.org/boatinged/
+    note: Opened in drafting. The Auxiliary page names the course for powerboaters, and a separate Weekend Navigator course for all boaters; course contents were not opened. A proposal until the Auxiliary or a maintainer confirms it.
+  - credential: Marine Navigation course
+    issuer: America's Boating Club (United States Power Squadrons)
+    rung: 35
+    url: https://americasboatingclub.org/
+    note: Opened in drafting. The club lists Marine Navigation, with Advanced Marine Navigation and Offshore Navigation above it; course contents were not opened. A proposal until the club or a maintainer confirms it.
+  - credential: Operator of Uninspected Passenger Vessel (OUPV) officer endorsement
+    issuer: U.S. Coast Guard
+    rung: 70
+    url: https://www.dco.uscg.mil/nmc/charter_boat_captain/
+    note: Reused unchanged from the live Sailing and Fishing and Angling ladders (page opened again in drafting). Uninspected vessels carrying six or fewer passengers for hire; the page also describes Master endorsements for inspected vessels with more passengers, and Limited endorsements. Sea service days were not on the page (unverified). Placed at 70 to agree with Sailing. A proposal until the Coast Guard or a maintainer confirms it.
+  - credential: Master endorsement, near-coastal, less than 100 GRT
+    issuer: U.S. Coast Guard
+    rung: 80
+    url: https://www.dco.uscg.mil/Portals/9/NMC/pdfs/checklists/mcp_fm_nmc5_15_web.pdf
+    note: Reused unchanged from the live Sailing ladder (checklist for 46 CFR 11.428, opened in that review). Placed at 80 to agree with Sailing, above the OUPV base license. A proposal until the Coast Guard or a maintainer confirms it.
+  - credential: Third Mate license with STCW endorsements (prepared for by the academy's Nautical Science core)
+    issuer: U.S. Coast Guard
+    rung: 80
+    url: https://www.usmma.edu/academics/curriculum/marine-transportation
+    note: Opened in drafting. The U.S. Merchant Marine Academy page says its Nautical Science core prepares students to qualify for a Coast Guard Third Mate license with international STCW endorsements. The page names no degree. State maritime academies were not opened (unverified). A proposal until the Coast Guard, the academy or a maintainer confirms it.
+  - credential: Master endorsement, less than 200 GRT, near-coastal or Great Lakes and inland
+    issuer: U.S. Coast Guard
+    rung: 90
+    url: https://www.dco.uscg.mil/nmc/charter_boat_captain/
+    note: Opened in drafting. The National Maritime Center page names Master self-propelled endorsements of less than 200 or less than 100 GRT for inspected vessels with more passengers; its checklist was not opened. Master of unlimited tonnage and marine surveyor credentials were not opened and are side references at 100 only (unverified). A proposal until the Coast Guard or a maintainer confirms it.
+sources:
+  - title: Take a boating safety course
+    publisher: NASBLA
+    url: https://www.nasbla.org/education/taking-a-boat-course
+    used_for: rung 20 (the state boater education course and card; cited, never copied)
+  - title: Boating safety courses
+    publisher: U.S. Coast Guard Boating Safety
+    url: https://uscgboating.org/recreational-boaters/boating-safety-courses.php
+    used_for: rungs 15 to 35 (who offers courses, the Coast Guard Auxiliary, the Power Squadrons, state agencies)
+  - title: Boating education courses
+    publisher: U.S. Coast Guard Auxiliary
+    url: https://www.cgaux.org/boatinged/
+    used_for: rungs 20 to 60 (basic and advanced courses; Boating Skills and Seamanship, Weekend Navigator)
+  - title: Boating courses
+    publisher: America's Boating Club (United States Power Squadrons)
+    url: https://americasboatingclub.org/
+    used_for: rungs 20 to 90 (America's Boating Course, Boat Handling, Marine Navigation, Engine Maintenance and other courses)
+  - title: Motorboating merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/motorboating/
+    used_for: rungs 5 to 20 (topics only; cited, never copied)
+  - title: Water Sports merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/water-sports/
+    used_for: rung 25 (topics only; cited, never copied)
+  - title: Charter boat captain credentials
+    publisher: U.S. Coast Guard National Maritime Center
+    url: https://www.dco.uscg.mil/nmc/charter_boat_captain/
+    used_for: rungs 70 to 90 (OUPV, Master endorsements, Limited endorsements)
+  - title: Checklist, Master of Self-Propelled and/or Auxiliary Sail Vessels of Less Than 100 GRT Upon Near Coastal Waters
+    publisher: U.S. Coast Guard National Maritime Center
+    url: https://www.dco.uscg.mil/Portals/9/NMC/pdfs/checklists/mcp_fm_nmc5_15_web.pdf
+    used_for: rung 80 (reused unchanged from the live Sailing ladder)
+  - title: Marine Transportation
+    publisher: U.S. Merchant Marine Academy
+    url: https://www.usmma.edu/academics/curriculum/marine-transportation
+    used_for: rungs 80 to 100 (the Nautical Science core, Third Mate license and STCW endorsements)
+  - title: Navigation Rules and Regulations Handbook, International and Inland
+    publisher: U.S. Coast Guard
+    url: https://navcen.uscg.gov/sites/default/files/pdf/navRules/Nav%20Rules%20Handbook_27OCT2022_85%20FR%2058268.pdf
+    used_for: ways to learn at rungs 15 to 90 (reused unchanged from the live Sailing ladder)
+  - title: Sea Scouts
+    publisher: Scouting America
+    url: https://www.seascout.org/
+    used_for: rungs 30 to 50 (a youth program to learn in; not mapped as a credential)
+  - title: Wearing your life jacket
+    publisher: U.S. Coast Guard Boating Safety
+    url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+    used_for: the life jacket line on every water rung (reused unchanged from the live Sailing and Paddlesports ladders)
+license: CC-BY-4.0
