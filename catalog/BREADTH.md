@@ -25,7 +25,7 @@ Ties break on `work`, then on the ladder name.
 
 ## Evidence used
 
-- **Work reach** leans on O*NET (onetcenter.org). Fields that match O*NET's cross-occupation skills and work styles, such as Reading Comprehension, Writing, Speaking, Mathematics, Instructing, Coordination, Management of Personnel Resources and the Leadership work style, score high because O*NET rates them important across most occupations. Occupation-specific fields score by the size of the occupations in their catalog `onet_codes`, using U.S. Bureau of Labor Statistics employment figures as a guide.
+- **Work reach** leans on O*NET (onetcenter.org). Fields that match O*NET's cross-occupation skills and work styles, such as Reading Comprehension, Writing, Speaking, Mathematics, Instructing, Coordination, Management of Personnel Resources and the Leadership work style, score high because O*NET rates them important in many occupations. Occupation-specific fields score by the size of the occupations in their catalog `onet_codes`, using U.S. Bureau of Labor Statistics employment figures as a guide. Both sources are U.S.-based, so work scores reflect the U.S. labor market.
 - **Life reach** is a judgment of everyday use outside paid work: running a household, raising children, managing money, staying healthy, taking part in civic life, and common pastimes.
 - A field ladder's breadth describes the field, not its top rungs. Leadership scores high because leading people applies to nearly every family, team and workplace, even though few people reach rung 100.
 
@@ -33,4 +33,4 @@ Ties break on `work`, then on the ladder name.
 
 The scores are Draft, like everything else in the standard. Anyone may propose a change by pull request with a short reason in the description. Keep `life` and `work` whole numbers from 0 to 50.
 
-When a new field ladder enters `catalog/catalog.csv`, add its row to `catalog/breadth.csv` in the same change. `npm test` fails for a live field ladder without a row. The site build itself still runs: that ladder sorts last in its category and the build prints a warning.
+When a new field ladder enters `catalog/catalog.csv`, add its row to `catalog/breadth.csv` in the same change. A live field ladder without a row still builds: it sorts last in its category and the build prints a warning.

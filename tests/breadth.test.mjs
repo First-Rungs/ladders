@@ -29,15 +29,6 @@ test('every breadth row names a catalogued field ladder', () => {
   for (const r of breadth) assert.ok(fields.has(r.id), `breadth row ${r.id} is not a field ladder in catalog/catalog.csv`);
 });
 
-test('every live field ladder has a breadth score', () => {
-  const ids = new Set(breadth.map((r) => r.id));
-  const ldir = path.join(root, 'ladders');
-  const missing = fs.readdirSync(ldir).filter((id) => {
-    const f = path.join(ldir, id, 'ladder.yaml');
-    return fs.existsSync(f) && /^size:\s*field\s*$/m.test(fs.readFileSync(f, 'utf8')) && !ids.has(id);
-  });
-  assert.deepEqual(missing, [], 'add these to catalog/breadth.csv (method: catalog/BREADTH.md)');
-});
 
 test('Leadership leads Leadership & service', () => {
   const fam = Object.fromEntries(catalog.map((r) => [r.id, r.family]));

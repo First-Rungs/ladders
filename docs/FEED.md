@@ -12,7 +12,7 @@ The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY in this document are to
 
 | URL | What it holds |
 |---|---|
-| `https://firstrungs.org/feed/v1/index.json` | Every published ladder: `id`, `name`, `size`, `kind`, `status`, `version`, `family` (category), `breadth` (field ladders, 0–100: how broadly the field applies to people; see `catalog/BREADTH.md`), `can_do_count`, `icon_url`, `page_url`, `json_url`, `content_hash` |
+| `https://firstrungs.org/feed/v1/index.json` | Every published ladder: `id`, `name`, `size`, `kind`, `status`, `version`, `family` (category; skill ladders with no category show "More ladders"), `breadth` (field ladders, 0–100: how broadly the field applies to people; see `catalog/BREADTH.md`), `can_do_count`, `icon_url`, `page_url`, `json_url`, `content_hash` |
 | `https://firstrungs.org/feed/v1/ladders/<id>.json` | One whole ladder: `ladder` (the header from `ladder.yaml`), `rungs` (every rung's front matter: can-dos with IDs, facets, text and mentor checks; prerequisites, next, safety, credentials, ways to learn; plus `sections`: summary, what it looks like, evidence, not yet), `icon_url`, `page_url`, `rescale_map`, `changelog` |
 
 Responses allow cross-origin requests and MAY be cached for five minutes.

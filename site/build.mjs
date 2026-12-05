@@ -183,8 +183,8 @@ const breadthOf = (() => {
   const f = path.join(root, 'catalog', 'breadth.csv');
   if (!fs.existsSync(f)) return {};
   const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
-  const cols = splitCsvRow(head);
-  return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); const life = Number(v[cols.indexOf('life')]); const work = Number(v[cols.indexOf('work')]); return [v[cols.indexOf('id')], { life, work, breadth: life + work }]; }));
+  const cols = splitCsvRow(head); const iId = cols.indexOf('id'); const iLife = cols.indexOf('life'); const iWork = cols.indexOf('work');
+  return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); const life = Number(v[iLife]); const work = Number(v[iWork]); return [v[iId], { life, work, breadth: life + work }]; }));
 })();
 const breadthScore = (l) => (breadthOf[l.id] ? breadthOf[l.id].breadth : -1);
 const byBreadth = (a, b) => breadthScore(b) - breadthScore(a) || ((breadthOf[b.id] || {}).work || 0) - ((breadthOf[a.id] || {}).work || 0) || a.name.localeCompare(b.name);
