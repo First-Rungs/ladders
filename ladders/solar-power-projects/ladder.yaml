@@ -1,0 +1,94 @@
+id: solar-power-projects
+name: Solar Power Projects
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Turning sunlight into heat and electricity with small, safe projects: a box
+  solar oven, a solar cell running a motor or LED, measuring a panel's
+  voltage, current and power at different angles, and building a device that
+  runs on its own panel, beside a small wind turbine for comparison.
+why_it_matters: >
+  Solar and wind are among the fastest-growing sources of electricity, and the
+  people who design, test and judge them need to understand light, circuits
+  and power from the bench up. A young person who has measured a panel through
+  a sunny day can tell a sound energy claim from a weak one, whoever or
+  whatever made it.
+scope: >
+  Small, low-voltage solar projects only: sunlight as energy, eye safety, a
+  box solar oven, small solar cells and hobby panels, complete loops,
+  polarity, series and parallel connection, voltage and current readings with
+  a multimeter, power, tilt and shade tests, storing energy in a capacitor or
+  nickel-metal-hydride cells through a ready-made circuit, and a small wind
+  turbine for comparison. Everything runs from its own panel or its own
+  small battery; nothing connects to a wall outlet or the home's wiring.
+  Lithium packs and soldering wait for the Electrical Engineering rung 35
+  Safety Gate; home and rooftop solar systems, inverters and grid connection
+  belong to licensed electricians (Electrical Trade, behind its rung 45 gate).
+  Motors and generators in depth belong to the Electric Motors skill ladder;
+  programmed control of a solar device to Microcontroller Projects and
+  Electrical Engineering rung 25; solar cell physics to Physics.
+  Counts toward Electrical Engineering rung 20 (Harvests energy from the sun
+  and the wind). Field rungs are cumulative: rungs 1 to 3 cover the solar
+  parts of field rungs 0, 5 and 15 and part of 20, and rung 4 names
+  Electrical Engineering rung 15 as a prerequisite rather than repeat the
+  magnets, motors and household energy that the field asks for on the way.
+  Electric Motors (field rungs 0 to 10) is one route to it.
+rungs:
+  - slug: sunlight-and-safety
+    name: Sunlight and Safety
+  - slug: solar-cells-and-circuits
+    name: Solar Cells and Circuits
+  - slug: measuring-solar-power
+    name: Measuring Solar Power
+  - slug: solar-and-wind-builds
+    name: Solar and Wind Builds
+counts_toward:
+  - ladder: electrical-engineering
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [basic-circuits, electric-motors]
+  feeds: [electrical-engineering, microcontrollers, environmental-science, sustainability-practices]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Energy merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/energy/
+    note: Partial overlap only. The badge's energy-conversion system and its option to study solar technology sit near rungs 1 and 4; its home energy log, energy-waste survey, national energy charts and careers belong to Electrical Engineering rung 15 and Environmental Science. Finishing this ladder does not earn the badge. A proposal until a maintainer confirms it.
+sources:
+  - title: KidWind Challenge
+    publisher: KidWind, a program of Gale Force Education
+    url: https://kidwind.org/challenges
+    used_for: youth wind and solar design competitions (wind turbines and solar homes tested at events and online) behind rung 4 (cited, never copied)
+  - title: How Does Solar Energy Work?
+    publisher: U.S. Department of Energy, Solar Energy Technologies Office
+    url: https://www.energy.gov/eere/solar/how-does-solar-work
+    used_for: how solar cells and solar heat work, and the effect of angle and shade (rungs 1 to 3)
+  - title: Eye Safety
+    publisher: American Astronomical Society
+    url: https://eclipse.aas.org/eye-safety
+    used_for: never looking at the sun, directly or through cameras, binoculars or other optics (rung 1 and every later rung)
+  - title: The NEED Project (National Energy Education Development)
+    publisher: The NEED Project
+    url: https://www.need.org/
+    used_for: free classroom energy curriculum units placing solar and energy topics from the primary grades up (rungs 1 to 3)
+  - title: Energy merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/energy/
+    used_for: youth-program topics (energy conversion systems, solar as an energy technology); credential crosswalk only (cited, never copied)
+  - title: Electrical Engineering field ladder, rungs 0 to 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electrical-engineering/
+    used_for: calibrating rungs 1 to 3 to field rungs 0, 5 and 15 and rung 4 to field rung 20; lithium packs wait for field rung 35 and mains for rung 45
+  - title: Physics (high school textbook)
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/details/books/physics
+    used_for: current, voltage, power and series and parallel circuits (rungs 2 to 4)
+license: CC-BY-4.0
