@@ -28,7 +28,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [ ] `cheerleading` Cheerleading (field, authored; Athletics; parent of: cheer-stunting, cheer-jumps-and-motions; **likely Safety Gate:** stunting and pyramids (USA Cheer and NFHS rules), certified coach)
 17. [ ] `cheer-stunting` Cheer Stunting (skill, authored; Athletics; counts toward: cheerleading (this batch); **likely Safety Gate:** spotters, mats, certified coach)
 18. [ ] `cheer-jumps-and-motions` Cheer Jumps and Motions (skill, authored; Athletics; counts toward: cheerleading (this batch))
-19. [ ] `yoga` Yoga (skill, authored; Athletics; counts toward: fitness-and-strength)
+19. [x] `yoga` Yoga (skill, authored; Athletics; counts toward: fitness-and-strength) · PR https://github.com/First-Rungs/ladders/pull/321 · review: PASS WITH FIXES
 20. [ ] `jump-rope` Jump Rope (skill, authored; Athletics; counts toward: fitness-and-strength)
 
 ## Held for Jordan
@@ -47,8 +47,12 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `martial-arts`: ICON-MAP row `martial-arts,martial-arts`; institutions.csv rows for USA Karate, USA Taekwondo, USA Judo, USA Wrestling and the American Academy of Pediatrics if missing; add `feeds` back-links to karate, taekwondo, judo, wrestling and self-defense-basics once they merge.
 
+- `yoga`: add `yoga` to `feeds` on fitness-and-strength; ICON-MAP row `yoga,yoga`; add "Cosmic Kids" (a channel name) to the voice-check allow list in tools/check.mjs; counts_toward fitness-and-strength 20 rests on the one-strand precedent (field rung 15's pull, carry and step-up are left to Strength Training), fallback rung 10 if a ruling requires every lower rung in full; institutions.csv rows for NCCIH and Yoga Alliance (label only) if missing.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
 
 - `martial-arts`: PR #316, PASS WITH FIXES, authored field 1.0.0, 69 can-dos; Safety Gate held
+
+- `yoga`: PR #321, PASS WITH FIXES, skill, 23 can-dos, counts toward fitness-and-strength 20 (one strand)
