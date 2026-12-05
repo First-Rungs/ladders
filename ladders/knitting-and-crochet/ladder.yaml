@@ -1,0 +1,75 @@
+id: knitting-and-crochet
+name: Knitting and Crochet
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fiber-arts
+summary: Knitting with two needles and crochet with one hook, from a slip knot, a cast-on and a foundation chain, through knit, purl, single and double crochet, to following written patterns and charts, matching gauge, shaping with increases and decreases, working in the round, fixing mistakes and finishing a hat or other wearable that fits.
+why_it_matters: Knitting and crochet train patient hands, counting and the habit of finding and fixing one's own mistakes, and they turn a ball of yarn into something a person wears. Machines knit most cloth and AI tools now write patterns, so the young person who can read a pattern, check it against real stitches and make it fit keeps the judgment in their own hands.
+scope: 'Hand knitting and crochet with yarn: slip knot, casting on and the foundation chain, knit and purl, garter, stockinette and ribbing, chain, slip stitch, single, half double and double crochet, yarn labels and weights, the Craft Yarn Council abbreviations and chart symbols, gauge swatches, increases and decreases, working in the round on circular or double-pointed needles and in joined or spiral rounds, weaving in ends, seaming, wet and spray blocking, reading one''s own fabric to find and fix mistakes, and a finished wearable that fits. Colorwork, lace, cables, sweaters, socks, designing one''s own patterns and the guild master programs belong to the Fiber Arts field ladder (rungs 30 and above). Weaving, embroidery, felting, spinning, dyeing and quilting also belong to Fiber Arts or their own skill ladders; machine sewing belongs to Sewing Basics. Rotary cutters, felting needles and dyeing with heat are not part of this ladder; they wait for the Fiber Arts rung 25 Safety Gate.'
+rungs:
+- slug: first-stitches
+  name: First Stitches
+- slug: building-fabric
+  name: Building Fabric
+- slug: patterns-and-gauge
+  name: Patterns and Gauge
+- slug: a-finished-wearable
+  name: A Finished Wearable
+counts_toward:
+- ladder: fiber-arts
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - fiber-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: 4-H Knitting project sheet
+  publisher: University of Wisconsin–Madison Extension, Wisconsin 4-H
+  url: https://4h.extension.wisc.edu/files/2020/07/Knitting-Project-Sheet.pdf
+  used_for: the order of knitting skills (slip knot, holding needles and yarn and casting on first; long-tail cast on, garter and stockinette, circular and double-pointed needles and yarn weights next; fitting, grafting and care last) behind rungs 1 to 4
+- title: 4-H Crocheting project sheet
+  publisher: University of Wisconsin–Madison Extension, Wisconsin 4-H
+  url: https://4h.extension.wisc.edu/files/2020/07/Crocheting-Project-Sheet.pdf
+  used_for: the order of crochet skills (hook and yarn, slip knot, foundation chain, basic stitches and tension first; increases, decreases, counting rows, fastening off and seams next; stitch groups and filet charts last) behind rungs 1 to 4
+- title: 4-H Needle Arts project
+  publisher: University of Minnesota Extension, Minnesota 4-H
+  url: https://extension.umn.edu/4-h-projects/4-h-needle-arts-project
+  used_for: youth project setting for knitting and crochet, and fair exhibits after this ladder
+- title: Knitting abbreviations, crochet abbreviations, knit chart symbols and crochet chart symbols
+  publisher: Craft Yarn Council
+  url: https://craftyarncouncil.com/standards/knit-chart-symbols
+  used_for: rung 3 (standard abbreviations, and chart symbols that show each stitch as it looks from the right side, with the pattern key taking precedence)
+- title: Crochet chart symbols
+  publisher: Craft Yarn Council
+  url: https://craftyarncouncil.com/standards/crochet-chart-symbols
+  used_for: rung 3 (crochet symbol charts, including decreases such as sc2tog)
+- title: Standard yarn weight system
+  publisher: Craft Yarn Council
+  url: https://craftyarncouncil.com/standards/yarn-weight-system
+  used_for: rung 1 (reading a yarn label's weight number and suggested needle or hook size)
+- title: Project skill levels
+  publisher: Craft Yarn Council
+  url: https://craftyarncouncil.com/standards/project-levels
+  used_for: rungs 3 and 4 (beginner and easy patterns)
+- title: Helpful videos (learn to knit)
+  publisher: Craft Yarn Council
+  url: https://craftyarncouncil.com/learn-videos
+  used_for: video ways to learn for casting on, the knit stitch, binding off and weaving in ends
+- title: About the Crochet Guild of America
+  publisher: Crochet Guild of America (CGOA)
+  url: https://crochet.org/about-cgoa/
+  used_for: the next step after rung 4 (local chapters and classes; its Masters programs, judged by portfolio, sit well above this ladder on the Fiber Arts climb)
+- title: Master Hand Knitting program
+  publisher: The Knitting Guild Association (TKGA)
+  url: https://tkga.org/certification/master-hand-knitting/
+  used_for: calibration only (Level 1 sits near Fiber Arts rung 50, far above this ladder's top)
+license: CC-BY-4.0
