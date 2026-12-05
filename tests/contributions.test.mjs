@@ -45,6 +45,7 @@ test('lines changed per person, bots skipped, co-authors credited, ladders talli
 
 test('bot and login helpers', () => {
   assert.ok(isBot('Claude', 'noreply@anthropic.com'));
+  assert.ok(!isBot('Claude Monet', 'claude@example.com'), 'a person named Claude is a person');
   assert.ok(isBot('First Rungs Coordinator', 'noreply@firstrungs.org'));
   assert.ok(isBot('vercel[bot]', 'x@y'));
   assert.ok(!isBot('Jordan Clive', 'jordan@example.com'));

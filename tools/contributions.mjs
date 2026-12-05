@@ -24,12 +24,12 @@ const SKIP_FILES = [/^package-lock\.json$/, /^api\/_ladders\.js$/, /^site\/dist\
 // Bots and AI assistants: GitHub apps, Anthropic's Claude, the project's own automation.
 export const isBot = (name, email) => /\[bot\]/i.test(`${name} ${email}`)
   || /^(noreply@anthropic\.com|noreply@firstrungs\.org)$/i.test(String(email).trim())
-  || /^(claude\b|first rungs coordinator$|github$|dependabot)/i.test(String(name).trim());
+  || /^(first rungs coordinator|github|dependabot)$/i.test(String(name).trim());
 const nameKey = (s) => String(s ?? '').normalize('NFKC').replace(/\s+/g, ' ').trim().toLowerCase();
 // A GitHub login from a GitHub noreply address: 123+login@users.noreply.github.com.
 export const loginFromEmail = (email) => (String(email).match(/^(?:\d+\+)?([A-Za-z0-9-]+)@users\.noreply\.github\.com$/i) || [])[1]?.toLowerCase() || null;
 
-const git = (root, args, opts = {}) => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'], ...opts });
+const git = (root, args, opts = {}) => execFileSync('git', ['-C', root, '-c', 'core.quotePath=false', ...args], { env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'], ...opts });
 
 export function isShallow(root = ROOT) {
   try { return git(root, ['rev-parse', '--is-shallow-repository']).trim() === 'true'; } catch { return null; }

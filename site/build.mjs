@@ -575,7 +575,7 @@ const ladderContributors = (l) => {
     .filter(({ p, here }) => here > 0 || credited.has(nameKey(p.name)))
     .sort((a, b) => b.here - a.here || a.p.name.localeCompare(b.p.name));
   return list.length ? `<h2 id="contributors">Contributors</h2>
-<p class="hint">Ordered by lines changed in this ladder's files. <a href="/contributors/">All contributors</a></p>
+<p class="hint">Ordered by lines changed in this ladder's files. A star marks the top 10% of all contributors. <a href="/contributors/">All contributors</a></p>
 <ul class="pgrid">${list.map(({ p, here }) => personCard(p, '', { lines: here })).join('')}</ul>` : '';
 };
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
