@@ -1,0 +1,63 @@
+id: social-media-safety
+name: Social Media Safety
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: digital-content-creation
+summary: Staying safe, kind and in charge of one's own time on social media, from sharing with care and keeping personal details private, to settings, blocking and spotting people with harmful aims, to healthy limits, checking what is real and standing up for others, to teaching younger learners one safety habit.
+why_it_matters: Social media is where many young people talk, share and learn, and where most of the risks they meet online arrive. A learner who shares with care, knows the warning signs, keeps their own limits and tells a trusted adult early is safer, and can help friends and family be safer too.
+scope: 'Using social media and messaging safely: what spreads and lasts, private details, privacy, location and message settings, sign-up rules, block, mute and report, warning signs of grooming and threats over images, telling a trusted adult, attention design, time limits, checking whether posts are real, cyberbullying and standing up for others, and teaching one safety habit. Passwords, phishing, device security and general account privacy settings belong to Cyber Hygiene; this ladder covers the social side: what is posted, who can contact, tag or add the learner, and how to respond; making and publishing content belongs to Digital Content Creation, Online Video Making and Blogging; AI tools belong to AI Literacy. This ladder builds habits and does not assess anyone''s mental health. Finishing this ladder counts toward Digital Content Creation rung 10.'
+rungs:
+- slug: share-with-care
+  name: Share with Care
+- slug: strangers-and-settings
+  name: Strangers and Settings
+- slug: kind-and-balanced
+  name: Kind and Balanced
+- slug: help-others-stay-safe
+  name: Help Others Stay Safe
+counts_toward:
+- ladder: digital-content-creation
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - digital-content-creation
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: NetSmartz
+  publisher: National Center for Missing & Exploited Children
+  url: https://www.missingkids.org/netsmartz
+  used_for: online safety education for young people (rungs 1, 2 and 4)
+- title: Sextortion
+  publisher: National Center for Missing & Exploited Children
+  url: https://www.missingkids.org/sextortion
+  used_for: warning signs and what to do after a threat over images (rung 2)
+- title: Take It Down
+  publisher: National Center for Missing & Exploited Children
+  url: https://takeitdown.ncmec.org/
+  used_for: help stopping nude or sexual images taken of a minor from spreading on participating platforms (rung 2 safety)
+- title: Digital Citizenship curriculum
+  publisher: Common Sense Education
+  url: https://www.commonsense.org/education/digital-citizenship
+  used_for: privacy, digital footprint, media balance and cyberbullying (rungs 1, 3 and 4)
+- title: Social Media and Youth Mental Health advisory
+  publisher: U.S. Surgeon General
+  url: https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html
+  used_for: family media plans, tech-free zones and balancing online and offline time (rung 3)
+- title: Health advisory on social media use in adolescence
+  publisher: American Psychological Association
+  url: https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
+  used_for: design features such as likes and endless scrolling, sleep, and adult coaching in early adolescence (rung 3)
+- title: What is cyberbullying
+  publisher: StopBullying.gov
+  url: https://www.stopbullying.gov/cyberbullying/what-is-it
+  used_for: what cyberbullying is, where it happens and why it lasts (rung 3)
+license: CC-BY-4.0

@@ -11,8 +11,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `digital-content-creation` Digital Content Creation (field, authored; Language & communication; parent of: online-video-making, social-media-safety, blogging; **likely Safety Gate:** online publishing by minors: COPPA ages, privacy, comments, money) · [#295](https://github.com/First-Rungs/ladders/pull/295), PASS WITH FIXES
-2. [ ] `online-video-making` Online Video Making (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), filmmaking; **likely Safety Gate:** posting only through a parent-managed account)
-3. [ ] `social-media-safety` Social Media Safety (skill, authored; Language & communication; counts toward: digital-content-creation (this batch))
+2. [x] `online-video-making` Online Video Making (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), filmmaking; **likely Safety Gate:** posting only through a parent-managed account) · [#309](https://github.com/First-Rungs/ladders/pull/309), PASS WITH FIXES
+3. [x] `social-media-safety` Social Media Safety (skill, authored; Language & communication; counts toward: digital-content-creation (this batch)) · [#320](https://github.com/First-Rungs/ladders/pull/320), PASS WITH FIXES
 4. [ ] `blogging` Blogging (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), writing; **likely Safety Gate:** personal details never posted)
 5. [ ] `japanese` Japanese (field, reference; Language & communication; parent of: hiragana-and-katakana; reference: map JLPT; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
 6. [ ] `hiragana-and-katakana` Hiragana and Katakana (skill, authored; Language & communication; counts toward: japanese (this batch))
@@ -40,6 +40,10 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 - `digital-content-creation`: ICON-MAP row `digital-content-creation,digital-content-creation`; `feeds` back-links on Filmmaking, Broadcasting and Podcasting and Graphic Design if wanted; HubSpot Academy to institutions.csv.
+online-video-making: add feeds back-links on digital-content-creation and filmmaking; ICON-MAP row online-video-making,digital-content-creation.
+social-media-safety: add feeds back-link on digital-content-creation; ICON-MAP row social-media-safety,digital-content-creation.
 
 ## Log
 - digital-content-creation: drafted, Independent Review PASS WITH FIXES (safety at 20, 30, 40 raised to the Broadcasting and Podcasting 35 and Web Development 20 gates; rung 50 safety entries; rung 60 certificate can-do replaced; icon play button centred), merged; one Safety Gate held; new icon.
+Online Video Making merged (#309): skill, 4 rungs, counts toward DCC 30 and Filmmaking 30.
+Social Media Safety merged (#320): skill, 4 rungs, counts toward DCC 10.
