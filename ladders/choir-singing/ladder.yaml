@@ -1,0 +1,82 @@
+id: choir-singing
+name: Choir Singing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: choir-singing
+summary: >
+  Singing in a choir or vocal ensemble, from using the voice in a healthy way
+  and matching pitch, through singing in unison and holding a harmony part,
+  to singing a full concert as a reliable, blended member of the group.
+why_it_matters: >
+  A choir is often the first place a young person makes music with others,
+  and it asks for nothing but a voice. Choral singing teaches careful
+  listening, steady attention to a leader and responsibility to a group, and
+  it is the first step toward voice study, ensemble performance and choral
+  conducting.
+scope: >
+  Singing in a school, community, children's or faith choir or a small vocal
+  ensemble: posture, breath and healthy voice use, matching pitch, learning
+  music by ear and from a score, singing in unison and then in two or more
+  parts, following a director, blend and balance, conduct in rehearsal and
+  performing in a concert. Music reading as a skill of its own is a related
+  skill with its own ladder; this ladder asks only for the reading a choir
+  singer needs to follow and learn a part. Solo singing, classical or
+  musical-theatre voice study and graded voice exams (such as ABRSM Singing
+  and the RCM Voice syllabus) belong to the Voice and Singing ladder when it
+  is drafted. Instrument-neutral performance as a whole belongs to Music
+  Performance, which this ladder counts toward. Leading a choir belongs to
+  Conducting.
+rungs:
+  - slug: finding-the-voice
+    name: Finding the Voice
+  - slug: singing-together
+    name: Singing Together in Unison
+  - slug: holding-a-part
+    name: Holding a Harmony Part
+  - slug: concert-ready
+    name: Concert Ready
+counts_toward:
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Music merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: youth source; Scouting America's Music merit badge asks for a judged song (tone, phrasing, rhythm, dynamics, score markings), service in a choir or other group, and teaching and leading songs; it informed rungs 2 to 4 (cited, never copied)
+  - title: Voice for Life and Singing Awards
+    publisher: Royal School of Church Music (RSCM)
+    url: https://www.rscm.org.uk/learn-with-us/voice-for-life-and-singing-awards/
+    used_for: the shape of a choral singer's progression (healthy voice use, musicianship and reading, repertoire, belonging to the choir, the choir in its community) behind all four rungs and the heart can-dos
+  - title: Voice for Life Digital
+    publisher: Royal School of Church Music (RSCM)
+    url: https://www.rscm.org.uk/learn-with-us/vfl-digital/
+    used_for: a paid online course for choir singers, listed under ways to learn
+  - title: 2014 Music Standards, Ensemble Strand
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: calibrating the top rung against the Novice and Intermediate ensemble performance standards (accuracy and expression, rehearsal with self-reflection and peer feedback)
+  - title: Welcome to the ACDA world of resources
+    publisher: American Choral Directors Association (ACDA)
+    url: https://acda.org/welcome-to-the-acda-world-of-resources
+    used_for: the professional body for choral directors; children's, community and youth choir repertoire and student honor choirs, pointed to as programs
+  - title: Taking Care of Your Voice
+    publisher: National Institute on Deafness and Other Communication Disorders (NIDCD), NIH
+    url: https://www.nidcd.nih.gov/health/taking-care-your-voice
+    used_for: voice care can-dos (water, rest, no shouting or straining over noise, and signs that call for a doctor) at rungs 1 and 4
+  - title: Song of the Week guided singing video lessons
+    publisher: Sing Up
+    url: https://singup.org/singing-schools/song-of-the-week
+    used_for: guided singing videos listed under ways to learn
+license: CC-BY-4.0
