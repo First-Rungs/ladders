@@ -27,8 +27,10 @@ scope: >
   to Photo and Document Preservation; excavation to Archaeology; historical
   argument to History. A Collecting skill ladder is planned to count toward
   rungs here.
-  Beyond 100 (a note, not a rung): directing major museums, landmark
-  exhibitions or treatments, and the field's highest honours.
+  Beyond 100 (a note, not a rung): heading a curatorial or conservation
+  department, directing a museum, landmark exhibitions or treatments, and the
+  field's honours, such as Fellow of the American Institute for Conservation
+  (at least twelve years in the field).
 rungs: [0, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -56,16 +58,11 @@ credential_crosswalk:
     rung: 30
     url: https://www.scouting.org/merit-badges/stamp-collecting/
     note: About this rung (identification, catalogues, mounting and a small display). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Professional Associate
+  - credential: Professional Member
     issuer: American Institute for Conservation
     rung: 90
     url: https://www.culturalheritage.org/about-professional-membership
-    note: About this rung for conservators (peer-reviewed professional practice). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Fellow
-    issuer: American Institute for Conservation
-    rung: 100
-    url: https://www.culturalheritage.org/conservation-at-work/advance/fellows
-    note: About this rung for conservators; rung 100 is a beginning, and Fellows often have long careers beyond it. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung for conservators. AIC asks for completed training, at least two years of independent professional practice after it, and a peer-reviewed application. Fellow status (at least twelve years in the field) is beyond 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
 sources:
   - title: Code of Ethics for Museums
     publisher: American Alliance of Museums
@@ -82,7 +79,7 @@ sources:
   - title: Professional membership and Fellows
     publisher: American Institute for Conservation
     url: https://www.culturalheritage.org/about-professional-membership
-    used_for: placing Professional Associate at 90 and Fellow at 100
+    used_for: placing Professional Member at 90 and Fellow beyond 100
   - title: Native American Graves Protection and Repatriation Act
     publisher: National Park Service
     url: https://www.nps.gov/subjects/nagpra/index.htm
