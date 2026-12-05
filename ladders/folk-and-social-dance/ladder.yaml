@@ -1,0 +1,94 @@
+id: folk-and-social-dance
+name: Folk and Social Dance
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: dance
+summary: >
+  Dancing with other people in community traditions: keeping time to music in
+  twos, fours and threes, the steps and figures of a few traditions (a contra
+  or square dance, a circle or line dance from another culture, a partner
+  social dance such as a waltz or swing), following a caller, partnering with
+  consent and respect, keeping a shared floor safe, learning a tradition with
+  care for where it comes from, and teaching or calling a simple dance to
+  others.
+why_it_matters: >
+  Folk and social dances are how many communities celebrate, mark the seasons
+  and welcome newcomers, and they need no stage, costume or audition. A young
+  person who can join a dance, ask and answer a partner with respect and teach
+  a simple dance to others carries a skill that brings people together in
+  every culture.
+scope: >
+  Community and social dance taught at a school, a 4-H performing arts
+  project, a community dance, a cultural group or at home with a mentor:
+  rhythm and meter, contra and square dance figures, a circle or line dance
+  from another culture, one partner social dance (for example a waltz,
+  polka, or six-count or East Coast swing), following a caller or leader,
+  asking and answering partners, roles any dancer may take (lead and follow,
+  or roles named by position), floor etiquette, cultural origins and
+  respectful learning, and teaching or calling a simple dance. Lifts, aerials,
+  drops and acrobatic tricks are out of scope at every rung: they need a
+  qualified teacher with spotters (Dance field ladder, rung 50). Clean
+  technique in a main style, solo choreography and dance training logs belong
+  to the Dance field ladder above this one. Ceremonial dances are learned only
+  where their communities invite it. Music performance and calling as a paid
+  profession are separate ladders.
+rungs:
+  - slug: beat-and-circle
+    name: Beat and Circle
+  - slug: figures-and-the-caller
+    name: Figures and the Caller
+  - slug: partners-and-the-floor
+    name: Partners and the Floor
+  - slug: traditions-and-roots
+    name: Traditions and Roots
+  - slug: teaching-and-calling
+    name: Teaching and Calling
+counts_toward:
+  - ladder: dance
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [dance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Contra dance resources (category archive)
+    publisher: Country Dance and Song Society (CDSS)
+    url: https://cdss.org/category/resources/dance_tradition/contra-dance/
+    used_for: the shape of a beginner contra session, calling resources for rung 5, community codes of conduct (asking, consent, respect) for rung 3, and positional (gender-free) calling for roles any dancer may take
+  - title: Dance It Yourself (video series and teacher's guide)
+    publisher: Country Dance and Song Society (CDSS)
+    url: https://cdss.org/publications/watch/dance-it-yourself/
+    used_for: traditional dances taught by experienced callers for small spaces at home or school under supervision; rungs 1 and 2
+  - title: Contra Dance Calling, a Basic Text (Tony Parkes), listed by CDSS
+    publisher: Hands Four Productions
+    url: https://hands4.com/wp-content/uploads/2017/07/Contra-Dance-Calling.pdf
+    used_for: the caller's job at rung 5 (walk-through, timing a call ahead of the phrase, dropping out); cited, never copied
+  - title: National Physical Education Standards (2024)
+    publisher: SHAPE America
+    url: https://shapeamerica.org/standards/pe/new-pe-standards/
+    used_for: the school PE frame (movement based on a variety of dance forms, rhythmic activities, social skills through movement); rungs 1 to 3
+  - title: Dance, Resources in the American Folklife Center (research guide)
+    publisher: Library of Congress
+    url: https://guides.loc.gov/dance-folklife
+    used_for: dance traditions documented in immigrant and Indigenous communities (for example Chicago Ethnic Arts Project, Omaha Powwow Project); rung 4 on origins and respectful learning
+  - title: Music and Dance collections at the American Folklife Center (Folklife Today)
+    publisher: Library of Congress
+    url: https://blogs.loc.gov/folklife/2022/07/music-and-dance-collections-at-the-american-folklife-center/
+    used_for: dance as one of the Center's areas of distinction; rung 4
+  - title: Free Resources for the Classroom (lesson plans)
+    publisher: Smithsonian Folkways
+    url: https://folkways.si.edu/lesson-plans
+    used_for: classroom lessons where song, chant and dance are taught together with their cultural context; rung 4
+  - title: Dance field ladder, rungs 10 to 40
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/dance/
+    used_for: counts_toward; every can-do of Dance rungs 10, 20 and 30 is met by a can-do here, and rung 40 is not
+license: CC-BY-4.0
