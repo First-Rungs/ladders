@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Ask them to show one function used twice with different inputs.
 - id: python-basics-3-hands-2
   facet: hands
-  text: Can read an error message and find the line and the cause.
-  mentor_check: Break one line of their code and watch them read the error and fix it.
+  text: Can say what a NameError, a TypeError and a KeyError mean and find the line each one points to.
+  mentor_check: Cause one of these errors in their code and ask what it means and which line it names.
 - id: python-basics-3-heart-1
   facet: heart
   text: Can ask a friend or mentor to read their code and act on a suggestion.
@@ -62,7 +62,7 @@ Copies the same lines several times instead of writing a function; uses many sep
 ## How a mentor checks it
 - `python-basics-3-head-1`: Ask them to point to a list and a dictionary and say why each fits.
 - `python-basics-3-hands-1`: Ask them to show one function used twice with different inputs.
-- `python-basics-3-hands-2`: Break one line of their code and watch them read the error and fix it.
+- `python-basics-3-hands-2`: Cause one of these errors in their code and ask what it means and which line it names.
 - `python-basics-3-heart-1`: Ask what the reader suggested and what they changed.
 
 ## Safety

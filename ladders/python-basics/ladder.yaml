@@ -7,7 +7,7 @@ version: 1.0.0
 icon: software-development
 summary: Writing programs in Python, from a first line that prints and asks a question to decisions, loops, lists, functions and small programs that read real data and keep a history of versions.
 why_it_matters: Python is one of the most widely taught first text languages and is used in science, data, AI, automation and the web. A learner who can write, read and fix a small Python program can automate their own tasks and can check, rather than just copy, code that AI tools suggest.
-scope: 'The Python language at a beginner level: running code, variables and types, input and output, conditions, loops, lists and dictionaries, functions, reading files, error messages, testing by hand, version history and judging borrowed or AI-suggested code. Block languages belong to Block Coding; algorithms and data structures to Computer Science; building and shipping software for users to Software Development; data analysis to Data Science.'
+scope: 'The Python language at a beginner level: running code, variables and types, input and output, conditions, loops, lists and dictionaries, functions, reading files, error messages, testing by hand, version history and judging borrowed or AI-suggested code. Block languages belong to Block Coding; a first program in any language, starting from blocks, to Coding Basics; algorithms and data structures to Computer Science; building and shipping software for users to Software Development; data analysis to Data Science.'
 rungs:
 - slug: first-lines
   name: First Lines

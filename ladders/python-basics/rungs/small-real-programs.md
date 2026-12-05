@@ -6,27 +6,27 @@ title: Small Real Programs
 can_dos:
 - id: python-basics-4-head-1
   facet: head
-  text: Can explain how a list and a loop together replace copy-and-paste, and when a function should hold repeated code.
-  mentor_check: Show them repetitive code and ask how they would shorten it.
+  text: Can explain how a loop over a list, a function and an imported module each stop the same code being written twice, and when a function should hold repeated code.
+  mentor_check: Show them repetitive Python code and ask which of the three they would use to shorten it, and why.
 - id: python-basics-4-hands-1
   facet: hands
-  text: Can write a program in Python that takes input, makes decisions and gives output, using lists and functions.
+  text: Can write a Python program split into several functions that takes input, makes decisions and gives output, using lists and dictionaries.
   mentor_check: Ask them to add a small feature to their program while you watch.
 - id: python-basics-4-hands-2
   facet: hands
-  text: Can read an error message and find the line and the cause.
-  mentor_check: Break one line of their code and watch them read the error and fix it.
+  text: Can find and fix the cause of an error message that runs through several functions, and of a wrong answer that gives no error at all.
+  mentor_check: Plant one crash and one wrong result in their code and watch them trace and fix both.
 - id: python-basics-4-hands-3
   facet: hands
-  text: Can write a program that reads a small data file, such as a list of scores, works out a result and check that result by hand.
+  text: Can write a program that reads a small text or CSV file, such as a list of scores, works out a result and check that result by hand.
   mentor_check: Ask them to run it on a small file and check one result by hand.
 - id: python-basics-4-hands-4
   facet: hands
-  text: Can save their work in version control with clear messages and go back to an earlier version.
+  text: Can keep a Python project in version control, such as Git, with clear messages and go back to an earlier version.
   mentor_check: Ask them to show their history and restore an older version of a file.
 - id: python-basics-4-heart-1
   facet: heart
-  text: Can explain every line of code they take from an AI tool or a website, and check its license, before using it.
+  text: Can explain every line of code they take from an AI tool or a website, and check its license and follow what it asks, before using it.
   mentor_check: Show them a short suggested snippet; ask them to explain it and say where its license is.
 prerequisites:
 - ladder: python-basics
@@ -71,9 +71,9 @@ A program that reads a data file, its saved version history and the learner expl
 Trusts output without checking it; pastes suggested code without reading it; keeps one file with no history and cannot go back after a bad change.
 
 ## How a mentor checks it
-- `python-basics-4-head-1`: Show them repetitive code and ask how they would shorten it.
+- `python-basics-4-head-1`: Show them repetitive Python code and ask which of the three they would use to shorten it, and why.
 - `python-basics-4-hands-1`: Ask them to add a small feature to their program while you watch.
-- `python-basics-4-hands-2`: Break one line of their code and watch them read the error and fix it.
+- `python-basics-4-hands-2`: Plant one crash and one wrong result in their code and watch them trace and fix both.
 - `python-basics-4-hands-3`: Ask them to run it on a small file and check one result by hand.
 - `python-basics-4-hands-4`: Ask them to show their history and restore an older version of a file.
 - `python-basics-4-heart-1`: Show them a short suggested snippet; ask them to explain it and say where its license is.
