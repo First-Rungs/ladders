@@ -1,0 +1,244 @@
+id: english-as-an-additional-language
+name: English as an Additional Language
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: english-as-an-additional-language
+summary: >
+  Using English as a language added to one's first, from a first greeting to
+  the English a top graduate of a master's program in translation and
+  interpretation brings to work. The levels are set by the leading language
+  standards; First Rungs only places them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  English is the most widely studied additional language in the world and a
+  shared language of science, technology, travel and international work. Many
+  learners in English-speaking schools are learning it alongside a home
+  language, and every step they take opens more of their classes and
+  community. Machines now translate everyday text well, so the people who
+  matter most are the ones who can judge, correct and carry meaning live
+  between languages.
+scope: >
+  Listening, speaking, reading and writing English for learners whose first
+  language is another one, in any variety of English, plus translating and
+  interpreting at the top rungs. Reading and writing for learners who grow up
+  speaking English belong to the Reading and Writing ladders; conversation
+  practice on its own is the English Conversation skill ladder. In many US
+  states, English learners at school are placed on the WIDA English language
+  proficiency levels through the ACCESS for ELLs test (https://wida.wisc.edu/).
+  WIDA describes the English that school subjects ask for, on its own scale
+  and for its own purpose, so this ladder does not convert WIDA levels to
+  rungs. Place each skill on its own, as the standards do.
+  Beyond 100 (a note, not a rung): English that educated native speakers would
+  take for their own across every setting, such as the top of the US
+  government ILR scale (https://www.govtilr.org/Skills/ILRscale2.htm).
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [reading, writing]
+entry_prerequisites: []
+external_standard:
+  - name: Cambridge English Qualifications
+    publisher: Cambridge University Press & Assessment
+    url: https://www.cambridgeenglish.org/learning-english/parents-and-children/about-our-qualifications/
+    note: >
+      Eight exams, each set by its publisher at one CEFR level: Pre A1
+      Starters, A1 Movers and A2 Flyers for younger learners, then A2 Key, B1
+      Preliminary and B2 First (each with a version for schools), C1 Advanced
+      and C2 Proficiency. Placed through each exam's CEFR level; a strong or
+      weak result can be certified at the level above or below, and then the
+      certified level places it. B1 and B2 each span two rungs, and Pre A1
+      sits at rung 10 (First Rungs' placement).
+    level_mapping:
+      - external_level: Pre A1 Starters
+        rung: 10
+      - external_level: A1 Movers
+        rung: 20
+      - external_level: A2 Flyers
+        rung: 30
+      - external_level: A2 Key (and for Schools)
+        rung: 30
+      - external_level: B1 Preliminary (and for Schools)
+        rung: 40
+        note: lower B1 (First Rungs' split; a pass shows the level, not which half)
+      - external_level: B1 Preliminary (and for Schools)
+        rung: 50
+        note: upper B1 (First Rungs' split; a pass shows the level, not which half)
+      - external_level: B2 First (and for Schools)
+        rung: 60
+        note: lower B2 (First Rungs' split; a pass shows the level, not which half)
+      - external_level: B2 First (and for Schools)
+        rung: 70
+        note: upper B2 (First Rungs' split; a pass shows the level, not which half)
+      - external_level: C1 Advanced
+        rung: 80
+      - external_level: C2 Proficiency
+        rung: 90
+      - external_level: C2 Proficiency
+        rung: 100
+        note: top of the Cambridge scale; it names nothing above C2
+  - name: TOEFL iBT (1 to 6 score scale)
+    publisher: ETS
+    url: https://www.ets.org/toefl/score-users/ibt/compare-scores.html
+    note: >
+      Scored on a 1 to 6 scale in half bands, for the total and for each of
+      reading, listening, writing and speaking; ETS maps each band to a CEFR
+      level (1 to 1.5 is A1 up to 6 for C2). Placed through that CEFR level;
+      within B1 and B2 the half band sets the lower or upper rung (First
+      Rungs' placement, not ETS's).
+    level_mapping:
+      - external_level: 1 to 1.5
+        rung: 20
+        note: CEFR A1 (ETS)
+      - external_level: 2 to 2.5
+        rung: 30
+        note: CEFR A2 (ETS)
+      - external_level: '3'
+        rung: 40
+        note: CEFR B1 (ETS); lower B1 (First Rungs)
+      - external_level: '3.5'
+        rung: 50
+        note: CEFR B1 (ETS); upper B1 (First Rungs)
+      - external_level: '4'
+        rung: 60
+        note: CEFR B2 (ETS); lower B2 (First Rungs)
+      - external_level: '4.5'
+        rung: 70
+        note: CEFR B2 (ETS); upper B2 (First Rungs)
+      - external_level: 5 to 5.5
+        rung: 80
+        note: CEFR C1 (ETS)
+      - external_level: '6'
+        rung: 90
+        note: CEFR C2 (ETS); top of the TOEFL iBT scale
+  - name: CEFR
+    publisher: Council of Europe
+    url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+    note: >
+      Placed through ACTFL's published one-way correspondence for speaking and
+      writing tests, which puts the lowest Novice levels below A1 and splits
+      B1 and B2 in two. For listening and reading tests ACTFL's correspondence
+      sits lower (Superior is C1 there and Distinguished C2), so a learner's
+      CEFR rating can differ by skill. Same placement as the French, Spanish,
+      Mandarin Chinese, Japanese and Korean ladders.
+    level_mapping:
+      - external_level: A1
+        rung: 20
+      - external_level: A2
+        rung: 30
+      - external_level: B1
+        rung: 40
+        note: lower B1
+      - external_level: B1
+        rung: 50
+        note: upper B1
+      - external_level: B2
+        rung: 60
+        note: lower B2
+      - external_level: B2
+        rung: 70
+        note: upper B2
+      - external_level: C1
+        rung: 80
+      - external_level: C2
+        rung: 90
+      - external_level: C2
+        rung: 100
+        note: top of the CEFR; it names nothing above C2
+  - name: ACTFL Proficiency Guidelines 2024
+    publisher: ACTFL (American Council on the Teaching of Foreign Languages)
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    note: >
+      The spine of this ladder. One sublevel per rung from Novice High up;
+      Novice Low and Novice Mid share rung 10; Distinguished is rung 100 (First
+      Rungs' placement). ACTFL rates listening, speaking, reading and writing
+      separately.
+    level_mapping:
+      - external_level: Novice Low
+        rung: 10
+      - external_level: Novice Mid
+        rung: 10
+      - external_level: Novice High
+        rung: 20
+      - external_level: Intermediate Low
+        rung: 30
+      - external_level: Intermediate Mid
+        rung: 40
+      - external_level: Intermediate High
+        rung: 50
+      - external_level: Advanced Low
+        rung: 60
+      - external_level: Advanced Mid
+        rung: 70
+      - external_level: Advanced High
+        rung: 80
+      - external_level: Superior
+        rung: 90
+      - external_level: Distinguished
+        rung: 100
+credential_crosswalk:
+  - credential: Pre A1 Starters, A1 Movers and A2 Flyers
+    issuer: Cambridge University Press & Assessment
+    rung: 10
+    url: https://www.cambridgeenglish.org/learning-english/parents-and-children/about-our-qualifications/
+    note: Exams for younger learners, listed here at Pre A1 Starters (rung 10). A1 Movers sits at 20 and A2 Flyers at 30.
+  - credential: A2 Key, B1 Preliminary and B2 First for Schools
+    issuer: Cambridge University Press & Assessment
+    rung: 30
+    url: https://www.cambridgeenglish.org/learning-english/parents-and-children/about-our-qualifications/
+    note: Versions for school students, listed here at A2 Key (rung 30). B1 Preliminary sits at 40 to 50 and B2 First at 60 to 70.
+  - credential: TOEFL iBT
+    issuer: ETS
+    rung: 60
+    url: https://www.ets.org/toefl/score-users/ibt/compare-scores.html
+    note: Listed here at a band of 4 (CEFR B2), a common university entry level; bands 1 to 6 sit at rungs 20 to 90. Readiness, not requirement.
+  - credential: ACTFL Oral Proficiency Interview (OPI)
+    issuer: ACTFL, through Language Testing International
+    rung: 60
+    url: https://www.languagetesting.com/oral-proficiency-interview-opi
+    note: Rates speaking from Novice Low to Superior (rungs 10 to 90); it does not rate Distinguished. Listed here at its Advanced Low rating. The rating shows the rung for speaking only. Proposal until a maintainer confirms.
+  - credential: C1 Advanced and C2 Proficiency
+    issuer: Cambridge University Press & Assessment
+    rung: 80
+    url: https://www.cambridgeenglish.org/learning-english/parents-and-children/about-our-qualifications/
+    note: Listed here at C1 Advanced (rung 80). C2 Proficiency sits at 90 and reaches up to 100.
+  - credential: MA in Translation and Interpretation, with English as a working language
+    issuer: Middlebury Institute of International Studies at Monterey
+    rung: 100
+    url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/overview
+    note: About this rung for a graduate working into and out of English. Proposal until a maintainer confirms.
+sources:
+  - title: About our qualifications
+    publisher: Cambridge University Press & Assessment
+    url: https://www.cambridgeenglish.org/learning-english/parents-and-children/about-our-qualifications/
+    used_for: the eight Cambridge English Qualifications and the CEFR level of each
+  - title: Compare TOEFL iBT scores
+    publisher: ETS
+    url: https://www.ets.org/toefl/score-users/ibt/compare-scores.html
+    used_for: the 1 to 6 TOEFL iBT scale and its CEFR mapping
+  - title: Assigning CEFR Ratings to ACTFL Assessments
+    publisher: ACTFL
+    url: https://www.actfl.org/uploads/files/general/Assigning_CEFR_Ratings_To_ACTFL_Assessments.pdf
+    used_for: placing the CEFR against ACTFL (one-way correspondence, by skill)
+  - title: ACTFL Proficiency Guidelines
+    publisher: ACTFL
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    used_for: the ACTFL levels and four skills; terms of use (link, never copy)
+  - title: CEFR level descriptions
+    publisher: Council of Europe
+    url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+    used_for: the CEFR level names (A1 to C2)
+  - title: WIDA
+    publisher: WIDA, University of Wisconsin–Madison
+    url: https://wida.wisc.edu/
+    used_for: noting the US school English learner levels, not placed here
+  - title: Translation and Interpretation, MA
+    publisher: Middlebury Institute of International Studies at Monterey
+    url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/overview
+    used_for: defining rung 100 (the program the other language ladders set rung 100 against)
+license: CC-BY-4.0

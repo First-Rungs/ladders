@@ -16,11 +16,11 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [x] `blogging` Blogging (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), writing; **likely Safety Gate:** personal details never posted) · [#327](https://github.com/First-Rungs/ladders/pull/327), PASS WITH FIXES
 5. [x] `japanese` Japanese (field, reference; Language & communication; parent of: hiragana-and-katakana; reference: map JLPT; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling) · [#340](https://github.com/First-Rungs/ladders/pull/340), PASS WITH FIXES
 6. [x] `hiragana-and-katakana` Hiragana and Katakana (skill, authored; Language & communication; counts toward: japanese (this batch)) · [#345](https://github.com/First-Rungs/ladders/pull/345), PASS WITH FIXES
-7. [ ] `korean` Korean (field, reference; Language & communication; parent of: hangul; reference: map TOPIK; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
-8. [ ] `hangul` Hangul (skill, authored; Language & communication; counts toward: korean (this batch))
-9. [ ] `english-as-an-additional-language` English as an Additional Language (field, reference; Language & communication; parent of: english-conversation; reference: map CEFR; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
-10. [ ] `english-conversation` English Conversation (skill, authored; Language & communication; counts toward: english-as-an-additional-language (this batch); **likely Safety Gate:** online language-exchange partners)
-11. [ ] `latin-and-classical-greek` Latin and Classical Greek (field, authored; Language & communication; parent of: greek-and-roman-mythology, latin-roots)
+7. [x] `korean` Korean (field, reference; Language & communication; parent of: hangul; reference: map TOPIK; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling) · [#355](https://github.com/First-Rungs/ladders/pull/355), PASS WITH FIXES
+8. [x] `hangul` Hangul (skill, authored; Language & communication; counts toward: korean (this batch)) · [#365](https://github.com/First-Rungs/ladders/pull/365), PASS WITH FIXES
+9. [x] `english-as-an-additional-language` English as an Additional Language (field, reference; Language & communication; parent of: english-conversation; reference: map CEFR; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling) · [#373](https://github.com/First-Rungs/ladders/pull/373), PASS WITH FIXES
+10. [x] `english-conversation` English Conversation (skill, authored; Language & communication; counts toward: english-as-an-additional-language (this batch); **likely Safety Gate:** online language-exchange partners) · [#378](https://github.com/First-Rungs/ladders/pull/378), PASS WITH FIXES
+11. [x] `latin-and-classical-greek` Latin and Classical Greek (field, authored; Language & communication; parent of: greek-and-roman-mythology, latin-roots) · [#390](https://github.com/First-Rungs/ladders/pull/390), PASS WITH FIXES
 12. [ ] `greek-and-roman-mythology` Greek and Roman Mythology (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch))
 13. [ ] `latin-roots` Latin and Greek Word Roots (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch), reading)
 14. [ ] `fan-fiction` Fan Fiction (skill, authored; Language & communication; counts toward: creative-writing, writing; **likely Safety Gate:** posting online; age-rated sites)
@@ -36,6 +36,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 - **Digital Content Creation (draft, field ladder, wave two batch 10): publishing and money while a minor (20, 30, 40, 50).** As written: accounts only within each platform's own sign-up rules; below the platform's minimum sign-up requirement (often thirteen years, under COPPA in the United States) work is shared only through a parent-managed account; in every case a parent sets privacy, comment, message and spending controls and approves each piece before it goes public; no personal details; another minor appears only with their own parent's agreement; comments off or routed to the parent and no private messages; collaborators are people the school, club or family knows; never meeting anyone from online; any sponsorship, gift, affiliate link or income is arranged and held by a parent, who signs any agreement, within state law, and is always disclosed; at 50 a parent agrees to each organisation and a named adult there handles any threat reported. Options: (a) approve as written (the Esports and Game Development pattern WAVE-2.md names, with the Broadcasting and Podcasting and Web Development publishing rules); (b) as (a), plus no public posting at all below the platform's minimum sign-up requirement, even through a parent-managed account; (c) as (a), plus no sponsorship, gifts or income at all while a minor. Recommendation: (a). It is the named pattern; (b) would shut younger learners out of rung 20; (c) is a fine stricter choice for adopters. The same ruling should cover Online Video Making, Social Media Safety, Blogging and Fan Fiction in this batch. (Independent Review agrees with (a). See docs/reviews/digital-content-creation.md.)
 Blogging (#327): ruling — does a teacher-run class or school blog count as parent-managed below a platform's minimum sign-up requirement? Otherwise covered by the Digital Content Creation publishing gate.
+**English Conversation (#378): online conversation partners (rung 4).** May the learner practise by live call with an online fluent speaker? As written: only through an organised school, class, library or program with a named adult in charge and conduct rules, a parent approving, an adult nearby, no personal details or private messages, never meeting; open language-exchange or matching apps ruled out. Options: (a) approve as written; (b) as (a), plus a paid tutor a parent books, with the parent present; (c) in person only. Recommendation: (a), the Esports rung 4 pattern.
 
 ## Follow-ups
 
@@ -46,6 +47,11 @@ social-media-safety: add feeds back-link on digital-content-creation; ICON-MAP r
 blogging: add feeds back-links on digital-content-creation and writing; ICON-MAP row blogging,digital-content-creation.
 japanese: ICON-MAP row japanese,japanese; update the JLPT row in reference-standards.csv; institutions.csv rows for the Japan Foundation and Japan Educational Exchanges and Services.
 hiragana-and-katakana: add to Japanese related_ladders (feeds/builds_on) in the consolidation pass; ICON-MAP row hiragana-and-katakana,japanese.
+korean: ICON-MAP row korean,korean; TOPIK row in catalog/reference-standards.csv; institutions.csv rows for NIIED and King Sejong Institute Foundation.
+hangul: add to Korean related_ladders in the consolidation pass; ICON-MAP row hangul,korean.
+english-as-an-additional-language: Cambridge English and TOEFL iBT rows in catalog/reference-standards.csv; Cambridge University Press & Assessment, ETS and WIDA rows in catalog/institutions.csv; consider IELTS in a later version.
+english-conversation: add to English as an Additional Language related_ladders; ICON-MAP row english-conversation,english-as-an-additional-language.
+latin-and-classical-greek: ICON-MAP row latin-and-classical-greek,latin-and-classical-greek; feeds back-links on Reading and History.
 
 ## Log
 - digital-content-creation: drafted, Independent Review PASS WITH FIXES (safety at 20, 30, 40 raised to the Broadcasting and Podcasting 35 and Web Development 20 gates; rung 50 safety entries; rung 60 certificate can-do replaced; icon play button centred), merged; one Safety Gate held; new icon.
@@ -54,3 +60,8 @@ Social Media Safety merged (#320): skill, 4 rungs, counts toward DCC 10.
 Blogging merged (#327): skill, 4 rungs, counts toward DCC 20 and Writing 20.
 Japanese merged (#340): reference field, JLPT via its CEFR reference, CEFR and ACTFL, 0.1.0.
 Hiragana and Katakana merged (#345): skill, 4 rungs, counts toward Japanese 10.
+Korean merged (#355): reference field, TOPIK (First Rungs' placement), CEFR and ACTFL, 0.1.0.
+Hangul merged (#365): skill, 4 rungs, counts toward Korean 10.
+English as an Additional Language merged (#373): reference field, Cambridge English and TOEFL iBT via CEFR, CEFR and ACTFL, 0.1.0.
+English Conversation merged (#378): skill, 4 rungs, counts toward English as an Additional Language 40 (listening and speaking).
+Latin and Classical Greek merged (#390): authored field, 14 rungs, crosswalk NLE, NGE, AP Latin.
