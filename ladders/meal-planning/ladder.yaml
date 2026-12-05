@@ -20,8 +20,6 @@ rungs:
 counts_toward:
 - ladder: nutrition
   rung: 30
-- ladder: culinary-arts
-  rung: 10
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -62,7 +60,11 @@ sources:
 - title: Safe Food Storage
   publisher: Nutrition.gov (U.S. Department of Agriculture)
   url: https://nutrition.gov/topics/food-safety/safe-food-storage
-  used_for: storage times, the FoodKeeper app and safe handling of leftovers (rungs 3 and 4)
+  used_for: storage times and the FoodKeeper app for how long leftovers keep (rung 4)
+- title: Leftovers, the Gift That Keeps Giving
+  publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+  url: https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving
+  used_for: refrigerating leftovers within two hours (one hour above 90 degrees F) in small, shallow containers (rung 4)
 - title: 4 Steps to Food Safety
   publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
   url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
@@ -78,7 +80,7 @@ sources:
 - title: 4-H Cooking Project Curriculum
   publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
   url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
-  used_for: youth progression from food groups and kitchen hygiene to planning meals (bottom rungs)
+  used_for: youth progression from MyPlate and kitchen hygiene to label reading (bottom rungs); its Food and Nutrition project covers a weekly meal plan and grocery list
 - title: 'merit badge: Cooking'
   publisher: Scouting America
   url: https://www.scouting.org/merit-badges/cooking/

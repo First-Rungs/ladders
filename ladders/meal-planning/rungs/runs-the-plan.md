@@ -6,7 +6,7 @@ title: Runs the Plan
 can_dos:
 - id: meal-planning-4-head-1
   facet: head
-  text: Can explain how to store leftovers safely (into the refrigerator within two hours, in shallow covered containers, labeled with the day they were made) and find how long each one keeps with a storage chart or the FoodKeeper app.
+  text: Can explain how to store leftovers safely (into the refrigerator within two hours, or one hour when it is above 90 degrees F, in shallow covered containers, labeled with the day they were made) and find how long each one keeps with a storage chart or the FoodKeeper app.
   mentor_check: Open the refrigerator with them and ask how long each leftover has left and how they know.
 - id: meal-planning-4-head-2
   facet: head
@@ -31,7 +31,7 @@ next:
 - ladder: nutrition
   rung: 40
 - ladder: culinary-arts
-  rung: 15
+  rung: 10
 safety:
 - can_do: meal-planning-4-hands-1
   why: Any step in the prep schedule that uses a knife or heat is done by someone who has met Culinary Arts rung 15, or with an adult; planning the step does not mean the learner does it.
@@ -48,12 +48,16 @@ ways_to_learn:
   url: https://www.fna.usda.gov/research/cnpp/usda-food-plans
   sponsor: false
 - kind: article
+  title: Leftovers, the Gift That Keeps Giving (FoodSafety.gov)
+  url: https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving
+  sponsor: false
+- kind: article
   title: Mastering Mealtime, How Meal Planning Can Save Time and Money (University of Illinois Extension)
   url: https://eat-move-save.extension.illinois.edu/blog/mastering-mealtime-how-meal-planning-can-save-time-and-money
   sponsor: false
 - kind: program
-  title: 4-H Cooking Project Curriculum (Wisconsin 4-H)
-  url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+  title: 4-H Food and Nutrition Project (Wisconsin 4-H)
+  url: https://4h.extension.wisc.edu/opportunities/projects/family-home-health/food-and-nutrition-project/
   sponsor: false
 ---
 

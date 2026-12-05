@@ -47,9 +47,13 @@ ways_to_learn:
   title: How to Understand and Use the Nutrition Facts Label (U.S. Food and Drug Administration)
   url: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label
   sponsor: false
-- kind: course
+- kind: website
   title: Meal Planning, Shopping and Budgeting materials (USDA SNAP-Ed Connection)
   url: https://snaped.fns.usda.gov/resources/nutrition-education-materials/meal-planning-shopping-and-budgeting
+  sponsor: false
+- kind: program
+  title: 4-H Food and Nutrition Project (Wisconsin 4-H)
+  url: https://4h.extension.wisc.edu/opportunities/projects/family-home-health/food-and-nutrition-project/
   sponsor: false
 ---
 
