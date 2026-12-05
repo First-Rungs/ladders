@@ -1,0 +1,71 @@
+id: canoeing
+name: Canoeing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: paddlesports
+summary: >
+  Paddling a canoe safely on sheltered flatwater, from the life jacket and the first supervised paddle, through tandem paddling, carrying and loading, trim and solo paddling and a guided capsize drill, to the strokes, rescue order and rescue drills of an introductory canoeing course.
+why_it_matters: >
+  A canoe is one of the gentlest ways onto the water and one of the oldest. A young person who learns it in order, in a life jacket and with qualified instructors, gains a lifelong outdoor skill and the judgement to keep a partner safe.
+scope: >
+  Open canoes on sheltered, calm flatwater within swimming distance of shore, as taught in an introductory canoeing course (the American Canoe Association Level 1 Introduction to Canoeing, the Scouting America Canoeing merit badge). Touring and overnight trips (ACA Level 2 Essentials of Canoe Touring), rowing, kayaking and whitewater are separate steps and belong to the Paddlesports field ladder and the Kayaking, Rowing and Whitewater skill ladders. Swimming belongs to the Swimming ladder. This ladder names what a learner can do and never teaches a paddling or rescue technique; every rescue and capsize skill is learned in a certifying course and judged by its instructor.
+rungs:
+- slug: meet-the-canoe
+  name: Meet the Canoe
+- slug: paddle-tandem
+  name: Paddle Tandem
+- slug: paddle-solo
+  name: Paddle Solo
+- slug: canoe-confidently
+  name: Canoe Confidently
+counts_toward:
+- ladder: paddlesports
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  feeds:
+  - paddlesports
+entry_prerequisites:
+- ladder: swimming
+  rung: water-competent
+external_standard: null
+credential_crosswalk:
+- credential: Canoeing merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/canoeing/
+  note: Opened in drafting. Its requirements cover the swimmer test, safety afloat, life jackets, strokes and manoeuvres, and capsize recovery and rescues with a throw bag; rungs 1 to 3 are steps toward it. A proposal until Scouting America or a maintainer confirms it.
+- credential: Level 1 Introduction to Canoeing skills course
+  issuer: American Canoe Association
+  rung: 4
+  url: https://americancanoe.org/download/5028/sei-courses/23086/level_1_introduction_to_canoeing_skills_course.pdf
+  note: The ACA's own course outline, opened in review. Flat, sheltered water free of wind, waves and boat traffic, within swimming distance of shore; covers preparing to depart, manoeuvres with trim, carrying, safety and rescue, and boat-based rescues; no paddling experience needed. Followed by Level 2 Essentials of Canoe Touring and Essentials of River Canoeing. A proposal until the ACA or a maintainer confirms it.
+sources:
+- title: Canoeing merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/canoeing/
+  used_for: the topics of rungs 1 to 4 (parts, life jackets, launching and landing, trim, tandem and solo strokes including a steering stroke, capsize recovery and rescues; topics cited, never copied)
+- title: Level 1 Introduction to Canoeing skills course
+  publisher: American Canoe Association
+  url: https://americancanoe.org/download/5028/sei-courses/23086/level_1_introduction_to_canoeing_skills_course.pdf
+  used_for: the environment and topic areas of rungs 2 to 4 (preparing to depart, manoeuvres with trim, carrying, safety and rescue, boat-based rescues), kept to topics
+- title: Canoe Touring Camping Course sample
+  publisher: American Canoe Association
+  url: https://americancanoe.org/wp-content/uploads/2023/05/CampingModule_CT.pdf
+  used_for: confirming that touring courses follow Level 1 Introduction to Canoeing, so they sit above this ladder
+- title: Level 2 Essentials of Canoe Touring skills course
+  publisher: American Canoe Association
+  url: https://americancanoe.org/download/5028/sei-courses/23131/level_2_essentials_of_canoe_touring_skills_course.pdf
+  used_for: the name of the next course in the Credentials section of rung 4, and its place at Paddlesports rung 30
+- title: Wearing your life jacket
+  publisher: U.S. Coast Guard Boating Safety
+  url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+  used_for: the life jacket line on every rung (reused from the live Paddlesports ladder, not reopened)
+license: CC-BY-4.0

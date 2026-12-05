@@ -3,7 +3,7 @@ name: Web Development
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.1.0
 icon: web-development
 summary: >
   Building the websites and web apps people use in a browser, from changing a
@@ -27,11 +27,14 @@ scope: >
   source practice, back-end services and operations, incident response, and
   software engineering at large; this ladder does not repeat those can-dos
   and points to them as prerequisites (Software Development rung 30 before
-  rung 40 here, rung 40 before rung 60 here). Visual and interface design
-  belong to Graphic Design, user research to UX Design, attack and defence as
-  a profession to Cybersecurity, and building AI systems to Artificial
-  Intelligence. The skill ladder Web Page Building will count toward the
-  lower rungs of this ladder.
+  rung 40 here, rung 40 before rung 60 here, rung 60 before rung 70 here).
+  From rung 60 up, this ladder's can-dos cover only what a web specialist
+  does; general shipping, mentoring, migration and system ownership stay on
+  Software Development. Visual and interface design belong to Graphic
+  Design, user research to UX Design, attack and defence as a profession
+  to Cybersecurity, and building AI systems to Artificial Intelligence. The
+  skill ladder Web Page Building will count toward the lower rungs of this
+  ladder.
   Beyond 100 (a note, not a rung): staff and principal web engineering built
   over years, such as setting web architecture across a company, shaping web
   standards in W3C or WHATWG working groups, building browser engines, and
@@ -100,7 +103,7 @@ sources:
   - title: Web Content Accessibility Guidelines (WCAG) 2.2
     publisher: W3C
     url: https://www.w3.org/TR/WCAG22/
-    used_for: accessibility strand (alt text at 10, keyboard at 30, screen reader at 40, level A and AA audit at 60, conformance evaluation at 80)
+    used_for: accessibility strand (alt text at 10, keyboard at 30, screen reader at 40, level A and AA audit at 60, review against named criteria at 70, conformance evaluation at 80, published targets at 100)
   - title: Website Accessibility Conformance Evaluation Methodology (WCAG-EM)
     publisher: W3C Web Accessibility Initiative
     url: https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/
@@ -112,7 +115,7 @@ sources:
   - title: Web Vitals
     publisher: web.dev (Google)
     url: https://web.dev/articles/vitals
-    used_for: performance strand (loading, responsiveness and layout stability measured in the lab and from real visits at 60 and 80)
+    used_for: performance strand (loading, responsiveness and layout stability measured in the lab and from real visits at 60 and 80; release checks at 70; migration and budgets at 90; published targets and judging changes at 100)
   - title: MDN Curriculum
     publisher: Mozilla (MDN Web Docs)
     url: https://developer.mozilla.org/en-US/curriculum/
