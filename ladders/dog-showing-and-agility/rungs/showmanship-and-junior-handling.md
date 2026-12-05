@@ -6,7 +6,7 @@ title: Showmanship and Junior Handling
 can_dos:
   - id: dog-showing-and-agility-2-head-1
     facet: head
-    text: "Can name the main parts of a dog used in judging, such as withers, topline, stifle, hock and pastern, and describe in their own words what the breed standard, or for a mixed-breed dog the 4-H guide, asks for in their dog's build and movement."
+    text: "Can name the main parts of a dog used in judging, such as withers, topline, stifle, hock and pastern, and describe in their own words what the breed standard, or for a mixed-breed dog the sound build a 4-H leader describes, asks for in their dog's build and movement."
     mentor_check: "Point to five places on the learner's dog and ask their names, then ask what a judge would hope to see when the dog moves."
   - id: dog-showing-and-agility-2-head-2
     facet: head
@@ -53,7 +53,7 @@ ways_to_learn:
     url: https://www.akc.org/sports/conformation/junior-showmanship/junior-showmanship-faqs/
     sponsor: false
   - kind: book
-    title: "4-H dog showmanship guide (Oklahoma State University Extension, PDF)"
+    title: "4-H junior showmanship rules (Oklahoma State University Extension, PDF)"
     url: https://4h.okstate.edu/projects/animal-science-companion-animals/site-files/docs/dog-files/showmanship.pdf
     sponsor: false
   - kind: program
@@ -65,8 +65,8 @@ ways_to_learn:
     url: https://www.akc.org/sports/juniors/
     sponsor: false
   - kind: website
-    title: "United Kennel Club (junior showmanship and performance events)"
-    url: https://www.ukcdogs.com/
+    title: "Junior Program (United Kennel Club)"
+    url: https://ukcdogs.com/junior-program
     sponsor: false
 ---
 

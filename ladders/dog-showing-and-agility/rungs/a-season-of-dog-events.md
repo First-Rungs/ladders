@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask for one dog-sport example of each of the four and which one the learner uses most."
   - id: dog-showing-and-agility-5-head-2
     facet: head
-    text: "Can describe the work of people in dog sports and training, such as a professional handler, a trainer or class instructor, a show or trial judge, a groomer and a club volunteer, and what each needs to learn."
+    text: "Can describe the work of people in dog sports and training, such as a professional handler, a trainer or class instructor, a show or trial judge, a groomer, a kennel or shelter worker, a behavior consultant and a club volunteer, and what each needs to learn."
     mentor_check: "Ask the learner to describe two of these roles and how they found out about them."
   - id: dog-showing-and-agility-5-hands-1
     facet: hands

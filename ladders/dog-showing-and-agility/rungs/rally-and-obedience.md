@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Set up a practice course and watch a full run, noting the leash and the dog's position."
   - id: dog-showing-and-agility-3-hands-2
     facet: hands
-    text: "Can show the novice obedience exercises with the family dog, such as heeling on leash with turns and pace changes, a figure eight around two people, a stand for exam, a recall to front and a short group sit or down, in a quiet practice ring."
+    text: "Can show the novice obedience exercises with the family dog, such as heeling on leash with turns and pace changes, a figure eight around two people, a stand for exam, a recall to front and a sit or down stay, in a quiet practice ring."
     mentor_check: "Act as judge for each exercise in a fenced practice space and watch the dog and handler."
   - id: dog-showing-and-agility-3-hands-3
     facet: hands
@@ -36,7 +36,7 @@ next:
     rung: agility-foundations
 safety:
   - can_do: dog-showing-and-agility-3-hands-2
-    why: "Off-leash exercises such as the recall and the stays are practised only in a fenced ring or yard an adult has checked, with no loose dogs nearby; at an event, off-leash work happens only in the ring the rules allow. Group stays are practised with dogs the club leader knows are calm, a dog's length apart or more, with the leader present."
+    why: "Off-leash exercises such as the recall and the stays are practised only in a fenced ring or yard an adult has checked, with no loose dogs nearby; at an event, off-leash work happens only in the ring the rules allow. Where a class practises group stays, they are done with dogs the club leader knows are calm, a dog's length apart or more, with the leader present."
   - can_do: dog-showing-and-agility-3-heart-1
     why: "Training is reward-based only. The learner never uses pain, fear, force, leash jerks or shock, prong or choke collars, as veterinary behavior organizations advise; a dog that refuses or worries is given an easier step or a rest, and lasting problems go to an adult and a qualified trainer."
 credentials:
@@ -82,5 +82,5 @@ A 4-H dog leader, obedience club instructor or rally judge has watched a full pr
 Holds the leash so tight the dog is pulled into place; skips or reverses signs; brings treats into the ring; practises only in the kitchen; scolds the dog after a mistake.
 
 ## Safety
-- `dog-showing-and-agility-3-hands-2`: Off-leash work only in a checked, fenced space or a ring where the rules allow it; group stays only with calm dogs, spaced, with the leader present.
+- `dog-showing-and-agility-3-hands-2`: Off-leash work only in a checked, fenced space or a ring where the rules allow it; any group stays only with calm dogs, spaced, with the leader present.
 - `dog-showing-and-agility-3-heart-1`: Rewards only; no aversive tools or corrections; lasting problems go to an adult and a qualified trainer.

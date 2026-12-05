@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Walk a course with the learner and ask them to name each obstacle and the rule that applies to it."
   - id: dog-showing-and-agility-4-head-2
     facet: head
-    text: "Can explain why a dog's veterinarian decides when the dog is ready to jump and run contact obstacles, and why a young, growing, older or heavy dog may do only flatwork, tunnels and low jumps until the veterinarian clears more."
+    text: "Can explain why a dog's veterinarian decides when the dog is ready to jump and run contact obstacles, and why a young, growing, older or heavy dog may be held to fewer or lower obstacles until the veterinarian clears more."
     mentor_check: "Ask the learner what the veterinarian said about their dog and what the dog may and may not do yet."
   - id: dog-showing-and-agility-4-hands-1
     facet: hands
@@ -36,7 +36,7 @@ next:
     rung: a-season-of-dog-events
 safety:
   - can_do: dog-showing-and-agility-4-hands-1
-    why: "Safety Gate. The learner and the family dog start agility only in a class or 4-H club led by a qualified agility instructor, on equipment the instructor sets up and checks. The dog's veterinarian clears the dog for jumping and contact obstacles before it does them, and the instructor sets jump heights to the class rules for the dog's measured height, or lower as the veterinarian advises; this ladder gives no advice on when a dog's growth allows jumping. The instructor watches the learner and dog on the A-frame, the dog walk and the teeter several times, starting with the obstacles lowered, before the learner runs them without the instructor beside them. Off-leash work happens only in a fenced ring with no other dogs loose. The learner runs in sneakers or turf shoes and the dog wears a flat collar with nothing hanging from it, or no collar, as the class allows."
+    why: "Safety Gate. The learner and the family dog start agility only in a class or 4-H club led by a qualified agility instructor, on equipment the instructor sets up and checks. The dog's veterinarian clears the dog for jumping and contact obstacles before it does them, and the instructor sets jump heights to the class rules for the dog's measured height, or lower as the veterinarian advises; this ladder gives no advice on when a dog's growth allows jumping. The instructor watches the learner and dog on the A-frame, the dog walk and the teeter several times, starting with the obstacles lowered, before the learner runs them without the instructor beside them. Off-leash work happens only in a fenced ring with no other dogs loose. Contact obstacles, weave poles and jumps are used only on the class equipment the instructor has checked; the learner does not build or set up a teeter, A-frame or dog walk at home, and home practice is limited to what the instructor approves. The learner runs in sneakers or turf shoes and the dog wears a flat collar with nothing hanging from it, or no collar, as the class allows."
   - can_do: dog-showing-and-agility-4-hands-3
     why: "Heat is a real danger for running dogs and for the learner: no agility in the heat of the day, shade and water between runs, and an end to the session when the dog pants hard or slows. Stretches are only those the instructor has shown; anything that looks like pain goes to the veterinarian."
   - can_do: dog-showing-and-agility-4-heart-1
@@ -84,7 +84,7 @@ The agility instructor has watched the learner warm up the dog, run sequences an
 Starts jumping a dog the veterinarian has not cleared; raises the bars to make it harder; sets up a teeter at home; runs without warming up; drives the dog over an obstacle it refuses; keeps going when the dog limps; runs a course without walking it first.
 
 ## Safety
-- `dog-showing-and-agility-4-hands-1`: Safety Gate before agility: a class or 4-H club with a qualified instructor; the veterinarian's clearance first; jump heights by the rules for the dog's measured height or lower; several watched sessions on lowered contact obstacles before running them without the instructor beside the learner; fenced ring only; suitable shoes and collar.
+- `dog-showing-and-agility-4-hands-1`: Safety Gate before agility: a class or 4-H club with a qualified instructor; the veterinarian's clearance first; jump heights by the rules for the dog's measured height or lower; several watched sessions on lowered contact obstacles before running them without the instructor beside the learner; contact obstacles only on the class equipment, never home-built; fenced ring only; suitable shoes and collar.
 - `dog-showing-and-agility-4-hands-3`: Heat plan for dog and learner; only stretches the instructor has shown; pain goes to the veterinarian.
 - `dog-showing-and-agility-4-heart-1`: No forcing, lifting or pushing onto obstacles; rewards only.
 
