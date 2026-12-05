@@ -1,0 +1,74 @@
+id: triathlon
+name: Multisport
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Swimming, riding and running in one event, from trying each sport on its own and a first two-sport race, through a four-week plan across all three sports, to a first youth triathlon on a closed course with lifeguards and officials.
+why_it_matters: >
+  Multisport builds an all-round athlete and teaches pacing, planning and calm changes between tasks. A learner who trains in order, wears a helmet on every ride and respects heat and water rules gains a sport that lasts for life and a base for cycling, aquatics and running.
+scope: >
+  Beginner multisport for young learners: swim, bike and run events in the youth formats (aquathon or splash-and-dash, duathlon and youth triathlon), transitions, a simple training plan across three sports, race-day rules and heat and hydration habits. Open-water swimming happens only in a guarded race or program with a qualified adult. Bike legs use closed or traffic-controlled courses; riding on open roads belongs to the Cycling field ladder's rung 35 traffic gate. Swim strokes, bike handling and running form belong to the Swimming, Cycling and Running and Track and Field ladders; competitive draft-legal racing, coaching and long-course events are outside this ladder. This ladder names outcomes and never teaches a technique; every skill is learned from a qualified coach or program.
+rungs:
+- slug: meet-the-three-sports
+  name: Meet the Three Sports
+- slug: two-sport-race
+  name: Race Two Sports
+- slug: train-for-three
+  name: Train for Three
+- slug: first-triathlon
+  name: Race a First Triathlon
+counts_toward:
+- ladder: aquatics
+  rung: 20
+- ladder: cycling
+  rung: 10
+- ladder: running-and-athletics
+  rung: 5
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  - running-and-athletics
+  feeds:
+  - aquatics
+  - cycling
+  - running-and-athletics
+entry_prerequisites:
+- ladder: swimming
+  rung: deep-water-swimmer
+- ladder: running-and-athletics
+  rung: 0
+external_standard: null
+credential_crosswalk:
+- credential: Multisport merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/multisport/
+  note: Opened in drafting. Its requirement topics are hazards and safety afloat, bike and road safety, first aid for race and training injuries, the three sports and their order, a four-week training plan, transition set-up and a timed event in one chosen format. Rungs 1 to 4 here cover the safety, events, plan, transition and race topics; first aid treatment, a physical exam and healthy-eating work are done only with the counselor and are not can-dos here. A proposal until Scouting America or a maintainer confirms it.
+sources:
+- title: Multisport merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/multisport/
+  used_for: the topics of the four rungs (safety, the three sports, formats, four-week plan, transitions, a timed event); topics cited, never copied
+- title: Youth multisport
+  publisher: USA Triathlon
+  url: https://www.usatriathlon.org/multisport/youth
+  used_for: the youth pathway (Splash and Dash, local youth races, draft-legal racing), youth membership, and clubs, YMCAs and community programs as starting places
+- title: Splash and Dash Youth Series
+  publisher: USA Triathlon
+  url: https://www.usatriathlon.org/get-racing/youth-splash-and-dash-series
+  used_for: the entry-level swim-and-run format with an emphasis on taking part (rung 2)
+- title: USA Triathlon supplemental youth rules (copy hosted by a race organizer)
+  publisher: USA Triathlon
+  url: https://static1.squarespace.com/static/52432ddbe4b0f27af432bbe3/t/5cdf1ca2f25f670001bebad6/1558125733552/2019+Youth+Rules.pdf
+  used_for: helmet fastened before mounting and kept on until fully dismounted, spacing behind other riders, passing on the left, swim rules (no flotation or fins, no pulling on lane ropes, assigned caps, obey lifeguards and officials), and the youth bike requirements (rung 4); the 2019 copy is older than the issuer's current rules, so the current rules need checking with a race director
+- title: Triathlon rules
+  publisher: Sports Foundation
+  url: https://sportsfoundation.org/triathlon-rules/
+  used_for: helmet on and buckled whenever on the bike, no-draft zone in age-group racing, walking the bike through transition and the mount and dismount lines, no headphones (rungs 2 and 4)
+license: CC-BY-4.0
