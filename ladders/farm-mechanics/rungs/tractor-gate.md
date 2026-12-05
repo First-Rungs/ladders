@@ -10,7 +10,7 @@ can_dos:
   mentor_check: At a real tractor, ask them to point to the rollover frame, the belt and each PTO shield, and talk through the shutdown.
 - id: farm-mechanics-5-head-2
   facet: head
-  text: Can read a farm pesticide label and find the signal word, any restricted use statement, the protective equipment, the restricted-entry interval and the pre-harvest interval, and say when a tractor or other machine may go back into a treated field.
+  text: Can read a farm pesticide label and find the signal word, any restricted use statement, the protective equipment, the restricted-entry interval and the pre-harvest interval, and say when a person may go back into the treated field, on foot or on a tractor.
   mentor_check: Hand them a label and a spray date and ask them to find each part and say when the field may be entered.
 - id: farm-mechanics-5-hands-1
   facet: hands
@@ -64,11 +64,11 @@ ways_to_learn:
 
 ## Summary
 
-A Safety Gate for driving a small tractor and hitching a drawn implement. The learner knows the dangers of tractors and PTO shafts, reads a farm chemical label for when a machine may enter a field, and drives and hitches under a qualified instructor until cleared. This rung reuses the Crop Farming rung 35 gate, so a learner cleared at one is cleared at the other.
+A Safety Gate for driving a small tractor and hitching a drawn implement. The learner knows the dangers of tractors and PTO shafts, reads a farm chemical label for when a person may go back into a treated field, and drives and hitches under a qualified instructor until cleared. This rung reuses the Crop Farming rung 35 gate, so a learner cleared at one is cleared at the other; the crop rungs below 35 on that ladder (growing, soil, scouting and a crop project) are still climbed there.
 
 ## What it looks like
 
-Through a tractor safety course run by the county Extension office, the learner does the pre-operation check on a compact tractor, fastens the belt, drives the practice course, backs slowly to a wagon while the instructor signals from the side, shuts down, steps off and fits the hitch pin and clip. At home they tell a cousin that the fender is not a seat and find on the label that the sprayed field next door is closed to machines until the next day.
+Through a tractor safety course run by the county Extension office, the learner does the pre-operation check on a compact tractor, fastens the belt, drives the practice course, backs slowly to a wagon while the instructor signals from the side, shuts down, steps off and fits the hitch pin and clip. At home they tell a cousin that the fender is not a seat and find on the label that no one may enter the sprayed field next door, on foot or on a tractor, until the next day.
 
 ## Evidence
 

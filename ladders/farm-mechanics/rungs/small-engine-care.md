@@ -32,7 +32,7 @@ next:
   rung: daily-checks
 safety:
 - can_do: farm-mechanics-2-hands-1
-  why: Work only on a cool engine with the spark plug wire pulled off and tucked away, so the engine cannot start while hands are near the blade or flywheel. An adult is in the shop. Starting or running the engine to test the work is done by the adult, or by the learner only with the adult beside them; running a walk-behind mower or tiller as a garden tool follows the Horticulture and Gardening rung 35 gate.
+  why: Work only on a cool engine with the spark plug wire pulled off and tucked away, so the engine cannot start while hands are near the blade or flywheel. An adult is in the shop. Starting or running the engine to test the work is done outdoors, never in a closed shop or garage, because the exhaust carries carbon monoxide, and by the adult or by the learner only with the adult beside them; running a walk-behind mower or tiller as a garden tool follows the Horticulture and Gardening rung 35 gate.
 - can_do: farm-mechanics-2-heart-1
   why: Gasoline vapour catches fire easily and is heavier than air. Fuelling is done outdoors, with an adult present, and spills are wiped up and the rags put in a closed metal can. Gasoline is never used to clean parts.
 - can_do: farm-mechanics-2-hands-2
@@ -70,8 +70,8 @@ A maintenance session watched by a parent or mentor and the written maintenance 
 
 ## Not yet
 
-Leaves the plug wire on; overfills the oil; puts two-stroke mix in a four-stroke engine or the reverse; tops up the fuel tank while the engine is hot.
+Leaves the plug wire on; overfills the oil; puts two-stroke mix in a four-stroke engine or the reverse; tops up the fuel tank while the engine is hot; runs the engine inside a closed garage.
 
 ## Safety
 
-The engine is cool and the spark plug wire is off before any work. An adult is in the shop and starts the engine to test it, or the learner starts it with the adult beside them. Fuel is handled outdoors in an approved can, with no flame nearby, and never used to clean parts.
+The engine is cool and the spark plug wire is off before any work. An adult is in the shop and starts the engine to test it, or the learner starts it with the adult beside them, always outdoors, because exhaust carries carbon monoxide. Fuel is handled outdoors in an approved can, with no flame nearby, and never used to clean parts.

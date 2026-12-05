@@ -1,4 +1,4 @@
-# Changelog — Farm Mechanics
+# Changelog — Farm Shop and Machinery
 
 ## 1.0.0
 
