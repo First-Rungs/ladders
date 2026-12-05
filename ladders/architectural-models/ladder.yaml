@@ -1,0 +1,53 @@
+id: architectural-models
+name: Architectural Models
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: architecture
+summary: Building scale models of buildings and places, from a first card model of a room to quick study models, a neat presentation model with a site and a model of a small building the learner designed for someone.
+why_it_matters: Models let people see and test a building before it exists. Architects use quick study models to think and careful models to explain, and making them teaches scale, proportion, structure and craft that screens alone do not.
+scope: 'Physical architectural models: scale and model scales, card, foam board and basswood, cutting and joining, study and massing models, presentation and site models, light and shadow studies, photographing models, and designing a small building through models. Digital modelling belongs to 3D Modeling and CAD and Drafting; hobby kit models to Model Building; building design in full to Architecture.'
+rungs:
+- slug: card-rooms
+  name: Card Rooms
+- slug: cutting-and-joining
+  name: Cutting and Joining
+- slug: study-models
+  name: Study Models
+- slug: design-model-for-someone
+  name: Design Model for Someone
+counts_toward:
+- ladder: architecture
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - floor-plan-drawing
+  feeds:
+  - architecture
+  - model-building
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Architecture merit badge
+  publisher: Scouting America
+  url: https://scouting.org/merit-badges/architecture
+  used_for: measuring and drawing to scale and an introduction to architecture as a youth bar (rungs 1 and 2; cited, never copied)
+- title: Discover Design
+  publisher: Discover Design (online design challenges for young people)
+  url: https://discoverdesign.org/
+  used_for: design challenges that use models to explore ideas (rungs 3 and 4)
+- title: Model Building skill ladder, hobby knife safety
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/model-building/
+  used_for: the hobby knife and glue safety pattern used at rungs 1 to 4
+- title: Architecture field ladder, rung 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/architecture/
+  used_for: calibration; the top rung meets every can-do of the field's rung 20
+license: CC-BY-4.0
