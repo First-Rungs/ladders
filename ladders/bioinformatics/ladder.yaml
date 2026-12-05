@@ -1,0 +1,158 @@
+id: bioinformatics
+name: Bioinformatics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: bioinformatics
+summary: >
+  Using computing, statistics and public data to answer biological questions,
+  from reading DNA as a four-letter code, to identifying a species from its
+  sequence, to designing, running and defending a reproducible analysis of
+  real sequencing data at the depth of a strong master's graduate.
+why_it_matters: >
+  Medicine, farming, conservation and public health now depend on reading
+  genomes and proteins at scale. AI tools write routine analysis code and
+  predict protein structures; the people who frame good questions, judge
+  those tools against data, keep analyses honest and reproducible and protect
+  the people behind genetic data are the ones the field needs.
+scope: >
+  Sequence and structure analysis, public biological databases, sequencing
+  data workflows (read quality, mapping, variant calling, gene expression),
+  statistics for many tests at once, programming and workflow managers for
+  reproducible pipelines, judging AI tools such as protein structure
+  predictors, data management and submission, and the ethics, privacy and
+  biosecurity of genetic data. It builds on Biology (the living systems and
+  any wet-lab work, which follows the Biology rung 35 Safety Gate), Software
+  Development (programming practice) and Data Science and Analytics (general
+  analysis and statistics). Genetics and Molecular Biology, Microbiology and
+  Artificial Intelligence are their own ladders; clinical genetic counselling
+  and laboratory medicine belong to licensed health fields. A finer rung, 35,
+  is a Safety Gate for human genetic data and paid computing.
+  Beyond 100 (a note, not a rung): leading an independent research program
+  or a bioinformatics core, creating widely used methods or resources, and
+  setting data standards for a field.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, software-development, data-science]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Regeneron ISEF-affiliated fair award, in Computational Biology and Bioinformatics
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    note: About this rung for a student-designed computational project; matches Biology, which places an affiliated fair award in a biology category at 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: iGEM team member on a team that completes the competition
+    issuer: iGEM Foundation
+    rung: 60
+    url: https://igem.org/
+    note: About this rung when the learner did the team's computational or modelling work; the wet-lab work counts on Biology. High school and collegiate teams. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bioinformatics Specialization certificate
+    issuer: University of California San Diego (Coursera)
+    rung: 60
+    url: https://www.coursera.org/specializations/bioinformatics
+    note: About this rung for knowledge of algorithms (sequencing, alignment, evolution, clustering); the hands and heart can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: Regeneron ISEF finalist, in Computational Biology and Bioinformatics
+    issuer: Society for Science
+    rung: 70
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    note: About this rung; matches Biology, which places ISEF finalists at 70. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in bioinformatics, computational biology or biology with a computing concentration
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.onetonline.org/link/summary/15-2099.01
+    note: About this rung when it includes a computational research or capstone project; O*NET's Bioinformatics Technicians profile (Job Zone Four) describes the entry work. Proposal until a maintainer confirms.
+  - credential: Master of Science in Bioinformatics (example, University of Illinois Urbana-Champaign)
+    issuer: Accredited universities (example, University of Illinois Urbana-Champaign)
+    rung: 100
+    url: https://ischool.illinois.edu/degrees-programs/ms-bioinformatics/msbio-learning-outcomes
+    note: About this rung for a master's with a substantial analysis thesis or capstone on real data. The Illinois outcomes are one example, not the standard; any accredited master's in bioinformatics or computational biology fits. Proposal until a maintainer confirms.
+sources:
+  - title: "The ISCB competency framework v. 3: a revised and extended standard for bioinformatics education and training"
+    publisher: International Society for Computational Biology (Bioinformatics Advances)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11646570
+    used_for: defining rungs 80 to 100 (thirteen competencies across bioscience, data science, computer science and professional conduct, with knowledge, skills and attitudes; data management to FAIR standards; data science methods from classical statistics to machine learning; career profiles with required levels); cited, never copied
+  - title: The development and application of bioinformatics core competencies to improve bioinformatics training and education
+    publisher: ISCB Curriculum Task Force, Mulder et al., PLoS Computational Biology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5794068
+    used_for: the competency strands behind rungs 50 to 100 (biology, data generation technologies, statistics, tools, command line and scripting, building software, ethics and society, communication, teamwork) and the user, scientist and engineer personas
+  - title: MS in Bioinformatics learning outcomes
+    publisher: University of Illinois Urbana-Champaign, School of Information Sciences
+    url: https://ischool.illinois.edu/degrees-programs/ms-bioinformatics/msbio-learning-outcomes
+    used_for: one worked example, not the standard, of master's outcomes used to check rungs 90 and 100 (data stewardship, framing a research question, communication, ethics, teamwork, keeping current); no wording reused
+  - title: Bioinformatics Scientists (19-1029.01)
+    publisher: O*NET OnLine, U.S. Department of Labor
+    url: https://www.onetonline.org/link/summary/19-1029.01
+    used_for: rungs 90 and 100 (analyzing large molecular data sets, designing algorithms including machine learning, building software and databases; Job Zone Five)
+  - title: Bioinformatics Technicians (15-2099.01)
+    publisher: O*NET OnLine, U.S. Department of Labor
+    url: https://www.onetonline.org/link/summary/15-2099.01
+    used_for: rungs 70 and 80 (quality checks, database scripts, preparing data for public repositories, training researchers; Job Zone Four, mostly a bachelor's degree)
+  - title: Data access requests, frequently asked questions
+    publisher: dbGaP, National Center for Biotechnology Information
+    url: https://dbgap.ncbi.nlm.nih.gov/FAQs/data-access-requests/
+    used_for: rung 35 Safety Gate and safety entries at 40 to 100 (controlled-access data only through a qualified investigator, an institution's signing official and a data use certification)
+  - title: If DNA test kits are on your holiday shopping list
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/2023/12/if-dna-test-kits-are-your-holiday-shopping-list
+    used_for: rung 35 (genetic data reveals relatives; consumer DNA test privacy)
+  - title: HIPAA home
+    publisher: U.S. Department of Health and Human Services
+    url: https://www.hhs.gov/hipaa/index.html
+    used_for: rungs 35 and 80 (health information privacy rules)
+  - title: International Genome Sample Resource (1000 Genomes Project)
+    publisher: EMBL-EBI
+    url: https://www.internationalgenome.org/
+    used_for: rungs 35 and 40 (an open, consented human variation resource learners may use)
+  - title: Galaxy Training Network
+    publisher: Galaxy Project
+    url: https://training.galaxyproject.org/
+    used_for: rungs 40 and 50 (guided workflows on real data, including variant analysis and transcriptomics)
+  - title: Data Carpentry Genomics lessons
+    publisher: The Carpentries
+    url: https://datacarpentry.github.io/genomics-workshop/
+    used_for: rungs 30 to 50 (project organization, command line, quality control, variant calling, cloud computing)
+  - title: Rosalind
+    publisher: Rosalind project
+    url: https://rosalind.info/problems/locations/
+    used_for: rungs 20 and 25 (first programming problems on sequences); problems cited, never copied
+  - title: Bioinformatics Specialization
+    publisher: University of California San Diego (Coursera)
+    url: https://www.coursera.org/specializations/bioinformatics
+    used_for: rung 60 (algorithms behind sequencing, alignment, molecular evolution and clustering)
+  - title: Barcoding 101
+    publisher: DNA Learning Center, Cold Spring Harbor Laboratory
+    url: https://dnabarcoding101.org/
+    used_for: rung 30 (high school student research in DNA barcoding)
+  - title: Regeneron ISEF categories and subcategories
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    used_for: placing the Computational Biology and Bioinformatics category credentials at 50 and 70
+  - title: AlphaFold Protein Structure Database
+    publisher: Google DeepMind and EMBL-EBI
+    url: https://alphafold.ebi.ac.uk/
+    used_for: rungs 60 and 100 (judging AI structure predictions by their confidence measures)
+  - title: nf-core
+    publisher: nf-core community
+    url: https://nf-co.re/
+    used_for: rungs 60 and 70 (community-curated workflow-manager pipelines)
+  - title: PDB-101
+    publisher: RCSB Protein Data Bank
+    url: https://pdb101.rcsb.org/
+    used_for: rungs 5 and 15 (exploring protein structures)
+  - title: BLAST
+    publisher: National Center for Biotechnology Information
+    url: https://blast.ncbi.nlm.nih.gov/Blast.cgi
+    used_for: rungs 15, 25 and 30 (searching sequences against public databases)
+  - title: Learn.Genetics
+    publisher: University of Utah Genetic Science Learning Center
+    url: https://learn.genetics.utah.edu/
+    used_for: rungs 0 to 20 (DNA, genes and proteins for beginners)
+license: CC-BY-4.0
