@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://firstrungs.org/schema/learner-record.schema.json",
+  "title": "First Rungs learner record (Draft v0.1, open for comment)",
+  "description": "The family's own file for one learner: every parent check, Mentor Check request and record, the mentors the family trusts and the cards it has made. Kept on the family's devices and moved between apps only as a file the parent chooses to send. Signed by the family app that exported it. See docs/LEARNER-RECORD.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol", "type", "learner", "holder", "parent_checks", "requests", "mentor_records", "mentors", "cards", "exported_at", "proof"],
+  "properties": {
+    "protocol": { "const": "first-rungs-learner-record/0.1" },
+    "type": { "const": "learner-record" },
+    "learner": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["learner_id", "nickname"],
+      "description": "Only a random ID and a nickname. No name, age, birthdate, photo, school, location or contact details.",
+      "properties": {
+        "learner_id": { "type": "string", "format": "uuid" },
+        "nickname": { "type": "string", "minLength": 1, "maxLength": 24 }
+      }
+    },
+    "holder": { "$ref": "mentor-check-request.schema.json#/properties/issuer_app" },
+    "parent_checks": { "type": "array", "items": { "$ref": "parent-check.schema.json" } },
+    "requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["status", "request"],
+        "properties": {
+          "status": { "enum": ["open", "answered", "withdrawn", "expired"] },
+          "request": { "$ref": "mentor-check-request.schema.json" }
+        }
+      }
+    },
+    "mentor_records": { "type": "array", "items": { "$ref": "mentor-check-record.schema.json" } },
+    "mentors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["display_name", "public_key", "status", "first_seen_at"],
+        "properties": {
+          "display_name": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "public_key": { "$ref": "mentor-check-request.schema.json#/$defs/ed25519Jwk" },
+          "status": { "enum": ["trusted", "revoked"] },
+          "first_seen_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["card_id", "created_at", "expires_at"],
+        "properties": {
+          "card_id": { "type": "string", "format": "uuid" },
+          "created_at": { "type": "string", "format": "date-time" },
+          "expires_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "exported_at": { "type": "string", "format": "date-time" },
+    "proof": { "$ref": "mentor-check-request.schema.json#/$defs/proof" }
+  }
+}
