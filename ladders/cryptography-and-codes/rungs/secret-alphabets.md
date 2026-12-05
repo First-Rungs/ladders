@@ -28,7 +28,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: book
-  title: The Code Book for Young People (Simon Singh)
+  title: The Code Book (Simon Singh; also published in a version for young people)
   url: https://simonsingh.net/books/the-code-book/
   sponsor: false
 - kind: website

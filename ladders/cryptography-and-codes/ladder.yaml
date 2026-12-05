@@ -7,7 +7,7 @@ version: 1.0.0
 icon: cybersecurity
 summary: Hiding and revealing messages, from a first secret alphabet and signalling codes to binary, how messages cross the internet and breaking simple ciphers while learning why modern encryption is far stronger.
 why_it_matters: Codes and ciphers are a playful way into mathematics, computing and security. A learner who has made and broken ciphers understands why passwords and encryption matter, how information becomes bits, and why getting into someone else's account is wrong even when it is easy.
-scope: Codes and signals (such as Morse code and binary letters), classical ciphers (shift, substitution, keyword and grid ciphers), breaking them by hand with frequency analysis, how computers store and send information as bits and packets, and the first ideas of modern encryption and security. Real security work and testing belong to Cybersecurity; the wider science to Computer Science; secret writing as a craft for stories to Writing.
+scope: Codes and signals (such as Morse code and binary letters), classical ciphers (shift, substitution, keyword and grid ciphers), breaking them by hand with frequency analysis, how computers store and send information as bits and packets, and the first ideas of modern encryption and security. Signalling in depth (Morse by key, semaphore, distress signals) belongs to Morse Code and Signals; real security work and testing belong to Cybersecurity; the wider science to Computer Science; secret writing as a craft for stories to Writing.
 rungs:
 - slug: secret-alphabets
   name: Secret Alphabets
@@ -42,7 +42,7 @@ sources:
 - title: CryptoClub Project
   publisher: University of Chicago and University of Illinois Chicago
   url: https://cryptoclubproject.uchicago.edu/about/about-the-project
-  used_for: cryptography as a route into mathematics for middle grades, and the order of shift, substitution and keyword ciphers and frequency analysis (rungs 1 to 4)
+  used_for: cryptography and secret messages as a route into mathematics for middle grades (rungs 1 to 4)
 - title: CS Unplugged binary and error detection activities
   publisher: University of Canterbury, New Zealand
   url: https://www.csunplugged.org/en/

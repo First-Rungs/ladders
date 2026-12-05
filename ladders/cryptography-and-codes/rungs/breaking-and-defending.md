@@ -30,9 +30,9 @@ prerequisites:
 next: []
 safety:
 - can_do: cryptography-and-codes-4-hands-2
-  why: Practice ranges need an account; a parent or caregiver approves it within the site's sign-up rules, and the learner works only on challenges built for learners, never on real systems.
+  why: Trying security skills on a system without permission can break the law, such as the US Computer Fraud and Abuse Act or the UK Computer Misuse Act, even when nothing is damaged. The learner practises only on a practice range or competition built for learners, or on a device they own, never on a real website or on a school, work or friend's account, device or network. A parent or caregiver approves the range account within its own sign-up rules and knows which platforms the learner uses.
 - can_do: cryptography-and-codes-4-heart-1
-  why: Trying to get into accounts or devices without permission is against the law; the learner practises only where they are invited to.
+  why: Getting into an account or device without the owner's permission is against the law, even with a known password; the learner practises only on practice ranges built for learners.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -48,7 +48,7 @@ ways_to_learn:
   url: https://cs50.harvard.edu/cybersecurity/
   sponsor: false
 - kind: book
-  title: The Code Book for Young People (Simon Singh)
+  title: The Code Book (Simon Singh; also published in a version for young people)
   url: https://simonsingh.net/books/the-code-book/
   sponsor: false
 ---
@@ -73,4 +73,5 @@ Guesses letters with no method; thinks any code can be broken with enough effort
 - `cryptography-and-codes-4-heart-1`: Ask what they would do if they learned a friend's password.
 
 ## Safety
-Practice ranges are approved by a parent or caregiver, within each site's own sign-up rules, and the learner works only on challenges built for learners. Never test anything on a real website, account or device without written permission from its owner; that is against the law.
+- `cryptography-and-codes-4-hands-2`: Trying security skills on a system without permission can break the law, such as the US Computer Fraud and Abuse Act or the UK Computer Misuse Act, even when nothing is damaged. The learner practises only on a practice range or competition built for learners, or on a device they own, never on a real website or on a school, work or friend's account, device or network. A parent or caregiver approves the range account within its own sign-up rules and knows which platforms the learner uses. This follows the Cybersecurity testing rule.
+- `cryptography-and-codes-4-heart-1`: Getting into an account or device without the owner's permission is against the law, even with a known password; the learner practises only on practice ranges built for learners.

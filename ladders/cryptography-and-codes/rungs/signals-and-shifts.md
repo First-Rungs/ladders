@@ -42,7 +42,7 @@ ways_to_learn:
   url: https://gchq.github.io/CyberChef/
   sponsor: false
 - kind: book
-  title: The Code Book for Young People (Simon Singh)
+  title: The Code Book (Simon Singh; also published in a version for young people)
   url: https://simonsingh.net/books/the-code-book/
   sponsor: false
 ---
@@ -66,4 +66,4 @@ Needs the chart for every letter; gives up on a shift cipher without trying all 
 - `cryptography-and-codes-2-heart-1`: Watch them and a partner exchange a short message.
 
 ## Safety
-None for this rung. Light signals are never pointed at eyes, drivers or aircraft.
+None for this rung. Signal with a torch or lamp, never a laser pointer, and never point a light at anyone's eyes, at drivers or at aircraft.

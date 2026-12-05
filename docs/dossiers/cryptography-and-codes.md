@@ -8,11 +8,11 @@
 
 **Automation check.** Tools such as CyberChef break classical ciphers instantly. The ladder asks the learner to do it by hand first, explain the method and judge why modern encryption resists it.
 
-**Safety.** Practice ranges follow the approved online pattern and the Cybersecurity testing rule: learner ranges only, never real systems without written permission. Light signals are never pointed at eyes, drivers or aircraft.
+**Safety.** Practice ranges follow the approved online pattern and the Cybersecurity testing rule: practice ranges built for learners or the learner's own devices only, never real systems. Signalling uses torches or lamps, never laser pointers. Light signals are never pointed at eyes, drivers or aircraft.
 
 **Icon.** Shares the Cybersecurity icon.
 
 ## Sources opened
 - Drafting: search results for the CryptoClub Project.
 - Reused from live ladders: picoCTF, CyberChef, CS50 Cybersecurity, CS Unplugged, Khan Academy, Code.org videos, Signs, Signals, and Codes merit badge (catalog).
-- Not opened: The Code Book for Young People page.
+- Independent Review opened: CryptoClub Project about page, Simon Singh's The Code Book page, Code.org videos, CS50 Cybersecurity, Signs, Signals, and Codes merit badge page.
