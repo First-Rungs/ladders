@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `electric-guitar` Electric Guitar (skill, authored; Arts; counts toward: guitar (this batch); **likely Safety Gate:** volume and hearing) — merged [#369](https://github.com/First-Rungs/ladders/pull/369), review: PASS WITH FIXES (audience-play safety made as strict as DJing; JustinGuitar listings narrowed; example dates removed)
 4. [x] `bass-guitar` Bass Guitar (skill, authored; Arts; counts toward: guitar (this batch)) — merged [#387](https://github.com/First-Rungs/ladders/pull/387), review: PASS WITH FIXES (Guitar 20 reasoning corrected to the parent's scope, fallback 10 named; safety entries moved onto the can-dos they govern; StudyBass labels fixed)
 5. [x] `ukulele` Ukulele (skill, authored; Arts; counts toward: guitar (this batch)) — merged [#408](https://github.com/First-Rungs/ladders/pull/408), review: PASS WITH FIXES
-6. [ ] `drums-and-percussion` Drums and Percussion (field, reference; Arts; parent of: drum-kit-basics, hand-percussion, marching-band; reference: map Trinity Rock & Pop; Rockschool graded exams side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** hearing protection)
+6. [x] `drums-and-percussion` Drums and Percussion (field, reference; Arts; parent of: drum-kit-basics, hand-percussion, marching-band; reference: map Trinity Rock & Pop; Rockschool graded exams side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** hearing protection) — merged [#406](https://github.com/First-Rungs/ladders/pull/406), review: PASS WITH FIXES
 7. [ ] `drum-kit-basics` Drum Kit Basics (skill, authored; Arts; counts toward: drums-and-percussion (this batch); **likely Safety Gate:** hearing protection)
 8. [ ] `hand-percussion` Hand Drums and Percussion (skill, authored; Arts; counts toward: drums-and-percussion (this batch))
 9. [ ] `voice-singing` Voice and Singing (field, reference; Arts; parent of: singing-basics, musical-theater; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music)
@@ -64,6 +64,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - magic-tricks: add `magic-tricks` to `feeds` on theater-acting and public-speaking; ICON-MAP row `magic-tricks,magic-tricks` (new icon drawn).
 - magic-tricks: institutions to consider: Society of American Magicians, International Brotherhood of Magicians, The Magic Circle; replace the National Theatre video link if a public magic-specific video source turns up.
 - Ukulele: add `ukulele` to feeds on Guitar and Music Performance; ICON-MAP row `ukulele,guitar`; extend the sibling-instrument house note (bass and ukulele on Guitar); institutions.csv rows for RSL Awards and London College of Music Examinations if missing.
+- Drums and Percussion: ICON-MAP row `drums-and-percussion,drums-and-percussion`; `feeds` back-link on Music Performance; institutions.csv rows for Percussive Arts Society and RSL Awards if missing; confirm ABRSM ARSM for percussion and Trinity grade RQF levels before promotion; hearing-protection Safety Gate proposed for Drum Kit Basics.
 
 ## Log
 
@@ -76,4 +77,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - bass-guitar: PR #387, PASS WITH FIXES, counts toward guitar 20 (by the parent's scope) and music-performance 20; held entry (no new gate, under AP35); about 6 drafting and 6 review web fetches.
 - magic-tricks: PR #382, PASS WITH FIXES, counts toward theater-acting 10 and public-speaking 10; no trick methods published; about 11 drafting and 8 review web fetches.
 - Ukulele 1.0.0 merged (PR #408). Counts toward Guitar 20 (rung-summary placement, as Bass Guitar) and Music Performance 20 (met whole). No Safety Gate.
+- Drums and Percussion 0.1.0 reference field merged (PR #406). Maps Trinity Rock & Pop Drums, ABRSM Percussion, RSL Drums and Trinity Drum Kit & Percussion by level name, placed as on Guitar and Piano. New icon. No Safety Gate on this ladder.
 
