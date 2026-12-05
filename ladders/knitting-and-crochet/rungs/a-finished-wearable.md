@@ -90,4 +90,4 @@ Twists the join on the first round; trusts a pattern's size without a swatch; th
 Rotary cutters, felting needles and dyeing with heat are not part of this ladder. They wait for the Fiber Arts rung 25 Safety Gate.
 
 ## Credentials
-None at this rung. Finishing this ladder counts toward Fiber Arts rung 20. A 4-H Needle Arts fair exhibit comes after it, near Fiber Arts rung 30.
+None at this rung. Finishing this ladder counts toward Fiber Arts rung 20 as its knitting and crochet part. Every knitting and crochet can-do of Fiber Arts 15 and 20 is met; the backstitch and cross stitch of Fiber Arts 15 (`fiber-arts-15-hands-2`) and the wet felting of Fiber Arts 20 (`fiber-arts-20-hands-3`) are not taught here, so a mentor signing the field rung checks those on the Fiber Arts ladder. A 4-H Needle Arts fair exhibit comes after it, near Fiber Arts rung 30.
