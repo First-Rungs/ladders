@@ -1,0 +1,89 @@
+id: lifesaving
+name: Lifesaving
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: lifesaving
+summary: Helping someone in trouble in the water without becoming a second victim, from spotting trouble and calling for help, through reaching, throwing and rowing assists, to the in-water rescues, escapes and CPR of a certified lifesaving award.
+why_it_matters: Drowning is quick and quiet, and the people closest to it are often other swimmers, not lifeguards. A young person trained in lifesaving knows when to help from the shore, when to go only with a float, and when to wait for help, and carries that judgment to every pool, lake and beach for life.
+scope: 'Lifesaving as taught in recognised lifesaving awards for strong swimmers who are not lifeguards: recognising trouble, calling for help, reaching, throwing and rowing assists, self-rescue, in-water rescues with a buoyant aid, escapes, searching for a submerged person as a team, and CPR, each learned and judged in a certified course (the Scouting America Lifesaving merit badge, the Lifesaving Society Bronze Medallion, American Red Cross water safety and rescue courses). This ladder names what a learner can do; it never teaches a rescue technique. Swimming strokes and the swimming entry standard of a lifeguard course belong to the Swimming skill ladder; certified lifeguarding, guarding a zone and facility emergency plans belong to the Lifeguarding skill ladder and the Swimming and Aquatics field ladder; CPR and AED certification belongs to the CPR and AED ladder; boating and paddling skills belong to their own ladders.'
+rungs:
+- slug: spot-and-call
+  name: Spot and Call
+- slug: reach-throw-row
+  name: Reach, Throw and Row
+- slug: rescue-with-a-float
+  name: Rescue with a Float
+- slug: certified-lifesaver
+  name: Certified Lifesaver
+counts_toward:
+- ladder: aquatics
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  feeds:
+  - aquatics
+  - lifeguarding
+  - cpr
+entry_prerequisites:
+- ladder: swimming
+  rung: strong-strokes
+external_standard: null
+credential_crosswalk:
+- credential: Basic Water Rescue
+  issuer: American Red Cross
+  rung: 2
+  url: https://www.redcross.org/take-a-class/swimming/water-safety
+  note: The Red Cross lists Basic Water Rescue among its water safety certification classes; the match to assists from shore and boat rests on the course name and should be checked against the course itself. A proposal until the Red Cross or a maintainer confirms it.
+- credential: Lifesaving merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/lifesaving/
+  note: Its requirements cover the whole ladder, from reaching and throwing to in-water rescues, escapes, submerged-victim recovery and CPR; rungs 1 to 3 are steps toward it. A proposal until a maintainer confirms it.
+- credential: Bronze Medallion
+  issuer: Lifesaving Society (Canada)
+  rung: 4
+  url: https://lifesavingsociety.com/swimming-lifesaving/lifesaving/bronze-medallion.aspx
+  note: The Society's lifesaving award before assistant lifeguard training (Bronze Cross); it sets its own entry requirements. A proposal until the Lifesaving Society or a maintainer confirms it.
+- credential: CPR certificate (for example Red Cross Adult and Pediatric First Aid/CPR/AED)
+  issuer: American Red Cross, American Heart Association or another recognised provider
+  rung: 4
+  url: https://www.redcross.org/take-a-class/cpr
+  note: Must be current. A proposal until a maintainer confirms it.
+- credential: Bronze Cross (assistant lifeguard)
+  issuer: Lifesaving Society (Canada)
+  rung: 4
+  url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
+  note: The next step after this ladder, not part of it; it begins the move from lifesaving to lifeguarding and sits toward Swimming and Aquatics rung 40. A proposal until the Lifesaving Society or a maintainer confirms it.
+sources:
+- title: Lifesaving merit badge requirements
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/lifesaving/
+  used_for: the topics of the whole ladder (prerequisite swim, reaching, throwing and rowing assists, in-water rescues with and without aids, escapes, submerged-victim recovery, spinal injuries, CPR) and the top rung (topics cited, never copied)
+- title: Bronze Medallion
+  publisher: Lifesaving Society (Canada)
+  url: https://lifesavingsociety.com/swimming-lifesaving/lifesaving/bronze-medallion.aspx
+  used_for: the shape of a lifesaving award between swimming and lifeguarding (knowledge, skills, fitness and judgment strands; risk assessment, land and open-water rescue); the top rung
+- title: Bronze Cross
+  publisher: Lifesaving Society (Canada)
+  url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
+  used_for: where lifesaving ends and lifeguarding begins (assistant lifeguard roles, team search, two-rescuer work), kept above this ladder
+- title: Water Safety Certification and Tips
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/swimming/water-safety
+  used_for: the Red Cross water safety and rescue courses (Basic Water Rescue, Lifeguarding) and the aim of water competency, including knowing how to help others in a water emergency
+- title: Lifeguard Preparation (course prerequisites)
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+  used_for: the swimming entry standard named at the top rung, so the ladder fully meets Swimming and Aquatics rung 30
+- title: Safe Swim Defense
+  publisher: Scouting America
+  url: https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multisport/safe_swim_defense.pdf
+  used_for: qualified supervision, the lookout and the buddy system behind the safety lines on every rung
+license: CC-BY-4.0
