@@ -7,7 +7,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `drawing-and-painting` Drawing and Painting (field, authored; Arts; parent of: sketching, watercolor; youth sources: merit badge: Art; merit badge: Painting; 4-H: Fine Arts) — [PR #129](https://github.com/First-Rungs/ladders/pull/129), review: PASS WITH FIXES
-2. [~] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art)
+2. [~] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art) — PR #137
 3. [ ] `watercolor` Watercolor (skill, authored; Arts; counts toward: drawing-and-painting (this batch); youth sources: merit badge: Painting)
 4. [ ] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art)
 5. [ ] `logo-and-poster-design` Logo and Poster Design (skill, authored; Arts; counts toward: graphic-design; youth sources: merit badge: Graphic Arts)
@@ -45,4 +45,4 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 One line per ladder: id, PR, review verdict, web fetches used.
 
 - drawing-and-painting: PR #129, review PASS WITH FIXES, about 19 web fetches and searches (curl blocked by the session proxy; links checked by web fetch or reused from Illustration).
-- sketching: PR pending, review pending, 4 web searches and 5 web fetches.
+- sketching: PR #137, review pending, 4 web searches and 5 web fetches.
