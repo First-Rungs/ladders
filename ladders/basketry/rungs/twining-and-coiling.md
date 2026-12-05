@@ -32,7 +32,7 @@ next:
     rung: handle-rim-and-tradition
 safety:
   - can_do: basketry-3-heart-1
-    why: "Gathering happens with a parent or mentor present and with the landowner's or land manager's permission; on public land that may mean a permit, which an adult obtains. The learner gathers only plants an adult has identified, avoids poisonous plants such as poison ivy and plants that are rare or protected, and wears gloves for rough or sharp leaves. Pruners, sickles and knives for cutting willow or grasses are used by an adult, or by the learner only after the Heritage Crafts rung 25 Safety Gate."
+    why: "Gathering happens with a parent or mentor present and with the landowner's or land manager's permission; on public land that may mean a permit, which an adult obtains. The learner gathers only plants an adult has identified, avoids poisonous plants such as poison ivy and plants that are rare or protected, and wears gloves for rough or sharp leaves. Pruners and sickles for cutting willow or grasses are used only by an adult on this ladder, and a knife only by an adult or by the learner after the Heritage Crafts rung 25 Safety Gate (which covers knives and awls, not pruners or sickles)."
   - can_do: basketry-3-hands-2
     why: "Coiling uses a blunt tapestry needle. A sharp needle or awl for opening stitches is used only after the Heritage Crafts rung 25 Safety Gate, or by an adult."
 credentials: []
@@ -75,7 +75,7 @@ The twining crosses in different directions; coils spiral loose or cup; stitches
 - `basketry-3-heart-1`: Ask a parent or mentor whether the learner asked permission and how much they took, or see the learner's note of who gave permission.
 
 ## Safety
-- `basketry-3-heart-1`: Gathering happens with a parent or mentor present and with the landowner's or land manager's permission; on public land that may mean a permit, which an adult obtains. The learner gathers only plants an adult has identified, avoids poisonous plants such as poison ivy and plants that are rare or protected, and wears gloves for rough or sharp leaves. Pruners, sickles and knives for cutting willow or grasses are used by an adult, or by the learner only after the Heritage Crafts rung 25 Safety Gate.
+- `basketry-3-heart-1`: Gathering happens with a parent or mentor present and with the landowner's or land manager's permission; on public land that may mean a permit, which an adult obtains. The learner gathers only plants an adult has identified, avoids poisonous plants such as poison ivy and plants that are rare or protected, and wears gloves for rough or sharp leaves. Pruners and sickles for cutting willow or grasses are used only by an adult on this ladder, and a knife only by an adult or by the learner after the Heritage Crafts rung 25 Safety Gate (which covers knives and awls, not pruners or sickles).
 - `basketry-3-hands-2`: Coiling uses a blunt tapestry needle. A sharp needle or awl for opening stitches is used only after the Heritage Crafts rung 25 Safety Gate, or by an adult.
 
 Gathering on someone else's land without their permission, or on public land without checking the rules, is not part of this rung, whatever the material.

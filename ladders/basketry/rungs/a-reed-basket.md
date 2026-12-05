@@ -80,7 +80,7 @@ The base domes or wobbles; the weave stops alternating after one round; the side
 - `basketry-2-heart-1`: Ask a mentor whether the learner caught and undid a mistake, or point to a skipped stake and watch what they do.
 
 ## Safety
-None for this rung. Every cut is made with scissors or by an adult. A blunt packing tool, clothes pegs and a spray bottle are the only other tools. Side cutters, pruners, knives and awls wait for the Heritage Crafts rung 25 Safety Gate or are used by an adult. This is ordinary care, not a Safety Gate.
+None for this rung. Every cut is made with scissors or by an adult. A blunt packing tool, clothes pegs and a spray bottle are the only other tools. Side cutters and pruners are used only by an adult on this ladder; knives and awls are used by an adult, or by the learner only after the Heritage Crafts rung 25 Safety Gate, which covers knives and awls. This is ordinary care, not a Safety Gate.
 
 ## Credentials
 None at this rung. A beginner 4-H Reed Craft exhibit, where a county offers one, sits about here.
