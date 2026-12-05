@@ -1,0 +1,82 @@
+id: teaching
+name: Teaching and Tutoring
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: Helping other people learn, from showing a family member how to do something and tutoring in a program to planning lessons from learning science, earning a teaching license and leading teaching at master level.
+why_it_matters: Every field needs people who can explain, coach and check understanding, and schools face lasting shortages of teachers. AI tutors now explain and quiz on demand, so the field rewards people who build relationships, judge what a learner needs next, keep learners safe and design learning that lasts.
+scope: 'Teaching and tutoring in homes, programs and schools: explaining and demonstrating, checking understanding, lesson and unit design, learning science, managing a group, inclusion and accommodations, assessment, working with families, safeguarding, licensure and professional growth. Care of young children belongs to Early Childhood and Childcare; coaching sport and leading groups to Leadership and coaching ladders. Tutoring and Teaching a Skill are skill ladders that count toward rungs here.'
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - leadership
+  feeds:
+  - early-childhood-and-childcare
+  - leadership
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: International Tutor Training Program Certification, Level 1
+  issuer: College Reading and Learning Association (CRLA)
+  rung: 50
+  url: https://crla.net/page/ittpcrequirements
+  note: earned through a certified college or program tutor training
+- credential: Initial or preliminary state teaching license
+  issuer: state education agencies, one example of many systems
+  rung: 70
+  url: https://ed.stanford.edu/step
+  note: earned after a teacher preparation program, student teaching and the state's exams
+- credential: Master's degree in education with a teaching credential (for example, the Stanford Teacher Education Program)
+  issuer: accredited universities, one example of many
+  rung: 100
+  url: https://ed.stanford.edu/step
+- credential: National Board Certification
+  issuer: National Board for Professional Teaching Standards
+  rung: 100
+  url: https://www.nbpts.org/certification/five-core-propositions/
+  note: for experienced licensed teachers; follows rung 100 in practice
+sources:
+- title: Stanford Teacher Education Program (STEP)
+  publisher: Stanford Graduate School of Education
+  url: https://ed.stanford.edu/step
+  used_for: defining rungs 70 to 100 (a year of clinical placement alongside coursework, leading to a master's degree and a preliminary teaching credential)
+- title: Five Core Propositions
+  publisher: National Board for Professional Teaching Standards
+  url: https://www.nbpts.org/certification/five-core-propositions/
+  used_for: 'what accomplished teaching looks like at rungs 80 to 100: commitment to learners, knowing the subject and how to teach it, managing and monitoring learning, reflecting on practice and working in learning communities (cited, never copied)'
+- title: Educator Standards (InTASC Model Core Teaching Standards)
+  publisher: Council of Chief State School Officers
+  url: https://learning.ccsso.org/educator-standards
+  used_for: the areas a beginning teacher must master (the learner and learning, content, instructional practice, professional responsibility) (rungs 40 to 80)
+- title: The Science of Learning
+  publisher: Deans for Impact
+  url: https://www.deansforimpact.org/tools-and-resources/the-science-of-learning
+  used_for: learning science a tutor and teacher can use (rungs 25 to 60)
+- title: International Tutor Training Program Certification requirements
+  publisher: College Reading and Learning Association
+  url: https://crla.net/page/ittpcrequirements
+  used_for: the content of tutor training (rungs 20 to 50)
+- title: Tutors (25-3041.00)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/25-3041.00
+  used_for: the tasks of tutoring and teaching work (rungs 50 to 90)
+license: CC-BY-4.0
