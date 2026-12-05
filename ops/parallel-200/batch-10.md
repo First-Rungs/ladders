@@ -1,0 +1,40 @@
+# Batch 10: Words, stories and history
+
+Owner: parallel drafting thread 10. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
+
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+
+## Ladders
+
+1. [ ] `essay-writing` Essay Writing (skill, authored; Language & communication; counts toward: writing; youth sources: merit badge: Communication)
+2. [ ] `keyboarding` Keyboarding (skill, authored; Language & communication; counts toward: writing)
+3. [ ] `speech-giving` Giving a Speech (skill, authored; Language & communication; counts toward: public-speaking, leadership; youth sources: merit badge: Public Speaking)
+4. [ ] `read-aloud` Reading Aloud (skill, authored; Language & communication; counts toward: reading, public-speaking; youth sources: merit badge: Reading)
+5. [ ] `debate-basics` Debate (skill, authored; Language & communication; counts toward: debate-and-rhetoric, public-speaking)
+6. [ ] `research-and-citation` Research and Citation (skill, authored; Language & communication; counts toward: writing, history, family-history; youth sources: merit badge: Scholarship)
+7. [ ] `creative-writing` Creative Writing (field, authored; Language & communication; parent of: storytelling, poetry; youth sources: 4-H: Fine Arts)
+8. [ ] `storytelling` Storytelling (skill, authored; Language & communication; counts toward: public-speaking, family-history, creative-writing (this batch); youth sources: merit badge: Communication)
+9. [ ] `poetry` Poetry (skill, authored; Language & communication; counts toward: creative-writing (this batch))
+10. [ ] `journalism` Journalism (field, authored; Language & communication; parent of: interviewing; youth sources: merit badge: Journalism)
+11. [ ] `interviewing` Interviewing (skill, authored; Language & communication; counts toward: family-history, journalism (this batch); youth sources: merit badge: Journalism; merit badge: Genealogy)
+12. [ ] `building-a-family-tree` Building a Family Tree (skill, authored; Heritage & history; counts toward: family-history; youth sources: merit badge: Genealogy)
+13. [ ] `record-research` Record Research (skill, authored; Heritage & history; counts toward: family-history, history; youth sources: merit badge: Genealogy)
+14. [ ] `archives-and-records` Archives and Records (field, authored; Heritage & history; parent of: record-research, photo-and-document-preservation)
+15. [ ] `photo-and-document-preservation` Photo and Document Preservation (skill, authored; Heritage & history; counts toward: family-history, archives-and-records (this batch))
+16. [ ] `museum-curation` Museum Curation and Conservation (field, authored; Heritage & history; parent of: photo-and-document-preservation; youth sources: merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting)
+17. [ ] `local-history` Local History (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: American Heritage)
+18. [ ] `railroading` Railroading (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Railroading)
+19. [ ] `archaeology` Archaeology (field, authored; Heritage & history; parent of: archaeology-fieldwork; youth sources: merit badge: Archaeology; 4-H: Social Science; **likely Safety Gate:** site law and permits)
+20. [ ] `archaeology-fieldwork` Archaeology Fieldwork (skill, authored; Heritage & history; counts toward: archaeology (this batch); youth sources: merit badge: Archaeology; **likely Safety Gate:** permits; never dig without a licensed archaeologist)
+
+## Held for Jordan
+
+Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
+
+## Follow-ups for the consolidation pass
+
+Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
+
+## Log
+
+One line per ladder: id, PR, review verdict, web fetches used.

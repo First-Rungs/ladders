@@ -1,0 +1,40 @@
+# Batch 04: Animals, farm, kitchen and money
+
+Owner: parallel drafting thread 04. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
+
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+
+## Ladders
+
+1. [ ] `animal-training-and-care` Animal Training and Care (field, authored; Outdoors; parent of: pet-care, dog-care; youth sources: merit badge: Dog Care; merit badge: Pets; 4-H: Animals: Companions)
+2. [ ] `pet-care` Pet Care (skill, authored; Outdoors; counts toward: veterinary-medicine, animal-training-and-care (this batch); youth sources: merit badge: Pets)
+3. [ ] `dog-care` Dog Care and Training (skill, authored; Outdoors; counts toward: animal-training-and-care (this batch); youth sources: merit badge: Dog Care; 4-H: Animals: Companions; **likely Safety Gate:** bites; unfamiliar dogs)
+4. [ ] `meal-planning` Meal Planning (skill, authored; Food & farming; counts toward: nutrition, culinary-arts; youth sources: merit badge: Cooking)
+5. [ ] `bread-baking` Bread Baking (skill, authored; Food & farming; counts toward: baking-and-pastry, culinary-arts; youth sources: 4-H: Foods)
+6. [ ] `knife-skills` Knife Skills (skill, authored; Food & farming; counts toward: culinary-arts; youth sources: merit badge: Cooking; **likely Safety Gate:** knives (Culinary rung 15 pattern))
+7. [ ] `food-handling` Food Safety and Handling (skill, reference; Food & farming; counts toward: culinary-arts; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: 4-H: Foods; **likely Safety Gate:** food handler card; reference)
+8. [ ] `food-preservation` Food Preservation (canning, drying, freezing) (skill, authored; Food & farming; counts toward: culinary-arts, nutrition; youth sources: 4-H: Foods; **likely Safety Gate:** home canning and botulism; tested recipes only)
+9. [ ] `crop-farming` Crop Farming (field, authored; Food & farming; parent of: beekeeping, farm-mechanics; youth sources: 4-H: Agriculture; merit badge: Farm Mechanics)
+10. [ ] `beekeeping` Beekeeping (skill, authored; Food & farming; counts toward: biology, crop-farming (this batch); youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stings and allergy)
+11. [ ] `farm-mechanics` Farm Mechanics (skill, authored; Food & farming; counts toward: crop-farming (this batch); youth sources: merit badge: Farm Mechanics; **likely Safety Gate:** farm machinery; federal farm youth rules)
+12. [ ] `livestock-and-ranching` Livestock and Ranching (field, authored; Food & farming; parent of: raising-poultry; youth sources: 4-H: Animals: Large Livestock; 4-H: Animals: Small Animals; merit badge: Animal Science; **likely Safety Gate:** large animals, machinery)
+13. [ ] `raising-poultry` Raising Poultry (skill, authored; Food & farming; counts toward: livestock-and-ranching (this batch); youth sources: 4-H: Animals: Small Animals; **likely Safety Gate:** Salmonella hygiene)
+14. [ ] `equestrian` Horsemanship and Equestrian (field, authored; Outdoors; parent of: horseback-riding; youth sources: merit badge: Horsemanship; 4-H: Animals: Horse/Pony; **likely Safety Gate:** riding: helmet, certified instructor)
+15. [ ] `horseback-riding` Horseback Riding (skill, authored; Outdoors; counts toward: equestrian (this batch); youth sources: merit badge: Horsemanship; 4-H: Animals: Horse/Pony; **likely Safety Gate:** riding: helmet, certified instructor)
+16. [ ] `budgeting` Budgeting (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management)
+17. [ ] `saving-and-investing` Saving and Investing (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management)
+18. [ ] `starting-a-small-business` Starting a Small Business (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship; 4-H: Career Readiness)
+19. [ ] `selling` Selling (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Salesmanship)
+20. [ ] `bookkeeping` Bookkeeping (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship)
+
+## Held for Jordan
+
+Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
+
+## Follow-ups for the consolidation pass
+
+Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
+
+## Log
+
+One line per ladder: id, PR, review verdict, web fetches used.
