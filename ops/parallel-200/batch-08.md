@@ -19,7 +19,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 11. [x] `statistics-basics` Data and Statistics Basics (skill, authored; Sciences & math; counts toward: data-science (this batch)) · merged: [#214](https://github.com/First-Rungs/ladders/pull/214) · review: PASS WITH FIXES
 12. [x] `industrial-design` Industrial and Product Design (field, authored; Arts; parent of: 3d-modeling, 3d-printing, inventing; youth sources: merit badge: Inventing; merit badge: Model Design and Building) · merged: [#202](https://github.com/First-Rungs/ladders/pull/202) · review: PASS WITH FIXES (Safety Gate held)
 13. [x] `3d-fabrication` Digital Fabrication (3D printing, laser, CNC router) (field, authored; Trades & making; parent of: 3d-modeling, 3d-printing; youth sources: merit badge: Model Design and Building; 4-H: STEM; **likely Safety Gate:** machines, resins, lasers) · merged: [#220](https://github.com/First-Rungs/ladders/pull/220) · review: PASS WITH FIXES
-14. [ ] `3d-modeling` 3D Modeling (CAD) (skill, authored; Technology; counts toward: 3d-fabrication (this batch), industrial-design (this batch); youth sources: merit badge: Drafting)
+14. [x] `3d-modeling` 3D Modeling (CAD) (skill, authored; Technology; counts toward: 3d-fabrication (this batch), industrial-design (this batch); youth sources: merit badge: Drafting) · merged: [#238](https://github.com/First-Rungs/ladders/pull/238) · review: PASS WITH FIXES
 15. [ ] `3d-printing` 3D Printing (skill, authored; Trades & making; counts toward: 3d-fabrication (this batch), industrial-design (this batch); youth sources: 4-H: STEM; **likely Safety Gate:** hot ends, resin printers)
 16. [ ] `inventing` Inventing (skill, authored; Business & money; counts toward: entrepreneurship, industrial-design (this batch); youth sources: merit badge: Inventing)
 17. [ ] `teaching` Teaching and Tutoring (field, authored; Leadership & service; parent of: tutoring, teaching-a-skill, disability-awareness; youth sources: 4-H: Leadership Development)
@@ -52,6 +52,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `industrial-design`: add back-links when 3d-fabrication lands; graphic-design and entrepreneurship may add industrial-design to builds_on.
 - `statistics-basics`: data-science, ai-literacy, coding-basics: add statistics-basics to builds_on (back-link)
 - `3d-fabrication`: catalog row 47 name to 'Digital Fabrication'; robotics and entrepreneurship may add 3d-fabrication to builds_on; institutions rows for SME, NIMS, Fab Academy, Penn State if missing
+- `3d-modeling`: ICON-MAP row 3d-modeling,industrial-design; 3d-fabrication and industrial-design may add 3d-modeling back-links; catalog parent cad-and-drafting has no ladder yet
 
 ## Log
 
@@ -69,3 +70,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `industrial-design`: [#202](https://github.com/First-Rungs/ladders/pull/202), review PASS WITH FIXES (Safety Gate held), 5 drafting + 6 review web fetches.
 - `statistics-basics`: [#214](https://github.com/First-Rungs/ladders/pull/214), review PASS WITH FIXES, 2 drafting + 4 review web fetches.
 - `3d-fabrication`: [#220](https://github.com/First-Rungs/ladders/pull/220), review PASS WITH FIXES (Safety Gate held), 6 drafting + 5 review web fetches.
+- `3d-modeling`: [#238](https://github.com/First-Rungs/ladders/pull/238), review PASS WITH FIXES, 4 review web fetches web fetches.
