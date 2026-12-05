@@ -12,6 +12,10 @@ can_dos:
   facet: head
   text: Can sort everyday tools into ones that learn from data and ones that follow fixed rules a person wrote, and explain the difference.
   mentor_check: Give them five tools and ask which learn and which follow rules.
+- id: ai-literacy-2-head-3
+  facet: head
+  text: Can explain how a computer turns a picture into numbers and a sound into a wave it can measure, and why that sensing fails in poor light or noise.
+  mentor_check: Ask how their sorter sees a picture and why it struggled with a dark or noisy example.
 - id: ai-literacy-2-hands-1
   facet: hands
   text: Can train a simple picture or sound sorter with a no-code tool and test it on new examples it never saw.
@@ -48,7 +52,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner trains a small sorter by example and sees for themself how the examples shape what it learns. They tell learning tools from fixed-rule tools and notice when lopsided examples make a tool unfair.
+The learner trains a small sorter by example and sees for themself how the examples shape what it learns. They know a computer senses pictures and sounds as numbers, tell learning tools from fixed-rule tools and notice when lopsided examples make a tool unfair.
 
 ## What it looks like
 The learner trains a sorter to tell recycling from trash with a no-code tool. It fails on a crumpled can, so they add more varied pictures, test again on objects it has never seen and explain why the first version failed.
@@ -62,6 +66,7 @@ Tests only on the training pictures; blames the tool when the examples were the 
 ## How a mentor checks it
 - `ai-literacy-2-head-1`: Ask what would happen if all their training pictures of one kind were taken in the same room.
 - `ai-literacy-2-head-2`: Give them five tools and ask which learn and which follow rules.
+- `ai-literacy-2-head-3`: Ask how their sorter sees a picture and why it struggled with a dark or noisy example.
 - `ai-literacy-2-hands-1`: Watch them train it and then test it with examples you bring.
 - `ai-literacy-2-heart-1`: Ask what group their sorter fails for and what they changed.
 

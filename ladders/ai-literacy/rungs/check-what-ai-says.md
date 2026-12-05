@@ -38,7 +38,7 @@ ways_to_learn:
   url: https://www.checkology.org/
   sponsor: false
 - kind: video
-  title: Crash Course Artificial Intelligence (PBS Digital Studios)
+  title: Crash Course Artificial Intelligence (CrashCourse, YouTube playlist)
   url: https://www.youtube.com/playlist?list=PL8dPuuaLjXtO65LeD2p4_Sb5XQ51par_b
   sponsor: false
 ---

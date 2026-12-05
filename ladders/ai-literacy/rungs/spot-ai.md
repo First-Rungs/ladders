@@ -24,7 +24,9 @@ prerequisites: []
 next:
 - ladder: ai-literacy
   rung: teach-by-example
-safety: []
+safety:
+- can_do: ai-literacy-1-hands-1
+  why: Chatbots and voice assistants keep what is said to them, and many require a parent's permission for younger users. A parent or caregiver chooses and sets up the tool and stays beside the learner.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -60,4 +62,4 @@ Treats a chatbot as a person who knows them; types a full name or school into a 
 - `ai-literacy-1-heart-1`: Ask what they would never type into a chatbot and why.
 
 ## Safety
-An adult is beside the learner for any chatbot use at this rung. Which AI tools a child may use, and with which accounts, is the parent's or caregiver's choice.
+An adult is beside the learner for any chatbot use at this rung (`ai-literacy-1-hands-1`). Chatbots and voice assistants keep what is said to them, and many require a parent's permission for younger users. Which AI tools a child may use, and with which accounts, is the parent's or caregiver's choice.
