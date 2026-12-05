@@ -34,7 +34,7 @@ next:
     rung: brooding-chicks
 safety:
   - can_do: raising-poultry-1-head-3
-    why: "Public health advice warns that chicks, ducklings and adult birds often carry Salmonella even when they look clean. Young children watch chicks and ducklings but do not hold them, and an adult supervises the learner around birds and while they wash. Birds never come into the kitchen or where food is made or eaten."
+    why: "Public health advice warns that chicks, ducklings and adult birds often carry Salmonella even when they look clean. The youngest learners watch chicks, ducklings and other poultry but do not touch or hold them, as the CDC advises, and an adult supervises the learner around birds and while they wash. Birds never come into the kitchen or where food is made or eaten."
   - can_do: raising-poultry-1-hands-1
     why: "Candling is done by the teacher, leader or another adult running the incubator, who decides whether the learner may hold the candler. Eggs come out of the incubator only as briefly as the hatch plan allows."
   - can_do: raising-poultry-1-heart-1
@@ -77,6 +77,6 @@ Cuddles or kisses a chick, eats a snack beside the brooder, forgets to wash, tap
 
 ## Safety
 
-- `raising-poultry-1-head-3`: Salmonella hygiene comes first on this ladder. Young children watch chicks but do not hold them, and an adult supervises around birds and at the sink. No birds in the kitchen.
+- `raising-poultry-1-head-3`: Salmonella hygiene comes first on this ladder. The youngest learners watch chicks, ducklings and other poultry but do not touch or hold them, and an adult supervises around birds and at the sink. No birds in the kitchen.
 - `raising-poultry-1-hands-1`: The adult running the hatch handles the eggs and the candler.
 - `raising-poultry-1-heart-1`: Pecks and scratches are washed and told to an adult.
