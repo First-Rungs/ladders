@@ -1,0 +1,59 @@
+id: robotics-competitions
+name: Robotics Competitions
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: robotics
+summary: Taking part in team robotics competitions, from a first team challenge with a kit robot to scoring runs on a game field, engineering notebooks and judging, safe driving and pit work, and building and tuning a competition robot with a team.
+why_it_matters: Robotics competitions put engineering, programming, teamwork and public speaking under real deadlines. Teams learn to plan, test, explain their choices to judges and recover from failure in front of people, and many engineers and programmers trace their start to a school or club robotics team.
+scope: 'Team robotics competitions and the skills they reward: working as a team, game rules and strategy, scoring runs, engineering notebooks and judging interviews, driving and pit crew work, robot inspection, safe tools and batteries at events, and building, programming and tuning a competition robot. The engineering itself is the Robotics field ladder; building robots outside competition belongs to Robot Building.'
+rungs:
+- slug: team-challenge
+  name: Team Challenge
+- slug: scoring-runs
+  name: Scoring Runs
+- slug: notebook-and-judging
+  name: Notebook and Judging
+- slug: drive-team-and-pit
+  name: Drive Team and Pit
+- slug: competition-robot-team
+  name: Competition Robot Team
+counts_toward:
+- ladder: robotics
+  rung: 50
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - robot-building
+  - block-coding
+  feeds:
+  - robotics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: FIRST programs (FIRST LEGO League, FIRST Tech Challenge, FIRST Robotics Competition)
+  publisher: FIRST
+  url: https://www.firstinspires.org/programs
+  used_for: the progression of team programs from early grades to high school, and the role of coaches, mentors and core values (all rungs)
+- title: Which RECF competition do I choose
+  publisher: Robotics Education & Competition Foundation
+  url: https://kb.roboticseducation.org/hc/en-us/articles/41245156637975-Which-RECF-Competition-Do-I-Choose
+  used_for: the VEX competition levels from elementary to university (all rungs)
+- title: Get Started Notebooking
+  publisher: Robotics Education & Competition Foundation
+  url: https://kb.roboticseducation.org/hc/en-us/articles/8374007847575-Get-Started-Notebooking
+  used_for: what an engineering notebook records and how judges use it (rung 3)
+- title: Robotics merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/robotics/
+  used_for: robot safety, design and competition as a youth bar (rungs 1 to 3; cited, never copied)
+- title: Robotics field ladder, rungs 10 to 50
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/robotics/
+  used_for: calibration; the top rung meets every can-do of the field's rung 50, and rung 4 carries the rung 35 battery and live-robot safety
+license: CC-BY-4.0

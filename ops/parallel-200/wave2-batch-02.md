@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [ ] `trampoline` Trampoline (skill, authored; Athletics; counts toward: gymnastics (this batch); **likely Safety Gate:** one jumper at a time, no flips without a coach)
 4. [ ] `parkour` Parkour (skill, authored; Athletics; counts toward: gymnastics (this batch), fitness-and-strength; **likely Safety Gate:** heights and rooftops never; coached gym first)
 5. [x] `martial-arts` Martial Arts (field, authored; Athletics; parent of: karate, taekwondo, judo, wrestling, self-defense-basics; **likely Safety Gate:** sparring and contact; protective gear) · PR https://github.com/First-Rungs/ladders/pull/316 · review: PASS WITH FIXES
-6. [ ] `karate` Karate (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring)
+6. [x] `karate` Karate (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring) · PR https://github.com/First-Rungs/ladders/pull/363 · review: PASS WITH FIXES
 7. [ ] `taekwondo` Taekwondo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring)
 8. [ ] `judo` Judo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** throws and falls; chokes and locks age limits)
 9. [ ] `wrestling` Wrestling (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** weight cutting never; skin infections)
@@ -51,6 +51,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `tumbling`: add `tumbling` to `feeds` on gymnastics; ICON-MAP row `tumbling,tumbling`; counts_toward gymnastics 10 rests on the one-strand precedent (floor only); map the Trampoline and Tumbling program levels rung by rung once a coach or the code is read.
 
+- `karate`: add `karate` to `feeds` on martial-arts; ICON-MAP row `karate,karate`; institutions.csv row for the World Karate Federation if missing; optionally add "never at home or with friends" to the Martial Arts rung 25 gate at its next revision.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -60,3 +62,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `yoga`: PR #321, PASS WITH FIXES, skill, 23 can-dos, counts toward fitness-and-strength 20 (one strand)
 
 - `tumbling`: PR #361, PASS WITH FIXES, skill, 23 can-dos, counts toward gymnastics 10 (floor strand)
+
+- `karate`: PR #363, PASS WITH FIXES, skill, 27 can-dos, counts toward martial-arts 25; kumite covered by the Martial Arts 25 gate
