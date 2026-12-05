@@ -43,7 +43,7 @@ credentials: []
 ways_to_learn:
 - kind: course
   title: Brand New Brand (CalArts, Coursera)
-  url: https://www.coursera.org/learn/brand
+  url: https://www.coursera.org/learn/brand-new-brand
   sponsor: false
 - kind: tool
   title: Inkscape (free vector drawing program)
