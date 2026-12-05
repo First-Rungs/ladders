@@ -65,7 +65,7 @@ On the way to school the learner says, "That one has needles in bunches, so it i
 A short list or drawing of trees the learner can name near home, with the clue for each, and a parent or mentor who has seen them sort leaves and name trees on a walk (parent-attested).
 
 ## Not yet
-Calls every conifer a "Christmas tree"; names trees only by size or colour; pulls leaves off living branches; touches vines without looking; puts nuts or berries in their mouth.
+Calls every conifer a pine; names trees only by size or color; pulls leaves off living branches; touches vines without looking; puts nuts or berries in their mouth.
 
 ## How a mentor checks it
 - `tree-identification-1-head-1`: Point to two trees on a walk and ask which is a broadleaf and which a conifer, and what each will look like in winter.

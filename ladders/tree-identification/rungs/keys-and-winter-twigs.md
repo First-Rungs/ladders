@@ -11,7 +11,7 @@ can_dos:
   - id: tree-identification-3-head-2
     facet: head
     text: "Can name the parts of a winter twig used to identify trees (end bud and side buds, bud scales, leaf scars and the bundle scars inside them, and pith), and name the common trees of their region with opposite branching, such as maples, ashes and dogwoods."
-    mentor_check: "Hand them a winter twig and ask them to point to each part and say whether its buds are opposite or alternate."
+    mentor_check: "Hand them a winter twig and ask them to point to each part and say whether its buds are opposite or alternate, then ask which common local trees have opposite branching."
   - id: tree-identification-3-hands-1
     facet: hands
     text: "Can work an unfamiliar tree through a dichotomous key for their region to genus or species, writing down each choice, and confirm the name against a species factsheet."
@@ -69,7 +69,7 @@ Skips steps in the key or jumps to the picture; cannot find a leaf scar or tell 
 
 ## How a mentor checks it
 - `tree-identification-3-head-1`: Ask them to walk you through the first few choices in a tree key and say what they would do if neither statement fits their twig.
-- `tree-identification-3-head-2`: Hand them a winter twig and ask them to point to each part and say whether its buds are opposite or alternate.
+- `tree-identification-3-head-2`: Hand them a winter twig and ask them to point to each part and say whether its buds are opposite or alternate, then ask which common local trees have opposite branching.
 - `tree-identification-3-hands-1`: Give them a tree they have not keyed before, watch them key it, and ask them to show the factsheet that confirms it.
 - `tree-identification-3-hands-2`: On a winter walk, point to bare trees and ask them to name each and say which features they used.
 - `tree-identification-3-heart-1`: Look in their notebook for trees named only to genus, and ask what features would take them further.

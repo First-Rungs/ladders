@@ -26,7 +26,7 @@ can_dos:
     mentor_check: "Have them use the app on one tree, then ask whether the guide agrees and what feature settles it."
   - id: tree-identification-2-heart-1
     facet: heart
-    text: "Can return to the same tree in another season and add what changed (buds, flowers, fruit, leaf colour) to their notebook without being reminded."
+    text: "Can return to the same tree in another season and add what changed (buds, flowers, fruit, leaf color) to their notebook without being reminded."
     mentor_check: "Ask a parent or leader whether the learner went back to the tree on their own, and read the added entry."
 prerequisites:
   - ladder: tree-identification
