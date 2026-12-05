@@ -1,0 +1,39 @@
+# Review: Building a Family Tree 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review (did not write the draft). Pull request #216, branch `parallel-10/building-a-family-tree`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (117 pass, 0 failures), `npm run check` (150 ladders, all checks pass), `node site/build.mjs` (150 ladders, 1233 rung pages). `api/_ladders.js` unchanged.
+2. **Format.** Skill ladder with four named rungs: A First Chart, A Sourced Tree, Growing and Checking the Tree, Sharing the Tree. After fixes each rung has 4 or 5 can-dos with head, hands and heart present, IDs `building-a-family-tree-<order>-<facet>-<n>`, each starting "Can" with a mentor check. Required headings present. No ages, percentages, points, "kid(s)", Patrol Family idiom or hype words. Credit is First Rungs. `icon: family-history` shares the parent's icon, as the batch brief allows for a field's natural first step.
+3. **Rung logic.** Chart from what relatives know, then a tree in software with a citation on every fact and a first record, then extending lines with records and weighing conflicts and merges, then sharing as charts, reports and GEDCOM and working on shared trees under a code of ethics. Each is a real step up, and rung 1 is an open entry point.
+4. **Calibration against Family History 10 to 50.** Rung 1 sits near Family History 10 (pedigree chart to grandparents). Rung 3's weighing of records (who made it, when, how they knew) matches Family History 50 head-1, and rung 4 points next to Family History 50, which is right: the top of this ladder reaches into 50 on the tree strand but has no research plan, log, transcription or work past the indexes, which Family History 50 and Record Research hold. The claim of Family History 40 was not met whole as drafted (finding 1) and is after the fixes.
+5. **Neighbours.** No overlap problem with Oral History or Interviewing (both count toward Family History 30, which is all interviewing; this ladder only asks relatives for names, dates and photo labels, not recorded interviews). Research and Citation teaches citing and judging sources in general; this ladder applies that to genealogical citations and records, without repeating its can-dos.
+6. **Sources.** Opened: FamilySearch Family tree basics (exists; an index of beginner Family Tree lessons, see finding 2), FamilySearch's video tutorials blog post (exists; points beginners to free on-demand RootsTech classes), and the RootsTech Beginner's Track page (exists; recorded Getting Started and FamilySearch 101 sessions; the post above supports "free"). Gramps: gramps-project.org refused two automated fetches; one search confirmed it is the project's home page for free, open source genealogy software, but the page itself and its GEDCOM support are unverified in this review. Links already live in other ladders were not reopened and are unverified here: Genealogy merit badge, FamilySearch Family Tree, Research Wiki, Genealogical Proof Standard article, National Archives genealogy resources, BCG ethics and standards. The merit badge is cited only as a Scouting America program, never as First Rungs' own.
+7. **Originality.** Can-dos, summaries and bodies are First Rungs' own wording; nothing is copied from FamilySearch, BCG or Scouting America.
+8. **Safety.** No Safety Gate, correctly: there is no physical risk. The real risks (online accounts while a minor, privacy of living people, upsetting discoveries) are handled by a safety entry on rung 2 (parent sets up or approves any online genealogy account) and by rung 3 heart-1 (a trusted adult before sharing a surprise). No DNA testing in this ladder, as Family History requires a parent's consent for that.
+9. **Automation check.** Genealogy software and online trees now suggest record hints and duplicate matches routinely. The draft's dossier said rungs 2 to 4 ask the learner to check these, but no can-do did; rung 3 hands-2 now asks the learner to judge suggested hints and duplicates and record the reason (finding 3).
+
+## Findings, ranked
+1. **Family History 40 not met whole (fixed).** Family History 40 has six can-dos: name the main kinds of records and where they are kept; find a person in an indexed online collection and save a copy with its source; a sourced tree of at least three generations; scan photos and documents with useful file names and more than one copy; keep living relatives private; label people in old photos while someone can still name them. The draft met only the tree and privacy can-dos, and the dossier admitted the scanning and labelling gap. Under the rule every precedent follows (the field rung the top rung meets whole; see the Oral History and Storytelling reviews), the claim was not justified. No lower Family History rung was met whole either (10 asks for a recorded conversation and credit for the teller; 20 for reading and handling old documents; 30 for interviews). Basic scanning and photo labelling belong naturally in a family tree, so they were added rather than dropping the claim: rung 1 heart-2 (label photos with who named the people), rung 2 hands-2 reworded (indexed online collection, copy saved with collection and page), rung 2 hands-3 (scan, name, attach and back up), rung 3 head-2 (kinds of records and where kept). The scope now says Photo and Document Preservation holds storage, handling and repair of originals. Family History 40 is now met whole.
+2. **Family tree basics misdescribed (fixed).** The source note said it covers chart conventions. The page is an index of beginner lessons on the FamilySearch Family Tree (pedigree views, adding information) with a roadmap; it does not set out chart, name, date or place conventions. `used_for` corrected; it stays a fair rung 1 learning link. The naming conventions in rung 1 hands-2 are standard practice and are still supported by the Research Wiki (unverified here).
+3. **Automation claim not carried into a can-do (fixed).** Rung 3 hands-2 now covers judging software hints and duplicate suggestions, with a matching mentor check and not-yet sign.
+4. **Rung 2 example was one long sentence (fixed).** Split into three, and extended for the new can-dos.
+5. **Gramps page unverified (open, not blocking).** The site refuses automated fetches; the nightly link check may flag it.
+6. **RootsTech Beginner's Track sponsor (minor, not changed).** The page says the track is sponsored by BYU. This is the host's sponsor, not a First Rungs sponsor, so `sponsor: false` stays right.
+
+## Fixes made
+- `ladders/building-a-family-tree/rungs/first-chart.md`: new `building-a-family-tree-1-heart-2` (labelling people in old photos); summary, example, evidence and not-yet updated.
+- `ladders/building-a-family-tree/rungs/sourced-tree.md`: `-2-hands-2` reworded to an indexed online collection with a saved, sourced copy; new `-2-hands-3` (scanning, naming, attaching and backing up); summary, example, evidence and not-yet updated.
+- `ladders/building-a-family-tree/rungs/growing-and-checking.md`: new `-3-head-2` (kinds of records and where kept); `-3-hands-2` reworded to judging software hints and duplicates; not-yet updated.
+- `ladders/building-a-family-tree/ladder.yaml`: scope states the scanning and labelling boundary and that Family History 40 is met whole; Family tree basics `used_for` corrected.
+- `docs/dossiers/building-a-family-tree.md`: counts-toward reasoning, automation check and review notes on sources opened.
+
+## Follow-ups
+- Consolidation pass: add `building-a-family-tree` to `feeds` on Family History.
+- When Photo and Document Preservation is drafted, it should build on this ladder's basic scanning and labelling (rung 2 hands-3, rung 1 heart-2) rather than repeat them.
+- Gramps link for the nightly link check.
+
+## Ready to merge
+Yes, as a Draft. No Safety Gate and no ruling needed.
