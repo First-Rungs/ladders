@@ -1,0 +1,68 @@
+id: knots-and-lashings
+name: Knots and Lashings
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: knots-and-lashings
+summary: >
+  Tying and trusting the right knot for a camp or dock job, finishing and caring for rope, lashing poles together, and building a small camp gadget alone and a low pioneering-style structure with a team under a qualified adult.
+why_it_matters: >
+  Rope work is old, hands-on craft that every camper, sailor and builder uses, and no app ties a knot. Learned in order and with an adult in charge, it teaches patience, care for tools and teamwork, and it teaches where rope work stops: no knot on this ladder ever holds a person.
+scope: >
+  Camp and boat-dock ropework as taught in youth outdoor programs: eight basic knots, finishing and fusing rope ends with an adult, coiling and stowing, the cleat hitch and boat lines at a dock, four lashings (square, diagonal, shear, tripod), a camp gadget and a low team structure under a qualified adult. Climbing, belaying, rescue and any knot that holds a person belong to Climbing with a certified instructor. Sailing under way belongs to the Sailing and Small-boat Sailing ladders. Bridges, towers and structures to be climbed above low height are never built by learners without qualified supervision and the program's rules.
+rungs:
+- slug: camp-knots
+  name: Camp Knots
+- slug: ends-coils-care
+  name: Ends, Coils and Care
+- slug: lines-and-cleats
+  name: Lines and Cleats at a Dock
+- slug: lashings
+  name: Lashings
+- slug: gadget-and-team-structure
+  name: Camp Gadget and Team Structure
+counts_toward:
+- ladder: wilderness-skills
+  rung: 20
+- ladder: sailing
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - wilderness-skills
+  - sailing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Pioneering merit badge
+  issuer: Scouting America
+  rung: 5
+  url: https://www.scouting.org/merit-badges/pioneering/
+  note: Opened in drafting. The badge covers safety, comparing rope, knots and splices, rope making and whipping, lashings (including round, floor and trestle), anchoring, structures and camp gadgets. It asks for more than this ladder (splices, rope making, anchoring systems, trestles), so it is evidence for rung 5 only alongside a mentor's sign-off on the team build, and rungs 1 to 4 are steps toward it. A proposal until Scouting America or a maintainer confirms it.
+sources:
+- title: Pioneering merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/pioneering/
+  used_for: topics of the rungs (cited, never copied)
+- title: Animated Knots by Grog
+  publisher: Grog LLC
+  url: https://www.animatedknots.com/
+  used_for: knot names and categories; a way to learn
+- title: Ropecraft info sheet
+  publisher: University of Wyoming Extension (4-H)
+  url: https://www.uwyo.edu/4-h/projects/_infosheets/ropecraft.pdf
+  used_for: knots, bends and hitches, natural and synthetic cordage, rung 1 and 2 topics
+- title: Ropecraft project
+  publisher: Wisconsin 4-H, University of Wisconsin-Madison Extension
+  url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/ropecraft-project
+  used_for: ropecraft as a youth project
+- title: Course books (Learn Sailing Right)
+  publisher: US Sailing
+  url: https://www.ussailing.org/education/coursebooks/
+  used_for: beginner sailing course books, rung 3 ways to learn
+license: CC-BY-4.0
