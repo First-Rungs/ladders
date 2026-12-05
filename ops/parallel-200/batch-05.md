@@ -49,4 +49,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - drawing-and-painting: PR #129, review PASS WITH FIXES, about 19 web fetches and searches (curl blocked by the session proxy; links checked by web fetch or reused from Illustration).
 - sketching: PR #137, review pending, 4 web searches and 5 web fetches.
 - watercolor: PR #146, review pending, 2 web searches and 5 web fetches (one refused by Open Library's robots rules).
-- digital-illustration: PR #164, review pending, 1 web search and 7 web fetches.
+- digital-illustration: PR #164, review PASS WITH FIXES, 1 web search and 7 web fetches.

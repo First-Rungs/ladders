@@ -66,7 +66,7 @@ sources:
 - title: Krita Manual, Working with Images
   publisher: Krita (KDE)
   url: https://docs.krita.org/en/user_manual/working_with_images.html
-  used_for: canvas size in pixels, resolution for screen and for print, saving the native file versus exporting copies, and author metadata (rungs 1 and 5)
+  used_for: image size and resolution (pixels per inch) for screen and for print, saving the native working file versus exporting a copy, and the author information the program stores in the file (rungs 1 and 5); the choice between PNG and JPEG is general practice, not taken from this page
 - title: Understanding SC 1.4.3 Contrast (Minimum)
   publisher: W3C Web Accessibility Initiative
   url: https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum

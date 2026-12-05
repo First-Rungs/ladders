@@ -18,8 +18,8 @@ can_dos:
   mentor_check: Look at both exported files and the print, and ask what changed between them and why.
 - id: digital-illustration-5-hands-2
   facet: hands
-  text: Can make a book cover or poster from their own illustration with a title and credit line lined up along shared edges, strong light and dark difference behind the words, and fix whatever does not read from across a room.
-  mentor_check: Hold the cover or poster up across the room, ask them to read the title, and ask what they changed after their own test.
+  text: Can make a book cover or poster from their own illustration with a title and credit line lined up along shared edges, strong light and dark difference behind the words checked in grayscale, and fix whatever does not read from across a room.
+  mentor_check: Hold the cover or poster up across the room, ask them to read the title, then ask them to show it in grayscale and say what they changed after their own tests.
 - id: digital-illustration-5-heart-1
   facet: heart
   text: Can label every picture they share with how it was made, naming their references and any AI tool that made or changed part of it, and refuse to present an AI image or another artist's work as their own drawing.
@@ -85,7 +85,7 @@ Sends a small screen image to the printer and is surprised it prints blurry; sav
 - `digital-illustration-5-head-1`: Ask why a picture that looks fine on a phone can print blurry, and which format they would send for a website, for a print shop and for more work later.
 - `digital-illustration-5-head-2`: Put an AI picture beside their sketch for the same idea and ask where it differs from their plan and what they would do about each difference.
 - `digital-illustration-5-hands-1`: Look at both exported files and the print, and ask what changed between them and why.
-- `digital-illustration-5-hands-2`: Hold the cover or poster up across the room, ask them to read the title, and ask what they changed after their own test.
+- `digital-illustration-5-hands-2`: Hold the cover or poster up across the room, ask them to read the title, then ask them to show it in grayscale and say what they changed after their own tests.
 - `digital-illustration-5-heart-1`: Pick two pictures they have shared and ask how each was made; check that the label says the same.
 - `digital-illustration-5-heart-2`: Ask where they last posted a picture, who agreed to it, and to show the caption and the file's author details.
 
