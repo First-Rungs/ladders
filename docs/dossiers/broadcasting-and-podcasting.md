@@ -31,3 +31,10 @@
 - RCFP Reporter's Recording Guide: https://www.rcfp.org/reporters-recording-guide/
 - FCC, Radio Frequency Safety: https://www.fcc.gov/general/radio-frequency-safety-0
 - FCC, Obscene, Indecent and Profane Broadcasts: https://www.fcc.gov/consumers/guides/obscene-indecent-and-profane-broadcasts
+
+## Confirmed in Independent Review
+- NPR Student Podcast Challenge 2026 (GBH republication): grades four to twelve, three to eight minutes, no pre-recorded music (live public-domain songs excepted), an adult of eighteen or older submits, and the work is written, recorded and produced by students.
+- Next Generation Radio: run by Next Gen Journalism, competitively selected, a stipend, about five and a half days, one-to-one professional mentors, multimedia stories including non-narrated audio.
+- College Broadcasters, Inc.: its awards now appear as the NSMC Production Awards (audio, video, news, sports, storytelling, promotion, digital presence); exact audio categories still unconfirmed, so the crosswalk names "student production award, audio category".
+- SBE: CRO, CTO, CBT and the engineer levels are listed, but no per-level requirements were shown; the CRO at 50 and CBT at 70 stay tentative.
+- NYU Podcasting and Audio Reportage MA, the Radio merit badge, the FCC indecency guide (obscenity barred at all times; indecency and profanity barred 6 a.m. to 10 p.m.) and the RTDNA code's three principles match the claims made here. RCFP's guide page covers consent requirements through its introduction and state pages; the one-party and all-party detail was not reread.
