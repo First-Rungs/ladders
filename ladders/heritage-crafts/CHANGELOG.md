@@ -8,4 +8,4 @@
 - Automation check: can-dos at 50 (tell handmade from machine-made or imported work), 80 (judge machine-made and AI-designed pieces and patterns against the tradition) and 100 (a stated position on machines, digital fabrication, AI and imports).
 - Respect for living traditions: sacred and community-owned forms are not made, copied or sold by outsiders (40, 100); honest origin claims and the Indian Arts and Crafts Act (50, 60).
 - Safety: rung 25 is a Safety Gate before carving knives, leather knives, punches and awls; splitting tools (30, 40); harvesting with permission and no chainsaws (50); interviews and photographs with consent (40); teaching and selling while a minor (60); old finishes on historic objects (70).
-- Status: draft. Not yet independently reviewed.
+- Status: draft. Independent Review: PASS WITH FIXES (docs/reviews/heritage-crafts.md); fixes: Haystack evidence no longer called juried, Indian Arts and Crafts Act wording tightened at 50 and its scope stated at 40, community members' own path to their forms named at 40, off-field Craft Yarn Council link dropped at 60.
