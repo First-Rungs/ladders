@@ -13,7 +13,8 @@
 #
 # Never copy text from a profile without the person's agreement, and never add
 # contact details beyond the profile link. Domain maintainers are listed in each
-# ladder's `maintainers` field; their entry here adds the summary and link.
+# ladder's `maintainers` field, and their names show on /maintainers/ and /about
+# from there; their entry here, with consent, adds the summary and link.
 contributors:
   - name: Jordan Clive
     headline: Founder and maintainer, First Rungs

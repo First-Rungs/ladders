@@ -57,7 +57,12 @@ export function loadPeople(root) {
   const f = path.join(root, 'community', 'contributors.yaml');
   if (!fs.existsSync(f)) return [];
   const list = (YAML.parse(fs.readFileSync(f, 'utf8')) || {}).contributors || [];
-  return list.filter((p) => p && p.consent === true && p.name);
+  // A link that is not a LinkedIn profile URL is dropped, never rendered.
+  return list.filter((p) => p && p.consent === true && typeof p.name === 'string' && p.name.trim())
+    .map((p) => {
+      const { linkedin, ...rest } = p;
+      return LINKEDIN.test(String(linkedin ?? '')) ? { ...rest, linkedin } : rest;
+    });
 }
 // Problems with the file, for tests and checks: missing fields, lengths, link format.
 export function peopleProblems(root) {

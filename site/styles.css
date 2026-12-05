@@ -60,7 +60,7 @@ pre{overflow-x:auto;background:var(--surface-sunken);border:var(--border-hairlin
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--size-grid-card),1fr));gap:var(--space-4);margin:var(--space-4) 0}
 .card{display:block;background:var(--card-bg);border:var(--border-hairline) solid var(--card-border);border-radius:var(--card-radius);padding:var(--card-padding);color:var(--text);text-decoration:none;transition:border-color var(--motion-duration-fast) var(--motion-easing-standard)}
 .card:hover{border-color:var(--card-border-hover);color:var(--text)}.card h3{margin:var(--space-1-5) 0}.card p{margin:0;color:var(--text-muted);font-size:var(--font-size-sm)}
-.tile{display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--tile-radius);background:var(--tile-bg);border:var(--border-hairline) solid var(--tile-border);margin-bottom:var(--space-2-5)}
+.tile{display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-md);height:var(--size-tile-md);border-radius:var(--tile-radius);background:var(--tile-bg);border:var(--border-hairline) solid var(--tile-border);margin-bottom:var(--space-2-5)}
 .tile.big{width:var(--size-tile-lg);height:var(--size-tile-lg);border-radius:var(--tile-radius-lg);margin:0}
 
 /* field ladders: larger, richer cards; skill ladders: lighter chips grouped under them */
@@ -119,7 +119,7 @@ pre{overflow-x:auto;background:var(--surface-sunken);border:var(--border-hairlin
 /* ladder header */
 .lhead{display:flex;gap:var(--space-4-5);align-items:center;margin-bottom:var(--space-2)}.lhead h1{margin:var(--space-1) 0 0}
 .lhead.field .tile.big{background:var(--field-card-bg);border-color:var(--field-card-border)}
-.lhead.skill .tile.big{width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--tile-radius)}
+.lhead.skill .tile.big{width:var(--size-tile-md);height:var(--size-tile-md);border-radius:var(--tile-radius)}
 .lhead.skill h1{font-size:var(--font-size-6xl)}
 
 
@@ -402,7 +402,7 @@ pre.code code{font-size:inherit}
   .hsec{padding-top:var(--home-section-gap-mobile)}.hsec>h2{font-size:var(--font-size-3xl)}.whynow{gap:var(--space-6)}.rungdemo{padding:var(--space-4)}.facets{gap:var(--space-5)}.fquote p{font-size:var(--font-size-lg)}
   .pillars,.paths,.made.checksteps,.whynow{grid-template-columns:1fr}.rd-track{padding:var(--space-3) var(--space-3) 0}.zones small{display:none}.diagram .dg-wide{display:none}.diagram .dg-narrow{display:block}.descriptor{font-size:var(--font-size-xl)}
   .grid2{grid-template-columns:1fr}body{font-size:var(--page-font-size-mobile)}h1{font-size:var(--font-size-5xl)}h2{font-size:var(--font-size-2xl);margin-top:var(--space-8)}.lede{font-size:var(--font-size-lg)}main{padding:var(--space-7) 0 var(--space-12)}.wrap{padding:0 var(--page-gutter-mobile)}.card{padding:var(--card-padding-mobile)}.tag{font-size:var(--chip-font-size-mobile);padding:var(--space-0-5) var(--space-2)}.cando{padding:var(--space-2-5) var(--space-3)}.cando{padding-right:calc(var(--can-do-id-target) + var(--space-2))}footer{font-size:var(--footer-font-size-mobile)}
-  .tile.big{width:var(--size-tile-sm);height:var(--size-tile-sm)}.tile.big svg{width:var(--size-icon-xl);height:var(--size-icon-xl)}
+  .tile.big{width:var(--size-tile-md);height:var(--size-tile-md)}.tile.big svg{width:var(--size-icon-xl);height:var(--size-icon-xl)}
   .lhead.skill .tile.big{width:var(--size-tile-sm);height:var(--size-tile-sm)}.lhead.skill h1{font-size:var(--font-size-4xl)}
   .hero2 h1{font-size:var(--font-size-6xl)}.band>h2{font-size:var(--font-size-3xl)}.sub{font-size:var(--font-size-md)}.facets{grid-template-columns:1fr}.made{grid-template-columns:1fr}.made li{flex-direction:row;align-items:center}.rungdemo{padding:var(--space-4)}.rd-head h3{font-size:var(--font-size-2xl)}
   .famgrid{grid-template-columns:1fr 1fr;gap:var(--space-2)}.fam{flex-direction:column;align-items:flex-start;padding:var(--space-3);gap:var(--space-2)}.fam svg{width:var(--size-icon-md);height:var(--size-icon-md)}.fam b{white-space:normal}
