@@ -35,7 +35,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: SPJ Code of Ethics (Society of Professional Journalists)
-  url: https://www.spj.org/ethicscode.asp
+  url: https://www.spj.org/spj-code-of-ethics/
   sponsor: false
 - kind: article
   title: The art of the interview (Global Investigative Journalism Network)

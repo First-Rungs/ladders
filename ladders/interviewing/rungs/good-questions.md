@@ -6,8 +6,8 @@ title: Good Questions
 can_dos:
 - id: interviewing-1-head-1
   facet: head
-  text: Can tell an open question from a yes-or-no question, and explain why open questions get fuller answers.
-  mentor_check: Give five questions and ask which are open and how to open up the others.
+  text: Can tell open, yes-or-no and leading questions apart, and explain why a leading question can put words in the person's mouth.
+  mentor_check: Give five questions and ask which are open, which are leading and how to rewrite the others.
 - id: interviewing-1-hands-1
   facet: hands
   text: Can write a short list of open questions on a topic, interview someone they know, and take notes that catch key words and one exact quote.
@@ -59,4 +59,4 @@ A question list, interview notes and a short piece that uses one confirmed quote
 
 ## Not yet
 
-Reads questions off a list without listening; asks only yes-or-no questions; writes the quote from memory and gets it wrong.
+Reads questions off a list without listening; asks only yes-or-no or leading questions; writes the quote from memory and gets it wrong.

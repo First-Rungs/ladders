@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Ask the adult who arranged or knew about it, and read the piece.
 - id: interviewing-2-hands-2
   facet: hands
-  text: Can ask permission before recording, record the interview, and check quotes against the recording before using them.
-  mentor_check: Ask how they asked, and play back a quote against the piece.
+  text: Can ask permission before recording, record the interview, label the recording with who, when and where, and check quotes against the recording before using them.
+  mentor_check: Ask how they asked, check the label, and play back a quote against the piece.
 - id: interviewing-2-heart-1
   facet: heart
   text: Can describe the person's words fairly, keeping their meaning when a quote is shortened.
@@ -28,9 +28,9 @@ next:
   rung: experts-and-officials
 safety:
 - can_do: interviewing-2-hands-1
-  why: While a minor, interviews with people outside the family are in public or school places, or online through a program, with a parent or adviser knowing who, where and when.
+  why: While a minor, interviews with people outside the family are arranged through a parent, teacher or adviser, happen in a public place, with that adult present or online through a school or club program, and contact with the source goes through that adult. The learner never meets someone known only from the internet.
 - can_do: interviewing-2-hands-2
-  why: Recording law differs by place; always tell the person and get consent before recording.
+  why: Recording law differs by place; the learner always tells the person and gets consent before recording, and keeps recordings private.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -61,7 +61,7 @@ The learner researches and interviews someone outside the family for a story or 
 
 ## What it looks like
 
-For the school paper, the learner reads about a bakery that just opened, arranges with the owner to talk at the shop after school while their parent waits outside, asks before recording, and checks that the owner said "We started with one oven and a lot of nerve" before it goes in the story.
+For the school paper, the learner reads about a bakery that just opened, asks the adviser to set up a time with the owner, talks with her at the shop after school while their parent waits outside, asks before recording, and checks that the owner said "We started with one oven and a lot of nerve" before it goes in the story.
 
 ## Evidence
 
@@ -73,4 +73,4 @@ Shows up with no research; records without asking; cuts a quote so it says somet
 
 ## Safety
 
-While a minor, the learner interviews people outside the family only in public or school places, or online through a school or club program, and a parent or adviser always knows who, where and when. Laws on recording differ by place and some require everyone's consent, so the learner always tells the person and gets consent before recording.
+While a minor, interviews with people outside the family are arranged through a parent, teacher or adviser. They happen in a public place, with that adult present or online through a school or club program, and contact with the source goes through that adult. The learner never meets someone known only from the internet. This follows Journalism rung 25. Laws on recording differ by place and some require everyone's consent, so the learner always tells the person and gets consent before recording, and keeps recordings private.

@@ -7,7 +7,7 @@ version: 1.0.0
 icon: journalism
 summary: Asking people questions to find out what they know, from writing open questions and interviewing someone at home, to interviewing people outside the family for a story, to interviewing experts and officials on the record and comparing accounts, to hard interviews that put findings to the people responsible or ask hurt people about painful events with care.
 why_it_matters: Most of what anyone learns about the world comes from asking people. A young person who can prepare, listen, follow up and represent others fairly gets better information for every report, story, family history or research project, and treats the people they ask with respect.
-scope: 'Information-gathering interviews for reporting, research and school work: open and follow-up questions, notes and exact quotes, research before the interview, consent to record, quote checking, on-the-record terms, experts and officials, comparing accounts, accountability interviews and care with people who have been through trauma. Recording life stories for an archive belongs to Oral History; job interviews belong to career ladders; audio production belongs to Broadcasting and Podcasting. Finishing this ladder counts toward Journalism rung 25 and Family History rung 30.'
+scope: 'Information-gathering interviews for reporting, research and school work: open and follow-up questions, notes and exact quotes, research before the interview, consent to record, quote checking, on-the-record terms, experts and officials, comparing accounts, accountability interviews and care with people who have been through trauma. Recording life stories for an archive (release forms, indexes, deposit, a narrator''s right to restrict) belongs to Oral History; job interviews belong to career ladders; audio production belongs to Broadcasting and Podcasting. Finishing this ladder counts toward Family History rung 30, which it meets whole, and Journalism rung 25, the first rung where interviews outside the family, several sources, exact quotes and a right of reply come together; feature writing and photo captions at that rung are climbed on Journalism. Its top rung also meets the interviewing can-dos of Journalism rung 40 (journalism-40-head-1, -hands-2), but not the beat, press-law and style can-dos there, so it does not count toward 40.'
 rungs:
 - slug: good-questions
   name: Good Questions
@@ -54,15 +54,15 @@ sources:
   url: https://www.rcfp.org/reporters-recording-guide/
   used_for: consent before recording (rung 2)
 - title: The art of the interview
-  publisher: Global Investigative Journalism Network
+  publisher: Global Investigative Journalism Network (an excerpt from an International Press Institute guide)
   url: https://gijn.org/stories/the-art-of-the-interview/
-  used_for: planning hard and accountability interviews (rungs 3 and 4)
+  used_for: preparing and focusing an interview, and asking difficult questions politely and persistently (rungs 3 and 4)
 - title: Keep these seven lessons in mind when interviewing trauma survivors
   publisher: USC Annenberg Center for Health Journalism
   url: https://centerforhealthjournalism.org/our-work/insights/keep-these-seven-lessons-mind-when-interviewing-trauma-survivors
   used_for: care with people who have been through trauma (rung 4)
 - title: SPJ Code of Ethics
   publisher: Society of Professional Journalists
-  url: https://www.spj.org/ethicscode.asp
+  url: https://www.spj.org/spj-code-of-ethics/
   used_for: minimising harm and being accountable (rungs 3 and 4), cited, never copied
 license: CC-BY-4.0

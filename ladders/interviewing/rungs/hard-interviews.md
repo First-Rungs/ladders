@@ -28,7 +28,9 @@ next:
   rung: 50
 safety:
 - can_do: interviewing-4-hands-1
-  why: While a minor, an accountability interview is planned with an adult adviser, who knows when and where it takes place.
+  why: While a minor, an accountability interview is planned with an adult adviser, who knows when and where it takes place, and the rung 2 rules for meeting sources continue. A story that could harm someone's reputation is published only through that adviser, with legal review when the adviser asks for it, as at Journalism rung 50.
+- can_do: interviewing-4-hands-2
+  why: While a minor, interviews with people who have been through trauma are done through a school, club or program with an adult adviser, who helps choose the subject and is reachable during the interview. If the person tells of harm or danger to anyone, the learner stops and tells that adult; the learner does not handle it alone.
 credentials: []
 ways_to_learn:
 - kind: article
@@ -41,7 +43,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: SPJ Code of Ethics (Society of Professional Journalists)
-  url: https://www.spj.org/ethicscode.asp
+  url: https://www.spj.org/spj-code-of-ethics/
   sponsor: false
 - kind: website
   title: Oral History Best Practices, preparation and interviewing (Oral History Association)
@@ -71,4 +73,4 @@ Avoids the hard question or asks it as an attack; pushes a grieving person for m
 
 ## Safety
 
-While a minor, the learner plans any accountability interview with an adult adviser, who knows when and where it takes place. Interviews with people who have been through trauma are done through a school, club or program with an adult adviser.
+While a minor, the learner plans any accountability interview with an adult adviser, who knows when and where it takes place, and the rung 2 rules for meeting sources continue. A story that could harm someone's reputation is published only through that adviser, with legal review when the adviser asks for it, as at Journalism rung 50. Interviews with people who have been through trauma are done through a school, club or program with an adult adviser, who is reachable during the interview. If the person tells of harm or danger to anyone, the learner stops and tells that adult.
