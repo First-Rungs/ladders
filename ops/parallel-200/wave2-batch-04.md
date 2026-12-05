@@ -17,7 +17,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [x] `world-cuisines` World Cuisines (skill, authored; Food & farming; counts toward: culinary-arts; **likely Safety Gate:** knives and heat (Culinary Arts 15 pattern); allergens) · merged: [PR #371](https://github.com/First-Rungs/ladders/pull/371), review: PASS WITH FIXES
 6. [x] `food-and-nutrition` Food and Nutrition (skill, authored; Food & farming; counts toward: nutrition; youth sources: 4-H: Foods and Nutrition; **likely Safety Gate:** no diets or weight goals for the learner) · merged: [PR #377](https://github.com/First-Rungs/ladders/pull/377), review: PASS WITH FIXES
 7. [x] `dog-showing-and-agility` Dog Showing and Agility (skill, authored; Food & farming; counts toward: animal-training-and-care; youth sources: 4-H: Dog; **likely Safety Gate:** bites and unfamiliar dogs; jumps sized to the dog) · merged: [PR #389](https://github.com/First-Rungs/ladders/pull/389), review: PASS WITH FIXES
-8. [ ] `food-science` Food Science (field, authored; Food & farming; parent of: kitchen-science; youth sources: 4-H: Foods; **likely Safety Gate:** heat, allergens, lab safety)
+8. [x] `food-science` Food Science (field, authored; Food & farming; parent of: kitchen-science; youth sources: 4-H: Foods; **likely Safety Gate:** heat, allergens, lab safety) · merged: [PR #399](https://github.com/First-Rungs/ladders/pull/399), review: PASS WITH FIXES
 9. [ ] `cooking-basics` Cooking Basics (skill, authored; Food & farming; counts toward: culinary-arts; youth sources: 4-H: Foods and Nutrition; **likely Safety Gate:** knives and heat (Culinary Arts 15 pattern))
 10. [ ] `kitchen-science` Kitchen Science (skill, authored; Food & farming; counts toward: food-science (this batch); **likely Safety Gate:** heat and chemicals)
 11. [ ] `cake-decorating` Cake Decorating (skill, authored; Food & farming; counts toward: baking-and-pastry)
@@ -80,6 +80,14 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - dog-showing-and-agility: ICON-MAP row `dog-showing-and-agility,dog-showing-and-agility`.
 - dog-showing-and-agility: catalog family is "Food & farming"; its parent Animal Training and Care and sibling Dog Care are "Outdoors". Consider moving the catalog row to Outdoors for consistency (kept as cataloged).
 - dog-showing-and-agility: institutions.csv rows, if missing, for United Kennel Club, United States Dog Agility Association (USDAA) and North American Dog Agility Council (NADAC).
+- None for Food Science (PR #399). The draft held two items; Independent Review disagrees that either needs a ruling and moved them out of Held:
+  - **Rung 15, heated kitchen experiments and allergens:** reuse of the approved-pattern Culinary Arts 15 gate (stove, knives, grease fire, small-burn and cut first aid) and Baking and Pastry 15 gate (oven), kept as safety entries on `food-science-15-hands-1` that name both gates. The allergen line (confirm each taster's allergies with them or their adult, keep allergen-free samples and tools apart) is the house rule already on Culinary Arts 40 and Smoothie Making, and the thermometer is a skill, not a hazard. Hot oil and cooked sugar stay out of the rung. If the coordinator lists it anyway, it belongs as one line under the Culinary Arts 15 gate, not a new entry.
+  - **Rung 35, food science lab bench:** reuse of the Chemistry 25 gate (labels and safety data sheets, safety equipment, goggles, watched sessions, qualified adult in the room, no lab chemicals at home) and Biology 35 gate (biosafety level 1, no culturing at home, sealed dishes of unknown microbes). Its one addition, nothing tasted at a lab bench and tasting only in a sensory area, is an ordinary lab rule already implied by Biology 35's no-food bench and is kept as a can-do (`food-science-35-head-2`), not a gate. If listed anyway, it belongs as one line under the Chemistry 25 gate.
+- food-science: `feeds` back-links: add `food-science` to `feeds` on `chemistry` and `biology` (listed in its builds_on); Culinary Arts, Nutrition and Baking and Pastry already list `food-science` in their `feeds`. Food Preservation's `feeds` could list it too.
+- food-science: ICON-MAP row `food-science,food-science` (new icon: ink beaker with a green fork, distinct from Chemistry's ring, Culinary Arts' toque and the Sciences & math flask).
+- food-science: credentials. IFT's Certified Food Scientist page says the program has been sunset (confirmed in Independent Review); CFS is dropped from the crosswalk and rung 90 now lists the Research Chefs Association's Certified Culinary Scientist (active; B.S. in food science plus culinary experience, three years' R&D and an exam). Institutions.csv row for the Research Chefs Association if credential issuers are listed there.
+- food-science: institutions.csv rows if missing: Institute of Food Technologists (IFT-approved degrees), Food Safety Preventive Controls Alliance (PCQI training), International HACCP Alliance (accredited HACCP courses), National FFA Organization (Food Science and Technology CDE).
+- food-science: when `kitchen-science` merges, add it to related ladders here; its target is about rungs 15 to 25.
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
@@ -89,3 +97,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - world-cuisines: PR #371, review PASS WITH FIXES, 17 web fetches (draft and review).
 - food-and-nutrition: PR #377, review PASS WITH FIXES, 17 web fetches (draft and review).
 - dog-showing-and-agility: PR #389, review PASS WITH FIXES, 17 web fetches (draft and review).
+- food-science: PR #399, review PASS WITH FIXES, 29 web fetches (draft and review).
