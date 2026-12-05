@@ -1,0 +1,40 @@
+# Review: Citizenship 1.0.0 (skill ladder, new draft)
+
+Reviewed by the Independent Review (did not write the draft). Branch `parallel-09/citizenship`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (119 pass, 0 fail), `npm run check` (308 ladders, all checks passed), `node site/build.mjs` (308 ladders built), before and after fixes. `api/_ladders.js` unchanged. Only `ladders/citizenship/`, `docs/dossiers/citizenship.md` and this review are new; no other file touched.
+2. **Format.** Five named rungs, 27 can-dos (4, 5, 6, 6, 6), head, hands and heart on every rung. IDs follow `citizenship-<order>-<facet>-<n>`. Every can-do starts with "Can" and has a mentor check; each rung page's "How a mentor checks it" matches its can-dos. Prerequisite and next chains are valid; rung 5 points to Civics and Government 40. Shares the parent's icon, which fits a natural first step.
+3. **Sources.** Opened with the fetch tool (curl to outside hosts is refused here): Citizenship in the Community merit badge (public meeting, local issue, local charity: confirmed), Citizenship in the Nation merit badge (founding documents, branches and checks, historic site, writing to a representative: confirmed; the page does not cover how a bill becomes law, which the ladder does not attribute to it), USCIS Study for the Test (free study materials: confirmed), USAGov elected officials (federal, state and local contact links: confirmed), Checkology (run by the News Literacy Project: confirmed; "free" not stated on the landing page, so **unverified** here). All other URLs unverified by this review; the drafter's dossier lists them as opened or reused from the reviewed Civics and Government ladder.
+4. **Originality.** Can-dos and pages are First Rungs' own wording. Nothing copied or closely reworded from the merit badges (e.g. no Preamble purposes, no "E Pluribus Unum", no movie requirement). Badge titles appear only as credentials and programs. "Citizenship in Society" is absent everywhere.
+5. **Calibration.** Rungs 1 and 2 sit at civics 0 to 15, rung 3 at 20 to 30 knowledge, rungs 4 and 5 at 25 to 30. Five rungs ending at field 30 matches the brief (most skills land at 10 to 30). The rung 5 global-issue can-do reaches toward civics 40 without claiming it. Sound.
+6. **Safety.** Entries reuse the Civics and Government wording (official sites with a parent, no personal details posted, meetings with a trusted adult and the host's youth protection rules, supervised volunteering with other ladders' gates for tools, traffic, water or heights, protests never required and treated equally for every cause). Clean-up entry (gloves, sharps left to the adult) is sound. No new Safety Gate needed; no youth-labor issue (volunteer work only).
+7. **Voice.** "the learner" throughout; no kid/kids, no Patrol Family words, no ages, percentages or points, no data about children, no dated plans.
+8. **Automation check.** Sound: AI may summarize news or draft a letter; the can-dos keep fact checking, choosing sources, attending in person, volunteering and civil conduct with the learner.
+
+## Points checked hardest
+- **counts_toward Civics and Government 30.** Checked all 31 can-dos of civics rungs 0, 5, 10, 15, 20, 25 and 30 against the skill. Every one is met (see the dossier table). Two were loose before fixes: 20-heart-1 asks for each side of a *local* question in words each side accepts, but 5-heart-1 said only "a public question" (fixed: "a local public question"); 30-head-2 asks about "a news story about government", 5-head-1 said "a public question" (fixed: "government or a public question"). 30-heart-1's "political question" now appears in 5-heart-2 ("a political or other public question"). 00-hands-1 (show of hands, go along with the result) is met by the paper-ballot vote at 2-hands-1 plus 2-heart-2.
+- **Taster or copy.** Nine can-dos were word-for-word copies of civics can-dos (2-head-2, 3-head-1, 3-head-2, 3-hands-1, 4-head-1, 4-head-2, 4-heart-1, 5-hands-1, 5-hands-2). The skill already adds its own material (services map, flag and anthem conduct, historic site tour, founding-document purposes and symbols, a volunteer job of several hours, a global issue), so it is a real taster, but the copies made it read as the field's low rungs reshuffled. Reworded each to keep the field match and add a concrete, hands-on step or a link between rungs: real examples of each branch; tracking one real bill on the legislature's official site (mentor judges the steps, never the bill); three look-ups in a founding document; sorting everyday services by level; a real local decision; the learner's own club vote as the secret-ballot example; the meeting attended at rung 4 and the contact page found there carried into rung 5.
+- **Neutrality and inclusion.** No can-do requires or judges a view; the message to an official may ask for information only; mentors never ask how anyone voted or about citizenship or immigration status (stated in scope, rungs 1, 2 and 5). Rights accuracy: the draft named "serving on a jury" as an example responsibility of everyone, beside a statement that a few things belong to citizens. In the United States jury service is limited to citizens, so a non-citizen learner would have been taught a duty they do not have. Fixed: responsibilities now "obeying laws and paying taxes"; "voting in national elections and serving on a jury" now named as rights and duties that belong to citizens; "their country" became "the country where they live". The rest is accurate: speech and religion protections cover everyone in the country.
+- **Flag can-do.** The draft did not require a pledge, but its mentor check ("Watch them at a public ceremony") made attending a ceremony the evidence, and the can-do did not say a pledge was not required. Fixed: the can-do now says no pledge, salute or song is required, lets the learner behave in a way that fits their own faith or conscience, and asks respect for people who choose not to take part; the mentor check asks how they would behave and says never to require a pledge, salute or song; the rung's Safety line repeats it.
+- **Merit badges.** Community, Nation and World cited as credentials and ways to learn, marked "Proposal until the issuer or a maintainer confirms", not copied. Society absent.
+
+## Findings, ranked
+1. **Jury service listed as a responsibility of everyone (fixed).** Rung 2 head-1; dossier already described it correctly.
+2. **Flag can-do could be read as requiring participation in a ceremony (fixed).** Rung 3 heart-1, mentor check, Safety section.
+3. **Nine word-for-word copies of civics can-dos (fixed by rewording, match kept).** Rungs 2 to 5; dossier note updated.
+4. **Two loose matches to civics 20-heart-1 and 30-head-2 (fixed).** Rung 5 heart-1 and head-1.
+5. **Checkology "free" unverified (minor).** The landing page does not state pricing; Checkology is widely described as free for learners. Left as is; the nightly link check and a maintainer can confirm.
+6. **Open questions in the dossier (Coordinator, not blocking).** Nation badge crosswalk at rung 3 vs 5: rung 3 is right, since most of the badge is founding documents and branches. A hands-on global-issue can-do: not needed; rung 5 is at the six can-do limit.
+
+## Fixes made
+- `ladders/citizenship/rungs/rights-and-fair-votes.md`: head-1 (rights accuracy), head-2 and its mentor checks.
+- `ladders/citizenship/rungs/nation-and-founding-documents.md`: head-1, head-2, hands-1, heart-1, mentor checks, Safety line.
+- `ladders/citizenship/rungs/local-government-and-service.md`: head-1, head-2, heart-1, mentor checks.
+- `ladders/citizenship/rungs/informed-voice-and-the-world.md`: head-1, hands-1, hands-2, heart-1, heart-2.
+- `docs/dossiers/citizenship.md`: reuse note and flag note.
+
+## Ready to merge
+Yes, as a Draft. No Safety Gate is needed; the entries follow the approved Civics and Government wording. Follow-ups already logged in batch 09 (catalog: drop "Citizenship in Society"; Civics and Government `feeds` already lists citizenship).
