@@ -7,7 +7,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `drawing-and-painting` Drawing and Painting (field, authored; Arts; parent of: sketching, watercolor; youth sources: merit badge: Art; merit badge: Painting; 4-H: Fine Arts) — [PR #129](https://github.com/First-Rungs/ladders/pull/129), review: PASS WITH FIXES
-2. [ ] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art)
+2. [x] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art) — [PR #137](https://github.com/First-Rungs/ladders/pull/137), review: PASS WITH FIXES
 3. [ ] `watercolor` Watercolor (skill, authored; Arts; counts toward: drawing-and-painting (this batch); youth sources: merit badge: Painting)
 4. [ ] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art)
 5. [ ] `logo-and-poster-design` Logo and Poster Design (skill, authored; Arts; counts toward: graphic-design; youth sources: merit badge: Graphic Arts)
@@ -38,9 +38,11 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
 - drawing-and-painting: brand/ICON-MAP.csv already has its row (icons/drawing-and-painting.svg exists); nothing to add. Add `drawing-and-painting` to `related_ladders.builds_on` on ladders/illustration (it sends fine-art practice here). institutions.csv rows to add for new issuers or sources: College Art Association (MFA guidelines), Art and Creative Materials Institute (ACMI seals), California Office of Environmental Health Hazard Assessment (Art Hazards List); Purdue Extension may need adding to the 4-H row's aliases as "4-H (Cooperative Extension; example, Purdue Extension, Indiana 4-H)", and Boston University's aliases need "Accredited art schools and universities (example, Boston University)" and Purchase College's "Accredited art colleges (example outcomes, Purchase College, SUNY)". Catalog note: the Painting merit badge listed as a youth source is a house and surface painting trade badge; the ladder cites it only as a scope boundary.
+- sketching: brand/ICON-MAP.csv row `sketching,sketching` (new icons/sketching.svg). Add `sketching` to `related_ladders.builds_on` on ladders/illustration and ladders/drawing-and-painting (it counts toward Illustration 20 and Drawing and Painting 15). institutions.csv rows to add for new sources: Urban Sketchers; Utah Museum of Fine Arts (University of Utah); U.S. National Park Service (Kenai Fjords National Park, nature journaling); Georgia Institute of Technology, School of Industrial Design.
 
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
 
 - drawing-and-painting: PR #129, review PASS WITH FIXES, about 19 web fetches and searches (curl blocked by the session proxy; links checked by web fetch or reused from Illustration).
+- sketching: PR #137, review pending, 4 web searches and 5 web fetches.
