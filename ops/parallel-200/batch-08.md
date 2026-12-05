@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 8. [x] `game-design-basics` Game Design Basics (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Game Design) · merged: [#173](https://github.com/First-Rungs/ladders/pull/173) · review: PASS WITH FIXES
 9. [x] `esports` Competitive Gaming (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Competitive Gaming; **likely Safety Gate:** online contact with strangers; screen time; **wording:** catalog display name copies the new "Competitive Gaming" merit badge title; name the ladder "Esports" and cite the badge as a source) · merged: [#174](https://github.com/First-Rungs/ladders/pull/174) · review: PASS WITH FIXES (Safety Gate held)
 10. [x] `data-science` Data Science and Analytics (field, authored; Technology; parent of: statistics-basics) · merged: [#201](https://github.com/First-Rungs/ladders/pull/201) · review: PASS WITH FIXES
-11. [ ] `statistics-basics` Data and Statistics Basics (skill, authored; Sciences & math; counts toward: data-science (this batch))
+11. [x] `statistics-basics` Data and Statistics Basics (skill, authored; Sciences & math; counts toward: data-science (this batch)) · merged: [#214](https://github.com/First-Rungs/ladders/pull/214) · review: PASS WITH FIXES
 12. [x] `industrial-design` Industrial and Product Design (field, authored; Arts; parent of: 3d-modeling, 3d-printing, inventing; youth sources: merit badge: Inventing; merit badge: Model Design and Building) · merged: [#202](https://github.com/First-Rungs/ladders/pull/202) · review: PASS WITH FIXES (Safety Gate held)
 13. [ ] `3d-fabrication` Digital Fabrication (3D printing, laser, CNC router) (field, authored; Trades & making; parent of: 3d-modeling, 3d-printing; youth sources: merit badge: Model Design and Building; 4-H: STEM; **likely Safety Gate:** machines, resins, lasers)
 14. [ ] `3d-modeling` 3D Modeling (CAD) (skill, authored; Technology; counts toward: 3d-fabrication (this batch), industrial-design (this batch); youth sources: merit badge: Drafting)
@@ -49,6 +49,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `esports`: catalog display name for esports: change "Competitive Gaming" to "Esports" (the badge title is a source, not our name); ICON-MAP row `esports,esports` (new icon); add esports to game-development related_ladders.
 - `data-science`: artificial-intelligence lists data-science in feeds and data-science now lists artificial-intelligence in feeds: pick one direction.
 - `industrial-design`: add back-links when 3d-fabrication lands; graphic-design and entrepreneurship may add industrial-design to builds_on.
+- `statistics-basics`: data-science, ai-literacy, coding-basics: add statistics-basics to builds_on (back-link)
 
 ## Log
 
@@ -64,3 +65,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `esports`: [#174](https://github.com/First-Rungs/ladders/pull/174), review PASS WITH FIXES (Safety Gate held), 2 drafting + 5 review web fetches.
 - `data-science`: [#201](https://github.com/First-Rungs/ladders/pull/201), review PASS WITH FIXES, 1 drafting + 6 review web fetches.
 - `industrial-design`: [#202](https://github.com/First-Rungs/ladders/pull/202), review PASS WITH FIXES (Safety Gate held), 5 drafting + 6 review web fetches.
+- `statistics-basics`: [#214](https://github.com/First-Rungs/ladders/pull/214), review PASS WITH FIXES, 4 review web fetches web fetches.
