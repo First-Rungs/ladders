@@ -1,0 +1,42 @@
+# Review: Choir Singing 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review (did not write the draft). Pull request #130, branch `parallel-06/choir-singing`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm ci`, `npm test` (111 pass, 0 fail), `npm run check` (all ladders pass) and `node site/build.mjs` pass before and after the fixes. The branch changes only `ladders/choir-singing/`, `docs/dossiers/choir-singing.md`, `icons/choir-singing.svg` and this review. `api/_ladders.js` unchanged. The branch merges cleanly with main, which now holds Music Reading.
+2. **Format.** Four named rungs (Finding the Voice, Singing Together in Unison, Holding a Harmony Part, Concert Ready), 20 can-dos (5 on each), head, hands and heart on every rung. IDs use the rung order (`choir-singing-3-hands-1`). Every can-do starts with "Can", is yes/no observable and has a mentor check. No ages, percentages, points, "kid" or Patrol Family words. Version 1.0.0, status draft, credit "First Rungs". Own icon (one singer between two fainter singers, one note in Rung Green).
+3. **Sources.** Curl to outside hosts is refused by the sandbox proxy, so links were opened by fetch. Confirmed: scouting.org Music merit badge (requirement 1 judged on technique, phrasing, tone, rhythm and dynamics with the score's signs and terms; 3c six months in a band, choir or other group; 4a teaching and leading three songs), RSCM Voice for Life (five levels, five modules, Singing Awards), RSCM Voice for Life Digital (paid), the NAfME Ensemble strand (MU:Pr6.1.E.5a/8a accuracy and expression; MU:Pr5.3.E.5a/8a self-reflection and peer feedback), NIDCD Taking Care of Your Voice, MuseScore, teoria.com, musictheory.net, musiciansway.com. ACDA and Sing Up opened, with corrections below. Unverified: musiclab.chromeexperiments.com (robots.txt unreachable to the fetcher; long-standing and already linked from Music Performance and Music Reading; kept).
+4. **Originality.** Can-dos, summaries and bodies are First Rungs' own wording. No RSCM, NAfME, NIDCD or Scouting America text is reproduced. The merit badge is cited as Scouting America's and used as a program under rung 4, not as a title of this ladder.
+5. **Safety.** No can-do needs a qualified adult beyond the choir's own director; `safety:` is empty on every rung and no Safety Gate is needed. The Safety sections give sound voice-care advice (rest, tell a parent, a doctor if hoarseness does not clear, matching NIDCD), the fainting risk of locked knees on risers, and the safeguarding line used on Music Performance.
+6. **Automation check.** Sound. Rehearsal tracks and score playback are treated as tools (3-heart-1, MuseScore); judging a rehearsal recording (4-head-2), blending live and following a director stay human.
+
+## Points checked hardest
+- **counts_toward Music Performance 20: correct, kept.** Applying the house rule strictly (the highest field rung the finished ladder meets whole), every can-do of Music Performance 20 was checked against this ladder. 20-head-1 (name staff notes, count dotted rhythms and rests) is met by 3-head-1. 20-hands-1 (play or sing a short piece from notation at a steady tempo with few slips) was met only loosely: 3-hands-2 asked for "a short passage of their part"; now "their part of a short piece from the score" (fixed). 20-hands-2 (a made-up musical answer) is met by 2-hands-3. 20-hands-3 (hold a part, as in a round) is met by 3-hands-1. 20-heart-1 (practice alone with a plan of warm-up, hard spot and piece, say what improved) was met in substance by 3-heart-1; it now says "alone" and names the plan (warm-up, the hard spot, then the whole part) (fixed). Rung 10 is met too (voice and breath 1-head-1, rhythm 3-head-1, posture and clear sound 1-hands-1 and 1-hands-3, song from memory 1-hands-3 with the beat in 2-hands-1, practice 3-heart-1). Rung 30 is not met: 30-hands-3 (write down and perform a piece of one's own) and 30-heart-2 (where music comes from and getting it legally) are not taught here. So 20 is right, and rung 4's `next` to Music Performance 30 is right.
+- **Call-and-response can-do (2-hands-3): fair for a choir, kept.** Sung question-and-answer phrases are an ordinary children's and youth choir warm-up (they sit in the Kodály and Orff traditions most school choir directors use), it is sung, in the beat and led by the director, and it sits sensibly on the unison rung before part singing. It is not a stretch added only to reach the field rung. The dossier still asks an expert reviewer to confirm it.
+- **Voice for Life not mapped: right, kept.** The RSCM page names the five levels (White, Light Blue, Dark Blue, Red, Yellow), the five modules and the Singing Awards, and says the levels are assessed by the choir's own trainer, but the graded targets are in the paid workbooks and are not published. A mapping would be a guess. Voice for Life is now listed as a program under rung 2, and the dossier says why it is unmapped. The dossier's claim that it is "the most widely used" scheme is not supported by the page and was removed (fixed).
+- **Sing Up free or paid: mostly paid (fixed).** The Song of the Week page (now "guided singing video lessons") does not say whether the lessons are free; Sing Up is a paid school membership (from £170 plus VAT a year), and its free resources page offers a selection of songs, activities and teaching videos. The rung 1 and rung 2 links now point to the free resources page, titled "Sing Up free songs and teaching videos (more with a paid school membership)". `sponsor` stays false: Sing Up is not a First Rungs sponsor; `sponsor` marks sponsors, not paid resources, and live ladders label paid resources in the title.
+- **ACDA overstated (fixed).** The ACDA page is a member-facing list of resources for choir directors (repertoire ideas, journals, student honor choirs); it does not help a family find a choir, and it does not mention children's, youth or community repertoire. Rung 2's program "find one through ACDA" was replaced by Voice for Life; rung 4's ACDA title and the source note now say "resources for choir directors and student honor choirs".
+- **US spellings (fixed).** "neighbour" (three places), "musical-theatre", "colour-coded" and "summarised" changed to US spellings, matching the live music ladders.
+- **Music Reading now on main.** The scope names it ("Music Reading"). It is not listed under `related_ladders`: Choir Singing neither requires it (rung 3 asks only the reading a choir singer needs) nor feeds it. The dossier says so.
+
+## Findings, ranked
+1. **20-hands-1 and 20-heart-1 met only loosely (fixed).** 3-hands-2 and 3-heart-1 reworded so the ladder meets Music Performance 20 whole; IDs unchanged.
+2. **Sing Up link labelled as free when mostly paid (fixed).** Replaced by the free resources page with a paid-membership note, on rungs 1 and 2 and in sources.
+3. **ACDA described as a way to find a choir (fixed).** Rung 2 program replaced by Voice for Life; titles and notes corrected.
+4. **Unsupported "most widely used" claim for Voice for Life (fixed).** Dossier now describes the scheme as the page does; Singing Awards levels corrected (an introductory Singing Certificate, then Bronze, Silver, Gold).
+5. **British spellings (fixed).**
+6. **Chrome Music Lab unverified (open).** Robots.txt unreachable to the fetcher; kept, as on two live ladders.
+7. **Voice for Life levels unmapped (open).** A later version may map them once a reviewer has the targets.
+
+## Fixes made
+- `ladders/choir-singing/ladder.yaml`: scope names Music Reading and uses "musical-theater"; RSCM, ACDA and Sing Up source notes corrected; Sing Up source now the free resources page.
+- `ladders/choir-singing/rungs/finding-the-voice.md`: Sing Up link and title.
+- `ladders/choir-singing/rungs/singing-together.md`: Sing Up link and title; ACDA program replaced by Voice for Life; "neighbor".
+- `ladders/choir-singing/rungs/holding-a-part.md`: 3-hands-2 and 3-heart-1 reworded (with mentor check); "neighbor".
+- `ladders/choir-singing/rungs/concert-ready.md`: ACDA title.
+- `docs/dossiers/choir-singing.md`: Voice for Life description, Sing Up and ACDA notes, US spellings, Music Reading note, calibration notes brought in line.
+
+## Ready to merge
+Yes, as a Draft. No Safety Gate, no ruling. Follow-ups for the Coordinator: Music Performance's `feeds` does not yet list `choir-singing`; when a Voice and Singing field ladder is drafted, consider adding it to counts_toward.
