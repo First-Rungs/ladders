@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [x] `meal-planning` Meal Planning (skill, authored; Food & farming; counts toward: nutrition, culinary-arts; youth sources: merit badge: Cooking) · merged: [PR #155](https://github.com/First-Rungs/ladders/pull/155), review: PASS WITH FIXES
 5. [x] `bread-baking` Bread Baking (skill, authored; Food & farming; counts toward: baking-and-pastry, culinary-arts; youth sources: 4-H: Foods) · merged: [PR #167](https://github.com/First-Rungs/ladders/pull/167), review: PASS WITH FIXES
 6. [x] `knife-skills` Knife Skills (skill, authored; Food & farming; counts toward: culinary-arts; youth sources: merit badge: Cooking; **likely Safety Gate:** knives (Culinary rung 15 pattern)) · merged: [PR #175](https://github.com/First-Rungs/ladders/pull/175), review: PASS WITH FIXES
-7. [ ] `food-handling` Food Safety and Handling (skill, reference; Food & farming; counts toward: culinary-arts; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: 4-H: Foods; **likely Safety Gate:** food handler card; reference)
+7. [x] `food-handling` Food Safety and Handling (skill, reference; Food & farming; counts toward: culinary-arts; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: 4-H: Foods; **likely Safety Gate:** food handler card; reference) · merged: [PR #182](https://github.com/First-Rungs/ladders/pull/182), review: PASS WITH FIXES
 8. [ ] `food-preservation` Food Preservation (canning, drying, freezing) (skill, authored; Food & farming; counts toward: culinary-arts, nutrition; youth sources: 4-H: Foods; **likely Safety Gate:** home canning and botulism; tested recipes only)
 9. [ ] `crop-farming` Crop Farming (field, authored; Food & farming; parent of: beekeeping, farm-mechanics; youth sources: 4-H: Agriculture; merit badge: Farm Mechanics)
 10. [ ] `beekeeping` Beekeeping (skill, authored; Food & farming; counts toward: biology, crop-farming (this batch); youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stings and allergy)
@@ -60,6 +60,12 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - knife-skills: add `knife-skills` to `related_ladders.feeds` (or a skill-ladders list) on the Culinary Arts parent ladder; Culinary Arts scope already names Knife Skills.
 - knife-skills: ICON-MAP row `knife-skills,knife-skills` (own icon: chef's knife in ink with three green diced cubes).
 - knife-skills: optional note on Culinary Arts rung 15 that passing Knife Skills rung 3 meets its knife can-dos (hands-1, head-1), leaving the stove.
+- food-handling: add `food-handling` to `feeds` on Culinary Arts (shared file).
+- food-handling: ICON-MAP row `food-handling,food-handling` (own icon: dial thermometer with a green check).
+- food-handling: catalog also lists `hospitality-management` as a target; add it to counts_toward when that ladder is live.
+- food-handling: rung pages follow option B of the pending ruling "What a reference ladder's rung page holds"; revisit if the ruling goes A or C.
+- food-handling: skill rung files carry `rung: <order>` as the CPR build workaround; drop it once site/build.mjs matches skill rungs by `order`.
+- food-handling: institutions.csv rows if missing: ANSI National Accreditation Board (ANAB); FoodSafety.gov (HHS); Wisconsin 4-H (UW–Madison Division of Extension).
 
 ## Log
 
@@ -71,3 +77,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - meal-planning: PR #155, review PASS WITH FIXES, 16 web fetches (draft and review).
 - bread-baking: PR #167, review PASS WITH FIXES, 16 web fetches (draft and review).
 - knife-skills: PR #175, review PASS WITH FIXES, 16 web fetches (draft and review).
+- food-handling: PR #182, review PASS WITH FIXES, 18 web fetches (draft and review).
