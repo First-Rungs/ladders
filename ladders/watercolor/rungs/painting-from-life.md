@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Ask them to point to the foreground, middle ground and background and how each was painted.
 - id: watercolor-4-hands-2
   facet: hands
-  text: Can combine watercolor with at least two other media, such as a pencil underdrawing, ink line and wash, or watercolor pencil, and say what each one does well.
+  text: Can combine watercolor with at least two other media, such as pencil drawing, ink (line and wash) or watercolor pencil, in finished pieces, and say what each one does well.
   mentor_check: Ask to see work in three media and ask which they would use for a misty morning and why.
 - id: watercolor-4-heart-1
   facet: heart
