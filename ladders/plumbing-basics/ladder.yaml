@@ -1,0 +1,105 @@
+id: plumbing-basics
+name: Plumbing Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: plumbing
+summary: >
+  Knowing how a home's water system works, from the meter and the main
+  shut-off through the supply lines, traps and vents to the sewer or septic
+  system, and making a first start at the trade: naming pipes and fittings,
+  reading the meter and the water pressure, cutting and joining pipe on a
+  practice board behind a Safety Gate, building a small supply-and-drain rig
+  and replacing a trap, a supply line and a toilet fill valve.
+why_it_matters: >
+  Clean water in and waste safely out protect a family's health, and a young
+  person who understands the system can stop a leak, spot a risk and judge a
+  how-to video or an AI-written answer against the house in front of them. It
+  is the first step of Plumbing and Pipefitting, a licensed trade that every
+  home, school and hospital depends on.
+scope: >
+  The first rungs of Plumbing and Pipefitting, done at home, in a program or
+  on a practice bench with an adult: how supply and drain-waste-vent systems
+  work, traps, vents, shut-offs, the water meter and water pressure, pipe
+  materials and fittings, what plumbing codes, permits and licenses are for,
+  cutting plastic and copper pipe with hand cutters and joining it with
+  solvent cement, PEX crimp rings and compression fittings on practice pieces
+  (the same Safety Gate as Plumbing and Pipefitting rung 25), a practice rig
+  with a trap and a vent, backflow protection, and replacing a sink trap, a
+  faucet supply line and a toilet fill valve. Out of scope at every rung:
+  torch soldering (Plumbing and Pipefitting rung 35), gas lines and gas
+  appliances, water heaters, mains electricity, pipe inside walls, the main
+  shut-off when it is stiff or hard to reach, sewers, trenches and confined
+  spaces, power saws and abrasive discs, and Danger-labelled drain cleaners,
+  which only an adult uses. Fixture-level fixes such as flappers, aerators
+  and showerheads are taught in Home Repairs (Water at the Fixture); this
+  skill goes deeper into the system and into joining pipe.
+rungs:
+- slug: water-in-water-out
+  name: Water In, Water Out
+- slug: tools-pipes-and-fittings
+  name: Tools, Pipes and Fittings
+- slug: mapping-the-system
+  name: Mapping a Home's System
+- slug: cut-and-join
+  name: Cut and Join on a Practice Board
+- slug: practice-rig-and-repairs
+  name: Practice Rig and First Repairs
+counts_toward:
+- ladder: plumbing
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - home-repairs
+  feeds:
+  - plumbing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Plumbing merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/plumbing/
+  used_for: the youth finishing level of the top rung (health role of plumbing, supply, drain and vent systems, freeze protection, tools, terms, pipe types, supervised hands-on tasks, careers); cited, never copied
+- title: Plumbing and Pipefitting field ladder, rungs 0 to 35
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/plumbing/
+  used_for: calibration of every rung, the counts_toward placement (rung 30) and the Safety Gate, matched to Plumbing and Pipefitting rung 25
+- title: Home Repairs skill ladder, Water at the Fixture
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/home-repairs/
+  used_for: the boundary between fixture-level fixes and this skill
+- title: Plumbers, Pipefitters, and Steamfitters 47-2152.00
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/details/47-2152.00
+  used_for: the work the skill leads toward (shutting off sections, assembling and cutting pipe, reading codes, filling pipe and watching gauges for leaks) and the automation check (layout and estimating software)
+- title: Fix a Leak Week
+  publisher: US Environmental Protection Agency, WaterSense
+  url: https://www.epa.gov/watersense/fix-leak-week
+  used_for: the meter leak check and toilet dye test (Mapping a Home's System)
+- title: Protect your family from sources of lead
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/lead/protect-your-family-exposures-lead
+  used_for: the lead pipe and old solder safety entry (Tools, Pipes and Fittings)
+- title: American Backflow Prevention Association
+  publisher: American Backflow Prevention Association
+  url: https://www.abpa.org/
+  used_for: backflow and cross-connection control as a field of its own (Practice Rig and First Repairs)
+- title: Uniform Plumbing Code
+  publisher: IAPMO
+  url: https://www.iapmo.org/
+  used_for: the code idea at Mapping a Home's System; cited by name only, never quoted
+- title: International Plumbing Code
+  publisher: International Code Council
+  url: https://www.iccsafe.org/
+  used_for: the code idea at Mapping a Home's System; cited by name only, never quoted
+- title: Jobs off limits for minors (hazardous occupations)
+  publisher: U.S. Department of Labor, Wage and Hour Division
+  url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+  used_for: the youth-labor note on power saws and abrasive discs (Cut and Join on a Practice Board)
+license: CC-BY-4.0
