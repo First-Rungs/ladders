@@ -32,6 +32,7 @@ test('the homepage shows the contributor count from the ladder files', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-contrib-'));
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
   const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+  fs.rmSync(dir, { recursive: true, force: true });
   const word = count === 1 ? 'contributor' : 'contributors';
   assert.match(home, new RegExp(`<span><b>${count.toLocaleString('en-US')}</b> ${word}</span>`));
 });

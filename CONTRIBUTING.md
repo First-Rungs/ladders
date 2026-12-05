@@ -60,7 +60,7 @@ Every pull request runs `npm run check`. It checks the file format, that field l
 
 ## Credit
 
-Everyone who contributes can be listed by name in the ladder's `contributors_and_reviewers`. Each person credited by name on any ladder counts once toward the contributor total on the homepage. Sponsors are credited and labelled, and never control content.
+Everyone who contributes can be listed by name in the ladder's `contributors_and_reviewers`. The contributor total on the homepage counts each person credited by name on any ladder, as a contributor, reviewer or maintainer, once, together with the founding maintainer. The project's own credit for work drafted with AI is not counted. Sponsors are credited and labelled, and never control content.
 
 ## Conduct
 
