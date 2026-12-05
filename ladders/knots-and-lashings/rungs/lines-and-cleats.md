@@ -14,11 +14,11 @@ can_dos:
   mentor_check: Set three dock jobs in turn; the learner names a knot and the harm a poor one would do afloat.
 - id: knots-and-lashings-3-hands-1
   facet: hands
-  text: Can tie the cleat hitch on a dock or boat cleat and tie the bowline, clove hitch, two half hitches and square knot on boat lines, each one holding under a steady pull and coming undone by hand.
-  mentor_check: Call out the five knots one at a time, have each tied to a cleat or rail, lean on the line, then have it freed.
+  text: Can tie the cleat hitch on a dock or boat cleat and tie the bowline, clove hitch, two half hitches and square knot on boat lines, each one holding under a steady pull and coming undone by hand, and say where on a boat each one is used.
+  mentor_check: Call out the five knots one at a time, have each tied to a cleat or rail, lean on the line, have it freed, and ask where on the boat that knot is used.
 - id: knots-and-lashings-3-hands-2
   facet: hands
-  text: Can make a dinghy fast to a dock with a cleat hitch, with slack left for the water, then coil each spare line and stow it so it feeds out clear and nothing lies where a person could trip.
+  text: Can make a dinghy fast to a dock with a cleat hitch while wearing a fastened life jacket that fits, with slack left for the water, then coil each spare line and stow it so it feeds out clear and nothing lies where a person could trip.
   mentor_check: Watch the boat made fast and the lines stowed, then check the dock for loose rope.
 - id: knots-and-lashings-3-heart-1
   facet: heart
@@ -31,8 +31,10 @@ next:
 - ladder: knots-and-lashings
   rung: lashings
 safety:
+- can_do: knots-and-lashings-3-hands-1
+  why: Knots on a dock or boat cleat are tied only with the adult in charge present and the life jacket on, under the same dock rules as making the boat fast.
 - can_do: knots-and-lashings-3-hands-2
-  why: Ropework is done at a dock or ashore with a qualified adult in charge. A life jacket is worn at any dock beside deep water, the learner never goes alone onto a dock or into a boat, and no learner climbs aboard a tied-up boat unsupervised. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  why: A qualified adult is in charge of every session at the dock, and a fastened life jacket that fits is worn by the learner for all dock work beside deep water. The learner never goes onto a dock or into a boat alone and never climbs aboard a tied-up boat without the adult; this rung has no time afloat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
 credentials: []
 ways_to_learn:
 - kind: book
@@ -67,7 +69,7 @@ A sailing instructor, coach or other qualified adult watches a session at the do
 
 ## Not yet
 
-The learner mixes up sheets and halyards, ties a cleat hitch that jams, leaves rope on the dock, or steps aboard with no adult present.
+Sheets get called halyards, a cleat hitch has to be cut or pried free, spare rope lies across the dock, or the learner goes aboard or onto the dock without the adult or without a life jacket.
 
 ## How a mentor checks it
 
@@ -75,13 +77,15 @@ Ropework is checked by an adult in charge, a qualified instructor or a coach; cr
 
 - `knots-and-lashings-3-head-1`: Walk the dock together, point at one rope or fitting at a time in no set order, and hear its name and use.
 - `knots-and-lashings-3-head-2`: Set three dock jobs in turn; the learner names a knot and the harm a poor one would do afloat.
-- `knots-and-lashings-3-hands-1`: Call out the five knots one at a time, have each tied to a cleat or rail, lean on the line, then have it freed.
+- `knots-and-lashings-3-hands-1`: Call out the five knots one at a time, have each tied to a cleat or rail, lean on the line, have it freed, and ask where on the boat that knot is used.
 - `knots-and-lashings-3-hands-2`: Watch the boat made fast and the lines stowed, then check the dock for loose rope.
 - `knots-and-lashings-3-heart-1`: Ask the learner's partner what advice came with the feedback, then walk the dock for tidy lines.
 
 ## Safety
 
-Ropework is done at a dock or ashore with a qualified adult in charge. A life jacket is worn at any dock beside deep water, the learner never goes alone onto a dock or into a boat, and no learner climbs aboard a tied-up boat unsupervised. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+Knots on a dock or boat cleat are tied only with the adult in charge present and the life jacket on, under the same dock rules as making the boat fast.
+
+A qualified adult is in charge of every session at the dock, and a fastened life jacket that fits is worn by the learner for all dock work beside deep water. The learner never goes onto a dock or into a boat alone and never climbs aboard a tied-up boat without the adult; this rung has no time afloat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
 
 ## Credentials
 

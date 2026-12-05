@@ -23,8 +23,6 @@ rungs:
 - slug: gadget-and-team-structure
   name: Camp Gadget and Team Structure
 counts_toward:
-- ladder: wilderness-skills
-  rung: 20
 - ladder: sailing
   rung: 10
 maintainers: []
@@ -43,7 +41,7 @@ credential_crosswalk:
   issuer: Scouting America
   rung: 5
   url: https://www.scouting.org/merit-badges/pioneering/
-  note: Opened in drafting. The badge covers safety, comparing rope, knots and splices, rope making and whipping, lashings (including round, floor and trestle), anchoring, structures and camp gadgets. It asks for more than this ladder (splices, rope making, anchoring systems, trestles), so it is evidence for rung 5 only alongside a mentor's sign-off on the team build, and rungs 1 to 4 are steps toward it. A proposal until Scouting America or a maintainer confirms it.
+  note: The badge covers safety, comparing rope, knots and splices, rope making and whipping, lashings (including round, floor and trestle), anchoring, camp gadgets and a full-size structure. It overlaps rung 5 (camp gadgets and a structure built with a group) and parts of rungs 1, 2 and 4, but it is not the same scope either way. It asks for things this ladder leaves out (splices, rope making, anchoring systems, trestles, a gadget or project list of its own), and it does not ask for things this ladder needs (the eight camp knots as listed, the diagonal lashing, or any of rung 3's boat lines and cleat hitch at a dock). So the badge is evidence toward the rung 5 builds only, and a mentor still checks each rung 5 can-do; it does not stand in for rungs 1 to 4. Its full-size project list includes bridges and towers, which this ladder never asks for and which run only under the badge's own supervision and height rules. A proposal until Scouting America or a maintainer confirms it.
 sources:
 - title: Pioneering merit badge
   publisher: Scouting America

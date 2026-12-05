@@ -36,7 +36,7 @@ next:
   rung: lines-and-cleats
 safety:
 - can_do: knots-and-lashings-2-hands-2
-  why: 'Cutting rope and finishing ends with a flame or hot knife is done by an adult. The learner watches and helps only as the adult directs, and may do the cutting and the heating alone only after an adult has watched several sessions without a burn or a cut (the Culinary Arts 15 pattern: sharp tools and heat are cleared by a watching adult). Work on a hard, non-flammable surface, with a bucket of water and first aid for small cuts and burns at hand, and never near fuel, tents or dry grass.'
+  why: 'Cutting rope and finishing ends with a flame or hot knife is done by an adult. The learner watches and helps only as the adult directs, and may cut or fuse an end with their own hands, still with the adult beside them, only after the adult has watched several sessions without a burn or a cut (the Culinary Arts 15 pattern: sharp tools and heat are cleared by a watching adult). Work on a hard, non-flammable surface, with a bucket of water and first aid for small cuts and burns at hand, and never near fuel, tents or dry grass.'
 credentials: []
 ways_to_learn:
 - kind: website
@@ -86,7 +86,7 @@ Ropework is checked by an adult in charge, a qualified instructor or a coach; cr
 
 ## Safety
 
-Cutting rope and finishing ends with a flame or hot knife is done by an adult. The learner watches and helps only as the adult directs, and may do the cutting and the heating alone only after an adult has watched several sessions without a burn or a cut (the Culinary Arts 15 pattern: sharp tools and heat are cleared by a watching adult). Work on a hard, non-flammable surface, with a bucket of water and first aid for small cuts and burns at hand, and never near fuel, tents or dry grass.
+Cutting rope and finishing ends with a flame or hot knife is done by an adult. The learner watches and helps only as the adult directs, and may cut or fuse an end with their own hands, still with the adult beside them, only after the adult has watched several sessions without a burn or a cut (the Culinary Arts 15 pattern: sharp tools and heat are cleared by a watching adult). Work on a hard, non-flammable surface, with a bucket of water and first aid for small cuts and burns at hand, and never near fuel, tents or dry grass.
 
 ## Credentials
 

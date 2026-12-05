@@ -33,6 +33,8 @@ prerequisites:
   rung: lashings
 next: []
 safety:
+- can_do: knots-and-lashings-5-hands-1
+  why: The gadget is built with an adult in charge of the site. A pot hanger or anything near a fire is set over a fire only by or with the adult who runs the fire, and no gadget is sat on, stood on or climbed.
 - can_do: knots-and-lashings-5-hands-2
   why: 'The team build happens only under a qualified adult who follows the program''s rules. The structure is kept low, nobody is on it above low height, and a learner never builds a bridge or tower without qualified supervision. The adult alone runs the load test while others stand clear, and the structure comes down at once if a joint slips. No knot on this ladder is ever trusted to hold a person: climbing, rescue, belaying and any work at height belong to the Climbing ladder with a certified instructor.'
 - can_do: knots-and-lashings-5-hands-3
@@ -89,10 +91,12 @@ Ropework is checked by an adult in charge, a qualified instructor or a coach; cr
 
 ## Safety
 
+The gadget is built with an adult in charge of the site. A pot hanger or anything near a fire is set over a fire only by or with the adult who runs the fire, and no gadget is sat on, stood on or climbed.
+
 The team build happens only under a qualified adult who follows the program's rules. The structure is kept low, nobody is on it above low height, and a learner never builds a bridge or tower without qualified supervision. The adult alone runs the load test while others stand clear, and the structure comes down at once if a joint slips. No knot on this ladder is ever trusted to hold a person: climbing, rescue, belaying and any work at height belong to the Climbing ladder with a certified instructor.
 
 Only a qualified adult runs a load test, with every learner standing clear of the structure and of any place it could fall.
 
 ## Credentials
 
-- Pioneering merit badge (Scouting America): https://www.scouting.org/merit-badges/pioneering/. This rung is evidence toward it; the badge asks for more, and its counselor decides.
+- Pioneering merit badge (Scouting America): https://www.scouting.org/merit-badges/pioneering/. The badge is evidence toward this rung's builds only; it covers more than this ladder in places and less in others, and its counselor decides on the badge.
