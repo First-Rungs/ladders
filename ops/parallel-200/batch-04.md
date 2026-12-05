@@ -7,7 +7,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `animal-training-and-care` Animal Training and Care (field, authored; Outdoors; parent of: pet-care, dog-care; youth sources: merit badge: Dog Care; merit badge: Pets; 4-H: Animals: Companions) · merged: [PR #131](https://github.com/First-Rungs/ladders/pull/131), review: PASS WITH FIXES
-2. [ ] `pet-care` Pet Care (skill, authored; Outdoors; counts toward: veterinary-medicine, animal-training-and-care (this batch); youth sources: merit badge: Pets)
+2. [x] `pet-care` Pet Care (skill, authored; Outdoors; counts toward: veterinary-medicine, animal-training-and-care (this batch); youth sources: merit badge: Pets) · merged: [PR #140](https://github.com/First-Rungs/ladders/pull/140), review: PASS WITH FIXES
 3. [ ] `dog-care` Dog Care and Training (skill, authored; Outdoors; counts toward: animal-training-and-care (this batch); youth sources: merit badge: Dog Care; 4-H: Animals: Companions; **likely Safety Gate:** bites; unfamiliar dogs)
 4. [ ] `meal-planning` Meal Planning (skill, authored; Food & farming; counts toward: nutrition, culinary-arts; youth sources: merit badge: Cooking)
 5. [ ] `bread-baking` Bread Baking (skill, authored; Food & farming; counts toward: baking-and-pastry, culinary-arts; youth sources: 4-H: Foods)
@@ -40,6 +40,9 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `animal-training-and-care`: brand/ICON-MAP.csv row `animal-training-and-care,animal-training-and-care` (new icon, a dog's face with a Rung Green ball).
 - `animal-training-and-care`: consider a `feeds: [animal-training-and-care]` back-link on `veterinary-medicine` (sibling animal ladder; this ladder lists `feeds: [veterinary-medicine]`).
 - `animal-training-and-care`: the Dog Care merit badge sits at rung 25 here and at rung 20 on Veterinary Medicine (calibration drift; dog training is part of the badge). Confirm in the next calibration report.
+- `pet-care`: brand/ICON-MAP.csv row `pet-care,pet-care` (new icon, a fish bowl with a Rung Green fish).
+- `pet-care`: `feeds` back-links: consider `related_ladders.builds_on` or a skill-ladder link to `pet-care` on `animal-training-and-care` and `veterinary-medicine` (this ladder lists both in `feeds` and counts toward rung 20 on each).
+- `pet-care`: once `dog-care` merges, add it to `next` on Pet Care's top rung (left out so no link points at a ladder not yet drafted).
 - `animal-training-and-care`: institutions.csv rows for new credential issuers if missing: Certification Council for Professional Dog Trainers (CCPDT), International Association of Animal Behavior Consultants (IAABC), Animal Behavior Society, American Kennel Club, Fear Free, Skills England.
 
 ## Log
@@ -47,3 +50,4 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 One line per ladder: id, PR, review verdict, web fetches used.
 
 - animal-training-and-care: PR #131, review PASS WITH FIXES, 25 web fetches (draft and review).
+- pet-care: PR #140, review PASS WITH FIXES, 16 web fetches (draft and review).
