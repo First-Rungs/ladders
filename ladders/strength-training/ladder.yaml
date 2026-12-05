@@ -1,0 +1,90 @@
+id: strength-training
+name: Strength Training
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fitness-and-strength
+summary: >
+  Getting stronger safely with bodyweight and light loads: the squat, hinge,
+  push, pull, carry and brace patterns done well, a warm-up and cool-down, a
+  simple plan for two or three days a week with a log and a rule for adding
+  challenge, and the judgment to rest, stop on pain and coach a partner, all
+  with a qualified adult present whenever any load is used.
+why_it_matters: >
+  Strength lets a young person play, work and help others with energy, and a
+  plan kept over weeks teaches patience, honest effort and listening to the
+  body. Watching a partner move and judging what to do next stays human work,
+  whatever an app or a watch suggests.
+scope: >
+  The first steps of strength training: the movement patterns (squat, hinge,
+  lunge and step-up, push, pull, carry and brace) with bodyweight, then
+  bands, a medicine ball and light dumbbells or kettlebells; dynamic warm-up
+  and cool-down; breathing and bracing; a simple plan for two or three days a
+  week and how to progress it; keeping a training log and judging what apps
+  and wearables report; rest, sleep and recovery; telling muscle soreness from
+  pain; weight-room etiquette and a safe, welcoming space; cueing a partner. A
+  qualified adult is present whenever any external load is used. Barbell
+  lifting, maximal lifts and competition lifting are out of scope: they begin
+  at the Fitness and Strength Training field ladder's rung 35, after a
+  qualified coach's technique check. Body-image goals (weight, body
+  measurements, appearance) are never part of this ladder. Endurance,
+  flexibility programs and coaching others for pay belong to the field ladder.
+rungs:
+  - slug: bodyweight-basics
+    name: Bodyweight Basics
+  - slug: warm-up-and-first-light-loads
+    name: Warm-Up and First Light Loads
+  - slug: a-plan-and-a-log
+    name: A Plan and a Log
+  - slug: trains-on-a-plan-and-coaches-a-partner
+    name: Trains on a Plan and Coaches a Partner
+counts_toward:
+  - ladder: fitness-and-strength
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - fitness-and-strength
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Personal Fitness merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/personal-fitness/
+    note: Partial overlap only. The badge's strength test, multi-week plan approved by a counselor and parent or guardian, and retests sit near this rung, but the badge also covers medical and dental exams, nutrition, endurance and flexibility, which belong to the Fitness and Strength Training field ladder (rung 30) and to health professionals; this ladder leaves out any weight or body-measurement work. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Strength Training
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx
+    used_for: rungs 1 to 4 (technique practised without weights before load is added, load added slowly, a warm-up and cool-down every session, two or three sessions a week, whole-body work through a full range of motion, supervision by a certified instructor, stop on pain, breathe rather than hold the breath, no maximal lifts, medical approval for named conditions); cited by topic, never copied
+  - title: Guidance on Resistance Training for Children (news summary of the clinical report Resistance Training for Children and Adolescents)
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/news/Pages/Guidance-on-Resistance-Training-for-Children.aspx
+    used_for: supervision and technique first, readiness by experience rather than a birthday, dynamic warm-up and cool-down, checking illness, injury or overuse before resuming (rungs 1, 2 and 4); already cited on the field ladder
+  - title: Youth Resistance Training, an Alternative Means to Physical Activity
+    publisher: National Youth Sports Health and Safety Institute (hosted by the American College of Sports Medicine)
+    url: https://www.acsm.org/wp-content/uploads/2025/02/NYSHSI-Youth-Resistance-Training-PDF.pdf
+    used_for: rungs 2 to 4 (dynamic warm-up that rehearses the session's moves, easy cool-down, simple before complex and light before heavy, add resistance only once form is shown and repetitions come easily, rest days between sessions for the same muscles, balanced pushing and pulling, a qualified professional overseeing the program and the equipment, a partner who knows how to help)
+  - title: Physical Activity Guidelines for School-Aged Children and Adolescents
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/physical-activity-education/guidelines/
+    used_for: rung 1 (muscle-strengthening activity on several days of an active week, alongside daily aerobic activity); already cited on the field ladder
+  - title: Personal Fitness merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/personal-fitness/
+    used_for: rungs 3 and 4 (a plan kept for several weeks, approved by a mentor and a parent or guardian, with retests against one's own start) and the crosswalk; cited by topic, never copied
+  - title: Coaching education (Level 1 and Level 2 coaching certifications)
+    publisher: USA Weightlifting
+    url: https://www.usaweightlifting.org/coaching-education
+    used_for: rung 4 next step (teaching progressions with a dowel and empty bar under a certified coach belong to the field ladder's rung 35); one example of a qualified adult
+  - title: 4-H health and wellness projects
+    publisher: 4-H
+    url: https://4-h.org/
+    used_for: a youth program path for rungs 1 to 3 (local clubs and extension offices)
+license: CC-BY-4.0
