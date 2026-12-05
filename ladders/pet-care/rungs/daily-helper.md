@@ -30,7 +30,7 @@ safety:
   - can_do: pet-care-2-head-1
     why: "If a pet eats something it should not, an adult calls the veterinarian or an animal poison control line at once. The learner never gives a pet any medicine or home remedy."
   - can_do: pet-care-2-hands-2
-    why: "Droppings, litter, bedding and tank water carry germs that can make people sick, such as Salmonella. Reptile, amphibian and fish habitats are cleaned with an adult, never in a kitchen sink or food area, and tank water goes down the toilet or into a tub that is then disinfected. Anyone who is pregnant leaves cat litter and pet rodents to someone else."
+    why: "Droppings, litter, bedding and tank water carry germs that can make people sick, such as Salmonella. Reptile, amphibian and fish habitats are cleaned with an adult, never in a kitchen sink or food area, and tank water goes down the toilet or into a tub that is then disinfected. Young children do not clean reptile, amphibian or fish habitats; the adult decides when the learner may help. The learner wears gloves for tank work if they have a cut, and washes any scratch from fins, gravel or rocks at once. Anyone who is pregnant leaves cat litter and pet rodents to someone else."
 credentials: []
 ways_to_learn:
   - kind: website
@@ -65,6 +65,6 @@ Shares chips or chocolate with the dog; forgets the water bowl; rinses the turtl
 
 ## Safety
 - `pet-care-2-head-1`: An adult calls the veterinarian or poison control; the learner never gives medicine.
-- `pet-care-2-hands-2`: Habitats cleaned with an adult, away from food areas; hands washed every time. Pregnant household members leave litter and rodents to others.
+- `pet-care-2-hands-2`: Habitats cleaned with an adult, away from food areas; hands washed every time; gloves over cuts. Young children do not clean these habitats. Pregnant household members leave litter and rodents to others.
 
 This ladder follows the Animal Training and Care field ladder's rules: diagnosis, medicine and every medical procedure belong to the animal's veterinarian, and the learner never uses pain, fear or force with an animal.

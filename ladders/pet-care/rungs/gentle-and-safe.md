@@ -34,7 +34,7 @@ next:
     rung: daily-helper
 safety:
   - can_do: pet-care-1-hands-1
-    why: "An adult is beside the learner whenever they touch an animal. The learner never approaches a dog that is tied up, behind a fence, in a car or without its owner, and never touches a stray, a wild animal (even a baby one) or a bat, because these can bite and may carry rabies."
+    why: "An adult is beside the learner whenever they touch an animal. The learner never approaches a dog that is tied up, behind a fence, in a car or without its owner, and never touches a stray, a wild animal (even a baby one) or a bat, because these can bite and may carry rabies. Young children do not touch reptiles, amphibians or anything inside their habitats, because public health advice warns of Salmonella; an adult decides when the learner is ready."
   - can_do: pet-care-1-hands-3
     why: "Practised only as a drill with an adult, never by going toward a loose dog. The learner tells an adult about any loose dog."
   - can_do: pet-care-1-heart-1
@@ -72,7 +72,7 @@ A parent or caregiver has seen the learner with pets on several occasions and th
 Grabs, hugs or chases pets; reaches into a cage or over a fence without asking; picks up a wild baby bird; forgets to wash; hides a scratch.
 
 ## Safety
-- `pet-care-1-hands-1`: An adult is beside the learner whenever they touch an animal. No strays, wild animals or bats.
+- `pet-care-1-hands-1`: An adult is beside the learner whenever they touch an animal. No strays, wild animals or bats. Young children leave reptiles and amphibians to older family members.
 - `pet-care-1-hands-3`: A drill with an adult only, never practised on a real loose dog.
 - `pet-care-1-heart-1`: Bites and scratches are washed and told to an adult at once; the adult decides on medical care and reporting.
 

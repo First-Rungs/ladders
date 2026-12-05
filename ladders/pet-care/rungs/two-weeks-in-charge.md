@@ -6,15 +6,15 @@ title: Two Weeks in Charge
 can_dos:
   - id: pet-care-4-head-1
     facet: head
-    text: "Can describe what their own pet's species needs for food, water, housing, temperature, exercise and company, and what a healthy one looks and acts like from day to day."
+    text: "Can explain how their own pet's kind of animal lives: what it eats and drinks, the space, warmth and light it needs, how much it moves, whether it wants company, and how a well animal of that kind looks and behaves on an ordinary day."
     mentor_check: "Ask them to walk through their pet's needs and how they know it is well today."
   - id: pet-care-4-hands-1
     facet: hands
-    text: "Can run the pet's whole daily routine alone for two weeks, ticking a care chart, while an adult checks once a day."
+    text: "Can keep up every daily care job for the pet without help for two weeks in a row, marking each job on a chart, with an adult looking in once a day."
     mentor_check: "Look at the chart and ask the adult what, if anything, they had to step in for."
   - id: pet-care-4-hands-2
     facet: hands
-    text: "Can lift, hold and return a calm small pet the way an adult or the pet's veterinarian has shown, sitting or kneeling low, with the whole body supported and the animal kept away from their face."
+    text: "Can pick up a calm small pet using the hold an adult or veterinarian taught them, sitting or kneeling close to the floor, bearing its weight from underneath, keeping it away from their face, and setting it back down gently."
     mentor_check: "Watch them lift, hold and set down the family pet."
   - id: pet-care-4-hands-3
     facet: hands
@@ -31,6 +31,8 @@ next:
   - ladder: pet-care
     rung: month-of-care
 safety:
+  - can_do: pet-care-4-hands-1
+    why: "Before hands go into a tank, the heater, filter and lights are switched off at the plug the way an adult has shown, and plugs and cords are never touched with wet hands. Feeder rodents for snakes and other reptiles, live or frozen, are handled by an adult. Reptiles and amphibians do not roam the house. Anything that seems wrong goes to the adult on the daily check."
   - can_do: pet-care-4-hands-2
     why: "Only family pets that know the learner and that an adult says are calm to handle. Rabbits and small rodents are held low over a soft surface, because a fall can break their backs or legs. Reptiles and amphibians are handled only with an adult, and hands are washed straight after. A bite or scratch is washed and told to an adult at once."
   - can_do: pet-care-4-hands-3
@@ -68,6 +70,7 @@ A completed two-week care chart, look-over notes and a care sheet, confirmed by 
 Needs a reminder every day; lifts a rabbit by the ears or scruff; holds a pet up to their face; leaves the cage door unlatched; has no plan for the pet during a trip.
 
 ## Safety
+- `pet-care-4-hands-1`: Tank equipment switched off at the plug with dry hands before any tank work; feeder rodents handled by an adult; reptiles and amphibians kept in their habitats.
 - `pet-care-4-hands-2`: Calm family pets only, held low; reptiles and amphibians only with an adult; bites and scratches washed and told at once.
 - `pet-care-4-hands-3`: Noticing, not treating; changes go to an adult.
 

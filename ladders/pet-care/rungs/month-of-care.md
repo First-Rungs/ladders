@@ -6,7 +6,7 @@ title: A Month of Care and a Better Life
 can_dos:
   - id: pet-care-5-head-1
     facet: head
-    text: "Can explain what a pet needs to live well and not only to survive, such as room to move, places to explore and hide, company or quiet as its species prefers, the chance to behave as its species does, and freedom from needless fear and pain, and judge how well their own pet's life meets each."
+    text: "Can explain the difference between a pet that is only kept alive and one that lives well, covering space to move, places to explore and hide, the company or quiet its kind prefers, room for its natural behavior and a life free of avoidable fear and pain, and rate how well their own pet's life meets each."
     mentor_check: "Ask which need is hardest to meet for their pet and what the family does about it."
   - id: pet-care-5-head-2
     facet: head
@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Name a change in a pet and ask what they would do and when."
   - id: pet-care-5-hands-1
     facet: hands
-    text: "Can take complete charge of a pet's feeding, water, cleaning, grooming and exercise for a week while an adult checks in."
+    text: "Can carry every part of the pet's care for seven days, from meals, water and cleaning to grooming and exercise, with an adult only checking in."
     mentor_check: "Ask the adult how the week went and what the learner did without prompting."
   - id: pet-care-5-hands-2
     facet: hands
@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "Look at the enrichment and the notes, and ask what they would change next."
   - id: pet-care-5-heart-1
     facet: heart
-    text: "Can keep a care log for at least a month, then use it to propose one change that would make the pet's life better and talk it through with the family."
+    text: "Can keep a written care log every day for a month or more, read back through it for patterns, and put one well-reasoned improvement to the pet's life to the family."
     mentor_check: "Read the log with them and ask about the change they propose and why."
 prerequisites:
   - ladder: pet-care
@@ -34,7 +34,7 @@ next:
     rung: 30
 safety:
   - can_do: pet-care-5-head-2
-    why: "The learner never gives a pet medicine, flea or worm treatment, human or animal, unless an adult who got it from the veterinarian gives it with them. Many human medicines poison pets, and some dog flea products are deadly to cats."
+    why: "The learner never gives a pet medicine, flea or worm treatment, human or animal, unless an adult who got it from the veterinarian gives it with them. Many human medicines poison pets, and some dog flea products (those with permethrin) are deadly to cats."
   - can_do: pet-care-5-hands-2
     why: "An adult checks each enrichment item for parts a pet could swallow, chew into or get caught in, and the pet is watched the first few times it uses something new."
 credentials:

@@ -32,7 +32,7 @@ next:
     rung: two-weeks-in-charge
 safety:
   - can_do: pet-care-3-hands-1
-    why: "An adult sets up and plugs in heaters, heat lamps, lights and filters, and keeps cords and plugs away from water. Heat lamps can burn people and pets."
+    why: "An adult sets up and plugs in heaters, heat lamps, lights and filters, and keeps cords and plugs away from water: equipment goes on an outlet protected by a ground fault circuit interrupter (GFCI), and each cord hangs in a drip loop so water cannot run along it into the plug. Heat lamps can burn people and pets."
   - can_do: pet-care-3-hands-2
     why: "Adults make the choice and handle any animal that may be sick. Public health advice is to book a veterinary checkup soon after a new pet comes home."
   - can_do: pet-care-3-heart-1
@@ -74,7 +74,7 @@ A written comparison, a family care plan and a working setup a parent or mentor 
 Picks a pet because it looks cute; buys the animal before the home is ready; suggests letting a pet go in a pond; cannot say what the pet will cost each year.
 
 ## Safety
-- `pet-care-3-hands-1`: Adults handle heat, light and filter equipment near water.
+- `pet-care-3-hands-1`: Adults handle heat, light and filter equipment near water, on a GFCI-protected outlet with drip loops.
 - `pet-care-3-hands-2`: Adults choose the animal and handle any that may be sick; a veterinary checkup follows soon after.
 - `pet-care-3-heart-1`: Reptiles, amphibians and rodents are not for every household; adults decide.
 

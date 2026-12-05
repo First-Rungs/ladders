@@ -40,7 +40,7 @@ credential_crosswalk:
   issuer: Scouting America
   rung: 5
   url: https://www.scouting.org/merit-badges/pets/
-  note: Care of a pet over months and knowing its needs. About rung 5 of this ladder (A Month of Care and a Better Life), which counts toward Animal Training and Care rung 20, where that ladder places the badge. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  note: The badge asks for months of care with a log, a written report on the pet's care, feeding, housing and local laws, and a counselor-approved reading, which is longer than this rung's month-long log. A learner who has finished rung 5 (A Month of Care and a Better Life) is ready to earn it; Animal Training and Care and Veterinary Medicine both place it at their rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
 sources:
 - title: Animal Training and Care (field ladder)
   publisher: First Rungs
@@ -86,6 +86,14 @@ sources:
   publisher: Scouting America
   url: https://www.scouting.org/merit-badges/pets/
   used_for: calibration only, through Animal Training and Care, which places it at rung 20; no wording reused and the title is never used as a rung name
+- title: Electrical hazards involving aquariums in schools
+  publisher: Ontario Secondary School Teachers' Federation
+  url: https://osstf.on.ca/services/health-safety/information-bulletins/electrical-hazards-involving-aquariums-in-schools.aspx
+  used_for: GFCI protection, drip loops and never handling cords or plugs with wet hands (safety entries at rungs 3 and 4)
+- title: Permethrin toxicity in cats
+  publisher: PDSA
+  url: https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/permethrin-toxicity-in-cats
+  used_for: dog flea products containing permethrin poison cats (safety entry at rung 5)
 - title: Animal welfare (Five Freedoms)
   publisher: World Organisation for Animal Health
   url: https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-welfare/
