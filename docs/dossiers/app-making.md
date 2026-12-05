@@ -8,10 +8,11 @@
 
 **Automation check.** AI tools now generate app screens and code. The ladder centres on designing for a real person, testing, accessibility and deciding what data not to collect.
 
-**Safety.** App stores require an adult developer account (Apple's enrollment help; Google Play Console). While a minor, releases go through a parent-managed developer account, a parent approves each release and its listing, and contact with users is read with a parent: the approved online pattern. Data from users: as little as possible and no personal information from children under 13 (FTC COPPA guidance). See the Safety Gate held for Jordan if review finds one is needed.
+**Safety.** App store developer accounts are held by adults (Apple's enrollment help asks for the legal age of majority; Google Play's own age rule was not confirmed in review). While a minor, releases go through a parent-managed developer account, a parent approves each release and its listing, and contact with users is read with a parent: the approved online pattern. Data from users: as little as possible and no personal information from children covered by children's privacy law unless the adult responsible has met its parental-consent rules (FTC COPPA guidance). Independent Review found no new Safety Gate needed.
 
 **Icon.** Shares the Software Development icon.
 
 ## Sources opened
 - Drafting: search results for Apple Developer Program enrollment and Google Play account requirements, MIT App Inventor tutorials.
-- Not opened: Congressional App Challenge, W3C WCAG overview, FTC children's privacy guidance (well-known pages, left for review).
+- Opened in review: Apple Developer Program enrollment help (legal age of majority), FTC children's privacy page (COPPA hub with compliance plan and FAQs), W3C WCAG overview, MIT App Inventor tutorials (beginner tutorials; replaces the old beginner-videos link, which now only redirects), Google Play Console account page (no age rule stated there).
+- Not opened: Congressional App Challenge, MIT App Inventor get-started page, Code.org CS Discoveries, CS50x, Colorado 4-H.

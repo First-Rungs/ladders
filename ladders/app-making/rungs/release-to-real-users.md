@@ -30,9 +30,9 @@ prerequisites:
 next: []
 safety:
 - can_do: app-making-4-hands-1
-  why: App stores require an adult developer account and releasing means contact with the public; while a minor, release goes through a parent-managed account and the parent approves each release.
+  why: App store developer accounts are held by adults (Apple asks that the account holder be a legal adult in their region), and releasing brings contact with members of the public; while a minor, release goes through a parent-managed account, the parent approves each release, its listing and any money settings, and reviews and messages from users are read with a parent.
 - can_do: app-making-4-heart-1
-  why: Collecting data from users, especially children, carries legal duties; the app collects no personal information from users under 13, and a parent reviews what any release collects.
+  why: Collecting data from users, especially children, carries legal duties; the app does not knowingly collect personal information from children covered by children's privacy law (such as the U.S. COPPA rule) unless the adult responsible has made sure the law's parental-consent rules are met, and a parent reviews what any release collects.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -73,4 +73,4 @@ Releases without tests; collects emails or locations it does not need; leaves an
 - `app-making-4-heart-1`: Read the app's privacy note with them and check it matches what the app stores.
 
 ## Safety
-While the learner is a minor, releases go through a developer account a parent or guardian owns and manages, and the parent approves each release, its store listing and any money settings. The app collects as little as possible; no personal information from children under 13, no location, contacts or photos unless the app truly needs them and a parent agrees. Reviews and messages from users are read with a parent; the learner shares no personal details with users.
+While the learner is a minor, releases go through a developer account a parent or guardian owns and manages, and the parent approves each release, its store listing and any money settings. The app collects as little as possible: no personal information from children covered by children's privacy law (such as the U.S. COPPA rule) unless the adult responsible has made sure its parental-consent rules are met, and no location, contacts or photos unless the app truly needs them and a parent agrees. Reviews and messages from users are read with a parent; the learner shares no personal details with users.

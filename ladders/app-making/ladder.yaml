@@ -46,10 +46,10 @@ sources:
   publisher: Congressional App Challenge (with the U.S. House of Representatives)
   url: https://www.congressionalappchallenge.us/
   used_for: a youth route that asks for an original app with a demo video (rungs 3 and 4)
-- title: Apple Developer Program enrollment and Google Play Console account requirements
-  publisher: Apple and Google
+- title: Apple Developer Program enrollment help
+  publisher: Apple
   url: https://developer.apple.com/support/enrollment/
-  used_for: the reason releases go through a parent-managed developer account while the learner is a minor (rung 4, Safety)
+  used_for: the account holder must be of the legal age of majority in their region, so app store releases go through a parent-managed developer account while the learner is a minor (rung 4, Safety)
 - title: Web Content Accessibility Guidelines (WCAG) overview
   publisher: W3C Web Accessibility Initiative
   url: https://www.w3.org/WAI/standards-guidelines/wcag/
@@ -57,7 +57,7 @@ sources:
 - title: Children's Online Privacy Protection Rule, business guidance
   publisher: U.S. Federal Trade Commission
   url: https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy
-  used_for: why an app collects as little data as possible and none from children without the safeguards the rule requires (rung 4)
+  used_for: why an app collects as little data as possible and none from children covered by the rule unless an adult has made sure its parental-consent rules are met (rung 4)
 - title: Software Development field ladder, rungs 20 and 40
   publisher: First Rungs
   url: https://firstrungs.org/ladders/software-development/

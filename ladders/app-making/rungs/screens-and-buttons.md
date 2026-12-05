@@ -33,7 +33,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: MIT App Inventor beginner tutorials
-  url: https://appinventor.mit.edu/explore/ai2/beginner-videos.html
+  url: https://appinventor.mit.edu/explore/ai2/tutorials
   sponsor: false
 - kind: course
   title: App Lab in CS Discoveries (Code.org)
