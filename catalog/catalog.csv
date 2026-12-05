@@ -415,6 +415,170 @@ archaeology-fieldwork,Archaeology Fieldwork,skill,authored,Heritage & history,ar
 collecting,"Collecting (coins, stamps, collections)",skill,authored,Heritage & history,museum-curation;history,,,n,merit badge: Coin Collecting; merit badge: Stamp Collecting; merit badge: Collections,,3,
 railroading,Railroading,skill,authored,Heritage & history,history,,,n,merit badge: Railroading,,3,
 heritage-of-scouting,Youth Movement History,skill,authored,Heritage & history,history,,,n,merit badge: Scouting Heritage,,3,
+soccer,Soccer,field,authored,Athletics,,27-2021.00,31,n,,,2,Added for ops/parallel-200 wave two batch 01
+soccer-skills,Soccer Ball Skills,skill,authored,Athletics,soccer,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+goalkeeping,Goalkeeping,skill,authored,Athletics,soccer,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+basketball,Basketball,field,authored,Athletics,,27-2021.00,31,n,,,2,Added for ops/parallel-200 wave two batch 01
+basketball-shooting,Basketball Shooting,skill,authored,Athletics,basketball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+ball-handling,Dribbling and Ball Handling,skill,authored,Athletics,basketball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+baseball-and-softball,Baseball and Softball,field,authored,Athletics,,27-2021.00,31,n,,,2,Added for ops/parallel-200 wave two batch 01
+hitting,Hitting,skill,authored,Athletics,baseball-and-softball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+pitching,Pitching,skill,authored,Athletics,baseball-and-softball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+fielding,Fielding and Catching,skill,authored,Athletics,baseball-and-softball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+american-football,Football (flag and tackle),field,authored,Athletics,,27-2021.00,31,n,,,2,Added for ops/parallel-200 wave two batch 01
+flag-football,Flag Football,skill,authored,Athletics,american-football,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+throwing-and-catching,Throwing and Catching,skill,authored,Athletics,american-football;baseball-and-softball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+volleyball,Volleyball,field,authored,Athletics,,27-2021.00,31,n,,,2,Added for ops/parallel-200 wave two batch 01
+volleyball-passing-and-setting,Volleyball Passing and Setting,skill,authored,Athletics,volleyball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+volleyball-serving,Volleyball Serving,skill,authored,Athletics,volleyball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+tennis-strokes,Tennis Strokes,skill,authored,Athletics,tennis,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+cross-country-running,Cross Country Running,skill,authored,Athletics,running-and-athletics,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+sports-officiating,Sports Officiating,skill,authored,Athletics,soccer;basketball;volleyball,,,n,,,2,Added for ops/parallel-200 wave two batch 01
+tumbling,Tumbling,skill,authored,Athletics,gymnastics,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+trampoline,Trampoline,skill,authored,Athletics,gymnastics,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+parkour,Parkour,skill,authored,Athletics,gymnastics;fitness-and-strength,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+karate,Karate,skill,authored,Athletics,martial-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+taekwondo,Taekwondo,skill,authored,Athletics,martial-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+judo,Judo,skill,authored,Athletics,martial-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+wrestling,Wrestling,skill,authored,Athletics,martial-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+self-defense-basics,Self-Defense Basics,skill,authored,Athletics,martial-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+ice-hockey,Ice Hockey,field,authored,Athletics,,27-2021.00,31,n,,,2,Added for ops/parallel-200 wave two batch 02
+hockey-skills,Hockey Stickhandling and Shooting,skill,authored,Athletics,ice-hockey,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+skateboarding,Skateboarding and Wheel Sports,field,authored,Athletics,,27-2021.00,31,n,,,2,Added for ops/parallel-200 wave two batch 02
+roller-skating,Roller and Inline Skating,skill,authored,Athletics,skateboarding,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+bmx-riding,BMX Riding,skill,authored,Athletics,cycling;skateboarding,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+cheerleading,Cheerleading,field,authored,Athletics,,,31,n,,,2,Added for ops/parallel-200 wave two batch 02
+cheer-stunting,Cheer Stunting,skill,authored,Athletics,cheerleading,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+cheer-jumps-and-motions,Cheer Jumps and Motions,skill,authored,Athletics,cheerleading,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+yoga,Yoga,skill,authored,Athletics,fitness-and-strength,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+jump-rope,Jump Rope,skill,authored,Athletics,fitness-and-strength,,,n,,,2,Added for ops/parallel-200 wave two batch 02
+memory-techniques,Memory Techniques,skill,authored,Sciences & math,psychology,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+mindfulness,Mindfulness and Focus,skill,authored,Sciences & math,psychology,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+marine-biology,Marine Biology,field,authored,Sciences & math,,19-1023.00,26,n,,,2,Added for ops/parallel-200 wave two batch 03
+tide-pooling,Tide Pooling,skill,authored,Sciences & math,marine-biology,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+aquarium-keeping,Aquarium Keeping,skill,authored,Sciences & math,marine-biology,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+snorkeling,Snorkeling,skill,authored,Sciences & math,marine-biology;aquatics,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+paleontology,Paleontology,field,authored,Sciences & math,,19-2042.00,40,n,,,2,Added for ops/parallel-200 wave two batch 03
+fossil-hunting,Fossil Hunting,skill,authored,Sciences & math,paleontology;earth-science-and-geology,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+world-geography,World Geography,skill,authored,Sciences & math,geography,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+map-making,Map Making,skill,authored,Sciences & math,geography,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+speedcubing,Speedcubing,skill,authored,Sciences & math,mathematics,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+logic-puzzles,Logic Puzzles,skill,authored,Sciences & math,mathematics,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+board-game-strategy,Board Game Strategy,skill,authored,Sciences & math,mathematics,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+math-competitions,Math Competitions,skill,authored,Sciences & math,mathematics,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+chess-tactics,Chess Tactics,skill,authored,Sciences & math,chess,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+science-fair-projects,Science Fair Projects,skill,authored,Sciences & math,biology;chemistry;physics,,,n,,,2,Added for ops/parallel-200 wave two batch 03
+goat-raising,Raising Goats,skill,authored,Food & farming,animal-science;livestock-and-ranching,,,n,4-H: Goats,,2,Added for ops/parallel-200 wave two batch 04
+livestock-showing,Showing Livestock,skill,authored,Food & farming,animal-science;livestock-and-ranching,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+small-animal-care,Rabbits and Small Pets,skill,authored,Food & farming,animal-science,,,n,4-H: Rabbits,,2,Added for ops/parallel-200 wave two batch 04
+world-cuisines,World Cuisines,skill,authored,Food & farming,culinary-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+food-and-nutrition,Food and Nutrition,skill,authored,Food & farming,nutrition,,,n,4-H: Foods and Nutrition,,2,Added for ops/parallel-200 wave two batch 04
+dog-showing-and-agility,Dog Showing and Agility,skill,authored,Food & farming,animal-training-and-care,,,n,4-H: Dog,,2,Added for ops/parallel-200 wave two batch 04
+cooking-basics,Cooking Basics,skill,authored,Food & farming,culinary-arts,,,n,4-H: Foods and Nutrition,,2,Added for ops/parallel-200 wave two batch 04
+kitchen-science,Kitchen Science,skill,authored,Food & farming,food-science,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+cake-decorating,Cake Decorating,skill,authored,Food & farming,baking-and-pastry,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+cookie-baking,Cookie Baking,skill,authored,Food & farming,baking-and-pastry,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+money-basics,Money Basics,skill,authored,Business & money,personal-finance;economics,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+stock-market-basics,Stock Market Basics,skill,authored,Business & money,economics;personal-finance,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+advertising-and-promotion,Advertising and Promotion,skill,authored,Business & money,marketing,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+customer-service,Customer Service,skill,authored,Business & money,management,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+pet-sitting,Pet Sitting,skill,authored,Business & money,entrepreneurship,,,n,,,2,Added for ops/parallel-200 wave two batch 04
+comics-and-cartooning,Comics and Cartooning,field,authored,Arts,,27-1013.00,50,n,,,2,Added for ops/parallel-200 wave two batch 05
+comic-making,Comic Making,skill,authored,Arts,comics-and-cartooning,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+manga-drawing,Manga Drawing,skill,authored,Arts,comics-and-cartooning;drawing-and-painting,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+character-design,Character Design,skill,authored,Arts,comics-and-cartooning,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+fashion-sketching,Fashion Sketching,skill,authored,Arts,fashion-design,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+tie-dye,Tie-Dye and Fabric Dyeing,skill,authored,Arts,fashion-design;fiber-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+cosplay,Cosplay,skill,authored,Arts,fashion-design,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+embroidery,Embroidery and Cross-Stitch,skill,authored,Arts,fiber-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+friendship-bracelets,Friendship Bracelets,skill,authored,Trades & making,jewelry-making;fiber-arts,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+beading,Beading,skill,authored,Trades & making,jewelry-making,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+polymer-clay,Polymer Clay,skill,authored,Arts,sculpture,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+origami,Origami,skill,authored,Arts,sculpture,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+paper-crafts,Paper Crafts,skill,authored,Arts,sculpture;heritage-crafts,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+candle-making,Candle Making,skill,authored,Arts,sculpture,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+hair-braiding,Hair Braiding,skill,authored,Trades & making,cosmetology,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+nail-art,Nail Art,skill,authored,Trades & making,cosmetology,,,n,,,2,Added for ops/parallel-200 wave two batch 05
+guitar-chords,Guitar Chords and Strumming,skill,authored,Arts,guitar,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+electric-guitar,Electric Guitar,skill,authored,Arts,guitar,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+bass-guitar,Bass Guitar,skill,authored,Arts,guitar,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+ukulele,Ukulele,skill,authored,Arts,guitar,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+drums-and-percussion,Drums and Percussion,field,reference,Arts,,27-2042.00,50,n,,Trinity Rock & Pop; Rockschool graded exams,2,Added for ops/parallel-200 wave two batch 06
+drum-kit-basics,Drum Kit Basics,skill,authored,Arts,drums-and-percussion,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+hand-percussion,Hand Drums and Percussion,skill,authored,Arts,drums-and-percussion,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+singing-basics,Singing Basics,skill,authored,Arts,voice-singing,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+musical-theater,Musical Theater,skill,authored,Arts,voice-singing;theater-acting,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+string-orchestra,String Orchestra Playing,skill,authored,Arts,violin-and-strings,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+wind-and-brass,Wind and Brass Instruments,field,reference,Arts,,27-2042.00,50,n,merit badge: Music,ABRSM graded exams; RCM Certificate Program,2,Added for ops/parallel-200 wave two batch 06
+recorder,Recorder,skill,authored,Arts,wind-and-brass,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+marching-band,Marching Band,skill,authored,Arts,wind-and-brass;drums-and-percussion,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+beat-making,Beat Making,skill,authored,Arts,music-composition;audio-production,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+djing,DJing,skill,authored,Arts,audio-production,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+hip-hop-dance,Hip-Hop Dance,skill,authored,Arts,dance,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+magic-tricks,Magic Tricks,skill,authored,Arts,theater-acting,,,n,,,2,Added for ops/parallel-200 wave two batch 06
+simple-machines,Simple Machines,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+brick-building,Brick Building and Construction Sets,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+rc-cars,RC Cars,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+rube-goldberg-machines,Chain-Reaction Machines,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+catapults-and-trebuchets,Catapults and Trebuchets,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+microcontrollers,Microcontroller Projects,skill,authored,Technology,electrical-engineering;electronics,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+electric-motors,Electric Motors,skill,authored,Technology,electrical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+solar-power-projects,Solar Power Projects,skill,authored,Technology,electrical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+bridge-building,Model Bridge Building,skill,authored,Technology,civil-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+engineering-design-process,Engineering Design Process,skill,authored,Technology,mechanical-engineering;civil-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+paper-airplanes,Paper Airplanes,skill,authored,Technology,aviation-piloting;aerospace-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+kite-making-and-flying,Kite Making and Flying,skill,authored,Technology,aerospace-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+flight-simulation,Flight Simulation,skill,authored,Technology,aviation-piloting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+fire-extinguisher-use,Fire Extinguisher Use,skill,authored,Leadership & service,firefighting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+home-escape-planning,Home Fire Escape Planning,skill,authored,Leadership & service,firefighting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+computer-science,Computer Science,field,authored,Technology,,15-1221.00,11,n,,,2,Added for ops/parallel-200 wave two batch 08
+block-coding,Block Coding,skill,authored,Technology,computer-science,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+python-basics,Python Basics,skill,authored,Technology,computer-science;software-development,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+competitive-programming,Competitive Programming,skill,authored,Technology,computer-science,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+cryptography-and-codes,Codes and Ciphers,skill,authored,Technology,computer-science;cybersecurity,,,n,"merit badge: Signs, Signals, and Codes",,2,Added for ops/parallel-200 wave two batch 08
+app-making,App Making,skill,authored,Technology,software-development;computer-science,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+game-modding,Game Modding,skill,authored,Technology,game-development,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+sandbox-world-building,Sandbox World Building,skill,authored,Technology,game-development,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+pixel-art,Pixel Art,skill,authored,Technology,game-development,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+robotics-competitions,Robotics Competitions,skill,authored,Technology,robotics,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+using-ai-tools,Using AI Tools Well,skill,authored,Technology,artificial-intelligence,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+technical-sketching,Technical Sketching,skill,authored,Technology,cad-and-drafting;industrial-design,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+floor-plan-drawing,Floor Plan Drawing,skill,authored,Arts,architecture;cad-and-drafting,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+architectural-models,Architectural Models,skill,authored,Arts,architecture,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+room-design,Room Design,skill,authored,Arts,architecture,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+planning-an-event,Planning an Event,skill,authored,Business & money,project-management,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+time-management,Time Management,skill,authored,Business & money,project-management,,,n,,,2,Added for ops/parallel-200 wave two batch 08
+lawn-care,Lawn Care,skill,authored,Outdoors,landscaping,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+composting,Composting,skill,authored,Outdoors,landscaping;gardening,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+landscape-design-basics,Landscape Design Basics,skill,authored,Outdoors,landscaping,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+small-engine-basics,Small Engine Basics,skill,authored,Trades & making,small-engine-repair,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+go-kart-building,Go-Kart Building,skill,authored,Trades & making,small-engine-repair;automotive-technology,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+hand-tool-basics,Hand Tool Basics,skill,authored,Trades & making,construction-management;carpentry,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+treehouse-and-fort-building,Treehouse and Fort Building,skill,authored,Trades & making,construction-management;carpentry,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+painting-a-room,Painting a Room,skill,authored,Trades & making,construction-management,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+car-detailing,Car Washing and Detailing,skill,authored,Trades & making,automotive-technology,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+mock-trial,Mock Trial,skill,authored,Leadership & service,law,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+know-your-rights,Knowing Your Rights,skill,authored,Leadership & service,law;civics-and-government,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+model-un,Model United Nations,skill,authored,Leadership & service,civics-and-government;debate-and-rhetoric,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+student-government,Student Government,skill,authored,Leadership & service,civics-and-government;leadership,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+personal-safety,Personal Safety and Crime Prevention,skill,authored,Leadership & service,family-life,,,n,merit badge: Crime Prevention,,2,Added for ops/parallel-200 wave two batch 09
+community-volunteering,Community Volunteering,skill,authored,Leadership & service,leadership,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+digital-content-creation,Digital Content Creation,field,authored,Language & communication,,27-3043.00;27-4032.00,09,n,,,2,Added for ops/parallel-200 wave two batch 10
+online-video-making,Online Video Making,skill,authored,Language & communication,digital-content-creation;filmmaking,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+social-media-safety,Social Media Safety,skill,authored,Language & communication,digital-content-creation,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+blogging,Blogging,skill,authored,Language & communication,digital-content-creation;writing,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+hiragana-and-katakana,Hiragana and Katakana,skill,authored,Language & communication,japanese,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+hangul,Hangul,skill,authored,Language & communication,korean,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+english-conversation,English Conversation,skill,authored,Language & communication,english-as-an-additional-language,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+greek-and-roman-mythology,Greek and Roman Mythology,skill,authored,Language & communication,latin-and-classical-greek,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+latin-roots,Latin and Greek Word Roots,skill,authored,Language & communication,latin-and-classical-greek;reading,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+fan-fiction,Fan Fiction,skill,authored,Language & communication,creative-writing;writing,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+book-reviewing,Book Reviewing,skill,authored,Language & communication,reading;writing,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+spelling,Spelling and Spelling Bees,skill,authored,Language & communication,reading;writing,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+word-games,Crosswords and Word Games,skill,authored,Language & communication,reading,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+letter-writing,Letter Writing and Pen Pals,skill,authored,Language & communication,writing,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+screenwriting,Screenwriting,skill,authored,Language & communication,filmmaking;creative-writing,,,n,,,2,Added for ops/parallel-200 wave two batch 10
+slam-poetry,Spoken Word Poetry,skill,authored,Language & communication,public-speaking,,,n,,,2,Added for ops/parallel-200 wave two batch 10
 bioinformatics,Bioinformatics,field,authored,Sciences & math,,19-1029.01;15-2099.01,26;11,n,,,2,Biology and computing together; ISCB curriculum competencies anchor the top
 machine-learning,Machine Learning,skill,authored,Technology,artificial-intelligence;data-science,,,n,merit badge: Artificial Intelligence,,2,Hands-on taster for the ML strand of Artificial Intelligence
 oral-health,Oral Health,skill,authored,Health & care,dentistry,,,n,merit badge: Dentistry,,2,Beginner taster for Dentistry
