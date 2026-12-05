@@ -21,7 +21,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `pixel-art` Pixel Art (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** sharing in online communities (online-activity pattern)) · merged: [#348](https://github.com/First-Rungs/ladders/pull/348) · review: PASS WITH FIXES
 10. [x] `robotics-competitions` Robotics Competitions (skill, authored; Technology; counts toward: robotics; **likely Safety Gate:** tools, batteries and moving robots (Robotics 35 pattern); travel to events) · merged: [#354](https://github.com/First-Rungs/ladders/pull/354) · review: PASS WITH FIXES
 11. [x] `using-ai-tools` Using AI Tools Well (skill, authored; Technology; counts toward: artificial-intelligence; **likely Safety Gate:** age terms of AI services; privacy) · merged: [#366](https://github.com/First-Rungs/ladders/pull/366) · review: PASS WITH FIXES
-12. [ ] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting)
+12. [x] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting) · merged: [#374](https://github.com/First-Rungs/ladders/pull/374) · review: PASS WITH FIXES
 13. [ ] `technical-sketching` Technical Sketching (skill, authored; Technology; counts toward: cad-and-drafting (this batch), industrial-design)
 14. [ ] `architecture` Architecture (field, authored; Arts; parent of: floor-plan-drawing, architectural-models, room-design; youth sources: merit badge: Architecture)
 15. [ ] `floor-plan-drawing` Floor Plan Drawing (skill, authored; Arts; counts toward: architecture (this batch), cad-and-drafting (this batch))
@@ -47,6 +47,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `pixel-art`: game-development and animation could list pixel-art in related ladders.
 - `robotics-competitions`: robotics could list robotics-competitions and robot-building in related ladders.
 - `using-ai-tools`: artificial-intelligence and ai-literacy could list using-ai-tools in related ladders; ICON-MAP row (shares artificial-intelligence).
+- `cad-and-drafting`: 3d-modeling could add counts_toward cad-and-drafting 20; back-links on mechanical-engineering, industrial-design, 3d-modeling (and architecture, civil-engineering when live).
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
@@ -60,3 +61,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `pixel-art`: [#348](https://github.com/First-Rungs/ladders/pull/348), review PASS WITH FIXES, 4 web fetches.
 - `robotics-competitions`: [#354](https://github.com/First-Rungs/ladders/pull/354), review PASS WITH FIXES, 3 web fetches.
 - `using-ai-tools`: [#366](https://github.com/First-Rungs/ladders/pull/366), review PASS WITH FIXES, 2 web fetches.
+- `cad-and-drafting`: [#374](https://github.com/First-Rungs/ladders/pull/374), review PASS WITH FIXES, 8 web fetches.
