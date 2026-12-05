@@ -1,0 +1,93 @@
+id: model-rocketry
+name: Model Rocketry
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Building and flying model rockets on commercial certified motors under the National Association of Rocketry Model Rocket Safety Code, from a first launch with an adult in charge to a team rocket that carries a fragile payload toward a target altitude and flight time.
+why_it_matters: 'A model rocket puts physics in a young person''s hands: a prediction made on a screen is tested in the sky within minutes. It also builds the habits real flight work depends on, such as checklists, honest flight logs, respect for the range and the willingness to say no to an unsafe launch.'
+scope: 'Model rockets flown on commercial certified motors within the limits the NAR Model Rocket Safety Code sets for model rockets: ready-to-fly and kit rockets, building, stability, simulation, motor choice, recovery, payloads and altimeter data, simple two-stage and cluster flights, and a team entry toward the American Rocketry Challenge. Making motors or propellants of any kind is outside this ladder and outside First Rungs. High-power rocketry (NAR or Tripoli Level 1 and above) is named as a step beyond, with its own eligibility rules. Aircraft, orbits, spacecraft systems and engineering design belong to the Aerospace Engineering field ladder above it.'
+rungs:
+  - slug: first-launch
+    name: First Launch
+  - slug: kit-builder
+    name: Kit Builder
+  - slug: predicts-and-measures
+    name: Predicts and Measures a Flight
+  - slug: recovery-data-and-multiple-motors
+    name: Recovery, Data and Multiple Motors
+  - slug: team-flyer
+    name: Flies to a Target with a Team
+counts_toward:
+  - ladder: aerospace-engineering
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - aerospace-engineering
+    - physics
+    - robotics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Space Exploration merit badge
+    issuer: Scouting America
+    rung: 3
+    url: https://www.scouting.org/merit-badges/space-exploration/
+    note: The badge's model rocket requirements sit near this rung; the badge also covers spaceflight history and space systems, which this ladder leaves to Aerospace Engineering. Readiness, not requirement. A proposal until the issuer or a maintainer confirms it.
+  - credential: American Rocketry Challenge, team member who completes qualification flights
+    issuer: Aerospace Industries Association and National Association of Rocketry
+    rung: 5
+    url: https://www.rocketrychallenge.org/
+    note: The top rung prepares a learner to join a team entry and fly practice flights to the contest targets. Completing official qualification flights sits at Aerospace Engineering 40, beyond what this ladder counts toward. A proposal until a maintainer confirms it.
+  - credential: High Power Rocketry Level 1 certification
+    issuer: National Association of Rocketry or Tripoli Rocketry Association
+    rung: 5
+    url: https://www.nar.org/
+    note: A step beyond this ladder, not part of it. Each organization sets its own eligibility rules (Tripoli, https://www.tripoli.org/); Aerospace Engineering places it at 50. A proposal until a maintainer confirms it.
+sources:
+  - title: Model Rocket Safety Code
+    publisher: National Association of Rocketry
+    url: https://nar.org/ModelRocketSafetyCode
+    used_for: the safety rules every rung relies on and the Safety Gate at Kit Builder (cited, never copied)
+  - title: National Association of Rocketry
+    publisher: National Association of Rocketry
+    url: https://www.nar.org/
+    used_for: membership, local sections, club launches, high-power certification as a step beyond
+  - title: American Rocketry Challenge
+    publisher: Aerospace Industries Association and National Association of Rocketry
+    url: https://www.rocketrychallenge.org/
+    used_for: anchoring the top rung (a team rocket with a raw egg payload flown toward altitude and duration targets)
+  - title: American Rocketry Challenge rules and team handbook
+    publisher: Aerospace Industries Association and National Association of Rocketry
+    url: https://www.rocketrychallenge.org/resources/
+    used_for: the kind of requirements the top rung asks the learner to read and turn into a design (cited, never copied)
+  - title: Space Exploration merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/space-exploration/
+    used_for: youth calibration for rungs 1 to 3 (building and flying model rockets, explaining their parts and flight); cited, never copied
+  - title: 4-H Aerospace and Rocketry project (South Dakota State University Extension example)
+    publisher: South Dakota State University Extension
+    url: https://extension.sdstate.edu/4-h-aerospace-rocketry-project
+    used_for: youth calibration for rungs 1 and 2 (kit rockets and project records)
+  - title: Beginner's Guide to Rockets
+    publisher: NASA Glenn Research Center
+    url: https://www.grc.nasa.gov/www/k-12/rocket/
+    used_for: flight phases, forces and stability background (rungs 1 to 3)
+  - title: Rockets Educator Guide
+    publisher: NASA
+    url: https://www.nasa.gov/stem-content/rockets-educator-guide/
+    used_for: classroom rocketry activities and Newton's laws (rung 3)
+  - title: OpenRocket
+    publisher: OpenRocket project (open source)
+    url: https://openrocket.info/
+    used_for: simulation of stability and altitude (rungs 3 to 5)
+  - title: Tripoli Rocketry Association
+    publisher: Tripoli Rocketry Association
+    url: https://www.tripoli.org/
+    used_for: high-power certification as a step beyond the ladder
+license: CC-BY-4.0
