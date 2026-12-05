@@ -1,0 +1,78 @@
+id: emergency-preparedness
+name: Emergency Preparedness
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: emergency-management
+summary: Getting a household ready for emergencies, from home fire drills and a first call for help to kits, alerts, a written family plan, and leading a preparedness project for a class or a younger group.
+why_it_matters: Disasters and home emergencies reach every family sooner or later. A young person who knows the plan, keeps the kit ready and helps others prepare makes a household calmer and safer, and takes the first step toward emergency management work.
+scope: 'Personal, family and household readiness: knowing local hazards, home fire escape and safety drills, emergency kits for home, car and go-bag (including for pets and people with disabilities), receiving alerts, sheltering in place and evacuating, showing an adult where utility shutoffs are, writing and practising a family emergency plan, helping a neighbour or school get ready, and leading a small preparedness project. First aid belongs to the First Aid skill ladder; incident command, CERT and any role in a real response belong to the Emergency Management field ladder above it; search techniques belong to Search and Rescue Basics.'
+rungs:
+- slug: home-safety-basics
+  name: Home Safety Basics
+- slug: kits-and-supplies
+  name: Kits and Supplies
+- slug: alerts-and-sheltering
+  name: Alerts and Sheltering
+- slug: family-emergency-plan
+  name: Family Emergency Plan
+- slug: preparedness-leader
+  name: Preparedness Leader
+counts_toward:
+- ladder: emergency-management
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - emergency-management
+  - first-aid
+  - family-life
+  - search-and-rescue-basics
+  - fire-safety
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Emergency Preparedness merit badge
+  issuer: Scouting America
+  rung: 5
+  url: https://www.scouting.org/merit-badges/emergency-preparedness
+  note: The badge also asks for first aid and wider community topics that this ladder leaves to First Aid and Emergency Management, so it is listed as readiness at the top rung, not a requirement. A proposal until the issuer or a maintainer confirms it.
+sources:
+- title: Preparedness for children, teens, families and educators (Ready.gov youth pages)
+  publisher: Federal Emergency Management Agency (Ready.gov)
+  url: https://www.ready.gov/kids
+  used_for: making a family plan, youth preparedness tools for families and educators (rungs 1, 4 and 5; cited, never copied)
+- title: Emergency Supply List
+  publisher: Federal Emergency Management Agency (Ready.gov)
+  url: https://www.ready.gov/kit
+  used_for: basic kit, additional supplies for medicine, babies and pets, maintaining the kit, kits at home, work and in the car (rung 2; cited, never copied)
+- title: NOAA Weather Radio All Hazards
+  publisher: National Weather Service (NOAA)
+  url: https://www.weather.gov/nwr/
+  used_for: weather and non-weather alerts by radio (rung 3)
+- title: Escape planning
+  publisher: National Fire Protection Association
+  url: https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning
+  used_for: home fire escape plans and drills (rung 1; cited, never copied)
+- title: Preparedness Champion (Prep Champion) online safety lessons
+  publisher: American Red Cross
+  url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/teaching-kids-about-emergency-preparedness/prep-champion.html
+  used_for: what younger students learn about coping in emergencies and home fire safety (rungs 1 and 5)
+- title: Teaching Your Child How to Use 911
+  publisher: Nemours KidsHealth
+  url: https://kidshealth.org/en/parents/911.html
+  used_for: the first call for help, practised as a role-play (rung 1)
+- title: Emergency Preparedness merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/emergency-preparedness
+  used_for: breadth of youth preparedness topics (cited as theirs, requirements not copied)
+- title: 4-H programs (Emergency Preparedness and Personal Safety project areas vary by state)
+  publisher: National 4-H Council
+  url: https://4-h.org/programs/
+  used_for: youth program route for the bottom rungs
+license: CC-BY-4.0
