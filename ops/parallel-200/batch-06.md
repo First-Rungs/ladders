@@ -20,7 +20,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `folk-and-social-dance` Folk and Social Dance (skill, authored; Arts; counts toward: dance) — merged [#228](https://github.com/First-Rungs/ladders/pull/228), review: PASS WITH FIXES (two can-dos tightened so Dance 10 and 20 are met whole; source scope narrowed)
 13. [x] `video-editing` Video Editing (skill, authored; Arts; counts toward: filmmaking; youth sources: merit badge: Moviemaking) — merged [#242](https://github.com/First-Rungs/ladders/pull/242), review: PASS WITH FIXES (credential notes corrected; AI-edit wording and STN contest description fixed)
 14. [x] `animation` Animation (field, authored; Arts; parent of: stop-motion-animation; youth sources: merit badge: Animation) — merged [#250](https://github.com/First-Rungs/ladders/pull/250), review: PASS WITH FIXES (rung 25 tool rules kept as an ordinary safety entry, not a gate; rung 100 crew can-do set at master's level; credentials placed consistently)
-15. [ ] `stop-motion-animation` Stop-motion Animation (skill, authored; Arts; counts toward: filmmaking, animation (this batch); youth sources: merit badge: Animation)
+15. [x] `stop-motion-animation` Stop-motion Animation (skill, authored; Arts; counts toward: filmmaking, animation (this batch); youth sources: merit badge: Animation) — merged [#268](https://github.com/First-Rungs/ladders/pull/268), review: PASS WITH FIXES (can-dos tightened so Animation 0-25 and Filmmaking 0-20 map cleanly; lip sync narrowed; safety entries now match Animation word for word; redirecting link replaced)
 16. [x] `action-camera-filming` Action Camera Filming (skill, authored; Arts; counts toward: filmmaking, skiing-field; youth sources: merit badge: Moviemaking) — merged [#258](https://github.com/First-Rungs/ladders/pull/258), review: PASS WITH FIXES (traffic, changing-area, terrain-park and water rules tightened; gate text written in full; Your Responsibility Code named correctly)
 17. [ ] `literature` Literature (field, authored; Language & communication; parent of: book-discussion; youth sources: merit badge: Reading)
 18. [ ] `book-discussion` Book Discussion (skill, authored; Language & communication; counts toward: reading, literature (this batch); youth sources: merit badge: Reading)
@@ -80,6 +80,9 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - animation: institutions to consider: CalArts, USC School of Cinematic Arts, UCLA Animation Workshop, GOBELINS Paris, The Animation Guild (IATSE Local 839).
 - action-camera-filming: add `action-camera-filming` to filmmaking `feeds`; optional scope notes on skiing, snowboarding and skiing-field pointing to it; ICON-MAP row `action-camera-filming,filmmaking` (or draw its own icon later).
 - action-camera-filming: institutions to consider: NSAA, U.S. Center for SafeSport; a ski-helmet maker's camera-mount guidance would be a better source than the climbing-helmet example now cited.
+- stop-motion-animation: Animation minor version proposal: widen `animation-15-hands-2` to accept Scratch, ScratchJr or a stop-motion app with held frames; this ladder would then meet Animation 25 whole, so counts_toward would move from 10 to 25 and rung 5 `next` to Animation 30.
+- stop-motion-animation: the animation ladder still links https://www.cateater.com/, which redirects to https://www.stopmotionstudio.com/; update it.
+- stop-motion-animation: add `stop-motion-animation` to `feeds` on animation and filmmaking; ICON-MAP row `stop-motion-animation,animation`.
 
 ## Log
 
@@ -100,3 +103,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - video-editing: PR #242, PASS WITH FIXES, counts toward filmmaking 20; about 10 drafting and 7 review web fetches.
 - animation: PR #250, PASS WITH FIXES, field ladder with finer rungs 5, 15, 25; no gate (tools kept as ordinary safety entries, as Illustration 40 and Technical Theater 20); about 15 drafting and 11 review web fetches.
 - action-camera-filming: PR #258, PASS WITH FIXES, one Safety Gate (rung 3, moving follow-shots); counts toward filmmaking 20 only; about 10 drafting and 9 review web fetches.
+- stop-motion-animation: PR #268, PASS WITH FIXES, counts toward animation 10 and filmmaking 20; about 6 drafting and 6 review web fetches.
