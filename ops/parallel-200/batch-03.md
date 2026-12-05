@@ -13,7 +13,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [x] `botany-and-plant-science` Botany and Plant Science (field, authored; Sciences & math; parent of: plant-identification; youth sources: merit badge: Plant Science; 4-H: Gardens and Plants) — [#183](https://github.com/First-Rungs/ladders/pull/183), review PASS WITH FIXES
 6. [x] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science) — [#197](https://github.com/First-Rungs/ladders/pull/197), review PASS WITH FIXES
 7. [x] `astronomy` Astronomy (field, authored; Sciences & math; parent of: telescope-observing; youth sources: merit badge: Astronomy; merit badge: Space Exploration) — [#215](https://github.com/First-Rungs/ladders/pull/215), review PASS WITH FIXES
-8. [~] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter) — PR pending
+8. [x] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter) — [#225](https://github.com/First-Rungs/ladders/pull/225), review PASS WITH FIXES
 9. [ ] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries)
 10. [ ] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology)
 11. [ ] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather)
@@ -59,6 +59,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `astronomy`: uses its existing icon (row already in ICON-MAP); physics already lists it in `feeds`. Add `telescope-observing` to astronomy `feeds` when that ladder lands (next PR in this batch does not touch astronomy, so the consolidation pass should).
 
+- `telescope-observing`: shares `icon: astronomy` (ICON-MAP row already present); add it to `related_ladders.feeds` on astronomy.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -76,3 +78,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `plant-identification`: [#197](https://github.com/First-Rungs/ladders/pull/197), PASS WITH FIXES; counts toward botany-and-plant-science 20 (wilderness-skills not fully met, dropped); no Safety Gate; 12 web fetches
 
 - `astronomy`: [#215](https://github.com/First-Rungs/ladders/pull/215), PASS WITH FIXES; rung 35 solar Safety Gate held (review recommends option b); about 42 web calls (33 draft incl. link checks, 9 review), over budget
+
+- `telescope-observing`: [#225](https://github.com/First-Rungs/ladders/pull/225), PASS WITH FIXES; counts toward astronomy 20; no new Safety Gate (filtered solar viewing waits for astronomy 35); 11 web fetches
