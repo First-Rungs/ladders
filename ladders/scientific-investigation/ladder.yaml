@@ -1,0 +1,63 @@
+id: scientific-investigation
+name: Scientific Investigation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: scientific-investigation
+summary: The practice of science, from noticing something and asking a testable question to a fair test, careful measurement, an honest look at the data, a conclusion the evidence supports and a clear account shared with others.
+why_it_matters: Every science rests on the same habits of asking, testing and checking. A young person who has them can tell a fair test from a rigged one, judge claims instead of repeating them, and bring a working method to whichever science they come to love.
+scope: 'The practices shared by all the sciences: observing, asking testable questions, background research, predictions, variables and fair tests, measuring with units and repeats, keeping a science notebook, tables and graphs, finding patterns, conclusions and their limits, and sharing and critiquing results, including community science and a science-fair style investigation. Experiments use household materials with an adult. Subject content (atoms, forces, cells, food webs) belongs to the Biology, Chemistry and Physics field ladders; lab work with lab chemicals, live cultures or lab power supplies sits behind the Chemistry rung 25 and Biology rung 35 Safety Gates; lab technique belongs to Lab Safety and Technique; statistics past averages and spread belongs to Data Science and Analytics; designing things to solve problems belongs to the engineering ladders. The ladder counts toward no field rung, because every field rung also asks for subject content it does not teach; its top rung meets the practice can-dos of Biology rung 30 (head-2 and hands-2, and hands-1 when the learner''s test is on living things), Chemistry rung 20 (hands-2 and heart-1) and Physics rung 30 (hands-2 and heart-1), and a learner still climbs each field''s content rungs in that field.'
+rungs:
+- slug: questions-and-observations
+  name: Questions and Observations
+- slug: fair-tests
+  name: Fair Tests
+- slug: measuring-and-recording
+  name: Measuring and Recording
+- slug: making-sense-of-data
+  name: Making Sense of Data
+- slug: investigation-start-to-finish
+  name: An Investigation, Start to Finish
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - biology
+  - chemistry
+  - physics
+  - environmental-science
+  - lab-safety-and-technique
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Science and Engineering Practices (Next Generation Science Standards)
+  publisher: Achieve / NGSS Lead States
+  url: https://www.nextgenscience.org/
+  used_for: the practices the ladder follows (asking questions, planning and carrying out investigations, analysing and interpreting data, using mathematics, constructing explanations, arguing from evidence, communicating); the glossary page refused scripted fetches, so the practices are cited from general knowledge of the standard and linked at the home page only (cited, never copied)
+- title: Steps of the Scientific Method
+  publisher: Science Buddies
+  url: https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method
+  used_for: the order of question, background research, hypothesis and prediction, test, analysis and conclusion, and sharing results whether or not they support the prediction (rungs 1, 2 and 5)
+- title: What are Variables? How to use them in Your Science Projects
+  publisher: Science Buddies
+  url: https://www.sciencebuddies.org/science-fair-projects/science-fair/variables
+  used_for: independent, dependent and controlled variables, and changing one factor at a time (rung 2)
+- title: Understanding Science 101 and the Science flowchart
+  publisher: University of California Museum of Paleontology, UC Berkeley
+  url: https://undsci.berkeley.edu/
+  used_for: science as a looping, community process rather than a fixed list of steps; feedback and critique from others (rungs 4 and 5 and the heart can-dos)
+- title: STEM programs (4-H STEM Challenge)
+  publisher: National 4-H Council
+  url: https://4-h.org/programs/stem/
+  used_for: the youth program context for hands-on investigations at the bottom of the ladder
+- title: International Rules for Pre-College Science Research
+  publisher: Society for Science
+  url: https://www.societyforscience.org/isef/international-rules/
+  used_for: the line that projects with people, backboned animals, microbes or hazardous materials need adult review and approval first (rung 5 safety); this overview page points to the full Rules and Guidelines, which set out the prior review
+license: CC-BY-4.0

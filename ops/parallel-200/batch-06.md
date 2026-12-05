@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `music-reading` Music Reading (skill, authored; Arts; counts toward: music-performance, piano; youth sources: merit badge: Music)
+1. [x] `music-reading` Music Reading (skill, authored; Arts; counts toward: music-performance, piano; youth sources: merit badge: Music) — merged [#121](https://github.com/First-Rungs/ladders/pull/121), review: PASS WITH FIXES (counts toward music-performance 10; piano removed; RCM and ABRSM grades re-placed)
 2. [ ] `choir-singing` Choir Singing (skill, authored; Arts; counts toward: music-performance; youth sources: merit badge: Music)
 3. [ ] `music-composition` Music Composition and Songwriting (field, authored; Arts; parent of: songwriting, home-recording; youth sources: merit badge: Music)
 4. [ ] `songwriting` Songwriting (skill, authored; Arts; counts toward: music-composition (this batch); youth sources: merit badge: Music)
@@ -35,6 +35,13 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
+- music-reading: add `music-reading` to music-performance `feeds`; update music-performance scope line that says the music reading skill ladder "will count toward rungs here once drafted".
+- music-reading: ICON-MAP row `music-reading,music-reading` (new icon drawn).
+- music-reading: catalog lists music-composition as a parent; add it to counts_toward or feeds once Music Composition is live (this batch, item 3).
+- music-reading: Coordinator question for later, not blocking: a strand mapping (counting toward one strand of a field rung) would need a schema change for all skill ladders.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+
+- music-reading: PR #121, PASS WITH FIXES, about 7 drafting and 16 review web fetches.

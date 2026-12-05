@@ -6,8 +6,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `coding-basics` Coding Basics (skill, authored; Technology; counts toward: software-development; youth sources: merit badge: Programming)
-2. [ ] `ai-literacy` AI Literacy (skill, authored; Technology; counts toward: artificial-intelligence, writing, software-development; youth sources: merit badge: Artificial Intelligence)
+1. [x] `coding-basics` Coding Basics (skill, authored; Technology; counts toward: software-development; youth sources: merit badge: Programming) · merged: [#120](https://github.com/First-Rungs/ladders/pull/120) · review: PASS WITH FIXES
+2. [x] `ai-literacy` AI Literacy (skill, authored; Technology; counts toward: artificial-intelligence, writing, software-development; youth sources: merit badge: Artificial Intelligence) · merged: [#127](https://github.com/First-Rungs/ladders/pull/127) · review: PASS WITH FIXES
 3. [ ] `cyber-hygiene` Cyber Hygiene (skill, authored; Technology; counts toward: cybersecurity; youth sources: merit badge: Cybersecurity; **likely Safety Gate:** online safety; ties to the Cybersecurity testing gate)
 4. [ ] `web-page-building` Web Page Building (skill, authored; Technology; counts toward: web-development; youth sources: merit badge: Digital Technology)
 5. [ ] `it-and-networking` IT Support and Networking (field, authored; Technology; parent of: computer-building; youth sources: merit badge: Digital Technology)
@@ -34,7 +34,11 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
+- `coding-basics`: add a `feeds`/skills back-link on software-development (counts toward rung 30); ICON-MAP row `coding-basics,software-development`.
+- `ai-literacy`: catalog parent_field for ai-literacy should be `artificial-intelligence` only (writing and software-development are feeds, not parents: it meets no rung of either); add an ai-literacy back-link on artificial-intelligence (counts toward rung 30).
 
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+- `coding-basics`: [#120](https://github.com/First-Rungs/ladders/pull/120), review PASS WITH FIXES, 2 drafting + 5 review web fetches.
+- `ai-literacy`: [#127](https://github.com/First-Rungs/ladders/pull/127), review PASS WITH FIXES, 1 drafting + 5 review web fetches.
