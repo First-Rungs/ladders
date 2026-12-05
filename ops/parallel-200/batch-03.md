@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `microscopy` Microscopy (skill, authored; Sciences & math; counts toward: biology; youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stains and slides; lab gate) — [#339](https://github.com/First-Rungs/ladders/pull/339), review PASS WITH FIXES
 18. [x] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship) — [#344](https://github.com/First-Rungs/ladders/pull/344), review PASS WITH FIXES
 19. [x] `chess-play` Chess Play (skill, authored; Sciences & math; counts toward: chess; youth sources: merit badge: Chess) — [#358](https://github.com/First-Rungs/ladders/pull/358), review PASS WITH FIXES
-20. [ ] `nuclear-science-basics` Nuclear Science Basics (skill, authored; Sciences & math; counts toward: physics; youth sources: merit badge: Nuclear Science; **likely Safety Gate:** no sources at home (Physics pattern))
+20. [x] `nuclear-science-basics` Nuclear Science Basics (skill, authored; Sciences & math; counts toward: physics; youth sources: merit badge: Nuclear Science; **likely Safety Gate:** no sources at home (Physics pattern)) — [#383](https://github.com/First-Rungs/ladders/pull/383), review PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -91,6 +91,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `chess-play`: shares `icon: chess` (add ICON-MAP row `chess-play,chess` if missing); add it to `related_ladders.feeds` on chess.
 
+- `nuclear-science-basics`: ICON-MAP row `nuclear-science-basics,nuclear-science-basics`; add it to `related_ladders.feeds` on physics; reword docs/dossiers/physics.md, which says this ladder "will count toward rung 30" (it meets only Physics 30 head-3 and heart-1; counts_toward is empty under the strict rule; with option (b) of the partial-mapping ruling the note is "Physics 30: head-3 and heart-1").
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -132,3 +134,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `mental-math`: [#344](https://github.com/First-Rungs/ladders/pull/344), PASS WITH FIXES; counts toward mathematics 20; no Safety Gate; 12 web calls
 
 - `chess-play`: [#358](https://github.com/First-Rungs/ladders/pull/358), PASS WITH FIXES; counts toward chess 20 (ratings decide placement); no Safety Gate; 12 web calls. Note: #344 (mental-math) merged while its checks were red only because a sibling batch's photo-composition ladder landed on main mid-run (ID check against new main); the ladder itself passes, and land.sh now refuses to merge on red checks
+
+- `nuclear-science-basics`: [#383](https://github.com/First-Rungs/ladders/pull/383), PASS WITH FIXES (review finished in a second pass after the build disk filled with test temp files); counts_toward empty (meets only part of Physics 30); no new Safety Gate (Physics no-sources rule and rung 35 gate apply); 14 web calls

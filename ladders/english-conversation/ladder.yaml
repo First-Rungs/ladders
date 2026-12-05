@@ -1,0 +1,51 @@
+id: english-conversation
+name: English Conversation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: english-as-an-additional-language
+summary: Speaking and listening in English as an additional language, from greetings, introductions and asking for repetition, to everyday exchanges and keeping a chat going, to stories, opinions and polite disagreement, to calls, formal and informal English, and longer conversations with fluent speakers through approved programs.
+why_it_matters: Conversation is where an additional language comes alive. A learner who can greet, ask, explain and disagree in English can make friends, get help, join class discussions and take part in their community, and confidence in speaking grows only by speaking.
+scope: 'Speaking and listening in English for learners whose first language is another one: greetings and introductions, asking for repetition, everyday exchanges, follow-up questions and turn-taking, past-tense stories, opinions and polite disagreement, explaining around missing words, formal and informal English, calls, and longer conversations with fluent speakers. Reading, writing and test levels belong to the English as an Additional Language field ladder; speaking to an audience belongs to Public Speaking. Finishing this ladder counts toward English as an Additional Language rung 40 for listening and speaking.'
+rungs:
+- slug: greetings-and-introductions
+  name: Greetings and Introductions
+- slug: everyday-conversations
+  name: Everyday Conversations
+- slug: stories-and-opinions
+  name: Stories and Opinions
+- slug: real-world-conversations
+  name: Real-World Conversations
+counts_toward:
+- ladder: english-as-an-additional-language
+  rung: 40
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - english-as-an-additional-language
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: LearnEnglish
+  publisher: British Council
+  url: https://learnenglish.britishcouncil.org/
+  used_for: everyday speaking and listening lessons (rungs 1 to 4)
+- title: USA Learns
+  publisher: USA Learns (Sacramento County Office of Education)
+  url: https://www.usalearns.org/
+  used_for: beginner conversation and everyday situations (rungs 1, 2 and 4)
+- title: ELLLO
+  publisher: ELLLO
+  url: https://www.elllo.org/
+  used_for: listening to real conversations (rungs 2 to 4)
+- title: CEFR level descriptions
+  publisher: Council of Europe
+  url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+  used_for: setting the top rung at the level of English as an Additional Language rung 40 (lower B1) for speaking and listening
+license: CC-BY-4.0
