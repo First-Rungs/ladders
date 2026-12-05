@@ -24,7 +24,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `lab-safety-and-technique` Lab Safety and Technique (skill, authored; Sciences & math; counts toward: chemistry, biology; youth sources: merit badge: Chemistry; **likely Safety Gate:** lab gate (Chemistry 25 / Biology 35 pattern)) — [#329](https://github.com/First-Rungs/ladders/pull/329), review PASS WITH FIXES
 17. [x] `microscopy` Microscopy (skill, authored; Sciences & math; counts toward: biology; youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stains and slides; lab gate) — [#339](https://github.com/First-Rungs/ladders/pull/339), review PASS WITH FIXES
 18. [x] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship) — [#344](https://github.com/First-Rungs/ladders/pull/344), review PASS WITH FIXES
-19. [~] `chess-play` Chess Play (skill, authored; Sciences & math; counts toward: chess; youth sources: merit badge: Chess) — PR pending
+19. [x] `chess-play` Chess Play (skill, authored; Sciences & math; counts toward: chess; youth sources: merit badge: Chess) — [#358](https://github.com/First-Rungs/ladders/pull/358), review PASS WITH FIXES
 20. [ ] `nuclear-science-basics` Nuclear Science Basics (skill, authored; Sciences & math; counts toward: physics; youth sources: merit badge: Nuclear Science; **likely Safety Gate:** no sources at home (Physics pattern))
 
 ## Held for Jordan
@@ -89,6 +89,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `mental-math`: ICON-MAP row `mental-math,mental-math`; add it to `related_ladders.builds_on` or `feeds` on mathematics.
 
+- `chess-play`: shares `icon: chess` (add ICON-MAP row `chess-play,chess` if missing); add it to `related_ladders.feeds` on chess.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -128,3 +130,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `microscopy`: [#339](https://github.com/First-Rungs/ladders/pull/339), PASS WITH FIXES; counts_toward empty (meets only part of Biology 40; see partial-mapping ruling); rungs 4 and 5 sit behind the Lab Safety and Technique gate; 13 web calls
 
 - `mental-math`: [#344](https://github.com/First-Rungs/ladders/pull/344), PASS WITH FIXES; counts toward mathematics 20; no Safety Gate; 12 web calls
+
+- `chess-play`: [#358](https://github.com/First-Rungs/ladders/pull/358), PASS WITH FIXES; counts toward chess 20 (ratings decide placement); no Safety Gate; 12 web calls. Note: #344 (mental-math) merged while its checks were red only because a sibling batch's photo-composition ladder landed on main mid-run (ID check against new main); the ladder itself passes, and land.sh now refuses to merge on red checks
