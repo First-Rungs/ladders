@@ -47,3 +47,8 @@ test('videos are placed on the homepage, Contribute and Become a maintainer, and
     assert.ok(!/youtube|vimeo|wistia/i.test(html), 'no third-party player');
   }
 });
+
+test('the review page scripts still parse after the maintainer link in the thank-you message', () => {
+  const html = read('ladders/culinary-arts/review/index.html');
+  for (const [, js] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) assert.doesNotThrow(() => new Function(js));
+});
