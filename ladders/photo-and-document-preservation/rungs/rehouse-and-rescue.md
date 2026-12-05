@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Look at the rehoused collection and ask what they left alone and why.
 - id: photo-and-document-preservation-3-hands-2
   facet: hands
-  text: 'Can make a plan for what to do if photos or papers get wet, and act on it with an adult: separate, air-dry face up, or freeze for later treatment.'
+  text: 'Can make a plan for what to do if photos or papers get wet, and act on it with an adult: get them out quickly, air-dry them face up and apart, seal and freeze what cannot be dried soon, and leave items stuck together, on glass or wet for days to a conservator.'
   mentor_check: Ask them to walk through the plan.
 - id: photo-and-document-preservation-3-heart-1
   facet: heart
@@ -69,7 +69,7 @@ A rehoused family collection with notes on what was left in place and set aside,
 
 ## Not yet
 
-Pries stuck photos loose; stores negatives with prints; tries to clean mould themselves.
+Pries stuck photos loose, dry or wet; stores negatives with prints; tries to clean mould themselves.
 
 ## Safety
 

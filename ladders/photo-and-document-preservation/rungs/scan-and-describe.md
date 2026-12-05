@@ -6,11 +6,11 @@ title: Scan and Describe
 can_dos:
 - id: photo-and-document-preservation-2-head-1
   facet: head
-  text: Can explain the difference between a preservation master (a high-resolution, uncompressed or lightly compressed file kept unchanged) and an access copy (a smaller file for sharing).
+  text: Can explain the difference between a preservation master (a high-resolution, uncompressed or losslessly compressed file kept unchanged) and an access copy (a smaller file for sharing).
   mentor_check: Ask which file they would edit and which they would keep unchanged.
 - id: photo-and-document-preservation-2-hands-1
   facet: hands
-  text: Can scan photos and documents at settings that capture all the detail, save a master and an access copy, and name the files so they sort and match the originals.
+  text: Can scan photos and documents at a resolution that captures all the detail (higher for small prints, slides and negatives), save a master and an access copy, and name the files so they sort and match the originals.
   mentor_check: Check settings and pick a file to match to its original.
 - id: photo-and-document-preservation-2-hands-2
   facet: hands

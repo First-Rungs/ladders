@@ -6,19 +6,19 @@ title: Handle and Store
 can_dos:
 - id: photo-and-document-preservation-1-head-1
   facet: head
-  text: Can name what harms photos and papers (light, damp, heat, pests, tape, glue, rubber bands, metal fasteners, acidic paper and plastic) and say how each does damage.
+  text: Can name what harms photos and papers (light, damp, heat, pests, tape, glue, rubber bands, metal fasteners, acidic paper and some plastics, such as PVC) and say how each does damage.
   mentor_check: Show a damaged item and ask what probably caused it.
 - id: photo-and-document-preservation-1-hands-1
   facet: hands
   text: 'Can handle photos and papers safely: clean dry hands, holding photos by the edges, supporting fragile pages on a flat board.'
-  mentor_check: Watch them handle a few items.
+  mentor_check: Watch the learner handle a few items.
 - id: photo-and-document-preservation-1-hands-2
   facet: hands
-  text: Can store a small set of photos and papers in enclosures that pass the Photographic Activity Test or are labelled acid-free, in a box kept in a cool, dry, dark room of the home.
+  text: Can store a small set of photos and papers in paper envelopes or polyester or polypropylene sleeves that pass the Photographic Activity Test, in a box kept in a cool, dry, dark place inside the home, away from attics, basements and garages.
   mentor_check: Look at the enclosures and where the box is kept.
 - id: photo-and-document-preservation-1-heart-1
   facet: heart
-  text: Can label the back of a photo safely, in soft pencil at the edge, and record who identified the people.
+  text: Can label photos without harm, on the enclosure or in soft pencil on the back with the photo face down on a firm surface, and record who identified the people.
   mentor_check: Look at a labelled photo and the note of who identified it.
 prerequisites: []
 next:

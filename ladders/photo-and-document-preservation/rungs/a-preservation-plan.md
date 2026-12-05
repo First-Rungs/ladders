@@ -26,7 +26,9 @@ prerequisites:
 next:
 - ladder: archives-and-records
   rung: 40
-safety: []
+safety:
+- can_do: photo-and-document-preservation-4-hands-2
+  why: While a minor, a parent or guardian knows of and agrees to any contact with a repository, and signs any deposit or donation agreement.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -66,3 +68,7 @@ A written preservation plan, a record of one check, and an access copy collectio
 ## Not yet
 
 Has scans but no plan; keeps the only master on one drive; gives originals away without asking the family.
+
+## Safety
+
+While a minor, a parent or guardian knows of and agrees to any contact with a repository, and signs any deposit or donation agreement.
