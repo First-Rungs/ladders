@@ -1,0 +1,157 @@
+id: wilderness-first-aid
+name: Wilderness First Aid
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: first-aid
+summary: >
+  Caring for an injured or ill person where help is hours or days away, from
+  the short wilderness first aid course to the responder and wilderness EMT
+  courses of the leading wilderness medicine schools. The levels are those
+  schools' own courses; First Rungs only places them side by side on four
+  named rungs.
+why_it_matters: >
+  Away from roads and phones, the people in the group are the first and
+  sometimes the only care until help arrives, and a plan made before the trip
+  decides what happens when someone is hurt. A learner who holds a current
+  wilderness medicine certificate can be counted on by the group and is ready
+  to help lead it.
+scope: >
+  Wilderness medicine courses as taught and certified by recognised schools:
+  wilderness first aid, advanced wilderness first aid, wilderness first
+  responder and wilderness EMT. First Rungs never teaches a care technique.
+  Every skill is learned, practised in scenarios and judged in a certified
+  course by its instructors, and every certificate must be kept current by
+  recertifying. Each provider sets its own course lengths, entry rules and
+  minimum ages; none is stated here. Everyday first aid and lay CPR belong to
+  the First Aid and CPR and AED ladders; urban emergency medical services and
+  patient care belong to the Emergency Medical Services and Nursing field
+  ladders; trip planning and travel belong to the Wilderness Skills ladder.
+rungs:
+  - slug: wilderness-first-aid
+    name: Wilderness First Aid
+  - slug: wilderness-advanced-first-aid
+    name: Wilderness Advanced First Aid
+  - slug: wilderness-first-responder
+    name: Wilderness First Responder
+  - slug: wilderness-emt
+    name: Wilderness EMT
+counts_toward:
+  - ladder: wilderness-skills
+    rung: 60
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid]
+  feeds: [wilderness-skills]
+entry_prerequisites: []
+external_standard:
+  - name: NOLS Wilderness Medicine
+    publisher: NOLS
+    url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+    note: >
+      NOLS Wilderness Medicine runs wilderness first aid, wilderness first
+      responder and wilderness EMT courses, with recertification courses. It
+      lists no separate advanced first aid course, and no instructor course
+      was found. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Wilderness First Aid (WFA)
+        rung: 1
+        url: https://www.nols.edu/courses/wm/wilderness-first-aid-wfa/
+      - external_level: Wilderness First Responder (WFR)
+        rung: 3
+        url: https://www.nols.edu/courses/wm/wilderness-first-responder-wfr/
+      - external_level: Wilderness EMT (hybrid EMT plus Wilderness Upgrade for Medical Professionals format)
+        rung: 4
+        url: https://www.nols.edu/courses/wm/wilderness-emergency-medical-technician-emt-plus-wump-format-lemt/
+        note: the Wilderness Upgrade for Medical Professionals part is for those already certified as an EMT
+  - name: Wilderness Medical Associates International
+    publisher: Wilderness Medical Associates International (WMA)
+    url: https://wildmed.com/courses/
+    note: >
+      WMA lists wilderness first aid, wilderness advanced first aid and
+      wilderness first responder courses. No WMA wilderness EMT course was
+      found on its course list. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Wilderness First Aid (WFA)
+        rung: 1
+        url: https://www.wildmed.com/?p=24720
+      - external_level: Wilderness Advanced First Aid
+        rung: 2
+        url: https://wildmed.com/courses/
+      - external_level: Wilderness First Responder (WFR)
+        rung: 3
+        url: https://wildmed.com/courses/standard/wilderness-first-responder/
+  - name: SOLO Wilderness Medicine
+    publisher: SOLO Schools
+    url: https://www.soloschools.com/courses/
+    note: >
+      SOLO lists all four levels, with recertification courses for the
+      responder and EMT levels. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Wilderness First Aid (WFA)
+        rung: 1
+        url: https://www.soloschools.com/courses/wfa
+      - external_level: Wilderness Advanced First Aid (AWFA)
+        rung: 2
+        url: https://www.soloschools.com/courses/awfa
+      - external_level: Wilderness First Responder (WFR)
+        rung: 3
+        url: https://www.soloschools.com/courses/wfr
+      - external_level: Wilderness EMT (WEMT)
+        rung: 4
+        url: https://www.soloschools.com/courses/wemt
+  - name: American Red Cross Wilderness and Remote First Aid
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/classes/wilderness-and-remote-first-aid-instructor-trainer-bridge-ol/a6R3o0000012ysP.html
+    note: >
+      The Red Cross names one learner level, Wilderness and Remote First Aid,
+      and trains its own instructor trainers. The only Red Cross page opened
+      for this ladder is the instructor trainer bridge page, so that is the
+      link given. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Wilderness and Remote First Aid
+        rung: 1
+        url: https://www.redcross.org/take-a-class/classes/wilderness-and-remote-first-aid-instructor-trainer-bridge-ol/a6R3o0000012ysP.html
+credential_crosswalk: []
+sources:
+  - title: NOLS Wilderness First Aid
+    publisher: NOLS
+    url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+    used_for: the NOLS course list and recertification courses (all rungs); reused from the First Aid and Wilderness Skills ladders
+  - title: Wilderness First Responder (WFR)
+    publisher: NOLS
+    url: https://www.nols.edu/courses/wm/wilderness-first-responder-wfr/
+    used_for: the NOLS responder level and its two-year certificate (rung 3)
+  - title: Wilderness EMT (hybrid EMT plus WUMP format)
+    publisher: NOLS
+    url: https://www.nols.edu/courses/wm/wilderness-emergency-medical-technician-emt-plus-wump-format-lemt/
+    used_for: the NOLS wilderness EMT level (rung 4)
+  - title: Wilderness First Aid
+    publisher: Wilderness Medical Associates International
+    url: https://www.wildmed.com/?p=24720
+    used_for: the WMA first aid level (rung 1); reused from the First Aid ladder and opened for this one
+  - title: Courses
+    publisher: Wilderness Medical Associates International
+    url: https://wildmed.com/courses/
+    used_for: the WMA course names, including Wilderness Advanced First Aid (rung 2)
+  - title: Courses
+    publisher: SOLO Schools
+    url: https://www.soloschools.com/courses/
+    used_for: the SOLO course names and links for all four rungs
+  - title: Wilderness First Responder (WFR)
+    publisher: SOLO Schools
+    url: https://www.soloschools.com/courses/wfr
+    used_for: the SOLO responder level (rung 3)
+  - title: Wilderness and Remote First Aid Instructor Trainer Bridge
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/classes/wilderness-and-remote-first-aid-instructor-trainer-bridge-ol/a6R3o0000012ysP.html
+    used_for: the Red Cross Wilderness and Remote First Aid level name and the other providers' courses it accepts as entry for its instructor trainers
+  - title: First Aid merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/first-aid
+    used_for: the youth path into this ladder, through the First Aid ladder; cited, never copied
+license: CC-BY-4.0
