@@ -9,10 +9,10 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `music-reading` Music Reading (skill, authored; Arts; counts toward: music-performance, piano; youth sources: merit badge: Music) — merged [#121](https://github.com/First-Rungs/ladders/pull/121), review: PASS WITH FIXES (counts toward music-performance 10; piano removed; RCM and ABRSM grades re-placed)
 2. [x] `choir-singing` Choir Singing (skill, authored; Arts; counts toward: music-performance; youth sources: merit badge: Music) — merged [#130](https://github.com/First-Rungs/ladders/pull/130), review: PASS WITH FIXES (two rung-3 can-dos tightened; paid resource labeled; US spellings)
 3. [x] `music-composition` Music Composition and Songwriting (field, authored; Arts; parent of: songwriting, home-recording; youth sources: merit badge: Music) — merged [#138](https://github.com/First-Rungs/ladders/pull/138), review: PASS WITH FIXES (merit badge composition option moved to rung 20; dead or thin links replaced)
-4. [ ] `songwriting` Songwriting (skill, authored; Arts; counts toward: music-composition (this batch); youth sources: merit badge: Music)
+4. [x] `songwriting` Songwriting (skill, authored; Arts; counts toward: music-composition (this batch); youth sources: merit badge: Music) — merged [#162](https://github.com/First-Rungs/ladders/pull/162), review: PASS WITH FIXES (counts toward music-composition 30 verified can-do by can-do; link labels corrected)
 5. [x] `audio-production` Audio and Music Production (field, authored; Arts; parent of: home-recording, stage-lighting-and-sound; youth sources: merit badge: Radio) — merged [#151](https://github.com/First-Rungs/ladders/pull/151), review: PASS WITH FIXES (Radio merit badge moved to 25; links and credential names corrected)
-6. [ ] `home-recording` Home Recording (skill, authored; Arts; counts toward: audio-production (this batch), music-composition (this batch); youth sources: merit badge: Radio)
-7. [ ] `bugling` Bugling (skill, authored; Arts; counts toward: music-performance; youth sources: merit badge: Bugling)
+6. [x] `home-recording` Home Recording (skill, authored; Arts; counts toward: audio-production (this batch), music-composition (this batch); youth sources: merit badge: Radio) — merged [#171](https://github.com/First-Rungs/ladders/pull/171), review: PASS WITH FIXES (counts toward audio-production 30 and music-composition 10 verified; safety entry added to rung 4)
+7. [x] `bugling` Bugling (skill, authored; Arts; counts toward: music-performance; youth sources: merit badge: Bugling) — merged [#179](https://github.com/First-Rungs/ladders/pull/179), review: PASS WITH FIXES (Taps protocol sourced; link and source notes corrected; originality checked against the badge)
 8. [ ] `acting-basics` Acting Basics (skill, authored; Arts; counts toward: theater-acting; youth sources: merit badge: Theater)
 9. [ ] `improv` Improv (skill, authored; Arts; counts toward: theater-acting, public-speaking)
 10. [ ] `stage-lighting-and-sound` Stage Lighting and Sound (skill, authored; Arts; counts toward: technical-theater, audio-production (this batch); youth sources: merit badge: Theater; **likely Safety Gate:** heights and electricity (Technical Theater gates))
@@ -49,6 +49,12 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - music-composition: institutions to consider: Boston University CFA, USC Thornton, Berklee, New York Philharmonic Very Young Composers, The ASCAP Foundation.
 - audio-production: when Home Recording and Stage Lighting and Sound merge, add them to audio-production `related_ladders.feeds`; Music Performance and Filmmaking could add `audio-production` to `feeds`.
 - audio-production: institutions to consider: McGill Schulich School of Music, NYU Steinhardt, Berklee Online, Audio Engineering Society, Recording Academy Producers & Engineers Wing, Avid, Audinate, Society of Broadcast Engineers, Audiokinetic.
+- songwriting: add `songwriting` to music-composition `feeds`; ICON-MAP row `songwriting,music-composition`.
+- songwriting: catalog lists creative-writing as a second parent; add it to counts_toward once Creative Writing is live.
+- songwriting: institutions to consider: Country Music Hall of Fame and Museum, NSAI, BMI, U.S. Copyright Office, Songwriters Hall of Fame.
+- home-recording: add `home-recording` to `feeds` on audio-production and music-composition, and update both parents' scope lines that say Home Recording "will count toward" them (targets: audio-production 30, music-composition 10); ICON-MAP row `home-recording,audio-production`.
+- bugling: add `bugling` to music-performance `feeds`; ICON-MAP row `bugling,bugling` (new icon drawn).
+- bugling: institutions to consider: Bugles Across America, United States Marine Band, Arlington National Cemetery.
 
 ## Log
 
@@ -58,3 +64,6 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - choir-singing: PR #130, PASS WITH FIXES, counts toward music-performance 20; about 12 drafting and 15 review web fetches.
 - music-composition: PR #138, PASS WITH FIXES, field ladder with finer rungs 5, 15, 25; about 20 drafting and 40 review web fetches.
 - audio-production: PR #151, PASS WITH FIXES, one Safety Gate (rung 35, live sound); about 27 drafting and 16 review web fetches (one review restarted after a usage limit).
+- songwriting: PR #162, PASS WITH FIXES, counts toward music-composition 30; about 5 drafting and 8 review web fetches (draft restarted after a usage limit).
+- home-recording: PR #171, PASS WITH FIXES, about 7 drafting and 8 review web fetches.
+- bugling: PR #179, PASS WITH FIXES, counts toward music-performance 20; about 10 drafting and 10 review web fetches.
