@@ -1,0 +1,55 @@
+id: pixel-art
+name: Pixel Art
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: game-development
+summary: Making pictures one pixel at a time, from a first small character on a grid and limited palettes to shading, animated sprites, seamless tiles and finished art for a game made with a team.
+why_it_matters: Pixel art is a low-cost way into digital art and game making, needing only a free editor. Its tight limits teach shape, colour, light and animation clearly, and pixel artists are a core part of small game teams and game jams.
+scope: 'Pixel art for its own sake and for games: grids and canvas sizes, limited palettes, outlines and shading, dithering, sprite animation, tilesets, sprite sheets and exporting for a game engine, working to a team''s art direction and crediting and sharing art. General illustration belongs to Drawing and Illustration; animation beyond sprites to Animation; programming the game to Game Development.'
+rungs:
+- slug: first-sprites
+  name: First Sprites
+- slug: light-and-shading
+  name: Light and Shading
+- slug: moving-sprites
+  name: Moving Sprites
+- slug: tiles-and-game-art
+  name: Tiles and Game Art
+- slug: game-jam-artist
+  name: Game Jam Artist
+counts_toward:
+- ladder: game-development
+  rung: 40
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - game-development
+  - animation
+  - game-modding
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Lospec palette list and pixel art tutorials
+  publisher: Lospec
+  url: https://lospec.com/palette-list
+  used_for: limited palettes and the core techniques (outlines, shading, dithering) for rungs 1 to 3
+- title: Pixel Logic, A Guide to Pixel Art
+  publisher: Michael Azzi
+  url: https://gumroad.com/l/pixel-logic
+  used_for: the order of pixel art craft from lines and shapes to shading, animation and tiles (rungs 1 to 4)
+- title: Global Game Jam Next
+  publisher: Global Game Jam
+  url: https://sites.google.com/view/ggjnext/the-jam
+  used_for: a game jam for school-age learners, the route for the top rung
+- title: Game Development field ladder, rung 40
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/game-development/
+  used_for: calibration; the top rung meets every can-do of the field's rung 40, owning the art
+license: CC-BY-4.0
