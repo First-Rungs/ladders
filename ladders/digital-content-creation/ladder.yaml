@@ -1,0 +1,87 @@
+id: digital-content-creation
+name: Digital Content Creation
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: digital-content-creation
+summary: >
+  Making videos, posts, audio and images for people to find and enjoy online:
+  from noticing who made what they watch and making something for the family,
+  to planning short pieces, publishing safely through a parent-managed account
+  and working in several formats, to running a channel, building an audience
+  honestly, producing for organisations and leading content at master level.
+why_it_matters: >
+  Much of what young people learn and enjoy now comes from creators online, and
+  many want to make it themselves. Anyone can publish, and AI tools make content
+  in seconds, so what matters is the judgment to make things worth an
+  audience's time, keep themselves and others safe, respect others' work and be
+  honest about ads and AI.
+scope: >
+  Creating and publishing digital content across video, writing, audio and
+  images for online audiences: audience and purpose, planning, formats, editing
+  basics, captions and accessibility, copyright, fair use and licences, AI
+  disclosure, safe publishing and platform sign-up rules, comments and moderation,
+  analytics, schedules, collaboration, sponsorship and disclosure, account
+  security, content strategy, campaigns and the creator business. Filmmaking,
+  Photography, Writing, Graphic Design and Broadcasting and Podcasting hold the
+  deep craft of each medium; Online Video Making, Social Media Safety and
+  Blogging are skill ladders that count toward rungs here. Livestreaming by
+  minors is left out on purpose.
+  Beyond 100 (a note, not a rung): leading a major media brand or creator
+  company, and the field's highest honours.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [online-video-making, social-media-safety, blogging, filmmaking, broadcasting-and-podcasting, graphic-design]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Content Marketing Certification
+    issuer: HubSpot Academy
+    rung: 60
+    url: https://academy.hubspot.com/courses/content-marketing
+    note: About this rung (strategy, storytelling, distribution and measurement in a free online course with an exam). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: "The Children's Online Privacy Protection Act: what parents should know"
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/news-events/topics/protecting-consumer-privacy-security/kids-privacy-coppa
+    used_for: publishing below a platform's minimum age (rung 20 and the Safety Gate)
+  - title: Supervised teen account
+    publisher: YouTube Help
+    url: https://support.google.com/youtube/answer/15253498
+    used_for: supervised teen accounts linked to a parent (rungs 20 and 30), as one platform example
+  - title: Disclosures 101 for social media influencers
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers
+    used_for: disclosure of paid and gifted content (rungs 40 to 80), cited, never copied
+  - title: Fair Use Index
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/fair-use/
+    used_for: copyright and fair use (rungs 25 and up)
+  - title: Copyright and artificial intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: AI-assisted work (rungs 25 and up)
+  - title: About Creative Commons licenses
+    publisher: Creative Commons
+    url: https://creativecommons.org/share-your-work/cclicenses/
+    used_for: licensed material (rungs 10 to 30)
+  - title: Digital citizenship
+    publisher: Common Sense Education
+    url: https://www.commonsense.org/education/digital-citizenship
+    used_for: privacy, kindness and balance at rungs 0 to 40
+  - title: Be Internet Awesome
+    publisher: Google
+    url: https://beinternetawesome.withgoogle.com/en_us/educators
+    used_for: early online safety at rungs 0 to 20
+  - title: Content Marketing Certification
+    publisher: HubSpot Academy
+    url: https://academy.hubspot.com/courses/content-marketing
+    used_for: placing the certificate at rung 60
+license: CC-BY-4.0
