@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 8. [x] `acting-basics` Acting Basics (skill, authored; Arts; counts toward: theater-acting; youth sources: merit badge: Theater) — merged [#187](https://github.com/First-Rungs/ladders/pull/187), review: PASS WITH FIXES (one heart can-do added so Theater Acting 10 is met whole; wrong video link and LAMDA details fixed; rung 4 safety entry added)
 9. [x] `improv` Improv (skill, authored; Arts; counts toward: theater-acting, public-speaking) — merged [#198](https://github.com/First-Rungs/ladders/pull/198), review: PASS WITH FIXES (rung 3 safety entry added; rung 4 entries aligned with Theater Acting; Spolin credited)
 10. [x] `stage-lighting-and-sound` Stage Lighting and Sound (skill, authored; Arts; counts toward: technical-theater, audio-production (this batch); youth sources: merit badge: Theater; **likely Safety Gate:** heights and electricity (Technical Theater gates)) — merged [#208](https://github.com/First-Rungs/ladders/pull/208), review: PASS WITH FIXES (props and practical can-dos added so Technical Theater 10 and 20 are met whole; live-mic can-do tied to the AP35 sign-off; safety entries tightened)
-11. [ ] `ballet` Ballet (skill, reference; Arts; counts toward: dance; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
+11. [x] `ballet` Ballet (skill, reference; Arts; counts toward: dance; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling) — merged [#219](https://github.com/First-Rungs/ladders/pull/219), review: PASS WITH FIXES (pointe and partnering safety aligned with the pending Dance gate; ISTD and RAD notes corrected)
 12. [ ] `folk-and-social-dance` Folk and Social Dance (skill, authored; Arts; counts toward: dance)
 13. [ ] `video-editing` Video Editing (skill, authored; Arts; counts toward: filmmaking; youth sources: merit badge: Moviemaking)
 14. [ ] `animation` Animation (field, authored; Arts; parent of: stop-motion-animation; youth sources: merit badge: Animation)
@@ -65,6 +65,9 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - improv: institutions to consider: ComedySportz (CSz Worldwide), The Second City Training Center, Applied Improvisation Network.
 - stage-lighting-and-sound: add `stage-lighting-and-sound` to `feeds` on technical-theater and audio-production, and update both parents' scope lines that say it "will count toward rungs here once drafted"; ICON-MAP row `stage-lighting-and-sound,technical-theater`.
 - stage-lighting-and-sound: institutions to consider: Stage Managers' Association, ETC (training), Figure 53 (QLab), USITT.
+- ballet: the dance crosswalk note on Cecchetti Grade IV ("The Ballet reference skill ladder will map the full syllabus") can now point to the ballet ladder.
+- ballet: institutions to consider: Royal Academy of Dance, ISTD, American Ballet Theatre (National Training Curriculum), Cecchetti Council of America.
+- ballet: rung pages are light (Summary, Evidence, Safety), matching lifeguarding and cpr; if the pending reference rung-page ruling goes to option A, drop the five pages.
 
 ## Log
 
@@ -80,3 +83,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - acting-basics: PR #187, PASS WITH FIXES, counts toward theater-acting 30; about 7 drafting and 9 review web fetches.
 - improv: PR #198, PASS WITH FIXES, counts toward theater-acting 10 and public-speaking 10; about 9 drafting and 8 review web fetches.
 - stage-lighting-and-sound: PR #208, PASS WITH FIXES, held entry (no new gate); about 6 drafting and 8 review web fetches.
+- ballet: PR #219, PASS WITH FIXES, reference skill ladder 0.1.0, counts toward dance 20; about 9 drafting and 8 review web fetches.

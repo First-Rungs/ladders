@@ -1,0 +1,110 @@
+id: beekeeping
+name: Beekeeping
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: beekeeping
+summary: >
+  Keeping honey bees well and safely, from watching bees on flowers and
+  growing a pollinator patch, through suiting up, lighting a smoker and
+  inspecting a hive beside an experienced beekeeper, to a full season of
+  colony care with mite counts, records, a planned honey harvest and a plan
+  for the next year.
+why_it_matters: >
+  Bees pollinate many of the fruits, nuts and vegetables people eat, and
+  honey bee colonies need skilled keepers to survive mites and disease.
+  Keeping bees teaches a young person close observation, calm hands, careful
+  records and respect for a living system, and it is a practical first step
+  toward biology, entomology and farming.
+scope: >
+  Honey bee biology and behavior, native bees and pollinator habitat,
+  protective gear, smoker use, hive parts, hive inspections, colony health
+  and varroa mite monitoring, seasonal management, honey harvest and honey
+  food safety, records and local apiary rules. Rungs 1 and 2 need no hive:
+  any learner can watch bees, grow a row of bee forage and plant habitat for
+  native bees. Rungs 3 to 5 need access to a colony through an experienced
+  beekeeper, a local beekeepers' association or a 4-H beekeeping project.
+  Every open hive on this ladder has an experienced adult beekeeper at it.
+  Diagnosing disease, applying mite treatments, queen rearing, removing
+  swarms from buildings, moving colonies and selling honey are adult work or
+  belong to later study; diagnosis belongs to the state apiary inspector.
+  Field ladders: Biology (bee biology and observation) and Crop Farming
+  (pollination and growing a field crop). Insect Study covers insects in
+  general. The top rung fully meets Biology rung 20 and Crop Farming rung 10;
+  rung 2 carries the Crop Farming rung 10 growing can-dos (a row of
+  buckwheat or sunflowers grown to harvest). Crop Farming rungs 15 and 20
+  (farm machinery hazards, soil maps and soil tests) are not taught here.
+rungs:
+  - slug: bees-and-flowers
+    name: Bees and Flowers
+  - slug: pollinator-patch
+    name: A Pollinator Patch
+  - slug: inside-the-hive
+    name: Inside the Hive
+  - slug: hive-inspections
+    name: Hive Inspections and Mite Counts
+  - slug: a-beekeeping-year
+    name: A Beekeeping Year
+counts_toward:
+  - ladder: biology
+    rung: 20
+  - ladder: crop-farming
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [crop-farming, biology]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H beekeeping project (a first year with the member's own hive)
+    issuer: Colorado State University Extension, Colorado 4-H (one example of state 4-H beekeeping projects)
+    rung: 5
+    url: https://co4h.colostate.edu/4h-project/4-h-beekeeping-project/
+    note: The project's first unit (shadowing a beekeeper, equipment, bee types, anatomy and life stages) matches about rung 3 here; its second unit (a hive kept for a full year, diseases and mites, records, honey extraction) matches rung 5. Projects vary by state and county. Proposal until a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Biology (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/biology
+    used_for: counts_toward placement (rungs 0 to 20 met; rung 30's fair test and food-web can-dos left to the field ladder)
+  - title: Crop Farming (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/crop-farming
+    used_for: counts_toward placement (rung 10 met by rung 2; rung 20's pollination can-do met by rung 1; rungs 15 and 20 otherwise left to the field ladder) and the hand-tools-only and heat rules kept in step at rung 2
+  - title: Beekeeping (Pollinators)
+    publisher: Penn State Extension
+    url: https://extension.psu.edu/insects-pests-and-diseases/pollinators/beekeeping
+    used_for: beginner beekeeping topics, varroa management as integrated pest management, alcohol wash and powdered sugar tests, and the field guide to honey bee maladies (rungs 3 to 5); cited, never copied
+  - title: Hive Management (Varroa Management Guide, videos and decision tool; Hive Health Best Management Practices; Managing Foulbrood)
+    publisher: Honey Bee Health Coalition
+    url: https://honeybeehealthcoalition.org/program/hive-management/
+    used_for: monitoring mites, comparing a count with the guide's threshold, choosing a control with the mentor, foulbrood left to inspectors (rungs 4 and 5); cited, never copied
+  - title: Honey Bee Research and Extension Laboratory
+    publisher: University of Florida, UF/IFAS
+    url: https://entnemdept.ufl.edu/honey-bee/
+    used_for: university extension programs for beekeepers (Bee College, Master Beekeeper Program, finding a local association) as ways to learn and next steps (rungs 3 to 5)
+  - title: 4-H Beekeeping Project
+    publisher: Colorado State University Extension, Colorado 4-H
+    url: https://co4h.colostate.edu/4h-project/4-h-beekeeping-project/
+    used_for: the youth progression behind rungs 3 to 5 (shadowing a beekeeper, equipment, anatomy and life stages, then a hive kept for a full year with mites, records and honey extraction); cited, never copied
+  - title: Master Beekeepers
+    publisher: Eastern Apicultural Society of North America
+    url: https://easternapiculture.org/programs/master-beekeepers/
+    used_for: the top credential in the field, named at rung 5 as a long-term next step past this ladder
+  - title: Pollinator Conservation
+    publisher: Xerces Society for Invertebrate Conservation
+    url: https://www.xerces.org/pollinator-conservation
+    used_for: native bees, flowering plants through the season, nesting sites and avoiding pesticides (rungs 1 and 2)
+  - title: Botulism Prevention
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/botulism/prevention/index.html
+    used_for: why honey is never given to babies (rung 5)
+  - title: Beekeeping equipment and tools
+    publisher: Texas A&M AgriLife Extension, Bexar County
+    url: https://bexar-tx.tamu.edu/wp-content/uploads/sites/3/2026/01/beekeeping-equipment-tools-1.pdf
+    used_for: smoker fire safety (weather and dry conditions, water at hand, smothering the smoker, stored in a lidded metal can) at rung 3; cited, never copied
+license: CC-BY-4.0
