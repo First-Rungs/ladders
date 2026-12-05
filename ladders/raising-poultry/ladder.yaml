@@ -1,0 +1,115 @@
+id: raising-poultry
+name: Raising Poultry
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: raising-poultry
+summary: >
+  Raising a small laying flock well and safely, from watching chicks hatch
+  and learning the hygiene that keeps people healthy around birds, through
+  brooding chicks, building a predator-proof coop and doing the daily rounds
+  of feed, water, health checks and egg collection, to running a flock for a
+  season with records, biosecurity and a plan for the year ahead.
+why_it_matters: >
+  A few hens turn kitchen scraps, feed and care into fresh eggs, and they
+  depend on their keeper every single day. Raising poultry teaches a young
+  person routine, close observation, hygiene, record keeping and
+  responsibility for living animals, and it is a common first step into
+  livestock farming, animal science and veterinary work.
+scope: >
+  A small backyard or 4-H laying flock of chickens (ducks and other poultry
+  where the same care applies): the egg and chick life cycle, embryology
+  observation, Salmonella hygiene, brooding chicks, housing, roosts and nest
+  boxes, predator protection, feed and water through each stage of life,
+  daily care and health checks, catching and holding a hen, egg collection,
+  cleaning and cold storage, biosecurity and avian influenza signs and
+  reporting, flock records and costs, and the local rules that decide
+  whether a flock may be kept. Processing birds for meat is left out: the
+  parent field ladder Livestock and Ranching keeps meat processing outside
+  its scope, the knife and sanitation work it needs belongs with a qualified
+  adult and a later ladder, and a laying flock can be kept well without it;
+  the top rung asks only for an honest plan, made with an adult, for hens
+  that stop laying. Diagnosis, medicine, vaccines and culling belong to the
+  flock's veterinarian or an experienced adult; the learner never gives
+  medicine. Selling eggs is done by an adult under state rules. Rung 1 needs
+  no flock of the learner's own: any learner can watch an embryology project,
+  visit a 4-H club or a neighbor's hens and learn the hygiene. Rungs 2 to 5
+  need a flock the family or a 4-H project keeps, with an adult responsible
+  for it. Field ladder: Livestock and Ranching. The top rung fully meets
+  Livestock and Ranching rung 20 (taking charge of a small flock's daily
+  care); its rungs 5 and 15 (large animals, flight zone) and rung 25
+  (ruminant digestion, leading a small ruminant) are not taught here. Pet
+  Care covers companion animals; Animal Training and Care covers training.
+rungs:
+  - slug: chicks-and-eggs
+    name: Chicks and Eggs
+  - slug: brooding-chicks
+    name: Brooding Chicks
+  - slug: coop-and-run
+    name: A Safe Coop and Run
+  - slug: daily-flock-care
+    name: Daily Flock Care and Eggs
+  - slug: a-season-with-the-flock
+    name: A Season with the Flock
+counts_toward:
+  - ladder: livestock-and-ranching
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [pet-care]
+  feeds: [livestock-and-ranching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H poultry project (a first year raising a small flock, with records)
+    issuer: Penn State Extension, Pennsylvania 4-H (one example of state 4-H poultry projects)
+    rung: 5
+    url: https://extension.psu.edu/programs/4-h/opportunities/projects/animal-science/poultry
+    note: State 4-H poultry projects cover raising birds for eggs, meat, exhibition or as pets, with biosecurity, quality assurance and showmanship. A learner who finishes rung 5 here is ready for a first-year raising project; showmanship and meat-bird projects go further than this ladder. Projects vary by state and county. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H embryology project (classroom or club hatch)
+    issuer: South Dakota State University Extension, South Dakota 4-H (one example of state 4-H embryology projects)
+    rung: 1
+    url: https://extension.sdstate.edu/4-h-embryology-project
+    note: Embryology projects hatch eggs in an incubator with a teacher or leader and teach egg parts, embryo development and incubation, which matches rung 1; candling is a common part of a classroom hatch but is not named on the cited page. Proposal until a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Livestock and Ranching (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/livestock-and-ranching
+    used_for: counts_toward placement (rungs 0, 10 and 20 met; rungs 5 and 15 large-animal can-dos and rung 25 ruminant digestion and leading left to the field ladder) and the hygiene and no-medicine rules kept in step
+  - title: Backyard Poultry (Healthy Pets, Healthy People)
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/about/backyard-poultry.html
+    used_for: Salmonella hygiene on every rung (hand washing after birds, eggs, feed and water; no kissing or snuggling birds; the youngest children kept from touching chicks, ducklings and other poultry, and children supervised around birds and at the sink; birds kept out of the house and away from food areas; poultry shoes kept outside; equipment cleaned outdoors) and egg collection advice (rung 4); cited, never copied
+  - title: How to Protect Your Flock from Avian Influenza (Defend the Flock)
+    publisher: USDA Animal and Plant Health Inspection Service
+    url: https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/resources/how-protect-your-flock-avian-influenza
+    used_for: biosecurity habits (clean equipment and boots, limit visitors, keep wild birds and rodents away from feed and flock, keep species apart, watch and record flock health) and the warning signs of avian influenza and reporting to a veterinarian or animal health official (rungs 4 and 5); cited, never copied
+  - title: National Poultry Improvement Plan
+    publisher: USDA Animal and Plant Health Inspection Service (cooperative industry, state and federal program)
+    url: https://www.poultryimprovement.org/
+    used_for: buying chicks from a hatchery that takes part in the plan's disease testing, starting with freedom from pullorum and fowl typhoid (rung 2); opened by the Independent Review
+  - title: Raising layer chicks and pullets
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/small-scale-poultry/raising-layer-chicks-and-pullets
+    used_for: brooding (warming the brooder before chicks arrive, reading chick behavior instead of the thermometer alone, lowering heat week by week, lamps hung by chain or wire, not the cord, in sockets made for heat lamps), feed stages from starter to grower to layer, and when pullets begin to lay (rungs 2 and 3); cited, never copied
+  - title: Raising Your Home Chicken Flock
+    publisher: University of Maryland Extension
+    url: https://extension.umd.edu/resource/raising-your-home-chicken-flock
+    used_for: checking local zoning and neighbors before starting, and a flock needing care every day of the year (rungs 3 and 5); cited, never copied
+  - title: 4-H Poultry (Animal Science projects)
+    publisher: Penn State Extension, Pennsylvania 4-H
+    url: https://extension.psu.edu/programs/4-h/opportunities/projects/animal-science/poultry
+    used_for: the youth progression behind rungs 2 to 5 (raising projects for eggs, meat, exhibition or pets; biosecurity; quality assurance; showmanship and judging as next steps); cited, never copied
+  - title: 4-H Embryology Project
+    publisher: South Dakota State University Extension
+    url: https://extension.sdstate.edu/4-h-embryology-project
+    used_for: classroom and club hatching as the way in for learners without a flock (rung 1); opened by the Independent Review
+  - title: Shell Eggs from Farm to Table
+    publisher: USDA Food Safety and Inspection Service
+    url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table
+    used_for: egg handling (refrigerated promptly at or below the safe cold temperature, cracked eggs not used, eggs cooked until firm) at rung 4; cited, never copied
+license: CC-BY-4.0
