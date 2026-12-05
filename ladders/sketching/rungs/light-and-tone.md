@@ -22,8 +22,8 @@ can_dos:
   mentor_check: Ask them to show the horizon line and vanishing point and check that the receding edges meet there.
 - id: sketching-3-hands-4
   facet: hands
-  text: Can add color to a sketch with colored pencils, making a lighter tint and a darker shade of one color by changing pressure and layering.
-  mentor_check: Ask them to point to a tint and a shade of one color in a colored sketch and show how they made each.
+  text: Can add color to a sketch with colored pencils, making a lighter tint of one color by light pressure or a layer of white and a darker shade by layering a darker color or black, and use both in one sketch.
+  mentor_check: Ask them to point to a tint and a shade of one color in a colored sketch, say which is which, and show on scrap paper how they made each.
 - id: sketching-3-heart-1
   facet: heart
   text: Can look again at a sketch the next day, name one thing that works and one to improve, and try the improvement in the next sketch.
@@ -59,7 +59,7 @@ ways_to_learn:
 The learner makes things on paper look solid and deep. They control value with hatching and smooth shading, shade a lit object, set a box or building in simple perspective and add color with tints and shades in colored pencil.
 
 ## What it looks like
-They put a desk lamp beside a mug and an egg, sketch both, and shade the dark side, the bright spot and the long shadow on the table. On another page they draw the hallway with every edge running back to one point, then color a fruit bowl, pressing lightly for the lit side of an orange and layering darker on the far side.
+They put a desk lamp beside a mug and an egg, sketch both, and shade the dark side, the bright spot and the long shadow on the table. On another page they draw the hallway with every edge running back to one point, then color a fruit bowl, pressing lightly and adding white for the lit side of an orange and layering a darker red-orange on the far side.
 
 ## Evidence
 Two value scales, a shaded sketch of a lit object, a one-point perspective sketch and a colored sketch with tints and shades (parent-attested or mentor-attested).
@@ -72,7 +72,7 @@ Shades everything the same middle gray; puts the shadow on the side nearest the 
 - `sketching-3-hands-1`: Look at both scales and check that each step is darker than the last with no jumps.
 - `sketching-3-hands-2`: Light an egg, mug or box from one side and check the sketch for all three.
 - `sketching-3-hands-3`: Ask them to show the horizon line and vanishing point and check that the receding edges meet there.
-- `sketching-3-hands-4`: Ask them to point to a tint and a shade of one color in a colored sketch and show how they made each.
+- `sketching-3-hands-4`: Ask them to point to a tint and a shade of one color in a colored sketch, say which is which, and show on scrap paper how they made each.
 - `sketching-3-heart-1`: Ask about yesterday's sketch, then look at the next one for the change they named.
 
 ## Safety

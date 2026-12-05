@@ -6,7 +6,7 @@ title: Sketchbook Practice
 can_dos:
 - id: sketching-4-head-1
   facet: head
-  text: Can point out the lines, shapes, values and textures in a picture-book illustration or another artist's sketch and say what each one helps show.
+  text: Can point out the lines, shapes, colors, values and textures in a picture-book illustration or another artist's sketch and say what each one helps show.
   mentor_check: Open a picture book or a sketchbook online and ask them to point to each element and say what it does.
 - id: sketching-4-head-2
   facet: head
@@ -26,8 +26,8 @@ can_dos:
   mentor_check: Look at the idea page for several different ideas, more than one view, labels and a reason for the choice.
 - id: sketching-4-heart-1
   facet: heart
-  text: Can keep a sketchbook and add to it most weeks without being reminded, using at least three materials, such as pencil, pen and charcoal or colored pencil.
-  mentor_check: Leaf through the sketchbook for regular new pages over a couple of months and at least three materials.
+  text: Can keep a sketchbook and add to it most weeks without being reminded, using at least three materials, such as pencil, pen and charcoal or colored pencil, and say what each is good for.
+  mentor_check: Leaf through the sketchbook for regular new pages over a couple of months and at least three materials, and ask what each material is good for.
 prerequisites:
 - ladder: sketching
   rung: light-and-tone
@@ -81,7 +81,7 @@ Sketches only from photos or screens; pages carry no date or place; thumbnails a
 - `sketching-4-hands-1`: Leaf through location pages and check for real places drawn on the spot, each with a date, a place and a note.
 - `sketching-4-hands-2`: Ask them to tell the story or steps from the thumbnails alone, without words added.
 - `sketching-4-hands-3`: Look at the idea page for several different ideas, more than one view, labels and a reason for the choice.
-- `sketching-4-heart-1`: Leaf through the sketchbook for regular new pages over a couple of months and at least three materials.
+- `sketching-4-heart-1`: Leaf through the sketchbook for regular new pages over a couple of months and at least three materials, and ask what each material is good for.
 
 ## Safety
 - `sketching-4-hands-1`: Sketching away from home. While a minor, the learner sketches in public places only where a parent or caregiver knows and agrees, with an adult nearby in unfamiliar or busy places. They sit where they do not block a path or a doorway, ask before drawing a person up close, and do not post sketches of identifiable people or their own location online without a parent's agreement. In museums they follow the museum's sketching rules, which usually allow graphite pencil only and ask sketchers to keep well back from the art.
