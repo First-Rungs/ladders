@@ -32,9 +32,12 @@ next:
     rung: sight-reading
 safety: []
 credentials:
-  - credential: ABRSM Music Theory Grade 1 (by name)
+  - credential: ABRSM Music Theory Grade 1
     issuer: ABRSM
     url: https://www.abrsm.org/en-gb/music-theory
+  - credential: RCM Theory, Preparatory and Level 1 (Celebrate Theory)
+    issuer: The Royal Conservatory
+    url: https://www.rcmusic.com/learning/celebrate-theory/faqs
 ways_to_learn:
   - kind: website
     title: musictheory.net (free lessons on key signatures, dotted notes and markings)
@@ -64,7 +67,7 @@ A learner in the school band gets a new march. Before playing it they point out 
 
 ## Evidence
 
-A piece the learner has annotated or talked through with a teacher, naming its key, time signature and markings and showing the order of its sections; an ABRSM or RCM theory exam at about this standard also counts (mentor-attested or credentialed).
+A piece the learner has annotated or talked through with a teacher, naming its key, time signature and markings and showing the order of its sections; a pass at ABRSM Music Theory Grade 1 or RCM Theory Level 1 also counts (mentor-attested or credentialed).
 
 ## Not yet
 
@@ -84,5 +87,6 @@ None for this rung.
 
 ## Credentials
 
-- ABRSM Music Theory Grade 1 (by name) (ABRSM), about this rung.
+- ABRSM Music Theory Grade 1 (ABRSM), about this rung.
+- RCM Theory, Preparatory and Level 1 (The Royal Conservatory), about this rung. RCM also teaches A minor at these levels, which this ladder does not.
 Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement.

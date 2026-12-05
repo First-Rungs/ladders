@@ -33,17 +33,11 @@ prerequisites:
     rung: keys-time-and-markings
 next:
   - ladder: music-performance
-    rung: 30
+    rung: 20
   - ladder: piano
-    rung: 30
+    rung: 20
 safety: []
-credentials:
-  - credential: ABRSM Music Theory Grade 2 (by name)
-    issuer: ABRSM
-    url: https://www.abrsm.org/en-gb/music-theory
-  - credential: RCM Celebrate Theory, Preparatory and Level 1 (by name)
-    issuer: The Royal Conservatory
-    url: https://www.rcmusic.com/learning/celebrate-theory/faqs
+credentials: []
 ways_to_learn:
   - kind: tool
     title: MuseScore (free music notation software)
@@ -57,10 +51,6 @@ ways_to_learn:
     title: Music merit badge (Scouting America)
     url: https://www.scouting.org/merit-badges/music/
     sponsor: false
-  - kind: tool
-    title: The Royal Conservatory Online Theory Tool
-    url: https://www.rcmusic.com/learning/digital-learning/online-theory-tool
-    sponsor: false
 ---
 
 ## Summary
@@ -73,7 +63,7 @@ At a choir rehearsal the director hands out a new eight-bar melody. The learner 
 
 ## Evidence
 
-An unseen melody sight-read for a teacher or mentor, a short melody written out correctly, and a corrected machine-made score; an ABRSM or RCM theory exam at about this standard counts toward the written side (mentor-attested or credentialed).
+An unseen melody sight-read for a teacher or mentor, a short melody written out correctly, and a corrected machine-made score (mentor-attested). Theory exams do not test sight-reading; the theory grades that match this ladder sit on the Keys, Time and Markings rung.
 
 ## Not yet
 
@@ -94,6 +84,4 @@ None for this rung.
 
 ## Credentials
 
-- ABRSM Music Theory Grade 2 (by name) (ABRSM), about this rung.
-- RCM Celebrate Theory, Preparatory and Level 1 (by name) (The Royal Conservatory), about this rung.
-Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement.
+None matched yet. Sight-reading is examined inside the graded boards' practical exams, which are placed on Music Performance and Piano, not here.
