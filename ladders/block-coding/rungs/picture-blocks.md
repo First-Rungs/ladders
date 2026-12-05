@@ -19,7 +19,7 @@ can_dos:
 - id: block-coding-1-heart-1
   facet: heart
   text: Can keep trying after a wrong run instead of asking someone else to fix it.
-  mentor_check: Watch a session and count how many tries they make before asking.
+  mentor_check: Watch a session and see whether they change a block and try again before asking for help.
 prerequisites: []
 next:
 - ladder: block-coding
@@ -61,7 +61,7 @@ Drags blocks at random; cannot say which block runs first; asks for help after e
 - `block-coding-1-head-1`: Ask them to point to which block happens first and which last.
 - `block-coding-1-hands-1`: Set a goal on the screen and watch them build the sequence.
 - `block-coding-1-hands-2`: Swap one block in their sequence and watch them fix it.
-- `block-coding-1-heart-1`: Watch a session and count how many tries they make before asking.
+- `block-coding-1-heart-1`: Watch a session and see whether they change a block and try again before asking for help.
 
 ## Safety
 None for this rung. Screen time is the parent's or caregiver's choice.
