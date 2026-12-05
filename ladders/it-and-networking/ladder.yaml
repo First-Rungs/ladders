@@ -1,0 +1,87 @@
+id: it-and-networking
+name: IT Support and Networking
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: Keeping computers, accounts and networks working for the people who rely on them, from looking after one's own device to designing, running and troubleshooting the networks and systems of a large organization at master level.
+why_it_matters: Every school, clinic, shop and family depends on devices and networks that someone has to set up, fix and protect. Routine help-desk answers are now largely automated, so the field rewards people who can diagnose what tools cannot, design systems well and direct the automation itself.
+scope: Hardware, operating systems, user support, troubleshooting, home and organizational networks, system administration, cloud and network infrastructure, automation and IT operations. Defending against attackers and testing systems for weaknesses belong to Cybersecurity; writing software to Software Development; building a computer from parts is also a skill ladder, Computer Building, which counts toward rung 30 here; everyday personal security habits are Cyber Hygiene.
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - cyber-hygiene
+  feeds:
+  - cybersecurity
+  - software-development
+  - computer-building
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: CompTIA A+
+  issuer: CompTIA
+  rung: 50
+  url: https://www.comptia.org/en-us/certifications/a/core-1-and-2-v15
+  note: entry IT support; CompTIA recommends about a year of hands-on experience, which is why it sits at 50 and not lower
+- credential: CompTIA Network+
+  issuer: CompTIA
+  rung: 60
+  url: https://www.comptia.org/en-us/certifications/network/
+  note: networking fundamentals for a network support role
+- credential: Cisco Certified Network Associate (CCNA)
+  issuer: Cisco
+  rung: 70
+  url: https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna.html
+- credential: Cisco Certified Network Professional (CCNP) Enterprise
+  issuer: Cisco
+  rung: 80
+  url: https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise.html
+- credential: Cisco Certified Internetwork Expert (CCIE) Enterprise Infrastructure
+  issuer: Cisco
+  rung: 100
+  url: https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html
+  note: expert-level design, deployment, operation and optimization of enterprise networks, proven in a hands-on lab exam
+sources:
+- title: CCIE Enterprise Infrastructure
+  publisher: Cisco
+  url: https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html
+  used_for: defining rung 100 (planning, designing, deploying, operating and optimizing complex enterprise networks, with automation and programmability)
+- title: CompTIA A+ Core 1 and Core 2
+  publisher: CompTIA
+  url: https://www.comptia.org/en-us/certifications/a/core-1-and-2-v15
+  used_for: the entry IT support bar at rung 50 (hardware, networking, mobile devices, operating systems, security, troubleshooting and operational procedures; about a year of hands-on experience recommended)
+- title: Computer User Support Specialists and Computer Network Support Specialists (15-1232.00, 15-1231.00)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/15-1232.00
+  used_for: the tasks of entry support and network support work (rungs 40 to 60)
+- title: Workforce Framework for Cybersecurity (NICE Framework)
+  publisher: National Institute of Standards and Technology
+  url: https://csrc.nist.gov/pubs/sp/800/181/r1/final
+  used_for: the boundary between IT operations work roles and cybersecurity roles (scope), and system administration and network operations tasks at rungs 60 to 90
+- title: Digital Technology merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/digital-technology
+  used_for: 'youth scope: how devices compare and what is inside them, backups, malware protection and responsible e-waste recycling (rungs 5 to 20; cited, never copied)'
+- title: Cisco Networking Academy
+  publisher: Cisco
+  url: https://www.netacad.com/
+  used_for: the free learning path from computer hardware basics through networking essentials to CCNA (rungs 15 to 70)
+license: CC-BY-4.0
