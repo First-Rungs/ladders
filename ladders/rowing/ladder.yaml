@@ -1,0 +1,70 @@
+id: rowing
+name: Rowing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: rowing
+summary: >
+  Rowing a boat safely on sheltered water, from the life jacket and the first supervised row, through turning, docking, carrying a passenger, a written trip plan and a group day trip, to a first taste of club rowing in a learn-to-row program.
+why_it_matters: >
+  Rowing is one of the oldest ways to move on water, and it can be learned as a recreation or as a team sport. A young person who learns it in order, in a life jacket and with qualified coaches, gains a lifelong outdoor skill, teamwork and the judgement to keep a crew safe.
+scope: >
+  Recreational rowing of a rowboat with oars on sheltered, calm water, and an introduction to sport rowing (sculling and sweep) through a club or learn-to-row program, as taught in the Scouting America Rowing merit badge and by US Rowing member clubs. Racing, coaching, rigging and fitting out boats in depth, canoeing, kayaking and whitewater belong to the Paddlesports field ladder and its other skill ladders. Swimming belongs to the Swimming ladder. Rescue appears as an outcome only: this ladder names what a learner can do and never teaches a rowing or rescue technique; every rescue, capsize and swim drill is learned in a certified course or a club program and judged by its instructor or coach.
+rungs:
+- slug: meet-the-rowboat
+  name: Meet the Rowboat
+- slug: row-a-rowboat
+  name: Row a Rowboat
+- slug: row-and-plan
+  name: Row, Carry a Passenger and Plan a Day
+- slug: try-sport-rowing
+  name: Try Sport Rowing
+counts_toward:
+- ladder: paddlesports
+  rung: 25
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  feeds:
+  - paddlesports
+entry_prerequisites:
+- ladder: swimming
+  rung: water-competent
+external_standard: null
+credential_crosswalk:
+- credential: Rowing merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/rowing/
+  note: Opened in drafting. Its requirements cover the swimmer test, safety afloat, life jackets, launching, rowing, backwatering, mooring and pier transfers, a swamped-boat drill, a rescue tow of a swimmer to shore, boats and equipment, and fixed-seat and sliding-seat rowing. Rungs 1 to 4 together cover its topics; the swamped-boat drill sits in a certified course at rung 3, and the rescue tow is learned and judged only with the counselor in a certified course and is not taught or listed as a can-do here. A proposal until Scouting America or a maintainer confirms it.
+sources:
+- title: Rowing merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/rowing/
+  used_for: the topics of rungs 1 to 4 (life jackets, launching, rowing, backwatering, mooring, pier transfers, swamped-boat drill; topics cited, never copied)
+- title: Rowing 101
+  publisher: US Rowing
+  url: https://usrowing.org/learn-about-rowing/overview/rowing-101
+  used_for: the difference between sculling and sweep rowing and finding a member club (rung 4)
+- title: National Learn to Row Day
+  publisher: US Rowing
+  url: https://usrowing.org/national-learn-to-row-day
+  used_for: what a club learn-to-row session involves (equipment, terminology, safety, a coach in each boat, experienced rowers in the boats) at rung 4
+- title: Safety resources
+  publisher: US Rowing
+  url: https://usrowing.org/about-safety
+  used_for: the existence of safety video, emergencies guidance, club safety plans and capsize incident reporting (rung 4 safety lines)
+- title: USRowing Safety Guidelines
+  publisher: US Rowing
+  url: https://usrowing-craft-storage-production.nyc3.digitaloceanspaces.com/staging/USRowing_SafetyGuidelines_20221201-1.pdf
+  used_for: that clubs set a supervised swim test run by a lifeguard, that rowers stay with a flipped or swamped boat, that coach launches carry a throwable device and may carry a rescue throw bag (rung 4 head and safety lines; no standard or drill copied)
+- title: Wearing your life jacket
+  publisher: U.S. Coast Guard Boating Safety
+  url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+  used_for: the life jacket line on every rung (reused from the live Paddlesports ladder, not reopened)
+license: CC-BY-4.0
