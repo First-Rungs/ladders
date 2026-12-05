@@ -1,0 +1,5 @@
+# Changelog — Plumbing and Pipefitting
+
+## 1.0.0 — 5 Dec 2026
+- First draft at master level: fourteen rungs (every multiple of 10 plus finer rungs 25, 35 and 45) and 75 can-dos. 100 is master plumber skill with the master license as its credential; the journeyman license and completed apprenticeship sit at 80, matching Electrical Trade and Carpentry. Three Safety Gates: cutting and cold joining with a qualified adult beside the learner (25), torch soldering (35) and the licensed-trade and job-site gate (45); fuel gas, water heaters, trenches and confined spaces stay with licensed or named people. The Plumbing merit badge maps to 30, OSHA 10 to 45, NCCER Plumbing Levels 1 to 4 to 50 through 80, the Texas journeyman and master licenses to 80 and 100. All credential mappings are proposals. Status draft; drafted with AI.
+- Independent Review (5 Dec 2026): PASS WITH FIXES. Rung 80's gas can-do safety entry now says the ladder names the task for a licensed journeyperson and does not teach the procedure (as Electrical Trade 80 does for energized testing); rung 45's gate text now excepts rung 30's fixture repairs; a stray space removed at rung 70.
