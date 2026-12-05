@@ -1,0 +1,88 @@
+id: tumbling
+name: Tumbling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: tumbling
+summary: >
+  Floor tumbling in a coached class, from a first forward roll on a mat to a
+  short floor routine that links rolls, cartwheels, a round-off and a
+  walkover with control and a still landing.
+why_it_matters: >
+  Tumbling teaches a young person to move, fall and land safely, to build a
+  hard skill one careful step at a time, and to trust a coach's judgment
+  about readiness. Its basics carry into gymnastics, cheer, dance, diving,
+  trampoline, parkour and martial arts.
+scope: >
+  Floor and mat tumbling only, learned in a gym or class from a qualified
+  coach, on proper mats and with the coach spotting: rolls, body shapes,
+  cartwheels, handstands, bridges, the round-off, walkovers and a short
+  floor routine. Beam, bars and vault belong to the Gymnastics field
+  ladder; trampoline and double mini to the Trampoline skill ladder;
+  running and vaulting over obstacles to Parkour. Back handsprings, saltos
+  (flips) and twisting skills are outside this ladder; they are learned
+  later in a gym under the Gymnastics ladder's rungs and Safety Gate. No
+  skill on this ladder is ever practised at home, on a backyard trampoline,
+  on furniture or on hard ground, or learned from a video alone. Learners
+  never spot one another; spotting is the coach's job.
+rungs:
+  - slug: rolls-and-shapes
+    name: Rolls and Shapes
+  - slug: cartwheels-and-handstands
+    name: Cartwheels and Handstands
+  - slug: round-off-and-connections
+    name: Round-Off and Connections
+  - slug: walkovers-and-routine
+    name: Walkovers and a Floor Routine
+counts_toward:
+  - ladder: gymnastics
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - gymnastics
+    - dance
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Trampoline and Tumbling Development Program, tumbling event, preparatory levels (Levels 1 to 4)
+    issuer: USA Gymnastics
+    rung: 4
+    url: https://usagym.org/tt/development/
+    note: USA Gymnastics' Trampoline and Tumbling rules describe Levels 1 to 4 as preparatory levels that take a gymnast from first entering the gym to readiness for age-group competition, with Levels 1 to 7 compulsory. The skill content of each level was not read, so no level is tied to a single rung. A learner who finishes this ladder is likely ready to work in these levels with a coach. Level names are USA Gymnastics' own. A proposal until the issuer or a maintainer confirms it.
+  - credential: Women's Level 1 or Men's Level 1, floor exercise only
+    issuer: USA Gymnastics
+    rung: 4
+    url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
+    note: The floor strand of the level the Gymnastics ladder places at rung 10. This ladder does not cover beam, bars, vault or the men's apparatus, so it is the floor part only. A proposal until a maintainer confirms it.
+sources:
+  - title: Trampoline and Tumbling Development Program
+    publisher: USA Gymnastics
+    url: https://usagym.org/tt/development/
+    used_for: the three events (tumbling, trampoline, double mini), Levels 1 to 10 and Open, compulsory and optional levels; level names used as labels only (cited, never copied)
+  - title: Trampoline and Tumbling Rules and Policies, Section V (Development Program)
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/T&T/Rules/Rules%20and%20Policies/v_development.pdf
+    used_for: Levels 1 to 4 as preparatory levels; the safety habits behind every rung (a registered coach supervising, shock-absorbing surfaces, clear and padded surroundings, agreeing the pass with the spotter, mastering progressions first, not tumbling when dizzy or overtired)
+  - title: Trampoline and Tumbling rules and policies, overview
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/T&T/Rules/Rules%20and%20Policies/i_overview.pdf
+    used_for: Trampoline and Tumbling as one of USA Gymnastics' disciplines, and a coach accompanying athletes in training (already cited by the Gymnastics ladder)
+  - title: Women's Development Program update
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
+    used_for: the artistic Level 1 and Level 2 labels the Gymnastics ladder uses at rungs 10 and 15, for the counts_toward decision (already cited by the Gymnastics ladder)
+  - title: 'Trampolines: What You Need to Know'
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/at-play/pages/Trampolines-What-You-Need-to-Know.aspx
+    used_for: the advice to keep children off trampolines outside coached settings, against flips and somersaults, and for one jumper at a time, and coached programs with trained instructors as a very different setting (safety notes on every rung)
+  - title: USA Gymnastics (YouTube channel)
+    publisher: USA Gymnastics
+    url: https://www.youtube.com/@usagymnastics
+    used_for: a video source for watching the sport; not a how-to for practising at home
+license: CC-BY-4.0

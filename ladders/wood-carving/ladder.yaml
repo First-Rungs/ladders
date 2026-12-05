@@ -1,0 +1,107 @@
+id: wood-carving
+name: Wood Carving
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Shaping wood by hand with knives and gouges, from choosing basswood and
+  reading its grain, through the safe knife grips, stop cuts and a keen,
+  stropped edge, to relief carving with gouges and a mallet, chip carving,
+  and a finished spoon or figure carved in a named tradition, finished,
+  cared for and labelled with credit to its teacher.
+why_it_matters: >
+  Machines and computer-controlled routers now cut wooden shapes in large
+  numbers, and AI tools draw patterns in seconds. The young person who can
+  read the grain, keep an edge sharp, carve with control and judge a pattern
+  before the first cut keeps an old craft alive, makes things that last, and
+  can tell good carving from a quick copy.
+scope: >
+  Hand carving of wood: wood choice and grain (basswood first, then other
+  carving woods and green wood); the knife grips and safe cuts (the push cut,
+  the thumb-push cut, the pull or paring cut with a thumb guard, the stop cut
+  and the V-cut); sharpening and stropping; whittling a simple figure; relief
+  carving with gouges, a V-tool and a mallet; chip carving with a chip knife;
+  finishing with food-safe oil, wax or paint; a carved spoon or a figure in
+  the round; and carving traditions, such as Scandinavian flat-plane figure
+  carving, acanthus, chip carving and treenware, with the care owed to
+  Indigenous and community-owned forms. The carving knife starts at rung 2,
+  which is the carving-knife part of the Heritage Crafts rung 25 Safety Gate;
+  gouges and a mallet follow at rung 3. A cut-resistant glove on the holding
+  hand and a thumb guard on the knife hand are worn for knife work. Power
+  carving (rotary tools, angle-grinder discs and chainsaw carving), woodturning
+  and furniture joinery are out of scope; Woodturning and Cabinetmaking and
+  Furniture take them up. Finishing this ladder counts toward Heritage Crafts
+  rung 30 as its wood-carving part and toward Cabinetmaking and Furniture rung
+  20 as its shaping and finishing part; rung 4's Credentials section lists
+  the can-dos of those rungs that are met and those climbed on the field
+  ladders.
+rungs:
+  - slug: wood-grain-and-first-shapes
+    name: Wood, Grain and First Shapes
+  - slug: safe-cuts-and-a-keen-edge
+    name: Safe Cuts and a Keen Edge
+  - slug: gouges-relief-and-chip-carving
+    name: Gouges, Relief and Chip Carving
+  - slug: a-carved-piece-and-its-tradition
+    name: A Carved Piece and Its Tradition
+counts_toward:
+  - ladder: heritage-crafts
+    rung: 30
+  - ladder: cabinetmaking-and-furniture
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - heritage-crafts
+    - cabinetmaking-and-furniture
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Wood Carving merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/wood-carving/
+    note: About the top rung (carving hazards and first aid, the care of carving tools and sharpening, the paring, push, V and stop cuts, why woods suit different projects, a carving in the round and a relief or chip-carving project). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Wood Carving merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/wood-carving/
+    used_for: the youth scope of the ladder (hazards and first aid, tool care and sharpening, four basic cuts, wood choice, a carving in the round and a relief or chip-carving project); cited, its title not used
+  - title: Wonders Within Wood, Carving and Design (parent overview and instructions)
+    publisher: University of Wisconsin–Madison Extension, 4-H
+    url: https://4h.extension.wisc.edu/files/2026/04/OPR-Wonders-Within-Wood-compessed.pdf
+    used_for: the order of a youth carving series (shaping soft materials first, then studying green and dry wood, then a knife project with a caregiver present), green wood harvested with permission, and sharpening on abrasive paper on a flat block, behind rungs 1, 2 and 4
+  - title: Whittling basics, part 1
+    publisher: Popular Woodworking (Yoav Liberman)
+    url: https://popularwoodworking.com/techniques/whittling-basics-part-1
+    used_for: basswood as the first carving wood, a fixed-blade carving knife, and a cut-resistant glove on the holding hand with a thumb protector on the knife hand (rungs 1 and 2)
+  - title: How to carve a wooden spoon
+    publisher: Fine Woodworking (Peter Galbert)
+    url: https://www.finewoodworking.com/project-guides/beginner-projects/wooden-spoons
+    used_for: rung 4 (green wood from branch crooks so the grain follows the curve of the spoon, a hook knife for the bowl and a straight knife for the shape; axe and saw roughing left to an adult here)
+  - title: Carving Community, Preservation and Revival of Scandinavian Styles
+    publisher: University of Wisconsin–Madison, Nordic Folklife project
+    url: https://folklife.wisc.edu/2020/06/15/carving-community-preservation-and-revival-of-scandinavian-styles/
+    used_for: rung 4 traditions (acanthus, flat-plane figure carving, chip carving, kolrosing and kroting kept alive by folk schools and carving clubs in the Upper Midwest, learned from teachers)
+  - title: Woodworking and folk art courses
+    publisher: Vesterheim Folk Art School
+    url: https://store.vesterheim.org/collections/woodworking-folk-art-courses
+    used_for: ways to learn (beginner flat-plane figure carving, sharpening, a youth whittling club, online classes)
+  - title: Understanding Wood
+    publisher: R. Bruce Hoadley (Open Library record)
+    url: https://openlibrary.org/books/OL8636690M/Understanding_Wood
+    used_for: rung 1 (grain, wood species and moisture), reused from Heritage Crafts
+  - title: How to safely use cutting tools
+    publisher: University of Illinois Extension
+    url: https://eat-move-save.extension.illinois.edu/eat/cook-smart/cooking-basics/how-safely-use-cutting-tools
+    used_for: rung 2 (why a sharp blade is safer and how to put a knife down), reused from Heritage Crafts
+  - title: The Indian Arts and Crafts Act of 1990
+    publisher: U.S. Department of the Interior, Indian Arts and Crafts Board
+    url: https://www.doi.gov/iacb/indian-arts-and-crafts-act-1990
+    used_for: rung 4 (selling work in an Indigenous style), reused from Heritage Crafts
+license: CC-BY-4.0

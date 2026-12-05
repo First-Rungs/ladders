@@ -1,0 +1,57 @@
+id: competitive-programming
+name: Competitive Programming
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: software-development
+summary: Solving well-defined programming puzzles against the clock, from short logic tasks and first contest problems to efficient algorithms, proofs and a personal code library used in olympiad-style contests.
+why_it_matters: Contest problems train a learner to read a precise problem, find an idea, prove it works and code it correctly under time pressure. These are the core habits of computer science, and they help in technical interviews, research and any work where an AI tool's answer has to be checked for speed and correctness.
+scope: 'Algorithmic problem solving in timed contests and practice: reading problem statements, input and output formats, testing against samples and edge cases, running-time limits, standard algorithms and data structures, proofs, contest strategy and contest integrity. Building software for users belongs to Software Development; the wider science to Computer Science; security capture-the-flag contests to Cybersecurity.'
+rungs:
+- slug: puzzle-solver
+  name: Puzzle Solver
+- slug: first-contest-problems
+  name: First Contest Problems
+- slug: efficient-solutions
+  name: Efficient Solutions
+- slug: algorithms-and-proofs
+  name: Algorithms and Proofs
+counts_toward:
+- ladder: computer-science
+  rung: 50
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - python-basics
+  feeds:
+  - computer-science
+  - software-development
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: USA Computing Olympiad
+  publisher: USACO
+  url: https://usaco.org/
+  used_for: the Bronze, Silver, Gold and Platinum divisions and their online contests, as the outside bar for rungs 2 to 4
+- title: ACSL divisions
+  publisher: American Computer Science League
+  url: https://www.acsl.org/get-started/divisions
+  used_for: a school-team route with divisions from Elementary to Senior; Elementary and Classroom are short-answer tests without programming (rung 1), and Junior and above add a programming problem (rung 2)
+- title: Bebras Computational Thinking Challenge
+  publisher: Bebras USA and the international Bebras community
+  url: https://bebraschallenge.org/
+  used_for: short logic tasks without code for rung 1
+- title: 6.006 Introduction to Algorithms (Spring 2020)
+  publisher: MIT OpenCourseWare
+  url: https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/
+  used_for: the algorithms and proofs at rung 4
+- title: Computer Science field ladder, rung 50
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/computer-science/
+  used_for: calibration; the top rung meets every can-do of the field's rung 50
+license: CC-BY-4.0

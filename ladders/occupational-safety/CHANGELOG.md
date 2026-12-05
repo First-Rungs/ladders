@@ -1,0 +1,4 @@
+# Changelog
+
+## 1.0.0 — 5 Dec 2026
+- First draft, at master level from the start: fifteen rungs (every multiple of 10, finer rungs 5, 15 and 25 for the many learners in the lower rungs, and a Safety Gate at 45 before observe-only visits to working sites); 100 is a strong master's graduate in occupational safety with the ASP or GSP, anchored on BCSP credentials (GSP at 70, ASP at 80, CSP past 100), OSHA Outreach cards (10-hour at 30, 30-hour at 50), the Safety merit badge (30) and NIOSH's Youth@Work: Talking Safety (25). All credential mappings are proposals. Status draft; drafted with AI. Independent Review: PASS WITH FIXES (docs/reviews/occupational-safety.md): OSHA "not a certification" wording now cited to the Outreach Training Program page; rung 30 careers can-do rewritten away from the merit badge's wording and the rung retitled; rung 50 youth-labor note names the apprentice and student-learner exemptions; rung 100 example no longer claims years of work.

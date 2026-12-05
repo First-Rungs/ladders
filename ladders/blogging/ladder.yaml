@@ -1,0 +1,58 @@
+id: blogging
+name: Blogging
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: digital-content-creation
+summary: Writing a blog for real readers, from first posts about real events and how-tos on a private family or class blog, to posts with a purpose and credited images, to a safely published series, to a blog that grows through a schedule, revision and a supervised community of young writers.
+why_it_matters: A blog gives a young writer real readers, and real readers make writing matter. Blogging teaches planning, clear structure, checking facts, crediting others and taking feedback, and doing it safely teaches what to keep private and how to handle strangers online.
+scope: 'Writing and keeping a blog: planning posts, kinds of post, headlines and structure, images with open licences and alt text, fact-checking and links, sign-up rules and settings, publishing a series, crediting, handling comments, simple statistics, schedules, revision, commenting on other writers and AI honesty. Writing craft in depth belongs to Writing and Essay Writing; reporting news belongs to Journalism; video and publishing across formats belong to Online Video Making and Digital Content Creation; account safety in general belongs to Social Media Safety. Finishing this ladder counts toward Digital Content Creation rung 20 and Writing rung 20.'
+rungs:
+- slug: first-posts
+  name: First Posts
+- slug: posts-with-a-purpose
+  name: Posts with a Purpose
+- slug: going-public
+  name: Going Public
+- slug: a-blog-that-grows
+  name: A Blog That Grows
+counts_toward:
+- ladder: digital-content-creation
+  rung: 20
+- ladder: writing
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - digital-content-creation
+  - writing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Blogging in the Primary Grades? Yes, Indeed!
+  publisher: ReadWriteThink (International Literacy Association, on the NCTE site)
+  url: https://www.readwritethink.org/classroom-resources/lesson-plans/blogging-primary-grades-indeed
+  used_for: planning, drafting, revising and posting to a class blog, with comments from another class (rungs 1 and 3)
+- title: Teaching With Blogs strategy guide
+  publisher: ReadWriteThink (National Council of Teachers of English)
+  url: https://www.readwritethink.org/professional-development/strategy-guides/teaching-blogs
+  used_for: blogging as writing for real readers, commenting norms and choosing an open or school-only platform; a guide for teachers of older grades (rungs 1 and 2)
+- title: Images tutorial
+  publisher: W3C Web Accessibility Initiative
+  url: https://www.w3.org/WAI/tutorials/images/
+  used_for: alt text for images (rung 2)
+- title: Openverse
+  publisher: Openverse (an open source project of the WordPress community)
+  url: https://openverse.org/
+  used_for: openly licensed images (rungs 2 and 3)
+- title: Digital Citizenship curriculum
+  publisher: Common Sense Education
+  url: https://www.commonsense.org/education/digital-citizenship
+  used_for: privacy, credit and comments (rungs 3 and 4)
+license: CC-BY-4.0

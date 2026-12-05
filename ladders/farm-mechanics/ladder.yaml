@@ -1,0 +1,83 @@
+id: farm-mechanics
+name: Farm Shop and Machinery
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: farm-mechanics
+summary: Keeping farm tools and machines safe and working, from naming and caring for hand tools in a clean shop, through small engine care, daily pre-operation checks and greasing, and basic repairs done only after the machine is locked out, to a supervised Safety Gate for driving a small tractor and hitching a drawn implement.
+why_it_matters: Every farm depends on machines that start, run and stop safely, and machinery is a leading cause of serious injury on farms. A young person who can check a machine before it runs, keep it maintained and refuse to work on it until it is locked out is useful on any farm and safer for life. Machines now report many of their own faults; people who can read those warnings, judge them against the machine in front of them and decide what to do next are still needed.
+scope: 'Farm shop and machine care at a beginner level: hand tool names, use, care and storage; shop order and protective equipment; small gasoline engines (oil, air filter, spark plug, fuel, storage); daily pre-operation checks on a tractor or other farm machine (fluids, tires, belts, shields, lights, grease fittings, a maintenance log); basic repairs (oil and filter changes, a mower blade, a drive belt, a flat on a cart tire, a bulb or fuse); lockout and stored energy before reaching into any machine; and tractor safety (rollover protection and the seat belt, PTO shields, hitching drawn implements, the shutdown order) through a supervised Safety Gate. Welding belongs to the Welding ladders; diesel engine overhauls, hydraulic system repair and electronic diagnostics belong to diesel and heavy equipment mechanics; running crops and fields belongs to Crop Farming; walk-behind garden tillers and mowers as garden tools belong to Horticulture and Gardening, whose rung 35 gate covers running them. Grain bins, silos, manure pits, augers, combines, skid steers, PTO-driven implements and public roads are outside this ladder. Rung 4 is a Safety Gate for shop power tools and lockout, following the Robotics rung 35 pattern; rung 5 is a Safety Gate for tractors that reuses the Crop Farming rung 35 gate.'
+rungs:
+- slug: shop-and-hand-tools
+  name: Shop and Hand Tools
+- slug: small-engine-care
+  name: Small Engine Care
+- slug: daily-checks
+  name: Daily Checks and Grease
+- slug: repairs-and-lockout
+  name: Repairs and Lockout Gate
+- slug: tractor-gate
+  name: Tractor and Machinery Gate
+counts_toward:
+- ladder: crop-farming
+  rung: 35
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - crop-farming
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: National Safe Tractor and Machinery Operation Program certificate
+  issuer: Penn State Extension (national program; tested by high school agriculture teachers and county Extension educators)
+  rung: 5
+  url: https://extension.psu.edu/national-safe-tractor-and-machinery-operation-program
+  note: About rung 5 (Tractor and Machinery Gate). The program recommends about 24 hours of instruction and tests by a written exam, an operating skills test and a pre-operation and driving test; only agriculture teachers and Extension educators test and certify, and the program sets its own rules on who may practise driving. Matches the Crop Farming rung 35 crosswalk. Proposal until a maintainer confirms. Readiness, not requirement.
+- credential: 4-H Small Engines project, first level completed
+  issuer: Land-grant university Extension 4-H (example, Wisconsin 4-H, University of Wisconsin-Madison Division of Extension)
+  rung: 2
+  url: https://4h.extension.wisc.edu/4h-resources/small-engines-curriculum/
+  note: About rung 2 for a member who has finished the first-level guide (engine parts, maintenance, oil, spark plugs, cooling and safety labels); projects vary by county and state. Proposal until a maintainer confirms. Readiness, not requirement.
+sources:
+- title: National Safe Tractor and Machinery Operation Program
+  publisher: Penn State Extension
+  url: https://extension.psu.edu/national-safe-tractor-and-machinery-operation-program
+  used_for: the rung 5 Safety Gate and crosswalk (who needs the certificate, about 24 hours of instruction, written, skills and pre-operation and driving tests, who may test and certify, program rules on who may practise driving); no wording reused
+- title: Youth in Agriculture eTool, Tractors
+  publisher: Occupational Safety and Health Administration (US Department of Labor)
+  url: https://www.osha.gov/etools/youth-agriculture/tractors
+  used_for: rollover protection and the seat belt, PTO master shields and guards, no riders, and the shutdown order at rungs 3 to 5; cited, never copied
+- title: "Fact Sheet #40: Child Labor Provisions for Agricultural Occupations"
+  publisher: US Department of Labor, Wage and Hour Division
+  url: https://www.dol.gov/agencies/whd/fact-sheets/40-child-labor-farms
+  used_for: the paid-work lines at rungs 4 and 5 (hazardous farm tasks barred to hired younger teens, the parent-owned farm exemption, the 4-H and vocational tractor and machinery certificates); described without ages
+- title: Small Engines Curriculum
+  publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+  url: https://4h.extension.wisc.edu/4h-resources/small-engines-curriculum/
+  used_for: the youth progression for small engines at rung 2 (engine parts, maintenance, oil, spark plugs, cooling, safety labels) and the step to teardown and diagnosis that sits beyond this ladder
+- title: Agricultural Technology and Mechanical Systems Career Development Event
+  publisher: National FFA Organization
+  url: https://www.ffa.org/the-feed/sharpening-skills-and-solving-complex-problems/
+  used_for: calibration only; the FFA agricultural mechanics event (team problem solving with small engines, fabrication and construction) sits above this ladder's top rung and points the way to further study
+- title: Crop Farming (field ladder), rungs 15, 25 and 35
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/crop-farming/
+  used_for: the rung this ladder counts toward (35), the tool and machine check rules at rung 25, and the tractor Safety Gate reused at rung 5
+- title: Robotics (field ladder), rung 35
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/robotics/
+  used_for: the Safety Gate pattern for power tools and for disabling a machine before reaching in, followed at rung 4
+- title: Horticulture and Gardening (field ladder), rung 35
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/horticulture-and-gardening/
+  used_for: the boundary for running walk-behind tillers and mowers (rung 2 points to it) and the label-reading pattern
+- title: 'merit badge: Farm Mechanics'
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/farm-mechanics/
+  used_for: youth source only, for the range of shop safety, tool care, small engine and machine maintenance topics young people take on; no wording or structure reused
+license: CC-BY-4.0

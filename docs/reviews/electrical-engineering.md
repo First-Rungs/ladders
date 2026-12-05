@@ -1,0 +1,49 @@
+# Review: Electrical Engineering 1.0.0 (new field ladder)
+
+Reviewed by the Independent Review (did not write the draft). Pull request #343, branch `parallel-07/electrical-engineering`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and scope.** `npm test` (117 pass, 0 fail), `npm run check` (all pass, 263 ladders) and `node site/build.mjs` (263 ladders, 2108 rung pages) pass before and after the fixes. `api/_ladders.js` is unchanged. The diff against origin/main touches only `ladders/electrical-engineering/`, `docs/dossiers/electrical-engineering.md`, `icons/electrical-engineering.svg` and this review.
+2. **Format.** Sixteen rungs (0 to 100 by tens, plus 5, 15, 25, 35 and 45), 78 can-dos, 4 to 6 per rung, with head, hands and heart on every rung. Every can-do starts with "Can", is yes/no observable and has a mentor check. IDs follow `electrical-engineering-<rung>-<facet>-<n>` with two-digit rungs. Version 1.0.0, status draft, credits "First Rungs". Required headings are present. Every rung has three or more kinds of ways to learn. Own icon drawn.
+3. **Sources.** The proxy refused curl for every outside host, so key pages were opened with the web fetch tool:
+   - **NCEES FE exam (asked to check).** The FE page's discipline menu is shared with the PE and shows "Electrical and Computer: Computer Engineering", "Electrical and Computer: Electrical and Electronics" and "Electrical and Computer: Power". NCEES's own specification, "Fundamentals of Engineering (FE) ELECTRICAL AND COMPUTER CBT Exam Specifications" (effective with the July 2020 exams), confirms the FE is **one** exam named **Electrical and Computer** (110 questions, seventeen knowledge areas). The draft listed three FE sub-disciplines; that was wrong and is fixed. This is the same menu confusion the Mechanical Engineering review found.
+   - **NCEES PE Electrical and Computer page.** Three PE exams: Computer Engineering; Electronics, Controls, and Communications; and Power. The page says the PE is meant for engineers with at least four years of experience after college. The draft's Beyond 100 note named "Electrical and Electronics" as a PE discipline; corrected to "Electronics, Controls, and Communications".
+   - **Scouting America Electricity merit badge.** Eleven requirement areas: emergencies, home inspection, electromagnets, AC and DC and generation, batteries and a bell, overloads and breakers, a room wiring diagram, meters, bills and saving energy, terms, hands-on projects, careers. Matches the dossier and the rung 30 placement beside Electrical Trade.
+   - **ABET 2025-2026 criteria.** The electrical and similarly named program criteria ask for breadth and depth, probability and statistics, calculus, and for electrical programs advanced mathematics such as differential equations, linear algebra, complex variables and discrete mathematics. Matches rung 70 and ladder.yaml.
+   - **AP Physics C: Electricity and Magnetism.** Calculus-based, college-level; units on charges and fields, potential, conductors and capacitors, circuits, magnetism and induction. Matches rung 50.
+   - **KidWind.** A program of Gale Force Education (a 501(c)(3)); curriculum, teacher training and the KidWind Challenge for wind and solar. Matches rung 20.
+   - **MIT OCW 6.061.** Power systems, electromechanical energy conversion, transmission, wind, solar, geothermal and small hydro. Matches 70 to 90.
+   - **O*NET 17-2071.00.** Title and tasks (design and improve systems, detailed calculations, direct installation and testing to codes, inspect completed installations) match the dossier.
+   - **Stanford EE MS.** The page states a purpose, not a list of numbered outcomes: one specialization plus breadth in several other areas. The ladder's "depth in one area, breadth across several" is accurate.
+   - **Unverified** (not opened in review): "EIA Energy Kids", PhET Faraday's Electromagnetic Lab and Circuit Construction Kit DC, IEEE TryEngineering, DOE solar and Energy Saver pages, WPI Battery Safety (confirmed in the Mechanical Engineering review), Crash Course Kids, SciShow Kids, ESFI, 4-H STEM, Khan Academy, OpenStax Physics, Arduino, SparkFun, Raspberry Pi Foundation, FIRST Tech Challenge and FIRST Robotics Competition (confirmed in earlier reviews), Lessons in Electric Circuits, Tinkercad, Adafruit soldering guide, OSHA Outreach, NFPA 70E, MIT OCW 8.02 and 6.002. Most are reused from live ladders; none carries a specific factual claim in rung text.
+4. **Originality.** Can-dos are written fresh. The merit badge, ABET, AP and O*NET are summarized by topic, not reworded. No rung title uses a badge title.
+5. **Calibration.** The spine matches Mechanical Engineering rung for rung (a first hands-on test at 5, first principles at 10, documented project at 30, gate at 35, FTC at 40, FRC at 50, degree core at 60, bachelor's and FE at 70, master's at 100) and lines up with Electronics (microcontroller at 25, mains gate at 45, FE at 70, PE beyond 100) and Electrical Trade (merit badge at 30, mains gate at 45). The 0 to 30 steps are small and concrete and each planned skill has a rung it can fully meet: Electric Motors (10 to 25), Solar Power Projects (20), Microcontroller Projects (25). Rung 80 was the one calibration concern: as drafted it was a post-degree job under a licensed engineer, while 90 is a master's program and 100 a master's graduate at the start of a career, so the usual path (bachelor's straight to master's) could not reach it. It is reframed as reviewed engineering work in a co-op, internship or first job (see fixes); the can-do IDs and the level of the work are unchanged.
+6. **Safety.** Hazards are gated throughout: button cells and magnets away from younger children and fallen lines (0); alkaline cells only (5); brief connection of coils (10); meters on battery circuits only, a parent handles the plug-in meter (15); never look at the sun, storage only in capacitors and NiMH (20); motors through a driver, lithium charged by an adult (25); low voltage only (30); the two gates (35, 45); robot disabled before work (40, 50); university lab procedures (60, 70); NFPA 70E and qualified persons for energized field work (80, 90, 100). The youth-labor note at 45 is general and accurate.
+7. **Voice.** No "kid" or "kids" outside the proper names Crash Course Kids, SciShow Kids and EIA Energy Kids. No hype words, Patrol Family words, ages, percentages or dates in rung text.
+
+## The placements asked about
+- **FE naming.** Now "Fundamentals of Engineering (FE) exam, Electrical and Computer", as in Electronics. Fixed in ladder.yaml, rung 70 and the dossier.
+- **PE beyond 100.** Consistent with Mechanical Engineering, Aerospace Engineering and Electronics, all of which put the PE beyond 100. NCEES itself aims the PE at engineers with about four years of experience after college, which a master's graduate at the start of a career does not yet have. The licensed-fields ruling (base license at 70 to 80) fits fields where the license is the entry ticket; in electrical engineering most graduates work without one for years, and only power and building work leans on stamped drawings. Keep it beyond 100. The dossier's question for a reviewer about moving the PE to 90 or 100 is answered: no.
+
+## Findings, ranked
+1. **FE and PE discipline names wrong (fixed).** The FE is one Electrical and Computer exam, not three; the PE's middle discipline is Electronics, Controls, and Communications, not Electrical and Electronics.
+2. **Rung 80 placed a post-degree job before the master's rungs (fixed).** Reframed as engineering work a senior or licensed engineer approves, in a co-op, internship or first job, with an honest record of the work kept; the title, summary, heart-1 wording, example, evidence and not-yet signs are adjusted, and ladder.yaml's placement line matches.
+3. **Rung 25 example contradicted its own safety note (fixed).** "A finger presses on its wheel" broke "fingers stay clear of turning wheels"; it is now a pencil eraser.
+4. **Links unverified by curl (not blocking).** A session that allows curl should confirm the unverified list above.
+5. **Feeds back-links (not blocking).** Robotics, Aerospace Engineering, Computer Science, Electronics and Electrical Trade do not yet link this ladder; that belongs to the consolidation pass.
+
+## Fixes made
+- `ladder.yaml`: FE crosswalk name and source note; PE disciplines in the Beyond 100 note and the PE source note; rung 80 placement line.
+- `rungs/070.md`: FE credential name.
+- `rungs/080.md`: title, summary, heart-1 text, example, evidence and not-yet signs reframed to reviewed work in a co-op, internship or first job.
+- `rungs/025.md`: pencil eraser instead of a finger on the turning wheel.
+- `docs/dossiers/electrical-engineering.md`: FE and PE disciplines corrected with NCEES's specification cited; rung 80 described to match.
+
+## Safety Gates
+- **Rung 35 (lithium, soldering, bench power).** Agree with the drafter: the Robotics 35 pattern, recommendation (a) approve as written. The lithium line repeats Robotics' wording (a parent or mentor watches several times, fire-safe bag or box ready, before charging alone); soldering follows the same watch-then-sign-off structure; bench supplies are used only at their output terminals. It can be ruled with the Robotics, Aerospace Engineering and Mechanical Engineering 35 gates.
+- **Rung 45 (mains and power-lab equipment).** Agree with the drafter: the Electrical Trade and Electronics 45 pattern, recommendation (a) approve as written. Mains and high-energy work happens only in a lab, program or workplace with a qualified person present and in charge; no rung teaches live mains work and building wiring is left to the licensed trade; youth-labor rules are checked by a parent and the employer. It can be ruled with the Electrical Trade and Electronics 45 gates.
+
+## Ready to merge
+Yes, as a Draft, with both gates pending as with earlier drafts.

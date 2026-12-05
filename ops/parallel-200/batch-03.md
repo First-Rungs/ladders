@@ -14,18 +14,18 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science) — [#197](https://github.com/First-Rungs/ladders/pull/197), review PASS WITH FIXES
 7. [x] `astronomy` Astronomy (field, authored; Sciences & math; parent of: telescope-observing; youth sources: merit badge: Astronomy; merit badge: Space Exploration) — [#215](https://github.com/First-Rungs/ladders/pull/215), review PASS WITH FIXES
 8. [x] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter) — [#225](https://github.com/First-Rungs/ladders/pull/225), review PASS WITH FIXES
-9. [ ] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries)
-10. [ ] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology)
-11. [ ] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather)
-12. [ ] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather)
-13. [ ] `environmental-science` Environmental Science (field, authored; Sciences & math; youth sources: merit badge: Environmental Science; merit badge: Sustainability)
-14. [ ] `mammal-tracking` Mammal Study and Tracking (skill, authored; Sciences & math; counts toward: wilderness-skills, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Mammal Study)
-15. [ ] `herping` Reptile and Amphibian Study (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Reptile and Amphibian Study; **likely Safety Gate:** venomous species; handling laws; **wording:** catalog display name copies the "Reptile and Amphibian Study" badge title; name the ladder "Reptiles and Amphibians")
-16. [ ] `lab-safety-and-technique` Lab Safety and Technique (skill, authored; Sciences & math; counts toward: chemistry, biology; youth sources: merit badge: Chemistry; **likely Safety Gate:** lab gate (Chemistry 25 / Biology 35 pattern))
-17. [ ] `microscopy` Microscopy (skill, authored; Sciences & math; counts toward: biology; youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stains and slides; lab gate)
-18. [ ] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship)
-19. [ ] `chess-play` Chess Play (skill, authored; Sciences & math; counts toward: chess; youth sources: merit badge: Chess)
-20. [ ] `nuclear-science-basics` Nuclear Science Basics (skill, authored; Sciences & math; counts toward: physics; youth sources: merit badge: Nuclear Science; **likely Safety Gate:** no sources at home (Physics pattern))
+9. [x] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries) — [#245](https://github.com/First-Rungs/ladders/pull/245), review PASS WITH FIXES
+10. [x] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology) — [#253](https://github.com/First-Rungs/ladders/pull/253), review PASS WITH FIXES
+11. [x] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather) — [#270](https://github.com/First-Rungs/ladders/pull/270), review PASS WITH FIXES
+12. [x] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather) — [#279](https://github.com/First-Rungs/ladders/pull/279), review PASS WITH FIXES
+13. [x] `environmental-science` Environmental Science (field, authored; Sciences & math; youth sources: merit badge: Environmental Science; merit badge: Sustainability) — [#293](https://github.com/First-Rungs/ladders/pull/293), review PASS WITH FIXES
+14. [x] `mammal-tracking` Mammal Study and Tracking (skill, authored; Sciences & math; counts toward: wilderness-skills, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Mammal Study) — [#302](https://github.com/First-Rungs/ladders/pull/302), review PASS WITH FIXES
+15. [x] `herping` Reptile and Amphibian Study (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Reptile and Amphibian Study; **likely Safety Gate:** venomous species; handling laws; **wording:** catalog display name copies the "Reptile and Amphibian Study" badge title; name the ladder "Reptiles and Amphibians") — [#317](https://github.com/First-Rungs/ladders/pull/317), review PASS WITH FIXES
+16. [x] `lab-safety-and-technique` Lab Safety and Technique (skill, authored; Sciences & math; counts toward: chemistry, biology; youth sources: merit badge: Chemistry; **likely Safety Gate:** lab gate (Chemistry 25 / Biology 35 pattern)) — [#329](https://github.com/First-Rungs/ladders/pull/329), review PASS WITH FIXES
+17. [x] `microscopy` Microscopy (skill, authored; Sciences & math; counts toward: biology; youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stains and slides; lab gate) — [#339](https://github.com/First-Rungs/ladders/pull/339), review PASS WITH FIXES
+18. [x] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship) — [#344](https://github.com/First-Rungs/ladders/pull/344), review PASS WITH FIXES
+19. [x] `chess-play` Chess Play (skill, authored; Sciences & math; counts toward: chess; youth sources: merit badge: Chess) — [#358](https://github.com/First-Rungs/ladders/pull/358), review PASS WITH FIXES
+20. [x] `nuclear-science-basics` Nuclear Science Basics (skill, authored; Sciences & math; counts toward: physics; youth sources: merit badge: Nuclear Science; **likely Safety Gate:** no sources at home (Physics pattern)) — [#383](https://github.com/First-Rungs/ladders/pull/383), review PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -40,6 +40,14 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - **Safety Gate: Botany and Plant Science (draft, field ladder), rung 35, plant labs, greenhouses and field crews. Pattern: Biology 35.** Should a learner who is a minor work at a plant lab or greenhouse bench, or on a plant survey crew, without an adult beside them once a qualified adult has signed off? As written, rungs 0 to 30 never eat a wild plant on an app's identification, handle known irritant plants only with gloves and an adult, and collect only where allowed; rung 35 has a qualified adult watch bench setup, razor-blade and scalpel use, and a field plan over several sessions before signing off; no pesticide mixing or application at any rung. Options: (a) yes after sign-off, with an adult always in the lab or greenhouse and with any field crew; (b) as (a), and a minor never enters a greenhouse or plot within its pesticide re-entry period; (c) bench and greenhouse work only with an adult beside them while a minor. Recommendation: (a); it matches the Biology 35 gate, and the no-pesticide line already keeps the main greenhouse hazard away from minors. (Independent Review agrees with (a).)
 
 - **Safety Gate: Astronomy (draft, field ladder), rung 35, observing the Sun through a telescope. Pattern: Physics 35 (qualified adult watches several sessions and signs off).** Rungs 0 to 30 never point any optics at the Sun; the Sun is watched only with ISO 12312-2 eclipse glasses for the eyes alone or by pinhole projection, and night observing is with an adult. Rung 35 opens solar observing through a telescope with a full-aperture filter from a reputable supplier, never an eyepiece filter, inspected before every use. As written, the rung 35 can-do asks for a second person to check the fitted filter every session while a minor. Options: (a) after sign-off the learner fits and inspects the filter alone, with an adult present at every solar session; (b) as written: as (a), plus a second person checks the fitted filter every session while a minor; (c) while a minor, only a qualified adult fits the filter. Recommendation: (b); it matches the rung text, costs a few seconds per session, and protects against the one failure (a loose or damaged filter) that causes permanent eye injury. (Independent Review recommends (b); the drafter had proposed (a).)
+
+- **Safety Gate: Earth Science and Geology (draft, field ladder), rung 35, rock hammers, acid tests and field sites. Patterns: Robotics 35 (tools), Chemistry 25 (lab), Physics 35 (sign-off over several sessions).** After a qualified adult has watched several field days or lab sessions and signed off, may a minor use a rock hammer and chisel without that adult beside them, and run dilute hydrochloric acid tests in a school lab without close watching? Rules at every rung as written: safety glasses on everyone nearby during hammer work; never at a cliff, quarry face or overhang; an adult in charge of every trip; active quarries only on organized trips with the operator's permission; abandoned mines never entered; no collecting in national parks or where it is not allowed; vinegar only at home, no lab acid at home while a minor. Options: (a) approve as written; (b) as (a), but an adult stays within arm's reach for hammer work while a minor; (c) as (a), but acid tests stay teacher-only while a minor. Recommendation: (a); it matches the Robotics 35 and Chemistry 25 sign-offs, and (b) is a fine tighter choice for adopters. (Independent Review agrees with (a).)
+
+- **Safety Gate: Meteorology (draft, field ladder), rung 35, severe weather reporting and weather balloon launches. Pattern: Physics 35 / Astronomy 35 (qualified adult signs off).** Should a learner who is a minor report severe weather to the National Weather Service or CoCoRaHS after attending a SKYWARN class with a parent and being signed off by a qualified adult? As written, rungs 0 to 30 follow lightning, tornado, flood and heat safety and never go out in a storm; at rung 35 the learner watches only from home or a sturdy building with an adult present, reports from indoors once thunder is heard, waits half an hour after the last thunder before measuring hail, follows the local NWS office's own rules (some set a minimum age for spotters), and never chases storms while a minor. Balloon launches only as a helper in an organized program that follows FAA Part 101. Options: (a) approve as written; (b) as (a), but the adult sends the reports; (c) no severe weather reports while a minor. Recommendation: (a); reporting from shelter carries no added risk, and the local office's rules cover any age limit. (Independent Review agrees with (a).)
+
+- **Safety Gate: Environmental Science (draft, field ladder), rung 25, water test kit reagents and field sampling. Patterns: Chemistry 25 (lab chemicals) and Swimming and Aquatics (near water).** Should a learner who is a minor handle water test kit reagents and sample with a school or monitoring group without a parent beside them, once a qualified adult has watched several sessions and signed off? As written, rungs 0 to 20 use only pH and dip test strips (no liquid reagents) and sample from the bank with an adult, never alone and never wading in fast or high water; at 25 a trained adult stays present for all reagent work; no reagent kits are used at home while a minor; contaminated or posted sites are never entered; litter cleanups use gloves and an adult handles any sharps. Options: (a) approve as written; (b) reagents stay adult-handled while the learner is a minor; (c) as (a), and also allow consumer reagent kits at home with a parent. Recommendation: (a); it matches the Chemistry 25 sign-off and how school and volunteer monitoring programs train students. (Independent Review agrees with (a).)
+
+- **Safety Gate: Lab Safety and Technique (draft, skill ladder), rung 5 "Ready for the Lab Bench". Pattern: Chemistry 25 / Biology 35, ruled together.** Rung 5's six can-dos cover every can-do of Chemistry 25 and Biology 35, so this skill is a way to climb both gate rungs. It carries the same gate: a qualified science teacher watches over several sessions and signs off; an adult stays in the room for all lab work while a minor; nothing above biosafety level 2; no lab chemicals, cultures or sharps at home; no page gives instructions for anything hazardous. Rungs 1 to 4 build habits, measuring, hazard reading and bench technique under close watch. Options: (a) rule it together with Chemistry 25 and Biology 35 as one lab gate, so passing rung 5 clears both field rungs; (b) approve it, but make a signed school student and parent lab safety agreement required evidence (it is optional now); (c) make it practice only, so it counts toward neither field rung. Recommendation: (a); one gate, one sign-off, and families see that this skill opens the lab rungs of both sciences. (Independent Review agrees with (a).)
 
 ## Follow-ups for the consolidation pass
 
@@ -61,6 +69,30 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `telescope-observing`: shares `icon: astronomy` (ICON-MAP row already present); add it to `related_ladders.feeds` on astronomy.
 
+- `earth-science-and-geology`: uses its existing icon (row already in ICON-MAP); add it to `related_ladders.feeds` on physics and chemistry; institutions.csv candidates: ASBOG, USA Earth Science Olympiad. The USGS National Geologic Map Database link (rungs 30, 80, 100) showed only a shutdown notice during review; recheck in the next link check.
+
+- `rock-and-mineral-identification`: ICON-MAP row `rock-and-mineral-identification,rock-and-mineral-identification`; add it to `related_ladders.feeds` on earth-science-and-geology. Patch for earth-science-and-geology rung 20: its 4-H STEM ways-to-learn title claims geology projects the page does not list; retitle or swap for the WSU 4-H Geology page.
+
+- `meteorology`: ICON-MAP row `meteorology,meteorology`; add it to `related_ladders.feeds` on physics.
+
+- `weather-observing`: shares `icon: meteorology` (add ICON-MAP row `weather-observing,meteorology` if missing); meteorology already lists it in `feeds`.
+
+- `environmental-science`: uses its existing icon (row already in ICON-MAP). `sustainability-practices` (another batch) does not fully meet Environmental Science 10 under the strict rule (its top rung meets only the trade-off and honest-results can-dos), and its own Conservation and Natural Resources 10 count may break the same rule; for that batch or the consolidation pass. Add `environmental-science` back-links where useful (scientific-investigation scope already names it). IPCC AR6 link unverified (site refused the fetch).
+
+- `mammal-tracking`: ICON-MAP row `mammal-tracking,mammal-tracking`; add it to `related_ladders.feeds` on ecology-and-wildlife-biology; catalog display name "Mammal Study and Tracking" (starts with a merit badge title) should become "Mammals and Tracking".
+
+- `herping`: ICON-MAP row `herping,herping`; add it to `related_ladders.feeds` on ecology-and-wildlife-biology; catalog display name "Reptile and Amphibian Study" (a merit badge title) should become "Reptiles and Amphibians". HerpMapper link unverified (site refused fetches).
+
+- `lab-safety-and-technique`: ICON-MAP row `lab-safety-and-technique,lab-safety-and-technique`; add it to `related_ladders.feeds` on chemistry and biology. This answers part of the partial-mapping ruling above: a practice skill can count toward a field rung when that rung is itself mostly practice (the lab gate rungs).
+
+- `microscopy`: ICON-MAP row `microscopy,microscopy`; add it to `related_ladders.feeds` on biology and botany-and-plant-science. counts_toward is empty under the strict rule; if the partial-mapping ruling passes as (b), the note is "Biology 40: head-1 and hands-1".
+
+- `mental-math`: ICON-MAP row `mental-math,mental-math`; add it to `related_ladders.builds_on` or `feeds` on mathematics.
+
+- `chess-play`: shares `icon: chess` (add ICON-MAP row `chess-play,chess` if missing); add it to `related_ladders.feeds` on chess.
+
+- `nuclear-science-basics`: ICON-MAP row `nuclear-science-basics,nuclear-science-basics`; add it to `related_ladders.feeds` on physics; reword docs/dossiers/physics.md, which says this ladder "will count toward rung 30" (it meets only Physics 30 head-3 and heart-1; counts_toward is empty under the strict rule; with option (b) of the partial-mapping ruling the note is "Physics 30: head-3 and heart-1").
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -80,3 +112,27 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `astronomy`: [#215](https://github.com/First-Rungs/ladders/pull/215), PASS WITH FIXES; rung 35 solar Safety Gate held (review recommends option b); about 42 web calls (33 draft incl. link checks, 9 review), over budget
 
 - `telescope-observing`: [#225](https://github.com/First-Rungs/ladders/pull/225), PASS WITH FIXES; counts toward astronomy 20; no new Safety Gate (filtered solar viewing waits for astronomy 35); 11 web fetches
+
+- `earth-science-and-geology`: [#245](https://github.com/First-Rungs/ladders/pull/245), PASS WITH FIXES; rung 35 Safety Gate held; 20 web calls (12 draft, 8 review)
+
+- `rock-and-mineral-identification`: [#253](https://github.com/First-Rungs/ladders/pull/253), PASS WITH FIXES; counts toward earth-science-and-geology 20; no new Safety Gate; 12 web calls
+
+- `meteorology`: [#270](https://github.com/First-Rungs/ladders/pull/270), PASS WITH FIXES; rung 35 Safety Gate held; 20 web calls (12 draft, 8 review)
+
+- `weather-observing`: [#279](https://github.com/First-Rungs/ladders/pull/279), PASS WITH FIXES; counts toward meteorology 20; no new Safety Gate; 12 web calls
+
+- `environmental-science`: [#293](https://github.com/First-Rungs/ladders/pull/293), PASS WITH FIXES; rung 25 Safety Gate held; 20 web calls (12 draft, 8 review)
+
+- `mammal-tracking`: [#302](https://github.com/First-Rungs/ladders/pull/302), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20 (wilderness-skills not fully met, dropped); no new Safety Gate; 12 web calls
+
+- `herping`: [#317](https://github.com/First-Rungs/ladders/pull/317), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20 with no handling at any rung; no Safety Gate; 12 web calls
+
+- `lab-safety-and-technique`: [#329](https://github.com/First-Rungs/ladders/pull/329), PASS WITH FIXES; counts toward chemistry 25 and biology 35; rung 5 Safety Gate held (rule with the lab gates); 12 web calls
+
+- `microscopy`: [#339](https://github.com/First-Rungs/ladders/pull/339), PASS WITH FIXES; counts_toward empty (meets only part of Biology 40; see partial-mapping ruling); rungs 4 and 5 sit behind the Lab Safety and Technique gate; 13 web calls
+
+- `mental-math`: [#344](https://github.com/First-Rungs/ladders/pull/344), PASS WITH FIXES; counts toward mathematics 20; no Safety Gate; 12 web calls
+
+- `chess-play`: [#358](https://github.com/First-Rungs/ladders/pull/358), PASS WITH FIXES; counts toward chess 20 (ratings decide placement); no Safety Gate; 12 web calls. Note: #344 (mental-math) merged while its checks were red only because a sibling batch's photo-composition ladder landed on main mid-run (ID check against new main); the ladder itself passes, and land.sh now refuses to merge on red checks
+
+- `nuclear-science-basics`: [#383](https://github.com/First-Rungs/ladders/pull/383), PASS WITH FIXES (review finished in a second pass after the build disk filled with test temp files); counts_toward empty (meets only part of Physics 30); no new Safety Gate (Physics no-sources rule and rung 35 gate apply); 14 web calls

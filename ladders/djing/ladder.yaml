@@ -1,0 +1,118 @@
+id: djing
+name: DJing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: djing
+summary: >
+  Mixing recorded music for listeners with a DJ controller or a DJ app: hearing
+  beats, bars and phrases, matching tempo by ear and with sync while knowing
+  what sync does, cueing in headphones, moving between tracks with the
+  equalizer and filter on the phrase, building a set from music the learner
+  may use, reading a room at a school, family or youth event, and recording,
+  crediting and sharing a mix in the way a parent or guardian approves.
+why_it_matters: >
+  A DJ app can now match tempos and even pick the next track by itself. The
+  young people who climb are the ones who can hear when the machine is wrong,
+  choose music for the people in front of them, use only music they have the
+  right to use, and credit the artists they play.
+scope: >
+  DJing with any DJ controller or DJ app (Mixxx, Serato, rekordbox, djay and
+  Traktor are examples only, never endorsements), with a laptop, tablet or
+  phone: beats, bars, phrases and tempo in beats per minute; cueing in
+  headphones; beatmatching by ear with the tempo fader and nudging, and with
+  sync, including what sync reads (a track's beatgrid) and when it fails;
+  gain and level meters; equalizer, filter and loop transitions placed on
+  the phrase; music sources and what each allows (downloads bought from
+  stores, the learner's own and free-to-use music, and streaming services
+  built into DJ apps, used within each service's terms); building and ordering a set; reading a room; recording a
+  mix with a short spoken introduction, editing it in a free audio editor
+  and keeping a tracklist; and sharing it through a parent-managed account
+  on a platform whose terms cover DJ mixes. Turntablism and scratching on
+  vinyl, making beats and remixes (Beat Making), recording rooms and
+  microphones in depth (Home Recording), and setting up or running a sound
+  system for an audience (Audio and Music Production rung 35 and Stage
+  Lighting and Sound) belong elsewhere. Automatic mixing and track
+  suggestion features appear only as tools the learner directs and judges.
+  Safety: safe listening on every rung (World Health Organization, NIOSH and
+  NIDCD guidance), with earplugs near loud speakers. While a minor, the
+  learner plays for an audience only at school, family or youth events with
+  a responsible adult in charge, and never at an adult venue or an event
+  where alcohol is served. The sound system's power, speaker positions and
+  level limit are set by that adult or by someone signed off at Audio and
+  Music Production rung 35; the learner sets up or runs the system only
+  after that sign-off. No separate Safety Gate.
+rungs:
+  - slug: beats-bars-and-phrases
+    name: Beats, Bars and Phrases
+  - slug: cueing-and-beatmatching
+    name: Cueing and Beatmatching
+  - slug: sync-eq-and-transitions
+    name: Sync, EQ and Transitions
+  - slug: building-and-playing-a-set
+    name: Building and Playing a Set
+  - slug: recording-crediting-and-sharing
+    name: Recording, Crediting and Sharing
+counts_toward:
+  - ladder: audio-production
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - audio-production
+    - beat-making
+    - stage-lighting-and-sound
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Audio and Music Production (First Rungs field ladder), rungs 0 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: calibration; the five rungs together meet every can-do of field rungs 0 to 15 and stop short of rung 20 (multitrack recording with panning, and frequency and amplitude on a spectrum display); the rung 35 live sound Safety Gate, which governs any sound system the learner plays through; the safe listening wording
+  - title: Beat Making (First Rungs skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/beat-making
+    used_for: calibration against a neighbouring skill ladder (counts toward the same field at rung 20), the consent wording for recording people, and the online-account wording
+  - title: DJing With Mixxx (Mixxx manual, chapter 12)
+    publisher: Mixxx Development Team
+    url: https://manual.mixxx.org/2.4/chapters/djing_with_mixxx
+    used_for: rungs 2 and 3 (gain staging with meters, beatmatching with rate sliders and pitch bend, drift heard as a doubled kick drum, what sync lock does and that it depends on a correct detected tempo and beatgrid, intro and outro cues); a free, open-source DJ app the learner can use without buying anything
+  - title: Learn to DJ with Traktor (OMPRD-208)
+    publisher: Berklee Online
+    url: https://online.berklee.edu/courses/learn-to-dj-with-traktor
+    used_for: scope and order of the ladder (beatmatching, phrase mixing, EQ, cue points, beatgrids, loops, then the dance floor and set building as the last lesson); a university course with no prerequisites, credit or non-credit
+  - title: DJ Skills, Level 1 (Online)
+    publisher: Point Blank Music School
+    url: https://pointblankmusicschool.com/courses/online-us/dj-courses/dj-skills-level-1
+    used_for: confirming that beatmatching theory is the first step of a professional school's DJ pathway; placed as a way to learn, not a credential
+  - title: Music streaming in Serato DJ Pro
+    publisher: Serato
+    url: https://serato.com/dj/pro/music-streaming
+    used_for: rung 4 head-2 and rung 5 (streaming services built into a DJ app usually need a paid subscription and may block recording, some tracks are restricted from third-party apps by their owners, and sets cannot be recorded while streamed tracks are playing); checked as one example only, since terms differ by app and service
+  - title: Intro to music copyright, 10 facts you should know
+    publisher: Mixcloud
+    url: https://www.mixcloud.com/blog/2025/05/25/intro-to-music-copyright-10-facts-you-should-know
+    used_for: rung 4 head-2 and rung 5 heart-1 (a track carries two copyrights, public performance is the owner's right and is usually licensed by the venue or event, unofficial remixes and bootlegs infringe, and promotional-use claims are not fair use)
+  - title: Is Mixcloud licensed to play copyrighted music?
+    publisher: Mixcloud
+    url: https://help.mixcloud.com/hc/en-us/articles/360004185159-Is-Mixcloud-licensed-to-play-copyrighted-music
+    used_for: rung 5 hands-2 (an example of a platform that states it holds licenses with rights holders for uploaded shows; the learner checks a platform's own terms before uploading)
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: safe headphone and speaker listening on every rung
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: safe listening notes, as on Audio and Music Production
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: rung 4 (limited and monitored levels and hearing protection at events; the adult in charge sets the event's level limit)
+license: CC-BY-4.0
