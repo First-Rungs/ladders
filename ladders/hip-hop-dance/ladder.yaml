@@ -1,0 +1,105 @@
+id: hip-hop-dance
+name: Hip-Hop Dance
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: dance
+summary: >
+  Dancing in hip-hop and the street dance styles that grew beside it: groove,
+  bounce and rock, the social basics on the count of eight, the foundations of
+  breaking, popping, locking and house dance learned with credit to the people
+  and communities who made them, freestyle in a cypher, battles as a
+  respectful exchange, and making, performing and teaching a short routine.
+why_it_matters: >
+  Hip-hop dance began among young people in their own neighborhoods and is now
+  danced in schools, studios and youth centers worldwide, and breaking has been
+  danced at the Olympic Games. A young person who can groove on the beat, honor
+  the creators of a style and hold their own in a cypher with respect has a
+  skill that builds rhythm, confidence and community.
+scope: >
+  Hip-hop and street dance taught in a class, a school or 4-H performing arts
+  project, a youth center or a community jam with a mentor: grooves and
+  bounce, the social basics (for example the two-step, running man and
+  kick-ball-change), counting music in eights, the foundations of breaking
+  (toprock, a go-down and simple footwork), popping, locking and house dance,
+  where each style comes from and who created it, freestyle and cypher
+  etiquette, battles as a respectful exchange, learning, making and
+  performing a short routine, and teaching it. Breaking power moves (for
+  example windmills and flares), headspins, freezes, flips and drops are
+  outside every rung: they are learned only from a qualified breaking
+  teacher on a suitable floor, as the Dance field ladder places acrobatic
+  tricks with a qualified teacher (rung 30). Lifts and aerials are excluded
+  at every rung. Clean technique in a main style, a structured solo and a
+  training log belong to the Dance field ladder above this one. Rapping,
+  DJing and beat making are separate ladders.
+rungs:
+  - slug: groove-and-bounce
+    name: Groove and Bounce
+  - slug: basics-on-the-count
+    name: Basics on the Count
+  - slug: foundations-and-their-creators
+    name: Foundations and Their Creators
+  - slug: freestyle-cyphers-and-battles
+    name: Freestyle, Cyphers and Battles
+  - slug: routine-and-teaching
+    name: Routine and Teaching
+counts_toward:
+  - ladder: dance
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [dance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Hip Hop Dance (Smithsonian Folklife Festival program article)
+    publisher: Smithsonian Center for Folklife and Cultural Heritage
+    url: https://festival.si.edu/articles/1993/hip-hop-dance
+    used_for: hip-hop culture as made by young African American and Latino people in New York neighborhoods; rung 3 on origins and creators
+  - title: Breaking DanceSport Council
+    publisher: USA Dance
+    url: https://usadance.org/page/BreakingDanceSportCouncil
+    used_for: the organized breaking branch within USA Dance, the WDSF national member body and a USOPC Recognized Sports Organization; rung 4 pathway note
+  - title: Termination of the MOU between USA Dance and USA Breakin'
+    publisher: USA Dance
+    url: https://usadance.org/news/561923/Termination-of-MOU-between-USA-Dance-and-USA-Breakin.htm
+    used_for: confirming that USA Breakin' is no longer the partner body and that USA Dance built a breaking program on the WDSF model; rung 4 pathway note
+  - title: Understanding Breaking in Olympics (rules, rationale and evolution)
+    publisher: World DanceSport Federation
+    url: https://www.worlddancesport.org/News/newsbreaking-dakar-2026-rules-olympic-evolution-3867
+    used_for: the battle format (head-to-head rounds judged by a panel), breaking at the Youth Olympic Games and Paris 2024, and its absence from the next Summer Games programme; rung 4
+  - title: "Urban Folklife: Urban Artistry, breaking down the complexities of urban dance with Junious Brickhouse"
+    publisher: Library of Congress, American Folklife Center (Folklife Today)
+    url: https://blogs.loc.gov/folklife/2017/02/urban-folklife-urban-artistry-breaking-down-the-complexities-of-urban-dance-with-junious-brickhouse/
+    used_for: locking credited to Don Campbell; funk dances as distinct from hip-hop dance; origin stories told by more than one tradition bearer; learning from communities of practice; rung 3
+  - title: DJ Kool Herc (inductee page)
+    publisher: Rock and Roll Hall of Fame
+    url: https://www.rockhall.com/es/node/6742
+    used_for: Kool Herc's Bronx block parties, extended instrumental breaks of funk and soul records, and breakbeats as the foundation for b-boys and b-girls; rung 3
+  - title: Customized jacket worn by Crazy Legs (collection record)
+    publisher: Smithsonian National Museum of American History
+    url: https://si.edu/es/object/customized-jacket-worn-crazy-legs%3Anmah_1301227
+    used_for: Rock Steady Crew as an original b-boy crew and its members' influence on b-boys and b-girls around the world; rung 3
+  - title: The hip-hop dance craze born in Fresno, popping
+    publisher: KQED
+    url: https://kqed.org/news/11257343/the-hip-hop-dance-craze-born-in-fresno-popping
+    used_for: popping rooted in Fresno, California, its origins debated, and the Electric Boogaloos helping to popularize it; rung 3
+  - title: The refuge of underground dance halls in 1970s New York
+    publisher: Smithsonian Center for Folklife and Cultural Heritage
+    url: https://folklife.si.edu/talkstory/the-refuge-of-underground-dance-halls-in-1970s-new-york
+    used_for: house derived from New York's underground club dancing (Paradise Garage, the Loft); rung 3 (the Chicago clubs are widely documented and were not opened at review)
+  - title: Foundation, B-Boys, B-Girls, and Hip-Hop Culture in New York, by Joseph G. Schloss
+    publisher: Oxford University Press
+    url: https://global.oup.com/academic/product/foundation-9780195334067
+    used_for: background on b-boy and b-girl history, cyphers, battles and learning foundation from those who came before; rungs 3 and 4 (found by search; the publisher page refused automated fetch by both the drafter and the review, so the link is unverified)
+  - title: Dance field ladder, rungs 0 to 40
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/dance/
+    used_for: counts_toward; every can-do of Dance rungs 0, 10, 20 and 30 is met by a can-do here, and rung 40 is not
+license: CC-BY-4.0
