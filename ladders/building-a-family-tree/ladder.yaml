@@ -7,7 +7,7 @@ version: 1.0.0
 icon: family-history
 summary: Building and keeping a family tree, from filling in a first pedigree chart from what relatives know, to a tree in software or online with a source on every fact, to growing it with records and checking it when records disagree, to sharing it as charts and reports and working on shared trees with care.
 why_it_matters: A family tree is the frame every other piece of family history hangs on. Building it well teaches a young person to ask, record, cite, check and change their mind on evidence, and to handle other people's private lives with care.
-scope: 'Charts, conventions, genealogy software and online trees, source citations on every fact, extending lines with records, weighing conflicting records, merging duplicates, privacy of living people, surprises in the records, GEDCOM, charts and reports, collaborative trees and genealogical ethics. Searching record collections in depth belongs to Record Research; interviews belong to Interviewing and Oral History; proof arguments, DNA and writing family history belong to Family History. Finishing this ladder counts toward Family History rung 40, where building a sourced tree of at least three generations and keeping living relatives private are central.'
+scope: 'Charts, conventions, genealogy software and online trees, source citations on every fact, extending lines with records, weighing conflicting records, merging duplicates, privacy of living people, surprises in the records, GEDCOM, charts and reports, collaborative trees and genealogical ethics. Searching record collections in depth belongs to Record Research; interviews belong to Interviewing and Oral History; proof arguments, DNA and writing family history belong to Family History. Basic scanning and photo labelling are included because a tree needs them; storage, handling and repair of originals belong to Photo and Document Preservation. Finishing this ladder counts toward Family History rung 40, whose can-dos it meets whole: record kinds, an indexed online record saved with its source, a sourced tree of at least three generations, scans named and backed up, privacy for living relatives and labelled photos.'
 rungs:
 - slug: first-chart
   name: A First Chart
@@ -40,7 +40,7 @@ sources:
 - title: Family tree basics
   publisher: FamilySearch
   url: https://www.familysearch.org/en/fieldops/article/family-tree-basics
-  used_for: chart conventions and starting a tree (rung 1)
+  used_for: an index of beginner lessons on starting and using the FamilySearch Family Tree (rungs 1 and 2)
 - title: FamilySearch Family Tree
   publisher: FamilySearch
   url: https://www.familysearch.org/en/family-tree/

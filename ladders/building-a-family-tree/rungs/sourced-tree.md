@@ -14,8 +14,12 @@ can_dos:
   mentor_check: Open the tree and check that each fact has a citation.
 - id: building-a-family-tree-2-hands-2
   facet: hands
-  text: Can find at least one record that confirms or corrects a fact the family remembered, and update the tree with a note.
-  mentor_check: Ask which fact changed or was confirmed and show the record.
+  text: Can find a named relative in an indexed online record collection, save a copy with a note of the collection and page, and use it to confirm or correct a fact the family remembered.
+  mentor_check: Ask which fact changed or was confirmed, and show the saved record and its note.
+- id: building-a-family-tree-2-hands-3
+  facet: hands
+  text: Can scan family photos and documents for the tree, name each file so it can be found again, attach it to the right person and keep copies in more than one place.
+  mentor_check: Ask them to find one scanned document by its file name and show where the backup copy is.
 - id: building-a-family-tree-2-heart-1
   facet: heart
   text: Can keep living people private in any tree others can see, and ask relatives before sharing their details.
@@ -55,19 +59,19 @@ ways_to_learn:
 
 ## Summary
 
-The learner keeps a family tree in software or online with a source on every fact, finds a record that checks a family memory, and keeps living relatives private.
+The learner keeps a family tree in software or online with a source on every fact, finds a record in an indexed online collection that checks a family memory, scans the family's papers for the tree, and keeps living relatives private.
 
 ## What it looks like
 
-The learner enters five generations into Gramps, cites "Interview with Rosa Delgado, grandmother" for her birthplace, finds her marriage record online showing the year was 1972, not 1971, notes the change, and sets the online copy so that living relatives show only as "Living".
+The learner enters five generations into Gramps, cites "Interview with Rosa Delgado, grandmother" for her birthplace, and finds her marriage record in an indexed online collection. They save the image with the collection name and page, see that the year was 1972, not 1971, and note the change. They scan her wedding photo as "Delgado-Rosa-wedding-1972.jpg", keep a copy on a second drive, and set the online copy so that living relatives show only as "Living".
 
 ## Evidence
 
-A tree of at least four generations with a citation on each vital fact, and one record that confirmed or corrected a fact (mentor- or parent-attested).
+A tree of at least four generations with a citation on each vital fact, one saved record that confirmed or corrected a fact, and a named, backed-up folder of scans (mentor- or parent-attested).
 
 ## Not yet
 
-Copies facts from other people's online trees without sources; shows living relatives' birth dates publicly.
+Copies facts from other people's online trees without sources; shows living relatives' birth dates publicly; saves scans as IMG_0042 on one device only.
 
 ## Safety
 

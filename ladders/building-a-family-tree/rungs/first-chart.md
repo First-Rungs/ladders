@@ -20,6 +20,10 @@ can_dos:
   facet: heart
   text: Can include step, adoptive, foster and chosen family in the way the family wishes, and choose which family to chart when there is more than one.
   mentor_check: Ask how they decided whom to include and how to show them.
+- id: building-a-family-tree-1-heart-2
+  facet: heart
+  text: Can ask an older relative to name the people in old family photographs while someone living still knows them, and write each name with who gave it.
+  mentor_check: Pick one labelled photo and ask who named the people in it.
 prerequisites: []
 next:
 - ladder: building-a-family-tree
@@ -47,16 +51,16 @@ ways_to_learn:
 
 ## Summary
 
-The learner fills in a pedigree chart and a family group sheet from what relatives know, writes names, dates and places the standard way, and includes every kind of family with respect.
+The learner fills in a pedigree chart and a family group sheet from what relatives know, writes names, dates and places the standard way, and includes every kind of family with respect. They also ask older relatives to name the people in old photographs while someone still can.
 
 ## What it looks like
 
-The learner asks their mother and a grandfather for names and birthplaces, fills a four-generation pedigree chart, writes their grandmother as "Rosa Delgado" (her birth name), writes "3 March 1951", and adds a stepfather on a family group sheet the way the family describes him.
+The learner asks their mother and a grandfather for names and birthplaces, fills a four-generation pedigree chart, writes their grandmother as "Rosa Delgado" (her birth name), writes "3 March 1951", and adds a stepfather on a family group sheet the way the family describes him. Going through an album with the grandfather, they write on a note beside each photo who is in it and "named by Grandpa".
 
 ## Evidence
 
-A pedigree chart and one family group sheet, with a note of whom they asked (parent-attested).
+A pedigree chart and one family group sheet, with a note of whom they asked, and a few old photos labelled with names and who gave them (parent-attested).
 
 ## Not yet
 
-Writes married names for every woman; leaves out places; skips family members who do not fit a standard chart without asking the family.
+Writes married names for every woman; leaves out places; skips family members who do not fit a standard chart without asking the family; leaves old photos unlabelled until no one can name the faces.
