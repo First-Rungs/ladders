@@ -1,0 +1,120 @@
+id: video-editing
+name: Video Editing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: filmmaking
+summary: >
+  Editing video with free or school tools such as iMovie, Clipchamp, CapCut,
+  Shotcut or DaVinci Resolve: shooting and organizing footage, cutting for
+  story and continuity, using match cuts, cutaways and J and L cuts, pacing a
+  scene, balancing dialogue and music, adding titles and checked captions,
+  matching color, exporting for a platform, and taking notes on a cut, with
+  credit and rights for every sound and image and the agreement of everyone on
+  camera.
+why_it_matters: >
+  Editing is where footage becomes a story, and it is the first rung of most
+  video work. AI tools can now cut, caption and reframe footage in seconds, so
+  a young person who can judge and correct that work, give and take notes,
+  and treat the people on camera fairly is ready for the first rungs of
+  filmmaking and video production.
+scope: >
+  Editing on a phone, tablet, Chromebook or school computer with free or
+  school-licensed software: shooting simple coverage to edit, importing,
+  naming and backing up footage, continuity and cutting for story, the kinds
+  of cut (match cut, cutaway, jump cut, J and L cuts), pacing, sound editing
+  with music under dialogue, titles, lower thirds and credits, captions,
+  basic color correction, export settings for a platform, notes sessions,
+  music and footage rights, and consent and privacy of people on camera.
+  Writing, directing, lighting and camera work beyond simple coverage belong
+  to the Filmmaking and Video field ladder; recording and mixing sound in
+  depth belong to Audio and Music Production and the Home Recording skill
+  ladder; motion graphics and visual effects compositing are left to later
+  ladders. Automatic editing, automatic captions, auto-reframe and generative
+  fill appear only as tools the learner directs, checks and corrects.
+rungs:
+  - slug: first-cuts
+    name: First Cuts
+  - slug: footage-and-story
+    name: Footage and Story
+  - slug: cuts-and-pacing
+    name: Cuts and Pacing
+  - slug: sound-titles-captions
+    name: Sound, Titles and Captions
+  - slug: color-export-and-notes
+    name: Color, Export and Notes
+counts_toward:
+  - ladder: filmmaking
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - filmmaking
+    - broadcasting-and-podcasting
+    - audio-production
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: DaVinci Resolve training online exam (The Beginner's Guide or The Editor's Guide)
+    issuer: Blackmagic Design
+    rung: 5
+    url: https://www.blackmagicdesign.com/products/davinciresolve/training
+    note: >
+      About the top rung. Blackmagic Design publishes training books with
+      lesson files and an online exam for each, toward certification as an
+      editor, colorist or sound editor; the Colorist and Fairlight Audio
+      guides go beyond this ladder. Proposal until the issuer or a maintainer
+      confirms. Readiness, not requirement.
+  - credential: Adobe Certified Professional in Digital Video Using Adobe Premiere
+    issuer: Adobe
+    rung: 5
+    url: https://certifiedprofessional.adobe.com/premiere
+    note: >
+      About the top rung or a little above it, in Premiere's terms (industry
+      terms, accessibility and rights, project setup, organizing, editing,
+      titles and audio, export); Adobe estimates about 150 hours of practice
+      and instruction. Proposal until the issuer or a maintainer confirms.
+      Readiness, not requirement.
+sources:
+  - title: Filmmaking and Video (First Rungs field ladder), rungs 10 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/filmmaking
+    used_for: calibration; the five rungs together meet every can-do of field rungs 10 and 20, and go deeper than rung 30 in editing, but do not teach its script, tripod, pan and camera-angle can-dos, so the ladder counts toward 20; the street safety entry follows field rung 10
+  - title: Moviemaking merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/moviemaking/
+    used_for: youth scope (visual storytelling, rhythm, the 180-degree rule, treatment and storyboard, one finished program shown to a group; its tips on free editors, titles and Creative Commons music); cited, never copied; not mapped as a credential, since Filmmaking and Video places it at rung 40
+  - title: DaVinci Resolve training
+    publisher: Blackmagic Design
+    url: https://www.blackmagicdesign.com/products/davinciresolve/training
+    used_for: the training books and online exams mapped at rung 5, and the editing, color and sound topics of rungs 3 to 5
+  - title: Digital Video Using Adobe Premiere, exam guide
+    publisher: Adobe
+    url: https://certifiedprofessional.adobe.com/premiere
+    used_for: the credential mapped at rung 5 (its domains of industry terms and rights, project setup, organizing, editing with titles and audio, and publishing for several platforms)
+  - title: Anne V. Coates Student Editing Competition
+    publisher: American Cinema Editors
+    url: https://americancinemaeditors.org/student-editing-competition/
+    used_for: the beyond-the-top picture (students cut supplied dailies and script notes into a finished scene); it reads well above this ladder and is not mapped
+  - title: Contest descriptions
+    publisher: Student Television Network
+    url: https://www.studenttelevision.com/contests-descriptions
+    used_for: school-level editing contests (sports highlight, action sports and tell-the-story editing for high school; Crazy 8s team contests and music video, trailer and silent film contests for middle and high school) as places to practise rungs 3 to 5
+  - title: Rules and categories
+    publisher: All American High School Film Festival
+    url: https://www.hsfilmfest.com/rulesandcategories
+    used_for: rung 5 (music and copyrighted material must be licensed; an entry must not infringe rights of privacy or publicity); reused from the live Filmmaking and Video ladder
+  - title: Captioning Key
+    publisher: Described and Captioned Media Program
+    url: https://dcmp.org/learn/captioningkey
+    used_for: the caption can-do on rung 4 (identifying onscreen and offscreen speakers, captioning sounds needed for understanding, presentation rate)
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: safe headphone listening on rung 4, as on Home Recording
+license: CC-BY-4.0
