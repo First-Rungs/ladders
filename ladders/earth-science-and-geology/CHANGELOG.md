@@ -1,0 +1,9 @@
+# Changelog — Earth Science and Geology
+
+## 1.0.0
+
+- First draft of the Earth Science and Geology field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 (where most learners are) and 35 (a Safety Gate for rock hammers and chisels, dilute acid tests in a school lab, and field trips to outcrops and quarries, following the Physics 35, Chemistry 25 and Robotics 35 patterns). 75 can-dos. 100 is a highly capable geoscientist at research master's depth who designs, carries out and defends original research. Status draft until a working geologist and an experienced Earth science educator review it.
+- Rung 20 is built as the target for the Rock and Mineral Identification skill ladder.
+- Credentials: Science Olympiad at 40 and 50, the USA Earth Science Olympiad at 50, 60 and 70, the ASBOG Fundamentals of Geology exam and a bachelor's degree at 80, and a master's with thesis at 100. The Professional Geologist license sits beyond 100.
+- Safety entries throughout: field visits with an adult while a minor; no standing beneath cliffs or quarry faces; abandoned mines never entered; road cuts only with a safe pull-off; collecting only where allowed and never in national parks; vinegar at home and no lab acid at home while a minor; the field and tools gate at 35.
+- Credit: First Rungs, founding maintainer (drafted with AI).
