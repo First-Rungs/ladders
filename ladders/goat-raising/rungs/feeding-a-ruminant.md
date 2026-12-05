@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask them to sketch a goat's stomach beside a pig's or chicken's and explain the difference."
   - id: goat-raising-3-head-2
     facet: head
-    text: "Can name the six classes of nutrients (water, carbohydrates, fats, proteins, vitamins and minerals), find them on a goat feed tag and say what the protein and other guaranteed levels mean, and explain why grain is given in small, measured amounts and changed slowly."
+    text: "Can name the six classes of nutrients (water, carbohydrates, fats, proteins, vitamins and minerals), say what each does in the body, find them on a goat feed tag and say what the protein and other guaranteed levels mean, and explain why grain is given in small, measured amounts and changed slowly."
     mentor_check: "Hand them a feed tag and ask what it tells them and how much the goats get."
   - id: goat-raising-3-head-3
     facet: head

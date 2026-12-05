@@ -10,11 +10,11 @@ can_dos:
     mentor_check: "Ask them to talk through the weeks before kidding and the first hours after, and name the signs that mean the veterinarian is called."
   - id: goat-raising-5-head-2
     facet: head
-    text: "Can explain how goats can pass Q fever, orf and the germs found in raw milk to people while looking healthy, who is most at risk, and why milk for drinking is pasteurized, pointing to the CDC for the details."
+    text: "Can explain how goats that look healthy can pass Q fever and the germs found in raw milk to people, how orf passes from the sores on a goat's lips to cuts on a person's hands, who is most at risk, and why milk for drinking is pasteurized, pointing to the CDC for the details."
     mentor_check: "Ask why some family members stay away from kidding and why the family's goat milk is pasteurized before anyone drinks it."
   - id: goat-raising-5-hands-1
     facet: hands
-    text: "Can help at a kidding with an adult in charge: get the clean kidding pen and kit ready, wear gloves, dry newborn young with clean towels, check that each newborn stands and nurses, and write down the time, number and sex of the newborns."
+    text: "Can help at a kidding with an adult in charge: get the clean kidding pen and kit ready, wear gloves, dry each newborn with clean towels, check that each newborn stands and nurses, and write down the time, number and sex of the newborns."
     mentor_check: "Ask the adult who led the kidding what the learner did, and read the kidding record."
   - id: goat-raising-5-hands-2
     facet: hands
@@ -44,13 +44,17 @@ safety:
   - can_do: goat-raising-5-heart-1
     why: "Bucks, especially in the breeding season, stay with adults, as on Livestock and Ranching rung 35. Disbudding, castration, culling and slaughter are done by a veterinarian or an experienced adult; the learner's part is the plan and the conversation."
 credentials:
-  - credential: "4-H goat project (dairy, meat or pygmy goat; a first project year with records)"
+  - credential: "4-H dairy goat project (a first project year with records; meat goat and other goat projects vary by state)"
     issuer: "University of Minnesota Extension, Minnesota 4-H (one example of state 4-H goat projects)"
     url: https://extension.umn.edu/4-h-projects/4-h-dairy-goat-project
 ways_to_learn:
   - kind: website
     title: "About Q fever (Centers for Disease Control and Prevention)"
     url: https://www.cdc.gov/q-fever/about/index.html
+    sponsor: false
+  - kind: website
+    title: "About Orf Virus (Sore Mouth Disease) (Centers for Disease Control and Prevention)"
+    url: https://www.cdc.gov/orf-virus/about/
     sponsor: false
   - kind: website
     title: "Raw Milk, Food Safety (Centers for Disease Control and Prevention)"

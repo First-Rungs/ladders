@@ -72,11 +72,11 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
-  - credential: 4-H goat project (dairy, meat or pygmy goat; a first project year with records)
+  - credential: 4-H dairy goat project (a first project year with records; meat goat and other goat projects vary by state)
     issuer: University of Minnesota Extension, Minnesota 4-H (one example of state 4-H goat projects)
     rung: 5
     url: https://extension.umn.edu/4-h-projects/4-h-dairy-goat-project
-    note: State 4-H goat projects cover management, health, feeding, milking, breeding, pedigrees, quality assurance and showing. A learner who finishes rung 5 here is ready for a first project year; fitting, showing, judging and the quality assurance training required to exhibit go further than this ladder. Projects vary by state and county. Proposal until a maintainer confirms. Readiness, not requirement.
+    note: Minnesota's dairy goat project covers management, health, feeding, milking, fitting, breeding, pedigrees, quality assurance, genetics and showing; other states run dairy, meat and other goat projects. A learner who finishes rung 5 here is ready for a first project year; fitting, showing, judging and the quality assurance training required to exhibit go further than this ladder. Projects vary by state and county. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: FAMACHA certificate of competence (online or workshop training in scoring eyelid color for barber pole worm anemia)
     issuer: Northeast Small Ruminant Parasite Control program, University of Rhode Island (with the American Consortium for Small Ruminant Parasite Control; cards through Louisiana State University)
     rung: 4
@@ -87,7 +87,7 @@ sources:
     publisher: First Rungs
     url: https://firstrungs.org/ladders/livestock-and-ranching/
     used_for: counts_toward placement (rungs 0 to 25 met; rung 30 showing and quality assurance left to the field ladder and Showing Livestock) and the rung 35 rule that bucks and does with newborn young stay with adults
-  - title: Animal Science (field ladder, draft in review)
+  - title: Animal Science (field ladder)
     publisher: First Rungs
     url: https://firstrungs.org/ladders/animal-science/
     used_for: counts_toward placement (rungs 10, 15 and 20 met; rung 25 genetics, pedigrees and judging left to the field ladder)
@@ -119,6 +119,14 @@ sources:
     publisher: Centers for Disease Control and Prevention
     url: https://www.cdc.gov/food-safety/foods/raw-milk.html
     used_for: the germs raw milk can carry and pasteurization as the safe choice; the ladder says only that milk for drinking is pasteurized and points to this page (rung 5); cited, never copied
+  - title: About Orf Virus (Sore Mouth Disease)
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/orf-virus/about/
+    used_for: orf passing from sores on a sheep's or goat's lips and mouth, or from contaminated equipment, to cuts and scrapes on people's hands; gloves and hand washing (rungs 1, 4 and 5); cited, never copied
+  - title: Goat Hoof Trimming (goat fact sheets)
+    publisher: New York State 4-H Animal Science Programs, Cornell University
+    url: https://cals.cornell.edu/nys-4-h-animal-science-programs/livestock/goats/goat-fact-sheets/goat-hoof-trimming
+    used_for: hoof shears, a milk stand or a helper holding the goat, the wall trimmed level with the sole, stopping at the pink on overgrown hooves (rung 4); cited, never copied
   - title: Tips for Staying Healthy at Animal Exhibits
     publisher: Centers for Disease Control and Prevention
     url: https://www.cdc.gov/healthy-pets/about/staying-healthy-at-animal-exhibits.html

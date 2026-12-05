@@ -54,6 +54,10 @@ ways_to_learn:
     title: "Parasite and FAMACHA workshops and Goat Field Day (E (Kika) de la Garza American Institute for Goat Research, Langston University)"
     url: https://goats.langston.edu/extension-activities/
     sponsor: false
+  - kind: article
+    title: "Goat Hoof Trimming (New York State 4-H Animal Science Programs, Cornell University)"
+    url: https://cals.cornell.edu/nys-4-h-animal-science-programs/livestock/goats/goat-fact-sheets/goat-hoof-trimming
+    sponsor: false
   - kind: book
     title: "Merck Veterinary Manual (free online reference, with sections on goat health and parasites)"
     url: https://www.merckvetmanual.com/
