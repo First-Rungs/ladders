@@ -92,12 +92,12 @@ credential_crosswalk:
     issuer: American Society of Agronomy
     rung: 80
     url: https://www.sciencesocieties.org/certified-crop-adviser/get-certified
-    note: About this rung; the base professional credential of the field. An international exam and a local board exam, at least two years of experience with an agronomy-related bachelor's degree (more without one), a code of ethics and continuing education every two years. Proposal until the issuer or a maintainer confirms.
+    note: About this rung; the base professional credential of the field. An international exam and a local board exam, at least two years of experience with an agronomy-related bachelor's degree (more without one), employer or client references, a code of ethics and continuing education every two years. Proposal until the issuer or a maintainer confirms.
   - credential: Certified Professional Agronomist (CPAg)
     issuer: American Society of Agronomy
     rung: 90
     url: https://www.sciencesocieties.org/certified-crop-adviser/already-certified/cpag
-    note: About this rung; an advanced credential beyond the CCA. Requirements not confirmed in this draft (page seen only in search results). Proposal until the issuer or a maintainer confirms.
+    note: About this rung's advising and practice can-dos; the advanced credential beyond the CCA. Applicants hold a current CCA, an agronomy-related degree and several years of professional experience (more with a bachelor's than with a master's or doctorate), five references and the code of ethics, with an added professional development requirement in continuing education. The experience requirement means most holders earn it later than the 100 anchor describes; it is placed by scope of practice, not by time. It is not a research credential, so it does not show rung 100. Proposal until the issuer or a maintainer confirms.
   - credential: Master of Science in crop sciences or agronomy (example, University of Illinois Urbana-Champaign)
     issuer: Accredited universities (example, University of Illinois Urbana-Champaign)
     rung: 100
@@ -112,6 +112,10 @@ sources:
     publisher: American Society of Agronomy (Science Societies)
     url: https://www.sciencesocieties.org/certified-crop-adviser/get-certified
     used_for: placing the CCA at 80 (two exams, experience by degree, code of ethics, continuing education)
+  - title: Certified Professional Agronomist (CPAg)
+    publisher: American Society of Agronomy (Science Societies)
+    url: https://www.sciencesocieties.org/certified-crop-adviser/already-certified/cpag
+    used_for: placing the CPAg at 90 (current CCA, degree and experience, references, ethics, professional development credits)
   - title: Certified Crop Advisor (CCA) listing
     publisher: O*NET (US Department of Labor), for the American Society of Agronomy
     url: https://onetonline.org/link/certinfo/1963-A
