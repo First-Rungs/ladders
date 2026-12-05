@@ -18,8 +18,8 @@ can_dos:
     mentor_check: Ask which invoices are unpaid today and how they know.
   - id: bookkeeping-2-hands-3
     facet: hands
-    text: Can start a cash box or petty cash fund with a set amount of change, count it with an adult at the end of the day or week, and match the count to the sales and costs written down, with a slip for every amount taken out.
-    mentor_check: Watch an end-of-day count and ask them to show how the count matches the records.
+    text: Can start a cash box or petty cash fund with a set amount of change, count it with an adult at the end of the day or week, both signing the count, and match the count to the sales and costs written down, with a slip for every amount taken out.
+    mentor_check: Watch an end-of-day count, check that both counters signed it, and ask them to show how the count matches the records.
   - id: bookkeeping-2-heart-1
     facet: heart
     text: Can report a cash box that is over or short to the adult in charge, write the difference down as it is, and look for the cause rather than making up the gap from their own money.

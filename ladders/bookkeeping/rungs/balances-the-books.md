@@ -48,6 +48,10 @@ ways_to_learn:
     title: Manage your finances (U.S. Small Business Administration)
     url: https://www.sba.gov/business-guide/manage-your-business/manage-your-finances
     sponsor: false
+  - kind: book
+    title: 'Principles of Accounting, Volume 1: Financial Accounting (OpenStax, free)'
+    url: https://openstax.org/books/principles-financial-accounting/pages/preface
+    sponsor: false
 ---
 
 ## Summary
@@ -56,7 +60,7 @@ The learner keeps books that check themselves. They record each transaction as d
 
 ## What it looks like
 
-For a school club's bake sale fund, the learner keeps the books in a free spreadsheet laid out as a journal and a ledger. A parent who holds the club's payment account prints the month's statement; the learner finds a card fee and a deposit that arrived after month end, records the fee and lists the deposit as in transit. When the family's bookkeeping app tags a flour purchase as "office supplies", the learner fixes the rule and notes that the app keeps mixing up the two grocery stores.
+For a school club's bake sale fund, the learner keeps the books in a free spreadsheet laid out as a journal and a ledger. A parent who holds the club's payment account prints the month's statement; the learner finds a card fee the books did not show and a deposit made on the last day of the month that the statement does not show yet; they record the fee and list the deposit as in transit. When the family's bookkeeping app tags a flour purchase as "office supplies", the learner fixes the rule and notes that the app keeps mixing up the two grocery stores.
 
 ## Evidence
 

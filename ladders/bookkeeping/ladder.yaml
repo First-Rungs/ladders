@@ -49,13 +49,15 @@ rungs:
 counts_toward:
   - ladder: entrepreneurship
     rung: 20
+  - ladder: accounting
+    rung: 20
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [budgeting, starting-a-small-business]
-  feeds: [entrepreneurship]
+  feeds: [entrepreneurship, accounting]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
@@ -90,6 +92,10 @@ sources:
     publisher: Khan Academy
     url: https://www.khanacademy.org/economics-finance-domain/core-finance/accounting-and-financial-stateme
     used_for: ways to learn at rungs 3 and 4 (free lessons on financial statements and accounting basics)
+  - title: 'Principles of Accounting, Volume 1: Financial Accounting'
+    publisher: OpenStax
+    url: https://openstax.org/books/principles-financial-accounting/pages/preface
+    used_for: ways to learn at rung 4 (a free textbook for journal entries, ledgers and the trial balance)
   - title: JA Company Program
     publisher: Junior Achievement USA
     url: https://jausa.ja.org/programs/ja-company-program

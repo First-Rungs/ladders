@@ -25,7 +25,7 @@ can_dos:
     text: Can tell the owner about an error in the books before the owner finds it, correct it with an entry that shows what changed, and keep the business's figures and customers' details private.
     mentor_check: Ask the owner whether the learner reported errors and kept the books private, and ask the learner about one correction.
 prerequisites: [{ladder: bookkeeping, rung: balances-the-books}]
-next: [{ladder: entrepreneurship, rung: 30}]
+next: [{ladder: accounting, rung: 25}, {ladder: entrepreneurship, rung: 30}]
 safety:
   - can_do: bookkeeping-5-hands-1
     why: 'Keeping books for others: a parent agrees to each business or club and knows what records the learner keeps; the owner or an adult treasurer holds every bank or payment account and signs every payment, and the learner never has authority to move money.'
