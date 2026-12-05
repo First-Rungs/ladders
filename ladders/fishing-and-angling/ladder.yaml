@@ -59,16 +59,16 @@ credential_crosswalk:
     rung: 60
     url: https://flyfishersinternational.org/Casting/Become-Certified
     note: The page names this as the base level of four casting instructor certifications; its requirements were not opened, so the placement is inferred. A proposal until Fly Fishers International or a maintainer confirms it.
-  - credential: State or provincial fishing guide license
+  - credential: State or provincial fishing guide license, where the jurisdiction requires one
     issuer: State or provincial fish and wildlife or licensing agency
     rung: 70
     url: https://www.takemefishing.org/how-to-boat-and-fish
-    note: Rules differ by jurisdiction and were not opened for any one; the link is the state lookup for fishing rules. A proposal until an agency or a maintainer confirms it.
-  - credential: Operator of Uninspected Passenger Vessels (OUPV, Six-Pack) license
+    note: Not every state or province licenses fishing guides; rules differ by jurisdiction and were not opened for any one (unverified). The link is the state lookup for fishing rules. A proposal until an agency or a maintainer confirms it.
+  - credential: Operator of Uninspected Passenger Vessel (OUPV) officer endorsement, often called the six-pack license
     issuer: U.S. Coast Guard (National Maritime Center)
     rung: 70
-    url: https://www.dco.uscg.mil/nmc/
-    note: For carrying paying passengers by boat. Unverified, since the Coast Guard page was opened but did not describe this credential and it was named from search results only. A proposal until the Coast Guard or a maintainer confirms it.
+    url: https://www.dco.uscg.mil/nmc/charter_boat_captain/
+    note: Opened in review. The National Maritime Center's charter boat captain page names the OUPV endorsement for vessels carrying six or fewer passengers for hire, and Master endorsements for inspected small passenger vessels carrying more. "Six-pack" is a common name, not the Coast Guard's. Applies on waters under Coast Guard authority. A proposal until the Coast Guard or a maintainer confirms it.
   - credential: Two-Hand Casting Instructor (THCI)
     issuer: Fly Fishers International
     rung: 80
