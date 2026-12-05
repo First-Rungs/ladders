@@ -1,0 +1,82 @@
+id: game-development
+name: Game Development
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: Designing and building games that people want to play, from changing the rules of a family game and making a first digital game to shipping games with a team and leading original games at master level.
+why_it_matters: Games are one of the largest creative industries and a common way young people first discover programming, art, sound, story and teamwork. Routine asset and code production is increasingly done by AI tools, so the field rewards people who can design, judge, direct and finish whole games that players care about.
+scope: Game design, prototyping and playtesting, game programming in engines, art and audio for games, production and publishing, for board, card and digital games. Competitive play is a skill ladder (Esports) and the first design steps are Game Design Basics, both counting toward rungs here. General programming belongs to Software Development; animation and illustration to their own ladders; storytelling craft to Writing.
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - coding-basics
+  feeds:
+  - software-development
+  - animation
+  - entrepreneurship
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Game Design merit badge
+  issuer: Scouting America
+  rung: 20
+  url: https://www.scouting.org/merit-badges/game-design
+  note: youth recognition of designing, prototyping and blind-testing an original game
+- credential: Unity Certified User and Associate (Programmer, Game Developer)
+  issuer: Unity Technologies
+  rung: 50
+  url: https://unity.com/products/unity-certifications
+  note: user level near 40, associate level near 50
+- credential: Unity Certified Professional (Programmer)
+  issuer: Unity Technologies
+  rung: 70
+  url: https://unity.com/products/unity-certifications/professional-programmer
+- credential: Master's degree in game design or game development (for example, the NYU Game Center MFA in Game Design or the USC M.S. in Computer Science, Game Development)
+  issuer: accredited universities, two examples of many
+  rung: 100
+  url: https://gamecenter.nyu.edu/academics/game-design-mfa/
+sources:
+- title: Game Design (MFA)
+  publisher: NYU Tisch School of the Arts, Game Center
+  url: https://gamecenter.nyu.edu/academics/game-design-mfa/
+  used_for: defining rung 100 on the design side (original games, design theory and critique, a body of finished work)
+- title: Master of Science in Computer Science (Game Development)
+  publisher: University of Southern California, Viterbi School of Engineering
+  url: https://www.cs.usc.edu/academic-programs/masters/game-development/
+  used_for: defining rung 100 on the engineering side (engines, graphics, team production of complete games)
+- title: Game Design merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/game-design
+  used_for: 'the bottom rungs: analysing games, changing rules and predicting the effect, a design notebook, prototyping with repeated playtests, blind testing with written instructions, and intellectual property (rungs 5 to 20; cited, never copied)'
+- title: Unity Certifications
+  publisher: Unity Technologies
+  url: https://unity.com/products/unity-certifications
+  used_for: the user, associate and professional levels used at rungs 40, 50 and 70
+- title: Video Game Designers (15-1255.01)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/15-1255.01
+  used_for: the tasks of professional game design work (rungs 60 to 90)
+- title: Competitive Gaming merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/competitive-gaming
+  used_for: scope boundary; competitive play is the Esports skill ladder, which counts toward this field
+license: CC-BY-4.0
