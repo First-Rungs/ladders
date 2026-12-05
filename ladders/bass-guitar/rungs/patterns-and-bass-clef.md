@@ -38,7 +38,7 @@ ways_to_learn:
     url: https://www.musictheory.net/
     sponsor: false
   - kind: website
-    title: "StudyBass, free bass lessons on technique, rhythm, the fretboard and reading, with a bass clef tutor (some practice tools for supporters)"
+    title: "StudyBass, free bass lessons on technique, rhythm, the fretboard and reading, with a free bass clef tutor (practice tracker and jam tracks for supporters only)"
     url: https://www.studybass.com/
     sponsor: false
   - kind: program

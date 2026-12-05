@@ -31,12 +31,12 @@ next:
   - ladder: bass-guitar
     rung: playing-in-a-band
 safety:
-  - can_do: bass-guitar-4-head-1
+  - can_do: bass-guitar-4-hands-1
     why: "Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance)."
 credentials: []
 ways_to_learn:
   - kind: website
-    title: "StudyBass, free bass lessons on technique, rhythm, the fretboard and reading, with a bass clef tutor (some practice tools for supporters)"
+    title: "StudyBass, free bass lessons on technique, rhythm, the fretboard and reading, with a free bass clef tutor (practice tracker and jam tracks for supporters only)"
     url: https://www.studybass.com/
     sponsor: false
   - kind: tool
@@ -73,7 +73,7 @@ Plays every groove with the same feel; ignores the kick and plays a steady strea
 - `bass-guitar-4-heart-1`: Listen to a recording together and ask what to fix; give a tab with one wrong note and ask the learner to find it by ear.
 
 ## Safety
-- `bass-guitar-4-head-1`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance).
+- `bass-guitar-4-hands-1`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance).
 
 ## Credentials
 None for this rung.
