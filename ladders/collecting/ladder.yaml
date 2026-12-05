@@ -41,8 +41,13 @@ scope: >
   History rung 20 using the "part of a rung" reading: every rung 20 can-do is
   met through research on items, but three rung 10 can-dos (daily life when a
   grandparent was young, telling a made-up story from a true account, and a
-  picture timeline of the learner's own life) are not taught here and are
-  climbed on the field ladder (rung 4's Credentials section lists them by ID).
+  picture timeline of the learner's own life), and two rung 0 can-dos of the
+  same family-memory kind (ordering moments of the learner's own life,
+  listening to an older person's story), are not taught here and are climbed
+  on the field ladder (rung 4's Credentials section lists them by ID). The
+  claim stays at 20, not 10: the top rung meets all of History 20 but only
+  two of five History 10 can-dos, so a lower claim would be less true, not
+  more.
 rungs:
   - slug: focus-and-first-finds
     name: Focus and First Finds
@@ -91,7 +96,7 @@ sources:
     used_for: >
       calibration; the four rungs meet every can-do of Museum Curation and
       Conservation rungs 10, 20, 25 and 30, and every can-do of History rung
-      20 and two of rung 10; History rung 30 (context, causes, a research
+      20 and two of rung 10 (three rung 10 and two rung 0 can-dos are unmet); History rung 30 (context, causes, a research
       question answered from archives) is left to the field ladder
   - title: Collections, Coin Collecting and Stamp Collecting merit badges
     publisher: Scouting America
@@ -120,11 +125,16 @@ sources:
   - title: Youth in Philately (Young Philatelic Leaders Fellowship)
     publisher: American Philatelic Society
     url: https://stamps.org/Learn/YouthinPhilately
-    used_for: next steps beyond rung 4 (curator, exhibitor and dealer tracks with mentors at national shows)
+    used_for: next steps beyond rung 4 (the Young Philatelic Leaders Fellowship, a year-long project in a track such as curator, exhibitor or dealer, working with hobby experts and attending national shows)
   - title: Current agreements and import restrictions (Cultural Heritage Center)
     publisher: U.S. Department of State, Bureau of Educational and Cultural Affairs
     url: https://2012-2025.eca.state.gov/cultural-heritage-center/cultural-property/current-agreements-and-import-restrictions.html
-    used_for: rung 4 (the Convention on Cultural Property Implementation Act restricts imports of archaeological and ethnological material at risk of looting)
+    used_for: >
+      rung 4 (agreements and emergency actions under the Convention on
+      Cultural Property Implementation Act restrict imports of archaeological
+      and ethnological material); official archived site, not updated since
+      May 2025; no current eca.state.gov or state.gov page could be opened in
+      review, so a maintainer should swap in the current page when one opens
   - title: Migratory Bird Treaty Act of 1918
     publisher: U.S. Fish and Wildlife Service
     url: https://www.fws.gov/law/migratory-bird-treaty-act-1918
