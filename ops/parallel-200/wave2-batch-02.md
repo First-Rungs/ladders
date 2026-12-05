@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [ ] `parkour` Parkour (skill, authored; Athletics; counts toward: gymnastics (this batch), fitness-and-strength; **likely Safety Gate:** heights and rooftops never; coached gym first)
 5. [x] `martial-arts` Martial Arts (field, authored; Athletics; parent of: karate, taekwondo, judo, wrestling, self-defense-basics; **likely Safety Gate:** sparring and contact; protective gear) · PR https://github.com/First-Rungs/ladders/pull/316 · review: PASS WITH FIXES
 6. [x] `karate` Karate (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring) · PR https://github.com/First-Rungs/ladders/pull/363 · review: PASS WITH FIXES
-7. [ ] `taekwondo` Taekwondo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring)
+7. [x] `taekwondo` Taekwondo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring) · PR https://github.com/First-Rungs/ladders/pull/385 · review: PASS WITH FIXES
 8. [ ] `judo` Judo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** throws and falls; chokes and locks age limits)
 9. [ ] `wrestling` Wrestling (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** weight cutting never; skin infections)
 10. [ ] `self-defense-basics` Self-Defense Basics (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** partner drills and strikes)
@@ -59,6 +59,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `trampoline`: add `trampoline` to `feeds` on gymnastics; ICON-MAP row `trampoline,trampoline`; expert view on whether trampoline park classes with a trained instructor match club classes with a registered trampoline and tumbling coach.
 
+- `taekwondo`: add `taekwondo` to `feeds` on martial-arts; ICON-MAP row `taekwondo,taekwondo`; institutions.csv rows for USA Taekwondo, World Taekwondo and the Kukkiwon if missing; no Safety Gate for Taekwondo (kyorugi covered by the Martial Arts 25 gate; board breaking is a safety entry with a pad-kick alternative).
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -74,3 +76,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `jump-rope`: PR #368, PASS WITH FIXES, skill, 21 can-dos, counts toward fitness-and-strength 10
 
 - `trampoline`: PR #381, PASS WITH FIXES, skill, 22 can-dos, counts toward gymnastics 10 (trampoline strand); Safety Gate held
+
+- `taekwondo`: PR #385, PASS WITH FIXES, skill, 29 can-dos, counts toward martial-arts 25; sparring covered by the Martial Arts 25 gate
