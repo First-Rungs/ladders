@@ -59,7 +59,7 @@ ways_to_learn:
 The learner tests a model the way a careful reviewer would. They compare it with a baseline, choose a measure that fits the problem, catch overfitting and data leakage, check code an AI assistant wrote instead of trusting it, and report disappointing results as plainly as good ones.
 
 ## What it looks like
-The learner's model flags which plant photos show a rare leaf disease and reports high accuracy. They notice that always answering "healthy" would score almost as well, read the confusion matrix, and see the model misses most sick leaves. An AI assistant's suggested fix scales the data before the split; they move the scaling after the split, choose a measure that counts missed sick leaves, and report that the model now beats the baseline only narrowly.
+The learner's model flags which plant photos show a rare leaf disease and reports high accuracy. They notice that always answering "healthy" would score almost as well, read the confusion matrix, and see the model misses most sick leaves. An AI assistant's suggested fix fits a scaling step on all the data before the split; they fit it on the training data alone and apply it to the rest. They choose a measure that counts how many sick leaves are caught, check how many healthy leaves are wrongly flagged along the way, and report both beside the baseline: on accuracy the model is only narrowly ahead, and the baseline catches no sick leaves at all.
 
 ## Evidence
 A notebook or short write-up with the baseline and the model side by side, a confusion matrix, the chosen measure and why, a check for both kinds of leak, and one result that did not go their way (mentor-attested).

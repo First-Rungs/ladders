@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Point to two columns and ask what each records, in what units, and how it was measured.
 - id: machine-learning-2-hands-1
   facet: hands
-  text: Can write a Python notebook that loads a small public dataset, handles its missing values, summarizes and graphs it by group, splits it, trains a classifier with a standard library such as scikit-learn, and reports accuracy on the held-out test data, so that someone else can rerun it from the start and get the same results.
+  text: Can write a Python notebook that loads a small public dataset, handles its missing values, summarizes and graphs it by group, splits it, trains a classifier with a standard library such as scikit-learn, and reports accuracy on the held-out test data, with the random seeds fixed so that a second run from the top gives the same split and the same numbers.
   mentor_check: Restart the notebook, run it from the top together, compare the results with theirs, and ask them to explain each step.
 - id: machine-learning-2-hands-2
   facet: hands
@@ -63,7 +63,7 @@ ways_to_learn:
 The learner trains a first model in code and tests it on data it never saw. They read what the data means before they use it, keep the test data apart, fit and judge a straight line as well as a classifier, and write a notebook another person can rerun.
 
 ## What it looks like
-The learner reads the documentation for a public penguin dataset, drops the rows with missing measurements, graphs bill length by species, and splits the data before doing anything else. A decision tree from scikit-learn sorts the test penguins by species, and the learner reports its accuracy on those penguins alone. Then they fit a line predicting body mass from flipper length, plot it, and mark where the points sit far from the line.
+The learner reads the documentation for a public penguin dataset, drops the rows with missing measurements, and graphs bill length by species. Then they split the data with a fixed seed and set the test penguins aside before any choice about the model. A decision tree from scikit-learn, trained on the other penguins, sorts the test penguins by species, and the learner reports its accuracy on those penguins alone. If they had filled the gaps with an average instead of dropping rows, they would take that average from the training penguins only, a point the next rung makes a habit. Then they fit a line predicting body mass from flipper length, plot it, and mark where the points sit far from the line.
 
 ## Evidence
 A notebook that reruns from the start to the same results, with the dataset's source and licence named at the top and a short written explanation of each step (mentor-attested).

@@ -14,15 +14,15 @@ can_dos:
   mentor_check: Ask them to walk from the question to the final test result, and read their log of data changes.
 - id: machine-learning-4-hands-2
   facet: hands
-  text: Can sort their model's test mistakes to find a pattern, such as the kinds of example or the groups it gets wrong most often, try one fix and show the results before and after.
-  mentor_check: Ask them to show the mistakes grouped by kind and what their fix changed.
+  text: Can go through the examples their model gets wrong on validation data, group those mistakes by what they share, make one change aimed at the largest group, show its effect on the same validation data, and only then run the final test once.
+  mentor_check: Ask them to show the validation mistakes grouped by what they share, what their change did to them, and when they first looked at the test data.
 - id: machine-learning-4-heart-1
   facet: heart
-  text: Can check before training who or what is missing or scarce in their data, and after training whether results differ between groups, and say what that means for who should use the model.
-  mentor_check: Ask who or what their data leaves out and how the model's results differ between groups.
+  text: Can check before training who or what is missing, scarce or unfairly labelled in their data, and after training whether results differ between groups, and say what that means for who should use the model.
+  mentor_check: Ask who or what their data leaves out, whether any labels could be unfair to a group, and how the model's results differ between groups.
 - id: machine-learning-4-heart-2
   facet: heart
-  text: Can write a model card for their project that states its intended use, its data and source, its test results beside the baseline, the fairness checks run, its limits and who should not rely on it.
+  text: Can write a model card for their project that states its intended use, its data and source, its test results beside the baseline and for each group it checked, its limits and who should not rely on it.
   mentor_check: Read the model card and ask who could be misled or hurt if they ignored its limits section.
 prerequisites:
 - ladder: machine-learning
@@ -69,19 +69,19 @@ ways_to_learn:
 The learner finishes a small machine learning project of their own and documents it honestly. They work from a question to a tested model on data they have the right to use, study where the model goes wrong and for whom, and write a model card that tells a reader what the model is for, how it was tested and where it should not be trusted.
 
 ## What it looks like
-The learner uses a city's open dataset of street trees to predict which trees will need pruning. They fix misspelled species names and log each change, beat the "most common answer" baseline, and find the model does worst in one district with few records. They try adding that district's newer records, report a small gain, note that trees near recent work orders are flagged more often because that is where crews already look, not because it makes a tree need pruning, and write a model card saying the model is for planning crew routes, not for deciding any single tree's care.
+The learner uses a city's open dataset of street trees to predict which trees will need pruning. They fix misspelled species names and log each change, and find on validation data that the model does worst in one district with few records. They add more of that district's records to the training data, see a small gain on the same validation data, then run the test once and report it beside the "most common answer" baseline. They note that trees near recent work orders are flagged more often because that is where crews already look, not because being near a work order makes a tree need pruning, and write a model card saying the model is for planning crew routes, not for deciding any single tree's care.
 
 ## Evidence
 The project notebook, the data change log, the grouped mistakes with one fix, and a finished model card, explained to a mentor (mentor-attested).
 
 ## Not yet
-Reports a good score and stops; never looks at which groups the model fails; writes a model card that lists only strengths; uses data scraped against a site's terms or containing other people's personal details.
+Reports a good score and stops; tries fixes against the test data until the score looks good; never looks at which groups the model fails; writes a model card that lists only strengths; uses data scraped against a site's terms or containing other people's personal details.
 
 ## How a mentor checks it
 - `machine-learning-4-head-1`: Pick a strong predictor in their model and ask whether changing it in the real world would change the outcome, and how they would find out.
 - `machine-learning-4-hands-1`: Ask them to walk from the question to the final test result, and read their log of data changes.
-- `machine-learning-4-hands-2`: Ask them to show the mistakes grouped by kind and what their fix changed.
-- `machine-learning-4-heart-1`: Ask who or what their data leaves out and how the model's results differ between groups.
+- `machine-learning-4-hands-2`: Ask them to show the validation mistakes grouped by what they share, what their change did to them, and when they first looked at the test data.
+- `machine-learning-4-heart-1`: Ask who or what their data leaves out, whether any labels could be unfair to a group, and how the model's results differ between groups.
 - `machine-learning-4-heart-2`: Read the model card and ask who could be misled or hurt if they ignored its limits section.
 
 ## Safety
