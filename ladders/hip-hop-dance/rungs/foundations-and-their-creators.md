@@ -35,6 +35,10 @@ ways_to_learn:
     title: "Hip Hop Dance (Smithsonian Folklife Festival program article)"
     url: "https://festival.si.edu/articles/1993/hip-hop-dance"
     sponsor: false
+  - kind: article
+    title: "Urban Folklife: Urban Artistry, breaking down the complexities of urban dance with Junious Brickhouse (Library of Congress, Folklife Today)"
+    url: "https://blogs.loc.gov/folklife/2017/02/urban-folklife-urban-artistry-breaking-down-the-complexities-of-urban-dance-with-junious-brickhouse/"
+    sponsor: false
   - kind: book
     title: "Foundation: B-Boys, B-Girls, and Hip-Hop Culture in New York, by Joseph G. Schloss (Oxford University Press)"
     url: "https://global.oup.com/academic/product/foundation-9780195334067"
@@ -50,13 +54,13 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner dances the foundations of breaking and of at least two of popping, locking and house dance. They know where each style began and who created it, and they give that credit when they dance or teach a move. They can describe a battle or showcase in the language of dance.
+The learner dances the foundations of breaking and of at least two of popping, locking and house dance. They know where each style began and who is credited with it, and they give that credit when they dance or teach a move. They can describe a battle or showcase in the language of dance.
 
 ## What it looks like
-The learner knows that breaking began at block parties in the Bronx, New York, where DJs such as DJ Kool Herc stretched out the drum breaks of funk records and b-boys and b-girls danced to them, and that crews such as Rock Steady Crew carried it around the world. They know locking comes from Don Campbell and The Lockers in Los Angeles, popping from Boogaloo Sam and the Electric Boogaloos in Fresno, California (many dancers call these two the funk styles), and house dance from the clubs of Chicago and New York where house music played. In class they toprock, go down, do six-step footwork and come back up on the beat, then show a lock, point and wrist roll to a funk track. When they show a classmate the lock, they say it is Don Campbell's.
+The learner knows that hip-hop culture was made by young African American and Latino people in the neighborhoods of New York, and that breaking grew at block parties in the Bronx, where DJs such as DJ Kool Herc stretched out the instrumental breaks of funk and soul records for b-boys and b-girls to dance to. They know that crews such as Rock Steady Crew kept breaking alive and took it to dancers far beyond New York. They know locking is credited to Don Campbell in Los Angeles, and that popping grew in Fresno, California, where Boogaloo Sam and the Electric Boogaloos helped make it known; many dancers call these two the funk styles, since they grew from dancing to funk music rather than from hip hop. House dance grew in the clubs of Chicago and New York where house music played. They also know that dancers tell more than one origin story for most styles, and that many people who shaped them are not famous. In class they toprock, go down, do six-step footwork and come back up on the beat, then show a lock, point and wrist roll to a funk track. When they show a classmate the lock, they say it is Don Campbell's.
 
 ## Evidence
-Foundation moves of breaking and two other styles danced to suitable music, and a short spoken or written account of where each style began and who created it, seen by a teacher (mentor-attested).
+Foundation moves of breaking and two other styles danced to suitable music, and a short spoken or written account of where each style began and who is credited with it, seen by a teacher (mentor-attested).
 
 ## Not yet
 Calls every style "hip hop" with no names or places; learns moves only from short clips and cannot say whose they are; drops to the floor with straight arms and locked wrists; tries a headspin or a flip copied from a video; describes a battle only as "sick" or "cool".
