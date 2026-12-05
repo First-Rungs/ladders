@@ -47,8 +47,8 @@ credential_crosswalk:
   - credential: High Power Rocketry Level 1 certification
     issuer: National Association of Rocketry or Tripoli Rocketry Association
     rung: 5
-    url: https://www.nar.org/
-    note: A step beyond this ladder, not part of it. Each organization sets its own eligibility rules (Tripoli, https://www.tripoli.org/); Aerospace Engineering places it at 50. A proposal until a maintainer confirms it.
+    url: https://nar.org/JuniorHPRParticipationProgramProcedures
+    note: A step beyond this ladder, not part of it; Aerospace Engineering places it at 50. Each organization sets its own eligibility rules (Tripoli, https://tripoli.org/Certification). Full Level 1 certification is for adults; younger learners take part through the NAR Junior HPR Level 1 Participation Program or the Tripoli Mentoring Program, where a certified adult sponsor handles every motor. A proposal until a maintainer confirms it.
 sources:
   - title: Model Rocket Safety Code
     publisher: National Association of Rocketry
@@ -57,7 +57,7 @@ sources:
   - title: National Association of Rocketry
     publisher: National Association of Rocketry
     url: https://www.nar.org/
-    used_for: membership, local sections, club launches, high-power certification as a step beyond
+    used_for: membership, local sections and club launches
   - title: American Rocketry Challenge
     publisher: Aerospace Industries Association and National Association of Rocketry
     url: https://www.rocketrychallenge.org/
@@ -88,6 +88,10 @@ sources:
     used_for: simulation of stability and altitude (rungs 3 to 5)
   - title: Tripoli Rocketry Association
     publisher: Tripoli Rocketry Association
-    url: https://www.tripoli.org/
-    used_for: high-power certification as a step beyond the ladder
+    url: https://tripoli.org/Certification
+    used_for: high-power certification and the Tripoli Mentoring Program as a step beyond the ladder (rung 5)
+  - title: Junior HPR Level 1 Participation Program procedures
+    publisher: National Association of Rocketry
+    url: https://nar.org/JuniorHPRParticipationProgramProcedures
+    used_for: junior high-power eligibility as a step beyond the ladder (rung 5)
 license: CC-BY-4.0

@@ -34,7 +34,7 @@ safety:
   - can_do: model-rocketry-5-hands-1
     why: An original design is still a model rocket. It stays within the size and motor limits the National Association of Rocketry Model Rocket Safety Code sets, flies only on commercial certified motors, and launches with an adult in charge, usually the team's adult mentor or a section's range safety officer. No homemade rocket motors or propellants are made or used at any rung.
   - can_do: model-rocketry-5-head-2
-    why: High-power rocketry is outside this ladder. Each certifying organization sets its own eligibility rules and supervision, and the learner follows them.
+    why: High-power rocketry is outside this ladder. The National Association of Rocketry and the Tripoli Rocketry Association set their own rules on who may buy and fly high-power motors, and full Level 1 certification is for adults. A learner too young for it takes part only through the organizations' junior programs (the NAR Junior HPR Level 1 Participation Program or the Tripoli Mentoring Program), where a certified adult sponsor buys and handles every motor.
 credentials: []
 ways_to_learn:
   - kind: program
@@ -44,6 +44,10 @@ ways_to_learn:
   - kind: article
     title: American Rocketry Challenge rules, team handbook and starter kit
     url: https://www.rocketrychallenge.org/resources/
+    sponsor: false
+  - kind: website
+    title: Junior HPR Level 1 Participation Program procedures (National Association of Rocketry; the step beyond this ladder)
+    url: https://nar.org/JuniorHPRParticipationProgramProcedures
     sponsor: false
   - kind: program
     title: Rocketry mentors for American Rocketry Challenge teams
@@ -76,9 +80,9 @@ Builds before reading the rules; changes several things between flights and cann
 
 ## Safety
 - `model-rocketry-5-hands-1`: An original design is still a model rocket. It stays within the size and motor limits the National Association of Rocketry Model Rocket Safety Code sets, flies only on commercial certified motors, and launches with an adult in charge, usually the team's adult mentor or a section's range safety officer. No homemade rocket motors or propellants are made or used at any rung.
-- `model-rocketry-5-head-2`: High-power rocketry is outside this ladder. Each certifying organization sets its own eligibility rules and supervision, and the learner follows them.
+- `model-rocketry-5-head-2`: High-power rocketry is outside this ladder. The National Association of Rocketry and the Tripoli Rocketry Association set their own rules on who may buy and fly high-power motors, and full Level 1 certification is for adults. A learner too young for it takes part only through the organizations' junior programs (the NAR Junior HPR Level 1 Participation Program or the Tripoli Mentoring Program), where a certified adult sponsor buys and handles every motor.
 
 ## Credentials
 - American Rocketry Challenge: this rung prepares a learner to join a team entry. Completing qualification flights sits at Aerospace Engineering 40.
-- High Power Rocketry Level 1 certification (National Association of Rocketry or Tripoli Rocketry Association): a step beyond this ladder, with each organization's own eligibility rules.
+- High Power Rocketry Level 1 certification, or the Junior HPR Level 1 Participation Program (National Association of Rocketry) or the Tripoli Mentoring Program: a step beyond this ladder, placed at Aerospace Engineering 50, with each organization's own eligibility rules.
 Credential mappings are proposals until the issuer or a maintainer confirms them.

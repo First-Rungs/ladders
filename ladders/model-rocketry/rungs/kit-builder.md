@@ -34,7 +34,7 @@ safety:
   - can_do: model-rocketry-2-hands-1
     why: Hobby knives cut and some glues give off fumes. An adult shows each tool and stays close until the learner uses it safely, in a ventilated room.
   - can_do: model-rocketry-2-heart-1
-    why: This is the Safety Gate for this ladder, following Aerospace Engineering rung 15. A mentor or experienced adult confirms the learner follows the safety code on several launches before the learner prepares a rocket without close supervision; an adult stays in charge of every launch until a mentor, such as a club or section leader, decides otherwise under the club's rules. Only commercial certified motors are flown. No homemade rocket motors or propellants are made or used at any rung. Fire danger and local rules on launching are checked before every launch day.
+    why: This is the Safety Gate for this ladder, following Aerospace Engineering rung 15. A mentor or experienced adult confirms the learner follows the safety code on several launches before the learner prepares a rocket without close supervision; an adult stays in charge of every launch at every rung of this ladder. Only commercial certified motors are flown. No homemade rocket motors or propellants are made or used at any rung. Fire danger and local rules on launching are checked before every launch day.
 credentials: []
 ways_to_learn:
   - kind: website
@@ -76,7 +76,7 @@ Glues fins on crooked or without fillets; picks the biggest motor in the box wit
 
 ## Safety
 - `model-rocketry-2-hands-1`: Hobby knives cut and some glues give off fumes. An adult shows each tool and stays close until the learner uses it safely, in a ventilated room.
-- `model-rocketry-2-heart-1`: This is the Safety Gate for this ladder, following Aerospace Engineering rung 15. A mentor or experienced adult confirms the learner follows the safety code on several launches before the learner prepares a rocket without close supervision; an adult stays in charge of every launch until a mentor, such as a club or section leader, decides otherwise under the club's rules. Only commercial certified motors are flown. No homemade rocket motors or propellants are made or used at any rung. Fire danger and local rules on launching are checked before every launch day.
+- `model-rocketry-2-heart-1`: This is the Safety Gate for this ladder, following Aerospace Engineering rung 15. A mentor or experienced adult confirms the learner follows the safety code on several launches before the learner prepares a rocket without close supervision; an adult stays in charge of every launch at every rung of this ladder. Only commercial certified motors are flown. No homemade rocket motors or propellants are made or used at any rung. Fire danger and local rules on launching are checked before every launch day.
 
 ## Credentials
 None mapped to this rung yet.
