@@ -22,8 +22,8 @@ can_dos:
   mentor_check: Watch part of the coaching and ask the newer teller what helped.
 - id: storytelling-4-heart-1
   facet: heart
-  text: Can respect the time limit, the other tellers and the rules of the event.
-  mentor_check: Ask the organiser whether the learner kept to time and supported the other tellers.
+  text: Can keep to the time limit and the rules of the event, listen to the other tellers without interrupting, and tell one of them something that worked.
+  mentor_check: Ask the organiser whether the learner kept to time, and ask the learner what worked in another teller's story.
 prerequisites:
 - ladder: storytelling
   rung: shape-for-listeners
@@ -31,20 +31,16 @@ next:
 - ladder: public-speaking
   rung: 30
 - ladder: creative-writing
-  rung: 30
+  rung: 25
 safety: []
 credentials: []
 ways_to_learn:
 - kind: program
-  title: The Moth Education Program, personal storytelling for students and teachers
+  title: The Moth Education Program, true personal stories, workshops for high school and college students and teachers
   url: https://themoth.org/education
   sponsor: false
-- kind: program
-  title: Youth, Educators and Storytellers (YES) Alliance mentoring, National Storytelling Network
-  url: https://storynet.org/groups/yes/mentor-program-info/
-  sponsor: false
 - kind: website
-  title: National Storytelling Network, resources for tellers and teachers
+  title: National Storytelling Network, what storytelling is and where tellers meet
   url: https://storynet.org/
   sponsor: false
 - kind: tool
@@ -55,7 +51,7 @@ ways_to_learn:
 
 ## Summary
 
-Plans and tells a short set to an audience of strangers at a real event, judges what live telling adds, and helps a newer teller.
+The learner plans and tells a short set to an audience that includes strangers at a real event, keeping to time and listening well to the other tellers. They can say what a live teller adds that a generated story lacks, and they help a newer teller prepare.
 
 ## What it looks like
 

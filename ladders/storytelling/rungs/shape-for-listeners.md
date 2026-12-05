@@ -38,7 +38,7 @@ ways_to_learn:
   url: https://support.storycorps.org/help-center/what-questions-should-i-ask-in-my-interview
   sponsor: false
 - kind: website
-  title: National Storytelling Network, resources for tellers and teachers
+  title: National Storytelling Network, what storytelling is and where tellers meet
   url: https://storynet.org/
   sponsor: false
 - kind: video
@@ -46,14 +46,14 @@ ways_to_learn:
   url: https://storylineonline.net/
   sponsor: false
 - kind: program
-  title: The Moth Education Program, personal storytelling for students and teachers
+  title: The Moth Education Program, true personal stories, workshops for high school and college students and teachers
   url: https://themoth.org/education
   sponsor: false
 ---
 
 ## Summary
 
-Adapts stories for different listeners, tells a family story faithfully with credit, involves the audience and adjusts in the moment.
+The learner adapts a story for different listeners and tells a family story faithfully, naming whose story it is. They draw the audience in and adjust in the moment when attention drifts.
 
 ## What it looks like
 

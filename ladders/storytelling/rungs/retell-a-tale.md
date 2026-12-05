@@ -20,9 +20,7 @@ can_dos:
   facet: heart
   text: Can say where a story came from, such as the book, the person who told it or the culture it belongs to.
   mentor_check: Ask where they heard the story first.
-prerequisites:
-- ladder: public-speaking
-  rung: 10
+prerequisites: []
 next:
 - ladder: storytelling
   rung: tell-it-alive
@@ -34,22 +32,22 @@ ways_to_learn:
   url: https://storylineonline.net/
   sponsor: false
 - kind: website
-  title: National Storytelling Network, resources for tellers and teachers
+  title: National Storytelling Network, what storytelling is and where tellers meet
   url: https://storynet.org/
   sponsor: false
 - kind: video
   title: The Art of Storytelling, Pixar in a Box (Khan Academy)
   url: https://www.khanacademy.org/computing/pixar/storytelling
   sponsor: false
-- kind: program
-  title: Youth, Educators and Storytellers (YES) Alliance mentoring, National Storytelling Network
-  url: https://storynet.org/groups/yes/mentor-program-info/
+- kind: book
+  title: The Aesop for Children, illustrated by Milo Winter (Project Gutenberg, free)
+  url: https://www.gutenberg.org/ebooks/19994
   sponsor: false
 ---
 
 ## Summary
 
-Retells a short traditional story aloud in their own words, in order, without a book, and says where it came from.
+The learner retells a short traditional story aloud in their own words, in order, without a book. They give at least one character a voice of its own and say where the story came from.
 
 ## What it looks like
 

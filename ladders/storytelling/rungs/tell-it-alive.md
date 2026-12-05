@@ -30,7 +30,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: program
-  title: The Moth Education Program, personal storytelling for students and teachers
+  title: The Moth Education Program, true personal stories, workshops for high school and college students and teachers
   url: https://themoth.org/education
   sponsor: false
 - kind: video
@@ -45,7 +45,7 @@ ways_to_learn:
 
 ## Summary
 
-Tells a personal story aloud without notes, using voice, pace, pauses and gesture so listeners stay with it.
+The learner tells a true story from their own life without notes. Voice, pace, pauses and gesture keep a small group listening, and a slip does not stop the telling.
 
 ## What it looks like
 
