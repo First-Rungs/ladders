@@ -13,6 +13,8 @@
 **Icon.** Shares the Teaching icon (`icon: teaching`), as ICON-MAP already lists.
 
 ## Sources opened
-- Stanford National Student Support Accelerator, tools page (search result this run)
-- CRLA ITTPC requirements, Deans for Impact The Science of Learning, De Gruyter page for Make It Stick (verified by the Teaching and Tutoring review)
-- Not opened: Khan Academy home page, Coursera Learning How to Learn; 4-H programs reused from live ladders
+- Drafting: Stanford National Student Support Accelerator, tools page (search result).
+- Independent Review opened: NSSA tools page (a hub of tutoring program tools, including a Tutor Training Toolkit); CRLA ITTPC requirements (conducting a session, question-asking strategies, professional ethics; no referral topic, so the note no longer claims one); Deans for Impact, The Science of Learning (page summarises the report; the terms retrieval and spacing are in the linked report, not on the page); De Gruyter page for Make It Stick (self-testing, spacing out restudy, rereading and highlighting give an illusion of mastery; now also cited as a source); Coursera Learning How to Learn (retrieval practice and spaced repetition in the syllabus).
+- Not opened: Khan Academy home page and 4-H programs (both live on many ladders); the Teaching and Tutoring ladder page.
+
+**Safety (review addition).** Tutoring That Lasts now flags practice design (inside the program, as Teaching and Tutoring rung 25 does) and judging AI explanations (no tutee's private information goes into an AI tool; only tools the program or a parent approves).

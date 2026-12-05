@@ -62,4 +62,4 @@ Starts teaching from the beginning of the chapter; keeps no notes; tells others 
 - `tutoring-2-heart-1`: Ask who they share a tutee's struggles with.
 
 ## Safety
-Sessions happen at home, at school or in a library with family and friends the family knows.
+Sessions happen at home, at school or in a library with family and friends the family knows. Any online help is with the same people, on accounts a parent approves.

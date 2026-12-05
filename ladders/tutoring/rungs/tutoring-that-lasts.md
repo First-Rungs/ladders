@@ -29,6 +29,10 @@ prerequisites:
   rung: tutor-in-a-program
 next: []
 safety:
+- can_do: tutoring-4-hands-1
+  why: Practice for a tutee is designed and used only inside an organized program under its youth protection rules (the Tutor in a Program rules); online contact only on the program's own platform.
+- can_do: tutoring-4-hands-2
+  why: The learner never enters a tutee's name, photo, school work with personal details or other private information into an AI tool; only AI tools the program or a parent approves are used.
 - can_do: tutoring-4-hands-3
   why: Progress records stay inside the program's own system and are shared only with the people the program allows.
 credentials: []
@@ -71,4 +75,4 @@ Believes in learning styles; uses AI explanations without checking; cannot show 
 - `tutoring-4-heart-1`: Ask about a method they dropped.
 
 ## Safety
-The Tutor in a Program rules apply. Records about a tutee stay inside the program's system.
+The Tutor in a Program rules apply: practice with a tutee happens only inside an organized program, and online contact only on the program's own platform. Records about a tutee stay inside the program's system. When judging an AI explanation, the learner uses only AI tools the program or a parent approves and never enters a tutee's name or other private information.
