@@ -1,0 +1,106 @@
+id: world-cuisines
+name: World Cuisines
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: world-cuisines
+summary: >
+  Cooking dishes from several of the world's cuisines well, safely and with
+  respect, from tasting a dish and learning its story from the people who
+  cook it, through the pantry, rice and the core techniques of stir-frying,
+  steaming, braising, dumplings and flatbreads, to cooking a meal from a
+  tradition for guests, adapting it honestly for allergies and dietary laws,
+  and crediting where it comes from.
+why_it_matters: >
+  Food is one of the first ways a young person meets another culture, and
+  every cuisine holds techniques that make a cook better. A cook who learns a
+  dish from its own tradition, cooks it safely and shares it with its story
+  feeds people well and treats the people behind the food with respect.
+scope: >
+  Home cooking from more than one of the world's cuisines: learning a dish's
+  origin from people and sources of that tradition, pantry staples, herbs and
+  spices, rice and other grains, stir-frying, steaming, braising, dumplings
+  and griddle flatbreads, building a balanced meal from a tradition, adapting
+  recipes for allergies and dietary laws (such as halal, kosher or
+  vegetarian practice) while saying honestly what was changed, and cooking
+  for others. Respect runs through every rung: no stereotypes, credit the
+  tradition and the person who taught the dish. General knife work belongs to
+  Knife Skills; yeasted loaves and oven breads to Bread Baking; weekly menus
+  and budgets to Meal Planning; canning and long ferments to Food
+  Preservation; the cooking field as a whole to Culinary Arts. Knife and
+  stove work follows the Culinary Arts rung 15 gate. Deep-frying and any
+  pan of hot oil deeper than a thin film are outside this ladder; they wait
+  for the hot-oil work of Culinary Arts rung 50. Fermented foods appear only
+  as bought or fresh-made quick pickles; home fermentation belongs to Food
+  Preservation.
+rungs:
+  - slug: tastes-and-stories
+    name: Tastes, Stories and No-Cook Dishes
+  - slug: pantry-rice-and-spices
+    name: Pantry, Rice and Spices
+  - slug: stir-fry-steam-and-braise
+    name: Stir-Frying, Steaming and Braising
+  - slug: dumplings-and-flatbreads
+    name: Dumplings, Flatbreads and a Full Meal
+  - slug: sharing-the-table
+    name: Sharing a Cuisine's Table
+counts_toward:
+  - ladder: culinary-arts
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [knife-skills]
+  feeds: [culinary-arts]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Culinary Arts (field ladder), rungs 10 to 50
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/culinary-arts/
+    used_for: the rung this ladder counts toward (20), the knife-and-stove Safety Gate at rung 15 that rungs 2 to 5 follow, and the hot-oil work at rung 50 that this ladder leaves out
+  - title: International Foods Workshop (4-H project event flyer)
+    publisher: Columbia County 4-H, University of Wisconsin-Madison Division of Extension
+    url: https://columbia.extension.wisc.edu/files/2019/01/InternationalFoods-Flyer.2023.pdf
+    used_for: the youth pattern of choosing a country, preparing a food from it and giving a short talk on its food and customs (rungs 1 and 5); cited, never copied
+  - title: 4-H Cooking Project Curriculum (Cooking 101 to 401)
+    publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    used_for: youth progression from no-heat food to adult-helped stovetop cooking (rungs 1 to 3)
+  - title: "Sharing the Table: Foodways, Tradition, and Holiday Kitchens at the Smithsonian"
+    publisher: Smithsonian Center for Folklife and Cultural Heritage
+    url: https://folklife.si.edu/magazine/foodways-holidays-introduction
+    used_for: foodways as identity and family practice learned from people, and traditions that change while keeping their meaning (rungs 1 and 5)
+  - title: Safety of Leftover Rice
+    publisher: N.C. Cooperative Extension, Brunswick County Center
+    url: https://brunswick.ces.ncsu.edu/2024/02/safety-of-leftover-rice/
+    used_for: Bacillus cereus in cooked rice, the two-hour rule, cooling fast and reheating only what will be eaten (rung 2)
+  - title: Leftovers, the gift that keeps on giving
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving
+    used_for: cooling and storing leftovers (rungs 2 and 5)
+  - title: Safe Minimum Internal Temperatures
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+    used_for: checking meat, poultry, fish and egg dishes with a thermometer (rungs 3 and 4)
+  - title: 4 Steps to Food Safety
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+    used_for: clean, separate, cook and chill, especially raw meat and dumpling fillings (rung 4)
+  - title: Food Allergies
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies
+    used_for: the nine major food allergens under U.S. law, including sesame, which many cuisines use as oil, seeds and paste (rungs 2 and 5)
+  - title: Cooking safety
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/education-and-research/home-fire-safety/cooking
+    used_for: stovetop fire safety for high-heat stir-frying (rung 3)
+  - title: "merit badge: Cooking"
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cooking/
+    used_for: youth source only, for the range of kitchen work young people take on; no wording or structure reused
+license: CC-BY-4.0
