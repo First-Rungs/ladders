@@ -1,0 +1,144 @@
+id: web-development
+name: Web Development
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: web-development
+summary: >
+  Building the websites and web apps people use in a browser, from changing a
+  starter page, to building accessible, fast and secure apps for real users,
+  to owning and leading web products at senior level while directing and
+  judging AI-generated work.
+why_it_matters: >
+  The web is how most people reach services, learning and each other, and AI
+  now builds much of a simple site in minutes. The people who matter are the
+  ones who can decide what a site must do, make it work for everyone on any
+  device, keep it fast and safe, and judge whether generated work is fit to
+  ship.
+scope: >
+  Building for the web platform: HTML, CSS and JavaScript in the browser, how
+  the web works (HTTP, browsers, servers), responsive layout, front-end
+  frameworks and design systems in code, web accessibility (WCAG), web
+  performance, browser and web application security, privacy and consent on
+  websites, full-stack web apps as far as a web developer builds them, and
+  web standards. It builds on Software Development, which holds general
+  programming, algorithms and data structures, version control and open
+  source practice, back-end services and operations, incident response, and
+  software engineering at large; this ladder does not repeat those can-dos
+  and points to them as prerequisites (Software Development rung 30 before
+  rung 40 here, rung 40 before rung 60 here). Visual and interface design
+  belong to Graphic Design, user research to UX Design, attack and defence as
+  a profession to Cybersecurity, and building AI systems to Artificial
+  Intelligence. The skill ladder Web Page Building will count toward the
+  lower rungs of this ladder.
+  Beyond 100 (a note, not a rung): staff and principal web engineering built
+  over years, such as setting web architecture across a company, shaping web
+  standards in W3C or WHATWG working groups, building browser engines, and
+  stewarding widely used web frameworks.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [software-development, graphic-design]
+  feeds: [user-experience-design, cybersecurity]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Digital Technology merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/digital-technology
+    note: About this rung (a web page or blog published with parent and counselor approval, secure connections, intellectual property, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: freeCodeCamp Responsive Web Design certification
+    issuer: freeCodeCamp
+    rung: 30
+    url: https://www.freecodecamp.org/learn
+    note: About this rung for HTML, CSS, responsive layout and accessibility basics (certification projects and an exam); rung 30's JavaScript can-do needs its own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: freeCodeCamp Front End Libraries certification
+    issuer: freeCodeCamp
+    rung: 50
+    url: https://www.freecodecamp.org/learn
+    note: About this rung for building with a component framework; the testing and security can-dos need their own evidence. freeCodeCamp was still rolling out the exams for its new certifications when last announced; check availability before use. Proposal until a maintainer confirms.
+  - credential: Meta Front-End Developer Professional Certificate
+    issuer: Meta (on Coursera)
+    rung: 50
+    url: https://www.coursera.org/professional-certificates/meta-front-end-developer
+    note: About this rung for HTML, CSS, JavaScript, React and a capstone app. Vendor-specific and paid; named as an example, not a sponsor. Proposal until a maintainer confirms.
+  - credential: Completion of a registered apprenticeship as a web or application developer
+    issuer: U.S. Department of Labor or a State Apprenticeship Agency
+    rung: 70
+    url: https://www.apprenticeship.gov/
+    note: About this rung for production web work under supervision (for example, Minnesota's registered Web Developer, Front End occupation); the design-system and review can-dos need their own evidence. Matches Software Development rung 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in computer science or software engineering
+    issuer: Accredited universities (curricula guided by ACM/IEEE-CS/AAAI CS2023)
+    rung: 70
+    url: https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
+    note: About this rung for knowledge depth; rung 70 also asks for production web work. Matches Software Development rung 70. Proposal until a maintainer confirms.
+  - credential: Web Accessibility Specialist (WAS)
+    issuer: International Association of Accessibility Professionals (IAAP)
+    rung: 80
+    url: https://www.accessibilityassociation.org/s/wascertification
+    note: About this rung for the accessibility can-do (technical WCAG evaluation and remediation); the security and monitoring can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master's degree in web engineering (example, M.Sc. Web Engineering)
+    issuer: Accredited universities (example, Chemnitz University of Technology)
+    rung: 100
+    url: https://www.tu-chemnitz.de/informatik/studium/studiengaenge/ma_web_engineering.php.en
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated practice on its page. A master's in software engineering or computer science with web work counts the same way. Proposal until a maintainer confirms.
+sources:
+  - title: M.Sc. Web Engineering, programme page
+    publisher: Chemnitz University of Technology
+    url: https://www.tu-chemnitz.de/informatik/studium/studiengaenge/ma_web_engineering.php.en
+    used_for: defining rung 100 knowledge depth (data-intensive web systems, security of distributed software, software service engineering, team challenge, thesis); no wording reused
+  - title: Senior Frontend Engineer, job description
+    publisher: GitLab Handbook
+    url: https://handbook.gitlab.com/job-families/engineering/development/frontend/senior/
+    used_for: defining rungs 90 and 100 (secure, tested, fast features; diagnosing performance at scale; setting standards in review; mentoring; maintainership); no wording reused
+  - title: Web Content Accessibility Guidelines (WCAG) 2.2
+    publisher: W3C
+    url: https://www.w3.org/TR/WCAG22/
+    used_for: accessibility strand (alt text at 10, keyboard at 30, screen reader at 40, level A and AA audit at 60, conformance evaluation at 80)
+  - title: Website Accessibility Conformance Evaluation Methodology (WCAG-EM)
+    publisher: W3C Web Accessibility Initiative
+    url: https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/
+    used_for: rung 80 (whole-site conformance evaluation)
+  - title: OWASP Top 10:2025
+    publisher: Open Worldwide Application Security Project
+    url: https://owasp.org/Top10/2025/
+    used_for: security strand (browser attacks at 50, accounts and server-side access checks at 60, threat modelling and supply chain at 80)
+  - title: Web Vitals
+    publisher: web.dev (Google)
+    url: https://web.dev/articles/vitals
+    used_for: performance strand (loading, responsiveness and layout stability measured in the lab and from real visits at 60 and 80)
+  - title: MDN Curriculum
+    publisher: Mozilla (MDN Web Docs)
+    url: https://developer.mozilla.org/en-US/curriculum/
+    used_for: rungs 10 to 50 (core web standards, semantic HTML, CSS layout, JavaScript, accessibility, version control; extensions in performance, security and privacy, testing and frameworks)
+  - title: Digital Technology merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/digital-technology
+    used_for: placing rung 20 (a published page or blog with approval, secure connections, intellectual property)
+  - title: CS Discoveries, Web Development unit
+    publisher: Code.org
+    url: https://code.org/curriculum/csd
+    used_for: rungs 10 and 20 (HTML and CSS, multi-page sites, copyright and digital footprint)
+  - title: freeCodeCamp curriculum and certifications
+    publisher: freeCodeCamp
+    url: https://www.freecodecamp.org/learn
+    used_for: placing rungs 30 and 50 (Responsive Web Design, Front End Libraries)
+  - title: The Odin Project
+    publisher: The Odin Project
+    url: https://www.theodinproject.com/paths
+    used_for: rungs 30 to 50 (foundations through a full-stack JavaScript path built on projects)
+  - title: Computer Science Curricula 2023 (CS2023)
+    publisher: ACM, IEEE Computer Society and AAAI
+    url: https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
+    used_for: rungs 60 and 70 (bachelor's-level crosswalk, shared with Software Development)
+  - title: Web Accessibility Specialist (WAS) certification
+    publisher: International Association of Accessibility Professionals
+    url: https://www.accessibilityassociation.org/s/wascertification
+    used_for: placing rung 80 (technical accessibility credential)
+license: CC-BY-4.0

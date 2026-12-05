@@ -1,0 +1,34 @@
+# Review: Web Development 1.0.0 (new field ladder)
+
+Reviewed 5 Dec 2026 by the Independent Review thread (did not write the draft). Branch `ladder/web-development`, uncommitted worktree.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (111/111), `npm run check` (all checks pass, 61 ladders) and `node site/build.mjs` (61 ladders, 624 rung pages) pass before and after the fixes.
+2. **Format.** 11 rungs, 55 can-dos (4/5/5/5/5/5/5/5/5/5/6). Every rung has head, hands and heart; every can-do starts with "Can" and has one mentor check that a mentor can actually do (watch, ask, open the page, turn off the network or the mouse). IDs follow the pattern. New ladder, so 1.0.0 is right. No ages, percentages, points, "kid" or "kids". The learner is "the learner" or "they".
+3. **Calibration.** Credentials line up with neighbouring ladders: registered apprenticeship and bachelor's at 70 and a master's at 100, the same as Software Development; the Digital Technology merit badge at 20 sits below Software Development's Programming merit badge at 30, which fits. The WCAG strand climbs evenly (alt text 10, keyboard 30, screen reader 40, A and AA audit 60, whole-site WCAG-EM evaluation 80) and sits sensibly against Graphic Design (contrast at 40, AA screen designs at 70). Prerequisites (Software Development 30 before 40, 40 before 60) are sensible. Steps are even; 50 to 60 is the largest (accounts, full stack, performance, audit), as it is in Software Development. 100 matches the GitLab senior frontend expectations and master's depth; staff and principal work is correctly placed Beyond 100.
+4. **Originality.** Spot-checked the GitLab Senior Frontend Engineer page, the freeCodeCamp checkpoint-certification announcement and the Digital Technology merit badge page against the can-dos, dossier and credential notes. Concepts are shared, but no list or sentence is reused. The can-dos are written fresh.
+5. **Automation check.** Good, and central here. 0 to 20 build by hand with no speed or syntax recall. 30 compares a generated site with a hand-built one and asks the learner to say what a tool wrote. 40 lets mockup-to-page work be done "by hand or by directing an AI tool" and makes checking against the design the can-do. 50 directs, reviews, tests and corrects AI drafts. 70 reviews AI-generated changes. 90 sets the team's rules for AI-generated interface code. 100 judges changes from people or AI.
+6. **Neutrality.** No Patrol Family words (the grep matches only "request" and "permissions"). Credits read "First Rungs, founding maintainer (drafted with AI)".
+7. **Icon.** `icons/web-development.svg` is set by `icon: web-development` and listed in `brand/ICON-MAP.csv`. It follows brand/ICONS.md: 48 viewBox, ink stroke 2.25, round caps, one green idea (the page element being built inside a browser window), title "Web Development". Rendered at 64 and 24 px beside Software Development, IT and Networking, Game Development and UX Design: it reads and is not confusable.
+8. **Safety and privacy.** Publishing while a minor (20), a hosting account and input from strangers (40), and real clients' data, logins and payments (60) are each in `safety:` on the can-do that carries the risk. The Safety Gate in `ops/FOR-JORDAN.md` is concrete, with three options and a recommendation. **I agree with (a)** and added that agreement to the entry. Rung 20's rule matches the merit badge's own rule that a parent or guardian and the counselor approve before anything is published.
+9. **Links.** All 51 unique https URLs answer 200 except scouting.org, which answers 403 to scripts. WebFetch confirmed that page loads, so the 403 is bot blocking, as on other ladders.
+
+## Fixes made
+- `rungs/050.md`: the Meta Front-End Developer certificate in ways to learn is now labelled "(Meta, on Coursera; paid vendor course, not a sponsor)". The credential note in ladder.yaml already says vendor-specific and paid.
+- `ops/FOR-JORDAN.md`: added Independent Review's agreement with option (a) to the Web Development Safety Gate.
+
+## Follow-ups (judgment calls, not blocking a Draft merge)
+1. **Overlap with Software Development at the top rungs (most important).** The scope says this ladder does not repeat Software Development's can-dos, but several follow its senior can-dos line for line, adding "web" or "accessible": 100 heart-1 (grow developers until people they mentored lead and review, nearly word for word), 100 head-1, head-2, hands-1, hands-2 and heart-2; 90 heart-1 (mentoring) and 90 hands-1 (migration); 70 hands-1 (ship through review, tests and pipeline with rollback) and 70 heart-1 (review that is "specific, kind and about the work"); 60 hands-1 (deploy and keep running an app with a database for real users, which is Software Development 60 hands-1 while only Software Development 40 is required). Recommendation: rewrite each one around what only a web lead does (for example, growing developers in accessibility and performance practice, or reviews that catch WCAG and browser-security failures), or name the Software Development rung as a prerequisite instead. Consider requiring Software Development 50 or 60 for rung 70 here.
+2. **40 heart-1 is Hands work.** Building semantic HTML, labels and focus order and testing with a screen reader is what the learner can do. Its care for screen-reader users could become a true Heart can-do (for example, asking a screen-reader user to try the app and acting on what they say), with the building moved to hands.
+3. **Rung 50's title says "junior developer" but 60 says "ready for a first web developer job".** Consider "Builds front ends with a framework" or similar, so the job-readiness line sits only at 60.
+4. **Digital Technology merit badge content.** The scouting.org page now fills most requirements in dynamically, so the note's "secure connections, intellectual property" could not be confirmed (the publishing-approval and careers parts were confirmed). Recheck in Scoutbook or the pamphlet before promotion.
+5. **Several can-dos hold two ideas** (90 hands-2: budgets and AI rules; 80 hands-1: evaluation, statement and fixes; 00 heart-1: asking first and leaving out private details). Splitting 90 hands-2 would help most.
+6. **freeCodeCamp names are current** ("Responsive Web Design", "Front End Libraries", 2025 checkpoint certifications). The note to check exam availability is right and should be rechecked at promotion.
+
+## Web use
+Five fetches: scouting.org Digital Technology merit badge, GitLab Senior Frontend Engineer, MDN Curriculum (permission timed out, not retried), freeCodeCamp /learn (no content to a script) and the freeCodeCamp checkpoint-certifications announcement. Plus one curl pass over the 51 ladder URLs.
+
+## Ready to merge
+Yes, as a Draft, once Jordan rules on the Safety Gate (or the Coordinator merges with the gate pending). Follow-up 1 should be done before promotion beyond Draft.
