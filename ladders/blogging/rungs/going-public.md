@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Read the series and the description.
 - id: blogging-3-hands-2
   facet: hands
-  text: Can credit every source, quotation, image and collaborator in each post, with links.
+  text: Can credit every source, quotation, image, music track and collaborator in each post, with links.
   mentor_check: Check the credits against the post.
 - id: blogging-3-heart-1
   facet: heart
@@ -28,9 +28,9 @@ next:
   rung: a-blog-that-grows
 safety:
 - can_do: blogging-3-hands-1
-  why: 'While a minor, the learner publishes only under the Digital Content Creation rung 20 rules: a blog made within the platform''s own sign-up rules, or a parent-managed, class or school blog below its minimum sign-up requirement; a parent or teacher sets privacy, comment, message and spending controls and agrees to each post before it goes public; no personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile; another minor is named or shown only with their own parent''s agreement; comments are off or held for a parent or teacher to approve, with no private messages; and the learner never meets anyone from online in person.'
+  why: 'While a minor, the learner publishes under the same rules as Digital Content Creation rung 20 (a Safety Gate held for a ruling). Posts go out only through a class, school, parent-managed or supervised blog made within the platform''s own sign-up rules; below the platform''s minimum sign-up requirement, only through a class, school or parent-managed blog. An adult sets privacy, comment, message and spending controls, and a parent or the adult running the blog agrees to each post before it goes public. No personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile. Another minor is named or shown only with their own parent''s agreement. Comments are off or go to an adult to approve; talk with readers stays in public comments, with no private messages or off-platform chats. The learner never meets anyone from online in person.'
 - can_do: blogging-3-heart-1
-  why: 'While a minor, the learner publishes only under the Digital Content Creation rung 20 rules: a blog made within the platform''s own sign-up rules, or a parent-managed, class or school blog below its minimum sign-up requirement; a parent or teacher sets privacy, comment, message and spending controls and agrees to each post before it goes public; no personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile; another minor is named or shown only with their own parent''s agreement; comments are off or held for a parent or teacher to approve, with no private messages; and the learner never meets anyone from online in person.'
+  why: 'While a minor, the learner publishes under the same rules as Digital Content Creation rung 20 (a Safety Gate held for a ruling). Posts go out only through a class, school, parent-managed or supervised blog made within the platform''s own sign-up rules; below the platform''s minimum sign-up requirement, only through a class, school or parent-managed blog. An adult sets privacy, comment, message and spending controls, and a parent or the adult running the blog agrees to each post before it goes public. No personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile. Another minor is named or shown only with their own parent''s agreement. Comments are off or go to an adult to approve; talk with readers stays in public comments, with no private messages or off-platform chats. The learner never meets anyone from online in person.'
 credentials: []
 ways_to_learn:
 - kind: course
@@ -46,7 +46,7 @@ ways_to_learn:
   url: https://openverse.org/
   sponsor: false
 - kind: program
-  title: Blogging in the Primary Grades lesson plan (ReadWriteThink)
+  title: 'Blogging in the Primary Grades? Yes, Indeed! lesson plan (ReadWriteThink)'
   url: https://www.readwritethink.org/classroom-resources/lesson-plans/blogging-primary-grades-indeed
   sponsor: false
 ---
@@ -69,4 +69,4 @@ Publishes without a parent's agreement; mentions their street or school; argues 
 
 ## Safety
 
-While a minor, the learner publishes only under the Digital Content Creation rung 20 rules: a blog made within the platform's own sign-up rules, or a parent-managed, class or school blog below its minimum sign-up requirement; a parent or teacher sets privacy, comment, message and spending controls and agrees to each post before it goes public; no personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile; another minor is named or shown only with their own parent's agreement; comments are off or held for a parent or teacher to approve, with no private messages; and the learner never meets anyone from online in person.
+While a minor, the learner publishes under the same rules as Digital Content Creation rung 20 (a Safety Gate held for a ruling). Posts go out only through a class, school, parent-managed or supervised blog made within the platform's own sign-up rules; below the platform's minimum sign-up requirement, only through a class, school or parent-managed blog. An adult sets privacy, comment, message and spending controls, and a parent or the adult running the blog agrees to each post before it goes public. No personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile. Another minor is named or shown only with their own parent's agreement. Comments are off or go to an adult to approve; talk with readers stays in public comments, with no private messages or off-platform chats. The learner never meets anyone from online in person.

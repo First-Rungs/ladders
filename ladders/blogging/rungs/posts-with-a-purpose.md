@@ -28,7 +28,7 @@ next:
   rung: going-public
 safety:
 - can_do: blogging-2-hands-2
-  why: 'While a minor, the learner publishes only under the Digital Content Creation rung 20 rules: a blog made within the platform''s own sign-up rules, or a parent-managed, class or school blog below its minimum sign-up requirement; a parent or teacher sets privacy, comment, message and spending controls and agrees to each post before it goes public; no personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile; another minor is named or shown only with their own parent''s agreement; comments are off or held for a parent or teacher to approve, with no private messages; and the learner never meets anyone from online in person.'
+  why: 'While a minor, the learner publishes under the same rules as Digital Content Creation rung 20 (a Safety Gate held for a ruling). Posts go out only through a class, school, parent-managed or supervised blog made within the platform''s own sign-up rules; below the platform''s minimum sign-up requirement, only through a class, school or parent-managed blog. An adult sets privacy, comment, message and spending controls, and a parent or the adult running the blog agrees to each post before it goes public. No personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile. Another minor is named or shown only with their own parent''s agreement. Comments are off or go to an adult to approve; talk with readers stays in public comments, with no private messages or off-platform chats. The learner never meets anyone from online in person.'
 credentials: []
 ways_to_learn:
 - kind: website
@@ -44,7 +44,7 @@ ways_to_learn:
   url: https://www.w3.org/WAI/tutorials/images/
   sponsor: false
 - kind: article
-  title: Teaching with Blogs strategy guide (ReadWriteThink)
+  title: Teaching With Blogs strategy guide (ReadWriteThink)
   url: https://www.readwritethink.org/professional-development/strategy-guides/teaching-blogs
   sponsor: false
 ---
@@ -67,4 +67,4 @@ Every post is the same kind; images taken from a search page without a licence; 
 
 ## Safety
 
-While a minor, the learner publishes only under the Digital Content Creation rung 20 rules: a blog made within the platform's own sign-up rules, or a parent-managed, class or school blog below its minimum sign-up requirement; a parent or teacher sets privacy, comment, message and spending controls and agrees to each post before it goes public; no personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile; another minor is named or shown only with their own parent's agreement; comments are off or held for a parent or teacher to approve, with no private messages; and the learner never meets anyone from online in person.
+While a minor, the learner publishes under the same rules as Digital Content Creation rung 20 (a Safety Gate held for a ruling). Posts go out only through a class, school, parent-managed or supervised blog made within the platform's own sign-up rules; below the platform's minimum sign-up requirement, only through a class, school or parent-managed blog. An adult sets privacy, comment, message and spending controls, and a parent or the adult running the blog agrees to each post before it goes public. No personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile. Another minor is named or shown only with their own parent's agreement. Comments are off or go to an adult to approve; talk with readers stays in public comments, with no private messages or off-platform chats. The learner never meets anyone from online in person.

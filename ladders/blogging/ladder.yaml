@@ -35,20 +35,20 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
-- title: Blogging in the Primary Grades
-  publisher: ReadWriteThink (National Council of Teachers of English)
+- title: Blogging in the Primary Grades? Yes, Indeed!
+  publisher: ReadWriteThink (International Literacy Association, on the NCTE site)
   url: https://www.readwritethink.org/classroom-resources/lesson-plans/blogging-primary-grades-indeed
-  used_for: first posts on a class blog (rungs 1 and 3)
-- title: Teaching with Blogs strategy guide
+  used_for: planning, drafting, revising and posting to a class blog, with comments from another class (rungs 1 and 3)
+- title: Teaching With Blogs strategy guide
   publisher: ReadWriteThink (National Council of Teachers of English)
   url: https://www.readwritethink.org/professional-development/strategy-guides/teaching-blogs
-  used_for: blogging as writing for an audience (rungs 1 and 2)
+  used_for: blogging as writing for real readers, commenting norms and choosing an open or school-only platform; a guide for teachers of older grades (rungs 1 and 2)
 - title: Images tutorial
   publisher: W3C Web Accessibility Initiative
   url: https://www.w3.org/WAI/tutorials/images/
   used_for: alt text for images (rung 2)
 - title: Openverse
-  publisher: WordPress Foundation
+  publisher: Openverse (an open source project of the WordPress community)
   url: https://openverse.org/
   used_for: openly licensed images (rungs 2 and 3)
 - title: Digital Citizenship curriculum
