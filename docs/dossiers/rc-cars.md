@@ -1,0 +1,30 @@
+# RC Cars: source dossier (1.0.0 draft)
+
+**Scope.** Electric radio-controlled cars and trucks, ready-to-run or kit-built, driven within sight in a closed area or at a club track. Nitro (glow-fuel) cars are out of scope: the fuel is poisonous and flammable and the engines run hot, which is small-engine work. First-person-view driving with goggles is out. Vehicle design from scratch, motors and speed controllers in depth, and racing above a club race belong to Mechanical Engineering, Electronics, Electric Motors and a possible future racing field. No brand is the subject; none is named in the rung text.
+
+**What the top rung means.** This is a short skill ladder for wave two's breadth on rungs 0 to 30. Its top rung, Tuning and Repair, is written to meet Mechanical Engineering rung 25 ("Tunes and repairs a working machine") in full. That field rung asks for a gear ratio from tooth counts and the speed and torque trade, finding a part on an exploded view, taking apart and repairing a small mechanism such as an RC car drivetrain, changing one vehicle setting and testing it on the same course with a log, and keeping parts organized while saying honestly when a repair failed. Rung 4 asks for each of these with an RC car (pinion and spur ratio, exploded-view part numbers, drivetrain fault to test drive with gear mesh set, one-setting tuning log with lap times and motor heat, sorted parts and an honest log). Counts toward **mechanical-engineering rung 25**.
+
+**How 0, the middle and the top were anchored.** Rung 1 (First Drives) is the first afternoon with a ready-to-run car: controls, trim, the transmitter-first switching order, figure eights, and driving only where an adult agreed, away from streets. Rung 2 (Battery and After-Run Care) is the maintenance habit and the battery Safety Gate. Rung 3 (Driving a Course) brings weight transfer, consistent lap times, end points and failsafe, and club-track conduct. The track-conduct can-do points to the track's own rules; the ROAR Rule Book was read for what such rules cover (driver stand, caution and stop signals, marshals entering the track only under caution, no repairs on the track) and is cited, never copied. Rung 4 is anchored to Mechanical Engineering 25 as above.
+
+**Youth sources.** There is no national youth RC car curriculum or merit badge. The bottom rungs lean on general K-12 engineering resources already live in Mechanical Engineering (TeachEngineering, 4-H STEM, PhET, OpenStax Physics, Crash Course Kids) and on club tracks found through ROAR's Track Locator. A reviewer who knows a youth RC racing program (club junior classes, school RC clubs) could add it as a program link.
+
+**Safety.**
+- Lithium batteries (Safety Gate, rung 2, Robotics 35 pattern). Lithium packs can catch fire if overcharged, over-discharged, punctured or shorted (NFPA Lithium-Ion Battery Safety; WPI Battery Safety). Mechanical Engineering 25 keeps charging and storage with an adult until the learner passes ME 35, and this ladder follows it exactly: the learner unplugs, inspects and reports packs, hands them to an adult to cool and charge, and charges alone only after an ME 35 sign-off. Crashed or swollen packs are set aside, watched, never charged again and recycled.
+- Streets and people (rung 1, repeated at 3). RC cars run only in a closed area an adult has chosen, never on streets or among traffic, never toward people or animals, with an adult nearby at rung 1. Mechanical Engineering's scope says "RC vehicles run away from streets"; this ladder is consistent.
+- Switching order and failsafe (rungs 1 and 3): transmitter on first and off last; the failsafe is checked with an adult before driving at a track or in a shared area.
+- Marshalling (rung 3): only when the track or adult in charge allows it, with closed shoes and following the track's rules.
+- Workshop (rung 4): battery unplugged before any work; bench tests with wheels off the ground; hot motors cool first; soldering waits for the ME and Robotics 35 gate.
+
+**Automation check.** Lap timing is automatic at most tracks (transponders), and some radios and speed controllers now offer stability assist and tuning presets. The ladder asks the learner to read lap times rather than collect them, to drive without stability assist where the car has it (implied by the course rung's sliding and spin can-do), and to judge whether a change helped: the tuning log and the honest-log heart can-do are judgment tools do not replace.
+
+**Calibration notes.** RC Airplane Flying (skill, counts toward RC Aviation 40) puts LiPo charging at its rung 3 with supervision; this ladder keeps charging with an adult throughout because its parent field gates it at 35 and the ladder counts toward 25. Nothing here is a credential; ROAR membership is an entry requirement for sanctioned racing, noted on rung 3, not a skill credential.
+
+**Placement decisions to check hardest.** (1) Charging stays with an adult across the whole ladder (follows ME 25 and 35). (2) Marshalling at rung 3 is gated on the track's rules. (3) Nitro left out entirely.
+
+## Sources opened
+- ROAR, home page and Rule Book: https://www.roarracing.com/ and https://www.roarracing.com/downloads/ROAR_Rule_Book.pdf (the rules index lists http links; the https copy loaded)
+- ROAR, Track Locator: https://www.roarracing.com/track_locator.php (linked from the ROAR home page)
+- National Fire Protection Association, Lithium-Ion Battery Safety: https://www.nfpa.org/education-and-research/home-fire-safety/lithium-ion-batteries (page title confirmed; body was not served to the fetch tool, so the battery points rest on WPI and on the AMA handbook as cited by RC Airplane Flying)
+- Reused, already live in other ladders: WPI Battery Safety, TeachEngineering, 4-H STEM, PhET Forces and Motion Basics, OpenStax Physics, Crash Course Kids.
+
+Link check note: the agent proxy refused direct requests to these hosts on 5 Dec 2026; the ROAR and NFPA pages were opened through the fetch tool. The SAE A World in Motion page returned only the SAE home page and was not cited.

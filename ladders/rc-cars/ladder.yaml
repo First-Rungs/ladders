@@ -1,0 +1,73 @@
+id: rc-cars
+name: RC Cars
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Driving, caring for, tuning and repairing electric radio-controlled cars, from first drives in a closed area to timing laps, changing gearing and fixing a broken drivetrain with the parts diagram.
+why_it_matters: An RC car is a small working machine a young person can drive, break, take apart and improve. Gears, suspension, grip and batteries all show up on the first afternoon, and tuning by testing one change at a time is how engineers work.
+scope: >
+  Electric radio-controlled cars and trucks, ready-to-run or built from a kit,
+  driven within sight in a closed area or at a track: controls, safe
+  battery care, after-run maintenance, driving a course, tuning one setting at
+  a time and drivetrain repair. Nitro (glow-fuel) cars are left out: their fuel
+  is poisonous and flammable and their engines run hot; small engines belong
+  to Small Engine Repair. Designing a vehicle from scratch belongs to the
+  Mechanical Engineering field ladder; circuits, motors and speed controllers
+  in depth belong to Electronics and Electric Motors; racing beyond a club
+  race belongs to a future field. First-person-view driving with video goggles
+  is left out. Counts toward Mechanical Engineering rung 25 (Tunes and
+  repairs a working machine). No brand is the subject of this ladder.
+rungs:
+- slug: first-drives
+  name: First Drives
+- slug: after-the-run
+  name: Battery and After-Run Care
+- slug: driving-a-course
+  name: Driving a Course
+- slug: tuning-and-repair
+  name: Tuning and Repair
+counts_toward:
+- ladder: mechanical-engineering
+  rung: 25
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - simple-machines
+  feeds:
+  - mechanical-engineering
+  - robotics
+  - electric-motors
+  - automotive-technology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: ROAR Rule Book
+  publisher: ROAR (Remotely Operated Auto Racers), the US sanctioning body for RC car racing
+  url: https://www.roarracing.com/downloads/ROAR_Rule_Book.pdf
+  used_for: track conduct, caution signals, driver stand and marshal rules, and class battery limits behind the Driving a Course rung (cited, never copied)
+- title: Track Locator
+  publisher: ROAR (Remotely Operated Auto Racers)
+  url: https://www.roarracing.com/track_locator.php
+  used_for: where a learner finds a club track (rungs 3 and 4)
+- title: Lithium-Ion Battery Safety
+  publisher: National Fire Protection Association
+  url: https://www.nfpa.org/education-and-research/home-fire-safety/lithium-ion-batteries
+  used_for: the battery Safety Gate at rung 2 (cited, never copied)
+- title: Battery Safety
+  publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+  url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+  used_for: lithium pack charging, storage and damaged packs (rungs 2 and 4)
+- title: Mechanical Engineering field ladder, rungs 20, 25 and 35
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/mechanical-engineering/
+  used_for: calibrating the top rung to field rung 25 and keeping lithium charging with an adult until field rung 35
+- title: TeachEngineering K-12 engineering lessons
+  publisher: University of Colorado Boulder and partners
+  url: https://www.teachengineering.org/
+  used_for: gears, friction and testing one variable at a time (rungs 3 and 4)
+license: CC-BY-4.0
