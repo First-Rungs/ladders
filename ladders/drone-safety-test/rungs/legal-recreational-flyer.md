@@ -34,7 +34,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner flies for recreation the way the FAA's Exception for Recreational Flyers asks: TRUST certificate carried, the safety guidelines of an FAA-recognized community-based organization followed, the drone registered, marked and broadcasting Remote ID when it requires them (or flown at an FAA-Recognized Identification Area), the flight site checked for airspace, and the aircraft kept in sight and low. Joining a community-based organization such as the Academy of Model Aeronautics is not required, but its clubs offer flying sites and mentors. This meets the rules and test part of Drone Operations rung 15 and RC Aviation rung 20; the flying skill those rungs also ask for belongs to those ladders.
+The learner flies for recreation the way the FAA's Exception for Recreational Flyers asks: TRUST certificate carried and shown on request, the safety guidelines of an FAA-recognized community-based organization followed, the drone registered, marked with its registration number, proof of registration carried, and broadcasting Remote ID when it requires them (or flown at an FAA-Recognized Identification Area), the flight site checked for airspace, and the aircraft kept in sight (the flyer's own or a visual observer's beside them) and at or below 400 feet in uncontrolled airspace. Joining a community-based organization such as the Academy of Model Aeronautics is not required, but its clubs offer flying sites and mentors. This meets the rules and test part of Drone Operations rung 15 and RC Aviation rung 20; the flying skill those rungs also ask for belongs to those ladders.
 
 ## Evidence
 

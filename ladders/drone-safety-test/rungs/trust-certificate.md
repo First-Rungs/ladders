@@ -28,7 +28,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner passes The Recreational UAS Safety Test, the FAA's free online test for recreational flyers, given by an FAA-approved test administrator, and saves the completion certificate. US law requires it before any recreational flight. The test administrator does not keep a copy, so a lost certificate means taking the test again. A parent or guardian helps a young test-taker choose an administrator and complete any sign-up the administrator asks for.
+The learner passes The Recreational UAS Safety Test, the FAA's free online test for recreational flyers, given by an FAA-approved test administrator, and saves the completion certificate. US law requires it before any recreational flight, and the flyer carries the certificate (printed or on a phone) when flying and shows it to FAA or law enforcement officers who ask. The test administrator does not keep a copy, so a lost certificate means taking the test again. A parent or guardian helps a young test-taker choose an administrator and complete any sign-up the administrator asks for.
 
 ## Evidence
 
