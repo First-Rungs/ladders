@@ -1,0 +1,259 @@
+id: veterinary-medicine
+name: Veterinary Medicine
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Caring for the health of animals and, through them, of people, from gentle
+  care of a family pet, through volunteering, trained work as a veterinary
+  assistant and the veterinary technician credential, to master level: a
+  graduating veterinarian who meets the profession's day-one competencies, has
+  passed the licensing exam and is ready to practise.
+why_it_matters: >
+  Animals cannot say where it hurts, and the people who love them, farm them
+  or share diseases with them depend on someone who can find out. Veterinary
+  work joins science, skilled hands and care for both the animal and its
+  owner, and it starts with a young person who is kind to a pet and tells an
+  adult when something is wrong.
+scope: >
+  The health and welfare of animals as veterinarians and their teams care for
+  it: everyday pet care, how animal bodies work and fail, disease shared
+  between animals and people, the roles of veterinary assistants, credentialed
+  technicians and veterinarians, clinical reasoning, communication with owners,
+  public health and One Health. This ladder says what a learner can do and
+  points to the programs that teach it; it never teaches a clinical procedure,
+  restraint method, drug, dose, surgery or euthanasia. Hands-on work with other
+  people's animals in a veterinary setting starts at the rung 50 Safety Gate
+  and happens only as a trained assistant under a veterinarian, inside an
+  accredited program, or under the learner's own credential or license; each
+  state's veterinary board sets the rules, and learners never perform
+  euthanasia. Animal training, farm animal husbandry and horsemanship belong to
+  their own ladders, research biology to Biology, and human health to Nursing,
+  Medicine and Emergency Medical Services. Master level: rung 100 is a
+  graduating veterinarian (DVM or equivalent from an AVMA Council on
+  Education-accredited program, finished or in its final term) who meets the
+  AAVMC Competency-Based Veterinary Education (CBVE) competencies and has passed
+  the NAVLE. Because the veterinary license follows directly from that degree
+  and exam, the base license in the field's support role, the credentialed
+  veterinary technician (CVTEA-accredited program and VTNE), sits at 70 beside
+  admission to a DVM program; the preclinical veterinary sciences sit at 80
+  and clinical rotations at 90. Beyond 100 (a note, not a rung): independent
+  practice and practice ownership, internship and residency, board
+  certification by a specialty organization recognized by the AVMA American
+  Board of Veterinary Specialties, Veterinary Technician Specialist
+  credentials, and graduate degrees in public health or research.
+icon: veterinary-medicine
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Pets merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/pets/
+    note: Care of a pet over months and knowing its needs. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Dog Care merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/dog-care/
+    note: Care, training and health of a dog. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Veterinary Science, Level 1 (From Airedales to Zebras)
+    issuer: 4-H (Cooperative Extension)
+    rung: 20
+    url: https://4h.extension.wisc.edu/4h-resources/veterinary-science-project-curriculum/
+    note: First of three national 4-H Veterinary Science levels (animal basics, body systems, simple disease, careers). About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Veterinary Medicine merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/veterinary-medicine/
+    note: Career awareness across veterinary roles and a visit to a practice. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Animal Science merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/animal-science/
+    note: Livestock and animal health basics. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Veterinary Science, Level 2 (All Systems Go)
+    issuer: 4-H (Cooperative Extension)
+    rung: 30
+    url: https://4h.extension.wisc.edu/4h-resources/veterinary-science-project-curriculum/
+    note: Body systems in more depth, illness and veterinary careers. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Veterinary Science, Level 3 (On the Cutting Edge)
+    issuer: 4-H (Cooperative Extension)
+    rung: 40
+    url: https://4h.extension.wisc.edu/4h-resources/veterinary-science-project-curriculum/
+    note: The top 4-H Veterinary Science level. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Approved Veterinary Assistant (AVA)
+    issuer: NAVTA (National Association of Veterinary Technicians in America)
+    rung: 50
+    url: https://navta.net/veterinary-assistants/
+    note: Earned through a NAVTA-approved veterinary assistant program; some are run by high schools and technical centers. One route through the rung 50 Safety Gate; a practice's own documented training under its veterinarian also meets the gate. About this rung.
+  - credential: Veterinary Assistant, clinical track of the Veterinary Science Certificate Program
+    issuer: Texas A&M AgriLife Extension
+    rung: 50
+    url: https://aevm.tamu.edu/4-h-veterinary-science/high-school-curriculum-plan/
+    note: High school students earn the Veterinary Assistant title by finishing the coursework and a supervised clinical apprenticeship. One route through the rung 50 Safety Gate. About this rung.
+  - credential: FFA Veterinary Science Career Development Event
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/veterinary-science/
+    note: A team contest in veterinary knowledge, ethics and practical skills, judged by the contest. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Credentialed veterinary technician (registered, licensed or certified, by state) after the VTNE
+    issuer: State veterinary boards (VTNE by AAVSB)
+    rung: 70
+    url: https://www.aavsb.org/students-exams/veterinary-technician-national-exam/review-your-vtne-pathway/
+    note: The base license in the field's support role. Usually graduation from a CVTEA-accredited program (two-year associate or four-year bachelor's) and a passing VTNE; some states accept other pathways, which may limit where the technician can practise. Either this or DVM admission meets the rung's credential can-do.
+  - credential: Graduation from a CVTEA-accredited veterinary technology program
+    issuer: Colleges (accredited by the AVMA Committee on Veterinary Technician Education and Activities)
+    rung: 70
+    url: https://www.avma.org/education/center-for-veterinary-accreditation/cvtea-accreditation/cvtea-accredited-programs
+    note: The usual route to VTNE eligibility. About this rung.
+  - credential: Admission to an AVMA COE-accredited DVM program
+    issuer: Colleges of veterinary medicine
+    rung: 70
+    url: https://www.avma.org/education/accreditation-policies-and-procedures-avma-council-education-coe
+    note: Either this or the technician credential meets the rung's credential can-do. Most admitted students hold a bachelor's degree, prerequisite science courses and hours of supervised veterinary experience.
+  - credential: Doctor of Veterinary Medicine (or equivalent) from an AVMA COE-accredited program
+    issuer: Colleges of veterinary medicine (accredited by the AVMA Council on Education)
+    rung: 100
+    url: https://www.avma.org/education/accreditation-policies-and-procedures-avma-council-education-coe
+    note: Finished or in its final term. Required at this rung. COE Standard 11 asks programs to assess each graduate's clinical competencies for entry-level practice.
+  - credential: North American Veterinary Licensing Examination (NAVLE), passed
+    issuer: International Council for Veterinary Assessment
+    rung: 100
+    url: https://www.icva.net/navle/
+    note: Taken in the final year of the DVM program (fall or spring window); state boards add their own requirements, such as a jurisprudence exam, before granting a license. Required at this rung; the state license itself usually follows at graduation.
+sources:
+  - title: Competency-Based Veterinary Education (CBVE) 2.0
+    publisher: Association of American Veterinary Medical Colleges (AAVMC)
+    url: https://www.aavmc.org/wp-content/uploads/2024/04/AAVMC-CBVE-2.0_Final.pdf
+    used_for: defining rung 100 (nine domains and core competencies for every graduate; eight core Entrustable Professional Activities expected at graduation) and the clinical reasoning at 90; cited, never copied
+  - title: Competency-Based Veterinary Education, Entrustable Professional Activities
+    publisher: AAVMC
+    url: https://www.aavmc.org/resource/competency-based-veterinary-education-entrustable-professional-activities/
+    used_for: the EPA resources programs use to judge readiness (rungs 90 and 100)
+  - title: Collaborative development of core Entrustable Professional Activities for veterinary education
+    publisher: Journal of Veterinary Medical Education (PubMed record)
+    url: https://pubmed.ncbi.nlm.nih.gov/32427543/
+    used_for: how the core EPAs were developed (rung 90)
+  - title: Standard 11, Outcomes Assessment
+    publisher: AVMA Council on Education
+    url: https://www.avma.org/sites/default/files/resources/Standard_11_Outcomes_Assessment.pdf
+    used_for: the clinical competencies an accredited program assesses in each graduate for entry-level practice, and the NAVLE pass-rate expectation (rung 100)
+  - title: Accreditation policies and procedures of the AVMA Council on Education
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/education/accreditation-policies-and-procedures-avma-council-education-coe
+    used_for: DVM program accreditation (rungs 70 to 100)
+  - title: NAVLE
+    publisher: International Council for Veterinary Assessment
+    url: https://www.icva.net/navle/
+    used_for: the licensing exam at rung 100
+  - title: National and Wisconsin state licensing requirements
+    publisher: University of Wisconsin-Madison School of Veterinary Medicine
+    url: https://www.vetmed.wisc.edu/academics/dvm-program/dvm-student-resources#national-wi-state-licensing
+    used_for: when final-year students take the NAVLE and that states add their own exams (rung 100)
+  - title: Recommendations on the competencies of graduating veterinarians (Day 1 graduates)
+    publisher: World Organisation for Animal Health (WOAH)
+    url: https://www.woah.org/en/document/dayone-b-ang-vc/
+    used_for: international check on rung 100, especially public health and One Health
+  - title: Accrediting veterinary qualifications (RCVS Day One Competences)
+    publisher: Royal College of Veterinary Surgeons
+    url: https://www.rcvs.org.uk/about-us/what-we-do/accrediting-qualifications/accrediting-veterinary-qualifications
+    used_for: international check on rung 100 (UK day-one competences for new graduates)
+  - title: Veterinary specialties
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/education/veterinary-specialties
+    used_for: board certification past 100 (recognized specialty organizations)
+  - title: Review your VTNE pathway
+    publisher: American Association of Veterinary State Boards (AAVSB)
+    url: https://www.aavsb.org/students-exams/veterinary-technician-national-exam/review-your-vtne-pathway/
+    used_for: the technician credential at rung 70
+  - title: CVTEA accreditation policies and procedures
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/education/center-for-veterinary-accreditation/committee-veterinary-technician-education-activities/cvtea-accreditation-policies-and-procedures-operating-procedure
+    used_for: accreditation of veterinary technology programs (rung 70)
+  - title: What is the VTNE and why does it matter
+    publisher: Purdue University
+    url: https://vet.purdue.edu/vettech/articles/what-is-the-vtne-and-why-does-it-matter.php
+    used_for: the VTNE as the national technician exam (rung 70)
+  - title: How to prepare
+    publisher: AAVMC
+    url: https://www.aavmc.org/wp-content/uploads/2024/11/How-to-Prepare.pdf
+    used_for: animal, veterinary and research experience and pre-vet coursework (rungs 40 and 60)
+  - title: Pre-vet students
+    publisher: AAVMC
+    url: https://www.aavmc.org/pre-vet-students/
+    used_for: routes into veterinary school (rung 60)
+  - title: Veterinary assistants
+    publisher: NAVTA
+    url: https://navta.net/veterinary-assistants/
+    used_for: the Approved Veterinary Assistant designation (rung 50)
+  - title: Veterinary Science Certificate Program, high school curriculum
+    publisher: Texas A&M AgriLife Extension
+    url: https://aevm.tamu.edu/4-h-veterinary-science/high-school-curriculum-plan/
+    used_for: high school veterinary assistant title with a supervised clinical apprenticeship, and its One Health track (rungs 40 and 50)
+  - title: Veterinary Science Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/veterinary-science/
+    used_for: high school veterinary science contest (rung 50)
+  - title: Veterinary Science project curriculum
+    publisher: University of Wisconsin-Madison Division of Extension, 4-H
+    url: https://4h.extension.wisc.edu/4h-resources/veterinary-science-project-curriculum/
+    used_for: the three 4-H Veterinary Science levels (rungs 20 to 40)
+  - title: Veterinary Medicine, Pets, Dog Care and Animal Science merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/veterinary-medicine/
+    used_for: youth credentials at rungs 20 and 30; cited, never copied
+  - title: Vertebrate animal rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/vertebrate-animals/
+    used_for: prior review, limits on discomfort and no student euthanasia in student research (rung 60), as on Biology
+  - title: Animal welfare at WOAH (the Five Freedoms)
+    publisher: World Organisation for Animal Health
+    url: https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-welfare/
+    used_for: what an animal needs to live well (rungs 20 and 30)
+  - title: The 2020 Five Domains Model, including human-animal interactions in assessments of animal welfare
+    publisher: Animals (Mellor and others, open access)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7602120/
+    used_for: judging welfare by body, surroundings and mental state (rung 60)
+  - title: AVMA animal welfare principles
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/avma-policies/avma-animal-welfare-principles
+    used_for: welfare as part of every rung's heart facet
+  - title: Principles of Veterinary Medical Ethics
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/avma-policies/principles-veterinary-medical-ethics-avma
+    used_for: professional ethics (rung 70); cited, never copied
+  - title: Veterinarian's oath
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/avma-policies/veterinarians-oath
+    used_for: professional ethics (rung 70); cited, never copied
+  - title: AVMA Guidelines for the Euthanasia of Animals
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/avma-policies/avma-guidelines-euthanasia-animals
+    used_for: named as where euthanasia standards live (rungs 90 and 100); the ladder teaches nothing from it
+  - title: One Health
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/one-health
+    used_for: One Health at rungs 80 to 100
+  - title: Healthy Pets, Healthy People
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/
+    used_for: zoonoses, handwashing and Salmonella from reptiles and poultry (rungs 0 to 40)
+  - title: Rabies
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/rabies/
+    used_for: rabies awareness (rungs 0 to 50)
+  - title: What jobs are off-limits for youth (child labor rules)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth labor rules for paid work while a minor (rung 50)
+license: CC-BY-4.0
