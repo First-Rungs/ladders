@@ -1,0 +1,94 @@
+id: selling
+name: Selling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Selling honestly: from knowing a product well and telling the truth about
+  it, to listening before talking, answering concerns without pressure,
+  running a sales drive or fundraiser with full records and follow-up, and
+  selling online with a parent while judging every sales claim, including
+  AI-written copy, for honesty.
+why_it_matters: >
+  Every venture, cause and career depends on someone who can explain what
+  something is worth to the person who needs it. As AI writes more sales copy,
+  the human work that matters is listening, judging what is true and keeping
+  the buyer's trust.
+scope: >
+  Honest person-to-person selling: knowing the product, greeting and
+  listening, asking questions, matching benefits to what a buyer needs,
+  answering concerns, asking for the sale, accepting a no, follow-up and
+  service after the sale, selling for a cause or fundraiser under the
+  organization's rules, simple sales records and what they show, online
+  listings with a parent, and judging sales copy (including AI-written copy)
+  for honesty. Running a stand or small business of one's own (costs,
+  pricing, permits, profit) belongs to the Starting a Small Business skill
+  ladder; negotiation to the Negotiation skill ladder; marketing and sales as
+  careers to the Sales field ladder and Entrepreneurship. Food for sale
+  follows the Food Safety and Handling ladder. The ladder sets no sales target
+  and never recommends a product, platform or company.
+rungs:
+  - slug: knows-what-they-sell
+    name: Knows What They Sell
+  - slug: listens-first
+    name: Listens First
+  - slug: asks-and-accepts-the-answer
+    name: Asks and Accepts the Answer
+  - slug: runs-a-sales-drive
+    name: Runs a Sales Drive
+  - slug: sells-online-and-learns-from-results
+    name: Sells Online and Learns from Results
+counts_toward:
+  - ladder: entrepreneurship
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [entrepreneurship, sales]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Salesmanship merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/salesmanship
+    note: About the fourth rung (a sales plan, a presentation and one real sales project with a cost record). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: DECA Professional Selling event (competed)
+    issuer: DECA
+    rung: 5
+    url: https://www.decaplus.org/competitive-events/professional-selling
+    note: Readiness only; the event is a judged sales presentation backed by a marketing exam and sits above this ladder's top rung, toward the Sales field ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Salesmanship merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/salesmanship
+    used_for: youth source only (knowing the product, a sales plan, a presentation, a fundraiser or retail project with a cost record, follow-up); no wording or structure reused, never used as this ladder's title
+  - title: Professional Selling (competitive event)
+    publisher: DECA
+    url: https://www.decaplus.org/competitive-events/professional-selling
+    used_for: calibrating the top rung against a high school sales event (a researched customer, the selling process, a judge playing the buyer)
+  - title: Truth In Advertising
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/news-events/topics/truth-advertising
+    used_for: rungs 1 and 5 (claims must be honest, not misleading and backed by evidence); point only, restated in First Rungs' own words
+  - title: "Buyer's Remorse: The FTC's Cooling-Off Rule May Help"
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help
+    used_for: rung 4 head-2 (some sales made at a buyer's home can be cancelled within a few days); point only, no thresholds restated
+  - title: Selling stuff online? Here's how to avoid a scam
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam
+    used_for: rung 5 safety (fake payment notices, overpayment refunds and verification-code requests aimed at online sellers); point only, restated in First Rungs' own words
+  - title: JA Company Program
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-company-program
+    used_for: rungs 3 to 5 (a student-led company that meets a community need, with volunteer mentors)
+  - title: 4-H Consumer Education and Money Management project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    used_for: "rungs 1 and 2 (the buyer's side of a sale: wants versus needs, becoming an informed consumer)"
+license: CC-BY-4.0
