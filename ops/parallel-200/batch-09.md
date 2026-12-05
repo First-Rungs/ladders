@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `plumbing` Plumbing and Pipefitting (field, authored; Trades & making; parent of: plumbing-basics; youth sources: merit badge: Plumbing; **likely Safety Gate:** licensed trade; gas lines) — PR #218, review PASS WITH FIXES
 7. [x] `plumbing-basics` Plumbing Basics (skill, authored; Trades & making; counts toward: plumbing (this batch); youth sources: merit badge: Plumbing; **likely Safety Gate:** no gas lines) — PR #230, review PASS WITH FIXES
 8. [x] `bicycle-mechanics` Bicycle Mechanics (field, authored; Trades & making; parent of: bike-repair; youth sources: merit badge: Cycling) — PR #252, review PASS WITH FIXES
-9. [ ] `bike-repair` Bike Repair (skill, authored; Trades & making; counts toward: cycling, bicycle-mechanics (this batch); youth sources: merit badge: Cycling)
+9. [x] `bike-repair` Bike Repair (skill, authored; Trades & making; counts toward: cycling, bicycle-mechanics (this batch); youth sources: merit badge: Cycling) — PR #263, review PASS WITH FIXES
 10. [ ] `automotive-technology` Automotive Technology (field, authored; Trades & making; parent of: automotive-maintenance; youth sources: merit badge: Automotive Maintenance; **likely Safety Gate:** lifts, jacks, batteries)
 11. [ ] `automotive-maintenance` Car Care and Maintenance (skill, authored; Trades & making; counts toward: automotive-technology (this batch); youth sources: merit badge: Automotive Maintenance; **likely Safety Gate:** jack stands, hot engines)
 12. [ ] `occupational-safety` Occupational Safety (field, authored; Leadership & service; parent of: safe-driving, osha-10; youth sources: merit badge: Safety; **likely Safety Gate:** workplace hazards)
@@ -47,6 +47,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Bicycle Mechanics (draft, field ladder, PR #252): rung 35 customer bikes and shop tools; e-bike batteries at 50; pressurized suspension at 70.** Through rung 30 the learner works on home and practice bikes; an adult checks every wheel, seatpost, brake, shifting and torque job before anyone rides, and test rides happen in a car-free lot. Rung 35 is a finer rung: a qualified mechanic checks every brake, steering, wheel and torque job the learner does until several bikes in a row pass without a safety fault, then signs off; until rung 50 a qualified mechanic still checks every bike going back to a rider. A mentor or qualified adult watches the learner at the bench grinder and shop compressor several times before solo use (eye protection, guard and rest set, no gloves at the wheel, regulator set to the tire's range, nozzle never at anyone); solvent labels and data sheets read, parts washer after watched use; e-bikes only with the battery out, removed and refitted by a qualified mechanic; road test rides only for learners signed off on Cycling 35, on routes the shop allows. Rung 50: e-bike batteries follow the Robotics 35 pattern (removal, charging, storage and inspection watched several times; maker's charger only, never charging unattended; damaged packs to a fire-safe spot and a recycler); packs and motor housings are never opened at any rung. Rung 70: air springs fully released before opening, a qualified suspension mechanic watches several services first, nitrogen-charged dampers go to the maker. Also: brake fluids never mixed, gloves and glasses (40); youth-protection when training minors, the leader's shop safety program (80 to 100). Federal youth-labor notes (powered machines including bench grinders, driving, exemptions for registered apprentices and student-learners) on 35, 50, 60 and 90. Options: (a) approve as written; (b) keep the qualified mechanic's second check on every customer bike for as long as the learner is a minor; (c) split the grinder, compressor and solvent sign-off into its own gate. Recommendation: (a); the main risk is a rider hurt by a bad brake or wheel, which the second check until 50 covers; (b) is a fine stricter choice for youth programs. Independent Review agrees. Pattern: Carpentry 15/35 and Woodturning for the grinder, Cycling 35 for road test rides, Robotics 35 for batteries.
 
+- **Bike Repair (draft, skill ladder, PR #263): no new gate.** Safety entries reuse Bicycle Mechanics rungs 0 to 30 (home and practice bikes only; an adult checks every brake, wheel, seatpost and torque job before anyone rides; test rides in a car-free lot; road riding follows Cycling 35; an adult removes any e-bike battery first; degreasers used by an adult). Ruled with the Bicycle Mechanics gate.
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
@@ -67,6 +69,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - Bicycle Mechanics: ICON-MAP row `bicycle-mechanics,bicycle-mechanics`. Cycling already lists it in `feeds`. Calibration for the coordinator: Cycling places mechanic jobs and the shared credentials about one rung higher (merit badge 30 vs 20, UBI Certified Bicycle Technician 70 vs 60, UBI advanced certificates 90 vs 70); this ladder's placement fits the trades. Cycling also puts UBI advanced certificates at 90 but its own suspension can-do at 80; a Cycling minor version could move that row. institutions.csv if missing: Professional Bicycle Mechanics Association, UCI World Cycling Centre, Bike New York, Bike Works.
 
+- Bike Repair: ICON-MAP row `bike-repair,bicycle-mechanics`. The catalog row lists `bicycle-mechanics;cycling` as parents; Cycling is left out because no Cycling rung is fully met (riding can-dos). A Cycling minor version could accept Bike Repair rungs 2 to 4 as evidence for its maintenance can-dos. institutions.csv: League of American Bicyclists if missing.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -86,3 +90,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - plumbing-basics: PR #230, PASS WITH FIXES, 4 drafting fetches, 5 review fetches.
 
 - bicycle-mechanics: PR #252, PASS WITH FIXES, 13 drafting fetches, about 8 review fetches.
+
+- bike-repair: PR #263, PASS WITH FIXES, 4 drafting fetches, 5 review fetches.
