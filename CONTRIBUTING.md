@@ -58,6 +58,10 @@ Every pull request runs `npm run check`. It checks the file format, that field l
 - **Lazy consensus for small fixes:** a small fix (a typo, a broken link, a wording fix) with no objection after **7 days** may be merged by any maintainer.
 - **Disputes** that maintainers cannot settle go to the steering group (see [GOVERNANCE.md](GOVERNANCE.md)), whose decision is final.
 
+## Becoming a maintainer
+
+Contributors who work at the top of a field can become its maintainers. The criteria, steps, consent to be listed and duties are in [docs/MAINTAINERS.md](docs/MAINTAINERS.md).
+
 ## Credit
 
 Everyone who contributes can be listed by name in the ladder's `contributors_and_reviewers`. Sponsors are credited and labelled, and never control content.

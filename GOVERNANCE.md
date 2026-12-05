@@ -5,6 +5,7 @@ First Rungs is run in the open by the people who maintain its ladders.
 ## Maintainers
 
 - Each field has **2 to 3 maintainers** who are peers: no one maintainer outranks another.
+- The path from contributor to maintainer (criteria, steps, consent to be listed and duties) is set out in [docs/MAINTAINERS.md](docs/MAINTAINERS.md).
 - New maintainers are **added by vote** of that field's current maintainers (a simple majority), after a nomination through the "Nominate an expert" form or a maintainer's suggestion. Where a field has no maintainers yet, the steering group adds the first ones.
 - Maintainers review and merge changes under the rules in [CONTRIBUTING.md](CONTRIBUTING.md), keep their ladders accurate and safe, and welcome new contributors.
 - The full list is in [firstrungs.org/maintainers](https://firstrungs.org/maintainers) and in each ladder's `maintainers` field.
