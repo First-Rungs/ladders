@@ -10,8 +10,8 @@ can_dos:
   mentor_check: Name a question about a person and ask which record might answer it.
 - id: record-research-1-hands-1
   facet: hands
-  text: Can search an indexed online collection for a named relative or local person, find the record, and save the image with a note of where it came from.
-  mentor_check: Ask them to find the saved record again from their note.
+  text: Can search an indexed online collection for a named relative or local person, check the index entry against the record image, and save the image with a note of where it came from.
+  mentor_check: Ask them to show where the index and the image differ, if they do, and to find the saved record again from their note.
 - id: record-research-1-hands-2
   facet: hands
   text: Can read a census or certificate entry and list every fact it gives about each person on it.

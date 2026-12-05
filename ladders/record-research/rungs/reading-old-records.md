@@ -8,6 +8,10 @@ can_dos:
   facet: head
   text: Can say who created a record, why, when, and how the informant knew what they reported, and use that to judge each fact in it.
   mentor_check: Point to a fact on a death certificate and ask who supplied it and how they knew.
+- id: record-research-2-head-2
+  facet: head
+  text: Can explain what was happening in the place and time a record was made, such as a war, an epidemic, a new law or a border change, and how that helps explain what the record says or leaves out.
+  mentor_check: Hand them a record they have used and ask what was going on when it was made and why it matters for reading it.
 - id: record-research-2-hands-1
   facet: hands
   text: Can transcribe an old handwritten record word for word, marking what cannot be read, and then abstract every name, date, place and relationship.

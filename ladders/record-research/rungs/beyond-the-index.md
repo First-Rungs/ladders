@@ -14,9 +14,13 @@ can_dos:
   mentor_check: Ask which unindexed records they searched and what they found.
 - id: record-research-3-hands-2
   facet: hands
-  text: Can keep a research log that records every search, including those that found nothing, and use neighbours, witnesses and associates to trace a person who has gone missing from the records.
-  mentor_check: Read the log and ask how a neighbour helped.
+  text: Can keep a research log that records every search, including those that found nothing, so no search is repeated by mistake.
+  mentor_check: Read the log for searches that found nothing.
 - id: record-research-3-hands-3
+  facet: hands
+  text: Can use neighbours, witnesses and associates named in records to trace a person who has gone missing from the records.
+  mentor_check: Ask how a neighbour, witness or associate led them to the person.
+- id: record-research-3-hands-4
   facet: hands
   text: Can request a record from, or visit, a library, archive, courthouse or historical society, and follow its rules for handling and copying.
   mentor_check: Ask how they requested or visited and what rules they followed.

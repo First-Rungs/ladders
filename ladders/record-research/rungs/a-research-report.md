@@ -18,8 +18,12 @@ can_dos:
   mentor_check: Pick two citations at random and find the records from them.
 - id: record-research-4-heart-1
   facet: heart
-  text: Can welcome another researcher's checking and change the conclusion if new evidence goes against it.
-  mentor_check: Ask about a time someone questioned their work and what happened.
+  text: Can welcome another researcher's checking and change the conclusion if new evidence goes against it, including undoing their own earlier work.
+  mentor_check: Ask about a time someone questioned their work or new evidence changed it, and what they did.
+- id: record-research-4-heart-2
+  facet: heart
+  text: Can describe the people in the records as they saw their own world, in the terms of their time and place, before judging them by today's ideas.
+  mentor_check: Ask how a person in their report saw their own situation, and listen for whether they explain before they judge.
 prerequisites:
 - ladder: record-research
   rung: beyond-the-index
@@ -65,4 +69,4 @@ A written research report with full citations, checked by a mentor or genealogic
 
 ## Not yet
 
-Reaches a conclusion from one record; ignores the record that disagrees; cites "Ancestry" or "the internet" instead of the record.
+Reaches a conclusion from one record; ignores the record that disagrees; cites a website's name or "online" instead of the record itself.
