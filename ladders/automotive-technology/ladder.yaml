@@ -1,0 +1,179 @@
+id: automotive-technology
+name: Automotive Technology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: automotive-technology
+summary: >
+  Keeping cars and light trucks safe and running as a trade: from naming the
+  parts and checking tires and fluids, through wheel changes, oil services and
+  battery work behind Safety Gates, shop work on a lift and a first job, to
+  master technician skill: diagnosing any system on any car, hybrid and
+  electric cars included, leading a shop's technical work and training the
+  technicians who come next.
+why_it_matters: >
+  Families, workers and emergency services depend on cars that start, steer and
+  stop, and shops need technicians they can trust with brakes, electronics and
+  high-voltage systems. Scan tools and AI assistants now suggest many
+  diagnoses, so the technicians who climb are the ones who can test, judge
+  those suggestions, do careful hands-on work and teach it.
+scope: >
+  The automotive service technician's trade for cars and light trucks:
+  maintenance and inspection, tires and wheels, brakes, suspension and
+  steering, electrical and electronic systems, engine repair and performance,
+  drivetrains, heating and air conditioning, driver-assistance systems,
+  hybrid and electric vehicle service, diagnosis, customer communication and
+  leading a shop. Collision repair and refinishing, medium and heavy trucks,
+  diesel and small engines, and motorsport engineering share the
+  foundations but are their own trades; farm equipment belongs to Farm
+  Mechanics, and driving itself to a safe driving ladder. Car Care and
+  Maintenance (skill ladder) counts toward the lower rungs once drafted.
+  Rungs 0 to 30 are home and practice work with an adult close by; rung 15
+  (jacks and jack stands) and rung 25 (12-volt batteries and jump-starting)
+  are finer Safety Gates; rung 35 is the gate for vehicle lifts and shop
+  tools in a school or training shop; rung 45 is the gate for customer cars,
+  youth-labor rules and refrigerant, after the pattern of Electrical Trade
+  rung 45. Hybrid and electric high-voltage systems (orange cables, battery
+  packs, inverters, service disconnects) are never touched below rung 80,
+  where an employer must first make the technician a qualified person; no
+  rung teaches work on an energized high-voltage system or opening a battery
+  pack. Refrigerant is handled only with EPA Section 609 certification. Test
+  drives need a driver's license, and minors generally may not drive on
+  public roads as part of a job. Federal and state youth-labor rules apply on
+  every rung that involves paid shop work.
+  Placement: there is no state license for automotive technicians in most of
+  the United States, so the top is anchored on ASE certification and
+  accredited training, matched to the other trade ladders: rung 50 is a
+  graduate of an accredited maintenance and light repair program ready for a
+  first job, 80 is journey level (ASE Master Automobile Technician, a
+  completed apprenticeship or manufacturer program), 90 leads a shop's
+  hardest diagnosis as foreman, and 100 is master technician skill.
+  Beyond 100 (a note, not a rung): service manager or shop owner, automotive
+  instructor, manufacturer field engineer, and automotive engineering.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [automotive-maintenance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Automotive Maintenance merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/automotive-maintenance/
+    note: About this rung for its knowledge of the car's systems, dashboard and maintenance; its hands-on options (changing a tire with the car's jack, an oil and filter change) sit at rungs 15 and 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 45
+    url: https://www.osha.gov/training/outreach
+    note: Supporting evidence for the customer-car Safety Gate; the card alone does not open the gate. Proposal until a maintainer confirms.
+  - credential: ASE Entry-Level Certification (Automobile tests)
+    issuer: ASE Education Foundation
+    rung: 50
+    url: https://www.aseeducationfoundation.org/schools/entry-level/
+    note: About this rung for a student who passes Maintenance and Light Repair and two or more system tests; a single test shows readiness for rung 40 work in that area. Passing eight Entry-Level tests at an accredited program plus eligible work experience leads to the G1 at rung 60. Proposal until the issuer or a maintainer confirms.
+  - credential: Graduate of an ASE-accredited Maintenance and Light Repair (MLR) program
+    issuer: ASE Education Foundation (accreditation)
+    rung: 50
+    url: https://www.aseeducationfoundation.org/wp-content/uploads/Automobile-Program-Standards.pdf
+    note: About this rung (MLR, at least 540 hours of class and shop instruction). An Automobile Service Technology (AST, 840 hours) graduate maps to about rung 60, and a Master Automobile Service Technology (MAST, 1,200 hours) graduate with work experience toward rung 70. Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Automotive Service Technology (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a high school competitor; a national medalist shows some rung 60 work. The contest page could not be opened, so its stations are not described here. Proposal until the issuer or a maintainer confirms.
+  - credential: ASE G1 Maintenance and Light Repair certification
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 60
+    url: https://www.ase.com/tests
+    note: About this rung. Certification needs a test and work experience (one year; students at an accredited program who pass eight Entry-Level tests get six months' credit toward it, per the ASE Education Foundation Entry-Level page); ASE credentials are valid for five years. Proposal until the issuer or a maintainer confirms.
+  - credential: Section 609 motor vehicle air-conditioning technician certification
+    issuer: EPA-approved training and testing programs (U.S. Environmental Protection Agency)
+    rung: 60
+    url: https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs
+    note: Required before anyone services motor vehicle air conditioning for pay; the rung 45 Safety Gate requires it before the learner touches any refrigerant. Mapped to rung 60, where air-conditioning service is a can-do; a learner may earn it earlier. Proposal until a maintainer confirms.
+  - credential: ASE A-series certifications in several areas (A1 to A9)
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 70
+    url: https://www.ase.com/tests
+    note: About this rung for a technician certified in several areas such as brakes (A5), suspension and steering (A4), electrical (A6) and engine performance (A8). Repair technician certifications need one to three years of work experience depending on the test. Proposal until the issuer or a maintainer confirms.
+  - credential: ASE Master Automobile Technician (A1 to A8)
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 80
+    url: https://ase.com/tests/a1-a9/
+    note: Journey level, matched to the completed apprenticeship on the other trade ladders. ASE's A1 to A9 page states that technicians certified in A1 to A8 are recognized as Master Automobile Technicians and that A9 (light vehicle diesel) is not required. ASE uses "Master" for this journey-level status; the ladder's own master level is rung 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Completed registered apprenticeship, automotive service technician
+    issuer: U.S. Department of Labor or a state apprenticeship agency
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung, as on Carpentry, Electrical Trade and Plumbing. Manufacturer programs (such as Toyota T-TEN, Ford ASSET and GM ASEP) completed with dealer experience also sit near here; their pages were not opened for this draft. Proposal until a maintainer confirms.
+  - credential: ASE L1 Advanced Engine Performance Specialist
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 90
+    url: https://www.ase.com/tests
+    note: About this rung, with L3. Proposal until the issuer or a maintainer confirms.
+  - credential: ASE L3 Light Duty Hybrid/Electric Vehicle Specialist
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 90
+    url: https://www.ase.com/tests
+    note: About this rung. It does not by itself make a technician a qualified person for high-voltage work; the employer does that (rung 80 Safety Gate). Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Automotive Service Technicians and Mechanics (49-3023.00)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/49-3023.00
+    used_for: scope of the occupation (inspection checklists, testing and adjusting to maker specifications, routine maintenance, alignment); Job Zone 3 with one to two years of training; ASE and the ASE Education Foundation as certifying bodies; rungs 50 to 80
+  - title: Automotive Service Technicians and Mechanics (Occupational Outlook Handbook)
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm
+    used_for: routes into the trade (high school and post-secondary programs, manufacturer and dealer programs, trainee and apprenticeship routes), EPA refrigerant certification, shop hazards and high-voltage rules; rungs 45 to 80
+  - title: ASE certification tests (A series, L1, L3, Entry-Level)
+    publisher: National Institute for Automotive Service Excellence (ASE)
+    url: https://www.ase.com/tests
+    used_for: rungs 60 to 100 (A1 to A9, L1 Advanced Engine Performance, L3 Light Duty Hybrid/Electric Vehicle)
+  - title: A1 to A9 Automobile and Light Truck certification tests
+    publisher: National Institute for Automotive Service Excellence (ASE)
+    url: https://ase.com/tests/a1-a9/
+    used_for: rung 80 (Master Automobile Technician status means certification in A1 to A8; A9 not required); test names at rung 70
+  - title: Work experience requirements
+    publisher: National Institute for Automotive Service Excellence (ASE)
+    url: https://ase.com/tests/work-experience
+    used_for: rungs 60 to 80 (one to three years of experience for repair technician certification; tests may be taken before the experience; credentials valid five years)
+  - title: Entry-Level Certification
+    publisher: ASE Education Foundation
+    url: https://www.aseeducationfoundation.org/schools/entry-level/
+    used_for: rung 50 (student tests in maintenance and light repair and the system areas; a path to G1 with six months' credit)
+  - title: Automobile Program Standards (tools, equipment and tasks; released 2026)
+    publisher: ASE Education Foundation
+    url: https://www.aseeducationfoundation.org/wp-content/uploads/Automobile-Program-Standards.pdf
+    used_for: rungs 35 to 70 (MLR, AST and MAST program levels and hours; foundational safety tasks including jack stands, lifts and xEV safety; safety instruction and a safety test before shop work; eight technical task areas)
+  - title: Accreditation process
+    publisher: ASE Education Foundation
+    url: https://www.aseeducationfoundation.org/schools/accreditation-process/
+    used_for: rung 50 (accredited secondary and post-secondary programs; current program standards)
+  - title: Automotive Maintenance merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/automotive-maintenance/
+    used_for: rungs 0 to 30 (dashboard lights, the car's systems, tire change with the car's jack, oil change and disposal, comparing vehicle costs, careers); no wording reused
+  - title: Section 609 technician training and certification programs
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs
+    used_for: refrigerant rule at rung 45 and the air-conditioning can-do at rung 60
+  - title: Child labor provisions for nonagricultural occupations (Fact Sheet 43)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: youth-labor notes from rung 35 (power-driven hoists, with garage and service-station car lifts excluded; driving on public roads; the narrow apprentice and student-learner exemptions)
+  - title: 29 CFR 570.34, occupations permitted for younger minors
+    publisher: U.S. Government Publishing Office (eCFR)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.34
+    used_for: youth-labor notes from rung 35 (service-station work limited to fuel, courtesy service and hand washing, excluding pits, racks, lifting apparatus and tires on rims with removable retaining rings)
+  - title: Jobs off limits for youth (YouthRules)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes from rung 35 (reused from reviewed ladders)
+license: CC-BY-4.0
