@@ -26,7 +26,7 @@ scope: >
   rungs 10 to 15), Soldering (about rung 20), Morse Code and Signals, Amateur
   Radio, RC Aircraft Building and Robot Building (about rungs 20 to 30) count
   toward the lower rungs once drafted.
-  Finer rungs 5, 15 and 25 split the early steps, where most learners are.
+  Finer rungs 5, 15, 25 and 35 split the early steps, where most learners are.
   Safety Gates: rung 20 for soldering heat, fumes and solder; rung 25 for
   lithium battery packs (both the Robotics rung 35 pattern); rung 45 for
   mains (wall) voltage (the Electrical Trade rung 45 pattern). Below rung 45
@@ -44,7 +44,7 @@ scope: >
   doctoral research that sets a specialty's direction, chief engineer for
   electronic products used at scale, and writing the standards others build
   to.
-rungs: [0, 5, 10, 15, 20, 25, 30, 40, 45, 50, 60, 70, 80, 90, 100]
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
 contributors_and_reviewers:
