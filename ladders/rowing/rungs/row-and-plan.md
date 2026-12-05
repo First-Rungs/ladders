@@ -14,12 +14,12 @@ can_dos:
   mentor_check: Ask who gives way in two common meeting situations, where the rules are posted and why the rower looks around.
 - id: rowing-3-hands-1
   facet: hands
-  text: Can help a passenger board, sit and unload with the weight kept low and centred, then row the passenger and gear a short course on calm water so the boat stays level.
+  text: Can help a passenger board, sit and unload with the weight kept low and centred, then, as the only rower, row the passenger and gear through a short course on calm water (straight line, turn, back up and stop) so the boat stays level.
   mentor_check: Watch the boarding, the loading and the course; look at the boat from the side and end to see whether it floats level.
 - id: rowing-3-hands-2
   facet: hands
-  text: Can take part in a guided swamped-boat drill, staying with the boat and moving to safety as the instructor teaches.
-  mentor_check: The instructor beside the boat watches the drill and records how the learner handled it.
+  text: Can get back into a swamped rowboat from deep water and make headway with it, with a partner and rescuers alongside, in the swamped-boat drill taught in a certified course, staying with the boat and listening to the instructor throughout.
+  mentor_check: The certified instructor beside the boat watches the drill and records whether the learner stayed with the boat, stayed calm, listened and got back in as taught.
 - id: rowing-3-hands-3
   facet: hands
   text: Can row a group day trip of a few hours in a fastened life jacket, carrying water, food, warm layers, a whistle and a first aid kit, staying with the group and rowing straight, turning, backing up and stopping as the leader asks.
@@ -40,7 +40,7 @@ safety:
 - can_do: rowing-3-hands-1
   why: Passengers board and sit only as the adult in charge directs, in fastened life jackets, on calm water, with no more people or gear than the boat is rated for.
 - can_do: rowing-3-hands-2
-  why: 'Safety Gate: the guided swamped-boat drill runs only with a certified instructor beside the boat, a rescue boat or lifeguard ready, warm calm water and fastened life jackets, and only after the Swimming ladder''s Deep-Water Swimmer rung. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.'
+  why: 'Safety Gate: the swamped-boat drill runs only in a certified course, with a certified instructor beside the boat, a rescue boat or lifeguard ready, warm calm water and fastened life jackets, and only after the Swimming ladder''s Deep-Water Swimmer rung. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.'
 - can_do: rowing-3-hands-3
   why: Day trips only on sheltered water, with qualified adult leaders in charge, life jackets fastened, a shore contact told the plan and a rule that no boat goes alone. Cold water and wind can turn a short trip dangerous. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.
 credentials: []
@@ -65,11 +65,11 @@ ways_to_learn:
 
 ## Summary
 
-The learner writes a trip plan, knows who gives way near larger boats, rows a passenger, takes part in a guided swamped-boat drill and rows a group day trip of a few hours on sheltered water, with qualified adult leaders in charge.
+The learner writes a trip plan, knows who gives way near larger boats, rows a passenger, gets back into a swamped rowboat in a certified course's drill and rows a group day trip of a few hours on sheltered water, with qualified adult leaders in charge.
 
 ## What it looks like
 
-On a bay, the learner shows the leader a written plan with launch, route, turnaround and a shore contact. The learner helps a passenger step aboard, rows a short course with the boat level, then rows with the group for a few hours, keeping the slowest boat in view. In a drill with an instructor beside the boat, the learner stays with it and moves to safety as taught.
+On a bay, the learner shows the leader a written plan with launch, route, turnaround and a shore contact. The learner helps a passenger step aboard, rows a short course with the boat level, then rows with the group for a few hours, keeping the slowest boat in view. In a course drill in deep, guarded water, with a partner, rescuers and an instructor beside the boat, the learner stays with the swamped boat, gets back in and makes headway as taught.
 
 ## Evidence
 
@@ -86,13 +86,13 @@ Water skills are checked by a certified rowing or paddling instructor, coach or 
 - `rowing-3-head-1`: Read the written plan and ask what would make the group change it.
 - `rowing-3-head-2`: Ask who gives way in two common meeting situations, where the rules are posted and why the rower looks around.
 - `rowing-3-hands-1`: Watch the boarding, the loading and the course; look at the boat from the side and end to see whether it floats level.
-- `rowing-3-hands-2`: The instructor beside the boat watches the drill and records how the learner handled it.
+- `rowing-3-hands-2`: The certified instructor beside the boat watches the drill and records whether the learner stayed with the boat, stayed calm, listened and got back in as taught.
 - `rowing-3-hands-3`: The leader reviews the kit before launch and notes the rower's pace, course and position during the trip.
 - `rowing-3-heart-1`: Ask the group leader and the slowest rower how the learner treated them.
 
 ## Safety
 
-Day trips and drills only on sheltered water, with qualified adult leaders or a certified instructor in charge, life jackets fastened, a shore contact told the plan and a rule that no boat goes alone. The guided swamped-boat drill needs a certified instructor beside the boat and a rescue boat or lifeguard ready. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in. The learner needs the Swimming ladder's Deep-Water Swimmer rung before this rung.
+Day trips and drills only on sheltered water, with qualified adult leaders or a certified instructor in charge, life jackets fastened, a shore contact told the plan and a rule that no boat goes alone. The swamped-boat drill runs only in a certified course, with a certified instructor beside the boat and a rescue boat or lifeguard ready. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in. The learner needs the Swimming ladder's Deep-Water Swimmer rung before this rung.
 
 ## Credentials
 

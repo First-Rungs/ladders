@@ -18,6 +18,8 @@
 
 **Link checks.** Scripted curl is refused by this session's proxy, so no link was status-checked. The USCG life jacket page and the Red Cross YouTube channel are reused unchanged from live ladders. The US Rowing pages used in ways_to_learn were opened through WebFetch.
 
+**Review note (Independent Review).** The claim of Paddlesports 25 is kept, and the rungs were changed so the top genuinely meets 25 and the rungs below it in rowing terms, as Canoeing and Kayaking meet 20 in their own craft: `rowing-3-hands-2` is now the deep-water swamped-boat re-entry drill with a partner and rescuers in a certified course (Paddlesports 15 hands 1 and 3, 20 hands 2; it is also the Rowing merit badge's swamped-boat requirement); `rowing-3-hands-1` is a solo-rower course with a passenger (15 hands 2); `rowing-4-head-2` adds Safety Afloat or an equivalent (15 head 1); `rowing-4-head-3` adds the order of help (20 heads 1 and 2); `rowing-4-hands-2` is now a practice rescue-bag or throw-line throw (20 hands 3), replacing a conditional club-drill can-do whose gate moved to `rowing-4-hands-1`; `rowing-4-heart-1` adds noticing a cold or tired crew mate (20 heart 1). The US Rowing Safety Guidelines PDF (linked from usrowing.org/about-safety) was opened in review: clubs run a supervised swim test with a lifeguard, rowers stay with a flipped boat, and launches carry a throwable device; rung 4 now names the club's swim test without stating any standard.
+
 ## Sources opened
 - Scouting America, Rowing merit badge: https://www.scouting.org/merit-badges/rowing/
 - US Rowing, Safety resources: https://usrowing.org/about-safety

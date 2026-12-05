@@ -57,7 +57,7 @@ The learner knows the parts of a rowboat and its oars, can fit a life jacket and
 
 ## What it looks like
 
-At a boathouse dock, the learner names the stern, seat and oarlock, puts on a life jacket that an adult then tugs at the shoulders, and carries the oars down with both blades pointing up. Asked about a warm, still afternoon, the learner still says the life jacket stays on.
+At a boathouse dock, the learner names the stern, seat and oarlock, puts on a life jacket that an adult then tugs at the shoulders, and carries the oars down with the blades kept clear of other people. Asked about a warm, still afternoon, the learner still says the life jacket stays on.
 
 ## Evidence
 
