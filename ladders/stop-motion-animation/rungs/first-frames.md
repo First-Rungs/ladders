@@ -37,7 +37,7 @@ credentials: []
 ways_to_learn:
   - kind: tool
     title: Stop Motion Studio (app for stop-motion films)
-    url: https://www.cateater.com/
+    url: https://www.stopmotionstudio.com/
     sponsor: false
   - kind: video
     title: Learn how to animate at home (British Film Institute video tutorials)

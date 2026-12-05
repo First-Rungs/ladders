@@ -14,7 +14,7 @@ can_dos:
     mentor_check: Ask which automatic tools they tried, what they kept or removed and why, and which parts of the film are their own work.
   - id: stop-motion-animation-5-hands-1
     facet: hands
-    text: Can animate a short lip-sync shot, swapping replacement mouths or a set of cutout mouths so they match a recorded line.
+    text: Can animate a short lip-sync shot of one recorded line, swapping a small set of replacement clay or cutout mouths, such as closed, open and round, so they match the words.
     mentor_check: Play the shot with sound, then without, and ask which mouth goes with which sound.
   - id: stop-motion-animation-5-hands-2
     facet: hands
@@ -31,6 +31,8 @@ can_dos:
 prerequisites: [{ladder: stop-motion-animation, rung: scenes-and-sound}]
 next: [{ladder: animation, rung: 15}, {ladder: filmmaking, rung: 30}]
 safety:
+  - can_do: stop-motion-animation-5-hands-1
+    why: Dialogue recorded from other people is used only with their permission; recordings of a minor are not posted online without a parent.
   - can_do: stop-motion-animation-5-heart-1
     why: If the short is shared online, a parent sets up and controls the account, the learner shares no full name, school or location, and comments are off or watched by the parent.
 credentials: []
@@ -53,7 +55,7 @@ ways_to_learn:
     sponsor: false
   - kind: tool
     title: Stop Motion Studio (app for stop-motion films)
-    url: https://www.cateater.com/
+    url: https://www.stopmotionstudio.com/
     sponsor: false
   - kind: website
     title: Digital citizenship lessons (Common Sense Education)
@@ -74,6 +76,7 @@ A finished short with credits, its plan and storyboard, and the mouth set (mento
 The short stops instead of ending; mouths do not match the words; hands or shadows flash into frames; music drowns the voice; credits are missing or leave out the music; keeps an automatic effect without asking whether it helps; argues with the audience.
 
 ## Safety
+- `stop-motion-animation-5-hands-1`: Dialogue recorded from other people is used only with their permission; recordings of a minor are not posted online without a parent.
 - `stop-motion-animation-5-heart-1`: If the short is shared online, a parent sets up and controls the account, the learner shares no full name, school or location, and comments are off or watched by the parent.
 
 ## Credentials

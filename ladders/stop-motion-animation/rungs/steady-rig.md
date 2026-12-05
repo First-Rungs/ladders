@@ -28,12 +28,14 @@ prerequisites: [{ladder: stop-motion-animation, rung: first-frames}]
 next: [{ladder: stop-motion-animation, rung: puppets-and-motion}]
 safety:
   - can_do: stop-motion-animation-2-hands-1
-    why: Stop-motion sets are often lit with desk lamps, which can get hot. The learner uses cool-running LED lamps where possible, keeps paper and fabric away from bulbs and lets lamps cool before moving them; an adult checks the set-up first. A parent agrees how long a session lasts, and the learner takes breaks to stand, stretch and look into the distance.
+    why: Stop-motion sets are often lit with desk lamps, which can get hot. The learner uses cool-running LED lamps where possible, keeps paper and fabric away from bulbs and lets lamps cool before moving them; an adult checks the set-up first.
+  - can_do: stop-motion-animation-2-hands-2
+    why: Screen time adds up quickly in frame-by-frame work. A parent agrees how long a session lasts, and the learner takes breaks to stand, stretch and look into the distance.
 credentials: []
 ways_to_learn:
   - kind: tool
     title: Stop Motion Studio (app for stop-motion films)
-    url: https://www.cateater.com/
+    url: https://www.stopmotionstudio.com/
     sponsor: false
   - kind: video
     title: Learn how to animate at home (British Film Institute video tutorials)
@@ -62,7 +64,8 @@ A bouncing-ball clip with no camera shift or flicker, and a photo of the rig (pa
 The camera is hand-held or bumped between frames; daylight from a window makes the clip flicker; every move is the same distance apart, so the ball floats; does not use onion skin; leaves the clip half done.
 
 ## Safety
-- `stop-motion-animation-2-hands-1`: Stop-motion sets are often lit with desk lamps, which can get hot. The learner uses cool-running LED lamps where possible, keeps paper and fabric away from bulbs and lets lamps cool before moving them; an adult checks the set-up first. A parent agrees how long a session lasts, and the learner takes breaks to stand, stretch and look into the distance.
+- `stop-motion-animation-2-hands-1`: Stop-motion sets are often lit with desk lamps, which can get hot. The learner uses cool-running LED lamps where possible, keeps paper and fabric away from bulbs and lets lamps cool before moving them; an adult checks the set-up first.
+- `stop-motion-animation-2-hands-2`: Screen time adds up quickly in frame-by-frame work. A parent agrees how long a session lasts, and the learner takes breaks to stand, stretch and look into the distance.
 
 ## Credentials
 None mapped to this rung.

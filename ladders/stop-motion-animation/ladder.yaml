@@ -33,7 +33,9 @@ scope: >
   toward Animation rung 10 and Filmmaking rung 20. Its top rung also meets
   every can-do of Animation 15, 20 and 25 except one (animation-15-hands-2, a
   timed scene in Scratch or ScratchJr), which a learner climbs on the field
-  ladder.
+  ladder. The lip-sync shot at Finished Short is a first taste, a few mouth
+  shapes matched to one line; lip sync with head and body acting belongs to
+  Animation rung 40.
 rungs:
   - slug: first-frames
     name: First Frames
@@ -74,7 +76,7 @@ sources:
     url: https://firstrungs.org/ladders/filmmaking/
     used_for: counts_toward; every can-do of Filmmaking 0, 10 and 20 is met by a can-do here, and rung 30 is not (tripod pan, rule of thirds and camera angles)
   - title: Stop Motion (Susannah Shaw)
-    publisher: Taylor & Francis (Focal Press), catalogue record, Open Library
+    publisher: Focal Press (Taylor & Francis), catalogue record of the 2012 edition, Open Library
     url: https://openlibrary.org/books/OL34595069M
     used_for: model animation craft (armatures, puppets, sets, lighting, replacement mouths) at rungs 2 to 5; cited, never copied
   - title: Learn how to animate at home

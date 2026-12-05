@@ -14,7 +14,7 @@ can_dos:
     mentor_check: Ask which shot they would use to show where a scene happens and which to show how a character feels, and why.
   - id: stop-motion-animation-4-head-3
     facet: head
-    text: Can tell characters, music and sounds they made or may use from ones that belong to someone else.
+    text: Can tell characters, pictures, music and sounds they made or may use from ones that belong to someone else.
     mentor_check: Ask where each character and sound in their last scene came from and whether they were allowed to use it.
   - id: stop-motion-animation-4-hands-1
     facet: hands
@@ -37,7 +37,7 @@ credentials: []
 ways_to_learn:
   - kind: tool
     title: Stop Motion Studio (app for stop-motion films)
-    url: https://www.cateater.com/
+    url: https://www.stopmotionstudio.com/
     sponsor: false
   - kind: tool
     title: Shotcut (free, open source video editor)

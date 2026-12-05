@@ -18,8 +18,8 @@ can_dos:
     mentor_check: Watch the action and ask where the puppet gets ready before it acts and where it squashes.
   - id: stop-motion-animation-3-hands-3
     facet: hands
-    text: Can record a few seconds of video reference of a person acting out a hop or walk, holding the phone still or bracing it so the person stays in the frame, and plan key poses from it without tracing it.
-    mentor_check: Ask to see the reference clip and the key poses, check the person stays in frame, and ask how each pose was chosen.
+    text: Can act out a hop or walk for a partner to record as video reference, record the partner doing the same with the phone held steady in both hands or braced so the partner stays in the frame, and plan key poses from the reference without tracing it.
+    mentor_check: Ask to see both reference clips and the key poses, check that the partner stays in the frame, and ask how each pose was chosen.
   - id: stop-motion-animation-3-hands-4
     facet: hands
     text: Can animate a walk or hop cycle with a puppet or cutout that loops without a visible jump.
@@ -47,7 +47,7 @@ ways_to_learn:
     sponsor: false
   - kind: tool
     title: Stop Motion Studio (app for stop-motion films)
-    url: https://www.cateater.com/
+    url: https://www.stopmotionstudio.com/
     sponsor: false
   - kind: video
     title: Learn how to animate at home (British Film Institute video tutorials)
@@ -63,7 +63,7 @@ ways_to_learn:
 The learner makes a character feel alive. They build a clay puppet on a wire armature and a jointed paper cutout that hold their poses, animate a jump with anticipation and squash, and loop a walk or hop planned from video reference. They can find the classic principles in a real film, and they fix their own work after listening to a viewer.
 
 ## What it looks like
-A learner twists a wire armature for a small frog, covers it in plasticine and pins its feet to the set with small pins. A sister films them hopping across the garden while they brace the phone on a step. From the reference they choose the crouch, push and landing, animate a hop that loops and show it to a grandparent, who says the frog's legs snap straight too soon. They add two frames of slow out, and list what still bothers them.
+A learner twists a wire armature for a small frog, covers it in plasticine and pins its feet to the set with small pins. Their sister films them hopping across the garden; then they film her doing the same hop, holding the phone in both hands with elbows tucked in. From the reference they choose the crouch, push and landing, animate a hop that loops and show it to a grandparent, who says the frog's legs snap straight too soon. They add two frames of slow out, and list what still bothers them.
 
 ## Evidence
 A puppet and a cutout character, a jump and a looping cycle, and the reference used to plan it (mentor-attested).
