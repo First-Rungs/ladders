@@ -1,0 +1,60 @@
+id: esports
+name: Esports
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Playing video games competitively and well, from balancing play with sleep and activity and staying safe online to playing as a good teammate, studying play to improve, competing in an organized league and running a fair tournament.
+why_it_matters: Many young people already play video games; esports turns that time toward teamwork, strategy, sportsmanship and self-management, and opens doors to school leagues, college programs and the many jobs around games. Done well, it is a healthy hobby with a coach, not a screen habit.
+scope: 'Competitive play of video games for young people: healthy habits, online safety and conduct, team communication, reviewing play, organized league play under a coach, analysing a game''s balance and running a small tournament. Making games belongs to Game Design Basics and the Game Development field ladder; building a gaming computer to Computer Building; sport-specific fitness to Athletics ladders.'
+rungs:
+- slug: healthy-player
+  name: Healthy Player
+- slug: safe-online-teammate
+  name: Safe Online Teammate
+- slug: team-player
+  name: Team Player
+- slug: competitor-and-organizer
+  name: Competitor and Organizer
+counts_toward:
+- ladder: game-development
+  rung: 5
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - game-development
+  - game-design-basics
+  - leadership
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Competitive Gaming badge (test lab)
+  publisher: Scouting America
+  url: https://www.scouting.org/skills/merit-badges/test-lab/competitive-gaming
+  used_for: 'youth scope from a test-lab (pilot) badge: gamer health and balance, privacy and safety settings set with a parent, team play with sportsmanship and communication, gaming history and careers (rungs 1 to 4; cited, never copied; the ladder is named Esports and the badge is a source, not a credential)'
+- title: There is more to competitive gaming than just playing videogames
+  publisher: Scouting America (On Scouting)
+  url: https://onscouting.org/2026/08/25/theres-more-to-competitive-gaming-than-just-playing-videogames/
+  used_for: a plain account of the badge's topics (health, sportsmanship, online safety, careers)
+- title: Esports
+  publisher: National Federation of State High School Associations (NFHS)
+  url: https://nfhs.org/activities/esports
+  used_for: school-sanctioned league play with state championships (rung 4)
+- title: For Parents and Guardians
+  publisher: North America Scholastic Esports Federation (NASEF)
+  url: https://www.nasef.org/parents
+  used_for: scholastic clubs with coaches, a positive gaming culture and roles beyond playing (rungs 3 and 4)
+- title: Parental Controls for Video Games
+  publisher: Entertainment Software Rating Board (ESRB)
+  url: https://www.esrb.org/tools-for-parents/parental-controls/
+  used_for: chat, spending and privacy controls set with a parent (rung 2)
+- title: Game Development field ladder, rungs 0 and 5
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/game-development/
+  used_for: calibration; the top rung here meets the field's rung 5 (taking a game apart by its rules and changing one on purpose)
+license: CC-BY-4.0
