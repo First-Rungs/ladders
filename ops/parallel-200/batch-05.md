@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [x] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art) — [PR #164](https://github.com/First-Rungs/ladders/pull/164) — [PR #164](https://github.com/First-Rungs/ladders/pull/164), review: PASS WITH FIXES
 5. [x] `logo-and-poster-design` Logo and Poster Design (skill, authored; Arts; counts toward: graphic-design; youth sources: merit badge: Graphic Arts) — [PR #177](https://github.com/First-Rungs/ladders/pull/177), review: PASS WITH FIXES
 6. [x] `calligraphy-and-lettering` Calligraphy and Lettering (skill, authored; Arts; counts toward: graphic-design) — [PR #189](https://github.com/First-Rungs/ladders/pull/189), review: PASS WITH FIXES
-7. [~] `handwriting` Handwriting (skill, authored; Language & communication; counts toward: writing)
+7. [~] `handwriting` Handwriting (skill, authored; Language & communication; counts toward: writing) — PR #206
 8. [ ] `fiber-arts` Fiber Arts (knitting, crochet, weaving, quilting) (field, authored; Arts; parent of: knitting-and-crochet, quilting, basketry; youth sources: 4-H: Needle Arts; merit badge: Textile)
 9. [ ] `knitting-and-crochet` Knitting and Crochet (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Needle Arts)
 10. [ ] `quilting` Quilting (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Sewing)
@@ -55,4 +55,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - digital-illustration: PR #164, review PASS WITH FIXES, 1 web search and 7 web fetches.
 - logo-and-poster-design: PR #177, review pending, 3 web searches and 5 web fetches.
 - calligraphy-and-lettering: PR #189, review pending, 4 web searches and 5 web fetches.
-- handwriting: PR pending, review pending, 4 web searches and 8 web fetches (one redirected, one not useful).
+- handwriting: PR #206, review pending, 4 web searches and 8 web fetches (one redirected, one not useful).
