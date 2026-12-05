@@ -1,0 +1,67 @@
+id: kayaking
+name: Kayaking
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: kayaking
+summary: >
+  Paddling a kayak safely on sheltered flatwater, from the life jacket and the first supervised paddle, through solo paddling, a guided capsize drill, to the strokes, rescue order and assisted-rescue drills of an introductory kayaking course.
+why_it_matters: >
+  A kayak is one of the quickest ways for a young person to travel under their own power on calm water. One who learns it in order, in a life jacket and with qualified instructors, gains a lifelong outdoor skill and the judgement to keep a partner safe.
+scope: >
+  Recreational and sit-on-top kayaks, and sit-inside kayaks, paddled with a double-bladed paddle on sheltered, calm flatwater within swimming distance of shore, as taught in an introductory kayaking course (the American Canoe Association Level 1 Introduction to Kayaking, the Scouting America Kayaking merit badge). Touring and overnight trips (ACA Level 2 Essentials of Kayak Touring), sea and surf kayaking, whitewater kayaking and rolling are separate steps and belong to the Paddlesports field ladder and the Whitewater skill ladder. Canoeing and rowing have their own skill ladders. Swimming belongs to the Swimming ladder. This ladder names what a learner can do and never teaches a paddling or rescue technique; spray skirts, wet exits, self-rescue with gear and every assisted rescue are learned in a certifying course and judged by its instructor.
+rungs:
+- slug: meet-the-kayak
+  name: Meet the Kayak
+- slug: first-paddle
+  name: First Paddle
+- slug: paddle-solo
+  name: Paddle Solo
+- slug: kayak-confidently
+  name: Kayak Confidently
+counts_toward:
+- ladder: paddlesports
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  feeds:
+  - paddlesports
+entry_prerequisites:
+- ladder: swimming
+  rung: water-competent
+external_standard: null
+credential_crosswalk:
+- credential: Kayaking merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/kayaking/
+  note: Opened in drafting. Its requirements cover the swimmer test first, safety afloat, life jackets and gear, kayak parts and types, paddle use, capsize and rescue skills, and solo strokes and manoeuvres; rungs 1 to 3 are steps toward it. A proposal until Scouting America or a maintainer confirms it.
+- credential: Level 1 Introduction to Kayaking skills course
+  issuer: American Canoe Association
+  rung: 4
+  url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
+  note: Opened in drafting. The ACA's own outline sets calm flat water sheltered from wind, waves and boat traffic, close enough to swim to shore; no paddling experience needed; spray skirts are not part of it; topics are trip preparation, boat handling, safety and rescue and technical knowledge. Followed by Level 2 Essentials of Kayak Touring, Level 2 Essentials of River Kayaking and Level 2 Sit-On-Top Surf Kayaking. A proposal until the ACA or a maintainer confirms it.
+sources:
+- title: Kayaking merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/kayaking/
+  used_for: the topics of rungs 1 to 4 (safety and the swimmer test, life jackets and gear, kayak types and parts, paddle use, capsize and rescue skills, solo strokes and manoeuvres; topics cited, never copied)
+- title: Level 1 Introduction to Kayaking skills course
+  publisher: American Canoe Association
+  url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
+  used_for: the environment and topic areas of rungs 2 to 4 (trip preparation, boat handling, safety and rescue, technical knowledge), the note that spray skirts are not part of Level 1, and the names of the courses that follow it
+- title: Level 2 Essentials of Kayak Touring skills course (a published course listing)
+  publisher: American Canoe Association
+  url: https://americancanoe.org/event/level-2-essentials-of-kayak-touring-skills-course-121/
+  used_for: the name and general topics of the next course in the Credentials section of rung 4 (stroke improvement, rescues and self-rescue, risk assessment); open to sea, sit-on-top and recreational kayaks
+- title: Wearing your life jacket
+  publisher: U.S. Coast Guard Boating Safety
+  url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+  used_for: the life jacket line on every rung (reused from the live Paddlesports ladder, not reopened)
+license: CC-BY-4.0
