@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (4 Dec 2026)
+- Related ladders: lists Piano (reference ladder, draft 0.1.0) under builds on; its graded exams sit at the same rungs as this ladder's crosswalk.
+
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

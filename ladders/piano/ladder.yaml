@@ -1,0 +1,297 @@
+id: piano
+name: Piano
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: piano
+summary: >
+  Playing the piano, from a first piece with one hand to the solo playing a
+  top graduate of a master's degree in piano performance brings to the concert
+  stage and the teaching studio. The levels are set by the leading graded
+  music examination systems; First Rungs only places them on one 0 to 100
+  scale, side by side.
+why_it_matters: >
+  The piano carries melody and harmony at once, so it is the instrument most
+  musicians use to learn theory, write music and accompany others, and it
+  opens a vast solo, chamber and teaching repertoire. Machines can now play
+  back any score note for note, so the pianists who matter most are the ones
+  who shape a live performance, accompany and listen to other people, and
+  teach.
+scope: >
+  Solo piano playing in the classical tradition that the graded systems
+  examine: repertoire and studies, technique (scales, chords and arpeggios),
+  sight-reading and aural skills, and the theory and history the higher
+  diplomas require. Instrument-neutral musicianship, ensemble playing and
+  performing as a whole belong to Music Performance, which this ladder counts
+  toward; rungs here line up with the same rungs there. Jazz, popular and
+  rock keyboard (examined by Trinity's Rock & Pop and other syllabi), organ,
+  harpsichord, collaborative piano as a specialty, piano teaching as a career
+  and piano technology belong to their own ladders. The graded systems also
+  examine theory on its own; a learner may place higher in theory than in
+  playing, or the reverse, so place each on its own, as the systems do.
+  Beyond 100 (a note, not a rung): prizes at international piano
+  competitions, a solo or chamber career, an Artist Diploma or doctorate in
+  piano performance, and years of conservatory teaching.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance, music-reading, music-composition]
+entry_prerequisites: []
+external_standard:
+  - name: The Royal Conservatory Certificate Program (Piano)
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      The spine of this ladder, common in Canada and the United States. Piano
+      has two Preparatory levels (A and B), then Levels 1 to 10, the Associate
+      Diploma (ARCT) in Piano Performance and the Licentiate Diploma (LRCM) in
+      Piano Performance, which the Conservatory names the highest level of the
+      program. Theory, harmony and history exams join the practical exams from
+      Level 5 for the full certificate. Levels are placed two to a rung, in
+      step with Music Performance; the placements are First Rungs', not the
+      Conservatory's.
+    level_mapping:
+      - external_level: Preparatory A
+        rung: 10
+      - external_level: Preparatory B
+        rung: 10
+      - external_level: Level 1
+        rung: 20
+      - external_level: Level 2
+        rung: 20
+      - external_level: Level 3
+        rung: 30
+      - external_level: Level 4
+        rung: 30
+      - external_level: Level 5
+        rung: 40
+      - external_level: Level 6
+        rung: 40
+      - external_level: Level 7
+        rung: 50
+      - external_level: Level 8
+        rung: 50
+      - external_level: Level 9
+        rung: 60
+      - external_level: Level 10
+        rung: 60
+        note: reads closest to this rung; about the standard of a bachelor's degree entrance audition
+      - external_level: Associate Diploma (ARCT) in Piano Performance
+        rung: 70
+      - external_level: Licentiate Diploma (LRCM) in Piano Performance
+        rung: 90
+        note: >
+          The top of the RCM scale, assessed as a professional concert
+          performance of a memorized program of about an hour. The Conservatory
+          states no degree equivalent; First Rungs places it with the other
+          boards' master's-level diplomas, reaching up to 100.
+      - external_level: Licentiate Diploma (LRCM) in Piano Performance
+        rung: 100
+        note: top of the RCM scale; it names nothing above the LRCM
+  - name: ABRSM Music Performance Grades and Diplomas (Piano)
+    publisher: ABRSM (Associated Board of the Royal Schools of Music)
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: >
+      Initial Grade, Grades 1 to 8, then the ARSM, LRSM and FRSM performance
+      diplomas, each placed by ABRSM on the UK's Regulated Qualifications
+      Framework (RQF): Initial at Entry level, Grades 1 to 3 at Level 1, 4 and
+      5 at Level 2, 6 to 8 at Level 3, ARSM at Level 4, LRSM at Level 6 (which
+      ABRSM likens to the final year of an undergraduate degree) and FRSM at
+      Level 7 (master's level). The DipABRSM was withdrawn at the end of 2023.
+      Grades are placed by RQF level and in step with Music Performance; the
+      split of grades within a level is First Rungs'.
+    level_mapping:
+      - external_level: Initial Grade
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+      - external_level: ARSM
+        rung: 70
+        note: RQF Level 4, the level of the first year of a bachelor's degree
+      - external_level: LRSM
+        rung: 80
+        note: RQF Level 6; ABRSM likens it to the final year of an undergraduate degree
+      - external_level: FRSM
+        rung: 90
+        note: RQF Level 7 (master's level); a single recital exam with a written or spoken submission, so First Rungs places it at 90, reaching up to 100
+      - external_level: FRSM
+        rung: 100
+        note: top of the ABRSM scale; the full master's degree adds literature, pedagogy and chamber music
+  - name: Trinity College London Classical & Jazz Grades and Music Performance Diplomas (Piano)
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams
+    note: >
+      Initial, Grades 1 to 8, then the ATCL, LTCL and FTCL performance
+      diplomas. Trinity likens the ATCL recital to the first-year recital of an
+      undergraduate degree, the LTCL to the final-year recital and the FTCL to
+      a postgraduate recital at a conservatoire or university. Grades are
+      placed in step with ABRSM's (First Rungs' placement, not Trinity's).
+    level_mapping:
+      - external_level: Initial
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+      - external_level: ATCL
+        rung: 70
+        url: https://trinitycollege.com/qualifications/music/diplomas/performance
+      - external_level: LTCL
+        rung: 80
+        url: https://trinitycollege.com/qualifications/music/diplomas/performance
+      - external_level: FTCL
+        rung: 90
+        url: https://trinitycollege.com/qualifications/music/diplomas/performance
+        note: likened by Trinity to a postgraduate recital; First Rungs places it at 90, reaching up to 100
+      - external_level: FTCL
+        rung: 100
+        url: https://trinitycollege.com/qualifications/music/diplomas/performance
+        note: top of the Trinity scale
+  - name: AMEB practical exams and diplomas (Piano)
+    publisher: Australian Music Examinations Board (AMEB)
+    url: https://adelaide.edu.au/about/school/elder-conservatorium-of-music-and-school-of-performing-arts/engage-with-us/australian-music-examinations-board/our-exams/
+    note: >
+      Preliminary, Grades 1 to 8 and the Certificate of Performance, then the
+      Associate (AMusA), Licentiate (LMusA) and Fellowship (FMusA) diplomas.
+      AMEB's own site refuses scripted fetches, so the link goes to an AMEB
+      state office. AMEB states no degree equivalents that this draft found;
+      every placement here is First Rungs', in step with the other boards, and
+      needs a reviewer who knows AMEB.
+    level_mapping:
+      - external_level: Preliminary
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+      - external_level: Certificate of Performance
+        rung: 60
+        note: a recital-style exam at about the Grade 8 standard (First Rungs' placement)
+      - external_level: Associate in Music, Australia (AMusA)
+        rung: 70
+      - external_level: Licentiate in Music, Australia (LMusA)
+        rung: 80
+      - external_level: Fellowship in Music, Australia (FMusA)
+        rung: 90
+        note: AMEB's highest diploma; placed with the other boards' highest diplomas, reaching up to 100 (First Rungs' placement)
+      - external_level: Fellowship in Music, Australia (FMusA)
+        rung: 100
+        note: top of the AMEB scale
+credential_crosswalk:
+  - credential: Bachelor of Music in Piano Performance (NASM-accredited school)
+    issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
+    rung: 80
+    url: https://nasm.arts-accredit.org/
+    note: About this rung for a strong graduate (a full senior recital from memory, piano literature, basic pedagogy), the same rung Music Performance gives the bachelor's in performance. Proposal until a maintainer confirms.
+  - credential: ABRSM FRSM diploma
+    issuer: ABRSM
+    rung: 90
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: Calibration, listed at 90 and reaching up to 100, where Music Performance places it at 100. ABRSM sets the FRSM at master's level (RQF Level 7), but it is one recital exam with a written or spoken submission; the master's degree at rung 100 also asks for piano literature, pedagogy and chamber music or accompanying. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Music in Piano Performance
+    issuer: Accredited universities and conservatories (example, The University of Texas at Austin)
+    rung: 100
+    url: https://music.utexas.edu/academics/degree-requirements/graduate/keyboard-mm-piano-performance
+    note: About this rung for a strong graduate, the same rung Music Performance gives the master's in performance. Proposal until a maintainer confirms.
+sources:
+  - title: RCM USA Guide to Examinations
+    publisher: The Royal Conservatory of Music
+    url: https://files.rcmusic.com/sites/default/files/RCM_USA_Guide-to-Examinations_Online.pdf
+    used_for: the RCM levels for piano (Preparatory A and B, Levels 1 to 10, ARCT) and the theory, harmony and history exams that join the practical from Level 5
+  - title: Piano Licentiate Diploma (LRCM) syllabus, 2015 edition
+    publisher: The Royal Conservatory of Music
+    url: https://files.rcmusic.com//sites/default/files/files/RCM-Piano-Licentiate-2015.pdf
+    used_for: placing the LRCM (highest level of the program; ARCT prerequisite; assessed as a professional concert performance; memorized program of about an hour)
+  - title: Examinations
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    used_for: the RCM Certificate Program's home page (link for learners)
+  - title: Qualification Specification, Music Performance Grades
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/00-performance-grades-qual-spec-generic-parts-230728.pdf
+    used_for: the RQF levels of ABRSM's Initial Grade and Grades 1 to 8 (Entry 3, Level 1, Level 2, Level 3)
+  - title: Qualification Specification, Music Performance Diplomas from 2024 (LRSM and FRSM)
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-11/Performance%20LRSM%20and%20FRSM%20Qualification%20Specification%20from%202024%20English.pdf
+    used_for: placing ARSM (RQF Level 4), LRSM (Level 6, likened to the final year of an undergraduate degree) and FRSM (Level 7, master's level); recital lengths
+  - title: Introducing our Music Performance diplomas
+    publisher: ABRSM
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    used_for: the current diplomas (ARSM, LRSM, FRSM) and the withdrawal of the DipABRSM; abrsm.org web pages refuse scripted link checks (its PDF files load)
+  - title: Classical Performance Diplomas
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/diplomas/performance
+    used_for: placing ATCL, LTCL and FTCL by Trinity's own comparisons to degree recitals
+  - title: Music performance diploma requirements (ATCL, LTCL and FTCL)
+    publisher: Trinity College London
+    url: https://support.trinitycollege.com/support/solutions/articles/202000096436-music-performance-diploma-requirements-atcl-ltcl-ftcl-
+    used_for: diploma recital lengths and Trinity's comparisons to degree recitals
+  - title: Classical & Jazz grade exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams
+    used_for: the Trinity graded levels (Initial, Grades 1 to 8)
+  - title: AMEB exams
+    publisher: AMEB (SA and NT), Elder Conservatorium of Music, University of Adelaide
+    url: https://adelaide.edu.au/about/school/elder-conservatorium-of-music-and-school-of-performing-arts/engage-with-us/australian-music-examinations-board/our-exams/
+    used_for: the AMEB practical levels (Preliminary to Grade 8, Certificate of Performance, AMusA, LMusA)
+  - title: AMusA
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/AMusA
+    used_for: the AMEB diplomas above Grade 8 (AMusA, LMusA, FMusA) and the AMusA's usual prerequisite; confirm against AMEB before promotion
+  - title: MM piano performance audition requirements
+    publisher: Northwestern University Bienen School of Music
+    url: https://music.northwestern.edu/admission/auditions/mm/piano
+    used_for: defining rungs 80 and 100 (what a master's audition asks of a bachelor's graduate)
+  - title: BM piano audition requirements
+    publisher: Northwestern University Bienen School of Music
+    url: https://music.northwestern.edu/admission/auditions/bm/piano
+    used_for: defining rung 60 (what a bachelor's entrance audition asks)
+  - title: MM in Piano Performance, degree requirements
+    publisher: The University of Texas at Austin, Butler School of Music
+    url: https://music.utexas.edu/academics/degree-requirements/graduate/keyboard-mm-piano-performance
+    used_for: defining rung 100 (degree recital, piano literature, graduate pedagogy, chamber music or accompanying, theory, comprehensive exam)
+license: CC-BY-4.0

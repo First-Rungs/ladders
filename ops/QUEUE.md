@@ -56,7 +56,7 @@
 50. [x] history (field). Heritage & history; parent of oral-history and local-history. PR https://github.com/First-Rungs/ladders/pull/97 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/history.md). Follow-ups: Oral History's scope should name History rung 80; decide whether Oral History counts toward a History rung.
 51. [x] baking-and-pastry (field, Food & farming). Parent of bread-baking. PR https://github.com/First-Rungs/ladders/pull/78 (draft 1.0.0; Independent Review PASS WITH FIXES).
 52. [x] gardening (skill). PR https://github.com/First-Rungs/ladders/pull/76 (draft 1.0.0, four rungs, counts toward horticulture-and-gardening 30). Counts toward horticulture-and-gardening (live); shares its icon.
-53. [ ] piano (field, reference: RCM, ABRSM and other graded systems side by side; no authored can-dos). Under music-performance.
+53. [x] piano (field, reference: RCM, ABRSM and other graded systems side by side; no authored can-dos). Under music-performance. PR https://github.com/First-Rungs/ladders/pull/101 (draft 0.1.0; Independent Review: PASS WITH FIXES, docs/reviews/piano.md).
 54. [ ] technical-theater (field). Lighting, sound, sets and stage management; pairs with theater-acting (live).
 55. [ ] french (field, reference: CEFR, ACTFL, DELF/DALF side by side; no authored can-dos).
 56. [ ] american-sign-language (field, reference: ASLPI/SLPI and ACTFL side by side; no authored can-dos).

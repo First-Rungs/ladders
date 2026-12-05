@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Piano reference ladder 0.1.0, PASS WITH FIXES (PR #101)
+- Queue item 53. RCM, ABRSM, Trinity and AMEB mapped side by side (RCM as spine; graded levels at the same rungs as Music Performance's crosswalk; ARCT/ARSM/ATCL/AMusA 70, LRSM/LTCL/LMusA 80, top diplomas LRCM/FRSM/FTCL/FMusA at 90 reaching 100, since one recital exam does not test the literature, pedagogy and chamber work an MM adds). Icon `icons/piano.svg`; Music Performance 1.0.2 adds `builds_on: [piano]`.
+- Independent Review (docs/reviews/piano.md): ABRSM grade credentials relinked to the grades specification; LRCM and FMusA added to rung 100. Follow-ups: Music Performance FRSM note (reaches 100), AMEB sources need an AMEB document and an expert check, Trinity grade levels unconfirmed by a Trinity document.
+- Web use: about 21 drafting calls (8 searches, 13 fetches) plus about 6 review fetches.
 ## Fri 4 Dec 2026 — Independent Review: formal voice sweep, PASS WITH FIXES (PR #99, not merged)
 - docs/reviews/formal-voice.md. Checked by script against origin/main: no can-do ID added, removed or changed; all 146 changed can-do fields compared old to new; 48 ladders each one patch up with a CHANGELOG line, the 6 others untouched; 229 safety entries changed only in who is named (no limit, supervisor or condition changed); no "kid(s)" left except outside titles and URLs, `kid_nickname` and historical records.
 - Fixes: Horticulture 100 hands-2 meaning restored ("financial goals or the purpose it serves", not "community goals"); MENTOR-CHECKS step 4 lowercase "must" inside a SHOULD reworded back to a request; FEED.md "A reader MUST show it" scoped to readers that display a ladder; signed examples regenerated for the new Skiing, Reading and Software Development versions.
