@@ -13,7 +13,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [x] `it-and-networking` IT Support and Networking (field, authored; Technology; parent of: computer-building; youth sources: merit badge: Digital Technology) · merged: [#142](https://github.com/First-Rungs/ladders/pull/142) · review: PASS WITH FIXES (Safety Gate held)
 6. [x] `computer-building` Computer Building (skill, authored; Technology; counts toward: it-and-networking (this batch); youth sources: merit badge: Digital Technology; **likely Safety Gate:** power supplies opened by no one) · merged: [#157](https://github.com/First-Rungs/ladders/pull/157) · review: PASS WITH FIXES
 7. [x] `game-development` Game Development (field, authored; Technology; parent of: game-design-basics, esports; youth sources: merit badge: Game Design; merit badge: Competitive Gaming) · merged: [#158](https://github.com/First-Rungs/ladders/pull/158) · review: PASS WITH FIXES (Safety Gate held)
-8. [ ] `game-design-basics` Game Design Basics (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Game Design)
+8. [x] `game-design-basics` Game Design Basics (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Game Design) · merged: [#173](https://github.com/First-Rungs/ladders/pull/173) · review: PASS WITH FIXES
 9. [ ] `esports` Competitive Gaming (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Competitive Gaming; **likely Safety Gate:** online contact with strangers; screen time; **wording:** catalog display name copies the new "Competitive Gaming" merit badge title; name the ladder "Esports" and cite the badge as a source)
 10. [ ] `data-science` Data Science and Analytics (field, authored; Technology; parent of: statistics-basics)
 11. [ ] `statistics-basics` Data and Statistics Basics (skill, authored; Sciences & math; counts toward: data-science (this batch))
@@ -43,6 +43,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `it-and-networking`: point the CCNA and CCNP crosswalk URLs at Cisco's own page for each certification (both now land on the enterprise overview); add CompTIA, Cisco institutions rows if missing.
 - `computer-building`: ICON-MAP row `computer-building,computer-building` (new icon); optional back-link from it-and-networking to computer-building.
 - `game-development`: `feeds: animation` points at a ladder not yet drafted; consider a game-development counts_toward entry on coding-basics.
+- `game-design-basics`: optional back-link from game-development to game-design-basics (counts toward rung 20).
 
 ## Log
 
@@ -54,3 +55,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `it-and-networking`: [#142](https://github.com/First-Rungs/ladders/pull/142), review PASS WITH FIXES (Safety Gate held), 5 drafting + 7 review web fetches.
 - `computer-building`: [#157](https://github.com/First-Rungs/ladders/pull/157), review PASS WITH FIXES, 0 drafting + review checks web fetches.
 - `game-development`: [#158](https://github.com/First-Rungs/ladders/pull/158), review PASS WITH FIXES (Safety Gate held), 4 drafting + 5 review web fetches.
+- `game-design-basics`: [#173](https://github.com/First-Rungs/ladders/pull/173), review PASS WITH FIXES, 0 drafting + 2 review web fetches.
