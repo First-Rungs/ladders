@@ -10,8 +10,8 @@ can_dos:
     mentor_check: Show two chord boxes the learner has not played and ask them to read each aloud and then finger it.
   - id: guitar-chords-2-head-2
     facet: head
-    text: Can say which open chords are major and which are minor, and describe by ear the difference between a major chord and its minor, such as A and A minor.
-    mentor_check: Play A then A minor, and E then E minor, and ask which is which and how they sound different.
+    text: Can say which open chords are major and which are minor, describe by ear the difference between a major chord and its minor, such as A and A minor, and say whether a strummed passage is loud or soft, fast or slow, and high or low.
+    mentor_check: Play A then A minor, and E then E minor, and ask which is which and how they sound different; then strum a short passage loud then soft, slow then fast, low on the neck then high, and ask them to describe each change.
   - id: guitar-chords-2-hands-1
     facet: hands
     text: Can play E, A, D, G, C, E minor, A minor and D minor from memory with every strummed string ringing and the unplayed strings left out.

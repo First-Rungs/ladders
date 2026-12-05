@@ -41,9 +41,9 @@ credentials:
   - credential: Trinity Rock & Pop Guitar Initial
     issuer: Trinity College London
     url: https://sogtrinityrock.trinitycollege.co.uk/instruments/guitar/initial
-  - credential: RSL Rockschool Debut (Guitar)
+  - credential: RSL Rockschool Debut Acoustic Guitar
     issuer: RSL Awards (Rockschool)
-    url: https://www.rslawards.com/graded-music-exams/
+    url: https://www.rslawards.com/learn-acoustic-guitar/
 ways_to_learn:
   - kind: video
     title: JustinGuitar, free lessons on power chords, a first barre chord and string changing (optional donations)
@@ -74,7 +74,7 @@ The learner moves beyond open chords and plays with other people. They play powe
 A learner plays a rock song of power chords along with a backing track, keeping the unplayed strings quiet with the side of his fretting finger. In a school Modern Band class he moves from C to F with a barre in the chorus, keeps the beat for the singer, and when the drummer speeds up he listens and settles the group back together. At home he replaces a broken string, winds it the right way and tunes it up.
 
 ## Evidence
-A performance of two songs for others, one with power chords to a backing track, heard by a teacher, mentor or band leader (mentor-attested), plus a string change and a short playback by ear for a mentor. A pass at Trinity Rock & Pop Guitar Initial or RSL Rockschool Debut is about this rung (credentialed; a proposal until a maintainer confirms).
+A performance of two songs for others, one with power chords to a backing track, heard by a teacher, mentor or band leader (mentor-attested), plus a string change and a short playback by ear for a mentor. A pass at Trinity Rock & Pop Guitar Initial or RSL Rockschool Debut Acoustic Guitar is about this rung (credentialed; a proposal until a maintainer confirms). Neither exam asks for a barre chord or a string change, and both add single-note work this ladder leaves to the Guitar field: Trinity's playback or improvising test, and RSL's scales, single-note reading or improvising, and questions on the staff; so a pass is read alongside the mentor's check of the barre chord and the restringing.
 
 ## Not yet
 The barre chord buzzes or goes silent on two or more strings; power chords ring with the open strings that should be muted; cannot copy a phrase without seeing the other player's hands; races ahead of the group or stops when another player slips; strings wound the wrong way round the peg or left with long sharp ends.
