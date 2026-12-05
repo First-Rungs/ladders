@@ -31,14 +31,25 @@ test('every page has share tags, its own canonical URL and an existing share ima
     assert.equal(meta(html, 'twitter:card'), 'summary_large_image', `${rel}: twitter:card`);
     const img = meta(html, 'og:image');
     assert.equal(meta(html, 'twitter:image'), img, `${rel}: twitter:image matches og:image`);
-    assert.match(img, /^https:\/\/firstrungs\.org\/og\/(default|ladders\/[a-z0-9-]+)\.png$/, `${rel}: og:image URL`);
+    assert.match(img, /^https:\/\/firstrungs\.org\/og\/(default|ladders\/[a-z0-9-]+)\.png\?v=[0-9a-f]{10}$/, `${rel}: og:image URL`);
     const ladder = rel.match(/^ladders[\\/]([^\\/]+)[\\/]/);
-    if (ladder && ladder[1] !== 'index.html') assert.equal(img, `https://firstrungs.org/og/ladders/${ladder[1]}.png`, `${rel}: uses its ladder's image`);
+    if (ladder && ladder[1] !== 'index.html') assert.ok(img.startsWith(`https://firstrungs.org/og/ladders/${ladder[1]}.png?v=`), `${rel}: uses its ladder's image`);
     if (!checked.has(img)) {
       checked.add(img);
-      const [w, h, bytes] = pngSize(path.join(dir, img.replace('https://firstrungs.org/', '')));
+      const [w, h, bytes] = pngSize(path.join(dir, img.replace('https://firstrungs.org/', '').replace(/\?.*$/, '')));
       assert.deepEqual([w, h], [1200, 630], `${img} is 1200×630`);
       assert.ok(bytes < 300 * 1024, `${img} is under 300 KB (WhatsApp's limit), got ${bytes}`);
     }
   }
+});
+
+test('every character in ladder names is in the share-image font', async () => {
+  const metrics = JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'og', 'metrics.json'), 'utf8'));
+  const missing = new Set();
+  for (const rel of pages.filter((p) => /^ladders[\\/][^\\/]+[\\/]index\.html$/.test(p))) {
+    const html = fs.readFileSync(path.join(dir, rel), 'utf8');
+    const alt = meta(html, 'og:image:alt').replace(/&amp;/g, '&').replace(/&quot;/g, '"');
+    for (const ch of alt) if (!(ch in metrics['700'])) missing.add(`${ch} (${rel})`);
+  }
+  assert.deepEqual([...missing], []);
 });

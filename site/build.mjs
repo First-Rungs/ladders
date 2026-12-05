@@ -86,13 +86,14 @@ const PLAUSIBLE_SNIPPET = ANALYTICS ? `
 const ANALYTICS_MARK = '<!--@ANALYTICS-->';
 // Social sharing (Open Graph, Twitter cards): page() leaves this mark; write() fills in the page's own URL and share image.
 const SOCIAL_MARK = '<!--@SOCIAL-->';
-const ogImages = new Map(); // ladder id → alt text, filled when the images are drawn
+const ogImages = new Map(); // ladder id or 'default' → { alt, v }, filled when the images are drawn (v: content hash, so platforms refetch changed images)
 function socialTags(rel) {
   const url = `${SITE_URL}/${rel ? `${rel}/` : ''}`;
   const m = rel.match(/^ladders\/([^/]+)/);
   const id = m && ogImages.has(m[1]) ? m[1] : null;
-  const img = `${SITE_URL}/og/${id ? `ladders/${id}` : 'default'}.png`;
-  const alt = esc(id ? ogImages.get(id) : `First Rungs. ${TAGLINE} ${DESCRIPTOR}`);
+  const o = ogImages.get(id || 'default');
+  const img = `${SITE_URL}/og/${id ? `ladders/${id}` : 'default'}.png?v=${o.v}`;
+  const alt = esc(o.alt);
   return `\n<link rel="canonical" href="${url}"><meta property="og:url" content="${url}">
 <meta property="og:image" content="${img}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="${OG_W}"><meta property="og:image:height" content="${OG_H}"><meta property="og:image:alt" content="${alt}">
 <meta name="twitter:image" content="${img}"><meta name="twitter:image:alt" content="${alt}">`;
@@ -355,13 +356,15 @@ fs.rmSync(out, { recursive: true, force: true });
 {
   const ogDir = path.join(out, 'og', 'ladders');
   fs.mkdirSync(ogDir, { recursive: true });
-  fs.writeFileSync(path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })));
+  const crypto = await import('node:crypto');
+  const save = (key, file, png, alt) => { fs.writeFileSync(file, png); ogImages.set(key, { alt, v: crypto.createHash('sha256').update(png).digest('hex').slice(0, 10) }); };
+  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })), `First Rungs. ${TAGLINE} ${DESCRIPTOR}`);
   for (const l of ladders) {
     const kind = `${l.kind === 'reference' ? 'reference ' : ''}${l.size === 'skill' ? 'skill' : 'field'} ladder`;
     const kindLabel = `${kind.charAt(0).toUpperCase()}${kind.slice(1)}${l.size === 'skill' ? '' : ' · 0 to 100'}`;
     const iconSvg = fs.readFileSync(path.join(iconDir, `${iconFor(l)}.svg`), 'utf8');
-    fs.writeFileSync(path.join(ogDir, `${l.id}.png`), renderPng(ladderSvg(l, { iconSvg, kindLabel, line: plainLine(l), tagline: TAGLINE, descriptor: DESCRIPTOR, rungCount: l.rungsData.length })));
-    ogImages.set(l.id, `${l.name}: a First Rungs ${kind}${l.status === 'draft' ? ' (Draft)' : ''}. ${TAGLINE} ${DESCRIPTOR}`);
+    save(l.id, path.join(ogDir, `${l.id}.png`), renderPng(ladderSvg(l, { iconSvg, kindLabel, line: plainLine(l), tagline: TAGLINE, descriptor: DESCRIPTOR, rungCount: l.rungsData.length })),
+      `${l.name}: a First Rungs ${kind}${l.status === 'draft' ? ' (Draft)' : ''}. ${TAGLINE} ${DESCRIPTOR}`);
   }
 }
 
@@ -1240,7 +1243,7 @@ ${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-ca
   fs.writeFileSync(jsFile, js);
 }
 // No analytics on the 404 page: a mistyped /card/ link would land here.
-fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(SOCIAL_MARK, '').replace(ANALYTICS_MARK, ''));
+fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(SOCIAL_MARK, '').replace('summary_large_image', 'summary').replace(ANALYTICS_MARK, ''));
 // ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
 // Adopters poll index.json, compare version + content_hash, and fetch changed ladders.
 // Contract (docs/FEED.md): can-do IDs never change within a major version; a major

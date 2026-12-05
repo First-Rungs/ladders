@@ -2,7 +2,7 @@
 // One site image (og/default.png) and one per ladder (og/ladders/<id>.png), 1200×630 PNG:
 // the size Facebook, LinkedIn, X, Bluesky, Mastodon, Slack, Discord, iMessage and WhatsApp all read.
 // Colors come from brand/tokens.json; type is Atkinson Hyperlegible Next (site/og/fonts, OFL).
-// Key content stays inside a 60px safe margin so 2:1 and centre-square crops keep it. Apache-2.0.
+// Key content stays inside a 60px safe margin so 2:1 crops keep it. Apache-2.0.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,6 +16,7 @@ const FONT_DIR = path.join(here, 'og', 'fonts');
 const FONTS = ['ahn-400.ttf', 'ahn-700.ttf'].map((f) => path.join(FONT_DIR, f));
 const FAMILY = 'Atkinson Hyperlegible Next';
 // Advance widths (em) per character for each weight, taken from the font files (site/og/metrics.json).
+// Regenerate after a font change: fontTools getBestCmap + hmtx advance / unitsPerEm per character (see PR #360).
 const METRICS = JSON.parse(fs.readFileSync(path.join(here, 'og', 'metrics.json'), 'utf8'));
 
 const P = loadTokens().primitive;
@@ -106,17 +107,17 @@ export function ladderSvg(l, { iconSvg, kindLabel, line, tagline, descriptor, ru
   const name = fit(l.name, [76, 68, 60, 54], 700, maxW, 2);
   const nameY = 250;
   const nameBottom = nameY + Math.round(name.size * 1.08) * (name.lines.length - 1);
-  const sub = wrap(line, 30, 400, maxW, name.lines.length > 1 ? 1 : 2);
+  const sub = wrap(line, 30, 400, maxW, 2);
   // Icon in a tinted tile; the icon file is a 48×48 viewBox.
   const icon = iconSvg.replace(/<title>[\s\S]*?<\/title>/, '').replace(/^<svg\b[^>]*>/, '').replace(/<\/svg>\s*$/, '')
     .replace(/#14181F/gi, C.ink).replace(/#0B7A53/gi, C.green);
   const tile = `<rect x="${x}" y="176" width="180" height="180" rx="28" fill="${C.tint}" stroke="${C.tintEdge}" stroke-width="2"/><svg x="${x + 30}" y="206" width="120" height="120" viewBox="0 0 48 48" fill="none" stroke="${C.ink}" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>`;
   const meta = `${kindLabel}${l.status === 'draft' ? ' · Draft' : ''}`;
   let scale = '';
-  const sy = 452;
+  const sy = 470;
   if (l.size === 'skill') {
     const n = Math.max(1, rungCount || 3);
-    const dots = Array.from({ length: n }, (_, i) => `<circle cx="${textX + 14 + i * 40}" cy="${sy + 14}" r="12" fill="${i < 2 ? C.green : 'none'}" stroke="${i < 2 ? C.green : C.ink}" stroke-width="3" ${i < 2 ? '' : 'opacity=".35"'}/>`).join('');
+    const dots = Array.from({ length: n }, (_, i) => `<circle cx="${textX + 14 + i * 40}" cy="${sy + 14}" r="12" fill="none" stroke="${C.green}" stroke-width="3"/>`).join('');
     scale = `${dots}<text x="${textX + 14 + n * 40}" y="${sy + 24}" font-size="26" fill="${C.muted}">${n} named rungs</text>`;
   } else {
     // 0–100 bar: Explore 0–50, Commit 50–80, Master 90–100 (80–90 left open, as on the site).
