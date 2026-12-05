@@ -20,6 +20,9 @@
 
 ## Sources opened
 - Scouting America, Canoeing merit badge: https://www.scouting.org/merit-badges/canoeing/
-- American Canoe Association, Level 1 Introduction to Canoeing sample skills course (hosted by Sarapiqui Paddle Sports): https://sarapiquipaddlesports.com/pdf/Introduction%20to%20Paddling/Skills/L1_IC_Skills.pdf
+- American Canoe Association, Level 1 Introduction to Canoeing sample skills course (hosted by Sarapiqui Paddle Sports): https://sarapiquipaddlesports.com/pdf/Introduction%20to%20Paddling/Skills/L1_IC_Skills.pdf (replaced in review by the ACA's own outline: https://americancanoe.org/download/5028/sei-courses/23086/level_1_introduction_to_canoeing_skills_course.pdf)
 - American Canoe Association, Canoe Touring Camping Course sample: https://americancanoe.org/wp-content/uploads/2023/05/CampingModule_CT.pdf
 - Opened without useful content: https://americancanoe.org/event/level-2-essentials-of-canoe-touring-skills-course-4/ (German event page); https://americancanoe.notion.site/Level-1-Introduction-to-Canoeing-Skills-Course-09781933f201435ca09d1522bc48bf8f (needs JavaScript).
+
+## Review changes
+The Independent Review replaced the provider-hosted ACA Level 1 outline with the ACA's own course outline, confirmed the Level 2 Essentials of Canoe Touring course name from the ACA's own outline, and made rungs 2 to 4 canoe-specific (carrying and loading at rung 2, trim and a one-sided steering stroke at rung 3, bow and stern positions and correction strokes such as the J-stroke at rung 4), while keeping every Paddlesports 20 can-do met. The water rescue pattern now sits on every rung.

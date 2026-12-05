@@ -20,6 +20,10 @@ can_dos:
   facet: hands
   text: Can paddle a tandem canoe forward in a straight line, turn, stop, back up and move sideways on calm, shallow water with a partner, in fastened life jackets.
   mentor_check: An instructor watches a short course of buoys and notes each move.
+- id: canoeing-2-hands-3
+  facet: hands
+  text: Can help a partner carry a canoe and its gear a short way along a set path on land between two launch points, then load the gear low and centred so the canoe floats level and nothing hangs over the side.
+  mentor_check: Watch the carry and the loading, then look at the canoe from the side and the end to see whether it floats level.
 - id: canoeing-2-heart-1
   facet: heart
   text: Can paddle in step with a partner, call signals clearly and calmly, share the work fairly and speak up early when cold, tired or afraid.
@@ -36,7 +40,9 @@ safety:
 - can_do: canoeing-2-hands-1
   why: Launching and landing happen on calm, shallow, warm water with a qualified adult or certified instructor in charge and an instructor or rescue boat within reach. Life jackets stay fastened. No canoe goes out alone. Capsize practice is not part of this rung.
 - can_do: canoeing-2-hands-2
-  why: The paddle stays inside the marked calm-water area, in sight of the instructor, life jackets fastened, never alone. Wind and cold water can turn a pleasant paddle into an emergency, so the adult in charge sets the limits.
+  why: The paddle stays inside the marked calm-water area, in sight of the instructor, life jackets fastened, never alone. Wind and cold water can turn a pleasant paddle into an emergency, so the adult in charge sets the limits. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.
+- can_do: canoeing-2-hands-3
+  why: The carry is on a short, even path chosen by the adult in charge, with the canoe and gear shared between partners and an adult; nobody lifts a canoe alone or carries it over the head at this rung. Loading happens at the shore with the canoe held steady.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -55,11 +61,11 @@ ways_to_learn:
 
 ## Summary
 
-The learner launches, paddles, turns, stops and lands a tandem canoe on calm, shallow water with a partner, in a fastened life jacket, with a qualified adult in charge. The learner checks the weather before going out and speaks up early.
+The learner launches, paddles, turns, stops and lands a tandem canoe, helps carry and load it so it floats level, on calm, shallow water with a partner, in a fastened life jacket, with a qualified adult in charge. The learner checks the weather before going out and speaks up early.
 
 ## What it looks like
 
-On a pond with a rope-marked area, two learners lift a canoe together, set it in the water, paddle a short course around buoys in step and land without scraping the bottom. Before launching, one of them reads the sky and the wind and says whether the group should go.
+On a pond with a rope-marked area, two learners lift a canoe together, set it in the water, paddle a short course around buoys in step and land without scraping the bottom. They carry the canoe and a dry bag along a short path to a second launch, load the bag low in the middle and check that the canoe sits level. Before launching, one of them reads the sky and the wind and says whether the group should go.
 
 ## Evidence
 
@@ -67,7 +73,7 @@ An instructor or qualified adult signs off a short beginner session or course on
 
 ## Not yet
 
-The partners paddle out of step, drift into other boats, stand up, leave straps loose, go past the marked area, hide being cold or afraid, or cannot say why they would stay ashore in wind or lightning.
+The partners paddle out of step, drift into other boats, stand up, leave straps loose, go past the marked area, pile gear high or to one side, hide being cold or afraid, or cannot say why they would stay ashore in wind or lightning.
 
 ## How a mentor checks it
 
@@ -77,11 +83,12 @@ Water skills are checked by a certified paddling instructor, coach or qualified 
 - `canoeing-2-head-2`: Give two sets of conditions, one fine and one not, and ask which they would paddle in and why.
 - `canoeing-2-hands-1`: Watch a launch and a landing with a partner and note the entries and exits.
 - `canoeing-2-hands-2`: An instructor watches a short course of buoys and notes each move.
+- `canoeing-2-hands-3`: Watch the carry and the loading, then look at the canoe from the side and the end to see whether it floats level.
 - `canoeing-2-heart-1`: Ask the instructor how the pair worked together; ask the partner how the learner spoke when the canoe wobbled.
 
 ## Safety
 
-First time on the water only with a qualified adult or certified instructor in charge, in calm, shallow, warm water with an instructor or rescue boat within reach, life jackets fastened and worn the whole time. The learner never paddles alone and never goes beyond the marked area. Capsize practice is not part of this rung. The learner needs the Swimming ladder's Water Competent rung before this rung.
+First time on the water only with a qualified adult or certified instructor in charge, in calm, shallow, warm water with an instructor or rescue boat within reach, life jackets fastened and worn the whole time. The learner never paddles alone and never goes beyond the marked area. Carries are short, shared and on an even path, and nobody lifts a canoe alone. Capsize practice is not part of this rung. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in. The learner needs the Swimming ladder's Water Competent rung before this rung.
 
 ## Credentials
 

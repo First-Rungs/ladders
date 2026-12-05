@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Present a scene at a lake and ask what the learner does first, second and never.
 - id: canoeing-4-hands-1
   facet: hands
-  text: Can paddle a canoe solo and with a partner using forward, reverse, sweep, draw and steering strokes on a course set by an instructor.
-  mentor_check: The instructor sets a course and watches each stroke and turn, solo and tandem.
+  text: Can paddle a canoe solo and from both the bow and the stern of a tandem canoe on a course set by an instructor, holding a straight line with a correction stroke such as the J-stroke or a stern pry, and turning, stopping and moving sideways with forward, reverse, sweep, draw and pry strokes.
+  mentor_check: The instructor sets a course and watches each stroke and turn, solo and tandem, with the learner in the bow and then in the stern.
 - id: canoeing-4-hands-2
   facet: hands
   text: Can re-enter and empty a swamped canoe with a partner and rescuers, in the deep-water drill taught in a certified course.
@@ -47,7 +47,7 @@ credentials:
   url: https://www.scouting.org/merit-badges/canoeing/
 - credential: Level 1 Introduction to Canoeing skills course
   issuer: American Canoe Association
-  url: https://sarapiquipaddlesports.com/pdf/Introduction%20to%20Paddling/Skills/L1_IC_Skills.pdf
+  url: https://americancanoe.org/download/5028/sei-courses/23086/level_1_introduction_to_canoeing_skills_course.pdf
 ways_to_learn:
 - kind: website
   title: Wearing your life jacket (U.S. Coast Guard Boating Safety)
@@ -58,8 +58,8 @@ ways_to_learn:
   url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
   sponsor: false
 - kind: article
-  title: Level 1 Introduction to Canoeing, sample skills course outline (American Canoe Association)
-  url: https://sarapiquipaddlesports.com/pdf/Introduction%20to%20Paddling/Skills/L1_IC_Skills.pdf
+  title: Level 1 Introduction to Canoeing skills course outline (American Canoe Association)
+  url: https://americancanoe.org/download/5028/sei-courses/23086/level_1_introduction_to_canoeing_skills_course.pdf
   sponsor: false
 - kind: course
   title: Swim lessons for children and teens (American Red Cross)
@@ -73,11 +73,11 @@ ways_to_learn:
 
 ## Summary
 
-The learner paddles a canoe well enough, solo and with a partner on sheltered flatwater, to take part in an introductory canoeing course and its rescue drills, and knows the order of help for a person in trouble. The learner notices a tired or cold partner and acts on it.
+The learner paddles a canoe well enough, solo and from either end of a tandem canoe on sheltered flatwater, with a correction stroke that holds a straight line, to take part in an introductory canoeing course and its rescue drills, and knows the order of help for a person in trouble. The learner notices a tired or cold partner and acts on it.
 
 ## What it looks like
 
-On a sheltered lake, the learner paddles a set course alone and then with a partner, using several strokes to turn and slide the canoe sideways. In a certified course the learner helps empty a swamped canoe with the instructor present and throws a rescue bag to a target. Asked about a swimmer in trouble, the learner says to call, reach, throw and row, and never to go in.
+On a sheltered lake, the learner paddles a set course alone and then with a partner, first in the bow and then steering from the stern, holding a straight line with a J-stroke and using draws and pries to slide the canoe sideways to a dock. In a certified course the learner helps empty a swamped canoe with the instructor present and throws a rescue bag to a target. Asked about a swimmer in trouble, the learner says to call, reach, throw and row, and never to go in.
 
 ## Evidence
 
@@ -85,7 +85,7 @@ The Scouting America Canoeing merit badge or an American Canoe Association Level
 
 ## Not yet
 
-The learner paddles well but has not practised re-entry in a course, throws the bag without checking that the rope is clear, wants to swim out to help, or does not notice a partner who is getting cold.
+The learner can paddle only from the bow, still steers by switching sides, has not practised re-entry in a course, throws the bag without checking that the rope is clear, wants to swim out to help, or does not notice a partner who is getting cold.
 
 ## How a mentor checks it
 
@@ -93,7 +93,7 @@ Water skills are checked by a certified paddling instructor, coach or qualified 
 
 - `canoeing-4-head-1`: Describe a capsize some distance from shore and ask for each decision in order.
 - `canoeing-4-head-2`: Present a scene at a lake and ask what the learner does first, second and never.
-- `canoeing-4-hands-1`: The instructor sets a course and watches each stroke and turn, solo and tandem.
+- `canoeing-4-hands-1`: The instructor sets a course and watches each stroke and turn, solo and tandem, with the learner in the bow and then in the stern.
 - `canoeing-4-hands-2`: The instructor runs the drill and records the learner's part.
 - `canoeing-4-hands-3`: Watch several throws at a practice target, then the repack.
 - `canoeing-4-heart-1`: Ask the instructor of a recent outing whether the learner noticed and spoke up for someone else.
