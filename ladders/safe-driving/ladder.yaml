@@ -1,0 +1,101 @@
+id: safe-driving
+name: Safe Driving
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: safe-driving
+summary: >
+  Being safe on the road from the first walk to school to the first drives
+  alone: crossing streets and riding as a careful passenger, knowing the rules,
+  signs and how vehicles move, reading the state's driver handbook and its
+  graduated driver licensing rules, practising on a learner's permit beside a
+  licensed supervising adult, and keeping safe habits as a newly licensed
+  driver.
+why_it_matters: >
+  Road crashes are among the leading causes of death for young people, and
+  many of them come from a short list of habits: no seat belt, speed, phones,
+  peer passengers, night driving, fatigue, alcohol and drugs. A young person
+  who learns those habits early, long before a permit, and who judges the
+  driver-assistance features of a modern car instead of trusting them, keeps
+  themselves and everyone around them safer.
+scope: >
+  Road safety for the learner as a walker, a passenger, a rider and then a
+  driver. Rungs 1 to 3 need no driving at all: they suit a learner years
+  before a permit, and a learner who will never drive. Rung 4 is a Safety
+  Gate: driving happens only on a learner's permit, with a licensed
+  supervising adult who meets the state's rules, and only where and when the
+  state allows; first drives are in an empty lot with the owner's permission.
+  Rung 5 is licensed driving within the conditions of the state's graduated
+  driver licensing stage the learner holds. Every driving can-do stays behind
+  the state's own licensing, and this ladder never replaces a state-approved
+  driver education course, the handbook or the licensing tests. Licensing
+  rules (minimum ages, practice hours, night and passenger limits, phone
+  rules) differ by state, so no rung states them; the learner reads them from
+  the state's own sources. Riding a bicycle in traffic follows the Cycling
+  ladder and its rung 35 Safety Gate. Car care belongs to Car Care and
+  Maintenance; first aid at a crash scene to First Aid; workplace safety and
+  hazard analysis as a profession to Occupational Safety. Motorcycles,
+  off-road vehicles, boats, commercial vehicles and driving for work are out
+  of scope; federal youth-labor rules bar most minors from driving on public
+  roads as part of a job outside farm work, with one narrow exception.
+rungs:
+  - slug: safe-on-foot-and-in-the-seat
+    name: Safe on Foot and in the Seat
+  - slug: rules-signs-and-vehicles
+    name: Rules, Signs and How Vehicles Move
+  - slug: ready-for-the-permit
+    name: Ready for the Learner's Permit
+  - slug: supervised-practice
+    name: Supervised Practice on a Permit
+  - slug: licensed-and-safe
+    name: Safe Habits as a New Licensed Driver
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [cycling]
+  feeds: [occupational-safety, automotive-maintenance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Teen Driving
+    publisher: U.S. National Highway Traffic Safety Administration
+    url: https://www.nhtsa.gov/road-safety/teen-driving
+    used_for: the main risks for new drivers (distraction, peer passengers, speed, alcohol and drugs, no seat belt, drowsy driving) and the parents' resources behind rungs 3 to 5
+  - title: Pedestrian Safety
+    publisher: U.S. National Highway Traffic Safety Administration
+    url: https://www.nhtsa.gov/road-safety/pedestrian-safety
+    used_for: crossing habits and the common ways walkers are hit (rung 1), and what drivers owe walkers (rungs 4 and 5)
+  - title: Car Seats and Booster Seats
+    publisher: U.S. National Highway Traffic Safety Administration
+    url: https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats
+    used_for: belt fit (lap belt on the upper thighs, shoulder belt across the chest) and the back seat for children (rung 1)
+  - title: Teenagers (topic page)
+    publisher: Insurance Institute for Highway Safety
+    url: https://www.iihs.org/topics/teenagers
+    used_for: why new drivers crash (inexperience and risk-taking), the three stages of graduated driver licensing and the night and passenger limits that cut crashes (rungs 3 to 5)
+  - title: Graduated driver licensing laws table
+    publisher: Insurance Institute for Highway Safety
+    url: https://www.iihs.org/research-areas/teenagers/graduated-licensing-laws-table
+    used_for: what a state's GDL rules cover (permit stage, holding period, supervised hours, intermediate stage, night and passenger limits), read state by state at rungs 3 to 5
+  - title: Teen and Novice Drivers (state laws)
+    publisher: Governors Highway Safety Association
+    url: https://www.ghsa.org/state-laws-issues/teens-novice-drivers
+    used_for: GDL across the states (three stages; night, passenger and phone limits vary by state), rungs 3 to 5
+  - title: Parent-Teen Driving Agreement (Parents Are the Key)
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/teen-drivers/media/pdfs/PATK_2014_TeenParent_Agreement_AAP-a.pdf
+    used_for: the written family driving agreement (rung 3) and keeping it (rung 5); cited, never copied
+  - title: Traffic Safety merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/traffic-safety/
+    used_for: youth level of road safety as a walker, rider and future driver (rungs 1 to 3); cited, never copied, and its title is not used as ours
+  - title: Cycling field ladder, rungs 30 and 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/cycling/
+    used_for: bike rules and the rung 35 traffic Safety Gate, which rung 2 points to for any riding in traffic
+license: CC-BY-4.0

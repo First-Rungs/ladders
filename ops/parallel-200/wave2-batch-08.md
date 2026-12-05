@@ -12,13 +12,13 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `computer-science` Computer Science (field, authored; Technology; parent of: block-coding, python-basics, competitive-programming, cryptography-and-codes, app-making) · merged: [#297](https://github.com/First-Rungs/ladders/pull/297) · review: PASS WITH FIXES
 2. [x] `block-coding` Block Coding (skill, authored; Technology; counts toward: computer-science (this batch); **likely Safety Gate:** sharing in online communities (online-activity pattern)) · merged: [#310](https://github.com/First-Rungs/ladders/pull/310) · review: PASS WITH FIXES
-3. [ ] `python-basics` Python Basics (skill, authored; Technology; counts toward: computer-science (this batch), software-development)
-4. [ ] `competitive-programming` Competitive Programming (skill, authored; Technology; counts toward: computer-science (this batch))
-5. [ ] `cryptography-and-codes` Codes and Ciphers (skill, authored; Technology; counts toward: computer-science (this batch), cybersecurity; youth sources: merit badge: Signs, Signals, and Codes)
-6. [ ] `app-making` App Making (skill, authored; Technology; counts toward: software-development, computer-science (this batch); **likely Safety Gate:** publishing apps and data from users)
-7. [ ] `game-modding` Game Modding (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** online communities and downloads)
-8. [ ] `sandbox-world-building` Sandbox World Building (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** multiplayer servers)
-9. [ ] `pixel-art` Pixel Art (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** sharing in online communities (online-activity pattern))
+3. [x] `python-basics` Python Basics (skill, authored; Technology; counts toward: computer-science (this batch), software-development) · merged: [#319](https://github.com/First-Rungs/ladders/pull/319) · review: PASS WITH FIXES
+4. [x] `competitive-programming` Competitive Programming (skill, authored; Technology; counts toward: computer-science (this batch)) · merged: [#323](https://github.com/First-Rungs/ladders/pull/323) · review: PASS WITH FIXES
+5. [x] `cryptography-and-codes` Codes and Ciphers (skill, authored; Technology; counts toward: computer-science (this batch), cybersecurity; youth sources: merit badge: Signs, Signals, and Codes) · merged: [#324](https://github.com/First-Rungs/ladders/pull/324) · review: PASS WITH FIXES
+6. [x] `app-making` App Making (skill, authored; Technology; counts toward: software-development, computer-science (this batch); **likely Safety Gate:** publishing apps and data from users) · merged: [#331](https://github.com/First-Rungs/ladders/pull/331) · review: PASS WITH FIXES
+7. [x] `game-modding` Game Modding (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** online communities and downloads) · merged: [#337](https://github.com/First-Rungs/ladders/pull/337) · review: PASS WITH FIXES
+8. [x] `sandbox-world-building` Sandbox World Building (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** multiplayer servers) · merged: [#341](https://github.com/First-Rungs/ladders/pull/341) · review: PASS WITH FIXES
+9. [x] `pixel-art` Pixel Art (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** sharing in online communities (online-activity pattern)) · merged: [#348](https://github.com/First-Rungs/ladders/pull/348) · review: PASS WITH FIXES
 10. [ ] `robotics-competitions` Robotics Competitions (skill, authored; Technology; counts toward: robotics; **likely Safety Gate:** tools, batteries and moving robots (Robotics 35 pattern); travel to events)
 11. [ ] `using-ai-tools` Using AI Tools Well (skill, authored; Technology; counts toward: artificial-intelligence; **likely Safety Gate:** age terms of AI services; privacy)
 12. [ ] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting)
@@ -40,7 +40,19 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 - `computer-science`: needs its own icon and an ICON-MAP row (borrows software-development); consider builds_on back-links to computer-science on software-development, cybersecurity, artificial-intelligence and data-science; software-development's AP CS Principles note could mention Computer Science places it at 30.
 - `block-coding`: ICON-MAP row (shares software-development); list block-coding under builds_on of computer-science.
+- `python-basics`: ICON-MAP row (shares software-development); list python-basics under builds_on of computer-science and software-development; coding-basics could point to python-basics.
+- `app-making`: list app-making on software-development and computer-science related ladders; ICON-MAP row (shares software-development).
+- `game-modding`: game-development could list game-modding in its related ladders.
+- `sandbox-world-building`: list sandbox-world-building on game-development, game-modding and architecture related ladders.
+- `pixel-art`: game-development and animation could list pixel-art in related ladders.
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
 - `block-coding`: [#310](https://github.com/First-Rungs/ladders/pull/310), review PASS WITH FIXES, 4 web fetches.
+- `python-basics`: [#319](https://github.com/First-Rungs/ladders/pull/319), review PASS WITH FIXES, 2 web fetches.
+- `competitive-programming`: [#323](https://github.com/First-Rungs/ladders/pull/323), review PASS WITH FIXES, 4 web fetches.
+- `cryptography-and-codes`: [#324](https://github.com/First-Rungs/ladders/pull/324), review PASS WITH FIXES, 3 web fetches.
+- `app-making`: [#331](https://github.com/First-Rungs/ladders/pull/331), review PASS WITH FIXES, 7 web fetches.
+- `game-modding`: [#337](https://github.com/First-Rungs/ladders/pull/337), review PASS WITH FIXES, 5 web fetches.
+- `sandbox-world-building`: [#341](https://github.com/First-Rungs/ladders/pull/341), review PASS WITH FIXES, 4 web fetches.
+- `pixel-art`: [#348](https://github.com/First-Rungs/ladders/pull/348), review PASS WITH FIXES, 4 web fetches.

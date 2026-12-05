@@ -1,0 +1,130 @@
+id: photo-composition
+name: Photo Composition
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Seeing and arranging a photograph on purpose with a phone or any camera:
+  choosing a subject and a viewpoint, placing it with the rule of thirds or
+  breaking that rule for a reason, leading the eye with lines, layers, color
+  and contrast, reading the direction and quality of light, catching the
+  moment, and building a short photo story by shooting, culling and choosing
+  the frames that work.
+why_it_matters: >
+  Phones now crop, straighten and even rebuild a photo automatically, and AI
+  tools can add or remove whole objects. A young person who can see what a
+  frame needs before pressing the shutter, judge an automatic suggestion and
+  stay honest about what was changed has the eye that photography, filmmaking
+  and design all start from.
+scope: >
+  Composition for still photos taken with a phone, a tablet or any camera,
+  with no settings beyond focus and the camera grid: subject and framing,
+  viewpoint and angle, the rule of thirds and when to break it, leading lines,
+  depth and layering, color and contrast, the direction and quality of light,
+  moment and timing, a short sequence or photo story, culling a shoot and
+  giving and taking critique, simple honest corrections (crop, straighten,
+  brighten), and judging AI auto-crop and generative edits. It also covers
+  asking before photographing people, extra care with photos of younger
+  children, posting online while a minor with a parent or guardian's
+  agreement, and choosing a safe place to stand near traffic, heights and
+  water. Exposure settings (aperture, shutter speed, ISO), lighting with
+  flash and studio lights, and raw editing are climbed on the Photography
+  field ladder; detailed editing and retouching belong to Photo Editing;
+  sound, storyboards and editing video belong to Filmmaking and Video. The
+  only video here is three short framed clips of one action at rung 4, so
+  that shot sizes and steady framing carry over from stills to moving
+  pictures. Finishing this ladder counts toward Photography rung 20, all of whose
+  can-dos (and those of rungs 0 and 10) are met. It also counts toward
+  Filmmaking and Video rung 10 using the "part of a rung" reading: rung 4
+  asks for three short steady clips of one action, but recording a voice
+  clearly (filmmaking-10-hands-3) and retelling a film's events and a
+  character's feelings (filmmaking-00-head-1) are not taught here and are
+  climbed on the field ladder (rung 4's Credentials section lists the can-dos by ID).
+rungs:
+  - slug: subject-and-viewpoint
+    name: Subject and Viewpoint
+  - slug: thirds-lines-and-layers
+    name: Thirds, Lines and Layers
+  - slug: light-color-and-moment
+    name: Light, Color and Moment
+  - slug: story-and-selection
+    name: Story and Selection
+counts_toward:
+  - ladder: photography
+    rung: 20
+  - ladder: filmmaking
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - photography
+    - filmmaking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Photography, Level 1 (Photography Basics), project completed and exhibited
+    issuer: 4-H (Cooperative Extension; example, University of Illinois Extension)
+    rung: 4
+    url: https://4h.extension.illinois.edu/ways-participate/projects/photography
+    note: About the top rung, which Photography also places at its rung 20 (viewpoints, telling a story with photos, judging one's own photos). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Photography and Filmmaking and Video (First Rungs field ladders), rungs 0 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/photography
+    used_for: >
+      calibration; the four rungs meet every can-do of Photography rungs 0,
+      10 and 20, and the photo story and hazard can-dos of rung 30, but not
+      exposure settings or copyright (30), so the ladder counts toward
+      Photography 20. On Filmmaking and Video, rung 4 meets rung 10 except
+      recording a voice (and rung 0's retelling of a film), and the shot-size and camera-angle can-dos of rungs
+      20 and 30.
+  - title: Photography merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/photography/
+    used_for: >
+      youth scope (composition, a planned photo story, simple editing, hazards
+      on a shoot); cited, its title not used; not mapped, since the
+      Photography field ladder places the badge at rung 30 for its exposure
+      requirements
+  - title: 4-H Photography project
+    publisher: University of Illinois Extension
+    url: https://4h.extension.illinois.edu/ways-participate/projects/photography
+    used_for: youth scope for rungs 1 to 4 (viewpoints, storytelling with photos, judging one's own photos); credential mapped at rung 4
+  - title: Rule of Thirds (4-H photography handout)
+    publisher: Purdue University Extension, Indiana 4-H
+    url: https://www.extension.purdue.edu/4-H/_docs/projects/photography/Rule-of-Thirds.pdf
+    used_for: rung 2 (the nine-part grid, its four crossing points, horizons on a third line); the handout does not say when to break the rule, which rung 2 adds
+  - title: Principles of Photo Composition and Digital Image Post-Production
+    publisher: Michigan State University (Coursera)
+    url: https://www.coursera.org/learn/photo-composition
+    used_for: rungs 2 and 3 (elements of design such as line, shape, texture, tone, pattern and color; visual weight, perspective, symmetry and asymmetry; peer critique)
+  - title: Use iPhone camera tools to set up your shot
+    publisher: Apple Support
+    url: https://support.apple.com/en-asia/guide/iphone/iph3dc593597/15.0/ios
+    used_for: rungs 1 and 2 (focus by tapping and the camera grid, as an example of tools every phone camera has)
+  - title: Magnum Contact Sheets
+    publisher: Magnum Photos
+    url: https://www.magnumphotos.com/theory-and-practice/magnum-contact-sheets/
+    used_for: rung 4 (contact sheets as the record of how photographers choose one frame from many)
+  - title: How to use Google Photos AI editing tools
+    publisher: Google (The Keyword blog)
+    url: https://blog.google/products/photos/google-ai-photo-editing-features-tips/
+    used_for: the automation check at rung 4 (generative erase and AI lighting effects in a free phone app, with a strength slider the user controls)
+  - title: Deepfakes, online safety and the Take It Down Act (consumer alert for parents and young people)
+    publisher: U.S. Federal Trade Commission, Consumer Advice
+    url: https://consumer.ftc.gov/consumer-alerts/2026/09/talking-parents-and-kids-about-deepfakes-online-safety-and-take-it-down-act
+    used_for: rung 4 safety (asking before sharing anything about someone, never sharing explicit images or deepfakes even as a joke, telling a trusted adult, removal requests under the Take It Down Act)
+  - title: Code of Ethics for Visual Journalists
+    publisher: National Press Photographers Association
+    url: https://nppa.org/resources/code-ethics
+    used_for: rung 4 (a photo story is a true record, so it is not set up or altered in ways that mislead); cited, never copied; reused from Photography
+  - title: Content Credentials
+    publisher: Coalition for Content Provenance and Authenticity (C2PA) and partners
+    url: https://contentcredentials.org/
+    used_for: rung 4 (a way to attach a record of how an image was made and edited); reused from Photo Editing
+license: CC-BY-4.0

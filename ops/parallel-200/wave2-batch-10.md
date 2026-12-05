@@ -12,11 +12,11 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `digital-content-creation` Digital Content Creation (field, authored; Language & communication; parent of: online-video-making, social-media-safety, blogging; **likely Safety Gate:** online publishing by minors: COPPA ages, privacy, comments, money) · [#295](https://github.com/First-Rungs/ladders/pull/295), PASS WITH FIXES
 2. [x] `online-video-making` Online Video Making (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), filmmaking; **likely Safety Gate:** posting only through a parent-managed account) · [#309](https://github.com/First-Rungs/ladders/pull/309), PASS WITH FIXES
-3. [ ] `social-media-safety` Social Media Safety (skill, authored; Language & communication; counts toward: digital-content-creation (this batch))
-4. [ ] `blogging` Blogging (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), writing; **likely Safety Gate:** personal details never posted)
-5. [ ] `japanese` Japanese (field, reference; Language & communication; parent of: hiragana-and-katakana; reference: map JLPT; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
-6. [ ] `hiragana-and-katakana` Hiragana and Katakana (skill, authored; Language & communication; counts toward: japanese (this batch))
-7. [ ] `korean` Korean (field, reference; Language & communication; parent of: hangul; reference: map TOPIK; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
+3. [x] `social-media-safety` Social Media Safety (skill, authored; Language & communication; counts toward: digital-content-creation (this batch)) · [#320](https://github.com/First-Rungs/ladders/pull/320), PASS WITH FIXES
+4. [x] `blogging` Blogging (skill, authored; Language & communication; counts toward: digital-content-creation (this batch), writing; **likely Safety Gate:** personal details never posted) · [#327](https://github.com/First-Rungs/ladders/pull/327), PASS WITH FIXES
+5. [x] `japanese` Japanese (field, reference; Language & communication; parent of: hiragana-and-katakana; reference: map JLPT; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling) · [#340](https://github.com/First-Rungs/ladders/pull/340), PASS WITH FIXES
+6. [x] `hiragana-and-katakana` Hiragana and Katakana (skill, authored; Language & communication; counts toward: japanese (this batch)) · [#345](https://github.com/First-Rungs/ladders/pull/345), PASS WITH FIXES
+7. [x] `korean` Korean (field, reference; Language & communication; parent of: hangul; reference: map TOPIK; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling) · [#355](https://github.com/First-Rungs/ladders/pull/355), PASS WITH FIXES
 8. [ ] `hangul` Hangul (skill, authored; Language & communication; counts toward: korean (this batch))
 9. [ ] `english-as-an-additional-language` English as an Additional Language (field, reference; Language & communication; parent of: english-conversation; reference: map CEFR; ACTFL Proficiency Guidelines side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
 10. [ ] `english-conversation` English Conversation (skill, authored; Language & communication; counts toward: english-as-an-additional-language (this batch); **likely Safety Gate:** online language-exchange partners)
@@ -35,13 +35,24 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 - **Digital Content Creation (draft, field ladder, wave two batch 10): publishing and money while a minor (20, 30, 40, 50).** As written: accounts only within each platform's own sign-up rules; below the platform's minimum sign-up requirement (often thirteen years, under COPPA in the United States) work is shared only through a parent-managed account; in every case a parent sets privacy, comment, message and spending controls and approves each piece before it goes public; no personal details; another minor appears only with their own parent's agreement; comments off or routed to the parent and no private messages; collaborators are people the school, club or family knows; never meeting anyone from online; any sponsorship, gift, affiliate link or income is arranged and held by a parent, who signs any agreement, within state law, and is always disclosed; at 50 a parent agrees to each organisation and a named adult there handles any threat reported. Options: (a) approve as written (the Esports and Game Development pattern WAVE-2.md names, with the Broadcasting and Podcasting and Web Development publishing rules); (b) as (a), plus no public posting at all below the platform's minimum sign-up requirement, even through a parent-managed account; (c) as (a), plus no sponsorship, gifts or income at all while a minor. Recommendation: (a). It is the named pattern; (b) would shut younger learners out of rung 20; (c) is a fine stricter choice for adopters. The same ruling should cover Online Video Making, Social Media Safety, Blogging and Fan Fiction in this batch. (Independent Review agrees with (a). See docs/reviews/digital-content-creation.md.)
+Blogging (#327): ruling — does a teacher-run class or school blog count as parent-managed below a platform's minimum sign-up requirement? Otherwise covered by the Digital Content Creation publishing gate.
 
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 - `digital-content-creation`: ICON-MAP row `digital-content-creation,digital-content-creation`; `feeds` back-links on Filmmaking, Broadcasting and Podcasting and Graphic Design if wanted; HubSpot Academy to institutions.csv.
 online-video-making: add feeds back-links on digital-content-creation and filmmaking; ICON-MAP row online-video-making,digital-content-creation.
+social-media-safety: add feeds back-link on digital-content-creation; ICON-MAP row social-media-safety,digital-content-creation.
+blogging: add feeds back-links on digital-content-creation and writing; ICON-MAP row blogging,digital-content-creation.
+japanese: ICON-MAP row japanese,japanese; update the JLPT row in reference-standards.csv; institutions.csv rows for the Japan Foundation and Japan Educational Exchanges and Services.
+hiragana-and-katakana: add to Japanese related_ladders (feeds/builds_on) in the consolidation pass; ICON-MAP row hiragana-and-katakana,japanese.
+korean: ICON-MAP row korean,korean; TOPIK row in catalog/reference-standards.csv; institutions.csv rows for NIIED and King Sejong Institute Foundation.
 
 ## Log
 - digital-content-creation: drafted, Independent Review PASS WITH FIXES (safety at 20, 30, 40 raised to the Broadcasting and Podcasting 35 and Web Development 20 gates; rung 50 safety entries; rung 60 certificate can-do replaced; icon play button centred), merged; one Safety Gate held; new icon.
 Online Video Making merged (#309): skill, 4 rungs, counts toward DCC 30 and Filmmaking 30.
+Social Media Safety merged (#320): skill, 4 rungs, counts toward DCC 10.
+Blogging merged (#327): skill, 4 rungs, counts toward DCC 20 and Writing 20.
+Japanese merged (#340): reference field, JLPT via its CEFR reference, CEFR and ACTFL, 0.1.0.
+Hiragana and Katakana merged (#345): skill, 4 rungs, counts toward Japanese 10.
+Korean merged (#355): reference field, TOPIK (First Rungs' placement), CEFR and ACTFL, 0.1.0.
