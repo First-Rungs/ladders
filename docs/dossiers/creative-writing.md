@@ -22,3 +22,8 @@
 - Reused from the live Writing and Reading ladders, already checked at their review: SJSU and Wyoming MFA outcomes, Iowa Writers' Workshop, Iowa Young Writers' Studio, Scholastic Awards, 4-H Minnesota, Reading Rockets, CDE anchor standards, Poetry Foundation, Bird by Bird, The Art of Fiction, Ralph Tells a Story, Sanderson lectures, Good with Words, Pixar in a Box, Storyline Online, National Writing Project.
 
 Web use: 2 searches while drafting.
+
+## Independent Review changes
+- The AWP page lists the hallmarks document by title only; its text is for AWP members. Its content above is unverified, and it was removed from ways to learn at rungs 70 to 100.
+- Rungs 10 and 20 were lowered to match Writing 10 to 30 (see docs/reviews/creative-writing.md); dialogue punctuation moved to rung 25.
+- Bird by Bird was replaced at rungs 25 to 40 by Spilling Ink, a young writer's handbook (Anne Mazer and Ellen Potter), and kept at rung 70.

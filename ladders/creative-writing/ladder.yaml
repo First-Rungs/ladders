@@ -56,12 +56,12 @@ credential_crosswalk:
     issuer: Accredited universities
     rung: 100
     url: https://archives.awpwriter.org/guide/hallmarks_quality
-    note: The terminal degree in the field; AWP publishes hallmarks of quality for these programs.
+    note: The terminal degree in the field; AWP publishes hallmarks of quality for these programs (full text for members).
 sources:
   - title: Hallmarks of a successful MFA program in creative writing
     publisher: Association of Writers & Writing Programs (AWP)
     url: https://archives.awpwriter.org/guide/hallmarks_quality
-    used_for: defining rungs 90 and 100 (a book-length manuscript, workshop and literature study, teaching and literary community)
+    used_for: rungs 90 and 100 (AWP's hallmarks of quality for MFA programs; the full text is for AWP members, so the SJSU and Wyoming outcomes carry the concrete bar)
   - title: MFA program learning outcomes
     publisher: San José State University, Department of English
     url: https://sjsu.edu/english/graduate/mfa/learning-outcomes.php
@@ -81,7 +81,7 @@ sources:
   - title: YoungArts National Arts Competition, writing
     publisher: National YoungArts Foundation
     url: https://youngarts.org/discipline/writing/
-    used_for: rung 60 (selective national recognition in fiction, nonfiction, poetry and play or script)
+    used_for: rung 60 (selective national recognition in fiction, nonfiction, play or script, poetry and spoken word)
   - title: Scholastic Art & Writing Awards
     publisher: Alliance for Young Artists & Writers
     url: https://www.artandwriting.org/
