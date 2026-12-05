@@ -30,7 +30,7 @@ scope: >
   belongs to Photography and a later Photojournalism ladder; interviewing is
   also its own skill ladder, Interviewing, which counts toward rungs here.
   Beyond 100 (a note, not a rung): a long career of work that changes public
-  understanding, leadership of major newsrooms, and recognition through the
+  understanding, leadership of whole newsrooms, and recognition through the
   field's highest honours.
 rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
@@ -49,11 +49,11 @@ credential_crosswalk:
     rung: 30
     url: https://www.scouting.org/merit-badges/journalism/
     note: About this rung (news literacy, writing a news story and a feature, a broadcast or photo story, a newsroom visit or talk, careers). The Writing ladder places the same badge at 50 on its own scale, where it measures general writing; here it measures the start of reporting. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Quill and Scroll Writing, Visual and Multimedia Contest, national winner
+  - credential: Quill and Scroll Writing, Visual, Multimedia Contest, placing (first to third place)
     issuer: Quill and Scroll
     rung: 60
     url: https://quillandscroll.org/writing-visual-multimedia-contest
-    note: About this rung; national high school contest judged by journalists and educators. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung; an annual contest for published student work in writing, photo and multimedia, entered by the school's adviser, with middle school categories. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: NSPA Individual Awards (such as Story of the Year), placing
     issuer: National Scholastic Press Association
     rung: 60
@@ -81,7 +81,7 @@ sources:
   - title: Master of Science degree
     publisher: Columbia Journalism School
     url: https://journalism.columbia.edu/ms-degree
-    used_for: defining rungs 90 and 100 (reporting, investigation, editing and the master's project)
+    used_for: defining rungs 90 and 100 (reporting, investigative techniques and the master's project)
   - title: Journalism merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/journalism/
@@ -90,7 +90,7 @@ sources:
     publisher: National Scholastic Press Association
     url: https://studentpress.org/nspa/awards/
     used_for: the student media award level at rung 60
-  - title: Writing, Visual and Multimedia Contest
+  - title: Writing, Visual, Multimedia Contest
     publisher: Quill and Scroll
     url: https://quillandscroll.org/writing-visual-multimedia-contest
     used_for: the student contest level at rung 60

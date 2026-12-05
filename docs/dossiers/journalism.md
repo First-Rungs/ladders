@@ -22,3 +22,11 @@
 - Unverified: Chronicling America, Investigative Reporters and Editors, Google News Initiative training.
 
 Web use: 7 searches while drafting.
+
+## Confirmed in Independent Review
+- ACEJMC professional values and competencies (University of Kansas page): law and press freedom, history, inclusive communication, presentation, writing, ethics, critical research, numerical and statistical concepts, self-evaluation for accuracy, fairness, clarity and style, and technology. Matches rung 80.
+- Columbia Journalism School M.S.: reporting, investigative techniques, the Stabile Investigative Program and the Master's Project. Editing is not named on the page, so the source note no longer claims it.
+- Quill and Scroll contest: the page names it the Writing, Visual, Multimedia Contest, entered by the school's adviser, with first to third places, honorable mentions and middle school categories; it does not say "national winner". Credential renamed.
+- Chronicling America (Library of Congress) and Google News Initiative training (verification and data journalism courses) load.
+- The SPJ Code of Ethics URL returned a client error to the fetch tool; unverified, see the review.
+- Not opened (unverified): Journalism Education Association, NSPA awards, Student Press Law Center pages, Investigative Reporters and Editors, PBS NewsHour Student Reporting Labs.
