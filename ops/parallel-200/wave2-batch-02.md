@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `gymnastics` Gymnastics (field, reference; Athletics; parent of: tumbling, trampoline, parkour; reference: map USA Gymnastics Development Program levels side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** spotting, apparatus, coach certification) · PR https://github.com/First-Rungs/ladders/pull/311 · review: PASS WITH FIXES
-2. [ ] `tumbling` Tumbling (skill, authored; Athletics; counts toward: gymnastics (this batch); **likely Safety Gate:** mats and spotting)
+2. [x] `tumbling` Tumbling (skill, authored; Athletics; counts toward: gymnastics (this batch); **likely Safety Gate:** mats and spotting) · PR https://github.com/First-Rungs/ladders/pull/361 · review: PASS WITH FIXES
 3. [ ] `trampoline` Trampoline (skill, authored; Athletics; counts toward: gymnastics (this batch); **likely Safety Gate:** one jumper at a time, no flips without a coach)
 4. [ ] `parkour` Parkour (skill, authored; Athletics; counts toward: gymnastics (this batch), fitness-and-strength; **likely Safety Gate:** heights and rooftops never; coached gym first)
 5. [x] `martial-arts` Martial Arts (field, authored; Athletics; parent of: karate, taekwondo, judo, wrestling, self-defense-basics; **likely Safety Gate:** sparring and contact; protective gear) · PR https://github.com/First-Rungs/ladders/pull/316 · review: PASS WITH FIXES
@@ -49,6 +49,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `yoga`: add `yoga` to `feeds` on fitness-and-strength; ICON-MAP row `yoga,yoga`; add "Cosmic Kids" (a channel name) to the voice-check allow list in tools/check.mjs; counts_toward fitness-and-strength 20 rests on the one-strand precedent (field rung 15's pull, carry and step-up are left to Strength Training), fallback rung 10 if a ruling requires every lower rung in full; institutions.csv rows for NCCIH and Yoga Alliance (label only) if missing.
 
+- `tumbling`: add `tumbling` to `feeds` on gymnastics; ICON-MAP row `tumbling,tumbling`; counts_toward gymnastics 10 rests on the one-strand precedent (floor only); map the Trampoline and Tumbling program levels rung by rung once a coach or the code is read.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -56,3 +58,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `martial-arts`: PR #316, PASS WITH FIXES, authored field 1.0.0, 69 can-dos; Safety Gate held
 
 - `yoga`: PR #321, PASS WITH FIXES, skill, 23 can-dos, counts toward fitness-and-strength 20 (one strand)
+
+- `tumbling`: PR #361, PASS WITH FIXES, skill, 23 can-dos, counts toward gymnastics 10 (floor strand)
