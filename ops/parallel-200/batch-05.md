@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `drawing-and-painting` Drawing and Painting (field, authored; Arts; parent of: sketching, watercolor; youth sources: merit badge: Art; merit badge: Painting; 4-H: Fine Arts)
+1. [~] `drawing-and-painting` Drawing and Painting (field, authored; Arts; parent of: sketching, watercolor; youth sources: merit badge: Art; merit badge: Painting; 4-H: Fine Arts)
 2. [ ] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art)
 3. [ ] `watercolor` Watercolor (skill, authored; Arts; counts toward: drawing-and-painting (this batch); youth sources: merit badge: Painting)
 4. [ ] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art)
@@ -31,10 +31,16 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
 
+- **Drawing and Painting (draft, PR pending): rung 25 Safety Gate, studio materials (solvents, oil mediums, sprays, toxic pigments, craft knives).** Rungs 0 to 20 use only AP-sealed (Art and Creative Materials Institute) materials. Rung 25 is a finer rung and a Safety Gate: a mentor or qualified adult watches the learner read labels (AP seal versus CL cautionary label), keep pigments such as lead and cadmium colors off the skin and out of the mouth (no pointing brushes with the lips, no eating while painting, no kitchen dishes), clean a water-based painting station, cut with a craft knife on a mat away from the body with the blade covered when put down, and use an adult-chosen solvent or spray outdoors or with strong airflow, wearing gloves, then seal it and put oil- or solvent-soaked rags in a closed metal container with water (they can self-heat and ignite), several times each, before the learner uses these without an adult beside them. While a minor, solvents and sprays are used only with an adult's agreement, and spray fixatives never indoors without a vented booth. Later entries (not gates): clothed models in supervised life drawing (50); a portfolio online with a parent's help and no personal details (60); exhibitions and sales while a minor with a parent or guardian approving entries, agreements and payment (70); the host program's youth-protection rules when teaching (90). Options: (a) approve as written; (b) split the gate so the craft knife clears at 25 and solvents and sprays at a new rung 35, nearer to when oil painting starts (rung 50); (c) keep the whole ladder solvent-free while a minor (water-based paints and water-mixable oils only), dropping solvents and sprays from the gate. Recommendation: (a); it follows the Culinary Arts 15 pattern (several watched sessions, mentor signs off) and the Robotics 35 pattern for tools, and its label rules follow ACMI's seals and California OEHHA's Art Hazards List. (c) is a fine tighter choice for families and schools that want no solvents at all.
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
+- drawing-and-painting: brand/ICON-MAP.csv already has its row (icons/drawing-and-painting.svg exists); nothing to add. Add `drawing-and-painting` to `related_ladders.builds_on` on ladders/illustration (it sends fine-art practice here). institutions.csv rows to add for new issuers or sources: College Art Association (MFA guidelines), Art and Creative Materials Institute (ACMI seals), California Office of Environmental Health Hazard Assessment (Art Hazards List); Purdue Extension may need adding to the 4-H row's aliases as "4-H (Cooperative Extension; example, Purdue Extension, Indiana 4-H)", and Boston University's aliases need "Accredited art schools and universities (example, Boston University)" and Purchase College's "Accredited art colleges (example outcomes, Purchase College, SUNY)". Catalog note: the Painting merit badge listed as a youth source is a house and surface painting trade badge; the ladder cites it only as a scope boundary.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+
+- drawing-and-painting: PR pending, review pending, about 19 web fetches and searches (curl blocked by the session proxy; links checked by web fetch or reused from Illustration).
