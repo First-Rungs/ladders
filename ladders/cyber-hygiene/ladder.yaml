@@ -1,0 +1,56 @@
+id: cyber-hygiene
+name: Cyber Hygiene
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cybersecurity
+summary: The everyday habits that keep accounts, devices and personal information safe, from guarding a passcode and spotting a trick message to strong passphrases with a second sign-in step, updates, backups and helping a household set them up.
+why_it_matters: Most break-ins to personal accounts start with a reused password, a trick message or a device that was never updated. A young person with sound habits protects themself and their family, and has taken the first step toward cybersecurity work.
+scope: 'Personal and household security habits: passcodes and passphrases, password managers and second sign-in steps, recognising phishing and scams, privacy settings, software updates, backups, app permissions and connected devices at home. Ciphers, networks, practice ranges and any testing of systems belong to the Cybersecurity field ladder above it; fixing and running computers and networks to IT Support and Networking.'
+rungs:
+- slug: guard-the-door
+  name: Guard the Door
+- slug: strong-sign-ins
+  name: Strong Sign-ins
+- slug: spot-the-trick
+  name: Spot the Trick
+- slug: keep-devices-safe
+  name: Keep Devices Safe
+counts_toward:
+- ladder: cybersecurity
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - cybersecurity
+  - it-and-networking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Cybersecurity merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/cybersecurity
+  used_for: 'youth scope: online safety, ethics, threats and defences such as strong passwords and antivirus, and the risks and protection of connected devices at home (rungs 2 to 4; cited, never copied)'
+- title: Secure Our World, four easy ways to stay safe online
+  publisher: Cybersecurity and Infrastructure Security Agency (CISA)
+  url: https://www.cisa.gov/secure-yourself-your-family
+  used_for: the four core household habits behind rungs 2 to 4 (strong passwords and a manager, a second sign-in step, recognising phishing, updating software)
+- title: Top tips for staying secure online
+  publisher: UK National Cyber Security Centre
+  url: https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online
+  used_for: passphrases from random words, backups and updates (rungs 2 and 4)
+- title: Cybersecurity field ladder, rungs 0 and 10
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/cybersecurity/
+  used_for: calibration; the top rung here meets every can-do of the field's rung 10
+- title: K-12 Cybersecurity Learning Standards
+  publisher: CYBER.ORG
+  url: https://cyber.org/standards
+  used_for: the early-grade order of digital citizenship, passwords and device safety (rungs 1 and 2)
+license: CC-BY-4.0
