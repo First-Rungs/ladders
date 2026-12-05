@@ -36,7 +36,7 @@ next:
     rung: plan-track-and-lead
 safety:
   - can_do: sustainability-practices-4-head-1
-    why: Batteries, paint, chemicals, fluorescent bulbs, electronics and sharps never go in the household bins. The learner finds out where they go; an adult takes them to the drop-off. Damaged or swollen batteries are left alone and handled by an adult, following the Robotics 35 pattern for batteries.
+    why: Batteries, paint, chemicals, fluorescent bulbs, electronics and sharps never go in the household bins. The learner finds out where they go; an adult takes them to the drop-off. Damaged, swollen or hot batteries are not touched; an adult handles them.
   - can_do: sustainability-practices-4-hands-1
     why: An adult checks a bag before it is sorted. The learner wears gloves, never sorts bags that may hold sharps, glass or chemicals, and washes hands afterwards.
   - can_do: sustainability-practices-4-hands-2
@@ -82,6 +82,6 @@ Throws batteries in the trash or recycling; adds meat or pet waste to the compos
 - `sustainability-practices-4-heart-1`: Ask a parent or teacher what the change was and whether it lasted.
 
 ## Safety
-- `sustainability-practices-4-head-1`: Batteries, paint, chemicals, fluorescent bulbs, electronics and sharps never go in the household bins. The learner finds out where they go; an adult takes them to the drop-off. Damaged or swollen batteries are left alone and handled by an adult, following the Robotics 35 pattern for batteries.
+- `sustainability-practices-4-head-1`: Batteries, paint, chemicals, fluorescent bulbs, electronics and sharps never go in the household bins. The learner finds out where they go; an adult takes them to the drop-off. Damaged, swollen or hot batteries are not touched; an adult handles them.
 - `sustainability-practices-4-hands-1`: An adult checks a bag before it is sorted. The learner wears gloves, never sorts bags that may hold sharps, glass or chemicals, and washes hands afterwards.
 - `sustainability-practices-4-hands-2`: Compost is handled with gloves and hands are washed afterwards. Meat, dairy and pet or human waste stay out, which keeps out pests and germs. Anyone with asthma or mould allergies turns compost only with a parent's agreement.

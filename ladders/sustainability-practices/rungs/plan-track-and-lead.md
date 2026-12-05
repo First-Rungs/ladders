@@ -82,4 +82,4 @@ Reports only the changes that worked; treats a calculator's estimate as a measur
 - `sustainability-practices-5-head-2`: A parent sets up any online calculator or meter account. The learner does not share the home address, bills or account details with a website or app.
 
 ## Credentials
-- Sustainability merit badge (Scouting America): about this rung for household water, energy and waste; a proposal until the issuer or a maintainer confirms it.
+- Sustainability merit badge (Scouting America): readiness at this rung for the badge's household water, energy and waste areas; its community, food, careers and other options need their own work. A proposal until the issuer or a maintainer confirms it.

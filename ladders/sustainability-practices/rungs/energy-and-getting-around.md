@@ -22,7 +22,7 @@ can_dos:
     mentor_check: Read their walk-through list and ask why the top change comes first.
   - id: sustainability-practices-3-hands-3
     facet: hands
-    text: Can read the energy label on an appliance, such as a yellow EnergyGuide label, and compare two models by their estimated yearly energy use and running cost.
+    text: Can read the energy label on an appliance, such as the yellow EnergyGuide label in the US, and compare two models by their estimated yearly energy use and running cost.
     mentor_check: Show them two labels, in a shop or online, and ask which costs less to run and by how much.
   - id: sustainability-practices-3-heart-1
     facet: heart

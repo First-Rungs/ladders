@@ -40,7 +40,7 @@ safety:
   - can_do: sustainability-practices-2-hands-2
     why: An adult lifts the toilet tank lid, which is heavy and breakable, and does any repair. The learner adds the food colouring and watches.
   - can_do: sustainability-practices-2-hands-3
-    why: Storm drains, ditches and creeks are looked at from a safe place with an adult. The learner never climbs into a drain or culvert and stays back from moving water, especially after rain, as on Conservation and Natural Resources rung 10.
+    why: Storm drains, ditches and creeks are looked at from a safe place with an adult. The learner never climbs into a drain or culvert and stays back from moving water, especially after rain.
 credentials: []
 ways_to_learn:
   - kind: website
