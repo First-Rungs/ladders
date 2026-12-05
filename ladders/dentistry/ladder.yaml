@@ -1,0 +1,245 @@
+id: dentistry
+name: Dentistry
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Caring for the health of the mouth and, through it, of the whole person,
+  from brushing well with help, through understanding how teeth decay,
+  shadowing, trained work as a dental assistant and the dental hygiene
+  license, to master level: a graduating general dentist who meets the
+  profession's competencies for the new dentist, has passed the national board
+  exam and is ready to practise.
+why_it_matters: >
+  Tooth decay is one of the most common diseases there is, and it is largely
+  preventable. Dentistry joins science, careful hands and calm care for
+  people who are often afraid, and it starts with a young person who brushes
+  well and tells an adult when a tooth hurts.
+scope: >
+  The health of the teeth, gums and mouth as dentists and their teams care
+  for it: daily oral care, how teeth and oral disease develop, prevention,
+  the dental visit, the roles of dental assistants, dental hygienists and
+  dentists, infection control as a concept, clinical reasoning, the link
+  between oral and general health, communication, ethics and community oral
+  health. This ladder says what a learner can do and points to the programs
+  that teach it; it never teaches a clinical procedure, technique, drug or
+  dose. Radiation, sharps, infection control practice, nitrous oxide and
+  anesthesia are always taught and judged by accredited programs under
+  licensed dentists. Hands-on work beside patients starts at the rung 50
+  Safety Gate and happens only as a trained dental assistant under a dentist,
+  inside an accredited program, or under the learner's own credential or
+  license; each state's dental board sets what assistants and hygienists may
+  do, and radiography needs its own credential. Nutrition, first aid,
+  medicine and nursing have their own ladders; research biology belongs to
+  Biology. Master level (a proposal until Jordan rules on "Where 100 sits for
+  Dentistry", to be ruled with Medicine and Veterinary Medicine): rung 100 is
+  a graduating general dentist (DDS or DMD from a CODA-accredited program,
+  finished or in its final term) who meets the ADEA competencies for the new
+  general dentist, has passed the Integrated National Board Dental
+  Examination and, where the state requires one, the clinical licensure exam,
+  such as the ADEX dental exam. Because the dental license follows that
+  degree and those exams, the field's licensed support role, the registered
+  dental hygienist (CODA-accredited program, NBDHE and a state or regional
+  clinical exam), sits at 70 beside admission to dental school after the
+  Dental Admission Test; the preclinical dental sciences sit at 80 and the
+  clinical years at 90. Beyond 100 (a note, not a rung): a postgraduate year
+  such as Advanced Education in General Dentistry or a General Practice
+  Residency, specialty residencies in the twelve recognized dental
+  specialties and their board certification, sedation and anesthesia
+  permits, established independent practice and practice ownership, and
+  graduate degrees in public health or research.
+icon: dentistry
+rungs: [0, 10, 15, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, biology, chemistry]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Dentistry merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/dentistry/
+    note: Tooth anatomy, the causes and prevention of decay and gum disease, mouthguards and a knocked-out tooth, a dental visit and dental careers. About this rung; the Oral Health skill ladder counts toward the same rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Health Care Professions merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    note: Career awareness across the health professions, including dental roles. About this rung (same rung as Medicine, Nursing and Emergency Medical Services). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Either this or the AHA Heartsaver card meets the rung's certificate can-do (same rung as Medicine and Nursing).
+  - credential: Heartsaver First Aid CPR AED course completion card
+    issuer: American Heart Association
+    rung: 30
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+    note: Either this or the Red Cross certificate meets the rung's certificate can-do.
+  - credential: BLS Provider course completion card
+    issuer: American Heart Association
+    rung: 50
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+    note: Required by the rung 50 Safety Gate. About this rung (same rung as Medicine, Nursing and Emergency Medical Services).
+  - credential: Radiation Health and Safety (RHS) exam
+    issuer: Dental Assisting National Board (DANB)
+    rung: 50
+    url: https://danb.org/exams
+    note: Recognized or required in many states before a dental assistant takes radiographs; state rules differ, and some states use their own course instead. About this rung.
+  - credential: Infection Control (ICE) exam
+    issuer: Dental Assisting National Board (DANB)
+    rung: 50
+    url: https://danb.org/exams
+    note: About this rung. Readiness, not requirement; the practice's own training and the supervising dentist's sign-off open the gate.
+  - credential: National Entry Level Dental Assistant (NELDA)
+    issuer: Dental Assisting National Board (DANB)
+    rung: 50
+    url: https://danb.org/exams
+    note: Made up of the RHS, ICE and Anatomy, Morphology and Physiology exams. About this rung.
+  - credential: Certified Dental Assistant (CDA)
+    issuer: Dental Assisting National Board (DANB)
+    rung: 60
+    url: https://danb.org/exams
+    note: Made up of the RHS, ICE and General Chairside Assisting exams, with DANB's own eligibility pathways. One route to the sustained dental experience at this rung. About this rung.
+  - credential: Registered dental hygienist (state license) after the NBDHE and a clinical exam
+    issuer: State dental boards (NBDHE by the Joint Commission on National Dental Examinations)
+    rung: 70
+    url: https://www.adha.org/students/becoming-a-dental-hygienist/
+    note: The base license in the field's support role. Graduation from a CODA-accredited dental hygiene program, a passing NBDHE and a regional or state clinical board exam; states set the rest. Either this or dental school admission meets the rung's credential can-do.
+  - credential: Dental Admission Test (DAT) score
+    issuer: American Dental Association
+    rung: 70
+    url: https://www.ada.org/education/testing/exams/dental-admission-test-dat
+    note: Natural sciences, perceptual ability, reading comprehension and quantitative reasoning. Part of admission to dental school. About this rung.
+  - credential: Admission to a CODA-accredited DDS or DMD program
+    issuer: Dental schools
+    rung: 70
+    url: https://coda.ada.org/
+    note: Either this or the hygiene license meets the rung's credential can-do. Most admitted students hold a bachelor's degree, prerequisite science courses and hours of shadowing and dental experience.
+  - credential: Doctor of Dental Surgery (DDS) or Doctor of Dental Medicine (DMD) from a CODA-accredited program
+    issuer: Dental schools (accredited by the Commission on Dental Accreditation)
+    rung: 100
+    url: https://coda.ada.org/
+    note: Finished or in its final term. Required at this rung. The two degree names are equivalent.
+  - credential: Integrated National Board Dental Examination (INBDE), passed
+    issuer: Joint Commission on National Dental Examinations
+    rung: 100
+    url: https://jcnde.ada.org/INBDE
+    note: Accepted by all US licensing boards as meeting all or part of the written exam requirement. Required at this rung.
+  - credential: ADEX dental examination, passed
+    issuer: American Board of Dental Examiners (ADEX)
+    rung: 100
+    url: https://adextesting.org/adex-dental/
+    note: Manikin-based hand-skill components and the computer-based Dental Licensure OSCE. Required at this rung only where the state where the learner plans to practise requires a clinical exam; some states accept another exam or a postgraduate year instead. Check the state dental board.
+sources:
+  - title: ADEA Domains of Competence for the New General Dentist
+    publisher: American Dental Education Association
+    url: https://www.adea.org/docs/default-source/adea-main/education/adea-domains-of-competence-for-the-new-general-dentist.pdf?sfvrsn=4e16d8b2_1
+    used_for: defining rung 100 (the revision of the 2008 ADEA Competencies for the New General Dentist; thirteen domains under integrated clinical practice, leadership and community and population health) and the reasoning at 80 and 90; cited, never copied
+  - title: Commission on Dental Accreditation
+    publisher: American Dental Association
+    url: https://coda.ada.org/
+    used_for: accreditation of dental, advanced dental and allied dental programs, and its program finder (rungs 50 to 100)
+  - title: Integrated National Board Dental Examination (INBDE)
+    publisher: Joint Commission on National Dental Examinations
+    url: https://jcnde.ada.org/INBDE
+    used_for: the national written licensure exam at rung 100
+  - title: ADEX dental examination series
+    publisher: American Board of Dental Examiners (ADEX)
+    url: https://adextesting.org/adex-dental/
+    used_for: the clinical licensure exam at rung 100, as it applies by state
+  - title: Interactive licensure map
+    publisher: American Dental Association
+    url: https://www.ada.org/resources/careers/licensure/dental-licensure-by-state-map
+    used_for: that licensure requirements are set state by state (rungs 90 and 100)
+  - title: Postdoctoral dental education options (AEGD, GPR and specialty residencies)
+    publisher: American Dental Association
+    url: https://www.ada.org/resources/students/postdoctoral-education-programs
+    used_for: what sits past 100
+  - title: Recognized dental specialties
+    publisher: National Commission on Recognition of Dental Specialties and Certifying Boards
+    url: https://ncrdscb.ada.org/recognized-dental-specialties
+    used_for: the twelve recognized specialties past 100
+  - title: Dental Admission Test (DAT)
+    publisher: American Dental Association
+    url: https://www.ada.org/education/testing/exams/dental-admission-test-dat
+    used_for: dental school admission at rungs 60 and 70
+  - title: National Board Dental Hygiene Examination (NBDHE)
+    publisher: Joint Commission on National Dental Examinations
+    url: https://jcnde.ada.org/nbdhe
+    used_for: the hygiene license at rung 70
+  - title: Becoming a dental hygienist
+    publisher: American Dental Hygienists' Association
+    url: https://www.adha.org/students/becoming-a-dental-hygienist/
+    used_for: the route to the RDH license (CODA-accredited program, NBDHE, clinical exam, state license) at rung 70
+  - title: Dental hygienist career pathway
+    publisher: American Dental Association
+    url: https://www.ada.org/resources/careers/career-pathways/dental-hygienist
+    used_for: dental team roles (rung 30)
+  - title: Code of Ethics (Principles of Ethics and Code of Professional Conduct)
+    publisher: American Dental Association
+    url: https://www.ada.org/about/principles/code-of-ethics
+    used_for: professional ethics at rungs 70 to 100; cited, never copied
+  - title: DANB exams and certifications
+    publisher: Dental Assisting National Board
+    url: https://danb.org/exams
+    used_for: RHS, ICE, NELDA and CDA at rungs 50 and 60
+  - title: Summary of Infection Prevention Practices in Dental Settings
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/dental-infection-control/hcp/summary/index.html
+    used_for: standard precautions and infection control as concepts (rungs 40 and 50); the ladder teaches no practice from it
+  - title: Bloodborne pathogens standard, 29 CFR 1910.1030
+    publisher: Cornell Legal Information Institute (OSHA regulation)
+    url: https://www.law.cornell.edu/cfr/text/29/1910.1030
+    used_for: employer training before exposure (rung 50 Safety Gate)
+  - title: What jobs are off-limits for youth (child labor rules)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth labor rules for paid work while a minor (rung 50)
+  - title: High school and college students
+    publisher: American Dental Association
+    url: https://www.ada.org/resources/careers/high-school-and-college-students
+    used_for: shadowing, HOSA and preparation for dental school (rungs 40 and 60)
+  - title: GoDental
+    publisher: American Dental Education Association
+    url: https://www.adea.org/godental
+    used_for: careers in dentistry and dental hygiene and the application route (rungs 30 and 60)
+  - title: Dentistry merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/dentistry/
+    used_for: placement of the youth credential at rung 20 and the topics of rungs 15 and 20; cited, never copied
+  - title: Health Care Professions merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    used_for: youth credential at rung 30, as on Medicine and Nursing
+  - title: Healthy habits for babies and children
+    publisher: MouthHealthy (American Dental Association)
+    url: https://www.mouthhealthy.org/life-stages/babies-and-kids/healthy-habits-babies-and-kids
+    used_for: daily care at rungs 0 and 10 (brushing twice a day with fluoride toothpaste, cleaning between teeth, adult supervision)
+  - title: How athletes can take care of their teeth
+    publisher: MouthHealthy (American Dental Association)
+    url: https://www.mouthhealthy.org/athletes-and-dental-care
+    used_for: mouthguards and sports drinks (rung 20)
+  - title: Tooth decay
+    publisher: National Institute of Dental and Craniofacial Research
+    url: https://www.nidcr.nih.gov/health-info/tooth-decay
+    used_for: how decay forms and is prevented (rungs 0 to 20)
+  - title: About dental sealants
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/oral-health/prevention/about-dental-sealants.html
+    used_for: sealants and school sealant programs (rungs 20 and 30)
+  - title: About community water fluoridation
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/fluoridation/about/index.html
+    used_for: community water fluoridation as a public health measure (rung 30), as the page stood when checked (last reviewed May 2024)
+  - title: First aid for a knocked-out permanent tooth
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://healthychildren.org/English/health-issues/injuries-emergencies/Pages/First-Aid-for-a-Knocked-Out-Permanent-Tooth.aspx
+    used_for: dental injury first steps for parents and caregivers (rung 20); the ladder asks only that the learner tells an adult, keeps the tooth and gets to a dentist at once
+license: CC-BY-4.0
