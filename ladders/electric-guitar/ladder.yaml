@@ -1,0 +1,132 @@
+id: electric-guitar
+name: Electric Guitar
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: guitar
+summary: >
+  Playing the electric guitar through an amplifier: setting up the guitar and
+  amp safely and shaping a tone, alternate picking, power chords and palm
+  muting, single-note riffs and lines from tab, hammer-ons, pull-offs,
+  slides, bends and vibrato, the minor pentatonic scale and a first
+  improvised solo over a backing track, the basic effects pedals, and, at
+  the top, rehearsing and playing songs in a band with drums and bass.
+why_it_matters: >
+  The electric guitar is how many young people first play in a band. Apps can
+  now write out tab, generate a backing track or model an amp, so the
+  guitarists who matter are the ones who choose and judge a tone by ear,
+  shape a riff or a solo of their own, and listen and lock in with other
+  players in a room.
+scope: >
+  The solid-body or hollow-body electric guitar and a practice amplifier or
+  amp-modelling unit: pickups, the selector switch and the volume and tone
+  controls; amp gain, equalizer and volume; clean and overdriven sounds;
+  tuning and the order for switching gear on and off; alternate picking to a
+  metronome; power chords, palm muting and left-hand damping; single-note
+  riffs and lines read from tab; hammer-ons, pull-offs, slides, bends and
+  vibrato; the minor pentatonic scale and a first improvised solo over a
+  backing track; overdrive, delay, reverb and chorus pedals and the order of
+  a simple pedal chain; and rehearsing and playing songs with drums and
+  bass, including rehearsal etiquette and stage volume. Open chords,
+  strumming, a first barre chord and restringing an acoustic guitar belong
+  to Guitar Chords and Strumming, which this ladder builds on. Reading on the
+  staff, fingerstyle, jazz and graded exam preparation belong to the Guitar
+  field ladder, which this ladder counts toward; Bass Guitar has its own
+  skill ladder. Running a sound system or PA for an audience belongs to
+  Audio and Music Production (its rung 35 live sound Safety Gate) and Stage
+  Lighting and Sound; building or wiring pedals and amps belongs to
+  electronics ladders and is not taught here. Apps that write tab, generate
+  backing tracks or model amps appear only as tools the learner directs and
+  judges. Safety: safe listening on every rung (World Health Organization,
+  NIOSH and NIDCD guidance), with earplugs in band rehearsal; an adult checks
+  mains-powered amps, cables and power strips before use, as on Audio and
+  Music Production rung 25; heavy amps are lifted with help or a cart. While
+  a minor, the learner plays for an audience only at a school, family or
+  youth event with a responsible adult in charge, who, or someone signed off
+  at Audio and Music Production rung 35, sets up the sound system and its
+  level limit. No separate Safety Gate.
+rungs:
+  - slug: amp-and-tone
+    name: The Guitar, the Amp and a First Tone
+  - slug: picking-and-power-chords
+    name: Alternate Picking, Power Chords and Palm Muting
+  - slug: riffs-and-lead-techniques
+    name: Riffs and Lead Techniques
+  - slug: pentatonic-solos-and-effects
+    name: The Pentatonic Scale, a First Solo and Effects
+  - slug: playing-in-a-band
+    name: Playing in a Band
+counts_toward:
+  - ladder: guitar
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [guitar-chords]
+  feeds: [guitar, music-performance, songwriting]
+entry_prerequisites:
+  - ladder: guitar-chords
+    rung: strumming-and-songs
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Guitar (reference ladder), rungs 10 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/guitar
+    used_for: choosing counts_toward (rung 20, where Trinity Rock & Pop and RSL Rockschool Grades 1 and 2 sit) and the top rung's next step (rung 30)
+  - title: Guitar Chords and Strumming (skill ladder) and its review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/guitar-chords
+    used_for: the entry prerequisite (rung 3), what is left out so the two ladders do not overlap, and the review's reading that a skill may count toward a reference rung through one of its mapped routes
+  - title: Rock & Pop Guitar, Grade 1 (syllabus overview)
+    publisher: Trinity College London
+    url: https://sogtrinityrock.trinitycollege.co.uk/instruments/guitar/grade1
+    used_for: calibrating the top rung against Guitar rung 20 (songs, a session-skills choice of playback or improvising, and single-note riffs, power-chord riffs, articulation and picking precision named as the level's skills); level names and skill headings only, never copied
+  - title: Rock & Pop Guitar, Grade 2 (syllabus overview)
+    publisher: Trinity College London
+    url: https://sogtrinityrock.trinitycollege.co.uk/instruments/guitar/grade2
+    used_for: calibrating the top rung against Guitar rung 20 (left-hand damping, switching between single notes and chords, palm muting, and open strings with fretted notes named as the level's skills)
+  - title: Rock & Pop Guitar, Grade 3 (syllabus overview)
+    publisher: Trinity College London
+    url: https://sogtrinityrock.trinitycollege.co.uk/instruments/guitar/grade3
+    used_for: showing why the ladder does not claim Guitar rung 30 (solo playing, articulation, rhythmic accuracy and dexterity across three songs at that grade's standard)
+  - title: Electric Guitar (graded exams, Debut to Grade 8)
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/learn-electric-guitar/
+    used_for: RSL Grade 1 Electric Guitar, listed as a credential about the top rung (pieces, power chords, a riff to a backing track, minor pentatonic scales, an improvising option and recall tests), read alongside a mentor's check because it also asks for major, natural minor and major pentatonic scales and general musicianship questions; exam headings only, never copied
+  - title: Classic Rock Guitar (online course)
+    publisher: Berklee Online
+    url: https://online.berklee.edu/courses/classic-rock-guitar
+    used_for: the order of the lead rungs (pentatonic scales, then phrasing with bends, vibrato and slides, then original solos and recreated tones); a paid university course for after this ladder, listed and labeled paid
+  - title: JustinGuitar
+    publisher: Justin Sandercoe
+    url: https://www.justinguitar.com/
+    used_for: free video lessons (optional donations), listed under ways to learn
+  - title: Fender Play
+    publisher: Fender Musical Instruments
+    url: https://www.fender.com/en-US/fender-play.html
+    used_for: a paid subscription lesson app with a free trial and song lessons with backing tracks; listed and labeled paid
+  - title: Music Will
+    publisher: Music Will
+    url: https://musicwill.org/
+    used_for: a nonprofit Modern Band music program in public schools; the school route to playing in a band
+  - title: Audio and Music Production (field ladder), rungs 25 and 35
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: the safe listening and mains-powered gear wording (rung 25), and the rung 35 live sound Safety Gate that governs any sound system the learner plays through
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: safe listening on every rung, as on DJing
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: safe listening notes, as on Audio and Music Production and DJing
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: rung 5 (limited levels and hearing protection where live music is played; the adult in charge sets the level limit)
+license: CC-BY-4.0
