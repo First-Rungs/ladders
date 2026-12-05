@@ -42,7 +42,7 @@ ways_to_learn:
   url: https://www.merriam-webster.com/
   sponsor: false
 - kind: article
-  title: Root Words, Roots and Affixes (Reading Rockets)
+  title: Root Words, Suffixes, and Prefixes (Elaine K. McEwan, Reading Rockets)
   url: https://www.readingrockets.org/topics/spelling-and-word-study/articles/root-words-roots-and-affixes
   sponsor: false
 - kind: video
@@ -57,7 +57,7 @@ The learner knows common Greek roots, decodes science and maths terms, and pairs
 
 ## What it looks like
 
-In a science lesson, the learner breaks "photosynthesis" into light, together and making, and explains to a classmate why a "polygon" and a "multiplex" both mean many of something.
+In a science lesson, the learner breaks "photosynthesis" into light, together and putting, and explains to a classmate why a "polygon" and a "multiplex" both mean many of something.
 
 ## Evidence
 

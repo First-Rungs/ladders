@@ -38,8 +38,8 @@ ways_to_learn:
   url: https://ed.ted.com/lessons/how-did-english-evolve-kate-gardoqui
   sponsor: false
 - kind: program
-  title: National Classical Etymology Exam (National Junior Classical League)
-  url: https://njcl.org/Online-Exams/National-Classical-Etymology
+  title: National Classical Etymology Exam (American Classical League exams)
+  url: https://aclclassics.org/acl/exams
   sponsor: false
 - kind: tool
   title: Logeion Latin and Greek dictionaries (University of Chicago)
@@ -53,7 +53,7 @@ The learner understands how Latin and Greek words came into English and changed,
 
 ## What it looks like
 
-The learner traces "salary" back to the Latin for salt, builds a twenty-term glossary for a chapter on the human body, and posts a word of the week on the classroom wall.
+The learner traces "salary" through French to the Latin salarium, from sal, salt, notes that the story of Roman soldiers paid in salt is uncertain, builds a twenty-term glossary for a chapter on the human body, and posts a word of the week on the classroom wall.
 
 ## Evidence
 

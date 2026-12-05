@@ -28,7 +28,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: article
-  title: Root Words, Roots and Affixes (Reading Rockets)
+  title: Root Words, Suffixes, and Prefixes (Elaine K. McEwan, Reading Rockets)
   url: https://www.readingrockets.org/topics/spelling-and-word-study/articles/root-words-roots-and-affixes
   sponsor: false
 - kind: tool
