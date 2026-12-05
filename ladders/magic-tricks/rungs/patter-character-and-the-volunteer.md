@@ -10,12 +10,12 @@ can_dos:
     mentor_check: Give them a short patter script, ask what they would change for their own audience, and ask why.
   - id: magic-tricks-3-hands-1
     facet: hands
-    text: Can tell a short patter story for one trick with a clear first, next and last.
-    mentor_check: Ask them to tell the patter and listen for a beginning, a middle and an end in order.
+    text: Can tell a short patter story for one trick with a clear first, next and last, naming who the story is about and where it happens.
+    mentor_check: Ask them to tell the patter and listen for a beginning, a middle and an end in order, and for a character and a place.
   - id: magic-tricks-3-hands-2
     facet: hands
-    text: Can present a trick as a chosen magician character, with a voice and gestures that every person in a small audience can hear and see.
-    mentor_check: Sit at the back of a small room and check that you can hear every word and see the character.
+    text: Can present a trick as a chosen magician character, with a voice and gestures that every person in a small audience can hear and see, showing at least two feelings, such as puzzlement and delight, with face, body and voice.
+    mentor_check: Sit at the back of a small room and check that you can hear every word, see the character and name two feelings it showed.
   - id: magic-tricks-3-hands-3
     facet: hands
     text: Can show a small group an everyday object used in a trick, say what it is and one true thing that makes it special, as the opening of the patter, without giving away the method.
@@ -26,8 +26,8 @@ can_dos:
     mentor_check: Watch them choose a volunteer, and note how they ask, how they treat a no and how the volunteer looks at the end.
   - id: magic-tricks-3-heart-2
     facet: heart
-    text: Can ask a volunteer a follow-up question about something the volunteer just said and build on the answer with good humour, instead of correcting or ignoring it.
-    mentor_check: Volunteer yourself, give an unexpected answer, and watch whether they ask about it and build on it kindly.
+    text: Can let a volunteer finish speaking, say back in their own words what the volunteer said, ask a follow-up question about it, and work the answer into the trick as a new idea with good humour, instead of blocking, correcting or ignoring it.
+    mentor_check: Volunteer yourself, give an unexpected answer, and watch whether they wait for you to finish, say it back, ask about it and build it into the trick kindly.
 prerequisites:
   - ladder: magic-tricks
     rung: a-first-sleight

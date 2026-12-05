@@ -14,8 +14,8 @@ can_dos:
     mentor_check: Ask what a magician must never do with tricks, and why, and listen for all three points.
   - id: magic-tricks-4-hands-1
     facet: hands
-    text: Can perform a short routine of at least three tricks for a small, familiar audience from start to finish, ending on the strongest trick.
-    mentor_check: Watch the routine and check that it runs to the end and finishes on its strongest effect.
+    text: Can introduce themselves by name and perform a short routine of at least three tricks for a small, familiar audience from start to finish, ending on the strongest trick.
+    mentor_check: Watch the routine and check that it opens with their name, runs to the end and finishes on its strongest effect.
   - id: magic-tricks-4-heart-1
     facet: heart
     text: Can carry on to the end of the routine when nervous or after a slip, without stopping the show or giving away the method.
@@ -40,10 +40,6 @@ ways_to_learn:
   - kind: book
     title: "Mark Wilson's Complete Course in Magic (Mark Wilson; borrow from a library)"
     url: https://openlibrary.org/works/OL4993153W
-    sponsor: false
-  - kind: program
-    title: Society of American Magicians youth program (local youth assemblies)
-    url: https://www.magicsam.com/page/SAMYouthProgram
     sponsor: false
   - kind: program
     title: The Young Magicians Club (The Magic Circle)
