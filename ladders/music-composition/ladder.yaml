@@ -1,0 +1,170 @@
+id: music-composition
+name: Music Composition and Songwriting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: music-composition
+summary: >
+  Making new music and getting it heard: from making up a sound pattern and a
+  little tune, to writing down melodies, putting them over chords and
+  finishing a short piece or song in school, to writing for ensembles,
+  arranging and setting words in high school, and at master level completing
+  a major concert work or a full film or game score at professional quality,
+  with a voice of one's own, a fair professional practice, and the judgment
+  to direct generative music tools rather than be replaced by them.
+why_it_matters: >
+  Every song, score and soundtrack begins with someone deciding what the
+  music should say and shaping it until it says that. Generative tools can
+  now produce passable music in seconds, so the composers and songwriters who
+  matter are the ones who know what they want, direct and judge those tools,
+  improve on what they give, and work with the players, singers, directors
+  and listeners the music is for.
+scope: >
+  Creating original music in any tradition, across five strands: ideas and
+  craft (melody, rhythm, harmony, counterpoint, form), writing for voices and
+  instruments (ranges, arranging, orchestration), words and music
+  (songwriting, text setting), media and technology (notation software,
+  mockups, writing to picture and to game events, directing and judging
+  generative tools), and the composer's life (critique, collaboration,
+  credit, rights and commissions). Two skill ladders drafted in the same
+  batch will count toward rungs here: Songwriting and Home Recording.
+  Performing music belongs to Music Performance and the instrument ladders
+  (Piano); this ladder asks only that the learner's music be performed, by
+  themselves or others. Recording, mixing, mastering and sound design as
+  crafts of their own belong to Audio and Music Production; here the learner
+  uses recording and mockups only as a composer needs them. Music theory and
+  musicology as research fields, conducting, and music education as a career
+  are separate ladders. Reading staff notation is the Music Reading skill
+  ladder, which this ladder builds on.
+  Beyond 100 (a note, not a rung): major commissions from professional
+  orchestras, opera companies or studios, credits on released feature films,
+  games or charting songs, national and international composition prizes, a
+  doctorate in composition, and years of teaching composition at a
+  conservatory or university.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [music-reading, music-performance]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: ABRSM Music Theory Grade 1
+    issuer: ABRSM
+    rung: 15
+    url: https://www.abrsm.org/en-gb/music-theory
+    note: Mapped by grade name only; no syllabus content is used. A theory grade tests reading and rudiments, not composing; it shows readiness for the writing-down can-dos only. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: RCM Theory Preparatory and Level 1 (Celebrate Theory)
+    issuer: The Royal Conservatory
+    rung: 15
+    url: https://www.rcmusic.com/learning/celebrate-theory/faqs
+    note: Mapped by level name only, in step with Music Reading. Theory, not composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ABRSM Music Theory Grade 2
+    issuer: ABRSM
+    rung: 20
+    url: https://www.abrsm.org/en-gb/music-theory
+    note: Mapped by grade name only. Theory, not composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Music merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/music/
+    note: About this rung when the learner chose the badge's option of composing a short scored piece (at least twelve bars) and playing it; that option reads between rungs 15 and 20 here, below the finished, revised and performed work of rung 30. The badge as a whole sits at Music Performance rung 30. No requirement text reused. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ABRSM Music Theory Grade 3
+    issuer: ABRSM
+    rung: 30
+    url: https://www.abrsm.org/en-gb/music-theory
+    note: Mapped by grade name only, in step with ABRSM practical Grade 3 at Music Performance rung 30. Theory, not composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ABRSM Music Theory Grade 5
+    issuer: ABRSM
+    rung: 40
+    url: https://www.abrsm.org/en-gb/music-theory
+    note: Mapped by grade name only. Theory, not composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ABRSM Music Theory Grades 6 and 7
+    issuer: ABRSM
+    rung: 50
+    url: https://www.abrsm.org/en-gb/music-theory
+    note: Mapped by grade name only. The higher theory grades ask for harmony and short written work in a style, the nearest graded exams come to composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ABRSM Music Theory Grade 8
+    issuer: ABRSM
+    rung: 60
+    url: https://www.abrsm.org/en-gb/music-theory
+    note: Mapped by grade name only. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ASCAP Foundation Morton Gould Young Composer Award
+    issuer: The ASCAP Foundation
+    rung: 60
+    url: https://newmusicusa.org/nmbx/2023-ascap-foundation-morton-gould-young-composer-awards-announced/
+    note: A juried national prize for young concert composers up to thirty; an award to a high school composer reads about this rung, and an award to a graduate student reads at rungs 80 to 90. Linked through New Music USA's announcement of the 2023 recipients because the Foundation's own award page (ascapfoundation.org) refused automated fetches at review. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Music in Composition or Songwriting (NASM-accredited school)
+    issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
+    rung: 80
+    url: https://nasm.arts-accredit.org/
+    note: About this rung for a strong graduate with a recital or portfolio of original work. Proposal until a maintainer confirms.
+  - credential: Master of Music in Composition (NASM-accredited school)
+    issuer: Accredited universities and conservatories (example, Boston University)
+    rung: 100
+    url: https://www.bu.edu/academics/cfa/programs/school-of-music/composition/mm/
+    note: About this rung for a strong graduate (a large-ensemble thesis work, a recital of original works, an oral defense). Proposal until a maintainer confirms.
+  - credential: Master of Music in Screen Scoring
+    issuer: USC Thornton School of Music
+    rung: 100
+    url: https://music.usc.edu/wp-content/uploads/2026/07/MM-SCOR-Req-List-20263.pdf
+    note: About this rung on the film and game path (a portfolio of original scores for films or games). Proposal until a maintainer confirms.
+sources:
+  - title: Master of Music (MM) in Composition
+    publisher: Boston University College of Fine Arts
+    url: https://www.bu.edu/academics/cfa/programs/school-of-music/composition/mm/
+    used_for: defining rung 100 (personal voice and current repertoire, tonal and post-tonal analysis, a fifteen-to-twenty-minute thesis work for a large group, a half-hour recital of original works, an oral defense, artistic judgment and the professional world)
+  - title: MM in Screen Scoring, requirements list
+    publisher: USC Thornton School of Music
+    url: https://music.usc.edu/wp-content/uploads/2026/07/MM-SCOR-Req-List-20263.pdf
+    used_for: the film and game path at rungs 70 to 100 (orchestral scoring, game scoring and integration, spotting and music editing, recording and mixing for the screen composer, entrepreneurship, a portfolio of scores for films or games)
+  - title: Songwriting major
+    publisher: Berklee College of Music
+    url: https://college.berklee.edu/songwriting
+    used_for: the songwriting path at rungs 60 to 100 (melody, harmony, lyric writing, co-writing and production, a portfolio of original songs, a distinct voice)
+  - title: Music Composition and Theory strand introduction (National Core Music Standards)
+    publisher: National Coalition for Core Arts Standards
+    url: https://nationalartsstandards.org/node/782
+    used_for: placing the strand's three high school levels (proficient, accomplished, advanced) at rungs 50 to 60; the strand has no novice or intermediate level
+  - title: 2014 Music Standards, Composition and Theory strand (PDF)
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Composition-Theory-Strand.pdf
+    used_for: the create process (imagine, plan and make, evaluate and refine, present) behind rungs 20 to 60, and the growth from simple forms to binary, ternary and rondo forms to longer forms; no wording reused
+  - title: 2014 Music Standards
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/my-classroom/standards/
+    used_for: the strands of school music and the place of creating in general music (rungs 0 to 30)
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: placing the badge's short-composition option (a scored piece of at least twelve bars, played by the learner) at rung 20; the whole badge sits at Music Performance rung 30; no requirement text reused
+  - title: Jon Deak First Music Program
+    publisher: New York Youth Symphony
+    url: https://www.nyys.org/programs/first-music/
+    used_for: commissions for emerging composers (a seven-to-ten-minute work premiered by youth ensembles, with the composer working with the music directors) as a marker for rungs 60 to 90
+  - title: Very Young Composers
+    publisher: New York Philharmonic
+    url: https://www.nyphil.org/education/school-programs/very-young-composers/
+    used_for: a leading program in which young learners, with or without musical training, write pieces down with teaching artists' help and hear them performed by Philharmonic musicians (rungs 10 to 30)
+  - title: ABRSM Music Theory
+    publisher: ABRSM
+    url: https://www.abrsm.org/en-gb/music-theory
+    used_for: theory grades mapped by name only; abrsm.org refuses scripted link checks
+  - title: Celebrate Theory FAQs
+    publisher: The Royal Conservatory
+    url: https://www.rcmusic.com/learning/celebrate-theory/faqs
+    used_for: RCM theory level names, mapped in step with Music Reading
+  - title: Copyright and Artificial Intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: the automation check (who owns music made partly with AI) at rungs 30, 80 and 100
+  - title: Music Performance (field ladder) and Music Reading (skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: calibration (degree audition at 60, college study at 70, bachelor's at 80, master's at 100; merit badge and ABRSM Grade 3 at 30, with the badge's composition option alone at 20 here)
+license: CC-BY-4.0

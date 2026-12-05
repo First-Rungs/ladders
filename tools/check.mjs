@@ -35,6 +35,7 @@ import YAML from 'yaml';
 import matter from 'gray-matter';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
+import { peopleProblems } from './contributors.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SCHEMA_DIR = path.join(HERE, '..', 'schema');
@@ -421,6 +422,18 @@ if (isMain) {
     if (verrs.length) console.log(`First Rungs voice: site copy, docs, schemas and templates`);
     for (const e of verrs) console.log(`  x ${e.file} [check ${e.check}] ${e.msg}`);
     total += verrs.length;
+  }
+  // community/contributors.yaml: required fields, lengths, LinkedIn link format, consent flag, voice.
+  if (process.argv.length <= 2) {
+    const perrs = peopleProblems(process.cwd());
+    const pf = path.join(process.cwd(), 'community', 'contributors.yaml');
+    if (fs.existsSync(pf)) {
+      for (const p of ((YAML.parse(fs.readFileSync(pf, 'utf8')) || {}).contributors || [])) {
+        for (const k of ['headline', 'summary']) if (p && typeof p[k] === 'string') for (const w of voiceProblems(p[k])) perrs.push(`contributors (${p.name}): ${k} contains ${w}`);
+      }
+    }
+    for (const m of perrs) console.log(`  x community/contributors.yaml [people] ${m}`);
+    total += perrs.length;
   }
   // Leftover merge-conflict markers anywhere in tracked text (ops/, docs/, ladders/, site/, tools/).
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
