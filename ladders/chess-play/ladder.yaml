@@ -1,0 +1,81 @@
+id: chess-play
+name: Chess Play
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: chess
+summary: >
+  Playing real chess by the full rules, from setting up the board to a first
+  rated or club tournament: every rule including castling, en passant,
+  promotion and draws, algebraic notation, the basic checkmates, first
+  tactics, tournament manners with a clock, and reviewing one's own games.
+why_it_matters: >
+  Chess teaches a young person to plan, check before acting, keep a record and
+  take a loss well. Engines now play far better than any person, so this
+  ladder asks the learner to use an engine to check a game and then explain
+  the mistakes in their own words.
+scope: >
+  Over-the-board and supervised online play for a beginner, up to playing a
+  first rated or club tournament by tournament rules. It is the first step of
+  the Chess field ladder (a reference ladder built on US Chess and FIDE
+  ratings) and counts toward its rung 20, Plays by the rules. Deeper tactics
+  and calculation belong to a Chess Tactics skill ladder; opening repertoires,
+  endgame study beyond the basic checkmates, coaching, arbiting and tournament
+  directing, chess problems and correspondence chess belong to their own
+  ladders. Ratings themselves are measured on the Chess field ladder, not
+  here, and they rule: finishing this ladder meets the description of Chess
+  rung 20 (as the Chess merit badge does), but a learner whose US Chess
+  rating is still in Class J or I sits on Chess rung 10 by that rating until
+  it rises.
+rungs:
+  - slug: board-and-pieces
+    name: Board and Pieces
+  - slug: every-rule
+    name: Every Rule
+  - slug: notation-and-mates
+    name: Notation and Basic Checkmates
+  - slug: first-tactics
+    name: First Tactics
+  - slug: tournament-play
+    name: Tournament Play
+counts_toward:
+  - ladder: chess
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - chess
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: FIDE Laws of Chess taking effect from 1 January 2023
+    publisher: FIDE (International Chess Federation)
+    url: https://handbook.fide.com/chapter/E012023
+    used_for: the rules behind rungs 1 to 3 and 5 (piece moves, castling, en passant, promotion, check, checkmate, stalemate, draws, touch-move, recording moves, algebraic notation, the clock and players' conduct); cited, never copied
+  - title: 7th Edition Rule Book Free Chapters, updated for 2026
+    publisher: US Chess Federation
+    url: https://new.uschess.org/news/7th-edition-rule-book-free-chapters-updated-2026
+    used_for: the US tournament rules a learner meets at a first rated event (rung 5), and the online tournament rules chapter
+  - title: US Chess upcoming tournaments
+    publisher: US Chess Federation
+    url: https://new.uschess.org/upcoming-tournaments
+    used_for: where a first rating comes from (rung 5 credential)
+  - title: US Chess club search and affiliate directory
+    publisher: US Chess Federation
+    url: https://new.uschess.org/club-search-and-affiliate-directory
+    used_for: finding a club for rated or club play (rung 5)
+  - title: Chess in the Schools
+    publisher: Chess in the Schools (New York)
+    url: https://chessintheschools.org/
+    used_for: a scholastic model of in-school classes followed by free tournaments, which shapes the step from rung 4 to rung 5
+  - title: Chess merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/chess/
+    used_for: calibration only; the Chess field ladder places this badge at about rung 20, and this ladder's top is set at or above it (the badge accepts casual games in place of a tournament; this ladder asks for a whole tournament with a clock); cited, never copied
+license: CC-BY-4.0
