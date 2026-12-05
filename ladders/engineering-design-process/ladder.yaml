@@ -32,11 +32,14 @@ scope: >
   part of this ladder; they wait for the rung 35 Safety Gate on Mechanical
   Engineering. Finishing this ladder counts toward Mechanical Engineering
   rung 30 and Civil Engineering rung 30 (both about the design process
-  itself). Field rungs build on each other, so the top rung names
-  Mechanical Engineering rung 25 or Civil Engineering rung 25 as a
-  prerequisite for the matching field: this ladder teaches the process,
-  and the lower field rungs supply the machines or the structures and land
-  the process is applied to. Rungs 1 to 4 are open to any learner.
+  itself). Field rungs build on each other, so the top rung lists
+  Mechanical Engineering rung 25 and Civil Engineering rung 25 as
+  prerequisites. They are alternatives, not a pair: the learner needs the
+  one for the field being claimed, with a project of that field's kind (a
+  mechanical device, or a local civil problem); counting toward both takes
+  both, and a project of each kind. This ladder teaches the process, and
+  the lower field rungs supply the machines or the structures and land the
+  process is applied to. Rungs 1 to 4 are open to any learner.
 rungs:
   - slug: defining-the-problem
     name: Defining the Problem
@@ -102,10 +105,14 @@ sources:
     publisher: DiscoverE (National Engineers Week Future City Competition)
     url: https://futurecity.org/
     used_for: a youth program, middle and high school, that joins the engineering design process with project management on a citywide sustainability problem; shapes the build plan (rung 3) and the civil reading of the top rung; cited as an example program, not an endorsement
-  - title: NASA STEM, learning resources (including NASA's engineering design process and the BEST educator guides)
+  - title: An Educator's Guide to the Engineering Design Process, Grades 6-8 (NASA's BEST, Beginning Engineering, Science and Technology)
     publisher: NASA
-    url: https://www.nasa.gov/stem/
-    used_for: NASA's own design-process framing for children and teens (Beginning Engineering, Science and Technology); the BEST pages did not load in this session, so the NASA STEM home already live in other ladders is cited
+    url: https://www.nasa.gov/pdf/630754main_NASAsBESTActivityGuide6-8.pdf
+    used_for: NASA's six-step design cycle for middle school (ask, imagine, plan, create, test, improve), a second youth framing beside TeachEngineering's for rung 1 and the cycle at the top rung; cited, never copied
+  - title: Engineering in the Classroom, Middle School (NGSS-aligned engineering lessons)
+    publisher: NASA Jet Propulsion Laboratory, JPL Education
+    url: https://jpl.nasa.gov/edu/resources/collection/engineering-in-the-classroom/ngss-engineering-middle-school
+    used_for: free design challenges organized by the NGSS engineering practices (defining the problem, developing solutions, optimizing), offered as a way to learn on rung 2
   - title: Engineering merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/engineering/

@@ -40,8 +40,8 @@ ways_to_learn:
     url: https://www.sciencebuddies.org/science-fair-projects/engineering-design-process/engineering-design-process-steps
     sponsor: false
   - kind: website
-    title: NASA STEM, learning resources for learners and families (NASA)
-    url: https://www.nasa.gov/stem/
+    title: Engineering in the Classroom, middle school design challenges (NASA Jet Propulsion Laboratory)
+    url: https://jpl.nasa.gov/edu/resources/collection/engineering-in-the-classroom/ngss-engineering-middle-school
     sponsor: false
   - kind: video
     title: Crash Course Kids (Complexly), short engineering and science lessons

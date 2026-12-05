@@ -74,7 +74,7 @@ Fills in the matrix after deciding, to justify a favorite; leaves dimensions off
 
 ## Safety
 - `engineering-design-process-3-hands-1`: CAD tools are used within their own sign-up rules, on an account a parent or school set up; designs are shared only through that account.
-- The build plan lists only hand tools the learner has passed on Mechanical Engineering rung 20 or a sibling ladder. A plan that needs a power tool, a hot glue gun, a soldering iron or a lithium battery names the qualified adult who will do or supervise that step, as the rung 35 Safety Gate on Mechanical Engineering sets out.
+- The build plan lists only hand tools the learner uses with an adult nearby, as on Mechanical Engineering rung 20. A plan that needs a power tool, a hot glue gun, a soldering iron or a lithium battery names the qualified adult who will do or supervise that step, as the rung 35 Safety Gate on Mechanical Engineering sets out.
 
 ## Credentials
 None at this rung.
