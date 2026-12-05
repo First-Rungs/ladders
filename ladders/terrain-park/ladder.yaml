@@ -1,0 +1,93 @@
+id: terrain-park
+name: Terrain Park Riding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: terrain-park
+summary: >
+  Riding a resort terrain park on skis or a snowboard with control and
+  judgment: from knowing the park's rules and signs, through first jumps and
+  boxes in a coached lesson, to a small park line and first medium features
+  that a coach has cleared the learner for.
+why_it_matters: >
+  The terrain park is where many young skiers and riders first learn to plan
+  before they act, to take turns and to step up one size at a time. Reading a
+  feature, choosing not to hit it and looking after the people around it is
+  judgment that carries far beyond the park.
+scope: >
+  Freestyle terrain inside a ski area's terrain parks, for skiers and
+  snowboarders alike: the Park SMART cues of the National Ski Areas
+  Association, freestyle terrain and feature size signs, the parts of a
+  feature, inspecting a feature before using it, calling a drop-in and taking
+  turns, park etiquette, landing safely and clearing the landing, spotting a
+  blind landing, protective gear choices, and a progression on jumps, boxes
+  and rails from extra small and small features to first medium features.
+  The learner already skis or rides green runs in control (the Green Runs
+  rung of the Skiing or the Snowboarding skill ladder, one or the other) and
+  blue runs before the first feature (their Blue Runs rung). Every first time
+  on a jump, box or rail, and every step up in size, happens in a coached
+  lesson or resort park program (the Safety Gate at rung 2). Out of scope:
+  large and extra large features, the halfpipe, and inverted tricks (flips),
+  which belong to coached freestyle programs and the Skiing and Snowboarding
+  field ladders above rung 50; teaching park lessons (Snowboarding field
+  rung 70, PSIA-AASI Freestyle Specialist); competition and judging. First
+  Rungs never teaches park technique; it is learned from certified
+  instructors and resort park programs.
+rungs:
+  - slug: park-rules-and-signs
+    name: Park Rules and Signs
+  - slug: first-features-with-a-coach
+    name: First Features with a Coach
+  - slug: small-park-line
+    name: Small Park Line
+  - slug: first-medium-features
+    name: First Medium Features
+counts_toward:
+  - ladder: snowboarding-field
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [skiing, snowboarding]
+  feeds: [snowboarding-field, skiing-field]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Snow Sports merit badge (terrain park safety requirement only)
+    issuer: Scouting America
+    rung: 1
+    url: https://www.scouting.org/merit-badges/snow-sports/
+    note: Only the badge's requirements on the Responsibility Code and on the terrain park safety program sit here; the rest of the badge (a chosen snow sport, gear, first aid, conditioning) belongs to the Skiing and Snowboarding ladders. Cited as Scouting America's; First Rungs does not use its name for any rung. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Park SMART terrain park safety
+    publisher: National Ski Areas Association (with Burton, PSIA-AASI and the National Ski Patrol)
+    url: https://nsaa.org/terrainparksafety/
+    used_for: the five park safety cues named at rung 1 and carried through every rung (beginning on the smallest features and building up, deciding how to ride a feature before reaching it, checking uphill before each drop-in, care for the features and the people around them, riding within one's skill and landing balanced); cited by name and paraphrased, never copied
+  - title: Terrain park safety
+    publisher: Ski Safety U.S. (National Ski Areas Association)
+    url: https://skisafety.us/terrain-park-safety
+    used_for: feature size designations (extra small to extra large), the orange oval sign at freestyle terrain entrances, starting in progression areas, watching experienced riders first, clearing the landing, going around features, lessons with freestyle-certified instructors (rungs 1 to 3); cited by topic
+  - title: Your Responsibility Code
+    publisher: Ski Safety U.S. (National Ski Areas Association)
+    url: https://skisafety.us/your-responsibility-code
+    used_for: control, right of way, stopping where visible, looking uphill, signs and closures, reporting incidents (rungs 1 to 3); cited by topic, never copied
+  - title: Helmet safety
+    publisher: Ski Safety U.S. (National Ski Areas Association)
+    url: https://skisafety.us/helmet-safety
+    used_for: helmet fit and fastening at rung 1, and the limits of a helmet (less protection at speed, never a reason to ride faster) at rungs 1 and 4
+  - title: Freestyle Specialist
+    publisher: PSIA-AASI (Professional Ski Instructors of America and American Association of Snowboard Instructors)
+    url: https://thesnowpros.org/get-certified/freestyle-specialist/
+    used_for: defining the qualified coach for the Safety Gate and the scope's top (Freestyle Specialist 1 covers extra small to small features, 2 up to medium, 3 up to large; Level I is required first); calibrating the top rung at first medium features
+  - title: Snow Sports merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/snow-sports/
+    used_for: youth calibration of rung 1 (its requirements on the Responsibility Code and the terrain park safety program); cited by topic only
+  - title: Take a lesson
+    publisher: PSIA-AASI
+    url: https://thesnowpros.org/take-a-lesson/
+    used_for: pointing learners to certified instructors for the coached first features
+license: CC-BY-4.0
