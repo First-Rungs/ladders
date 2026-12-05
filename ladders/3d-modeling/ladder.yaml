@@ -1,0 +1,55 @@
+id: 3d-modeling
+name: 3D Modeling (CAD)
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: industrial-design
+summary: Designing objects in computer-aided design, from combining simple shapes at real sizes to measuring real things, building parametric parts, fitting parts together in an assembly and producing drawings and files someone else can make from.
+why_it_matters: Almost every manufactured object, building and game asset starts as a 3D model. Modeling teaches measurement, spatial reasoning and planning for change, and it is the step that turns an idea into something a 3D printer, laser cutter or factory can make.
+scope: 'Mechanical and product CAD: beginner block-based modelers, sketches with constraints, extrudes, revolves and fillets, parametric design, assemblies, orthographic views and dimensioned drawings, exporting files for making, and licences for shared models. Running fabrication machines belongs to 3D Printing and Digital Fabrication; artistic and game modeling, sculpting and animation belong to other ladders.'
+rungs:
+- slug: first-shapes
+  name: First Shapes
+- slug: measure-and-model
+  name: Measure and Model
+- slug: parametric-parts
+  name: Parametric Parts
+- slug: assemblies-and-drawings
+  name: Assemblies and Drawings
+counts_toward:
+- ladder: 3d-fabrication
+  rung: 20
+- ladder: industrial-design
+  rung: 25
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - 3d-fabrication
+  - industrial-design
+  - 3d-printing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Drafting merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/drafting/
+  used_for: drawings for manufacturing in CAD, scale, dimensions that show actual sizes, orthographic and isometric views, and revising after review (rungs 2 and 4; cited, never copied)
+- title: Exploring 4-H 3-D Printing and Design, Spark Activity
+  publisher: University of Illinois Extension 4-H
+  url: https://4h.extension.illinois.edu/media/1748/download?inline=true
+  used_for: a beginner's path through the design process, Tinkercad and solving everyday problems with a 3D design (rungs 1 and 2)
+- title: Onshape Learning Center
+  publisher: Onshape (PTC)
+  url: https://learn.onshape.com/
+  used_for: the order of parametric skills (sketches, constraints, features, assemblies and drawings) (rungs 3 and 4)
+- title: Digital Fabrication rung 20 and Industrial and Product Design rung 25
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/3d-fabrication/
+  used_for: calibration; the top rung meets every can-do of both rungs
+license: CC-BY-4.0
