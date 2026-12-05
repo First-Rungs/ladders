@@ -36,7 +36,7 @@ safety: []
 credentials: []
 ways_to_learn:
   - kind: video
-    title: JustinGuitar Ukulele Beginner Course, free video lessons on tuning, first chords and strumming (optional donations)
+    title: JustinGuitar Ukulele Beginner Course, video lessons on tuning, first chords and strumming (the course page shows no price; the JustinGuitar site offers its lessons free, supported by optional donations)
     url: https://justinguitar.com/modules/ukulele-beginner-course
     sponsor: false
   - kind: book

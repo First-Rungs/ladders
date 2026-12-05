@@ -6,7 +6,7 @@ title: A Moveable Shape and Playing in a Group
 can_dos:
   - id: ukulele-5-head-1
     facet: head
-    text: Can explain how a moveable chord shape works (a shape with no open strings keeps its kind of chord when moved, rising a step with each fret), and show it with an example, such as the A shape barred at the first fret giving B flat, or the C shape barred at the second fret giving D.
+    text: Can explain how a moveable chord shape works (a shape with no open strings keeps its kind of chord when moved, rising a half step with each fret), and show it with an example, such as the A shape barred at the first fret giving B flat, or the C shape barred at the second fret giving D.
     mentor_check: Ask the learner to play one shape at two frets and name each chord, then explain why the shape works anywhere on the neck.
   - id: ukulele-5-hands-1
     facet: hands
@@ -34,12 +34,12 @@ next:
     rung: 30
 safety: []
 credentials:
-  - credential: RSL Rockschool Ukulele Debut or Grade 1
+  - credential: RSL Rockschool Ukulele Grade 1
     issuer: RSL Awards (Rockschool)
     url: https://www.rslawards.com/learn-ukulele/
 ways_to_learn:
   - kind: video
-    title: JustinGuitar Ukulele Beginner Course, free lessons including a first movable shape (optional donations)
+    title: JustinGuitar Ukulele Beginner Course, video lessons including a first movable chord shape (no price shown; the JustinGuitar site offers its lessons free, with optional donations)
     url: https://justinguitar.com/modules/ukulele-beginner-course
     sponsor: false
   - kind: program
@@ -67,7 +67,7 @@ The learner moves beyond first-position chords and plays with other people. They
 A learner barres the first fret with his index finger to turn the A shape into B flat and moves into it in the chorus of a club song. In his school ukulele group half the players strum chords while he and two others pick the melody; when the leader signals the last chorus he plays it and stops on the final chord with everyone. At home he replaces a worn A string, ties it at the bridge, winds it so it comes off the inside of the peg, and tunes it up over a day as it stretches. Before a family gathering he shows a cousin where to put a finger for C.
 
 ## Evidence
-A performance of two or three songs for others, with a group or alone, heard by a teacher, mentor or club leader (mentor-attested), plus the barred chord, a part held against a different part and a string change checked by a mentor. A pass at RSL Rockschool Ukulele Debut or Grade 1 is about this rung (credentialed; a proposal until a maintainer confirms). Those exams also ask for scales, arpeggios, ear tests and musicianship questions that this ladder does not teach in full, and do not ask for a string change or playing in a group, so a pass is read alongside the mentor's check.
+A performance of two or three songs for others, with a group or alone, heard by a teacher, mentor or club leader (mentor-attested), plus the barred chord, a part held against a different part and a string change checked by a mentor. A pass at RSL Rockschool Ukulele Grade 1 is about this rung (credentialed; a proposal until a maintainer confirms); RSL Ukulele Debut sits a level lower, at about rung 3 or 4. The exam also asks for scales, arpeggios, ear tests, musicianship questions and some chords that this ladder does not teach in full, and does not ask for a string change or playing in a group, so a pass is read alongside the mentor's check.
 
 ## Not yet
 The barred chord buzzes or goes silent on a string; plays the melody only when no one else is playing; drifts into the chord players' part or rushes ahead of the leader; winds a new string the wrong way or tunes it far above pitch; stops after a mistake and waits to be counted in again.

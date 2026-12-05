@@ -38,11 +38,11 @@ ways_to_learn:
     url: https://www.ukuleleintheclassroom.org/our-story
     sponsor: false
   - kind: course
-    title: musictheory.net, free lessons and exercises on the staff, the treble clef and note values
+    title: musictheory.net, online lessons and exercises on the staff, the treble clef and note values
     url: https://www.musictheory.net/
     sponsor: false
   - kind: video
-    title: JustinGuitar Ukulele Beginner Course, free lessons including notes on the fretboard (optional donations)
+    title: JustinGuitar Ukulele Beginner Course, video lessons including notes on the fretboard (no price shown; the JustinGuitar site offers its lessons free, with optional donations)
     url: https://justinguitar.com/modules/ukulele-beginner-course
     sponsor: false
   - kind: program

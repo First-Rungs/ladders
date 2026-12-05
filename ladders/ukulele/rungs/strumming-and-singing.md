@@ -38,7 +38,7 @@ safety: []
 credentials: []
 ways_to_learn:
   - kind: video
-    title: JustinGuitar Ukulele Beginner Course, free video lessons on strumming patterns (optional donations)
+    title: JustinGuitar Ukulele Beginner Course, video lessons on strumming grooves (no price shown; the JustinGuitar site offers its lessons free, with optional donations)
     url: https://justinguitar.com/modules/ukulele-beginner-course
     sponsor: false
   - kind: book

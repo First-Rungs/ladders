@@ -64,15 +64,19 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
-  - credential: RSL Rockschool Ukulele Debut or Grade 1
+  - credential: RSL Rockschool Ukulele Grade 1
     issuer: RSL Awards (Rockschool)
     rung: 5
     url: https://www.rslawards.com/learn-ukulele/
     note: >
-      Mapped by level name only, as the Guitar ladder places RSL Debut and
-      Grade 1. The exams also ask for scales, arpeggios, ear tests and
-      musicianship questions that this ladder does not teach in full, so a
-      pass is read alongside a mentor's check of the top rung.
+      Mapped by level name only, as the Guitar ladder places RSL Grade 1 at
+      its rung 20, the rung this ladder counts toward. RSL Ukulele Debut sits
+      a level lower (Guitar 10 by the same reading), at about rung 3 or 4 here. The
+      exams also ask for scales, arpeggios, ear tests and musicianship
+      questions that this ladder does not teach in full, and Grade 1 names
+      chords (such as B minor, E and D7) not taught here, so a pass is read
+      alongside a mentor's check of the top rung. A proposal until a
+      maintainer confirms.
 sources:
   - title: Guitar (reference ladder), rungs 10, 20 and 30
     publisher: First Rungs
@@ -105,7 +109,7 @@ sources:
   - title: Ukulele Beginner Course
     publisher: JustinGuitar (Justin Sandercoe)
     url: https://justinguitar.com/modules/ukulele-beginner-course
-    used_for: a free beginner video course (tuning, first chords, strumming, a moveable shape, fretboard notes), listed under ways to learn
+    used_for: a beginner video course of eight lessons (tuning, open chords, two strumming grooves, notes on the fretboard, a first movable chord shape), listed under ways to learn; the course page shows no price, and the JustinGuitar home page offers its lessons free with optional donations
   - title: Fender Play
     publisher: Fender Musical Instruments
     url: https://www.fender.com/en-US/fender-play.html
@@ -113,11 +117,11 @@ sources:
   - title: Music Will
     publisher: Music Will
     url: https://musicwill.org/
-    used_for: a nonprofit Modern Band program in public schools, built on popular songs, reused from the live guitar ladders; listed as a school route where offered (whether a class includes ukulele varies by school)
+    used_for: a nonprofit Modern Band program in public schools, built on popular songs, reused from the live guitar ladders; listed as a school route where offered; the home page does not mention the ukulele, so the listings say to ask the school whether its class plays one
   - title: Music Theory Lessons and Exercises
     publisher: musictheory.net
     url: https://www.musictheory.net/
-    used_for: free lessons and exercises on the staff, the treble clef and note values, listed for rung 4
+    used_for: online lessons and exercises on the staff, the treble clef and note values, listed for rung 4
   - title: Music merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/music/
