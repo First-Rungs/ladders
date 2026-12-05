@@ -34,10 +34,6 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: website
-  title: Public Speaking merit badge requirements (Scouting America)
-  url: https://www.scouting.org/merit-badges/public-speaking/
-  sponsor: false
-- kind: website
   title: American Rhetoric, top speeches with audio and text
   url: https://www.americanrhetoric.com/top100speechesall.html
   sponsor: false

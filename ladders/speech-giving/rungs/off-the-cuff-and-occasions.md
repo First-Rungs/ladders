@@ -41,9 +41,9 @@ ways_to_learn:
   title: Youth Leadership Program, prepared and impromptu speaking and evaluation (Toastmasters International)
   url: https://toastmasters.org/education/youth-leadership-program
   sponsor: false
-- kind: video
-  title: 10 ways to have a better conversation (Celeste Headlee, TED)
-  url: https://www.ted.com/talks/celeste_headlee_10_ways_to_have_a_better_conversation
+- kind: website
+  title: Public Speaking merit badge requirements, including an impromptu talk (Scouting America)
+  url: https://www.scouting.org/merit-badges/public-speaking/
   sponsor: false
 - kind: tool
   title: OBS Studio, free software to record and review a practice speech
