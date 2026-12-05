@@ -55,12 +55,12 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/reading/
-    note: About rungs 25 to 30 (several kinds of books, each with a short task, and talking about what was read). Matches Reading's placement at 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About rungs 25 to 30 (reading four different kinds of books, reading to learn a skill and to follow current events, and talking about them with a counselor); the badge does not show the written response with a quotation that rung 30 asks for. Matches Reading's placement at 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Scholastic Art & Writing Awards, Critical Essay
     issuer: Alliance for Young Artists & Writers
     rung: 50
     url: https://www.artandwriting.org/
-    note: Calibration, sits at 50 here, 55 on Reading and 60 on Writing. The Critical Essay category takes reviews, persuasive essays and opinion pieces as well as literary analysis; here it counts only for a regional award won by an essay on a literary work, which shows the cited analysis of a whole work at this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: Calibration, sits at 50 here, 55 on Reading and 60 on Writing, and all three agree on the skill. A regional award for an essay on a literary work shows close reading and a cited, arguable analysis of a whole work, which is Literature 50 and Reading 55; Reading files it one rung higher because its 55 also asks for range (a Shakespeare play and a nineteenth-century novel finished), which the award does not show. Writing's 60 is a regional Gold Key in any writing category, a higher bar. The Critical Essay category also takes reviews, persuasive essays and opinion pieces; only an essay on a literary work counts here. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: AP English Literature and Composition, score of 4 or 5
     issuer: College Board
     rung: 60
@@ -70,26 +70,26 @@ credential_crosswalk:
     issuer: International Baccalaureate
     rung: 60
     url: https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-literature/
-    note: About this rung. Its assessments (analysis of an unseen passage, a comparative essay on two works, an individual oral on two works, and an extra essay at higher level) match rung 60's can-dos. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung. Its assessments (an essay on an unseen passage, a comparative essay on two studied works, an oral on two works, and a coursework essay at higher level) match rung 60's can-dos. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Bachelor's degree in English, comparative literature or a literature in another language, with a senior or honors thesis
     issuer: Accredited colleges and universities (example outcomes, University of Minnesota)
     rung: 80
     url: https://cla.umn.edu/english/student-learning-outcomes
     note: About this rung, as on Reading. Proposal until a maintainer confirms.
   - credential: Master's degree in English or comparative literature
-    issuer: Accredited universities (example outcomes, Stanford University)
+    issuer: Accredited universities (example, Boston University)
     rung: 100
-    url: https://bulletin.stanford.edu/programs/CPLIT-MA/learning-outcomes-I5h8h
-    note: About this rung for knowledge depth; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
+    url: https://www.bu.edu/academics/grs/programs/english/ma/
+    note: About this rung for knowledge depth, as on Reading; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
 sources:
   - title: Comparative Literature MA, learning outcomes
     publisher: Stanford University
     url: https://bulletin.stanford.edu/programs/CPLIT-MA/learning-outcomes-I5h8h
-    used_for: defining rung 100 (original research communicated clearly, teaching literary analysis, applying it across fields)
+    used_for: shape of rung 100 only (original contributions, teaching literary analysis, applying it across fields); the page sits under the MA heading but its outcomes are worded for the doctoral program, so it is not used as the MA credential example
   - title: Graduate Program in Comparative Literature, learning goals and assessment
     publisher: Rutgers University
     url: https://complit.rutgers.edu/academics/graduate/learning-goals-assessment
-    used_for: rungs 90 and 100 (theory and its history, teaching preparation, presenting and publishing, careers outside the university)
+    used_for: shape of rungs 90 and 100 only (theory and the history of the field, teaching preparation, presenting and publishing, careers outside the university); these are Ph.D. goals, so they sit at or past the top of this ladder
   - title: English (MA), learning goals
     publisher: Fordham University
     url: https://www.fordham.edu/academics/departments/english/graduate/master-of-arts-ma/learning-goals/
@@ -117,7 +117,7 @@ sources:
   - title: IB Diploma Programme Language A, Literature
     publisher: International Baccalaureate
     url: https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-literature/
-    used_for: rung 60 (unseen analysis, comparative essay, oral on two works, works in translation)
+    used_for: rung 60 (unseen analysis, comparative essay, oral on two works; the course page names reading in translation as a way to reflect on interpretation)
   - title: AP English Literature and Composition, course page
     publisher: College Board
     url: https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition
@@ -129,7 +129,7 @@ sources:
   - title: Common Core State Standards, Reading Literature (kindergarten to grade 12, with grade 3 read in full)
     publisher: National Governors Association Center for Best Practices and Council of Chief State School Officers
     url: https://www.thecorestandards.org/ELA-Literacy/RL/
-    used_for: rungs 0 to 50 (order of ideas only - retelling and lessons of fables, character traits, literal and figurative language, parts of works, point of view, versions of a tale, theme, sources reworked by later works); cited, not copied
+    used_for: rungs 0 to 50 (order of ideas only; wording and examples kept apart in review - retelling and lessons of fables, character traits, literal and figurative language, parts of works, point of view, versions of a tale, theme, sources reworked by later works); cited, not copied
   - title: Reading merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/reading/
