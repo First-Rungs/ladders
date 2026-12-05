@@ -44,21 +44,29 @@ A maintainer SHOULD also have experience teaching, mentoring or supervising newc
 3. **Trial review.** The nominee reviews the ladder they would maintain, rung by rung, through [Review a ladder](https://firstrungs.org/contribute/#review). The review is handled in the open like any other, and is credited only if the nominee agrees. If credited, the nominee is counted as an expert contributor on that ladder.
 4. **Decision.** The field's current maintainers vote; a simple majority adds the nominee. Where the field has no maintainers yet, the steering group decides.
 5. **Invitation.** A person, never an automated process, sends the invitation. It names the ladders, the duties on this page, and exactly what would be published about the maintainer.
-6. **Consent to be listed.** Nothing about a maintainer is published until they have given consent in writing (see below).
+6. **Consent to be listed.** Maintainers are named publicly on the ladder page and cannot be anonymous. Nothing about a maintainer is published until they have given consent in writing (see below).
 7. **Onboarding.** The maintainer is added to the `maintainers` field of each ladder they look after, and, if they use GitHub, to the ladder's maintainer team so that review requests reach them. They receive a short welcome: this page, CONTRIBUTING.md, the voice guide, the Safety Gates on their ladders, and the open issues for their ladders.
 8. **Expert maintained.** A ladder is Expert maintained when its status is Expert reviewed and its `maintainers` field lists at least one active maintainer who has completed steps 1 to 7. A ladder whose maintainers have all become emeritus is no longer Expert maintained.
 
 ## Consent to be listed
 
-Consent MUST be given in writing before anything about a maintainer appears in this repository or on firstrungs.org. The consent covers each item separately, and the maintainer MAY agree to some and not others:
+Maintainers are featured on the page of each ladder they maintain and cannot be anonymous. Consent MUST be given in writing before anything about a maintainer appears in this repository or on firstrungs.org.
 
-- name as it should be shown;
-- the ladders they maintain;
+Required to become a maintainer, agreed together:
+
+- their name as it should be shown, on the ladder page, the maintainers page and in the ladder's files;
+- the ladders they maintain.
+
+Optional, each agreed separately; the maintainer MAY agree to some and not others:
+
 - a GitHub username, and membership of the ladder's maintainer team (both are public on GitHub);
 - a link to a public professional profile, where the site shows one;
-- a short summary of their background, in wording they have approved, where the site shows one.
+- a short summary of their background, in wording they have approved, where the site shows one;
+- a photograph, where the site shows one.
 
-The steering group keeps the record of consent privately, never in this public repository. A maintainer MAY withdraw consent at any time. Their details are then removed from current files and from the next release of the site. The history of this public repository cannot be rewritten, so earlier versions keep the name.
+A person who does not want to be named can still review and contribute, credited or anonymously, but cannot be a maintainer.
+
+The steering group keeps the record of consent privately, never in this public repository. A maintainer MAY withdraw consent at any time. Withdrawing consent to be named ends their role as maintainer. Their details are then removed from current files and from the next release of the site. The history of this public repository cannot be rewritten, so earlier versions keep the name.
 
 Contributors who are credited by name follow the same rule: no name is published without consent.
 
