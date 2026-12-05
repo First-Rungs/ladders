@@ -6,7 +6,7 @@ title: A Short Essay
 can_dos:
 - id: essay-writing-2-head-1
   facet: head
-  text: Can write a thesis that answers the question asked in one or two sentences, and explain how it differs from a topic or a fact.
+  text: Can explain how a thesis differs from a topic or a fact, and pick the thesis that answers a question from a set of candidate sentences.
   mentor_check: Give them a question and three candidate thesis sentences, one a fact and one only a topic, and ask which is a thesis and why.
 - id: essay-writing-2-head-2
   facet: head
@@ -38,8 +38,8 @@ ways_to_learn:
   url: https://writingcenter.unc.edu/handouts/thesis-statements
   sponsor: false
 - kind: website
-  title: Purdue Online Writing Lab, essay writing
-  url: https://owl.purdue.edu/owl/purdue_owl.html
+  title: Expository Essays (Purdue Online Writing Lab)
+  url: https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/expository_essays.html
   sponsor: false
 - kind: program
   title: National Writing Project, local writing sites and youth programs

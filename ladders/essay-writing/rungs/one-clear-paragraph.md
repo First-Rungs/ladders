@@ -34,8 +34,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: website
-  title: Purdue Online Writing Lab, paragraphs and the writing process
-  url: https://owl.purdue.edu/owl/purdue_owl.html
+  title: Paragraphs and Paragraphing (Purdue Online Writing Lab)
+  url: https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html
   sponsor: false
 - kind: course
   title: Grammar (Khan Academy)

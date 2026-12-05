@@ -8,7 +8,7 @@
 
 **Counts toward.** Writing rung 30 ("Writes for a reason and a reader": who the piece is for, an opinion piece with reasons and examples, a short report from two sources in their own words, revision after feedback). The top rung meets those essay-related can-dos and goes past them (counterargument, timed writing). Writing 30 also asks for a story and a sent letter, which this ladder does not cover; that is why it counts toward 30 and not 40. Writing 40 (paragraphs, revision, facts versus claims) is the natural next step.
 
-**Youth sources.** The batch list names the Communication merit badge (Scouting America) as a youth source. Its requirements centre on speaking, listening and media rather than essays, so no rung maps to it and it is not cited. The Scholastic Art & Writing Awards (critical essay, personal essay and memoir categories) and National Speech & Debate Association events are given as outlets.
+**Youth sources.** The batch list names the Communication merit badge (Scouting America) as a youth source. Its requirements centre on speaking, listening and media; its one opinion-writing task is a letter to an editor, not an essay (the live Writing ladder places the badge at rung 40). No rung maps to it and it is not cited. The Scholastic Art & Writing Awards (critical essay, personal essay and memoir categories) and National Speech & Debate Association events are given as outlets.
 
 **Automation check.** AI tools now draft essays on request. Rung 4 asks the learner to judge any draft for weak reasons and unchecked claims, to say honestly where help came from, and to defend the essay in person without the page. Those stay human work.
 
@@ -23,3 +23,5 @@
 - Alliance for Young Artists & Writers, Scholastic Art & Writing Awards (reused from Writing and Reading): https://www.artandwriting.org/
 
 Web use: 2 searches while drafting; other links reused from live ladders where they were checked at review.
+
+At Independent Review, the general Purdue OWL link in each rung's ways to learn was replaced with the matching section page (paragraphs, expository essays, argumentative essays, steps for revising); the home page stays in `sources`.

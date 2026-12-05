@@ -34,8 +34,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: website
-  title: Purdue Online Writing Lab, argumentative essays and logic in argument
-  url: https://owl.purdue.edu/owl/purdue_owl.html
+  title: Argumentative Essays (Purdue Online Writing Lab)
+  url: https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html
   sponsor: false
 - kind: article
   title: Thesis Statements (UNC Chapel Hill Writing Center)

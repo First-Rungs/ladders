@@ -34,7 +34,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: program
-  title: Scholastic Art & Writing Awards, critical essay and personal essay categories
+  title: Scholastic Art & Writing Awards, essay categories (Alliance for Young Artists & Writers)
   url: https://www.artandwriting.org/
   sponsor: false
 - kind: course
@@ -42,8 +42,8 @@ ways_to_learn:
   url: https://apcentral.collegeboard.org/courses/ap-english-language-and-composition
   sponsor: false
 - kind: website
-  title: Purdue Online Writing Lab, revising and proofreading
-  url: https://owl.purdue.edu/owl/purdue_owl.html
+  title: Steps for Revising Your Paper (Purdue Online Writing Lab)
+  url: https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/steps_for_revising.html
   sponsor: false
 ---
 
