@@ -1,6 +1,6 @@
 # Ladder Factory queue
 
-**Reserved for parallel drafting:** the 200 ladder ids in `ops/parallel-200/` are claimed by ten parallel drafting threads. When this queue runs out and the Factory picks from the catalog, skip every id listed there.
+**Reserved for parallel drafting:** the ladder ids in `ops/parallel-200/` (wave one, 200, and wave two, 200 more) are claimed by ten parallel drafting threads. When this queue runs out and the Factory picks from the catalog, skip every id listed there.
 
 `[~]` = claimed and in progress; skip it. The nightly batch takes the first unchecked (`[ ]`) item, drafts it, has it independently reviewed, and opens a pull request labelled Draft. Tick the item (and add the PR link) in the same pull request. Batch size (raised by the Coordinator, 4 Dec): up to three items per run, each drafted by its own subagent and each reviewed by a separate Independent Review subagent before merge. If the web research budget runs out mid-run, stop drafting, release unfinished claims (`[~]` back to `[ ]`), and log it.
 
