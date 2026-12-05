@@ -6,7 +6,7 @@ title: First Bridges
 can_dos:
   - id: bridge-building-1-head-1
     facet: head
-    text: "Can point to a bridge, a culvert, a road, a storm drain and a building near home, say what job each one does for people, and say what each bridge crosses, such as a stream, a road, a railway or a valley."
+    text: "Can point to a bridge, a culvert, a road, a storm drain, a water tower and a building near home, say what job each one does for people, and say what each bridge crosses, such as a stream, a road, a railway or a valley."
     mentor_check: "Walk the neighborhood with them and ask what each structure is for and what the bridge crosses."
   - id: bridge-building-1-hands-1
     facet: hands

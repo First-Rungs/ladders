@@ -32,7 +32,7 @@ next:
     rung: 25
 safety:
   - can_do: bridge-building-5-hands-2
-    why: "Wet plaster warms as it sets and dry plaster dust irritates the eyes and lungs; wet cement and concrete burn skin and eyes. The learner wears gloves and safety glasses, mixes outdoors or in a well-ventilated space without breathing the dust, never sets a hand or any body part in plaster, and an adult is present."
+    why: "Wet plaster warms as it sets and dry plaster dust irritates the eyes and lungs; wet cement and concrete burn skin and eyes. The learner wears gloves and safety glasses, mixes outdoors or in a well-ventilated space without breathing the dust, never sets a hand or any body part in plaster, and an adult is present. Cut wire mesh has sharp ends: an adult cuts it and bends the ends in, and the learner handles it in gloves."
   - can_do: bridge-building-5-hands-3
     why: "Craft knives, hot glue and falling loads follow the rung 4 notes: an adult beside the learner for cuts and hot glue until the Civil Engineering rung 35 Safety Gate, loads low over a box, feet clear and eye protection on."
 credentials: []
@@ -75,7 +75,7 @@ Makes every member thick so nothing fails; mixes test pieces without measuring; 
 - `bridge-building-5-heart-1`: Ask them to tell the story of one failure and what was learned from it.
 
 ## Safety
-- `bridge-building-5-hands-2`: Wet plaster warms as it sets and dry plaster dust irritates the eyes and lungs; wet cement and concrete burn skin and eyes. The learner wears gloves and safety glasses, mixes outdoors or in a well-ventilated space without breathing the dust, never sets a hand or any body part in plaster, and an adult is present.
+- `bridge-building-5-hands-2`: Wet plaster warms as it sets and dry plaster dust irritates the eyes and lungs; wet cement and concrete burn skin and eyes. The learner wears gloves and safety glasses, mixes outdoors or in a well-ventilated space without breathing the dust, never sets a hand or any body part in plaster, and an adult is present. Cut wire mesh has sharp ends: an adult cuts it and bends the ends in, and the learner handles it in gloves.
 - `bridge-building-5-hands-3`: Craft knives, hot glue and falling loads follow the rung 4 notes: an adult beside the learner for cuts and hot glue until the Civil Engineering rung 35 Safety Gate, loads low over a box, feet clear and eye protection on.
 
 ## Credentials
