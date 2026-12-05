@@ -1,0 +1,261 @@
+id: american-sign-language
+name: American Sign Language
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: american-sign-language
+summary: >
+  Using American Sign Language (ASL), from a first sign to the ASL a top
+  graduate of a master's program in ASL and English interpretation brings to
+  work. The levels are set by the leading ASL and language standards; First
+  Rungs only places them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  ASL is a full language with its own grammar, used by Deaf communities across
+  the United States and much of Canada, and it is the heart of Deaf culture.
+  Learning it opens friendships, schools and work beside Deaf people. Machines
+  still handle signed languages poorly, so people who sign well and carry
+  meaning live between ASL and English are needed more than ever.
+scope: >
+  Understanding and producing ASL (receptive and expressive signing,
+  fingerspelling and the conversation that happens between signers), plus
+  interpreting between ASL and English at the top rungs. Deaf people, Deaf
+  teachers and the Deaf community are central to learning ASL well; the
+  standards here come from Gallaudet University and the National Technical
+  Institute for the Deaf (NTID), two leading institutions of Deaf education.
+  Other signed languages (such as British Sign Language or Langue des signes
+  québécoise), signed forms of English, tactile signing and Deaf studies as a
+  field belong to their own ladders. A short ASL Basics skill ladder is
+  planned to count toward the first rungs here. Children who grow up signing
+  with Deaf parents can place higher than learners who start at school; each
+  standard rates the learner's signing in a live conversation.
+  Interpreting is a distinct skill built on top of strong ASL and strong
+  English, so interpreting credentials appear at the top rungs as adjacent
+  credentials, not as proficiency levels.
+  Beyond 100 (a note, not a rung): ASL that Deaf native signers would take for
+  their own across every setting, the top of each scale held to its strictest
+  reading.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard:
+  - name: ASLPI (American Sign Language Proficiency Interview)
+    publisher: Gallaudet University, ASL Diagnostic and Evaluation Services
+    url: https://www.gallaudet.edu/asl-diagnostic-and-evaluation-services/aslpi/aslpi-proficiency-levels
+    note: >
+      A recorded conversation with a trained interviewer, rated by a team on
+      a 0 to 5 scale, with a plus for levels 0 to 4 (eleven ratings in all).
+      Gallaudet publishes no ACTFL crosswalk, so every row is First Rungs'
+      placement: one rating per rung, anchored on the Wisconsin Department of
+      Public Instruction's Seal of Biliteracy table, which reads ASLPI 2+ as
+      ACTFL Intermediate High, 3 as Advanced Low and 3+ as Advanced Mid. The
+      Global Seal of Biliteracy reads the scale about a step lower (see the
+      dossier), so the upper ratings may sit lower than shown; treat these
+      rows as a proposal until Gallaudet or a maintainer confirms.
+    level_mapping:
+      - external_level: ASLPI 0
+        rung: 0
+        note: the floor of the scale, no functional signing yet
+      - external_level: ASLPI 0+
+        rung: 10
+      - external_level: ASLPI 1
+        rung: 20
+      - external_level: ASLPI 1+
+        rung: 30
+      - external_level: ASLPI 2
+        rung: 40
+      - external_level: ASLPI 2+
+        rung: 50
+        note: read as ACTFL Intermediate High by Wisconsin DPI
+        url: https://dpi.wi.gov/media/56224/download?inline
+      - external_level: ASLPI 3
+        rung: 60
+        note: read as ACTFL Advanced Low by Wisconsin DPI; the entry bar for Gallaudet's MA in Interpretation
+        url: https://dpi.wi.gov/media/56224/download?inline
+      - external_level: ASLPI 3+
+        rung: 70
+        note: read as ACTFL Advanced Mid by Wisconsin DPI
+        url: https://dpi.wi.gov/media/56224/download?inline
+      - external_level: ASLPI 4
+        rung: 80
+        note: First Rungs' placement, one step above 3+
+      - external_level: ASLPI 4+
+        rung: 90
+        note: First Rungs' placement, one step above 4
+      - external_level: ASLPI 5
+        rung: 100
+        note: top of the ASLPI scale; it takes no plus
+  - name: SLPI:ASL (Sign Language Proficiency Interview)
+    publisher: National Technical Institute for the Deaf (NTID), Rochester Institute of Technology
+    url: https://www.rit.edu/ntid/nslarc/slpi-asl
+    note: >
+      A conversational interview about work, interests and background, rated
+      independently by three raters on eleven levels from No Functional Skills
+      to Superior Plus. NTID says the scale was adapted from the US Foreign
+      Service Institute and ACTFL interview scales, so its top labels sit with
+      ACTFL's: Superior at rung 90 with ACTFL Superior. One level per rung is
+      First Rungs' placement, not NTID's. NTID currently runs the interview
+      for its own faculty, staff, students and partners.
+    level_mapping:
+      - external_level: No Functional Skills
+        rung: 0
+        note: the floor of the scale, no signed conversation yet
+      - external_level: Novice
+        rung: 10
+      - external_level: Novice Plus
+        rung: 20
+      - external_level: Survival
+        rung: 30
+      - external_level: Survival Plus
+        rung: 40
+      - external_level: Intermediate
+        rung: 50
+      - external_level: Intermediate Plus
+        rung: 60
+      - external_level: Advanced
+        rung: 70
+      - external_level: Advanced Plus
+        rung: 80
+      - external_level: Superior
+        rung: 90
+      - external_level: Superior Plus
+        rung: 100
+        note: top of the SLPI scale
+        url: https://www.rit.edu/ntid/sites/rit.edu.ntid/files/slpi/FAQSLPIScale.pdf
+  - name: ACTFL Proficiency Guidelines 2024
+    publisher: ACTFL (American Council on the Teaching of Foreign Languages)
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    note: >
+      The spine of this ladder, placed exactly as on Spanish, French and
+      Mandarin Chinese: Novice Low and Mid share rung 10, then one sublevel per
+      rung from Novice High (20) to Superior (90), and Distinguished at 100
+      (First Rungs' placement). For ASL, ACTFL's guidelines are read for
+      signing and for understanding signing. ACTFL's own ASL test, the ASL
+      AAPPL (for high school, from 2025), rates Novice to Advanced; Superior
+      and Distinguished in ASL are shown through the ASLPI or SLPI.
+    level_mapping:
+      - external_level: Novice Low
+        rung: 10
+      - external_level: Novice Mid
+        rung: 10
+      - external_level: Novice High
+        rung: 20
+      - external_level: Intermediate Low
+        rung: 30
+      - external_level: Intermediate Mid
+        rung: 40
+      - external_level: Intermediate High
+        rung: 50
+      - external_level: Advanced Low
+        rung: 60
+      - external_level: Advanced Mid
+        rung: 70
+      - external_level: Advanced High
+        rung: 80
+      - external_level: Superior
+        rung: 90
+      - external_level: Distinguished
+        rung: 100
+credential_crosswalk:
+  - credential: Seal of Biliteracy (in ASL)
+    issuer: Awarded by a US school, district or state
+    rung: 40
+    url: https://sealofbiliteracy.org/
+    note: Many states accept ASL. Each state or district sets its own bar (Utah, for example, accepts ASLPI 3 or Intermediate Mid on the ASL AAPPL; Wisconsin asks for Intermediate High, ASLPI 2+), so the rung varies; it may sit about here, as on Spanish and French. Proposal until a maintainer confirms.
+  - credential: ACTFL ASL AAPPL
+    issuer: ACTFL, through Language Testing International
+    rung: 40
+    url: https://www.languagetesting.com/aappl
+    note: ACTFL's ASL assessment for high school, rating interpersonal signing and receptive understanding from Novice to Advanced (rungs 10 to about 60). Listed here at Intermediate Mid, the level several state seals ask for. Proposal until a maintainer confirms.
+  - credential: Avant STAMP for ASL
+    issuer: Avant Assessment
+    rung: 50
+    url: https://www.avantassessment.com/stamp4s
+    note: Rates expressive and receptive ASL on levels matched to ACTFL, up to Advanced Mid (rung 70); listed here at its Intermediate High rating, the Wisconsin seal bar. Proposal until a maintainer confirms.
+  - credential: ASLPI rating of 3 or higher
+    issuer: Gallaudet University
+    rung: 60
+    url: https://gallaudet.edu/interpretation-and-translation/m-a-in-interpretation-combined-interpreting-practice-and-research/ma-in-interpretation-combined-interpreter-practice-and-research-concentration-cipr-requirements/
+    note: The ASL bar for entering Gallaudet's MA in Interpretation (Connecticut asks ASLPI 3+ of ASL instructors who do not hold its ASL teaching certificate). A threshold used by programs and states, shown at the rung where ASLPI 3 sits. Readiness, not requirement.
+  - credential: ASLTA certification (teachers of ASL)
+    issuer: American Sign Language Teachers Association
+    rung: 80
+    url: https://www.aslta.org/certification/
+    note: A teaching credential, not a proficiency rating; it calls for strong ASL, placed about here as a proposal. Check ASLTA for its current levels and requirements.
+  - credential: EIPA (Educational Interpreter Performance Assessment)
+    issuer: Boys Town National Research Hospital
+    rung: 90
+    url: https://eipa.boystown.org/
+    note: An interpreting assessment for interpreters in K to 12 schools, a distinct skill built on ASL; each state sets the rating it requires. Placed about here because interpreting in a classroom calls for ASL at least this strong. Proposal until a maintainer confirms.
+  - credential: BEI interpreter certification (Basic, Advanced, Master)
+    issuer: Texas Health and Human Services, Board for Evaluation of Interpreters
+    rung: 100
+    url: https://www.hhs.texas.gov/providers/assistive-services-providers/board-evaluation-interpreters-certification-program/bei-testing
+    note: An interpreting credential, used in Texas and some other states; Basic sits lower than Advanced and Master. Listed at 100 for Master, as an adjacent credential rather than a proficiency rating. Proposal until a maintainer confirms.
+  - credential: National Interpreter Certification (NIC)
+    issuer: Registry of Interpreters for the Deaf (RID), exams by the Center for the Assessment of Sign Language Interpretation (CASLI)
+    rung: 100
+    url: https://rid.org/certification/available-certifications/
+    note: The national credential for working ASL and English interpreters. An adjacent credential at or past this rung, not a proficiency rating. Proposal until a maintainer confirms.
+  - credential: MA in Interpretation
+    issuer: Gallaudet University
+    rung: 100
+    url: https://gallaudet.edu/interpretation-and-translation/m-a-in-interpretation-combined-interpreting-practice-and-research
+    note: About this rung for a graduate working between ASL and English, the same bar as the Middlebury MA on Spanish and French. Proposal until a maintainer confirms.
+sources:
+  - title: ASLPI proficiency levels
+    publisher: Gallaudet University, ASL Diagnostic and Evaluation Services
+    url: https://www.gallaudet.edu/asl-diagnostic-and-evaluation-services/aslpi/aslpi-proficiency-levels
+    used_for: the ASLPI scale (0 to 5, a plus for levels 0 to 4, none for 5)
+  - title: SLPI:ASL
+    publisher: National Technical Institute for the Deaf, Rochester Institute of Technology
+    url: https://www.rit.edu/ntid/nslarc/slpi-asl
+    used_for: the SLPI level names, how the interview is rated, and who may take it
+  - title: SLPI rating scale (FAQ sheet)
+    publisher: National Technical Institute for the Deaf, Rochester Institute of Technology
+    url: https://www.rit.edu/ntid/sites/rit.edu.ntid/files/slpi/FAQSLPIScale.pdf
+    used_for: the SLPI scale's descent from the Foreign Service Institute and ACTFL interview scales
+  - title: ACTFL Proficiency Guidelines
+    publisher: ACTFL
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    used_for: the ACTFL levels (the spine of this ladder); terms of use (link, never copy)
+  - title: ACTFL's ASL AAPPL assessment available September 15
+    publisher: ACTFL
+    url: https://www.actfl.org/news/actfls-asl-aappl-assessment-available-september-15
+    used_for: ACTFL's ASL test (high school, Novice to Advanced, aligned with the 2024 Guidelines, used for the Seal of Biliteracy)
+  - title: Wisconsin Seal of Biliteracy, implementation resources
+    publisher: Wisconsin Department of Public Instruction
+    url: https://dpi.wi.gov/english-learners/wi-seal-of-biliteracy
+    used_for: the state's Seal of Biliteracy rules and links to its assessment table
+  - title: Common Language Assessments and Qualifying Scores for the Wisconsin Seal of Biliteracy
+    publisher: Wisconsin Department of Public Instruction
+    url: https://dpi.wi.gov/media/56224/download?inline
+    used_for: anchoring the ASLPI against ACTFL (2+, 3 and 3+) and the Avant STAMP for ASL ratings (6, 7 and 8)
+  - title: Utah Seal of Biliteracy assessment chart, 2025 to 2026
+    publisher: Utah State Board of Education
+    url: https://www.schools.utah.gov/curr/worldlanguages/utahsealofbiliteracy/Utah%20Seal%20of%20Biliteracy%20Assessment%20Chart%202025-2026%20ADA%2011.5.2025.pdf
+    used_for: a second state's ASL seal bar (ASLPI 3, or Intermediate Mid on the ASL AAPPL)
+  - title: ASLPI and the Global Seal of Biliteracy
+    publisher: Global Seal of Biliteracy
+    url: https://theglobalseal.com/aslpi
+    used_for: a different reading of the ASLPI against ACTFL, noted in the dossier
+  - title: Approved ASL qualifications for instructors
+    publisher: Connecticut State Department of Education
+    url: https://portal.ct.gov/-/media/sde/certification/approved_asl_qualifications_for_instructors.pdf
+    used_for: ASLPI 3+ as a state bar for ASL instructors
+  - title: MA in Interpretation, Combined Interpreting Practice and Research, requirements
+    publisher: Gallaudet University
+    url: https://gallaudet.edu/interpretation-and-translation/m-a-in-interpretation-combined-interpreting-practice-and-research/ma-in-interpretation-combined-interpreter-practice-and-research-concentration-cipr-requirements/
+    used_for: defining rung 100 (entry at ASLPI 3 or higher; graduates interpret between ASL and English)
+  - title: BEI testing
+    publisher: Texas Health and Human Services
+    url: https://www.hhs.texas.gov/providers/assistive-services-providers/board-evaluation-interpreters-certification-program/bei-testing
+    used_for: the BEI interpreter certification levels (Basic, Advanced, Master)
+license: CC-BY-4.0
