@@ -1,13 +1,13 @@
 id: geocaching
-name: Geocaching
+name: GPS Cache Hunting
 kind: authored
 size: skill
 status: draft
 version: 1.0.0
 icon: geocaching
 summary: Finding hidden containers by their coordinates with a GPS receiver or phone, from a first find with an adult, through reading coordinates and judging when the device is wrong, to hiding and looking after a cache with the land manager's permission and teaching others at an educational cache or a small event.
-why_it_matters: Geocaching gets a young person outdoors with a reason to read a map, check a screen against the land and look after shared places. Hiding a cache teaches asking permission, keeping a promise to maintain something, and thinking about the people who will come after.
-scope: 'Searching for caches with a GPS receiver or phone app, latitude and longitude, datum basics, judging GPS accuracy, cache pages, logs and online etiquette, Leave No Trace and trash pickup on the way, getting permission from the landowner or land manager, hiding, maintaining and retiring a cache, and placing an educational cache or hosting a small event. A half-day caching hike with the Ten Essentials is included; camping, stoves and trip leading belong to the Wilderness Skills field ladder, and compass bearings, topographic maps and off-trail navigation to Map and Compass. Making maps and GIS belong to GIS and Mapping. Geocaching is a registered trademark of Groundspeak, Inc. (Geocaching HQ); First Rungs uses the word only to name the activity, writes this ladder in its own words, and is not affiliated with or endorsed by Geocaching HQ or any listing service.'
+why_it_matters: GPS cache hunting gets a young person outdoors with a reason to read a map, check a screen against the land and look after shared places. Hiding a cache teaches asking permission, keeping a promise to maintain something, and thinking about the people who will come after.
+scope: 'Searching for caches with a GPS receiver or phone app, latitude and longitude, datum basics, judging GPS accuracy, cache pages, logs and online etiquette, low-impact practice and trash pickup on the way, getting permission from the landowner or land manager, hiding, maintaining and retiring a cache, and placing an educational cache or hosting a small event. A half-day caching hike with the Ten Essentials is included; camping, stoves and trip leading belong to the Wilderness Skills field ladder, and compass bearings, topographic maps and off-trail navigation to Map and Compass. Making maps and GIS belong to GIS and Mapping. The activity is widely known as geocaching. Geocaching is a registered trademark of Groundspeak, Inc. (Geocaching HQ), so the ladder is named GPS Cache Hunting; the permanent id keeps the common word so people can find it. First Rungs uses the word only to refer to the activity and to cite sources, writes this ladder in its own words, and is not affiliated with or endorsed by Geocaching HQ, the Geological Society of America or any listing service.'
 rungs:
 - slug: first-find
   name: First Find
@@ -39,7 +39,7 @@ credential_crosswalk:
   issuer: Scouting America
   rung: 4
   url: https://www.scouting.org/merit-badges/geocaching/
-  note: About this rung for GPS use, terms, finding caches, etiquette, hiding and maintaining a cache, and trash pickup; the badge's geohunt for a youth group reaches toward Teaches and Hosts. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  note: About this rung for safety planning, GPS use, terms, finding caches, etiquette and the hiding and maintenance rules. Hiding and maintaining a public cache is only one of the badge's choices, so the badge alone does not show `geocaching-4-hands-1` or `-4-hands-2`; its required geohunt for a youth group reaches toward Teaches and Hosts. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
 sources:
 - title: Geocaching merit badge
   publisher: Scouting America
@@ -60,7 +60,7 @@ sources:
 - title: What is a datum?
   publisher: NOAA National Ocean Service
   url: https://oceanservice.noaa.gov/facts/datum.html
-  used_for: datum basics (the same spot has different coordinates under different datums) at rung 3
+  used_for: datum basics (a datum is the reference coordinates are measured from) at rung 3
 - title: Geospatial (GIS/GPS) Project
   publisher: University of Maine Cooperative Extension 4-H
   url: https://extension.umaine.edu/4h/stem-toolkits/geospatial-gisgps-project/

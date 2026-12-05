@@ -6,7 +6,7 @@ title: Hides and Maintains a Cache
 can_dos:
 - id: geocaching-4-head-1
   facet: head
-  text: Can explain the listing service's main hiding rules in their own words (permission from the landowner or land manager, minimum spacing from other caches, never buried, never in off-limits places such as railways, school grounds or sensitive sites) and why each rule exists.
+  text: Can explain the listing service's main hiding rules in their own words (permission from the landowner or land manager, minimum spacing from other caches, never buried, never in places the rules restrict, such as railway land, school grounds, cemeteries or archaeological sites) and why each rule exists.
   mentor_check: Show them three possible hiding places, one of them against the rules, and ask which they would use and why not the other.
 - id: geocaching-4-head-2
   facet: head
@@ -74,7 +74,7 @@ The learner wants to hide a cache in a town nature park. A parent helps them fin
 
 ## Evidence
 
-The permission, the listing, the averaged coordinates, the maintenance plan and owner logs, and a visit to the cache with a mentor; or the Geocaching merit badge (mentor-attested or credentialed).
+The permission, the listing, the averaged coordinates, the maintenance plan and owner logs, and a visit to the cache with a mentor (mentor-attested). The Geocaching merit badge is supporting evidence when the scout chose its hide-and-maintain option (credentialed).
 
 ## Not yet
 

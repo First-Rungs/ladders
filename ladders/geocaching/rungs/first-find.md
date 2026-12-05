@@ -6,7 +6,7 @@ title: First Find
 can_dos:
 - id: geocaching-1-head-1
   facet: head
-  text: Can explain what a geocache is (a container with a logbook, hidden by another person at published coordinates) and the basic rules of a find (sign the log, put it back exactly as found, trade only if leaving something of equal or greater value).
+  text: Can explain what a geocache is (a container with a logbook, hidden by another person at published coordinates) and the basic rules of a find (sign the log, put it back exactly as found, take a trade item only if they leave one worth at least as much).
   mentor_check: Before the first search, ask them to tell you what they are looking for and what they will do when they find it.
 - id: geocaching-1-head-2
   facet: head

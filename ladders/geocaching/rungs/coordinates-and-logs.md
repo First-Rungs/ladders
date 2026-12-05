@@ -34,7 +34,7 @@ safety:
 - can_do: geocaching-2-heart-1
   why: 'Cache logs and profiles are public, and other users are adults the learner does not know. A parent helps set up any account following the listing service''s own rules on who may hold an account, or logs under the family account; the profile and logs carry no full name, school, home location or photo of the learner; and messages from strangers go to the parent.'
 - can_do: geocaching-2-hands-2
-  why: An adult is along on every search in parks and woods. In town the learner searches only with an adult or a buddy, in daylight, in places the family already lets them go, and never beside traffic. Multi-stage caches can lead somewhere unexpected; stop and check with the adult before following a stage onto private land, near water or off the trail.
+  why: Searches at this rung are with an adult, as at rung 1. The ladder never asks for a search without one; whether a learner may look for a cache in town with a buddy is the family's own rule for places the learner already goes alone, in daylight and never beside traffic, and such searches are not needed as evidence. Multi-stage caches can lead somewhere unexpected; stop and check with the adult before following a stage onto private land, near water or off the trail.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -82,7 +82,7 @@ Copies coordinates from the app without being able to read them; picks caches wi
 ## Safety
 
 - `geocaching-2-heart-1`: Cache logs and profiles are public, and other users are adults the learner does not know. A parent helps set up any account following the listing service's own rules on who may hold an account, or logs under the family account; the profile and logs carry no full name, school, home location or photo of the learner; and messages from strangers go to the parent.
-- `geocaching-2-hands-2`: An adult is along on every search in parks and woods. In town the learner searches only with an adult or a buddy, in daylight, in places the family already lets them go, and never beside traffic. Multi-stage caches can lead somewhere unexpected; stop and check with the adult before following a stage onto private land, near water or off the trail.
+- `geocaching-2-hands-2`: Searches at this rung are with an adult, as at rung 1. The ladder never asks for a search without one; whether a learner may look for a cache in town with a buddy is the family's own rule for places the learner already goes alone, in daylight and never beside traffic, and such searches are not needed as evidence. Multi-stage caches can lead somewhere unexpected; stop and check with the adult before following a stage onto private land, near water or off the trail.
 
 ## Credentials
 
