@@ -1,0 +1,77 @@
+id: planning-a-service-project
+name: Planning a Service Project
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: planning-a-service-project
+summary: >
+  Planning and leading a service project with the people it serves, from
+  helping on someone else's project, through leading a small crew, to choosing
+  a real need, getting the beneficiary's agreement, writing the plan and safety
+  plan, running the day with volunteers and reporting the results.
+why_it_matters: >
+  A service project is often the first time a young person leads something
+  that matters to people outside their own circle. It teaches them to listen
+  before acting, to plan with real limits of time, money and safety, and to
+  answer to the people they set out to help.
+scope: >
+  One service project at a time, done with and for a beneficiary (a person,
+  group, school, nonprofit or public land manager): finding the need,
+  permission, planning, safety, recruiting and leading volunteers, the project
+  day, reflection and reporting. The practical skills a project uses (carpentry,
+  gardening, cooking, caring for children) belong to their own ladders and
+  their Safety Gates. Leading a standing group over a season belongs to the
+  Leadership field ladder; working in or running a nonprofit belongs to the
+  Nonprofit and Community Service field ladder. This ladder names youth programs
+  that guide service projects and points to them; it does not adopt their
+  process or forms as its own.
+rungs:
+  - slug: service-helper
+    name: Service Helper
+  - slug: crew-leader
+    name: Crew Leader
+  - slug: project-planner
+    name: Project Planner
+  - slug: project-leader
+    name: Project Leader
+counts_toward:
+  - ladder: leadership
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [leadership, nonprofit-and-community-service]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Eagle Scout service project (as project leader)
+    issuer: Scouting America
+    rung: 4
+    url: https://scouting.org/programs/Scouts-bsa/advancement-and-awards/Eagle-scout-workbook
+    note: About this rung or beyond; an Eagle project is usually larger than this rung asks and follows Scouting America's own workbook and approvals, which this ladder does not copy or replace. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Eagle Scout Service Project Workbook
+    publisher: Scouting America
+    url: https://scouting.org/programs/Scouts-bsa/advancement-and-awards/Eagle-scout-workbook
+    used_for: the top two rungs (a written proposal before work begins, working closely with the beneficiary, leading others); cited, never copied, and its process is Scouting America's own
+  - title: K-12 Service-Learning Standards for Quality Practice (National Youth Leadership Council), as presented by the Wisconsin Department of Public Instruction
+    publisher: National Youth Leadership Council; Wisconsin Department of Public Instruction
+    url: https://dpi.wi.gov/service-learning/standards
+    used_for: background on meaningful service, youth voice, partnership with the community, reflection and checking progress (rungs 1, 3 and 4); no wording reused
+  - title: Global Youth Service Day
+    publisher: Youth Service America
+    url: https://gysd.org/
+    used_for: youth-led project cycle of planning, action, reflection and celebration; reporting impact after the day (rung 4)
+  - title: 4-H programs (clubs, camps and projects)
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/
+    used_for: bottom rungs (helping on club community service projects)
+  - title: Targeting Life Skills in 4-H (Norman and Jordan)
+    publisher: University of Florida IFAS Extension
+    url: https://edis.ifas.ufl.edu/publication/4H242
+    used_for: bottom rungs (contributing to a group, community service as a youth life skill)
+license: CC-BY-4.0

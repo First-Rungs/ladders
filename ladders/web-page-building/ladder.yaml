@@ -1,0 +1,52 @@
+id: web-page-building
+name: Web Page Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: web-development
+summary: Making web pages by hand, from knowing the parts of a page and writing a first page in HTML to styling it with CSS and publishing a small linked site that is readable, credited and safe to share.
+why_it_matters: Every website, web app and online shop is built from the same few pieces. A young person who can write and fix a page by hand understands what site builders and AI generators produce, can judge it and can make a corner of the web their own.
+scope: 'Hand-written HTML and CSS: page structure, headings, lists, links and images, alt text, colours, fonts and spacing, a small site of linked pages with one stylesheet, the browser''s developer tools and safe publishing. Responsive layout, JavaScript, web apps, servers and professional practice belong to the Web Development field ladder above it; general programming to Coding Basics.'
+rungs:
+- slug: inside-a-web-page
+  name: Inside a Web Page
+- slug: first-html-page
+  name: First HTML Page
+- slug: style-with-css
+  name: Style with CSS
+- slug: share-a-small-site
+  name: Share a Small Site
+counts_toward:
+- ladder: web-development
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - web-development
+  - graphic-design
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Digital Technology merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/digital-technology
+  used_for: 'youth scope: a web page among the digital projects, backing up files, careful sharing of personal information and protection from malware (rungs 2 to 4; cited, never copied)'
+- title: MDN Curriculum and Learn web development
+  publisher: Mozilla
+  url: https://developer.mozilla.org/en-US/curriculum/
+  used_for: the core order of semantic HTML, CSS basics, accessibility and tooling (rungs 2 to 4)
+- title: Web Content Accessibility Guidelines (WCAG) 2.2
+  publisher: World Wide Web Consortium (W3C)
+  url: https://www.w3.org/TR/WCAG22/
+  used_for: text alternatives for images and readable contrast at rungs 2 and 3
+- title: Web Development field ladder, rungs 0 to 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/web-development/
+  used_for: calibration; the top rung here meets every can-do of the field's rung 20
+license: CC-BY-4.0

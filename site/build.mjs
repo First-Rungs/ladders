@@ -10,12 +10,17 @@ import { FORMS, COMMON } from '../api/_forms.js';
 import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
+import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
+import { contributorNames, expertContributorNames, loadPeople, domainMaintainers, nameKey } from '../tools/contributors.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
 // FR_SITE_OUT lets tests build into a temporary folder.
 const out = process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : path.join(here, 'dist');
 const REPO = 'https://github.com/First-Rungs/ladders';
+const SITE_URL = 'https://firstrungs.org';
+// The one-line description of First Rungs (also the GitHub repo description): the homepage and the site share image.
+const SITE_LINE = 'Open capability ladders from 0 to 100 in every field, checked by mentors families trust.';
 // Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
 writeLadderIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
@@ -79,13 +84,27 @@ const PLAUSIBLE_SNIPPET = ANALYTICS ? `
   plausible.init()
 </script>` : '';
 const ANALYTICS_MARK = '<!--@ANALYTICS-->';
+// Social sharing (Open Graph, Twitter cards): page() leaves this mark; write() fills in the page's own URL and share image.
+const SOCIAL_MARK = '<!--@SOCIAL-->';
+const ogImages = new Map(); // ladder id or 'default' → { alt, v }, filled when the images are drawn (v: content hash, so platforms refetch changed images)
+function socialTags(rel) {
+  const url = `${SITE_URL}/${rel ? `${rel}/` : ''}`;
+  const m = rel.match(/^ladders\/([^/]+)/);
+  const id = m && ogImages.has(m[1]) ? m[1] : null;
+  const o = ogImages.get(id || 'default');
+  const img = `${SITE_URL}/og/${id ? `ladders/${id}` : 'default'}.png?v=${o.v}`;
+  const alt = esc(o.alt);
+  return `\n<link rel="canonical" href="${url}"><meta property="og:url" content="${url}">
+<meta property="og:image" content="${img}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="${OG_W}"><meta property="og:image:height" content="${OG_H}"><meta property="og:image:alt" content="${alt}">
+<meta name="twitter:image" content="${img}"><meta name="twitter:image:alt" content="${alt}">`;
+}
 const isCardPath = (rel) => rel === 'card' || rel.startsWith('card/');
 // /design-system/ is Jordan's own unlisted reference page: no analytics there either.
 const isDesignSystemPath = (rel) => rel === 'design-system' || rel.startsWith('design-system/');
 function write(rel, html) {
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -190,6 +209,12 @@ const plainLine = (l) => {
 // ---------- institutions the ladders point to: every credential issuer, ranked (tools/institutions.mjs, catalog/institutions.csv) ----------
 const INST = institutionTable(root);
 const institutions = INST.rows;
+// Contributors: people credited by name on any ladder, plus the founder (tools/contributors.mjs).
+// community/contributors.yaml: people who agreed to be shown, with their own summary and link.
+const people = loadPeople(root);
+const contributorCount = contributorNames([...ladders, { maintainers: people.map((p) => p.name) }]).length;
+const maintainers = domainMaintainers(ladders);
+const personOf = (name) => people.find((p) => nameKey(p.name) === nameKey(name));
 const canDoCount = ladders.reduce((n, l) => n + l.rungsData.reduce((m, r) => m + (r.can_dos || []).length, 0), 0);
 
 // ---------- layout ----------
@@ -214,14 +239,16 @@ const SUN = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width=
 const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-theme-toggle>${uiIcon('moon', MOON)}${uiIcon('sun', SUN)}</button>`;
 // Breadcrumbs drop "Home /": the logo already goes home.
 const HOME = '<a href="/">Home</a>';
+// Share previews show about two lines: cut long descriptions at a word, near 200 characters.
+const shareText = (s) => { const t = String(s).replace(/\s+/g, ' ').trim(); return t.length <= 200 ? t : `${t.slice(0, 197).replace(/\s+\S*$/, '').replace(/[,;:.]+$/, '')}…`; };
 function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title ? `${title} · First Rungs` : 'First Rungs · Climb the first rungs early')}</title>
 <meta name="description" content="${esc(desc || DESCRIPTOR)}">
 <meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}">
-<meta property="og:description" content="${esc(desc || DESCRIPTOR)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:description" content="${esc(shareText(desc || DESCRIPTOR))}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}"><meta name="twitter:description" content="${esc(shareText(desc || DESCRIPTOR))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
@@ -325,6 +352,22 @@ const articleList = ladders.filter((l) => l.article).sort(byName);
 const articleItem = (l) => `<li>${iconImg(l, 28)}<span><a href="/ladders/${l.id}/opportunities/"><b>${esc(l.article.data.title || `What ${l.name} opens up`)}</b></a><small>Jobs, pay, growth and how AI is changing the first rungs${l.article.data.status === 'draft' ? ' · Draft' : ''}${l.article.data.numbers_as_of ? ` · numbers as of ${esc(l.article.data.numbers_as_of)}` : ''}</small></span></li>`;
 fs.rmSync(out, { recursive: true, force: true });
 
+// Share images (site/og.mjs): one for the site, one per ladder, drawn fresh on every build.
+{
+  const ogDir = path.join(out, 'og', 'ladders');
+  fs.mkdirSync(ogDir, { recursive: true });
+  const crypto = await import('node:crypto');
+  const save = (key, file, png, alt) => { fs.writeFileSync(file, png); ogImages.set(key, { alt, v: crypto.createHash('sha256').update(png).digest('hex').slice(0, 10) }); };
+  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })), `First Rungs. ${TAGLINE} ${DESCRIPTOR}`);
+  for (const l of ladders) {
+    const kind = `${l.kind === 'reference' ? 'reference ' : ''}${l.size === 'skill' ? 'skill' : 'field'} ladder`;
+    const kindLabel = `${kind.charAt(0).toUpperCase()}${kind.slice(1)}${l.size === 'skill' ? '' : ' · 0 to 100'}`;
+    const iconSvg = fs.readFileSync(path.join(iconDir, `${iconFor(l)}.svg`), 'utf8');
+    save(l.id, path.join(ogDir, `${l.id}.png`), renderPng(ladderSvg(l, { iconSvg, kindLabel, line: plainLine(l), tagline: TAGLINE, descriptor: DESCRIPTOR, rungCount: l.rungsData.length })),
+      `${l.name}: a First Rungs ${kind}${l.status === 'draft' ? ' (Draft)' : ''}. ${TAGLINE} ${DESCRIPTOR}`);
+  }
+}
+
 // "See a rung": one real rung, rendered from its file.
 // A high rung on a field ladder, on its full 0–100 track, so the first thing a visitor sees is the climb toward mastery.
 const demoLadder = byId['culinary-arts'] || ladders.find((l) => l.size === 'field');
@@ -353,6 +396,7 @@ const MADE_STEPS = [
   ['status-under-review', 'Reviewed', 'by a separate reviewer', 'A separate reviewer checks each draft against its sources and the template before it goes out.'],
   ['status-draft', 'Published as Draft', 'open and clearly labelled', 'Open for anyone to read, use and question, and clearly labelled.'],
   ['status-expert-reviewed', 'Expert reviewed', 'then the Draft label comes off', 'Named experts in the field review it rung by rung. Only then does the Draft label come off.'],
+  ['nominate', 'Expert maintained', 'kept current by named experts', 'Named experts in the field become its maintainers. They keep it current and approve every change under the review rules.'],
 ];
 const homeInst = institutions.slice(0, 6);
 // The one accurate line about review, used wherever the site talks about how ladders are checked.
@@ -391,21 +435,27 @@ const madeLine = () => `<ol class="madeline">${MADE_STEPS.map(([icon, label]) =>
 
 // Homepage pieces, shared with /design-system/.
 const resultItem = (l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`;
-const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a href="/how-it-works/#made">How we make them</a></p>`;
+const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a class="people" href="/contribute/" aria-label="${n(contributorCount)} ${contributorCount === 1 ? 'contributor' : 'contributors'}: see how to contribute">${ui('nominate', 20)}<span><b>${n(contributorCount)}</b> ${contributorCount === 1 ? 'contributor' : 'contributors'}</span></a><a href="/how-it-works/#made">How we make them</a></p>`;
 const FOUNDER_FIGURE = `<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></figcaption></figure>`;
 const trustBand = () => `<section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
 <p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
 <ul class="inst">${homeInst.map((i) => `<li><a href="${esc(i.url)}">${esc(i.name)}</a></li>`).join('')}<li class="instmore"><a href="/institutions/">and ${n(institutions.length - homeInst.length)} more</a></li></ul>
 <p><a href="/institutions/">See all ${n(institutions.length)} institutions</a></p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
-<h3 id="made-h">How every ladder is made</h3>
+${FOUNDER_FIGURE}</section>`;
+// Contributor cards: only people in community/contributors.yaml with consent: true. A photo only when they supplied one; otherwise initials. No scraped text.
+const initials = (name) => String(name).split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
+const personCard = (p, extra = '') => `<li class="pcard">${p.photo ? `<img class="avatar" src="/people/${esc(p.photo)}" alt="Photo of ${esc(p.name)}" width="56" height="56" loading="lazy" decoding="async">` : `<span class="avatar" aria-hidden="true">${esc(initials(p.name))}</span>`}<b class="pname">${esc(p.name)}</b>${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+const joinCard = `<li class="pcard join"><span class="avatar" aria-hidden="true">+</span><b class="pname">Join them</b><p>Know a field well? Review a ladder rung by rung and be credited by name.</p><a class="plink" href="/contribute/nominate/">Help review a ladder</a></li>`;
+const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contributors" tabindex="0"><ul>${people.map((p) => personCard(p)).join('')}${joinCard}</ul></div>`;
+// How every ladder is made: its own homepage section, at the same level as the trust band.
+const madeBand = () => `<section class="hsec made-sec" aria-labelledby="made-h"><h2 id="made-h">How every ladder is made</h2>
+<p class="sub">${REVIEW_LINE}</p>
 ${madeLine()}
-<p class="revline">${REVIEW_LINE}</p>
 ${STAT_LINE}
-${FOUNDER_FIGURE}
-<p class="helpline">${ui('nominate', 20)}<span>Know a field? <a href="/contribute/nominate/">Help review it</a></span></p></section>`;
+${peopleStrip()}</section>`;
 
-write('', page({ wide: true, body: `
+write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
 <h1>What was your child born to do?</h1>
@@ -431,6 +481,8 @@ ${familyTiles('/ladders/')}
 <p><a href="/ladders/">See all ${ladders.length} ladders</a></p></section>
 
 ${trustBand()}
+
+${madeBand()}
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
@@ -547,9 +599,11 @@ for (const l of ladders) {
   const hasCreds = rs.some((r) => credentialItems((bodySections(r.body).find((x) => x.title === 'Credentials') || {}).text).length);
   const sources = l.sources || [];
   const people = l.contributors_and_reviewers || [];
+  const experts = expertContributorNames(l).length;
   const updated = lastUpdated(l);
   write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, crumbs: `${HOME} / <a href="/ladders/">Ladders</a>`, body: `
 ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><span class="tile big">${iconImg(l, l.size === 'skill' ? 40 : 56)}</span><div>${tags(l)}<h1>${esc(l.name)}</h1></div></div>
+<p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'contributor' : 'contributors'} · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
 ${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
 <p class="hint lver">Version ${esc(l.version)}${updated ? ` · Last updated ${esc(updated)}` : ''} · <a href="#cite">Cite this ladder</a></p>
 ${masteryBlock(l)}${l.size === 'field' ? rungTrack(l) : ''}${refNote}<p><strong>Why it matters.</strong> ${esc(l.why_it_matters)}</p>
@@ -561,7 +615,7 @@ ${hasCreds ? `<p class="hint">${ui('credentials', 16)}Credentials named on the r
 <h2>About this ladder</h2>
 <details class="about"><summary>Scope</summary><p>${esc(l.scope)}</p></details>
 ${sources.length ? `<details class="about"><summary>Sources consulted <span class="count">(${sources.length})</span></summary><p class="hint">Cited, never copied.</p><ul>${sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a> (${esc(s.publisher)})</li>`).join('')}</ul></details>` : ''}
-<details class="about"><summary>Contributors and maintainers <span class="count">(${people.length + (l.maintainers || []).length})</span></summary><ul>${people.map((c) => `<li>${esc(c.name)}, ${esc(c.role)}</li>`).join('')}</ul><p><strong>Maintainers:</strong> ${(l.maintainers || []).length ? l.maintainers.map(esc).join(', ') : 'none yet; we are looking for them.'}</p></details>
+<details class="about"><summary>Contributors and maintainers <span class="count">(${people.length + (l.maintainers || []).length})</span></summary><ul>${people.map((c) => `<li>${esc(c.name)}, ${esc(c.role)}</li>`).join('')}</ul><p><strong>Maintainers:</strong> ${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'none yet; we are looking for them.'}</p></details>
 <details class="about"><summary>Changelog <span class="count">· v${esc(l.version)}</span></summary>${l.changelog ? md(l.changelog, 1) : ''}<p class="hint">Developers: <a href="${REPO}/tree/main/ladders/${l.id}">source files</a> and <a href="/developers/">file format</a>.</p></details>
 <h2 id="cite">Cite this ladder</h2><p class="cite">${esc(citation(l))}</p>
 <p class="hint">Cite the version you used. Can-do IDs do not change within a major version; see <a href="/glossary/#version">versions</a> and <a href="/how-it-works/#programs">For schools and programs</a>.</p>
@@ -971,7 +1025,7 @@ ${codeBlock('versions')}
 
 write('maintainers', page({ title: 'Maintainers', crumbs: '<a href="/">Home</a> / <a href="/governance/">Governance</a>', body: `
 <h1>Maintainers</h1><p class="lede">Each field has two or three maintainers, who are peers. Being a maintainer is a status kept by staying active.</p>
-<table><tr><th>Ladder</th><th>Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map(esc).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>
+<table><tr><th>Ladder</th><th>Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>
 <p>Emeritus maintainers are thanked here by name once there are any. Read <a href="/governance/">how maintainers are chosen</a>.</p>` }));
 
 write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
@@ -979,6 +1033,10 @@ write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <p>AI and robots are taking the first rungs of more careers every year, and climbing higher as they grow more capable. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for children and teens, their parents and caregivers, and their mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
 <p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds no data about children: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
 <p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts and no data about children are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
+<h2 id="who">Who we are</h2>
+<p>First Rungs is built in the open by its contributors and run by the people who maintain its ladders. Each field is to have two or three domain maintainers: experts in the field who keep its ladders accurate and safe and approve every change. <a href="/governance/">How maintainers are chosen</a></p>
+<h3 id="domain-maintainers">Domain maintainers</h3>
+${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ ...(personOf(m.name) || {}), name: m.name }, `<span class="pmaint">Maintains ${m.ladders.map((l) => `<a href="/ladders/${l.id}/">${esc(l.name)}</a>`).join(', ')}</span>`)).join('')}</ul>` : `<p>The first domain maintainers are being appointed now. Know an expert, or are you one? <a href="/contribute/nominate/">Nominate an expert</a>.</p>`}
 <h2 id="founder">A note from the founder</h2>
 <div class="founder">${FOUNDER_NOTE}${FOUNDER_SIG}</div>
 
@@ -1185,7 +1243,7 @@ ${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-ca
   fs.writeFileSync(jsFile, js);
 }
 // No analytics on the 404 page: a mistyped /card/ link would land here.
-fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(ANALYTICS_MARK, ''));
+fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(SOCIAL_MARK, '').replace('summary_large_image', 'summary').replace(ANALYTICS_MARK, ''));
 // ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
 // Adopters poll index.json, compare version + content_hash, and fetch changed ladders.
 // Contract (docs/FEED.md): can-do IDs never change within a major version; a major
@@ -1247,7 +1305,7 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
     rungNav, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
-    citation, FOUNDER_FIGURE, trustBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
+    citation, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
   write('design-system', page({ title: 'Design system', desc: 'First Rungs design system reference.', wide: true,

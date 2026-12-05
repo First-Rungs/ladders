@@ -1,0 +1,88 @@
+id: bike-repair
+name: Bike Repair
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: bicycle-mechanics
+summary: >
+  Keeping a family's own bikes safe and working: the ABC check before a ride,
+  pumping, washing and lubing, taking a wheel out and fixing a flat, adjusting
+  brakes and gears, replacing a chain, and finishing a basic tune-up that
+  passes an adult's safety check.
+why_it_matters: >
+  A bike that brakes, shifts and holds air gives a young person safe,
+  independent travel, and a learner who can check and fix one can judge a
+  repair video or an AI answer against the bike in front of them. It is the
+  first step of Bicycle Mechanics, a trade every rider depends on.
+scope: >
+  The first rungs of Bicycle Mechanics, done at home, in a club or at a
+  community bike shop on the learner's own, family and practice bikes: parts
+  and the ABC check (air, brakes, chain and cranks, quick releases), tire
+  pressure and valves, washing and chain care, wheels in and out, saddle
+  height and the seatpost line, flats, rim and cable disc brakes, the rear
+  derailleur, chain wear and replacement, torque to the maker's value,
+  re-cabling brakes and gears, truing a small wobble and a basic tune-up. The same safety rules
+  as Bicycle Mechanics rungs 0 to 30 run through every rung: an adult checks
+  every brake, wheel, seatpost and torque job before anyone rides, and test
+  rides happen in a car-free lot in a fitted helmet. Out of scope at every
+  rung: other people's bikes brought in for repair (Bicycle Mechanics rung
+  35), e-bike batteries and motors, opening hydraulic brakes, suspension
+  service, bearing overhauls, shop machines and solvents. Riding skill and
+  riding on roads belong to the Cycling field ladder; road test rides follow
+  its rung 35 Safety Gate.
+rungs:
+- slug: check-pump-and-clean
+  name: Check, Pump and Clean
+- slug: wheels-and-flats
+  name: Wheels, Saddle and a Flat
+- slug: brakes
+  name: Brakes and a Safety Check
+- slug: gears-and-chain
+  name: Gears and a New Chain
+- slug: basic-tune-up
+  name: A Basic Tune-Up
+counts_toward:
+- ladder: bicycle-mechanics
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - bicycle-mechanics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Bicycle Mechanics field ladder, rungs 0 to 35
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/bicycle-mechanics/
+  used_for: calibration of every rung, the counts_toward placement (rung 30) and the safety rules, matched to Bicycle Mechanics rungs 0 to 30
+- title: Cycling field ladder, rungs 0 to 40
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/cycling/
+  used_for: the decision not to count toward Cycling (every Cycling rung includes riding can-dos this skill does not teach) and the road-riding gate at rung 35
+- title: Cycling merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/cycling/
+  used_for: the youth level of the top rung (a safety checklist used to clean and adjust a bike, then an inspection); cited, never copied
+- title: ABC Quick Check (pre-ride checklist)
+  publisher: League of American Bicyclists, distributed by the U.S. National Highway Traffic Safety Administration
+  url: https://www.nhtsa.gov/sites/nhtsa.gov/files/7505-06-abcquickcheck.pdf
+  used_for: the pre-ride check at Check, Pump and Clean (air, brakes, chain and cranks, quick releases, a short test ride in a lot); cited, never copied
+- title: Education video series, Basic Bike Check
+  publisher: League of American Bicyclists
+  url: https://bikeleague.org/education-video-series-basic-bike-check/
+  used_for: Check, Pump and Clean (ways to learn)
+- title: Repair Help
+  publisher: Park Tool
+  url: https://www.parktool.com/en-us/blog/repair-help
+  used_for: the order of repairs from flats to a tune-up
+- title: Earn-A-Bike Program (Youth)
+  publisher: Bike New York
+  url: https://www.bike.nyc/earn-a-bike-program/
+  used_for: the top rung (a youth course that ends with a tuned bike the learner keeps)
+license: CC-BY-4.0

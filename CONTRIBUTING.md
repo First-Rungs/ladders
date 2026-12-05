@@ -64,7 +64,7 @@ Contributors who work at the top of a field can become its maintainers. The crit
 
 ## Credit
 
-Everyone who contributes can be listed by name in the ladder's `contributors_and_reviewers`. Sponsors are credited and labelled, and never control content.
+Everyone who contributes can be listed by name in the ladder's `contributors_and_reviewers`. The contributor total on the homepage counts each person credited by name on any ladder, as a contributor, reviewer or maintainer, once, together with the founding maintainer. The project's own credit for work drafted with AI is not counted. Contributors who agree can also appear on the homepage with a short professional summary and a link to their LinkedIn profile: see [community/contributors.yaml](community/contributors.yaml). Nobody is listed there without their consent. Sponsors are credited and labelled, and never control content.
 
 ## Conduct
 

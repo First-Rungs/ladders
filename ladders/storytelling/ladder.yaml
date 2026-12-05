@@ -1,0 +1,53 @@
+id: storytelling
+name: Storytelling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Telling stories aloud to live listeners without a script, from retelling a folktale in order to telling a personal or family story with voice and pace, adapting it for different audiences, and telling a set at a public event.
+why_it_matters: Storytelling is the oldest way people pass on what matters. A young person who can hold a room with a story speaks more clearly, listens more closely to elders, and carries a skill every teacher, leader, lawyer, salesperson and filmmaker uses.
+scope: 'Oral storytelling by one teller to live listeners: traditional tales, personal and family stories, voice, pace and gesture, audience participation, adapting stories, telling across cultures with care and credit, and telling at events. Writing stories belongs to Creative Writing; reading a text aloud belongs to Reading Aloud; recording and preserving interviews belongs to Oral History and Interviewing; acting a scripted role belongs to Theater Acting.'
+rungs:
+- slug: retell-a-tale
+  name: Retell a Tale
+- slug: tell-it-alive
+  name: Tell It Alive
+- slug: shape-for-listeners
+  name: Shape It for the Listeners
+- slug: tell-for-an-audience
+  name: Tell for an Audience
+counts_toward:
+- ladder: public-speaking
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - public-speaking
+  - creative-writing
+  - family-history
+  - oral-history
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: National Storytelling Network
+  publisher: National Storytelling Network
+  url: https://storynet.org/
+  used_for: oral storytelling as a community art with its own events (such as TELLABRATION!), awards and accreditation; cited, never copied
+- title: The Moth Education Program
+  publisher: The Moth
+  url: https://themoth.org/education
+  used_for: true personal stories crafted and shared in workshops for high school and college students (rungs 2 and 4)
+- title: What questions should I ask in my interview?
+  publisher: StoryCorps
+  url: https://support.storycorps.org/help-center/what-questions-should-i-ask-in-my-interview
+  used_for: collecting a family story from a relative (rung 3)
+- title: Communication merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/communication/
+  used_for: youth program named in the batch list; cited as a related program only
+license: CC-BY-4.0

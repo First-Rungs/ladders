@@ -1,0 +1,79 @@
+id: mammal-tracking
+name: Mammals and Tracking
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Finding, watching and identifying wild mammals and the signs they leave, from telling a mammal from other animals and spotting tracks near home to identifying a range of local mammals by sight, sound, track and sign, knowing their habitats, food webs and seasons, reading a trail, and sending checked records and camera-trap photos to community science projects without disturbing the animals.
+why_it_matters: Most wild mammals are shy, quiet or active at night, so the learner who can read tracks, trails and feeding signs learns to notice what others walk past, reason from evidence and record honestly. Camera traps and apps now suggest a species from a photo; the tracker who can check that suggestion against the ground, keep honest records and leave the animals undisturbed is the one wildlife biology needs.
+scope: 'Watching and identifying wild mammals and their signs outdoors and at home: what makes a mammal a mammal, field marks, the main track shapes and gaits (dog family, cat family, weasel family, rodents, rabbits and hares, hoofed mammals), measuring and photographing tracks with a scale, feeding sign, trails, dens and burrows, scat looked at but never touched, teeth and diet, daily and seasonal activity (night, dusk and dawn, hibernation, torpor, migration, breeding and raising young), trail cameras placed with an adult and the landowner''s permission, camera-trap photo classification, community science, and the ethics and safety of watching mammals. Wild mammals are watched, never touched, fed or approached: no live-trapping, handling or marking (Ecology and Wildlife Biology rung 35 is the gate for supervised capture inside a licensed project), bats never touched, and scat, bones and carcasses never handled with bare hands. Population ecology, survey design, habitat management and wildlife law in depth belong to the Ecology and Wildlife Biology field ladder above it; hunting and trapping for harvest belong to their own ladders; pet and farm animal care belong to Pet Care and Animal Science. The top rung meets every can-do of Ecology and Wildlife Biology rung 20 for mammals. It does not count toward Wilderness Skills: even that ladder''s rung 0 asks for packing a daypack, staying with a group on a trail and knowing what to do when lost, which this ladder does not teach; tracking supports wilderness travel without meeting any Wilderness Skills rung.'
+rungs:
+- slug: first-mammals-and-signs
+  name: First Mammals and Signs
+- slug: tracks-and-field-marks
+  name: Tracks and Field Marks
+- slug: trails-signs-and-cameras
+  name: Trails, Signs and Cameras
+- slug: mammals-through-the-year
+  name: Mammals Through the Year
+counts_toward:
+- ladder: ecology-and-wildlife-biology
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - ecology-and-wildlife-biology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Mammal Study merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/mammal-study/
+  note: About the top rung (Mammals Through the Year), matching the field ladder's placement of this badge at Ecology and Wildlife Biology rung 20. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+- title: Mammal Study merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/mammal-study/
+  used_for: the youth range of mammal study (mammal traits, habitats and food, signs and tracks, observing and recording mammals, conservation); cited, never copied; opened in review (traits and classification, field observation by sight or sign, a population project, Leave No Trace; no trail cameras, seasons or community science, no trapping or handling)
+- title: Tracker Certification
+  publisher: CyberTracker Conservation
+  url: https://cybertracker.org/tracking/tracker-certification/
+  used_for: where tracking goes beyond the top rung; field evaluation of tracking skill and observer reliability in wildlife data (rungs 2 to 4). Not placed as a credential, because its evaluations are individual, the level names and thresholds are not published on the page, and they sit beyond Ecology and Wildlife Biology rung 20
+- title: Snapshot Wisconsin
+  publisher: Wisconsin Department of Natural Resources
+  url: https://dnr.wisconsin.gov/topic/research/projects/snapshot
+  used_for: a state agency trail-camera network with hosted cameras, photo classification on Zooniverse and classroom use (rungs 3 and 4)
+- title: eMammal
+  publisher: Smithsonian Institution
+  url: https://emammal.si.edu/
+  used_for: camera-trap research projects and data with community scientists helping collect photos (rungs 3 and 4)
+- title: Zooniverse
+  publisher: Zooniverse (University of Oxford and Adler Planetarium)
+  url: https://www.zooniverse.org/
+  used_for: online classification of camera-trap photos, where many volunteers' answers are combined and checked (rung 3)
+- title: iNaturalist
+  publisher: California Academy of Sciences and National Geographic Society
+  url: https://www.inaturalist.org/
+  used_for: the automation check; photo suggestions the learner checks against a field guide or track guide, and a general community science record (rungs 2 to 4)
+- title: American Society of Mammalogists
+  publisher: American Society of Mammalogists
+  url: https://www.mammalogy.org/
+  used_for: the scientific society for mammals; its Mammal Images Library and list of the mammals of the United States as references beyond the top rung
+- title: Hantavirus prevention
+  publisher: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/hantavirus/prevention/index.html
+  used_for: why rodent droppings and nests are never stirred or touched (safety entries)
+- title: Rabies
+  publisher: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/rabies/
+  used_for: why wild mammals are never touched or fed, and bats never touched (safety entries); with Preventing rabies from bats, opened in review
+- title: 7 Ways to Watch Wildlife Safely
+  publisher: National Park Service
+  url: https://www.nps.gov/subjects/watchingwildlife/7ways.htm
+  used_for: distance, not feeding and signs of stress (rungs 1 and 4); opened in review
+license: CC-BY-4.0

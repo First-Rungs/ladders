@@ -1,0 +1,114 @@
+// Counts the people credited by name for First Rungs, for the homepage stat.
+// A contributor is a person credited by name on any ladder (ladder.yaml
+// `contributors_and_reviewers` or `maintainers`), plus the founding maintainer.
+// The organization's own "First Rungs" credit (work drafted with AI) is not a
+// person and is not counted. Names are matched case-insensitively with spacing
+// normalized, so one person credited on many ladders counts once.
+// Computed at build time from the ladder files, so the stat rises as soon as a
+// reviewer is credited on a ladder. Apache-2.0.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import YAML from 'yaml';
+
+// The founding maintainer, credited in README.md and on /about.
+export const FOUNDERS = ['Jordan Clive'];
+// Credits that name the project or no one, not a person.
+export const NOT_PEOPLE = ['first rungs', 'anonymous', 'unknown', ''];
+
+const key = (name) => String(name ?? '').normalize('NFKC').replace(/\s+/g, ' ').trim().toLowerCase();
+
+// ladders: parsed ladder.yaml objects. Returns the distinct names, in first-seen order.
+export function contributorNames(ladders, { founders = FOUNDERS } = {}) {
+  const seen = new Map();
+  const add = (name) => {
+    const k = key(name);
+    if (NOT_PEOPLE.includes(k) || seen.has(k)) return;
+    seen.set(k, String(name).replace(/\s+/g, ' ').trim());
+  };
+  founders.forEach(add);
+  for (const l of ladders) {
+    for (const c of l.contributors_and_reviewers || []) add(typeof c === 'string' ? c : c?.name);
+    for (const m of l.maintainers || []) add(typeof m === 'string' ? m : m?.name);
+  }
+  return [...seen.values()];
+}
+
+// Expert contributors on one ladder, shown at the top of its page.
+// An expert contributor is a person credited by name as the ladder's maintainer,
+// or in `contributors_and_reviewers` with a role that names expert review or
+// maintenance (the role contains "expert", "review" or "maintain"). Other credits,
+// such as a suggested wording fix, count toward the site-wide total but not here.
+export const EXPERT_ROLE = /expert|review|maintain/i;
+export function expertContributorNames(ladder) {
+  const people = [
+    ...(ladder.maintainers || []).map((m) => (typeof m === 'string' ? m : m?.name)),
+    ...(ladder.contributors_and_reviewers || [])
+      .filter((c) => c && typeof c === 'object' && EXPERT_ROLE.test(String(c.role || '')))
+      .map((c) => c.name),
+  ];
+  return contributorNames([{ maintainers: people }], { founders: [] });
+}
+
+// community/contributors.yaml: people who agreed to be shown on the site.
+// Only entries with `consent: true` are returned. Anything else stays off the site.
+export const PHOTO = /^[a-z0-9]+(-[a-z0-9]+)*\.webp$/;
+export const LINKEDIN = /^https:\/\/(www\.)?linkedin\.com\/in\/[A-Za-z0-9_-]+\/?$/;
+export function loadPeople(root) {
+  const f = path.join(root, 'community', 'contributors.yaml');
+  if (!fs.existsSync(f)) return [];
+  const list = (YAML.parse(fs.readFileSync(f, 'utf8')) || {}).contributors || [];
+  // A link that is not a LinkedIn profile URL is dropped, never rendered.
+  return list.filter((p) => p && p.consent === true && typeof p.name === 'string' && p.name.trim())
+    .map((p) => {
+      const { linkedin, photo, ...rest } = p;
+      const out = { ...rest };
+      if (LINKEDIN.test(String(linkedin ?? ''))) out.linkedin = linkedin;
+      // A photo shows only if its name is safe and the file is in site/public/people/.
+      if (PHOTO.test(String(photo ?? '')) && fs.existsSync(path.join(root, 'site', 'public', 'people', photo))) out.photo = photo;
+      return out;
+    });
+}
+// Problems with the file, for tests and checks: missing fields, lengths, link format.
+export function peopleProblems(root) {
+  const f = path.join(root, 'community', 'contributors.yaml');
+  if (!fs.existsSync(f)) return [];
+  const out = [];
+  const seen = new Set();
+  for (const [i, p] of ((YAML.parse(fs.readFileSync(f, 'utf8')) || {}).contributors || []).entries()) {
+    const at = `contributors[${i}]${p?.name ? ` (${p.name})` : ''}`;
+    if (!p || typeof p.name !== 'string' || !p.name.trim()) { out.push(`${at}: name is required`); continue; }
+    const k = key(p.name);
+    if (seen.has(k)) out.push(`${at}: listed twice`);
+    seen.add(k);
+    if (typeof p.headline !== 'string' || !p.headline.trim()) out.push(`${at}: headline is required`);
+    else if (p.headline.length > 80) out.push(`${at}: headline is over 80 characters`);
+    if (typeof p.summary !== 'string' || !p.summary.trim()) out.push(`${at}: summary is required`);
+    else if (p.summary.length > 200) out.push(`${at}: summary is over 200 characters`);
+    if (p.linkedin !== undefined && !LINKEDIN.test(String(p.linkedin))) out.push(`${at}: linkedin must be https://www.linkedin.com/in/<id>/`);
+    if (typeof p.consent !== 'boolean') out.push(`${at}: consent must be true or false`);
+    if (p.photo !== undefined) {
+      if (!PHOTO.test(String(p.photo))) out.push(`${at}: photo must be a file name like jane-doe.webp`);
+      else if (!fs.existsSync(path.join(root, 'site', 'public', 'people', p.photo))) out.push(`${at}: photo site/public/people/${p.photo} is missing`);
+    }
+    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'photo', 'consent'].includes(x));
+    if (extra.length) out.push(`${at}: unknown field(s) ${extra.join(', ')}`);
+  }
+  return out;
+}
+
+// Domain maintainers: everyone in any ladder's `maintainers`, with the ladders they maintain.
+export function domainMaintainers(ladders) {
+  const byKey = new Map();
+  for (const l of ladders) {
+    for (const m of l.maintainers || []) {
+      const name = typeof m === 'string' ? m : m?.name;
+      const k = key(name);
+      if (NOT_PEOPLE.includes(k)) continue;
+      if (!byKey.has(k)) byKey.set(k, { name: String(name).replace(/\s+/g, ' ').trim(), ladders: [] });
+      byKey.get(k).ladders.push(l);
+    }
+  }
+  return [...byKey.values()];
+}
+export const nameKey = key;

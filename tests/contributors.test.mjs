@@ -1,0 +1,117 @@
+// npm test: the homepage contributor stat counts each person credited by name once,
+// skips the organization's own credit, and matches the ladder files on the built page.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import YAML from 'yaml';
+import { contributorNames, expertContributorNames, loadPeople, peopleProblems, domainMaintainers } from '../tools/contributors.mjs';
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+test('counts the founder and each credited person once, not the organization', () => {
+  const ladders = [
+    { contributors_and_reviewers: [{ name: 'First Rungs', role: 'founding maintainer (drafted with AI)' }, { name: 'Ada Example', role: 'reviewer' }], maintainers: [] },
+    { contributors_and_reviewers: [{ name: '  ada  example ', role: 'expert reviewer' }, { name: 'Ben Sample', role: 'author' }], maintainers: ['Cy Person'] },
+    { contributors_and_reviewers: [{ name: 'Anonymous', role: 'suggested a change' }] },
+    {},
+  ];
+  assert.deepEqual(contributorNames(ladders, { founders: ['Jordan Clive'] }), ['Jordan Clive', 'Ada Example', 'Ben Sample', 'Cy Person']);
+  assert.deepEqual(contributorNames([{ maintainers: ['jordan clive'] }], { founders: ['Jordan Clive'] }), ['Jordan Clive']);
+});
+
+test('expert contributors on a ladder are its maintainers and expert reviewers', () => {
+  const l = {
+    maintainers: [{ name: 'Cy Person', github: 'cy' }, 'Dee Name'],
+    contributors_and_reviewers: [
+      { name: 'First Rungs', role: 'founding maintainer (drafted with AI)' },
+      { name: 'Ada Example', role: 'expert reviewer' },
+      { name: 'Ben Sample', role: 'suggested a wording fix' },
+      { name: 'cy person', role: 'reviewer' },
+    ],
+  };
+  assert.deepEqual(expertContributorNames(l), ['Cy Person', 'Dee Name', 'Ada Example']);
+  assert.deepEqual(expertContributorNames({}), []);
+});
+
+test('the homepage shows the contributor count from the ladder files', () => {
+  const ldir = path.join(ROOT, 'ladders');
+  const ladders = fs.readdirSync(ldir).filter((id) => fs.existsSync(path.join(ldir, id, 'ladder.yaml')))
+    .map((id) => YAML.parse(fs.readFileSync(path.join(ldir, id, 'ladder.yaml'), 'utf8')));
+  const count = contributorNames(ladders).length;
+  assert.ok(count >= 1);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-contrib-'));
+  execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
+  const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+  const word = count === 1 ? 'contributor' : 'contributors';
+  assert.match(home, new RegExp(`<span><b>${count.toLocaleString('en-US')}</b> ${word}</span>`));
+  assert.match(home, /<section class="hsec made-sec" aria-labelledby="made-h"><h2 id="made-h">How every ladder is made<\/h2>/);
+  assert.match(home, /Expert maintained/);
+  for (const id of fs.readdirSync(ldir).filter((x) => fs.existsSync(path.join(ldir, x, 'ladder.yaml')))) {
+    const l = YAML.parse(fs.readFileSync(path.join(ldir, id, 'ladder.yaml'), 'utf8'));
+    const k = expertContributorNames(l).length;
+    const page = fs.readFileSync(path.join(dir, 'ladders', id, 'index.html'), 'utf8');
+    assert.match(page, new RegExp(`<p class="xcount">.*<b>${k}</b> expert contributors?`), id);
+  }
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('community/contributors.yaml is well formed, and only consented people load', () => {
+  assert.deepEqual(peopleProblems(ROOT), []);
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-people-'));
+  fs.mkdirSync(path.join(tmp, 'community'));
+  fs.writeFileSync(path.join(tmp, 'community', 'contributors.yaml'), YAML.stringify({ contributors: [
+    { name: 'Ada Example', headline: 'Chef', summary: 'Cooks.', linkedin: 'https://www.linkedin.com/in/ada-example/', consent: true },
+    { name: 'Ben Sample', headline: 'Pilot', summary: 'Flies.', consent: false },
+    { name: 'Cy Person', headline: 'x'.repeat(81), summary: 'Hi.', linkedin: 'https://example.com/cy', consent: 'yes' },
+  ] }));
+  assert.deepEqual(loadPeople(tmp).map((p) => p.name), ['Ada Example']);
+  const problems = peopleProblems(tmp).join('\n');
+  assert.match(problems, /Cy Person\): headline is over 80/);
+  assert.match(problems, /Cy Person\): linkedin must be/);
+  assert.match(problems, /Cy Person\): consent must be true or false/);
+  fs.writeFileSync(path.join(tmp, 'community', 'contributors.yaml'), YAML.stringify({ contributors: [
+    { name: 'Dee Name', headline: 'x', summary: 'y', linkedin: 'javascript:alert(1)', consent: true },
+  ] }));
+  assert.equal(loadPeople(tmp)[0].linkedin, undefined, 'a non-LinkedIn link is dropped');
+  fs.writeFileSync(path.join(tmp, 'community', 'contributors.yaml'), YAML.stringify({ contributors: [
+    { name: 'Eve Photo', headline: 'x', summary: 'y', photo: 'eve.webp', consent: true },
+    { name: 'Fay Bad', headline: 'x', summary: 'y', photo: '../../etc/passwd', consent: true },
+  ] }));
+  assert.equal(loadPeople(tmp)[0].photo, undefined, 'a photo whose file is missing is dropped');
+  fs.mkdirSync(path.join(tmp, 'site', 'public', 'people'), { recursive: true });
+  fs.writeFileSync(path.join(tmp, 'site', 'public', 'people', 'eve.webp'), '');
+  assert.equal(loadPeople(tmp)[0].photo, 'eve.webp');
+  assert.equal(loadPeople(tmp)[1].photo, undefined, 'an unsafe photo name is dropped');
+  assert.match(peopleProblems(tmp).join('\n'), /Fay Bad\): photo must be a file name/);
+  fs.rmSync(tmp, { recursive: true, force: true });
+});
+
+test('domain maintainers are grouped by person with the ladders they maintain', () => {
+  const ms = domainMaintainers([
+    { id: 'a', name: 'A', maintainers: [{ name: 'Ada Example', github: 'ada' }, 'First Rungs'] },
+    { id: 'b', name: 'B', maintainers: ['ada example', 'Ben Sample'] },
+  ]);
+  assert.deepEqual(ms.map((m) => [m.name, m.ladders.map((l) => l.id)]), [['Ada Example', ['a', 'b']], ['Ben Sample', ['b']]]);
+});
+
+test('homepage strip shows each consented contributor; /about puts Who we are above the founder note', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-people-site-'));
+  execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
+  const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+  const strip = home.match(/<div class="pstrip"[\s\S]*?<\/div>/)[0];
+  for (const p of loadPeople(ROOT)) {
+    if (p.photo) {
+      assert.ok(strip.includes(`src="/people/${p.photo}"`), `${p.name} photo`);
+      assert.ok(fs.existsSync(path.join(dir, 'people', p.photo)), `${p.photo} is copied to the site`);
+    }
+  }
+  for (const p of loadPeople(ROOT)) assert.ok(strip.includes(`<b class="pname">${p.name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</b>`), p.name);
+  assert.ok(home.indexOf('class="statline"') < home.indexOf('class="pstrip"'), 'stat sits above the strip');
+  const about = fs.readFileSync(path.join(dir, 'about', 'index.html'), 'utf8');
+  assert.ok(about.indexOf('id="who"') > -1 && about.indexOf('id="who"') < about.indexOf('id="founder"'));
+  fs.rmSync(dir, { recursive: true, force: true });
+});

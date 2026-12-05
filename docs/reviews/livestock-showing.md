@@ -1,0 +1,42 @@
+# Review: Showing Livestock 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review subagent (did not write the draft). Pull request #346, branch `parallel-04/livestock-showing`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm ci`, `npm test` (117 pass, 0 fail), `npm run check` (264 ladders, all pass), `node site/build.mjs` (264 ladders, 2112 rung pages) all pass before and after the fixes.
+2. **Format.** Five named rungs, 28 can-dos (5, 5, 6, 6, 6). Head, hands and heart on every rung; IDs use the rung order (`livestock-showing-3-head-1`); every can-do starts with "Can" and has a mentor check. No ages, percentages, points, dates, "kid(s)", hype or Patrol Family words. Scope touches only the ladder folder, its dossier, review and icon.
+3. **Sources opened (10 web lookups).** YQCA overview: a yearly education and certification program for youth exhibitors of pigs, cattle, sheep, goats, rabbits and poultry, built on food safety, animal well-being and character; shows decide whether to accept it (confirmed; the ladder says "the training their fair requires", which is accurate). National Code of Show Ring Ethics (IAFE, as printed by Nebraska Extension): food animals free of violative residues, entry as consent to testing, no substances or procedures that alter contour, conformation or appearance, no striking to cause swelling or electrical devices, proof of ownership, absolute responsibility and loss of premiums and sale proceeds (confirmed). USDA NIFA FARAD: FDA sets withdrawal times; FARAD gives residue avoidance help to producers, Extension and veterinarians (confirmed). CDC Staying Healthy at Animal Exhibits: wash on leaving even without touching, no food, drink, pacifiers or toys in animal areas, young children should not touch poultry (confirmed; the ladder says "the youngest learners" without an age). Oklahoma State Beef Showmanship: lead on the calf's left, halter, feet and show stick to set the feet, space in line, watch the judge, never wrap the strap around the hand, start halter breaking early (confirmed). NC State Swine Showmanship: tap from the fore rib forward, hog between exhibitor and judge, eye contact, leather shoes or boots, do not jump between fighting hogs, no oils or powders (confirmed). Temple Grandin flight zone page (flight zone, point of balance, blind spot: confirmed). National Junior Swine Association main page (junior shows and youth programs: confirmed). MSU Extension heat stress at the fair (opened and added, see fixes).
+4. **Originality.** Showmanship conventions (judge in view, animal between exhibitor and judge, spacing, setting up, answering the judge) are in the drafter's own words and structure; none of the distinctive source sentences ("Practice makes perfect...", "Your first obligation is to your calf...") are reused. The Code of Ethics is paraphrased into the learner's terms, not reproduced. No merit badge title is used.
+
+## Points checked hardest
+- **counts_toward livestock-and-ranching 30: honest.** All four rung 30 can-dos are met: withdrawal time and treatment records (5-head-1); a full season with a 4-H or FFA record book, sold or kept with records complete (5-hands-1, 5-hands-3, with feeding and care at 3); preparing and showing in a showmanship class with the animal between learner and judge and answering the judge (4-hands-1, 4-hands-2); health papers (2-head-1), biosecurity, respect for exhibitors and honesty about where a market animal goes (4-hands-3, 4-heart-1, 5-heart-2). Rung 25 is met on the way. Rung 35 (the large-animal Safety Gate) is not claimed and is `next`.
+- **counts_toward animal-science 20: honest after a fix.** Rung 20 asks to compare a ruminant, a pig, a chicken and a rabbit or horse and say why diets differ, and to say what each of the six nutrient classes does. The draft compared "a rabbit or chicken" and only named the classes. Fixed (see below); with 3-hands-2 and 5-hands-1 (growth record and average daily gain) and 5-heart-1 (honest records) the rung is now fully met.
+- **Overlap with live `goat-raising`: acceptable.** Both meet Animal Science 20 through digestion, nutrient classes and average daily gain, which is expected for two livestock skills under one field. Otherwise they split cleanly: Raising Goats covers husbandry (fencing, FAMACHA, hoof care, kidding, milk) and leaves showing to this ladder; this ladder covers shows, fitting, showmanship, YQCA, ethics, the record book and sale day across all species. Raising Goats stops at Livestock and Ranching 25; this ladder reaches 30. `builds_on: [goat-raising, raising-poultry]` is right; the back-link is already a side-file follow-up.
+- **Drug withdrawal and medicine: accurate, no veterinary advice.** Withdrawal is "set for each product and found on its label or the veterinarian's written order", which matches FARAD and covers extralabel use. No days or doses appear. The learner never gives medicine or decides a treatment (3, 5), consistent with Livestock and Ranching 30.
+- **Exhibitor ethics: accurate.** 4-head-1 names the Code's bans (appearance-altering substances or procedures, striking to raise swelling, electrical devices, drugs that alter appearance or performance) without describing any illegal fitting method. 4-hands-1 fits "within the rules"; the example uses no oil or powder, matching NC State.
+- **Large animals and breeding males: consistent with Livestock and Ranching 35 after a fix.** Calm, trained animals only; an adult starts halter breaking any green animal and stays beside the learner until rung 35 is met; let go of a bolting animal; never wrap the lead. Rung 4 let a learner show a breeding male where rules allow with an adult beside them, but rung 3 said breeding males are "handled by adults", leaving no way to train one for that class. Fixed so both rungs agree.
+- **Biosecurity and heat: sound.** CDC exhibit hygiene on every rung, own buckets and equipment, daily health checks, returning animals kept apart. Heat had no cited source; added MSU Extension and the signs to watch for.
+- **Sale day: handled with care.** The market-animal conversation happens with the family before buying (2-heart-1) and again at the end (5-heart-2); a breeding project is offered as an alternative; nothing is graphic; trailers and loading are adults' work.
+- **No new Safety Gate needed.** The large-animal gate already belongs to Livestock and Ranching 35 and is reused as safety entries, as the side file says. Agreed.
+- **Icon.** A show-pen gate with a green placing ribbon. Rendered at 64 and 24 px beside Equestrian (horseshoe and rosette) and Livestock and Ranching (cow's head and ear tag): distinct, one green idea, house style. The ribbon reads a little like Reading's bookmark on its own, but the gate makes the meaning clear.
+
+## Findings, ranked
+1. **Animal Science 20 not fully met by 3-head-1 (fixed).** Missing the fourth animal and what each nutrient class does.
+2. **Breeding-male rule inconsistent between rungs 3 and 4 (fixed).**
+3. **Heat stress uncited and no warning signs named (fixed).**
+4. **British idiom in rung 3 example ("fortnight", "agree a change") (fixed for plainness).** "Fibre", "colour" and "practise" left as they are, matching Animal Science.
+5. **YQCA "many fairs require it" (not changed).** The YQCA page says shows decide whether to accept it; "many" is fair for county and state fairs but unverified as a count. The crosswalk is labelled a proposal.
+
+## Fixes made
+- `ladders/livestock-showing/rungs/training-and-conditioning.md`: 3-head-1 now compares a ruminant, a pig, a chicken and a rabbit, explains why diets differ and says what each nutrient class does; the breeding-male safety entry and Safety section allow training a young breeding male for a show only with an adult beside the learner; example wording made plainer.
+- `ladders/livestock-showing/rungs/fitting-and-showmanship.md`: 4-hands-3 adds telling the adult at once when the animal pants hard, drools or stops eating; MSU Extension heat stress article added to ways to learn.
+- `ladders/livestock-showing/ladder.yaml`: MSU Extension heat stress source added.
+- `docs/dossiers/livestock-showing.md`: notes the added source.
+
+## Unverified
+- https://4-h.org/ and https://www.ffa.org/sae/ (shared with Livestock and Ranching; not reopened).
+
+## Ready to merge
+Yes, as a Draft. No Safety Gate is held for Jordan; the side-file follow-ups (back-links, ICON-MAP row, institutions rows) go to the consolidation pass.

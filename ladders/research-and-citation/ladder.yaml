@@ -1,0 +1,63 @@
+id: research-and-citation
+name: Research and Citation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Finding, judging and crediting sources, from turning a question into a search and asking a librarian to checking where a claim comes from, taking notes in one's own words, citing every source in a recognised style and finishing a small research project.
+why_it_matters: Every field rests on knowing where a claim comes from. A young person who can find good sources, tell them from weak ones and credit them honestly can learn anything, resist misinformation, and check the sources that AI tools offer, some of which do not exist.
+scope: 'General research skills for school, clubs and personal projects: research questions, library catalogues, databases and search engines, primary and secondary sources, judging reliability and checking claims across sources, note-taking, paraphrase and quotation, plagiarism, citation styles and reference managers, and a small research project. Historical method belongs to History; genealogical record searching belongs to Record Research and Family History; scientific experiments belong to Scientific Investigation; writing the essay itself belongs to Essay Writing.'
+rungs:
+- slug: ask-and-find
+  name: Ask and Find
+- slug: judge-the-source
+  name: Judge the Source
+- slug: notes-and-credit
+  name: Notes and Credit
+- slug: a-research-project
+  name: A Research Project
+counts_toward:
+- ladder: history
+  rung: 30
+- ladder: writing
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - history
+  - writing
+  - family-history
+  - essay-writing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Framework for Information Literacy for Higher Education
+  publisher: Association of College and Research Libraries (American Library Association)
+  url: https://www.ala.org/acrl/standards/ilframework
+  used_for: what research looks like at the far end (authority is contextual, research as inquiry, searching as strategic exploration, information has value); used to aim the top rung, never copied
+- title: Civic Online Reasoning
+  publisher: Digital Inquiry Group
+  url: https://cor.inquirygroup.org/
+  used_for: lateral reading and the questions for judging online sources (who is behind it, what is the evidence, what do other sources say) at rung 2
+- title: Getting Started with Primary Sources
+  publisher: Library of Congress
+  url: https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/
+  used_for: what a primary source is and how to observe, reflect on and question one (rung 2)
+- title: MLA Style Center
+  publisher: Modern Language Association
+  url: https://style.mla.org/
+  used_for: one recognised citation style (rung 3); APA and Chicago are named as alternatives
+- title: Purdue Online Writing Lab
+  publisher: Purdue University
+  url: https://owl.purdue.edu/owl/purdue_owl.html
+  used_for: paraphrase, quotation, plagiarism and citation-style guidance (rung 3)
+- title: Scholarship merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/scholarship/
+  used_for: youth program named in the batch list; it concerns school study habits and achievement, so it is cited as a related program only and no rung maps to it
+license: CC-BY-4.0

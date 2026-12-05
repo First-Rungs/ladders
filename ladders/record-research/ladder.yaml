@@ -1,0 +1,68 @@
+id: record-research
+name: Record Research
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: family-history
+summary: Finding and reading the records people leave behind, from finding a relative in an online census and saving the record with its source, to transcribing old handwriting and judging who supplied each fact, to searching unindexed records and archives with a plan and a log, to a cited research report that brings several records together to answer one question.
+why_it_matters: Records are how we know what happened to ordinary people. A young person who can find, read and weigh them can answer real questions about their family and town, check claims for themselves, and learn the patience and honesty that all research needs.
+scope: 'Searching and reading historical records about people and places: kinds of records, indexed and unindexed collections, old handwriting, transcription and abstracts, informants and reliability, name variants, research plans and logs, associates and neighbours, archives, courthouses and libraries, the Genealogical Proof Standard and full citations. Building the tree belongs to Building a Family Tree; general library and database research belongs to Research and Citation; historical argument belongs to History; DNA belongs to Family History. Finishing this ladder counts toward Family History rung 50 and History rung 30.'
+rungs:
+- slug: first-records
+  name: First Records
+- slug: reading-old-records
+  name: Reading Old Records
+- slug: beyond-the-index
+  name: Beyond the Index
+- slug: a-research-report
+  name: A Research Report
+counts_toward:
+- ladder: family-history
+  rung: 50
+- ladder: history
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - research-and-citation
+  feeds:
+  - family-history
+  - history
+  - local-history
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Genealogy merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/genealogy/
+  used_for: kinds of records and a first search (rung 1)
+- title: Resources for genealogists
+  publisher: U.S. National Archives
+  url: https://www.archives.gov/research/genealogy
+  used_for: kinds of federal records and how to request them (rungs 1 and 3)
+- title: Document analysis worksheets
+  publisher: U.S. National Archives
+  url: https://www.archives.gov/education/lessons/worksheets
+  used_for: reading a record for who made it, when and why (rungs 1 and 2)
+- title: BYU Script Tutorial
+  publisher: Brigham Young University
+  url: https://script.byu.edu/
+  used_for: reading old handwriting (rung 2)
+- title: FamilySearch Research Wiki
+  publisher: FamilySearch
+  url: https://www.familysearch.org/en/wiki/Main_Page
+  used_for: which records exist for a place and time, indexed or not (rungs 2 and 3)
+- title: Understanding the Genealogical Proof Standard
+  publisher: FamilySearch
+  url: https://www.familysearch.org/en/blog/understanding-the-genealogical-proof-standard
+  used_for: the proof standard and handling conflicting evidence (rung 4), cited, never copied
+- title: Evidence Explained
+  publisher: Genealogical Publishing Company (Elizabeth Shown Mills)
+  url: https://genealogical.com/the-new-4th-edition-of-evidence-explained/
+  used_for: a standard citation style for records (rung 4)
+license: CC-BY-4.0

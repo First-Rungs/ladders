@@ -1,0 +1,121 @@
+id: beat-making
+name: Beat Making
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: audio-production
+summary: >
+  Making beats and instrumental tracks in a free music app or a digital audio
+  workstation: drum patterns on the grid with groove and swing, samples the
+  learner has the right to use, bass lines, chords and a hook over a loop, an
+  arrangement with a beginning, middle and ending, a clean mix and export,
+  and a finished track made with a vocalist or rapper, credited and split
+  fairly and shared only in the way a parent or guardian approves.
+why_it_matters: >
+  Many young people first make music by building a beat. AI tools can now
+  generate loops, drum parts and stems in seconds, so a young person who can
+  hear what a track needs, direct and judge those tools, work with a
+  vocalist and credit everyone fairly takes the first rungs of music
+  production and composition.
+scope: >
+  Beats and instrumental tracks made in any free or low-cost app or digital
+  audio workstation (BandLab, GarageBand, Soundtrap and LMMS are examples
+  only): tempo, beats, bars and the grid; drum programming with kick, snare,
+  hi-hats, accents and swing; recording, trimming and chopping samples the
+  learner made or has the right to use (their own recordings, royalty-free
+  packs whose license they have read, or material they have permission for,
+  never uncleared samples); bass lines, chords and a hook over a loop;
+  arrangement into sections such as intro, verse, hook and breakdown; a
+  basic mix with levels, panning, fades, an equalizer and the idea of
+  sidechain ducking; export without clipping; recording and working with a
+  vocalist or rapper; writing down credits and splits; and sharing through a
+  parent-managed account. Recording rooms, microphones, audio interfaces and
+  gain staging in depth belong to the Home Recording skill ladder; writing
+  lyrics, melody and song form belongs to the Songwriting skill ladder;
+  advanced mixing and mastering, live sound and DJ performance belong to
+  Audio and Music Production and the DJing skill ladder. AI beat generators
+  and stem separation tools appear only as tools the learner directs, judges
+  and credits. Safety: safe listening on every rung, consent before
+  recording a person, and the online-activity rules for any account or
+  upload. No Safety Gate.
+rungs:
+  - slug: first-beats
+    name: First Beats
+  - slug: groove-and-samples
+    name: Groove and Samples
+  - slug: bass-chords-and-arrangement
+    name: Bass, Chords and Arrangement
+  - slug: mix-and-export
+    name: Mix and Export
+  - slug: vocals-credits-and-sharing
+    name: Vocals, Credits and Sharing
+counts_toward:
+  - ladder: audio-production
+    rung: 20
+  - ladder: music-composition
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - audio-production
+    - music-composition
+    - home-recording
+    - songwriting
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Audio and Music Production (First Rungs field ladder), rungs 0 to 25
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: calibration; the five rungs together meet every can-do of field rungs 0 to 20 and stop short of rung 25 (signal flow through an interface, connecting and fault-finding a microphone rig, gear care); the safe listening wording follows the field
+  - title: Music Composition and Songwriting (First Rungs field ladder), rungs 0 to 15
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-composition
+    used_for: calibration; the five rungs meet every can-do of field rungs 0 to 10 and stop short of rung 15, which asks for a melody written in staff notation
+  - title: Home Recording (First Rungs skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/home-recording
+    used_for: the consent and recording-people safety wording, and the neighbouring scope (rooms, microphones and interfaces)
+  - title: Learning Music
+    publisher: Ableton
+    url: https://learningmusic.ableton.com/
+    used_for: the order of the first three rungs (beats and tempo, bars and backbeats, then notes, chords, basslines, melodies and song structure), learned in the browser with nothing to install
+  - title: Introduction to Beatmaking
+    publisher: Interlochen Online
+    url: https://www.interlochen.org/online/programs/introduction-to-beatmaking
+    used_for: youth scope at the top of the ladder (a teen course that builds drum beats with kick, snare, hi-hats and groove, layers programmed and live parts, arranges verses and choruses, and mixes with levels, panning, effects and automation)
+  - title: Digital Music Production
+    publisher: Carnegie Hall
+    url: https://carnegiehall.org/Explore/Learn/Young-Musicians/Digital-Music-Production
+    used_for: youth scope for rungs 1 to 3 (loops, drumbeats in a sequencer, a bassline that works with the drums, hooks and arranging loops into a track, with a free sample pack)
+  - title: Copyright Registration of Musical Compositions and Sound Recordings (Circular 56A)
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/circs/circ56a.pdf
+    used_for: rung 5 head-1 (a musical work and a sound recording are separate works with different authors)
+  - title: Copyright and Artificial Intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: the automation can-do on rung 4 and the AI clause on rung 5 head-1
+  - title: About CC Licenses
+    publisher: Creative Commons
+    url: https://creativecommons.org/share-your-work/cclicenses/
+    used_for: rung 2 heart-1 (reading a sample's license before using it)
+  - title: LMMS
+    publisher: LMMS developers
+    url: https://lmms.io/
+    used_for: a free, open-source example tool with a pattern editor and piano roll (rungs 2 and 4)
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: safe headphone listening on every rung
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: safe listening notes, as on Audio and Music Production
+license: CC-BY-4.0

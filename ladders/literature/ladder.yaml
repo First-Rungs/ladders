@@ -1,0 +1,145 @@
+id: literature
+name: Literature
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Reading, interpreting and writing about literature (fiction, poetry, drama
+  and literary nonfiction) across traditions and periods: from joining in a
+  rhyme and retelling a fable, to finding a theme and backing a claim with a
+  quotation, to close reading, comparison, literary history and theory, and at
+  the top the research, criticism, editing and teaching of a top graduate of a
+  master's program in English or comparative literature.
+why_it_matters: >
+  Literature is where people have tested what it means to live, choose and
+  suffer, in every culture and century. A young person who can read a work
+  closely, argue for a reading and hear other readings fairly can judge any
+  text, including the fluent summaries and analyses AI tools now produce, and
+  that judgment serves law, teaching, publishing, media and public life.
+scope: >
+  Literature as a subject of study: story elements and retelling, character
+  and theme, figurative language and form, poetry, drama and literary
+  nonfiction, close reading, context and literary history, comparison across
+  works and traditions (including works in translation), literary criticism
+  and theory, research and scholarly writing, editing literary texts, and
+  public literary life (reviewing, teaching, reading series). Works heard,
+  read aloud or performed count on every rung; this ladder never asks how the
+  learner decodes print.
+  Boundary with Reading (needs a ruling; see the dossier): Reading owns
+  learning to read, fluency, reading stamina and reading widely, and it also
+  climbs to literary study at the top. Literature starts from stories heard
+  and climbs through interpretation and writing about literature, so its
+  bottom rungs run beside Reading's and its upper rungs overlap Reading's on
+  purpose: a learner may show the same work for both. Writing as a craft
+  belongs to Writing and Creative Writing, and essays on questions in the
+  world to Essay Writing; argument and rhetoric to Debate and Rhetoric;
+  history as a discipline to History; teaching as a profession to Teaching
+  and Tutoring. Book Discussion is a skill ladder that counts toward this one.
+  Beyond 100 (a note, not a rung): doctoral scholarship, books of criticism,
+  scholarly editions, literary translation of whole works, and years of work
+  as a critic, editor or teacher of literature.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading]
+  feeds: [writing, creative-writing, essay-writing, teaching, history]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Reading merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/reading/
+    note: About rungs 25 to 30 (reading four different kinds of books, reading to learn a skill and to follow current events, and talking about them with a counselor); the badge does not show the written response with a quotation that rung 30 asks for. Matches Reading's placement at 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Critical Essay
+    issuer: Alliance for Young Artists & Writers
+    rung: 50
+    url: https://www.artandwriting.org/
+    note: Calibration, sits at 50 here, 55 on Reading and 60 on Writing, and all three agree on the skill. A regional award for an essay on a literary work shows close reading and a cited, arguable analysis of a whole work, which is Literature 50 and Reading 55; Reading files it one rung higher because its 55 also asks for range (a Shakespeare play and a nineteenth-century novel finished), which the award does not show. Writing's 60 is a regional Gold Key in any writing category, a higher bar. The Critical Essay category also takes reviews, persuasive essays and opinion pieces; only an essay on a literary work counts here. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP English Literature and Composition, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition
+    note: About this rung, as on Reading. College Board describes the course as introductory college-level literary analysis. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: IB Diploma Programme Language A, Literature, higher level, score of 6 or 7
+    issuer: International Baccalaureate
+    rung: 60
+    url: https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-literature/
+    note: About this rung. Its assessments (an essay on an unseen passage, a comparative essay on two studied works, an oral on two works, and a coursework essay at higher level) match rung 60's can-dos. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in English, comparative literature or a literature in another language, with a senior or honors thesis
+    issuer: Accredited colleges and universities (example outcomes, University of Minnesota)
+    rung: 80
+    url: https://cla.umn.edu/english/student-learning-outcomes
+    note: About this rung, as on Reading. Proposal until a maintainer confirms.
+  - credential: Master's degree in English or comparative literature
+    issuer: Accredited universities (example, Boston University)
+    rung: 100
+    url: https://www.bu.edu/academics/grs/programs/english/ma/
+    note: About this rung for knowledge depth, as on Reading; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Comparative Literature MA, learning outcomes
+    publisher: Stanford University
+    url: https://bulletin.stanford.edu/programs/CPLIT-MA/learning-outcomes-I5h8h
+    used_for: shape of rung 100 only (original contributions, teaching literary analysis, applying it across fields); the page sits under the MA heading but its outcomes are worded for the doctoral program, so it is not used as the MA credential example
+  - title: Graduate Program in Comparative Literature, learning goals and assessment
+    publisher: Rutgers University
+    url: https://complit.rutgers.edu/academics/graduate/learning-goals-assessment
+    used_for: shape of rungs 90 and 100 only (theory and the history of the field, teaching preparation, presenting and publishing, careers outside the university); these are Ph.D. goals, so they sit at or past the top of this ladder
+  - title: English (MA), learning goals
+    publisher: Fordham University
+    url: https://www.fordham.edu/academics/departments/english/graduate/master-of-arts-ma/learning-goals/
+    used_for: rung 100 (argument within scholarly debate, research methods, breadth across periods and regions); reused from Reading
+  - title: MA in English, program learning outcomes
+    publisher: San José State University
+    url: https://sjsu.edu/english/graduate/ma/learning-outcomes.php
+    used_for: rungs 90 and 100 (literary history and theory, research, comprehensive examination); reused from Reading
+  - title: MA in English, requirements and outcomes
+    publisher: Boston University
+    url: https://www.bu.edu/academics/grs/programs/english/ma/
+    used_for: rung 90 (graduate reading proficiency in a second language, theory seminar); reused from Reading
+  - title: MLA International Bibliography and MLA Style Center
+    publisher: Modern Language Association
+    url: https://www.mla.org/Publications/MLA-International-Bibliography
+    used_for: rungs 50 to 100 (the field's research index and citation style)
+  - title: English major, student learning outcomes
+    publisher: University of Minnesota
+    url: https://cla.umn.edu/english/student-learning-outcomes
+    used_for: rungs 70 and 80 (periods and movements, critical theories, finding and weighing scholarship); reused from Reading
+  - title: National Book Critics Circle
+    publisher: National Book Critics Circle
+    url: https://www.bookcritics.org/
+    used_for: rungs 80 to 100 (book criticism for general readers as professional literary work)
+  - title: IB Diploma Programme Language A, Literature
+    publisher: International Baccalaureate
+    url: https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-literature/
+    used_for: rung 60 (unseen analysis, comparative essay, oral on two works; the course page names reading in translation as a way to reflect on interpretation)
+  - title: AP English Literature and Composition, course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition
+    used_for: placing rung 60 (introductory college-level literary analysis)
+  - title: Scholastic Art & Writing Awards, categories
+    publisher: Alliance for Young Artists & Writers
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    used_for: rung 50 (Critical Essay category; what it accepts)
+  - title: Common Core State Standards, Reading Literature (kindergarten to grade 12, with grade 3 read in full)
+    publisher: National Governors Association Center for Best Practices and Council of Chief State School Officers
+    url: https://www.thecorestandards.org/ELA-Literacy/RL/
+    used_for: rungs 0 to 50 (order of ideas only; wording and examples kept apart in review - retelling and lessons of fables, character traits, literal and figurative language, parts of works, point of view, versions of a tale, theme, sources reworked by later works); cited, not copied
+  - title: Reading merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/reading/
+    used_for: rungs 25 and 30 (reading several kinds of books and talking about them); credential placement
+  - title: National Council of Teachers of English (and its African American Read-In and ReadWriteThink)
+    publisher: National Council of Teachers of English
+    url: https://ncte.org/
+    used_for: rungs 10 to 30 (the professional body for teaching literature; ways to learn)
+  - title: Dialogic reading
+    publisher: Reading Rockets
+    url: https://www.readingrockets.org/topics/early-literacy-development/articles/dialogic-reading-effective-way-read-aloud-young-children
+    used_for: rungs 0 and 5 (talking about a story during a read-aloud)
+license: CC-BY-4.0

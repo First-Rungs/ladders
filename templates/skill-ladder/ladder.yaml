@@ -23,7 +23,7 @@ counts_toward:                 # which field-ladder rung finishing this skill co
   - ladder: field-ladder-id
     rung: 20
 maintainers: []                # people who look after this ladder: [{name: ..., github: ...}]
-contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role
+contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role; a role with "expert", "review" or "maintain" counts as an expert contributor
   - name: Your Name
     role: drafted
 related_ladders:
