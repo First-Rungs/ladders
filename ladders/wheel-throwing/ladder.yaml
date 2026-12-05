@@ -1,0 +1,104 @@
+id: wheel-throwing
+name: Wheel Throwing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Making pots on the potter's wheel, from wedging and centering clay and
+  opening a flat floor, through pulling walls into cylinders and bowls, to
+  trimming feet at leather-hard, attaching handles, reclaiming scraps, and a
+  matched set of thrown pieces glazed by the learner and fired by an adult.
+why_it_matters: >
+  Factories, slip-casting lines and 3D clay printers now make cups and bowls
+  by the thousand. A young person who can center clay by feel, read a wall
+  between their fingers and judge whether a design will survive drying and
+  firing gains patience and a craft that machines have not replaced at the
+  wheel.
+scope: >
+  The potter's wheel for functional ware: wheel set-up and safe habits,
+  wedging, centering, opening, pulling walls, cylinders and bowls, cutting
+  off, drying, trimming a foot at leather-hard, pulling and attaching
+  handles, reclaiming clay, a matched set, and glazing a thrown piece with a
+  ready-made glaze an adult chose. An adult loads and fires every kiln. The
+  wheel follows the Ceramics and Pottery rung 25 Safety Gate (rung 1 here is
+  its wheel and dust part; clearing either clears the wheel part of both).
+  Hand-building (pinch, coil, slab), decoration with slips and sgraffito,
+  glaze mixing and testing, and kiln firing are climbed on the Ceramics and
+  Pottery field ladder. Finishing this ladder counts toward Ceramics and
+  Pottery rung 30: the top rung meets all of that rung's can-dos, but not the
+  hand-building, lidded box and kiln-loading can-dos of the rungs below it,
+  which are climbed on the field ladder (rung 4's Credentials section lists
+  them). Lidded forms, teapots, plates and large or altered forms on the
+  wheel belong to Ceramics and Pottery rung 40 and above.
+rungs:
+  - slug: wedging-and-centering
+    name: Wedging and Centering
+  - slug: walls-cylinders-and-bowls
+    name: Walls, Cylinders and Bowls
+  - slug: trimming-handles-and-reclaim
+    name: Trimming, Handles and Reclaim
+  - slug: a-matched-set
+    name: A Matched Set
+counts_toward:
+  - ladder: ceramics
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - ceramics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Pottery merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/pottery
+    note: About the top rung, which Ceramics and Pottery also places at its rung 30 (safe use of tools and materials, pottery terms from greenware to cone, decorated and glazed pieces). The badge does not require the wheel, so it overlaps this ladder rather than matching it. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Ceramics project exhibit with wheel-thrown work, judged at a county fair
+    issuer: 4-H (Cooperative Extension; examples, Colorado State University Extension and University of Illinois Extension)
+    rung: 4
+    url: https://co4h.colostate.edu/4h-project/4-h-ceramics-project
+    note: About the top rung for an advanced unit that includes the wheel. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Pottery merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/pottery
+    used_for: the youth scope of the ladder (tool and material safety, terms from greenware to cone, glazed pieces); cited, its title not used; reused from Ceramics and Pottery
+  - title: 4-H Visual Arts, Clay project
+    publisher: University of Illinois Extension
+    url: https://4h.extension.illinois.edu/ways-participate/projects/visual-arts-clay
+    used_for: placing the wheel at the advanced level, after hand-building; reused from Ceramics and Pottery
+  - title: 4-H Ceramics project
+    publisher: Colorado State University Extension
+    url: https://co4h.colostate.edu/4h-project/4-h-ceramics-project
+    used_for: fair judging checks and food-safe glaze choice at rung 4; reused from Ceramics and Pottery
+  - title: Ceramics, chapter 5, The Potter's Wheel (Centering; Creating Basic Forms)
+    publisher: Jessica Fong, University of the Pacific (Humanities LibreTexts, CC BY-NC-SA)
+    url: https://human.libretexts.org/Courses/University_of_the_Pacific/Ceramics/05%3A_The_Potters_Wheel/5.02%3A_Centering-_The_Foundation_of_Wheel_Throwing
+    used_for: the order of rungs 1 to 3 (wedging, coning to center, opening to an even floor checked with a needle tool, pulling and compressing the rim, cylinders and bowls, wiring off, trimming a foot at leather-hard)
+  - title: Six top tips for beginners learning how to wheel throw
+    publisher: Ceramic Arts Network (excerpt from Kara Leigh Ford, Pottery for Beginners)
+    url: https://ceramicartsnetwork.org/daily/article/six-top-tips-for-beginners-learning-how-to-wheel-throw
+    used_for: rungs 1 and 2 (bracing the arms, wheel speed falling as the pot rises, body weight over strength and stopping when something hurts, water control)
+  - title: Wheel-Thrown Ceramics, an introduction
+    publisher: University of Utah Continuing Education (with Workshop SLC)
+    url: https://continue.utah.edu/lifelong/class/llcft_383_wheel_thrown_ceramics_an_introduction
+    used_for: the size of the ladder (wedging, centering, pulling walls, trimming, feet, handles, waxing and glazing; small bowls and mugs as the first finished work)
+  - title: Silica safety, pottery and ceramics
+    publisher: Asbestos and Silica Safety and Eradication Agency (Australia)
+    url: https://www.asbestossafety.gov.au/silicasafety/about-silica/practical-guidance/pottery-and-ceramics
+    used_for: wet cleaning, slaking dry scraps and studio clothing at rungs 1 and 3; reused from Ceramics and Pottery
+  - title: Arts safety, ceramics
+    publisher: University of Utah, Environmental Health and Safety
+    url: https://www.ehs.utah.edu/guidelines/arts-safety-ceramics/
+    used_for: wheel strain and dust at rung 1, lead-free glazes at rung 4; reused from Ceramics and Pottery
+  - title: Questions and answers on lead-glazed traditional pottery
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery
+    used_for: food-safe glazes at rung 4; reused from Ceramics and Pottery
+license: CC-BY-4.0
