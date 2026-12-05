@@ -1,0 +1,78 @@
+id: bugling
+name: Bugling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: bugling
+summary: >
+  Playing a bugle, or a trumpet or cornet used as a bugle: from caring for
+  the instrument and making a first steady note, through the open notes and
+  the standard calls, to sounding calls for a camp, an event or a ceremony at
+  the right moment and sounding Taps with the respect it carries.
+why_it_matters: >
+  For centuries the bugle carried signals that a whole camp could hear, and a
+  live bugler still sounds the calls that open and close a day and honor the
+  dead. Bugling gives a young person a real job in a group early on, and it
+  builds the breath, ear and steadiness that every brass player and every
+  performer needs.
+scope: >
+  Playing a natural bugle (no valves), or a trumpet or cornet played as a
+  bugle on its open notes: instrument care and mouthpiece hygiene, posture
+  and breathing, buzzing and embouchure, the open-harmonic series, tonguing
+  and slurring, learning the standard calls by ear and from notation, the
+  history and purpose of the calls, sounding calls for a camp, event or
+  ceremony at the right moment, and the protocol for ceremonial calls such
+  as Taps. Valved trumpet technique, band and orchestra playing and graded
+  brass exams belong to Music Performance (and to an instrument ladder when
+  one is drafted); drum and bugle corps marching belongs to a later ladder.
+  Music Reading is a related skill ladder; this ladder asks only for the
+  reading a bugler needs to learn a call.
+rungs:
+  - slug: first-sounds
+    name: First Sounds
+  - slug: the-open-notes
+    name: The Open Notes
+  - slug: learning-the-calls
+    name: Learning the Calls
+  - slug: sounding-for-others
+    name: Sounding for Others
+counts_toward:
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Bugling merit badge
+    publisher: Scouting America
+    url: https://scouting.org/merit-badges/bugling
+    used_for: youth source; Scouting America's Bugling merit badge covers the bugle's history and how it makes sound, a set of traditional calls and when each is used, instrument care, and a period of service as a unit's bugler, and it allows a trumpet or cornet; it shaped the scope and the top rung (cited, never copied; its list of calls is not reproduced)
+  - title: "From the Historian: Bugle Calls, the Origins of Army Music"
+    publisher: U.S. Army
+    url: https://www.army.mil/article/265219/from_the_historian_bugle_calls_the_origins_of_army_music
+    used_for: the purpose of bugle calls as signals for a camp's day and why the bugle replaced fife and drum (rung 3 head can-do); the origin of Taps
+  - title: Taps anniversary honors national song of remembrance
+    publisher: U.S. Army
+    url: https://www.army.mil/article/80202/taps_anniversary_honors_national_song_of_remembrance
+    used_for: Taps as a call that replaced an earlier lights-out call and became the call for military funerals (rung 4 head can-do)
+  - title: Taps (history, solo and band recordings and sheet music)
+    publisher: United States Marine Band
+    url: https://www.marineband.marines.mil/Audio-Resources/Taps
+    used_for: a free reference recording and score of Taps; listed under ways to learn
+  - title: 24 Notes
+    publisher: Arlington National Cemetery
+    url: https://arlingtoncemetery.mil/Blog/Post/13451/24-Notes
+    used_for: how a ceremonial bugler conducts themselves before and after sounding Taps (rung 4 heart can-do); listed under ways to learn
+  - title: Bugles Across America
+    publisher: Bugles Across America
+    url: https://buglesacrossamerica.org/
+    used_for: volunteer live buglers for military funerals, their audition on Taps and their conduct at a graveside (arrive early, report to the honors team, stand ready, dress appropriately); shaped rung 4 and is listed as a program for adult or advanced buglers
+license: CC-BY-4.0
