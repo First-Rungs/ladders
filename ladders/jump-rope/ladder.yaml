@@ -1,0 +1,77 @@
+id: jump-rope
+name: Jump Rope
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Jumping rope as an endurance and coordination skill: a rope sized to the
+  learner and a safe space, the basic bounce, counting and pacing a steady
+  skip, first tricks such as the criss-cross and the double under, long rope
+  and double dutch with two turners, and a short routine of the learner's
+  own that they can perform and teach.
+why_it_matters: >
+  A rope is cheap, fits in a bag and works in a gym, a driveway or a
+  playground, so it gives a young person a way to build endurance, rhythm
+  and timing on any day. Turning for others, counting honestly and teaching
+  a beginner stay human work, whatever a counting rope or an app reports.
+scope: >
+  Single rope (sizing, the basic bounce, alternate-foot step, hops, side
+  swings, criss-cross, backward jumping, double unders), counting and
+  pacing, long rope and double dutch with turners, a short routine to counts
+  or music, judging counting ropes and apps, and teaching a beginner.
+  Competitive speed and freestyle jumping, as run by national jump rope
+  organizations and the International Jump Rope Union, are named as
+  pathways only; triple unders, power and gymnastic skills (push-up and
+  handspring entries, flips, partner lifts) and wheel or show routines are
+  left to a qualified jump rope coach and are out of scope here. Strength
+  patterns belong to Strength Training and to Fitness and Strength Training;
+  tumbling belongs to Tumbling and Gymnastics. No rung sets a weight,
+  body-measurement or appearance goal. Counts toward Fitness and Strength
+  Training rung 10 for its endurance and coordination strand (see the
+  dossier).
+rungs:
+  - slug: first-jumps
+    name: First Jumps
+  - slug: counting-and-pacing
+    name: Counting and Pacing
+  - slug: tricks-and-long-rope
+    name: Tricks and Long Rope
+  - slug: a-short-routine
+    name: A Short Routine
+counts_toward:
+  - ladder: fitness-and-strength
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - fitness-and-strength
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Physical Activity Guidelines for School-Aged Children and Adolescents
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/physical-activity-education/guidelines/
+    used_for: rungs 1, 2 and 4 (daily activity with aerobic, muscle- and bone-strengthening work; jumping rope as one part of an active week); already cited on the field ladder
+  - title: American Heart Association, elementary school heart-health program
+    publisher: American Heart Association
+    url: https://www.heart.org/en/professional/educator/school-programs/elementary-schools
+    used_for: a label only, for the school physical activity and fundraising program a learner may meet in PE (rungs 1 and 4, ways to learn); no program text used; no endorsement implied
+  - title: IJRU Competition Manual, the competitions
+    publisher: International Jump Rope Union
+    url: https://rules.ijru.sport/4.1.0/competition-manual/competitions
+    used_for: rung 4 pathway labels (single rope speed sprint and speed endurance, triple unders, individual, pair and team freestyle, double dutch speed and freestyle, junior and senior divisions); event names used as labels only, no rule text copied
+  - title: AAU Jump Rope, getting started packet
+    publisher: Amateur Athletic Union
+    url: https://image.aausports.org/sports/jump_rope/2023/2023GettingStartedPacketJR.pdf
+    used_for: rung 4 pathway labels (club teams, local and national competitions in single rope, pairs, double dutch and group routines, coaches with background screening and coach training); no text copied
+  - title: Jumping rope, a beginner's guide
+    publisher: Popular Science
+    url: https://www.popsci.com/story/technology/jump-rope-beginners-guide/
+    used_for: rungs 1 and 2 (stand on the middle of the rope to size it, hands low near the hips, small turns, staying on the balls of the feet, a catch-and-jump drill before continuous jumping); its sizing advice comes partly from a rope seller, so the ladder states only the general rule and asks an adult to check it; cited by topic, never copied
+license: CC-BY-4.0
