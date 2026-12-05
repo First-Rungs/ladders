@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 7. [x] `plumbing-basics` Plumbing Basics (skill, authored; Trades & making; counts toward: plumbing (this batch); youth sources: merit badge: Plumbing; **likely Safety Gate:** no gas lines) — PR #230, review PASS WITH FIXES
 8. [x] `bicycle-mechanics` Bicycle Mechanics (field, authored; Trades & making; parent of: bike-repair; youth sources: merit badge: Cycling) — PR #252, review PASS WITH FIXES
 9. [x] `bike-repair` Bike Repair (skill, authored; Trades & making; counts toward: cycling, bicycle-mechanics (this batch); youth sources: merit badge: Cycling) — PR #263, review PASS WITH FIXES
-10. [ ] `automotive-technology` Automotive Technology (field, authored; Trades & making; parent of: automotive-maintenance; youth sources: merit badge: Automotive Maintenance; **likely Safety Gate:** lifts, jacks, batteries)
+10. [x] `automotive-technology` Automotive Technology (field, authored; Trades & making; parent of: automotive-maintenance; youth sources: merit badge: Automotive Maintenance; **likely Safety Gate:** lifts, jacks, batteries) — PR #283, review PASS WITH FIXES
 11. [ ] `automotive-maintenance` Car Care and Maintenance (skill, authored; Trades & making; counts toward: automotive-technology (this batch); youth sources: merit badge: Automotive Maintenance; **likely Safety Gate:** jack stands, hot engines)
 12. [ ] `occupational-safety` Occupational Safety (field, authored; Leadership & service; parent of: safe-driving, osha-10; youth sources: merit badge: Safety; **likely Safety Gate:** workplace hazards)
 13. [ ] `safe-driving` Safe Driving (skill, authored; Leadership & service; counts toward: occupational-safety (this batch); youth sources: merit badge: Traffic Safety; **likely Safety Gate:** licensing and graduated driver rules)
@@ -49,6 +49,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Bike Repair (draft, skill ladder, PR #263): no new gate.** Safety entries reuse Bicycle Mechanics rungs 0 to 30 (home and practice bikes only; an adult checks every brake, wheel, seatpost and torque job before anyone rides; test rides in a car-free lot; road riding follows Cycling 35; an adult removes any e-bike battery first; degreasers used by an adult). Ruled with the Bicycle Mechanics gate.
 
+- **Automotive Technology (draft, field ladder, PR #283): jacks and stands (15), 12-volt batteries (25), lifts and shop tools (35), customer cars and refrigerant (45), high voltage (80).** Rung 15: a mentor or qualified adult beside the learner every time until they have watched jack set-up, stand placement and lowering several times; from then on, no part of anyone's body under a car held only by a jack, rated stands at the maker's support points (or ramps) on firm level ground with wheels chocked, someone nearby whenever the learner is under a car, and an adult checks wheel nuts before driving. Rung 25: battery testing, disconnecting and jump-starting watched several times (eye protection, gloves, no metal jewelry, no flame); damaged or frozen batteries left to an adult; hybrids and EVs jumped only as the owner's manual allows. Rung 35: in a school or training shop, the lift only with the instructor or a qualified technician beside the learner until signed off, then with the instructor present; no one under a car while it moves; the instructor checks every brake, steering and suspension job until 50; grinder and shop air as Bicycle Mechanics 35; exhaust hoses used. Rung 45: a qualified technician signs that the learner understands shop hazards, youth-labor rules, the high-voltage rule and the refrigerant rule; customer work only under a technician present and in charge, in a lawful setting; test drives only by a licensed driver the shop authorizes, never by a minor on public roads; refrigerant only after EPA Section 609 certification and watched sessions. Rung 80: orange cables, high-voltage parts and service disconnects are never touched below 80 (stated from rung 0); at 80, disabling the high-voltage system and verifying zero voltage only after a maker's or equivalent course and after the employer makes the technician a qualified person under its electrical safety program; no rung teaches energized high-voltage work or opening a pack. Also: brake dust never blown dry (30); springs not compressed and multi-piece rims never serviced by the learner (40); fuel, airbags, heavy parts (70). Federal youth-labor notes (the hoist order does not cover garage car lifts; younger teens barred from pits, racks and lifting apparatus in service-station work; minors generally may not drive for work) on 35, 45, 60 and 90. Options: (a) approve as written; (b) merge 35 and 45; (c) keep a qualified technician's second check on every customer safety job while the learner is a minor. Recommendation: (a); (c) is a fine stricter choice for youth programs. Independent Review agrees. Pattern: Carpentry 15/35, Robotics 35 (batteries), Bicycle Mechanics 35 (shop tools, second check), Electrical Trade 45 and 80 (high voltage).
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
@@ -71,6 +73,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - Bike Repair: ICON-MAP row `bike-repair,bicycle-mechanics`. The catalog row lists `bicycle-mechanics;cycling` as parents; Cycling is left out because no Cycling rung is fully met (riding can-dos). A Cycling minor version could accept Bike Repair rungs 2 to 4 as evidence for its maintenance can-dos. institutions.csv: League of American Bicyclists if missing.
 
+- Automotive Technology: ICON-MAP rows already present. institutions.csv if missing: ASE, ASE Education Foundation, US EPA (Section 609), Car Care Council. The catalog lists NOCTI against this ladder; it is not mapped. Once Safe Driving exists, a minor version could link it.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -92,3 +96,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - bicycle-mechanics: PR #252, PASS WITH FIXES, 13 drafting fetches, about 8 review fetches.
 
 - bike-repair: PR #263, PASS WITH FIXES, 4 drafting fetches, 5 review fetches.
+
+- automotive-technology: PR #283, PASS WITH FIXES, 20 drafting fetches, about 8 review fetches.
