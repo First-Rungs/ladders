@@ -1,0 +1,8 @@
+# Changelog — Crop Farming
+
+## 1.0.0
+
+- First draft of the Crop Farming field ladder, rungs 0 to 100 with finer rungs 5, 15, 25 and 35 (rung 35 is a Safety Gate for tractors, machinery and farm chemical labels, following the Horticulture and Gardening rung 35 pattern), 70 can-dos. 100 is a highly capable crop farmer and agronomist at the start of a career, at agronomy or crop science master's depth, who runs a crop business or agronomy practice over several seasons, advances crop science with original research, directs and judges precision tools and teaches others. Status draft until a working farmer and an Extension agronomist review it.
+- Strands: crops and their seasons, soils and fertility, planting and stands, integrated pest management, harvest and storage, records and economics, conservation, precision agriculture (directing and judging, not doing by hand), farm safety, and advising growers.
+- Youth programs at the bottom (4-H crop projects and a first FFA SAE at 30, the National Safe Tractor and Machinery Operation Program at 35), FFA Agronomy CDE at 50 and 60, private pesticide applicator and Produce Safety Alliance training at 70, Certified Crop Adviser at 80, Certified Professional Agronomist at 90, a thesis MS at 100.
+- Safety on every rung through 50 and at 70 to 100: adult within reach and no rides (0, 5), treated seed (0), heat and no extra riders (10, 15), machine checks with the key out (25), the gate (35), supervised field driving with drawn implements only (40), calibration with water only and never entering grain (50), certified adult handlers and OSHA bin entry (70), the operator's responsibility (90, 100).
