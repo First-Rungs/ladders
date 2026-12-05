@@ -1,0 +1,71 @@
+id: watercolor
+name: Watercolor
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: watercolor
+summary: Painting with transparent watercolor, from controlling water on the brush and laying washes, to mixing color from a few paints, building light and form from light to dark while saving the white of the paper, and painting from life outdoors and in a sketchbook.
+why_it_matters: Watercolor teaches planning, patience and close looking, because the paper's white cannot be painted back and each layer must dry before the next. AI tools now make watercolor-style images on demand, so the young person who knows how real pigment, water and paper behave can judge those images and keep the choices in their own hands.
+scope: 'Transparent watercolor on paper with AP-sealed student paints: flat and graded washes, wet-in-wet and wet-on-dry, color mixing from three primaries, value by water, layering glazes, lifting, saving whites, still life and landscape from observation, line and wash with pencil, ink or watercolor pencil, and a watercolor sketchbook kept outdoors. Gouache, acrylic, oil and studio work beyond this belong to the Drawing and Painting field ladder; commissioned pictures to Illustration; quick dry-media drawing to Sketching. Artist-grade paints with cadmium or cobalt pigments, products with the CL cautionary label, masking fluid, craft knives and spray fixatives are not part of this ladder; they wait for the Drawing and Painting rung 25 Safety Gate. House and surface painting, the subject of Scouting America''s Painting merit badge, is a trade and is not covered.'
+rungs:
+- slug: water-and-washes
+  name: Water and Washes
+- slug: mixing-color
+  name: Mixing Color
+- slug: light-and-form
+  name: Light and Form
+- slug: painting-from-life
+  name: Painting from Life
+counts_toward:
+- ladder: drawing-and-painting
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - drawing-and-painting
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: 4-H Visual Arts project
+  publisher: Colorado State University Extension
+  url: https://co4h.colostate.edu/4h-project/4-h-visual-arts-project
+  used_for: youth project setting for every rung (elements of art, judging one's own work)
+- title: 'An Eye for Art: Winslow Homer'
+  publisher: National Gallery of Art
+  url: https://www.nga.gov/content/dam/ngaweb/Education/learning-resources/an-eye-for-art/AnEyeforArt-WinslowHomer.pdf
+  used_for: painting outdoors from direct observation, leaving the paper white for light, and a wet-paper sketch activity for young painters (rungs 1, 3 and 4)
+- title: Watercolors by Winslow Homer, The Color of Light (online resource)
+  publisher: The Art Institute of Chicago
+  url: https://archive.artic.edu/homer/about
+  used_for: looking closely at a master's watercolors in zoomable images with technical notes (rung 4)
+- title: handprint, a watercolor reference on paints, papers, brushes, technique and color
+  publisher: Bruce MacEvoy (independent site)
+  url: https://www.handprint.com/HP/WCL/water.html
+  used_for: materials and color reference behind rungs 1 to 3
+- title: ACMI seals (AP and CL)
+  publisher: Art and Creative Materials Institute
+  url: https://acmiart.org/acmi-seals
+  used_for: AP-sealed paints for every rung; CL-labelled products wait for Drawing and Painting rung 25
+- title: Health and safety labeling
+  publisher: Golden Artist Colors
+  url: https://goldenartistcolors.com/resources/health-safety-labeling
+  used_for: its cadmium colors carry the European harmful symbol (a warning against spraying them) and cobalt is on California's Proposition 65 list, so artist-grade sets with these pigments wait for Drawing and Painting rung 25 (rung 2 safety)
+- title: Art Hazards List
+  publisher: California Office of Environmental Health Hazard Assessment
+  url: https://oehha.ca.gov/sites/default/files/media/2025-07/2025_Art%20Hazards%20List.pdf
+  used_for: products kept from young students, behind the AP-only rule
+- title: Art studio health and safety
+  publisher: Western Connecticut State University, Department of Art
+  url: https://www.wcsu.edu/art/?p=2057
+  used_for: toxic pigments, no brush in the mouth, no kitchen dishes (rungs 1 and 2 safety)
+- title: Painting merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/painting/
+  used_for: scope boundary only (house and surface painting is a trade, not covered); no rung maps to it
+license: CC-BY-4.0
