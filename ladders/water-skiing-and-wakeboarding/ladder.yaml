@@ -1,0 +1,63 @@
+id: water-skiing-and-wakeboarding
+name: Water Skiing and Wakeboarding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Riding behind a boat on skis or a wakeboard, and working the boat as spotter and helper, from the gear and hand signals, through spotting and handing out the rope, to a deep-water start, crossing the wakes, falling safely and returning to the boat with the engine off.
+why_it_matters: >
+  Towed sports teach a rider, a spotter and a driver to look after one another. Learned in order, in a life jacket made for the sport, with an instructor and a qualified adult driving, they are a lifelong way to enjoy the water and a sound step toward running a boat.
+scope: >
+  Two skis, one ski and a wakeboard behind a boat on calm water, with kneeboarding and towed tubing as variants under the same rules. The learner is a rider, spotter and boat helper only and never drives the towing boat; a qualified adult drives. Driving a boat that tows a rider belongs to the Seamanship and Boating field ladder at rung 40, only where state law allows. Riding needs no driving skill, so the Motorboating skill ladder is not a prerequisite here; on the Seamanship and Boating field ladder, rung 25 sits above rung 20, which Motorboating meets, so a learner who wants that field rung climbs both. Cable parks, barefooting, slalom and trick competition, and parasailing are not covered. Rescue, heavy weather and engine repair are never taught here; each is learned in a certifying course and judged by its instructor. Sailing belongs to Sailing, paddling to Paddlesports, swimming and rescue to Swimming, Aquatics and Lifesaving.
+rungs:
+- slug: gear-and-signals
+  name: Gear and Hand Signals
+- slug: spotter-and-boat-helper
+  name: Spotter and Boat Helper
+- slug: deep-water-start
+  name: Deep-Water Start and First Runs
+- slug: wakes-falls-and-return
+  name: Wakes, Falls and Return to the Boat
+counts_toward:
+- ladder: seamanship-and-boating
+  rung: 25
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  feeds:
+  - seamanship-and-boating
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Water Sports merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/water-sports/
+  note: Opened in drafting. The badge asks for the swimmer test before riding, a life jacket suited to the sport, the Water Sports Safety Code and the boat operator's precautions, the signals shown to the observer in the boat, a deep-water start on two skis, one ski or a wakeboard, repeated crossings of both wakes, a safe fall, dropping the handle to a stop, and fitting and recovering bindings and boards. It evidences the rider's part of rung 4 and the signals of rung 1; it does not itself ask the learner to spot or hand out the rope, so rungs 2 and 4 also need those records. A proposal until Scouting America or a maintainer confirms it.
+sources:
+- title: Water Sports merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/water-sports/
+  used_for: rungs 1, 3 and 4 (topics and signals; cited, never copied)
+- title: Safety program resources
+  publisher: USA Water Ski & Wake Sports
+  url: https://www.usawaterski.org/safety-program-resources
+  used_for: all rungs (the sport's own safety manual, concussion bulletin and trained safety coordinators at clinics)
+- title: Get On the Water and Pass The Handle
+  publisher: USA Water Ski & Wake Sports
+  url: https://www.sharelifeonthewater.com/getonthewater.html
+  used_for: rungs 3 and 4 (where a beginner learns to ski or wakeboard in clinics)
+- title: Water sports safety resources
+  publisher: Water Sports Industry Association
+  url: https://wsia.net/resources/safety/
+  used_for: rungs 1, 2 and 4 (towed sports handbook, responsibility code and inflatables safety video exist; several are members-only and were not opened)
+- title: Wearing your life jacket
+  publisher: U.S. Coast Guard Boating Safety
+  url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+  used_for: the life jacket line on every rung
+license: CC-BY-4.0
