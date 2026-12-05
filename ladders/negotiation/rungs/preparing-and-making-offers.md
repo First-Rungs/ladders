@@ -54,7 +54,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner prepares before a negotiation: a goal, their interests, their best alternative to an agreement and a walk-away point, and the other side's likely interests. They set prices from evidence, make and answer offers, practise against a mentor or an AI counterpart that they judge, and tell the truth about what they offer.
+The learner prepares before a negotiation: a goal, their interests, their best alternative to an agreement and a walk-away point, and the other side's likely interests (the best alternative is the idea Getting to Yes named BATNA, the best alternative to a negotiated agreement). They set prices from evidence, make and answer offers, practise against a mentor or an AI counterpart that they judge, and tell the truth about what they offer.
 
 ## What it looks like
 Before a family yard sale, the learner plans to sell a bike they have outgrown. They check what similar bikes sell for and set an opening price, a target and a lowest price. Their best alternative is to give the bike to a cousin, so they will not go below the lowest price. They practise with an AI tool playing a buyer; the tool gives in at once, which the learner notes is unrealistic, so a parent plays a tougher buyer. The plan gains a trade: a lower price if the buyer takes the helmet too. The learner writes down that the back brake is weak and decides to say so.

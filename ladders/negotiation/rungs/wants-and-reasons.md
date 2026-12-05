@@ -46,7 +46,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner tells what a person asks for from why they want it. They ask open questions, listen and say back what they heard, and settle a household matter with a family member by talking through each person's reasons. They stay calm when a talk heats up.
+The learner tells what a person asks for (a position) from why they want it (an interest), the distinction at the heart of the Harvard Negotiation Project's book Getting to Yes. They ask open questions, listen and say back what they heard, and settle a household matter with a family member by talking through each person's reasons. They stay calm when a talk heats up.
 
 ## What it looks like
 The learner and an older brother both want the living room on Friday evening. Instead of arguing over the room, the learner asks what matters to him about it. He wants the big screen for a match that starts at seven; the learner wants space to practise a dance routine. The learner says back what they heard, and they agree that the learner practises before seven and uses the hallway mirror after. Later the learner tells a parent that the match time was the reason that shaped the deal.
