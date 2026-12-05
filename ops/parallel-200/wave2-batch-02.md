@@ -29,7 +29,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [ ] `cheer-stunting` Cheer Stunting (skill, authored; Athletics; counts toward: cheerleading (this batch); **likely Safety Gate:** spotters, mats, certified coach)
 18. [ ] `cheer-jumps-and-motions` Cheer Jumps and Motions (skill, authored; Athletics; counts toward: cheerleading (this batch))
 19. [x] `yoga` Yoga (skill, authored; Athletics; counts toward: fitness-and-strength) · PR https://github.com/First-Rungs/ladders/pull/321 · review: PASS WITH FIXES
-20. [ ] `jump-rope` Jump Rope (skill, authored; Athletics; counts toward: fitness-and-strength)
+20. [x] `jump-rope` Jump Rope (skill, authored; Athletics; counts toward: fitness-and-strength) · PR https://github.com/First-Rungs/ladders/pull/368 · review: PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -53,6 +53,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `karate`: add `karate` to `feeds` on martial-arts; ICON-MAP row `karate,karate`; institutions.csv row for the World Karate Federation if missing; optionally add "never at home or with friends" to the Martial Arts rung 25 gate at its next revision.
 
+- `jump-rope`: add `jump-rope` to `feeds` on fitness-and-strength; ICON-MAP row `jump-rope,jump-rope`; institutions.csv rows for IJRU and AAU Jump Rope; confirm the current US national jump rope body and a safe link (usajumprope.org redirects to an unrelated domain and is not linked anywhere).
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -64,3 +66,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `tumbling`: PR #361, PASS WITH FIXES, skill, 23 can-dos, counts toward gymnastics 10 (floor strand)
 
 - `karate`: PR #363, PASS WITH FIXES, skill, 27 can-dos, counts toward martial-arts 25; kumite covered by the Martial Arts 25 gate
+
+- `jump-rope`: PR #368, PASS WITH FIXES, skill, 21 can-dos, counts toward fitness-and-strength 10
