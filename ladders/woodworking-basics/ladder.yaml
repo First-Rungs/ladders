@@ -1,0 +1,84 @@
+id: woodworking-basics
+name: Woodworking Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cabinetmaking-and-furniture
+summary: >
+  Making useful things from wood with hand tools and a first pair of power
+  tools: measuring, sawing and fastening, a drill/driver and a sander used
+  safely, planning from a drawing, sharpening and cutting real joints, and a
+  hinged piece of the learner's own design.
+why_it_matters: >
+  A young person who can work wood can build and fix real things, see how
+  furniture and houses are put together, and learn the patience that sharp
+  tools demand. It is the first rung of carpentry, cabinetmaking and furniture
+  making, and of many other trades that start at a workbench.
+scope: >
+  Bench woodworking at home, at school or in a youth program: hand saws,
+  coping saw, hammer, screwdriver, hand drill or brace, clamps, chisels,
+  planes, spokeshave and rasp; a drill/driver and a random-orbit sander behind
+  the same Safety Gate as Carpentry and Cabinetmaking and Furniture rung 15;
+  drawings and cut lists; wood types, grain and movement; simple joints;
+  wipe-on finishes; a hinged box or small cabinet. Blade power tools are signed
+  off at rung 35 of the two field ladders, not here; the table saw, router,
+  jointer and planer are not used at any rung of this skill. Framing and site
+  work belong to Carpentry; casework, fine furniture and shop machines to
+  Cabinetmaking and Furniture; the lathe to Woodturning; knife carving to Wood
+  Carving.
+rungs:
+- slug: measure-mark-and-saw
+  name: Measure, Mark and Saw
+- slug: drill-and-sand
+  name: 'First Power Tools: Drill and Sander'
+- slug: plan-and-build
+  name: Plan and Build from a Drawing
+- slug: sharp-tools-and-joints
+  name: Sharp Tools and Hand-Cut Joints
+- slug: design-your-own
+  name: A Piece of Your Own Design
+counts_toward:
+- ladder: carpentry
+  rung: 30
+- ladder: cabinetmaking-and-furniture
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - carpentry
+  - cabinetmaking-and-furniture
+  - woodturning
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Woodwork merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/woodwork/
+  used_for: the finishing level of the top rung (safety and first aid, lumber and wood types, tool care and sharpening, working drawings, a hinged piece with time and cost records, careers); cited, never copied
+- title: 4-H Woodworking project (Measuring Up, Making the Cut, Nailing It Together, Finishing Up)
+  publisher: Colorado State University Extension 4-H
+  url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+  used_for: the youth progression behind the first three rungs (measuring, hand saw and hand drill, fasteners, then grain, project plans, miters, curves and sanding)
+- title: Carpentry and Cabinetmaking and Furniture field ladders, rungs 10 to 35
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/carpentry/
+  used_for: calibration of every rung and the drill/driver, sander and blade-saw Safety Gates, matched exactly
+- title: Cabinetmakers and Bench Carpenters (51-7011.00)
+  publisher: O*NET OnLine, US Department of Labor
+  url: https://www.onetonline.org/link/summary/51-7011.00
+  used_for: the work the skill leads toward (reading plans, joining, fitting, finishing) and the automation check
+- title: 'Fact Sheet #55: Child labor exemption for woodworking'
+  publisher: US Department of Labor, Wage and Hour Division
+  url: https://www.dol.gov/agencies/whd/fact-sheets/55-child-labor-wood-working
+  used_for: federal youth-labor note on power-driven woodworking machines
+- title: What jobs are off-limits for youth workers
+  publisher: US Department of Labor, Wage and Hour Division
+  url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+  used_for: federal youth-labor note (power-driven woodworking tools in paid work)
+license: CC-BY-4.0

@@ -1,0 +1,75 @@
+id: birding
+name: Birding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Finding, watching and identifying wild birds, from naming the common birds at a feeder to identifying a range of local species by sight and sound, knowing their habitats, food webs and seasons, and sending checked counts to community science projects without disturbing the birds.
+why_it_matters: Birds are everywhere, easy to start with and closely watched by scientists, so a young person who birds carefully learns to observe, record honestly and contribute real data. Apps now suggest a bird's name from a photo or a song; the birder who can check that suggestion, keep honest records and protect the birds is the one ornithology and wildlife work need.
+scope: 'Watching and identifying wild birds outdoors and at home: binoculars, field guides, the main clues to identification (size and shape, colour pattern, behaviour, habitat), songs and calls, field notes, bird habitats, food webs and seasons (migration and breeding), community science counts, and birding ethics. Birds are watched, never handled: no touching or collecting birds, nests, eggs or feathers, and no capture or banding (Ecology and Wildlife Biology rung 35 is the gate for supervised handling). Population ecology, survey design, habitat management and wildlife law in depth belong to the Ecology and Wildlife Biology field ladder above it; bird photography as a craft belongs to Photography. The top rung meets every can-do of Ecology and Wildlife Biology rung 20 for birds.'
+rungs:
+- slug: first-birds
+  name: First Birds
+- slug: field-guide-and-notebook
+  name: Field Guide and Notebook
+- slug: songs-habitats-and-seasons
+  name: Songs, Habitats and Seasons
+- slug: counting-for-science
+  name: Counting for Science
+counts_toward:
+- ladder: ecology-and-wildlife-biology
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - ecology-and-wildlife-biology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Bird Study merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/bird-study/
+  note: About the top rung (Counting for Science), matching the field ladder's placement at Ecology and Wildlife Biology rung 20. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+- title: Bird Study merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/bird-study/
+  used_for: the youth range of bird study (binoculars, field guides and range maps, a field notebook, songs and calls, habitats and adaptations, a count or field trip, invasive birds); cited, never copied
+- title: 'Building Skills: The 4 Keys to Bird Identification'
+  publisher: Cornell Lab of Ornithology (All About Birds)
+  url: https://www.allaboutbirds.org/news/building-skills-the-4-keys-to-bird-identification/
+  used_for: the four clues to identification behind rungs 1 and 2
+- title: Merlin Bird ID
+  publisher: Cornell Lab of Ornithology
+  url: https://merlin.allaboutbirds.org/
+  used_for: the automation check; photo and sound suggestions the learner checks against a field guide (rungs 2 to 4)
+- title: Bird Academy
+  publisher: Cornell Lab of Ornithology
+  url: https://academy.allaboutbirds.org/
+  used_for: the range of bird identification, biology and behaviour courses beyond the top rung
+- title: Great Backyard Bird Count
+  publisher: Cornell Lab of Ornithology, National Audubon Society and Birds Canada
+  url: https://www.birdcount.org/
+  used_for: a short, timed count submitted through eBird or Merlin (rung 4)
+- title: Project FeederWatch
+  publisher: Cornell Lab of Ornithology and Birds Canada
+  url: https://feederwatch.org/
+  used_for: repeated winter counts at one site (rungs 1 and 4)
+- title: Christmas Bird Count
+  publisher: National Audubon Society
+  url: https://www.audubon.org/community-science/christmas-bird-count
+  used_for: joining an organized count with experienced birders (rung 4)
+- title: ABA Code of Birding Ethics
+  publisher: American Birding Association
+  url: https://www.aba.org/aba-code-of-birding-ethics/
+  used_for: distance, nests and roosts, sparing use of playback, private property and honest reporting (rungs 1, 3 and 4); cited, never copied
+- title: Migratory Bird Treaty Act of 1918
+  publisher: US Fish and Wildlife Service
+  url: https://www.fws.gov/law/migratory-bird-treaty-act-1918
+  used_for: why native birds are not taken or kept (safety entries)
+license: CC-BY-4.0

@@ -6,8 +6,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `camping` Camping (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping)
-2. [ ] `hiking` Hiking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Hiking)
+1. [x] `camping` Camping (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping) · PR https://github.com/First-Rungs/ladders/pull/154 · review: PASS WITH FIXES
+2. [x] `hiking` Hiking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Hiking) · PR https://github.com/First-Rungs/ladders/pull/156 · review: PASS WITH FIXES
 3. [ ] `leave-no-trace` Leave No Trace (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping)
 4. [ ] `outdoor-cooking` Outdoor Cooking (skill, authored; Food & farming; counts toward: culinary-arts, wilderness-skills; youth sources: merit badge: Cooking; merit badge: Camping; **likely Safety Gate:** fire and stoves)
 5. [ ] `backpacking` Backpacking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Backpacking; **likely Safety Gate:** backcountry travel; ties to the pending backcountry gate)
@@ -35,6 +35,14 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
+- `camping`: add `camping` to `feeds` on wilderness-skills; ICON-MAP row `camping,wilderness-skills`; add sibling batch-02 ladders to `related_ladders` once live.
+
+- `hiking`: add `hiking` to `feeds` on wilderness-skills (and consider map-and-compass); ICON-MAP row `hiking,hiking`; institutions.csv candidates: American Hiking Society, Wisconsin 4-H.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+
+- `camping`: PR #154, PASS WITH FIXES, about 8 web fetches drafting plus 7 in review; no gate
+
+- `hiking`: PR #156, PASS WITH FIXES, about 7 web fetches drafting plus 7 in review; no gate

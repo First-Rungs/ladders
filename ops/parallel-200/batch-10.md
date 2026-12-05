@@ -7,10 +7,10 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `essay-writing` Essay Writing (skill, authored; Language & communication; counts toward: writing; youth sources: merit badge: Communication) · [#119](https://github.com/First-Rungs/ladders/pull/119), PASS WITH FIXES
-2. [ ] `keyboarding` Keyboarding (skill, authored; Language & communication; counts toward: writing)
-3. [ ] `speech-giving` Giving a Speech (skill, authored; Language & communication; counts toward: public-speaking, leadership; youth sources: merit badge: Public Speaking)
-4. [ ] `read-aloud` Reading Aloud (skill, authored; Language & communication; counts toward: reading, public-speaking; youth sources: merit badge: Reading)
-5. [ ] `debate-basics` Debate (skill, authored; Language & communication; counts toward: debate-and-rhetoric, public-speaking)
+2. [x] `keyboarding` Keyboarding (skill, authored; Language & communication; counts toward: writing) · [#123](https://github.com/First-Rungs/ladders/pull/123), PASS WITH FIXES
+3. [x] `speech-giving` Giving a Speech (skill, authored; Language & communication; counts toward: public-speaking, leadership; youth sources: merit badge: Public Speaking) · [#132](https://github.com/First-Rungs/ladders/pull/132), PASS WITH FIXES
+4. [x] `read-aloud` Reading Aloud (skill, authored; Language & communication; counts toward: reading, public-speaking; youth sources: merit badge: Reading) · [#135](https://github.com/First-Rungs/ladders/pull/135), PASS WITH FIXES
+5. [x] `debate-basics` Debate (skill, authored; Language & communication; counts toward: debate-and-rhetoric, public-speaking) · [#143](https://github.com/First-Rungs/ladders/pull/143), PASS WITH FIXES
 6. [ ] `research-and-citation` Research and Citation (skill, authored; Language & communication; counts toward: writing, history, family-history; youth sources: merit badge: Scholarship)
 7. [ ] `creative-writing` Creative Writing (field, authored; Language & communication; parent of: storytelling, poetry; youth sources: 4-H: Fine Arts)
 8. [ ] `storytelling` Storytelling (skill, authored; Language & communication; counts toward: public-speaking, family-history, creative-writing (this batch); youth sources: merit badge: Communication)
@@ -35,8 +35,16 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 - `essay-writing`: add `essay-writing` to `feeds` on Writing; ICON-MAP row `essay-writing,writing`.
+- `keyboarding`: ICON-MAP row `keyboarding,keyboarding`; `feeds` back-link on Writing; `builds_on: [keyboarding]` on Essay Writing is optional; add `office-administration` to counts_toward once that ladder exists; Certiport to institutions.csv.
+- `speech-giving`: `feeds` back-link on Public Speaking; ICON-MAP row `speech-giving,public-speaking`; Toastmasters International to institutions.csv if absent.
+- `read-aloud`: `feeds` back-links on Reading and Public Speaking; ICON-MAP row `read-aloud,reading`.
+- `debate-basics`: `feeds` back-links on Debate and Rhetoric and Public Speaking; ICON-MAP row `debate-basics,debate-and-rhetoric`.
 
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
 - `essay-writing`: #119, PASS WITH FIXES, 2 searches drafting, 6 pages at review.
+- `keyboarding`: #123, PASS WITH FIXES, 2 searches drafting, 6 pages at review.
+- `speech-giving`: #132, PASS WITH FIXES, 1 search drafting, 2 pages at review.
+- `read-aloud`: #135, PASS WITH FIXES, 2 searches drafting, 5 pages at review.
+- `debate-basics`: #143, PASS WITH FIXES, 1 search drafting, 2 pages at review.

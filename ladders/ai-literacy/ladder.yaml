@@ -1,0 +1,57 @@
+id: ai-literacy
+name: AI Literacy
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: artificial-intelligence
+summary: Understanding, using and judging AI tools, from noticing where AI is at work and teaching a computer by example to checking what AI says and using it with judgment, honesty and care for privacy.
+why_it_matters: AI tools now write, draw, sort and recommend in almost every field. A young person who knows how they learn, where they fail and when not to use them can direct and judge that work instead of being misled by it, and keeps their own learning and privacy intact.
+scope: 'Everyday AI literacy for any learner: what AI is and where it appears, learning from examples and bias, checking AI answers and AI-made media, privacy settings, clear requests, and honest use under school and family rules. Building models in code, data science and AI engineering belong to the Artificial Intelligence field ladder above it; writing craft to Writing; programming to Coding Basics and Software Development.'
+rungs:
+- slug: spot-ai
+  name: Spot AI and Stay Private
+- slug: teach-by-example
+  name: Teach by Example
+- slug: check-what-ai-says
+  name: Check What AI Says
+- slug: use-ai-with-judgment
+  name: Use AI with Judgment
+counts_toward:
+- ladder: artificial-intelligence
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - artificial-intelligence
+  - writing
+  - software-development
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Artificial Intelligence merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/artificial-intelligence
+  used_for: 'the youth bar for a finished skill: how AI learns and its limits, bias and privacy concerns, deepfakes and their harm, personal guidelines for responsible use, and clear prompts (rungs 2 to 4; cited, never copied)'
+- title: Five Big Ideas in AI, grade band progression charts
+  publisher: AI4K12 Initiative (AAAI and CSTA)
+  url: https://ai4k12.org/gradeband-progression-charts/
+  used_for: the order of perception, representation, learning, natural interaction and societal impact at the early grade bands (rungs 1 and 2)
+- title: AI competency framework for students
+  publisher: UNESCO
+  url: https://www.unesco.org/en/articles/ai-competency-framework-students
+  used_for: a human-centred mindset and the ethics of AI as part of basic literacy (rungs 3 and 4)
+- title: AI literacy lessons for grades 6 to 12
+  publisher: Common Sense Education
+  url: https://www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-6-12
+  used_for: checking AI output, AI-made media and responsible use (rungs 3 and 4)
+- title: Artificial Intelligence field ladder, rungs 0 to 30
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/artificial-intelligence/
+  used_for: calibration; the top rung here meets every can-do of the field's rung 30
+license: CC-BY-4.0
