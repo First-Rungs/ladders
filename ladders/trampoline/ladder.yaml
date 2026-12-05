@@ -1,0 +1,92 @@
+id: trampoline
+name: Trampoline
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: trampoline
+summary: >
+  Trampoline in a coached class, from a first controlled bounce and a sure
+  stop in the middle of the bed to a short routine of shape jumps, drops and
+  twists that starts and ends on the feet, with no somersaults.
+why_it_matters: >
+  Trampoline teaches a young person to control their body in the air, to
+  land in balance, and to choose control over height. It builds the air
+  sense used in gymnastics, diving, freestyle skiing and snowboarding, and
+  the habit of learning a risky skill one careful step at a time under a
+  coach's eye.
+scope: >
+  Individual trampoline on a full-size trampoline in a gymnastics club,
+  school or recreation program, or a trampoline park class, always led by a
+  qualified coach or trained instructor: mounting and dismounting, the
+  straight bounce, stopping the bounce, shape jumps, the seat, front and
+  back drops, twists in the straight bounce, and a short linked routine.
+  Somersaults (flips) and every other upside-down skill are outside this
+  ladder; they are learned only under a qualified trampoline coach, after
+  the coach's progressions, and belong to the Gymnastics field ladder and
+  its Safety Gate. Double mini trampoline and synchronised trampoline are
+  not covered. Floor tumbling belongs to the Tumbling skill ladder. The
+  ladder's practice happens only in a coached setting. The American Academy
+  of Pediatrics advises keeping children off trampolines except where there
+  are professional coaches and proper equipment, so nothing on this ladder
+  is practised on a home or backyard trampoline, and open jump time at a
+  park is not practice for this ladder. On any trampoline, only one person
+  jumps at a time, and no one flips at home.
+rungs:
+  - slug: bounce-and-stop
+    name: Bounce and Stop
+  - slug: shape-jumps-and-seat-drop
+    name: Shape Jumps and the Seat Drop
+  - slug: drops-and-twists
+    name: Front and Back Drops and Twists
+  - slug: short-routine
+    name: A Short Routine
+counts_toward:
+  - ladder: gymnastics
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - gymnastics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Trampoline and Tumbling Development Program, trampoline event, Level 1 and Level 2
+    issuer: USA Gymnastics
+    rung: 4
+    url: https://usagym.org/tt/development/
+    note: USA Gymnastics' compulsory trampoline routines for Levels 1 and 2 use shape jumps, drops, half twists and returns to the feet with no somersaults; somersaults first appear in its Level 3 routine. A learner who finishes this ladder is likely ready to compete a Level 1 or Level 2 routine with a coach. The routines are USA Gymnastics' own and are not reproduced here; level names are labels only. A proposal until the issuer or a maintainer confirms it.
+sources:
+  - title: Trampoline and Tumbling Development Program
+    publisher: USA Gymnastics
+    url: https://usagym.org/tt/development/
+    used_for: the three events (individual trampoline, tumbling, double mini), Levels 1 to 10 and Open, Levels 1 to 7 compulsory; level names used as labels only (cited, never copied)
+  - title: Trampoline Development Program compulsory routines
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/T&T/Rules/devcop/routines_tr25.pdf
+    used_for: the kinds of skills in the trampoline routines at Levels 1 to 4, that no somersault appears before Level 3, and the placement of this ladder's top rung beside Levels 1 and 2 (skill kinds only; no routine reproduced)
+  - title: Trampoline and Tumbling Rules and Policies, Section V (Development Program)
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/T&T/Rules/Rules%20and%20Policies/v_development.pdf
+    used_for: the safety habits behind every rung (a registered coach directly supervising, one person on the trampoline at a time unless the coach is spotting, no one sitting on the frame pads, control before height, proper mounting and dismounting, no jumping on or off, progressions before somersaults, no use when dizzy or tired, no horseplay); Levels 1 to 4 as preparatory levels
+  - title: Trampoline and Tumbling rules and policies, overview
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/T&T/Rules/Rules%20and%20Policies/i_overview.pdf
+    used_for: Trampoline and Tumbling as one of USA Gymnastics' disciplines, with a coach accompanying athletes in training (already cited by the Gymnastics ladder)
+  - title: 'Trampolines: What You Need to Know'
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/at-play/pages/Trampolines-What-You-Need-to-Know.aspx
+    used_for: the advice to keep children off trampolines except in settings with professional coaches and specialised equipment, against flips and somersaults, for one jumper at a time with an adult watching, its separate advice on trampoline parks, and coached programs as a very different setting (scope and safety notes on every rung)
+  - title: Women's Development Program update
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
+    used_for: the artistic Level 1 label the Gymnastics ladder uses at rung 10, for the counts_toward decision (already cited by the Gymnastics ladder)
+  - title: USA Gymnastics (YouTube channel)
+    publisher: USA Gymnastics
+    url: https://www.youtube.com/@usagymnastics
+    used_for: a video source for watching the sport; not a how-to for practising at home (already cited by the Tumbling ladder)
+license: CC-BY-4.0
