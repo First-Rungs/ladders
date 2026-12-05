@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `psychology` Psychology (field, authored; Sciences & math; parent of: memory-techniques, mindfulness; **likely Safety Gate:** no diagnosing; research with people needs consent)
+1. [~] `psychology` Psychology (field, authored; Sciences & math; parent of: memory-techniques, mindfulness; **likely Safety Gate:** no diagnosing; research with people needs consent) — PR pending
 2. [ ] `memory-techniques` Memory Techniques (skill, authored; Sciences & math; counts toward: psychology (this batch))
 3. [ ] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress)
 4. [ ] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife)
@@ -40,4 +40,3 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
 ## Log
-
