@@ -10,8 +10,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 2. [x] `hiking` Hiking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Hiking) · PR https://github.com/First-Rungs/ladders/pull/156 · review: PASS WITH FIXES
 3. [x] `leave-no-trace` Leave No Trace (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping) · PR https://github.com/First-Rungs/ladders/pull/159 · review: PASS WITH FIXES
 4. [x] `outdoor-cooking` Outdoor Cooking (skill, authored; Food & farming; counts toward: culinary-arts, wilderness-skills; youth sources: merit badge: Cooking; merit badge: Camping; **likely Safety Gate:** fire and stoves) · PR https://github.com/First-Rungs/ladders/pull/161 · review: PASS WITH FIXES
-5. [ ] `backpacking` Backpacking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Backpacking; **likely Safety Gate:** backcountry travel; ties to the pending backcountry gate)
-6. [ ] `geocaching` Geocaching (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Geocaching)
+5. [x] `backpacking` Backpacking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Backpacking; **likely Safety Gate:** backcountry travel; ties to the pending backcountry gate) · PR https://github.com/First-Rungs/ladders/pull/163 · review: PASS WITH FIXES
+6. [x] `geocaching` Geocaching (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Geocaching) · PR https://github.com/First-Rungs/ladders/pull/165 · review: PASS WITH FIXES
 7. [ ] `fire-building` Fire Building (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Wilderness Survival; **likely Safety Gate:** fire; local fire rules)
 8. [ ] `wilderness-survival` Wilderness Survival (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Wilderness Survival; **likely Safety Gate:** overnight alone is out of scope; adult nearby)
 9. [ ] `conservation-and-natural-resources` Conservation and Natural Resources (field, authored; Outdoors; parent of: sustainability-practices; youth sources: merit badge: Soil and Water Conservation; merit badge: Fish and Wildlife Management; 4-H: Natural Resources)
@@ -45,6 +45,10 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `outdoor-cooking`: add `feeds` back-links on culinary-arts and wilderness-skills; catalog lists wilderness-skills as a parent, show it as related only (no rung is fully met); ICON-MAP row `outdoor-cooking,outdoor-cooking`; institutions.csv candidate: University of Idaho Extension 4-H.
 
+- `backpacking`: add `feeds` back-links on wilderness-skills and camping; ICON-MAP row `backpacking,backpacking`; consider per-strand `counts_toward` in the schema (also raised for leave-no-trace).
+
+- `geocaching`: catalog display name "Geocaching" → "GPS Cache Hunting" (Groundspeak trademark; id unchanged); add `geocaching` to `feeds` on wilderness-skills and map-and-compass; ICON-MAP row `geocaching,geocaching`.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -56,3 +60,7 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `leave-no-trace`: PR #159, PASS WITH FIXES, about 9 web fetches drafting plus review checks; no gate
 
 - `outdoor-cooking`: PR #161, PASS WITH FIXES, about 9 web fetches drafting plus 4 in review; gate held (stove and fuel)
+
+- `backpacking`: PR #163, PASS WITH FIXES, 6 web fetches drafting plus 5 in review; no gate
+
+- `geocaching`: PR #165, PASS WITH FIXES, about 9 web fetches drafting plus 6 in review; no gate
