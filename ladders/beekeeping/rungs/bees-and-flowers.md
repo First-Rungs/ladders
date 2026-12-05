@@ -10,11 +10,11 @@ can_dos:
   mentor_check: Show four photos or live insects and ask which is which and what feature gave each away.
 - id: beekeeping-1-head-2
   facet: head
-  text: Can explain how a bee's body suits flower visiting (branched hairs that catch pollen, pollen baskets on the hind legs, a long tongue for nectar) and how pollination turns flowers into seeds and fruit.
+  text: Can explain how a honey bee's or bumble bee's body suits flower visiting (branched hairs that catch pollen, pollen baskets on the hind legs, a long tongue for nectar) and how pollination turns flowers into seeds and fruit.
   mentor_check: Ask them to point to these parts on a picture and tell how a squash flower becomes a squash.
 - id: beekeeping-1-head-3
   facet: head
-  text: Can sort crops into those that mostly need insects to set fruit, such as apples, squash, blueberries and almonds, and those pollinated mostly by wind, such as corn, wheat and rice.
+  text: Can sort crops into those that mostly need insects to set fruit, such as apples, squash, blueberries and almonds, and those that need no insects because wind or the flower's own pollen does the work, such as corn, wheat and rice.
   mentor_check: Give a list of six crops and ask which need bees and why.
 - id: beekeeping-1-hands-1
   facet: hands

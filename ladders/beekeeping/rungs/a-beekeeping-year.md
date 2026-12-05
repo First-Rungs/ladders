@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Ask them to walk through the year on a calendar and say what the colony needs in each season.
 - id: beekeeping-5-head-2
   facet: head
-  text: Can explain how honey is kept safe as food (capped honey only, supers off the hive during any mite treatment as the label says, clean food-grade equipment and jars, a label) and why honey is never given to babies.
+  text: Can explain how honey is kept safe as food (capped honey only, honey supers on or off the hive during a mite treatment exactly as the product label says, clean food-grade equipment and jars, a label) and why honey is never given to babies.
   mentor_check: Ask which frames are ready to take, what keeps honey clean, and what must be on the jar.
 - id: beekeeping-5-hands-1
   facet: hands

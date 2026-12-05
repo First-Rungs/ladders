@@ -71,9 +71,9 @@ sources:
     publisher: First Rungs
     url: https://github.com/First-Rungs/ladders/tree/main/ladders/biology
     used_for: counts_toward placement (rungs 0 to 20 met; rung 30's fair test and food-web can-dos left to the field ladder)
-  - title: Crop Farming (field ladder, draft in review)
+  - title: Crop Farming (field ladder)
     publisher: First Rungs
-    url: https://github.com/First-Rungs/ladders/tree/parallel-04/crop-farming/ladders/crop-farming
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/crop-farming
     used_for: counts_toward placement (rung 10 met by rung 2; rung 20's pollination can-do met by rung 1; rungs 15 and 20 otherwise left to the field ladder) and the hand-tools-only and heat rules kept in step at rung 2
   - title: Beekeeping (Pollinators)
     publisher: Penn State Extension
@@ -99,8 +99,12 @@ sources:
     publisher: Xerces Society for Invertebrate Conservation
     url: https://www.xerces.org/pollinator-conservation
     used_for: native bees, flowering plants through the season, nesting sites and avoiding pesticides (rungs 1 and 2)
-  - title: Botulism
+  - title: Botulism Prevention
     publisher: Centers for Disease Control and Prevention
-    url: https://www.cdc.gov/botulism/
+    url: https://www.cdc.gov/botulism/prevention/index.html
     used_for: why honey is never given to babies (rung 5)
+  - title: Beekeeping equipment and tools
+    publisher: Texas A&M AgriLife Extension, Bexar County
+    url: https://bexar-tx.tamu.edu/wp-content/uploads/sites/3/2026/01/beekeeping-equipment-tools-1.pdf
+    used_for: smoker fire safety (weather and dry conditions, water at hand, smothering the smoker, stored in a lidded metal can) at rung 3; cited, never copied
 license: CC-BY-4.0

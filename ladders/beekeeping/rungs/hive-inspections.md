@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch one full inspection from opening to closing.
 - id: beekeeping-4-hands-2
   facet: hands
-  text: Can take a mite count with a powdered sugar roll or an alcohol wash alongside the mentor, and work out the number of mites per hundred bees.
+  text: Can take a mite count with a powdered sugar roll (also called a sugar shake) or an alcohol wash alongside the mentor, and work out the number of mites per hundred bees.
   mentor_check: Watch one count and check the arithmetic.
 - id: beekeeping-4-heart-1
   facet: heart
