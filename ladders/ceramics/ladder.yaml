@@ -55,7 +55,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/pottery
-    note: About this rung (safe use of tools and materials, pottery terms from greenware to cone, decorated and glazed pieces, a pottery career), placed just past the rung 25 Safety Gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (safe use of tools and materials, pottery terms from greenware to cone, decorated and glazed pieces, a pottery career), placed just past the rung 25 Safety Gate; the badge does not itself require the wheel, so it may be earned from about rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Scholastic Art & Writing Awards, Ceramics & Glass (regional Gold Key)
     issuer: Alliance for Young Artists & Writers
     rung: 60
@@ -80,7 +80,7 @@ sources:
   - title: MFA in Ceramic Art
     publisher: Alfred University, School of Art and Design and New York State College of Ceramics
     url: https://alfred.edu/academics/graduate-programs/ceramic-art.cfm
-    used_for: defining rung 100 (a two-year funded studio MFA across functional pottery to installation, ending in a thesis exhibition and a spoken defense of the work)
+    used_for: defining rung 100 (a two-year funded studio MFA across functional pottery to installation, ending in a thesis exhibition and an articulated defense of the work's premise)
   - title: MFA in Ceramics
     publisher: Cranbrook Academy of Art
     url: https://cranbrookart.edu/programs/ceramics/
