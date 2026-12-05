@@ -440,4 +440,5 @@ pre.code code{font-size:inherit}
 .pcard .avatar{display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--accent);font-weight:var(--font-weight-bold)}
 .pcard .pname{font-size:var(--font-size-lg)}.pcard .phead{font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);color:var(--eyebrow)}
 .pcard .pmaint{font-size:var(--font-size-sm)}.pcard .plink{margin-top:auto;font-size:var(--font-size-sm)}
+.pcard img.avatar{object-fit:cover;background:var(--surface-sunken)}
 .pcard.join{border-style:dashed;background:transparent}

@@ -8,6 +8,9 @@
 #   headline  (required) role and organization, in their own words; at most 80 characters
 #   summary   (required) a short professional summary they wrote or approved; at most 200 characters
 #   linkedin  (optional) their public profile, https://www.linkedin.com/in/<id>/
+#   photo     (optional) a square photo they supplied for the site, saved as
+#             site/public/people/<file>.webp (168 by 168 pixels); without one the
+#             card shows their initials
 #   consent   (required) true only once they have agreed to this entry; anything
 #             else keeps them off the site
 #
@@ -20,4 +23,5 @@ contributors:
     headline: Founder and maintainer, First Rungs
     summary: Father of four, Eagle Scout, former Lead Designer at the Linux Foundation, and entrepreneur.
     linkedin: https://www.linkedin.com/in/jordanclive/
+    photo: jordan-clive.webp
     consent: true
