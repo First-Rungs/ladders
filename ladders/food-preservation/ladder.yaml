@@ -1,0 +1,72 @@
+id: food-preservation
+name: Food Preservation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: food-preservation
+summary: Keeping food safe to eat for weeks or months by freezing, drying, pickling and canning, always from tested recipes, from a first tray of frozen berries and a jar of refrigerator pickles, through a supervised gate for the boiling-water canner, to a second gate for pressure canning low-acid foods with a qualified adult.
+why_it_matters: Preserving turns a garden, a farm stand or a good sale into food for the months ahead and cuts waste. It also teaches a young person that some kitchen rules come from laboratory testing, not habit, and that following them exactly is what keeps a household safe from botulism and other food poisoning.
+scope: 'Home food preservation by freezing, drying and dehydrating fruit, vegetables and herbs, refrigerator pickles, freezer and cooked jams, a first ferment such as sauerkraut, boiling-water canning of acid foods (most fruits, jams, jellies, pickles and acidified tomatoes) and, at the top, pressure canning of low-acid foods (vegetables, beans) with a qualified adult. Every recipe comes from a tested source: the National Center for Home Food Preservation (University of Georgia), the USDA Complete Guide to Home Canning, So Easy to Preserve, or a land-grant university extension service. Oven canning, open-kettle canning, dry canning, canning in an electric multicooker and untested family recipes are outside the ladder and are named as unsafe. Meat jerky, canning meat and fish, curing and smoking belong to later study with an adult and an extension class. General cooking belongs to the Culinary Arts field ladder; eating well belongs to Nutrition.'
+rungs:
+- slug: freezing-and-fridge-pickles
+  name: Freezing and Fridge Pickles
+- slug: drying
+  name: Drying Fruit and Herbs
+- slug: water-bath-gate
+  name: Water-Bath Canning Gate
+- slug: preserving-the-harvest
+  name: Preserving the Harvest
+- slug: pressure-canning-gate
+  name: Pressure Canning Gate
+counts_toward:
+- ladder: culinary-arts
+  rung: 10
+- ladder: nutrition
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - culinary-arts
+  - nutrition
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: USDA Complete Guide to Home Canning (2015 revision), hosted by the National Center for Home Food Preservation
+  publisher: United States Department of Agriculture; National Center for Home Food Preservation, University of Georgia
+  url: https://nchfp.uga.edu/resources/category/usda-guide
+  used_for: the line between acid and low-acid foods, boiling-water and pressure canning, headspace, processing time by elevation and seal testing (rungs 3 to 5; cited, never copied)
+- title: Canning (how-to pages and general information)
+  publisher: National Center for Home Food Preservation, University of Georgia
+  url: https://nchfp.uga.edu/how/can
+  used_for: the purpose of heat processing and the vacuum seal, choosing a processing time, finding elevation, cooling and testing seals, and handling spoiled jars (rungs 3 to 5)
+- title: Equipment and Methods Not Recommended
+  publisher: National Center for Home Food Preservation, University of Georgia
+  url: https://nchfp.uga.edu/how/can/general-information/equipment-and-methods-not-recommended/
+  used_for: the unsafe methods the ladder names (open-kettle, oven, microwave and dishwasher processing, dry canning of vegetables, canning powders) at rungs 3 and 5
+- title: So Easy to Preserve (6th edition)
+  publisher: University of Georgia Cooperative Extension
+  url: https://nchfp.uga.edu/resources/entry/so-easy-to-preserve
+  used_for: the home preserver's progression across freezing, drying, pickling, jams and canning (whole ladder; cited, never copied)
+- title: Master Food Preserver program and Preserve the Harvest classes
+  publisher: Utah State University Extension
+  url: https://extension.usu.edu/preserve-the-harvest/master-food-preserver
+  used_for: the next step past the top rung (extension classes on canning, pressure canning and dehydrating, then volunteer Master Food Preserver training); calibration only
+- title: 4 Steps to Food Safety
+  publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+  url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+  used_for: clean, separate, cook and chill habits behind freezing and storage (rungs 1 and 4)
+- title: 4-H Family and Consumer Science projects
+  publisher: Oregon State University Extension Service
+  url: https://extension.oregonstate.edu/4h/family-consumer-science-projects
+  used_for: food preservation as a youth project area (bottom rungs and youth progression)
+- title: Culinary Arts (rungs 10 and 15) and Nutrition (rung 10), field ladders
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/culinary-arts/
+  used_for: the rungs this ladder counts toward, and the Culinary Arts rung 15 heat gate pattern that rungs 3 and 5 follow
+license: CC-BY-4.0
