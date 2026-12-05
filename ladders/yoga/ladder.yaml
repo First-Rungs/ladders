@@ -1,0 +1,86 @@
+id: yoga
+name: Yoga
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Yoga as a physical practice of poses and breathing: first standing,
+  balancing and resting poses, sun salutations and standing poses linked to
+  the breath, a short practice of the learner's own kept for weeks with a
+  log, and leading a family member or friend through a short, safe practice
+  with an easier version of every pose.
+why_it_matters: >
+  Yoga builds flexibility, balance, strength and steady breathing with
+  little more than a mat, and it rewards patience and honest attention to
+  the body. Knowing when to ease off, and helping someone else move safely,
+  stays human work, whatever a video or an app suggests.
+scope: >
+  Yoga as physical activity: poses (standing, balancing, seated, gentle
+  back bends and resting poses), slow nose breathing and pacing movement
+  with the breath, sun salutations, props (block, strap, wall, chair),
+  alignment and easier versions, a short practice of one's own with a log,
+  judging videos, apps and wearables, and leading a short practice for one
+  other person with an adult present. The standard is secular: it names
+  poses in English, with the traditional Sanskrit names as an option, and
+  says where yoga comes from; chanting, prayer and any spiritual teaching
+  are not part of it, and families decide about them privately. No rung
+  makes a health or treatment claim, and no rung sets a weight,
+  body-measurement or appearance goal. Left to a qualified yoga teacher and
+  out of scope here: headstands, shoulder stands, full lotus, deep back
+  bends, forceful or held breathing, and heated rooms. Pain, injury and
+  health conditions go to the learner's doctor or another health
+  professional. Mindfulness and meditation have their own ladder; strength
+  patterns with loads belong to Strength Training; teaching yoga as a
+  registered teacher is far beyond this ladder. Counts toward Fitness and
+  Strength Training rung 20 for its flexibility, balance and breathing
+  strand (see the dossier).
+rungs:
+  - slug: first-poses-and-breaths
+    name: First Poses and Breaths
+  - slug: sun-salutations-and-standing-poses
+    name: Sun Salutations and Standing Poses
+  - slug: a-practice-of-ones-own
+    name: A Practice of One's Own
+  - slug: leads-a-short-practice
+    name: Leads a Short Practice
+counts_toward:
+  - ladder: fitness-and-strength
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - fitness-and-strength
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: "Yoga: Effectiveness and Safety"
+    publisher: National Center for Complementary and Integrative Health (NIH)
+    url: https://www.nccih.nih.gov/health/yoga-what-you-need-to-know
+    used_for: scope and safety on every rung (poses, breathing and meditation as the parts of yoga; generally safe for healthy people with a qualified instructor; sprains and strains as the usual injuries; beginners leave headstands, shoulder stands, lotus and forceful breathing aside; heat risks of hot yoga; practising alone without supervision linked to more injuries; health conditions discussed with a health care provider and the instructor; yoga never a reason to delay seeing a provider); cited by topic, never copied
+  - title: Things To Know About Mind and Body Practices for Children and Teens
+    publisher: National Center for Complementary and Integrative Health (NIH)
+    url: https://nccih.nih.gov/health/tips/things-to-know-about-mind-and-body-practices-for-children-and-teens
+    used_for: rungs 1 and 3 safety (yoga as a low-risk practice taught by a trained teacher; parents tell the child's health care provider about it; older learners practise some techniques on their own or with a parent's help)
+  - title: Yoga (for Teens)
+    publisher: Nemours KidsHealth
+    url: https://kidshealth.org/en/teens/yoga.html
+    used_for: rungs 1 to 3 (what to wear, bare feet, a mat and optional props; finding a class at a community center, YMCA or studio; videos as a supplement to a teacher, not a replacement; telling the instructor about injuries; short, regular sessions); cited by topic, never copied
+  - title: Physical Activity Guidelines for School-Aged Children and Adolescents
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/physical-activity-education/guidelines/
+    used_for: rungs 1 and 4 (daily activity with muscle- and bone-strengthening on several days each week; yoga as one part of an active week, with endurance from other activities); already cited on the field ladder
+  - title: Registered Children's Yoga School (RCYS) Standards
+    publisher: Yoga Alliance
+    url: https://www.Yogaalliance.org/Credentialing/Standards/ChildrensStandards
+    used_for: a label only, for the kind of teacher a family might look for (a registry of schools and teachers trained to teach children); no standards text used, and no First Rungs rung maps to it
+  - title: Cosmic Kids Yoga (video channel)
+    publisher: Cosmic Kids
+    url: https://www.youtube.com/@CosmicKidsYoga
+    used_for: a way to learn on every rung, aimed at younger learners (story-led yoga videos); not a source for rung text; no endorsement implied
+license: CC-BY-4.0
