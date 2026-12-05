@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `wood-carving` Wood Carving (skill, authored; Trades & making; counts toward: heritage-crafts (this batch); youth sources: merit badge: Wood Carving; **likely Safety Gate:** carving knives) — [PR #296](https://github.com/First-Rungs/ladders/pull/296) — [PR #296](https://github.com/First-Rungs/ladders/pull/296), review: PASS WITH FIXES
 15. [x] `ceramics` Ceramics and Pottery (field, authored; Arts; parent of: wheel-throwing; youth sources: merit badge: Pottery; **likely Safety Gate:** kilns, glaze and clay dust) — [PR #318](https://github.com/First-Rungs/ladders/pull/318) — [PR #318](https://github.com/First-Rungs/ladders/pull/318), review: PASS WITH FIXES
 16. [x] `wheel-throwing` Wheel Throwing (skill, authored; Arts; counts toward: ceramics (this batch); youth sources: merit badge: Pottery; **likely Safety Gate:** kilns and clay dust) — [PR #330](https://github.com/First-Rungs/ladders/pull/330) — [PR #330](https://github.com/First-Rungs/ladders/pull/330), review: PASS WITH FIXES
-17. [~] `photo-composition` Photo Composition (skill, authored; Arts; counts toward: photography, filmmaking; youth sources: merit badge: Photography)
+17. [~] `photo-composition` Photo Composition (skill, authored; Arts; counts toward: photography, filmmaking; youth sources: merit badge: Photography) — PR #342
 18. [ ] `collecting` Collecting (coins, stamps, collections) (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Coin Collecting; merit badge: Stamp Collecting; merit badge: Collections; **wording:** display name has parentheses; use "Collecting")
 19. [ ] `sales` Sales (field, authored; Business & money; parent of: negotiation; youth sources: merit badge: Salesmanship)
 20. [ ] `negotiation` Negotiation (skill, authored; Business & money; counts toward: sales (this batch))
@@ -81,4 +81,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - wood-carving: PR #296, review pending, 3 web searches and 6 web fetches (the Fine Woodworking page opened as a members' preview).
 - ceramics: PR #318, review: PASS WITH FIXES, 8 web searches and 17 web fetches (two refused or did not load: Open Library search, Glazy) (review: 11 web fetches).
 - wheel-throwing: PR #330, review pending, 2 web searches and 5 web fetches (one, an NWTC course page, not found).
-- photo-composition: PR #PRNUM, review pending, 5 web searches and 6 web fetches.
+- photo-composition: PR #342, review pending, 5 web searches and 6 web fetches.
