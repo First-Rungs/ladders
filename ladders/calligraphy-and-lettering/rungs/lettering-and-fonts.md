@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Show them an AI-made or font version of a phrase and ask them to point to three problems and say what they would do.
 - id: calligraphy-and-lettering-5-hands-1
   facet: hands
-  text: Can scan or photograph their lettering, clean up the background in a free image program, and place it in a simple digital layout beside a line of type, lined up along shared edges.
-  mentor_check: Open the digital layout and check the lettering is clean and that it and the type line up along a shared edge.
+  text: Can scan or photograph their lettering, clean up the background in a free image program, and place it in a digital card, poster or slide beside a line of type, lined up along shared edges.
+  mentor_check: Watch them place their lettering in a digital card, poster or slide and check the lettering is clean and that it and the type line up along a shared edge.
 - id: calligraphy-and-lettering-5-heart-1
   facet: heart
   text: Can use only fonts and images whose license allows the use, credit the models they followed, and say plainly when an AI tool made or changed any part of a piece they show.
@@ -70,7 +70,7 @@ Thinks a script font is calligraphy; pastes a photo with a grey background and c
 ## How a mentor checks it
 - `calligraphy-and-lettering-5-head-1`: Ask them to sort three examples into calligraphy, hand lettering and type, and say how they could tell.
 - `calligraphy-and-lettering-5-head-2`: Show them an AI-made or font version of a phrase and ask them to point to three problems and say what they would do.
-- `calligraphy-and-lettering-5-hands-1`: Open the digital layout and check the lettering is clean and that it and the type line up along a shared edge.
+- `calligraphy-and-lettering-5-hands-1`: Watch them place their lettering in a digital card, poster or slide and check the lettering is clean and that it and the type line up along a shared edge.
 - `calligraphy-and-lettering-5-heart-1`: Ask them where each font, image and model in a finished layout came from and whether any tool generated part of it.
 
 ## Safety
