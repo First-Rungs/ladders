@@ -11,10 +11,10 @@ can_dos:
 - id: whitewater-1-head-2
   facet: head
   text: 'Can list the dangers that make a river unlike a lake (trees and branches in the current, low-head dams, recirculating water, undercut rocks, feet caught on the bottom and cold water) and say why a paddler keeps clear of each'
-  mentor_check: 'Show a river photo and ask the learner to point out and name each hazard and why a paddler stays clear.'
+  mentor_check: 'Put a picture of a busy river section in front of the learner, who marks each danger and gives a reason to keep away from it.'
 - id: whitewater-1-head-3
   facet: head
-  text: 'Can show the universal river signals for stop, help and all clear, and say who the lead and sweep boaters are and why nobody passes them.'
+  text: 'Can show the American Whitewater river signals for stop, help and all clear, and say who the lead and sweep boaters are and why nobody passes them.'
   mentor_check: 'Ask for each signal across a field, then ask what the lead and the sweep do for the group.'
 - id: whitewater-1-hands-1
   facet: hands
@@ -67,7 +67,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner knows what a river is likely to do before ever entering one. The learner names the class names, the hazards and the signals, fits a helmet and a whitewater life jacket, and says when a river day is cancelled.
+The learner knows what a river is likely to do before ever entering one. The entry is the top rung of the Kayaking ladder, or for a canoeist the top rung of the Canoeing ladder, with Swimming's Deep-Water Swimmer. The learner names the class names, the hazards and the signals, fits a helmet and a whitewater life jacket, and says when a river day is cancelled.
 
 ## What it looks like
 
@@ -86,7 +86,7 @@ The learner thinks a river is a lake with a current, treats a low-head dam as a 
 Water skills are checked by a certified paddling instructor, coach or qualified adult in charge; river skills by a certified river instructor; credentials by their certificates.
 
 - `whitewater-1-head-1`: Name a river class and a rainy week, and ask how the day changes and who decides to go.
-- `whitewater-1-head-2`: Show a river photo and ask the learner to point out and name each hazard and why a paddler stays clear.
+- `whitewater-1-head-2`: Put a picture of a busy river section in front of the learner, who marks each danger and gives a reason to keep away from it.
 - `whitewater-1-head-3`: Ask for each signal across a field, then ask what the lead and the sweep do for the group.
 - `whitewater-1-hands-1`: An adult tugs the jacket and helmet and the learner changes anything that moves; the learner lays out a kit list.
 - `whitewater-1-hands-2`: Give an empty boat and a checklist and watch the learner pack it and say who holds each item.

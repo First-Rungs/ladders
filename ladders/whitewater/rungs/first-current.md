@@ -15,11 +15,11 @@ can_dos:
 - id: whitewater-2-hands-1
   facet: hands
   text: 'Can follow the instructor''s line down an easy Class I stretch, helmet on and whitewater jacket fastened, and pull into an eddy when asked'
-  mentor_check: 'The certified instructor watches the run and records the learner''s control and each stop.'
+  mentor_check: 'The certified instructor paddles behind the learner on the Class I stretch and notes each eddy the learner caught on the signal.'
 - id: whitewater-2-hands-2
   facet: hands
   text: 'Can enter an eddy, cross a current with a ferry and leave the eddy again at the instructor''s signal, as the instructor teaches each move, in calm Class I water, in a kayak or a canoe.'
-  mentor_check: 'The instructor sets a short course of eddies and ferries and records each move.'
+  mentor_check: 'The instructor picks three eddies and one crossing on calm Class I water and notes which the learner made on each side.'
 - id: whitewater-2-hands-3
   facet: hands
   text: 'Can follow the lead boater at the gap the instructor sets, keep the sweep in sight behind, and pass the group''s signals along'
@@ -27,7 +27,7 @@ can_dos:
 - id: whitewater-2-heart-1
   facet: heart
   text: 'Can choose to carry the boat around a rapid that looks too big, and stay comfortable with that choice when others run it'
-  mentor_check: 'Ask the instructor whether the learner chose to walk around and how they sounded.'
+  mentor_check: 'The instructor tells of a drop the learner chose to carry around and whether the learner stayed settled while others ran it.'
 prerequisites:
 - ladder: whitewater
   rung: know-the-river
@@ -80,7 +80,7 @@ A river course record or card from a certified instructor (credentialed), or a r
 
 ## Not yet
 
-The learner treats a river like a lake, follows without reading the water, passes the lead boater, goes where the group cannot see the line, forgets the helmet, or feels pushed to run what they would rather walk.
+The learner paddles straight past an eddy the instructor named, overtakes the lead boat, loses sight of the sweep, leaves the helmet unbuckled, or runs a drop only because friends did.
 
 ## How a mentor checks it
 
@@ -88,10 +88,10 @@ Water skills are checked by a certified paddling instructor, coach or qualified 
 
 - `whitewater-2-head-1`: Stand on a bank with the learner and ask for the line and the eddies on a short section.
 - `whitewater-2-head-2`: Ask for two river scenes and which one the group runs, scouts or walks.
-- `whitewater-2-hands-1`: The certified instructor watches the run and records the learner's control and each stop.
-- `whitewater-2-hands-2`: The instructor sets a short course of eddies and ferries and records each move.
+- `whitewater-2-hands-1`: The certified instructor paddles behind the learner on the Class I stretch and notes each eddy the learner caught on the signal.
+- `whitewater-2-hands-2`: The instructor picks three eddies and one crossing on calm Class I water and notes which the learner made on each side.
 - `whitewater-2-hands-3`: The instructor watches spacing and signals along a short run and records what the learner did.
-- `whitewater-2-heart-1`: Ask the instructor whether the learner chose to walk around and how they sounded.
+- `whitewater-2-heart-1`: The instructor tells of a drop the learner chose to carry around and whether the learner stayed settled while others ran it.
 
 ## Safety
 

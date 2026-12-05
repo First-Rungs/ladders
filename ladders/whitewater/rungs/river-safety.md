@@ -15,7 +15,7 @@ can_dos:
 - id: whitewater-3-hands-1
   facet: hands
   text: 'Can take part in the planned swim of a certified swiftwater or river safety course, floating down a practice current in a helmet and whitewater life jacket as the instructor teaches defensive swimming.'
-  mentor_check: 'The instructor runs the practice with safety boaters downstream and records what the learner did.'
+  mentor_check: 'The course instructor notes the learner''s float position and the shore the learner reached on each planned swim.'
 - id: whitewater-3-hands-2
   facet: hands
   text: 'Can receive a thrown rope as a swimmer and throw a rope to a practice swimmer who is a willing partner, from the bank and on land, as taught in the course.'
@@ -41,8 +41,15 @@ safety:
   why: 'Throw-rope practice stays inside the course: the thrower stays on land and never ties a rope to themselves, and real rescues stay with trained, equipped people.'
 - can_do: whitewater-3-hands-3
   why: 'Rolling and wet exits are practised only in a pool or on calm flatwater under a certified instructor, with a rescuer beside the boat; rolling is an outcome of a pool course and is not needed for the next rung.'
-credentials: []
+credentials:
+- credential: 'Level 2 Essentials of River Safety and Rescue skills course'
+  issuer: American Canoe Association
+  url: https://americancanoe.org/download/5028/sei-courses/23216/level_2_essentials_of_river_safety__rescue_skills_course.pdf
 ways_to_learn:
+- kind: article
+  title: 'Level 2 Essentials of River Safety and Rescue skills course outline (American Canoe Association)'
+  url: https://americancanoe.org/download/5028/sei-courses/23216/level_2_essentials_of_river_safety__rescue_skills_course.pdf
+  sponsor: false
 - kind: article
   title: 'Level 2 Essentials of River Canoeing skills course outline (American Canoe Association)'
   url: https://americancanoe.org/download/5028/sei-courses/23186/level_2_essentials_of_river_canoeing_skills_course.pdf
@@ -87,7 +94,7 @@ Water skills are checked by a certified paddling instructor, coach or qualified 
 
 - `whitewater-3-head-1`: Ask what a swimmer does first in a rapid and why not to stand.
 - `whitewater-3-head-2`: Show a photo of a pinned boat and ask who acts and what everyone else does.
-- `whitewater-3-hands-1`: The instructor runs the practice with safety boaters downstream and records what the learner did.
+- `whitewater-3-hands-1`: The course instructor notes the learner's float position and the shore the learner reached on each planned swim.
 - `whitewater-3-hands-2`: The instructor sets the practice, watches throws and catches and records each.
 - `whitewater-3-hands-3`: The pool instructor records what the learner did; choosing to wait is recorded as a sound choice.
 - `whitewater-3-heart-1`: Ask the instructor how the learner behaved during a practice swim and a practice pin.
@@ -98,4 +105,5 @@ Safety Gate: swims and rope practice are done only in a certified swiftwater or 
 
 ## Credentials
 
-None at this rung. A record from a certified swiftwater or river safety course is mentor-attested evidence.
+Level 2 Essentials of River Safety and Rescue skills course (American Canoe Association).
+Credential mappings are proposals until the issuer or a maintainer confirms them.

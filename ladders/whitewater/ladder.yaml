@@ -10,7 +10,7 @@ summary: >
 why_it_matters: >
   A river changes with every rain, and its dangers are not visible from a lake. A learner who gets the order right (knowledge, fitted gear, certified instruction, then a river that suits the group) gains a lifelong outdoor skill and the judgement to walk away from a day that is not right.
 scope: >
-  Whitewater paddling in a canoe or kayak, from reading a river through to a Class II run, as taught in an American Canoe Association Level 2 river course, a certified swiftwater or river safety course and the Scouting America Whitewater merit badge. Entry needs the top rung of the Kayaking ladder; the top rung of the Canoeing ladder meets the same entry for a canoeist. Higher classes, river rescue instruction, rolling beyond a pool session, creek and big-water boating and trip leadership belong to the Paddlesports field ladder. This ladder names outcomes and never teaches a paddling, swimming or rescue technique: moving water is run only with a certified instructor and safety boaters, never alone, and every technique is taught and judged by the instructor of a certified course.
+  Whitewater paddling in a canoe or kayak, from reading a river through to a Class II run, as taught in an American Canoe Association Level 2 river course, a certified swiftwater or river safety course and the Scouting America Whitewater merit badge. Entry is the top rung of the Kayaking ladder for a kayaker or the top rung of the Canoeing ladder for a canoeist (the Whitewater merit badge likewise asks for the Canoeing or the Kayaking badge first); the entry list below names Kayaking only because the format cannot yet express a choice. Higher classes, river rescue instruction, rolling beyond a pool session, creek and big-water boating and trip leadership belong to the Paddlesports field ladder. This ladder names outcomes and never teaches a paddling, swimming or rescue technique: moving water is run only with a certified instructor and safety boaters, never alone, and every technique is taught and judged by the instructor of a certified course.
 rungs:
 - slug: know-the-river
   name: Know the River
@@ -22,7 +22,7 @@ rungs:
   name: Class II Run
 counts_toward:
 - ladder: paddlesports
-  rung: 35
+  rung: 40
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -48,6 +48,11 @@ credential_crosswalk:
   rung: 2
   url: https://americancanoe.org/download/5028/sei-courses/23186/level_2_essentials_of_river_canoeing_skills_course.pdf
   note: Opened in drafting. The ACA outline sets moving water up to Class I, no prior paddling experience, and topics of river hazards, ferries, eddy turns, peel-outs, rescue priorities, throw ropes and river running. A proposal until the ACA or a maintainer confirms it.
+- credential: Level 2 Essentials of River Safety and Rescue skills course
+  issuer: American Canoe Association
+  rung: 3
+  url: https://americancanoe.org/download/5028/sei-courses/23216/level_2_essentials_of_river_safety__rescue_skills_course.pdf
+  note: Opened in review. The ACA outline sets moving water up to Class I, no prior paddling experience, up to one day, and topics of river hazards (including low-head dams, pins, entrapment and strainers), rescue priorities, wading, throw ropes, defensive and aggressive swimming and craft-based rescues. A proposal until the ACA or a maintainer confirms it.
 - credential: Level 3 River Canoeing skills course
   issuer: American Canoe Association
   rung: 4
@@ -65,7 +70,15 @@ sources:
 - title: Scale of River Difficulty, Safety Code of American Whitewater
   publisher: American Whitewater
   url: https://americanwhitewater.org/resources/repository/Scale%20of%20River%20Difficulty%20Safety%20Code%202024.pdf
-  used_for: the class names Class I to Class V used at rungs 1 and 4 (only the class names were visible in the fetched copy)
+  used_for: the class names Class I to Class V used at rungs 1 and 4 (only the class names were visible in the fetched copy; the full Safety Code is cited separately)
+- title: Level 2 Essentials of River Safety and Rescue skills course
+  publisher: American Canoe Association
+  url: https://americancanoe.org/download/5028/sei-courses/23216/level_2_essentials_of_river_safety__rescue_skills_course.pdf
+  used_for: the river safety course practices of rung 3 (hazards, rescue priorities, throw ropes, swimming positions); topics cited, never copied
+- title: Safety Code of American Whitewater (print edition)
+  publisher: American Whitewater
+  url: https://www.americanwhitewater.org/resources/repository/Safety%20Code%2024%20Print.pdf
+  used_for: the river signals (stop, help, all clear), whitewater helmets and life jackets, parties of three or more, river running alone discouraged, and the hazards of rungs 1 and 3 (wood and strainers, low-head dams, foot entrapment, not standing in fast water); cited, never copied
 - title: Whitewater merit badge
   publisher: Scouting America
   url: https://www.scouting.org/merit-badges/whitewater/
