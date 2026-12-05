@@ -37,7 +37,7 @@ ways_to_learn:
   sponsor: false
 - kind: book
   title: Pixel Logic, A Guide to Pixel Art (Michael Azzi)
-  url: https://gumroad.com/l/pixel-logic
+  url: https://michafrar.gumroad.com/l/pixel-logic
   sponsor: false
 ---
 

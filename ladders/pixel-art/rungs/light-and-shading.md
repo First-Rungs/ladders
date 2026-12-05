@@ -39,7 +39,7 @@ ways_to_learn:
   sponsor: false
 - kind: book
   title: Pixel Logic, A Guide to Pixel Art (Michael Azzi)
-  url: https://gumroad.com/l/pixel-logic
+  url: https://michafrar.gumroad.com/l/pixel-logic
   sponsor: false
 - kind: course
   title: Color and light in drawing (Khan Academy, Pixar in a Box)

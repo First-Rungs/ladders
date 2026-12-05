@@ -30,9 +30,9 @@ prerequisites:
 next: []
 safety:
 - can_do: pixel-art-5-hands-1
-  why: Online jams mean working with people outside the family; teams are people the family knows or a jam run by a school, club or program with adults in charge.
+  why: Online game jams and game communities put the learner in contact with adults they do not know; jams are joined through a school, club or organized site with known adults, or online with a parent's agreement, and talk with other jammers stays on public channels, with no private messages or off-platform chats.
 - can_do: pixel-art-5-hands-2
-  why: Releasing means a public account and comments; it goes through a parent-managed account under the site's own sign-up rules, with a parent's approval.
+  why: Releasing means a public page and comments from strangers; it goes through a parent-managed account under the site's own sign-up rules, with a parent's approval, no personal details, and any sales or donations through a parent.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -69,4 +69,4 @@ Polishes one sprite and leaves the rest unfinished; misses the team deadline; us
 - `pixel-art-5-heart-2`: Ask whether any AI-made art was considered and how they decided.
 
 ## Safety
-Game jams are run by a school, club or program with adults in charge, or the team is people the family knows. Release follows the approved online pattern, with accounts within each site's own sign-up rules, a parent-managed account and a parent's approval for each release, no personal details in credits or pages, and comments read with a parent.
+Game jams are joined through a school, club or organized site with known adults, or online with a parent's agreement, with talk kept to public channels and no private messages or off-platform chats (Game Development rung 40 pattern). Release follows the approved online pattern: accounts within each site's own sign-up rules, a parent-managed account and a parent's approval for each release, no personal details in credits or pages, comments read with a parent, and any sales or donations through a parent. AI image tools are used only within their own sign-up rules and with a parent's agreement.
