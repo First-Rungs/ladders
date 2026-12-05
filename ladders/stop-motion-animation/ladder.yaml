@@ -1,0 +1,100 @@
+id: stop-motion-animation
+name: Stop-motion Animation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: animation
+summary: >
+  Making objects, clay puppets and paper cutouts move one photo at a time with
+  a phone, tablet or camera: from a toy that hops across a table to a finished
+  short with a story, a set, a lip-sync shot, sound and music, and credits,
+  shared safely.
+why_it_matters: >
+  Stop-motion is the most direct way for a young person to learn how
+  animation works, because every frame is a choice made by hand. It teaches
+  patience, planning, timing and storytelling, and it leads into animation,
+  filmmaking, model making and design.
+scope: >
+  Stop-motion animation with a phone or tablet app (for example Stop Motion
+  Studio) or a camera: how still pictures make movement, a stable rig and fixed
+  camera, steady lighting, onion skin, frames per second and holding frames,
+  moving objects, then clay puppets on wire armatures and jointed paper
+  cutouts, timing and spacing, squash and stretch and the other classic
+  principles a first animator uses, a looping walk or hop, acted video
+  reference, shot sizes and storyboards, small sets and props, recorded voices
+  and sound effects, replacement mouths and a short lip-sync shot, simple
+  editing and titles, music and sound that the learner made or may use, a
+  short with a beginning, middle and end, credits and sharing safely.
+  Hand-drawn, digital 2D and 3D computer animation, animatics and work in a
+  second technique belong to the Animation field ladder; live-action shooting,
+  camera movement and fuller editing to Filmmaking and Video Editing; building
+  detailed models and miniatures to their own ladders. This ladder counts
+  toward Animation rung 10 and Filmmaking rung 20. Its top rung also meets
+  every can-do of Animation 15, 20 and 25 except one (animation-15-hands-2, a
+  timed scene in Scratch or ScratchJr), which a learner climbs on the field
+  ladder.
+rungs:
+  - slug: first-frames
+    name: First Frames
+  - slug: steady-rig
+    name: Steady Rig
+  - slug: puppets-and-motion
+    name: Puppets and Motion
+  - slug: scenes-and-sound
+    name: Scenes and Sound
+  - slug: finished-short
+    name: Finished Short
+counts_toward:
+  - ladder: animation
+    rung: 10
+  - ladder: filmmaking
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [animation, filmmaking]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Animation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/animation/
+    used_for: youth source; Scouting America's Animation merit badge asks for a chosen set of the classic principles explained, projects in two techniques chosen with a counselor, animation in everyday life and careers. It informed rungs 3 and 5 (cited, never copied). Animation places the badge at its rung 30, above this ladder, because it asks for two techniques; it is listed here as a program, not as a credential.
+  - title: Animation field ladder, rungs 0 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/animation/
+    used_for: counts_toward; every can-do of Animation 0, 5 and 10 is met by a can-do here, and every can-do of 15, 20 and 25 except animation-15-hands-2 (Scratch or ScratchJr)
+  - title: Filmmaking field ladder, rungs 0 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/filmmaking/
+    used_for: counts_toward; every can-do of Filmmaking 0, 10 and 20 is met by a can-do here, and rung 30 is not (tripod pan, rule of thirds and camera angles)
+  - title: Stop Motion (Susannah Shaw)
+    publisher: Taylor & Francis (Focal Press), catalogue record, Open Library
+    url: https://openlibrary.org/books/OL34595069M
+    used_for: model animation craft (armatures, puppets, sets, lighting, replacement mouths) at rungs 2 to 5; cited, never copied
+  - title: Learn how to animate at home
+    publisher: British Film Institute (BFI)
+    url: https://www.bfi.org.uk/join-filmmaking-activities-children-young-people/learn-how-animate-home
+    used_for: video tutorials on stop-motion with a phone or tablet for young learners, rungs 1 and 2
+  - title: 4-H Video and Filmmaking project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-video-and-filmmaking-project
+    used_for: a youth program that includes stop-motion and judged fair exhibits, rungs 1 to 5 (reused from Animation)
+  - title: The Animator's Survival Kit (Richard Williams)
+    publisher: Faber and Faber (catalogue record, WorldCat)
+    url: https://search.worldcat.org/title/The-animator's-survival-kit/oclc/56213921
+    used_for: timing and spacing, walks and hops, and dialogue at rungs 2 to 5; cited, never copied (reused from Animation)
+  - title: About the Creative Commons licenses
+    publisher: Creative Commons
+    url: https://creativecommons.org/share-your-work/cclicenses/
+    used_for: music and sound the learner may use, and how to credit it, rungs 4 and 5
+  - title: Copyright and Artificial Intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: the automation check at rung 5 (human authorship and AI-generated material)
+license: CC-BY-4.0
