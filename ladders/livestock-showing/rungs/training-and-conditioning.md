@@ -6,7 +6,7 @@ title: Training and Conditioning
 can_dos:
   - id: livestock-showing-3-head-1
     facet: head
-    text: "Can compare how a ruminant (a steer, lamb or goat), a pig and a rabbit or chicken digest feed, name the six classes of nutrients, and find the crude protein, fat and fibre on their project feed's tag and say what the feed is for."
+    text: "Can compare how a ruminant (a steer, lamb or goat), a pig, a chicken and a rabbit digest feed and why each needs a different diet, name the six classes of nutrients and what each does in the body, and find the crude protein, fat and fibre on their project feed's tag."
     mentor_check: "Hand them the feed tag and ask what the animal is getting and why a pig and a lamb eat different rations."
   - id: livestock-showing-3-head-2
     facet: head
@@ -36,7 +36,7 @@ next:
     rung: fitting-and-showmanship
 safety:
   - can_do: livestock-showing-3-hands-1
-    why: "Halter breaking a green calf, a strong pig or any animal that has not been handled is started by an experienced adult; the learner works only with calm, halter-trained or driven animals, with the adult beside them, until they meet Livestock and Ranching rung 35, as that ladder's Safety Gate sets out. The lead is never wrapped around a hand or body, the learner wears sturdy closed boots, and a gate they can get through stays within reach. Breeding bulls, boars, rams and bucks are handled by adults."
+    why: "Halter breaking a green calf, a strong pig or any animal that has not been handled is started by an experienced adult; the learner works only with calm, halter-trained or driven animals, with the adult beside them, until they meet Livestock and Ranching rung 35, as that ladder's Safety Gate sets out. The lead is never wrapped around a hand or body, the learner wears sturdy closed boots, and a gate they can get through stays within reach. Breeding bulls, boars, rams and bucks are handled by adults; where a show's rules let a learner show a young breeding male, the learner trains it only with an adult beside them."
   - can_do: livestock-showing-3-hands-2
     why: "An adult or the animal's experienced owner moves any large animal onto the scale. Feed changes are made with the adult and, where needed, the veterinarian or a feed advisor. The learner gives no medicine, supplement or drug unless an adult has decided it with the veterinarian and records it."
   - can_do: livestock-showing-3-hands-3
@@ -67,7 +67,7 @@ The learner gets the animal ready for the ring at home. They know what it eats a
 
 ## What it looks like
 
-Each evening after school the learner walks their wether up and down the drive, stops him, sets his feet square and rewards a calm stand, while a parent stands nearby. On Saturdays they weigh him, write the weight in the record book and work out his gain for the fortnight. When the gain slows they read the feed tag with their 4-H leader and agree a small change. On a hot afternoon they move the session to the evening and rinse him in the shade.
+Each evening after school the learner walks their wether up and down the drive, stops him, sets his feet square and rewards a calm stand, while a parent stands nearby. On Saturdays they weigh him, write the weight in the record book and work out his gain since the last weigh-in. When the gain slows they read the feed tag with their 4-H leader and agree on a small change. On a hot afternoon they move the session to the evening and rinse him in the shade.
 
 ## Evidence
 
@@ -79,4 +79,4 @@ Trains only the week before the fair, wraps the lead around a hand, jerks or hit
 
 ## Safety
 
-An experienced adult starts halter breaking any green animal and stays beside the learner with large animals until the learner meets Livestock and Ranching rung 35. The learner never wraps a lead around a hand, keeps an exit within reach, and leaves breeding males to adults. Heat, fans and feed changes are managed with the adult, and the learner gives no medicine.
+An experienced adult starts halter breaking any green animal and stays beside the learner with large animals until the learner meets Livestock and Ranching rung 35. The learner never wraps a lead around a hand, keeps an exit within reach, and leaves breeding males to adults, working a young breeding male for a show only with an adult beside them. Heat, fans and feed changes are managed with the adult, and the learner gives no medicine.

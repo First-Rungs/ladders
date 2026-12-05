@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "Watch a fair or practice showmanship class, or act as the judge in a club practice and ask two questions."
   - id: livestock-showing-4-hands-3
     facet: hands
-    text: "Can follow the fair's biosecurity and heat plan for their animal: clean equipment of their own, no sharing water buckets with other farms, a daily health check, and shade, water and fans in hot weather."
+    text: "Can follow the fair's biosecurity and heat plan for their animal: clean equipment of their own, no sharing water buckets with other farms, a daily health check, shade, water and fans in hot weather, and telling the adult at once when the animal pants hard, drools or stops eating."
     mentor_check: "Walk their stall with them and ask what they check each morning and what they do on a hot afternoon."
   - id: livestock-showing-4-heart-1
     facet: heart
@@ -61,6 +61,10 @@ ways_to_learn:
   - kind: website
     title: "National Code of Show Ring Ethics, as printed by Nebraska Extension (International Association of Fairs and Expositions)"
     url: https://extension.unl.edu/statewide/boone-nance/boone-county-premium-list-2026/live-animals/national-code-show-ring-ethics/
+    sponsor: false
+  - kind: article
+    title: "Animal welfare at the fair: Heat stress (Michigan State University Extension)"
+    url: https://www.canr.msu.edu/news/animal-welfare-at-the-fair-heat-stress
     sponsor: false
 ---
 
