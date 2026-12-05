@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sat 5 Dec 2026 — Coordinator (jordan@patrolfamily.com account): conduct mailbox done; roadmap proposed
+- Jordan created conduct@firstrungs.org and confirmed it delivers (forwards to his personal inbox). FOR-JORDAN item closed.
+- Proposed `ops/ROADMAP.md` (four phases: clear the decks, ready to announce, first adopter, beyond Draft). Waiting on Jordan's approval; not ruled.
+- needs review: this pull request (opened from a session without a review subagent; do not merge until reviewed and Jordan approves the roadmap).
+- Web use: none.
 ## Sat 5 Dec 2026 — Ladder Factory: Cybersecurity 1.0.0, PASS WITH FIXES (PR #112)
 - Queue item 61. Authored field ladder, eleven rungs by tens, 51 can-dos. 0 keeps a password private and brings strange messages to a parent; 10 everyday defences; CyberPatriot, picoCTF and GenCyber through the lower and middle rungs; 40 ISC2 Certified in Cybersecurity and traffic capture on the learner's own network only; 50 CompTIA Security+ or a strong national CyberPatriot or picoCTF competitor; 60 responsible disclosure; 80 OSCP; 100 master's depth (CMU MSIS, JHU MSSI, NICE Framework, CSEC2017, NCAE-C), CISSP mapped with ISC2's experience rule (a learner at 100 usually holds Associate of ISC2). No attack techniques anywhere; every offensive can-do is an outcome on practice ranges, CTFs or written-authorized scope; entry alert triage reframed toward directing and judging automated detection. Icon `icons/cybersecurity.svg` (existing).
 - For Jordan: Safety Gate "Cybersecurity: one testing rule" shared with Artificial Intelligence rung 80 (recommend a; Independent Review agrees, slightly stricter for minors).
