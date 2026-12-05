@@ -16,3 +16,4 @@
 - Scouting America, Digital Technology merit badge: https://www.scouting.org/merit-badges/digital-technology (opened this run)
 - First Rungs, Web Development rungs 0 to 30 (in this repo)
 - Already cited and checked on the live Web Development ladder and reused here: MDN Curriculum and Learn pages, WCAG 2.2, Khan Academy HTML and CSS, Hour of Code, Web design in 4 minutes, W3C validator, Firefox DevTools docs, The Odin Project, freeCodeCamp.
+- Added in Independent Review (opened): MDN CSS styling basics module (https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics) and WebAIM Contrast Checker (https://webaim.org/resources/contrastchecker/), both on rung 3.

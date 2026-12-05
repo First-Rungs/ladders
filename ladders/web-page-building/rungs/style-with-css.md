@@ -31,11 +31,11 @@ credentials: []
 ways_to_learn:
 - kind: article
   title: CSS styling basics (MDN, Mozilla)
-  url: https://developer.mozilla.org/en-US/curriculum/
+  url: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
   sponsor: false
 - kind: tool
-  title: W3C Markup Validation Service
-  url: https://validator.w3.org/
+  title: Contrast Checker (WebAIM)
+  url: https://webaim.org/resources/contrastchecker/
   sponsor: false
 - kind: course
   title: Intro to HTML and CSS (Khan Academy)

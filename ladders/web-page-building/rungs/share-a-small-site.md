@@ -28,7 +28,9 @@ prerequisites:
 - ladder: web-page-building
   rung: style-with-css
 next: []
-safety: []
+safety:
+- can_do: web-page-building-4-heart-2
+  why: "Publishing puts the learner's work in public, where anyone can read it and contact details can be misused. While the learner is a minor, a parent or guardian and a mentor approve each page before it goes public, the site carries no full names, school, home location or photos of faces, comments and contact forms stay off or go to an adult's address, and the site is hosted on a service the parent has agreed to."
 credentials:
 - credential: Digital Technology merit badge
   issuer: Scouting America
@@ -72,7 +74,7 @@ Copies the styles into every page; guesses at CSS instead of inspecting; publish
 - `web-page-building-4-heart-2`: Look through the site together for anything private and ask who approved it.
 
 ## Safety
-Publishing a site is the parent's or caregiver's choice, with a mentor's check. Sites carry no real names, faces, school names, home areas or contact details of the learner or anyone else.
+- `web-page-building-4-heart-2`: Publishing puts the learner's work in public, where anyone can read it and contact details can be misused. While the learner is a minor, a parent or guardian and a mentor approve each page before it goes public, the site carries no full names, school, home location or photos of faces, comments and contact forms stay off or go to an adult's address, and the site is hosted on a service the parent has agreed to.
 
 ## Credentials
 - Digital Technology merit badge (Scouting America), about this rung.

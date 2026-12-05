@@ -41,6 +41,10 @@ ways_to_learn:
   title: Web design in 4 minutes (Jeremy Thomas)
   url: https://jgthms.com/web-design-in-4-minutes/
   sponsor: false
+- kind: tool
+  title: W3C Markup Validation Service
+  url: https://validator.w3.org/
+  sponsor: false
 ---
 
 ## Summary
