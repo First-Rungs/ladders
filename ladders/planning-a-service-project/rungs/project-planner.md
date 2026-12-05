@@ -34,7 +34,7 @@ safety:
   - can_do: planning-a-service-project-3-head-1
     why: Contact with adults outside the family goes through a parent or leader (in person with them, or on channels they can see), as in the Entrepreneurship entries; no door-to-door asking alone.
   - can_do: planning-a-service-project-3-hands-2
-    why: A qualified adult approves the safety plan before the project is announced and is on site for the whole project day. Any tool or task that has a Safety Gate on its own ladder (Carpentry 15 and 35 for power tools, Horticulture and Gardening 35 for garden power tools and products, Culinary Arts 15 for knives and heat) follows that gate. Work beside roads or traffic, in or near water, or off the ground is never planned by the learner alone: the qualified adult and the land manager or host organization decide whether it happens and under what rules, and any water work follows the Swimming and Aquatics pattern.
+    why: A qualified adult approves the safety plan before the project is announced and is on site for the whole project day. Any tool or task that has a Safety Gate on its own ladder (Carpentry 15 and 35 for power tools, Horticulture and Gardening 35 for garden power tools and products, Culinary Arts 15 for knives and heat) follows that gate. Work beside roads or traffic, in or near water, or off the ground is never planned by the learner alone; the qualified adult and the land manager or host organization decide whether it happens and under what rules, and any water work follows the Swimming and Aquatics pattern.
 credentials: []
 ways_to_learn:
   - kind: website
