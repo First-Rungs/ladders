@@ -29,6 +29,8 @@ next:
 safety:
 - can_do: computer-building-2-hands-1
   why: Opening a computer is done with an adult, unplugged and with static discharged; the power supply, monitors and anything marked high voltage stay closed because they can hold a dangerous charge even unplugged.
+- can_do: computer-building-2-hands-2
+  why: Cables are traced only inside a computer that is unplugged and opened with an adult, without reaching into the power supply.
 credentials: []
 ways_to_learn:
 - kind: course

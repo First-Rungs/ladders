@@ -6,8 +6,8 @@ title: Build and Set Up
 can_dos:
 - id: computer-building-4-head-1
   facet: head
-  text: Can follow the steps to fix a computer that will not start, such as reseating memory, checking power cables and reading the motherboard's signals.
-  mentor_check: Disconnect a cable before the first start and watch them find it.
+  text: Can follow the steps to fix a computer that will not start, such as reseating memory, checking power cables and reading the motherboard's beep codes or warning lights.
+  mentor_check: With the power off, loosen one cable or memory stick and watch them find the fault.
 - id: computer-building-4-hands-1
   facet: hands
   text: Can assemble a computer from parts, start it, install an operating system and drivers, and get every part working.
@@ -56,7 +56,7 @@ The working computer, its parts list, the setup steps and a restored file from i
 Bends processor pins or forces connectors; stops when the screen first lights up; skips drivers, updates or backups.
 
 ## How a mentor checks it
-- `computer-building-4-head-1`: Disconnect a cable before the first start and watch them find it.
+- `computer-building-4-head-1`: With the power off, loosen one cable or memory stick and watch them find the fault.
 - `computer-building-4-hands-1`: Watch the assembly and the first start, and check the device list after.
 - `computer-building-4-hands-2`: Ask them to restore one file from the backup.
 - `computer-building-4-heart-1`: Watch how they handle the processor and what they do when stuck.
