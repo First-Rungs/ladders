@@ -1,0 +1,101 @@
+id: rock-climbing-basics
+name: Rock Climbing Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: climbing
+summary: >
+  Climbing safely from a first visit to a climbing gym, through bouldering,
+  top-rope climbing, tying in and partner checks, to belaying a partner after
+  a belay check and a first outdoor top-rope day with a certified instructor,
+  taking good care of the crag.
+why_it_matters: >
+  Climbing asks a young person to check every time, to trust a partner and be
+  trusted back, and to say when they are scared or unsure. The same habits of
+  care and honest judgment carry into every field that has real risk in it.
+scope: >
+  A taster of rock climbing: gym rules and orientation, gear, harness and
+  helmet, bouldering with matting and spotting, top-rope climbing and being
+  lowered, the climbing calls, tying in with the knot an instructor teaches,
+  partner checks, basic footwork, top-rope belaying after a belay check, and a
+  first outdoor top-rope day run by a certified instructor, with crag
+  etiquette and stewardship. First Rungs never teaches knots, belaying or
+  other rope procedures; each is learned from a qualified instructor and
+  checked by a certified instructor or trained gym staff, and can-dos say what
+  the learner can do and who checks it. Lead climbing, lead belaying, building
+  or cleaning anchors, rappelling except on a system an instructor rigged and
+  supervises, trad climbing, multi-pitch climbing, rescue and instructing
+  belong to the Climbing field ladder (rung 35 and up). The top rung meets
+  Climbing rung 30.
+rungs:
+  - slug: first-gym-visit
+    name: First Gym Visit
+  - slug: top-rope-and-bouldering
+    name: Top Rope and Bouldering
+  - slug: tie-in-and-partner-check
+    name: Tie-In and Partner Check
+  - slug: belay-check
+    name: Belay Check
+  - slug: first-outdoor-day
+    name: First Outdoor Day
+counts_toward:
+  - ladder: climbing
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid]
+  feeds: [climbing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Climbing merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/climbing/
+    note: About this rung (first aid for climbers, Leave No Trace, gear and ratings, the three styles, site safety, signals, rope care, knots, belaying, climbing and rappelling under qualified supervision). Matches the Climbing field ladder's placement at rung 30. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Climbing merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/climbing/
+    used_for: the topics of rungs 2 to 5 (gear, signals, knots, belaying, rope care, grades and styles, site safety, Leave No Trace, climbing and rappelling under qualified supervision); topics cited, never copied (reused from the live Climbing ladder)
+  - title: Safety moment, climbing
+    publisher: Scouting America
+    url: https://www.scouting.org/health-and-safety/safety-moments/climbing
+    used_for: safety entries at rungs 3 to 5 (Climb On Safely, a supervising adult, qualified instructors, fitted helmets, checking every connection; reused from the live Climbing ladder)
+  - title: Industry Practices (Third Edition, contents page)
+    publisher: Climbing Wall Association
+    url: https://www.cwapro.org/industry-practices
+    used_for: the steps a gym takes with new climbers (facility orientation, bouldering orientation for novices, auto-belay orientation, top-rope belay test, minors and adult supervision) at rungs 1 to 4; section titles only, the document itself is sold
+  - title: Climbing Wall Instructor Certification Standards
+    publisher: Climbing Wall Association
+    url: https://assets.noviams.com/novi-file-uploads/cwa/pdfs-and-documents/Certifications/CWI_Certification_Standard-2c0763bc.pdf
+    used_for: who gives orientations and top-rope belay checks (Levels 1 and 2), named in the belay Safety Gate at rung 4 (reused from the live Climbing ladder)
+  - title: Climbing Wall Instructor program
+    publisher: American Mountain Guides Association
+    url: https://amga.com/climbing-wall-instructor/
+    used_for: who teaches and checks top-rope skills and belaying on artificial walls (rung 4)
+  - title: Single Pitch Instructor program
+    publisher: American Mountain Guides Association
+    url: https://amga.com/single-pitch-instructor/
+    used_for: the certified instructor who runs the first outdoor top-rope day and sets every anchor (rung 5)
+  - title: Indoor (Gym) Climbing Basics
+    publisher: REI Co-op
+    url: https://www.rei.com/learn/expert-advice/indoor-climbing.html
+    used_for: gear a gym provides or rents and the kinds of top-rope belayer (staff, auto-belay, a cleared partner) at rungs 1 and 2
+  - title: How to Get Started Bouldering
+    publisher: REI Co-op
+    url: https://www.rei.com/learn/expert-advice/bouldering.html
+    used_for: spotting (protecting head and shoulders, not catching), matting and the V grades at rungs 2 and 3
+  - title: "Gym to Crag: Learning to Climb Outdoors"
+    publisher: REI Co-op
+    url: https://www.rei.com/learn/expert-advice/learning-climb-outdoors
+    used_for: a certified guide or experienced instructor for the first outdoor days, not borrowing safety gear of unknown history, and crag ethics (rung 5)
+  - title: The Climber's Pact
+    publisher: Access Fund
+    url: https://www.accessfund.org/get-involved/the-climbers-pact
+    used_for: stewardship and etiquette can-dos at rung 5 (trails, durable surfaces, chalk and tick marks, closures, sharing the crag)
+license: CC-BY-4.0
