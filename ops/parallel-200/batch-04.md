@@ -7,7 +7,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `animal-training-and-care` Animal Training and Care (field, authored; Outdoors; parent of: pet-care, dog-care; youth sources: merit badge: Dog Care; merit badge: Pets; 4-H: Animals: Companions) · merged: [PR #131](https://github.com/First-Rungs/ladders/pull/131), review: PASS WITH FIXES
-2. [~] `pet-care` Pet Care (skill, authored; Outdoors; counts toward: veterinary-medicine, animal-training-and-care (this batch); youth sources: merit badge: Pets)
+2. [x] `pet-care` Pet Care (skill, authored; Outdoors; counts toward: veterinary-medicine, animal-training-and-care (this batch); youth sources: merit badge: Pets) · merged: [PR #140](https://github.com/First-Rungs/ladders/pull/140), review: PASS WITH FIXES
 3. [ ] `dog-care` Dog Care and Training (skill, authored; Outdoors; counts toward: animal-training-and-care (this batch); youth sources: merit badge: Dog Care; 4-H: Animals: Companions; **likely Safety Gate:** bites; unfamiliar dogs)
 4. [ ] `meal-planning` Meal Planning (skill, authored; Food & farming; counts toward: nutrition, culinary-arts; youth sources: merit badge: Cooking)
 5. [ ] `bread-baking` Bread Baking (skill, authored; Food & farming; counts toward: baking-and-pastry, culinary-arts; youth sources: 4-H: Foods)
@@ -50,4 +50,4 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 One line per ladder: id, PR, review verdict, web fetches used.
 
 - animal-training-and-care: PR #131, review PASS WITH FIXES, 25 web fetches (draft and review).
-- pet-care: PR pending, review pending, 6 web fetches (2 searches, 4 page fetches).
+- pet-care: PR #140, review PASS WITH FIXES, 16 web fetches (draft and review).
