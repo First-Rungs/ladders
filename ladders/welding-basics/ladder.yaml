@@ -1,0 +1,87 @@
+id: welding-basics
+name: Welding Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: welding
+summary: >
+  A first taste of welding that starts with no heat at all: what welding is
+  and where it is used, the hazards and protective gear, metals, joints and
+  welding symbols, cold metalwork and metal preparation, and then first beads
+  and simple joints on clean mild steel in a school or training shop with a
+  qualified welding instructor beside the learner.
+why_it_matters: >
+  Welds hold together bridges, trailers, bikes and buildings, and much welding
+  still needs a skilled person who can judge the work and keep the shop safe.
+  This short ladder lets a young person find out whether welding suits them,
+  and learn its safety habits, long before they strike an arc.
+scope: >
+  Recognising welds and welding processes, hazards and first aid, protective
+  gear, metal shapes, the five basic joints and four positions, basic welding
+  symbols and simple shop drawings, cold metalwork (measuring, marking, hand
+  sawing, filing, drilling, bolting), metal preparation with an angle grinder,
+  drill press and band saw under the Welding rung 25 gate, station set-up and
+  fit-up, and first beads and flat T and butt joints with one process (stick
+  or MIG) under the Welding rung 35 gate. Rungs 1 to 4 involve no heat. Only
+  clean mild steel is welded; no galvanized, painted, coated or stainless
+  metal and no containers. While the learner is a minor there is no welding
+  or cutting at home. Oxy-fuel and plasma cutting, TIG and flux-core, other
+  positions, codes, testing and qualification belong to the Welding field
+  ladder; blacksmithing and art metalwork are their own ladders.
+rungs:
+  - slug: where-welding-is
+    name: Where Welding Is
+  - slug: safety-and-gear
+    name: Safety and Gear
+  - slug: metal-joints-and-symbols
+    name: Metal, Joints and Symbols
+  - slug: cold-metalwork-and-prep
+    name: Cold Metalwork and Metal Prep
+  - slug: first-beads-and-joints
+    name: First Beads and Joints
+counts_toward:
+  - ladder: welding
+    rung: 35
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - welding
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Welding merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/welding/
+    note: About the top rung (First Beads and Joints), when the welding is done in a school or training shop with a qualified welding instructor beside the learner, as that rung's gate asks; the same placement as Welding rung 35. The rung number here is the skill rung's order. Readiness, not requirement. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Welding merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/welding/
+    used_for: the youth-program sequence behind rungs 2 to 5 (hazards and first aid, protective gear and equipment care, how welding makes heat, set-up approved before welding, beads and simple joints); cited by title and topic only, no wording reused
+  - title: Welding field ladder, rungs 0 to 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/welding/
+    used_for: every can-do here maps to a Welding can-do at rungs 0 to 35, so the top rung counts toward Welding rung 35; the gates at rungs 4 and 5 match Welding rungs 25 and 35 word for word in substance
+  - title: SENSE welding education standards
+    publisher: American Welding Society
+    url: https://www.aws.org/educators/sense/
+    used_for: entry welder topics (safety, drawings and symbols, set-up) that sit just above this ladder
+  - title: Welding, Cutting and Brazing safety topic
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/welding-cutting-brazing
+    used_for: Safety entries (fumes and gases, fire)
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes in Safety (power-driven metal-forming machines and power saws, including band saws and abrasive cutting discs)
+  - title: Careers in Welding
+    publisher: American Welding Society Foundation
+    url: https://careersinwelding.com/
+    used_for: where welding is used and the careers named at rung 1
+license: CC-BY-4.0
