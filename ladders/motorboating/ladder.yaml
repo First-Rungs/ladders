@@ -1,0 +1,78 @@
+id: motorboating
+name: Motorboating
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: seamanship-and-boating
+summary: >
+  Riding, crewing and then running a small outboard boat safely, from passenger rules and the parts of the boat, through helping the crew, to the state boater education card and a first supervised run with a qualified adult aboard.
+why_it_matters: >
+  A small powerboat teaches care for everyone aboard and respect for water, weather and other boaters. Learned in order, in a life jacket, with a recognised boating course and a qualified adult, it is a sound first step toward running a boat and toward the wider boating field.
+scope: >
+  Small outboard boats on calm, sheltered water in daylight, as taught in state-approved boater education courses and supervised outings. The learner never drives a boat that tows a rider; towed sports and later operating belong to the Seamanship and Boating field ladder and to Water Skiing and Wakeboarding. State law decides who may run which boat; this ladder names no ages and always sends the learner to the state boating agency. Fueling is done by adults only. Rescue, heavy weather and engine repair are never taught here; each is learned in a certifying course and judged by its instructor. Sailing belongs to Sailing, paddling to Paddlesports, swimming and rescue to Swimming, Aquatics and Lifesaving.
+rungs:
+- slug: passenger-and-boat-parts
+  name: Passenger and Boat Parts
+- slug: helping-crew
+  name: Helping Crew
+- slug: boater-education-card
+  name: Boater Education Card
+- slug: run-a-small-outboard
+  name: Run a Small Outboard Under Supervision
+counts_toward:
+- ladder: seamanship-and-boating
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  feeds:
+  - seamanship-and-boating
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: State boater education card, earned through a NASBLA-approved course
+  issuer: State boating agency
+  rung: 3
+  url: https://www.nasbla.org/education/taking-a-boat-course
+  note: Reused from the live Seamanship and Boating ladder (NASBLA page opened again in drafting; it points to each state's own education page). The NASBLA course approval page (opened in drafting) says approved courses must meet the ANSI/NASBLA Basic Boating Knowledge Standards. A state page (Texas Parks and Wildlife, opened) shows a state that requires a certification for some operators and accepts approved online or classroom courses; each state sets its own rule, and no ages are given here. A proposal until the state agency, NASBLA or a maintainer confirms it.
+- credential: Motorboating merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/motorboating/
+  note: Opened in drafting. Topics include safety afloat, the swimmer test, hazards, personal flotation devices, engines and fuel, laws, weather, boat handling, anchoring, docking and knots. The badge needs the swimmer test before boat handling, so it evidences rung 4. A proposal until Scouting America or a maintainer confirms it.
+- credential: Swimmer classification (Scouting America swimmer test)
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/cub-scout-activities/swimmers-test
+  note: Reused unchanged from the live Seamanship and Boating ladder. A proposal until Scouting America or a maintainer confirms it.
+sources:
+- title: Take a boating safety course
+  publisher: NASBLA
+  url: https://www.nasbla.org/education/taking-a-boat-course
+  used_for: rung 3 (finding the state's course and card; cited, never copied)
+- title: NASBLA course approval
+  publisher: NASBLA
+  url: https://www.nasbla.org/education/nasbla-course-approval
+  used_for: rung 3 (what an approved course means)
+- title: Boating safety courses
+  publisher: U.S. Coast Guard Boating Safety
+  url: https://uscgboating.org/recreational-boaters/boating-safety-courses.php
+  used_for: "rungs 1 to 4 (who offers courses, from the Coast Guard Auxiliary and Power Squadrons to state agencies and private providers)"
+- title: Motorboating merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/motorboating/
+  used_for: topics of rungs 2 to 4 (cited, never copied)
+- title: Boater education certification
+  publisher: Texas Parks and Wildlife Department
+  url: https://tpwd.texas.gov/education/boater-education
+  used_for: rung 3 (an example of a state's course and card)
+- title: Wearing your life jacket
+  publisher: U.S. Coast Guard Boating Safety
+  url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+  used_for: the life jacket line on every rung
+license: CC-BY-4.0
