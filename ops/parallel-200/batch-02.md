@@ -22,9 +22,9 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `rock-climbing-basics` Rock Climbing Basics (skill, authored; Athletics; counts toward: climbing; youth sources: merit badge: Climbing; **likely Safety Gate:** belay and anchor checks (Climbing pattern)) · PR https://github.com/First-Rungs/ladders/pull/243 · review: PASS WITH FIXES
 15. [x] `terrain-park` Terrain Park Riding (skill, authored; Athletics; counts toward: skiing-field, snowboarding-field; youth sources: merit badge: Snow Sports; **likely Safety Gate:** jumps and rails (Skiing/Snowboarding pattern)) · PR https://github.com/First-Rungs/ladders/pull/255 · review: PASS WITH FIXES
 16. [x] `fitness-and-strength` Fitness and Strength Training (field, authored; Athletics; parent of: strength-training; youth sources: merit badge: Personal Fitness; 4-H: Health and Wellness) · PR https://github.com/First-Rungs/ladders/pull/261 · review: PASS WITH FIXES
-17. [ ] `strength-training` Strength Training (skill, authored; Athletics; counts toward: fitness-and-strength (this batch); youth sources: merit badge: Personal Fitness; **likely Safety Gate:** loaded lifts with a qualified coach)
+17. [x] `strength-training` Strength Training (skill, authored; Athletics; counts toward: fitness-and-strength (this batch); youth sources: merit badge: Personal Fitness; **likely Safety Gate:** loaded lifts with a qualified coach) · PR https://github.com/First-Rungs/ladders/pull/276 · review: PASS WITH FIXES
 18. [x] `figure-skating` Skating (field, reference; Athletics; parent of: ice-skating; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Skating) · PR https://github.com/First-Rungs/ladders/pull/264 · review: PASS WITH FIXES
-19. [ ] `ice-skating` Ice Skating (skill, authored; Athletics; counts toward: figure-skating (this batch); youth sources: merit badge: Skating)
+19. [x] `ice-skating` Ice Skating (skill, authored; Athletics; counts toward: figure-skating (this batch); youth sources: merit badge: Skating) · PR https://github.com/First-Rungs/ladders/pull/282 · review: PASS WITH FIXES
 20. [x] `planning-a-service-project` Planning a Service Project (skill, authored; Leadership & service; counts toward: leadership; youth sources: 4-H: Service) · PR https://github.com/First-Rungs/ladders/pull/272 · review: PASS WITH FIXES
 
 ## Held for Jordan
@@ -92,6 +92,10 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `planning-a-service-project`: add to `feeds` on leadership; when nonprofit-and-community-service is drafted, add a second `counts_toward` (likely rung 10 to 20); institutions.csv candidates: Youth Service America, National Youth Leadership Council. Tooling note: tools/check.mjs does not scan ways_to_learn link titles for voice words.
 
+- `strength-training`: add to `feeds` on fitness-and-strength; ICON-MAP row `strength-training,fitness-and-strength`; institutions.csv candidate: National Youth Sports Health and Safety Institute.
+
+- `ice-skating`: add to `feeds` on figure-skating; ICON-MAP row `ice-skating,figure-skating`; confirm the Skating merit badge's ice option text before promotion.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -131,3 +135,7 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `figure-skating`: PR #264, PASS WITH FIXES, 10 web fetches drafting plus 8 in review; gate held (jumps, spins, lifts)
 
 - `planning-a-service-project`: PR #272, PASS WITH FIXES, 6 web fetches drafting plus 3 in review; no gate
+
+- `strength-training`: PR #276, PASS WITH FIXES, 6 web fetches drafting plus 3 in review; no gate
+
+- `ice-skating`: PR #282, PASS WITH FIXES, 5 web fetches drafting plus 5 in review; no gate

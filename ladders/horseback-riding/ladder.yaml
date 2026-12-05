@@ -1,0 +1,123 @@
+id: horseback-riding
+name: Horseback Riding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: equestrian
+summary: >
+  Riding a school horse safely and with growing control, from a first ride on
+  a lead line in a certified riding helmet, through tacking up, mounting,
+  position, aids and steering at the walk, to trot and canter in lessons, the
+  emergency dismount and one-rein stop, and a first guided trail ride.
+why_it_matters: >
+  Riding asks a young person to stay calm, think ahead and communicate with a
+  large animal that has its own mind. Learned in order, with a certified
+  instructor and a suitable horse, it builds balance, steadiness and care, and
+  it opens the way into every horse sport and horse career.
+scope: >
+  Learning to ride in lessons at a riding school or club, in English or
+  Western tack, on a school horse the instructor chooses: helmet and boots,
+  tacking up, mounting and dismounting, position, the aids, steering, walk,
+  trot and canter in an enclosed arena, the emergency dismount and one-rein
+  stop practised at the walk, arena and trail etiquette, and a guided trail
+  ride at the walk. It counts toward rung 20 of the Equestrian field ladder,
+  whose rung 10 Safety Gate (certified ASTM/SEI riding helmet, boots with a
+  heel, certified instructor, school horse, lead or longe line for first
+  rides) applies to every mounted can-do here. Riding beyond the walk stays in
+  lessons with a certified instructor. Horse health, vital signs, care
+  records, horse projects, showing, jumping, ground handling without an adult
+  beside the learner and training horses belong to the Equestrian ladder;
+  veterinary care belongs to Veterinary Medicine. This ladder names what a
+  learner can do and never teaches a riding or emergency technique; each one
+  is learned from a certified instructor.
+rungs:
+  - slug: first-ride
+    name: First Ride
+  - slug: walk-and-steer
+    name: Walk and Steer
+  - slug: trot-with-balance
+    name: Trot with Balance
+  - slug: canter-in-lessons
+    name: Canter in Lessons
+  - slug: first-trail-ride
+    name: First Trail Ride
+counts_toward:
+  - ladder: equestrian
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [equestrian]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: USPC D-1 certification
+    issuer: United States Pony Clubs
+    rung: 1
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: Local, no-fail level in horse management and riding. Equestrian places it at rung 10, about this ladder's first rung. Pony Club members only. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: USPC D-2 certification
+    issuer: United States Pony Clubs
+    rung: 3
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: Equestrian places it at rung 20. About this ladder's third rung. A proposal until a maintainer confirms it.
+  - credential: 4-H horsemanship advancement, first level (state programs)
+    issuer: Land-grant university Extension (4-H)
+    rung: 3
+    url: https://4h.unl.edu/horsemanship-advancement
+    note: Many states run horsemanship advancement levels (Nebraska runs Levels I to IV; Pennsylvania 4-H runs a four-level Horsemanship Skills Program whose Level 1 rides walk and trot and Level 2 adds the canter or lope). The first level is about this rung; levels vary by state. Testing is through a 4-H horse project, and Nebraska tests on a horse the learner owns, leases or manages, so a learner riding only school horses may not be eligible. A proposal until a maintainer confirms it.
+  - credential: USPC D-3 certification (riding)
+    issuer: United States Pony Clubs
+    rung: 4
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: Includes the canter. Matches this ladder's fourth rung for riding only; its horse management part needs the Equestrian ladder's rung 25 care can-dos. A proposal until a maintainer confirms it.
+sources:
+  - title: Chart of learning (certification levels)
+    publisher: United States Pony Clubs
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    used_for: placing the D-1, D-2 and D-3 levels against rungs 1, 3 and 4 (mapping reused from the Equestrian ladder); cited, never copied
+  - title: CHA certifications
+    publisher: Certified Horsemanship Association
+    url: https://cha.horse/cha-certifications-2/
+    used_for: the certified instructors who teach first rides and lessons, and the instructor levels that teach walk and trot and then canter (rungs 1 to 4)
+  - title: "Certification: Day Ride Trail Guide (DRT)"
+    publisher: O*NET OnLine (US Department of Labor), listing the Certified Horsemanship Association
+    url: https://www.onetonline.org/link/certinfo/11900-A
+    used_for: the certified trail guides, working under a certified instructor trail guide or riding director, who lead guided trail rides (rung 5)
+  - title: Mounting, Dismounting, and Riding Horses Safely
+    publisher: Rutgers University, Equine Science Center
+    url: https://esc.rutgers.edu/fact_sheet/mounting-dismounting-and-riding-horses-safely/
+    used_for: checking the girth before and after mounting, mounting in an open area away from fences, riding in groups with spacing and a marked kicker, and caring for horse and tack after the ride (rungs 2 to 4); cited, never copied
+  - title: 4-H Horse Safety Program Overview
+    publisher: Pennsylvania 4-H, Penn State Extension
+    url: https://extension.psu.edu/programs/4-h/opportunities/projects/animal-science/horse/project-information/horse-safety-program/4-h-horse-safety-program-overview
+    used_for: youth horse safety awareness, a safety checklist and emergency contacts card for families, and a four-level horsemanship skills program (rungs 1 to 5)
+  - title: How Hard Is Your Head?
+    publisher: Penn State Extension
+    url: https://extension.psu.edu/how-hard-is-your-head
+    used_for: the certified riding helmet (ASTM/SEI), its fit, and replacing it after a fall (every rung)
+  - title: Horsemanship Advancement
+    publisher: Nebraska 4-H (University of Nebraska-Lincoln Extension)
+    url: https://4h.unl.edu/horsemanship-advancement
+    used_for: 4-H horsemanship advancement levels as a credential near rung 3
+  - title: Trail Riding Etiquette for Horse and Rider
+    publisher: Extension Horses (Cooperative Extension, horses.extension.org)
+    url: https://horses.extension.org/trail-riding-etiquette-for-horse-and-rider
+    used_for: spacing, passing with notice, the lead rider calling changes and hazards, and placing a horse that kicks at the back (rung 5); cited, never copied
+  - title: Safety Guidelines for Horseback Riding on the Trails
+    publisher: Extension Horses (University of Connecticut and University of Vermont Extension specialists)
+    url: https://horses.extension.org/safety-guidelines-for-horseback-riding-on-the-trails/
+    used_for: never riding alone, leaving the plan and return time with someone, staying on marked trails, heat, mud and water crossings (rung 5); cited, never copied
+  - title: Equestrian field ladder, rungs 10 to 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/equestrian/
+    used_for: the rung 10 Safety Gate reused on every mounted can-do, and the placement of walk (15), trot and daily care (20) and canter (25)
+  - title: Horsemanship merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/horsemanship/
+    used_for: source only, for youth riding and horse care topics; no wording reused, title never used as a ladder or rung name
+license: CC-BY-4.0
