@@ -6,7 +6,7 @@ title: Wall Run-Ups and a Short Line
 can_dos:
 - id: parkour-4-head-1
   facet: head
-  text: 'Can explain the rules for any practice outside the gym: ground level only, a parent or coach present, public ground or the owner''s permission, away from traffic and water, never on rooftops, ledges, scaffolding or closed property, and leave the place as it was found.'
+  text: 'Can explain the rules for any practice outside the gym: ground level only, a parent or coach present, public ground where the place''s rules allow it or the owner''s permission, away from traffic and water, never on rooftops, ledges, scaffolding or closed property, and leave the place as it was found.'
   mentor_check: Ask the learner to name each rule and to say whether a spot you describe passes them.
 - id: parkour-4-head-2
   facet: head
@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Show the learner two short parkour clips and ask which one, if either, belongs on this ladder and why.
 - id: parkour-4-hands-1
   facet: hands
-  text: Can run at a padded gym wall, step up it, catch the top, climb up to sit or stand, and climb or step down the coach's way without jumping down, once the coach agrees they are ready.
+  text: Can run at a padded gym wall, step up it, catch the top, climb up to sit on it, and climb or step down the coach's way without jumping down, once the coach agrees they are ready.
   mentor_check: Ask the coach whether the learner has done the wall run-up several times with control and has been cleared for it.
 - id: parkour-4-hands-2
   facet: hands
@@ -40,7 +40,7 @@ safety:
 - can_do: parkour-4-hands-1
   why: The wall run-up is a Safety Gate. It is learned only on a gym wall built for it, with mats at the base, under a qualified coach who teaches the progression and decides readiness; the learner climbs or steps down and never jumps down from the top. Never on a building, fence or outdoor wall.
 - can_do: parkour-4-head-1
-  why: Outdoor practice is a Safety Gate. It is only for skills the coach has cleared, at ground level, with a parent or coach present, on public ground or with the owner's permission, and away from traffic and water. Rooftops, ledges, scaffolding and closed or private property are never allowed.
+  why: Outdoor practice is a Safety Gate. It is only for skills the coach has cleared, at ground level, with a parent or coach present, on public ground where the place's rules allow it or with the owner's permission, and away from traffic and water. Rooftops, ledges, scaffolding and closed or private property are never allowed.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -89,10 +89,10 @@ Jumps down from the top of the wall; speeds up the line until moves get sloppy; 
 ## Safety
 
 - `parkour-4-hands-1`: The wall run-up is a Safety Gate. It is learned only on a gym wall built for it, with mats at the base, under a qualified coach who teaches the progression and decides readiness; the learner climbs or steps down and never jumps down from the top. Never on a building, fence or outdoor wall.
-- `parkour-4-head-1`: Outdoor practice is a Safety Gate. It is only for skills the coach has cleared, at ground level, with a parent or coach present, on public ground or with the owner's permission, and away from traffic and water. Rooftops, ledges, scaffolding and closed or private property are never allowed.
+- `parkour-4-head-1`: Outdoor practice is a Safety Gate. It is only for skills the coach has cleared, at ground level, with a parent or coach present, on public ground where the place's rules allow it or with the owner's permission, and away from traffic and water. Rooftops, ledges, scaffolding and closed or private property are never allowed.
 
-Parkour on this ladder starts in a coached gym or class, led by a qualified parkour or gymnastics coach (a parent or caregiver can ask the gym which coach certification its instructors hold, such as an ADAPT or WFPF-based certification listed through USA Parkour, and whether they are screened and trained in safeguarding). Every move stays at ground level: nothing the learner jumps from, lands on or balances on is higher than their knee, except the padded gym wall, under the coach. Heights, rooftops, ledges, scaffolding and drops are never part of this ladder. Flips and spins are outside it; they belong to a qualified coach in a gym under the Gymnastics ladder's rules. Clips are never filmed of others or posted without a parent's say. Nothing is learned from a video alone. Stop and tell the coach about any pain that lasts. After a blow to the head, stop for the day and return only when a health professional clears it.
+Parkour on this ladder starts in a coached gym or class, led by a qualified parkour or gymnastics coach (a parent or caregiver can ask the gym which coach certification its instructors hold, such as an ADAPT qualification or a WFPF-based instructor certification of the kind USA Parkour offers, and whether they are screened and trained in safeguarding). Every move stays at ground level: nothing the learner jumps from, lands on or balances on is higher than their knee, except the padded gym wall, under the coach. Heights, rooftops, ledges, scaffolding and drops are never part of this ladder. Flips and spins are outside it; they belong to a qualified coach in a gym under the Gymnastics ladder's rules. Clips are never filmed of others or posted without a parent's say. Nothing is learned from a video alone. Stop and tell the coach about any pain that lasts. After a blow to the head, stop for the day and return only when a health professional clears it.
 
 ## Credentials
 
-None at this rung. Parkour competition in the United States runs through USA Gymnastics, which lists parkour as one of its disciplines; that pathway is named here as a label only, as a next step with a coach.
+None at this rung. USA Gymnastics lists parkour as one of its disciplines, and its athletes compete in international parkour freestyle events; that pathway is named here as a label only, as a next step with a coach.
