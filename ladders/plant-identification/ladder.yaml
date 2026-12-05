@@ -1,0 +1,66 @@
+id: plant-identification
+name: Plant Identification
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Naming the plants where the learner lives, from telling a leaf from a flower and naming a few common plants to keying out a range of local plants by family and species, recording them for science, and treating every unknown plant as possibly poisonous.
+why_it_matters: Plants are everywhere and stay still, so a young person who learns to identify them learns to look closely, use a key, keep honest records and protect what grows. Apps now suggest a plant's name from a photo; the learner who can check that suggestion with a key, knows the dangerous look-alikes and never eats a plant on an app's word is the one botany, conservation and land care need.
+scope: 'Identifying wild and cultivated plants outdoors and at home: the parts of a plant and the features used to identify it (leaf arrangement, shape and edge, compound leaves, flower parts and their number, fruit type), a hand lens, picture keys, field guides and dichotomous keys, common local plant families, scientific names and plant databases, native, cultivated and invasive plants, how habitat and season change what grows, a plant journal, community science observations, plants that harm on touch, poisonous look-alikes, and collecting ethics. No rung teaches foraging or treats any wild plant as safe to eat. Growing plants, propagation and garden pest control belong to Horticulture and Gardening and the Gardening skill ladder; plant anatomy and physiology, specimens, vegetation survey and plant research belong to the Botany and Plant Science field ladder above it; trees as a managed resource belong to Forestry. The top rung meets every can-do of Botany and Plant Science rung 20. It does not count toward Wilderness Skills: even that ladder''s rung 0 asks for staying with a group on a trail, packing a daypack and knowing what to do when lost, which this ladder does not teach; plant identification supports wilderness travel (knowing poison ivy and poisonous look-alikes) without meeting any Wilderness Skills rung.'
+rungs:
+- slug: first-plants
+  name: First Plants
+- slug: leaves-flowers-and-a-hand-lens
+  name: Leaves, Flowers and a Hand Lens
+- slug: keys-and-families
+  name: Keys and Families
+- slug: local-plants-for-science
+  name: Local Plants for Science
+counts_toward:
+- ladder: botany-and-plant-science
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - botany-and-plant-science
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Plant Science merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/plant-science/
+  used_for: the youth range of plant study, including identifying native, cultivated and invasive plants near home (rungs 1 to 3); cited, never copied, and not mapped as a credential because most of it is growing and propagation, which Horticulture and Gardening maps
+- title: Go Botany
+  publisher: Native Plant Trust
+  url: https://gobotany.nativeplanttrust.org/
+  used_for: the step from a question-by-question simple key to a full dichotomous key through families, genera and species (rungs 2 and 3); a regional example of the keys every learner should find for their own area
+- title: Native Plants Database
+  publisher: Lady Bird Johnson Wildflower Center, The University of Texas at Austin
+  url: https://www.wildflower.org/plants/
+  used_for: searching native plants by family, state, habit, bloom time and colour and leaf arrangement (rungs 2 to 4)
+- title: PLANTS Database
+  publisher: USDA Natural Resources Conservation Service
+  url: https://plants.usda.gov/
+  used_for: scientific names, families and where each plant grows, native or introduced (rung 3)
+- title: iNaturalist
+  publisher: California Academy of Sciences and National Geographic Society
+  url: https://www.inaturalist.org/
+  used_for: community science observations and the automation check (rungs 2 and 4)
+- title: Extension Gardener Plant Toolbox
+  publisher: NC State Extension
+  url: https://plants.ces.ncsu.edu/
+  used_for: an Extension plant reference with photographs and a poisonous plants list, and its warning that listing a plant is not advice to eat it (rungs 1 and 2)
+- title: 4-H Plant Science project
+  publisher: University of Minnesota Extension
+  url: https://extension.umn.edu/4-h-projects/4-h-plant-science-project
+  used_for: a youth plant project as a way to learn; every state's land-grant Extension runs 4-H plant projects
+- title: Poisonous and non-poisonous plants
+  publisher: National Capital Poison Center
+  url: https://www.poison.org/articles/plant
+  used_for: eat no wild plant unless certain, the hemlock and wild carrot deaths, rashes and smoke from poison ivy, oak and sumac, and calling the poison center (safety entries on every rung)
+license: CC-BY-4.0
