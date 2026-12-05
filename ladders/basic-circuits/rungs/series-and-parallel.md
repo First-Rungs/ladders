@@ -18,8 +18,8 @@ can_dos:
     mentor_check: Watch them build all four circuits and test each switch.
   - id: basic-circuits-2-hands-2
     facet: hands
-    text: Can build a circuit on a solderless breadboard from a battery pack, an LED with its resistor, the LED's legs the right way round, and a buzzer or small motor, working from a hand-drawn picture.
-    mentor_check: Give them a hand-drawn circuit and watch them place each part on the breadboard and make it work.
+    text: Can build a circuit on a solderless breadboard from a battery pack, an LED with its resistor, the LED's legs the right way round, and a buzzer or small motor, working from a hand-drawn picture, and say why the LED needs its resistor.
+    mentor_check: Give them a hand-drawn circuit, watch them place each part on the breadboard and make it work, then ask what the resistor is for.
   - id: basic-circuits-2-heart-1
     facet: heart
     text: Can unhook the battery straight away when a wire, cell or part gets warm, and tell an adult before trying again.
@@ -74,7 +74,7 @@ Builds first and explains afterwards; puts an LED in without a resistor; cannot 
 - `basic-circuits-2-head-1`: Ask for predictions on five objects, then watch the tests.
 - `basic-circuits-2-head-2`: Ask for both predictions before the build and compare.
 - `basic-circuits-2-hands-1`: Watch the series, parallel and two two-switch circuits.
-- `basic-circuits-2-hands-2`: Watch a breadboard build from a hand-drawn picture.
+- `basic-circuits-2-hands-2`: Watch a breadboard build from a hand-drawn picture and ask what the resistor does.
 - `basic-circuits-2-heart-1`: Ask about the last warm wire and watch during a build.
 
 ## Safety

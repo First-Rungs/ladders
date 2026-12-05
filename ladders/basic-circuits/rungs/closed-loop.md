@@ -32,7 +32,7 @@ safety:
   - can_do: basic-circuits-1-hands-1
     why: Only AA or AAA cells in a holder, or a kit's own battery box, never a wall outlet or a plug-in power supply. A wire joined straight across a battery gets hot, so every circuit has a part in the loop.
   - can_do: basic-circuits-1-heart-1
-    why: Coin and button batteries can cause severe internal burns within hours if swallowed, and small children swallow them. Adults keep spares and used ones out of reach. If one may have been swallowed, call Poison Control or go to an emergency room at once.
+    why: A swallowed coin or button battery that sticks in the throat can cause severe damage in as little as two hours, and small children swallow them. Adults keep spares and used ones out of reach. If one may have been swallowed, call Poison Control or go to an emergency room at once, and do not make the person vomit.
 credentials: []
 ways_to_learn:
   - kind: tool

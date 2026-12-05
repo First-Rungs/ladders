@@ -56,12 +56,12 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 4
     url: https://www.scouting.org/merit-badges/electricity/
-    note: Partial overlap only. The badge's electromagnet, current types, battery and bell, terms and hands-on projects sit across rungs 2 to 4; its home safety inspection, emergency response, breakers, room diagram, meter and bill, and career parts belong to Electrical Trade rungs 0 to 30. Finishing this ladder does not earn the badge. A proposal until a maintainer confirms it.
+    note: Partial overlap only. The badge's electromagnet, current types, terms and hands-on projects (a switch circuit, a motor, series and parallel) sit across rungs 1 to 4; its battery and electric bell drawing is not covered; its home safety inspection, emergency response, breakers, room diagram, meter and bill, and career parts belong to Electrical Trade rungs 0 to 30. Finishing this ladder does not earn the badge. A proposal until a maintainer confirms it.
 sources:
   - title: Electricity merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/electricity/
-    used_for: shape of rungs 2 to 4 (electromagnet, kinds of current, circuit terms, hands-on projects); cited, never copied
+    used_for: shape of rungs 1 to 4 (electromagnet, kinds of current, circuit terms, hands-on projects); cited, never copied
   - title: "Swallowed a button battery? Battery in the nose or ear?"
     publisher: National Capital Poison Center (Poison Control)
     url: https://www.poison.org/battery
