@@ -1,0 +1,171 @@
+id: electronics
+name: Electronics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Understanding, building, testing and designing electronic circuits, from
+  loading batteries and snapping together a first kit circuit, through
+  soldering, microcontrollers and circuit boards, to technician-grade
+  troubleshooting and master-level design of complex electronic systems.
+why_it_matters: >
+  Nearly every tool, vehicle, instrument and appliance now has electronics
+  inside. Design software and AI now draft schematics, layouts and code, so
+  the people who climb are the ones who understand the physics well enough to
+  judge that work, find faults, build safely and lead the design.
+scope: >
+  Low-voltage electronics: circuits and components, measurement and test
+  gear, soldering and assembly, microcontrollers and digital logic, analog
+  and mixed-signal design, circuit boards, troubleshooting and repair, and
+  the engineering of electronic products. Building wiring and anything
+  installed in a building belong to Electrical Trade; power systems and the
+  wider theory of electrical engineering belong to Electrical Engineering;
+  robots belong to Robotics, model aircraft to RC Aviation, computers and
+  networks to IT Support and Networking. Skill ladders Basic Circuits (about
+  rungs 10 to 15), Soldering (about rung 20), Morse Code and Signals, Amateur
+  Radio, RC Aircraft Building and Robot Building (about rungs 20 to 30) count
+  toward the lower rungs once drafted.
+  Finer rungs 5, 15 and 25 split the early steps, where most learners are.
+  Safety Gates: rung 20 for soldering heat, fumes and solder; rung 25 for
+  lithium battery packs (both the Robotics rung 35 pattern); rung 45 for
+  mains (wall) voltage (the Electrical Trade rung 45 pattern). Below rung 45
+  every circuit a learner builds or measures is battery-powered or
+  low-voltage; mains-powered equipment is opened or repaired only from rung
+  45, in a lab, program or workplace, under a qualified person in charge. No
+  rung teaches live mains work.
+  Placement: electronics design is not a licensed field in most places; the
+  Fundamentals of Engineering exam and an accredited bachelor's degree sit at
+  70, technician certifications (ETA International, IPC) at 40 to 60, and 100
+  is a highly capable master's graduate in electrical or electronics
+  engineering or a senior electronics technologist.
+  Beyond 100 (a note, not a rung): the Professional Engineer license in
+  electrical and computer engineering after years of supervised experience,
+  doctoral research that sets a specialty's direction, chief engineer for
+  electronic products used at scale, and writing the standards others build
+  to.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, mathematics]
+  feeds: [electrical-engineering, robotics, rc-aviation, drone-operations, it-and-networking, aerospace-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Electronics merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/electronics/
+    note: About this rung (safety, schematics, soldering, digital and analog ideas, binary numbers, a built project, test equipment and careers); the same as Electrical Trade and Robotics place their badges. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Student Electronics Technician (SET)
+    issuer: ETA International
+    rung: 40
+    url: https://www.etai.org/electronics.html
+    note: About this rung; ETA aims it at high school and post-secondary students. Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 45
+    url: https://www.osha.gov/training/outreach
+    note: Part of the mains voltage Safety Gate where a program offers it; the card alone does not open the gate. Proposal until a maintainer confirms.
+  - credential: Electronics Modules EM1 to EM4 (DC, AC, Analog and Digital Basics)
+    issuer: ETA International
+    rung: 50
+    url: https://www.etai.org/electronics.html
+    note: About this rung when all four are held; EM1 and EM2 alone sit nearer 40. Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Electronics Technology (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://skillsusa.org/competitions/skillsusa-championships/categories-and-descriptions
+    note: About this rung for a state or national competitor (build and solder, troubleshoot with meter and oscilloscope, written technician test, customer service). Proposal until the issuer or a maintainer confirms.
+  - credential: Associate Certified Electronics Technician (CETa)
+    issuer: ETA International
+    rung: 60
+    url: https://www.etai.org/electronics.html
+    note: About this rung; ETA aims it at technicians with under two years of training or experience and builds its journeyman options on it. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified IPC Specialist (CIS), J-STD-001 or IPC-A-610
+    issuer: IPC
+    rung: 60
+    url: https://www.electronics.org/ipc-certifications
+    note: About this rung for assembly, rework and inspection to an industry workmanship standard. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in electrical or electronics engineering (ABET-accredited)
+    issuer: Accredited universities (accreditation by ABET)
+    rung: 70
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    note: About this rung for knowledge depth and team design; an accredited engineering technology bachelor's sits about here for practice and nearer 60 to 70 for theory. Proposal until a maintainer confirms.
+  - credential: Fundamentals of Engineering (FE) exam, Electrical and Computer
+    issuer: NCEES
+    rung: 70
+    url: https://ncees.org/exams/fe-exam/
+    note: About this rung; the first step toward the Professional Engineer license, which sits beyond 100. Proposal until a maintainer confirms.
+  - credential: Certified IPC Trainer (CIT)
+    issuer: IPC
+    rung: 80
+    url: https://www.electronics.org/ipc-certifications
+    note: About this rung for technologists who train others to a workmanship standard. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in electrical engineering (example, Stanford University)
+    issuer: Accredited universities (example, Stanford University)
+    rung: 100
+    url: https://bulletin.stanford.edu/programs/graduate/electrical-engineering/master-of-science/learning-outcomes
+    note: About this rung for depth in one area and breadth across several; rung 100 also asks for leading a team that delivers. Proposal until a maintainer confirms.
+sources:
+  - title: Electricity merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electricity/
+    used_for: rungs 0 to 15 (home safety, circuits, series and parallel, meters); cited, not copied
+  - title: Electronics merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electronics/
+    used_for: rungs 15 to 30 (safety, schematic symbols, soldering and desoldering, digital and analog ideas, binary, a built project, Ohm's law, test equipment, resistor colour codes, through-hole and surface-mount, careers); cited, not copied
+  - title: Circuit Lab, Divisions B and C
+    publisher: Science Olympiad
+    url: https://www.soinc.org/circuit-lab-b
+    used_for: ways to learn at rungs 30 and 40 (Physics maps placings at 40 and 50)
+  - title: Basic electronics certifications (SET, Electronics Modules, Associate CET, Basic Systems Technician)
+    publisher: ETA International
+    url: https://www.etai.org/electronics.html
+    used_for: rungs 40, 50 and 60 (student, module and associate technician levels)
+  - title: Electronics Technology contest technical standard (2021, as posted by the Nebraska Department of Education)
+    publisher: SkillsUSA
+    url: https://www.education.ne.gov/wp-content/uploads/2021/06/Electronics-Technology-2021.pdf
+    used_for: rung 50 (build and solder, troubleshoot with meter and oscilloscope, technician and customer-service written tests, safety and record keeping)
+  - title: IPC certification programs
+    publisher: IPC
+    url: https://www.electronics.org/ipc-certifications
+    used_for: rungs 50 to 80 (specialist, expert and trainer levels for J-STD-001, IPC-A-610, IPC/WHMA-A-620 and IPC-7711/7721)
+  - title: Electrical and Electronic Engineering Technologists and Technicians, 17-3023.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/17-3023.00
+    used_for: rungs 50 and 60 (reading schematics, assembling and testing circuits, quality procedures, test records, repair)
+  - title: Electronics Engineers, Except Computer, 17-2072.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/17-2072.00
+    used_for: rungs 80 to 100 (design, technical review, oversight of building and testing, documentation, training others)
+  - title: Criteria for Accrediting Engineering Programs, 2025-2026
+    publisher: ABET
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    used_for: rung 70 (student outcomes for problem solving, design with wider effects, communication, ethics, teams, experiments and new learning; electrical and electronic program criteria)
+  - title: FE exam
+    publisher: NCEES
+    url: https://ncees.org/exams/fe-exam/
+    used_for: rung 70 crosswalk and the Beyond 100 note (Professional Engineer path)
+  - title: Electrical Engineering MS, learning outcomes
+    publisher: Stanford University
+    url: https://bulletin.stanford.edu/programs/graduate/electrical-engineering/master-of-science/learning-outcomes
+    used_for: defining rungs 90 and 100 (depth in one area, breadth across several; circuits, hardware and software systems, communications, physical technology, signal processing and control)
+  - title: Battery Safety
+    publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+    url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+    used_for: rung 25 Safety Gate (fire-safe charging and storage, never unattended, damaged and swollen packs)
+  - title: Outreach Training Program
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach
+    used_for: rung 45 Safety Gate
+  - title: NFPA 70E, Standard for Electrical Safety in the Workplace
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e
+    used_for: electrical-safety notes at rungs 45 to 100; cited by name only, never quoted
+license: CC-BY-4.0
