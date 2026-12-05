@@ -44,8 +44,8 @@ scope: >
   hearing protection at kit practice and in loud rehearsals (World Health
   Organization and NIOSH safe listening guidance) and care of sticks, mallets
   and hands. This reference ladder authors no can-dos, so it has no Safety
-  Gate; the hearing-protection gate lives on the Drum Kit Basics skill
-  ladder. Beyond 100 (a note, not a rung): orchestral positions and prizes at
+  Gate; a hearing-protection gate is proposed for the Drum Kit Basics
+  skill ladder, where a can-do can require it. Beyond 100 (a note, not a rung): orchestral positions and prizes at
   international percussion competitions, a touring or session career, an
   Artist Diploma or doctorate in percussion, and years of teaching.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
@@ -157,8 +157,10 @@ external_standard:
       to 3 at RQF Level 1, Grades 4 and 5 at Level 2 and Grades 6 to 8 at
       Level 3; its LRSM and FRSM specification lists percussion among its
       subjects (RQF Level 6 and Level 7). The ARSM (RQF Level 4), which those
-      diplomas progress from, is not listed by instrument there; confirm it
-      for percussion before promotion. Placed exactly as on Piano and Guitar.
+      diplomas progress from, is not listed by instrument there or on
+      ABRSM's diplomas page; it is mapped as on Guitar, an unconfirmed
+      assumption of First Rungs', to confirm for percussion before
+      promotion. Placed exactly as on Piano and Guitar.
       Mapped by grade name; proposal until the issuer or a maintainer
       confirms.
     level_mapping:
@@ -287,7 +289,7 @@ sources:
   - title: International Drum Rudiments
     publisher: Percussive Arts Society
     url: https://pas.org/resources/rudiments
-    used_for: ways to learn (the forty rudiments, with audio and a PDF)
+    used_for: ways to learn (the forty rudiments, with a PDF to download)
   - title: WHO global standard for safe listening venues and events (news release)
     publisher: World Health Organization
     url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
