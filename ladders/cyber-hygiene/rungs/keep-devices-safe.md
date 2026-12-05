@@ -28,7 +28,9 @@ prerequisites:
 - ladder: cyber-hygiene
   rung: spot-the-trick
 next: []
-safety: []
+safety:
+- can_do: cyber-hygiene-4-hands-2
+  why: Home routers, smart speakers, cameras and other connected devices belong to the household, and a wrong change can lock the family out or cut off the internet. The parent or caregiver who owns the device is present, agrees to the change and keeps the new password.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -40,7 +42,7 @@ ways_to_learn:
   url: https://www.scouting.org/merit-badges/cybersecurity
   sponsor: false
 - kind: tool
-  title: Have I Been Pwned (check whether an email address appears in a known breach)
+  title: Have I Been Pwned (with a parent, check whether a family email address appears in a known breach)
   url: https://haveibeenpwned.com/
   sponsor: false
 ---

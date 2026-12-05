@@ -34,7 +34,7 @@ ways_to_learn:
   url: https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf
   sponsor: false
 - kind: program
-  title: GenCyber camps (National Security Agency)
+  title: GenCyber summer cybersecurity camps
   url: https://public.cyber.mil/gencyber/
   sponsor: false
 - kind: book

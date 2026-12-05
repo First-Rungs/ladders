@@ -26,7 +26,9 @@ prerequisites:
 next:
 - ladder: cyber-hygiene
   rung: spot-the-trick
-safety: []
+safety:
+- can_do: cyber-hygiene-2-hands-1
+  why: A lost master password or recovery code can lock the learner out of every saved account. A parent or caregiver sets up the password manager and recovery options with the learner and keeps a way into a child's accounts.
 credentials: []
 ways_to_learn:
 - kind: article
