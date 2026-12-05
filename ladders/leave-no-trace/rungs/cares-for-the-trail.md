@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Ask: why not share a snack with a squirrel, and how would you know you are too close to a deer?"
   - id: leave-no-trace-1-hands-1
     facet: hands
-    text: Can carry all of their own trash home from a walk or picnic, including peels, crusts and other food scraps.
+    text: Can carry all of their own trash home from a walk or picnic, including fruit peels, crusts and apple cores.
     mentor_check: "Check the picnic spot and the learner's pack at the end of the outing: did every scrap come home?"
   - id: leave-no-trace-1-hands-2
     facet: hands
@@ -30,7 +30,7 @@ next:
     rung: low-impact-day-hiker
 safety:
   - can_do: leave-no-trace-1-head-2
-    why: Wild animals can bite, kick, charge or carry disease. The learner stays with an adult, never walks toward an animal, and backs away if it notices them. Many parks require staying at least 25 yards from most wildlife and 100 yards from bears and wolves; follow the posted rule where it is larger.
+    why: Wild animals can bite, kick, charge or carry disease. The learner stays with an adult, never walks toward an animal, and backs away if it notices them. The National Park Service advises staying at least 25 yards from most wildlife and 100 yards from predators such as bears and wolves; some parks set larger distances, so follow the posted rule where it is larger.
   - can_do: leave-no-trace-1-hands-2
     why: Walks at this rung are with an adult on easy trails. Stay back from water, cliff edges and roads.
 credentials: []
@@ -79,7 +79,7 @@ Cuts corners off the trail; tosses fruit peels because "they rot"; throws crumbs
 
 ## Safety
 
-- `leave-no-trace-1-head-2`: Wild animals can bite, kick, charge or carry disease. The learner stays with an adult, never walks toward an animal, and backs away if it notices them. Many parks require staying at least 25 yards from most wildlife and 100 yards from bears and wolves; follow the posted rule where it is larger.
+- `leave-no-trace-1-head-2`: Wild animals can bite, kick, charge or carry disease. The learner stays with an adult, never walks toward an animal, and backs away if it notices them. The National Park Service advises staying at least 25 yards from most wildlife and 100 yards from predators such as bears and wolves; some parks set larger distances, so follow the posted rule where it is larger.
 - `leave-no-trace-1-hands-2`: Walks at this rung are with an adult on easy trails. Stay back from water, cliff edges and roads.
 
 ## Credentials
