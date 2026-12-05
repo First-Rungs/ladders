@@ -29,6 +29,7 @@ contributors_and_reviewers:
 related_ladders:
   builds_on:
   - cad-and-drafting
+  - sandbox-world-building
   feeds:
   - civil-engineering
   - construction-management
@@ -38,9 +39,9 @@ external_standard: null
 credential_crosswalk:
 - credential: Architecture merit badge
   issuer: Scouting America
-  rung: 20
+  rung: 15
   url: https://scouting.org/merit-badges/architecture
-  note: About this rung (visiting a building, measuring and drawing a floor plan, a design for a simple project, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  note: About this rung (touring and sketching buildings, green building ideas, meeting an architect or visiting a site with one, a room measured and drawn to scale, careers). It asks for no building design of the learner's own, so it sits below rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
 - credential: ACE Mentor Program completion
   issuer: ACE Mentor Program of America
   rung: 30
@@ -60,7 +61,7 @@ sources:
 - title: Architecture merit badge
   publisher: Scouting America
   url: https://scouting.org/merit-badges/architecture
-  used_for: the youth bar for observing buildings, measured floor plans and a first design (rungs 10 to 20; cited, never copied)
+  used_for: the youth bar for observing and sketching buildings, a measured floor plan to scale and careers (rungs 10 to 20; cited, never copied)
 - title: ACE Mentor Program
   publisher: ACE Mentor Program of America
   url: https://www.acementor.org/
