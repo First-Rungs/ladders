@@ -34,7 +34,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: program
-  title: Your public library's children's and teen services (find one through the American Library Association)
+  title: Children's and teen services at a public or school library; the American Library Association is the professional body for libraries in the United States
   url: https://www.ala.org/
   sponsor: false
 - kind: website

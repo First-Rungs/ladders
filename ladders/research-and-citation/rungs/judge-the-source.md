@@ -7,7 +7,7 @@ can_dos:
 - id: research-and-citation-2-head-1
   facet: head
   text: Can tell a primary source from a secondary source and say what each is good for.
-  mentor_check: Show a diary entry, a textbook page and a news report and ask which is primary and why.
+  mentor_check: Show a diary entry, a photograph taken at the time and a textbook page about the same event, and ask which are primary and why.
 - id: research-and-citation-2-head-2
   facet: head
   text: Can ask of any source who made it, why, when and how they know, and explain why the answers change how far to trust it.

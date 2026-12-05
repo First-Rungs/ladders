@@ -1,8 +1,8 @@
 # Research and Citation: source dossier (1.0.0)
 
-**What finishing means.** A skill ladder, not a career. The top rung is a young person who can carry a small research project from question to result, search a library database as well as the open web, use primary and secondary sources, judge each source, cite every one in a recognised style with an annotated list, verify that every reference exists and says what it is cited for, and report honestly what the evidence does not settle. That is roughly where a strong National History Day entrant sits. Academic research at master level belongs to each field ladder.
+**What finishing means.** A skill ladder, not a career. The top rung is a young person who can carry a small research project from question to result, search a library database as well as the open web, use primary and secondary sources, judge each source, cite every one in a recognised style with an annotated list, verify that every reference exists and says what it is cited for, and report honestly what the evidence does not settle. That is roughly a first school-level research project; a finished National History Day entry sits higher, at History rung 50. Academic research at master level belongs to each field ladder.
 
-**Aim at the far end.** The ACRL Framework for Information Literacy for Higher Education (authority is constructed and contextual; research as inquiry; searching as strategic exploration; information has value; scholarship as conversation) sets the direction the four rungs point in. Its frames are not copied or restated as can-dos.
+**Aim at the far end.** The ACRL Framework for Information Literacy for Higher Education (five of its six frames: authority is constructed and contextual; research as inquiry; searching as strategic exploration; information has value; scholarship as conversation) sets the direction the four rungs point in. Its frames are not copied or restated as can-dos.
 
 **Judging sources.** The Digital Inquiry Group's Civic Online Reasoning lessons (lateral reading: leaving a site to find out who is behind it and what other sources say) shape rung 2. The Library of Congress "Getting Started with Primary Sources" pages shape the primary-versus-secondary can-do.
 
@@ -23,6 +23,7 @@
 - Civic Online Reasoning, Digital Inquiry Group (search result; home page not opened): https://cor.inquirygroup.org/
 - Library of Congress, Getting Started with Primary Sources (search result): https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/
 - Reused from live ladders: MLA Style Center, Purdue OWL, Chicago Manual of Style, Zotero, Open Library.
+- Opened by the Independent Review: ACRL Framework, Library of Congress Getting Started with Primary Sources, Library of Congress collections, American Library Association home page (no library finder; rung 1 title corrected), Scholarship merit badge page (study habits and grades, confirmed). Crash Course playlist and National History Day are already live in History rungs 040 to 060 and were not reopened.
 - Not opened while drafting, for the reviewer: Crash Course Navigating Digital Information playlist, National History Day, Library of Congress collections, Scholarship merit badge page, American Library Association home page.
 
 Web use: 3 searches while drafting.

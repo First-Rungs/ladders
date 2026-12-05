@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Watch them search a library database for their question and narrow the results.
 - id: research-and-citation-4-hands-1
   facet: hands
-  text: Can plan and finish a small research project, from a question to a written or spoken result, drawing on at least one primary source and several secondary sources.
+  text: Can plan and finish a small research project, from a question to a written or spoken result, drawing on more than one primary source and several secondary sources.
   mentor_check: Ask them to walk through the project from question to result and show the sources behind each part.
 - id: research-and-citation-4-hands-2
   facet: hands
