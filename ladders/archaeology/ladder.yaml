@@ -1,0 +1,90 @@
+id: archaeology
+name: Archaeology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: archaeology
+summary: >
+  Learning about past people from the things and places they left behind:
+  from wondering what objects tell us and why where they lie matters, to
+  investigating a site on paper and knowing the laws and ethics that protect
+  sites, to supervised public archaeology and youth field programs, lab
+  analysis, a field school, work as a field technician and practice as a
+  professional archaeologist who designs, directs and shares research.
+why_it_matters: >
+  Most people who ever lived left no writing. Archaeology recovers their lives
+  from what remains, and every site is destroyed as it is dug, so only careful,
+  lawful, recorded work keeps its evidence. Development, looting and climate
+  change are erasing sites faster than ever, and people who can find, record
+  and protect them, with the communities they belong to, keep that history.
+scope: >
+  Context and stratigraphy, sites, survey, excavation, recording, mapping,
+  dating, lab analysis and reports, site law (such as the Archaeological
+  Resources Protection Act and the Native American Graves Protection and
+  Repatriation Act in the United States) and ethics, public archaeology,
+  cultural resource management, consultation with descendant communities,
+  significance evaluation, project direction and research. Field technique in
+  depth belongs to the Archaeology Fieldwork skill ladder; museum care of finds
+  belongs to Museum Curation and Conservation; written records belong to History
+  and Archives and Records; fossils belong to palaeontology, not here.
+  Beyond 100 (a note, not a rung): registration as a Registered Professional
+  Archaeologist (a graduate degree with a thesis and two years directing
+  fieldwork), leading a university department, national programs or major
+  excavations, and the field's highest honours.
+rungs: [0, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [archaeology-fieldwork, history, museum-curation]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Archaeology merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/archaeology/
+    note: About this rung (what archaeologists do, site law and ethics, dating, a supervised dig, lab or experimental project, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Registered Archaeologist
+    issuer: Register of Professional Archaeologists
+    rung: 80
+    url: https://rpanet.org/why-register
+    note: About this rung. Registration needs a degree, two years of supervised work for a professional organisation (a field school counts for a few weeks of it), one technical report and agreement to the Register's code and standards. The Register's higher category, Registered Professional Archaeologist (a graduate degree with a thesis and two years directing fieldwork), sits past 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Principles of Archaeological Ethics
+    publisher: Society for American Archaeology
+    url: https://saa.org/ethicsPrinciples
+    used_for: the ethics strand from rung 25 to 100 (stewardship, accountability, commercialisation, public education, records), cited, never copied
+  - title: Archaeological Resources Protection Act
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/archeology/archaeological-resources-protection-act.htm
+    used_for: site law at rungs 25 and up
+  - title: Native American Graves Protection and Repatriation Act
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/nagpra/index.htm
+    used_for: human remains and consultation at rungs 25, 70 and 80
+  - title: Project Archaeology
+    publisher: Bureau of Land Management
+    url: https://www.blm.gov/learn/teachers/project-archaeology
+    used_for: classroom site investigations at rungs 10 to 30
+  - title: Archaeology merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/archaeology/
+    used_for: placing the badge at rung 30
+  - title: College and CRM field schools
+    publisher: Crow Canyon Archaeological Center
+    url: https://crowcanyon.org/college-field-school/
+    used_for: college field schools at rungs 50 and 60
+  - title: Why register
+    publisher: Register of Professional Archaeologists
+    url: https://rpanet.org/why-register
+    used_for: placing Registered Archaeologist at rung 80 and Registered Professional Archaeologist past 100
+  - title: How to list a property
+    publisher: National Park Service, National Register of Historic Places
+    url: https://www.nps.gov/subjects/nationalregister/how-to-list-a-property.htm
+    used_for: significance evaluation at rung 90
+license: CC-BY-4.0
