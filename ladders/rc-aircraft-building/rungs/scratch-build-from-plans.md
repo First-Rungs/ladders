@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Do a full airworthiness check of the finished model against the plan's balance point and throws.
 - id: rc-aircraft-building-5-hands-2
   facet: hands
-  text: Can solder bullet and battery connectors onto motor and speed controller leads with heat-shrink over every joint, and check polarity with a multimeter before the first power-up.
+  text: Can solder bullet and battery connectors onto motor and speed controller leads with no pack connected, cover every joint with heat-shrink, and check polarity with a multimeter before the first power-up.
   mentor_check: Watch the learner solder one connector and measure polarity before the pack is plugged in.
 - id: rc-aircraft-building-5-heart-1
   facet: heart
@@ -28,7 +28,7 @@ prerequisites:
 - ladder: rc-aircraft-building
   rung: repairs-and-balsa
 - ladder: soldering
-  rung: working-kit
+  rung: rework-and-repair
 next:
 - ladder: rc-aviation
   rung: 40
@@ -36,7 +36,7 @@ next:
   rung: 25
 safety:
 - can_do: rc-aircraft-building-5-hands-2
-  why: Soldering irons burn and flux fumes should not be breathed. Connector soldering is done only after the Soldering skill's A Working Kit rung, with ventilation, eye protection and the iron in its stand (the Electronics rung 20 pattern). A reversed or shorted connector on a lithium pack can start a fire, so polarity is checked with a meter before first power-up.
+  why: Soldering irons burn and flux fumes should not be breathed. Connector soldering is done only after the Soldering skill's Rework and Repair rung, with no pack connected to the leads being soldered, ventilation, eye protection and the iron in its stand (the Electronics rung 20 pattern). A reversed or shorted connector on a lithium pack can start a fire, so polarity is checked with a meter before first power-up.
 - can_do: rc-aircraft-building-5-head-2
   why: A watt meter test runs the motor at full power with the propeller on. The model is restrained, eye protection is worn, everyone stands behind the propeller arc and the test is short, with a mentor present until they have seen the learner do it safely.
 - can_do: rc-aircraft-building-5-hands-1
@@ -51,7 +51,7 @@ ways_to_learn:
   url: https://outerzone.co.uk/
   sponsor: false
 - kind: tool
-  title: eCalc propCalc (electric drive calculator)
+  title: eCalc propCalc (electric drive calculator; paid membership, with a free demo version)
   url: https://www.ecalc.ch/
   sponsor: false
 - kind: video
@@ -90,8 +90,8 @@ Starts cutting without a parts list; buys a power system without checking curren
 
 ## Safety
 
-Connector soldering follows the Soldering skill and the Electronics rung 20 gate: ventilation, eye protection, iron in its stand, hands washed after. Polarity is measured before any pack is plugged in. Watt meter tests are short, with the model restrained and everyone behind the propeller arc. A scratch-built model's first flight is made by an experienced pilot or a learner with a club solo sign-off.
+Connector soldering follows the Soldering skill and the Electronics rung 20 gate: no pack connected to the leads being soldered, ventilation, eye protection, iron in its stand, hands washed after. Polarity is measured before any pack is plugged in. Watt meter tests are short, with the model restrained and everyone behind the propeller arc. A scratch-built model's first flight is made by an experienced pilot or a learner with a club solo sign-off.
 
 ## Credentials
 
-The Scouting America Model Design and Building merit badge is related: an airplane built from plans can serve as its model project with a counselor's approval. It is not an equivalent of this rung.
+The Scouting America Model Design and Building merit badge is related: it covers tool safety and planning and building a model to scaled plans. Its listed model types do not name flying aircraft, so whether this airplane can serve as the badge's model is for the counselor to decide. It is not an equivalent of this rung.
