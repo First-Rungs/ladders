@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Occupational Outlook Handbook, May 2025 wages."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct0", "note": "Projected percent change in the number of jobs; the Handbook rounds to whole percents. Source: BLS Occupational Outlook Handbook and Employment Projections 2025–35 (released 27 Aug 2026)."},
+  {"id": "english-degrees", "data": "english-degrees.csv", "title": "Bachelor's degrees in English language and literature each year", "format": "num", "note": "Degrees awarded in each school year. Source: NCES Digest of Education Statistics 2023, Table 322.10 (prepared Sept 2023)."}
+]
