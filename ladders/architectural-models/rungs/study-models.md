@@ -26,7 +26,9 @@ prerequisites:
 next:
 - ladder: architectural-models
   rung: design-model-for-someone
-safety: []
+safety:
+- can_do: architectural-models-3-hands-1
+  why: Massing blocks are cut with a hobby knife as signed off at the rung before. A hot-wire foam cutter has a burning-hot wire and gives off fumes; it is used only after a trained adult in the school shop or makerspace has shown the learner and signed them off, under extraction or in a ventilated room, never touching the wire unless the cutter is off.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -62,4 +64,5 @@ Makes only one careful model; ignores the sun; argues for the first idea.
 - `architectural-models-3-heart-1`: Ask about an idea they dropped and what it taught them.
 
 ## Safety
-As the rung before.
+- `architectural-models-3-hands-1`: Hobby knives as at the rung before. A hot-wire foam cutter has a burning-hot wire and gives off fumes: it is used only after a trained adult in the school shop or makerspace has shown the learner and signed them off, under extraction or in a ventilated room, and the wire is never touched unless the cutter is off. Sanding foam needs a dust mask.
+A lamp for light studies is a cool LED lamp, or a hot bulb is kept away from card and foam.

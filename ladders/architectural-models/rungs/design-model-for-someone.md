@@ -29,8 +29,10 @@ prerequisites:
   rung: study-models
 next: []
 safety:
+- can_do: architectural-models-4-hands-1
+  why: The simple model is cut with a hobby knife and may use hot glue, with the habits signed off at Cutting and Joining.
 - can_do: architectural-models-4-hands-2
-  why: Presentation models use hobby knives, razor saws and glues; the Model Building pattern applies, and any laser cutter or 3D printer is used only after a trained adult signs the learner off.
+  why: Presentation models use hobby knives, razor saws and glues. A razor saw is used with the work clamped or held in a mitre box and hands behind the blade, with an adult present until signed off (Model Building pattern). A laser cutter or 3D printer is used only under the Digital Fabrication rung 30 rule (the space's own induction, a supervisor who has watched the learner run it several times and who is present every time while the learner is a minor; a laser cutter is never left running and never cuts PVC or vinyl).
 credentials: []
 ways_to_learn:
 - kind: program
@@ -67,4 +69,5 @@ Builds a model with no plan behind it; ignores the user's comments; cannot name 
 - `architectural-models-4-heart-1`: Ask about two jobs and how people reach them.
 
 ## Safety
-As the rungs before. Basswood is cut with a hobby knife or razor saw on a mat. Laser cutters and 3D printers are used only in a supervised makerspace after a trained adult signs the learner off, as on the 3D Printing and Digital Fabrication ladders.
+- `architectural-models-4-hands-1`: the simple model is cut with a hobby knife and may use hot glue, with the habits signed off at Cutting and Joining.
+- `architectural-models-4-hands-2`: basswood is cut with a hobby knife on a mat or with a razor saw, the work clamped or held in a mitre box and hands behind the blade, with an adult present until signed off (Model Building pattern). Laser cutters and 3D printers follow the Digital Fabrication rung 30 rule and the 3D Printing Run the Printer rule: the space's own induction, a supervisor who has watched the learner run each machine several times and is present every time while the learner is a minor; a laser cutter is never left running and never cuts PVC or vinyl.

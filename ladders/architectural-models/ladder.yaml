@@ -39,15 +39,23 @@ sources:
   url: https://scouting.org/merit-badges/architecture
   used_for: measuring and drawing to scale and an introduction to architecture as a youth bar (rungs 1 and 2; cited, never copied)
 - title: Discover Design
-  publisher: Discover Design (online design challenges for young people)
+  publisher: Chicago Architecture Center
   url: https://discoverdesign.org/
-  used_for: design challenges that use models to explore ideas (rungs 3 and 4)
+  used_for: an online place where students, teachers and mentors work through design challenges, as a way to learn for rungs 1 to 4
+- title: Model Making, Part 1, Making Models at Home
+  publisher: Academy of Art University, School of Architecture
+  url: https://architecture.academyart.edu/?p=5877
+  used_for: the basic model-making kit (hobby knife, cutting mat, metal ruler, board materials, basswood cut in repeated passes, foam-safe glues) and fume protection when cutting foam (rungs 2 to 4)
+- title: Hot Wire Foam Cutter, Safety
+  publisher: University of Melbourne, Melbourne School of Design Model Making Space
+  url: https://ms-kb.msd.unimelb.edu.au/msdmaker/msd-model-making-space/hot-wire-foam-cutter/safety
+  used_for: hot-wire foam cutter rules (induction before use, work under extraction, never touch the wire unless the machine is off) at rung 3
 - title: Model Building skill ladder, hobby knife safety
   publisher: First Rungs
   url: https://firstrungs.org/ladders/model-building/
-  used_for: the hobby knife and glue safety pattern used at rungs 1 to 4
+  used_for: the hobby knife safety pattern (Model Building rung 1) used at rungs 2 to 4
 - title: Architecture field ladder, rung 20
   publisher: First Rungs
   url: https://firstrungs.org/ladders/architecture/
-  used_for: calibration; the top rung meets every can-do of the field's rung 20
+  used_for: calibration; the top rung meets every can-do of the field's rung 20, and the laser cutter and 3D printer rule defers to Digital Fabrication rung 30
 license: CC-BY-4.0

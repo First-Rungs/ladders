@@ -29,6 +29,8 @@ next:
 safety:
 - can_do: architectural-models-2-hands-1
   why: Hobby knives are sharp; an adult is present for the first sessions and confirms the learner cuts on a mat, away from the body and fingers, with a fresh blade and a closed cap or holder between cuts (Model Building pattern).
+- can_do: architectural-models-2-hands-2
+  why: A hot glue gun burns skin; an adult shows the learner first, the gun is a low-temperature one used on a heat-safe surface and set back on its stand, fingers stay away from the nozzle and fresh glue, and solvent or foam glues are used with the room ventilated.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -38,6 +40,10 @@ ways_to_learn:
 - kind: program
   title: Architecture merit badge (Scouting America)
   url: https://scouting.org/merit-badges/architecture
+  sponsor: false
+- kind: article
+  title: Model Making, Part 1, Making Models at Home (Academy of Art University)
+  url: https://architecture.academyart.edu/?p=5877
   sponsor: false
 - kind: book
   title: Blueprint Reading (WisTech Open, free), for scales
@@ -64,4 +70,5 @@ Cuts freehand with a dull blade; walls lean; glue strings on every joint.
 - `architectural-models-2-heart-1`: Ask to see their cutting layout.
 
 ## Safety
-Hobby knives follow the Model Building pattern, with an adult present for the first sessions who confirms safe cutting on a mat, against a metal ruler, away from the body and fingers, with a fresh blade capped between cuts. Hot glue is used on a heat-safe surface with a parent's agreement; glue fumes need ventilation.
+- `architectural-models-2-hands-1`: Hobby knives are sharp. Following the Model Building rung 1 pattern, an adult is present for the first sessions and confirms that the learner cuts on a mat, against a metal ruler, away from the body and fingers, with a fresh blade and a closed cap or holder between cuts.
+- `architectural-models-2-hands-2`: A hot glue gun burns skin. An adult shows the learner first; the gun is a low-temperature one, used on a heat-safe surface and set back on its stand, with fingers kept away from the nozzle and fresh glue. Solvent and foam glues are used with the room ventilated.

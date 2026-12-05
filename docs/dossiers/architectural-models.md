@@ -8,9 +8,10 @@
 
 **Automation check.** Software renders buildings quickly; physical study models remain a thinking tool, and the top rung ties the model to a real user's needs.
 
-**Safety.** Hobby knives, razor saws and glues follow the live Model Building pattern (an adult present for first sessions, a mat, a metal ruler, cutting away from the body, blades capped). Hot glue with a parent's agreement on a heat-safe surface. Laser cutters and 3D printers only in a supervised makerspace after a trained adult signs off, as on 3D Printing and Digital Fabrication. No new gate.
+**Safety.** Hobby knives follow the Model Building rung 1 pattern (an adult present for first sessions, a mat, a metal ruler, cutting away from the body, blades capped), as Architecture rung 20 and Industrial and Product Design rung 20 do. Hot glue: a low-temperature gun shown by an adult, on a heat-safe surface. Hot-wire foam cutters (rung 3) only after a trained adult signs the learner off, under extraction. Razor saws with the work clamped and an adult present until signed off. Laser cutters and 3D printers only under the Digital Fabrication rung 30 rule. No new gate.
 
 **Icon.** Shares the Architecture icon.
 
 ## Sources opened
 - Drafting: Model Building safety entries (live ladder); other sources reused from the Architecture draft and its review (merit badge, Discover Design, ACE Mentor, book pages).
+- Independent Review: Discover Design home page; Academy of Art University, Making Models at Home; University of Melbourne MSD hot-wire foam cutter safety page; MIT K12 Maker hot-wire guide (read, not cited).
