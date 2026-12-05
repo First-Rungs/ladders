@@ -1,0 +1,87 @@
+id: karate
+name: Karate
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: karate
+summary: >
+  Karate as a beginner learns it in a school or club: the etiquette of the
+  dojo, kihon (stances, punches, blocks and kicks), prearranged partner
+  drills, a first kata and the rules of the sport, and first controlled
+  kumite (sparring) under a certified instructor, with matched partners,
+  fitted gear and a mouth guard.
+why_it_matters: >
+  Karate teaches young people self-control, respect for partners and
+  steady practice toward a clear standard. Judging when a student is ready
+  to spar, matching partners and keeping contact safe stays human work for
+  a qualified instructor.
+scope: >
+  Karate in any style (for example Shotokan, Goju-ryu, Shito-ryu, Wado-ryu,
+  Kyokushin and others) at the beginner and intermediate stage: dojo
+  etiquette, kihon, safe falling, prearranged partner drills (kihon or
+  yakusoku kumite), a first kata from memory, the rules and scoring of
+  sport kumite and kata as a label, and first controlled kumite. First
+  Rungs teaches no technique; every strike, block, kick, fall and partner
+  drill is learned from and checked by a qualified instructor. Belt colors,
+  kyu grades and dan ranks are labels set by each style and school; they
+  differ in order and number, and First Rungs neither fixes an order nor
+  awards a rank. The rules of USA Karate (the national governing body) and
+  the World Karate Federation are named as labels only. Breaking boards,
+  weapons (kobudo), full-contact or knockdown sparring and competition
+  outside a referee-run event are out of scope. The top rung, Controlled
+  Kumite, follows the Martial Arts field ladder's Safety Gate at rung 25
+  word for word. Competing in tournaments, intermediate rank and coaching
+  belong to the Martial Arts field ladder from rung 30 up. Counts toward
+  Martial Arts rung 25 (see the dossier).
+rungs:
+  - slug: first-classes-and-dojo-etiquette
+    name: First Classes and Dojo Etiquette
+  - slug: kihon-stances-strikes-and-blocks
+    name: "Kihon: Stances, Strikes and Blocks"
+  - slug: prearranged-partner-drills
+    name: Prearranged Partner Drills
+  - slug: first-kata-and-the-rules
+    name: First Kata and the Rules
+  - slug: controlled-kumite
+    name: Controlled Kumite
+counts_toward:
+  - ladder: martial-arts
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - martial-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Martial arts (parent guidance handout)
+    publisher: American Academy of Pediatrics
+    url: https://www.aap.org/globalassets/publications/coya/martial-arts.1.0.pdf
+    used_for: safety entries on every rung and the Safety Gate on the top rung (head contact discouraged, fitted gear and mouth guard for sparring, concussion return only after a doctor); already cited on the Martial Arts field ladder, not refetched
+  - title: American Development Model, summary version
+    publisher: USA Karate
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/bltc6cb95afff4367f0/693f654e039f3e2b4b756751/USA_Karate_ADM_-_Summary_Version.pdf
+    used_for: shape of the ladder (play and kihon first; kihon, kata and safe kumite drills next; bracketed competition only later under modified rules; no early specialization); stage names used only as labels in the dossier
+  - title: ADM guidance for the U12 category
+    publisher: USA Karate
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt233ef232a4dd1bf6/69852fafbaeba37db0b8016d/ADM_Guidance_for_U12_Category_20260131.pdf
+    used_for: natural body weight, no dehydration or food restriction, and no rise in training load for an event (safety notes on rungs 4 and 5)
+  - title: Kumite Competition Rules
+    publisher: World Karate Federation
+    url: https://www.wkf.net/files/pdf/documents/WKF_2026_Kumite_Competition_Rules_MASTER_COPY_V13FINAL.pdf
+    used_for: rung 4 and 5 rules knowledge as labels (three scores of rising value, yuko, waza-ari and ippon; control of distance and contact; protective equipment, with a helmet and body protector for the youngest categories; kinds of prohibited behaviour); never copied
+  - title: Coaching Certification Program (Levels 1 to 5)
+    publisher: USA Karate
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt71b8e46e8f23849a/689243673af4c7903ffc8f2d/Coaching_Certification_Program_Presentation_2.pdf
+    used_for: what a certified karate coach holds (SafeSport, background check, CPR and first aid), for the Safety Gate's "certified instructor"; already cited on the Martial Arts field ladder, not refetched
+  - title: Officials licensing requirements
+    publisher: USA Karate
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt32a6c2ddfbee1eb9/64887a93e6669951ff2e9bba/2023-03-19_Licensing_Requirements.pdf
+    used_for: a way to learn on rung 4 (where kata judges and kumite referees are licensed); already cited on the Martial Arts field ladder, not refetched
+license: CC-BY-4.0
