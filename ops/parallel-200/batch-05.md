@@ -23,7 +23,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 15. [x] `ceramics` Ceramics and Pottery (field, authored; Arts; parent of: wheel-throwing; youth sources: merit badge: Pottery; **likely Safety Gate:** kilns, glaze and clay dust) — [PR #318](https://github.com/First-Rungs/ladders/pull/318) — [PR #318](https://github.com/First-Rungs/ladders/pull/318), review: PASS WITH FIXES
 16. [x] `wheel-throwing` Wheel Throwing (skill, authored; Arts; counts toward: ceramics (this batch); youth sources: merit badge: Pottery; **likely Safety Gate:** kilns and clay dust) — [PR #330](https://github.com/First-Rungs/ladders/pull/330) — [PR #330](https://github.com/First-Rungs/ladders/pull/330), review: PASS WITH FIXES
 17. [x] `photo-composition` Photo Composition (skill, authored; Arts; counts toward: photography, filmmaking; youth sources: merit badge: Photography) — [PR #342](https://github.com/First-Rungs/ladders/pull/342), review: PASS WITH FIXES
-18. [~] `collecting` Collecting (coins, stamps, collections) (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Coin Collecting; merit badge: Stamp Collecting; merit badge: Collections; **wording:** display name has parentheses; use "Collecting")
+18. [~] `collecting` Collecting (coins, stamps, collections) (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Coin Collecting; merit badge: Stamp Collecting; merit badge: Collections; **wording:** display name has parentheses; use "Collecting") — PR #353
 19. [ ] `sales` Sales (field, authored; Business & money; parent of: negotiation; youth sources: merit badge: Salesmanship)
 20. [ ] `negotiation` Negotiation (skill, authored; Business & money; counts toward: sales (this batch))
 
@@ -83,4 +83,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - ceramics: PR #318, review: PASS WITH FIXES, 8 web searches and 17 web fetches (two refused or did not load: Open Library search, Glazy) (review: 11 web fetches).
 - wheel-throwing: PR #330, review pending, 2 web searches and 5 web fetches (one, an NWTC course page, not found).
 - photo-composition: PR #342, review: PASS WITH FIXES, 5 web searches and 6 web fetches (review: 6 web fetches).
-- collecting: PR pending, review pending, 4 web searches and 7 web fetches.
+- collecting: PR #353, review pending, 4 web searches and 7 web fetches.
