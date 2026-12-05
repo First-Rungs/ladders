@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `coding-basics` Coding Basics (skill, authored; Technology; counts toward: software-development; youth sources: merit badge: Programming)
+1. [x] `coding-basics` Coding Basics (skill, authored; Technology; counts toward: software-development; youth sources: merit badge: Programming) · merged: [#120](https://github.com/First-Rungs/ladders/pull/120) · review: PASS WITH FIXES
 2. [ ] `ai-literacy` AI Literacy (skill, authored; Technology; counts toward: artificial-intelligence, writing, software-development; youth sources: merit badge: Artificial Intelligence)
 3. [ ] `cyber-hygiene` Cyber Hygiene (skill, authored; Technology; counts toward: cybersecurity; youth sources: merit badge: Cybersecurity; **likely Safety Gate:** online safety; ties to the Cybersecurity testing gate)
 4. [ ] `web-page-building` Web Page Building (skill, authored; Technology; counts toward: web-development; youth sources: merit badge: Digital Technology)
@@ -34,7 +34,9 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
+- `coding-basics`: add a `feeds`/skills back-link on software-development (counts toward rung 30); ICON-MAP row `coding-basics,software-development`.
 
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+- `coding-basics`: [#120](https://github.com/First-Rungs/ladders/pull/120), review PASS WITH FIXES, 2 drafting + 5 review web fetches.
