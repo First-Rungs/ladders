@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Fri 4 Dec 2026 — Ladder Factory: Technical Theater 1.0.0, PASS WITH FIXES (PR #102)
+- Queue item 54. Authored field ladder in four strands (lighting, sound, scenery and props, stage management), 14 rungs (finer 25, 45, 55 as Safety Gates), 71 can-dos. 100 = strong MFA graduate (Yale TD&P, Kent State, Carnegie Mellon SPM) heading a department in a professional season; 80 = BFA graduate or finished stagehand apprenticeship; 50 = designs or stage manages one area of a school show (Thespys Superior). ETCP Rigger and Entertainment Electrician at or past 100. Icon `icons/technical-theater.svg`.
+- Independent Review (docs/reviews/technical-theater.md): rung 45 head-2 split, new 45-hands-2 (damaged cable). Follow-ups: stagehand apprenticeship entry at 70 vs 60 on Carpentry and Electrical Trade; ETCP shown as "about this rung" on the 100 page; stricter paid-work rules for younger teens at rung 45.
+- For Jordan: Safety Gates item (power tools 25, height and stage power 45, fly rail 55), recommend approve as written.
+- Web use: 7 searches and 9 fetches drafting, 6 fetches review.
 ## Fri 4 Dec 2026 — Ladder Factory: Piano reference ladder 0.1.0, PASS WITH FIXES (PR #101)
 - Queue item 53. RCM, ABRSM, Trinity and AMEB mapped side by side (RCM as spine; graded levels at the same rungs as Music Performance's crosswalk; ARCT/ARSM/ATCL/AMusA 70, LRSM/LTCL/LMusA 80, top diplomas LRCM/FRSM/FTCL/FMusA at 90 reaching 100, since one recital exam does not test the literature, pedagogy and chamber work an MM adds). Icon `icons/piano.svg`; Music Performance 1.0.2 adds `builds_on: [piano]`.
 - Independent Review (docs/reviews/piano.md): ABRSM grade credentials relinked to the grades specification; LRCM and FMusA added to rung 100. Follow-ups: Music Performance FRSM note (reaches 100), AMEB sources need an AMEB document and an expert check, Trinity grade levels unconfirmed by a Trinity document.
