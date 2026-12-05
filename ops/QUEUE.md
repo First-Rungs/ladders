@@ -58,7 +58,7 @@
 52. [x] gardening (skill). PR https://github.com/First-Rungs/ladders/pull/76 (draft 1.0.0, four rungs, counts toward horticulture-and-gardening 30). Counts toward horticulture-and-gardening (live); shares its icon.
 53. [x] piano (field, reference: RCM, ABRSM and other graded systems side by side; no authored can-dos). Under music-performance. PR https://github.com/First-Rungs/ladders/pull/101 (draft 0.1.0; Independent Review: PASS WITH FIXES, docs/reviews/piano.md).
 54. [x] technical-theater (field). Lighting, sound, sets and stage management; pairs with theater-acting (live). PR https://github.com/First-Rungs/ladders/pull/102 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/technical-theater.md; Safety Gates at 25, 45, 55 wait on Jordan).
-55. [ ] french (field, reference: CEFR, ACTFL, DELF/DALF side by side; no authored can-dos).
+55. [x] french (field, reference: CEFR, ACTFL, DELF/DALF side by side; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/103 (draft 0.1.0; Independent Review: PASS WITH FIXES, docs/reviews/french.md).
 56. [ ] american-sign-language (field, reference: ASLPI/SLPI and ACTFL side by side; no authored can-dos).
 57. [ ] medicine (field, Health & care). No procedures taught; licensure gates follow the nursing pattern.
 58. [ ] veterinary-medicine (field, Health & care). Pet care through DVM-depth practice.
