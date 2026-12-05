@@ -1,0 +1,62 @@
+id: coding-basics
+name: Coding Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: software-development
+summary: Giving a computer exact instructions, from step-by-step directions and block programs that react to the player to a first working program typed in a text language such as Python.
+why_it_matters: Coding is the most common first step into software, games, robotics, data and the web. A learner who can plan, test and fix a small program can also judge code that AI tools suggest, which is where much of the entry-level work now sits.
+scope: 'Beginner programming: algorithms and sequences, events, loops, conditions and variables in a block language, procedures and testing, and a first text program with input, decisions, lists and functions, kept in version control. Larger projects for real users, teams, data structures and professional practice belong to the Software Development field ladder above it; web pages to Web Page Building and Web Development; robots to Robotics.'
+rungs:
+- slug: exact-steps
+  name: Exact Steps
+- slug: blocks-that-respond
+  name: Blocks That Respond
+- slug: plan-test-share
+  name: Plan, Test and Share
+- slug: first-text-program
+  name: First Text Program
+counts_toward:
+- ladder: software-development
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - software-development
+  - web-page-building
+  - game-design-basics
+  - robotics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Programming merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/programming
+  used_for: 'the youth bar for a finished skill: programs in more than one language and environment that take input, decide and give output, debugged and explained, with intellectual property in scope (rungs 3 and 4; cited, never copied)'
+- title: CSTA K-12 Computer Science Standards (revised)
+  publisher: Computer Science Teachers Association
+  url: https://csteachers.org/wp-content/uploads/2025/03/csta-k-12-computer-science-standards-revised.pdf
+  used_for: the order of algorithms, variables, control, modularity and program development across the early grade bands (rungs 1 to 3)
+- title: Software Development field ladder, rungs 0 to 30
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/software-development/
+  used_for: calibration; the top rung here meets every can-do of the field's rung 30
+- title: Computer Science Fundamentals and CS Discoveries
+  publisher: Code.org
+  url: https://code.org/curriculum/csd
+  used_for: the move from block puzzles to building games, animations and apps for other people (rungs 2 and 3)
+- title: 4-H Computer Science project
+  publisher: Colorado State University Extension, Colorado 4-H
+  url: https://co4h.colostate.edu/4h-project/4-h-computer-science-project
+  used_for: a youth project route a family can join (rungs 2 and 3)
+- title: The Python Tutorial
+  publisher: Python Software Foundation
+  url: https://docs.python.org/3/tutorial/
+  used_for: the first text-language skills at rung 4 (input, decisions, lists, functions, errors)
+license: CC-BY-4.0
