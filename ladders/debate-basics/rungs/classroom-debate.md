@@ -8,10 +8,14 @@ can_dos:
   facet: head
   text: Can explain the parts of a simple debate (opening case, rebuttal, closing) and why each side gets equal turns and time.
   mentor_check: Ask them to describe the order of speeches in the debate they took part in and why it is fair.
+- id: debate-basics-2-head-2
+  facet: head
+  text: Can say what the two sides of a debate agree on and name the main point on which they clash.
+  mentor_check: After the debate, ask where the two sides agreed and what the main clash was.
 - id: debate-basics-2-hands-1
   facet: hands
-  text: Can give a short opening speech for their side with a clear position and two or three reasons backed by evidence, within the time allowed.
-  mentor_check: Time the speech and check for the position, the reasons and the evidence.
+  text: Can give a short opening speech for their side with a clear position and two or three reasons backed by evidence, speaking clearly enough to be followed and finishing within the time allowed.
+  mentor_check: Time the speech, check for the position, the reasons and the evidence, and note whether listeners could follow it without asking for repeats.
 - id: debate-basics-2-hands-2
   facet: hands
   text: Can take notes on the other side's points while they speak and answer at least one of them directly in a rebuttal.
@@ -49,7 +53,7 @@ ways_to_learn:
 
 ## Summary
 
-Takes part in a classroom debate with set turns and times. Gives an opening case with evidence, takes notes on the other side and answers a point directly.
+Takes part in a classroom debate with set turns and times. Gives a clear opening case with evidence, takes notes on the other side, answers a point directly and can say where the two sides really clash.
 
 ## What it looks like
 
