@@ -17,3 +17,4 @@
 ## Sources opened
 - Drafting: search results for the Luanti Modding Book and Luanti docs, and Minecraft Creator getting-started documentation.
 - Reused: Game Design merit badge, Scratch, Khan Academy, Pro Git, Piskel (not opened).
+- Independent Review opened: the Luanti Modding Book introduction, the Minecraft getting-started page (installing add-ons and setting up; it does not cover scripting or download safety, so its notes now say so), the Luanti creator docs (creating mods and texture packs, ContentDB; moved from Safe Mods to First Mod), the Luanti Lua API reference and Piskel.

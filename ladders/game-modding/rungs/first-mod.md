@@ -34,8 +34,12 @@ ways_to_learn:
   url: https://rubenwardy.com/minetest_modding_book/en
   sponsor: false
 - kind: website
-  title: Minecraft Creator documentation, resource packs (Microsoft)
+  title: Getting started with add-ons (Microsoft, Minecraft Creator documentation), one example of a publisher's own route
   url: https://learn.microsoft.com/minecraft/creator/documents/gettingstarted
+  sponsor: false
+- kind: website
+  title: Luanti documentation for creators, including texture packs and ContentDB
+  url: https://docs.luanti.org/for-creators/
   sponsor: false
 - kind: tool
   title: Piskel, a free pixel art editor for textures
@@ -62,4 +66,4 @@ Overwrites the game's own files; cannot say which file their change lives in; sh
 - `game-modding-3-heart-1`: Ask what the game's modding policy lets them do and share.
 
 ## Safety
-As the rung before. Only the learner's own copy of the game is changed, and nothing gets around copy protection or paid content.
+As the rung before. Only the learner's own copy of the game is changed, and nothing gets around copy protection or paid content. A mod is shared only where the game's policy allows, through a parent-managed account while the learner is under the platform's minimum age, with no personal details in it.

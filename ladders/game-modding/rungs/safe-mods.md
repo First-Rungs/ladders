@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Show them a mod page and ask whether it would work with their game.
 - id: game-modding-2-heart-1
   facet: heart
-  text: Can check with a parent before every new download and never turn off security software to make a mod work.
+  text: Can ask a parent before each new download, and refuse any mod that asks them to turn off security software or run an unknown program.
   mentor_check: Ask what they do when a mod asks them to turn off antivirus or run an unknown program.
 prerequisites:
 - ladder: game-modding
@@ -34,12 +34,8 @@ safety:
 credentials: []
 ways_to_learn:
 - kind: website
-  title: Minecraft Creator documentation (Microsoft), an example of a publisher's own modding route
+  title: Getting started with add-ons (Microsoft, Minecraft Creator documentation), one example of a publisher's own guide to installing add-ons
   url: https://learn.microsoft.com/minecraft/creator/documents/gettingstarted
-  sponsor: false
-- kind: website
-  title: Luanti content database and documentation
-  url: https://docs.luanti.org/for-creators/
   sponsor: false
 - kind: course
   title: Online data security (Khan Academy)

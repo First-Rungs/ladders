@@ -60,4 +60,4 @@ Builds levels only for themselves; changes settings at random; takes over the co
 - `game-modding-1-heart-1`: Watch them watch a player and ask for their notes.
 
 ## Safety
-The game, its rating and any online features are the parent's or caregiver's choice. Sharing a level online follows the approved online pattern in the rungs below.
+The game, its rating and any online features are the parent's or caregiver's choice. Testers are family, friends or a club the parent knows. A level shared online goes through a parent-managed account, with no personal details in it, as set out on the Safe Mods and Scripted Game Mode rungs.

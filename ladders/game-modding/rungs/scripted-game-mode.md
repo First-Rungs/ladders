@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Ask them to describe how the challenge grows across their levels.
 - id: game-modding-4-hands-1
   facet: hands
-  text: Can build a scripted mod that adds a new game mode or level set with several levels, a score or progress, sound and a start and end, using the game's modding interface.
+  text: Can build a scripted mod that adds a new game mode or level set with several levels, a score or progress, sound and a start and end screen or message, using the game's modding interface.
   mentor_check: Play the mode from start to end and ask them to show the script for scoring.
 - id: game-modding-4-hands-2
   facet: hands
