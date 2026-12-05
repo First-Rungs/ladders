@@ -50,7 +50,7 @@ ways_to_learn:
   url: https://www.americastestkitchen.com/kids/recipes
   sponsor: false
 - kind: program
-  title: 4-H Cooking project curriculum, Cooking 101 (Wisconsin 4-H, UW–Madison Extension)
+  title: 4-H Cooking project curriculum, Cooking 101 and 201 (Wisconsin 4-H, UW–Madison Extension)
   url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
   sponsor: false
 ---

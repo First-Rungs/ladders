@@ -18,6 +18,7 @@
 - University of Illinois Extension, How to Safely Use Cutting Tools: https://eat-move-save.extension.illinois.edu/eat/cook-smart/cooking-basics/how-safely-use-cutting-tools
 - OSHA, Young Worker Safety in Restaurants, Standards: https://www.osha.gov/young-workers-restaurant-safety/standards
 - American Culinary Federation, Certified Fundamentals Cook: https://www.acfchefs.org/ACF/Certify/Levels/CFC (the page points to a handbook for exam detail; used for calibration only)
+- America's Test Kitchen, A Guide to Using Your Chef's Knife (added by Independent Review): https://www.americastestkitchen.com/articles/1362-a-guide-to-using-your-chef-s-knife (pinch grip, claw, honing with the steel's tip on the counter, honing versus sharpening; cited, not copied)
 - Two searches (extension knife safety; federal youth-labor rules on slicers). A Michigan State University Extension knife-skills page returned only a bot-protection script and is not cited.
 
 Already cited and checked on live ladders (Culinary Arts, Meal Planning, Smoothie Making) and reused here: American Red Cross First Aid online, Wisconsin 4-H cooking curriculum, Scouting America merit badge: Cooking, Jacques Pépin Foundation and America's Test Kitchen video channels, America's Test Kitchen Kids recipes and The Complete Cookbook for Young Chefs.

@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch them set up the board, then push its corner gently to see whether it moves.
 - id: knife-skills-1-hands-2
   facet: hands
-  text: Can cut soft food such as a banana, strawberries or a block of cheese into pieces of about the same size with a table knife, holding the food with fingertips curled back.
+  text: Can cut soft food such as a banana, strawberries or a soft cheese into pieces of about the same size with a table knife, holding the food with fingertips curled back.
   mentor_check: Watch them cut one soft food and look at their holding hand and the pieces.
 - id: knife-skills-1-heart-1
   facet: heart

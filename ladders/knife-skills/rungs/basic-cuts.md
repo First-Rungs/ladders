@@ -35,6 +35,8 @@ next:
 - ladder: knife-skills
   rung: speed-with-control
 safety:
+- can_do: knife-skills-4-hands-1
+  why: Dicing round, hard foods with a chef's knife is the work the Chef's Knife Gate (rung 3) covers. The learner has passed that gate, gives each food a flat side first, and works slowly until the cubes match.
 - can_do: knife-skills-4-hands-2
   why: Mincing and julienne bring the edge close to the fingers. The learner cuts slowly until the pieces are even, and adds speed only later.
 - can_do: knife-skills-4-hands-3

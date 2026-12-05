@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Name three prep jobs and ask which they would do by hand and why.
 - id: knife-skills-5-hands-1
   facet: hands
-  text: Can make a no-cook dish such as a salsa or a chopped salad from a recipe, measuring the ingredients and doing all the knife work, and serve it to someone.
-  mentor_check: Ask them to make it for you, then eat it and look at the cuts.
+  text: Can make a no-cook dish such as a salsa or a chopped salad from a recipe, measuring dry and liquid ingredients with cups and spoons and doing all the knife work, and serve it to someone.
+  mentor_check: Ask them to make it for you, check one measured cup and one spoon for a level fill, then eat it and look at the cuts.
 - id: knife-skills-5-hands-2
   facet: hands
   text: Can prep all the vegetables for a household meal at a steady pace with even cuts and no slips, scraping the board with the spine of the knife, and leave the station clean.
@@ -31,6 +31,8 @@ next:
 - ladder: culinary-arts
   rung: 15
 safety:
+- can_do: knife-skills-5-hands-1
+  why: The dish uses the chef's knife. The Chef's Knife Gate (rung 3) still applies, and the learner works at the pace that keeps the cuts even.
 - can_do: knife-skills-5-hands-2
   why: Speed is where cuts happen. The learner adds speed only once the cuts are even at a slow pace, and slows down again on a new food or a new cut.
 - can_do: knife-skills-5-heart-1

@@ -75,4 +75,4 @@ Grips the handle with a finger along the spine and the blade wobbles; chases a r
 
 ## Safety
 
-This rung is a Safety Gate. It follows the Culinary Arts rung 15 pattern: a qualified adult stays beside the learner for chef's knife work until a mentor has watched the grip and claw hold up on several different foods, on several occasions. The learner keeps meeting this gate on every rung above. A learner who has passed Culinary Arts rung 15 has already met the knife half of this gate.
+This rung is a Safety Gate. It follows the Culinary Arts rung 15 pattern: a qualified adult stays beside the learner for chef's knife work until a mentor has watched the grip and claw hold up on several different foods, on several occasions. The learner keeps meeting this gate on every rung above. A learner who has passed Culinary Arts rung 15 has already met the supervision part of this gate; a mentor still checks the pinch grip and the flat-side habit before signing off this rung.
