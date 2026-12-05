@@ -1,0 +1,58 @@
+id: online-video-making
+name: Online Video Making
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: digital-content-creation
+summary: Making short videos for people to watch online, from steady, well-lit clips trimmed into order, to planned and storyboarded videos with even sound, captions and credits, to videos made for real viewers with honest titles and tight pacing, to a series produced with a small team.
+why_it_matters: Online video is how many young people learn, laugh and share what they care about. Making it well teaches planning, framing, editing and judging an audience, and making it honestly and safely teaches respect for viewers, other people and their work.
+scope: 'Short videos for online audiences: shots, steady camera, light and sound, planning and storyboards, editing, levels, captions, music and clip permissions, titles, thumbnails, openings, pacing, simple viewing data, criticism, series formats, B-roll, interviews, colour and audio correction, teamwork and AI honesty. Film as an art and longer films belong to Filmmaking; publishing across formats and the business of content belong to Digital Content Creation. Livestreaming by minors is left out on purpose. Finishing this ladder counts toward Digital Content Creation rung 30 and Filmmaking rung 30.'
+rungs:
+- slug: steady-clear-clips
+  name: Steady, Clear Clips
+- slug: plan-shoot-edit
+  name: Plan, Shoot and Edit
+- slug: made-for-viewers
+  name: Made for Viewers
+- slug: a-video-series
+  name: A Video Series
+counts_toward:
+- ladder: digital-content-creation
+  rung: 30
+- ladder: filmmaking
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - digital-content-creation
+  - filmmaking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Moviemaking merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/moviemaking/
+  used_for: planning, shooting and editing a short video (rungs 2 and 4)
+- title: 4-H Video and Filmmaking project
+  publisher: University of Minnesota Extension
+  url: https://extension.umn.edu/4-h-projects/4-h-video-and-filmmaking-project
+  used_for: youth video projects (rungs 1 and 4)
+- title: 'Pixar in a Box: The Art of Storytelling'
+  publisher: Khan Academy and Pixar
+  url: https://www.khanacademy.org/computing/pixar/storytelling
+  used_for: setting up and answering a question in a short piece (rungs 2 and 3)
+- title: Fair Use Index
+  publisher: U.S. Copyright Office
+  url: https://www.copyright.gov/fair-use/
+  used_for: music and clip permissions (rungs 2 and 4)
+- title: Supervised experiences for teens
+  publisher: YouTube Help
+  url: https://support.google.com/youtube/answer/15253498
+  used_for: supervised publishing (rungs 3 and 4), as one platform example
+license: CC-BY-4.0
