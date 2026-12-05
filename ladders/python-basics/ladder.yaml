@@ -1,0 +1,57 @@
+id: python-basics
+name: Python Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: software-development
+summary: Writing programs in Python, from a first line that prints and asks a question to decisions, loops, lists, functions and small programs that read real data and keep a history of versions.
+why_it_matters: Python is one of the most widely taught first text languages and is used in science, data, AI, automation and the web. A learner who can write, read and fix a small Python program can automate their own tasks and can check, rather than just copy, code that AI tools suggest.
+scope: 'The Python language at a beginner level: running code, variables and types, input and output, conditions, loops, lists and dictionaries, functions, reading files, error messages, testing by hand, version history and judging borrowed or AI-suggested code. Block languages belong to Block Coding; algorithms and data structures to Computer Science; building and shipping software for users to Software Development; data analysis to Data Science.'
+rungs:
+- slug: first-lines
+  name: First Lines
+- slug: decisions-and-loops
+  name: Decisions and Loops
+- slug: lists-and-functions
+  name: Lists and Functions
+- slug: small-real-programs
+  name: Small Real Programs
+counts_toward:
+- ladder: computer-science
+  rung: 30
+- ladder: software-development
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - block-coding
+  feeds:
+  - computer-science
+  - software-development
+  - data-science
+  - competitive-programming
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: The Python Tutorial
+  publisher: Python Software Foundation
+  url: https://docs.python.org/3/tutorial/
+  used_for: the order of the language itself (numbers, strings, lists, control flow, functions, data structures, files, errors) for rungs 1 to 4
+- title: PCEP Certified Entry-Level Python Programmer, exam syllabus
+  publisher: Python Institute (OpenEDG)
+  url: https://pythoninstitute.org/pcep-exam-syllabus
+  used_for: an outside check on what an entry-level Python programmer knows (rungs 2 to 4); cited, never copied
+- title: CSTA K-12 Computer Science Standards (revised)
+  publisher: Computer Science Teachers Association
+  url: https://csteachers.org/wp-content/uploads/2025/03/csta-k-12-computer-science-standards-revised.pdf
+  used_for: where text programming, data and testing sit in the middle and high school bands
+- title: Computer Science and Software Development field ladders, rung 30
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/computer-science/
+  used_for: calibration; the top rung meets every can-do of both field rungs
+license: CC-BY-4.0
