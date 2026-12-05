@@ -6,7 +6,7 @@ title: Reading and Writing in Kana
 can_dos:
 - id: hiragana-and-katakana-4-head-1
   facet: head
-  text: Can explain why most Japanese text mixes kana with kanji, and why books for young readers and beginners are written in kana with spaces between words.
+  text: Can explain why most Japanese text mixes kana with kanji, and why picture books and the easiest graded readers are written mostly or only in kana, often with spaces between words.
   mentor_check: Ask why a beginner reader looks different from a newspaper.
 - id: hiragana-and-katakana-4-hands-1
   facet: hands
@@ -53,11 +53,11 @@ The learner reads short graded readers in kana aloud and retells them, writes a 
 
 ## What it looks like
 
-The learner reads a free graded reader about a cat aloud, retells it in English, then writes a six-sentence diary entry about a weekend at the park, using katakana for ボール and spotting a missing small tsu in their own writing.
+The learner reads a free hiragana-only graded reader aloud, retells it in English, then writes a six-sentence diary entry about a weekend at the park, using katakana for ボール and spotting a missing small tsu in their own writing.
 
 ## Evidence
 
-A recording of a page read aloud and the written entry with corrections (teacher-attested).
+A recording of a page read aloud and the written entry with corrections (mentor-attested).
 
 ## Not yet
 

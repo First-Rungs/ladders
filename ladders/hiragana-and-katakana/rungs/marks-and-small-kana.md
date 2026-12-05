@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch them type three words.
 - id: hiragana-and-katakana-2-heart-1
   facet: heart
-  text: Can listen carefully for the difference between short and long sounds and single and doubled consonants, and ask when unsure.
+  text: Can tell short from long vowels and single from doubled consonants by ear, and ask the speaker when unsure rather than guess.
   mentor_check: Say pairs such as obasan and obaasan and ask which is which.
 prerequisites:
 - ladder: hiragana-and-katakana
@@ -57,7 +57,7 @@ The learner writes きって (stamp) and きて (come) from dictation and explai
 
 ## Evidence
 
-A dictation of ten words and a typing demonstration (parent- or teacher-attested).
+A dictation of ten words and a typing demonstration (parent- or mentor-attested).
 
 ## Not yet
 

@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch them write a row and check stroke order.
 - id: hiragana-and-katakana-1-heart-1
   facet: heart
-  text: Can keep a short daily practice going for two weeks and track which characters still trip them up.
+  text: Can keep a short daily practice going for two weeks and keep a list of the characters the learner still confuses.
   mentor_check: Look at the practice log.
 prerequisites: []
 next:
@@ -32,7 +32,7 @@ ways_to_learn:
   url: https://www.irodori.jpf.go.jp/en/
   sponsor: false
 - kind: article
-  title: 'Learn Hiragana: the ultimate guide (Tofugu)'
+  title: 'Learn Hiragana: the ultimate guide (Tofugu; reading only, no handwriting)'
   url: https://www.tofugu.com/japanese/learn-hiragana/
   sponsor: false
 - kind: tool
@@ -55,7 +55,7 @@ The learner reads a shuffled set of hiragana cards aloud, writes the "ka" row on
 
 ## Evidence
 
-A shuffled reading check and a written chart (parent- or teacher-attested), with the practice log.
+A shuffled reading check and a written chart (parent- or mentor-attested), with the practice log.
 
 ## Not yet
 

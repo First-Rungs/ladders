@@ -57,7 +57,7 @@ Reading a café menu photo, the learner works out ケーキ (cake), ジュース
 
 ## Evidence
 
-A mixed reading and writing check including look-alikes, and their name in katakana (teacher-attested).
+A mixed reading and writing check including look-alikes, and their name in katakana (mentor-attested).
 
 ## Not yet
 
