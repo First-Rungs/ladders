@@ -1,0 +1,163 @@
+id: botany-and-plant-science
+name: Botany and Plant Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: botany-and-plant-science
+summary: >
+  Understanding and investigating plants, from noticing that a dandelion has
+  a root, to identifying, surveying and experimenting with plants in the
+  field and the lab, to designing, running and defending original plant
+  research at the depth of a strong research master's graduate in botany or
+  plant biology.
+why_it_matters: >
+  Food, medicine, fiber, clean air and almost every habitat on land rest on
+  plants. AI now names plants from photos and drafts analysis code; the
+  people who key plants with care, design honest studies, judge those
+  results, work safely and collect within the law are the ones the field
+  needs.
+scope: >
+  Plants as a science: plant parts, identification and families, plant
+  diversity and evolution, plant anatomy and physiology, photosynthesis,
+  plant hormones and responses, plant heredity, plant ecology and vegetation
+  survey, herbarium practice and collecting ethics, invasive and rare plants,
+  plant lab and molecular methods, and the practice of plant research.
+  Biology owns general biology, cells and the general practice of
+  experimental science; Horticulture and Gardening and the Gardening skill
+  ladder own growing food and ornamental plants, propagation for use, garden
+  pest management and pesticide application; Ecology and Wildlife Biology
+  owns wild animals; Forestry owns trees as a managed resource and timber;
+  Environmental Science owns pollution, earth systems and policy. No rung
+  teaches foraging, and no rung treats any wild plant as safe to eat.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. Rung 20 is built so that the Plant Identification skill ladder can
+  count toward it: its top rung must include plant parts, identification
+  features and common local families, habitat and season, keying local
+  plants with a key or field guide and recording them, checked community
+  science observations, poisonous plants and look-alikes, and collecting
+  ethics. A finer rung, 35, is a Safety Gate for plant lab, greenhouse and
+  field work, following the Biology rung 35 pattern.
+  Beyond 100 (a note, not a rung): a doctorate, leading an independent plant
+  research program or a herbarium, setting a field's direction and training
+  the next generation of botanists.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H plant and soil science project, county or state fair exhibit
+    issuer: National 4-H (through state Extension)
+    rung: 30
+    url: https://extension.umn.edu/4-h-projects/4-h-plant-science-project
+    note: About this rung (plant and soil science exhibits judged at county and state fairs; the University of Minnesota Extension page is one example). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad, Division B plant and ecology events, regional placing
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/
+    note: About this rung for knowledge; which plant events run (such as Forestry) changes from year to year. Matches Biology, which places Division B life science events at 40. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF-affiliated fair award, Plant Sciences category
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/
+    note: About this rung for a student-designed, review-approved plant investigation, matching Biology 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Envirothon, state or provincial competition team
+    issuer: National Conservation Foundation
+    rung: 50
+    url: https://envirothon.org/
+    note: About this rung (forestry, soils, aquatic ecology, wildlife and a current issue, with an oral presentation), matching Ecology and Wildlife Biology 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad, Division C plant and ecology events, state placing
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/
+    note: About this rung for knowledge, matching Biology 50; the investigation can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: AP Biology, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-biology
+    note: About this rung for knowledge, matching Biology 60; the lab, data and volunteer can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NCF-Envirothon annual (international) competition team
+    issuer: National Conservation Foundation
+    rung: 60
+    url: https://envirothon.org/
+    note: About this rung for knowledge across natural resource areas, matching Ecology and Wildlife Biology 60. Proposal until a maintainer confirms.
+  - credential: Regeneron ISEF finalist, Plant Sciences category
+    issuer: Society for Science
+    rung: 70
+    url: https://www.societyforscience.org/isef/
+    note: About this rung, matching Biology 70; the field season can-do needs its own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in botany or plant biology
+    issuer: Accredited universities
+    rung: 80
+    url: https://opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0400/botany-series-0430
+    note: About this rung when it includes an independent research project or senior thesis. The link is the US federal Botany Series qualification standard, which asks for a degree in botany, or in plant science with substantial botany coursework, to enter the profession. Proposal until a maintainer confirms.
+  - credential: Master of Science in Plant Biology (example, Rutgers University)
+    issuer: Accredited universities (example, Rutgers University)
+    rung: 100
+    url: https://plantbiology.rutgers.edu/graduate/learning-goals
+    note: About this rung for a research (thesis) master's with a public defense; course-only or non-thesis master's degrees sit lower. Rutgers' published learning goals are one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Plant Biology graduate learning goals
+    publisher: Rutgers University
+    url: https://plantbiology.rutgers.edu/graduate/learning-goals
+    used_for: one worked example, not the standard, of research master's outcomes used to check rungs 90 and 100 (fundamental knowledge and critical thinking, original research with a committee and a public thesis defense, career skills); no wording reused
+  - title: Principles for Teaching Plant Biology
+    publisher: American Society of Plant Biologists
+    url: https://blog.aspb.org/wp-content/uploads/2022/02/Principles-For-Teaching-Plant-Biology-2022.pdf
+    used_for: the breadth of the field across rungs 25 to 80 (evolution and diversity, ecosystems, heredity and alternation of generations, photosynthesis, hormones, specialized metabolites, development); no wording reused
+  - title: Careers in botany, opportunities
+    publisher: Botanical Society of America
+    url: https://botany.org/home/careers-jobs/careers-in-botany/opportunities.html
+    used_for: "rungs 70 to 100 (where botanists work: universities, federal and state agencies, conservation organizations and industry)"
+  - title: Science education and outreach (PlantingScience, PLANTS grants)
+    publisher: Botanical Society of America
+    url: https://botany.org/home/outreach/science-education-and-outreach.html
+    used_for: ways to learn at rungs 30 and 50 (PlantingScience online mentoring of student plant investigations by plant scientists)
+  - title: Botany Series 0430 qualification standard
+    publisher: US Office of Personnel Management
+    url: https://opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0400/botany-series-0430
+    used_for: placing a bachelor's degree in botany or plant science at rung 80 (the federal entry requirement for professional botanists)
+  - title: Botany
+    publisher: USDA Forest Service
+    url: https://www.fs.usda.gov/working-with-us/biological-physical-resources/botany
+    used_for: "rungs 40 and 70 (what agency botanists do: rare and sensitive plant conservation, invasive plants, native plants for restoration, project surveys)"
+  - title: Guidelines for collecting rare plants
+    publisher: MassWildlife Natural Heritage and Endangered Species Program
+    url: https://www.mass.gov/doc/guidelines-for-collecting-rare-plants/download
+    used_for: collecting ethics at rungs 20, 25, 50 and 70 (permits for protected species, collecting only for a purpose, photographs only for small populations, limits on seed collection); one state's rules as an example
+  - title: Poisonous and non-poisonous plants
+    publisher: National Capital Poison Center
+    url: https://www.poison.org/articles/plant
+    used_for: safety at rungs 0 to 35 (eat wild plants only when certain, deaths from mistaking hemlock for wild carrot, rashes from poison ivy, oak and sumac, call the poison center)
+  - title: Plant Science merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/plant-science/
+    used_for: bottom rungs (plant parts, photosynthesis, pollinators, growing conditions, native and invasive plants); cited, never copied; not placed on this crosswalk because Horticulture and Gardening maps it at 40 and its growing and propagation requirements belong there
+  - title: 4-H Plant Science project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-plant-science-project
+    used_for: placing a 4-H plant and soil science fair exhibit at rung 30
+  - title: Green Generation event page
+    publisher: Science Olympiad
+    url: https://www.soinc.org/node/1439
+    used_for: confirming that Science Olympiad ecology events vary by year; plant events are not mapped by name
+  - title: NCF-Envirothon
+    publisher: National Conservation Foundation
+    url: https://envirothon.org/
+    used_for: placing Envirothon at 50 and 60, following Ecology and Wildlife Biology
+  - title: Regeneron International Science and Engineering Fair
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/
+    used_for: placing science fair credentials at 50 and 70 in the Plant Sciences category, following Biology
+  - title: Field Research Safety
+    publisher: Cornell University Environment, Health and Safety
+    url: https://ehs.cornell.edu/research-safety/general-laboratory-safety/field-research-safety
+    used_for: rungs 35 and 80 (field safety plans with contacts, check-ins, hazards, permits), following Biology
+license: CC-BY-4.0
