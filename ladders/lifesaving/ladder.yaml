@@ -40,7 +40,7 @@ credential_crosswalk:
   issuer: American Red Cross
   rung: 2
   url: https://www.redcross.org/take-a-class/swimming/water-safety
-  note: The Red Cross lists Basic Water Rescue among its water safety certification classes; the match to assists from shore and boat rests on the course name and should be checked against the course itself. A proposal until the Red Cross or a maintainer confirms it.
+  note: The Red Cross lists Basic Water Rescue among its water safety certification classes. Course descriptions from its providers name recognising trouble, self-rescue and cold water, and throwing and wading assists, but no boat assist, so the certificate shows this rung only together with an instructor's record of the rowing or paddling assist. A proposal until the Red Cross or a maintainer confirms it.
 - credential: Lifesaving merit badge
   issuer: Scouting America
   rung: 4
@@ -50,17 +50,12 @@ credential_crosswalk:
   issuer: Lifesaving Society (Canada)
   rung: 4
   url: https://lifesavingsociety.com/swimming-lifesaving/lifesaving/bronze-medallion.aspx
-  note: The Society's lifesaving award before assistant lifeguard training (Bronze Cross); it sets its own entry requirements. A proposal until the Lifesaving Society or a maintainer confirms it.
+  note: The Society's lifesaving award before assistant lifeguard training; it sets its own entry requirements. Bronze Cross, the assistant lifeguard award that follows it, is the next step after this ladder and is not mapped to it. A proposal until the Lifesaving Society or a maintainer confirms it.
 - credential: CPR certificate (for example Red Cross Adult and Pediatric First Aid/CPR/AED)
   issuer: American Red Cross, American Heart Association or another recognised provider
   rung: 4
   url: https://www.redcross.org/take-a-class/cpr
   note: Must be current. A proposal until a maintainer confirms it.
-- credential: Bronze Cross (assistant lifeguard)
-  issuer: Lifesaving Society (Canada)
-  rung: 4
-  url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
-  note: The next step after this ladder, not part of it; it begins the move from lifesaving to lifeguarding and sits toward Swimming and Aquatics rung 40. A proposal until the Lifesaving Society or a maintainer confirms it.
 sources:
 - title: Lifesaving merit badge requirements
   publisher: Scouting America

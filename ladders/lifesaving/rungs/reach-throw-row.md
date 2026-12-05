@@ -76,15 +76,15 @@ The learner can help a person in the water without going in. They pick the safes
 
 ## What it looks like
 
-At the waterfront the learner throws a ring buoy that lands just past a practice partner, so the line falls across the partner's arms, then brings the partner in with feet braced and weight low. On arrival at a new lake they walk the dock with their buddy, find the ring buoy and the emergency phone, and only then get in. In a pool drill they tumble in fully clothed, stay calm and make their way to the side and out.
+At the waterfront the learner throws a ring buoy that lands within a practice partner's reach and brings the partner to the side without being pulled off balance. On arrival at a new lake they walk the dock with their buddy, find the ring buoy and the emergency phone, and only then get in. In a pool drill they tumble in fully clothed, stay calm and make their way to the side and out.
 
 ## Evidence
 
-A lifesaving instructor's or lifeguard's record of the throwing, boat and clothed-swim drills (mentor-attested). An American Red Cross Basic Water Rescue certificate also counts (credentialed).
+A lifesaving instructor's or lifeguard's record of the throwing, boat and clothed-swim drills (mentor-attested). An American Red Cross Basic Water Rescue certificate counts for the throwing, self-rescue and cold-water can-dos (credentialed); the boat drill still needs an instructor's record.
 
 ## Not yet
 
-Throws short or wide, or loses hold of the line; stands upright at the edge while pulling; forgets the life jacket in the boat drill; panics or tires quickly when falling in clothed; swims before finding out where the rescue equipment is.
+Throws short or wide, or loses hold of the line; is pulled off balance at the edge; forgets the life jacket in the boat drill; panics or tires quickly when falling in clothed; swims before finding out where the rescue equipment is.
 
 ## How a mentor checks it
 
@@ -103,6 +103,6 @@ Never swim or practise alone. Every drill runs in a guarded pool or waterfront w
 
 ## Credentials
 
-- American Red Cross Basic Water Rescue (a proposal; check the course content against this rung).
+- American Red Cross Basic Water Rescue, together with an instructor's record of the rowing or paddling assist, which the course does not include.
 - A step toward the Scouting America Lifesaving merit badge and the Lifesaving Society Bronze Medallion.
 Credential mappings are proposals until the issuer or a maintainer confirms them.

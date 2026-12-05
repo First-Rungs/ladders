@@ -36,7 +36,7 @@ next:
   rung: 40
 safety:
 - can_do: lifesaving-4-hands-1
-  why: 'Every rescue in the award, including unconscious and submerged victims and spinal injury management, is learned, practised and judged only in the certified course, in a guarded pool with the instructor present. This ladder names the award; it never teaches its techniques.'
+  why: 'Every rescue in the award, including unconscious and submerged victims and spinal injury management, is learned, practised and judged only in the certified course, in a guarded pool with the instructor present. This ladder names the award; it never teaches its techniques. Until certified as a lifeguard, the learner helps in a real emergency only by calling, reaching, throwing and rowing.'
 - can_do: lifesaving-4-hands-2
   why: 'CPR is learned and certified in a course from a recognised provider; this ladder only points to it. The certificate must be current.'
 - can_do: lifesaving-4-hands-3
@@ -55,10 +55,7 @@ credentials:
 - credential: CPR certificate (current)
   issuer: American Red Cross, American Heart Association or another recognised provider
   url: https://www.redcross.org/take-a-class/cpr
-- credential: Next step, Bronze Cross (assistant lifeguard)
-  issuer: Lifesaving Society (Canada)
-  url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
-- credential: Next step, Lifeguarding certification (passes its swimming evaluation; the course sets its own entry requirements)
+- credential: Passing the Lifeguarding course swimming evaluation (next step, Red Cross Lifeguarding certification)
   issuer: American Red Cross
   url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
 ways_to_learn:
@@ -113,7 +110,7 @@ Water skills are checked by the counselor or certified instructor of the lifesav
 
 ## Safety
 
-Never swim alone. Every rescue at this rung is learned, practised and judged in a certified lifesaving course, in a guarded pool with the instructor present; this ladder never teaches the technique. A lifesaving award prepares the learner to help; it does not make them a lifeguard, and guarding a swimming area needs a current lifeguard certificate. In a real emergency the learner still calls for help first and uses the safest assist that will work, entering the water only with a buoyant aid and only as far as their training allows. Nobody enters ice, moving, flooded or cold water to rescue; call emergency services. A lookout supports the lifeguard or qualified adult and never replaces them.
+Never swim alone. Every rescue at this rung is learned, practised and judged in a certified lifesaving course, in a guarded pool with the instructor present; this ladder never teaches the technique. A lifesaving award prepares the learner to help; it does not make them a lifeguard, and guarding a swimming area needs a current lifeguard certificate. Until certified as a lifeguard, the learner helps in a real emergency by calling for help, reaching, throwing and rowing in a life jacket, as on every rung below; the in-water rescues of the award are for the course and its judged drills. Nobody enters ice, moving, flooded or cold water to rescue; call emergency services. A lookout supports the lifeguard or qualified adult and never replaces them.
 
 ## Credentials
 

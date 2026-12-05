@@ -71,7 +71,7 @@ The learner is the first line of help in a water emergency. They can pick out a 
 
 ## What it looks like
 
-At a crowded pool the learner notices a swimmer near the deep-end rope who has gone quiet and upright, points the lifeguard to them at once, and stays to help. In a drill they call a pretend emergency line, give the pool's address and what they saw, and send a friend to the front door. When a towel is the only thing to hand, they lie flat on the deck and reach with it rather than leaning out.
+At a crowded pool the learner notices a swimmer near the deep-end rope who has gone quiet and upright, points the lifeguard to them at once, and stays to help. In a drill they call a pretend emergency line, give the pool's address and what they saw, and send a friend to the front door. When a towel is the only thing to hand, they reach with it from a secure, low position on the deck rather than leaning out.
 
 ## Evidence
 

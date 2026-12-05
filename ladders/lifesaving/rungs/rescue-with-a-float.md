@@ -32,7 +32,7 @@ next:
   rung: certified-lifesaver
 safety:
 - can_do: lifesaving-3-hands-1
-  why: 'In-water rescues are learned, practised and judged only in a certified lifesaving course (Scouting America Lifesaving merit badge, Lifesaving Society Bronze Medallion, American Red Cross Lifeguarding or equivalent), in a guarded pool with the instructor present. This ladder names the rescue; it never teaches it. Until the learner holds a lifesaving award, they help in a real emergency only by calling, reaching, throwing and rowing.'
+  why: 'In-water rescues are learned, practised and judged only in a certified lifesaving course (Scouting America Lifesaving merit badge, Lifesaving Society Bronze Medallion, American Red Cross Lifeguarding or equivalent), in a guarded pool with the instructor present. This ladder names the rescue; it never teaches it. Until certified as a lifeguard, the learner helps in a real emergency only by calling, reaching, throwing and rowing.'
 - can_do: lifesaving-3-hands-2
   why: 'Escapes are practised only with a willing partner, a stop signal and a certified instructor in the water or on the deck beside them. Rough practice can injure both swimmers.'
 - can_do: lifesaving-3-hands-3
@@ -65,7 +65,7 @@ The learner can go into the water to help a conscious person, as a trained rescu
 
 ## What it looks like
 
-In a lifesaving class at the local pool, the instructor calls a scenario and the learner enters with a rescue tube, stops a safe distance from the struggling partner, offers the tube and brings the partner back to the wall. Later the partner grabs hold from behind, the learner breaks free as the course taught, and both reset when the partner taps out. The class finishes with a line search across the shallow end.
+In a lifesaving class at the local pool, the instructor calls a scenario and the learner enters with a rescue tube and, as the course taught, brings the struggling partner back to the wall without being grabbed. Later the partner grabs hold, the learner breaks free as the course taught, and both reset when the partner taps out. The class finishes with a line search across the shallow end.
 
 ## Evidence
 
@@ -87,7 +87,7 @@ Every water skill at this rung is checked by a certified lifesaving or lifeguard
 
 ## Safety
 
-Never swim or practise alone. Every drill at this rung happens inside a certified lifesaving course, in a guarded pool, with the instructor present. This ladder never teaches a rescue technique; it names the outcome and points to the course. No breath-holding games or hyperventilating before underwater work. Until the learner holds a lifesaving award, they help in a real emergency only by calling for help, reaching, throwing and rowing. Nobody enters ice, moving, flooded or cold water to rescue; call emergency services.
+Never swim or practise alone. Every drill at this rung happens inside a certified lifesaving course, in a guarded pool, with the instructor present. This ladder never teaches a rescue technique; it names the outcome and points to the course. No breath-holding games or hyperventilating before underwater work. Until certified as a lifeguard, the learner helps in a real emergency only by calling for help, reaching, throwing and rowing. Nobody enters ice, moving, flooded or cold water to rescue; call emergency services.
 
 ## Credentials
 
