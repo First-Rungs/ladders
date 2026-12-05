@@ -36,7 +36,7 @@ ways_to_learn:
 
 ## Summary
 
-A food handler certificate or card from an accredited program: a short course with a test, covering the food-safety basics a worker needs in a restaurant, cafeteria, food truck or market. It is one of the most common credentials asked for in a first job. Some states and counties require it and name the programs they accept; elsewhere an employer asks for it. The Culinary Arts ladder places ServSafe Food Handler at about rung 40, for food-safety knowledge only; it meets that rung's food-holding can-do, and the rung also asks for cooking for a group and leading helpers.
+A food handler certificate or card from an accredited program: a short course with a test, covering the food-safety basics a worker needs in a restaurant, cafeteria, food truck or market. It is one of the most common credentials asked for in a first job. Some states and counties require it and name the programs they accept; elsewhere an employer asks for it. The Culinary Arts ladder places ServSafe Food Handler at about rung 40, for food-safety knowledge only. The card supplies the knowledge behind that rung's food-holding can-do; the learner still shows it while serving a group, and the rung also asks for scaling recipes, cooking for a group outdoors and leading helpers.
 
 ## Evidence
 

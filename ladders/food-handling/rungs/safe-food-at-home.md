@@ -21,7 +21,7 @@ ways_to_learn:
     url: https://4h.extension.wisc.edu/projects/family-home-health/food-and-nutrition-project/
     sponsor: false
   - kind: article
-    title: Say no to raw dough (CDC)
+    title: Raw Flour and Dough (CDC)
     url: https://www.cdc.gov/food-safety/foods/no-raw-dough.html
     sponsor: false
 ---

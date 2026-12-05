@@ -61,18 +61,19 @@ external_standard:
     publisher: Wisconsin 4-H, University of Wisconsin–Madison Division of Extension (one example of many state 4-H food projects)
     url: https://4h.extension.wisc.edu/projects/family-home-health/food-and-nutrition-project/
     note: >
-      Youth project work at three levels, each with food safety in it. All
-      three sit at the first rung: the advanced level goes deeper into why
-      food safety works, but it stays home and project cooking with no
-      workplace certificate. Placements are First Rungs' own.
+      Youth project work at three levels, each touching food safety. All
+      three sit at the first rung: the later levels go deeper into why the
+      habits work, but they stay home and project cooking with no workplace
+      certificate. Placements are First Rungs' own.
     level_mapping:
       - external_level: Beginner
         rung: 1
       - external_level: Intermediate
         rung: 1
+        note: the science behind the habits
       - external_level: Advanced
         rung: 1
-        note: the science behind the habits; the next step toward work is the food handler certificate
+        note: how germs grow; the next step toward work is the food handler certificate
   - name: ANAB food handler certificate program accreditation
     publisher: ANSI National Accreditation Board (ANAB)
     url: https://anab.ansi.org/certification-certificate
@@ -147,6 +148,10 @@ sources:
     publisher: U.S. Food and Drug Administration
     url: https://www.fda.gov/food/retail-food-protection/fda-food-code
     used_for: the model rule behind the certificates, its four-year cycle and its adoption by states (scope, rungs 2 and 3)
+  - title: Summary of Changes in the FDA Food Code 2017
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/fda-food-code/summary-changes-fda-food-code-2017
+    used_for: the Food Code's own role names, food employee and person in charge, and the person in charge as the certified food protection manager (rungs 2 and 3)
   - title: ServSafe Food Handler
     publisher: National Restaurant Association
     url: https://www.servsafe.com/ServSafe-Food-Handler
