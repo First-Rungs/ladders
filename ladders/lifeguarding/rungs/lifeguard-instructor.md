@@ -28,7 +28,7 @@ ways_to_learn:
 
 ## Summary
 
-A current instructor certification to teach and certify lifeguard courses for one agency: American Red Cross Lifeguarding Instructor, YMCA Lifeguard Instructor, or Ellis & Associates Lifeguard Instructor. Each agency sets its own entry rules, usually a current lifeguard certificate, an instructor course and teaching under observation before the first solo course. The Swimming and Aquatics ladder names lifeguard instructor work at its rung 80, beside in-service training and running a lessons program.
+A current instructor certification to teach and certify lifeguard courses for one agency: American Red Cross Lifeguarding Instructor, YMCA Lifeguard Instructor, Ellis & Associates Lifeguard Instructor, or the Lifesaving Society's National Lifeguard Instructor in Canada. Each agency sets its own entry rules, usually a current lifeguard certificate, an instructor course and teaching under observation before the first solo course. The Swimming and Aquatics ladder names lifeguard instructor work at its rung 80, beside in-service training and running a lessons program.
 
 ## Evidence
 

@@ -28,7 +28,7 @@ ways_to_learn:
 
 ## Summary
 
-A current certification to guard natural water: a lake or camp waterfront, or a surf beach. The pool certificate comes first; the Red Cross adds a Waterfront Skills module to it, Ellis & Associates teaches a course type for facilities with open water, and an ocean or surf guard completes the initial academy of a United States Lifesaving Association certified agency. Waterfronts and beaches add currents, waves, cold water, poor visibility and long distances, so the training is longer and the agency's own orientation matters more.
+A current certification to guard natural water: a lake or camp waterfront, or a surf beach. Most learners hold a pool certificate first. The Red Cross adds a Waterfront Skills module to a lifeguarding certificate, Ellis & Associates teaches a course type for facilities with open water, the Lifesaving Society in Canada offers National Lifeguard Waterfront and Surf, and an ocean or surf guard completes the initial academy of a United States Lifesaving Association certified agency. Waterfronts and beaches add currents, waves, cold water, poor visibility and long distances, so the training is longer and the agency's own orientation matters more.
 
 ## Evidence
 

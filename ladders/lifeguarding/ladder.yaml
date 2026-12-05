@@ -63,21 +63,40 @@ external_standard:
       Waterfront Skills and Waterpark Skills are modules added to a
       lifeguarding certificate. Placements are First Rungs' own.
     level_mapping:
-      - external_level: Lifeguard Preparation (course prerequisites)
+      - external_level: Lifeguard Preparation (course prerequisites, not a certificate)
         rung: 1
         url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
-        note: not a certificate; the entry tests a learner trains toward
+        note: >
+          not a course or award; the Red Cross page that sets out the
+          swimming prerequisites a learner trains toward. It is the nearest
+          Red Cross item to this rung and shows the step, not a completed
+          level
       - external_level: Lifeguarding (including deep water)
         rung: 2
         url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-training/lifeguard-certification
       - external_level: Shallow Water Lifeguarding
         rung: 2
         url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
-        note: for water no deeper than the course sets; does not cover deep water
-      - external_level: Aquatic Attraction Lifeguarding or Waterpark Skills
+        note: >
+          narrower than Lifeguarding (including deep water); covers only
+          water no deeper than the depth on the card, and a deep-water post
+          needs the full course
+      - external_level: Aquatic Attraction Lifeguarding
         rung: 2
         url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
-        note: waterparks and aquatic attractions; a pool-type facility, so placed beside pool lifeguarding
+        note: >
+          the narrowest Red Cross lifeguard course, for very shallow
+          attraction water only; placed here because it is a full lifeguard
+          certificate for a pool-type facility, not because it covers what the
+          deep-water course covers
+      - external_level: Waterpark Skills
+        rung: 2
+        url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
+        note: >
+          an add-on module to a lifeguarding certificate (or a standalone
+          course); waterparks are built, pool-type facilities, so it sits
+          beside pool lifeguarding, while Waterfront Skills (natural water)
+          sits at rung 3
       - external_level: Waterfront Skills
         rung: 3
         url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
@@ -89,8 +108,12 @@ external_standard:
     url: https://www.seattleymca.org/programs/swim/training-certification-classes
     note: >
       YMCA lifeguard and instructor courses are taught by local YMCA
-      associations; the link is one association's page, already used by the
-      Swimming and Aquatics ladder. Placements are First Rungs' own.
+      associations, and no national course page was found. Both links are
+      single associations' pages (YMCA of San Francisco for the lifeguard
+      course, YMCA of Greater Seattle for the instructor course, already used
+      by the Swimming and Aquatics ladder); the first aid, CPR and AED cards
+      taught with the course can differ from one association to another.
+      Placements are First Rungs' own.
     level_mapping:
       - external_level: YMCA Lifeguard
         rung: 2
@@ -102,9 +125,11 @@ external_standard:
     publisher: StarGuard ELITE (SGE)
     url: https://www.starguardelite.com/
     note: >
-      SGE trains lifeguards for client pools, waterparks and camps. Its
-      instructor and specialty levels are not mapped yet. Placements are First
-      Rungs' own.
+      SGE trains lifeguards for client facilities. Its services page names the
+      StarGuard lifeguard program, StarGuard SURF and instructor certification
+      inside its risk prevention program, but gives no level names or course
+      pages for them, so only the lifeguard program is mapped. Placements are
+      First Rungs' own.
     level_mapping:
       - external_level: StarGuard lifeguard
         rung: 2
@@ -114,15 +139,21 @@ external_standard:
     url: https://jellis.com/node/1882
     note: >
       The ILTP lifeguard course is taught by course type (shallow water, pool,
-      and special facilities with wave pools or open water). Placements are
-      First Rungs' own.
+      and special facilities with wave pools or open water). Shallow Water
+      Attraction Lifeguard is a newer, separate certification for very shallow
+      water, still awaiting approval in some states. Placements are First
+      Rungs' own.
     level_mapping:
       - external_level: Lifeguard Training (shallow water, pool, or wave pool facilities)
         rung: 2
         url: https://jellis.com/classes/local-lifeguard-training
+        note: the shallow water course type covers less than the pool type
       - external_level: Shallow Water Attraction Lifeguard
         rung: 2
         url: https://jellis.com/node/1882
+        note: >
+          narrower than the pool course; very shallow attraction water only,
+          and accepted only where the state has approved it
       - external_level: Lifeguard Training (special facilities with open water)
         rung: 3
         url: https://jellis.com/node/1882
@@ -141,6 +172,10 @@ external_standard:
       - external_level: Junior Lifeguards (agency programs)
         rung: 1
         url: https://www.usla.org/
+        note: >
+          run by individual beach agencies, not by USLA itself; no USLA page
+          for them was found, so the link is the USLA home page, which lists
+          Junior Lifeguards in its menu
       - external_level: Open Water Lifeguard (initial academy at a USLA certified agency)
         rung: 3
         url: https://www.usla.org/page/individualcoursecard
@@ -150,14 +185,21 @@ external_standard:
     note: >
       A non-US reference. National Lifeguard is Canada's professional
       lifeguard standard and asks for Bronze Cross and a first aid and CPR
-      award first. Its pool, waterpark, waterfront and surf options and its
-      instructor level are not mapped yet. Placements are First Rungs' own.
+      award first. It has four options: Pool, Waterpark (after Pool),
+      Waterfront and Surf (after Waterfront). Placements are First Rungs' own.
     level_mapping:
       - external_level: Bronze Cross
         rung: 1
         url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
-      - external_level: National Lifeguard
+        note: an assistant lifeguard award and the prerequisite for National Lifeguard; not a lifeguard certificate
+      - external_level: National Lifeguard Pool or Waterpark
         rung: 2
+        url: https://www.lifesavingsociety.com/lifeguarding/national-lifeguard.aspx
+      - external_level: National Lifeguard Waterfront or Surf
+        rung: 3
+        url: https://www.lifesavingsociety.com/lifeguarding/national-lifeguard.aspx
+      - external_level: National Lifeguard Instructor
+        rung: 4
         url: https://www.lifesavingsociety.com/lifeguarding/national-lifeguard.aspx
 credential_crosswalk:
   - credential: BSA Lifeguard
@@ -166,13 +208,19 @@ credential_crosswalk:
     url: https://www.scouting.org/trail-to-adventure-blog/bsa-lifeguard-certification-program-retiring-effective-december-31-2024
     note: >
       Scouting America has retired BSA Lifeguard and now points units to
-      other recognised lifeguard agencies. A card that is still current counts
-      at this rung. A proposal until the issuer or a maintainer confirms it.
+      other recognised lifeguard agencies. No new cards are issued, so this
+      row is only for a card that has not yet expired; once it lapses, the
+      holder certifies again with one of the agencies above. A proposal until
+      the issuer or a maintainer confirms it.
 sources:
   - title: Lifeguarding classes and certification
     publisher: American Red Cross
     url: https://www.redcross.org/take-a-class/lifeguarding
-    used_for: the Red Cross lifeguard course family, its two-year certificate and the preparation, certification and recertification pages (rungs 1 and 2)
+    used_for: the Red Cross lifeguard course family and the preparation, test and certification pages (rungs 1 and 2)
+  - title: Become a Lifeguard, Lifeguard Preparation
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+    used_for: the swimming prerequisites of the Lifeguarding course and its two-year certificate with CPR/AED for Professional Rescuers and First Aid (rungs 1 and 2)
   - title: Lifeguarding data sheet
     publisher: American Red Cross
     url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
@@ -204,7 +252,15 @@ sources:
   - title: Lifeguarding
     publisher: Lifesaving Society (Canada)
     url: https://www.lifesavingsociety.com/lifeguarding.aspx
-    used_for: National Lifeguard and its Bronze Cross prerequisite (rungs 1 and 2), as a non-US reference
+    used_for: the Lifesaving Society's lifeguard awards as a non-US reference (rungs 1 to 4)
+  - title: National Lifeguard
+    publisher: Lifesaving Society (Canada)
+    url: https://www.lifesavingsociety.com/lifeguarding/national-lifeguard.aspx
+    used_for: National Lifeguard's prerequisites, its Pool, Waterpark, Waterfront and Surf options and National Lifeguard Instructor (rungs 2 to 4)
+  - title: Bronze Cross
+    publisher: Lifesaving Society (Canada)
+    url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
+    used_for: Bronze Cross as the prerequisite for National Lifeguard (rung 1)
   - title: BSA Lifeguard certification program retiring
     publisher: Scouting America
     url: https://www.scouting.org/trail-to-adventure-blog/bsa-lifeguard-certification-program-retiring-effective-december-31-2024

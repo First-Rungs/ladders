@@ -21,7 +21,7 @@ ways_to_learn:
     url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
     sponsor: false
   - kind: article
-    title: Lifeguard test, what the course entry tests cover (American Red Cross)
+    title: Lifeguard test, the swimming prerequisite and final course tests (American Red Cross)
     url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation/lifeguard-test
     sponsor: false
 ---
