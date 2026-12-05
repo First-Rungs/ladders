@@ -15,6 +15,7 @@
 **Icon.** Shares the Korean icon.
 
 ## Sources opened
-- No new pages opened. King Sejong Institute, KRDict and Talk To Me In Korean are reused from the Korean ladder (checked at its review). The Korea.net Hangeul page was not opened.
+- No new pages opened while drafting. King Sejong Institute, KRDict and Talk To Me In Korean are reused from the Korean ladder (checked at its review).
+- At review: the Korea.net Hangeul page the draft cited failed to load twice and did not appear in a search of the site, so it was replaced by the National Hangeul Museum's Hangeul page (opened: consonants from the speech organs, vowels from a dot, a flat line and an upright line for sky, earth and human; created by King Sejong, recorded in 1443, explained in the Hunminjeongeum Haerye of 1446) and the National Institute of Korean Language page on consonant design (opened: ㄱ, ㄴ, ㅁ, ㅅ, ㅇ from the speech organs; added strokes and doubling for aspirated and tense letters). The Talk To Me In Korean YouTube channel was opened and is live.
 
-Web use: none while drafting.
+Web use: none while drafting; four pages and two searches at review.

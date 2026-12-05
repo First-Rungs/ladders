@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch them type five words.
 - id: hangul-3-heart-1
   facet: heart
-  text: Can listen carefully for the difference between 가, 카 and 까, and ask a speaker to repeat when unsure.
+  text: Can tell 가, 카 and 까 apart by ear, and ask the speaker to repeat rather than guess when unsure.
   mentor_check: Say three-way sets and ask which is which.
 prerequisites:
 - ladder: hangul
@@ -53,7 +53,7 @@ The learner reads, writes and types words with every consonant type, compound vo
 
 ## What it looks like
 
-The learner writes 빵 (bread) and 꽃 (flower) from dictation, explains that the ㅊ in 꽃 is said like ㄷ at the end of a word on its own, types 학교 on a phone, and picks out 달, 탈 and 딸 when a teacher says them.
+The learner writes 빵 (bread) and 꽃 (flower) from dictation, explains that the ㅊ in 꽃 is said like ㄷ when the word is said on its own, types 학교 on a phone, and picks out 달, 탈 and 딸 when a teacher says them.
 
 ## Evidence
 

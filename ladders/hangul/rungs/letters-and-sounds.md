@@ -18,8 +18,8 @@ can_dos:
   mentor_check: Watch them write the vowels and check stroke order.
 - id: hangul-1-heart-1
   facet: heart
-  text: Can keep a short daily practice going for two weeks and track which letters still trip them up.
-  mentor_check: Look at the practice log.
+  text: Can keep a short daily practice going for two weeks and keep a list of the letters the learner still confuses.
+  mentor_check: Look at the practice log and the list.
 prerequisites: []
 next:
 - ladder: hangul
@@ -28,8 +28,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: website
-  title: Hangeul (Korea.net, the Korean government's official site for visitors)
-  url: https://www.korea.net/AboutKorea/Korean-Life/Hangeul
+  title: Hangeul, how the letters were made (National Hangeul Museum)
+  url: https://www.hangeul.go.kr/lang/en/html/education/Hangeul.do
   sponsor: false
 - kind: course
   title: Talk To Me In Korean (lessons by level)
@@ -51,7 +51,7 @@ The learner knows how the Hangul alphabet was designed, and reads and writes the
 
 ## What it looks like
 
-The learner reads a shuffled set of letter cards aloud, shows how ㄴ follows the tongue touching behind the teeth, writes all ten basic vowels top to bottom and left to right, and keeps a log where ㅓ and ㅗ kept swapping until the second week.
+The learner reads a shuffled set of letter cards aloud, shows how ㄴ follows the tip of the tongue touching the ridge behind the upper teeth, writes all ten basic vowels top to bottom and left to right, and keeps a log where ㅓ and ㅗ kept swapping until the second week.
 
 ## Evidence
 

@@ -33,9 +33,13 @@ external_standard: null
 credential_crosswalk: []
 sources:
 - title: Hangeul
-  publisher: Korea.net (Korean Culture and Information Service)
-  url: https://www.korea.net/AboutKorea/Korean-Life/Hangeul
-  used_for: how the alphabet was designed (rung 1)
+  publisher: National Hangeul Museum
+  url: https://www.hangeul.go.kr/lang/en/html/education/Hangeul.do
+  used_for: how the alphabet was designed, consonants from the speech organs and vowels from a dot, a flat line and an upright line (rung 1)
+- title: Principles of Hangeul (consonants)
+  publisher: National Institute of Korean Language
+  url: https://korean.go.kr/eng_hangeul/principle/002.html
+  used_for: the five basic consonant shapes and how strokes and doubling make aspirated and tense letters (rungs 1 and 3)
 - title: Korean-English Learners' Dictionary
   publisher: National Institute of Korean Language
   url: https://krdict.korean.go.kr/eng/
