@@ -1,6 +1,6 @@
 {
  "title": "Become a maintainer: an orientation for contributors",
- "duration": 101.35,
+ "duration": 117.33,
  "scenes": [
   {
    "id": "thanks",
@@ -14,17 +14,16 @@
   {
    "id": "maintained",
    "start": 8.442,
-   "end": 23.335,
+   "end": 20.724,
    "marks": [
     0.6,
-    5.515,
-    9.428
+    5.515
    ]
   },
   {
    "id": "duties",
-   "start": 23.335,
-   "end": 38.835,
+   "start": 20.724,
+   "end": 36.223,
    "marks": [
     0.6,
     4.214,
@@ -33,9 +32,20 @@
    ]
   },
   {
+   "id": "worth",
+   "start": 36.223,
+   "end": 55.947,
+   "marks": [
+    0.6,
+    6.134,
+    9.364,
+    13.319
+   ]
+  },
+  {
    "id": "who",
-   "start": 38.835,
-   "end": 53.259,
+   "start": 55.947,
+   "end": 70.371,
    "marks": [
     0.6,
     5.451,
@@ -44,8 +54,8 @@
   },
   {
    "id": "path",
-   "start": 53.259,
-   "end": 78.226,
+   "start": 70.371,
+   "end": 95.338,
    "marks": [
     0.6,
     2.529,
@@ -57,8 +67,8 @@
   },
   {
    "id": "never",
-   "start": 78.226,
-   "end": 88.225,
+   "start": 95.338,
+   "end": 105.337,
    "marks": [
     0.6,
     4.193
@@ -66,12 +76,12 @@
   },
   {
    "id": "cta",
-   "start": 88.225,
-   "end": 101.348,
+   "start": 105.337,
+   "end": 117.329,
    "marks": [
     0.6,
     5.003,
-    9.257
+    8.127
    ]
   }
  ],
@@ -93,102 +103,117 @@
   },
   {
    "start": 13.957,
-   "end": 17.52,
-   "text": "It is Expert maintained once named experts look after it."
+   "end": 19.824,
+   "text": "It is Expert maintained once named experts look after it and keep it current as the field changes."
   },
   {
-   "start": 17.87,
-   "end": 22.435,
-   "text": "They keep it current as the field, its credentials and its safety practice change."
-  },
-  {
-   "start": 23.935,
-   "end": 27.199,
+   "start": 21.324,
+   "end": 24.588,
    "text": "Maintainers approve changes to the ladders of one field."
   },
   {
-   "start": 27.549,
-   "end": 32.669,
+   "start": 24.938,
+   "end": 30.058,
    "text": "They keep its Safety Gates in place, and check every rung, link and credential once a year."
   },
   {
-   "start": 33.019,
-   "end": 34.598,
+   "start": 30.408,
+   "end": 31.987,
    "text": "They welcome new contributors."
   },
   {
-   "start": 34.948,
-   "end": 37.935,
+   "start": 32.337,
+   "end": 35.323,
    "text": "Each field has two or three maintainers, who are peers."
   },
   {
-   "start": 39.435,
-   "end": 43.936,
+   "start": 36.823,
+   "end": 42.007,
+   "text": "Maintaining a field ladder and its skill ladders can take as little as five minutes a month."
+  },
+  {
+   "start": 42.357,
+   "end": 45.237,
+   "text": "It makes a real difference to young people and their parents."
+  },
+  {
+   "start": 45.587,
+   "end": 49.193,
+   "text": "They need to know that experts in the field stand behind the ladder."
+  },
+  {
+   "start": 49.543,
+   "end": 55.047,
+   "text": "It is also public, credited work on an open standard, which can show leadership in your field."
+  },
+  {
+   "start": 56.547,
+   "end": 61.048,
    "text": "A maintainer works, or has worked, at the top of the ladder: rung 80 or above."
   },
   {
-   "start": 44.286,
-   "end": 49.342,
+   "start": 61.398,
+   "end": 66.454,
    "text": "They have reviewed a ladder in the field, and accept the code of conduct and the open license."
   },
   {
-   "start": 49.692,
-   "end": 52.359,
+   "start": 66.804,
+   "end": 69.471,
    "text": "They declare any interest that could bias a decision."
   },
   {
-   "start": 53.859,
-   "end": 55.437,
+   "start": 70.971,
+   "end": 72.549,
    "text": "First, nominate yourself."
   },
   {
-   "start": 55.787,
-   "end": 60.182,
+   "start": 72.899,
+   "end": 77.294,
    "text": "The field's maintainers, or the steering group, check your public professional record."
   },
   {
-   "start": 60.532,
-   "end": 63.54,
+   "start": 77.644,
+   "end": 80.652,
    "text": "A full review of the ladder serves as your trial review."
   },
   {
-   "start": 63.89,
-   "end": 68.733,
+   "start": 81.002,
+   "end": 85.845,
    "text": "The field's maintainers then vote, or the steering group decides where a field has none."
   },
   {
-   "start": 69.083,
-   "end": 72.88,
+   "start": 86.195,
+   "end": 89.992,
    "text": "A person, never an automated process, sends the invitation."
   },
   {
-   "start": 73.23,
-   "end": 77.326,
+   "start": 90.342,
+   "end": 94.438,
    "text": "Nothing about you is published as a maintainer until you agree in writing."
   },
   {
-   "start": 78.826,
-   "end": 82.069,
+   "start": 95.938,
+   "end": 99.181,
    "text": "Maintainers never use the role to sell their services."
   },
   {
-   "start": 82.419,
-   "end": 87.325,
+   "start": 99.531,
+   "end": 104.437,
    "text": "They never collect data about learners, and never arrange mentoring through First Rungs."
   },
   {
-   "start": 88.825,
-   "end": 92.879,
+   "start": 105.937,
+   "end": 109.991,
    "text": "If you want to keep your field's ladder accurate and safe, nominate yourself."
   },
   {
-   "start": 93.229,
-   "end": 97.133,
-   "text": "Go to firstrungs.org/contribute/nominate."
+   "start": 110.341,
+   "end": 113.114,
+   "text": "Go to firstrungs.org/nominate."
   },
   {
-   "start": 97.483,
-   "end": 100.448,
+   "start": 113.464,
+   "end": 116.429,
    "text": "Thank you for helping young people see what mastery takes."
   }
  ]

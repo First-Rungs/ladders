@@ -15,8 +15,7 @@
       "id": "maintained",
       "lines": [
         "A ladder is Expert reviewed once named experts have reviewed it, rung by rung.",
-        "It is Expert maintained once named experts look after it.",
-        "They keep it current as the field, its credentials and its safety practice change."
+        "It is Expert maintained once named experts look after it and keep it current as the field changes."
       ]
     },
     {
@@ -26,6 +25,15 @@
         "They keep its Safety Gates in place, and check every rung, link and credential once a year.",
         "They welcome new contributors.",
         "Each field has two or three maintainers, who are peers."
+      ]
+    },
+    {
+      "id": "worth",
+      "lines": [
+        "Maintaining a field ladder and its skill ladders can take as little as five minutes a month.",
+        "It makes a real difference to young people and their parents.",
+        "They need to know that experts in the field stand behind the ladder.",
+        "It is also public, credited work on an open standard, which can show leadership in your field."
       ]
     },
     {
@@ -62,11 +70,14 @@
       "lines": [
         "If you want to keep your field's ladder accurate and safe, nominate yourself.",
         {
-          "text": "Go to firstrungs.org/contribute/nominate.",
-          "say": "Go to first rungs dot org, slash contribute, slash nominate."
+          "text": "Go to firstrungs.org/nominate.",
+          "say": "Go to first rungs dot org, slash nominate."
         },
         "Thank you for helping young people see what mastery takes."
       ]
     }
-  ]
+  ],
+  "pronounce": {
+    "can-dos": "can-do's"
+  }
 }

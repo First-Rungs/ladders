@@ -1,6 +1,6 @@
 {
  "title": "Review a ladder: an orientation for contributors",
- "duration": 84.78,
+ "duration": 98.22,
  "scenes": [
   {
    "id": "hook",
@@ -24,27 +24,27 @@
   {
    "id": "rung",
    "start": 25.533,
-   "end": 35.276,
+   "end": 35.255,
    "marks": [
     0.6,
-    4.598
+    4.577
    ]
   },
   {
    "id": "draft",
-   "start": 35.276,
-   "end": 50.562,
+   "start": 35.255,
+   "end": 48.813,
    "marks": [
     0.6,
-    4.555,
-    9.599,
-    13.149
+    2.699,
+    7.871,
+    11.421
    ]
   },
   {
    "id": "review",
-   "start": 50.562,
-   "end": 62.49,
+   "start": 48.813,
+   "end": 60.741,
    "marks": [
     0.6,
     3.254,
@@ -52,9 +52,19 @@
    ]
   },
   {
+   "id": "matters",
+   "start": 60.741,
+   "end": 75.933,
+   "marks": [
+    0.6,
+    5.835,
+    10.26
+   ]
+  },
+  {
    "id": "credit",
-   "start": 62.49,
-   "end": 74.802,
+   "start": 75.933,
+   "end": 88.245,
    "marks": [
     0.6,
     2.934,
@@ -63,8 +73,8 @@
   },
   {
    "id": "cta",
-   "start": 74.802,
-   "end": 84.78,
+   "start": 88.245,
+   "end": 98.223,
    "marks": [
     0.6,
     6.241
@@ -99,72 +109,87 @@
   },
   {
    "start": 26.133,
-   "end": 29.781,
+   "end": 29.759,
    "text": "Each rung lists a few can-dos, across head, hands and heart."
   },
   {
-   "start": 30.131,
-   "end": 34.376,
+   "start": 30.109,
+   "end": 34.355,
    "text": "A mentor the family trusts watches each one, and says yes, or not yet."
   },
   {
-   "start": 35.876,
-   "end": 39.481,
-   "text": "More than a hundred ladders are published, and every one is a Draft."
+   "start": 35.855,
+   "end": 37.604,
+   "text": "Every ladder starts as a Draft."
   },
   {
-   "start": 39.831,
-   "end": 44.525,
-   "text": "Each was researched, drafted and checked by a separate reviewer before it was published."
+   "start": 37.954,
+   "end": 42.775,
+   "text": "Each one is researched, drafted and checked by a separate reviewer before it is published."
   },
   {
-   "start": 44.875,
-   "end": 48.075,
+   "start": 43.125,
+   "end": 46.325,
    "text": "The next step is review by people who practice the field."
   },
   {
-   "start": 48.425,
-   "end": 49.662,
+   "start": 46.675,
+   "end": 47.913,
    "text": "That step needs you."
   },
   {
-   "start": 51.162,
-   "end": 53.466,
+   "start": 49.413,
+   "end": 51.717,
    "text": "If you know a field well, review its ladder."
   },
   {
-   "start": 53.816,
-   "end": 59.853,
+   "start": 52.067,
+   "end": 58.104,
    "text": "Go through it rung by rung. For each can-do, choose keep, change or remove, and say what is missing."
   },
   {
-   "start": 60.203,
-   "end": 61.59,
+   "start": 58.454,
+   "end": 59.841,
    "text": "You do not need an account."
   },
   {
-   "start": 63.09,
-   "end": 65.074,
+   "start": 61.341,
+   "end": 66.226,
+   "text": "Helping can take as little as five minutes, such as a suggested change to one rung."
+  },
+  {
+   "start": 66.576,
+   "end": 70.651,
+   "text": "It makes a real difference to young people, and to their parents and caregivers."
+  },
+  {
+   "start": 71.001,
+   "end": 75.033,
+   "text": "They need to know that people who practice the field stand behind the ladder."
+  },
+  {
+   "start": 76.533,
+   "end": 78.517,
    "text": "Your review is handled in the open."
   },
   {
-   "start": 65.424,
-   "end": 68.197,
+   "start": 78.867,
+   "end": 81.64,
    "text": "If you choose, you are credited by name on the ladder."
   },
   {
-   "start": 68.547,
-   "end": 73.902,
+   "start": 81.99,
+   "end": 87.345,
    "text": "The ladders are free and openly licensed, for any family, school or program to use."
   },
   {
-   "start": 75.402,
-   "end": 80.693,
+   "start": 88.845,
+   "end": 94.135,
    "text": "Pick a ladder in your field, and start your review at firstrungs.org/contribute."
   },
   {
-   "start": 81.043,
-   "end": 83.88,
+   "start": 94.485,
+   "end": 97.323,
    "text": "Help young people see what mastery takes in your field."
   }
  ]

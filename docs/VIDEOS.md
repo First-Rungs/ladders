@@ -1,6 +1,6 @@
 # Orientation videos: scripts and storyboards
 
-Status: Draft. Two short narrated videos for people who might help build First Rungs. How they are rendered, and where they are shown, is in [tools/video/README.md](../tools/video/README.md). The narration below is generated from `video/contributor.json` and `video/maintainer.json`; keep the three in step.
+Status: Draft. Two short narrated videos for people who might help build First Rungs. How they are rendered, and where they are shown, is in [tools/video/README.md](../tools/video/README.md). The narration below is generated from `video/contributor.json` and `video/maintainer.json`; keep the three in step. Words the voice would misread are respelled for it in each script's `pronounce` list ("can-dos" is spoken as "can-do's").
 
 The narration is a synthesized voice. Neither video uses the founder's face or voice, and neither speaks in the founder's name.
 
@@ -8,30 +8,32 @@ The narration is a synthesized voice. Neither video uses the founder's face or v
 
 Audience and goal: anyone who knows a field well; the call to action is to review a ladder at firstrungs.org/contribute.
 
-Running time: about 85 seconds.
+Running time: about 98 seconds.
 
 | Scene | On screen | Narration |
 |---|---|---|
 | hook (8 s) | Plain white stage, the two lines appear in turn; the second in Rung Green. | AI and robots are taking the first rungs of many careers. The work that is left rewards real mastery. |
 | scale (18 s) | The 0 to 100 track with Explore, Commit and Master zones; the green fill runs from 0 to 100 and lights each rung as it passes. | First Rungs is an open standard that describes what mastery takes in every field. Each field ladder runs from 0, knowing nothing, to 100, master level. Young people explore many fields on the lower rungs, commit to one, and climb toward mastery. |
 | rung (10 s) | A rung card from Culinary Arts, rung 80, with one Head, Hands and Heart can-do; "Yes", "Yes" and "Not yet" appear as the mentor line is spoken. | Each rung lists a few can-dos, across head, hands and heart. A mentor the family trusts watches each one, and says yes, or not yet. |
-| draft (15 s) | The Draft badge, then the six steps from Researched to Expert maintained; the first four are ticked and Expert reviewed is highlighted. | More than a hundred ladders are published, and every one is a Draft. Each was researched, drafted and checked by a separate reviewer before it was published. The next step is review by people who practice the field. That step needs you. |
+| draft (14 s) | "Every ladder starts as a Draft", then the six steps from Researched to Expert maintained; the first four are ticked and Expert reviewed is highlighted. | Every ladder starts as a Draft. Each one is researched, drafted and checked by a separate reviewer before it is published. The next step is review by people who practice the field. That step needs you. |
 | review (12 s) | The real review form (Culinary Arts) scrolls past rung 0 with its Keep, Change and Remove choices; four points appear beside it. | If you know a field well, review its ladder. Go through it rung by rung. For each can-do, choose keep, change or remove, and say what is missing. You do not need an account. |
+| matters (15 s) | "As little as five minutes": a suggested change to one rung is a start; who relies on the ladders, and why expert review matters to them. | Helping can take as little as five minutes, such as a suggested change to one rung. It makes a real difference to young people, and to their parents and caregivers. They need to know that people who practice the field stand behind the ladder. |
 | credit (12 s) | Three points with the site's icons: handled in the open, credited by name if you choose, free and openly licensed. | Your review is handled in the open. If you choose, you are credited by name on the ladder. The ladders are free and openly licensed, for any family, school or program to use. |
 | cta (10 s) | Call to action: "Review a ladder in your field", a Start your review button and the address firstrungs.org/contribute. | Pick a ladder in your field, and start your review at firstrungs.org/contribute. Help young people see what mastery takes in your field. |
 
 ## Maintainer orientation: become a maintainer
 
-Audience and goal: people who have reviewed a ladder; the call to action is to nominate themselves as a maintainer at firstrungs.org/contribute/nominate. It follows the Draft maintainer path (docs/MAINTAINERS.md, PR #124) and GOVERNANCE.md.
+Audience and goal: people who have reviewed a ladder; the call to action is to nominate themselves as a maintainer at firstrungs.org/nominate (a short address that redirects to the Nominate an expert form). It follows the Draft maintainer path (docs/MAINTAINERS.md, PR #124) and GOVERNANCE.md.
 
-Running time: about 101 seconds.
+Running time: about 117 seconds.
 
 | Scene | On screen | Narration |
 |---|---|---|
 | thanks (8 s) | Thank-you title for people who have just reviewed a ladder. | You have reviewed a First Rungs ladder. Thank you. If you practice your field at a high level, there is one more step you can take. |
-| maintained (15 s) | The six steps, with Expert reviewed and Expert maintained highlighted. | A ladder is Expert reviewed once named experts have reviewed it, rung by rung. It is Expert maintained once named experts look after it. They keep it current as the field, its credentials and its safety practice change. |
-| duties (16 s) | Four duties with icons, then the line on two or three maintainers per field. | Maintainers approve changes to the ladders of one field. They keep its Safety Gates in place, and check every rung, link and credential once a year. They welcome new contributors. Each field has two or three maintainers, who are peers. |
+| maintained (12 s) | The six steps, with Expert reviewed and Expert maintained highlighted. | A ladder is Expert reviewed once named experts have reviewed it, rung by rung. It is Expert maintained once named experts look after it and keep it current as the field changes. |
+| duties (15 s) | Four duties with icons, then the line on two or three maintainers per field. | Maintainers approve changes to the ladders of one field. They keep its Safety Gates in place, and check every rung, link and credential once a year. They welcome new contributors. Each field has two or three maintainers, who are peers. |
+| worth (20 s) | "As little as five minutes a month": the time it can take, why it matters to young people and parents, and public credit that can show leadership in the field. | Maintaining a field ladder and its skill ladders can take as little as five minutes a month. It makes a real difference to young people and their parents. They need to know that experts in the field stand behind the ladder. It is also public, credited work on an open standard, which can show leadership in your field. |
 | who (14 s) | The four criteria (rung 80 or above, or a skill ladder's last rung; a review in the field; the code of conduct and license; declared interests). | A maintainer works, or has worked, at the top of the ladder: rung 80 or above. They have reviewed a ladder in the field, and accept the code of conduct and the open license. They declare any interest that could bias a decision. |
 | path (25 s) | The six steps of the path as cards (nomination, fit check, trial review, decision, invitation, written consent); the steps the contributor takes are tinted green. Footnote: the path is a Draft, open for comment. | First, nominate yourself. The field's maintainers, or the steering group, check your public professional record. A full review of the ladder serves as your trial review. The field's maintainers then vote, or the steering group decides where a field has none. A person, never an automated process, sends the invitation. Nothing about you is published as a maintainer until you agree in writing. |
 | never (10 s) | Three things the role never is. | Maintainers never use the role to sell their services. They never collect data about learners, and never arrange mentoring through First Rungs. |
-| cta (13 s) | Call to action: "Become a maintainer", a Nominate yourself button and firstrungs.org/contribute/nominate. | If you want to keep your field's ladder accurate and safe, nominate yourself. Go to firstrungs.org/contribute/nominate. Thank you for helping young people see what mastery takes. |
+| cta (12 s) | Call to action: "Become a maintainer", a Nominate yourself button and firstrungs.org/nominate (a short address that redirects to the Nominate an expert form). | If you want to keep your field's ladder accurate and safe, nominate yourself. Go to firstrungs.org/nominate. Thank you for helping young people see what mastery takes. |

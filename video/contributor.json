@@ -32,8 +32,8 @@
     {
       "id": "draft",
       "lines": [
-        "More than a hundred ladders are published, and every one is a Draft.",
-        "Each was researched, drafted and checked by a separate reviewer before it was published.",
+        "Every ladder starts as a Draft.",
+        "Each one is researched, drafted and checked by a separate reviewer before it is published.",
         "The next step is review by people who practice the field.",
         "That step needs you."
       ]
@@ -44,6 +44,14 @@
         "If you know a field well, review its ladder.",
         "Go through it rung by rung. For each can-do, choose keep, change or remove, and say what is missing.",
         "You do not need an account."
+      ]
+    },
+    {
+      "id": "matters",
+      "lines": [
+        "Helping can take as little as five minutes, such as a suggested change to one rung.",
+        "It makes a real difference to young people, and to their parents and caregivers.",
+        "They need to know that people who practice the field stand behind the ladder."
       ]
     },
     {
@@ -64,5 +72,8 @@
         "Help young people see what mastery takes in your field."
       ]
     }
-  ]
+  ],
+  "pronounce": {
+    "can-dos": "can-do's"
+  }
 }

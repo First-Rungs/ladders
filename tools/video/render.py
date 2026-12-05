@@ -34,6 +34,8 @@ def synth(spec, model_dir):
         marks = []
         for i, line in enumerate(sc['lines']):
             text, say = line_parts(line)
+            for word, spoken in spec.get('pronounce', {}).items():
+                say = say.replace(word, spoken)
             samples, sr = k.create(say, voice=spec.get('voice', 'af_heart'), speed=spec.get('speed', 1.0), lang='en-us')
             assert sr == SR, sr
             marks.append(round(t - start, 3))

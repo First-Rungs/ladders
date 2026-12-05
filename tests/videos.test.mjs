@@ -36,6 +36,8 @@ test('videos are placed on the homepage, Contribute and Become a maintainer, and
   assert.match(contribute, /href="\/contribute\/maintain\/"/);
   assert.match(maintain, /src="\/video\/maintainer\.mp4"/);
   assert.match(maintain, /href="\/contribute\/nominate\/"/);
+  const vercel = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
+  for (const src of ['/nominate', '/nominate/']) assert.ok((vercel.redirects || []).some((r) => r.source === src && r.destination === '/contribute/nominate/'), `firstrungs.org${src} goes to the nominate form`);
   assert.match(read('maintainers/index.html'), /href="\/contribute\/maintain\/"/);
   assert.match(read('ladders/culinary-arts/review/index.html'), /\/contribute\/maintain\//, 'the message after a review links to the maintainer video');
   for (const html of [home, contribute, maintain]) {
