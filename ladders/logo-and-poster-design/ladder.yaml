@@ -1,0 +1,74 @@
+id: logo-and-poster-design
+name: Logo and Poster Design
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: logo-and-poster-design
+summary: Designing simple marks and logos and clear posters from a short brief, by hand and in a free vector program, from thumbnails to a mark that works small and in one color, type set in a clear order on a poster, a grid and a planned palette, and finished files for print and for screen, with honest credit for every font, image and use of AI.
+why_it_matters: Clubs, teams, events and small businesses all need a mark and a poster, and AI tools can now produce one in seconds. A young person who can start from a brief, test a mark at small size and in one color, judge a generated logo or layout against what the brief asked for, and use fonts and images within their licenses has the first habits of a graphic designer that tools do not replace.
+scope: 'Logo and poster design for print and screen at an introductory level: reading and writing a short design brief, thumbnail sketches, simple marks built from basic shapes, testing a mark at small size, in one color and reversed, redrawing it in a free vector program such as Inkscape, the main kinds of typefaces, a clear order of first, second and third on a poster, a simple grid and white space, a palette built from a color scheme, vector and raster images, screen color (RGB) and print color (CMYK), exporting a print PDF and a screen image, critique and revision, font licenses (including the SIL Open Font License), Creative Commons and credit lines, and judging and disclosing AI-generated logos and layouts. Drawing and painting a picture belongs to Sketching and Digital Illustration; full brand identity systems, printing methods and print runs on shop machines, client work outside the family, contrast checks against WCAG, and professional AI judgment against terms of use belong to Graphic Design rungs 40 and above; hand lettering as an art to Calligraphy and Lettering. No Safety Gate: the ladder uses paper, pencils, markers, scissors, ordinary computers and home or library printers. Its safety entries cover designing for someone outside the family, using AI tools only within their own rules and with a parent''s agreement, and posting work online while a minor.'
+rungs:
+- slug: shapes-and-marks
+  name: Shapes and Marks
+- slug: brief-and-thumbnails
+  name: Brief and Thumbnails
+- slug: type-on-a-poster
+  name: Type on a Poster
+- slug: grid-and-color
+  name: Grid and Color
+- slug: print-screen-and-critique
+  name: Print, Screen and Critique
+counts_toward:
+- ladder: graphic-design
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - sketching
+  feeds:
+  - graphic-design
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Graphic Arts merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/graphic-arts/
+  used_for: youth source; its requirements (printing processes, kinds of artwork, designing a printed piece and explaining its type and layout, printing it, finishing and binding, careers) sit at Graphic Design rung 40, above where this ladder ends, so no rung maps to it (cited, never copied)
+- title: Visual Arts at a Glance (National Core Arts Standards)
+  publisher: National Coalition for Core Arts Standards
+  url: https://www.nationalartsstandards.org/sites/default/files/Visual%20Arts%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+  used_for: create, present, respond and connect strands behind the head and heart can-dos; copyright and Creative Commons in the middle grades (rung 4)
+- title: Inkscape tutorial, Elements of design
+  publisher: Inkscape Project
+  url: https://inkscape.org/doc/tutorials/elements/tutorial-elements.html
+  used_for: the elements (line, shape, size, space, color, value) and principles (balance, contrast, emphasis, proportion) named in rungs 1 to 4
+- title: Inkscape tutorials (Basic and Shapes, bundled with the program)
+  publisher: Inkscape Project
+  url: https://inkscape.org/learn/tutorials
+  used_for: redrawing a mark from basic shapes in a free vector program (rung 2)
+- title: SIL Open Font License FAQ
+  publisher: SIL Global (openfontlicense.org)
+  url: https://openfontlicense.org/ofl-faq/
+  used_for: using open fonts in logos and posters, what the license allows and forbids (rung 3 heart)
+- title: Google Fonts Knowledge, Choosing type
+  publisher: Google
+  url: https://fonts.google.com/knowledge/choosing_type
+  used_for: choosing and pairing typefaces for a job (rung 3)
+- title: About CC licenses
+  publisher: Creative Commons
+  url: https://creativecommons.org/share-your-work/cclicenses/
+  used_for: reading a Creative Commons license and writing a credit line (rung 4)
+- title: AIGA Statement on AI
+  publisher: AIGA, the professional association for design
+  url: https://www.aiga.org/aiga-statement-on-ai
+  used_for: disclosure of AI use and the designer's responsibility for judging AI output (rung 5, calibrated below Graphic Design rung 60)
+- title: Understanding SC 1.4.3 Contrast (Minimum)
+  publisher: W3C Web Accessibility Initiative
+  url: https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum
+  used_for: why text needs a strong light and dark difference from its background (rung 3 grayscale check; the formal WCAG check is left to Graphic Design rung 40)
+license: CC-BY-4.0
