@@ -1,0 +1,116 @@
+id: citizenship
+name: Citizenship
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: civics-and-government
+summary: >
+  Being an active, informed member of a community and a country: knowing the
+  community and its public services, rights and responsibilities, how
+  government is set up and how to contact it, national symbols and founding
+  documents, a global issue and how countries work on it together, a service
+  project, and discussing public questions with people who see them
+  differently.
+why_it_matters: >
+  Communities run on people who know how their town works, help out and can
+  disagree without contempt. A young person who can find the facts, contact
+  the right office and treat every side fairly is ready to take part in public
+  life wherever they live.
+scope: >
+  A short, hands-on taster of civic life, open to every learner who lives in a
+  community, whatever their citizenship. "Citizenship" here means taking part
+  as an informed member of a community and a country, not a legal status: no
+  rung, mentor check or piece of evidence asks about anyone's citizenship or
+  immigration status. Strict political neutrality, as in the Civics and
+  Government field ladder: no can-do favours any party, candidate, ideology or
+  position; no rung asks the learner to hold or share a particular view;
+  mentors judge accuracy, fairness and conduct, never the side taken, and
+  never ask how anyone votes. United States institutions come first; learners
+  elsewhere use their own country's government, symbols and founding
+  documents at the same rungs. Deeper study of government, elections, policy
+  and international institutions belongs to the Civics and Government field
+  ladder; leading a service project from start to finish belongs to Planning
+  a Service Project; running meetings belongs to Running a Meeting; formal
+  argument belongs to Debate and Rhetoric.
+rungs:
+  - slug: knowing-the-community
+    name: Knowing the Community
+  - slug: rights-and-fair-votes
+    name: Rights and Fair Votes
+  - slug: nation-and-founding-documents
+    name: Nation and Founding Documents
+  - slug: local-government-and-service
+    name: Local Government and Service
+  - slug: informed-voice-and-the-world
+    name: Informed Voice and the World
+counts_toward:
+  - ladder: civics-and-government
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [civics-and-government, planning-a-service-project, running-a-meeting, debate-and-rhetoric]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Citizenship in the Community merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-community/
+    note: About rung 4, Local Government and Service (a public meeting, local services, work with a local charity). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Citizenship in the Nation merit badge
+    issuer: Scouting America
+    rung: 3
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-nation/
+    note: About rung 3, Nation and Founding Documents, with the message to an elected official at rung 5. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Citizenship in the World merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-world/
+    note: Touches rung 5 (a global issue and international cooperation); the badge goes further into government types, trade and diplomacy, which belong to Civics and Government rung 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Citizenship in the Community merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-community/
+    used_for: rungs 1 and 4 (community services, a public meeting, a local charity); cited, never copied
+  - title: Citizenship in the Nation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-nation/
+    used_for: rung 3 (founding documents, branches, a historic site) and rung 5 (contacting an elected official); cited, never copied
+  - title: Citizenship in the World merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-world/
+    used_for: rung 5 (a global issue and the role of international organizations); cited, never copied
+  - title: America's Founding Documents
+    publisher: U.S. National Archives and Records Administration
+    url: https://www.archives.gov/founding-docs
+    used_for: rung 3 (the Declaration of Independence, Constitution and Bill of Rights, with transcripts)
+  - title: The 17 Sustainable Development Goals
+    publisher: United Nations, Department of Economic and Social Affairs
+    url: https://sdgs.un.org/goals
+    used_for: rung 5 (examples of issues that cross borders and goals countries agreed together)
+  - title: Local governments
+    publisher: USAGov (U.S. General Services Administration)
+    url: https://www.usa.gov/local-governments
+    used_for: rungs 1 and 4 (finding the learner's own town, city or county government)
+  - title: Find and contact elected officials
+    publisher: USAGov (U.S. General Services Administration)
+    url: https://www.usa.gov/elected-officials
+    used_for: rungs 4 and 5 (finding and contacting representatives at each level)
+  - title: Study for the test (naturalization civics test)
+    publisher: U.S. Citizenship and Immigration Services
+    url: https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test
+    used_for: rungs 2 and 3 (the civic knowledge expected of a new citizen, used as a study aid for every learner)
+  - title: Annenberg Classroom
+    publisher: Leonore Annenberg Institute for Civics, Annenberg Public Policy Center, University of Pennsylvania
+    url: https://www.annenbergclassroom.org/
+    used_for: rung 3 (free, nonpartisan videos on the Constitution)
+  - title: Civics and Government field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/civics-and-government/
+    used_for: calibration of every rung against field rungs 0 to 30; neutrality and safety wording reused from it
+license: CC-BY-4.0

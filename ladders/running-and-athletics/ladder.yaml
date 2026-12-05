@@ -1,0 +1,173 @@
+id: running-and-athletics
+name: Running and Track and Field
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: running-and-athletics
+summary: >
+  Running, jumping and throwing well and safely, from playing and running for
+  fun, through school, club and college competition, to coaching athletes and
+  officiating meets at a master level.
+why_it_matters: >
+  Running and track and field are the base of almost every sport, and the
+  judgment of a coach, an official or a sport scientist who keeps athletes
+  healthy stays human work. A young person who can train safely, compete
+  fairly and help others do the same has work open in schools, clubs and
+  meets.
+scope: >
+  Running (sprints, middle and long distance, cross-country and road), jumps,
+  throws, hurdles, relays and race walking; training, coaching and
+  officiating. Competition is calibrated by level (school and club meets,
+  USATF Junior Olympics, high school under the NFHS, college under the
+  NCAA, NAIA and NJCAA, national and international), never by times or
+  marks. Rungs 0 to 30 are for exploring: playful running, form as outcomes,
+  warm-up, hydration, heat, footwear and safe routes. The rung 25 Safety Gate
+  covers running on paths and roads without an adult; shot, discus, javelin
+  and hammer are used only with a coach in a marked sector with a cage or
+  boundary (rung 20 and rung 40); pole vault only with a certified coach
+  (rung 40). Health themes (overtraining, growth-related injuries, low
+  energy availability) go to sports medicine; no rung gives diet
+  prescriptions or body targets. Triathlon belongs to the Multisport ladder,
+  general fitness to Fitness and Strength, and swimming and cycling to their
+  own ladders. Rung 100 is master level: coaching and sport science depth
+  (USATF Level 3 with a Master's Endorsement) or elite performance.
+  Beyond 100 (a note, not a rung): leading a national governing body's coach
+  education, writing the sport's rules, and research.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [triathlon]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "Athletics merit badge"
+    issuer: "Scouting America"
+    rung: 35
+    url: https://www.scouting.org/merit-badges/athletics/
+    note: "Covers a personal training plan, rules of two sports, planning a meet and volunteering as an official; the thrown-ball tests it asks for are not a rung can-do here. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Official, Apprentice level"
+    issuer: "USATF"
+    rung: 50
+    url: https://www.usatf.org/programs/officials/certification
+    note: "The first of USATF's four official levels (Apprentice, Association, National, Master). All levels need USATF membership, a rules review, background screening and SafeSport training; minimum age and the upgrade criteria are set by USATF. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Official, Association level"
+    issuer: "USATF"
+    rung: 60
+    url: https://www.usatf.org/programs/officials/certification
+    note: "Upgrades need meets worked in the discipline and a recommendation from a National or Master official; Association officials may be assigned to college championships. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Level 1 coach"
+    issuer: "USATF"
+    rung: 60
+    url: https://www.usatf.org/programs/coaches/coaching-education/overview-usatf-cecs
+    note: "Prepares coaches of junior, high school and club athletes; minimum ages and prerequisites are set by USATF. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Coach Education and Certification System, Level I"
+    issuer: "World Athletics"
+    rung: 60
+    url: https://worldathletics.org/development/education/coaches
+    note: "World Athletics Level I (coaches of teenagers, all event groups). A proposal until the issuer or a maintainer confirms it."
+  - credential: "Coaching Track and Field (certificate of completion)"
+    issuer: "NFHS Learning Center with USATF"
+    rung: 60
+    url: https://nfhslearn.com/courses/coaching-track-and-field
+    note: "A self-paced online course made with USATF; it supports, and does not replace, Level 1. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Specialist Certification in an event area"
+    issuer: "USTFCCCA Track and Field Academy"
+    rung: 70
+    url: https://web2.ustfccca.org/tfa/event-specific-specialist-certification-courses/
+    note: "A course in one event area for coaches with formal coaching experience (not for novices), with an exam and a training design project; the first step of the Master's Endorsement. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Official, National level"
+    issuer: "USATF"
+    rung: 70
+    url: https://www.usatf.org/programs/officials/certification
+    note: "National and Master officials recommend others for upgrades and may be assigned to national championships. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Certified Strength and Conditioning Specialist (CSCS)"
+    issuer: "NSCA"
+    rung: 80
+    url: https://www.nsca.com/certification/cscs/certified-strength-and-conditioning-specialist-exam-description/
+    note: "Side reference only: strength and conditioning science (exam covers exercise science, sport psychology, nutrition, technique, program design); eligibility is set by NSCA. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Level 2 coach"
+    issuer: "USATF"
+    rung: 80
+    url: https://www.usatf.org/programs/coaches/coaching-education/overview-usatf-cecs
+    note: "Requires a current Level 1 and coaching experience; one event group, and a comprehensive training plan; minimum age set by USATF. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Coach Education and Certification System, Level II"
+    issuer: "World Athletics"
+    rung: 80
+    url: https://worldathletics.org/development/education/coaches
+    note: "World Athletics Level II (one of five event groups, short training cycles in an annual plan). A proposal until the issuer or a maintainer confirms it."
+  - credential: "Coach Education and Certification System, Level III"
+    issuer: "World Athletics"
+    rung: 90
+    url: https://worldathletics.org/development/education/coaches
+    note: "World Athletics Level III (advanced performance coaches, multi-year plans for elite performance). A proposal until the issuer or a maintainer confirms it."
+  - credential: "Level 3 coach"
+    issuer: "USATF"
+    rung: 100
+    url: https://www.usatf.org/programs/coaches/level-3-information
+    note: "Requires Level 2, years of coaching experience and an athlete close to a major championship; a capstone project with an advisor; minimum age set by USATF. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Master's Endorsement in an event area"
+    issuer: "USTFCCCA Track and Field Academy"
+    rung: 100
+    url: https://www.ustfccca.org/track-and-field-academy/masters-endorsement-program
+    note: "Specialist certificate, advanced courses, a year-long mentorship and a published technical article; event areas run from sprints to combined events. A proposal until the issuer or a maintainer confirms it."
+  - credential: "Official, Master level"
+    issuer: "USATF"
+    rung: 100
+    url: https://www.usatf.org/programs/officials/certification
+    note: "Top step of the USATF officials ladder; criteria are set by USATF. A proposal until the issuer or a maintainer confirms it."
+sources:
+  - title: Athletics merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/athletics/
+    used_for: rungs 30 and 35 (safety, a training plan, rules, planning a meet and officiating as themes; cited, never copied)
+  - title: Professional Pathway, Level 1 to Level 3 (Coaching Education and Certification System overview)
+    publisher: USATF
+    url: https://www.usatf.org/programs/coaches/coaching-education/overview-usatf-cecs
+    used_for: rungs 60, 80 and 100 (the three coaching levels and how they build)
+  - title: Level 3 program information
+    publisher: USATF
+    url: https://www.usatf.org/programs/coaches/level-3-information
+    used_for: rungs 90 and 100 (capstone with an athlete near a major championship)
+  - title: Coaches Registry education standard
+    publisher: USATF
+    url: https://www.usatf.org/programs/coaches/coaches-registry/education-standard
+    used_for: rungs 50 to 60 (SafeSport first, and which courses meet the standard)
+  - title: Officials certification
+    publisher: USATF South Carolina Association
+    url: https://usatfsc.org/officials-certification/
+    used_for: rungs 50 to 100 (the four-step officials ladder and the steps to join)
+  - title: Officials certification
+    publisher: USATF
+    url: https://www.usatf.org/programs/officials/certification
+    used_for: rungs 50 to 100 (requirements shared by every official level and how upgrades are signed off)
+  - title: Specialist Certification courses
+    publisher: USTFCCCA Track and Field Academy
+    url: https://web2.ustfccca.org/tfa/event-specific-specialist-certification-courses/
+    used_for: rung 70 (Specialist Certification in one event area)
+  - title: Master's Endorsement Program
+    publisher: USTFCCCA Track and Field Academy
+    url: https://www.ustfccca.org/track-and-field-academy/masters-endorsement-program
+    used_for: rungs 70 and 100 (Specialist Certification, mentorship and published article; event areas)
+  - title: Coaches education and certification
+    publisher: World Athletics
+    url: https://worldathletics.org/development/education/coaches
+    used_for: rungs 60, 80 and 90 (Levels I to III as the international reference)
+  - title: CSCS exam description
+    publisher: NSCA
+    url: https://www.nsca.com/certification/cscs/certified-strength-and-conditioning-specialist-exam-description/
+    used_for: rung 80 (side reference for strength and conditioning science, placed as Fitness and Strength places it)
+  - title: Coaching Track and Field
+    publisher: NFHS Learning Center with USATF
+    url: https://nfhslearn.com/courses/coaching-track-and-field
+    used_for: rung 60 and the high school pathway
+  - title: All about USATF Junior Olympic track and field and cross country competitions
+    publisher: USATF Pacific Association
+    url: https://www.pausatf.org/all-about-usatf-junior-olympic-track-field-and-cross-country-competitions/
+    used_for: rungs 35 and 40 (the association, regional and national Junior Olympic pathway; an older page, so the structure is used, not details)
+license: CC-BY-4.0
