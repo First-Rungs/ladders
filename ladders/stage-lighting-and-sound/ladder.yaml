@@ -1,0 +1,126 @@
+id: stage-lighting-and-sound
+name: Stage Lighting and Sound
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: technical-theater
+summary: >
+  Running a school show's lights and sound from the booth: knowing stage
+  lights, their parts, color and angle, reading a light plot, building and
+  playing sound cues from a computer, programming and running lighting cues on
+  a console, running microphones on a small mixer with a qualified adult in
+  charge, and taking every cue on the stage manager's call from the cue-to-cue
+  through strike.
+why_it_matters: >
+  Every school play, concert and assembly needs someone who can light it and
+  make it heard, on time and safely. Consoles and playback software now do
+  much of the arithmetic, so the operator who climbs is the one who knows what
+  the show needs, checks the work against the paperwork and keeps calm on
+  headset when a cue goes wrong.
+scope: >
+  Booth work for a school or club production: backstage and booth rules, cue
+  sheets and calling, stage lights and their parts, color and angle, safety
+  cables (as knowledge), gel cut and framed at floor level, reading a ground
+  plan and a simple light plot, recording and editing sound cues and loading
+  them into a playback program such as QLab, programming lighting cues on a
+  console or its offline software, microphones and a small mixer, a
+  cue-to-cue and running performances on the stage manager's calls, headset
+  etiquette, one assigned scene shift, and strike of floor-level gear.
+  Out of scope on every rung, and kept with qualified people: work above
+  stepladder height, hanging and focusing lights on electrics, booms or
+  catwalks, and stage power distribution (Technical Theater rung 45 Safety
+  Gate); the fly rail (Technical Theater rung 55); power tools and ladders
+  (Technical Theater rung 25); flying or hanging speakers. Running
+  microphones for an audience sits inside the Audio and Music Production
+  rung 35 Safety Gate (a qualified adult signs the learner off and is present
+  and in charge). Haze, fog, strobes and pyrotechnics are not used by the
+  learner. Designing a show's lighting or sound belongs to Technical Theater
+  from rung 50; scenery and props to Technical Theater; recording music to
+  Home Recording and Audio and Music Production.
+  Automation: console software, playback programs and assistive mixers now
+  automate fades, patches and levels; every rung asks the learner to check
+  that work against the designer's notes and the stage, and fix it.
+rungs:
+  - slug: booth-and-backstage
+    name: Booth and Backstage
+  - slug: lights-and-the-plot
+    name: Lights, Color and the Plot
+  - slug: sound-cues
+    name: Sound Cues
+  - slug: console-and-microphones
+    name: Console and Microphones
+  - slug: running-the-show
+    name: Running the Show
+counts_toward:
+  - ladder: technical-theater
+    rung: 30
+  - ladder: audio-production
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - technical-theater
+    - audio-production
+    - home-recording
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Technical Theater (First Rungs field ladder), rungs 10 to 50
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/technical-theater
+    used_for: calibration (the five rungs together meet every can-do of Technical Theater rung 30) and the Safety Gates followed at rungs 25, 45 and 55 (stepladders and power tools, work at height and stage power, the fly rail)
+  - title: Audio and Music Production (First Rungs field ladder), rungs 10 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: calibration (the Sound Cues rung meets every can-do of rungs 15 and 20), the safe listening and mains-powered gear notes, and the rung 35 live sound Safety Gate that the microphone can-do sits inside
+  - title: Theater merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/theater/
+    used_for: youth scope; its options include, with the counselor's approval, helping install, focus, color, program and operate lighting and sound, and serving as stage manager with a calling script, after a discussion of theater safety (cited, never copied; Technical Theater places the badge at its rung 40, above this ladder)
+  - title: Eos Family Learning Series, Level 1 Essentials
+    publisher: Electronic Theatre Controls (ETC)
+    url: https://www.etcconnect.com/EosFamilyVideos/Level-1/
+    used_for: the console can-dos on rung 4 (patch, channel control, recording cues with times, playback, update)
+  - title: ETC training
+    publisher: Electronic Theatre Controls (ETC)
+    url: https://www.etcconnect.com/Training/
+    used_for: ways to learn for console programming (rungs 4 and 5)
+  - title: QLab
+    publisher: Figure 53
+    url: https://qlab.app/
+    used_for: sound cues played from a computer as a cue list with levels and fades (rungs 3 and 5)
+  - title: Thespys, Lighting Design category
+    publisher: Educational Theatre Association
+    url: https://thespys.secure-platform.com/a/page/lighting-design
+    used_for: what a light plot and its key hold (rung 2), and the design work that sits above this ladder at Technical Theater 50
+  - title: Thespys, Sound Design category
+    publisher: Educational Theatre Association
+    url: https://thespys.secure-platform.com/a/page/sound-design
+    used_for: sound cue lists and design work above this ladder (rung 3 ways to learn)
+  - title: Thespys, Stage Management category
+    publisher: Educational Theatre Association
+    url: https://thespys.secure-platform.com/a/page/stage-management
+    used_for: calling scripts and the stage manager's calls that operators follow (rung 5)
+  - title: International Thespian Society
+    publisher: Educational Theatre Association
+    url: https://schooltheatre.org/international-thespian-society/
+    used_for: school theater as the setting of every rung; Junior Thespian sits at Technical Theater 30, where this ladder counts
+  - title: USITT (United States Institute for Theatre Technology)
+    publisher: USITT
+    url: https://www.usitt.org/
+    used_for: the professional body for design and technology education; ways to learn on rungs 2 and 4
+  - title: ESTA Technical Standards Program, published documents
+    publisher: Entertainment Services and Technology Association (ESTA)
+    url: https://tsp.esta.org/tsp/documents/published_docs.php
+    used_for: the safety notes that keep rigging, fall protection and stage power with qualified people (rungs 2 and 5)
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: safe listening notes, as on Audio and Music Production
+license: CC-BY-4.0
