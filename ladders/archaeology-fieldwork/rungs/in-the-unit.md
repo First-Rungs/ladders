@@ -6,7 +6,7 @@ title: In the Unit
 can_dos:
 - id: archaeology-fieldwork-2-head-1
   facet: head
-  text: Can explain how an excavation unit is laid out with stakes and string, and how depth is measured from a datum.
+  text: Can explain how an excavation unit is laid out with stakes and string, how depth is measured from a datum, and why a unit is dug by natural layers or by set levels within them.
   mentor_check: Ask them to explain while looking at a unit.
 - id: archaeology-fieldwork-2-hands-1
   facet: hands
@@ -28,9 +28,11 @@ next:
   rung: recording-the-site
 safety:
 - can_do: archaeology-fieldwork-2-hands-1
-  why: Only in a structured program under a professional archaeologist, with a parent's consent; deep units with sides that could collapse are for trained adults only.
+  why: Excavation only under a professional archaeologist in a structured program, with a parent's consent; deep units with sides that could collapse are dug by trained adults. A minor employed on a site is kept out of trenches deeper than four feet by United States federal youth-labor rules.
+- can_do: archaeology-fieldwork-2-hands-2
+  why: Programs set their own entry rules and need a parent's consent; follow site rules on sun, heat, water, edges of excavation units and tools.
 - can_do: archaeology-fieldwork-2-heart-1
-  why: Possible human remains mean work stops; the supervisor follows the law.
+  why: Possible human bones mean work stops and everything stays in place; the supervisor contacts the authorities as the law requires.
 credentials: []
 ways_to_learn:
 - kind: video
@@ -61,7 +63,7 @@ At a public dig day, the learner trowels a level in a unit beside a historic cab
 
 ## Evidence
 
-Completed level forms and bags from a supervised dig (supervisor-attested).
+Completed level forms and bags from a supervised dig (mentor-attested).
 
 ## Not yet
 
@@ -69,4 +71,4 @@ Digs holes to chase objects; mixes finds from different levels; keeps digging th
 
 ## Safety
 
-The learner excavates only in a structured program under a professional archaeologist, with a parent's consent. Deep units whose sides could collapse are dug only by trained adults. Possible human remains mean work stops at once and the supervisor follows the law.
+The learner excavates only under a professional archaeologist in a structured program, with a parent's consent. Deep units whose sides could collapse are dug only by trained adults with the protections the law requires. In the United States, federal youth-labor rules keep a minor who is employed on a site out of trenches deeper than four feet. The learner follows site rules on sun, heat and water, keeps back from the edges of excavation units, and uses tools only as shown. Possible human bones mean work stops at once, everything stays in place, and the supervisor contacts the authorities as the law requires.

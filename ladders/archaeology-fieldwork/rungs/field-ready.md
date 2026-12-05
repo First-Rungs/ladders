@@ -18,17 +18,19 @@ can_dos:
   mentor_check: Review their lab log.
 - id: archaeology-fieldwork-4-heart-1
   facet: heart
-  text: Can work through long hot days as part of a crew, drinking water, using sun protection, and looking out for others.
+  text: Can follow the crew's safety routines through long hot days, drinking water, using sun protection, looking out for others, and telling the supervisor when tired or unwell.
   mentor_check: Ask the crew chief about them.
 prerequisites:
 - ladder: archaeology-fieldwork
   rung: recording-the-site
 next:
 - ladder: archaeology
-  rung: 60
+  rung: 50
 safety:
+- can_do: archaeology-fieldwork-4-hands-1
+  why: Survey crosses rough and sometimes remote ground; the learner works with a buddy in sight of the crew and digs shovel tests only where the supervisor directs.
 - can_do: archaeology-fieldwork-4-heart-1
-  why: Heat, sun, snakes, insects and uneven ground are real field hazards; the learner follows the crew's safety briefing and tells the supervisor when unwell.
+  why: Fieldwork means long days in heat, sun and remote places, with snakes, insects and uneven ground; the learner follows the program's safety plan, carries water, and tells the supervisor at once when unwell.
 credentials: []
 ways_to_learn:
 - kind: course
@@ -55,11 +57,11 @@ The learner takes part in supervised survey and field lab work, records negative
 
 ## What it looks like
 
-During a two-week youth field program, the learner walks transects across a ploughed field, digs and records shovel tests (most empty), washes and catalogues ceramics in the field lab, and keeps the crew's water jug full in the afternoon heat.
+During a two-week youth field program, the learner walks transects across a ploughed field where the surface can be seen, digs and records shovel tests in the wooded edge where it cannot (most of them empty), washes and catalogues ceramics in the field lab, and keeps the crew's water jug full in the afternoon heat.
 
 ## Evidence
 
-Survey and lab records from a supervised field program and the supervisor's note (supervisor-attested).
+Survey and lab records from a supervised field program and the supervisor's note (mentor-attested).
 
 ## Not yet
 
@@ -67,4 +69,4 @@ Records only the tests with finds; wanders off transect; ignores heat warnings.
 
 ## Safety
 
-Heat, sun, snakes, insects and uneven ground are real hazards in fieldwork. The learner follows the crew's safety briefing, drinks water, uses sun protection, and tells the supervisor at once when unwell.
+Fieldwork means long days in heat, sun and sometimes remote places, with snakes, insects and uneven ground. The learner follows the program's safety plan, carries and drinks water, uses sun protection, works with a buddy in sight of the crew, digs shovel tests only where the supervisor directs, and tells the supervisor at once when tired or unwell.

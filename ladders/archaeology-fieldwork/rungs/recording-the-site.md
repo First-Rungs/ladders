@@ -30,7 +30,9 @@ prerequisites:
 next:
 - ladder: archaeology-fieldwork
   rung: field-ready
-safety: []
+safety:
+- can_do: archaeology-fieldwork-3-hands-1
+  why: Plans and profiles are drawn only in units the supervisor has cleared; the rung 2 rules still apply, so deep units whose sides could collapse are for trained adults, and an employed minor stays out of trenches deeper than four feet.
 credentials: []
 ways_to_learn:
 - kind: video
@@ -61,8 +63,12 @@ In a week-long youth field program, the learner draws the floor plan of a unit w
 
 ## Evidence
 
-Plan and profile drawings, a photo log and GPS records from a supervised program (supervisor-attested).
+Plan and profile drawings, a photo log and GPS records from a supervised program (mentor-attested).
 
 ## Not yet
 
 Draws from memory; photographs without a scale; posts site locations online.
+
+## Safety
+
+The learner draws plans and profiles only in units the supervisor has cleared. The rules of the rung before still apply: deep units whose sides could collapse are for trained adults, and in the United States federal youth-labor rules keep a minor who is employed on a site out of trenches deeper than four feet.

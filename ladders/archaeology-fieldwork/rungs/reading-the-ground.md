@@ -26,7 +26,7 @@ next:
   rung: in-the-unit
 safety:
 - can_do: archaeology-fieldwork-1-heart-1
-  why: Never collect, dig or metal-detect on any site; record and report instead, under the Archaeology rung 25 rule.
+  why: Never dig, collect or metal-detect on any archaeological site except under a professional archaeologist's supervision, with the landowner's permission and any permit the law requires; record and report instead, as Archaeology rung 25 requires. Human bones mean stop, leave everything in place, and an adult contacts the authorities.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -57,7 +57,7 @@ On a family walk along a river terrace, the learner explains why people might ha
 
 ## Evidence
 
-A sketch map and object drawings, and an explanation of where sites are likely (parent- or mentor-attested).
+A sketch map and object drawings, and an explanation of where sites are likely (parent-attested or mentor-attested).
 
 ## Not yet
 
@@ -65,4 +65,4 @@ Walks past every clue; maps without a north arrow or scale; picks finds up to lo
 
 ## Safety
 
-The learner never collects, digs or uses a metal detector on any site. They record and report instead, as the Archaeology ladder's rung 25 rule requires.
+The learner never digs, collects or uses a metal detector on any archaeological site except under a professional archaeologist's supervision, with the landowner's permission and any permit the law requires. They record and report instead, as the Archaeology ladder's rung 25 rule requires. If they find human bones, they stop, leave everything in place, and an adult contacts the authorities.
