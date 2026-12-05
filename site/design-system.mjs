@@ -308,6 +308,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-cite', 'Citation line', `citation(byId['${demoField.id}'])`, `<p class="cite">${esc(h.citation(demoField))}</p>`);
   comp('c-quote', 'Founder quote', 'FOUNDER_FIGURE', h.FOUNDER_FIGURE);
   comp('c-trust', 'Trust band', 'trustBand()', h.trustBand());
+  comp('c-made', 'Made band', 'madeBand()', h.madeBand());
   comp('c-stats', 'Stats strip', 'STAT_LINE', h.STAT_LINE);
   comp('c-steps', 'Step strips', 'madeLine() · checkSteps()', `${h.madeLine()}${h.checkSteps()}`);
   comp('c-climb', 'Climb Card tile states', 'site/public/js/climb-card.js with docs/examples/*.example.json', `<span class="ds-label">Verified card, field and skill tiles</span><div class="ds-climb" data-ds-card="demo"></div><span class="ds-label">Partly verified: a check made for another nickname</span><div class="ds-climb" data-ds-card="mismatched"></div>
