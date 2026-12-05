@@ -6,11 +6,11 @@ title: Line-of-Sight Pilot
 can_dos:
 - id: fpv-flying-2-head-1
   facet: head
-  text: Can explain the recreational flying rules that apply to a small FPV drone (fly for fun only, keep it in sight, stay low and clear of crewed aircraft, register it at or above the FAA's registration weight, check the airspace) and show a TRUST certificate.
+  text: Can explain the recreational flying rules that apply to a small FPV drone (fly for fun only, keep it in sight, stay low and clear of crewed aircraft, register it and broadcast Remote ID when it weighs at or above the FAA's registration weight, check the airspace) and show a TRUST certificate.
   mentor_check: Ask where they may fly today and why, and see the TRUST certificate.
 - id: fpv-flying-2-hands-1
   facet: hands
-  text: Can run a preflight check on a small drone (propellers, frame, battery charge, radio link, arming switch and failsafe) and arm it only on the ground with people clear.
+  text: Can run a preflight check on a small drone (propellers, frame, battery charge, radio link and range, arming switch and failsafe) and arm it only on the ground with people clear.
   mentor_check: Watch a preflight and arming without prompting, then switch the transmitter off with the propellers removed and see the motors stop.
 - id: fpv-flying-2-hands-2
   facet: hands
@@ -34,7 +34,7 @@ safety:
 - can_do: fpv-flying-2-hands-2
   why: 'Outdoor flights need a passed TRUST and a site where recreational flying is allowed. A qualified adult is present for the first real flights, because FPV drones are fast and their propellers cut. Small ducted drones (whoops) indoors, away from people and faces, are the usual first step.'
 - can_do: fpv-flying-2-hands-3
-  why: 'Lithium drone batteries can catch fire if charged wrongly, damaged or shorted. A parent or mentor watches the learner charge and store packs several times, with a fire-safe bag or box ready, before the learner charges alone (the Robotics 35 pattern).'
+  why: 'Lithium drone batteries can catch fire if charged wrongly, damaged or shorted. A parent or mentor watches the learner charge and store packs several times, with a fire-safe bag or box ready, before the learner charges alone, the same sign-off as Drone Operations 35 (the Robotics 35 pattern).'
 credentials:
 - credential: TRUST completion certificate
   issuer: Federal Aviation Administration (through FAA-approved test administrators)
@@ -85,7 +85,7 @@ Arms the drone in their hand or near people; loses orientation when the nose poi
 ## Safety
 
 - `fpv-flying-2-hands-2`: Outdoor flights need a passed TRUST and a site where recreational flying is allowed. A qualified adult is present for the first real flights, because FPV drones are fast and their propellers cut. Small ducted drones indoors, away from people and faces, are the usual first step.
-- `fpv-flying-2-hands-3`: Lithium drone batteries can catch fire if charged wrongly, damaged or shorted. A parent or mentor watches the learner charge and store packs several times, with a fire-safe bag or box ready, before the learner charges alone.
+- `fpv-flying-2-hands-3`: Lithium drone batteries can catch fire if charged wrongly, damaged or shorted. A parent or mentor watches the learner charge and store packs several times, with a fire-safe bag or box ready, before the learner charges alone, the same sign-off as Drone Operations 35.
 These are Safety Gates: a qualified adult confirms the can-do before the learner does it on their own.
 
 ## Credentials

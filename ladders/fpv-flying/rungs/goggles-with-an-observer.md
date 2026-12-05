@@ -6,7 +6,7 @@ title: Goggles with an Observer
 can_dos:
 - id: fpv-flying-3-head-1
   facet: head
-  text: Can explain why a pilot in goggles cannot keep the drone in sight, what a visual observer does, and why the observer stands next to the pilot and can call a landing at any time.
+  text: Can explain why a pilot in goggles cannot keep the drone in sight, what a visual observer does, and why the observer stands next to the pilot, can call a landing at any time and should be an experienced pilot.
   mentor_check: Ask what the observer is for and where they stand, and what the pilot does when the observer calls.
 - id: fpv-flying-3-head-2
   facet: head
@@ -34,7 +34,7 @@ safety:
 - can_do: fpv-flying-3-hands-1
   why: 'Under FAA rules a recreational flyer keeps the drone in visual line of sight or uses a visual observer who is next to them and in direct contact; a pilot in goggles needs that observer for the whole flight, and the AMA FPV guidance (document 550) calls for a spotter beside the pilot. A qualified adult is present for the first goggles flights, and the learner never flies goggles-on alone.'
 - can_do: fpv-flying-3-head-2
-  why: 'In the US, most analog FPV video transmitters send in the 5.8 GHz amateur band and are not certified for license-free use, so transmitting with one lawfully needs an amateur radio license (Technician class or higher) and channels inside the amateur band. Certified license-free systems are used only in their license-free settings; some higher-power modes need a license too. A parent or mentor confirms the setup before the first goggles flight. Rules differ in other countries.'
+  why: 'In the US, most analog FPV video transmitters send in the 5.8 GHz amateur band and are not certified for license-free use, so transmitting with one lawfully needs an amateur radio license (Technician class or higher) and channels inside the amateur band. Certified license-free systems are used only in the settings they are certified for; their higher-power modes may need a license. A parent or mentor confirms the setup before the first goggles flight. Rules differ in other countries.'
 credentials:
 - credential: Amateur radio license, Technician class or higher (when the video system needs it)
   issuer: Federal Communications Commission
@@ -64,7 +64,7 @@ The learner flies through the drone's camera in goggles, always with a visual ob
 
 ## What it looks like
 
-At a club practice, the learner tells a friend where the course runs and that "land" means land now. With the observer at their shoulder and a mentor nearby, they fly two clean laps through three gates in acro, ease off when the picture crackles behind a tree, and land on the pad when the observer calls a walker on the path.
+At a club practice, the learner tells an experienced club pilot acting as observer where the course runs and that "land" means land now. With the observer at their shoulder and a mentor nearby, they fly two clean laps through three gates in acro, ease off when the picture crackles behind a tree, and land on the pad when the observer calls a walker on the path.
 
 ## Evidence
 
@@ -85,7 +85,7 @@ Flies goggles-on alone; cannot say which channel or power the video transmitter 
 ## Safety
 
 - `fpv-flying-3-hands-1`: Under FAA rules a recreational flyer keeps the drone in visual line of sight or uses a visual observer who is next to them and in direct contact; a pilot in goggles needs that observer for the whole flight, and the AMA FPV guidance calls for a spotter beside the pilot. A qualified adult is present for the first goggles flights, and the learner never flies goggles-on alone.
-- `fpv-flying-3-head-2`: In the US, most analog FPV video transmitters send in the 5.8 GHz amateur band and are not certified for license-free use, so transmitting with one lawfully needs an amateur radio license (Technician class or higher) and channels inside the amateur band. Certified license-free systems are used only in their license-free settings; some higher-power modes need a license too. Rules differ in other countries.
+- `fpv-flying-3-head-2`: In the US, most analog FPV video transmitters send in the 5.8 GHz amateur band and are not certified for license-free use, so transmitting with one lawfully needs an amateur radio license (Technician class or higher) and channels inside the amateur band. Certified license-free systems are used only in the settings they are certified for; their higher-power modes may need a license. Rules differ in other countries.
 These are Safety Gates: a qualified adult confirms the can-do before the learner does it on their own.
 
 ## Credentials
