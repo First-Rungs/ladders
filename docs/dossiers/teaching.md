@@ -18,3 +18,4 @@
 - CCSSO, Educator Standards (opened this run; it hosts the InTASC standards)
 - Deans for Impact, The Science of Learning; CRLA ITTPC requirements; De Gruyter page for Make It Stick (search results this run)
 - Reused from live ladders: 4-H programs; Coursera and Edutopia not opened
+- Independent Review opened Deans for Impact (The Science of Learning), CRLA ITTPC requirements, the De Gruyter page for Make It Stick, CCSSO Educator Standards and NBPTS Five Core Propositions; all five exist and support their use. Coursera, Edutopia and the two O*NET pages remain unverified.
