@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Weigh three of the pieces, then look at the baked tray."
   - id: bread-baking-4-hands-2
     facet: hands
-    text: "Can melt butter for a dough or a topping without scorching it, and brush rolls with butter or egg wash."
+    text: "Can melt butter for a dough or a topping without scorching it, on low heat or in short microwave bursts, and brush rolls with butter or egg wash."
     mentor_check: "Watch them melt the butter and glaze a tray of rolls."
   - id: bread-baking-4-hands-3
     facet: hands
@@ -35,6 +35,8 @@ next:
   - ladder: bread-baking
     rung: sourdough-and-own-formula
 safety:
+  - can_do: bread-baking-4-hands-2
+    why: "Melting butter in a pan on the stovetop follows the Culinary Arts rung 15 stove gate: a qualified adult is in the kitchen until a mentor has watched the learner use the stovetop safely, on low heat with the handle turned in, several times. Melting it in short microwave bursts in a microwave-safe bowl, lifted out with dry mitts, needs no gate."
   - can_do: bread-baking-4-hands-3
     why: "A very hot oven, a baking stone and a hot skillet cause burns. Oven work follows the Baking and Pastry rung 15 Safety Gate the learner met on rung 2. Cooking on the stovetop follows the Culinary Arts rung 15 stove gate: a qualified adult is in the kitchen until a mentor has watched the learner cook on the stovetop safely, with the handle turned in, several times."
 credentials: []
@@ -74,4 +76,5 @@ Rolls of every size, some raw and some dark; a braid that splits along one stran
 - `bread-baking-4-heart-1`: Ask what the tasters said and what the learner plans to change.
 
 ## Safety
+- `bread-baking-4-hands-2`: Melting butter in a pan on the stovetop follows the Culinary Arts rung 15 stove gate: a qualified adult is in the kitchen until a mentor has watched the learner use the stovetop safely, on low heat with the handle turned in, several times. Melting it in short microwave bursts in a microwave-safe bowl, lifted out with dry mitts, needs no gate.
 - `bread-baking-4-hands-3`: A very hot oven, a baking stone and a hot skillet cause burns. Oven work follows the Baking and Pastry rung 15 Safety Gate the learner met on rung 2. Cooking on the stovetop follows the Culinary Arts rung 15 stove gate: a qualified adult is in the kitchen until a mentor has watched the learner cook on the stovetop safely, with the handle turned in, several times.

@@ -6,12 +6,12 @@ title: "Quick Breads on Their Own"
 can_dos:
   - id: bread-baking-2-head-1
     facet: head
-    text: "Can explain what baking soda and baking powder each do in a quick bread, and why a muffin batter is stirred only briefly."
+    text: "Can explain what baking soda, baking powder and eggs each do in a quick bread, and why a muffin batter is stirred only briefly."
     mentor_check: "Ask them, then ask what would happen to a muffin if the batter were beaten hard."
   - id: bread-baking-2-hands-1
     facet: hands
     text: "Can set the racks while the oven is cold, preheat it, and put in and take out hot pans and trays with dry mitts, setting them on a rack or trivet."
-    mentor_check: "Watch a full bake from preheating to the pan cooling on a rack."
+    mentor_check: "Watch a full bake from preheating to the pan cooling on a rack, and ask why a damp mitt burns."
   - id: bread-baking-2-hands-2
     facet: hands
     text: "Can bake muffins, biscuits or a quick bread loaf from a recipe, greasing or lining the pan and filling it evenly, and tell when it is done with a tester or by look and touch."
@@ -50,8 +50,8 @@ ways_to_learn:
     url: https://www.redcross.org/take-a-class/first-aid/first-aid-training/first-aid-online
     sponsor: false
   - kind: book
-    title: "The Complete Cookbook for Young Chefs (America's Test Kitchen Kids)"
-    url: https://www.penguinrandomhouse.com/books/576387/the-complete-cookbook-for-young-chefs-by-americas-test-kitchen-kids/
+    title: "The Complete Baking Book for Young Chefs (America's Test Kitchen Kids)"
+    url: https://www.penguin.com.au/books/the-complete-baking-book-for-young-chefs-9781492677697
     sponsor: false
   - kind: program
     title: "4-H Cooking project curriculum, Cooking 101 to 401 (Wisconsin 4-H, UW–Madison Extension)"
@@ -73,7 +73,7 @@ Grabs a hot pan with a damp towel; muffins peaked and tunnelled from an overmixe
 
 ## How a mentor checks it
 - `bread-baking-2-head-1`: Ask them, then ask what would happen to a muffin if the batter were beaten hard.
-- `bread-baking-2-hands-1`: Watch a full bake from preheating to the pan cooling on a rack.
+- `bread-baking-2-hands-1`: Watch a full bake from preheating to the pan cooling on a rack, and ask why a damp mitt burns.
 - `bread-baking-2-hands-2`: Watch them check the bake and decide when to take it out; cut it open and look at the middle.
 - `bread-baking-2-hands-3`: Watch them slice a loaf and chop an apple for muffins.
 - `bread-baking-2-hands-4`: Ask them to show what they would do for a burn from a loaf pan and for a small cut.

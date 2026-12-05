@@ -7,9 +7,9 @@
 **The bottom.** Rung 1 follows Wisconsin 4-H Cooking 101 (measuring, mixing, doneness) and Baking and Pastry rung 10, with an adult running the oven. FDA's flour page shapes the raw flour can-do: flour is a raw food, raw dough and batter are not tasted or used for play, and hands and surfaces are washed after flour.
 
 **Placement of the middle rungs.**
-- Rung 2 (Quick Breads on Their Own) carries the oven and knife parts of the Baking and Pastry rung 15 Safety Gate, with the same first-aid and ask-for-help can-dos (reworded for bread), plus Baking and Pastry rung 20's leaveners, quick bread to doneness and even pans.
+- Rung 2 (Quick Breads on Their Own) carries the oven and knife parts of the Baking and Pastry rung 15 Safety Gate, with the same first-aid and ask-for-help can-dos (reworded for bread) and the "why a damp mitt burns" question in the oven mentor check (the mixer question sits in rung 3's mentor check), plus Baking and Pastry rung 20's leaveners and eggs, quick bread to doneness and even pans.
 - Rung 3 (A Yeasted Loaf) follows Wisconsin 4-H Cooking 301 (yeast bread and gluten) and the NDSU Baking 3 sequence (ingredients, kneading, the fingertip test for doubled dough, shaping, cooling). Doneness by thermometer is checked against the recipe's own target; King Arthur advises using the thermometer as a second check beside colour, sound and feel and letting bread cool before slicing. No numbers are given in the rung text because targets differ between lean, enriched and rye breads. The mixer part of the rung 15 gate sits here, where a dough hook may knead.
-- Rung 4 (Rolls, Braids and Flatbreads) adds dividing by weight, rolls and braids, lean and enriched doughs, melting butter (Baking and Pastry 20 hands-3), stovetop or hot-oven flatbreads, storage and freezing (NDSU Baking 3), and sharing with tasters (Baking and Pastry 20 heart-1, Culinary Arts 10 heart-1).
+- Rung 4 (Rolls, Braids and Flatbreads) adds dividing by weight, rolls and braids, lean and enriched doughs, melting butter on low heat or in short microwave bursts (Baking and Pastry 20 hands-3; stovetop melting follows the Culinary Arts rung 15 stove gate), stovetop or hot-oven flatbreads, storage and freezing (NDSU Baking 3), and sharing with tasters (Baking and Pastry 20 heart-1, Culinary Arts 10 heart-1).
 - Rung 5 as above.
 
 **Counts toward.**
@@ -27,8 +27,12 @@
 - King Arthur Baking Company, How to tell if bread is done: https://www.kingarthurbaking.com/blog/2023/05/31/how-to-tell-if-bread-is-done
 
 ## Sources reused from live ladders (checked in their reviews)
-- Wisconsin 4-H Cooking curriculum (Baking and Pastry, Smoothie Making); DOL Fact Sheet #58 (Baking and Pastry); NFPA cooking safety, Red Cross First Aid online, America's Test Kitchen channel and Kids recipes (Baking and Pastry, Culinary Arts); The Complete Cookbook for Young Chefs (Smoothie Making).
+- Wisconsin 4-H Cooking curriculum (Baking and Pastry, Smoothie Making); DOL Fact Sheet #58 (Baking and Pastry); NFPA cooking safety, Red Cross First Aid online, America's Test Kitchen channel and America's Test Kitchen Kids recipes (Baking and Pastry, Culinary Arts); The Complete Cookbook for Young Chefs (Smoothie Making).
+
+## Opened in Independent Review
+- CDC, Raw Flour and Dough: https://www.cdc.gov/food-safety/foods/no-raw-dough.html (agrees with FDA: no tasting raw dough or batter, no play dough or craft dough from raw flour, wash hands and surfaces; now a cited source).
+- King Arthur Baking Company, Sourdough starter troubleshooting: https://www.kingarthurbaking.com/blog/2018/03/09/sourdough-starter-troubleshooting (throw a starter out for mould or a pink or orange tint or streak; liquid on top only means it needs feeding). Supports rung 5 hands-1.
+- NDSU Baking 3 gives yeast water temperatures in its recipes and warns that hot water kills yeast, but covers rolls and not braids; braids at rung 4 rest on the general yeast-dough sources.
 
 ## Not opened
-- CDC, Raw Flour and Dough (https://www.cdc.gov/food-safety/foods/no-raw-dough.html), found by search; FDA's page is cited instead.
 - Other state 4-H bread manuals found by search (Kentucky, Illinois Cooking 301 book, Michigan State Bread, Cornell Yeast Breads) could be added as ways to learn in a minor version.

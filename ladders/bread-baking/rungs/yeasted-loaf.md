@@ -11,7 +11,7 @@ can_dos:
   - id: bread-baking-3-hands-1
     facet: hands
     text: "Can knead a yeasted dough by hand until it is smooth and stretches thin without tearing, or knead it with a stand mixer and dough hook, starting on low and stopping and unplugging the mixer before scraping the bowl."
-    mentor_check: "Watch them knead, then ask them to stretch a small piece of the dough to show it is ready."
+    mentor_check: "Watch them knead, then ask them to stretch a small piece of the dough to show it is ready; if they used a mixer, ask why nobody reaches into a running bowl."
   - id: bread-baking-3-hands-2
     facet: hands
     text: "Can let a dough rise in a covered bowl and judge when it is ready with a fingertip test, not by the clock alone."
@@ -67,7 +67,7 @@ A brick of a loaf from dead yeast or too little kneading; a loaf that rose and c
 
 ## How a mentor checks it
 - `bread-baking-3-head-1`: Ask them while they mix a dough; listen for food, warmth and moisture, and for gluten strands that trap gas.
-- `bread-baking-3-hands-1`: Watch them knead, then ask them to stretch a small piece of the dough to show it is ready.
+- `bread-baking-3-hands-1`: Watch them knead, then ask them to stretch a small piece of the dough to show it is ready; if they used a mixer, ask why nobody reaches into a running bowl.
 - `bread-baking-3-hands-2`: Ask them to show you the test on the risen dough and say what they see.
 - `bread-baking-3-hands-3`: Watch the shaping and the thermometer check, then cut the cooled loaf and look at the crumb.
 - `bread-baking-3-heart-1`: Ask the adult who bakes with them what the learner did the last time a dough rose slowly.
