@@ -7,3 +7,4 @@
 - PSA coach ratings and U.S. Figure Skating coach compliance listed in the credential crosswalk for reference.
 - Every rung has a light page with a summary, the standards at that rung, evidence, safety (helmets for beginners; jumps, spins, lifts and throws only from a qualified coach) and ways to learn.
 - New icon `icons/figure-skating.svg` (a skate boot on a green blade).
+- Independent Review: the renamed test levels corroborated by a second club notice and an adult-skater guide and labelled unverified against U.S. Figure Skating's own chart; the pairs and free dance names labelled unverified; PSA rating names confirmed on a member club page; three sources added.

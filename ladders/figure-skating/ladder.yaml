@@ -113,7 +113,13 @@ external_standard:
       The spine of this ladder from rung 30. Skating skills (formerly moves
       in the field) and singles (formerly free skate) share eight levels,
       renamed by U.S. Figure Skating; the former names are given in each
-      note because many clubs and competitions still use them. A skater
+      note because competition levels and many clubs still use them (the
+      test structure page itself still speaks of juvenile to senior levels).
+      U.S. Figure Skating's test structure page confirms the renaming and the
+      Gold Medalist title, but its own chart of names could not be read; the
+      names and former names below come from two clubs' notices (Skate
+      Louisville and the Washington Figure Skating Club), which agree, and
+      are unverified against U.S. Figure Skating's own text. A skater
       passing the final test in a pathway becomes a U.S. Figure Skating Gold
       Medalist. A skater can be a level higher in one discipline than the
       other; place each on its own. The placements are First Rungs', not U.S.
@@ -147,9 +153,14 @@ external_standard:
     url: https://www.usfigureskating.org/skate/test-structure
     note: >
       The partnered tests use the same metal names from Bronze up and are
-      placed at the same rungs as the singles tests of the same name. Pattern
-      dance tests and the first pairs test are not mapped in this draft (see
-      the dossier). Pairs lifts, throws and twists are taught only by a
+      placed at the same rungs as the singles tests of the same name. These
+      names are unverified: one club notice lists pairs and free dance as
+      renamed from Pre-Juvenile to Senior into Pre-Bronze to Gold, but the
+      same notice also says dance and pairs test names are not changing, and
+      U.S. Figure Skating's own chart could not be read. Pattern dance tests
+      and the first pairs test (Pre-Bronze Pairs, formerly Pre-Juvenile
+      Pairs, per that notice) are not mapped in this draft (see the
+      dossier). Pairs lifts, throws and twists are taught only by a
       qualified pairs coach.
     level_mapping:
       - external_level: Bronze Pairs
@@ -190,7 +201,10 @@ external_standard:
       Bronze, Silver and Gold, then the Intermediate, Novice, Junior and
       Senior levels above them. The adult levels share some names with the
       standard track but are not the same tests; an adult Bronze is not a
-      standard Bronze. Placed by their order in the adult track only, and the
+      standard Bronze. The order is confirmed by an adult-skater guide and a
+      club notice that says the adult names did not change in the renaming,
+      not by U.S. Figure Skating's own text. Placed by their order in the
+      adult track only, and the
       least certain column here; proposal until the issuer or a maintainer
       confirms.
     level_mapping:
@@ -220,11 +234,11 @@ credential_crosswalk:
   - credential: U.S. Figure Skating coach compliance
     issuer: U.S. Figure Skating
     rung: 50
-    note: Listed for reference. A requirement to coach at U.S. Figure Skating events (safeguarding training under the U.S. Center for SafeSport, a background screen, and the other items U.S. Figure Skating sets), not a skating level; placed beside the first teaching credential on Alpine Skiing. The compliance page was not opened in this draft. Proposal until the issuer or a maintainer confirms.
+    note: Listed for reference. A requirement to coach at U.S. Figure Skating events (safeguarding training under the U.S. Center for SafeSport, a background screen, and the other items U.S. Figure Skating sets), not a skating level; placed beside the first teaching credential on Alpine Skiing. The compliance page was not opened in the draft or the review, so its contents are unverified. Proposal until the issuer or a maintainer confirms.
   - credential: PSA Registered rating
     issuer: Professional Skaters Association (PSA)
     rung: 60
-    note: Listed for reference; coaching belongs to Coaching. The first rating level in a PSA discipline. The PSA site was not opened in this draft; every PSA placement is First Rungs' proposal until the issuer or a maintainer confirms.
+    note: Listed for reference; coaching belongs to Coaching. The first rating level in a PSA discipline. The four rating names and their order (Registered, Certified, Senior, Master, taken in order after a basic accreditation exam) are confirmed on a member club's page (St. Louis Skating Club), not on the PSA's own site, which was not opened; every PSA placement is First Rungs' proposal until the issuer or a maintainer confirms.
   - credential: PSA Certified rating
     issuer: Professional Skaters Association (PSA)
     rung: 70
@@ -245,7 +259,19 @@ sources:
   - title: Test chart with new names
     publisher: Skate Louisville (skatelouisville.org), a local skating program
     url: https://www.skatelouisville.org/assets/docs/parent-resources/2023-test-chart-new-names.pdf
-    used_for: the former and new level names of the standard, pairs and free dance tests, and the adult and adaptive level names; confirm against U.S. Figure Skating's own chart before promotion
+    used_for: the former and new level names of the standard, pairs and free dance tests, and the adult and adaptive level names; unverified against U.S. Figure Skating's own chart, which could not be read; confirm before promotion
+  - title: New test names
+    publisher: Washington Figure Skating Club, a member club
+    url: https://www.washingtonfsc.org/new-test-names/
+    used_for: a second club's list of the renamed skating skills and singles levels (agreeing with the Skate Louisville chart), the note that adult test names did not change, and the unclear pairs and dance names
+  - title: U.S. Figure Skating tests for adults, how the levels work
+    publisher: Adults Skate Too
+    url: https://adultsskatetoo.com/pages/understanding-usfs-testing-levels
+    used_for: the order of the adult track (Pre-Bronze, Bronze, Silver, Gold, then Intermediate to Senior) and that an adult test is not the same as the standard test of the same name
+  - title: Professional Skaters Association
+    publisher: St. Louis Skating Club, a member club
+    url: https://stlouisskatingclub.org/professional-skaters-association/
+    used_for: the PSA rating names and their order, and the PSA as U.S. Figure Skating's coaching education program
   - title: Learn to Skate
     publisher: U.S. Figure Skating
     url: https://www.usfigureskating.org/skate/learn-to-skate
