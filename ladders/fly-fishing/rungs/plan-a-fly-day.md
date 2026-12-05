@@ -31,20 +31,15 @@ can_dos:
 prerequisites:
 - ladder: fly-fishing
   rung: wade-and-release
-- ladder: fishing-and-angling
-  rung: 25
 next:
 - ladder: fishing-and-angling
-  rung: 35
+  rung: 25
 safety:
 - can_do: fly-fishing-5-hands-1
-  why: "The trip is planned with an adult, who stays nearby. Someone at home knows the plan. Wading follows the rung 4 gate; boats follow the Fishing and Angling rung 25 gate."
+  why: "The trip is planned with an adult, who stays nearby. Someone at home knows the plan. Wading follows the rung 4 gate. Boats and ice are not part of this plan unless the Fishing and Angling rung 25 gates are met."
 - can_do: fly-fishing-5-hands-2
   why: "A second method on the same water brings its own hooks; the learner follows the hook rules from the Fishing ladder and never removes a hook from a person."
-credentials:
-- credential: Fly Fishing merit badge
-  issuer: Scouting America
-  url: https://www.scouting.org/merit-badges/fly-fishing/
+credentials: []
 ways_to_learn:
 - kind: program
   title: "Fly Fishing merit badge page (Scouting America)"
@@ -62,7 +57,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner plans a whole day on a chosen water with an adult nearby, reads its rules, fishes a fly outfit and a second method, and writes it up. Finishing the Fly Fishing skill ladder fully meets Fishing and Angling rung 30.
+The learner plans a whole day on a chosen water with an adult nearby, reads its rules, fishes a fly outfit and a second method, and writes it up. Finished after the Fishing skill ladder, this rung fully meets Fishing and Angling rung 20. It also meets each can-do of Fishing and Angling rung 30; a learner who adds the rung 25 boat or ice day with an adult holds rung 30.
 
 ## What it looks like
 
@@ -70,11 +65,11 @@ The learner chooses a local trout stream, finds the artificial-fly section and s
 
 ## Evidence
 
-The written plan, the log and a mentor’s account of the day (mentor-attested), or a completed Fly Fishing merit badge (credentialed).
+The one-page plan, the fly log and a mentor’s note on the day with both methods (mentor-attested). A Fly Fishing merit badge supports the rules and catch-and-release parts but not the plan, the log or the second method.
 
 ## Not yet
 
-Picks water without checking the rules; brings one rod and one idea; nobody at home knows the plan; no record afterwards.
+Fishes a flies-only section with bait; sticks with one fly all day whatever the fish do; leaves without telling anyone at home; cannot say afterwards what worked.
 
 ## How a mentor checks it
 
@@ -93,5 +88,5 @@ Never fish or wade alone. An adult or instructor stays within reach on the early
 
 ## Credentials
 
-- Fly Fishing merit badge (Scouting America).
+None covers this rung in full. The Fly Fishing merit badge (Scouting America), mapped at rung 3, also covers this rung's rules and catch and release, but not the written plan, the log or the second method; a mentor signs those off.
 Credential mappings are proposals until the issuer or a maintainer confirms them.

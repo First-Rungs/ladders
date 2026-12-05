@@ -31,6 +31,8 @@ can_dos:
 prerequisites:
 - ladder: fly-fishing
   rung: read-the-water-and-hatch
+- ladder: fishing
+  rung: fish-a-local-water
 next:
 - ladder: fly-fishing
   rung: plan-a-fly-day
@@ -40,7 +42,7 @@ safety:
 - can_do: fly-fishing-4-head-1
   why: "Moving or deep water can knock a person down. The learner stays out whenever the signs say so."
 - can_do: fly-fishing-4-hands-2
-  why: "Hooks stay away from skin; the learner never removes a hook from a person."
+  why: "The learner unhooks a fish as the Fishing ladder taught, with the instructor close by, and hands a deeply hooked fish to the adult. Hooks stay away from skin; the learner never removes a hook from a person."
 credentials: []
 ways_to_learn:
 - kind: video

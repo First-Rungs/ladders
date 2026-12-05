@@ -40,7 +40,7 @@ safety:
 credentials: []
 ways_to_learn:
 - kind: website
-  title: "Youth education and kids fly fishing programs (Fly Fishers International)"
+  title: "Youth education and youth fly fishing programs (Fly Fishers International)"
   url: https://www.flyfishersinternational.org/Learn-About-Fly-Fishing/Youth-Education
   sponsor: false
 - kind: program

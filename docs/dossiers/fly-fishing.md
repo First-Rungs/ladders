@@ -33,3 +33,6 @@ The parent's rung 35 wading line (shallow, slow water, a partner, a life jacket,
 - Fly Fishers International, casting education: https://flyfishersinternational.org/Fly-Casting-Education/Casting-Education
 - Trout Unlimited, Headwaters Youth Program: https://www.tu.org/conservation/outreach-education/headwaters-youth-program/explore-watersheds
 - Two web searches (Fly Fishers International youth programs; Trout Unlimited youth programs) for URLs only.
+
+## Independent Review changes
+Review moved the entry prerequisite from Fishing and Angling rung 25 to the top rung of the Fishing skill ladder (Fish a Local Water), placed on rung 4 so rungs 1 to 3 are open to any learner, and lowered `counts_toward` to Fishing and Angling 20, which the two skill ladders together fully meet. The top still meets each rung 30 can-do; a learner who adds the rung 25 boat or ice day holds rung 30. The Fly Fishing merit badge crosswalk moved to rung 3. See docs/reviews/fly-fishing.md.
