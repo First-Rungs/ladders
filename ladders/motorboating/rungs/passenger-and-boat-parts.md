@@ -6,15 +6,15 @@ title: Passenger and Boat Parts
 can_dos:
 - id: motorboating-1-head-1
   facet: head
-  text: Can name the parts of a small outboard boat (bow, stern, port, starboard, transom, helm, outboard motor and propeller) and say why passengers stay seated inside and clear of the motor.
+  text: Can name the parts of a small outboard boat (bow, stern, port, starboard, deck, transom, helm, outboard motor and propeller), say that the motor spins the propeller that pushes the boat along, and say why passengers stay seated inside and clear of the motor.
   mentor_check: Call out each part from the dock and watch the learner point; then ask where passengers sit and why.
 - id: motorboating-1-head-2
   facet: head
-  text: Can say which two or three dangers around a running motor matter most to a passenger, such as the propeller, exhaust and the fuel dock, and what the learner does about each.
+  text: Can name three hazards a passenger keeps away from, the turning propeller, the exhaust and the fuel dock, and tell what the learner does to keep clear of each one.
   mentor_check: Ask what to avoid around the stern of a running boat and at the fuel dock; plain answers are enough.
 - id: motorboating-1-hands-1
   facet: hands
-  text: Can pick, from three jackets of different sizes, the one that fits the learner and suits an outboard boat, and buckle it before stepping aboard.
+  text: Can pick, from three jackets of different sizes, the one that fits the learner and suits an outboard boat, and buckle it without help before stepping aboard.
   mentor_check: Lay out the jackets, watch the pick and the buckles, and have the adult lift each shoulder strap to confirm the fit.
 - id: motorboating-1-hands-2
   facet: hands
@@ -22,8 +22,8 @@ can_dos:
   mentor_check: Stay on the dock for boarding and landing; the operator reports on the seat and the hands and feet.
 - id: motorboating-1-heart-1
   facet: heart
-  text: Can speak up about being chilled, queasy or uneasy before the operator asks, and name the best moment of the ride.
-  mentor_check: Ask the operator who raised any discomfort first; ask the learner for the best moment.
+  text: Can speak up about being chilled, tired, queasy or uneasy before the operator asks, put one question about the boat to the operator, and name the best moment of the ride.
+  mentor_check: Ask the operator who raised any discomfort first and what the learner asked; ask the learner for the best moment.
 prerequisites:
 - ladder: swimming
   rung: water-competent
@@ -79,7 +79,7 @@ Water skills are checked by a certified instructor, an examiner or a qualified a
 - `motorboating-1-head-2`: Ask what to avoid around the stern of a running boat and at the fuel dock; plain answers are enough.
 - `motorboating-1-hands-1`: Lay out the jackets, watch the pick and the buckles, and have the adult lift each shoulder strap to confirm the fit.
 - `motorboating-1-hands-2`: Stay on the dock for boarding and landing; the operator reports on the seat and the hands and feet.
-- `motorboating-1-heart-1`: Ask the operator who raised any discomfort first; ask the learner for the best moment.
+- `motorboating-1-heart-1`: Ask the operator who raised any discomfort first and what the learner asked; ask the learner for the best moment.
 
 ## Safety
 

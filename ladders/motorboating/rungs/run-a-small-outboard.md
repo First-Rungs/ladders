@@ -14,16 +14,16 @@ can_dos:
   mentor_check: Follow the checklist beside the learner and ask for the decision and the reason behind it.
 - id: motorboating-4-hands-2
   facet: hands
-  text: Can clip on the lanyard, start the outboard, cast off, motor a mile or more with slow wide turns, and bring the boat back alongside a dock or onto a beach in calm water, with a qualified adult seated at the controls ready to take them.
+  text: Can clip on the lanyard, start the outboard, cast off, motor a mile or more with slow wide turns, come to a stop, and bring the boat back alongside a dock or onto a beach in calm water, with a qualified adult seated beside the controls and ready to take them.
   mentor_check: Ride along for the whole outing; the adult reports the departure, the turns and the landing, and whether the controls changed hands.
 - id: motorboating-4-hands-3
   facet: hands
-  text: Can put the anchor down in a spot the adult approves, confirm the boat holds, bring it back aboard, and stow loose gear before the next leg.
-  mentor_check: Watch from the first drop to the last stowed item and ask how the learner knew the boat held.
+  text: Can put the anchor down in a spot the adult approves, confirm the boat holds, bring it back aboard, stow loose gear before the next leg, and tie the knots the course names.
+  mentor_check: Watch from the first drop to the last stowed item, ask how the learner knew the boat held, then ask for the course's knots.
 - id: motorboating-4-heart-1
   facet: heart
-  text: Can ease off near swimmers and moored boats, tell the passengers what comes next, and give up the helm the moment the adult asks.
-  mentor_check: Ask the adult how the learner behaved near others and when the helm was handed back.
+  text: Can throttle back near swimmers and moored boats, let everyone aboard know the next move before making it, and give up the helm the moment the adult asks.
+  mentor_check: Hear from the adult aboard about the learner's speed near others and how quickly the helm changed hands when asked.
 prerequisites:
 - ladder: motorboating
   rung: boater-education-card
@@ -34,7 +34,7 @@ safety:
 - can_do: motorboating-4-hands-2
   why: Life jacket fastened and worn the whole time afloat; the learner never goes afloat alone; a qualified adult or instructor is in charge of the boat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer. Operation only on calm water in daylight, with a qualified adult aboard who can take the controls at once, with the cut-off lanyard fastened to the operator whenever the engine runs, and only as state law allows. The learner never drives a boat that is towing a rider; that belongs to a later ladder. No one is in the water or at the stern while the engine runs.
 - can_do: motorboating-4-hands-1
-  why: Fueling is done by an adult only, with ventilation checked as the course teaches.
+  why: Fueling is done by an adult only, with ventilation checked as the course teaches; the learner does not fuel the boat on this ladder, even where a program's own rules allow it under its counselor.
 - can_do: motorboating-4-head-1
   why: State law decides who may operate which boat; the learner and the adult check it with the state boating agency before any run.
 credentials:
@@ -84,7 +84,7 @@ After the card, the learner checks the boat and attaches the cut-off lanyard, st
 
 ## Evidence
 
-The card, the Motorboating merit badge or a program record of supervised operation, and the swimmer classification (credentialed and mentor-attested).
+The card, together with the Motorboating merit badge or a program record of supervised operation, and the swimmer classification (credentialed and mentor-attested).
 
 ## Not yet
 
@@ -97,14 +97,14 @@ Water skills are checked by a certified instructor, an examiner or a qualified a
 - `motorboating-4-head-1`: Ask where the rule is found and what it says for this boat; compare with the state agency page.
 - `motorboating-4-hands-1`: Follow the checklist beside the learner and ask for the decision and the reason behind it.
 - `motorboating-4-hands-2`: Ride along for the whole outing; the adult reports the departure, the turns and the landing, and whether the controls changed hands.
-- `motorboating-4-hands-3`: Watch from the first drop to the last stowed item and ask how the learner knew the boat held.
-- `motorboating-4-heart-1`: Ask the adult how the learner behaved near others and when the helm was handed back.
+- `motorboating-4-hands-3`: Watch from the first drop to the last stowed item, ask how the learner knew the boat held, then ask for the course's knots.
+- `motorboating-4-heart-1`: Hear from the adult aboard about the learner's speed near others and how quickly the helm changed hands when asked.
 
 ## Safety
 
 Life jacket fastened and worn the whole time afloat; the learner never goes afloat alone; a qualified adult or instructor is in charge of the boat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer. Operation only on calm water in daylight, with a qualified adult aboard who can take the controls at once, with the cut-off lanyard fastened to the operator whenever the engine runs, and only as state law allows. The learner never drives a boat that is towing a rider; that belongs to a later ladder. No one is in the water or at the stern while the engine runs.
 
-Fueling is done by an adult only, with ventilation checked as the course teaches.
+Fueling is done by an adult only, with ventilation checked as the course teaches; the learner does not fuel the boat on this ladder, even where a program's own rules allow it under its counselor.
 
 State law decides who may operate which boat; the learner and the adult check it with the state boating agency before any run.
 

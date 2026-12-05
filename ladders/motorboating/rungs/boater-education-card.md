@@ -6,28 +6,28 @@ title: Boater Education Card
 can_dos:
 - id: motorboating-3-head-1
   facet: head
-  text: Can sketch which of two powerboats gives way when they approach head on, cross paths and overtake, and read a red marker, a green marker and a short horn blast as an operator would.
-  mentor_check: Hand over paper and a chart; have the learner draw the three meetings and then read the markers and the blast.
+  text: Can sketch which of two powerboats gives way when they approach head on, cross paths and overtake; tell what a short horn blast and a boat's red, green and white lights say to others; and find and read red, green and other markers on a chart or chart app as an operator coming in from open water would.
+  mentor_check: Hand over paper and a chart or chart app; have the learner draw the three meetings, explain a blast and the lights, then find and read the markers.
 - id: motorboating-3-head-2
   facet: head
   text: Can say what the learner's state requires of the boat and of its operator, such as registration, equipment, operator rules and the boater education card, and where the state agency lists them.
-  mentor_check: Ask for three of the state rules, then compare with the state agency page.
+  mentor_check: Have the learner name three state rules from memory, then open the state agency page together and compare.
 - id: motorboating-3-head-3
   facet: head
   text: Can list what an operator owes passengers, swimmers and nearby boats, including the wake, and say who gets called and what the crew does first if a person falls overboard, as the course taught, with the learner staying aboard.
   mentor_check: Have the learner talk through the list, then the first moments after a fall overboard, against the course outline.
 - id: motorboating-3-hands-1
   facet: hands
-  text: Can write a float plan with an adult for a short outing, with boat, people, route and return time, and hand it to someone who will stay ashore.
+  text: Can draw up, with an adult, a float plan naming the boat, everyone aboard, the route and the time due back, and give it to someone staying on land who knows when to raise the alarm.
   mentor_check: Read the plan and ask the person ashore what they would do if the boat were late.
 - id: motorboating-3-hands-2
   facet: hands
-  text: Can pick, with an adult, a NASBLA-approved course the state accepts, complete the course and exam, and keep the resulting card where it can be shown aboard.
-  mentor_check: Look at the card and the course provider; compare the provider with the state agency list.
+  text: Can pick, with an adult, a NASBLA-approved course the state accepts, say which topics it covers, complete the course and exam, and keep the resulting card where it can be shown aboard.
+  mentor_check: Hold the card, hear the topics the learner names, and confirm the provider appears among those the state agency approves.
 - id: motorboating-3-heart-1
   facet: heart
   text: Can explain why the learner wants the card and what responsibility an operator carries for the people aboard.
-  mentor_check: Ask for the answer in the learner's own words; any honest answer that names the people aboard counts.
+  mentor_check: Let the learner answer in plain words; a sincere reply that mentions the people aboard is enough.
 prerequisites:
 - ladder: motorboating
   rung: helping-crew
@@ -90,12 +90,12 @@ The learner guesses at the rules of the road, has no course chosen, cannot say w
 
 Water skills are checked by a certified instructor, an examiner or a qualified adult in charge; credentials by their certificates.
 
-- `motorboating-3-head-1`: Hand over paper and a chart; have the learner draw the three meetings and then read the markers and the blast.
-- `motorboating-3-head-2`: Ask for three of the state rules, then compare with the state agency page.
+- `motorboating-3-head-1`: Hand over paper and a chart or chart app; have the learner draw the three meetings, explain a blast and the lights, then find and read the markers.
+- `motorboating-3-head-2`: Have the learner name three state rules from memory, then open the state agency page together and compare.
 - `motorboating-3-head-3`: Have the learner talk through the list, then the first moments after a fall overboard, against the course outline.
 - `motorboating-3-hands-1`: Read the plan and ask the person ashore what they would do if the boat were late.
-- `motorboating-3-hands-2`: Look at the card and the course provider; compare the provider with the state agency list.
-- `motorboating-3-heart-1`: Ask for the answer in the learner's own words; any honest answer that names the people aboard counts.
+- `motorboating-3-hands-2`: Hold the card, hear the topics the learner names, and confirm the provider appears among those the state agency approves.
+- `motorboating-3-heart-1`: Let the learner answer in plain words; a sincere reply that mentions the people aboard is enough.
 
 ## Safety
 
@@ -109,4 +109,4 @@ Overboard procedures are learned as outcomes in the course; the learner does not
 
 Proposed mapping only; a credential fits only at the rung it evidences.
 
-Ready for: the Motorboating merit badge, which also needs boat handling with an adult aboard (rung 4).
+The Motorboating merit badge does not itself ask for the state card; it is mapped at rung 4, where its boat handling with adults aboard belongs.
