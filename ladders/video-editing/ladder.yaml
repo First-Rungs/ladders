@@ -31,8 +31,9 @@ scope: >
   to the Filmmaking and Video field ladder; recording and mixing sound in
   depth belong to Audio and Music Production and the Home Recording skill
   ladder; motion graphics and visual effects compositing are left to later
-  ladders. Automatic editing, automatic captions, auto-reframe and generative
-  fill appear only as tools the learner directs, checks and corrects.
+  ladders. Automatic editing, automatic captions, auto-reframe and AI object
+  removal or shot extension appear only as tools the learner directs, checks
+  and corrects.
 rungs:
   - slug: first-cuts
     name: First Cuts
@@ -65,11 +66,14 @@ credential_crosswalk:
     rung: 5
     url: https://www.blackmagicdesign.com/products/davinciresolve/training
     note: >
-      About the top rung. Blackmagic Design publishes training books with
-      lesson files and an online exam for each, toward certification as an
-      editor, colorist or sound editor; the Colorist and Fairlight Audio
-      guides go beyond this ladder. Proposal until the issuer or a maintainer
-      confirms. Readiness, not requirement.
+      About the top rung. Blackmagic Design publishes versioned training
+      books (DaVinci Resolve 20 when reviewed) with lesson files and an
+      online exam for each, and names certified editor, colorist and sound
+      editor as goals without tying each title to one exam. The Beginner's
+      Guide exam reads about rungs 4 to 5; the Editor's Guide exam reads at
+      the top rung or a little above. The Colorist, Fairlight Audio and
+      Visual Effects guides go beyond this ladder. Proposal until the issuer
+      or a maintainer confirms. Readiness, not requirement.
   - credential: Adobe Certified Professional in Digital Video Using Adobe Premiere
     issuer: Adobe
     rung: 5
@@ -77,8 +81,10 @@ credential_crosswalk:
     note: >
       About the top rung or a little above it, in Premiere's terms (industry
       terms, accessibility and rights, project setup, organizing, editing,
-      titles and audio, export); Adobe estimates about 150 hours of practice
-      and instruction. Proposal until the issuer or a maintainer confirms.
+      titles and audio, export; accessibility and captions, and intellectual
+      property, licensing and talent releases, are named objectives); Adobe
+      says it typically takes about 150 hours of hands-on experience and
+      instruction. The exam guide follows the July 2025 exam version. Proposal until the issuer or a maintainer confirms.
       Readiness, not requirement.
 sources:
   - title: Filmmaking and Video (First Rungs field ladder), rungs 10 to 40
@@ -104,7 +110,7 @@ sources:
   - title: Contest descriptions
     publisher: Student Television Network
     url: https://www.studenttelevision.com/contests-descriptions
-    used_for: school-level editing contests (sports highlight, action sports and tell-the-story editing for high school; Crazy 8s team contests and music video, trailer and silent film contests for middle and high school) as places to practise rungs 3 to 5
+    used_for: school-level editing contests (sports highlight, action sports and tell-the-story editing for high school; Crazy 8s team contests; music video and movie trailer contests for middle and high school) as places to practise rungs 3 to 5
   - title: Rules and categories
     publisher: All American High School Film Festival
     url: https://www.hsfilmfest.com/rulesandcategories

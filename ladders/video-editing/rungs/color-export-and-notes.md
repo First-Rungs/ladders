@@ -26,7 +26,7 @@ can_dos:
 - id: video-editing-5-hands-3
   facet: hands
   text: Can run an automatic edit or AI tool, such as an auto-cut, auto-reframe
-    or generative fill, compare its result with their own judgment, and keep, fix
+    or AI object removal, compare its result with their own judgment, and keep, fix
     or reject each change with a reason.
   mentor_check: Ask the learner to show one change the tool made that they kept
     and one they fixed or rejected, and why.

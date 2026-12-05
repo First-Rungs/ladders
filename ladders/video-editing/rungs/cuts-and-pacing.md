@@ -53,8 +53,8 @@ ways_to_learn:
   url: https://www.blackmagicdesign.com/products/davinciresolve/training
   sponsor: false
 - kind: program
-  title: Student Television Network contests (editing, short film and Crazy 8s team
-    contests for middle and high school)
+  title: Student Television Network contests (editing contests for high school;
+    music video, movie trailer and Crazy 8s team contests)
   url: https://www.studenttelevision.com/contests-descriptions
   sponsor: false
 - kind: tool
