@@ -34,7 +34,7 @@ next:
     rung: mounts-and-settings
 safety:
   - can_do: action-camera-filming-1-hands-2
-    why: Filming pulls attention into the screen. An adult is present when the learner films near streets, parking lots or water, and the learner stays off the roadway (as on Filmmaking and Video rung 10). At this rung the learner films standing or walking, never while riding, skating or skiing.
+    why: Filming pulls attention into the screen. An adult is present when the learner films near streets, parking lots or water, and the learner stays off the roadway (as on Filmmaking and Video rung 10). At this rung the learner films standing or walking, never while riding, skating or skiing. No camera or phone is used to record in locker rooms, changing areas or restrooms.
 credentials: []
 ways_to_learn:
   - kind: program
@@ -76,7 +76,7 @@ Arrives with a flat battery or a full card; shots shake or lose the subject; voi
 - `action-camera-filming-1-heart-2`: Watch the learner show a clip and see whether they listen to the response.
 
 ## Safety
-- `action-camera-filming-1-hands-2`: An adult is present when the learner films near streets, parking lots or water, and the learner stays off the roadway. At this rung the learner films standing or walking, never while riding, skating or skiing.
+- `action-camera-filming-1-hands-2`: An adult is present when the learner films near streets, parking lots or water, and the learner stays off the roadway. At this rung the learner films standing or walking, never while riding, skating or skiing. No camera or phone records in locker rooms, changing areas or restrooms.
 
 ## Credentials
 None mapped to this rung.

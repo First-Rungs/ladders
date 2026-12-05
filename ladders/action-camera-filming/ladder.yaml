@@ -30,7 +30,9 @@ scope: >
   films only at a level they already ride, skate, ski or swim safely without a
   camera, on the matching sport ladder (for example Alpine Skiing or
   Snowboarding), and follows the National Ski Areas Association's Your
-  Responsibility Code on the slope. This ladder teaches no sport skill. Drones
+  Responsibility Code on the slope. The camera is never started, stopped or
+  checked while moving, and the learner never films while riding on roads or
+  in traffic. This ladder teaches no sport skill. Drones
   are out of scope (Drone Safety Test and Drone Operations). Story, lighting,
   sound and directing in depth belong to the Filmmaking and Video field ladder;
   editing in depth to the Video Editing skill ladder. Counts toward Filmmaking
@@ -56,6 +58,8 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on:
+    - skiing
+    - snowboarding
     - skiing-field
     - snowboarding-field
     - swimming
@@ -82,11 +86,11 @@ sources:
   - title: Your Responsibility Code (2022)
     publisher: National Ski Areas Association
     url: https://www.nsaa.org/safety/
-    used_for: rungs 2 and 3 (keep control of speed and path, people ahead have the right of way, stop only where visible from above and not blocking the trail, look uphill before starting, obey signs and closures); the code says nothing about cameras, so the ladder applies it to filming
+    used_for: rungs 2 and 3 (keep control of speed and path, people ahead have the right of way, stop only where visible from above and out of the way of traffic, look uphill before starting, obey signs and closures); the code says nothing about cameras, so the ladder applies it to filming
   - title: Can I mount a camera, like a GoPro, on my helmet? (FAQ)
     publisher: Petzl
     url: https://www.petzl.com/PT/en/Professional/FAQ/Can-I-mount-a-camera-like-a-GoPro-on-my-helmet
-    used_for: rung 2 helmet mounts; one helmet maker's example of advising against a camera on its helmets, because an attached object or its adhesive can change how the helmet absorbs a fall; the ladder asks the learner to follow their own helmet maker's guidance
+    used_for: rung 2 helmet mounts; one helmet maker's example (Petzl makes climbing and work helmets, not ski helmets, and its page does not name helmet types) of advising against a camera on its helmets, because an attached object or its adhesive can change how the helmet absorbs a fall; the ladder asks the learner to follow their own helmet maker's guidance
   - title: Locker Rooms and Changing Areas (Minor Athlete Abuse Prevention Policies resource)
     publisher: U.S. Center for SafeSport
     url: https://maapp.uscenterforsafesport.org/wp-content/uploads/2023/11/MAAPP_OnePagers_LockerRoom_102623-A_v1.pdf
@@ -94,9 +98,13 @@ sources:
   - title: Terrain park safety
     publisher: National Ski Areas Association
     url: https://nsaa.org/terrainparksafety/
-    used_for: rung 3; filming positions stay clear of features and landings in terrain parks
+    used_for: rung 3; the Park SMART points to look before you drop and to respect the features and other users; the page does not say where to stand, so keeping filming positions out of features, landings and run-ins is the ladder's own application
   - title: Rules of the Trail (poster)
     publisher: International Mountain Bicycling Association
     url: https://www.imba.com/sites/default/files/content/resources/2020-09/IMBA_Posters_RulesoftheTrail_final.pdf
-    used_for: rung 3; filming on trails keeps riders in control, yields to others and leaves no trace of the shoot
+    used_for: rung 3; the rules to ride in control, share the trail and respect the landscape, applied to filming on trails
+  - title: "What is Frame Rate? A Filmmaker's Guide to Frames Per Second"
+    publisher: StudioBinder
+    url: https://www.studiobinder.com/blog/complete-guide-frame-rates-video
+    used_for: rungs 2 and 4; footage shot at a higher frame rate than it is played back at appears in slow motion
 license: CC-BY-4.0
