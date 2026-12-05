@@ -21,7 +21,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 13. [x] `raising-poultry` Raising Poultry (skill, authored; Food & farming; counts toward: livestock-and-ranching (this batch); youth sources: 4-H: Animals: Small Animals; **likely Safety Gate:** Salmonella hygiene) · merged: [PR #257](https://github.com/First-Rungs/ladders/pull/257), review: PASS WITH FIXES
 14. [x] `equestrian` Horsemanship and Equestrian (field, authored; Outdoors; parent of: horseback-riding; youth sources: merit badge: Horsemanship; 4-H: Animals: Horse/Pony; **likely Safety Gate:** riding: helmet, certified instructor) · merged: [PR #269](https://github.com/First-Rungs/ladders/pull/269), review: PASS WITH FIXES
 15. [x] `horseback-riding` Horseback Riding (skill, authored; Outdoors; counts toward: equestrian (this batch); youth sources: merit badge: Horsemanship; 4-H: Animals: Horse/Pony; **likely Safety Gate:** riding: helmet, certified instructor) · merged: [PR #277](https://github.com/First-Rungs/ladders/pull/277), review: PASS WITH FIXES
-16. [ ] `budgeting` Budgeting (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management)
+16. [x] `budgeting` Budgeting (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management) · merged: [PR #285](https://github.com/First-Rungs/ladders/pull/285), review: PASS WITH FIXES
 17. [ ] `saving-and-investing` Saving and Investing (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management)
 18. [ ] `starting-a-small-business` Starting a Small Business (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship; 4-H: Career Readiness)
 19. [ ] `selling` Selling (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Salesmanship)
@@ -116,6 +116,9 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - horseback-riding: `feeds` back-link on the parent is not needed (the parent already names Horseback Riding in its scope); if parents list child skills, add `horseback-riding` to Equestrian's related ladders.
 - horseback-riding: Equestrian's scope says Horseback Riding counts toward "about rung 25"; this draft counts toward rung 20 (top rung lacks Equestrian 25's vital signs, health plans and care record). Change the parent's scope sentence and rung 25 summary to "rung 20" at consolidation, or add those care can-dos here in a minor version.
 - horseback-riding: institutions.csv row if missing: Certified Horsemanship Association (trail guide certifications), United States Pony Clubs.
+- budgeting: add `budgeting` to `related_ladders.builds_on` (or the skill list in `scope`) on `ladders/personal-finance/ladder.yaml`; Personal Finance's scope already names Budgeting as a skill ladder that counts toward it.
+- budgeting: ICON-MAP row `budgeting,budgeting` (own icon: envelope with a green bill; distinct from Personal Finance's piggy bank).
+- budgeting review: the FDIC Money Smart grades 6 to 8 link at `https://www.fdic.gov/resources/consumers/money-smart/teach-money-smart/money-smart-for-young-people/grades-6-8.html` returns an error; live `ladders/personal-finance/rungs/030.md` and `040.md` still use it (Budgeting now links grades 9 to 12 instead).
 
 ## Log
 
@@ -136,3 +139,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - raising-poultry: PR #257, review PASS WITH FIXES, 17 web fetches (draft and review).
 - equestrian: PR #269, review PASS WITH FIXES, 28 web fetches (draft and review).
 - horseback-riding: PR #277, review PASS WITH FIXES, 17 web fetches (draft and review).
+- budgeting: PR #285, review PASS WITH FIXES, 14 web fetches (draft and review).

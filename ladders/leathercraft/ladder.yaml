@@ -1,0 +1,95 @@
+id: leathercraft
+name: Leathercraft
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Making useful things from leather by hand, from telling vegetable-tanned
+  and chrome-tanned leather apart and stamping a first piece, through cutting
+  against a straightedge, punching and saddle stitching, to finished edges,
+  swivel-knife tooling, dyeing and sealing, and a wallet, belt or sheath made
+  from a checked pattern, cared for and labelled with credit to its teacher.
+why_it_matters: >
+  Leather goods are now cut, stitched and stamped by machines in large
+  factories. The young person who can read a hide, cut and stitch it by hand,
+  finish an edge that lasts and judge a pattern before cutting keeps a
+  centuries-old craft alive and makes things that can be repaired for decades.
+scope: >
+  Hand leathercraft with vegetable-tanned and chrome-tanned leather: leather
+  types, weights and the grain and flesh sides; the hand tools; casing and
+  stamping; lacing and a four-strand round braid; layout on a hide; cutting
+  with a utility knife or round knife against a steel straightedge; marking,
+  punching with pricking irons or stitching chisels, and the saddle stitch;
+  edge beveling, sanding and burnishing; swivel-knife cutting and beveling of
+  a simple design; dyeing and sealing; gluing; setting snaps, rivets and
+  buckles; a finished useful item (a wallet, a belt or a sheath); and the
+  care of leather goods. Knives, punches and chisels follow the Heritage
+  Crafts rung 25 Safety Gate (rung 2 here is its leather part). Water-based
+  dyes, finishes and glues are the default; spirit (alcohol) dyes, solvent
+  finishes and solvent contact cement are used only with an adult's
+  agreement and good airflow (rung 3). Tanning hides, skiving machines,
+  sewing machines for leather, saddlery and leather as a trade belong to a
+  Leatherwork field ladder (in the catalog, not yet drafted). Finishing this
+  ladder counts toward Heritage Crafts rung 30 as its leather part: the top
+  rung meets that rung's leather can-dos, but not its basketry, wood-carving,
+  rope or lashing can-dos, which are climbed on the field ladder (rung 4's
+  Credentials section lists them).
+rungs:
+  - slug: leather-and-stamping
+    name: Leather and Stamping
+  - slug: cut-punch-and-stitch
+    name: Cut, Punch and Stitch
+  - slug: edges-tooling-and-finish
+    name: Edges, Tooling and Finish
+  - slug: a-finished-piece
+    name: A Finished Piece
+counts_toward:
+  - ladder: heritage-crafts
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - heritage-crafts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Leatherwork merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/leatherwork/
+    note: About the top rung (leather's history and uses, a useful article made with several steps, stitching, lacing and braiding, and care of leather). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Leatherwork merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/leatherwork/
+    used_for: the youth scope of the ladder (leather's history and uses, a useful article, hand stitching, lacing and a braid from leather lace or cord, preserving leather); cited, its title not used
+  - title: 4-H Leathercraft project
+    publisher: University of Wisconsin–Madison Extension
+    url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/leathercraft-project/
+    used_for: the order of skills (preparing leather, transferring designs, basic tools, finishing and lacing first; then swivel-knife sharpening, snaps and leather types; then skiving and dyeing) behind rungs 1 to 3
+  - title: 4-H Leathercraft guidelines
+    publisher: Michigan State University Extension
+    url: https://www.canr.msu.edu/uploads/234/90364/Leathercraft.pdf
+    used_for: the size of project at each level (small key cases and coasters, then belts and wallets with cutting, carving and stamping, then dyeing and original designs) behind rungs 1, 3 and 4
+  - title: Art adhesives
+    publisher: Washington State Department of Health
+    url: https://doh.wa.gov/community-and-environment/contaminants/art-hazards/adhesives
+    used_for: rung 3 and 4 safety (solvent glues give off flammable, harmful vapors such as hexane; use with strong airflow or outdoors, gloves, no flames; a dust mask does not stop vapors)
+  - title: Art Hazards List
+    publisher: California Office of Environmental Health Hazard Assessment
+    url: https://oehha.ca.gov/sites/default/files/media/2025-07/2025_Art%20Hazards%20List.pdf
+    used_for: rung 3 safety (solvent-based products kept from young students, with safer water-based substitutes), reused from Drawing and Painting
+  - title: The Art of Hand Sewing Leather
+    publisher: Tandy Leather (Open Library record)
+    url: https://openlibrary.org/works/OL3963104W
+    used_for: ways to learn at rungs 2 and 4 (a long-standing guide to hand stitching)
+  - title: How to safely use cutting tools
+    publisher: University of Illinois Extension
+    url: https://eat-move-save.extension.illinois.edu/eat/cook-smart/cooking-basics/how-safely-use-cutting-tools
+    used_for: rung 2 (why a sharp blade is safer and how to hold and put down a knife), reused from Heritage Crafts
+license: CC-BY-4.0
