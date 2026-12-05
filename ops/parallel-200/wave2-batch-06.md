@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `guitar` Guitar (field, reference; Arts; parent of: guitar-chords, electric-guitar, bass-guitar, ukulele; reference: map RCM Certificate Program; Trinity Rock & Pop side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music)
+1. [x] `guitar` Guitar (field, reference; Arts; parent of: guitar-chords, electric-guitar, bass-guitar, ukulele; reference: map RCM Certificate Program; Trinity Rock & Pop side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music) — merged [#332](https://github.com/First-Rungs/ladders/pull/332), review: PASS WITH FIXES (Trinity and ABRSM notes made honest about what is confirmed; Berklee course labeled; JustinGuitar link moved to home page)
 2. [ ] `guitar-chords` Guitar Chords and Strumming (skill, authored; Arts; counts toward: guitar (this batch))
 3. [ ] `electric-guitar` Electric Guitar (skill, authored; Arts; counts toward: guitar (this batch); **likely Safety Gate:** volume and hearing)
 4. [ ] `bass-guitar` Bass Guitar (skill, authored; Arts; counts toward: guitar (this batch))
@@ -39,5 +39,12 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
+- guitar: ICON-MAP row `guitar,guitar` (new icon drawn); add `guitar` to music-performance `builds_on`, as for piano; music-performance's crosswalk could list Trinity Rock & Pop and RSL grades.
+- guitar: calibration flag: the Music merit badge sits at 20 on music-composition (composing option only) but 30 on music-performance and guitar; explain in the calibration tool or align.
+- guitar: before promotion, confirm ABRSM's guitar ARSM and any guitar Initial Grade, and Trinity Rock & Pop grade RQF levels from a Trinity qualification document.
+- guitar: institutions to consider: RSL Awards (Rockschool), Trinity College London Rock & Pop.
+
 ## Log
+
+- guitar: PR #332, PASS WITH FIXES, reference field ladder 0.1.0 (RCM, Trinity Rock & Pop, ABRSM, RSL side by side); about 18 drafting and 10 review web fetches.
 
