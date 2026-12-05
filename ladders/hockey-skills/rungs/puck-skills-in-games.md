@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Pause a game video at a two-on-one and ask the learner what the puck carrier should do and why.
 - id: hockey-skills-4-head-2
   facet: head
-  text: Can watch a video of their own shooting, or the numbers from a shot-tracking app or sensor, and say one thing to change, checking whether the app's reading matches what a coach sees.
+  text: Can watch a video of their own shooting, or the numbers from a shot-tracking app or sensor a parent has set up, and say one thing to change, checking whether the app's reading matches what a coach sees.
   mentor_check: Ask the learner to show a clip or app reading, name one change, and say whether the coach agreed with it.
 - id: hockey-skills-4-hands-1
   facet: hands

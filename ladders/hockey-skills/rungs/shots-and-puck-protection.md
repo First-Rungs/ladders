@@ -38,7 +38,7 @@ next:
   rung: puck-skills-in-games
 safety:
 - can_do: hockey-skills-3-hands-3
-  why: Battles for the puck along the boards are taught by the coach in practice with full gear and matched players before they are used in games, as on the Ice Hockey field ladder's rung for competitive contact. No hitting from behind or near the boards; body checking is not part of this ladder.
+  why: Battles for the puck along the boards are taught by the coach in practice with full gear and matched players before they are used in games, as on the Ice Hockey field ladder's rung for competitive contact. Players use body position and stick on puck only, with no hit from behind, no push into the boards and no body checking, which is not part of this ladder.
 - can_do: hockey-skills-3-hands-1
   why: Shooting on the ice happens in drills the coach runs or in games, at an empty net or a goaltender in full goaltending gear. At home, the shooting rules and setup of the rung before still apply.
 credentials: []
@@ -88,7 +88,7 @@ Shoots only the forehand wrist shot; looks down while carrying the puck and skat
 
 ## Safety
 
-- `hockey-skills-3-hands-3`: Board battles are taught by the coach in practice, in full gear with matched players, before they are used in games. No hitting from behind or near the boards; body checking belongs to the Ice Hockey field ladder and its Safety Gate, not to this ladder.
+- `hockey-skills-3-hands-3`: Board battles are taught by the coach in practice, in full gear with matched players, before they are used in games. Players use body position and stick on puck only, with no hit from behind and no push into the boards; body checking belongs to the Ice Hockey field ladder and its Safety Gate, not to this ladder.
 - `hockey-skills-3-hands-1`: Shooting on the ice happens in drills the coach runs or in games, at an empty net or a goaltender in full goaltending gear. At home, the shooting rules and setup of the rung before still apply.
 
 ## Credentials

@@ -6,7 +6,7 @@ title: Stick and Puck
 can_dos:
 - id: hockey-skills-1-head-1
   facet: head
-  text: Can name the parts of a hockey stick (blade, heel, toe, shaft, knob), say which hand goes on top for their shot side, and check that the stick fits by standing it upright in skates, where the top should reach about the chin.
+  text: Can name the parts of a hockey stick (blade, heel, toe, shaft, knob), say which hand goes on top for their shot side, and check the stick's length the way the coach shows (a common coaching rule of thumb, not a fixed rule, is that the stick stood upright with the learner in skates reaches about the chin).
   mentor_check: Hand the learner a stick and ask them to name each part, show their top hand and check the fit.
 - id: hockey-skills-1-hands-1
   facet: hands
@@ -46,7 +46,7 @@ ways_to_learn:
   url: https://www.admkids.com/news_article/show/862038
   sponsor: false
 - kind: article
-  title: Training at home with household items (USA Hockey American Development Model feature)
+  title: Stickhandling a ball at home (USA Hockey American Development Model feature)
   url: https://www.admkids.com/news_article/show/1100368
   sponsor: false
 - kind: book
@@ -61,7 +61,7 @@ The learner holds a stick that fits in a ready position, stickhandles a puck fro
 
 ## What it looks like
 
-At a learn-to-play session the learner checks the stick against the chin, takes the ice in full gear, and moves the puck side to side in front of the body, first standing and then gliding slowly to a cone, glancing up at the coach. With a partner a few stick lengths away, they pass along the ice and catch the return with a soft blade. At home, in a clear spot a parent has agreed on, they stickhandle a ball on the floor or the driveway.
+At a learn-to-play session the learner checks the stick's length the way the coach shows (a common rule of thumb is about the chin in skates; coaches adjust it for the player), takes the ice in full gear, and moves the puck side to side in front of the body, first standing and then gliding slowly to a cone, glancing up at the coach. With a partner a few stick lengths away, they pass along the ice and catch the return with a soft blade. At home, in a clear spot a parent has agreed on, they stickhandle a ball on the floor or the driveway.
 
 ## Evidence
 

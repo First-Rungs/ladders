@@ -26,8 +26,8 @@ can_dos:
   mentor_check: Ask the learner to list the shooting rules, then ask the coach or a parent whether the learner keeps them.
 - id: hockey-skills-2-heart-2
   facet: heart
-  text: Can set up a safe home shooting spot with a parent (a net with a backstop or solid wall behind it, a shooting pad, eye protection on, no windows, cars or street behind the net) and pack it away after.
-  mentor_check: Ask a parent to describe the home setup and whether the learner wears eye protection and keeps the rules.
+  text: Can set up a safe home shooting spot with a parent (a net with a backstop behind it, a shooting pad, eye protection on, no windows, cars or street behind the net) and pack it away after, or, where the family has no such space, explain why pucks are shot only at the rink and keep home practice to stickhandling a ball.
+  mentor_check: Ask a parent to describe the home setup, or the family's choice to keep pucks at the rink, and whether the learner wears eye protection and keeps the rules.
 prerequisites:
 - ladder: hockey-skills
   rung: stick-and-puck
@@ -40,7 +40,7 @@ safety:
 - can_do: hockey-skills-2-heart-1
   why: The shooting rules are never shoot at a person, never shoot when anyone is near the net or between the shooter and the net, and never shoot toward a street, windows, cars or pets. A friend or sibling never plays goaltender at home without full goaltending gear.
 - can_do: hockey-skills-2-heart-2
-  why: Home shooting with a puck happens only on a shooting pad in a yard or a driveway set back from the street, never in the street, at a net with a backstop or a solid wall behind it, with eye protection (a helmet with a cage, or safety glasses) and with a parent agreeing to the spot. Pucks ricochet off posts and hard ground; a ball is used where the space is tight.
+  why: Home shooting with a puck happens only on a shooting pad in a yard or a driveway set back from the street, never in the street, at a net with a backstop behind it, with eye protection (a helmet with a cage, or safety glasses), with a parent agreeing to the spot and an adult at home. Pucks ricochet off posts and hard ground; a ball is used where the space is tight, and a family with no safe spot keeps pucks at the rink. Home shooting is never required to complete this rung.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -67,7 +67,7 @@ The learner moves the puck through cones on both sides of the blade, passes and 
 
 ## What it looks like
 
-In practice the learner weaves through a cone line, forehand and backhand, then joins a passing drill, taking passes on both sides while skating. In a small-area game in one zone they look up and pass to the open teammate. In the coach's shooting drill they wait their turn behind the shooter, sweep a low shot into the net, and later lift a wrist shot from the slot. At home, with a parent's agreement, they shoot pucks off a pad into a net with a backstop, wearing eye protection, with the street behind them, not behind the net.
+In practice the learner weaves through a cone line, forehand and backhand, then joins a passing drill, taking passes on both sides while skating. In a small-area game in one zone they look up and pass to the open teammate. In the coach's shooting drill they wait their turn behind the shooter, sweep a low shot into the net, and later lift a wrist shot from the slot. If the family has a safe spot, they shoot pucks at home off a pad into a net with a backstop, with a parent's agreement, wearing eye protection, with the street behind them, not behind the net.
 
 ## Evidence
 
@@ -84,13 +84,13 @@ Loses the puck on the backhand side; passes only when standing still; shoots bef
 - `hockey-skills-2-hands-2`: Watch a passing drill and one shift in a small-area game.
 - `hockey-skills-2-hands-3`: Watch several turns in the coach's shooting drill, low shots first and then lifted ones.
 - `hockey-skills-2-heart-1`: Ask the learner to list the shooting rules, then ask the coach or a parent whether the learner keeps them.
-- `hockey-skills-2-heart-2`: Ask a parent to describe the home setup and whether the learner wears eye protection and keeps the rules.
+- `hockey-skills-2-heart-2`: Ask a parent to describe the home setup, or the family's choice to keep pucks at the rink, and whether the learner wears eye protection and keeps the rules.
 
 ## Safety
 
 - `hockey-skills-2-hands-3`: On the ice, shooting happens only in drills the coach sets up, with other players behind the shooter or well to the side, at an empty net or a goaltender in full goaltending gear. Raised shots come only after low shots are on target. Full gear with a HECC-certified helmet and full facemask every time.
 - `hockey-skills-2-heart-1`: Never shoot at a person; never shoot when anyone is near the net or between the shooter and the net; never shoot toward a street, windows, cars or pets. A friend or sibling never plays goaltender at home without full goaltending gear.
-- `hockey-skills-2-heart-2`: Home shooting with a puck happens only on a shooting pad in a yard or a driveway set back from the street, never in the street, at a net with a backstop or solid wall behind it, with eye protection (a helmet with a cage, or safety glasses) and a parent agreeing to the spot. Pucks ricochet off posts and hard ground; a ball is used where the space is tight.
+- `hockey-skills-2-heart-2`: Home shooting with a puck happens only on a shooting pad in a yard or a driveway set back from the street, never in the street, at a net with a backstop behind it, with eye protection (a helmet with a cage, or safety glasses), a parent agreeing to the spot and an adult at home. Pucks ricochet off posts and hard ground; a ball is used where the space is tight, and a family with no safe spot keeps pucks at the rink. Home shooting is never required to complete this rung.
 
 ## Credentials
 
