@@ -53,7 +53,7 @@ credential_crosswalk:
     issuer: College Board
     rung: 60
     url: https://apstudents.collegeboard.org/courses/ap-latin
-    note: About this rung for a strong score (set passages of Caesar and Vergil, sight reading and analysis). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung for a strong score (set passages of Vergil's Aeneid and Pliny the Younger's letters, sight reading, translation and analysis). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
 sources:
   - title: What is the National Latin Exam
     publisher: American Classical League and National Junior Classical League
@@ -66,7 +66,7 @@ sources:
   - title: AP Latin
     publisher: College Board
     url: https://apstudents.collegeboard.org/courses/ap-latin
-    used_for: set authors, sight reading and analysis (rung 60)
+    used_for: set authors (Vergil and Pliny the Younger), sight reading and analysis (rung 60)
   - title: The New Standards for Learning Classical Languages
     publisher: Society for Classical Studies
     url: https://classicalstudies.org/annual-meeting/2017-education-committee-panel-and-abstracts
