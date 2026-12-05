@@ -1,0 +1,43 @@
+# Review: Mountain Biking 1.0.0 (skill ladder)
+
+Written by the Independent Review (did not write the draft), on branch `parallel-02/mountain-biking`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (117 pass, 0 fail), `npm run check` (all checks passed, 151 ladders) and `node site/build.mjs` (151 ladders, 1249 rung pages) pass before and after the fixes. `git diff --name-only origin/main...HEAD` shows only `ladders/mountain-biking/`, `docs/dossiers/mountain-biking.md`, `icons/mountain-biking.svg` and this review.
+2. **Format.** Five named rungs with 5, 5, 6, 5 and 6 can-dos (27). Head, hands and heart on every rung. Every can-do starts with "Can", is yes/no and has a mentor check repeated in the body. IDs use the rung order (`mountain-biking-3-hands-2`). Required body headings present; ways to learn has at least three kinds on every rung. Version 1.0.0, status draft, credit to First Rungs. No ages, targets as numbers, "kid(s)", Patrol Family idiom, hype words, exclamation marks, dates or named advisers (the only digits like years are inside cited URLs, as on the live Cycling ladder).
+3. **Icon.** `icons/mountain-biking.svg`: 48 grid, ink line 2.25, one green idea (the sloping trail line), `<title>` Mountain Biking. On a contact sheet at 64 and 24 px it reads as a bike tilted down a slope, and it is distinct from Cycling (level bike with green wheels): different colour placement and angle. Agree it gets its own icon. ICON-MAP row is a follow-up.
+4. **Sources.** Opened with WebFetch:
+   - IMBA Rules of the Trail (PDF). Six rules: respect the landscape, share the trail, ride open trails, ride in control, plan ahead, mind the animals. Rungs 2 and 5 use these topics in First Rungs' own words; no sentence is copied or closely reworded. Also already cited on live Cycling 20.
+   - IMBA Canada Trail Difficulty Rating System. Confirms green circle, blue square, black diamond as examples and that ratings are relative to other trails in the region. Matches `mountain-biking-2-head-1`.
+   - SAM, bike instructor certification matters. Names PMBIA and the Bike Instructor Certification Program, a resort that took cornering out of its beginner progression in favour of fundamentals, and PMBIA Level 1 riding in a lift-served bike park. Supports the uses claimed.
+   - Scouting America Cycling merit badge. Shows the trail option (requirement 6, with a buddy), first aid, helmet fit, a bike check, skills and drills and flat repair; the detailed trail requirements load from Scoutbook and were not visible, so the exact trail requirements are **unverified**. The page also has cleaning and adjusting the bike, which this ladder does not teach (note fixed).
+   - Trailforks. Confirms trail maps and condition reports (dry, wet, mud) and user reports. Supports the automation check.
+   - Already cited on live ladders, so counted as previously checked: NICA Programs and Coach Education Requirements, Safe Kids Worldwide, NHTSA bicycle safety, Park Tool Repair Help and YouTube, GMBN, Open Library OL18608634W and OL20840442W.
+   - Not opened by drafter or review: PMBIA and BICP own sites (named only as instructor certifications; **unverified** beyond the SAM article).
+5. **Originality.** Can-dos and bodies are First Rungs' own words. IMBA rules are cited by topic. "Cycling merit badge (mountain bike option)" appears only as Scouting America's credential in the crosswalk and credentials, never as a rung name.
+
+## Points checked hardest
+- **counts_toward cycling 20: agree after fixes.** Checked one by one against `ladders/cycling/rungs/020.md`. Parts (`-head-1`): met at rung 1. Sharing the trail (`-head-2`): yield and passing call met at rung 2, but "keep right" was missing (added). Shift before a hill and a quick emergency stop (`-hands-1`): shifting met at rung 2, but rung 1 only had planned stops on a line from a steady roll, not a stop on call (added a quick stop when an adult calls "stop"). Look back over the shoulder while riding straight (`-hands-2`): met at rung 2; Cycling 20 holds no road shoulder-check item beyond this, so nothing road-only is missing. Easy dirt trail on level pedals (`-hands-3`): met at rung 2. Keep practising a skill that keeps going wrong and ask for help (`-heart-1`): only partly met (pause after a fall); rung 3 heart now includes it. With those three additions rung 5 fully meets every Cycling 20 can-do. Cycling 30 is not fully met (road law, intersections, chain cleaning, brake adjustment), so 20 is right and `next: cycling 30` is right. The CHANGELOG overstated the Cycling 30 overlap as "repair" (fixed to flat repair, half-day ride and buddy).
+- **Beginner calibration.** Rung 1 is concrete and welcoming (grass field, bike check, helmet, ready position); the steps are real: grass, green with an adult, blue with a coach, trailside self-sufficiency, then judgment and adult-free riding. Wheel lifts and a curb-height roll at rung 3 sit sensibly with a coach choosing features.
+- **Safety.** An adult or coach is on every trail ride through rung 4; blue trails only with a coach who has ridden them; jumps, drops beyond a rollable step, bike parks and lift-served downhill are out of scope and left to certified coaches. This is stricter than the ratified Snowboarding jumps pattern (qualified adult confirms), which is right because no rung here opens jumps. Road riding to a trailhead is tied to the Cycling 35 gate. Trail work is under an adult crew leader. First aid is a rung 4 prerequisite, matching Cycling 30.
+- **The rung 5 gate.** The shape (parent and mentor ride behind on the real trails, both agree, then parent-approved trails, daylight, helmet) matches the live Cycling 35 gate, and the trip-plan lines match Wilderness Skills 60 and Map and Compass rung 5. The weak point is consistency on remote trails: Map and Compass 5 and the Wilderness Skills 60 review ask for three where possible and a satellite messenger where phones have no signal, because with only two, one rider must leave a hurt partner to fetch help. A crash on a remote trail system is the same situation, and crash injuries (head, collarbone, wrist) are more likely on a bike than on foot. A trail network on the edge of town with phone signal is not comparable to the backcountry, so a blanket party of three would be too much there. Review added the remote-trail line (party of at least three and a satellite messenger where phones have no signal, following the Wilderness Skills 60 ruling) to the safety entry and recommends option (b).
+- **Automation check: passes.** Apps give ratings and condition reports; the ladder asks the learner to judge them against the trail and decide (rungs 3 and 5).
+
+## Findings, ranked
+1. **Cycling 20 not fully met (fixed).** Emergency stop on call, keep right, and keeping at a hard skill were missing or partial. Added to `mountain-biking-1-hands-2`, `-2-head-2` and `-3-heart-1` (and their mentor checks); IDs unchanged.
+2. **Gate inconsistent with other adult-free outdoor gates on remote trails (fixed in the ladder, held for ruling).** Remote-trail line added; gate options reworded so (b) is the recommendation.
+3. **Hiking never allows adult-free hiking, while this ladder allows adult-free trail riding at its top rung (follow-up for Jordan).** Not wrong, since Hiking points adult-free travel to the gated ladders and this ladder carries its own gate, but a parent may ask why a trail can be ridden without an adult and not walked. Noted in the gate text.
+4. **Crosswalk note and CHANGELOG overstated coverage (fixed).** The merit badge note now says cleaning and brake adjustment sit on Cycling 30; CHANGELOG now names only the Cycling 30 can-dos actually met.
+5. **Merit badge trail requirements unverified (open).** The crosswalk stays "about this rung", a proposal.
+
+## Fixes made
+- `rungs/ready-to-ride.md`: quick stop on call in `mountain-biking-1-hands-2` and its mentor check.
+- `rungs/green-trails.md`: keep right in `mountain-biking-2-head-2`.
+- `rungs/blue-trails-with-a-coach.md`: keep working on a skill and ask for help in `mountain-biking-3-heart-1` and its mentor check.
+- `rungs/trusted-on-the-trail.md`: remote-trail line in the Safety Gate entry (front matter and body).
+- `ladder.yaml` crosswalk note; `CHANGELOG.md`; dossier (Cycling 20 mapping, gate, open question).
+
+## Ready to merge
+Yes, as a Draft. The Safety Gate is held for Jordan in the batch file and does not block the merge. Follow-ups for the consolidation pass: ICON-MAP row `mountain-biking,mountain-biking`; `feeds` back-link on `cycling`; Cycling 20's next version could link this ladder as a way to learn; institutions.csv candidates PMBIA and BICP (open their sites first).
