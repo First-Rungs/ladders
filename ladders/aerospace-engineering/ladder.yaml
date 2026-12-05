@@ -80,8 +80,8 @@ credential_crosswalk:
   - credential: High Power Rocketry Level 1 certification
     issuer: National Association of Rocketry or Tripoli Rocketry Association
     rung: 50
-    url: https://www.nar.org/
-    note: About this rung, for those who fly high-power rockets; each organization sets its own eligibility rules (Tripoli, https://www.tripoli.org/). Proposal until a maintainer confirms.
+    url: https://nar.org/JuniorHPRParticipationProgramProcedures
+    note: About this rung, for those who fly high-power rockets. Each organization sets its own eligibility rules (Tripoli, https://tripoli.org/Certification). Full Level 1 certification is for adults; younger learners take part through the NAR Junior HPR Level 1 Participation Program or the Tripoli Mentoring Program, where a certified adult sponsor handles every motor. Proposal until a maintainer confirms.
   - credential: NASA Student Launch, university division (USLI), team member
     issuer: NASA
     rung: 70
@@ -148,11 +148,11 @@ sources:
     used_for: rung 15 Safety Gate and every launch after it; no wording reused
   - title: National Association of Rocketry (high power certification)
     publisher: National Association of Rocketry
-    url: https://www.nar.org/
+    url: https://nar.org/JuniorHPRParticipationProgramProcedures
     used_for: rung 50 Safety Gate and crosswalk
   - title: Tripoli Rocketry Association
     publisher: Tripoli Rocketry Association
-    url: https://www.tripoli.org/
+    url: https://tripoli.org/Certification
     used_for: rung 50 Safety Gate and crosswalk
   - title: American Rocketry Challenge
     publisher: Aerospace Industries Association and National Association of Rocketry
