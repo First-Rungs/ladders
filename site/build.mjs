@@ -242,7 +242,8 @@ const SOCIAL_GLYPH = {
   linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>',
   facebook: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21.5v-7.6h2.55l.38-2.96H13.5V9.05c0-.86.24-1.44 1.47-1.44h1.57V4.96a21 21 0 0 0-2.29-.12c-2.27 0-3.82 1.38-3.82 3.93v2.17H7.87v2.96h2.56v7.6z"/></svg>',
 };
-const SOCIAL_ICONS = SOCIAL.length ? `<span class="hsocial">${SOCIAL.map((a) => `<a href="${esc(a.url)}" rel="me noopener" aria-label="First Rungs on ${esc(a.name)}" title="First Rungs on ${esc(a.name)}">${SOCIAL_GLYPH[a.icon] || esc(a.name)}</a>`).join('')}</span>` : '';
+for (const a of SOCIAL) if (!SOCIAL_GLYPH[a.icon]) throw new Error(`site/social.json: no header glyph for icon "${a.icon}" (add one to SOCIAL_GLYPH)`);
+const SOCIAL_ICONS = SOCIAL.length ? `<span class="hsocial">${SOCIAL.map((a) => `<a href="${esc(a.url)}" rel="me noopener" aria-label="First Rungs on ${esc(a.name)}" title="First Rungs on ${esc(a.name)}">${SOCIAL_GLYPH[a.icon]}</a>`).join('')}</span>` : '';
 const SOCIAL_MENU = SOCIAL.map((a) => `<a class="msocial" href="${esc(a.url)}" rel="me noopener">First Rungs on ${esc(a.name)}</a>`).join('');
 const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-theme-toggle>${uiIcon('moon', MOON)}${uiIcon('sun', SUN)}</button>`;
 // Breadcrumbs drop "Home /": the logo already goes home.
@@ -464,7 +465,7 @@ ${STAT_LINE}
 ${peopleStrip()}</section>`;
 
 // Organization data for search engines, with First Rungs' social accounts (site/social.json) as sameAs.
-const ORG_LD = `\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: 'First Rungs', url: `${SITE_URL}/`, logo: `${SITE_URL}/brand/logo-1080.png`, description: SITE_LINE, sameAs: [REPO, ...SOCIAL.map((a) => a.url)] }).replace(/</g, '\\u003c')}</script>`;
+const ORG_LD = `\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: 'First Rungs', url: `${SITE_URL}/`, logo: `${SITE_URL}/brand/logo-1080.png`, description: SITE_LINE, sameAs: ['https://github.com/First-Rungs', ...SOCIAL.map((a) => a.url)] }).replace(/</g, '\\u003c')}</script>`;
 write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, head: ORG_LD, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
