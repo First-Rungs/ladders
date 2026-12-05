@@ -6,12 +6,12 @@ title: Scoring Runs
 can_dos:
 - id: robotics-competitions-2-head-1
   facet: head
-  text: Can read the game rules for a season's field and work out which tasks score the most points for the time they take.
-  mentor_check: Ask them to rank three tasks by points for time.
+  text: Can read the game rules for a season's field and work out which tasks score the most for the time they take.
+  mentor_check: Ask them to rank three tasks by score for the time each takes.
 - id: robotics-competitions-2-hands-1
   facet: hands
   text: Can program a robot to complete a scoring run on a practice field using sensors rather than only timed moves, and repeat it reliably.
-  mentor_check: Ask the robot to make the same run three times in a row.
+  mentor_check: Ask them to start the same run three times in a row and watch whether it finishes each time.
 - id: robotics-competitions-2-hands-2
   facet: hands
   text: Can design and test an attachment for a set task, writing what changed in a notebook after each test.
@@ -60,8 +60,8 @@ A repeatable scoring run on a practice field and notebook entries for an attachm
 Chases the hardest task first; relies only on timed moves that drift; skips notes when testing.
 
 ## How a mentor checks it
-- `robotics-competitions-2-head-1`: Ask them to rank three tasks by points for time.
-- `robotics-competitions-2-hands-1`: Ask the robot to make the same run three times in a row.
+- `robotics-competitions-2-head-1`: Ask them to rank three tasks by score for the time each takes.
+- `robotics-competitions-2-hands-1`: Ask them to start the same run three times in a row and watch whether it finishes each time.
 - `robotics-competitions-2-hands-2`: Ask for the notebook entries for the attachment.
 - `robotics-competitions-2-heart-1`: Watch them after a failed run at a practice or event.
 

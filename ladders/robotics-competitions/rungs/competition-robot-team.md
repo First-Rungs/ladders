@@ -19,7 +19,7 @@ can_dos:
 - id: robotics-competitions-5-hands-3
   facet: hands
   text: Can make a robot keep track of where it is on the field during autonomous, using wheel odometry, a gyro or camera targets, and correct its path.
-  mentor_check: Run the autonomous routine and ask how it knows where it is.
+  mentor_check: In a cleared area, nudge the robot off course during a practice autonomous run, watch whether it recovers and ask how it knows where it is.
 - id: robotics-competitions-5-heart-1
   facet: heart
   text: Can teach a newer teammate a skill they have mastered and let the teammate do the work, even when doing it themselves would be faster.
@@ -27,8 +27,12 @@ can_dos:
 prerequisites:
 - ladder: robotics-competitions
   rung: drive-team-and-pit
+- ladder: robotics
+  rung: 35
 next: []
 safety:
+- can_do: robotics-competitions-5-hands-2
+  why: An arm or lift being tuned under power can swing, overshoot or drop; tuning is done with hands clear, a teammate ready to disable the robot and a mentor in the room (Robotics rung 35).
 - can_do: robotics-competitions-5-hands-3
   why: Full-size competition robots are heavy, fast and run on large batteries; autonomous tests happen in a cleared area with everyone behind a line, a driver ready to disable the robot and a mentor present (Robotics rung 50).
 credentials: []
@@ -67,8 +71,11 @@ Picks gears by guessing; tunes by luck; writes code no one else can maintain.
 - `robotics-competitions-5-head-1`: Ask for the working behind one gear ratio.
 - `robotics-competitions-5-hands-1`: Run a practice judging interview.
 - `robotics-competitions-5-hands-2`: Ask for the before and after data or video.
-- `robotics-competitions-5-hands-3`: Run the autonomous routine and ask how it knows where it is.
+- `robotics-competitions-5-hands-3`: In a cleared area, nudge the robot off course during a practice autonomous run, watch whether it recovers and ask how it knows where it is.
 - `robotics-competitions-5-heart-1`: Ask the newer teammate what they learned and now do alone.
 
 ## Safety
-Follows the Robotics rungs 35 and 50 patterns and the team's own shop and pit safety rules. Power tools and soldering are used only after a mentor has signed off, as on Robotics rung 35. Travel to events is with the team under the program's youth protection and travel rules, or with a parent or caregiver.
+- `robotics-competitions-5-hands-2`: An arm or lift being tuned under power can swing, overshoot or drop; tuning is done with hands clear, a teammate ready to disable the robot and a mentor in the room (Robotics rung 35).
+- `robotics-competitions-5-hands-3`: Full-size competition robots are heavy, fast and run on large batteries; autonomous tests happen in a cleared area with everyone behind a line, a driver ready to disable the robot and a mentor present (Robotics rung 50).
+
+Follows the Robotics rungs 35 and 50 patterns and the team's own shop and pit safety rules. Drills, saws and soldering irons are used only after a mentor has signed off on each, as at the Robotics rung 35 gate. Travel to events is with the team under the program's youth protection and travel rules, or with a parent or caregiver.

@@ -6,8 +6,12 @@ title: Drive Team and Pit
 can_dos:
 - id: robotics-competitions-4-head-1
   facet: head
-  text: Can explain the robot inspection rules and why a robot that fails inspection cannot play.
-  mentor_check: Ask what inspectors check and why.
+  text: Can explain the match rules a driver must follow, the penalties for breaking them, and why a robot that fails inspection cannot play.
+  mentor_check: Ask for two match rules, their penalties, and what inspectors check and why.
+- id: robotics-competitions-4-head-2
+  facet: head
+  text: Can explain why a lithium robot battery can catch fire, how to spot a swollen or damaged pack, and what to do with one in the pit.
+  mentor_check: Show a photo of a swollen pack and ask what they would do and why.
 - id: robotics-competitions-4-hands-1
   facet: hands
   text: Can drive or operate the robot in a match under time pressure, following the rules and the team's strategy.
@@ -72,11 +76,15 @@ Matches driven or pit work at an event, inspection passed and safe battery handl
 Reaches into a live robot; leaves batteries charging unattended; panics and blames teammates in the pit.
 
 ## How a mentor checks it
-- `robotics-competitions-4-head-1`: Ask what inspectors check and why.
+- `robotics-competitions-4-head-1`: Ask for two match rules, their penalties, and what inspectors check and why.
+- `robotics-competitions-4-head-2`: Show a photo of a swollen pack and ask what they would do and why.
 - `robotics-competitions-4-hands-1`: Watch a match or a timed practice round.
 - `robotics-competitions-4-hands-2`: Watch them charge and store a pack.
 - `robotics-competitions-4-hands-3`: Watch pit repairs and listen for the call.
 - `robotics-competitions-4-heart-1`: Ask a teammate how the learner acted during a quick repair.
 
 ## Safety
+- `robotics-competitions-4-hands-2`: Lithium robot batteries can catch fire if charged wrongly, damaged or shorted; a parent or mentor watches the learner charge and store packs several times before the learner charges alone (Robotics rung 35).
+- `robotics-competitions-4-hands-3`: Robot arms, gears and drivetrains pinch and crush and can move without warning; a mentor confirms the learner disables robots reliably before they work without one (Robotics rung 35).
+
 Follows the Robotics rung 35 pattern for batteries and live robots, and the event's own pit and safety rules, with eye protection in the pit. Travel to events is with the team under the program's youth protection and travel rules, or with a parent or caregiver.
