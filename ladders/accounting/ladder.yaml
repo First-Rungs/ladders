@@ -1,0 +1,184 @@
+id: accounting
+name: Accounting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: accounting
+summary: >
+  Recording, reporting and judging the financial story of an organization: from
+  counting coins and keeping a first money record, through double entry and the
+  accounting cycle, keeping real books, analyzing statements, costs and budgets,
+  and professional work in audit, tax and reporting, to master-level practice as
+  a licensed CPA with the depth of a Master of Accountancy graduate.
+why_it_matters: >
+  Every business, school, charity and government runs on numbers that someone
+  has to record honestly and someone else has to be able to trust. Software and
+  AI now sort most transactions; young people who can check that work, judge
+  the hard questions and stand by the truth of the numbers are the accountants
+  the world needs.
+scope: >
+  Recording transactions, the accounting equation and double entry, the
+  accounting cycle and financial statements, managerial and cost accounting,
+  budgeting and analysis, auditing and assurance, tax, accounting information
+  systems and internal controls, and the ethics and professional judgment that
+  hold them together. Rungs 0 to 30 use the learner's own money or practice
+  businesses; real money and other people's records come in only with an adult
+  in charge (rungs 20 and 50), and tax returns for the public only at an
+  IRS-sponsored volunteer site (rung 60). The ladder never asks for a family's
+  or a child's own financial figures to be shared. Running a household's money
+  is the Personal Finance ladder; starting and running a venture is the
+  Entrepreneurship ladder; investing and corporate finance as a career are their
+  own ladders. A Bookkeeping skill ladder is planned to count toward rungs here.
+  Licensed field (ruling of 4 Dec 2026): rung 100 is master-level practice, a
+  licensed CPA working with the depth of a Master of Accountancy graduate from a
+  leading program; the CPA Exam and the base license sit at about rung 80, with
+  the license issued once the state's education and experience rules are met
+  (the 150-hour route with one year of experience, or a bachelor's route with
+  two years where the state allows it). Beyond 100 (a note, not a rung):
+  manager and partner roles, signing audit opinions as the responsible
+  partner, specialist credentials in tax, forensic accounting, information
+  systems or valuation, chief financial officer roles, and doctoral study and
+  teaching.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [personal-finance, mathematics]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: FBLA Accounting competitive event (placement at a state or national conference)
+    issuer: Future Business Leaders of America (FBLA)
+    rung: 40
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: About this rung. The event is an objective test for members early in their study (no more than two semesters of high school accounting), weighted toward the accounting cycle. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: American Business merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/american-business
+    note: About this rung for its financial statements and business-structure requirements only; the badge covers economics, labor law and business history beyond this ladder. The can-dos are written on different tasks. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Intuit QuickBooks Certified User
+    issuer: Intuit (exam delivered by Certiport and Pearson VUE)
+    rung: 50
+    url: https://www.mynextmove.org/profile/certinfo/13962-D
+    note: About this rung for the software part of keeping real books; the rung also asks for supervised work on a real organization's books. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Intuit Bookkeeping Professional Certificate
+    issuer: Intuit (on Coursera)
+    rung: 50
+    url: https://www.coursera.org/professional-certificates/intuit-bookkeeping
+    note: About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FBLA Advanced Accounting competitive event (placement at a state or national conference)
+    issuer: Future Business Leaders of America (FBLA)
+    rung: 50
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: About this rung (corporate and managerial topics and financial analysis beyond a first course). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: IRS volunteer tax preparer certification (VITA/TCE, Basic level or higher)
+    issuer: Internal Revenue Service
+    rung: 60
+    url: https://www.irs.gov/individuals/irs-tax-volunteers
+    note: About this rung for the tax can-do only. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Accounting Technician registered apprenticeship (completion)
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung for bookkeeping, close and reporting work; the audit and standards can-dos need study beyond most programs. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Bookkeeper (CB)
+    issuer: American Institute of Professional Bookkeepers (AIPB)
+    rung: 70
+    url: https://aipb.org/certification-individual/
+    note: About this rung for bookkeeping depth. The CB asks for a four-part exam, two years of full-time bookkeeping (or 3,000 part-time hours) and a signed code of ethics, so many earn it after reaching this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Uniform CPA Examination (all four sections passed)
+    issuer: AICPA (exam), NASBA and state boards of accountancy
+    rung: 80
+    url: https://discover.aicpa-cima.com/en/cpaexam/
+    note: About this rung. Three core sections (AUD, FAR, REG) and one discipline section (BAR, ISC or TCP). Proposal until a maintainer confirms.
+  - credential: Certified Public Accountant (CPA) license
+    issuer: State boards of accountancy (Uniform Accountancy Act, AICPA and NASBA)
+    rung: 80
+    url: https://www.cpapracticeadvisor.com/2025/05/14/its-official-cpa-candidates-finally-given-additional-path-to-licensure/161011/
+    note: The base license, about this rung under the licensed-fields ruling. It needs the exam, the state's education rule (150 hours, or a bachelor's where the state allows the newer route) and one or two years of experience, so many receive it between rungs 80 and 90. Proposal until a maintainer confirms.
+  - credential: Certified Management Accountant (CMA)
+    issuer: Institute of Management Accountants (IMA)
+    rung: 90
+    url: https://www.imaglobal.org/certifications/cma
+    note: About this rung for management accounting depth (planning, budgeting, performance, cost, controls, analytics, corporate finance, decision analysis, risk, investment decisions and ethics). The CMA also asks for a bachelor's degree and work experience. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Accountancy (MAcc) or Master of Professional Accountancy
+    issuer: Accredited universities (example, University of California, Irvine)
+    rung: 100
+    url: https://irap.uci.edu/assessment/graduate-programs/graduate-learning-outcomes-per-program/master-of-professional-accountancy-learning-outcomes
+    note: About this rung for knowledge depth; rung 100 also needs the licensed practice, leadership and coaching on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Master of Professional Accountancy, program learning outcomes
+    publisher: University of California, Irvine
+    url: https://irap.uci.edu/assessment/graduate-programs/graduate-learning-outcomes-per-program/master-of-professional-accountancy-learning-outcomes
+    used_for: defining rung 100 (technical depth, information technology, integrating disciplines, communication, analysis, international settings, ethical and professional obligations); no wording reused
+  - title: Understanding the CPA Exam
+    publisher: AICPA & CIMA
+    url: https://discover.aicpa-cima.com/en/cpaexam/
+    used_for: rung 80 (three core sections and one discipline section; state boards license CPAs)
+  - title: 2024 CPA Exam blueprints released
+    publisher: Journal of Accountancy (AICPA & CIMA)
+    url: https://www.journalofaccountancy.com/news/2023/jan/2024-cpa-exam-blueprints-released.html
+    used_for: rungs 70 to 90 (the blueprints set out what a newly licensed CPA is expected to know and do); content cited, not copied
+  - title: It's official, CPA candidates given additional path to licensure
+    publisher: CPA Practice Advisor
+    url: https://www.cpapracticeadvisor.com/2025/05/14/its-official-cpa-candidates-finally-given-additional-path-to-licensure/161011/
+    used_for: rung 80 and the scope note (the 150-hour route with one year of experience, the bachelor's route with two years, approved by AICPA and NASBA for the Uniform Accountancy Act; states must adopt it)
+  - title: AICPA Code of Professional Conduct (online)
+    publisher: AICPA
+    url: https://pub.aicpa.org/codeofconduct/
+    used_for: heart can-dos at rungs 70 and 100 (integrity, objectivity, independence); the Code is cited, never restated. The online Code did not render to a fetch in drafting or review, so the principles named rest on general knowledge of the Code (unverified)
+  - title: CMA (Certified Management Accountant)
+    publisher: Institute of Management Accountants (IMA)
+    url: https://www.imaglobal.org/certifications/cma
+    used_for: rungs 60 and 90 (the twelve management accounting competencies, from budgeting and cost management to professional ethics)
+  - title: The Certified Bookkeeper (CB) designation
+    publisher: American Institute of Professional Bookkeepers (AIPB)
+    url: https://aipb.org/certification-individual/
+    used_for: rung 70 crosswalk (four-part exam, two years or 3,000 hours of experience, code of ethics)
+  - title: Intuit QuickBooks Certified User (certification profile)
+    publisher: CareerOneStop / O*NET (U.S. Department of Labor)
+    url: https://www.mynextmove.org/profile/certinfo/13962-D
+    used_for: rung 50 crosswalk
+  - title: FBLA high school competitive events
+    publisher: Future Business Leaders of America
+    url: https://www.fbla.org/high-school/competitive-events/
+    used_for: rungs 40 and 50 (Accounting, Advanced Accounting and Financial Statement Analysis events)
+  - title: 2026-27 Accounting event guidelines (Pennsylvania FBLA copy of the national guidelines)
+    publisher: Pennsylvania FBLA
+    url: https://www.pafbla.org/wp-content/uploads/2026/09/26-27-Accounting-PA.pdf
+    used_for: placing rung 40 (eligibility of no more than two semesters of high school accounting; competency areas weighted toward the accounting cycle, with ethics, tax, technology and careers); no wording reused
+  - title: American Business merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/american-business
+    used_for: rungs 25 and 40 (the three basic financial statements and how leaders use them; business structures and capital); no wording reused
+  - title: Principles of Accounting, Volume 1 (Financial) and Volume 2 (Managerial)
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/books/principles-financial-accounting/pages/preface
+    used_for: sequencing rungs 25 to 60 (accounting equation, double entry, the cycle, statements, cost behavior and budgets)
+  - title: Link and Learn Taxes and IRS tax volunteers
+    publisher: Internal Revenue Service
+    url: https://www.irs.gov/individuals/irs-tax-volunteers
+    used_for: rung 60 (volunteer certification, site coordinator and quality review) and its safety entry
+  - title: Internal control guidance
+    publisher: COSO
+    url: https://www.coso.org/internal-control
+    used_for: rungs 50 and 90 (internal control components)
+  - title: Auditing standards
+    publisher: PCAOB
+    url: https://pcaobus.org/oversight/standards/auditing-standards
+    used_for: rungs 70 to 100 (audit planning, risk and evidence)
+  - title: 4-H Consumer Education and Money Management project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    used_for: rungs 10 to 20 (records of money in and out kept by young people)
+  - title: JA BizTown and JA Company Program
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-company-program
+    used_for: rungs 20 to 30 (running a practice or student company with its records)
+license: CC-BY-4.0
