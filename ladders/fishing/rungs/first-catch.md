@@ -6,27 +6,27 @@ title: First Catch
 can_dos:
 - id: fishing-2-head-1
   facet: head
-  text: "Can say the order of a fishing trip as the adult explains it: check the rules and license, put on the life jacket, set up, fish, handle the catch, tidy up."
-  mentor_check: Ask for the order of a trip; listen for rules, life jacket and tidying up.
+  text: "Can tell the steps of a short trip to the water as the adult explains them: license and rules checked, life jacket on, rod rigged, bobber out, fish let go or kept, every scrap packed out."
+  mentor_check: Ask for the steps of a trip; listen for rules, life jacket and packing out.
 - id: fishing-2-head-2
   facet: head
-  text: Can say that an adult checks the license and the local rules before fishing, and that the rules differ from place to place and for minors from state to state.
+  text: Can say that the adult checks the fishing license and the posted rules for that water before the first cast, and that rules change from one water to another and, for minors, from one state to another.
   mentor_check: Ask who checks the rules and why; listen for local rules and an adult checking.
 - id: fishing-2-head-3
   facet: head
-  text: Can say what a bobber going under or a tight line means, and what to do about it, as the adult shows.
+  text: Can say what it means when the bobber bobs, slides away or goes under, and that they tell the adult and reel as the adult shows.
   mentor_check: Ask what the bobber is for and what the learner does when it goes under; listen for telling the adult and reeling in as shown.
 - id: fishing-2-hands-1
   facet: hands
-  text: Can fish a bobber and bait from a dock, pier or bank with a spincast outfit while an adult stands close, wearing a fastened life jacket on a dock or near deep water, and leave the hook and bait to the adult.
+  text: Can fish a worm under a bobber from a dock, pier or bank on a spincast outfit, with an adult standing close and a fastened life jacket on at a dock or near deep water, leaving every hook and bait to the adult.
   mentor_check: Watch a short session with the adult beside the learner.
 - id: fishing-2-hands-2
   facet: hands
-  text: Can reel in a first fish and hold it with wet hands as the adult shows, then help return it to the water or place it in a cooler.
-  mentor_check: Watch the reeling in, handling and release of a first catch.
+  text: Can reel in a first fish, hold it with wet hands as the adult shows while the adult takes out the hook, and help slip it back into the water or into a cooler.
+  mentor_check: Watch the reeling in, the handling and the release or keeping of a first catch.
 - id: fishing-2-heart-1
   facet: heart
-  text: Can wait patiently, take turns and pick up all line, wrappers and bait containers before leaving.
+  text: Can wait out a slow bite without casting over others, share the rod or the spot in turns, and pack out cut line, bait cups and wrappers before leaving.
   mentor_check: Ask the adult whether the learner waited, took turns and left the place clean.
 prerequisites:
 - ladder: fishing
@@ -79,11 +79,11 @@ Grabs the hook; swings the rod with people close by; wants to keep every fish wi
 
 Water, hook and knife skills are watched by a qualified adult or certified instructor in person; knowledge is checked by asking.
 
-- `fishing-2-head-1`: Ask for the order of a trip; listen for rules, life jacket and tidying up.
+- `fishing-2-head-1`: Ask for the steps of a trip; listen for rules, life jacket and packing out.
 - `fishing-2-head-2`: Ask who checks the rules and why; listen for local rules and an adult checking.
 - `fishing-2-head-3`: Ask what the bobber is for and what the learner does when it goes under; listen for telling the adult and reeling in as shown.
 - `fishing-2-hands-1`: Watch a short session with the adult beside the learner.
-- `fishing-2-hands-2`: Watch the reeling in, handling and release of a first catch.
+- `fishing-2-hands-2`: Watch the reeling in, the handling and the release or keeping of a first catch.
 - `fishing-2-heart-1`: Ask the adult whether the learner waited, took turns and left the place clean.
 
 ## Safety

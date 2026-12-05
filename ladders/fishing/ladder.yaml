@@ -39,7 +39,7 @@ credential_crosswalk:
   issuer: Scouting America
   rung: 5
   url: https://www.scouting.org/merit-badges/fishing/
-  note: Opened in drafting. Its requirements cover safety, removing a hook, tackle and two kinds of gear, knots, baits and lures, catch and release, local rules, ethics, identifying a fish and cleaning one; rungs 1 to 4 are steps toward it. A proposal until Scouting America or a maintainer confirms it.
+  note: Opened in drafting and review. Its requirements cover safety, explaining how to remove a hook lodged in a person's arm, two kinds of outfit, five named knots, lures and baits, catch and release, local rules, ethics, catching and identifying a fish, and cleaning and cooking one where the rules allow. The badge covers most of rung 5; a mentor adds the five-fish identification and the rung 4 knife gate sign-off. Removing a hook from a person is not a can-do here (the learner never does it; rung 4 asks only what the adult does instead). A proposal until Scouting America or a maintainer confirms it.
 sources:
 - title: Fishing merit badge
   publisher: Scouting America
@@ -48,11 +48,11 @@ sources:
 - title: Learn to fish and boat (state lookup)
   publisher: Recreational Boating and Fishing Foundation (Take Me Fishing)
   url: https://www.takemefishing.org/how-to-boat-and-fish
-  used_for: licenses and rules come first; the state lookup behind rungs 2 to 4
+  used_for: the state lookup of licenses, laws and regulations behind rungs 2 to 4
 - title: How to fish (beginner topics)
   publisher: Recreational Boating and Fishing Foundation (Take Me Fishing)
   url: https://www.takemefishing.org/how-to-fish/
-  used_for: live bait, reeling in and releasing a fish at rungs 2 and 3 (titles only)
+  used_for: setting the hook, reeling in, releasing a fish and fishing with live bait or lures at rungs 2 and 3 (page titles only)
 - title: Fishing for beginners
   publisher: Texas Parks and Wildlife Department
   url: https://www.tpwd.texas.gov/fishboat/fish/fishing-for-beginners/

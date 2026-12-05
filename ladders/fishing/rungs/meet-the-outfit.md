@@ -6,27 +6,27 @@ title: Meet the Outfit
 can_dos:
 - id: fishing-1-head-1
   facet: head
-  text: Can say what fishing is, name three places people fish and name one fish that lives in a water near home.
-  mentor_check: Ask what fishing is, where people do it and which fish live nearby; listen for three real places and one local fish.
+  text: Can say in their own words what fishing is (catching a fish on a hook and line), name three kinds of places to fish, such as a park pond, a creek or a pier, and name one fish that lives in a water near home.
+  mentor_check: Ask what fishing is, where people fish and which fish live nearby; listen for three real places and one local fish.
 - id: fishing-1-head-2
   facet: head
-  text: Can say why a child stays beside an adult at the water’s edge and wears a life jacket on a boat, a dock or near deep water.
+  text: Can say why the learner stays beside an adult on a bank, dock or pier and wears a fastened life jacket on a dock, on a boat or near deep water.
   mentor_check: Ask both questions and listen for staying close and for the life jacket.
 - id: fishing-1-hands-1
   facet: hands
-  text: Can point to the rod, reel, line, hook, bobber and sinker on a spincast outfit an adult holds, and say which parts are sharp or heavy.
-  mentor_check: Hold up a spincast outfit and ask for each part by name; listen for the hook.
+  text: Can point to the rod, the push-button reel, the line, the hook, the bobber and the sinker on a spincast outfit an adult holds, and show which part is sharp and which is heavy.
+  mentor_check: Hold up a spincast outfit and ask for each part by name; listen for the hook as the sharp part.
 - id: fishing-1-hands-2
   facet: hands
-  text: Can tell a spincast outfit from a spinning outfit by sight and say that the adult sets up and hands over either one.
-  mentor_check: Show one of each and ask which is which and who sets them up.
+  text: Can tell a spincast reel (closed, with a push button) from a spinning reel (open, with a wire bail) by sight, and say that the adult rigs either outfit and hands it over.
+  mentor_check: Show one of each and ask which is which and who rigs them.
 - id: fishing-1-hands-3
   facet: hands
-  text: Can stand back from the casting area and keep hands off hooks and lures until an adult hands one over.
+  text: Can wait behind the anglers, out of the swing of every rod, and keep fingers off hooks, lures and the tackle box until an adult hands a rod over.
   mentor_check: Watch a short visit to a fishing spot with an adult.
 - id: fishing-1-heart-1
   facet: heart
-  text: Can watch an angler quietly for a few minutes and ask one question about what they see.
+  text: Can watch an angler fish for a few minutes without splashing or shouting, then ask one question, such as what bait they use or what they hope to catch.
   mentor_check: Ask the adult whether the learner stayed calm and asked a question.
 prerequisites: []
 next:
@@ -77,10 +77,10 @@ Runs to the water before an adult arrives; grabs hooks or lures; leans over a do
 
 Water, hook and knife skills are watched by a qualified adult or certified instructor in person; knowledge is checked by asking.
 
-- `fishing-1-head-1`: Ask what fishing is, where people do it and which fish live nearby; listen for three real places and one local fish.
+- `fishing-1-head-1`: Ask what fishing is, where people fish and which fish live nearby; listen for three real places and one local fish.
 - `fishing-1-head-2`: Ask both questions and listen for staying close and for the life jacket.
-- `fishing-1-hands-1`: Hold up a spincast outfit and ask for each part by name; listen for the hook.
-- `fishing-1-hands-2`: Show one of each and ask which is which and who sets them up.
+- `fishing-1-hands-1`: Hold up a spincast outfit and ask for each part by name; listen for the hook as the sharp part.
+- `fishing-1-hands-2`: Show one of each and ask which is which and who rigs them.
 - `fishing-1-hands-3`: Watch a short visit to a fishing spot with an adult.
 - `fishing-1-heart-1`: Ask the adult whether the learner stayed calm and asked a question.
 
