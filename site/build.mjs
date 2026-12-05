@@ -9,12 +9,15 @@ import matter from 'gray-matter';
 import { FORMS, COMMON } from '../api/_forms.js';
 import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
 import { institutionTable } from '../tools/institutions.mjs';
+import { writeLadderIds } from '../tools/ladder-ids.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
 // FR_SITE_OUT lets tests build into a temporary folder.
 const out = process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : path.join(here, 'dist');
 const REPO = 'https://github.com/First-Rungs/ladders';
+// Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
+writeLadderIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Climb the first rungs early.';

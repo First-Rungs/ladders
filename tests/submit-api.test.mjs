@@ -1,11 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import handler from '../api/submit.js';
+import { _resetVisitors } from '../api/_guard.js';
 
 function call(body, { failIntake = false } = {}) {
   process.env.GITHUB_TOKEN = 'x';
   const calls = [];
+  _resetVisitors();
   globalThis.fetch = async (url, opts) => {
+    if (opts.method === 'GET') return { ok: true, json: async () => [] }; // site-wide count (tests/api-guard.test.mjs)
     calls.push({ url, method: opts.method, body: JSON.parse(opts.body) });
     if (failIntake && url.includes('/intake/')) return { ok: false, status: 500, text: async () => 'boom' };
     return { ok: true, json: async () => ({ number: 9, html_url: 'https://github.com/First-Rungs/ladders/issues/9' }) };
