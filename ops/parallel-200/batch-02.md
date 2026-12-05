@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [ ] `strength-training` Strength Training (skill, authored; Athletics; counts toward: fitness-and-strength (this batch); youth sources: merit badge: Personal Fitness; **likely Safety Gate:** loaded lifts with a qualified coach)
 18. [x] `figure-skating` Skating (field, reference; Athletics; parent of: ice-skating; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Skating) · PR https://github.com/First-Rungs/ladders/pull/264 · review: PASS WITH FIXES
 19. [ ] `ice-skating` Ice Skating (skill, authored; Athletics; counts toward: figure-skating (this batch); youth sources: merit badge: Skating)
-20. [ ] `planning-a-service-project` Planning a Service Project (skill, authored; Leadership & service; counts toward: leadership; youth sources: 4-H: Service)
+20. [x] `planning-a-service-project` Planning a Service Project (skill, authored; Leadership & service; counts toward: leadership; youth sources: 4-H: Service) · PR https://github.com/First-Rungs/ladders/pull/272 · review: PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -90,6 +90,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `figure-skating`: confirm the renamed test level names (Pre-Bronze to Gold) against U.S. Figure Skating's own chart and the PSA ratings on the PSA site before promotion; map Pre-Bronze Pairs and pattern dance; ICON-MAP rows `figure-skating,figure-skating` and (with ice-skating) as drafted; mark the U.S. Figure Skating row in catalog/reference-standards.csv as opened; institutions.csv candidates: Learn to Skate USA, Professional Skaters Association.
 
+- `planning-a-service-project`: add to `feeds` on leadership; when nonprofit-and-community-service is drafted, add a second `counts_toward` (likely rung 10 to 20); institutions.csv candidates: Youth Service America, National Youth Leadership Council. Tooling note: tools/check.mjs does not scan ways_to_learn link titles for voice words.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -127,3 +129,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `fitness-and-strength`: PR #261, PASS WITH FIXES, 15 web fetches drafting plus 7 in review; gate held (loaded barbell lifts)
 
 - `figure-skating`: PR #264, PASS WITH FIXES, 10 web fetches drafting plus 8 in review; gate held (jumps, spins, lifts)
+
+- `planning-a-service-project`: PR #272, PASS WITH FIXES, 6 web fetches drafting plus 3 in review; no gate
