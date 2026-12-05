@@ -34,7 +34,7 @@ The **parent ceiling** is rung **30** (decided by the maintainer, 5 Dec 2026: "a
 - **Skill ladders.** A skill ladder's top rung counts toward the field rungs listed in its `counts_toward`. A parent MAY check every can-do on a skill ladder whose `counts_toward` rungs are all 30 or lower, or that counts toward nothing. When any `counts_toward` rung is above 30, every can-do on that skill ladder needs a Mentor Check.
 - **Reference ladders** carry no can-dos, so there is nothing to check.
 - **Safety Gates.** A parent MAY check a gated can-do at or below the ceiling only by affirming the gate exactly as a mentor does ([MENTOR-CHECKS.md section 8](MENTOR-CHECKS.md#8-safety-gates)): the app shows the gate's `why` and the parent affirms they meet its qualified-adult condition. The result carries `safety_gate: { affirmed: true, statement }`.
-- **Versions.** The ceiling is applied to the ladder version named in the check. When a later version moves a can-do above the ceiling, existing parent checks on it stay on file and are shown as parent-attested, and the can-do needs a Mentor Check to count above 30.
+- **Versions.** The ceiling is applied to the ladder version named in the check. When a later version moves a can-do above the ceiling, existing parent checks on it stay on file and are shown as parent-attested, and the can-do needs a Mentor Check to count above 30. A reader that does not have the named version's ladder applies the current feed's `counts_toward` and rung numbers, and treats a can-do as above the ceiling if it is above it in either, as MENTOR-CHECKS.md section 8 does for Safety Gates.
 
 An app MUST refuse to create a parent check above the ceiling, and a reader MUST NOT count one (section 5).
 
@@ -47,7 +47,7 @@ A **parent check** is signed by the family app's key (the same key that signs it
 | `protocol`, `type` | `first-rungs-parent-check/0.1`, `parent-check` |
 | `check_id` | Random UUID |
 | `learner_id` | The learner record's `learner_id` |
-| `nickname` | The learner's nickname, exactly as in the learner record (1 to 24 characters) |
+| `nickname` | The learner record's nickname when the check was signed (1 to 24 characters) |
 | `issuer_app` | `id`, `name`, `public_key`, as in a Mentor Check request |
 | `ladder` | `id`, `version`, `content_hash` from the feed |
 | `results` | 1 to 30 entries: `can_do_id`, `result` (`yes` or `not-yet`), `checked_at`, and `safety_gate` for a gated can-do. No notes: the parent already knows what they saw |
@@ -58,14 +58,14 @@ A parent check has no request and no mentor. It MAY cover can-dos from more than
 
 ## 5. Verifying and counting
 
-A reader verifying a parent check MUST check that the signature verifies with `issuer_app.public_key`; that every `can_do_id` is on the named ladder and at or below the parent ceiling (section 3) in the version named; and that every gated can-do carries an affirmed `safety_gate`. A check that fails is shown with the reason, never dropped silently and never counted.
+A reader verifying a parent check MUST check that the signature verifies with `issuer_app.public_key`; that its `learner_id` is the learner record's `learner_id`; that every `can_do_id` is on the named ladder and at or below the parent ceiling (section 3) in the version named; and that every gated can-do carries an affirmed `safety_gate`. A check that fails is shown with the reason, never dropped silently and never counted.
 
 How a learner's progress is computed, for display in a family's own app:
 
 - A can-do is **parent-checked** when a parent check that verifies has a `yes` for it.
 - A can-do is **mentor-checked** as in [MENTOR-CHECKS.md section 12](MENTOR-CHECKS.md#how-rung-reached-is-computed).
-- A can-do is **checked** when it is either. A rung at or below the ceiling is **reached** when every can-do on it is checked. A rung above the ceiling is reached only when every can-do on it is mentor-checked.
-- An app MUST show which kind each check is. The RECOMMENDED words are "Checked by you" (or "by a parent") and "Mentor-checked by <display name>".
+- A can-do is **checked** when it is either. A rung whose can-dos a parent may check (section 3) is **reached** when every can-do on it is checked. Any other rung is reached only when every can-do on it is mentor-checked.
+- An app MUST show which kind each check is. The RECOMMENDED words are "Checked by you" (or "by a parent") and `Mentor-checked by <display name>`.
 - A **Climb Card** (protocol v0.1) carries only mentor check records, and its rung reached counts only mentor checks. Parent checks do not go on a card. (Whether a card should show parent-attested progress separately is open question 2.)
 - A later `not yet` does not undo an earlier `yes`.
 
@@ -102,7 +102,7 @@ An app that holds learner records (a **holder**) MUST:
 
 So a family can move between apps, or keep two caregivers' devices in step, a holder SHOULD import learner records and merge them:
 
-- **Verify first.** Check the file's `proof`, then verify every parent check (section 5), every request and every mentor record ([MENTOR-CHECKS.md section 6](MENTOR-CHECKS.md#6-identity-and-signing)) on its own. Keep what verifies; show the parent what did not and why.
+- **Verify first.** Check the file's `proof`, then verify every parent check (section 5), every request, and every mentor record on its own. An importing app did not issue the requests, so it verifies mentor records as in [MENTOR-CHECKS.md section 11](MENTOR-CHECKS.md#11-portability): the mentor's signature, can-do IDs and Safety Gates, `request_hash` against a request carried in the same file's `requests` (a record with no matching request there is not accepted), and `created_at` within that request's window. Every parent check's `learner_id` MUST equal `learner.learner_id`. Keep what verifies; show the parent what did not and why.
 - **Same learner.** Two learner records merge only when their `learner_id` is the same. The app MUST ask the parent before merging and MUST NOT match learners by nickname.
 - **Union by ID.** Parent checks merge by `check_id`, requests by `request_id`, records by `record_id`, mentors by public key, cards by `card_id`. Signed documents are never edited, so two copies of one ID are identical; if they differ, the app keeps both aside and asks the parent.
 - **Revocation wins.** A mentor revoked on either side stays revoked.
@@ -142,7 +142,7 @@ A holder that also issues Mentor Check requests is a Parent app under [MENTOR-CH
 1. **Mentor fields in records.** Add an optional, signed `mentor.fields` (one or two field ladder IDs) to the Mentor Check record in v0.2, so a parent and any later reader can see the mentor's declared fields?
 2. **Parent checks on a Climb Card.** Keep cards mentor-only, or let a card show parent-attested rungs as a separate, clearly labelled line?
 3. **Live, read-only access for other apps.** A parent-approved hand-off where another app (a program, a camp, a school club) receives a learner's progress summary, never the notes, without a First Rungs service. Candidates: the Climb Card itself (already works), or a v0.2 verifiable presentation (MENTOR-CHECKS.md section 17).
-4. **A family member as mentor.** Should a parent's own mentor key be able to answer a request for their own learner above the ceiling? The First Rungs app refuses it in Draft v0.1 (docs/FAMILY-APP.md section 5); this asks whether the protocol should say so.
+4. **A family member as mentor.** Should a parent's own mentor key be able to answer a request for their own learner above the ceiling? The First Rungs app refuses it in Draft v0.1 (docs/FAMILY-APP.md section 3); this asks whether the protocol should say so.
 
 ---
 Schemas, examples and this spec: Apache 2.0. Comments and changes welcome by pull request.

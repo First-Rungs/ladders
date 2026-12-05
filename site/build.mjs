@@ -934,7 +934,7 @@ const dgBox = (x, y, w, h, title, lines, cls = 'dg-box') => `<rect class="${cls}
 const dgMarker = (id) => `<defs><marker id="${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>`;
 const PARENT_LINES = ['Your product, on the family\'s device', 'Makes and signs the request', 'Verifies and keeps the record'];
 const MENTOR_LINES = ['First Rungs\' free web app, or yours', 'Shows each can-do and its check', 'Signs yes or not yet'];
-const DIAGRAM_LABEL = 'The parent\'s app sends a signed check request to the mentor app by link or QR code. The mentor app sends a signed record back by return URL, QR code or file. Both apps read the public ladder feed. There is no First Rungs server in between.';
+const DIAGRAM_LABEL = 'The parent\'s app sends a signed check request to the mentor app by link or QR code. The mentor app sends a signed record back by return URL, link, QR code or file. Both apps read the public ladder feed. There is no First Rungs server in between.';
 const DIAGRAM = `<figure class="diagram">
 <svg class="dg-wide" viewBox="0 0 760 340" role="img" aria-label="${DIAGRAM_LABEL}">${dgMarker('dg-a-w')}
 ${dgBox(230, 8, 300, 70, 'Public ladder feed', ['firstrungs.org/feed/v1 · static JSON'], 'dg-feed')}
@@ -942,7 +942,7 @@ ${dgBox(8, 150, 250, 140, 'Parent\'s app', PARENT_LINES)}${dgBox(502, 150, 250, 
 <path class="dg-read" d="M300 78L150 150" marker-end="url(#dg-a-w)"/><path class="dg-read" d="M460 78L610 150" marker-end="url(#dg-a-w)"/>
 <text class="dg-s" x="196" y="112" text-anchor="end">reads</text><text class="dg-s" x="564" y="112">reads</text>
 <path class="dg-flow" d="M262 196H498" marker-end="url(#dg-a-w)"/><text class="dg-l" x="380" y="186" text-anchor="middle">Check request</text><text class="dg-s" x="380" y="216" text-anchor="middle">link or QR code</text>
-<path class="dg-flow" d="M498 256H262" marker-end="url(#dg-a-w)"/><text class="dg-l" x="380" y="246" text-anchor="middle">Signed record</text><text class="dg-s" x="380" y="276" text-anchor="middle">return URL, QR or file</text>
+<path class="dg-flow" d="M498 256H262" marker-end="url(#dg-a-w)"/><text class="dg-l" x="380" y="246" text-anchor="middle">Signed record</text><text class="dg-s" x="380" y="276" text-anchor="middle">return URL, link, QR or file</text>
 <text class="dg-note" x="380" y="326" text-anchor="middle">No First Rungs server in between</text></svg>
 <svg class="dg-narrow" viewBox="0 0 360 580" role="img" aria-label="${DIAGRAM_LABEL}">${dgMarker('dg-a-n')}
 ${dgBox(30, 8, 300, 70, 'Public ladder feed', ['firstrungs.org/feed/v1 · static JSON'], 'dg-feed')}
@@ -950,7 +950,7 @@ ${dgBox(8, 118, 344, 132, 'Parent\'s app', PARENT_LINES)}${dgBox(8, 390, 344, 13
 <path class="dg-read" d="M180 78V114" marker-end="url(#dg-a-n)"/><path class="dg-read" d="M330 43H356V456H354" marker-end="url(#dg-a-n)"/>
 <path class="dg-flow" d="M60 254V386" marker-end="url(#dg-a-n)"/><path class="dg-flow" d="M300 386V254" marker-end="url(#dg-a-n)"/>
 <text class="dg-l" x="80" y="296">Check request</text><text class="dg-s" x="80" y="316">link or QR code</text>
-<text class="dg-l" x="280" y="336" text-anchor="end">Signed record</text><text class="dg-s" x="280" y="356" text-anchor="end">return URL, QR or file</text>
+<text class="dg-l" x="280" y="336" text-anchor="end">Signed record</text><text class="dg-s" x="280" y="356" text-anchor="end">return URL, link, QR or file</text>
 <text class="dg-note" x="180" y="562" text-anchor="middle">No First Rungs server in between</text></svg>
 <figcaption>${DIAGRAM_LABEL}</figcaption></figure>`;
 const MUSTS = [
@@ -966,7 +966,7 @@ const CONFORM = [
   'Makes requests that pass schema/mentor-check-request.schema.json, signed with Ed25519 over canonical JSON.',
   'Carries the whole request in the link fragment (#r=), and shows the same link as a QR code.',
   'Opens requests for 14 days by default; never more than 30 days from creation.',
-  'Receives records by HTTPS at a single-use return URL and by at least one offline method (QR code or file).',
+  'Receives records by at least one offline method (QR code or file), and offers HTTPS at a single-use return URL or a return link for mentors who are not in the room.',
   'Checks every record: schema, signature, request_hash, request_id, ladder, can-dos asked for, time window, Safety Gates, revoked mentors.',
   'Shows a failed record to the parent with the reason; never drops it silently, never stores it as valid.',
   'Warns when a known mentor signs with a new key.',

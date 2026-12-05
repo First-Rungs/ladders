@@ -11,7 +11,7 @@
     "type": { "const": "parent-check" },
     "check_id": { "type": "string", "format": "uuid" },
     "learner_id": { "type": "string", "format": "uuid", "description": "The learner record's learner_id. Random; never derived from anything about the child." },
-    "nickname": { "type": "string", "minLength": 1, "maxLength": 24, "description": "The nickname the parent chose, exactly as in the learner record." },
+    "nickname": { "type": "string", "minLength": 1, "maxLength": 24, "description": "The learner record's nickname when the check was signed." },
     "issuer_app": { "$ref": "mentor-check-request.schema.json#/properties/issuer_app" },
     "ladder": { "$ref": "mentor-check-request.schema.json#/$defs/ladderRef" },
     "results": {

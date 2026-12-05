@@ -32,17 +32,17 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 - **Switching.** A switch at the top of every screen shows which side is open ("Parent" or "Mentor") and changes it in one tap. The two sides never share data: the mentor side cannot see the family's children, and the parent side cannot see other families' requests.
 - **A parent as mentor for their own child (to rule).** In Draft v0.1 the app refuses to answer, on its own mentor side, a request issued by its own parent side, so checks above rung 30 always come from another adult. Recommended, because "beyond 30 they need to find a mentor" reads as someone outside the family.
 - **More than one caregiver.** Each caregiver can run the app on their own device. A parent shares a child by exporting the learner record and the other caregiver imports it; later exports merge (LEARNER-RECORD.md section 6). Live sync between caregivers is not in v0.1.
-- **Lock (optional).** The parent side can be locked with the device's own screen lock (passkey or biometric prompt where the platform offers one), so a child using the device can't change checks.
+- **Lock (optional).** The parent side can be locked with the device's own screen lock (passkey or biometric prompt where the platform offers one), so a child using the device cannot change checks.
 
 ## 4. Parent side
 
 ### Screens
 
-1. **Children.** One card per child: nickname, the fields they're exploring, and their highest rung in each. "Add a child" asks only for a nickname, with a reminder to leave out real names. Each child gets a random `learner_id`.
+1. **Children.** One card per child: nickname, the fields the child is exploring, and the highest rung in each. "Add a child" asks only for a nickname, with a reminder to leave out real names. Each child gets a random `learner_id`.
 2. **Child.** The fields this child is exploring, each with its rung track (Explore 0–50, Commit 50–80, Master 90–100) and the next can-dos. "Explore a field" opens the catalog, in the site's twelve categories.
 3. **Ladder for a child.** The rungs of one ladder, from the public feed. For each can-do: its text, its facet (Head, Hands, Heart), and how it is checked:
-   - **At or below rung 30:** a check button, "Yes, I've seen this" or "Not yet". A gated can-do shows its Safety Gate first and asks the parent to affirm it (LEARNER-RECORD.md section 3).
-   - **Above rung 30:** a note, "A mentor checks this rung", and a button "Ask a mentor".
+   - **Within the parent ceiling** (rung 30; LEARNER-RECORD.md section 3): a check button, "Yes, I've seen this" or "Not yet". A gated can-do shows its Safety Gate first and asks the parent to affirm it (LEARNER-RECORD.md section 3).
+   - **Above it:** a note, "A mentor checks this rung", and a button "Ask a mentor".
 4. **Ask a mentor.** The parent picks can-dos on one ladder (above or below 30), and the app makes a Mentor Check request (MENTOR-CHECKS.md section 4) and shows it as a link and a QR code to share with an adult they already know, through any channel they already use. It explains what makes a good mentor for that field: someone who has mastered it, such as a teacher, coach or professional the family knows, and points to the ladder's credentials and to the institutions listed on its ladder page. It never suggests a person.
 5. **Inbox.** Records that came back, waiting for the parent to confirm (MENTOR-CHECKS.md section 4, step 6). Each shows the mentor's display name, a key-change warning when it applies, every result and note, and "Accept" or "Reject". Records come in by scanning the mentor's QR code, opening a file, or pasting a link.
 6. **Mentors.** The mentors this family has used, by display name and key fingerprint, each with "Revoke".
@@ -51,7 +51,7 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 
 ### Rules
 
-- Checks at or below rung 30 are labelled "Checked by you". Mentor checks are labelled "Mentor-checked by <name>". The two never look the same (LEARNER-RECORD.md section 5).
+- Checks at or below rung 30 are labelled "Checked by you". Mentor checks are labelled `Mentor-checked by <name>`. The two never look the same (LEARNER-RECORD.md section 5).
 - A rung above 30 is reached only with mentor checks.
 - Reference ladders have no can-dos. The app shows the external standards they map and links to the ladder page.
 - Requests offer three ways back: a QR code when the mentor is in the room, a link the mentor sends back through the same channel (`link`, MENTOR-CHECKS.md section 4), or a file. The app offers no `https` return, because First Rungs runs no server to receive one.
@@ -76,7 +76,7 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 - **On the device only.** Learner records, keys and settings are stored on the device (IndexedDB in the web app). Uninstalling the app or clearing the site's data deletes them; the app says so, and offers an export first.
 - **No tracking.** No analytics, no third-party scripts, no cookies, no fonts or images from other origins. The app pages are `noindex` and send `Referrer-Policy: no-referrer`, as the Climb Card pages do.
 - **The network.** The only requests are GETs to the public ladder feed (cached for offline use), and to the app's own files.
-- **Children's privacy law.** The app is built so First Rungs collects no personal information from or about children: it runs no server that receives any. The parent is the user; children don't sign in. Whether that holds under COPPA and similar laws in each country, and what the app's privacy notice must say, goes to **legal review** before the app is published (section 11). Plain-language privacy notice text is drafted with the app.
+- **Children's privacy law.** The app is built so First Rungs collects no personal information from or about children: it runs no server that receives any. The parent is the user; children do not sign in. Whether that holds under COPPA and similar laws in each country, and what the app's privacy notice must say, goes to **legal review** before the app is published (section 11), together with the host's request logs (the IP addresses of devices that load the app and the feed) and how long they are kept. Plain-language privacy notice text is drafted with the app.
 
 ## 7. How other apps use the protocol and the data
 
@@ -88,9 +88,9 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 
 ## 8. How it is built
 
-- **A progressive web app first**, at `firstrungs.org/app/`. It reuses the site's tokens, fonts, icons and styles directly, works offline after the first visit (a service worker caches the app and the ladders the family opens), and can be added to the home screen on iPhone and Android. The protocol code is shared with the Climb Card viewer.
+- **A progressive web app first**, at `firstrungs.org/app/`. It reuses the site's tokens, fonts, icons and styles directly, works offline after the first visit (a service worker caches the app and the ladders the family opens), and can be added to the home screen on phones and tablets. The protocol code is shared with the Climb Card viewer.
 - **No build tools beyond the site's own.** `site/build.mjs` copies the app, fills in the tokens and icons, and writes the service worker's file list.
-- **App stores later.** The same app can be wrapped for the App Store and Google Play. That needs developer accounts in First Rungs' name, store listings and privacy labels, and goes to the maintainer (section 11).
+- **App stores later.** The same app can be wrapped for the major app stores. That needs developer accounts in First Rungs' name, store listings and privacy labels, and goes to the maintainer (section 11).
 - **Accessibility.** WCAG 2.2 AA, as the site: large tap targets, full keyboard use, screen-reader labels on every check button, light and dark themes.
 
 ## 9. Design system
@@ -123,8 +123,8 @@ Until step 8, the app is built only into preview deployments, never the live sit
 
 - **To rule:** whether a parent may mentor their own child above rung 30 (recommended: no, section 3); the app's name (recommended: "First Rungs", the app at firstrungs.org/app/).
 - **Go-ahead to publish** the web app on firstrungs.org.
-- **Legal review** before publishing: COPPA and similar laws, the privacy notice, app store privacy labels.
-- **Accounts, when wanted:** Apple Developer Program and Google Play Console accounts in First Rungs' name.
+- **Legal review** before publishing: COPPA and similar laws, the privacy notice, the host's request logs and their retention, app store privacy labels.
+- **Accounts, when wanted:** developer accounts with the app stores, in First Rungs' name.
 
 ---
 This spec: Apache 2.0. Comments and changes welcome by pull request.
