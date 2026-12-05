@@ -24,7 +24,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `inventing` Inventing (skill, authored; Business & money; counts toward: entrepreneurship, industrial-design (this batch); youth sources: merit badge: Inventing) · merged: [#248](https://github.com/First-Rungs/ladders/pull/248) · review: PASS WITH FIXES
 17. [x] `teaching` Teaching and Tutoring (field, authored; Leadership & service; parent of: tutoring, teaching-a-skill, disability-awareness; youth sources: 4-H: Leadership Development) · merged: [#254](https://github.com/First-Rungs/ladders/pull/254) · review: PASS WITH FIXES
 18. [x] `tutoring` Tutoring (skill, authored; Leadership & service; counts toward: teaching (this batch); youth sources: 4-H: Leadership Development) · merged: [#266](https://github.com/First-Rungs/ladders/pull/266) · review: PASS WITH FIXES
-19. [ ] `teaching-a-skill` Teaching a Skill (skill, authored; Leadership & service; counts toward: leadership, teaching (this batch); youth sources: 4-H: Leadership Development)
+19. [x] `teaching-a-skill` Teaching a Skill (skill, authored; Leadership & service; counts toward: leadership, teaching (this batch); youth sources: 4-H: Leadership Development) · merged: [#267](https://github.com/First-Rungs/ladders/pull/267) · review: PASS WITH FIXES
 20. [ ] `disability-awareness` Disability Awareness (skill, authored; Leadership & service; counts toward: teaching (this batch); youth sources: merit badge: Disabilities Awareness)
 
 ## Held for Jordan
@@ -59,6 +59,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `inventing`: ICON-MAP row inventing,industrial-design; industrial-design and entrepreneurship may add inventing back-links
 - `teaching`: rung 70 licence credential links to STEP; a neutral state-licensure page would be better
 - `tutoring`: teaching may add tutoring to builds_on
+- `teaching-a-skill`: none
 
 ## Log
 
@@ -81,3 +82,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `inventing`: [#248](https://github.com/First-Rungs/ladders/pull/248), review PASS WITH FIXES, 2 drafting + 4 review web fetches.
 - `teaching`: [#254](https://github.com/First-Rungs/ladders/pull/254), review PASS WITH FIXES, 4 drafting + 5 review web fetches.
 - `tutoring`: [#266](https://github.com/First-Rungs/ladders/pull/266), review PASS WITH FIXES, 1 drafting + 5 review web fetches.
+- `teaching-a-skill`: [#267](https://github.com/First-Rungs/ladders/pull/267), review PASS WITH FIXES, 0 drafting + 3 review web fetches.
