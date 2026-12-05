@@ -26,7 +26,8 @@ scope: >
   them into a playback program such as QLab, programming lighting cues on a
   console or its offline software, microphones and a small mixer, a
   cue-to-cue and running performances on the stage manager's calls, headset
-  etiquette, one assigned scene shift, and strike of floor-level gear.
+  etiquette, one assigned scene shift with its props, a battery-lit
+  practical, and strike of floor-level gear.
   Out of scope on every rung, and kept with qualified people: work above
   stepladder height, hanging and focusing lights on electrics, booms or
   catwalks, and stage power distribution (Technical Theater rung 45 Safety
@@ -36,7 +37,7 @@ scope: >
   rung 35 Safety Gate (a qualified adult signs the learner off and is present
   and in charge). Haze, fog, strobes and pyrotechnics are not used by the
   learner. Designing a show's lighting or sound belongs to Technical Theater
-  from rung 50; scenery and props to Technical Theater; recording music to
+  from rung 50; other scenery and props to Technical Theater; recording music to
   Home Recording and Audio and Music Production.
   Automation: console software, playback programs and assistive mixers now
   automate fades, patches and levels; every rung asks the learner to check
@@ -82,7 +83,7 @@ sources:
   - title: Theater merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/theater/
-    used_for: youth scope; its options include, with the counselor's approval, helping install, focus, color, program and operate lighting and sound, and serving as stage manager with a calling script, after a discussion of theater safety (cited, never copied; Technical Theater places the badge at its rung 40, above this ladder)
+    used_for: youth scope; its options include, with the counselor's approval, helping install, focus, color, program and operate lighting and sound, and serving as stage manager with a prompt book, after a discussion of theater safety (cited, never copied; Technical Theater places the badge at its rung 40, above this ladder)
   - title: Eos Family Learning Series, Level 1 Essentials
     publisher: Electronic Theatre Controls (ETC)
     url: https://www.etcconnect.com/EosFamilyVideos/Level-1/
@@ -94,7 +95,7 @@ sources:
   - title: QLab
     publisher: Figure 53
     url: https://qlab.app/
-    used_for: sound cues played from a computer as a cue list with levels and fades (rungs 3 and 5)
+    used_for: show playback software for macOS that plays sound, video and lighting cues (rungs 3 and 5)
   - title: Thespys, Lighting Design category
     publisher: Educational Theatre Association
     url: https://thespys.secure-platform.com/a/page/lighting-design
@@ -106,11 +107,11 @@ sources:
   - title: Thespys, Stage Management category
     publisher: Educational Theatre Association
     url: https://thespys.secure-platform.com/a/page/stage-management
-    used_for: calling scripts and the stage manager's calls that operators follow (rung 5)
+    used_for: the stage manager's prompt book with its light and sound cues (rung 5)
   - title: International Thespian Society
     publisher: Educational Theatre Association
     url: https://schooltheatre.org/international-thespian-society/
-    used_for: school theater as the setting of every rung; Junior Thespian sits at Technical Theater 30, where this ladder counts
+    used_for: school theater as the setting of every rung; middle school students are inducted as Junior Thespians through a points system covering performance and production work (rung 5)
   - title: USITT (United States Institute for Theatre Technology)
     publisher: USITT
     url: https://www.usitt.org/

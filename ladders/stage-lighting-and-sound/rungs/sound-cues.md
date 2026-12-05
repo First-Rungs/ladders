@@ -6,7 +6,7 @@ title: Sound Cues
 can_dos:
   - id: stage-lighting-and-sound-3-head-1
     facet: head
-    text: Can explain what clipping is, why a too-loud recording cannot be fixed later, and how pitch relates to frequency and loudness to amplitude, pointing to each on a level meter, a waveform or a spectrum display.
+    text: Can explain that sound is something vibrating, what clipping is, why a too-loud recording cannot be fixed later, and how pitch relates to frequency and loudness to amplitude, pointing to each on a level meter, a waveform or a spectrum display.
     mentor_check: Show a clipped waveform and a spectrum of a high and a low sound, and ask the learner what went wrong in one and which sound is which in the other.
   - id: stage-lighting-and-sound-3-head-2
     facet: head
@@ -26,8 +26,8 @@ can_dos:
     mentor_check: Ask the director which note they gave on a cue and how the learner handled it.
   - id: stage-lighting-and-sound-3-heart-2
     facet: heart
-    text: Can use only sounds and music they made, free-to-use material or material the production has permission for, and list where each came from for the program or the director.
-    mentor_check: Ask the learner where each sound in the show came from and show the list.
+    text: Can use only sounds and music they made, free-to-use material or material the production has permission for, list where each came from for the program or the director, and record a person's voice only after asking them, deleting it if they say no.
+    mentor_check: Ask the learner where each sound in the show came from and to show the list, and ask the person who recorded the announcement whether they were asked first.
 prerequisites: [{ladder: stage-lighting-and-sound, rung: lights-and-the-plot}]
 next: [{ladder: stage-lighting-and-sound, rung: console-and-microphones}]
 safety:
@@ -44,7 +44,7 @@ ways_to_learn:
     url: https://qlab.app/
     sponsor: false
   - kind: book
-    title: Sound and Music for the Theatre (Deena Kaye and James LeBrecht)
+    title: Sound and Music for the Theatre (Deena Kaye and James LeBrecht; later editions with Fred Weiler)
     url: https://openlibrary.org/works/OL8558213W
     sponsor: false
   - kind: program

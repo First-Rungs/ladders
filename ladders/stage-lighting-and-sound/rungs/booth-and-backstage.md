@@ -79,7 +79,7 @@ Presses play before the "go"; loses their place on the cue sheet; walks through 
 - `stage-lighting-and-sound-1-hands-1`: Battery lamps, or a lamp or stage light an adult has set up and checked; stage lights and work lamps get hot, and the learner does not touch a light that has been on. An adult checks cords, plugs and power strips before use; the learner keeps drinks away from gear and never opens equipment or uses a damaged cable or plug.
 - `stage-lighting-and-sound-1-heart-2`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIOSH safe listening guidance, as on Audio and Music Production).
 
-At this rung, and on every rung of this ladder, the learner does not climb ladders, work on the electrics or catwalks, touch stage power distribution or work the fly rail.
+At this rung, and on every rung of this ladder, the learner does not climb ladders, work on the electrics or catwalks, touch stage power distribution, work the fly rail or run haze, fog, strobes or pyrotechnics.
 
 ## Credentials
 None for this rung.

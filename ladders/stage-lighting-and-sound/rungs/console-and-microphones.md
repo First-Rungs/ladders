@@ -22,7 +22,7 @@ can_dos:
     mentor_check: Give the learner three cues on paper, then compare the recorded cues on stage with the paper and ask them to update one.
   - id: stage-lighting-and-sound-4-hands-2
     facet: hands
-    text: Can set the gain and run two or more microphones on a small mixer through a rehearsal, bringing each up when its performer speaks or sings and muting it when they leave the stage, and do the same for an audience with a qualified adult present and in charge.
+    text: Can set the gain and run two or more microphones on a small mixer through a rehearsal, bringing each up when its performer speaks or sings and muting it when they leave the stage, and, once a qualified adult has given the Audio and Music Production rung 35 sign-off, do the same for an audience with that adult present and in charge.
     mentor_check: Watch the learner run microphones through a scene and listen for missed entrances, open microphones offstage and feedback; ask the supervising adult how they worked.
   - id: stage-lighting-and-sound-4-heart-1
     facet: heart
