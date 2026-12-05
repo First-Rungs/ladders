@@ -1,0 +1,268 @@
+id: lifeguarding
+name: Lifeguarding
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: lifeguarding
+summary: >
+  Guarding swimmers as a certified lifeguard, from the junior and pre-lifeguard
+  programs that lead to a course, through pool, waterpark, waterfront and
+  open-water certification, to teaching and certifying new lifeguards. The
+  levels are the courses of the leading lifeguard training agencies; First
+  Rungs only places them side by side on four named rungs.
+why_it_matters: >
+  Most people swim where a lifeguard is on duty, and most drownings at guarded
+  pools and beaches are prevented by a guard who saw trouble early. A
+  certified lifeguard holds a real job of trust, often a first paid job, and
+  carries the habits of watching, calling and acting for life.
+scope: >
+  Lifeguard certification as taught and certified by recognised agencies:
+  pre-lifeguard and junior lifeguard programs, pool and shallow-water
+  lifeguarding, waterpark and waterfront skills, open-water and beach
+  lifeguarding at certified agencies, and lifeguard instructor certification.
+  First Rungs never teaches a rescue technique. Every skill is learned and
+  judged in a certified course by its instructor, every card must be kept
+  current, and each agency and local pool code sets how old a candidate must be and its own
+  entry tests. The swimming entry standard belongs to the Swimming ladder;
+  rescues for strong swimmers who are not lifeguards belong to the Lifesaving
+  ladder; CPR and AED cards belong to the CPR and AED ladder; supervising
+  guard teams, running facilities and training instructors belong to the
+  Swimming and Aquatics field ladder.
+rungs:
+  - slug: pre-lifeguard
+    name: Pre-Lifeguard
+  - slug: certified-pool-lifeguard
+    name: Certified Pool Lifeguard
+  - slug: waterfront-and-open-water-lifeguard
+    name: Waterfront and Open-Water Lifeguard
+  - slug: lifeguard-instructor
+    name: Lifeguard Instructor
+counts_toward:
+  - ladder: aquatics
+    rung: 40
+  - ladder: emergency-medical-services
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [swimming, lifesaving, cpr, first-aid]
+  feeds: [aquatics, emergency-medical-services]
+entry_prerequisites:
+  - ladder: swimming
+    rung: lifeguard-ready
+external_standard:
+  - name: American Red Cross Lifeguarding
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/lifeguarding
+    note: >
+      Red Cross lifeguard courses include first aid, CPR and AED for
+      professional rescuers, and certificates are valid for two years.
+      Waterfront Skills and Waterpark Skills are modules added to a
+      lifeguarding certificate. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Lifeguard Preparation (course prerequisites, not a certificate)
+        rung: 1
+        url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+        note: >
+          not a course or award; the Red Cross page that sets out the
+          swimming prerequisites a learner trains toward. It is the nearest
+          Red Cross item to this rung and shows the step, not a completed
+          level
+      - external_level: Lifeguarding (including deep water)
+        rung: 2
+        url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-training/lifeguard-certification
+      - external_level: Shallow Water Lifeguarding
+        rung: 2
+        url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
+        note: >
+          narrower than Lifeguarding (including deep water); covers only
+          water no deeper than the depth on the card, and a deep-water post
+          needs the full course
+      - external_level: Aquatic Attraction Lifeguarding
+        rung: 2
+        url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
+        note: >
+          the narrowest Red Cross lifeguard course, for very shallow
+          attraction water only; placed here because it is a full lifeguard
+          certificate for a pool-type facility, not because it covers what the
+          deep-water course covers
+      - external_level: Waterpark Skills
+        rung: 2
+        url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
+        note: >
+          an add-on module to a lifeguarding certificate (or a standalone
+          course); waterparks are built, pool-type facilities, so it sits
+          beside pool lifeguarding, while Waterfront Skills (natural water)
+          sits at rung 3
+      - external_level: Waterfront Skills
+        rung: 3
+        url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
+      - external_level: Lifeguarding Instructor
+        rung: 4
+        url: https://www.redcross.org/content/dam/redcross/training-services/course-fact-sheets/Lifeguarding-Instructor-Course-Fact-Sheet.pdf
+  - name: YMCA Lifeguard
+    publisher: YMCA of the USA (taught by local YMCAs)
+    url: https://www.seattleymca.org/programs/swim/training-certification-classes
+    note: >
+      YMCA lifeguard and instructor courses are taught by local YMCA
+      associations, and no national course page was found. Both links are
+      single associations' pages (YMCA of San Francisco for the lifeguard
+      course, YMCA of Greater Seattle for the instructor course, already used
+      by the Swimming and Aquatics ladder); the first aid, CPR and AED cards
+      taught with the course can differ from one association to another.
+      Placements are First Rungs' own.
+    level_mapping:
+      - external_level: YMCA Lifeguard
+        rung: 2
+        url: https://ymcasf.org/lifeguarding
+      - external_level: YMCA Lifeguard Instructor
+        rung: 4
+        url: https://www.seattleymca.org/programs/swim/training-certification-classes
+  - name: StarGuard ELITE lifeguard program
+    publisher: StarGuard ELITE (SGE)
+    url: https://www.starguardelite.com/
+    note: >
+      SGE trains lifeguards for client facilities. Its services page names the
+      StarGuard lifeguard program, StarGuard SURF and instructor certification
+      inside its risk prevention program, but gives no level names or course
+      pages for them, so only the lifeguard program is mapped. Placements are
+      First Rungs' own.
+    level_mapping:
+      - external_level: StarGuard lifeguard
+        rung: 2
+        url: https://www.starguardelite.com/services
+  - name: Ellis & Associates International Lifeguard Training Program (ILTP)
+    publisher: Jeff Ellis & Associates
+    url: https://jellis.com/node/1882
+    note: >
+      The ILTP lifeguard course is taught by course type (shallow water, pool,
+      and special facilities with wave pools or open water). Shallow Water
+      Attraction Lifeguard is a newer, separate certification for very shallow
+      water, still awaiting approval in some states. Placements are First
+      Rungs' own.
+    level_mapping:
+      - external_level: Lifeguard Training (shallow water, pool, or wave pool facilities)
+        rung: 2
+        url: https://jellis.com/classes/local-lifeguard-training
+        note: the shallow water course type covers less than the pool type
+      - external_level: Shallow Water Attraction Lifeguard
+        rung: 2
+        url: https://jellis.com/node/1882
+        note: >
+          narrower than the pool course; very shallow attraction water only,
+          and accepted only where the state has approved it
+      - external_level: Lifeguard Training (special facilities with open water)
+        rung: 3
+        url: https://jellis.com/node/1882
+      - external_level: Lifeguard Instructor Training
+        rung: 4
+        url: https://jellis.com/classes/local-lifeguard-instructor-training
+  - name: United States Lifesaving Association (USLA) agency certification
+    publisher: United States Lifesaving Association
+    url: https://www.usla.org/
+    note: >
+      USLA certifies lifeguard agencies, not individual courses taken
+      anywhere; a lifeguard completes the initial academy of a USLA certified
+      agency. Junior lifeguard programs run at many beach agencies. Placements
+      are First Rungs' own.
+    level_mapping:
+      - external_level: Junior Lifeguards (agency programs)
+        rung: 1
+        url: https://www.usla.org/
+        note: >
+          run by individual beach agencies, not by USLA itself; no USLA page
+          for them was found, so the link is the USLA home page, which lists
+          Junior Lifeguards in its menu
+      - external_level: Open Water Lifeguard (initial academy at a USLA certified agency)
+        rung: 3
+        url: https://www.usla.org/page/individualcoursecard
+  - name: Lifesaving Society (Canada) National Lifeguard
+    publisher: Lifesaving Society
+    url: https://www.lifesavingsociety.com/lifeguarding.aspx
+    note: >
+      A non-US reference. National Lifeguard is Canada's professional
+      lifeguard standard and asks for Bronze Cross and a first aid and CPR
+      award first. It has four options: Pool, Waterpark (after Pool),
+      Waterfront and Surf (after Waterfront). Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Bronze Cross
+        rung: 1
+        url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
+        note: an assistant lifeguard award and the prerequisite for National Lifeguard; not a lifeguard certificate
+      - external_level: National Lifeguard Pool or Waterpark
+        rung: 2
+        url: https://www.lifesavingsociety.com/lifeguarding/national-lifeguard.aspx
+      - external_level: National Lifeguard Waterfront or Surf
+        rung: 3
+        url: https://www.lifesavingsociety.com/lifeguarding/national-lifeguard.aspx
+      - external_level: National Lifeguard Instructor
+        rung: 4
+        url: https://www.lifesavingsociety.com/lifeguarding/national-lifeguard.aspx
+credential_crosswalk:
+  - credential: BSA Lifeguard
+    issuer: Scouting America
+    rung: 2
+    url: https://www.scouting.org/trail-to-adventure-blog/bsa-lifeguard-certification-program-retiring-effective-december-31-2024
+    note: >
+      Scouting America has retired BSA Lifeguard and now points units to
+      other recognised lifeguard agencies. No new cards are issued, so this
+      row is only for a card that has not yet expired; once it lapses, the
+      holder certifies again with one of the agencies above. A proposal until
+      the issuer or a maintainer confirms it.
+sources:
+  - title: Lifeguarding classes and certification
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/lifeguarding
+    used_for: the Red Cross lifeguard course family and the preparation, test and certification pages (rungs 1 and 2)
+  - title: Become a Lifeguard, Lifeguard Preparation
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation
+    used_for: the swimming prerequisites of the Lifeguarding course and its two-year certificate with CPR/AED for Professional Rescuers and First Aid (rungs 1 and 2)
+  - title: Lifeguarding data sheet
+    publisher: American Red Cross
+    url: https://www.redcross.org/content/dam/redcross/training-services/b2b/aquatics/pdf/Data_Sheet_-_Lifeguarding_-_STATIC.pdf
+    used_for: the Red Cross core courses and modules (Lifeguarding, Shallow Water Lifeguarding, Aquatic Attraction Lifeguarding, Waterfront Skills, Waterpark Skills, Lifeguarding Instructor)
+  - title: Lifeguarding Instructor Course Fact Sheet
+    publisher: American Red Cross
+    url: https://www.redcross.org/content/dam/redcross/training-services/course-fact-sheets/Lifeguarding-Instructor-Course-Fact-Sheet.pdf
+    used_for: the instructor level (rung 4); reused from the Swimming and Aquatics ladder; cited, never copied
+  - title: Become a Certified YMCA Lifeguard
+    publisher: YMCA of San Francisco
+    url: https://ymcasf.org/lifeguarding
+    used_for: the YMCA Lifeguard course and the first aid, CPR and AED cards taught with it (rung 2)
+  - title: Start your aquatics career with the Y
+    publisher: YMCA of Greater Seattle
+    url: https://www.seattleymca.org/programs/swim/training-certification-classes
+    used_for: the YMCA lifeguard and lifeguard instructor steps (rungs 2 and 4); reused from the Swimming and Aquatics ladder
+  - title: Programs and Services
+    publisher: StarGuard ELITE
+    url: https://www.starguardelite.com/services
+    used_for: the StarGuard lifeguard program (rung 2)
+  - title: International Lifeguard Training Program
+    publisher: Jeff Ellis & Associates
+    url: https://jellis.com/node/1882
+    used_for: the ILTP lifeguard course types, the shallow water attraction course and the instructor course (rungs 2 to 4)
+  - title: Open Water Lifeguard course completion cards
+    publisher: United States Lifesaving Association
+    url: https://www.usla.org/page/individualcoursecard
+    used_for: the open-water lifeguard card earned through the initial academy of a USLA certified agency (rung 3)
+  - title: Lifeguarding
+    publisher: Lifesaving Society (Canada)
+    url: https://www.lifesavingsociety.com/lifeguarding.aspx
+    used_for: the Lifesaving Society's lifeguard awards as a non-US reference (rungs 1 to 4)
+  - title: National Lifeguard
+    publisher: Lifesaving Society (Canada)
+    url: https://www.lifesavingsociety.com/lifeguarding/national-lifeguard.aspx
+    used_for: National Lifeguard's prerequisites, its Pool, Waterpark, Waterfront and Surf options and National Lifeguard Instructor (rungs 2 to 4)
+  - title: Bronze Cross
+    publisher: Lifesaving Society (Canada)
+    url: https://www.lifesavingsociety.com/lifeguarding/bronze-cross.aspx
+    used_for: Bronze Cross as the prerequisite for National Lifeguard (rung 1)
+  - title: BSA Lifeguard certification program retiring
+    publisher: Scouting America
+    url: https://www.scouting.org/trail-to-adventure-blog/bsa-lifeguard-certification-program-retiring-effective-december-31-2024
+    used_for: BSA Lifeguard as a retired credential and the agencies Scouting now works with; reused from the Swimming and Aquatics ladder
+license: CC-BY-4.0

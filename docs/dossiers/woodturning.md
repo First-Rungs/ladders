@@ -1,0 +1,47 @@
+# Woodturning: source dossier (1.0.0)
+
+**What finishing means.** A skill ladder, not a career. The top rung is a young person who turns safely behind a signed-off Safety Gate, turns spindles from a drawing and sizes them with calipers, sharpens their own gouges with a jig, turns a small bowl and an end-grain lidded box, understands how wood moves as it dries, designs and turns a piece of their own with a time and materials record, judges turned form (including machine-turned pieces), explains the start-up check to a beginner and uses critique from a turning chapter. That is about where a committed beginner stands after a season or two in an American Association of Woodturners (AAW) chapter or a school turning program. There is no youth credential in woodturning to anchor to; the AAW youth program and Turning to the Future resources set the bottom, and AAW safety guidance sets every safety entry.
+
+**Counts toward Cabinetmaking and Furniture 10.** The field ladder is live; rungs 0, 10, 15, 20, 30, 35, 40 and 45 were read can-do by can-do.
+- Rung 0 (naming hand saw, plane, chisel, square, tape, clamp; furniture parts that carry weight; helping; hand sanding with the grain; waiting and stopping): Spindles head-2 names the bench tools and turned furniture parts; Safe at the Lathe heart-1 and the gate cover waiting and stopping; sanding is on Spindles hands-3.
+- Rung 10 (measuring to a sixteenth or the millimeter and marking; clamped hand sawing on the waste side; glue and clamps with squeeze-out wiped and left to set; a simple box or similar piece; persistence): Spindles hands-1 (measure, mark a square line with a square, saw a clamped blank on the waste side; the square line was added in review to match rung 10 head-1); A Lidded Box hands-1 (glue-up and waste block, squeeze-out, left clamped) and hands-2 (a lidded box); heart-1 on Spindles and on A Lidded Box (persistence). Fully met.
+- Rung 15 is not met: it needs a drill/driver, a random-orbit sander and first aid, which woodturning does not teach.
+- Rung 20 is not met: assembly checked square and shaping with knife, spokeshave or rasp are absent, though the drawing, grain, finish and clean-bench can-dos are largely covered.
+- Rung 35 lists turning a simple spindle or small bowl with the lathe gate (hands-3). This skill meets that can-do and the lathe part of the gate in more depth than the field rung, but not the band saw, miter saw, drill press or circular saw can-dos, so it cannot count toward 35. The rung 1 Evidence says a learner who passed the lathe part of rung 35 has met this gate, and the reverse holds for that one can-do; a reviewer may want the field rung 35 Evidence to say so too (follow-up, not changed here).
+So the honest placement is 10, with `next` pointing to Cabinetmaking and Furniture 15. This is lower than Woodworking Basics (30) because turning is a different craft from bench joinery, not a lighter one; the lathe content is deeper than the field ladder's at 35.
+
+**The bottom.** The AAW youth turning program (described in the Woodcraft press release, opened) has young turners, with no prior experience, make small projects with an instructor: honey dipper, pen, scoop, candlestick, egg, a small box, with face shields on and adults nearby. AAW's Getting Started page (opened) orders lathe anatomy, then spindles, and points beginners to local chapters. Rungs 1 and 2 follow that order; the box and bowl follow as the classic next projects. Ages in the sources are not repeated in rung text.
+
+**Safety.** The lathe gate reuses Cabinetmaking and Furniture rung 35's lathe gate, as required: the learner turns only with a qualified adult beside them until a mentor has watched safe set-up, stance and cuts several times and signs off; full face shield every time; hair and sleeves tied back; no gloves. Rung 35's lathe entry says "a qualified adult present"; its Summary and the batch brief say "beside"; this ladder uses "beside", the stricter reading, and a reviewer may wish to align rung 35's lathe entry wording. Cabinetmaking and Furniture rung 45 signs off the table saw, router, jointer and planer and does not touch the lathe; nothing here uses those machines.
+- Rung 1 (Safe at the Lathe): the gate, with the start-up check from AAW's Safety When Instructing (opened): face shield, no gloves or loose clothing, hair tied back, tailstock and rest locked, spin by hand, start slow, rest close, stop to adjust the rest, step out of the line of fire ("red zone") when switching on.
+- Rung 2 (Spindles): clamped hand sawing as on Cabinetmaking and Furniture 10; the skew chisel practised with the mentor; rest removed for sanding (AAW), cloth and paper never wrapped around fingers; sanding dust.
+- Rung 3 (Sharpening and a First Bowl): bench grinder with eye protection, guards and rest set, a qualified adult watching until sign-off; bowl work meets the gate again on its own, since bowl blanks are heavier and fly further; blanks larger than the sign-off are turned only with a qualified adult beside the learner every time, and cracked, barky or out-of-balance blanks are set aside and shown to the mentor, not turned (aligned in review with head-1 and heart-1); speed slower for large or out-of-round work (AAW); oily rags laid flat or in a closed metal can, as on Cabinetmaking and Furniture 20.
+- Rung 4 (A Lidded Box): glue joints and waste blocks fully set before mounting, spun by hand, slow start.
+- Rung 5 (Your Own Design): dust masks and dust collection; any new kind of piece (a heavier blank, a lidded vessel; hollow forms stay out of scope) with a qualified adult beside the learner until signed off; the learner explains the start-up check to a beginner but never supervises a beginner at a running lathe.
+
+**Youth-labor note.** A wood lathe is a power-driven woodworking machine. US Department of Labor rules (What jobs are off-limits, reused from the reviewed Woodworking Basics and Cabinetmaking and Furniture ladders) keep minors out of most paid work with power-driven woodworking machines, with exemptions only for registered apprentices and student-learners; they do not cover home, school or club turning. The note sits on the rung 1 gate entry and is referenced on the top rung. No ages are stated.
+
+**Automation check.** Copy lathes and CNC lathes now turn identical spindles, balusters and table legs in factories routinely. The top rung's head-1 asks the learner to judge form in handmade and machine-turned pieces and say how to improve them; the hand skills below are what a turner needs before directing or judging machine work. No can-do asks the learner to do what a machine now does routinely as an end in itself.
+
+**Icon.** Woodturning is a distinct activity a child would draw differently from a cabinet, so it has its own icon: icons/woodturning.svg (headstock, tailstock and bed, a beaded spindle between them, the gouge in Rung Green). No woodturning icon existed. Rendered at 64 and 24 px with tools/icon-sheet.mjs and checked beside Cabinetmaking and Furniture, Machining and Carpentry; not confusable with them.
+
+**Credentials.** None. No issuer offers a youth woodturning credential that fits a rung; the AAW has membership, chapters and youth programs but no levels. `credentials` and `credential_crosswalk` are empty.
+
+**Neighbours.** Cabinetmaking and Furniture (counts toward rung 10; lathe gate at 35), Woodworking Basics (builds on; bench measuring, sawing and joinery), Wood Carving (batch 05), Machining (metal lathes; a different ladder).
+
+## Sources opened
+- AAW, Woodturning Safety: https://www.woodturner.org/Woodturner/Resources/SAfety-MAterials/Safety.aspx (WebFetch)
+- AAW, Safety When Instructing (PDF): https://www.woodturner.org/common/Uploaded%20files/Safety/20200730Safey%20When%20Instructing.pdf (WebFetch)
+- AAW, Getting Started: https://www.woodturner.org/Woodturner/Gregory/DiscoverWTGetStarted.aspx (WebFetch)
+- AAW, Chapters and Events: https://www.woodturner.org/Woodturner/LearningPortals/DiscoverWTChapterEve.aspx (WebFetch)
+- AAW, Students and Teachers (Turning to the Future): https://www.woodturner.org/Woodturner/Students-and-Teachers/Students-and-Teachers.aspx (WebFetch)
+- Woodcraft, press release on the AAW youth program: https://www.woodcraft.com/blogs/press-releases/woodcraft-supports-aaw-youth-program (WebFetch)
+- First Rungs, Cabinetmaking and Furniture rungs 0 to 45 and Woodworking Basics (in this repo).
+
+## Not opened
+- Turning Wood with Richard Raffan on Open Library (https://openlibrary.org/works/OL18548555W): found by web search, title and author shown in the result, page not opened.
+- AAW Woodturning FUNdamentals (https://www.woodturner.org/Woodturner/Woodturner/Resources/Woodturning-Fundamentals--Publication-/About.aspx): found by web search, not opened; the Students and Teachers page (opened) names the portal.
+- Fine Woodworking, "7 Things I Learned While Doing Youth Turning Workshops" (https://www.finewoodworking.com/2019/09/09/7-things-i-learned-while-doing-youth-turning-workshops): found by web search, not opened.
+- Fine Woodworking home page and the DOL "What jobs are off-limits" page: reused unchanged from the reviewed Cabinetmaking and Furniture and Woodworking Basics ladders, not reopened.
+- The First Rungs Cabinetmaking and Furniture page URL follows the site's pattern; not opened.
+Curl to outside hosts is refused by the egress proxy here, so no link was checked with curl. Mark the unopened links unverified until the link check runs.
