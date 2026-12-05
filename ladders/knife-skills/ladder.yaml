@@ -1,0 +1,65 @@
+id: knife-skills
+name: Knife Skills
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: knife-skills
+summary: Using kitchen knives safely and well, from first cuts on soft food with a table knife, through the paring and serrated knives and a supervised Safety Gate for the chef's knife, to the basic cuts, honing, and steady, even prep for a household meal.
+why_it_matters: Almost every meal starts on a cutting board. A young person who can set up a stable board, keep their fingers clear and cut food evenly can take on real cooking, help feed a household, and carry a safe habit into any kitchen they work in later.
+scope: 'Kitchen knives only: the table knife for first cuts, the paring knife, the serrated knife and the chef''s knife. It covers grip and the claw, a board that does not slide, the basic cuts (slice, rough chop, dice, mince, julienne, chiffonade), safe carrying, washing and storage, knife care, honing versus sharpening, and steady speed with control. Pocketknives and whittling belong to woodworking and outdoor ladders; boning and butchery, mandolines, and powered slicers, grinders and choppers are outside this ladder. Cooking with heat belongs to the Culinary Arts field ladder, whose rung 15 gates the knife and the stove together. Federal youth-labor rules bar minors from running commercial power-driven slicers at work; this ladder never asks for them.'
+rungs:
+- slug: first-cuts
+  name: First Cuts
+- slug: paring-and-serrated
+  name: Paring and Serrated Knives
+- slug: chefs-knife
+  name: Chef's Knife Gate
+- slug: basic-cuts
+  name: The Basic Cuts
+- slug: speed-with-control
+  name: Speed with Control
+counts_toward:
+- ladder: culinary-arts
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - culinary-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: How to Safely Use Cutting Tools
+  publisher: University of Illinois Extension, Eat.Move.Save.
+  url: https://eat-move-save.extension.illinois.edu/eat/cook-smart/cooking-basics/how-safely-use-cutting-tools
+  used_for: the claw hold, a damp towel under the board, cutting only on a board, and peeler and grater habits (rungs 1 to 3; cited, never copied)
+- title: Culinary Arts (field ladder), rungs 10, 15 and 50
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/culinary-arts/
+  used_for: the rung this ladder counts toward (10), the knife-and-stove Safety Gate pattern at rung 15 that the Chef's Knife Gate follows, and the professional knife cuts and honing at rung 50 that set the ceiling of this ladder
+- title: Certified Fundamentals Cook (CFC)
+  publisher: American Culinary Federation
+  url: https://www.acfchefs.org/ACF/Certify/Levels/CFC
+  used_for: calibration only; entry-level professional certification sits at Culinary Arts 50 and above, well past this ladder's top rung
+- title: Young Worker Safety in Restaurants, Standards
+  publisher: Occupational Safety and Health Administration (U.S. Department of Labor)
+  url: https://www.osha.gov/young-workers-restaurant-safety/standards
+  used_for: pointing to federal youth-labor rules on power-driven slicers, grinders and choppers in paid work (scope and rung 5 safety line; point only)
+- title: First Aid online course
+  publisher: American Red Cross
+  url: https://www.redcross.org/take-a-class/first-aid/first-aid-training/first-aid-online
+  used_for: first aid for small cuts at the Chef's Knife Gate (rung 3)
+- title: 4-H Cooking Project Curriculum
+  publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+  url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+  used_for: youth progression from no-heat, low-knife food to adult-helped cooking (bottom rungs)
+- title: 'merit badge: Cooking'
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/cooking/
+  used_for: youth source only, for the kitchen safety and food preparation young people take on; no wording or structure reused
+license: CC-BY-4.0
