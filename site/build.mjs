@@ -177,6 +177,18 @@ const catalogFamily = (() => {
   const cols = splitCsvRow(head); const iId = cols.indexOf('id'); const iFam = cols.indexOf('family');
   return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); return [v[iId], v[iFam]]; }));
 })();
+// Breadth (catalog/breadth.csv, method in catalog/BREADTH.md): how broadly a field applies to people's lives (life, 0-50)
+// and work (work, 0-50). Field ladders in a category run from most to least broadly applicable; unscored ones go last.
+const breadthOf = (() => {
+  const f = path.join(root, 'catalog', 'breadth.csv');
+  if (!fs.existsSync(f)) return {};
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = splitCsvRow(head);
+  return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); const life = Number(v[cols.indexOf('life')]); const work = Number(v[cols.indexOf('work')]); return [v[cols.indexOf('id')], { life, work, breadth: life + work }]; }));
+})();
+const breadthScore = (l) => (breadthOf[l.id] ? breadthOf[l.id].breadth : -1);
+const byBreadth = (a, b) => breadthScore(b) - breadthScore(a) || ((breadthOf[b.id] || {}).work || 0) - ((breadthOf[a.id] || {}).work || 0) || a.name.localeCompare(b.name);
+for (const l of ladders) if (l.size === 'field' && !breadthOf[l.id]) console.warn(`breadth: no score for field ladder ${l.id} in catalog/breadth.csv; it sorts last in its category`);
 const familySlug = (name) => name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 for (const l of ladders) l.family = l.family || catalogFamily[l.id] || 'More ladders';
 // Field ladders lead; each skill ladder sits under the first live field ladder it counts toward
@@ -186,10 +198,11 @@ const liveField = (id) => (byId[id] && byId[id].size === 'field' ? byId[id] : nu
 const homeParent = (s) => { const c = (s.counts_toward || []).find((x) => liveField(x.ladder)); return c ? byId[c.ladder] : null; };
 const feedersOf = (f) => ladders.filter((s) => s.size === 'skill' && (s.counts_toward || []).some((c) => c.ladder === f.id)).sort(byName);
 const groupedUnder = (f) => ladders.filter((s) => s.size === 'skill' && homeParent(s) === f).sort(byName);
-// Categories are listed alphabetically everywhere (homepage tiles, /ladders and its jump nav).
+// Categories are listed alphabetically everywhere (homepage tiles, /ladders and its jump nav);
+// inside each, field ladders run by breadth (byBreadth above).
 const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.localeCompare(b))
   .map((name) => {
-    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byName);
+    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byBreadth);
     const loose = ladders.filter((l) => l.family === name && l.size === 'skill' && !homeParent(l)).sort(byName);
     const grouped = fields.flatMap(groupedUnder);
     return { name, slug: familySlug(name), fields, loose, skillCount: grouped.length + loose.length, ladders: [...fields, ...grouped, ...loose] };
@@ -1286,6 +1299,7 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
     fs.writeFileSync(path.join(feedDir, 'ladders', `${l.id}.json`), json);
     index.push({
       id: l.id, name: l.name, size: l.size, kind: l.kind, status: l.status, version: l.version,
+      family: l.family, ...(breadthOf[l.id] ? { breadth: breadthOf[l.id].breadth } : {}),
       can_do_count: rungsData.reduce((n, r) => n + (r.can_dos || []).length, 0),
       icon_url: doc.icon_url, page_url: doc.page_url,
       json_url: `${SITE}/feed/v1/ladders/${l.id}.json`, content_hash,
