@@ -6,8 +6,8 @@ title: Sketch and Model
 can_dos:
 - id: inventing-2-head-1
   facet: head
-  text: Can sketch several different ideas for solving one problem, labelling what each changes, before choosing one.
-  mentor_check: Ask to see the ideas they did not choose.
+  text: Can come up with several different ideas for solving one problem, sketch and label what each changes, and give a reason for the one they choose.
+  mentor_check: Ask to see the ideas they did not choose and why.
 - id: inventing-2-hands-1
   facet: hands
   text: Can build a rough model of an idea from cardboard, paper, clay or building bricks, using scissors, tape and glue safely.
@@ -20,6 +20,10 @@ can_dos:
   facet: heart
   text: Can keep going when an idea fails, and treat it as information.
   mentor_check: Ask about an idea that did not work.
+- id: inventing-2-heart-2
+  facet: heart
+  text: Can clean up the workspace and put tools and materials away after making.
+  mentor_check: Look at the workspace after a making session.
 prerequisites:
 - ladder: inventing
   rung: spot-a-problem
@@ -60,10 +64,11 @@ The sketches and model, with notebook notes (parent-attested).
 Stops at the first idea; builds without sketching; abandons the idea at the first failure.
 
 ## How a mentor checks it
-- `inventing-2-head-1`: Ask to see the ideas they did not choose.
+- `inventing-2-head-1`: Ask to see the ideas they did not choose and why.
 - `inventing-2-hands-1`: Look at the model.
 - `inventing-2-hands-2`: Ask what the model taught them.
 - `inventing-2-heart-1`: Ask about an idea that did not work.
+- `inventing-2-heart-2`: Look at the workspace after a making session.
 
 ## Safety
 Scissors, tape and glue are used with an adult nearby. Craft knives and hot glue guns wait for the Build and Test rung.

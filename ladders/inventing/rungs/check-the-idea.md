@@ -20,13 +20,19 @@ can_dos:
   facet: heart
   text: Can change or drop an idea that turns out to exist already, without giving up on the problem.
   mentor_check: Ask what they did when they found something similar.
+- id: inventing-3-heart-2
+  facet: heart
+  text: Can take seriously the needs of a user whose life is unlike their own, and write the brief around those needs.
+  mentor_check: Ask how the user's needs differ from their own.
 prerequisites:
 - ladder: inventing
   rung: sketch-and-model
 next:
 - ladder: inventing
   rung: build-and-test
-safety: []
+safety:
+- can_do: inventing-3-hands-1
+  why: Online product and patent searches are done with a parent or caregiver, and offers from invention-promotion or patent services, which often ask for money, go to a parent; the learner never pays or shares personal details.
 credentials: []
 ways_to_learn:
 - kind: video
@@ -60,6 +66,7 @@ Assumes their idea is new; does not know what a patent is; gives up when somethi
 - `inventing-3-hands-1`: Ask what they found and how their idea differs.
 - `inventing-3-head-2`: Ask what a patent would and would not protect for their idea.
 - `inventing-3-heart-1`: Ask what they did when they found something similar.
+- `inventing-3-heart-2`: Ask how the user's needs differ from their own.
 
 ## Safety
-Online searches are done with a parent or caregiver. Inventors never pay for invention-promotion or patent services; any such offer goes to a parent.
+Online searches are done with a parent or caregiver. The learner never pays for invention-promotion or patent services or shares personal details with them; any such offer goes to a parent.

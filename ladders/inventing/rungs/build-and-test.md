@@ -6,8 +6,8 @@ title: Build and Test
 can_dos:
 - id: inventing-4-head-1
   facet: head
-  text: Can explain intellectual property, what a patent protects, and how to check whether an idea is already patented.
-  mentor_check: Ask them to explain it with their own invention.
+  text: Can explain why they chose each material and way of joining for the prototype, and how those choices affect its strength, cost and safety.
+  mentor_check: Ask why they chose one material over another.
 - id: inventing-4-hands-1
   facet: hands
   text: Can build a working prototype using hand tools, a craft knife or hot glue safely, after a mentor has shown them how.
@@ -30,7 +30,9 @@ prerequisites:
 next: []
 safety:
 - can_do: inventing-4-hands-1
-  why: Craft knives and hot glue guns are used only after a mentor has shown the learner and watched several uses.
+  why: Craft knives, hot glue guns and hand saws are used only after a mentor has shown the learner and watched several uses, with work clamped, cuts away from the body and eye protection when sawing.
+- can_do: inventing-4-hands-2
+  why: User tests with people outside the family are arranged with a parent's permission, with a known adult present, and never through private online messages with strangers.
 credentials:
 - credential: Inventing merit badge
   issuer: Scouting America
@@ -67,14 +69,14 @@ The prototype, test notes and presentation (mentor-attested).
 Builds without testing; tests only with themselves; defends the design against users.
 
 ## How a mentor checks it
-- `inventing-4-head-1`: Ask them to explain it with their own invention.
+- `inventing-4-head-1`: Ask why they chose one material over another.
 - `inventing-4-hands-1`: Watch them use one tool and look at the prototype.
 - `inventing-4-hands-2`: Read the test notes.
 - `inventing-4-hands-3`: Watch the presentation or a recording.
 - `inventing-4-heart-1`: Ask about a change a user's test forced.
 
 ## Safety
-A mentor or qualified adult shows each tool (craft knife, hot glue gun, hand saw) and watches the learner use it several times before the learner works without an adult in the room, following Industrial and Product Design rung 20. Power tools are not part of this ladder; they follow the Carpentry gates. User tests with people outside the family need a parent's permission and a known adult present.
+A mentor or qualified adult shows each tool (craft knife, hot glue gun, hand saw) and watches the learner use it several times before the learner works without an adult in the room: work clamped, cuts away from the body, a cutting mat and a closed blade when put down, hot glue on a stand with no fingers near the nozzle, and eye protection when sawing. This follows Industrial and Product Design rung 20. Power tools are not part of this ladder; they follow the Carpentry gates. User tests with people outside the family need a parent's permission and a known adult present, and never happen through private online messages with strangers.
 
 ## Credentials
 - Inventing merit badge (Scouting America), about this rung.
