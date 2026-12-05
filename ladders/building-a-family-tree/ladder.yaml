@@ -1,0 +1,60 @@
+id: building-a-family-tree
+name: Building a Family Tree
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: family-history
+summary: Building and keeping a family tree, from filling in a first pedigree chart from what relatives know, to a tree in software or online with a source on every fact, to growing it with records and checking it when records disagree, to sharing it as charts and reports and working on shared trees with care.
+why_it_matters: A family tree is the frame every other piece of family history hangs on. Building it well teaches a young person to ask, record, cite, check and change their mind on evidence, and to handle other people's private lives with care.
+scope: 'Charts, conventions, genealogy software and online trees, source citations on every fact, extending lines with records, weighing conflicting records, merging duplicates, privacy of living people, surprises in the records, GEDCOM, charts and reports, collaborative trees and genealogical ethics. Searching record collections in depth belongs to Record Research; interviews belong to Interviewing and Oral History; proof arguments, DNA and writing family history belong to Family History. Finishing this ladder counts toward Family History rung 40, where building a sourced tree of at least three generations and keeping living relatives private are central.'
+rungs:
+- slug: first-chart
+  name: A First Chart
+- slug: sourced-tree
+  name: A Sourced Tree
+- slug: growing-and-checking
+  name: Growing and Checking the Tree
+- slug: sharing-the-tree
+  name: Sharing the Tree
+counts_toward:
+- ladder: family-history
+  rung: 40
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - family-history
+  - record-research
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Genealogy merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/genealogy/
+  used_for: charts, family group records and a first tree (rungs 1 and 2)
+- title: Family tree basics
+  publisher: FamilySearch
+  url: https://www.familysearch.org/en/fieldops/article/family-tree-basics
+  used_for: chart conventions and starting a tree (rung 1)
+- title: FamilySearch Family Tree
+  publisher: FamilySearch
+  url: https://www.familysearch.org/en/family-tree/
+  used_for: a free shared tree with sources, privacy for living people and collaboration (rungs 2 to 4)
+- title: Understanding the Genealogical Proof Standard
+  publisher: FamilySearch
+  url: https://www.familysearch.org/en/blog/understanding-the-genealogical-proof-standard
+  used_for: weighing conflicting records (rungs 3 and 4)
+- title: Ethics and standards
+  publisher: Board for Certification of Genealogists
+  url: https://bcgcertification.org/ethics-standards/
+  used_for: crediting others' work and respecting privacy (rung 4), cited, never copied
+- title: Gramps
+  publisher: The Gramps Project
+  url: https://gramps-project.org/
+  used_for: free desktop software and GEDCOM export (rungs 2 and 4)
+license: CC-BY-4.0
