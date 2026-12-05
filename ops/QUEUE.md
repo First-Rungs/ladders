@@ -63,7 +63,8 @@
 57. [x] medicine (field, Health & care). No procedures taught; licensure gates follow the nursing pattern. PR https://github.com/First-Rungs/ladders/pull/105 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/medicine.md; rung 100 placement ruling open in FOR-JORDAN).
 58. [x] veterinary-medicine (field, Health & care). Pet care through DVM-depth practice. PR https://github.com/First-Rungs/ladders/pull/106 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/veterinary-medicine.md; rung 100 placement ruling open in FOR-JORDAN).
 59. [x] physics (field). Completes the core sciences. PR https://github.com/First-Rungs/ladders/pull/110 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/physics.md; rung 35 Safety Gate waits on Jordan).
-60. [ ] web-development (field). Builds on software-development (live); icon exists.
+60. [x] web-development (field). Builds on software-development (live); icon exists. PR https://github.com/First-Rungs/ladders/pull/111 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/web-development.md; Safety Gate at 20, 40, 60 waits on Jordan).
+60a. [ ] **Web Development 1.1.0 (minor).** Independent Review follow-up 1: rewrite the senior can-dos that repeat Software Development's (all of 100; 90 mentoring and migration; 70 shipping and review; 60 full-stack) around web-specific work, or point to Software Development; also make 40 heart-1 a true heart can-do and retitle 50 away from "junior developer". Wording only, no ID changes; see docs/reviews/web-development.md.
 61. [ ] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates.
 62. [ ] data-science (field). Parent of statistics-basics; icon exists.
 63. [ ] welding (field). AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
