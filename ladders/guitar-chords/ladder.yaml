@@ -1,0 +1,111 @@
+id: guitar-chords
+name: Guitar Chords and Strumming
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: guitar
+summary: >
+  Playing the acoustic guitar as most people first meet it: holding and
+  tuning it, fingering the common open chords, changing between them in
+  time, strumming steady patterns, reading chord boxes and tab, and, at the
+  top, adding power chords or a first barre chord to play whole songs along
+  with a recording, with other players and while singing.
+why_it_matters: >
+  A few chords and a steady strum are enough to accompany a singer, join a
+  school or community band and play hundreds of songs. It is the first step
+  most guitarists take, and the ear, rhythm and habits it builds carry over
+  to every other instrument and to playing with other people.
+scope: >
+  Acoustic guitar (steel or nylon strings) played with chords: the parts of
+  the guitar, posture and holding a pick, tuning with a tuner app or clip-on
+  tuner, the common open chords (E, A, D, G, C, E minor, A minor and D minor,
+  with E7, A7 and D7 as helpers), clean chord changes in time, down and up
+  strokes and common strumming patterns, reading chord boxes, rhythm slashes
+  and simple tab, the capo, power chords and a first barre chord, playing
+  along to recordings and with others, singing while strumming, and changing
+  strings and caring for the instrument. Fingerstyle, single-note melody and
+  lead playing, standard notation on the staff and graded exam preparation
+  belong to the Guitar field ladder, which this ladder counts toward; amps,
+  effects and volume belong to Electric Guitar; Bass Guitar and Ukulele have
+  their own skill ladders. Instrument-neutral musicianship belongs to Music
+  Performance, which this ladder also counts toward at its first rung; Music
+  Reading covers reading on the staff.
+rungs:
+  - slug: holding-and-tuning
+    name: Holding, Tuning and First Chords
+  - slug: open-chords-and-changes
+    name: Open Chords and Clean Changes
+  - slug: strumming-and-songs
+    name: Strumming Patterns and Songs
+  - slug: power-and-barre-chords
+    name: Power Chords, a First Barre and Playing with Others
+counts_toward:
+  - ladder: guitar
+    rung: 10
+  - ladder: music-performance
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [guitar, music-performance, songwriting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Guitar (reference ladder), rungs 10 and 20
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/guitar
+    used_for: choosing counts_toward (rung 10, where Trinity Rock & Pop Initial, RSL Debut and RCM Preparatory sit) and the top rung's next step (rung 20)
+  - title: Music Performance (field ladder), rungs 10 and 20
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rung 10 whole, and that rung 20 (reading on the staff, holding a part in a round) is not met
+  - title: Rock & Pop Guitar, Initial (syllabus overview)
+    publisher: Trinity College London
+    url: https://sogtrinityrock.trinitycollege.co.uk/instruments/guitar/initial
+    used_for: calibrating the top rung against Guitar rung 10 (songs played to backing tracks, a session-skills choice of playback or improvising, and power chords, rhythm playing and chord accuracy named as the skills of the level); level names and skill headings only, never copied
+  - title: Rock & Pop Guitar, Grade 1 (syllabus overview)
+    publisher: Trinity College London
+    url: https://sogtrinityrock.trinitycollege.co.uk/instruments/guitar/grade1
+    used_for: showing why the ladder does not claim Guitar rung 20 (Grade 1 names single-note riffs, articulation and picking precision, which this chord ladder leaves to the field)
+  - title: Rock & Pop
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    used_for: the graded exams listed as a program under the top rung
+  - title: Graded Music Exams
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/graded-music-exams/
+    used_for: RSL Debut, listed as a credential about the top rung beside Trinity Initial (placed by the Guitar ladder)
+  - title: JustinGuitar
+    publisher: Justin Sandercoe
+    url: https://www.justinguitar.com/
+    used_for: a free beginner course in video lessons (the site states its lessons are free, with optional donations), listed under ways to learn
+  - title: Guitar for Beginners
+    publisher: Berklee College of Music, on Coursera
+    url: https://www.coursera.org/learn/guitar
+    used_for: a university-made beginner course, listed under ways to learn (free to enroll; some materials and the certificate paid)
+  - title: Fender Play
+    publisher: Fender Musical Instruments
+    url: https://www.fender.com/en-US/fender-play.html
+    used_for: a paid subscription lesson app with a free trial, covering chords, chord-change practice and song lessons with backing tracks for guitar, bass and ukulele; listed and labeled as paid
+  - title: Music Will
+    publisher: Music Will
+    url: https://musicwill.org/
+    used_for: free Modern Band programs in public schools, built on popular songs, with instruments and free teacher workshops; the school route for rungs 3 and 4
+  - title: Music Will (encyclopedia entry)
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/Music_Will
+    used_for: confirming that Music Will is the same nonprofit under the name it took in September 2022, and that Modern Band teaching stresses improvising and composing
+  - title: Music standards
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/my-classroom/standards/
+    used_for: the national standards school guitar classes follow (performing, creating, responding), listed for parents and teachers
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: a youth program a learner may use while climbing (cited as Scouting America's; not a title of this ladder)
+license: CC-BY-4.0
