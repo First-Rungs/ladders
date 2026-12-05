@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `mechanical-engineering` Mechanical Engineering (field, authored; Technology; parent of: simple-machines, brick-building, rc-cars, rube-goldberg-machines, catapults-and-trebuchets, engineering-design-process; youth sources: merit badge: Engineering; 4-H: Engineering; **likely Safety Gate:** shop tools)
+1. [x] `mechanical-engineering` Mechanical Engineering (field, authored; Technology; parent of: simple-machines, brick-building, rc-cars, rube-goldberg-machines, catapults-and-trebuchets, engineering-design-process; youth sources: merit badge: Engineering; 4-H: Engineering; **likely Safety Gate:** shop tools) — merged: [#300](https://github.com/First-Rungs/ladders/pull/300), review PASS WITH FIXES
 2. [ ] `simple-machines` Simple Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch))
 3. [ ] `brick-building` Brick Building and Construction Sets (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **wording:** name no toy brand)
 4. [ ] `rc-cars` RC Cars (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **likely Safety Gate:** LiPo batteries (Robotics 35 pattern); streets)
@@ -34,10 +34,15 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Held for Jordan
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
+- **Mechanical Engineering (draft, rung 35): power tools, hot tools and lithium batteries.** As written: a mentor watches each power tool and the drill press several times (eye protection, clamped work) before the learner uses it without an adult in the room; an adult is present for hot glue gun and rotary tool use until sign-off; lithium packs are charged and stored on a fire-safe surface and never left unattended; machines are switched off or batteries disconnected before anyone reaches in; lathes and mills wait for a shop's own training at rung 60. Options: (a) approve as written; (b) also move rung 20 hand tools under the gate; (c) require a school or makerspace shop certification at 35. Recommendation: (a), ruled with the Robotics 35 and Aerospace Engineering gates. Pattern: Robotics 35.
 
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
+- ICON-MAP row: `mechanical-engineering,mechanical-engineering`.
+- Add `mechanical-engineering` to `builds_on` in robotics, aerospace-engineering, automotive-technology, industrial-design and 3d-fabrication (listed as `feeds` here).
+- institutions.csv: check for SAE International (Formula SAE).
+- Robot Building still cites the old RECF article title; it is now "RECF Competition Programs".
 
 ## Log
-
+- mechanical-engineering: drafted (15 rungs, 0 to 100 with 5, 15, 25, 35), Independent Review PASS WITH FIXES (rung 35 band saw contradiction, RECF title, FE discipline confirmed), merged as #300.
