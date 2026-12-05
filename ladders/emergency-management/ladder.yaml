@@ -1,0 +1,164 @@
+id: emergency-management
+name: Emergency Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Helping people prepare for, respond to, recover from and reduce the harm of
+  disasters, from knowing the family plan, through community preparedness
+  training and trained volunteer service, to planning, exercises and operations
+  center work, and at the top leading an emergency management program through
+  major events with a master's degree behind it.
+why_it_matters: >
+  Every community faces storms, floods, fires, heat and outages, and the
+  households and towns that prepared do far better. A young person who learns
+  to get ready, follow the plan and help others through a trusted organization
+  becomes the steady person a community needs.
+scope: >
+  The profession and practice of emergency management: personal and household
+  readiness, alerts and warnings, community preparedness (CERT and Teen CERT,
+  Red Cross youth programs, the FEMA Youth Preparedness Council), the Incident
+  Command System and NIMS (FEMA's free IS-100.C, IS-200.C and IS-700.B
+  courses), trained volunteer roles in reception and shelters, planning and
+  exercises (HSEEP), emergency operations center work, hazard mitigation and
+  recovery. Rungs 0 to 30 are household and classroom readiness, drills and
+  training; they are never a real response. Real response roles start at 35
+  and are open only to trained, registered members of an organization, within
+  its minimum-age, training and supervision rules; a learner never
+  self-deploys to a disaster. Household readiness in depth belongs to the
+  Emergency Preparedness skill ladder, and field searching (only with an
+  organized team) to the Search and Rescue Basics skill ladder. Patient care
+  belongs to First Aid and Emergency Medical Services; firefighting, law
+  enforcement, public health and amateur radio are separate ladders. Master
+  level: 100 is a master's degree in emergency management or a closely related
+  field together with leading a program and its operations center through
+  major events. The IAEM Certified Emergency Manager (CEM) asks for years of
+  full-time experience after a bachelor's degree, so it often comes at or
+  after 100; the Associate Emergency Manager (AEM) is mapped at 90.
+icon: emergency-management
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, leadership]
+  feeds: [emergency-preparedness, search-and-rescue-basics, emergency-medical-services]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: IS-100.C, Introduction to the Incident Command System
+    issuer: FEMA Emergency Management Institute
+    rung: 25
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+    note: Free online course. Required at this rung. Also a requirement of the Scouting America Search and Rescue merit badge.
+  - credential: Emergency Preparedness merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/emergency-preparedness
+    note: About this rung (same place as Emergency Medical Services and Nursing). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Search and Rescue merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/search-and-rescue
+    note: Includes ICS-100 and a practice search. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Or the American Heart Association Heartsaver card (same as First Aid and Emergency Medical Services 30).
+  - credential: CERT basic training or Teen CERT completion
+    issuer: Local CERT programs (sponsored by local government or schools, under FEMA's national CERT program)
+    rung: 30
+    note: Hands-on training taught by program instructors under the sponsor's rules on minimum ages. About this rung.
+  - credential: IS-700.B, An Introduction to the National Incident Management System
+    issuer: FEMA Emergency Management Institute
+    rung: 30
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
+    note: Free online course. Required at this rung.
+  - credential: IS-200.C and IS-120.C
+    issuer: FEMA Emergency Management Institute
+    rung: 40
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-200.c&lang=en
+    note: Basic ICS for Initial Response and An Introduction to Exercises. Free online. Required at this rung.
+  - credential: IS-800.D and IS-230.E
+    issuer: FEMA Emergency Management Institute
+    rung: 50
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-800.d&lang=en
+    note: National Response Framework and Fundamentals of Emergency Management. Free online. Required at this rung.
+  - credential: IS-2200 and IS-235.C
+    issuer: FEMA Emergency Management Institute
+    rung: 60
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-2200&lang=en
+    note: Basic EOC Functions and Emergency Planning. Free online. Required at this rung.
+  - credential: Associate Emergency Manager (AEM)
+    issuer: International Association of Emergency Managers
+    rung: 90
+    url: https://www.iaem.org/certification/intro
+    note: One example that meets the rung's certification can-do; graduate study in emergency management also meets it.
+  - credential: Master's degree in emergency management or a closely related field
+    issuer: Colleges and universities
+    rung: 100
+    url: https://umbc.edu/academics/programs/graduate/emergency-disaster-health-systems/emergency-and-disaster-health-systems-masters/
+    note: UMBC's Emergency and Disaster Health Systems master's is one example. Required at this rung.
+  - credential: Certified Emergency Manager (CEM)
+    issuer: International Association of Emergency Managers
+    rung: 100
+    url: https://www.iaem.org/certification/intro
+    note: Asks for a degree, years of full-time emergency management experience, training, contributions to the profession and an exam, so it often comes at or after this rung. Not required.
+sources:
+  - title: AEM and CEM certification
+    publisher: International Association of Emergency Managers
+    url: https://www.iaem.org/certification/intro
+    used_for: defining rungs 90 and 100 (professional certification by knowledge, experience, training, education and contributions)
+  - title: NFPA 1600 standard page
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1600-standard-development/1600
+    used_for: the elements of an emergency management program (rungs 80 and 100); cited, never copied
+  - title: Emergency and Disaster Health Systems master's
+    publisher: University of Maryland, Baltimore County
+    url: https://umbc.edu/academics/programs/graduate/emergency-disaster-health-systems/emergency-and-disaster-health-systems-masters/
+    used_for: defining rung 100 (master's-level preparation in emergency and disaster management)
+  - title: Higher education program
+    publisher: FEMA Emergency Management Institute (now part of the National Disaster and Emergency Management University)
+    url: https://training.fema.gov/hiedu/collegelist/
+    used_for: college study of emergency management (rungs 50 to 100)
+  - title: Independent Study course overviews (IS-100.C, IS-200.C, IS-700.B, IS-120.C, and the linked IS-800.D, IS-230.E, IS-2200, IS-235.C)
+    publisher: FEMA Emergency Management Institute
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-200.c&lang=en
+    used_for: ICS and NIMS at 25 to 40, exercises at 40, the National Response Framework and fundamentals at 50, EOC functions and planning at 60
+  - title: Youth Preparedness Council
+    publisher: FEMA
+    url: https://www.fema.gov/emergency-managers/individuals-communities/youth-preparedness-council
+    used_for: youth preparedness leadership and projects (rung 40)
+  - title: Ready Kids
+    publisher: Ready.gov (FEMA)
+    url: https://www.ready.gov/kids
+    used_for: household plans, kits and alerts for children and families (rungs 0 to 30)
+  - title: Red Cross Youth and Become a volunteer
+    publisher: American Red Cross
+    url: https://www.redcross.org/red-cross-youth.html
+    used_for: youth clubs and volunteer roles (rungs 30 to 50)
+  - title: Search and Rescue merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/search-and-rescue
+    used_for: ICS-100 and a practice search as a youth benchmark (rungs 25 and 30)
+  - title: Emergency Preparedness merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/emergency-preparedness
+    used_for: youth benchmark for household and community preparedness (rungs 20 and 30)
+  - title: CERT Skills competitive event guidelines, 2026 to 2027
+    publisher: HOSA-Future Health Professionals
+    url: https://hosa.org/wp-content/uploads/2026/08/CERT-26-27-FINAL-1.pdf
+    used_for: youth CERT skills practice (rung 30)
+  - title: Calling 911
+    publisher: Nemours KidsHealth
+    url: https://kidshealth.org/en/kids/911.html
+    used_for: when and how to call for help (rungs 0 and 10)
+  - title: First Aid (First Rungs skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/first-aid/
+    used_for: prerequisites at rungs 10, 20 and 30 (builds_on)
+license: CC-BY-4.0
