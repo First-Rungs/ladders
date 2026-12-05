@@ -20,9 +20,12 @@
 
 **Link checks.** Scripted curl to outside hosts is refused in this session (status 000); pages were opened with a fetch tool. Opened: FAA Become a Drone Pilot, FAA Part 107 Waivers, Transport Canada Getting a drone pilot certificate, UK CAA Specific category and Remote pilot qualifications (the CAA GVC URL tried first returned the drones landing page). Linked from opened pages but not opened (unverified): the UAS ACS PDF, PSI scheduling, IACRA, ALC-677 and ALC-451, Part 107 airspace authorizations, FAA LAANC, Transport Canada Advanced Operations. Reused from live or drafted ladders: FAA study guide, Certificated Remote Pilots (Part 107), Operations Over People, AMA online ground school.
 
+**Review update.** The Independent Review opened the CAA's Level 1, 2 and 3 Remote Pilot Certificates and GVC page: the GVC and RPC Level 1 are broadly similar, VLOS only, valid five years, no minimum age, and the GVC is being phased out; RPC Level 2 (BVLOS where no other traffic is expected; adult pilots with logged Specific category hours) is now placed at rung 4; RPC Level 3 and the A2 CofC stay unmapped.
+
 ## Sources opened
 - Federal Aviation Administration, Become a Drone Pilot: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
 - Federal Aviation Administration, Part 107 Waivers: https://www.faa.gov/uas/commercial_operators/part_107_waivers
 - Transport Canada, Getting a drone pilot certificate: https://tc.canada.ca/en/aviation/drone-safety/drone-pilot-licensing/getting-drone-pilot-certificate
 - UK Civil Aviation Authority, Specific category: https://www.caa.co.uk/drones/specific-category/
 - UK Civil Aviation Authority, Remote pilot qualifications: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/
+- UK Civil Aviation Authority, Level 1, 2 and 3 Remote Pilot Certificates and GVC (opened in review): https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/level-1-2-and-3-remote-pilot-certificates-and-gvc/

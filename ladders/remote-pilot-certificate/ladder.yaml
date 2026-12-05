@@ -83,7 +83,7 @@ external_standard:
       - external_level: Part 107 Small UAS Recurrent (ALC-677)
         rung: 3
         url: https://www.faasafety.gov/gslac/ALC/CourseLanding.aspx?cID=677
-        note: online and free, every 24 calendar months, to keep flying as remote pilot in command
+        note: online and free, every 24 calendar months, to keep flying as remote pilot in command; holders of a current Part 61 pilot certificate take ALC-515 instead
       - external_level: Part 107 Small UAS Initial (ALC-451), for Part 61 pilots
         rung: 3
         url: https://www.faasafety.gov/gslac/ALC/CourseLanding.aspx?cID=451
@@ -120,15 +120,25 @@ external_standard:
     publisher: UK Civil Aviation Authority
     url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/
     note: >
-      The CAA names the GVC and Level 1, 2 and 3 Remote Pilot Certificates,
-      assessed by recognised assessment entities, for flights that need an
-      operational authorisation. Entry requirements and validity were not
-      checked, so only the entry level is placed, by its role. The A2
-      Certificate of Competency is an Open category qualification and is not
-      mapped. Placements are First Rungs' own.
+      The CAA names the General VLOS Certificate (GVC) and Level 1, 2 and 3
+      Remote Pilot Certificates (RPC), each assessed by a recognised
+      assessment entity, for flights that need an operational authorisation.
+      The CAA calls the GVC and RPC Level 1 broadly similar and is phasing
+      out the GVC, leaving RPC Level 1 as the entry certificate; both cover
+      visual line of sight flying. RPC Level 2 adds flight beyond visual line
+      of sight where no other air traffic is expected and needs logged
+      Specific category hours and an adult pilot. RPC Level 3 (beyond visual
+      line of sight among other traffic) is above this ladder and is not
+      mapped. The A2 Certificate of Competency is an Open category
+      qualification with a narrower role and is not mapped. Placements are
+      First Rungs' own.
     level_mapping:
-      - external_level: General VLOS Certificate (GVC) or Level 1 Remote Pilot Certificate
+      - external_level: General VLOS Certificate (GVC) or Remote Pilot Certificate Level 1
         rung: 3
+        url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/level-1-2-and-3-remote-pilot-certificates-and-gvc/
+      - external_level: Remote Pilot Certificate Level 2
+        rung: 4
+        url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/level-1-2-and-3-remote-pilot-certificates-and-gvc/
 credential_crosswalk:
   - credential: Remote Pilot Certificate with small UAS rating (Part 107)
     issuer: Federal Aviation Administration
@@ -166,5 +176,9 @@ sources:
   - title: Remote pilot qualifications
     publisher: UK Civil Aviation Authority
     url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/
-    used_for: the names of the UK qualifications (rung 3)
+    used_for: the names of the UK qualifications (rungs 3 and 4)
+  - title: Level 1, 2 and 3 Remote Pilot Certificates and GVC
+    publisher: UK Civil Aviation Authority
+    url: https://www.caa.co.uk/drones/specific-category/remote-pilot-qualifications/level-1-2-and-3-remote-pilot-certificates-and-gvc/
+    used_for: what the GVC and RPC levels allow, their entry requirements and the GVC phase-out (rungs 3 and 4)
 license: CC-BY-4.0

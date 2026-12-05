@@ -32,7 +32,7 @@ ways_to_learn:
 
 ## Summary
 
-A certificated remote pilot who flies the operations that need more than the basic Part 107 rules: flights in controlled airspace with an airspace authorization (through LAANC or FAADroneZone), flights over people within the FAA's operations-over-people categories, night flights under the current night rules, and operations that need a Part 107 waiver, such as flying beyond visual line of sight, flying several aircraft at once, or flying at night without anti-collision lighting. A waiver is granted only when the application shows the FAA how the added risk is controlled. The Transport Canada Level 1 Complex Operations certificate is placed here by its role.
+A certificated remote pilot who flies the operations that need more than the basic Part 107 rules: flights in controlled airspace with an airspace authorization (through LAANC or FAADroneZone), flights over people within the FAA's operations-over-people categories, night flights, which need anti-collision lighting and current training, and operations that need a Part 107 waiver, such as flying beyond visual line of sight, flying several aircraft at once, or flying at night without anti-collision lighting. A waiver is granted only when the application shows the FAA how the added risk is controlled. The Transport Canada Level 1 Complex Operations certificate and the UK CAA's Level 2 Remote Pilot Certificate are placed here by their role.
 
 ## Evidence
 
