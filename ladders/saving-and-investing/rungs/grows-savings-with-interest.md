@@ -18,7 +18,7 @@ can_dos:
     mentor_check: Give them the account terms from two institutions and ask which they would choose and why.
   - id: saving-and-investing-2-hands-2
     facet: hands
-    text: 'Can use a savings account held with a parent or guardian: make deposits on a schedule set in their budget, read the statement, find the interest earned and any fees, and check that every planned deposit happened.'
+    text: 'Can use a savings account held with a parent or guardian: make deposits on a schedule they planned, read the statement, find the interest earned and any fees, and check that every planned deposit happened.'
     mentor_check: Hand them a recent statement and ask them to point out deposits, interest and fees and to match the deposits with their plan.
   - id: saving-and-investing-2-heart-1
     facet: heart
@@ -48,8 +48,8 @@ ways_to_learn:
     url: https://mycreditunion.gov/protect-your-money/share-insurance
     sponsor: false
   - kind: course
-    title: Money Smart for Young People, grades 6 to 8 (FDIC)
-    url: https://www.fdic.gov/resources/consumers/money-smart/teach-money-smart/money-smart-for-young-people/grades-6-8.html
+    title: Money Smart for Young People, grades 9 to 12 (FDIC)
+    url: https://fdic.gov/consumer-resource-center/grades-9-12
     sponsor: false
   - kind: video
     title: Personal finance videos (Khan Academy)
@@ -61,7 +61,7 @@ ways_to_learn:
 The learner keeps savings in an insured account with a parent and watches it grow. They understand compound interest and deposit insurance, compare accounts on their terms, read a statement, and keep depositing on a schedule.
 
 ## What it looks like
-With a parent, the learner lays the terms of a bank account and a credit union account side by side and notices that one charges a monthly fee below a minimum balance. They pick the other. Each month they check the statement against the deposit line in their budget, and they show a younger cousin on a calculator why starting a few years earlier makes such a difference.
+With a parent, the learner lays the terms of a bank account and a credit union account side by side and notices that one charges a monthly fee below a minimum balance. They pick the other. Each month they check the statement against the deposit plan they made, and they show a younger cousin on a calculator why starting a few years earlier makes such a difference.
 
 ## Evidence
 Several months of statements with the deposits, interest and fees marked by the learner, and a calculator comparison they explained (parent-attested).

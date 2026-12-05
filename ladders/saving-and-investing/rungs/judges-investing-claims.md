@@ -10,7 +10,7 @@ can_dos:
     mentor_check: Ask them what happens to each if one company in the fund fails, and why spreading money out changes the risk.
   - id: saving-and-investing-4-head-2
     facet: head
-    text: Can use a calculator to show how a yearly fund fee shrinks a balance over decades, comparing a low-fee fund with a high-fee fund that earn the same before fees.
+    text: Can use a compound interest calculator, with each fund's yearly fee taken off its return, to show how the fee shrinks a balance over decades, comparing a low-fee fund with a high-fee fund that earn the same before fees.
     mentor_check: Sit with them at the calculator and ask them to show both balances and explain where the difference went.
   - id: saving-and-investing-4-hands-1
     facet: hands
@@ -27,12 +27,14 @@ can_dos:
 prerequisites:
   - ladder: saving-and-investing
     rung: weighs-risk-and-return
+  - ladder: budgeting
+    rung: runs-a-monthly-budget
 next:
   - ladder: personal-finance
     rung: 40
 safety:
   - can_do: saving-and-investing-4-heart-1
-    why: A minor cannot open an investment account alone. Any real account, including a custodial account or a retirement account funded from the learner's own earned income, is opened and held by a parent or guardian, who decides on it; this ladder gives no advice on any product.
+    why: A minor cannot open an investment account alone. Any real account, including a custodial account or a retirement account funded from the learner's own earned income, is opened and held by an adult custodian, usually a parent or guardian, who decides on it; this ladder gives no advice on any product.
 credentials: []
 ways_to_learn:
   - kind: website
@@ -58,7 +60,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner judges investing choices instead of following them. They understand diversification and fees, check pitches and posts for the signs of fraud, and test the suggestions of apps, robo-advisors and AI tools against what a sample investor actually needs. Real money waits for a parent or guardian.
+The learner judges investing choices instead of following them. They understand diversification and fees, check pitches and posts for the signs of fraud, and test the suggestions of apps, robo-advisors and AI tools against what a sample investor actually needs. Real money waits for a parent or guardian. Together with the monthly budget from Budgeting (a prerequisite of this rung), finishing here meets Personal Finance rung 30.
 
 ## What it looks like
 A video promises steady high returns if the viewer joins today and tells no one. The learner lists the red flags, finds that the seller is not in the registration database, and shows a parent. Later they ask an AI tool to suggest an investment mix for a sample student saving for college, and they point out that it never asked when the money is needed and did not mention costs.
@@ -77,7 +79,7 @@ Believes a post because it has many followers; thinks a single well-known compan
 - `saving-and-investing-4-heart-1`: Ask them about the last investing tip they saw or heard and what they did with it; ask a parent whether any plan for real money came to them first.
 
 ## Safety
-No physical risk. A minor cannot open an investment account alone: any real account, such as a custodial account, or a retirement account funded from the learner's own earned income (see the IRS page on Roth IRAs), is opened and held by a parent or guardian, who makes the decisions. Mentors teach ideas and judgment, not what to buy; personalized investment advice for pay needs a registration or license. Sample pitches and automated suggestions are for practice; the learner does not reply to, sign up for or send money to any real offer.
+No physical risk. A minor cannot open an investment account alone: any real account, such as a custodial account, or a retirement account such as a Roth IRA, which can only take money up to the learner's own earned pay for the year (see the IRS pages on Roth IRAs and IRA contribution limits), is opened and held by an adult custodian, usually a parent or guardian, who makes the decisions. Mentors teach ideas and judgment, not what to buy; personalized investment advice for pay generally needs a registration or license. Sample pitches and automated suggestions are for practice; the learner does not reply to, sign up for or send money to any real offer.
 
 ## Credentials
 None at this rung.

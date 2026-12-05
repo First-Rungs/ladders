@@ -29,7 +29,7 @@ scope: >
   Investing. The ladder never gives individual investment advice, never names
   a product, fund, company or app to buy or use, never sets a dollar amount or
   return target, and has no real trading. Any real account for a minor is
-  opened and held by a parent or guardian.
+  opened and held by an adult custodian, usually a parent or guardian.
 rungs:
   - slug: saves-in-a-safe-place
     name: Saves in a Safe Place
@@ -47,7 +47,7 @@ contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
-  builds_on: []
+  builds_on: [budgeting]
   feeds: [personal-finance]
 entry_prerequisites: []
 external_standard: null
@@ -104,7 +104,11 @@ sources:
   - title: Roth IRAs
     publisher: Internal Revenue Service
     url: https://www.irs.gov/retirement-plans/roth-iras
-    used_for: a pointer only, in rung 4's Safety section (retirement accounts need earned income and, for a minor, a parent or guardian as custodian); no advice given
+    used_for: a pointer only, in rung 4's Safety section (what a Roth IRA is); no advice given
+  - title: Retirement topics - IRA contribution limits
+    publisher: Internal Revenue Service
+    url: https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits
+    used_for: a pointer only, in rung 4's Safety section (IRA contributions cannot exceed the year's taxable compensation, so a learner needs earned income); no advice given
   - title: 'merit badge: Personal Management'
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/personal-management
