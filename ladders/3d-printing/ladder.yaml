@@ -1,0 +1,53 @@
+id: 3d-printing
+name: 3D Printing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: 3d-fabrication
+summary: Printing useful objects on a desktop filament printer, from understanding how a print is built and its hazards to slicing files well, running and troubleshooting a printer under supervision and printing parts that fit and work.
+why_it_matters: Desktop 3D printers are now in libraries, schools and makerspaces, and printing is often the first way a learner turns a design into something real. Doing it well teaches patience, careful testing and respect for machines, and leads into digital fabrication, product design and engineering.
+scope: 'Desktop material-extrusion (filament) printing: how printers work, finding and licensing models, slicing, materials such as PLA and PETG, running, monitoring and troubleshooting a printer, measuring and fitting parts, and simple post-processing. Resin printers, industrial processes, laser cutting and CNC belong to the Digital Fabrication field ladder; designing in CAD to 3D Modeling.'
+rungs:
+- slug: watch-a-print
+  name: Watch a Print
+- slug: slice-and-prepare
+  name: Slice and Prepare
+- slug: run-the-printer
+  name: Run the Printer
+- slug: parts-that-work
+  name: Parts That Work
+counts_toward:
+- ladder: 3d-fabrication
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - 3d-modeling
+  feeds:
+  - 3d-fabrication
+  - industrial-design
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Approaches to Safe 3D Printing, A Guide for Makerspace Users, Schools, Libraries and Small Businesses
+  publisher: NIOSH, Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/niosh/docs/2024-103/pdfs/2024-103.pdf
+  used_for: 'safety on every rung: ventilation, distance from running printers, hot nozzles and beds, clearing clogs only when cool (cited, never copied)'
+- title: Exploring 4-H 3-D Printing and Design, Spark Activity
+  publisher: University of Illinois Extension 4-H
+  url: https://4h.extension.illinois.edu/media/1748/download?inline=true
+  used_for: how 3D printers work and printing designs that solve everyday problems (rungs 1 and 4)
+- title: Prusa Academy and Material guide
+  publisher: Prusa Research
+  url: https://help.prusa3d.com/article/prusa-academy_326256
+  used_for: the order of practical skills, slicing settings, materials and common print problems (rungs 2 and 3)
+- title: Digital Fabrication rungs 15 to 30
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/3d-fabrication/
+  used_for: calibration and machine rules; the top rung meets every can-do of the field's rung 20
+license: CC-BY-4.0
