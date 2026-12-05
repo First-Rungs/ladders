@@ -42,7 +42,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: program
-    title: Rube Goldberg Machine Contests, live and online team contests to build a machine for a set task (Rube Goldberg Institute; cited as an example program, not an endorsement)
+    title: Rube Goldberg Machine Contests, a live team contest and an online contest to build a working machine for a yearly set task (Rube Goldberg Institute; cited as an example program, not an endorsement)
     url: https://www.rubegoldberg.org/rube-goldberg-contests/
     sponsor: false
   - kind: website

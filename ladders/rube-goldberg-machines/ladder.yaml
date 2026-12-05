@@ -19,8 +19,9 @@ scope: >
   Tabletop and floor chain-reaction machines built from dominoes, marbles,
   cardboard tubes, books, string, cups, toy cars, construction-set parts and
   other household objects, with simple machines, gears and cranks used as
-  steps. The ladder's id keeps its catalog slug; the name Rube Goldberg is a
-  trademark of its owner, so First Rungs calls these chain-reaction machines
+  steps. The ladder's id keeps its catalog slug; Rube Goldberg is a
+  registered trademark of Rube Goldberg Inc., so First Rungs calls these
+  chain-reaction machines
   and cites the Rube Goldberg Machine Contest only as an example program,
   not an endorsement. Simple machines tested on their own belong to Simple
   Machines; gears and chain reactions from construction-set parts to Brick
@@ -69,7 +70,7 @@ sources:
   - title: Rube Goldberg Machine Contests
     publisher: Rube Goldberg Institute
     url: https://www.rubegoldberg.org/rube-goldberg-contests/
-    used_for: the example of a live and an online contest where a team builds a machine to complete a set task, which shapes the top rung (rung 5); cited as an example program, not an endorsement, and never as First Rungs' own name
+    used_for: the example of a live team contest and an online contest where entrants build a working machine to complete a yearly set task, which shapes the top rung (rung 5); cited as an example program, not an endorsement, and never as First Rungs' own name
   - title: Chain Reaction, a Tinkering Studio activity
     publisher: Exploratorium
     url: https://www.exploratorium.edu/tinkering/projects/chain-reaction
