@@ -69,14 +69,14 @@ credential_crosswalk:
     note: About this rung (a researched sales presentation to a judge playing the buyer, backed by an exam). Calibration, the Selling skill ladder lists it as readiness above its top rung, which sits near rung 20 here. Proposal until the issuer or a maintainer confirms.
   - credential: USCA Certified Sales Student designation
     issuer: University Sales Center Alliance member programs (example, Elon University)
-    rung: 60
+    rung: 50
     url: https://www.elon.edu/u/academics/business/chandler-center/?p=1713
-    note: About this rung (several university sales courses plus verified practice such as an internship and a competition); requirements vary by member school. Proposal until a maintainer confirms.
+    note: About this rung (several university sales courses plus verified practice such as an internship and a competition, matching a full sales cycle in an internship or course); it does not show months in a paid sales role, which rung 60 asks for. Requirements vary by member school. Proposal until a maintainer confirms.
   - credential: National Collegiate Sales Competition (competed)
     issuer: Kennesaw State University, Center for Professional Selling
-    rung: 60
+    rung: 50
     url: https://campus.kennesaw.edu/colleges-departments/coles/news/stories/ncsc-turns-20.php
-    note: About this rung (judged role-plays with corporate buyers through a full sales call). Proposal until a maintainer confirms.
+    note: About this rung (judged role-plays with corporate buyers through a full sales call, a step above the high-school role-play at rung 40); it does not show a pipeline carried over months, which rung 60 asks for. Proposal until a maintainer confirms.
   - credential: SMEI Certified Professional Salesperson (SCPS)
     issuer: Sales and Marketing Executives International
     rung: 70
@@ -108,7 +108,7 @@ sources:
   - title: National Collegiate Sales Competition turns 20
     publisher: Kennesaw State University, Coles College of Business
     url: https://campus.kennesaw.edu/colleges-departments/coles/news/stories/ncsc-turns-20.php
-    used_for: rungs 40 and 60 (judged sales role-plays from opening to commitment)
+    used_for: rungs 40 and 50 (judged sales role-plays from opening to commitment)
   - title: What is professional sales and marketing certification?
     publisher: Sales and Marketing Executives International (SMEI)
     url: https://smei.org/about_smei_certification/
@@ -157,6 +157,10 @@ sources:
     publisher: Federal Trade Commission
     url: https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam
     used_for: rung 25 (scams aimed at online sellers); point only
+  - title: Complying with the Telemarketing Sales Rule
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule
+    used_for: rung 50 (the National Do Not Call Registry for sales calls to consumers; most business-to-business calls are exempt); point only
   - title: "CAN-SPAM Act: A Compliance Guide for Business"
     publisher: Federal Trade Commission
     url: https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business
