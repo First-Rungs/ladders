@@ -33,7 +33,7 @@ Reviewed by the Independent Review (did not write the draft). Pull request #184,
 - `docs/dossiers/poetry.md`: Poetry Out Loud description, icon description, web use.
 
 ## Follow-ups
-- `ladders/creative-writing/ladder.yaml` and `ladders/reading/ladder.yaml`: add `poetry` under `related_ladders` (consolidation pass).
+- `ladders/reading/ladder.yaml`: add `poetry` under `related_ladders` (consolidation pass). Creative Writing already lists `poetry` under `feeds`.
 - `brand/ICON-MAP.csv`: add `poetry,poetry`.
 
 ## Ready to merge
