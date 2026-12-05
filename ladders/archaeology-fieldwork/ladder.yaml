@@ -1,0 +1,56 @@
+id: archaeology-fieldwork
+name: Archaeology Fieldwork
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: archaeology
+summary: The hands-on craft of archaeological fieldwork, always under professional supervision, from reading a landscape for sites and mapping with compass and pacing, to excavating, screening and recording in a supervised unit, to plans, profiles, photographs and GPS, to survey and field lab work that makes the learner ready for a field school.
+why_it_matters: A site can be dug only once. Fieldwork done carefully and recorded completely keeps its evidence for everyone; fieldwork done carelessly destroys it. A young person who learns the craft under supervision gains patience, precision and teamwork, and a real start on a career in archaeology.
+scope: 'Site location, sketch mapping, object description, excavation units, datums, trowelling, screening, bags and tags, level forms, plans and profiles, field photography, GPS, site location privacy, survey transects, shovel tests, field lab processing and crew safety, all under a professional archaeologist. The law, ethics, analysis and professional practice of archaeology belong to the Archaeology field ladder. Finishing this ladder counts toward Archaeology rung 40.'
+rungs:
+- slug: reading-the-ground
+  name: Reading the Ground
+- slug: in-the-unit
+  name: In the Unit
+- slug: recording-the-site
+  name: Recording the Site
+- slug: field-ready
+  name: Ready for Field School
+counts_toward:
+- ladder: archaeology
+  rung: 40
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - map-and-compass
+  feeds:
+  - archaeology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Archaeology merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/archaeology/
+  used_for: a supervised dig and recording (rungs 1 and 2)
+- title: Time Team America, Crow Canyon field school
+  publisher: PBS
+  url: https://www.pbs.org/video/time-team-america-crow-canyon-field-school/
+  used_for: what a high school field program looks like (rungs 2 to 4)
+- title: Cultural Resource Management field school
+  publisher: Crow Canyon Archaeological Center
+  url: https://crowcanyon.org/crm-field-school/
+  used_for: survey, recording and lab standards at the next step (rungs 3 and 4)
+- title: Principles of Archaeological Ethics
+  publisher: Society for American Archaeology
+  url: https://saa.org/ethicsPrinciples
+  used_for: records and stewardship (rungs 2 to 4), cited, never copied
+- title: Archaeological Resources Protection Act
+  publisher: National Park Service
+  url: https://www.nps.gov/subjects/archeology/archaeological-resources-protection-act.htm
+  used_for: never digging or collecting without supervision and permits (rung 1)
+license: CC-BY-4.0
