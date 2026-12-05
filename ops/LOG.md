@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sat 5 Dec 2026 — App thread: spec for the two-sided First Rungs app
+- Jordan asked for a free app with a parent side (check can-dos for a child in any field up to rung 30; beyond 30, ask a mentor) and a mentor side (one or two fields of earned mastery), switchable in one app, with the child as the core data object and an open way for other apps to use it.
+- docs/FAMILY-APP.md (product spec, order of work), docs/LEARNER-RECORD.md (parent checks within a rung-30 ceiling, and the learner record: the family's file for one child, verified and merged by any app), schema/parent-check.schema.json, schema/learner-record.schema.json, signed examples (tools/learner-record-example.mjs), tests/learner-record.test.mjs.
+- Mentor Checks v0.1 amended: a `link` return method (the record comes back in a link fragment, so a parent app with no server can conform); section 13 no longer requires `https`; section 14 points to the app. Two rulings and the publishing and store-account items added to ops/FOR-JORDAN.md.
 ## Sat 5 Dec 2026 — Site & Repo: share previews for every page
 - Every page now carries Open Graph and Twitter card tags (summary_large_image), a canonical URL and og:url, and a 1200×630 PNG share image with alt text. The build draws one site image (the lockup: "Climb the first rungs early." with "Explore every field, master one.") and one image per ladder (icon, name, kind, Draft status, one plain line, Explore/Commit/Master zones or named-rung count) with resvg, in Atkinson Hyperlegible Next and token colors. Rung, review and opportunity pages use their ladder's image. Images are about 40 to 65 KB, carry a content hash in their URL so platforms refetch changed images,, under every platform's limit. New test `tests/social.test.mjs`.
 ## Sat 5 Dec 2026 — Coordinator: User Experience Design 1.0.0 merged; its Safety Gate ruled (PR #148)
