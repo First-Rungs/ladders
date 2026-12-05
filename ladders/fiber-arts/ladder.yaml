@@ -1,0 +1,136 @@
+id: fiber-arts
+name: Fiber Arts
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: fiber-arts
+summary: >
+  Fiber arts as an art and craft practice: from first winding, lacing and
+  weaving, to knitting, crochet, embroidery, felting, quilting, spinning and
+  dyeing from written patterns, to a sustained practice and original designs,
+  to a mature body of fiber work at the depth of an MFA in fiber or textiles
+  or a master craftsperson certified by a leading guild.
+why_it_matters: >
+  Fiber work is one of the oldest human crafts and trains patience, careful
+  hands, counting and an eye for color and structure. Machines make most cloth
+  and AI tools now write patterns, so the makers who matter judge and correct
+  that work, command their materials from fiber to finish, and carry living
+  traditions forward with credit.
+scope: >
+  Knitting, crochet, weaving, spinning, felting, embroidery and other
+  needlework, quilting, and dyeing, made as art and craft: technique, materials
+  and fiber science, patterns, charts and drafts, original design, studio and
+  dye safety, exhibiting, selling and teaching, and the ethics of traditions,
+  pattern copyright and AI design tools. Garment sewing, fitting and tailoring
+  belong to Sewing Basics and Tailoring and Sewing; this ladder touches machine
+  sewing only for piecing quilts, under the Sewing Basics machine gate. Basketry
+  is shared with Heritage Crafts; industrial textile engineering and fashion
+  collections belong to their own ladders. Knitting and Crochet, Quilting and
+  Basketry are skill ladders that count toward this one.
+  Beyond 100 (a note, not a rung): years of solo exhibitions and work in museum
+  collections, major fellowships and residencies, published books or design
+  collections used by others, and years of teaching fiber at college level or
+  examining for a master guild program.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Needle Arts or Fiber and Textile Arts exhibit, judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, University of Minnesota Extension)
+    rung: 30
+    url: https://extension.umn.edu/4-h-projects/4-h-needle-arts-project
+    note: About rungs 30 to 40, depending on the project level and the judging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Textile merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/textile
+    note: About this rung (fibers, yarn and fabric making, dyeing and care). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master Hand Knitting program, Level 1
+    issuer: The Knitting Guild Association (TKGA)
+    rung: 50
+    url: https://knitty.com/ISSUEspring05/FEATframing.html
+    note: About this rung for knitting (technical swatches, questions and a report). Source is a magazine account of the program; confirm against TKGA's current requirements. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Instructor, knitting or crochet
+    issuer: Craft Yarn Council
+    rung: 60
+    url: https://www.craftyarncouncil.com/files/CIP/CYC_CIP_Knit_Program.pdf
+    note: About rungs 60 to 70 (teaching beginners from samples). The program's current levels were not confirmed from the issuer's pages. Proposal until the issuer or a maintainer confirms.
+  - credential: Master Hand Knitting program, Level 2
+    issuer: The Knitting Guild Association (TKGA)
+    rung: 70
+    url: https://knitty.com/ISSUEspring05/FEATframing.html
+    note: About this rung for knitting (more swatches, colorwork, seaming, a vest and a sock, book reviews). Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in fibers or textiles (BFA)
+    issuer: Accredited art schools and universities (example, Indiana University, Eskenazi School)
+    rung: 80
+    url: https://eskenazi.indiana.edu/about/areas-programs/fibers/index.html
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: MFA in fiber, textiles or fiber and material studies
+    issuer: Accredited art schools (examples, School of the Art Institute of Chicago; Rhode Island School of Design)
+    rung: 100
+    url: https://saic.edu/fiber-material-studies/graduate/overview
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Master Hand Knitting program, Level 3 (Master Hand Knitter)
+    issuer: The Knitting Guild Association (TKGA)
+    rung: 100
+    url: https://knitty.com/ISSUEspring05/FEATframing.html
+    note: About this rung for knitting depth (advanced swatches, pattern drafting, self-designed garments); rung 100 also asks for a body of original work. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: MFA in Fiber and Material Studies, overview
+    publisher: School of the Art Institute of Chicago
+    url: https://saic.edu/fiber-material-studies/graduate/overview
+    used_for: defining rung 100 (research-based studio practice, textile history and contemporary questions, critique, graduate thesis exhibition)
+  - title: Textiles master's program
+    publisher: Rhode Island School of Design
+    url: https://www.risd.edu/academics/textiles/graduate
+    used_for: defining rungs 90 and 100 (woven, knit and print design, jacquard, industry internship, environmental and social questions, thesis body of work)
+  - title: Fibers area (BA, BFA, MFA)
+    publisher: Indiana University, Eskenazi School of Art, Architecture + Design
+    url: https://eskenazi.indiana.edu/about/areas-programs/fibers/index.html
+    used_for: defining rung 80 (digital jacquard and floor looms, a natural-dye lab, print, stitch and fiber preparation)
+  - title: TKGA's Master Hand Knitting program (three levels)
+    publisher: Knitty
+    url: https://knitty.com/ISSUEspring05/FEATframing.html
+    used_for: placing the three program levels at rungs 50, 70 and 100
+  - title: Certified Knitting Instructors Program notebook
+    publisher: Craft Yarn Council
+    url: https://www.craftyarncouncil.com/files/CIP/CYC_CIP_Knit_Program.pdf
+    used_for: rung 60 (preparing instructors to teach with practice samples; judging student projects)
+  - title: Standard yarn weight system
+    publisher: Craft Yarn Council
+    url: https://craftyarncouncil.com/standards/yarn-weight-system
+    used_for: rung 15 (reading a yarn label's weight number and needle or hook size)
+  - title: Project skill levels
+    publisher: Craft Yarn Council
+    url: https://craftyarncouncil.com/standards/project-levels
+    used_for: rungs 15 to 30 (basic and easy projects at 20; more complex work after)
+  - title: 4-H Fiber and Textile Arts project
+    publisher: University of Wisconsin–Madison Extension, Wisconsin 4-H
+    url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/fiber-and-textile-arts
+    used_for: rungs 5 to 30 (cardboard-loom weaving, knit and purl, crochet chains and increases, felting and embroidery by level)
+  - title: 4-H Needle Arts project
+    publisher: University of Minnesota Extension, Minnesota 4-H
+    url: https://extension.umn.edu/4-h-projects/4-h-needle-arts-project
+    used_for: rungs 15 to 30 (knitting, crochet, embroidery and counted cross stitch; fair exhibits)
+  - title: Textile merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/textile
+    used_for: placing the badge at rung 30 (fibers, yarn and fabric making, dyeing)
+  - title: Natural dyeing safely at home
+    publisher: Spin Off (Long Thread Media)
+    url: https://spinoffmagazine.com/natural-dyeing-safely-at-home/
+    used_for: rung 25 Safety Gate and rung 50 (dedicated dye equipment, labelling and storage away from children and pets, gloves and masks for powders and vats)
+  - title: Basic sewing supplies
+    publisher: Utah State University Extension
+    url: https://extension.usu.edu/sewing/research/basic-sewing-supplies
+    used_for: rung 25 (rotary cutter and mat)
+license: CC-BY-4.0
