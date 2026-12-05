@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 2. [x] `guitar-chords` Guitar Chords and Strumming (skill, authored; Arts; counts toward: guitar (this batch)) — merged [#347](https://github.com/First-Rungs/ladders/pull/347), review: PASS WITH FIXES (Music Performance 0 can-do covered; RSL Debut credential renamed and its extra asks stated; Music Will note softened)
 3. [x] `electric-guitar` Electric Guitar (skill, authored; Arts; counts toward: guitar (this batch); **likely Safety Gate:** volume and hearing) — merged [#369](https://github.com/First-Rungs/ladders/pull/369), review: PASS WITH FIXES (audience-play safety made as strict as DJing; JustinGuitar listings narrowed; example dates removed)
 4. [x] `bass-guitar` Bass Guitar (skill, authored; Arts; counts toward: guitar (this batch)) — merged [#387](https://github.com/First-Rungs/ladders/pull/387), review: PASS WITH FIXES (Guitar 20 reasoning corrected to the parent's scope, fallback 10 named; safety entries moved onto the can-dos they govern; StudyBass labels fixed)
-5. [ ] `ukulele` Ukulele (skill, authored; Arts; counts toward: guitar (this batch))
+5. [x] `ukulele` Ukulele (skill, authored; Arts; counts toward: guitar (this batch)) — merged [#408](https://github.com/First-Rungs/ladders/pull/408), review: PASS WITH FIXES
 6. [ ] `drums-and-percussion` Drums and Percussion (field, reference; Arts; parent of: drum-kit-basics, hand-percussion, marching-band; reference: map Trinity Rock & Pop; Rockschool graded exams side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** hearing protection)
 7. [ ] `drum-kit-basics` Drum Kit Basics (skill, authored; Arts; counts toward: drums-and-percussion (this batch); **likely Safety Gate:** hearing protection)
 8. [ ] `hand-percussion` Hand Drums and Percussion (skill, authored; Arts; counts toward: drums-and-percussion (this batch))
@@ -63,6 +63,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - bass-guitar: confirm Trinity Rock & Pop Bass Grade 1 before promotion (page would not load).
 - magic-tricks: add `magic-tricks` to `feeds` on theater-acting and public-speaking; ICON-MAP row `magic-tricks,magic-tricks` (new icon drawn).
 - magic-tricks: institutions to consider: Society of American Magicians, International Brotherhood of Magicians, The Magic Circle; replace the National Theatre video link if a public magic-specific video source turns up.
+- Ukulele: add `ukulele` to feeds on Guitar and Music Performance; ICON-MAP row `ukulele,guitar`; extend the sibling-instrument house note (bass and ukulele on Guitar); institutions.csv rows for RSL Awards and London College of Music Examinations if missing.
 
 ## Log
 
@@ -74,4 +75,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - hip-hop-dance: PR #370, PASS WITH FIXES, counts toward dance 30; held entry (no new gate, under the Dance gate, with a wording question); about 10 drafting and 12 review web fetches.
 - bass-guitar: PR #387, PASS WITH FIXES, counts toward guitar 20 (by the parent's scope) and music-performance 20; held entry (no new gate, under AP35); about 6 drafting and 6 review web fetches.
 - magic-tricks: PR #382, PASS WITH FIXES, counts toward theater-acting 10 and public-speaking 10; no trick methods published; about 11 drafting and 8 review web fetches.
+- Ukulele 1.0.0 merged (PR #408). Counts toward Guitar 20 (rung-summary placement, as Bass Guitar) and Music Performance 20 (met whole). No Safety Gate.
 
