@@ -1,0 +1,166 @@
+id: osha-10
+name: Workplace Safety Card (OSHA 10)
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: occupational-safety
+summary: >
+  Getting ready for a first job by learning the common hazards of work and a
+  worker's safety rights, from the free young-worker materials of OSHA and
+  NIOSH to the 10-hour and 30-hour cards of OSHA's Outreach Training Program.
+  The levels are OSHA's own courses; First Rungs only places them side by
+  side on three named rungs.
+why_it_matters: >
+  Many first jobs, in building, stores, kitchens, warehouses and shops, carry
+  real hazards, and a new worker has not yet learned to see them. A learner
+  who has taken an Outreach course knows the common hazards, knows a worker's
+  rights and how to speak up, and holds the card some states, cities and
+  employers ask for.
+scope: >
+  Hazard awareness and workers' rights as taught by OSHA's Outreach Training
+  Program: the 10-hour and 30-hour courses for construction, general industry
+  and maritime, and the Disaster Site Worker courses, with the free
+  young-worker materials that prepare for them. OSHA calls the program
+  voluntary, says it does not meet the training requirements of any OSHA
+  standard, and says none of its courses is a certification; the card shows
+  that a class was completed. Cards come only from OSHA-authorized trainers
+  and OSHA-authorized online providers. OSHA sets no requirement to hold a
+  card, but some states, cities, employers and unions do; the body asking for
+  it decides which card counts. First Rungs never restates course content.
+  The card authorizes no hazardous work: the hazard-specific training a job
+  needs comes from the employer under the OSHA standards, and federal
+  youth-labor rules still decide which jobs a minor may do. Judging hazards,
+  running safety programs and safety as a profession belong to the
+  Occupational Safety field ladder; trade safety stays on each trade ladder.
+  Authorization as an Outreach trainer needs years of safety experience and
+  sits beyond 100 on Occupational Safety.
+rungs:
+  - slug: young-worker-safety
+    name: Knows Young Workers' Safety Rights
+  - slug: osha-10-hour-card
+    name: OSHA 10-Hour Card
+  - slug: osha-30-hour-card
+    name: OSHA 30-Hour Card
+counts_toward:
+  - ladder: occupational-safety
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [occupational-safety, carpentry, electrical-trade, plumbing, automotive-technology, electronics]
+entry_prerequisites: []
+external_standard:
+  - name: OSHA Outreach Training Program (10-hour and 30-hour)
+    publisher: U.S. Department of Labor, Occupational Safety and Health Administration (OSHA)
+    url: https://www.osha.gov/training/outreach
+    note: >
+      OSHA aims the 10-hour courses at entry-level workers as awareness of
+      common job hazards and the 30-hour courses at supervisors and workers
+      with some safety responsibility. Classes are taught by OSHA-authorized
+      trainers, in person or through OSHA-authorized online providers, who
+      issue the student cards. OSHA sets no 10-hour course as a prerequisite
+      for a 30-hour course. Placements match the Occupational Safety ladder, which
+      puts the 10-hour card at rung 30 and the 30-hour card at rung 50.
+      Placements are First Rungs' own.
+    level_mapping:
+      - external_level: 10-hour Construction
+        rung: 2
+        url: https://www.osha.gov/training/outreach/construction
+      - external_level: 10-hour General Industry
+        rung: 2
+        url: https://www.osha.gov/training/outreach/general-industry
+      - external_level: 10-hour Maritime
+        rung: 2
+        url: https://www.osha.gov/training/outreach/maritime
+      - external_level: 30-hour Construction
+        rung: 3
+        url: https://www.osha.gov/training/outreach/construction
+      - external_level: 30-hour General Industry
+        rung: 3
+        url: https://www.osha.gov/training/outreach/general-industry
+      - external_level: 30-hour Maritime
+        rung: 3
+        url: https://www.osha.gov/training/outreach/maritime
+  - name: OSHA Outreach Disaster Site Worker courses
+    publisher: U.S. Department of Labor, Occupational Safety and Health Administration (OSHA)
+    url: https://www.osha.gov/training/outreach/disaster-sites
+    note: >
+      Shorter Outreach courses for workers giving skilled support or cleanup
+      after a disaster. OSHA says they do not meet hazardous waste operations
+      (HAZWOPER) training requirements. Both sit at the card rung: they are
+      awareness courses for one kind of work, not training for safety
+      responsibility. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Disaster Site Worker, 7.5-hour
+        rung: 2
+      - external_level: Disaster Site Worker, 15-hour
+        rung: 2
+        note: more depth for the same work; it does not reach the 30-hour rung
+  - name: OSHA Young Workers resources
+    publisher: U.S. Department of Labor, Occupational Safety and Health Administration (OSHA)
+    url: https://www.osha.gov/youngworkers
+    note: >
+      Free pages for young workers, parents and educators on rights, employer
+      responsibilities and common hazards. No course or card; mapped whole to
+      the preparation rung. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Young Workers pages (rights, hazards, real stories)
+        rung: 1
+  - name: "Youth@Work: Talking Safety"
+    publisher: NIOSH (Centers for Disease Control and Prevention)
+    url: https://www.cdc.gov/niosh/talkingsafety/
+    note: >
+      A free classroom curriculum on job hazards and young workers' rights,
+      taught by schools and job programs. No card; completion is evidence.
+      The Occupational Safety ladder places it at rung 25. Placements are
+      First Rungs' own.
+    level_mapping:
+      - external_level: Talking Safety curriculum (completed)
+        rung: 1
+credential_crosswalk: []
+sources:
+  - title: Outreach Training Program
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach
+    used_for: the courses by industry, the Disaster Site Worker lengths, the program as voluntary and not a certification, trainers and online providers issuing cards, records kept by trainers, and that states, cities or other bodies may require the training (rungs 2 and 3)
+  - title: Outreach Training Program overview
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach/overview
+    used_for: the audiences of the 10-hour (entry-level workers) and 30-hour (some safety responsibility) courses; outreach training does not replace the hazard-specific training employers must give (rungs 2 and 3)
+  - title: Outreach Training Program frequently asked questions
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach/faq
+    used_for: no OSHA minimum age, cards that do not expire, card replacement, no 10-hour prerequisite for a 30-hour course, some state laws mandating the training, and the body asking for a card deciding whether it counts
+  - title: OSHA-Authorized Online Outreach Training Providers
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach/training-providers
+    used_for: the listed authorized online providers (OSHA says it cannot validate training from vendors not listed), one with a youth focus (rungs 2 and 3)
+  - title: The Facts About Obtaining an OSHA Card
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/oshacardfacts
+    used_for: checking a trainer or provider against OSHA's lists, no job guaranteed, and separate training for specific hazards (rungs 2 and 3)
+  - title: Young Workers
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/youngworkers
+    used_for: young workers' rights and hazards (rung 1)
+  - title: "Youth@Work: Talking Safety curriculum"
+    publisher: NIOSH (Centers for Disease Control and Prevention)
+    url: https://www.cdc.gov/niosh/talkingsafety/
+    used_for: the classroom preparation (rung 1); reused from the Occupational Safety ladder
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the youth-labor notes in Safety; reused from reviewed live ladders
+  - title: YouthRules!
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: the YouthRules pages named in the rung 1 Safety note; reused from the Occupational Safety ladder
+  - title: Safety merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/safety/
+    used_for: the youth path into this ladder through Occupational Safety; cited, never copied
+license: CC-BY-4.0
