@@ -2,7 +2,7 @@
 
 **Scope.** Game design, prototyping and playtesting, game programming in engines, art and audio for games, production and publishing, for board, card and digital games. Competitive play is the Esports skill ladder; Game Design Basics is the first design steps. Both count toward rungs here.
 
-**The top (rung 100).** Two master's programs anchor master level from both sides of the field: the NYU Game Center's MFA in Game Design (original games, design theory and critique, a body of finished work) and USC's M.S. in Computer Science (Game Development) (engines, graphics, team production of complete games). Rung 100 is a developer who leads original games to a recognized release, judges every part of the work whether made by people or AI, and grows other developers.
+**The top (rung 100).** Two master's programs anchor master level from both sides of the field: the NYU Game Center's MFA in Game Design (original games, design theory and critique, a body of finished work) and USC's M.S. in Computer Science (Game Development) (3D graphics and rendering, game engine development, a two-part advanced game project). Rung 100 is a developer who leads original games to a recognized release, judges every part of the work whether made by people or AI, and grows other developers.
 
 **The middle.** O*NET's Video Game Designers profile shapes the professional rungs 60 to 90. Unity's certification levels give readiness markers: user near 40, associate at 50, professional at 70. Rung 50, the start of the Commit zone, is a portfolio of finished games with a specialty, ready for entry work or university study.
 
@@ -12,7 +12,7 @@
 
 **Automation check.** AI tools now generate code, art, audio and dialogue. Rung 50 asks the learner to judge AI-made work for quality, originality and licence; rung 80 to decide where AI helps in a team pipeline and how its output is checked; rung 100 to judge every part of a game whoever or whatever made it.
 
-**Safety.** Rung 20 playtests with people outside the family happen in group settings with a known adult (the merit badge's youth-protection norm, in First Rungs' words). Rung 40 game jams and publishing bring contact with unknown adults and possible money: organized sites with known adults, public channels only, publishing and money through a parent, following the Software Development rung 50 pattern. Rung 50 adds the refusal of manipulative design. See the Safety Gate under Held for Jordan in the batch file.
+**Safety.** Rung 20 blind tests with people outside the family happen in group settings with a known adult (the merit badge's youth-protection norm, in First Rungs' words). Rung 40 game jams and publishing bring contact with unknown adults and possible money: organized sites with known adults, public channels only, publishing and money through a parent, following the Software Development rung 50 pattern. Rung 30 adds that any game shared online is the parent's choice, with no personal details. Rung 25 asks the learner to leave out rapid flashing (seizure risk). Rung 50 adds the refusal of manipulative design. See the Safety Gate under Held for Jordan in the batch file.
 
 **Icon.** Its own icon, already drawn (`icons/game-development.svg`).
 
