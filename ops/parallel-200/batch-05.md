@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [~] `drawing-and-painting` Drawing and Painting (field, authored; Arts; parent of: sketching, watercolor; youth sources: merit badge: Art; merit badge: Painting; 4-H: Fine Arts) — PR #129
+1. [x] `drawing-and-painting` Drawing and Painting (field, authored; Arts; parent of: sketching, watercolor; youth sources: merit badge: Art; merit badge: Painting; 4-H: Fine Arts) — [PR #129](https://github.com/First-Rungs/ladders/pull/129), review: PASS WITH FIXES
 2. [ ] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art)
 3. [ ] `watercolor` Watercolor (skill, authored; Arts; counts toward: drawing-and-painting (this batch); youth sources: merit badge: Painting)
 4. [ ] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art)
