@@ -1,0 +1,56 @@
+id: poetry
+name: Poetry
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: poetry
+summary: Reading, writing and saying poems, from noticing rhyme and picture words and writing a first list poem to writing in several forms, revising for image and sound, reciting a published poem, and putting together a small collection to share or submit.
+why_it_matters: Poetry trains a young person to notice closely, choose every word and hear how language sounds. Those habits sharpen all writing and speaking, and a poem is one of the few things a person can make whole, by hand, in an afternoon.
+scope: 'Writing and reciting poems: sound, image and comparison, forms from haiku to sonnet, line breaks, revision, recitation of published poems, feedback, a small collection, readings and submissions. Fiction, creative nonfiction and scripts belong to Creative Writing; songwriting belongs to its own ladder; reading poetry as literature belongs to Reading.'
+rungs:
+- slug: play-with-words
+  name: Play with Sound and Picture
+- slug: shapes-of-poems
+  name: The Shapes of Poems
+- slug: craft-and-revision
+  name: Craft and Revision
+- slug: a-small-collection
+  name: A Small Collection
+counts_toward:
+- ladder: creative-writing
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - creative-writing
+  - reading
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Glossary of poetic terms
+  publisher: Academy of American Poets
+  url: https://poets.org/glossary
+  used_for: the craft terms named in rungs 1 and 3 (cited, never copied)
+- title: Poetic forms
+  publisher: Academy of American Poets
+  url: https://poets.org/poetic-forms
+  used_for: the simple and fixed forms in rungs 2 and 4
+- title: Poetry Out Loud
+  publisher: National Endowment for the Arts and state arts agencies
+  url: https://www.poetryoutloud.org/
+  used_for: reciting a published poem so its meaning comes through (rung 3)
+- title: Poetry Foundation
+  publisher: Poetry Foundation
+  url: https://www.poetryfoundation.org/
+  used_for: published poems to read and learn from at every rung
+- title: Scholastic Art & Writing Awards
+  publisher: Alliance for Young Artists & Writers
+  url: https://www.artandwriting.org/
+  used_for: a juried outlet for teen poets (rung 4)
+license: CC-BY-4.0
