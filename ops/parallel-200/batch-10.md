@@ -18,7 +18,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `journalism` Journalism (field, authored; Language & communication; parent of: interviewing; youth sources: merit badge: Journalism) · [#200](https://github.com/First-Rungs/ladders/pull/200), PASS WITH FIXES
 11. [x] `interviewing` Interviewing (skill, authored; Language & communication; counts toward: family-history, journalism (this batch); youth sources: merit badge: Journalism; merit badge: Genealogy) · [#207](https://github.com/First-Rungs/ladders/pull/207), PASS WITH FIXES
 12. [x] `building-a-family-tree` Building a Family Tree (skill, authored; Heritage & history; counts toward: family-history; youth sources: merit badge: Genealogy) · [#216](https://github.com/First-Rungs/ladders/pull/216), PASS WITH FIXES
-13. [ ] `record-research` Record Research (skill, authored; Heritage & history; counts toward: family-history, history; youth sources: merit badge: Genealogy)
+13. [x] `record-research` Record Research (skill, authored; Heritage & history; counts toward: family-history, history; youth sources: merit badge: Genealogy) · [#227](https://github.com/First-Rungs/ladders/pull/227), PASS WITH FIXES
 14. [ ] `archives-and-records` Archives and Records (field, authored; Heritage & history; parent of: photo-and-document-preservation)
 15. [ ] `photo-and-document-preservation` Photo and Document Preservation (skill, authored; Heritage & history; counts toward: family-history, archives-and-records (this batch))
 16. [ ] `museum-curation` Museum Curation and Conservation (field, authored; Heritage & history; youth sources: merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting)
@@ -47,6 +47,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `journalism`: `feeds` back-link on Writing already present; add `journalism` to `feeds` on Broadcasting and Podcasting and Photography if wanted; `photojournalism` is named in feeds but not in the catalog; confirm the SPJ Code of Ethics link (returned an error at review).
 - `interviewing`: add `interviewing` to `feeds` on Family History; the old SPJ Code link https://www.spj.org/ethicscode.asp is dead on Journalism and about seven other ladders, swap for https://www.spj.org/spj-code-of-ethics/ (not yet opened).
 - `building-a-family-tree`: add `building-a-family-tree` to `feeds` on Family History; gramps-project.org could not be opened at review (unverified).
+- `record-research`: `feeds` back-links on Family History and History. Ruling for the consolidation pass: must a skill meet every can-do of the field rung it counts toward? (Research and Citation and Record Research both count toward History 30 without its causes can-do.) Consider a check that each safety entry names an existing can-do.
 
 ## Log
 
@@ -63,3 +64,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - journalism: drafted, Independent Review PASS WITH FIXES (safety notes scoped to 20 and 25, source-meeting rule at 25, breaking-news note at 70, rung 100 to master level, contest name corrected), merged; one Safety Gate held.
 - interviewing: drafted, Independent Review PASS WITH FIXES (safety notes aligned with Journalism 25, 40 and 50, trauma interview safety entry, recording labelled for Family History 30, leading questions added to rung 1 to avoid repeating Oral History, SPJ link replaced), merged; no new gate.
 - building-a-family-tree: drafted, Independent Review PASS WITH FIXES (can-dos added so Family History 40 is met in full: photo labels, indexed record with source, scanning, kinds of records; software hints judged at rung 3), merged; no gate.
+- record-research: drafted, Independent Review PASS WITH FIXES (safety entry pointed at a missing can-do, fixed by splitting rung 3; Family History 50 met in full; History 30 context can-dos added; index-versus-image check sets rung 1 apart from Building a Family Tree), merged; no gate.
