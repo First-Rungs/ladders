@@ -34,7 +34,7 @@ ways_to_learn:
 
 ## Summary
 
-The short wilderness medicine course, taught by NOLS, Wilderness Medical Associates International, SOLO and others, for people who spend time in the backcountry. It is the level the First Aid ladder names at its Wilderness First Aid rung and the credential the Wilderness Skills ladder asks for at rung 60. Courses run about two days, and certificates must be renewed. Each provider sets its own length, entry rules and minimum age.
+The short wilderness medicine course, taught by NOLS, Wilderness Medical Associates International, SOLO and others, for people who spend time in the backcountry. It is the level the First Aid ladder names at its Wilderness First Aid rung, and the certificate the Wilderness Skills ladder asks for at rung 60, as a prerequisite and in its evidence. That certificate is the only part of Wilderness Skills rung 60 this rung meets: the rung's off-trail, winter and stream-crossing travel is learned on the Wilderness Skills ladder, not in a first aid course. Courses run about two days, and certificates must be renewed. Each provider sets its own length, entry rules and minimum age.
 
 ## Evidence
 
@@ -42,4 +42,4 @@ A current certificate from a recognised provider, with its expiry date, beside a
 
 ## Safety
 
-Skills are learned, practised in scenarios and judged only in a certified course by its instructors. In a real emergency the learner calls for help and follows the adult trip leader; care beyond the course belongs to trained rescuers.
+Skills are learned, practised in scenarios and judged only in a certified course by its instructors. In a real emergency the learner calls for help, follows the trip leader and the group's emergency plan, and gives care only up to the level of the certificate they hold; care beyond it belongs to trained rescuers and medical professionals.

@@ -24,7 +24,7 @@ ways_to_learn:
 
 ## Summary
 
-The highest course in this ladder: an emergency medical technician certification with wilderness medicine added, or an EMT who adds the wilderness upgrade. NOLS runs a hybrid course of several weeks. The EMT part leads to a national or state EMT credential, which belongs to the Emergency Medical Services ladder (Licensed EMT, rung 60). WMA lists no course at this level.
+The highest course in this ladder: an emergency medical technician certification with wilderness medicine added, or an EMT who adds the wilderness upgrade. SOLO's full course runs about a month and ends with the National Registry EMT exam. The EMT part leads to a national or state EMT credential, which belongs to the Emergency Medical Services ladder (Licensed EMT, rung 60). WMA lists no course at this level.
 
 ## Evidence
 
@@ -32,4 +32,4 @@ A current EMT certification and the provider's wilderness EMT certificate. Read 
 
 ## Safety
 
-Skills are learned, practised in scenarios and judged only in a certified course by its instructors. In a real emergency the learner calls for help and follows the adult trip leader; care beyond the course belongs to trained rescuers.
+Skills are learned, practised in scenarios and judged only in a certified course by its instructors. In a real emergency the learner calls for help, follows the trip leader and the group's emergency plan, and gives care only up to the level of the certificate they hold; care beyond it belongs to trained rescuers and medical professionals.
