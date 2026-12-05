@@ -22,8 +22,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `mammal-tracking` Mammal Study and Tracking (skill, authored; Sciences & math; counts toward: wilderness-skills, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Mammal Study) — [#302](https://github.com/First-Rungs/ladders/pull/302), review PASS WITH FIXES
 15. [x] `herping` Reptile and Amphibian Study (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Reptile and Amphibian Study; **likely Safety Gate:** venomous species; handling laws; **wording:** catalog display name copies the "Reptile and Amphibian Study" badge title; name the ladder "Reptiles and Amphibians") — [#317](https://github.com/First-Rungs/ladders/pull/317), review PASS WITH FIXES
 16. [x] `lab-safety-and-technique` Lab Safety and Technique (skill, authored; Sciences & math; counts toward: chemistry, biology; youth sources: merit badge: Chemistry; **likely Safety Gate:** lab gate (Chemistry 25 / Biology 35 pattern)) — [#329](https://github.com/First-Rungs/ladders/pull/329), review PASS WITH FIXES
-17. [ ] `microscopy` Microscopy (skill, authored; Sciences & math; counts toward: biology; youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stains and slides; lab gate)
-18. [ ] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship)
+17. [x] `microscopy` Microscopy (skill, authored; Sciences & math; counts toward: biology; youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stains and slides; lab gate) — [#339](https://github.com/First-Rungs/ladders/pull/339), review PASS WITH FIXES
+18. [x] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship) — [#344](https://github.com/First-Rungs/ladders/pull/344), review PASS WITH FIXES
 19. [ ] `chess-play` Chess Play (skill, authored; Sciences & math; counts toward: chess; youth sources: merit badge: Chess)
 20. [ ] `nuclear-science-basics` Nuclear Science Basics (skill, authored; Sciences & math; counts toward: physics; youth sources: merit badge: Nuclear Science; **likely Safety Gate:** no sources at home (Physics pattern))
 
@@ -85,6 +85,10 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `lab-safety-and-technique`: ICON-MAP row `lab-safety-and-technique,lab-safety-and-technique`; add it to `related_ladders.feeds` on chemistry and biology. This answers part of the partial-mapping ruling above: a practice skill can count toward a field rung when that rung is itself mostly practice (the lab gate rungs).
 
+- `microscopy`: ICON-MAP row `microscopy,microscopy`; add it to `related_ladders.feeds` on biology and botany-and-plant-science. counts_toward is empty under the strict rule; if the partial-mapping ruling passes as (b), the note is "Biology 40: head-1 and hands-1".
+
+- `mental-math`: ICON-MAP row `mental-math,mental-math`; add it to `related_ladders.builds_on` or `feeds` on mathematics.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -120,3 +124,7 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `herping`: [#317](https://github.com/First-Rungs/ladders/pull/317), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20 with no handling at any rung; no Safety Gate; 12 web calls
 
 - `lab-safety-and-technique`: [#329](https://github.com/First-Rungs/ladders/pull/329), PASS WITH FIXES; counts toward chemistry 25 and biology 35; rung 5 Safety Gate held (rule with the lab gates); 12 web calls
+
+- `microscopy`: [#339](https://github.com/First-Rungs/ladders/pull/339), PASS WITH FIXES; counts_toward empty (meets only part of Biology 40; see partial-mapping ruling); rungs 4 and 5 sit behind the Lab Safety and Technique gate; 13 web calls
+
+- `mental-math`: [#344](https://github.com/First-Rungs/ladders/pull/344), PASS WITH FIXES; counts toward mathematics 20; no Safety Gate; 12 web calls
