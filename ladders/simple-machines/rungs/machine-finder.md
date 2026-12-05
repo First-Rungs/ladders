@@ -34,12 +34,12 @@ safety: []
 credentials: []
 ways_to_learn:
   - kind: website
-    title: Design Squad Global, engineering challenges and videos (PBS Kids, WGBH)
+    title: Design Squad, engineering challenges and videos (PBS KIDS)
     url: https://pbskids.org/designsquad/
     sponsor: false
   - kind: website
     title: Physics project ideas (Science Buddies)
-    url: https://www.sciencebuddies.org/science-fair-projects/project-ideas/physics
+    url: https://www.sciencebuddies.org/science-fair-projects/science-projects/physics
     sponsor: false
   - kind: program
     title: 4-H STEM programs, including engineering and technology projects (National 4-H Council)

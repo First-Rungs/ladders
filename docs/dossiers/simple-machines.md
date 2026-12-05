@@ -14,7 +14,7 @@
 
 **Icon.** `icon: mechanical-engineering`: this skill is the parent field's natural first step (rung 10).
 
-**Not fetched or blocked.** curl to outside hosts failed in this session, so links were checked with the web fetch tool or reused from live ladders. TeachEngineering's simple machines unit page (two URL forms) and a Science Buddies simple machines page returned client errors and are not cited; the TeachEngineering home page is cited instead, as in the parent. Reused from live ladders without a new fetch: TeachEngineering, PhET Balancing Act, Crash Course Kids, 4-H STEM programs, Design Squad Global (PBS and WGBH), Science Buddies physics project ideas. A link check from a session that allows curl should confirm every URL.
+**Not fetched or blocked.** curl to outside hosts failed in this session, so links were checked with the web fetch tool or reused from live ladders. TeachEngineering's simple machines unit page (two URL forms) and a Science Buddies simple machines page returned client errors and are not cited; the TeachEngineering home page is cited instead, as in the parent. Reused from live ladders without a new fetch: TeachEngineering, PhET Balancing Act, Crash Course Kids, 4-H STEM programs, Design Squad (PBS KIDS), Science Buddies physics project ideas (URL updated in review to its current address). A link check from a session that allows curl should confirm every URL.
 
 ## Sources opened
 - OpenStax, Physics, section 9.3, Simple Machines: https://openstax.org/books/physics/pages/9-3-simple-machines

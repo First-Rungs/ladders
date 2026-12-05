@@ -52,7 +52,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The last three simple machines: the wheel and axle, the pulley and the screw. The learner measures how a movable pulley halves the pull, builds a crank winch and sees the screw as a wrapped ramp.
+The last three simple machines: the wheel and axle, the pulley and the screw. The learner measures how a movable pulley nearly halves the pull (friction and the pulley's own weight take a little back), builds a crank winch and sees the screw as a wrapped ramp.
 
 ## What it looks like
 An adult checks a sturdy bar in a doorframe. The learner hangs a pulley from it, lifts a water bottle with a spring scale through a fixed pulley and then a movable one, and notes the difference. At the table they build a winch from a cardboard tube and a dowel and try a short crank and a long one.
