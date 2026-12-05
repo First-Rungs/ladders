@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Read out a sample watch, a warning and an evacuation order, and ask what the family does for each.
 - id: emergency-preparedness-3-hands-1
   facet: hands
-  text: Can name the ways alerts reach the household, such as emergency alerts on phones, a NOAA weather radio, broadcast radio and television, sirens and local official accounts, and check with an adult that the weather radio works and is set for the area.
+  text: Can name the ways alerts reach the household, such as emergency alerts on phones, a NOAA weather radio, broadcast radio and television, sirens and local official accounts, say why the household uses more than one, and check with an adult that the weather radio works and is set for the area.
   mentor_check: Ask the learner to list the household's alert channels, then watch them run the radio's test with an adult.
 - id: emergency-preparedness-3-hands-2
   facet: hands

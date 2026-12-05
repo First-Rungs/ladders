@@ -49,7 +49,7 @@ ways_to_learn:
   url: https://www.scouting.org/merit-badges/emergency-preparedness
   sponsor: false
 - kind: course
-  title: Preparedness Champion online safety lessons (American Red Cross, free; useful for planning lessons for younger students)
+  title: Preparedness Champion online safety lessons (American Red Cross, grades 3 to 5; useful for planning lessons for younger students)
   url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/teaching-kids-about-emergency-preparedness/prep-champion.html
   sponsor: false
 - kind: website

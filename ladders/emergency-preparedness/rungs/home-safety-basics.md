@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Run a home fire drill from the learner's bedroom and watch the route, the door check and the arrival at the meeting place.
 - id: emergency-preparedness-1-hands-2
   facet: hands
-  text: Can say their full address and a parent's phone number from memory, and act out an emergency call in a role-play without dialling, answering what happened, where and who needs help.
+  text: Can say their full address and a parent's phone number from memory, and act out an emergency call in a role-play without dialling, answering what happened, where and who needs help, and staying on the line until told to hang up.
   mentor_check: Play the dispatcher in a pretend call with the phone switched off; ask the address, the problem and the number.
 - id: emergency-preparedness-1-heart-1
   facet: heart
@@ -36,7 +36,7 @@ ways_to_learn:
   url: https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning
   sponsor: false
 - kind: course
-  title: Preparedness Champion online safety lessons (American Red Cross, free)
+  title: Preparedness Champion online safety lessons (American Red Cross, grades 3 to 5)
   url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/teaching-kids-about-emergency-preparedness/prep-champion.html
   sponsor: false
 - kind: article
