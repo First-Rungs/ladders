@@ -39,6 +39,8 @@ safety:
   why: Cantering is ridden only in lessons with a certified instructor, on a school horse suited to it, in an enclosed arena (Equestrian rung 25).
 - can_do: horseback-riding-4-hands-2
   why: The emergency dismount and one-rein stop are practised only at the walk, on the instructor's word, on a calm school horse, in an enclosed arena with soft footing. They are learned from the instructor, never from this page.
+- can_do: horseback-riding-4-hands-3
+  why: Group lessons beyond the walk are ridden only with a certified instructor in an enclosed arena, on school horses the instructor chooses (Equestrian rung 10 Safety Gate).
 - can_do: horseback-riding-4-heart-1
   why: After any fall in which the head may have struck the ground, the learner stops riding for the day, an adult decides about a medical check and the helmet is replaced.
 credentials:
@@ -84,6 +86,7 @@ Cannot bring the horse back from the canter without help; does not notice the wr
 
 - `horseback-riding-4-hands-1`: Cantering is ridden only in lessons with a certified instructor, on a school horse suited to it, in an enclosed arena (Equestrian rung 25).
 - `horseback-riding-4-hands-2`: The emergency dismount and one-rein stop are practised only at the walk, on the instructor's word, on a calm school horse, in an enclosed arena with soft footing. They are learned from the instructor, never from this page.
+- `horseback-riding-4-hands-3`: Group lessons beyond the walk are ridden only with a certified instructor in an enclosed arena, on school horses the instructor chooses (Equestrian rung 10 Safety Gate).
 - `horseback-riding-4-heart-1`: After any fall in which the head may have struck the ground, the learner stops riding for the day, an adult decides about a medical check and the helmet is replaced.
 
 Every mounted can-do on this ladder follows the Equestrian rung 10 Safety Gate: a certified riding helmet that meets ASTM F1163 with the SEI mark, fitted and fastened, and boots with a heel on every ride (a bicycle or other sports helmet is not a substitute); lessons with a certified riding instructor on a calm school horse the instructor chooses. Riding beyond the walk happens only in lessons with a certified instructor, in an enclosed arena. After any fall in which the head may have struck the ground, the learner stops riding for the day, an adult decides about a medical check and the helmet is replaced. This ladder names what the learner can do; every riding and emergency skill is learned from a certified instructor, never from this page.

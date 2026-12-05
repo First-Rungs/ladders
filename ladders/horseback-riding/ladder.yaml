@@ -69,7 +69,7 @@ credential_crosswalk:
     issuer: Land-grant university Extension (4-H)
     rung: 3
     url: https://4h.unl.edu/horsemanship-advancement
-    note: Many states run horsemanship advancement levels (Nebraska runs Levels I to IV; Pennsylvania 4-H runs a four-level Horsemanship Skills Program). The first level is about this rung; levels vary by state. A proposal until a maintainer confirms it.
+    note: Many states run horsemanship advancement levels (Nebraska runs Levels I to IV; Pennsylvania 4-H runs a four-level Horsemanship Skills Program whose Level 1 rides walk and trot and Level 2 adds the canter or lope). The first level is about this rung; levels vary by state. Testing is through a 4-H horse project, and Nebraska tests on a horse the learner owns, leases or manages, so a learner riding only school horses may not be eligible. A proposal until a maintainer confirms it.
   - credential: USPC D-3 certification (riding)
     issuer: United States Pony Clubs
     rung: 4
@@ -91,7 +91,7 @@ sources:
   - title: Mounting, Dismounting, and Riding Horses Safely
     publisher: Rutgers University, Equine Science Center
     url: https://esc.rutgers.edu/fact_sheet/mounting-dismounting-and-riding-horses-safely/
-    used_for: checking the girth before and after mounting, mounting in an open area, using a mounting block, riding in groups and caring for horse and tack after the ride (rungs 2 to 4); cited, never copied
+    used_for: checking the girth before and after mounting, mounting in an open area away from fences, riding in groups with spacing and a marked kicker, and caring for horse and tack after the ride (rungs 2 to 4); cited, never copied
   - title: 4-H Horse Safety Program Overview
     publisher: Pennsylvania 4-H, Penn State Extension
     url: https://extension.psu.edu/programs/4-h/opportunities/projects/animal-science/horse/project-information/horse-safety-program/4-h-horse-safety-program-overview

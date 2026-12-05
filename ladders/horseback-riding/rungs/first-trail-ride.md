@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch them get ready on the morning of a guided ride.
 - id: horseback-riding-5-hands-2
   facet: hands
-  text: Can ride a guided trail ride at the walk in single file on a school horse that knows the route, keeping the spacing, halting and moving off when called, and riding gentle slopes and shallow crossings as the guide directs.
+  text: Can ride a guided trail ride at the walk in single file on a school horse that knows the route, keeping the spacing, halting and moving off when called, and riding gentle slopes and shallow crossings the guide has chosen, as the guide directs.
   mentor_check: The guide watches the whole ride and reports on spacing, control and listening.
 - id: horseback-riding-5-heart-1
   facet: heart
@@ -34,7 +34,7 @@ safety:
 - can_do: horseback-riding-5-hands-1
   why: The guide leads the ride and decides whether it goes ahead in the weather and footing of the day. Someone at the barn knows the route and return time.
 - can_do: horseback-riding-5-hands-2
-  why: Safety Gate (trail riding, follows the Equestrian rung 10 pattern). Trail rides at this rung are guided rides led by a certified riding instructor or certified trail guide (for example a CHA trail guide certification), with a second staff member or qualified adult at the back of the group, on school horses that know the route, on a known trail, at the walk only, after the learner has met the earlier rungs in the arena. The learner never rides on a trail alone or out ahead of the guide. Faster gaits on the trail wait for Equestrian rung 40, with a qualified adult present.
+  why: Safety Gate (trail riding, follows the Equestrian rung 10 pattern). Trail rides at this rung are guided rides led by a certified riding instructor or certified trail guide (for example a CHA trail guide certification; an entry-level guide works under the program's certified instructor trail guide or riding director), with a second staff member or qualified adult (an experienced adult rider the guide approves) at the back of the group, on school horses that know the route, on a known trail, at the walk only, after the learner has met the earlier rungs in the arena. The learner never rides on a trail alone or out ahead of the guide. Faster gaits on the trail wait for Equestrian rung 40, with a qualified adult present.
 credentials: []
 ways_to_learn:
 - kind: article
@@ -61,7 +61,7 @@ The learner rides a guided trail ride at the walk, in company, on a school horse
 
 ## What it looks like
 
-On a guided ride from the riding school, the learner tacks up and has the tack checked, fills a water bottle and hears the guide tell the barn the route and return time. On the trail they ride in single file a horse's length behind the horse ahead, halt when the guide calls a cyclist ahead, walk down a gentle slope and through a shallow creek as directed, and tell the guide when the horse starts to lag.
+On a guided ride from the riding school, the learner tacks up and has the tack checked, fills a water bottle and hears the guide tell the barn the route and return time. On the trail they ride in single file a horse's length behind the horse ahead, halt when the guide calls a cyclist ahead, walk down a gentle slope and through a shallow creek at the crossing the guide has chosen, and tell the guide when the horse starts to lag.
 
 ## Evidence
 
@@ -74,6 +74,6 @@ Lets the horse close up on the horse ahead; passes without calling; stops to let
 ## Safety
 
 - `horseback-riding-5-hands-1`: The guide leads the ride and decides whether it goes ahead in the weather and footing of the day. Someone at the barn knows the route and return time.
-- `horseback-riding-5-hands-2`: Safety Gate (trail riding, follows the Equestrian rung 10 pattern). Trail rides at this rung are guided rides led by a certified riding instructor or certified trail guide (for example a CHA trail guide certification), with a second staff member or qualified adult at the back of the group, on school horses that know the route, on a known trail, at the walk only, after the learner has met the earlier rungs in the arena. The learner never rides on a trail alone or out ahead of the guide. Faster gaits on the trail wait for Equestrian rung 40, with a qualified adult present.
+- `horseback-riding-5-hands-2`: Safety Gate (trail riding, follows the Equestrian rung 10 pattern). Trail rides at this rung are guided rides led by a certified riding instructor or certified trail guide (for example a CHA trail guide certification; an entry-level guide works under the program's certified instructor trail guide or riding director), with a second staff member or qualified adult (an experienced adult rider the guide approves) at the back of the group, on school horses that know the route, on a known trail, at the walk only, after the learner has met the earlier rungs in the arena. The learner never rides on a trail alone or out ahead of the guide. Faster gaits on the trail wait for Equestrian rung 40, with a qualified adult present.
 
 Every mounted can-do on this ladder follows the Equestrian rung 10 Safety Gate: a certified riding helmet that meets ASTM F1163 with the SEI mark, fitted and fastened, and boots with a heel on every ride (a bicycle or other sports helmet is not a substitute); lessons with a certified riding instructor on a calm school horse the instructor chooses. Riding beyond the walk happens only in lessons with a certified instructor, in an enclosed arena. After any fall in which the head may have struck the ground, the learner stops riding for the day, an adult decides about a medical check and the helmet is replaced. This ladder names what the learner can do; every riding and emergency skill is learned from a certified instructor, never from this page.
