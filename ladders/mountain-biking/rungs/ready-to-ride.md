@@ -18,8 +18,8 @@ can_dos:
   mentor_check: Watch them put on the helmet and gear, then check the fit with your own hands.
 - id: mountain-biking-1-hands-2
   facet: hands
-  text: Can ride across grass or a smooth, wide dirt path in the ready position (standing, pedals level, knees and elbows bent, eyes ahead) and stop on a chosen line using both brakes without skidding.
-  mentor_check: Mark a stop line on grass or a dirt path and watch several stops from a steady roll.
+  text: Can ride across grass or a smooth, wide dirt path in the ready position (standing, pedals level, knees and elbows bent, eyes ahead) and stop on a chosen line using both brakes without skidding, including a quick stop when an adult calls "stop".
+  mentor_check: Mark a stop line on grass or a dirt path and watch several stops from a steady roll; once, call "stop" without warning.
 - id: mountain-biking-1-heart-1
   facet: heart
   text: Can stay with the riding group, stopping at each agreed place and waiting for the adult before going on.
@@ -76,7 +76,7 @@ Rides sitting down over every bump; grabs only the front brake; wears the helmet
 - `mountain-biking-1-head-1`: Point to each part on their bike and ask what it does.
 - `mountain-biking-1-head-2`: Hand them a bike with a soft tire or a loose wheel and see whether the check finds it.
 - `mountain-biking-1-hands-1`: Watch them put on the helmet and gear, then check the fit with your own hands.
-- `mountain-biking-1-hands-2`: Mark a stop line on grass or a dirt path and watch several stops from a steady roll.
+- `mountain-biking-1-hands-2`: Mark a stop line on grass or a dirt path and watch several stops from a steady roll; once, call "stop" without warning.
 - `mountain-biking-1-heart-1`: Agree on stopping places for a ride; note whether they wait at each one.
 
 ## Safety

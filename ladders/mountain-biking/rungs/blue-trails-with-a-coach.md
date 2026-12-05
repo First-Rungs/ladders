@@ -26,8 +26,8 @@ can_dos:
   mentor_check: Ride the section behind them and note where they look and the lines they choose.
 - id: mountain-biking-3-heart-1
   facet: heart
-  text: Can tell the coach honestly when they are tired, scared or hurt, and take a pause before trying a feature again after a fall.
-  mentor_check: Ask the coach how the learner speaks up and what they do after a fall.
+  text: Can tell the coach honestly when they are tired, scared or hurt, take a pause before trying a feature again after a fall, and keep working on a skill that keeps going wrong, asking for help instead of quitting.
+  mentor_check: Ask the coach how the learner speaks up, what they do after a fall and what they do after the third miss at a skill.
 prerequisites:
 - ladder: mountain-biking
   rung: green-trails
@@ -82,7 +82,7 @@ Brakes hard in the middle of corners and slides wide; stiff arms on descents; tr
 - `mountain-biking-3-hands-1`: Watch them ride the same corner several times from a few bike lengths behind.
 - `mountain-biking-3-hands-2`: Set up a small log and a curb-height roll-down; watch several tries at each.
 - `mountain-biking-3-hands-3`: Ride the section behind them and note where they look and the lines they choose.
-- `mountain-biking-3-heart-1`: Ask the coach how the learner speaks up and what they do after a fall.
+- `mountain-biking-3-heart-1`: Ask the coach how the learner speaks up, what they do after a fall and what they do after the third miss at a skill.
 
 ## Safety
 

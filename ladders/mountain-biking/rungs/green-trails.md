@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Show them a trail map and ask which trails they may ride today and why.
 - id: mountain-biking-2-head-2
   facet: head
-  text: Can explain who gives way on a shared trail (riders yield to walkers and horses, and the downhill rider usually yields to the one climbing), how to pass with a friendly call, and why riders stay on open trails and never cut corners.
+  text: Can explain who gives way on a shared trail (riders yield to walkers and horses, and the downhill rider usually yields to the one climbing), why riders keep to the right and how to pass with a friendly call, and why riders stay on open trails and never cut corners.
   mentor_check: Ask what they do when they meet a walker, a horse and a climbing rider on narrow trail.
 - id: mountain-biking-2-hands-1
   facet: hands
