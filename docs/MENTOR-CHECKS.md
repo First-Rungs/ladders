@@ -42,7 +42,7 @@ A parent in one app can also be a mentor for another family's child. In that rol
 2. **Parent shares.** The parent sends the request to the mentor themselves, by link or QR code, through whatever channel they already use with that adult. The protocol has no delivery service. A link MUST carry the whole request in its fragment (`#r=` followed by the base64url of the request's UTF-8 JSON), and a QR code carries that same link. Browsers never send the fragment to a web server, so it does not reach server logs or the link previews that chat apps fetch, and the mentor app can open it with no signal. A page that reads the fragment MUST NOT load third-party scripts (analytics often record the full address, fragment included) and SHOULD clear the fragment from the address bar once read. (Hosting the request at a short URL on the parent app's server is not part of v0.1.)
 3. **Mentor opens it.** The mentor's app verifies the request's signature and expiry (the signature shows the request was not changed after signing; it does not prove which app or parent sent it, because the key travels in the request. The mentor trusts it because it came from a parent they know), then fetches each can-do's text, facet and mentor-check line, and any Safety Gate on its rung, from the public feed by ladder ID. It SHOULD warn if the feed's `content_hash` differs from the request's, and MUST show the wording of the version in the request when it has it cached.
 4. **The mentor checks.** For each can-do, the mentor marks **yes** or **not yet**, with an optional short note (280 characters at most). For a gated can-do, the mentor MUST affirm the gate first (section 8). The mentor app SHOULD remind the mentor that notes go to the parent, and ask them to leave out the child's name, school and any place.
-5. **Mentor's app returns a signed check record.** It POSTs the record (as JSON) to the request's `return.url` when online, or shows it as a QR code (or saves a file) holding the record's JSON for the parent's app to scan or import when offline. One QR code holds under 3 KB, so a record with many notes may not fit; the mentor app then offers a file or waits for a signal.
+5. **Mentor's app returns a signed check record.** It POSTs the record (as JSON) to the request's `return.url` when online, or shows it as a QR code (or saves a file) holding the record's JSON for the parent's app to scan or import when offline. When the request offers `link`, the mentor app can also give the record back as a link the mentor sends to the parent through the channel the request came by: the request's `return.link` followed by `#k=` and the record's JSON (UTF-8) compressed with raw DEFLATE and encoded as base64url without padding, as a Climb Card link is (section 12). As with requests, the fragment never reaches a server. One QR code holds under 3 KB, so a record with many notes may not fit; the mentor app then offers a file or waits for a signal.
 6. **Parent confirms and stores.** The parent's app verifies the record (section 6), shows it to the parent, and stores it only after the parent confirms. The child sees the result through the parent's app.
 
 A mentor app MUST NOT keep requests or records after handing a record back, except an unsent record waiting for the parent to scan it, which it MUST delete once delivered or after the request expires.
@@ -68,7 +68,7 @@ The examples are really signed with throwaway keys by `tools/mentor-check-exampl
 | `can_do_ids` | 1 to 30 can-do IDs, all on that ladder |
 | `kid_nickname` | 1 to 24 characters, chosen by the parent for this request |
 | `created_at`, `expires_at` | Requests are open 14 days by default (`expires_at` 14 days after `created_at`). The parent can extend a request to at most 30 days after its creation: the parent app re-signs it with the same `request_id` and `created_at` and a later `expires_at`, and the parent shares the new link. Only one record per `request_id` is accepted, whichever version it answers. |
-| `return` | `methods` (`https`, `qr`, `file`) and, when `https` is offered, a single-use `url` with no query string or fragment, and nothing about the child in its path |
+| `return` | `methods` (`https`, `qr`, `file`, `link`); when `https` is offered, a single-use `url` with no query string or fragment, and nothing about the child in its path; when `link` is offered, `link`: the parent app's page that opens returned records, with no query string or fragment (added 5 Dec 2026 for the First Rungs app, [FAMILY-APP.md](FAMILY-APP.md)) |
 | `proof` | `alg` (`Ed25519`), `created`, `signature` |
 
 ### Check record
@@ -262,14 +262,14 @@ Recommended by the coordinator and adopted on 4 Dec 2026, pending the maintainer
 | Level | Who | Must |
 |---|---|---|
 | **Reader** | Any app | Read, verify and display records (sections 5–8), including Safety Gate checks; never alter a signed record. |
-| **Parent app** | Adopter apps | Reader, plus issue requests, receive records by at least `https` and one offline method, and meet sections 8–11. |
+| **Parent app** | Adopter apps | Reader, plus issue requests, receive records by at least one offline method (`qr` or `file`) and SHOULD offer `https` or `link` for mentors who are not in the room, and meet sections 8–11. (Until 5 Dec 2026 this required `https`; relaxed so a parent app with no server, such as the First Rungs app, can conform.) |
 | **Mentor app** | Reference app, or a parent app in mentor mode | Open requests, read the feed, enforce Safety Gate affirmation, sign and return records by every method the request offers that the device supports, and meet section 10. |
 
 Self-declared for now. Once the validator exists, a conforming app SHOULD pass it.
 
 ## 14. What First Rungs will ship later
 
-- **A reference mentor app:** an offline-capable web app first (decided), free, open source, deliberately simple, no account, no ads, no tracking; works offline after it has the ladder cached. Native apps may follow.
+- **The First Rungs app** (replaces the reference mentor app, decided 5 Dec 2026): one free, open-source app with a parent side and a mentor side, an offline-capable web app first, no account, no ads, no tracking. Native apps may follow. Spec: [FAMILY-APP.md](FAMILY-APP.md); the learner record and parent checks it adds: [LEARNER-RECORD.md](LEARNER-RECORD.md).
 - **A validator in `tools/`:** checks requests and records against the schemas, verifies signatures, and checks can-do IDs, gates and versions against the feed.
 - **Test vectors:** more signed examples, including gated can-dos and a major-version migration.
 

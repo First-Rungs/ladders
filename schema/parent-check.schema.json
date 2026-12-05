@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://firstrungs.org/schema/parent-check.schema.json",
+  "title": "First Rungs parent check (Draft v0.1, open for comment)",
+  "description": "A parent or caregiver's signed yes or not yet for can-dos at or below the parent ceiling (rung 30). Signed by the family app's key. See docs/LEARNER-RECORD.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol", "type", "check_id", "learner_id", "nickname", "issuer_app", "ladder", "results", "evidence_level", "created_at", "proof"],
+  "properties": {
+    "protocol": { "const": "first-rungs-parent-check/0.1" },
+    "type": { "const": "parent-check" },
+    "check_id": { "type": "string", "format": "uuid" },
+    "learner_id": { "type": "string", "format": "uuid", "description": "The learner record's learner_id. Random; never derived from anything about the child." },
+    "nickname": { "type": "string", "minLength": 1, "maxLength": 24, "description": "The nickname the parent chose, exactly as in the learner record." },
+    "issuer_app": { "$ref": "mentor-check-request.schema.json#/properties/issuer_app" },
+    "ladder": { "$ref": "mentor-check-request.schema.json#/$defs/ladderRef" },
+    "results": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["can_do_id", "result", "checked_at"],
+        "properties": {
+          "can_do_id": { "$ref": "mentor-check-request.schema.json#/$defs/canDoId" },
+          "result": { "enum": ["yes", "not-yet"] },
+          "checked_at": { "type": "string", "format": "date-time" },
+          "safety_gate": { "$ref": "mentor-check-record.schema.json#/properties/results/items/properties/safety_gate" }
+        }
+      }
+    },
+    "evidence_level": { "const": "parent-attested" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "proof": { "$ref": "mentor-check-request.schema.json#/$defs/proof" }
+  }
+}
