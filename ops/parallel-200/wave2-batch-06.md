@@ -29,7 +29,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `beat-making` Beat Making (skill, authored; Arts; counts toward: music-composition, audio-production) — merged [#335](https://github.com/First-Rungs/ladders/pull/335), review: PASS WITH FIXES (can-dos tightened so audio-production 0-20 and music-composition 0-10 are met whole; copyright wording aligned with Circular 56A)
 18. [x] `djing` DJing (skill, authored; Arts; counts toward: audio-production; **likely Safety Gate:** hearing; venues with adults) — merged [#350](https://github.com/First-Rungs/ladders/pull/350), review: PASS WITH FIXES (record pools removed; streaming and public-play claims narrowed to sources; online sharing aligned with WAVE-2; paid bookings rule added)
 19. [x] `hip-hop-dance` Hip-Hop Dance (skill, authored; Arts; counts toward: dance) — merged [#370](https://github.com/First-Rungs/ladders/pull/370), review: PASS WITH FIXES (creator and origin claims cut back to what Smithsonian, Library of Congress and other sources support; sources added)
-20. [ ] `magic-tricks` Magic Tricks (skill, authored; Arts; counts toward: theater-acting)
+20. [x] `magic-tricks` Magic Tricks (skill, authored; Arts; counts toward: theater-acting) — merged [#382](https://github.com/First-Rungs/ladders/pull/382), review: PASS WITH FIXES (two method hints removed; five can-dos tightened so Theater Acting 0-10 and Public Speaking 0-10 are met whole; dead S.A.M. youth link removed)
 
 ## Held for Jordan
 
@@ -61,6 +61,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - bass-guitar: add `bass-guitar` to `feeds` on guitar and music-performance; ICON-MAP row `bass-guitar,guitar`.
 - bass-guitar: extend the one-route house note (from guitar-chords): sibling instruments a reference ladder names in its scope but does not map (bass and ukulele on Guitar) count by the rung summary, as a level placement, not exam readiness. Guitar might later map the Trinity and RSL bass syllabi side by side.
 - bass-guitar: confirm Trinity Rock & Pop Bass Grade 1 before promotion (page would not load).
+- magic-tricks: add `magic-tricks` to `feeds` on theater-acting and public-speaking; ICON-MAP row `magic-tricks,magic-tricks` (new icon drawn).
+- magic-tricks: institutions to consider: Society of American Magicians, International Brotherhood of Magicians, The Magic Circle; replace the National Theatre video link if a public magic-specific video source turns up.
 
 ## Log
 
@@ -71,4 +73,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - electric-guitar: PR #369, PASS WITH FIXES, counts toward guitar 20 (Trinity Rock & Pop route); held entry (no new gate, under AP35); about 6 drafting and 5 review web fetches.
 - hip-hop-dance: PR #370, PASS WITH FIXES, counts toward dance 30; held entry (no new gate, under the Dance gate, with a wording question); about 10 drafting and 12 review web fetches.
 - bass-guitar: PR #387, PASS WITH FIXES, counts toward guitar 20 (by the parent's scope) and music-performance 20; held entry (no new gate, under AP35); about 6 drafting and 6 review web fetches.
+- magic-tricks: PR #382, PASS WITH FIXES, counts toward theater-acting 10 and public-speaking 10; no trick methods published; about 11 drafting and 8 review web fetches.
 
