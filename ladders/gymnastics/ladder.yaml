@@ -84,19 +84,21 @@ external_standard:
         rung: 70
       - external_level: Level 10
         rung: 80
-        note: the top of the Development Program; the usual level of gymnasts recruited to college teams (First Rungs' reading, unverified against an NCAA source)
+        note: the top of the Development Program; many college gymnasts come from Level 10 (First Rungs' reading, unverified against a USA Gymnastics or NCAA source)
   - name: USA Gymnastics Women's Xcel program
     publisher: USA Gymnastics
     url: https://usagym.org/women/xcel/
     note: >
       An alternative competitive program that USA Gymnastics describes as
-      giving coaches and gymnasts more flexibility. Its six divisions are
-      named on USA Gymnastics' pages (Bronze, Silver, Gold, Platinum,
-      Diamond and Sapphire), but no page opened for this draft lists them
-      as one ranked order; the order below is the one clubs commonly use
-      and is unverified against USA Gymnastics' own text. USA Gymnastics
-      states no equivalence between Xcel divisions and Development Program
-      levels; every placement here is First Rungs' proposal.
+      giving coaches and gymnasts more flexibility. The order of its six
+      divisions is confirmed on USA Gymnastics' own pages: the Xcel program
+      rules list Bronze, Silver, Gold, Platinum and Diamond with rising
+      minimum ages and with Gold and Platinum scores as the entry to
+      Platinum and Diamond, and USA Gymnastics' announcement of Sapphire
+      calls it a division for athletes who want to advance beyond Diamond.
+      USA Gymnastics states no equivalence between Xcel divisions and
+      Development Program levels; every placement here is First Rungs'
+      proposal.
     level_mapping:
       - external_level: Xcel Bronze
         rung: 15
@@ -110,7 +112,7 @@ external_standard:
         rung: 50
       - external_level: Xcel Sapphire
         rung: 60
-        note: the top Xcel division (order unverified; First Rungs' placement)
+        note: the top Xcel division, added beyond Diamond (First Rungs' placement)
   - name: USA Gymnastics Men's Development Program
     publisher: USA Gymnastics
     url: https://usagym.org/?p=94963
@@ -244,4 +246,12 @@ sources:
     publisher: USA Gymnastics
     url: https://static.usagym.org/PDFs/T&T/Rules/Rules%20and%20Policies/i_overview.pdf
     used_for: USA Gymnastics' five disciplines, and that a competitive coach must accompany athletes in training and competition (safety notes); its levels were not listed and are left to the Tumbling and Trampoline ladders
+  - title: Xcel program rules and policies
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/Women/Rules/Rules%20and%20Policies/2022/06_xcelprogram.pdf
+    used_for: the order of the Xcel divisions Bronze to Diamond (rising minimum ages and score entry to Platinum and Diamond); opened by the Independent Review
+  - title: USA Gymnastics announces addition of Sapphire division to the women's Xcel program
+    publisher: USA Gymnastics
+    url: https://usagym.org/update/usa-gymnastics-announces-addition-of-sapphire-division-to-the-womens-artistic-gymnastics-xcel-program-unleashing-new-growth-opportunities-for-athletes-clubs-and-coaches/
+    used_for: Sapphire as the division beyond Diamond; opened by the Independent Review
 license: CC-BY-4.0
