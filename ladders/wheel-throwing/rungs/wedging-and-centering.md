@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Cut a poorly wedged lump in half and ask what the holes mean and what they would do in the kiln.
 - id: wheel-throwing-1-head-2
   facet: head
-  text: Can explain why the wheel area is cleaned wet and never swept, brushed or dry-sanded (dry clay dust carries crystalline silica that harms the lungs over years), and why hair, sleeves, cords and the pedal are kept as they are.
+  text: Can explain why the wheel area is cleaned wet and never swept, brushed or dry-sanded (dry clay dust carries crystalline silica that harms the lungs over years), why dry scraps go into water and studio clothes are washed apart from other laundry, and why hair, sleeves, cords and the pedal are kept as they are.
   mentor_check: Ask why the studio never sweeps under the wheels, and what goes wrong if a sleeve or the pedal cord is loose or wet.
 - id: wheel-throwing-1-hands-1
   facet: hands
@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Ask them to wedge a ball, then wire it in half and look at the cut faces together.
 - id: wheel-throwing-1-hands-2
   facet: hands
-  text: Can set up a wheel safely (hair tied back, sleeves close-fitting or pushed up, nothing dangling, splash pan in place, cord and pedal dry and out of the water) and center a ball of clay that fits in two cupped hands so it spins without wobble, arms braced, with a mentor watching.
+  text: Can set up a wheel safely (hair tied back, sleeves close-fitting or pushed up, nothing dangling, splash pan in place, cord and pedal dry and out of the water), run it at a speed they control, stopping it before reaching in to clean, and center a ball of clay that fits in two cupped hands so it spins without wobble, arms braced, with a mentor watching.
   mentor_check: Watch several wheel sessions on different days, then rest a still finger lightly against the spinning clay to feel for wobble.
 - id: wheel-throwing-1-hands-3
   facet: hands
@@ -65,6 +65,8 @@ ways_to_learn:
 
 ## Summary
 The first rung on the wheel and a Safety Gate. The learner wedges clay free of air, sets up the wheel safely, centers a small ball, opens a flat floor and cleans up wet. It is the wheel and dust part of the Ceramics and Pottery rung 25 gate.
+
+The rung has no prerequisite, so a learner may start on the wheel. Many youth programs bring a learner to the wheel only after some hand-building (Ceramics and Pottery rungs 5 to 20), and some time with clay first helps. Either way, the adult in charge of the wheels decides when the learner is ready, and the learner throws only with a mentor or qualified adult beside them until this rung is signed. This rung clears only the wheel and dust parts of the Ceramics and Pottery rung 25 gate; glaze labels and kiln loading are cleared on the field ladder.
 
 ## What it looks like
 At the community studio the learner ties back their hair, pushes up their sleeves and checks that the pedal cord runs away from the water bucket. They wedge three balls of clay and wire one in half to check for holes. With their left elbow braced on their thigh they cone the clay up and down until it runs smooth under their hand, then open it and test the floor with a needle tool. At the end they sponge the splash pan, mop under the wheel and tip the slurry into the reclaim bucket.

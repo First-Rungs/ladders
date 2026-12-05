@@ -7,3 +7,4 @@
 - Safety: rung 1 is the wheel and dust part of the Ceramics and Pottery rung 25 Safety Gate (Culinary Arts 15 pattern); clearing either clears the wheel part of both. No new gate. A qualified adult loads and fires every kiln, and only ready-made, lead-free glazes an adult has chosen are used.
 - Automation check: rung 4 asks the learner to judge a design, including an AI-made picture, for parts that cannot be thrown or would crack.
 - New icon (icons/wheel-throwing.svg, a pot on a wheel head with a green spin arrow).
+- Independent Review fixes: rung 4's set is four handled mugs or cups (so it meets Ceramics and Pottery 30's handles or lids); rung 1's dust and wheel can-dos now match Ceramics and Pottery 25 in full (scraps in water, studio clothes washed apart, wheel speed controlled and stopped before reaching in); rung 1 and the scope carry an entry note; the met-on-the-way list on rung 4 marks partial matches.
