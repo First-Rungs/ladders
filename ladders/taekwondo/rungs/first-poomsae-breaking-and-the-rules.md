@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "See the grading certificates or the instructor's record."
   - id: taekwondo-4-hands-3
     facet: hands
-    text: "Can perform the break the school's grading asks for, under the instructor (for example a front or side kick through a rebreakable training board the instructor holds), setting distance and stance and checking with the holder first, or, where the school does not use breaking, the same kick with full power and control on a pad the instructor holds."
+    text: "Can perform the break the school's grading asks for, under the instructor (for example a front or side kick through a rebreakable training board the instructor holds), setting distance and stance and checking with the holder first, or, where the school does not use breaking or the learner or a parent chooses not to break, the same kick with full power and control on a pad the instructor holds."
     mentor_check: "Watch the break or the pad kick at a grading or in class."
   - id: taekwondo-4-heart-1
     facet: heart
@@ -36,7 +36,7 @@ next:
     rung: controlled-kyorugi
 safety:
   - can_do: taekwondo-4-hands-3
-    why: "Breaking happens only in class or at a grading, under the instructor, who chooses the board (a rebreakable training board or a thin board made for breaking), the technique and the number of boards, and holds the board or chooses a trained adult to hold it. The learner never breaks anything at home or with friends, and never breaks bricks, tiles, concrete or stacks of boards. A learner with pain in the hand or foot after a break stops, and a parent or caregiver has it checked by a doctor."
+    why: "Breaking happens only in class or at a grading, under the instructor, after the learner has shown the same technique with control on a pad, and a parent or guardian knows when a break is planned. The instructor chooses the board (a rebreakable training board or a thin board made for breaking), the technique and the number of boards, and holds the board or chooses a trained adult to hold it. The learner never breaks anything at home or with friends, and never breaks bricks, tiles, concrete or stacks of boards. A learner with pain in the hand or foot after a break stops, and a parent or caregiver has it checked by a doctor."
   - can_do: taekwondo-4-head-2
     why: "A learner with signs of a concussion stops training at once, and a parent or caregiver takes the learner to a doctor. The learner does not return to class until the doctor clears them."
 credentials: []
@@ -84,7 +84,7 @@ Knows the moves but not the order or direction of the poomsae; cannot say which 
 - `taekwondo-4-heart-1`: Ask the instructor whether they help newcomers.
 
 ## Safety
-- `taekwondo-4-hands-3`: Breaking happens only in class or at a grading, under the instructor, who chooses the board (a rebreakable training board or a thin board made for breaking), the technique and the number of boards, and holds the board or chooses a trained adult to hold it. The learner never breaks anything at home or with friends, and never breaks bricks, tiles, concrete or stacks of boards. A learner with pain in the hand or foot after a break stops, and a parent or caregiver has it checked by a doctor.
+- `taekwondo-4-hands-3`: Breaking happens only in class or at a grading, under the instructor, after the learner has shown the same technique with control on a pad, and a parent or guardian knows when a break is planned. The instructor chooses the board (a rebreakable training board or a thin board made for breaking), the technique and the number of boards, and holds the board or chooses a trained adult to hold it. The learner never breaks anything at home or with friends, and never breaks bricks, tiles, concrete or stacks of boards. A learner with pain in the hand or foot after a break stops, and a parent or caregiver has it checked by a doctor.
 - `taekwondo-4-head-2`: A learner with signs of a concussion stops training at once, and a parent or caregiver takes the learner to a doctor. The learner does not return to class until the doctor clears them.
 
 ## Credentials

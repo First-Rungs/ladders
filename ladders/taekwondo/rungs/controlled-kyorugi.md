@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask them why each of those four things matters, and what control means in kyorugi."
   - id: taekwondo-5-head-2
     facet: head
-    text: "Can explain that in Olympic-style kyorugi the electronic trunk protector, sensor socks and, in some events, electronic headgear register many scoring kicks, while judges still score punches and the extra value of turning kicks, the referee gives penalties, and a disputed call can be checked on video replay, and give one way a sensor can miss a clean technique or count a poor one."
+    text: "Can explain that in Olympic-style kyorugi the electronic trunk protector, sensor socks and, in some events, electronic headgear register many scoring kicks, while judges still score punches and the extra value of turning kicks, the referee gives penalties, and a coach can ask for some calls to be checked on video replay, and give one way a sensor can miss a clean technique or count a poor one."
     mentor_check: "Ask what the electronic gear decides, what the judges and referee decide, and one way the sensors can get it wrong."
   - id: taekwondo-5-hands-1
     facet: hands
