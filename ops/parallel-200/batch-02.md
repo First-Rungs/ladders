@@ -24,7 +24,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `fitness-and-strength` Fitness and Strength Training (field, authored; Athletics; parent of: strength-training; youth sources: merit badge: Personal Fitness; 4-H: Health and Wellness) · PR https://github.com/First-Rungs/ladders/pull/261 · review: PASS WITH FIXES
 17. [x] `strength-training` Strength Training (skill, authored; Athletics; counts toward: fitness-and-strength (this batch); youth sources: merit badge: Personal Fitness; **likely Safety Gate:** loaded lifts with a qualified coach) · PR https://github.com/First-Rungs/ladders/pull/276 · review: PASS WITH FIXES
 18. [x] `figure-skating` Skating (field, reference; Athletics; parent of: ice-skating; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Skating) · PR https://github.com/First-Rungs/ladders/pull/264 · review: PASS WITH FIXES
-19. [ ] `ice-skating` Ice Skating (skill, authored; Athletics; counts toward: figure-skating (this batch); youth sources: merit badge: Skating)
+19. [x] `ice-skating` Ice Skating (skill, authored; Athletics; counts toward: figure-skating (this batch); youth sources: merit badge: Skating) · PR https://github.com/First-Rungs/ladders/pull/282 · review: PASS WITH FIXES
 20. [x] `planning-a-service-project` Planning a Service Project (skill, authored; Leadership & service; counts toward: leadership; youth sources: 4-H: Service) · PR https://github.com/First-Rungs/ladders/pull/272 · review: PASS WITH FIXES
 
 ## Held for Jordan
@@ -94,6 +94,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `strength-training`: add to `feeds` on fitness-and-strength; ICON-MAP row `strength-training,fitness-and-strength`; institutions.csv candidate: National Youth Sports Health and Safety Institute.
 
+- `ice-skating`: add to `feeds` on figure-skating; ICON-MAP row `ice-skating,figure-skating`; confirm the Skating merit badge's ice option text before promotion.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -135,3 +137,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `planning-a-service-project`: PR #272, PASS WITH FIXES, 6 web fetches drafting plus 3 in review; no gate
 
 - `strength-training`: PR #276, PASS WITH FIXES, 6 web fetches drafting plus 3 in review; no gate
+
+- `ice-skating`: PR #282, PASS WITH FIXES, 5 web fetches drafting plus 5 in review; no gate

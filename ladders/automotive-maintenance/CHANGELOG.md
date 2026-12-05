@@ -1,0 +1,5 @@
+# Changelog — Car Care and Maintenance
+
+## 1.0.0 — 5 Dec 2026
+- First draft, five named rungs and 28 can-dos: Know the Car; Tires, Fluids and Lights; Changing to the Spare; Oil, Filters and the Record; Battery Care and Jump-Starts. Counts toward Automotive Technology rung 25 (proposal). Safety rules match Automotive Technology rungs 0 to 25: rung 3 carries its rung 15 jacks and jack stands gate and rung 5 its rung 25 12-volt battery gate; no lifts, no other people's cars, no refrigerant, springs or multi-piece rims, orange high-voltage cables never touched, brake dust never blown or brushed dry, no driving. Shares the Automotive Technology icon. Status draft; drafted with AI.
+- Independent Review fixes: rung 1 parts can-do now names the tires and lights (Automotive Technology rung 0); rung 1 "ask first" no longer limited to the hood; the merit badge is no longer named as jump-start evidence (it has no such requirement); one scope line points paid car work to Automotive Technology rungs 35 and 45.
