@@ -28,8 +28,8 @@ scope: >
   to drink untreated water as practice. First aid itself belongs to the First Aid
   skill ladder; building and lighting fires to the Fire Building skill ladder
   (being drafted), which carries its own Safety Gate; navigation to Map and
-  Compass; camping to Camping; day hiking to Hiking. The field ladder above is
-  Wilderness Skills.
+  Compass; camping to Camping; day hiking to Hiking; carrying camp over several
+  nights to Backpacking. The field ladder above is Wilderness Skills.
 rungs:
   - slug: stays-put-gets-found
     name: Stays Put, Gets Found
@@ -48,7 +48,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [hiking, camping]
-  feeds: [wilderness-skills, first-aid, map-and-compass]
+  feeds: [wilderness-skills, backpacking, first-aid, map-and-compass]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
@@ -93,5 +93,5 @@ sources:
   - title: Water treatment options when hiking, camping or traveling
     publisher: Centers for Disease Control and Prevention
     url: https://cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html
-    used_for: rung 3 water can-do and safety entry
+    used_for: rung 3 water can-do (choosing a method for the source) and safety entry
 license: CC-BY-4.0

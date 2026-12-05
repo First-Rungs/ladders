@@ -10,8 +10,8 @@ can_dos:
     mentor_check: Give them a short scenario and ask what they would do first, second and third, and why food comes last.
   - id: wilderness-survival-3-head-2
     facet: head
-    text: Can judge before a trip whether a phone will reach help there, by checking the land manager's notes and coverage maps, and explain when a satellite messenger or personal locator beacon is needed and why a text may get through when a call does not.
-    mentor_check: Name a real trail or park and ask how they would know whether a phone will work there and what the group should carry if it will not.
+    text: Can judge before a trip whether a phone will reach help there, by checking the land manager's notes and coverage maps, and explain when a satellite messenger or personal locator beacon is needed, why a text may get through when a call does not, and how to save a phone's battery for that call.
+    mentor_check: Name a real trail or park and ask how they would know whether a phone will work there, what the group should carry if it will not, and how they would save the phone's battery.
   - id: wilderness-survival-3-hands-1
     facet: hands
     text: Can rig a shelter from what they carry (a tarp or emergency blanket with cord, or a large plastic bag) that keeps them dry under a light rain or a hose, close to camp with an adult nearby.
@@ -22,8 +22,8 @@ can_dos:
     mentor_check: Watch them show all three in an open field, with the mirror aimed at a target you name.
   - id: wilderness-survival-3-hands-3
     facet: hands
-    text: Can make water safe to drink with a treatment method from their kit while an adult checks, and keep their phone's battery warm and switched to a low-power mode to save it for a call for help.
-    mentor_check: Watch them treat a bottle from start to finish, then ask how they would save their phone's battery.
+    text: Can choose a treatment method for the water source in front of them, say what it removes and what it does not, and treat a bottle with it while an adult checks.
+    mentor_check: Show them a water source, ask which method they would use and what it leaves behind, then watch them treat a bottle from start to finish.
   - id: wilderness-survival-3-heart-1
     facet: heart
     text: Can keep their own and a partner's spirits up through a long practice wait by keeping busy with small tasks, talking and staying warm.
@@ -68,7 +68,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner can put survival needs in order, rig a dry shelter from what they carry, signal for help in three ways and make water safe. They judge ahead of time whether a phone will reach help where they are going, and they help others keep calm during a long wait.
+The learner can put survival needs in order, rig a dry shelter from what they carry, signal for help in three ways and choose and use the right way to make water safe. They judge ahead of time whether a phone will reach help where they are going, and they help others keep calm during a long wait.
 
 ## What it looks like
 At a group campsite on a dry afternoon the learner strings a cord between two healthy trees, drapes a tarp over it and pegs the edges low on the windward side; the adult runs a hose over it and the ground inside stays dry. Then the learner flashes a mirror at a white sign across the field, lays an orange jacket flat in the open, and blows three blasts. Before the next trip they read the park's page, see that the canyon has no phone signal, and remind the adult to pack the group's satellite messenger.
@@ -81,10 +81,10 @@ Lists food first; trusts a phone everywhere; needs help to rig the tarp or it le
 
 ## How a mentor checks it
 - `wilderness-survival-3-head-1`: Give them a short scenario and ask what they would do first, second and third, and why food comes last.
-- `wilderness-survival-3-head-2`: Name a real trail or park and ask how they would know whether a phone will work there and what the group should carry if it will not.
+- `wilderness-survival-3-head-2`: Name a real trail or park and ask how they would know whether a phone will work there, what the group should carry if it will not, and how they would save the phone's battery.
 - `wilderness-survival-3-hands-1`: Ask them to set it up from their own pack and test it in light rain or under a hose.
 - `wilderness-survival-3-hands-2`: Watch them show all three in an open field, with the mirror aimed at a target you name.
-- `wilderness-survival-3-hands-3`: Watch them treat a bottle from start to finish, then ask how they would save their phone's battery.
+- `wilderness-survival-3-hands-3`: Show them a water source, ask which method they would use and what it leaves behind, then watch them treat a bottle from start to finish.
 - `wilderness-survival-3-heart-1`: During a shelter or signal practice, watch how they help a partner who is bored, cold or anxious.
 
 ## Safety
