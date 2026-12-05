@@ -61,7 +61,7 @@
 55. [x] french (field, reference: CEFR, ACTFL, DELF/DALF side by side; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/103 (draft 0.1.0; Independent Review: PASS WITH FIXES, docs/reviews/french.md).
 56. [x] american-sign-language (field, reference: ASLPI/SLPI and ACTFL side by side; no authored can-dos). PR https://github.com/First-Rungs/ladders/pull/104 (draft 0.1.0; Independent Review: PASS WITH FIXES, docs/reviews/american-sign-language.md).
 57. [x] medicine (field, Health & care). No procedures taught; licensure gates follow the nursing pattern. PR https://github.com/First-Rungs/ladders/pull/105 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/medicine.md; rung 100 placement ruling open in FOR-JORDAN).
-58. [ ] veterinary-medicine (field, Health & care). Pet care through DVM-depth practice.
+58. [x] veterinary-medicine (field, Health & care). Pet care through DVM-depth practice. PR https://github.com/First-Rungs/ladders/pull/106 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/veterinary-medicine.md; rung 100 placement ruling open in FOR-JORDAN).
 59. [ ] physics (field). Completes the core sciences.
 60. [ ] web-development (field). Builds on software-development (live); icon exists.
 61. [ ] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates.
