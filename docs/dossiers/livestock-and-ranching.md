@@ -32,5 +32,8 @@
 ## Reused from live ladders, not reopened
 4-H; FFA SAE; Penn State Farm Safety and NSTMOP; Merck Veterinary Manual; CDC Healthy Pets; 4-H Veterinary Science curriculum (Wisconsin); ATTRA; SARE; NRCS conservation practice standards; OpenStax Biology 2e; Khan Academy statistics; Cornell Small Farms and Crash Course Kids video channels.
 
+## Opened by the Independent Review
+bqa.org (online and in-person certification); ARPAS membership page (PAS requirements, ACAS disciplines); DOL Fact Sheet #40 (the breeding animal and newborn item, parent-owned farm exemption, 4-H and vocational certificates for equipment); FFA Livestock Evaluation CDE page (keep or cull evaluation of beef cattle, pigs, sheep and meat goats, defending decisions); YQCA national overview (https://yqcaprogram.org/local/overview_background.php: yearly, online, instructor-led or test-out); Temple Grandin's flight zone page (https://grandin.com/behaviour/principles/flight.zone.html: flight zone, point of balance at the shoulder, blind spot); CDC animal exhibit page; Scouting America Animal Science merit badge page (source only).
+
 ## Not opened (unverified)
-bqa.org (named in the BeefWatch article); grandin.com; O*NET 45-2093.00 and 11-9013.00 summaries; Scouting America Animal Science merit badge page (cited as a source only).
+O*NET 45-2093.00 and 11-9013.00 summaries.

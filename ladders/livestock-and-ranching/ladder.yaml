@@ -64,8 +64,8 @@ credential_crosswalk:
   - credential: Youth for the Quality Care of Animals (YQCA) certification
     issuer: Youth for the Quality Care of Animals (national program delivered by Extension and agricultural educators)
     rung: 30
-    url: https://ext.vt.edu/4h-youth/youth-livestock/yqca.html
-    note: About this rung's food safety and welfare can-dos for a project animal. A yearly training in food safety, animal well-being and character for youth livestock exhibitors (pigs, beef and dairy cattle, sheep, goats, market rabbits and poultry); many fairs require it. Proposal until a maintainer confirms. Readiness, not requirement.
+    url: https://yqcaprogram.org/local/overview_background.php
+    note: About this rung's food safety and welfare can-dos for a project animal. A yearly training in food safety, animal well-being and character for youth livestock exhibitors (pigs, beef and dairy cattle, sheep, goats, rabbits and poultry), taken online, with an instructor or by a test-out, depending on the state; many fairs require it. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: 4-H livestock or small animal project, county or state fair exhibit
     issuer: National 4-H Council and land-grant university Extension
     rung: 30
@@ -85,7 +85,7 @@ credential_crosswalk:
     issuer: National FFA Organization
     rung: 50
     url: https://www.ffa.org/participate/cdes/livestock-evaluation/
-    note: About this rung's evaluation can-do (placing classes and giving reasons). The handling and pasture can-dos still need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+    note: About this rung's evaluation can-do (evaluating beef cattle, pigs, sheep and meat goats for market and breeding, keeping or culling and defending the decisions). The handling and pasture can-dos still need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: FFA Livestock Evaluation CDE national event team member
     issuer: National FFA Organization
     rung: 60
@@ -114,6 +114,18 @@ sources:
     publisher: Virginia Cooperative Extension
     url: https://ext.vt.edu/4h-youth/youth-livestock/yqca.html
     used_for: rung 30 (yearly youth quality assurance training in food safety, animal well-being and character; species covered)
+  - title: Overview and background
+    publisher: Youth for the Quality Care of Animals
+    url: https://yqcaprogram.org/local/overview_background.php
+    used_for: rung 30 crosswalk (national yearly program; online, instructor-led or test-out routes; species covered)
+  - title: Understanding Flight Zone and Point of Balance for Low Stress Handling of Cattle, Sheep, and Pigs
+    publisher: Temple Grandin (Colorado State University)
+    url: https://grandin.com/behaviour/principles/flight.zone.html
+    used_for: flight zone, point of balance and blind spot at rungs 5, 15 and 35; no wording reused
+  - title: Beef Quality Assurance
+    publisher: Beef Quality Assurance (Beef Checkoff)
+    url: https://www.bqa.org/
+    used_for: BQA at 40 (online or in-person certification)
   - title: Why Should You Become BQA Certified?
     publisher: University of Nebraska-Lincoln, BeefWatch
     url: https://beef.unl.edu/beefwatch/2021/why-should-you-become-bqa-certified
@@ -129,7 +141,7 @@ sources:
   - title: Livestock Evaluation Career Development Event
     publisher: National FFA Organization
     url: https://www.ffa.org/participate/cdes/livestock-evaluation/
-    used_for: placing the CDE at 50 and 60 (evaluating and placing classes with reasons)
+    used_for: placing the CDE at 50 and 60 (evaluating and selecting beef cattle, pigs, sheep and meat goats as keep or cull, and defending the decisions)
   - title: Supervised Agricultural Experience resources
     publisher: National FFA Organization
     url: https://www.ffa.org/sae/
