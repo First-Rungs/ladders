@@ -1,0 +1,59 @@
+id: read-aloud
+name: Reading Aloud
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: reading
+summary: Reading a written text aloud so listeners understand and enjoy it, from sharing a picture book with a family member to reading for younger children, reciting a poem and reading a passage to a public audience or a recording.
+why_it_matters: Reading aloud joins reading and speaking. It shows whether a reader understands the words, it is one of the best gifts an older reader can give a younger one, and it carries into every job where someone reads a statement, a lesson, a story or a script to other people.
+scope: 'Reading a text written by someone else aloud to listeners: fluency, phrasing, expression, reading with young children, preparing and performing a passage or poem for an audience, and recorded reading. Silent reading and understanding of books belong to the Reading field ladder; giving one''s own speech belongs to Giving a Speech; telling a story without a text belongs to Storytelling; acting a script belongs to Theater Acting.'
+rungs:
+- slug: reading-together
+  name: Reading Together
+- slug: with-expression
+  name: Reading with Expression
+- slug: reading-to-younger-children
+  name: Reading to Younger Children
+- slug: reading-for-an-audience
+  name: Reading for an Audience
+counts_toward:
+- ladder: reading
+  rung: 30
+- ladder: public-speaking
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - reading
+  - public-speaking
+  - storytelling
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Fluency (topic page)
+  publisher: Reading Rockets (WETA)
+  url: https://www.readingrockets.org/topics/fluency
+  used_for: what fluent oral reading is (accuracy, pace and expression together) and how it is practised (rungs 1 and 2; cited, never copied)
+- title: 'Dialogic Reading: An Effective Way to Read Aloud with Young Children'
+  publisher: Reading Rockets (WETA)
+  url: https://www.readingrockets.org/topics/early-literacy-development/articles/dialogic-reading-effective-way-read-aloud-young-children
+  used_for: asking a young listener questions and building on the answers while reading (rung 3)
+- title: Poetry Out Loud, tips on reciting
+  publisher: National Endowment for the Arts (with state and jurisdictional arts agencies; administered by Mid Atlantic Arts)
+  url: https://poetryoutloud.org/competing/tips-on-reciting/
+  used_for: what makes a recited poem clear and alive for listeners (rung 4), used as a youth program, never copied
+- title: Reading merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/reading/
+  used_for: youth program named in the batch list; cited as a related program only
+- title: LibriVox, volunteer-read public domain audiobooks
+  publisher: LibriVox
+  url: https://librivox.org/
+  used_for: recorded reading for listeners who are not in the room (rung 4)
+license: CC-BY-4.0

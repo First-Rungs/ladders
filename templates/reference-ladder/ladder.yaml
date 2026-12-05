@@ -18,7 +18,7 @@ scope: >
   Which part of the field this standard covers.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 maintainers: []                # people who look after this ladder: [{name: ..., github: ...}]
-contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role
+contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role; a role with "expert", "review" or "maintain" counts as an expert contributor
   - name: Your Name
     role: drafted
 related_ladders:
