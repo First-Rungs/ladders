@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science) — [#197](https://github.com/First-Rungs/ladders/pull/197), review PASS WITH FIXES
 7. [x] `astronomy` Astronomy (field, authored; Sciences & math; parent of: telescope-observing; youth sources: merit badge: Astronomy; merit badge: Space Exploration) — [#215](https://github.com/First-Rungs/ladders/pull/215), review PASS WITH FIXES
 8. [x] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter) — [#225](https://github.com/First-Rungs/ladders/pull/225), review PASS WITH FIXES
-9. [ ] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries)
+9. [x] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries) — [#245](https://github.com/First-Rungs/ladders/pull/245), review PASS WITH FIXES
 10. [ ] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology)
 11. [ ] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather)
 12. [ ] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather)
@@ -41,6 +41,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Safety Gate: Astronomy (draft, field ladder), rung 35, observing the Sun through a telescope. Pattern: Physics 35 (qualified adult watches several sessions and signs off).** Rungs 0 to 30 never point any optics at the Sun; the Sun is watched only with ISO 12312-2 eclipse glasses for the eyes alone or by pinhole projection, and night observing is with an adult. Rung 35 opens solar observing through a telescope with a full-aperture filter from a reputable supplier, never an eyepiece filter, inspected before every use. As written, the rung 35 can-do asks for a second person to check the fitted filter every session while a minor. Options: (a) after sign-off the learner fits and inspects the filter alone, with an adult present at every solar session; (b) as written: as (a), plus a second person checks the fitted filter every session while a minor; (c) while a minor, only a qualified adult fits the filter. Recommendation: (b); it matches the rung text, costs a few seconds per session, and protects against the one failure (a loose or damaged filter) that causes permanent eye injury. (Independent Review recommends (b); the drafter had proposed (a).)
 
+- **Safety Gate: Earth Science and Geology (draft, field ladder), rung 35, rock hammers, acid tests and field sites. Patterns: Robotics 35 (tools), Chemistry 25 (lab), Physics 35 (sign-off over several sessions).** After a qualified adult has watched several field days or lab sessions and signed off, may a minor use a rock hammer and chisel without that adult beside them, and run dilute hydrochloric acid tests in a school lab without close watching? Rules at every rung as written: safety glasses on everyone nearby during hammer work; never at a cliff, quarry face or overhang; an adult in charge of every trip; active quarries only on organized trips with the operator's permission; abandoned mines never entered; no collecting in national parks or where it is not allowed; vinegar only at home, no lab acid at home while a minor. Options: (a) approve as written; (b) as (a), but an adult stays within arm's reach for hammer work while a minor; (c) as (a), but acid tests stay teacher-only while a minor. Recommendation: (a); it matches the Robotics 35 and Chemistry 25 sign-offs, and (b) is a fine tighter choice for adopters. (Independent Review agrees with (a).)
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
@@ -61,6 +63,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `telescope-observing`: shares `icon: astronomy` (ICON-MAP row already present); add it to `related_ladders.feeds` on astronomy.
 
+- `earth-science-and-geology`: uses its existing icon (row already in ICON-MAP); add it to `related_ladders.feeds` on physics and chemistry; institutions.csv candidates: ASBOG, USA Earth Science Olympiad. The USGS National Geologic Map Database link (rungs 30, 80, 100) showed only a shutdown notice during review; recheck in the next link check.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -80,3 +84,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `astronomy`: [#215](https://github.com/First-Rungs/ladders/pull/215), PASS WITH FIXES; rung 35 solar Safety Gate held (review recommends option b); about 42 web calls (33 draft incl. link checks, 9 review), over budget
 
 - `telescope-observing`: [#225](https://github.com/First-Rungs/ladders/pull/225), PASS WITH FIXES; counts toward astronomy 20; no new Safety Gate (filtered solar viewing waits for astronomy 35); 11 web fetches
+
+- `earth-science-and-geology`: [#245](https://github.com/First-Rungs/ladders/pull/245), PASS WITH FIXES; rung 35 Safety Gate held; 20 web calls (12 draft, 8 review)
