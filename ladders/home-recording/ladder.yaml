@@ -1,0 +1,105 @@
+id: home-recording
+name: Home Recording
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: audio-production
+summary: >
+  Recording voices and instruments at home or at school with a phone, a
+  simple audio interface and free software: choosing and treating a room,
+  placing a microphone, setting levels without clipping, recording several
+  tracks and overdubs on headphones, editing, and mixing and exporting a
+  finished song demo or spoken piece that everyone recorded agreed to share.
+why_it_matters: >
+  A phone and a free app are now a small recording studio. A young person who
+  can use them well can capture their own music and voice, and the voices of
+  others with their consent, judge by ear what automatic tools do to a
+  recording, and take the first rungs of sound engineering and music
+  production.
+scope: >
+  Recording at home or in a school media room with a phone or tablet, a USB
+  microphone or a small audio interface, headphones and free or low-cost
+  software (Audacity, GarageBand, BandLab): room choice and simple treatment,
+  microphone types and placement, gain staging and avoiding clipping,
+  multitrack recording and overdubs on headphones, simple editing, a basic mix
+  with equalizer, compression and reverb, export, consent before recording
+  people, and safe listening. Live sound for an audience belongs to Audio and
+  Music Production (its rung 35 Safety Gate) and to the Stage Lighting and
+  Sound skill ladder; advanced mixing, mastering and sound for picture belong
+  to Audio and Music Production above rung 30; writing music belongs to Music
+  Composition and Songwriting and the Songwriting skill ladder; planning and
+  publishing shows belongs to Broadcasting and Podcasting. Automatic noise
+  reduction, AI mastering and stem separation appear only as tools the
+  learner tries, compares by ear and keeps, adjusts or rejects.
+rungs:
+  - slug: first-recordings
+    name: First Recordings
+  - slug: room-and-microphone
+    name: Room and Microphone
+  - slug: interface-and-gain
+    name: Interface and Gain
+  - slug: multitrack-and-overdubs
+    name: Multitrack and Overdubs
+  - slug: mix-and-export
+    name: Mix, Export and Share
+counts_toward:
+  - ladder: audio-production
+    rung: 30
+  - ladder: music-composition
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - audio-production
+    - music-composition
+    - broadcasting-and-podcasting
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Audio and Music Production (First Rungs field ladder), rungs 10 to 35
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: calibration; the five rungs together meet every can-do of field rungs 10 to 30, and stop short of the rung 35 live sound Safety Gate; the mains-powered gear check and the safe listening wording follow its rungs 10 to 30
+  - title: Music Composition and Songwriting (First Rungs field ladder), rung 10
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-composition
+    used_for: calibration of the second counts_toward (a short piece with a beginning, middle and end, same and different parts, a kept recording, a kind and specific comment)
+  - title: Radio merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/radio
+    used_for: youth scope; its Radio Broadcasting option asks for a recorded half-hour program with music, news and station identification and for broadcast terms such as fade and segue, and its equipment safety requirement sits behind the mains-powered gear note on rung 3 (cited, never copied; not mapped as a credential, since the badge is mostly radio science)
+  - title: How to Record and Mix Vocals
+    publisher: Shure
+    url: https://www.shure.com/en-US/insights/how-to-record-and-mix-vocals
+    used_for: microphone distance, pop filters and simple room treatment with a blanket or reflection filter (rungs 2 and 3)
+  - title: Noise Reduction (Audacity Manual)
+    publisher: Audacity Team
+    url: https://manual.audacityteam.org/man/noise_reduction.html
+    used_for: the automation can-do on rung 5 (a noise profile, using the least reduction that works, and listening for artifacts that can be worse than the noise)
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: safe headphone listening on every rung
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: safe listening notes, as on Audio and Music Production
+  - title: Reporters Recording Guide
+    publisher: Reporters Committee for Freedom of the Press
+    url: https://www.rcfp.org/reporters-recording-guide/
+    used_for: the consent can-do on rung 1 (laws on recording people differ by place, and some require everyone's consent)
+  - title: Oral History Association best practices
+    publisher: Oral History Association
+    url: https://oralhistory.org/best-practices/
+    used_for: asking informed consent before recording a person and before sharing the recording (rungs 1 and 5)
+  - title: BandLab for Education 2.0 launch
+    publisher: BandLab Technologies
+    url: https://bandlabtechnologies.com/news/bandlab-for-education-2-0-launch/
+    used_for: school recording on laptops and Chromebooks with nothing to install (rungs 1 to 4)
+license: CC-BY-4.0
