@@ -39,3 +39,8 @@
 - Whether counts_toward should be 5 instead, on the view that trampoline is a separate discipline from the artistic levels at rung 10.
 - Whether the back drop belongs at rung 3 or should move to rung 4.
 - Expert review by a USA Gymnastics professional-member trampoline coach.
+
+## Changes after Independent Review
+
+- The home-trampoline sentence on every rung now says the Academy advises children to avoid trampolines outside coached settings, gives its home rules as the Academy's own risk-lowering advice for a family that already has one, and states that this is not an endorsement of home jumping and does not make a home trampoline a practice place for this ladder. The scope says the same.
+- Sources re-checked by the review: the compulsory routines PDF confirms shape jumps, seat, front and hands-and-knees drops and half twists at Level 1, a back drop at Level 2, no full twists at Levels 1 and 2, and the first somersault at Level 3. The ladder's full-twist jump at rung 3 goes slightly past Levels 1 and 2, which only strengthens the rung 10 claim.
