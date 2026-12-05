@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `calligraphy-and-lettering` Calligraphy and Lettering (skill, authored; Arts; counts toward: graphic-design) — [PR #189](https://github.com/First-Rungs/ladders/pull/189), review: PASS WITH FIXES
 7. [x] `handwriting` Handwriting (skill, authored; Language & communication; counts toward: writing) — [PR #206](https://github.com/First-Rungs/ladders/pull/206), review: PASS WITH FIXES
 8. [x] `fiber-arts` Fiber Arts (knitting, crochet, weaving, quilting) (field, authored; Arts; parent of: knitting-and-crochet, quilting, basketry; youth sources: 4-H: Needle Arts; merit badge: Textile) — [PR #221](https://github.com/First-Rungs/ladders/pull/221), review: PASS WITH FIXES
-9. [~] `knitting-and-crochet` Knitting and Crochet (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Needle Arts) — [PR #235](https://github.com/First-Rungs/ladders/pull/235)
+9. [x] `knitting-and-crochet` Knitting and Crochet (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Needle Arts) — [PR #235](https://github.com/First-Rungs/ladders/pull/235) — [PR #235](https://github.com/First-Rungs/ladders/pull/235), review: PASS WITH FIXES
 10. [ ] `quilting` Quilting (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Sewing)
 11. [ ] `heritage-crafts` Heritage Crafts (field, authored; Heritage & history; parent of: basketry, leathercraft, wood-carving; youth sources: merit badge: Basketry; merit badge: Pioneering; merit badge: Leatherwork)
 12. [ ] `basketry` Basketry (skill, authored; Heritage & history; counts toward: heritage-crafts (this batch), fiber-arts (this batch); youth sources: merit badge: Basketry)
