@@ -1,0 +1,97 @@
+id: wilderness-survival
+name: Wilderness Survival
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: wilderness-survival
+summary: >
+  Knowing what to do when a day or a trip outdoors goes wrong: from stopping,
+  staying put and blowing a whistle on a first park walk, through packing for the
+  unplanned and staying warm and dry, to sheltering, signalling and keeping calm
+  through a night out until help arrives.
+why_it_matters: >
+  Most people who are lost or stranded outdoors are found, and the ones who stay
+  put, stay warm and make themselves easy to see are found soonest. A young person
+  who knows these few things, and keeps calm enough to do them, turns a frightening
+  day into a story with a good ending.
+scope: >
+  What to do when a day or trip goes wrong: telling someone the plan before going,
+  stopping and staying put to be found, signalling (whistle, mirror, bright
+  colours, calling for help, and judging when a phone, satellite messenger or
+  personal locator beacon will work), shelter from what the learner carries,
+  staying warm and dry, cold, heat and lightning, water, survival priorities, a
+  personal emergency kit, and keeping a calm mind. A practice night in a
+  self-built shelter is part of the top rung, only ever at a campsite with a
+  qualified adult in camp nearby; a night alone is out of scope while the learner
+  is a minor. Nobody is ever asked to get lost on purpose, to eat anything wild or
+  to drink untreated water as practice. First aid itself belongs to the First Aid
+  skill ladder; building and lighting fires to the Fire Building skill ladder
+  (being drafted), which carries its own Safety Gate; navigation to Map and
+  Compass; camping to Camping; day hiking to Hiking. The field ladder above is
+  Wilderness Skills.
+rungs:
+  - slug: stays-put-gets-found
+    name: Stays Put, Gets Found
+  - slug: packs-for-the-unplanned
+    name: Packs for the Unplanned
+  - slug: shelter-and-signals
+    name: Shelter and Signals
+  - slug: ready-for-a-night-out
+    name: Ready for a Night Out
+counts_toward:
+  - ladder: wilderness-skills
+    rung: 40
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [hiking, camping]
+  feeds: [wilderness-skills, first-aid, map-and-compass]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Wilderness Survival merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/wilderness-survival/
+    note: Working toward, not met. The badge's priorities, calm, kits, shelter, signals, water and wild-food topics sit across rungs 2 to 4; its fire-building requirement belongs to the Fire Building skill ladder and its first aid requirement to First Aid. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Wilderness Survival merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/wilderness-survival/
+    used_for: the topics of rungs 2 to 4 (survival priorities, staying calm, kits, shelter, signals, safe water, why wild food is unwise), cited by topic only; fire building deliberately not mirrored
+  - title: Hug-a-Tree and Survive (program of the National Association for Search and Rescue, presented locally by search and rescue teams such as San Diego Mountain Rescue Team)
+    publisher: San Diego Mountain Rescue Team
+    url: https://www.sdmrt.org/safety/hug-a-tree
+    used_for: rung 1 (tell someone the plan, stay by one fixed spot, keep warm and dry, make noise, searchers are friends), cited and never presented as First Rungs' own
+  - title: If You Get Lost
+    publisher: USDA Forest Service
+    url: https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost
+    used_for: rungs 1 and 3 (stop and stay put, signalling, staying warm)
+  - title: What to do when you're lost in the woods
+    publisher: NOLS
+    url: https://www.nols.edu/blog/what-to-do-when-youre-lost-in-the-woods/
+    used_for: rungs 3 and 4 (calm decisions, staying put, signalling, shelter)
+  - title: The Ten Essentials
+    publisher: National Park Service
+    url: https://www.nps.gov/articles/10essentials.htm
+    used_for: rung 2 (personal emergency kit)
+  - title: Hiking safety
+    publisher: National Park Service
+    url: https://home.nps.gov/articles/hiking-safety.htm
+    used_for: rungs 1 and 3 (trip plan left with someone, phones and coverage)
+  - title: Cold Weather Safety
+    publisher: National Weather Service
+    url: https://www.weather.gov/safety/cold
+    used_for: rungs 2 and 4 (heat loss, wind chill, hypothermia and frostbite)
+  - title: Backcountry lightning risk reduction
+    publisher: National Weather Service
+    url: https://www.weather.gov/media/owlie/backcountry_lightning.pdf
+    used_for: rung 4 (choosing where to wait out a storm) and safety entries
+  - title: Water treatment options when hiking, camping or traveling
+    publisher: Centers for Disease Control and Prevention
+    url: https://cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html
+    used_for: rung 3 water can-do and safety entry
+license: CC-BY-4.0
