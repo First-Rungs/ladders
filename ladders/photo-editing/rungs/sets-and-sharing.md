@@ -61,7 +61,7 @@ ways_to_learn:
   url: https://support.google.com/snapseed
   sponsor: false
 - kind: book
-  title: The Photographer's Eye (Michael Freeman)
+  title: "The Photographer's Eye: Graphic Guide (Michael Freeman; composition and design)"
   url: https://www.routledge.com/products/9780240824260
   sponsor: false
 - kind: program

@@ -64,8 +64,8 @@ ways_to_learn:
   url: https://www.youtube.com/@seantucker
   sponsor: false
 - kind: program
-  title: 4-H Visual Arts project (Colorado State University Extension)
-  url: https://co4h.colostate.edu/4h-project/4-h-visual-arts-project
+  title: 4-H Photography project (University of Illinois Extension)
+  url: https://4h.extension.illinois.edu/ways-participate/projects/photography
   sponsor: false
 ---
 
