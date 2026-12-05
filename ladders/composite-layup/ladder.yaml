@@ -1,0 +1,77 @@
+id: composite-layup
+name: Composite Layup
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Making strong, light parts by hand from fiberglass and carbon fiber with epoxy, from mixing a first safe batch of resin to glassing a wing, vacuum bagging, molding a part, and inspecting, load-testing and repairing composite work.
+why_it_matters: 'Composites build aircraft, wind blades, boats, cars and sports gear, and the hand skills behind them are learned at a bench: careful mixing, clean layup and honest inspection. A young person who learns to lay up a part safely understands why a structure is strong and how to keep it that way.'
+scope: 'Hand (wet) layup of fiberglass and carbon fiber with epoxy: materials (fibers, weaves, resins, cure), safe handling, surface preparation, wet layup over foam or balsa, vacuum bagging, a simple mold and a part made in it, trimming and finishing, and inspecting, load-testing and repairing a composite part. Examples are drawn from model aircraft, where most learners first meet composites. Polyester and vinyl ester resins appear only as knowledge, or in a ventilated shop with an instructor. Prepreg, autoclave cure, resin infusion at production scale and certified aircraft structural repair belong to the composites industry and to aviation maintenance training beyond the top rung; designing and flying whole aircraft belongs to the RC Aviation field ladder.'
+rungs:
+- slug: resin-and-cloth-basics
+  name: Resin and Cloth Basics
+- slug: glassing-a-core
+  name: Glassing a Core
+- slug: vacuum-bagging
+  name: Vacuum Bagging
+- slug: molds-and-molded-parts
+  name: Molds and Molded Parts
+- slug: inspect-test-and-repair
+  name: Inspect, Test and Repair
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - chemistry
+  feeds:
+  - rc-aviation
+  - rc-aircraft-building
+  - aerospace-engineering
+  - model-building
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Composite Materials merit badge
+  issuer: Scouting America
+  rung: 2
+  url: https://www.scouting.org/merit-badges/composite-materials
+  note: The badge asks for materials knowledge, Safety Data Sheet review and two supervised projects, which sits near the end of Glassing a Core. Cited, never copied. A proposal until a maintainer confirms it.
+- credential: Certified Composites Technician (CCT), for example Open Molding or Vacuum Infusion
+  issuer: American Composites Manufacturers Association (ACMA)
+  rung: 5
+  url: https://acmanet.org/education/certified-composites-technician-program
+  note: An industry certification beyond the top of this ladder. Finishing Inspect, Test and Repair prepares a learner to study for it; it does not equal it. A proposal until a maintainer confirms it.
+- credential: Aviation Maintenance Technician (airframe) composite structures knowledge
+  issuer: Federal Aviation Administration (taught at FAA Part 147 aviation maintenance technician schools)
+  rung: 5
+  url: https://open.umn.edu/opentextbooks/textbooks/aviation-maintenance-technician-handbook-airframe-faa-h-8083-31b
+  note: Repair of certified aircraft structures needs an FAA mechanic certificate and the maker's approved data; this ladder stops at model and hobby parts. The link is the FAA airframe handbook (chapter 7, advanced composite materials). A proposal until a maintainer confirms it.
+sources:
+- title: Composite Materials merit badge requirements
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/composite-materials
+  used_for: the youth starting point (materials, SDS review, supervised projects, careers) for rungs 1 and 2 (cited, never copied)
+- title: General Epoxy Safety Guidelines
+  publisher: WEST SYSTEM (Gougeon Brothers)
+  url: https://www.westsystem.com/safety/preventing-overexposure/
+  used_for: gloves, skin cleanup, ventilation, sanding dust and sensitization (Safety Gates on every rung)
+- title: Certified Composites Technician program
+  publisher: American Composites Manufacturers Association
+  url: https://acmanet.org/education/certified-composites-technician-program
+  used_for: the industry credential beyond the top rung and its specialty areas (for example open molding, vacuum infusion and wind blade repair)
+- title: Aviation Maintenance Technician Handbook, Airframe (FAA-H-8083-31B), chapter 7
+  publisher: Federal Aviation Administration (listed in the Open Textbook Library)
+  url: https://open.umn.edu/opentextbooks/textbooks/aviation-maintenance-technician-handbook-airframe-faa-h-8083-31b
+  used_for: defects, inspection (tap test) and scarf and step repair (rung 5); the professional path beyond the top
+- title: Composite Materials Fabrication Handbook #1 (John Wanberg)
+  publisher: Wolfgang Publications
+  url: https://www.powells.com/book/composite-materials-fabrication-handbook-1-9781929133765
+  used_for: shop setup, wet layup, vacuum bagging and molding sequence (rungs 2 to 4)
+- title: RC Aviation field ladder, rungs 40 and 70
+  publisher: First Rungs
+  url: https://github.com/First-Rungs/ladders/tree/main/ladders/rc-aviation
+  used_for: checking counts_toward (no rung is fully met; rung 40 is the next step and rung 70 holds the composite can-do) and the composite gate at rung 70
+license: CC-BY-4.0
