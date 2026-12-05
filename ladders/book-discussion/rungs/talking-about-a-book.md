@@ -6,16 +6,16 @@ title: Talking About a Book
 can_dos:
 - id: book-discussion-1-head-1
   facet: head
-  text: Can tell another reader what a book they finished was about in a few sentences, keeping the main events in the order they happened.
-  mentor_check: Ask the learner what a recently finished book was about and listen for the main events in order, without a retelling of every page.
+  text: Can tell another reader what a book they finished was about in a few sentences, saying who is in it and where it happens and keeping the main events in the order they happened.
+  mentor_check: Ask the learner what a recently finished book was about and listen for who, where and the main events in order, without a retelling of every page.
 - id: book-discussion-1-head-2
   facet: head
   text: Can name the part of a book that mattered most to them and give a reason that comes from the book, not only "I liked it".
   mentor_check: Ask which part of the book mattered most and why, and listen for a reason tied to something in the book.
 - id: book-discussion-1-hands-1
   facet: hands
-  text: Can share a favorite moment with a small group, showing how a character spoke or moved, and say why the moment stayed with them.
-  mentor_check: Watch the learner share a moment at a book talk and ask afterward why they chose it.
+  text: Can share a favorite moment with a small group, showing how a character spoke or moved, say how the character felt then and what in the book shows it, and say why the moment stayed with them.
+  mentor_check: Watch the learner share a moment at a book talk, listen for how the character felt and what shows it, and ask afterward why they chose it.
 - id: book-discussion-1-heart-1
   facet: heart
   text: Can wait until another reader has finished speaking, then ask that reader a question about what they said before giving their own view.
@@ -38,8 +38,8 @@ ways_to_learn:
   url: https://www.rif.org/literacy-central
   sponsor: false
 - kind: program
-  title: Young Adult Library Services Association, public library teen services (American Library Association)
-  url: https://www.ala.org/yalsa
+  title: Association for Library Service to Children, library book lists and awards for children and teens (American Library Association)
+  url: https://www.ala.org/alsc
   sponsor: false
 ---
 

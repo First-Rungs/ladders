@@ -52,8 +52,8 @@ ways_to_learn:
   url: https://ncte.org/get-involved/african-american-read-in
   sponsor: false
 - kind: program
-  title: Young Adult Library Services Association, public library teen services and Teens' Top Ten (American Library Association)
-  url: https://www.ala.org/yalsa
+  title: Association for Library Service to Children, book lists and awards for children and teens, including Teens' Top Ten (American Library Association)
+  url: https://www.ala.org/alsc
   sponsor: false
 - kind: book
   title: How to Read a Book (Mortimer J. Adler and Charles Van Doren)

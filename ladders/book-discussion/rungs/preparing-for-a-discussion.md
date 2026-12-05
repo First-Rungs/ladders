@@ -14,16 +14,16 @@ can_dos:
   mentor_check: Ask the group leader or a parent whether the learner came to each meeting having read the agreed part, and ask the learner how they got through the slowest stretch.
 - id: book-discussion-2-hands-2
   facet: hands
-  text: Can mark passages while reading, with notes, sticky flags or page numbers, and find one again quickly in a meeting, using their notes, the contents page or, in a nonfiction book, the index.
-  mentor_check: During or after a meeting, name a point the learner made and ask them to find the passage behind it.
+  text: Can mark passages while reading, with notes, sticky flags or page numbers, and find one again quickly in a meeting from their notes and, in a nonfiction book, from its contents page or index.
+  mentor_check: During or after a meeting, name a point the learner made and ask them to find the passage behind it; for a nonfiction book, ask them to find a topic through the contents page or index.
 - id: book-discussion-2-hands-3
   facet: hands
   text: Can read a chosen passage aloud to the group smoothly and with expression, then say why they chose it.
   mentor_check: Listen to the learner read the passage to the group and ask why they picked it.
 - id: book-discussion-2-hands-4
   facet: hands
-  text: Can keep a reading journal over a season of a club or class that lists each book discussed, includes at least three different kinds of book (such as a novel, a true story and a book of poems), and notes one question or passage for each.
-  mentor_check: Look over the journal, count the kinds of book, and ask the learner about one entry of each kind.
+  text: Can keep a reading journal over a season of a club or class that lists each book discussed, includes at least three different kinds of book, each finished and one of them nonfiction (such as a novel, a true story and a book of poems), notes one question or passage for each, and says what makes each one that kind.
+  mentor_check: Look over the journal, count the kinds of book, check that one is nonfiction, and ask the learner about one entry of each kind and what makes it that kind.
 - id: book-discussion-2-heart-1
   facet: heart
   text: Can read a kind of book they have not read before when the group chooses it, finish it, and say honestly what they made of it.
