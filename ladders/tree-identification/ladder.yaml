@@ -1,0 +1,95 @@
+id: tree-identification
+name: Tree Identification
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Naming the trees where the learner lives, from telling a broadleaf from a
+  conifer and naming a few trees near home, to keying out an unknown tree in
+  leaf or in winter, telling native trees from invasive ones, checking an
+  identification app's answer and keeping a tree notebook.
+why_it_matters: >
+  Trees shape every street, park and forest, and knowing them by name is the
+  first step into forestry, botany and land care. Apps now suggest a tree's
+  name from a photo; the young person who can look closely, work a key, judge
+  the app's answer and spot an invasive plant before it spreads is the one
+  foresters and conservation crews need.
+scope: >
+  Identifying trees, and the woody shrubs and vines that grow among them, in
+  the learner's own region: broadleaf trees and conifers; leaf shape,
+  arrangement and edge; simple and compound leaves; needles and cones; twigs,
+  buds and leaf scars for winter identification; bark, fruit, form and
+  habitat; picture guides, regional dichotomous keys and dendrology
+  factsheets; native, introduced and invasive trees and tree pests, and how a
+  sighting is reported; checking identification apps; a tree notebook and
+  pressed leaves; collecting ethics; poison ivy and poison oak on trees, and
+  ticks. Measuring, planting and managing trees and forests belong to the
+  Forestry field ladder; plants in general (wildflowers, families, flower
+  parts) belong to the Plant Identification skill ladder and the Botany and
+  Plant Science field ladder. No rung teaches eating any part of a wild
+  tree, climbing trees or cutting live branches. The top rung meets every
+  can-do of Forestry rung 15. It does not count toward Botany and Plant
+  Science: that ladder's rungs 10 and 15 ask for flowering plant life cycles,
+  photosynthesis, seed travel and wildflowers, which this ladder does not
+  teach.
+rungs:
+  - slug: first-trees
+    name: First Trees
+  - slug: leaves-bark-and-fruit
+    name: Leaves, Bark and Fruit
+  - slug: keys-and-winter-twigs
+    name: Keys and Winter Twigs
+  - slug: local-trees-native-and-invasive
+    name: Local Trees, Native and Invasive
+counts_toward:
+  - ladder: forestry
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [forestry]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Forestry merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/forestry/
+    used_for: the youth range of tree identification (a field notebook of local trees, shrubs and vines with leaf, twig and fruit features, habitat and native or invasive status), rungs 2 to 4; cited, never copied, and not mapped as a credential because the badge covers much more than identification and Forestry places it at rung 30
+  - title: 4-H Forestry project and National 4-H Forestry Invitational
+    publisher: Texas A&M AgriLife Extension (Texas 4-H)
+    url: https://texas4-h.tamu.edu/projects/forestry/
+    used_for: tree identification as a core 4-H forestry contest event, a youth way to learn at rungs 2 to 4
+  - title: Tree identification and What Tree Is That? guide
+    publisher: Arbor Day Foundation
+    url: https://www.arborday.org/trees/whattree/
+    used_for: a step-by-step picture key by region, leaf first, for beginners (rungs 1 and 2)
+  - title: Basics of Tree Identification and Dendrology factsheets
+    publisher: Virginia Tech, Department of Forest Resources and Environmental Conservation
+    url: https://dendro.cnre.vt.edu/dendrology/factsheets.cfm
+    used_for: the identification features (leaves, twigs, bark, fruit and form, used together) and species factsheets searchable by state, used to confirm a keyed name (rungs 2 to 4)
+  - title: Project Learning Tree
+    publisher: Sustainable Forestry Initiative
+    url: https://www.plt.org/
+    used_for: tree activities for young children and families at the first rung
+  - title: iNaturalist
+    publisher: California Academy of Sciences and National Geographic Society
+    url: https://www.inaturalist.org/
+    used_for: the automation check (the learner judges the app's suggestion) and community records, rungs 2 and 4
+  - title: EDDMapS (Early Detection and Distribution Mapping System)
+    publisher: EDDMapS and partners
+    url: https://www.eddmaps.org/
+    used_for: reporting an invasive species sighting, which expert verifiers then check (rung 4)
+  - title: Preventing tick bites
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/ticks/prevention/index.html
+    used_for: tick safety on every outdoor rung (trail center, repellent, full-body check and shower after)
+  - title: Poisonous and non-poisonous plants
+    publisher: National Capital Poison Center
+    url: https://www.poison.org/articles/plant
+    used_for: no tasting, poison ivy and oak, and calling the poison center (safety on every rung)
+license: CC-BY-4.0
