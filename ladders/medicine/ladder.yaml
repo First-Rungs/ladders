@@ -1,0 +1,257 @@
+id: medicine
+name: Medicine
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Understanding health and illness and caring for patients as a physician
+  does, from showing a doctor where it hurts, through certified first patient
+  contact, the premedical sciences and medical school, to master level for this
+  ladder: a graduating medical student, ready for residency, who has passed the
+  first two licensing exams and whom faculty trust with the core activities of a
+  new resident.
+why_it_matters: >
+  Everyone needs a physician at some point, and the habits that make a good one
+  start early: curiosity about the body, honesty about what one does not know,
+  and respect for every patient. Machines now draft notes and suggest
+  diagnoses; young people who can judge that work and stay with the patient
+  are the physicians the world needs.
+scope: >
+  The knowledge, skills and character of a physician in training: the body in
+  health and disease, clinical reasoning, evidence, communication, patient
+  safety, professionalism and the use of clinical tools, along the path that
+  runs through premedical study, medical school (MD or DO, or a primary medical
+  qualification elsewhere) and the licensing exams. This ladder says what a
+  learner can do and points to the programs, schools and exams that teach and
+  check it; it never teaches a clinical procedure, technique or dose. Hands-on
+  patient care happens only inside a state-approved training program, under a
+  licensed clinician's supervision, under the learner's own certification
+  within its role, or as a medical student within the school's curriculum, and
+  each state, school and hospital sets its own rules, including minimum ages.
+  Bystander first aid belongs to the First Aid skill ladder; nursing, emergency
+  medical services, pharmacy, dentistry, physician assistant studies and other
+  health professions are separate ladders. Master level: rung 100 is the
+  graduating medical student ready for residency (MD or DO conferred or in its
+  final term; USMLE Step 1 and Step 2 CK, or COMLEX-USA Level 1 and Level
+  2-CE, passed; the AAMC Core Entrustable Professional Activities judged by
+  faculty in a sub-internship). The licensed-fields ruling of 4 Dec 2026 puts
+  the base license at about 70 to 80, but no physician license can be earned at
+  that point in medicine; on this ladder the matching steps are medical school
+  entry (70) and Step 1 (80), and this placement of 100 is a proposal until
+  it is ruled on. Beyond 100 (a note, not a rung): residency
+  under the ACGME Milestones, USMLE Step 3 or COMLEX-USA Level 3, the full state
+  medical license after one to three years of graduate medical education
+  (depending on the state), board certification and fellowship. In the United
+  Kingdom a graduate's provisional registration with the GMC, which allows
+  work only in Foundation Year 1 posts, sits at about 100, and full
+  registration after that year sits past it.
+icon: medicine
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, biology, chemistry]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: First Aid merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/first-aid
+    note: About this rung, through the First Aid ladder's Everyday First Aid rung (same rung as Nursing and Emergency Medical Services). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Health Care Professions merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    note: Replaced the Medicine merit badge in 2021; a career-awareness badge across the health professions, named in the catalog row for this ladder. About this rung (same rung as Nursing and Emergency Medical Services). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Either this or the AHA Heartsaver card meets the rung's certificate can-do (same as the First Aid ladder's rung 3).
+  - credential: Heartsaver First Aid CPR AED course completion card
+    issuer: American Heart Association
+    rung: 30
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+    note: Either this or the Red Cross certificate meets the rung's certificate can-do.
+  - credential: BLS Provider course completion card
+    issuer: American Heart Association
+    rung: 50
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+    note: The professional CPR and AED card hands-on entry roles and medical schools expect. About this rung (same as Nursing and Emergency Medical Services).
+  - credential: Nurse aide certification (state nurse aide registry)
+    issuer: Each state, under federal minimums in 42 CFR 483.152
+    rung: 50
+    url: https://www.law.cornell.edu/cfr/text/42/483.152
+    note: One certification that opens the rung 50 Safety Gate (same rung as Nursing). States set eligibility and minimum ages.
+  - credential: Emergency Medical Responder (EMR) certification
+    issuer: National Registry of EMTs and state EMS offices
+    rung: 50
+    url: https://www.nremt.org/EMR/Certification
+    note: Another certification that opens the rung 50 Safety Gate, used as a member of an EMS agency with a medical director (same rung as Emergency Medical Services). States set minimum ages.
+  - credential: Emergency Medical Technician (EMT) certification and state EMT license
+    issuer: National Registry of EMTs and state EMS offices
+    rung: 60
+    url: https://www.nremt.org/EMT/Certification
+    note: A common way premedical students keep up regular hands-on patient contact (same rung as Emergency Medical Services). Readiness, not requirement; any certified hands-on role meets the rung's clinical can-do.
+  - credential: MCAT exam score
+    issuer: AAMC
+    rung: 70
+    url: https://students-residents.aamc.org/taking-mcat-exam/taking-mcat-exam
+    note: A score accepted by the medical schools the learner applies to; schools set their own expectations. Some combined bachelor's and medical degree programs do not require it. About this rung.
+  - credential: USMLE Step 1 (pass)
+    issuer: USMLE (FSMB and NBME)
+    rung: 80
+    url: https://www.usmle.org/step-exams/step-1
+    note: Reported as pass or fail only for exams taken on or after 26 January 2022. Usually taken at the end of the foundational sciences. Required at this rung (or COMLEX-USA Level 1).
+  - credential: COMLEX-USA Level 1 (pass)
+    issuer: NBOME
+    rung: 80
+    url: https://www.nbome.org/assessments/comlex-usa/level-1/
+    note: The osteopathic (DO) counterpart of USMLE Step 1. Required at this rung (or USMLE Step 1).
+  - credential: USMLE Step 2 CK (pass)
+    issuer: USMLE (FSMB and NBME)
+    rung: 100
+    url: https://www.usmle.org/step-exams/step-2-ck
+    note: Clinical knowledge, usually taken after the core clerkships. Required at this rung (or COMLEX-USA Level 2-CE).
+  - credential: COMLEX-USA Level 2-CE (pass)
+    issuer: NBOME
+    rung: 100
+    url: https://www.nbome.org/assessments/comlex-usa/level-2-ce/
+    note: The osteopathic (DO) counterpart of USMLE Step 2 CK. Required at this rung (or USMLE Step 2 CK).
+  - credential: Doctor of Medicine (MD) or Doctor of Osteopathic Medicine (DO) degree, LCME- or COCA-accredited school
+    issuer: Medical schools
+    rung: 100
+    url: https://lcme.org/
+    note: Conferred or in its final term. Outside the United States and Canada, a primary medical qualification recognized by the country's regulator. Required at this rung.
+sources:
+  - title: Core Entrustable Professional Activities for Entering Residency
+    publisher: Association of American Medical Colleges
+    url: https://www.aamc.org/about-us/mission-areas/medical-education/cbme/core-epas
+    used_for: defining rung 100 (the activities every graduate should be trusted with on the first day of residency, published 2014, piloted 2014 to 2021); cited, never copied
+  - title: Foundational Competencies for Undergraduate Medical Education
+    publisher: AACOM, AAMC and ACGME
+    url: https://www.aacom.org/docs/default-source/initiatives/foundational_competencies.pdf
+    used_for: defining rungs 80 to 100 (six domains expected of all U.S. MD and DO graduates, released December 2024); cited, never copied
+  - title: UME competencies and draft milestones
+    publisher: Association of American Medical Colleges
+    url: https://engage.aamc.org/UME-Competencies-AAMC-ACGME-AACOM
+    used_for: status of the Foundational Competencies (final, 2024) and their draft milestones (rung 100)
+  - title: Premed competencies for entering medical students
+    publisher: Association of American Medical Colleges
+    url: https://students-residents.aamc.org/real-stories-demonstrating-premed-competencies/premed-competencies-entering-medical-students
+    used_for: professional, thinking and reasoning, and science competencies (rungs 60 and 70); cited, never copied
+  - title: Taking the MCAT exam
+    publisher: Association of American Medical Colleges
+    url: https://students-residents.aamc.org/taking-mcat-exam/taking-mcat-exam
+    used_for: medical school entry (rung 70)
+  - title: Step exams
+    publisher: United States Medical Licensing Examination
+    url: https://www.usmle.org/step-exams
+    used_for: what Step 1, Step 2 CK and Step 3 assess; Step 3 tests readiness for unsupervised practice (rungs 80, 100 and past 100)
+  - title: USMLE eligibility
+    publisher: United States Medical Licensing Examination
+    url: https://www.usmle.org/bulletin-information/eligibility
+    used_for: Step 3 needs passes on Step 1 and Step 2 CK and an MD or DO degree (placing Step 3 past 100)
+  - title: Step 1 transition to pass/fail only score reporting
+    publisher: United States Medical Licensing Examination
+    url: https://usmle.org/usmle-step-1-transition-passfail-only-score-reporting
+    used_for: Step 1 reported as pass or fail since 26 January 2022 (rung 80)
+  - title: COMLEX-USA
+    publisher: National Board of Osteopathic Medical Examiners
+    url: https://www.nbome.org/assessments/comlex-usa/
+    used_for: the osteopathic licensing exam series, Levels 1, 2-CE and 3 (rungs 80, 100 and past 100)
+  - title: Liaison Committee on Medical Education
+    publisher: LCME
+    url: https://lcme.org/
+    used_for: accreditation of MD programs (rungs 70 and 100)
+  - title: Milestones overview
+    publisher: Accreditation Council for Graduate Medical Education
+    url: https://www.acgme.org/milestones/overview/
+    used_for: residency training placed past 100
+  - title: Common Program Requirements
+    publisher: Accreditation Council for Graduate Medical Education
+    url: https://www.acgme.org/programs-and-institutions/programs/common-program-requirements/
+    used_for: supervised residency as the next step past 100
+  - title: American Board of Medical Specialties
+    publisher: ABMS
+    url: https://www.abms.org/
+    used_for: board certification placed past 100
+  - title: Intro to the Match
+    publisher: National Resident Matching Program
+    url: https://www.nrmp.org/intro-to-the-match/
+    used_for: the residency match at rung 100
+  - title: Outcomes for graduates
+    publisher: General Medical Council (United Kingdom)
+    url: https://www.gmc-uk.org/education/standards-guidance-and-curricula/standards-and-outcomes/outcomes-for-graduates
+    used_for: international check on rung 100 (what a UK medical graduate must show); the page refuses scripted requests and was not read in this draft
+  - title: Important information on GMC registration
+    publisher: University of Glasgow School of Medicine
+    url: https://gla.ac.uk/schools/medicine/mus/admissions/importantinformationongmcregistration
+    used_for: provisional registration after graduation limits work to Foundation Year 1 posts; the GMC's Medical Licensing Assessment (scope note on the UK)
+  - title: CanMEDS framework
+    publisher: Royal College of Physicians and Surgeons of Canada
+    url: https://www.royalcollege.ca/en/standards-and-accreditation/canmeds.html
+    used_for: international check that rungs 60 to 100 cover more than medical knowledge (communication, collaboration, leadership, advocacy, scholarship, professionalism); cited, never copied
+  - title: Six-year BA/MD program description
+    publisher: University of Missouri-Kansas City School of Medicine
+    url: https://catalog.umkc.edu/colleges-schools/medicine/medical-degree-programs/six-year-program-description/
+    used_for: the fastest lawful route to rung 100 (a combined bachelor's and medical degree entered from high school in about six years)
+  - title: Shadowing a doctor
+    publisher: Association of American Medical Colleges
+    url: https://students-residents.aamc.org/aspiring-docs-fact-sheets-get-experience/shadowing-doctor
+    used_for: shadowing as observation with a privacy agreement (rung 40)
+  - title: Health Care Professions merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    used_for: career awareness across the health professions (rung 30); cited, never copied
+  - title: Health Care Professions merit badge debuts, replacing the Medicine merit badge
+    publisher: Scouting magazine (On Scouting)
+    url: https://onscouting.org/2021/11/22/health-care-professions-merit-badge-debuts-replacing-the-medicine-merit-badge/
+    used_for: confirming the Medicine merit badge was replaced (rung 30)
+  - title: First Aid (First Rungs skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/first-aid/
+    used_for: everyday and certified first aid at rungs 20 and 30 (builds_on)
+  - title: HOSA-Future Health Professionals
+    publisher: HOSA
+    url: https://hosa.org/
+    used_for: health career programs for middle and high school students (rung 40)
+  - title: Health Care Career Exploring
+    publisher: Exploring
+    url: https://www.exploring.org/health-care/
+    used_for: hands-on health career programs led by professionals (rung 40)
+  - title: As they grow, teaching your children how to use medicines safely
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/drugs/tips-parents/they-grow-teaching-your-children-how-use-medicines-safely
+    used_for: medicine safety by stage (rungs 10 and 20)
+  - title: 42 CFR 483.152, Requirements for approval of a nurse aide training and competency evaluation program
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/42/483.152
+    used_for: one certified hands-on role at the rung 50 Safety Gate
+  - title: Emergency Medical Responder certification
+    publisher: National Registry of Emergency Medical Technicians
+    url: https://www.nremt.org/EMR/Certification
+    used_for: another certified hands-on role at the rung 50 Safety Gate
+  - title: OSHA bloodborne pathogens standard, 29 CFR 1910.1030
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/29/1910.1030
+    used_for: protective equipment and training before work with patients (rung 50)
+  - title: Augmented intelligence in medicine
+    publisher: American Medical Association
+    url: https://www.ama-assn.org/practice-management/digital-health/augmented-intelligence-medicine
+    used_for: automation check; physicians directing and judging AI tools (rungs 80 and 100)
+  - title: Ethics and governance of artificial intelligence for health
+    publisher: World Health Organization
+    url: https://www.who.int/publications/i/item/9789240029200
+    used_for: automation check (rung 100)
+  - title: Patient safety curriculum guide, multi-professional edition
+    publisher: World Health Organization
+    url: https://www.who.int/publications/i/item/9789241501958
+    used_for: patient safety and speaking up (rungs 90 and 100)
+license: CC-BY-4.0
