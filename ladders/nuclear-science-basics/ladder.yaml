@@ -1,0 +1,72 @@
+id: nuclear-science-basics
+name: Nuclear Science Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Understanding the nucleus and the radiation it gives off, from the parts of an atom and isotopes to alpha, beta and gamma radiation, background dose and how to lower it, watching tracks in a cloud chamber, half-life, fission and fusion, nuclear power and medicine, and judging claims about radiation risk with trustworthy sources.
+why_it_matters: Radiation is in the ground, the food and the hospital, and public debates about energy and health turn on it. A young person who understands it calmly can weigh those debates, stay safe without fear, and see the paths into nuclear engineering, health physics, nuclear medicine and particle physics.
+scope: 'Nuclear science for home, club and classroom: the atom and its nucleus, isotopes, alpha, beta and gamma radiation, ionizing versus non-ionizing radiation, natural and man-made background radiation, dose and its units in words, time, distance and shielding, cloud chambers and Geiger counters, half-life and carbon dating, fission, chain reactions and fusion, how a nuclear power plant works, uses in medicine and industry, careers, and checking claims about radiation risk. No rung uses a radioactive source: the learner sees background radiation in a cloud chamber built with an adult, and Geiger counter readings of everyday items are taken by an adult or teacher. Handling sealed school sources belongs to the Physics field ladder at rung 35 (its existing Safety Gate); reactor design and radiation protection as a profession belong to a future Nuclear Engineering field ladder; chemical reactions to Chemistry; stars and cosmic rays as astronomy to Astronomy. The ladder counts toward no field rung, because no field rung is fully met: its top rung meets Physics rung 30 head-3 (radiation, natural sources, time, distance and shielding) and heart-1 (checking a claim about radiation), but not that rung''s motion graph, waves and signals, model rocket and speed measurement can-dos, and widening a nuclear-science skill to include rockets and motion graphs would make it a slice of the Physics field ladder. It meets no can-do of Physics rung 20 (energy stories, forces, battery circuits, fair tests).'
+rungs:
+- slug: inside-the-atom
+  name: Inside the Atom
+- slug: radiation-around-us
+  name: Radiation Around Us
+- slug: detecting-radiation-and-half-life
+  name: Detecting Radiation and Half-Life
+- slug: fission-fusion-and-their-uses
+  name: Fission, Fusion and Their Uses
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - physics
+  - nuclear-engineering
+  - chemistry
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Nuclear Science merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/nuclear-science/
+  note: Covers much of rungs 1 to 4 (atoms, radiation and dose, detection, fission, uses and careers); cited, never copied. Its options on visits and accelerators are not required here.
+- credential: Get to Know Nuclear patch (Girl Scouts, developed with the American Nuclear Society)
+  issuer: American Nuclear Society
+  rung: 4
+  url: https://www.ans.org/nuclear/scouts/
+  note: Activities across atomic structure, fission and fusion, radiation, visualizing radiation, nuclear technology and careers; graded by grade band.
+sources:
+- title: Nuclear Science merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/nuclear-science/
+  used_for: the range of topics a youth nuclear science program covers (atoms, radiation and dose, time, distance and shielding, cloud chamber or electroscope, fission, uses, careers), across all rungs (cited, never copied; reused from Physics rung 30)
+- title: Nuclear science resources for Scouts, and the Get to Know Nuclear patch sections
+  publisher: American Nuclear Society
+  url: https://www.ans.org/nuclear/scouts/
+  used_for: the order of topics (atomic structure, fission and fusion, radiation, visualizing radiation, nuclear technology, careers) and pointers to simulations, cloud chambers, a dose calculator and careers, at rungs 1 to 4
+- title: Radiation basics
+  publisher: US Nuclear Regulatory Commission
+  url: https://www.nrc.gov/about-nrc/radiation/health-effects/radiation-basics.html
+  used_for: alpha, beta and gamma radiation, what stops each, ionizing versus non-ionizing radiation, at rung 2
+- title: The Student Corner
+  publisher: US Nuclear Regulatory Commission
+  url: https://www.nrc.gov/education-regulatory-research/the-student-corner
+  used_for: nuclear power plant parts, chain reaction classroom activities, uses of radiation and careers, at rung 4
+- title: RadTown
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/radtown
+  used_for: sources of radiation in everyday places, radon testing, ionizing and non-ionizing radiation, radioactive decay, at rungs 2 and 3
+- title: Ask the Experts
+  publisher: Health Physics Society
+  url: https://hps.org/publicinformation/ate/
+  used_for: background radiation, consumer products with radioactivity (old watch dials, glazes, smoke detectors) and a trustworthy place to check radiation claims, at rungs 3 and 4
+- title: DIY Cloud Chamber
+  publisher: CERN
+  url: https://scoollab.web.cern.ch/cloud-chamber
+  used_for: the cloud chamber as one of the first particle detectors, made with dry ice and isopropyl alcohol with gloves and goggles, at rung 3
+license: CC-BY-4.0
