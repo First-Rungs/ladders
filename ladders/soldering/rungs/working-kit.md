@@ -33,7 +33,7 @@ safety:
     why: The battery or power supply is disconnected before any joint is reheated, so the iron never touches a live circuit and a short cannot heat a battery.
 credentials: []
 ways_to_learn:
-  - kind: tool
+  - kind: website
     title: SparkFun Learn kit tutorials and project guides (SparkFun Electronics)
     url: https://learn.sparkfun.com/tutorials
     sponsor: false

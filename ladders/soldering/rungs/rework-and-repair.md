@@ -18,7 +18,7 @@ can_dos:
     mentor_check: Inspect the joints, tug them gently and look for bare copper.
   - id: soldering-4-heart-1
     facet: heart
-    text: Can run a whole soldering session safely without reminders (fresh air, glasses, iron in its stand, switching off, warning others nearby that it is hot, washing hands), so that a mentor signs them off to solder without an adult beside them.
+    text: Can run several whole soldering sessions in a row safely without reminders (fresh air, glasses, iron in its stand, switching off, warning others nearby that it is hot, washing hands).
     mentor_check: Watch several sessions without prompting before signing the learner off.
 prerequisites:
   - ladder: soldering
@@ -77,4 +77,4 @@ Lifts pads by holding the iron on too long or pulling a part while the solder is
 - `soldering-4-heart-1`: This is the Safety Gate sign-off. An adult stays present for every session until a mentor or qualified adult has watched several full sessions and signs the learner off (the Robotics rung 35 and Electronics rung 20 pattern). After sign-off, someone at home still knows when the iron is on.
 
 ## Credentials
-None mapped to this rung. The Scouting America Electronics merit badge covers this ladder's soldering and safety requirements and more (see the ladder's crosswalk). Beyond this ladder, industry workmanship credentials, the Certified IPC Specialist in IPC J-STD-001 (requirements for soldered assemblies) and in IPC-A-610 (acceptability of electronic assemblies), mark professional hand soldering; the Electronics field ladder places them at about rung 60. See [IPC certification programs](https://www.electronics.org/ipc-certifications).
+No credential matches this rung on its own. The Scouting America Electronics merit badge covers this ladder's soldering and safety requirements and more (see the ladder's crosswalk). Beyond this ladder, industry workmanship credentials, the Certified IPC Specialist in IPC J-STD-001 (requirements for soldered assemblies) and in IPC-A-610 (acceptability of electronic assemblies), mark professional hand soldering; the Electronics field ladder places them at about rung 60. See [IPC certification programs](https://www.electronics.org/ipc-certifications).
