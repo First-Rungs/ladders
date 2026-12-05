@@ -57,18 +57,18 @@ credential_crosswalk:
   - credential: Master Hand Knitting program, Level 1
     issuer: The Knitting Guild Association (TKGA)
     rung: 50
-    url: https://knitty.com/ISSUEspring05/FEATframing.html
-    note: About this rung for knitting (technical swatches, questions and a report). Source is a magazine account of the program; confirm against TKGA's current requirements. Proposal until the issuer or a maintainer confirms.
+    url: https://tkga.org/certification/master-hand-knitting/
+    note: About this rung for knitting (per TKGA's program page, Dec 2026, technical swatches, written questions, a report on blocking, gauge worksheets and a mitten). TKGA says the program is not for brand-new knitters. Proposal until the issuer or a maintainer confirms.
   - credential: Certified Instructor, knitting or crochet
     issuer: Craft Yarn Council
     rung: 60
-    url: https://www.craftyarncouncil.com/files/CIP/CYC_CIP_Knit_Program.pdf
-    note: About rungs 60 to 70 (teaching beginners from samples). The program's current levels were not confirmed from the issuer's pages. Proposal until the issuer or a maintainer confirms.
+    url: https://craftyarncouncil.com/node/2
+    note: About this rung (per the Council's program page, Dec 2026, coursework reviewed by an evaluator plus student teaching hours; Level II, Teacher, adds advanced techniques and sits nearer 70). Proposal until the issuer or a maintainer confirms.
   - credential: Master Hand Knitting program, Level 2
     issuer: The Knitting Guild Association (TKGA)
     rung: 70
-    url: https://knitty.com/ISSUEspring05/FEATframing.html
-    note: About this rung for knitting (more swatches, colorwork, seaming, a vest and a sock, book reviews). Proposal until the issuer or a maintainer confirms.
+    url: https://tkga.org/certification/master-hand-knitting/
+    note: About this rung for knitting (per TKGA's program page, Dec 2026, more swatches, history questions, reports, book reviews and three projects including colorwork, an argyle sock and a vest). Proposal until the issuer or a maintainer confirms.
   - credential: Bachelor's degree in fibers or textiles (BFA)
     issuer: Accredited art schools and universities (example, Indiana University, Eskenazi School)
     rung: 80
@@ -79,11 +79,11 @@ credential_crosswalk:
     rung: 100
     url: https://saic.edu/fiber-material-studies/graduate/overview
     note: About this rung. Proposal until a maintainer confirms.
-  - credential: Master Hand Knitting program, Level 3 (Master Hand Knitter)
+  - credential: Master Hand Knitting program, Level 3
     issuer: The Knitting Guild Association (TKGA)
     rung: 100
-    url: https://knitty.com/ISSUEspring05/FEATframing.html
-    note: About this rung for knitting depth (advanced swatches, pattern drafting, self-designed garments); rung 100 also asks for a body of original work. Proposal until the issuer or a maintainer confirms.
+    url: https://tkga.org/certification/master-hand-knitting/
+    note: About this rung for knitting depth (per TKGA's program page, Dec 2026, advanced swatches, reports, book reviews, and a self-designed hat and sweater in traditional Aran and Fair Isle styles); rung 100 also asks for a body of original work. Proposal until the issuer or a maintainer confirms.
 sources:
   - title: MFA in Fiber and Material Studies, overview
     publisher: School of the Art Institute of Chicago
@@ -97,14 +97,14 @@ sources:
     publisher: Indiana University, Eskenazi School of Art, Architecture + Design
     url: https://eskenazi.indiana.edu/about/areas-programs/fibers/index.html
     used_for: defining rung 80 (digital jacquard and floor looms, a natural-dye lab, print, stitch and fiber preparation)
-  - title: TKGA's Master Hand Knitting program (three levels)
-    publisher: Knitty
-    url: https://knitty.com/ISSUEspring05/FEATframing.html
+  - title: Master Hand Knitting program
+    publisher: The Knitting Guild Association (TKGA)
+    url: https://tkga.org/certification/master-hand-knitting/
     used_for: placing the three program levels at rungs 50, 70 and 100
-  - title: Certified Knitting Instructors Program notebook
+  - title: Certified Instructors Program (knitting and crochet, Levels I and II)
     publisher: Craft Yarn Council
-    url: https://www.craftyarncouncil.com/files/CIP/CYC_CIP_Knit_Program.pdf
-    used_for: rung 60 (preparing instructors to teach with practice samples; judging student projects)
+    url: https://craftyarncouncil.com/node/2
+    used_for: rung 60 (Level I Instructor, covering teaching basics, lesson planning, evaluated coursework and student teaching)
   - title: Standard yarn weight system
     publisher: Craft Yarn Council
     url: https://craftyarncouncil.com/standards/yarn-weight-system
