@@ -1,0 +1,58 @@
+id: cryptography-and-codes
+name: Codes and Ciphers
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cybersecurity
+summary: Hiding and revealing messages, from a first secret alphabet and signalling codes to binary, how messages cross the internet and breaking simple ciphers while learning why modern encryption is far stronger.
+why_it_matters: Codes and ciphers are a playful way into mathematics, computing and security. A learner who has made and broken ciphers understands why passwords and encryption matter, how information becomes bits, and why getting into someone else's account is wrong even when it is easy.
+scope: Codes and signals (such as Morse code and binary letters), classical ciphers (shift, substitution, keyword and grid ciphers), breaking them by hand with frequency analysis, how computers store and send information as bits and packets, and the first ideas of modern encryption and security. Real security work and testing belong to Cybersecurity; the wider science to Computer Science; secret writing as a craft for stories to Writing.
+rungs:
+- slug: secret-alphabets
+  name: Secret Alphabets
+- slug: signals-and-shifts
+  name: Signals and Shifts
+- slug: bits-and-packets
+  name: Bits and Packets
+- slug: breaking-and-defending
+  name: Breaking and Defending
+counts_toward:
+- ladder: computer-science
+  rung: 20
+- ladder: cybersecurity
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - computer-science
+  - cybersecurity
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Signs, Signals, and Codes merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/signs-signals-and-codes/
+  used_for: the youth bar for signalling codes and secret writing (rungs 1 and 2; cited, never copied)
+- title: CryptoClub Project
+  publisher: University of Chicago and University of Illinois Chicago
+  url: https://cryptoclubproject.uchicago.edu/about/about-the-project
+  used_for: cryptography as a route into mathematics for middle grades, and the order of shift, substitution and keyword ciphers and frequency analysis (rungs 1 to 4)
+- title: CS Unplugged binary and error detection activities
+  publisher: University of Canterbury, New Zealand
+  url: https://www.csunplugged.org/en/
+  used_for: binary, text as numbers and packets without a computer (rung 3)
+- title: picoCTF
+  publisher: Carnegie Mellon University
+  url: https://picoctf.org/
+  used_for: beginner cryptography challenges on a practice range built for learners (rung 4)
+- title: Computer Science and Cybersecurity field ladders, rung 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/cybersecurity/
+  used_for: calibration; rung 3 meets every can-do of Computer Science rung 20 and rung 4 meets every can-do of Cybersecurity rung 20
+license: CC-BY-4.0
