@@ -1,0 +1,138 @@
+id: small-animal-care
+name: Rabbits and Small Pets
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: small-animal-care
+summary: >
+  Raising rabbits or cavies (guinea pigs) as a 4-H or breed-club project
+  animal, from meeting them calmly and keeping their hygiene habits, through
+  hay-based feeding, housing and daily chores, safe handling and nose-to-tail
+  health checks, breeds, growth records and showmanship, to planned breeding
+  beside an adult, pedigrees, coat-colour genetics and placing a judging class
+  with reasons.
+why_it_matters: >
+  Rabbits and cavies are the project animals many young people can keep where
+  there is no room for livestock. Raising them to a breed standard teaches
+  close observation, gentle handling, record keeping, honest judgment and
+  responsibility for every animal bred, and it is a common first step into
+  animal science and veterinary work.
+scope: >
+  Rabbits and cavies kept as project animals in a 4-H club or a youth breed
+  program: behaviour and calm meeting, hygiene and the germs these animals
+  share with people, hay-based nutrition and digestion (hindgut fermentation
+  and cecotropes in rabbits, daily vitamin C for cavies), housing with a solid
+  resting area, shade and airflow, daily chores and feed records, safe
+  lifting, carrying and posing, nose-to-tail health checks (teeth, ears, eyes,
+  nails, hocks, coat, vent and droppings), the signs that go to an adult and
+  the veterinarian the same day (an animal off its food or passing few
+  droppings, heat stress, drooling, sore hocks), nail trimming beside an
+  adult, body systems, breeds and the published breed standards of the
+  American Rabbit Breeders Association and the American Cavy Breeders
+  Association (cited, never copied), weighing and average daily gain,
+  showmanship, genetics with one coat-colour trait, pedigrees, planned
+  breeding with an adult and responsible numbers, and placing a judging class.
+  Everyday care of a single pet rabbit or guinea pig in the home, and of other
+  small pets (rodents, birds, fish, reptiles), is the live Pet Care skill
+  ladder, which this ladder builds on. Meat-rabbit (market or fryer) projects
+  are named only: they run with a qualified adult under the project's own
+  rules, and no rung teaches processing or slaughter. Diagnosis, medicine,
+  tooth trimming, surgery, culling and euthanasia belong to the veterinarian
+  or an experienced adult; the learner never gives medicine or decides a
+  treatment. Rung 1 needs no animals of the learner's own (a club, a fair, a
+  show or a breeder's barn); rungs 2 to 5 need rabbits or cavies the family or
+  a 4-H project keeps, with an adult responsible for them. Field ladder: the
+  top rung fully meets Animal Science rung 25 (genetics with a Punnett square,
+  three-generation pedigrees, placing a class of four with reasons, listening
+  to another placing); rung 30 (a full project season with a record book used
+  to plan, how an animal product is made and judged, welfare science and an
+  observation study) is the next step.
+rungs:
+  - slug: meeting-rabbits-and-cavies
+    name: Meeting Rabbits and Cavies
+  - slug: hay-housing-and-daily-chores
+    name: Hay, Housing and Daily Chores
+  - slug: handling-and-health-checks
+    name: Handling and Health Checks
+  - slug: breeds-growth-and-showmanship
+    name: Breeds, Growth and Showmanship
+  - slug: breeding-pedigrees-and-judging
+    name: Breeding, Pedigrees and Judging
+counts_toward:
+  - ladder: animal-science
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [pet-care]
+  feeds: [animal-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H rabbit or cavy project (a first project year with care, records, breed knowledge and showmanship)
+    issuer: National 4-H Council and land-grant university Extension (for example UMass Extension 4-H Rabbit and Cavy Project)
+    rung: 4
+    url: https://www.umass.edu/agriculture-food-environment/ht/mass4h/clubs-programs/animal-science-program/rabbits-cavies
+    note: A learner who finishes rung 4 here is ready for a first project year that ends in a fair showmanship class; breeding, pedigrees and judging (rung 5) go further. Showmanship classes are grouped by the program's own divisions, and projects vary by state and county. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Youth rabbit or cavy showmanship contest (American Rabbit Breeders Association youth contests)
+    issuer: American Rabbit Breeders Association
+    rung: 4
+    url: https://arba.net/showmanship/
+    note: ARBA showmanship scores transporting, handling and posing a rabbit or cavy and the correct use of terms, with the Standard of Perfection as study material. Rung 4 is readiness for a first contest; placing well takes practice beyond this ladder. Proposal until a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Animal Science (field ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/animal-science/
+    used_for: counts_toward placement (rungs 10 to 25 met; rung 30 full-season record book, animal products, welfare science and an observation study left to the field ladder) and the small-animal handling safety rule at rung 15
+  - title: Pet Care (skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/pet-care/
+    used_for: scope boundary (home care of one pet left to Pet Care) and hygiene and no-medicine rules kept in step
+  - title: Raising Goats (skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/goat-raising/
+    used_for: house style for a project-animal skill ladder in the same batch
+  - title: 4-H Rabbit and Cavy Project
+    publisher: UMass Extension, Massachusetts 4-H
+    url: https://www.umass.edu/agriculture-food-environment/ht/mass4h/clubs-programs/animal-science-program/rabbits-cavies
+    used_for: the youth progression behind rungs 2 to 5 (care and management, selecting and exhibiting quality animals to breed standards, showmanship divisions, long sleeves in the show ring); cited, never copied
+  - title: Rabbit and Cavy Showmanship
+    publisher: American Rabbit Breeders Association
+    url: https://arba.net/showmanship/
+    used_for: what youth showmanship scores (transporting, handling, posing, terminology) and the Standard of Perfection as the standard all rabbits and cavies are judged by (rungs 4 and 5); cited, never copied
+  - title: American Cavy Breeders Association
+    publisher: American Cavy Breeders Association
+    url: https://www.acbaonline.com/
+    used_for: the cavy breed specialty club under ARBA, cavy breeds and their standards (rungs 1 and 4); cited, never copied
+  - title: Rabbit Showmanship Guidelines
+    publisher: Montana State University Extension (Valley County)
+    url: https://www.montana.edu/extension/valley/rabbitshowmanship.html
+    used_for: a showmanship examination in a set order from ears to fur, lifting rather than dragging, carrying with the head tucked and the rump supported, nails kept short (rungs 3 and 4); cited, never copied
+  - title: Care of Rabbits
+    publisher: Purdue University College of Veterinary Medicine
+    url: https://vet.purdue.edu/hospital/small-animal/articles/care-of-rabbits.php
+    used_for: hay as the main food, continuously growing teeth, nails, sore hocks and solid flooring, few or no droppings and a rabbit off its food as a call to the veterinarian, heat stroke signs, supporting the hindquarters and spinal injury from drops, cecotropes (rungs 2 and 3); cited, never copied
+  - title: Education and Advice
+    publisher: House Rabbit Society
+    url: https://houserabbit.org/education
+    used_for: care, housing and health topics for domestic rabbits (rungs 2 and 3); cited, never copied
+  - title: Small Mammals (Healthy Pets, Healthy People)
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/about/small-mammals.html
+    used_for: germs from rabbits and rodents, washing a bite or scratch at once, keeping animals away from the face, cleaning habitats away from food areas (rungs 1 to 3); cited, never copied
+  - title: About Ringworm
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/ringworm/about/index.html
+    used_for: ringworm as a fungus that spreads from infected animals to people by touch, and hand washing after pets (rungs 1 and 3); cited, never copied
+  - title: Tips for Staying Healthy at Animal Exhibits
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/about/staying-healthy-at-animal-exhibits.html
+    used_for: hand washing and no food or drink in animal areas at shows and fairs (rungs 1 and 4); cited, never copied
+  - title: Merck Veterinary Manual
+    publisher: Merck and Co.
+    url: https://www.merckvetmanual.com/
+    used_for: a pointer for adults to veterinary reference on rabbits and guinea pigs; nothing taken from it
+license: CC-BY-4.0
