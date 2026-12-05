@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `research-and-citation` Research and Citation (skill, authored; Language & communication; counts toward: writing, history, family-history; youth sources: merit badge: Scholarship) · [#147](https://github.com/First-Rungs/ladders/pull/147), PASS WITH FIXES
 7. [x] `creative-writing` Creative Writing (field, authored; Language & communication; parent of: storytelling, poetry; youth sources: 4-H: Fine Arts) · [#168](https://github.com/First-Rungs/ladders/pull/168), PASS WITH FIXES
 8. [x] `storytelling` Storytelling (skill, authored; Language & communication; counts toward: public-speaking, family-history, creative-writing (this batch); youth sources: merit badge: Communication) · [#176](https://github.com/First-Rungs/ladders/pull/176), PASS WITH FIXES
-9. [ ] `poetry` Poetry (skill, authored; Language & communication; counts toward: creative-writing (this batch))
+9. [x] `poetry` Poetry (skill, authored; Language & communication; counts toward: creative-writing (this batch)) · [#184](https://github.com/First-Rungs/ladders/pull/184), PASS WITH FIXES
 10. [ ] `journalism` Journalism (field, authored; Language & communication; parent of: interviewing; youth sources: merit badge: Journalism)
 11. [ ] `interviewing` Interviewing (skill, authored; Language & communication; counts toward: family-history, journalism (this batch); youth sources: merit badge: Journalism; merit badge: Genealogy)
 12. [ ] `building-a-family-tree` Building a Family Tree (skill, authored; Heritage & history; counts toward: family-history; youth sources: merit badge: Genealogy)
@@ -42,6 +42,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `research-and-citation`: `feeds` back-links on History and Writing; ICON-MAP row `research-and-citation,research-and-citation`; Digital Inquiry Group and ACRL to institutions.csv if absent.
 - `creative-writing`: `feeds` back-links on Writing and Reading; Writing's `feeds` already lists it. AWP and YoungArts to institutions.csv if absent. Rung 30 sits about five points above Writing 30 in the story strand; flagged in the review for expert calibration.
 - `storytelling`: `feeds` back-links on Public Speaking, Creative Writing, Family History and Oral History; ICON-MAP row `storytelling,storytelling`. Counts toward Public Speaking 20 only: the review removed the Creative Writing and Family History targets named in the batch list because both rungs ask for written or charted work a spoken ladder does not test.
+- `poetry`: `feeds` back-links on Creative Writing and Reading; ICON-MAP row `poetry,poetry`; Academy of American Poets to institutions.csv if absent.
 
 ## Log
 
@@ -54,3 +55,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `research-and-citation`: #147, PASS WITH FIXES, 3 searches drafting, 6 pages at review.
 - `creative-writing`: #168, PASS WITH FIXES, 2 searches drafting, 4 pages and 1 search at review.
 - `storytelling`: #176, PASS WITH FIXES, 2 searches drafting, 5 pages at review.
+- `poetry`: #184, PASS WITH FIXES, 2 searches drafting, 4 pages at review.
