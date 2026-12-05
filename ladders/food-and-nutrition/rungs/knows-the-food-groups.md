@@ -24,6 +24,10 @@ can_dos:
   facet: heart
   text: Can describe a food by its taste, smell and texture, and talk about other people's food without calling a food, a plate or a person good or bad.
   mentor_check: Offer a food that is new to them and listen to how they describe it, and to how they speak about what others are eating.
+- id: food-and-nutrition-1-heart-2
+  facet: heart
+  text: Can tell an adult when they are hungry and when they have had enough.
+  mentor_check: Ask a parent whether the learner says when they are hungry and stops when they have had enough, without being told how much to eat.
 prerequisites: []
 next:
 - ladder: food-and-nutrition
@@ -51,7 +55,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner knows the five food groups and can find them in the foods at home. They wash up, make a simple snack from two groups and talk about food with curiosity rather than judgment.
+The learner knows the five food groups and can find them in the foods at home. They wash up, make a simple snack from two groups, say when they are hungry or full, and talk about food with curiosity rather than judgment.
 
 ## What it looks like
 

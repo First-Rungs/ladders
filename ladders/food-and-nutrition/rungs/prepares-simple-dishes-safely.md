@@ -32,7 +32,7 @@ next:
   rung: reads-labels-and-claims
 safety:
 - can_do: food-and-nutrition-2-hands-1
-  why: Safety Gate (Culinary Arts 15 pattern). Dishes at this rung need no stove or oven, and cutting is limited to soft foods with a table knife or a small knife on a board that does not slide. Any sharp-knife, stove, oven or microwave step is done with a qualified adult beside the learner until a mentor has signed off Culinary Arts rung 15.
+  why: Safety Gate (Culinary Arts 15 pattern). Dishes at this rung need no stove or oven, and cutting is limited to soft foods with a table knife on a board that does not slide. Any sharp-knife (including a small paring knife), stove, oven or microwave step is done with a qualified adult beside the learner until a mentor has signed off Culinary Arts rung 15.
 - can_do: food-and-nutrition-2-hands-2
   why: Raw meat and eggs carry germs that cause food poisoning. An adult is present whenever the learner handles them.
 - can_do: food-and-nutrition-2-heart-1
@@ -63,7 +63,7 @@ The learner prepares simple dishes from a recipe, safely and cleanly. They know 
 
 ## What it looks like
 
-For a club meeting the learner makes a bean and corn salad from a recipe card: they wash up, rinse the canned beans, measure the dressing, cut soft tomatoes with a small knife on a steady board, and chill the bowl. Before setting it out they ask the leader whether anyone has an allergy, and they keep the label from the dressing bottle in case someone asks.
+For a club meeting the learner makes a bean and corn salad from a recipe card: they wash up, rinse the canned beans, measure the dressing, cut a ripe avocado with a table knife on a steady board, and chill the bowl. Before setting it out they ask the leader whether anyone has an allergy, and they keep the label from the dressing bottle in case someone asks.
 
 ## Evidence
 
@@ -75,4 +75,4 @@ Uses the same board for raw chicken and salad, leaves a dish out through the aft
 
 ## Safety
 
-Safety Gate on the recipe can-do, following the Culinary Arts rung 15 pattern: sharp knives and heat wait for an adult beside the learner until Culinary Arts 15 is signed off. Raw meat and eggs are handled with an adult present. Serious allergies are checked with the person or their adult. This ladder sets no diets, weight goals or calorie counts for the learner. A parent or caregiver worried about how the learner eats talks with the learner's doctor; nobody on this ladder diagnoses.
+Safety Gate on the recipe can-do, following the Culinary Arts rung 15 pattern: sharp knives and heat wait for an adult beside the learner until Culinary Arts 15 is signed off. Raw meat and eggs are handled with an adult present. Serious allergies are checked with the person or their adult. This ladder sets no diets, weight goals or calorie counts for the learner. A parent or caregiver worried about how the learner eats talks with the learner's doctor; the National Eating Disorders Association (nationaleatingdisorders.org) has guidance for families. Nobody on this ladder diagnoses.

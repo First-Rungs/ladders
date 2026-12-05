@@ -34,7 +34,7 @@ next:
   rung: 15
 safety:
 - can_do: food-and-nutrition-4-hands-1
-  why: Any sharp-knife, stove or oven step in a demonstration or challenge follows the Culinary Arts rung 15 Safety Gate, or a qualified adult is beside the learner. In 4-H contests a team captain or leader supervises.
+  why: Any sharp-knife, stove or oven step in a demonstration or challenge follows the Culinary Arts rung 15 Safety Gate, or a qualified adult is beside the learner. In the 4-H Food Challenge the team's adult Team Captains or a 4-H leader supervise, and electric burners are used only as the contest's rules allow.
 - can_do: food-and-nutrition-4-hands-2
   why: Serving food to the public can spread illness and allergens. The learner serves only under an adult organizer who follows the event's and the local health department's rules.
 - can_do: food-and-nutrition-4-heart-1
@@ -68,7 +68,7 @@ The learner shares what they know about food with other people. They present a d
 
 ## What it looks like
 
-At a county 4-H Food Challenge the learner's team is handed a dish and a set of ingredients, prepares it with a captain watching, and presents it in a few minutes: the food groups, how they kept it safe, which allergens it contains and what one serving cost. Later the learner helps sort cans at the local food pantry, and at a club night presents a dish their grandmother taught them, with its story and labeled samples.
+At a county 4-H Food Challenge the learner's team is handed a dish and a set of ingredients, prepares it on an electric burner with their adult team captain watching, and presents it in a few minutes: the food groups, how they kept it safe, which allergens it contains and what one serving cost. Later the learner helps sort cans at the local food pantry, and at a club night presents a dish their grandmother taught them, with its story and labeled samples.
 
 ## Evidence
 
@@ -80,4 +80,4 @@ Reads a presentation word for word and cannot answer questions, leaves samples u
 
 ## Safety
 
-Knife and heat steps follow the Culinary Arts rung 15 Safety Gate. Public serving happens under an adult organizer and the local health department's rules. This ladder sets no diets, weight goals or calorie counts for the learner, and presentations talk about food groups and nutrients, not about anyone's body. A parent or caregiver worried about how the learner eats talks with the learner's doctor; nobody on this ladder diagnoses.
+Knife and heat steps follow the Culinary Arts rung 15 Safety Gate. Public serving happens under an adult organizer and the local health department's rules. This ladder sets no diets, weight goals or calorie counts for the learner, and presentations talk about food groups and nutrients, not about anyone's body. A parent or caregiver worried about how the learner eats talks with the learner's doctor; the National Eating Disorders Association (nationaleatingdisorders.org) has guidance for families. Nobody on this ladder diagnoses.
