@@ -1,0 +1,43 @@
+# Review: Dog Care and Training 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review subagent (did not write the draft). Pull request #149, branch `parallel-04/dog-care`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** After merging the newest `origin/main` into the branch (Pet Care had just merged), `npm test` (117 pass, 0 fail), `npm run check` (88 ladders, all pass) and `node site/build.mjs` (88 ladders, 815 rung pages) pass before and after fixes.
+2. **Format.** 5 named rungs, 25 can-dos (5 per rung), head, hands and heart on every rung, each with a mentor check. IDs follow `dog-care-<order>-<facet>-<n>`. Every can-do starts with "Can" and is observable. Version 1.0.0, status draft, credits name First Rungs. No "kid(s)", Patrol Family idiom, hype, ages, percentages or dates in rung text. The ladder name "Dog Care and Training" is the catalog name; the merit badge title appears only as a credential.
+3. **Icon.** Shares `animal-training-and-care` (dog's face with a Rung Green ball): right for the field's natural first step.
+4. **Scope.** The PR touches only `ladders/dog-care/`, `docs/dossiers/dog-care.md` and this review (plus the merge of main). Batch entries are in the side file.
+5. **Sources opened (12 fetches).** AVMA dog bite prevention: warning signs (yawning, ears back, tucked tail, stiffening and staring), ask the owner first, no reaching through fences, stand still, curl into a ball protecting head and neck if knocked down: confirmed. CDC Dogs: leave a dog alone while eating, sleeping or with puppies; daily tick checks; prompt waste pickup; handwashing; report bites; no raw diets: confirmed. AVSAB position statements page: the 2021 humane training statement says reward-based methods for all training, and the 2025 board statement rules out e-collars, prong collars, choke chains and leash corrections: confirmed. Purdue Center for Canine Welfare summary of the AVSAB statement: confirmed. AKC Canine Good Citizen: ten-skill test with an approved evaluator, no age minimums: confirmed. AKC S.T.A.R. Puppy test items: twenty items, owner and puppy attend at least six classes with an AKC approved CGC evaluator: confirmed (fits the "after a puppy class" note). Scouting America Dog Care: two-month log, three commands from a list, local laws, a veterinary hospital or shelter visit: confirmed, calibration only. ASPCA General dog care: feeding by life stage, brushing, daily tick checks in warm weather, lifting, license and ID, never giving unprescribed medicine: confirmed. University of Minnesota and Purdue 4-H dog project pages, WSAVA nutrition guidelines (body condition score chart for dogs), AKC 4-H dog project manual (opens; care, S.T.A.R. Puppy and positive methods; no aversive collar or correction seen in the text read): all live.
+6. **Originality.** Can-dos, summaries and scenes are First Rungs' own wording. The field ladder's rung 5 and 25 ideas and the AVMA advice are restated in different words and structure; nothing is copied. The loose-dog drill is close in substance to Pet Care's and the field ladder's, as a safety rule should be, but not in wording.
+
+## Points checked hardest
+- **counts_toward animal-training-and-care 25: honest.** Each rung-25 can-do is met: how a dog learns from quick rewards and why fear backfires (3-head-1); needs from puppy to senior (5-head-1); teaching a new cue with rewards and an adult present (3-hands-1, two cues); leash walking with an adult nearby, passing people and dogs, waste pickup (4-hands-1, 4-hands-2, 2-hands-1); ending while the dog is keen and stopping on stress (5-heart-1, 3-heart-1). Both rung-25 safety entries (no guarding or bite history; adult nearby until the rung 35 gate, no dog that can pull the learner over, no running up to people or dogs) are carried over. Rung 30 is rightly not claimed: no full project year, no four consequences, no careers can-do, no new-place demonstration. Agrees with the field ladder's review, which said Dog Care should target 25. Rungs 0 to 10 of the field are covered for dogs by rungs 1 and 2 here.
+- **Overlap with Pet Care (live): acceptable, now stated.** Pet Care rungs 1 and 2 already teach greeting with permission, the loose-dog drill, telling about bites, harmful foods and measured feeding for any pet, and Pet Care's scope hands dog training and dog walking to this ladder. Dog Care's rungs 1 and 2 go deeper for dogs only (whole-body reading with dog signals, the knocked-down response, side-on greeting, xylitol and cooked bones, body condition by ribs and waist, coat-specific brushing and body checks, waste on walks), and rungs 3 to 5 have no Pet Care counterpart. The repetition is small and lets a learner start here. Fix: `builds_on: [pet-care]` added and the scope and dossier now say how the first two rungs relate to Pet Care.
+- **Humane, reward-based training: sound.** Every training can-do uses lures, markers, food and play rewards, easier steps instead of louder cues, and stopping on stress. Rung 3 heart-1 safety and rung 5 rule out pain, fear, force, shock, prong and choke collars and leash corrections, which matches AVSAB's 2021 statement and 2025 board statement. "Stop or turn when it pulls" is a non-aversive method. Leave-it is taught with dropped items, never by taking things from the dog's mouth.
+- **Bite prevention: matches CDC and AVMA,** with two fixes: the knocked-down response now says head and neck (AVMA), and the closing line in rung 1 no longer claims "most" bites come from known dogs (not stated on the pages opened); it now says children are bitten most often (AVMA) and many bites come from dogs they know.
+- **Canine Good Citizen: claimed correctly.** Named only as a next goal, placed at field rung 40 as the field ladder does; no handler age claim. S.T.A.R. Puppy is crosswalked at rung 5 as earned by the puppy with its handler after a class, matching the field ladder's 25 placement.
+- **Safety Gate at rung 4: sound.** Watched walks in quiet places and then streets with traffic and other dogs; an adult nearby on every walk; family dog only, one at a time, never one that can pull the learner over; fixed leash, never wrapped, no retractable leash near roads; off-leash recall only in a checked fenced space with no other dogs; never step between fighting dogs. It follows the field ladder's rung 25 and rung 35 pattern and is held for Jordan in the side file with three options and a recommendation; review agrees with (a). Other people's dogs wait for the field ladder's rung 35 gate. "Qualified trainer" is used for problem dogs and is handled by an adult, so it needs no further definition at this level.
+
+## Findings, ranked
+1. **Pet Care relation missing (fixed).** Pet Care merged while this PR was open; `builds_on` was empty and the scope did not say how rungs 1 and 2 relate to Pet Care's first two rungs.
+2. **Raw diet line weaker than CDC (fixed).** Rung 2 said raw diets are "prepared only by an adult"; CDC advises not feeding a raw diet at all (Salmonella, Listeria). Now states that advice, with an adult preparing any raw food the family chooses to feed.
+3. **Knocked-down response (fixed).** "Hands over the neck" now "a ball with hands over the head and neck", as AVMA says.
+4. **Unsupported "most bites" claim (fixed).** Reworded to what AVMA supports.
+5. **Pet Care `next` link (open, follow-up).** Pet Care's top rung should list `dog-care` in `next`; that is another ladder's folder, so it stays in the side file's Follow-ups for the coordinator.
+6. **AKC 4-H manual obedience chapter (minor, not changed).** The text read showed only positive methods; the obedience and rally chapter was not visible in the extracted text. If an expert finds choke-collar advice there, drop the manual from rungs 3 to 5 and keep the 4-H extension pages.
+
+## Fixes made
+- `ladders/dog-care/ladder.yaml`: `builds_on: [pet-care]`; scope says how rungs 1 and 2 go beyond Pet Care.
+- `ladders/dog-care/rungs/reading-dogs.md`: knocked-down response matched to AVMA; bite statistic reworded.
+- `ladders/dog-care/rungs/daily-dog-care.md`: raw-diet safety line matched to CDC.
+- `ladders/dog-care/CHANGELOG.md`: review changes noted.
+- `docs/dossiers/dog-care.md`: Pet Care is live and `builds_on` explained.
+- Side file: Held-for-Jordan entry now names PR #149 with the review's agreement; Pet Care follow-up updated.
+
+## Unverified URLs
+Merck Veterinary Manual dog owners edition; ASPCA Animal Poison Control; CDC Rabies; Utah State 4-H Companion Animals (all reused from Animal Training and Care, verified in that review). The nightly link check should cover these.
+
+## Ready to merge
+Yes, as a Draft. The rung 4 Safety Gate waits for Jordan in the batch file and does not block a draft merge.

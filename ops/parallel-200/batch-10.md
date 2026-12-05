@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `speech-giving` Giving a Speech (skill, authored; Language & communication; counts toward: public-speaking, leadership; youth sources: merit badge: Public Speaking) · [#132](https://github.com/First-Rungs/ladders/pull/132), PASS WITH FIXES
 4. [x] `read-aloud` Reading Aloud (skill, authored; Language & communication; counts toward: reading, public-speaking; youth sources: merit badge: Reading) · [#135](https://github.com/First-Rungs/ladders/pull/135), PASS WITH FIXES
 5. [x] `debate-basics` Debate (skill, authored; Language & communication; counts toward: debate-and-rhetoric, public-speaking) · [#143](https://github.com/First-Rungs/ladders/pull/143), PASS WITH FIXES
-6. [ ] `research-and-citation` Research and Citation (skill, authored; Language & communication; counts toward: writing, history, family-history; youth sources: merit badge: Scholarship)
+6. [x] `research-and-citation` Research and Citation (skill, authored; Language & communication; counts toward: writing, history, family-history; youth sources: merit badge: Scholarship) · [#147](https://github.com/First-Rungs/ladders/pull/147), PASS WITH FIXES
 7. [ ] `creative-writing` Creative Writing (field, authored; Language & communication; parent of: storytelling, poetry; youth sources: 4-H: Fine Arts)
 8. [ ] `storytelling` Storytelling (skill, authored; Language & communication; counts toward: public-speaking, family-history, creative-writing (this batch); youth sources: merit badge: Communication)
 9. [ ] `poetry` Poetry (skill, authored; Language & communication; counts toward: creative-writing (this batch))
@@ -39,6 +39,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `speech-giving`: `feeds` back-link on Public Speaking; ICON-MAP row `speech-giving,public-speaking`; Toastmasters International to institutions.csv if absent.
 - `read-aloud`: `feeds` back-links on Reading and Public Speaking; ICON-MAP row `read-aloud,reading`.
 - `debate-basics`: `feeds` back-links on Debate and Rhetoric and Public Speaking; ICON-MAP row `debate-basics,debate-and-rhetoric`.
+- `research-and-citation`: `feeds` back-links on History and Writing; ICON-MAP row `research-and-citation,research-and-citation`; Digital Inquiry Group and ACRL to institutions.csv if absent.
 
 ## Log
 
@@ -48,3 +49,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `speech-giving`: #132, PASS WITH FIXES, 1 search drafting, 2 pages at review.
 - `read-aloud`: #135, PASS WITH FIXES, 2 searches drafting, 5 pages at review.
 - `debate-basics`: #143, PASS WITH FIXES, 1 search drafting, 2 pages at review.
+- `research-and-citation`: #147, PASS WITH FIXES, 3 searches drafting, 6 pages at review.
