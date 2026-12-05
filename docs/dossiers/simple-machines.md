@@ -1,0 +1,23 @@
+# Simple Machines: source dossier (1.0.0 draft)
+
+**Scope.** A short skill ladder on the six simple machines (inclined plane, wedge, lever, wheel and axle, pulley and screw), tested with light loads and household materials, ending with a small compound machine of the learner's own. Gears, cams and chain-reaction machines belong to Mechanical Engineering rung 15 and the Chain-Reaction Machines skill ladder; throwing machines to Catapults and Trebuchets; the algebra of ideal mechanical advantage and efficiency to Physics. No toy or kit brand is named.
+
+**What the top rung means, and counts_toward.** The Mechanical Engineering field ladder (drafted earlier in this batch on branch `parallel-07/mechanical-engineering`, not yet on main) cut its rung 10 so this skill meets it. Its rung 10 asks for: naming the six machines and finding each at home or school; the force-for-distance trade; balancing unequal weights on a lever by moving the fulcrum; rigging a fixed and a movable pulley and comparing the pull with a spring scale; and sharing parts and tools in a group build. Machine Finder (rung 4) restates the naming, the trade and the sharing; Levers and Balance (rung 2) holds the fulcrum test; Wheels, Pulleys and Screws (rung 3) holds the pulley test, all with the same wording and mentor checks so a mentor can sign both at once. The whole ladder, rungs 1 to 4 in order, therefore fully meets Mechanical Engineering rung 10, and `counts_toward` names it. Rung 4 adds a compound machine and spotting machines inside everyday tools, which sit just under the field's rung 15 (mechanisms that change one motion into another); `next` points there.
+
+**How the rungs were cut.** OpenStax Physics section 9.3 lists the six machines, frames each as trading force for distance (effort distance against load distance), notes that compound machines combine two or more, and that friction keeps efficiency below the ideal. TeachEngineering (University of Colorado Boulder and partners) teaches the six machines as hands-on tests in the early grades. The order follows how easily each idea can be measured at home: a ramp and a spring scale first (rung 1, with the wedge as a moving ramp), then levers and balance (rung 2), then the turning and lifting machines (rung 3, with the screw shown as a wrapped ramp), then finding and combining them (rung 4). Every rung is written fresh; nothing is copied from a source.
+
+**Calibration.** Mechanical Engineering puts a fair test at 5 and simple machines at 10; Aerospace Engineering's 10 is a trimmed glider and the four forces. A family can run every rung here in a week with a board, books, a ruler, string, a spring scale and a pulley, which suits wave two's breadth-on-0-to-30 rule. The PhET Balancing Act simulation (already cited by the parent) covers lever prediction at rung 2.
+
+**Automation check.** Nothing here is routine AI work; the can-dos are physical tests and explanations. The heart can-dos ask the learner to repeat odd readings and own wrong predictions rather than trust a guess.
+
+**Safety.** No Safety Gate. Notes on the rung pages: light loads throughout; clay is cut with a plastic or wooden wedge (1); weights kept low over a table (2); pulleys hang only from a point an adult has checked, never from a light fitting or curtain rod, and nothing is lifted over anyone (3, the parent's rung 10 note); safety scissors or an adult for cutting, and small parts kept from younger children (4, the parent's rung 15 note).
+
+**Icon.** `icon: mechanical-engineering`: this skill is the parent field's natural first step (rung 10).
+
+**Not fetched or blocked.** curl to outside hosts failed in this session, so links were checked with the web fetch tool or reused from live ladders. TeachEngineering's simple machines unit page (two URL forms) and a Science Buddies simple machines page returned client errors and are not cited; the TeachEngineering home page is cited instead, as in the parent. Reused from live ladders without a new fetch: TeachEngineering, PhET Balancing Act, Crash Course Kids, 4-H STEM programs, Design Squad Global (PBS and WGBH), Science Buddies physics project ideas. A link check from a session that allows curl should confirm every URL.
+
+## Sources opened
+- OpenStax, Physics, section 9.3, Simple Machines: https://openstax.org/books/physics/pages/9-3-simple-machines
+- TeachEngineering, Simple Machines unit (failed to load): https://www.teachengineering.org/units/view/cub_simple_machines_unit
+- Science Buddies, simple machines activities (failed to load): https://www.sciencebuddies.org/stem-activities/simple-machines
+- First Rungs, Mechanical Engineering rungs 5, 10, 15 and 20 and dossier (branch parallel-07/mechanical-engineering)
