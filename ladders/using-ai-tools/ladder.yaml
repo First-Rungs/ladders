@@ -1,0 +1,54 @@
+id: using-ai-tools
+name: Using AI Tools Well
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: artificial-intelligence
+summary: Getting real help from AI tools without being misled or doing less learning, from asking a question with a parent and checking the answer to using AI as a study partner, making and crediting AI media, choosing the right tool and owning every result.
+why_it_matters: AI tools are now part of homework, hobbies and most jobs. People who use them well ask clearly, check everything, protect their privacy and keep doing the thinking that builds their own skill. People who do not are misled, lose their learning or break rules without meaning to.
+scope: 'Practical use of general AI tools such as chat assistants, writing and study helpers, image and voice generators, and coding assistants: asking clearly, checking answers, using AI to learn rather than to skip learning, making and crediting AI media, choosing the right tool, privacy and settings, and following school, family and service rules. How AI works and how it can mislead are in AI Literacy; building models is the Artificial Intelligence field ladder; programming with AI help is in Python Basics and Coding Basics.'
+rungs:
+- slug: ask-and-check
+  name: Ask and Check
+- slug: study-partner
+  name: Study Partner
+- slug: make-and-credit
+  name: Make and Credit
+- slug: right-tool-good-request
+  name: Right Tool, Good Request
+- slug: check-and-own-the-result
+  name: Check and Own the Result
+counts_toward:
+- ladder: artificial-intelligence
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - ai-literacy
+  feeds:
+  - artificial-intelligence
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: AI literacy lessons for grades 6 to 12
+  publisher: Common Sense Education
+  url: https://www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-6-12
+  used_for: checking AI answers, privacy and honest use in school (rungs 1 to 5)
+- title: Day of AI curriculum
+  publisher: MIT RAISE (Responsible AI for Social Empowerment and Education)
+  url: https://raise.mit.edu/resources/curricula/page/7
+  used_for: free K-12 lessons on using and questioning AI tools (rungs 2 to 4)
+- title: Artificial Intelligence merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/artificial-intelligence
+  used_for: the youth bar for prompting, deepfakes and ethics (rungs 3 to 5; cited, never copied)
+- title: Artificial Intelligence field ladder, rung 30, and AI Literacy
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/artificial-intelligence/
+  used_for: calibration; the top rung meets every can-do of the field's rung 30, from the side of daily use rather than how AI works
+license: CC-BY-4.0
