@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [~] `psychology` Psychology (field, authored; Sciences & math; parent of: memory-techniques, mindfulness; **likely Safety Gate:** no diagnosing; research with people needs consent) — PR pending
+1. [x] `psychology` Psychology (field, authored; Sciences & math; parent of: memory-techniques, mindfulness; **likely Safety Gate:** no diagnosing; research with people needs consent) — [#401](https://github.com/First-Rungs/ladders/pull/401), review PASS WITH FIXES
 2. [ ] `memory-techniques` Memory Techniques (skill, authored; Sciences & math; counts toward: psychology (this batch))
 3. [ ] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress)
 4. [ ] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife)
@@ -35,8 +35,14 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
+- **Safety Gate: Psychology (draft, field ladder), rung 25, research with people. Pattern: Chemistry 25 / Biology 35 sign-off, with the Society for Science human participants rules as the rule source.** Should a learner who is a minor run surveys, interviews or simple experiments with people once a teacher has approved the plan, the parental permission and assent forms and the full question list, plus an institutional review board where the school or fair requires one? As written: no deception, no sensitive questions, no diagnosing or advice, data kept private; a focus or study log kept for personal learning needs no approval, but a study of oneself entered in a fair goes to the fair's review board first. Every rung that touches wellbeing points parents to the pediatrician, the school counselor, a licensed mental health professional, or 988 (911 in an emergency). Options: (a) approve as written; (b) require a review board for every study; (c) minors survey only adults until rung 50. Recommendation: (a); it follows the rules science fairs already enforce and keeps simple classroom surveys possible. (Independent Review agrees with (a).)
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
+- `psychology`: uses its existing icon (row already in ICON-MAP). Back-links worth adding: biology, medicine, nursing, teaching, data-science. institutions.csv candidates: International Brain Bee; American Psychological Association (TOPSS). Rung 60 covers mental health but carries no wellbeing safety entry; a patch could add the standard referral line.
+
 ## Log
+
+- `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
