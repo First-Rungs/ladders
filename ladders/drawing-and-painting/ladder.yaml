@@ -1,0 +1,140 @@
+id: drawing-and-painting
+name: Drawing and Painting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: drawing-and-painting
+summary: >
+  Drawing and painting as fine art: from first marks and mixed colors, to
+  drawing and painting from observation, to a sustained studio practice and
+  work chosen for exhibitions, to a mature body of original work at the depth
+  of an MFA in painting or drawing or a highly capable professional artist at
+  the start of a career.
+why_it_matters: >
+  Drawing and painting train close looking, patience and judgment, and they are
+  among the oldest ways people make meaning. AI generators now produce images on
+  demand, so the artists who matter make physical work with an original
+  position, know their materials, judge where AI tools belong, and stand behind
+  every choice as the author.
+scope: >
+  Drawing and painting made for their own sake, in the studio and for the
+  gallery: observational drawing, figure drawing, color, composition and
+  perspective; dry media, watercolor, gouache, acrylic and oil; preparing
+  supports and finishing work; studio and material safety; exhibiting, selling
+  and writing about one's work; and the ethics of references, originality and AI
+  image tools. Commissioned image-making for a brief, client or publication
+  (books, editorial, comics, concept art) belongs to Illustration; typography and
+  layout to Graphic Design; three-dimensional work to Sculpture; the study of
+  art's past to Art History; house and surface painting, the subject of Scouting
+  America's Painting merit badge, is a trade and is not covered here. Sketching
+  and Watercolor are skill ladders that count toward this one.
+  Beyond 100 (a note, not a rung): years of solo exhibitions and gallery
+  representation, work in museum collections, major fellowships and residencies,
+  critical writing about the artist's work by others, and years of teaching
+  painting and drawing at college level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [illustration, art-history]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Fine Arts exhibit (painting or drawing), judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, Purdue Extension, Indiana 4-H)
+    rung: 30
+    url: https://extension.purdue.edu/news/county/jackson/2020/12/Fine-Arts.html
+    note: About rungs 30 to 40, depending on the project level and the judging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Art merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/art/
+    note: About this rung (elements and principles, one subject in four media, an art visit), the same placement as on Illustration. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Drawing portfolio, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-drawing/portfolio
+    note: About this rung; the sustained investigation matches rung 60's documented series. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, art categories (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/
+    note: About rungs 55 to 65; a national medal reads closer to 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: YoungArts award in Visual Arts
+    issuer: National YoungArts Foundation
+    rung: 70
+    url: https://youngarts.org/discipline/visual-arts/
+    note: About this rung; a juried national award for high school artists. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in painting and drawing (BFA), with a thesis exhibition
+    issuer: Accredited art colleges (example outcomes, Purchase College, SUNY)
+    rung: 80
+    url: https://www.purchase.edu/academics/painting-and-drawing/about-the-program/program-learning-outcomes/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: MFA in painting or drawing
+    issuer: Accredited art schools and universities (example, Boston University)
+    rung: 100
+    url: https://www.bu.edu/academics/cfa/programs/school-of-visual-arts/painting/mfa/
+    note: About this rung; the College Art Association treats the MFA as the terminal degree in studio art. Proposal until a maintainer confirms.
+sources:
+  - title: MFA in Painting, learning outcomes and curriculum
+    publisher: Boston University, College of Fine Arts
+    url: https://www.bu.edu/academics/cfa/programs/school-of-visual-arts/painting/mfa/
+    used_for: defining rungs 90 and 100 (a sustained studio routine, command of materials, placing work in contemporary art, critical language, critique and visiting artists)
+  - title: MFA guidelines
+    publisher: College Art Association
+    url: https://collegeart.org/standards-and-guidelines/guidelines/mfa
+    used_for: defining rung 100 (MFA as the terminal studio degree; substantial creative work; history, theory and criticism; a final exhibition that a written thesis cannot replace)
+  - title: BFA Painting and Drawing, program learning outcomes
+    publisher: Purchase College, State University of New York
+    url: https://www.purchase.edu/academics/painting-and-drawing/about-the-program/program-learning-outcomes/
+    used_for: defining rung 80 (idea to finished work, observation, history of depiction and meaning, critique of own and others' work, a personal direction)
+  - title: AP Drawing, portfolio overview
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-drawing/portfolio
+    used_for: defining rung 60 (a sustained investigation with practice, experiment and revision; selected works)
+  - title: Scholastic Art & Writing Awards
+    publisher: Alliance for Young Artists & Writers
+    url: https://www.artandwriting.org/
+    used_for: placing a regional Gold Key at rung 60, as on Illustration
+  - title: YoungArts Visual Arts
+    publisher: National YoungArts Foundation
+    url: https://youngarts.org/discipline/visual-arts/
+    used_for: placing a YoungArts award at rung 70, as on Illustration
+  - title: Art merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/art/
+    used_for: placing the badge at rung 40 (elements and principles, four media, an art visit)
+  - title: Painting merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/painting/
+    used_for: scope boundary only (surface and house painting is a trade, not covered); no rung maps to it
+  - title: 4-H Fine Arts project (painting and drawing)
+    publisher: Purdue Extension, Indiana 4-H
+    url: https://extension.purdue.edu/news/county/jackson/2020/12/Fine-Arts.html
+    used_for: rungs 20 to 40 (painting and drawing media, framed and matted exhibits, judged at fairs)
+  - title: ACMI seals (AP and CL)
+    publisher: Art and Creative Materials Institute
+    url: https://acmiart.org/acmi-seals
+    used_for: rungs 0 to 25 (AP-sealed materials for young children; CL-labelled products only after the rung 25 gate)
+  - title: Classroom art materials safety
+    publisher: Art and Creative Materials Institute
+    url: https://acmiart.org/classroom-art-materials-safety
+    used_for: rung 25 (who may use CL-labelled products)
+  - title: Art Hazards List
+    publisher: California Office of Environmental Health Hazard Assessment
+    url: https://oehha.ca.gov/sites/default/files/media/2025-07/2025_Art%20Hazards%20List.pdf
+    used_for: rung 25 (solvents, aerosol varnishes and sprays among products kept from young students)
+  - title: Art studio health and safety
+    publisher: Western Connecticut State University, Department of Art
+    url: https://www.wcsu.edu/art/?p=2057
+    used_for: rung 25 (solvents, ventilation, toxic pigments, spray fixatives, pastel dust, no kitchen dishes)
+  - title: Safe solvent practices
+    publisher: Natural Pigments
+    url: https://www.naturalpigments.com/artist-materials/safe-solvents-practices
+    used_for: rung 25 (less solvent, soap-and-water brush cleaning, ventilation, careful storage)
+license: CC-BY-4.0
