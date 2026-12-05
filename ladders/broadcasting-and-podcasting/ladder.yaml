@@ -1,0 +1,139 @@
+id: broadcasting-and-podcasting
+name: Broadcasting and Podcasting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Making radio and audio programs that people choose to hear: from saying a
+  first sentence into a microphone, through interviewing, scripting, editing
+  and running a live show, to leading a narrative series or a station's
+  programming as a senior producer or program director, at the level of a
+  strong master's capstone in audio journalism.
+why_it_matters: >
+  Radio and podcasts still reach people in cars, kitchens and headphones
+  every day, and they carry news, stories and warnings in emergencies. AI can
+  now transcribe, clean up and even voice audio, so the producers who matter
+  are the ones who find true stories, treat people fairly, know the law and
+  can direct and check the tools.
+scope: >
+  Radio and audio broadcasting and podcasting: planning, scripting for the
+  ear, voice and hosting, interviewing, recording and editing, sound design,
+  live production and running the board, station operations and programming,
+  audience, and the ethics and law that run through all of them (Federal
+  Communications Commission rules, copyright and music licensing, recording
+  consent, defamation and privacy). The radio-signal side appears only as far
+  as a broadcaster needs it (how a signal travels, licensing, call signs, RF
+  safety); the technical depth belongs to Electronics and Amateur Radio.
+  Public Speaking and Writing are sibling field ladders; Filmmaking and Video
+  holds video. Skill ladders Morse Code and Signals and Amateur Radio count
+  toward rungs here (about 15 to 30), and skills from other batches such as
+  Audio Production, Home Recording and Interviewing may count too.
+  Finer rungs 5, 15, 25 and 35 split the early steps, where most learners
+  are. Safety Gates: rung 25 for interviews with people outside the family,
+  rung 35 for publishing the learner's voice online, and rung 40 onward for
+  staying clear of transmitters, towers and RF exposure areas.
+  Beyond 100 (a note, not a rung): national programming leadership, a body
+  of award-winning work, station management and chief-engineer roles.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [public-speaking, writing]
+  feeds: [journalism, audio-production, filmmaking, electronics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: NPR Student Podcast Challenge entry
+    issuer: NPR
+    rung: 30
+    url: https://www.npr.org/2025/12/04/nx-s1-5616423/npr-student-podcast-challenge-launch-2026
+    note: About this rung for a finished entry (grades four to twelve, a set length, no pre-recorded music, an adult sponsor, student-made). A finalist or winner reads at about 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Radio merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/radio/
+    note: About this rung (radio waves and the spectrum, transmitters, receivers and antennas, modulation, regulators, a station visit, and a broadcast, amateur, listening or direction-finding option). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NPR Student Podcast Challenge, finalist or winner
+    issuer: NPR
+    rung: 50
+    url: https://www.npr.org/2025/12/04/nx-s1-5616423/npr-student-podcast-challenge-launch-2026
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SBE Certified Radio Operator (CRO)
+    issuer: Society of Broadcast Engineers
+    rung: 50
+    url: https://www.sbe.org/certification/
+    note: About this rung for the operations strand (an operator-level certificate). Proposal until the issuer or a maintainer confirms.
+  - credential: College Broadcasters, Inc. National Student Production Award, audio or radio category
+    issuer: College Broadcasters, Inc.
+    rung: 70
+    url: https://askcbi.org/contests/
+    note: About rungs 60 to 70; a finalist nearer 60, a winner nearer 70. Categories not confirmed this session. Proposal until the issuer or a maintainer confirms.
+  - credential: Next Generation Radio Project participant
+    issuer: Next Gen Journalism
+    rung: 70
+    url: https://www.nextgenradio.org/
+    note: About this rung (a competitive, mentored week producing a published story with a professional journalist). Proposal until the issuer or a maintainer confirms.
+  - credential: SBE Certified Broadcast Technologist (CBT)
+    issuer: Society of Broadcast Engineers
+    rung: 70
+    url: https://www.sbe.org/certification/
+    note: About this rung for the engineering track only; the technical depth sits on the Electronics ladder. Proposal until the issuer or a maintainer confirms.
+  - credential: MA in podcasting and audio reportage or broadcast journalism (for example, NYU Podcasting and Audio Reportage MA)
+    issuer: Accredited universities (NYU, one example of many)
+    rung: 100
+    url: https://journalism.nyu.edu/graduate/programs/podcasting-and-audio-reportage/
+    note: About this rung when the capstone is portfolio quality; the degree alone is not the rung. Proposal until a maintainer confirms.
+sources:
+  - title: Podcasting and Audio Reportage MA
+    publisher: New York University, Arthur L. Carter Journalism Institute
+    url: https://journalism.nyu.edu/graduate/programs/podcasting-and-audio-reportage/
+    used_for: defining rungs 90 and 100 (research, interviewing, reporting, writing, recording, editing and sound design with ethical journalism; a capstone lab rotating through production roles to portfolio quality)
+  - title: Certification and certification levels
+    publisher: Society of Broadcast Engineers
+    url: https://www.sbe.org/certification/
+    used_for: placing the operator certificate (CRO) at 50 and the technologist certificate (CBT) at 70 on the engineering track
+  - title: Next Generation Radio Project
+    publisher: Next Gen Journalism
+    url: https://www.nextgenradio.org/
+    used_for: rung 70 (a competitive, mentored, week-long project in which rising journalists produce published audio and digital stories)
+  - title: NPR Student Podcast Challenge 2026 announcement (read as republished by GBH News)
+    publisher: NPR
+    url: https://www.npr.org/2025/12/04/nx-s1-5616423/npr-student-podcast-challenge-launch-2026
+    used_for: rungs 30 and 50 (grades four to twelve, a set length, no pre-recorded music, an adult sponsor, student-made work)
+  - title: College Broadcasters, Inc.
+    publisher: College Broadcasters, Inc.
+    url: https://askcbi.org/contests/
+    used_for: rungs 60 and 70 (college student media and its national production awards)
+  - title: Radio merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/radio/
+    used_for: placing the badge at 40 and spreading its topics (signals, spectrum, AM and FM, regulators, station visit, broadcast option) over rungs 15 to 40
+  - title: Code of Ethics
+    publisher: Radio Television Digital News Association
+    url: https://www.rtdna.org/ethics
+    used_for: the ethics strand at rungs 50 to 100 (truth and accuracy, independence and transparency, accountability for consequences)
+  - title: Reporter's Recording Guide
+    publisher: Reporters Committee for Freedom of the Press
+    url: https://www.rcfp.org/reporters-recording-guide/
+    used_for: recording consent (one-party and all-party states) at rungs 25, 50 and 70
+  - title: Obscene, Indecent and Profane Broadcasts
+    publisher: Federal Communications Commission
+    url: https://www.fcc.gov/consumers/guides/obscene-indecent-and-profane-broadcasts
+    used_for: rung 40 (broadcast content rules and when they apply)
+  - title: Radio Frequency Safety
+    publisher: Federal Communications Commission
+    url: https://www.fcc.gov/general/radio-frequency-safety-0
+    used_for: RF exposure entries at 40, 70 and 100
+  - title: Fair Use Index
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/fair-use/
+    used_for: the copyright and music strand at rungs 20, 60 and 70
+  - title: Principles and Best Practices
+    publisher: Oral History Association
+    url: https://oralhistory.org/best-practices/
+    used_for: interview consent and care at rung 25
+license: CC-BY-4.0
