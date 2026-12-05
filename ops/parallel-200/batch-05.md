@@ -8,7 +8,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `drawing-and-painting` Drawing and Painting (field, authored; Arts; parent of: sketching, watercolor; youth sources: merit badge: Art; merit badge: Painting; 4-H: Fine Arts) — [PR #129](https://github.com/First-Rungs/ladders/pull/129), review: PASS WITH FIXES
 2. [x] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art) — [PR #137](https://github.com/First-Rungs/ladders/pull/137), review: PASS WITH FIXES
-3. [~] `watercolor` Watercolor (skill, authored; Arts; counts toward: drawing-and-painting (this batch); youth sources: merit badge: Painting) — PR #146
+3. [x] `watercolor` Watercolor (skill, authored; Arts; counts toward: drawing-and-painting (this batch); youth sources: merit badge: Painting) — [PR #146](https://github.com/First-Rungs/ladders/pull/146), review: PASS WITH FIXES
 4. [ ] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art)
 5. [ ] `logo-and-poster-design` Logo and Poster Design (skill, authored; Arts; counts toward: graphic-design; youth sources: merit badge: Graphic Arts)
 6. [ ] `calligraphy-and-lettering` Calligraphy and Lettering (skill, authored; Arts; counts toward: graphic-design)
