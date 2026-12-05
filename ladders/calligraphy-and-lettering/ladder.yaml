@@ -1,0 +1,74 @@
+id: calligraphy-and-lettering
+name: Calligraphy and Lettering
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: calligraphy-and-lettering
+summary: Writing and drawing beautiful letters in the Latin alphabet with a broad-edge pen, a pointed pen and a brush pen, from the parts of a letter and steady strokes to an even foundational hand, an italic hand and brush lettering, then a finished piece laid out with care, and the judgment to tell hand lettering from fonts and AI-made lettering and to say how each piece was made.
+why_it_matters: Fonts and AI tools now set and generate lettering in seconds, so the human part is knowing why a letter is shaped as it is, spacing words by eye and planning a page that reads well. A young person who can write a steady hand, lay out a finished piece and judge generated lettering against what a trained eye expects has the first habits of a letterer and a designer.
+scope: 'Latin-script calligraphy and hand lettering at an introductory level: the parts of a letter, guidelines and x-height measured in pen widths, broad-edge pens (fixed pen angle), pointed pens (pressure) and brush pens (pressure), basic strokes, the foundational hand and its letter families, letter and word spacing by eye, a basic italic hand, brush lettering with thick downstrokes and thin upstrokes, thumbnails and a full-size rough, margins and the order a reader sees things in, a finished card, sign or quotation, the difference between calligraphy, hand lettering and type, placing scanned lettering into a simple digital layout, font licenses and credit, and judging and disclosing AI-made lettering. Chinese calligraphy, Arabic calligraphy and other non-Latin scripts are not covered here; Chinese Calligraphy has its own ladder outside this plan. Everyday handwriting belongs to Handwriting; designing typefaces and full type families, logos and posters belong to Logo and Poster Design and Graphic Design rungs 30 and above; illumination, gilding, vellum and bookbinding belong to Heritage Crafts and later study. Copperplate and other advanced pointed-pen scripts, cutting quills or reed pens with a knife, and selling commissioned work while a minor are left for later study with an adult. No Safety Gate: the ladder uses ready-made pens and nibs, brush pens, water-based inks that carry the AP seal of the Art and Creative Materials Institute, paper, pencils, rulers and ordinary computers. Its safety entries cover sharp dip nibs and bottled ink, using AI tools within their own rules with a parent''s agreement, and posting or giving work outside the family while a minor.'
+rungs:
+- slug: tools-and-strokes
+  name: Tools and Strokes
+- slug: foundational-hand
+  name: Foundational Hand
+- slug: italic-and-brush
+  name: Italic and Brush
+- slug: a-finished-piece
+  name: A Finished Piece
+- slug: lettering-and-fonts
+  name: Lettering and Fonts
+counts_toward:
+- ladder: graphic-design
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - graphic-design
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certificate of Calligraphy
+  issuer: Calligraphy and Lettering Arts Society (CLAS)
+  rung: 4
+  url: https://www.clas.co.uk/certificate-of-calligraphy/
+  note: Entry-level assessment on the first step of the CLAS Ladder of Progress, for one Latin script (such as Foundational Hand or Basic Italic) on three sheets. Work is sent by post for a fee and compared with national standards; there is no pass mark, and every assessed entry gets a certificate with a mark for each of five aspects and written comments, so it is useful outside feedback on rungs 2 to 4 rather than proof of a rung. Placement on the page and spacing of letters and words are judged, which is rung 4 work.
+sources:
+- title: Ladder of Progress
+  publisher: Calligraphy and Lettering Arts Society (CLAS)
+  url: https://www.clas.co.uk/ladder-of-progress/
+  used_for: how a national society stages Western calligraphy from beginner to Fellow (Certificate, then National Diploma at Foundation, Intermediate and Advanced); where this ladder ends relative to it (cited, never copied)
+- title: Certificate of Calligraphy
+  publisher: Calligraphy and Lettering Arts Society (CLAS)
+  url: https://www.clas.co.uk/certificate-of-calligraphy/
+  used_for: the scripts a beginner is assessed in (among them Foundational Hand and Basic Italic) and the weight given to placement on the page and spacing (rungs 2 to 4; credential crosswalk)
+- title: Writing and Illuminating, and Lettering (Edward Johnston, Project Gutenberg edition)
+  publisher: Project Gutenberg
+  url: https://www.gutenberg.org/ebooks/47089
+  used_for: the public-domain founding handbook of the modern broad-edge revival, behind the foundational hand, the stress on legibility and the right tools (rungs 1 and 2)
+- title: Calligraphy and Illumination research guide
+  publisher: University Library, California State Polytechnic University, Pomona
+  url: https://libguides.library.cpp.edu/c.php?g=1315147
+  used_for: the main historical Latin hands (uncial, Carolingian minuscule, blackletter, italic, roundhand) and the three great calligraphic traditions, used to set the Latin-script scope (rungs 2 and 3)
+- title: Resources (calligraphy guilds, supplies and lecture videos)
+  publisher: Friends of Calligraphy, San Francisco
+  url: https://friendsofcalligraphy.org/pages/resources.html
+  used_for: how learners find a local guild and supplies, and the society lecture and demonstration videos (ways to learn)
+- title: Visual Arts at a Glance (National Core Arts Standards)
+  publisher: National Coalition for Core Arts Standards
+  url: https://www.nationalartsstandards.org/sites/default/files/Visual%20Arts%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+  used_for: create, present, respond and connect strands behind the head and heart can-dos (reused from Graphic Design)
+- title: SIL Open Font License FAQ
+  publisher: SIL Global (openfontlicense.org)
+  url: https://openfontlicense.org/ofl-faq/
+  used_for: using open fonts beside hand lettering (rung 5 heart; reused from Logo and Poster Design)
+- title: AIGA Statement on AI
+  publisher: AIGA, the professional association for design
+  url: https://www.aiga.org/aiga-statement-on-ai
+  used_for: disclosure of AI use and the maker's responsibility for judging AI output (rung 5, calibrated below Graphic Design rung 60; reused from Graphic Design)
+license: CC-BY-4.0
