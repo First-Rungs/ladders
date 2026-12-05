@@ -42,8 +42,8 @@ ways_to_learn:
   url: https://www.scalemates.com/books/book.php?id=102476
   sponsor: false
 - kind: article
-  title: Judging discussion paper (IPMS USA)
-  url: https://ipmsusa.org/sites/default/files/judging_discussion_paper_202208.pdf
+  title: Competition Handbook and Judges Guide (IPMS USA)
+  url: https://ipmsusa.org/about/competition-information/ipmsusa-competition-handbook
   sponsor: false
 - kind: website
   title: Classroom art materials safety (The Art and Creative Materials Institute)

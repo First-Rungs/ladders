@@ -3,4 +3,4 @@
 ## 1.0.0 — 5 Dec 2026
 
 - First draft, four named rungs: First Kit; Glue, Fill and Paint; Airbrush and Weathering; Scratch-Build and Show. Status draft until an experienced model builder or contest judge reviews it.
-- Does not yet count toward a field rung: the only target named for it, RC Aviation, starts with flying models, and a static model builder does not meet any RC Aviation rung in full. See docs/dossiers/model-building.md.
+- Counts toward Industrial and Product Design rung 10 (Makes a simple model). No RC Aviation rung is met in full, because RC Aviation starts with flying, trimming and flying-field conduct. Independent Review added a card or foam mock-up step to rung 4 so the top rung fully meets that field rung. See docs/dossiers/model-building.md.

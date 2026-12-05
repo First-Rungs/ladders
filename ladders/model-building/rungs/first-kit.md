@@ -31,7 +31,7 @@ credentials: []
 ways_to_learn:
 - kind: tool
   title: Canon Creative Park, free printable paper craft models (Canon)
-  url: https://cp.c-ij.com/event/first-step/en/
+  url: https://creativepark.canon/event/first-step/en/index.html
   sponsor: false
 - kind: book
   title: The Basics of Scale Modeling (Kalmbach), listed on Scalemates

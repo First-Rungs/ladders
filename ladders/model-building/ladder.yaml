@@ -24,8 +24,8 @@ scope: >
   that fly belong to RC Aircraft Building and the RC Aviation field ladder;
   architectural and product design models lead toward Industrial Design;
   model railroads as a whole hobby lead toward Railroading; 3D printing of
-  parts is its own skill ladder. Scale Model Building does not yet count
-  toward a field rung (see docs/dossiers/model-building.md).
+  parts is its own skill ladder. Scale Model Building counts toward
+  Industrial and Product Design rung 10 (Makes a simple model).
 rungs:
   - slug: first-kit
     name: First Kit
@@ -35,7 +35,9 @@ rungs:
     name: Airbrush and Weathering
   - slug: scratch-build-and-show
     name: Scratch-Build and Show
-counts_toward: []
+counts_toward:
+  - ladder: industrial-design
+    rung: 10
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs

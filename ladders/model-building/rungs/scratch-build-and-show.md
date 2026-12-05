@@ -6,8 +6,8 @@ title: Scratch-Build and Show
 can_dos:
 - id: model-building-4-head-1
   facet: head
-  text: Can draw scaled plans or sketches for a scratch-built model, kit conversion or diorama from references, with a materials and tools list.
-  mentor_check: Ask for the plans and check three dimensions against the references and the chosen scale.
+  text: Can draw scaled plans or sketches for a scratch-built model, kit conversion or diorama from references, with a materials and tools list, then test the main shapes with a quick card or foam mock-up and change the plans where the mock-up shows a problem.
+  mentor_check: Ask for the plans and the mock-up; check three dimensions against the references and the chosen scale, and ask what the mock-up changed.
 - id: model-building-4-head-2
   facet: head
   text: Can explain what contest judges weigh (construction basics, finish, realism, difficulty and accuracy) and how out-of-box, conversion and scratch-built categories differ.
@@ -65,7 +65,7 @@ The learner moves from following a kit to making their own: a conversion, a scra
 
 ## What it looks like
 
-The learner draws plans for a harbor tug that no kit covers, builds the hull from sheet plastic over card formers, borrows winches from a spare kit, and sets it in a resin-water base with two scale figures. At a chapter contest they enter it in the right category with a short description, ask a judge afterward what held it back, and spend the next club night helping a newcomer clean seams on a first kit.
+The learner draws plans for a harbor tug that no kit covers, tapes up a card mock-up that shows the wheelhouse is too tall and redraws it, builds the hull from sheet plastic over card formers, borrows winches from a spare kit, and sets it in a resin-water base with two scale figures. At a chapter contest they enter it in the right category with a short description, ask a judge afterward what held it back, and spend the next club night helping a newcomer clean seams on a first kit.
 
 ## Evidence
 
@@ -77,7 +77,7 @@ Starts building with no plan and loses scale; copies a kit with minor changes an
 
 ## How a mentor checks it
 
-- `model-building-4-head-1`: Check three dimensions on the plans against references and scale.
+- `model-building-4-head-1`: Check three dimensions on the plans against references and scale; ask what the mock-up changed.
 - `model-building-4-head-2`: Ask which category fits and what a judge looks at first.
 - `model-building-4-hands-1`: Compare the work with the plans and ask what was handmade.
 - `model-building-4-hands-2`: Read the entry description and ask about setup.
