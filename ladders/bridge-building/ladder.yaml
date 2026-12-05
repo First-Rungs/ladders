@@ -1,0 +1,91 @@
+id: bridge-building
+name: Model Bridge Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Designing, building and load-testing model bridges, from a card bridge
+  between two books, through fair tests and the shapes that carry loads, to
+  a craft-stick truss built to a brief, a truss designed in a free
+  bridge-design program for strength and cost, and a better second model.
+why_it_matters: >
+  A model bridge is the classic first project in civil engineering: a young
+  person can build one this week, test it until it breaks and see exactly
+  why. Working to a brief, recording every load and learning from each
+  failure is how engineers keep the public safe.
+scope: >
+  Model bridges of paper, card, straws and craft sticks, joined with tape,
+  rubber bands, white wood glue or a low-temperature glue gun, tested with
+  coins, sand or small weights; a free browser bridge-design program; small
+  plaster test pieces; the ground and water a bridge stands over. Left out:
+  balsa or basswood competition bridges cut with power tools and
+  university steel bridge competitions (Civil Engineering 35 and 60),
+  real construction sites (Civil Engineering 35), and wet concrete beyond a
+  small test piece. Machines belong to Mechanical Engineering and the full
+  design cycle for any product to Engineering Design Process; this ladder
+  teaches what a bridge needs of both. Finishing this ladder counts toward
+  Civil Engineering rung 20 (Tests materials and refines a truss): the top
+  rung meets every rung 20 can-do, and because field rungs are cumulative,
+  rungs 1 to 4 meet the field's rungs 0, 5, 10 and 15 in bridge terms
+  (mapping in the dossier). Rung 4 alone matches Civil Engineering rung 15,
+  which names this ladder.
+rungs:
+  - slug: first-bridges
+    name: First Bridges
+  - slug: fair-bridge-tests
+    name: Fair Bridge Tests
+  - slug: shapes-that-carry-loads
+    name: Shapes That Carry Loads
+  - slug: building-to-a-brief
+    name: Building to a Brief
+  - slug: design-and-materials
+    name: Designing for Strength and Cost
+counts_toward:
+  - ladder: civil-engineering
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - civil-engineering
+    - engineering-design-process
+    - architecture
+    - physics
+    - architectural-models
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: ASCE Bridge Designer, Cloud Edition
+    publisher: American Society of Civil Engineers
+    url: https://www.asce.org/career-growth/pre-college-outreach/bridge-designer
+    used_for: the free browser program in which learners design a steel truss highway bridge, run a truck load test and lower its cost (rungs 4 and 5; cited, never copied)
+  - title: Civil engineering resources for children and teens
+    publisher: American Society of Civil Engineers
+    url: https://www.asce.org/career-growth/pre-college-outreach/kids-and-teens
+    used_for: placing bridges and everyday structures at the bottom of the ladder (rung 1)
+  - title: "Building Big: Bridges"
+    publisher: PBS and GBH
+    url: https://www.pbs.org/wgbh/buildingbig/bridge/
+    used_for: bridge kinds, spans and the forces in them as a learner meets them (rung 3)
+  - title: TeachEngineering
+    publisher: University of Colorado Boulder and partner institutions
+    url: https://www.teachengineering.org/
+    used_for: placing fair tests and design-build-test bridge challenges in the school years (rungs 2 and 4)
+  - title: Tacoma Narrows Bridge history
+    publisher: Washington State Department of Transportation
+    url: https://wsdot.wa.gov/tnbhistory/
+    used_for: a real bridge failure and how it changed suspension bridge design (rung 5)
+  - title: Bridge Hydraulics
+    publisher: U.S. Federal Highway Administration
+    url: https://www.fhwa.dot.gov/engineering/hydraulics/bridgehyd/
+    used_for: water and scour at bridge crossings as a civil engineering concern (rungs 1 and 2)
+  - title: Physics
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/details/books/physics
+    used_for: forces, tension and compression at high school level (rungs 3 and 5)
+license: CC-BY-4.0
