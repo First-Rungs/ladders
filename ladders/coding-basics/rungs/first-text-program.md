@@ -22,8 +22,8 @@ can_dos:
   mentor_check: Plant an error and watch them read the message and fix it.
 - id: coding-basics-4-hands-3
   facet: hands
-  text: Can save their work in version history with clear messages and go back to an earlier version.
-  mentor_check: Ask them to show their saved versions and restore an earlier one.
+  text: Can save their work in version control, such as Git, with clear messages and go back to an earlier version.
+  mentor_check: Ask them to show their commit history and restore an earlier version of a file.
 - id: coding-basics-4-heart-1
   facet: heart
   text: Can check the license on someone else's code before using it and follow what it asks.
@@ -31,7 +31,9 @@ can_dos:
 prerequisites:
 - ladder: coding-basics
   rung: plan-test-share
-next: []
+next:
+- ladder: software-development
+  rung: 40
 safety: []
 credentials:
 - credential: Programming merit badge
@@ -57,13 +59,13 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner writes a first working program in a text language, reads its error messages and keeps a history of versions. They can explain every line they use, including lines an AI tool or a website suggested, and they respect code licenses.
+The learner writes a first working program in a text language, reads its error messages and keeps its versions in version control. They can explain every line they use, including lines an AI tool or a website suggested, and they respect code licenses.
 
 ## What it looks like
-The learner writes a Python program that asks for a list of chores and names, shares the chores out fairly and prints a plan. When it crashes on an empty name, they read the message, find the line and fix it, then save a new version with a clear note.
+The learner writes a Python program that asks for a list of chores and names, shares the chores out fairly and prints a plan. When it crashes on an empty name, they read the message, find the line and fix it, then commit the fix with a clear message.
 
 ## Evidence
-One text program with input, decisions, a list and a function; its saved version history; and the learner explaining it line by line (mentor-attested).
+One text program with input, decisions, a list and a function; its version control history; and the learner explaining it line by line (mentor-attested).
 
 ## Not yet
 Pastes in a suggested fix without reading it; gives up at the first red error message; keeps one file with no history and cannot go back after a bad change.
@@ -73,7 +75,7 @@ Pastes in a suggested fix without reading it; gives up at the first red error me
 - `coding-basics-4-head-2`: Show them a short suggested snippet and ask them to explain it line by line.
 - `coding-basics-4-hands-1`: Run the program with them and ask them to change one rule in it while you watch.
 - `coding-basics-4-hands-2`: Plant an error and watch them read the message and fix it.
-- `coding-basics-4-hands-3`: Ask them to show their saved versions and restore an earlier one.
+- `coding-basics-4-hands-3`: Ask them to show their commit history and restore an earlier version of a file.
 - `coding-basics-4-heart-1`: Ask where a borrowed piece of code came from and what its license allows.
 
 ## Safety

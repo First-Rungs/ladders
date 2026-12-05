@@ -30,7 +30,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: tool
-  title: Scratch (MIT Media Lab)
+  title: Scratch (Scratch Foundation)
   url: https://scratch.mit.edu/
   sponsor: false
 - kind: tool

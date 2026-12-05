@@ -7,7 +7,7 @@ version: 1.0.0
 icon: software-development
 summary: Giving a computer exact instructions, from step-by-step directions and block programs that react to the player to a first working program typed in a text language such as Python.
 why_it_matters: Coding is the most common first step into software, games, robotics, data and the web. A learner who can plan, test and fix a small program can also judge code that AI tools suggest, which is where much of the entry-level work now sits.
-scope: 'Beginner programming: algorithms and sequences, events, loops, conditions and variables in a block language, procedures and testing, and a first text program with input, decisions, lists and functions, kept in version history. Larger projects for real users, teams, data structures and professional practice belong to the Software Development field ladder above it; web pages to Web Page Building and Web Development; robots to Robotics.'
+scope: 'Beginner programming: algorithms and sequences, events, loops, conditions and variables in a block language, procedures and testing, and a first text program with input, decisions, lists and functions, kept in version control. Larger projects for real users, teams, data structures and professional practice belong to the Software Development field ladder above it; web pages to Web Page Building and Web Development; robots to Robotics.'
 rungs:
 - slug: exact-steps
   name: Exact Steps
@@ -50,7 +50,7 @@ sources:
 - title: Computer Science Fundamentals and CS Discoveries
   publisher: Code.org
   url: https://code.org/curriculum/csd
-  used_for: the move from block programming to designing and testing programs for others (rungs 2 and 3)
+  used_for: the move from block puzzles to building games, animations and apps for other people (rungs 2 and 3)
 - title: 4-H Computer Science project
   publisher: Colorado State University Extension, Colorado 4-H
   url: https://co4h.colostate.edu/4h-project/4-h-computer-science-project
