@@ -20,9 +20,9 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `building-a-family-tree` Building a Family Tree (skill, authored; Heritage & history; counts toward: family-history; youth sources: merit badge: Genealogy) · [#216](https://github.com/First-Rungs/ladders/pull/216), PASS WITH FIXES
 13. [x] `record-research` Record Research (skill, authored; Heritage & history; counts toward: family-history, history; youth sources: merit badge: Genealogy) · [#227](https://github.com/First-Rungs/ladders/pull/227), PASS WITH FIXES
 14. [x] `archives-and-records` Archives and Records (field, authored; Heritage & history; parent of: photo-and-document-preservation) · [#241](https://github.com/First-Rungs/ladders/pull/241), PASS WITH FIXES
-15. [ ] `photo-and-document-preservation` Photo and Document Preservation (skill, authored; Heritage & history; counts toward: family-history, archives-and-records (this batch))
-16. [ ] `museum-curation` Museum Curation and Conservation (field, authored; Heritage & history; youth sources: merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting)
-17. [ ] `local-history` Local History (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: American Heritage)
+15. [x] `photo-and-document-preservation` Photo and Document Preservation (skill, authored; Heritage & history; counts toward: family-history, archives-and-records (this batch)) · [#246](https://github.com/First-Rungs/ladders/pull/246), PASS WITH FIXES
+16. [x] `museum-curation` Museum Curation and Conservation (field, authored; Heritage & history; youth sources: merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting) · [#251](https://github.com/First-Rungs/ladders/pull/251), PASS WITH FIXES
+17. [x] `local-history` Local History (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: American Heritage) · [#259](https://github.com/First-Rungs/ladders/pull/259), PASS WITH FIXES
 18. [ ] `railroading` Railroading (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Railroading)
 19. [ ] `archaeology` Archaeology (field, authored; Heritage & history; parent of: archaeology-fieldwork; youth sources: merit badge: Archaeology; 4-H: Social Science; **likely Safety Gate:** site law and permits)
 20. [ ] `archaeology-fieldwork` Archaeology Fieldwork (skill, authored; Heritage & history; counts toward: archaeology (this batch); youth sources: merit badge: Archaeology; **likely Safety Gate:** permits; never dig without a licensed archaeologist)
@@ -49,6 +49,9 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `building-a-family-tree`: add `building-a-family-tree` to `feeds` on Family History; gramps-project.org could not be opened at review (unverified).
 - `record-research`: `feeds` back-links on Family History and History. Ruling for the consolidation pass: must a skill meet every can-do of the field rung it counts toward? (Research and Citation and Record Research both count toward History 30 without its causes can-do.) Consider a check that each safety entry names an existing can-do.
 - `archives-and-records`: ICON-MAP row `archives-and-records,archives-and-records`; the catalog names Archives and Records as a counts-toward target of Record Research, which does not count toward it (decide); History places Certified Archivist at 100, this ladder at 90; add Academy of Certified Archivists and Society of American Archivists to institutions.csv.
+- `photo-and-document-preservation`: `feeds` back-links on Archives and Records (present) and Family History; partial fit with Family History 20 falls under the pending counts-toward ruling.
+- `museum-curation`: ICON-MAP row `museum-curation,museum-curation`; institutions.csv rows for American Institute for Conservation, American Alliance of Museums and American Numismatic Association; compare where Archives and Records, Museum Curation and History place the master's degree.
+- `local-history`: `feeds` back-link on History.
 
 ## Log
 
@@ -67,3 +70,6 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - building-a-family-tree: drafted, Independent Review PASS WITH FIXES (can-dos added so Family History 40 is met in full: photo labels, indexed record with source, scanning, kinds of records; software hints judged at rung 3), merged; no gate.
 - record-research: drafted, Independent Review PASS WITH FIXES (safety entry pointed at a missing can-do, fixed by splitting rung 3; Family History 50 met in full; History 30 context can-dos added; index-versus-image check sets rung 1 apart from Building a Family Tree), merged; no gate.
 - archives-and-records: drafted, Independent Review PASS WITH FIXES (Certified Archivist has no prerequisites since the 2026 exam, rung 90 can-do rewritten; rung 100 brought to running a small archive or major program; DACS and checking machine-drafted description at 60; safety notes on mould and fasteners at 40 and nitrate negatives at 50), merged; no gate; new icon.
+- photo-and-document-preservation: drafted, Independent Review PASS WITH FIXES (enclosures must pass the PAT, stuck or long-wet photos left to a conservator, AIC labelling guidance, lossless masters, safety note on contacting archives as a minor), merged; no gate.
+- museum-curation: drafted, Independent Review PASS WITH FIXES (rungs 90 and 100 lowered to an early-career peak, AIC Fellow and department leadership moved beyond 100; credential corrected to AIC Professional Member; all ten agents of deterioration named; dust safety note at 60; icon vase seated on plinth), merged; no gate; new icon.
+- local-history: drafted, Independent Review PASS WITH FIXES (three can-dos added so History 40 is met in full: tracing an online or AI claim, sequence is not cause, stating an opposing view fairly; safety note at rung 4), merged; no gate.

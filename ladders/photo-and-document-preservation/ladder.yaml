@@ -1,0 +1,67 @@
+id: photo-and-document-preservation
+name: Photo and Document Preservation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: archives-and-records
+summary: Keeping family and community photos and papers safe for the next generations, from handling, storing and labelling them without harm, to scanning masters and access copies with descriptions, to rehousing a collection and knowing when to call a conservator, to a written preservation plan with digital copies, checks and a next keeper.
+why_it_matters: Most family photos and papers sit in damp boxes, sticky albums or a single phone, one leak or failed drive from being lost. A young person who can rescue, scan and plan for them saves things no one else can replace, and learns to care for what others made.
+scope: 'Hands-on care of personal and small-group collections: agents of damage, handling, enclosures, safe labelling, scanning and masters, descriptions, labelling changed or AI-restored copies, photo types, rehousing albums and negatives, water damage plans, when to call a conservator, preservation plans, digital copies and checks, sharing and deposit. Arranging and describing collections and archival work belong to Archives and Records; conservation treatment belongs to conservators; photography as an art belongs to Photography. Finishing this ladder counts toward Archives and Records rung 25 and Family History rung 20.'
+rungs:
+- slug: handle-and-store
+  name: Handle and Store
+- slug: scan-and-describe
+  name: Scan and Describe
+- slug: rehouse-and-rescue
+  name: Rehouse and Rescue
+- slug: a-preservation-plan
+  name: A Preservation Plan
+counts_toward:
+- ladder: archives-and-records
+  rung: 25
+- ladder: family-history
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - archives-and-records
+  - family-history
+  - museum-curation
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Care, handling and storage of collections
+  publisher: Library of Congress
+  url: https://www.loc.gov/preservation/care/
+  used_for: handling and storage (rungs 1 and 4)
+- title: How do I care for photographs?
+  publisher: American Institute for Conservation
+  url: https://culturalheritage.org/docs/default-source/resources/outreach/how-do-i/care-for-photographs
+  used_for: agents of damage, handling and labelling photos (rungs 1 and 3), cited, never copied
+- title: Selecting enclosures
+  publisher: Image Permanence Institute, Rochester Institute of Technology
+  url: https://www.rit.edu/ipi/dp3/selecting-enclosures
+  used_for: enclosures and the Photographic Activity Test (rung 1)
+- title: Personal digital archiving
+  publisher: Library of Congress
+  url: https://digitalpreservation.gov/personalarchiving/
+  used_for: scanning, copies and digital preservation planning (rungs 2 and 4)
+- title: Format ID guide, photographic prints
+  publisher: Preservation Self-Assessment Program, University of Illinois
+  url: https://psap.library.illinois.edu/format-id-guide/photoprint
+  used_for: identifying photo types and risks (rung 3)
+- title: Preservation leaflets
+  publisher: Northeast Document Conservation Center
+  url: https://www.nedcc.org/free-resources/preservation-leaflets/overview
+  used_for: rehousing, water damage and planning (rungs 2 to 4)
+- title: Find a conservator
+  publisher: U.S. National Archives
+  url: https://www.archives.gov/preservation/conservation/find-conservator
+  used_for: knowing when to call a conservator (rung 3)
+license: CC-BY-4.0
