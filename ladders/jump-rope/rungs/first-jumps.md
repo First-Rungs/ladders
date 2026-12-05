@@ -6,11 +6,11 @@ title: "First Jumps"
 can_dos:
   - id: jump-rope-1-head-1
     facet: head
-    text: "Can name the main parts of fitness (endurance, strength, flexibility, and balance and coordination), say which ones jumping rope builds most, and name another activity, such as climbing on a playground frame or a stretching game, that builds a part it builds least."
-    mentor_check: "Ask them to name the parts of fitness, say what jumping rope builds, and name an activity for a part it builds less."
+    text: "Can name the main parts of fitness (endurance, strength, flexibility, and balance and coordination), say which ones jumping rope builds most, and name another activity for each part it builds less, such as climbing on a playground frame for strength or a stretching game for flexibility."
+    mentor_check: "Ask them to name the parts of fitness, say what jumping rope builds, and name an activity for each part it builds less."
   - id: jump-rope-1-hands-1
     facet: hands
-    text: "Can size a rope by standing on its middle with both feet and checking that the handles reach about the armpits, then shorten it, tie it off or choose another rope if it is far too long or too short."
+    text: "Can size a rope by standing on its middle with both feet and checking that the handles reach somewhere between the middle of the chest and the armpits, then shorten it, tie it off or choose another rope if it is far too long or too short."
     mentor_check: "Hand them a rope that is too long; watch them check it and fix or swap it."
   - id: jump-rope-1-hands-2
     facet: hands
@@ -44,7 +44,7 @@ ways_to_learn:
     url: https://www.popsci.com/story/technology/jump-rope-beginners-guide/
     sponsor: false
   - kind: program
-    title: "The American Heart Association's school heart-health and physical activity program (often run in PE class)"
+    title: "The American Heart Association's school heart-health, physical activity and fundraising program (often run in PE class)"
     url: https://www.heart.org/en/professional/educator/school-programs/elementary-schools
     sponsor: false
   - kind: website
@@ -59,7 +59,7 @@ The learner sizes a rope, picks a safe place to jump and does the basic bounce f
 
 ## What it looks like
 
-A learner stands on the middle of a rope in the school gym, sees the handles reach well above the armpits and ties a knot under each handle to shorten it. They check that their shoes are laced and that no one is standing close, then swing the rope over, let it stop at their toes, and step over it. After a few tries they jump it each time it comes round, with small, quiet hops and hands near the hips, and count out a run of ten. When the rope catches their heel they set it behind them and start again.
+A learner stands on the middle of a rope in the school gym, sees the handles reach well above the shoulders and ties a knot under each handle to shorten it. They check that their shoes are laced and that no one is standing close, then swing the rope over, let it stop at their toes, and step over it. After a few tries they jump it each time it comes round, with small, quiet hops and hands near the hips, and count out a run of ten. When the rope catches their heel they set it behind them and start again.
 
 ## Evidence
 
@@ -71,7 +71,7 @@ Uses a rope that drags far on the floor or catches the head; jumps high with big
 
 ## How a mentor checks it
 
-- `jump-rope-1-head-1`: Ask them to name the parts of fitness, say what jumping rope builds, and name an activity for a part it builds less.
+- `jump-rope-1-head-1`: Ask them to name the parts of fitness, say what jumping rope builds, and name an activity for each part it builds less.
 - `jump-rope-1-hands-1`: Hand them a rope that is too long; watch them check it and fix or swap it.
 - `jump-rope-1-hands-2`: Ask them to choose a spot and get ready; check shoes, surface, overhead space and where others stand.
 - `jump-rope-1-hands-3`: Watch a run of jumps; look for small, quiet landings, hands low and the rope turned from the wrists.

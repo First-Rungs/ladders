@@ -44,7 +44,7 @@ ways_to_learn:
     url: https://www.popsci.com/story/technology/jump-rope-beginners-guide/
     sponsor: false
   - kind: program
-    title: "The American Heart Association's school heart-health and physical activity program (often run in PE class)"
+    title: "The American Heart Association's school heart-health, physical activity and fundraising program (often run in PE class)"
     url: https://www.heart.org/en/professional/educator/school-programs/elementary-schools
     sponsor: false
 ---

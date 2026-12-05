@@ -50,7 +50,7 @@ ways_to_learn:
     url: https://image.aausports.org/sports/jump_rope/2023/2023GettingStartedPacketJR.pdf
     sponsor: false
   - kind: program
-    title: "The American Heart Association's school heart-health and physical activity program (often run in PE class)"
+    title: "The American Heart Association's school heart-health, physical activity and fundraising program (often run in PE class)"
     url: https://www.heart.org/en/professional/educator/school-programs/elementary-schools
     sponsor: false
   - kind: article
@@ -65,7 +65,7 @@ The learner plans and performs a short routine of their own, teaches a beginner 
 
 ## What it looks like
 
-A learner writes a routine in counts of eight: a few basic bounces, side swings into a criss-cross, a run of alternate-foot steps, two double unders and a finish with the rope stopped behind the heels. They perform it for their family to a song, miss once, reset the rope and carry on. At the weekend they show a younger cousin how to stand on the rope to size it and say "small jumps, quiet feet". With two friends they work out a short double dutch section and slow it down so the newest jumper can keep up. They know that national jump rope organizations, such as USA Jump Rope and AAU Jump Rope in the United States, and the International Jump Rope Union run speed and freestyle events, and that a school may hold the American Heart Association's elementary school heart-health program in PE.
+A learner writes a routine in counts of eight: a few basic bounces, side swings into a criss-cross, a run of alternate-foot steps, two double unders and a finish with the rope stopped behind the heels. They perform it for their family to a song, miss once, reset the rope and carry on. At the weekend they show a younger cousin how to stand on the rope to size it and say "small jumps, quiet feet". With two friends they work out a short double dutch section and slow it down so the newest jumper can keep up. They know that national jump rope organizations, such as USA Jump Rope and AAU Jump Rope in the United States, and the International Jump Rope Union run speed and freestyle events, and that many elementary schools run the American Heart Association's heart-health and fundraising program in PE.
 
 ## Evidence
 
