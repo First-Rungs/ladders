@@ -32,11 +32,12 @@ scope: >
   canning, drying and fermenting from tested recipes, with its own canner
   gates). Rungs 0 to 30 are fine-grained (0, 5, 10, 15, 20, 25, 30) because
   most learners start with kitchen experiments; the Kitchen Science skill
-  ladder is expected to count toward about rungs 15 to 25. Rung 15 is a Safety
-  Gate for heated kitchen experiments and allergens, shaped like the Culinary
-  Arts rung 15 gate. Rung 35 is a Safety Gate before the learner works at a
-  food science lab bench without an adult beside them, following the Chemistry
-  rung 25 and Biology rung 35 patterns. No lab chemicals are used at home and
+  ladder is expected to count toward about rungs 15 to 25. Rung 15 applies the
+  Culinary Arts and Baking and Pastry rung 15 gates (stove, oven, knives) to
+  heated kitchen experiments, with the house allergen rule. Rung 35 applies the
+  Chemistry rung 25 and Biology rung 35 lab gates before the learner works at
+  a food science lab bench without an adult beside them, adding one rule:
+  nothing is tasted at a lab bench. No lab chemicals are used at home and
   no microbes are cultured at home at any rung while a minor; home ferments
   follow tested recipes. Zones: explore 0 to 40, commit 50 to 80, master 90
   and 100. Beyond 100 (a note, not a rung): doctoral research, leading a
@@ -83,12 +84,12 @@ credential_crosswalk:
     issuer: Universities approved by the Institute of Food Technologists' Higher Education Review Board
     rung: 70
     url: https://www.ift.org/community/students/undergraduate-programs
-    note: About this rung on graduation for a strong student with a capstone and an internship. Proposal until a maintainer confirms.
-  - credential: Certified Food Scientist (CFS)
-    issuer: Institute of Food Technologists
+    note: About this rung on graduation for a strong student with a capstone and an internship. Chemistry places its approved bachelor's at 80 because its 60 and 70 cover first-year and major-level college work; here rung 60 is already upper-level food science coursework, so graduation sits at 70. Proposal until a maintainer confirms.
+  - credential: Certified Culinary Scientist (CCS)
+    issuer: Research Chefs Association Certification Commission
     rung: 90
-    url: https://www.ift.org/certification/cfs
-    note: About rungs 80 to 90 by scope (a degree plus years of professional experience). IFT states the program has been sunset, with questions during the transition handled by the International Food Science Certification Commission; it is listed so that existing holders can place themselves, not as a goal for new learners. Proposal until a maintainer confirms.
+    url: https://culinology.memberclicks.net/certified-culinary-scientist
+    note: About rungs 90 to 100 by scope (a food science degree, food service or culinary experience, years of full-time research and development work and an exam). Usually earned a few years after a bachelor's, so it often comes at or past the top of this scale; listed so working product developers can place themselves. IFT's Certified Food Scientist, once the field's main credential, has been sunset (IFT's CFS page) and is no longer listed. Proposal until the issuer or a maintainer confirms.
   - credential: Thesis M.S. in food science
     issuer: Universities with graduate food science programs (example, Oregon State University)
     rung: 100
@@ -107,10 +108,14 @@ sources:
     publisher: Institute of Food Technologists
     url: https://www.ift.org/community/students/undergraduate-programs
     used_for: placing the approved bachelor's degree at rung 70
+  - title: Become a Certified Culinary Scientist
+    publisher: Research Chefs Association
+    url: https://culinology.memberclicks.net/certified-culinary-scientist
+    used_for: the rung 90 crosswalk (education, culinary and research and development experience routes)
   - title: Certified Food Scientist (CFS) program page
     publisher: Institute of Food Technologists
     url: https://www.ift.org/certification/cfs
-    used_for: the CFS placement and its sunset status (rung 90 note)
+    used_for: confirming the CFS program has been sunset, so it is not crosswalked
   - title: FSMA Final Rule for Preventive Controls for Human Food
     publisher: U.S. Food and Drug Administration
     url: https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-preventive-controls-human-food
@@ -142,11 +147,11 @@ sources:
   - title: Guidelines for Chemical Laboratory Safety in Secondary Schools, and safety guidance for middle and high school chemistry
     publisher: American Chemical Society
     url: https://www.acs.org/education/policies/middle-and-high-school-chemistry/safety.html
-    used_for: the rung 35 Safety Gate (as on Chemistry rung 25)
+    used_for: rung 35, which applies the Chemistry rung 25 lab gate
   - title: Biosafety in Microbiological and Biomedical Laboratories
     publisher: Centers for Disease Control and Prevention and National Institutes of Health
     url: https://www.cdc.gov/labs/bmbl/index.html
-    used_for: the rung 35 Safety Gate (biosafety level 1 for student microbiology, as on Biology rung 35)
+    used_for: rung 35, which applies the Biology rung 35 gate (biosafety level 1 for student microbiology)
   - title: Fermenting
     publisher: National Center for Home Food Preservation, University of Georgia
     url: https://nchfp.uga.edu/how/ferment
