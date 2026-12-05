@@ -39,8 +39,8 @@ ways_to_learn:
   title: TypingClub, free typing lessons
   url: https://www.typingclub.com/
   sponsor: false
-- kind: video
-  title: Typing lessons and keyboard posture videos (Typing.com)
+- kind: course
+  title: Typing.com, beginner lesson list
   url: https://www.typing.com/student/lessons
   sponsor: false
 ---

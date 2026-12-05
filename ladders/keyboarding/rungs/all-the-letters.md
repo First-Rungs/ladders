@@ -14,11 +14,11 @@ can_dos:
   mentor_check: Dictate a sentence that uses every letter, with their hands covered.
 - id: keyboarding-2-hands-2
   facet: hands
-  text: Can type capital letters with the opposite Shift key and use the full stop, comma, question mark and apostrophe correctly.
+  text: Can type capital letters with the opposite Shift key and use the period, comma, question mark and apostrophe correctly.
   mentor_check: Dictate two sentences with capitals, a question and a contraction, and check the result.
 - id: keyboarding-2-heart-1
   facet: heart
-  text: Can practise a little most days over several weeks and track their own progress without being reminded.
+  text: Can practice a little most days over several weeks and track their own progress without being reminded.
   mentor_check: Ask them to show the practice record they kept and what improved.
 prerequisites:
 - ladder: keyboarding
@@ -41,8 +41,8 @@ ways_to_learn:
   title: Computer Workstations eTool, Good Working Positions (OSHA)
   url: https://www.osha.gov/etools/computer-workstations/positions
   sponsor: false
-- kind: video
-  title: Typing lessons and keyboard posture videos (Typing.com)
+- kind: course
+  title: Typing.com, beginner lesson list
   url: https://www.typing.com/student/lessons
   sponsor: false
 ---

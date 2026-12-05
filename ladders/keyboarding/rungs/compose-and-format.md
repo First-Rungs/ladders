@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Ask them to move a paragraph, undo it and save the file, using only the keyboard.
 - id: keyboarding-4-hands-2
   facet: hands
-  text: Can format a document in a word processor with a title, headings, paragraphs, a bulleted list and page numbers, and save it in a shared file format.
+  text: Can format a document in a word processor with a title, headings, paragraphs, a bulleted list and page numbers, and save a copy in a format others can open, such as PDF.
   mentor_check: Open the finished document and check each element, then open the saved copy on another device.
 - id: keyboarding-4-hands-3
   facet: hands
@@ -36,8 +36,8 @@ credentials:
   issuer: Microsoft (exams delivered by Certiport)
   url: https://learn.microsoft.com/certifications/mos-word-associate-m365-apps
 ways_to_learn:
-- kind: course
-  title: 'Microsoft Office Specialist: Word Associate, skills measured and free learning paths (Microsoft Learn)'
+- kind: website
+  title: 'Microsoft Office Specialist: Word Associate, skills measured (Microsoft Learn)'
   url: https://learn.microsoft.com/certifications/mos-word-associate-m365-apps
   sponsor: false
 - kind: course
