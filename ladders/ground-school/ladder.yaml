@@ -1,0 +1,103 @@
+id: ground-school
+name: Aviation Ground School
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: aviation-piloting
+summary: >
+  The knowledge side of flying real airplanes, from naming the parts of an
+  airplane and the four forces to being ready to pass the FAA Private Pilot
+  airman knowledge test.
+why_it_matters: >
+  Every pilot starts on the ground: with how a wing works, what the weather is
+  doing, where the airspace lines are and what the rules ask. Ground school lets
+  a young person test a lifelong interest in flying before a single paid lesson,
+  and it teaches the habits of planning and honest judgment that pilots live by.
+scope: >
+  The knowledge taught in ground school toward the FAA Private Pilot
+  (airplane) knowledge test: aerodynamics and the four forces, aircraft systems
+  and flight instruments, weather and weather products, aeronautical charts and
+  airspace, navigation and flight planning (including weight and balance and
+  performance), regulations, radio communications, and human factors and
+  aeronautical decision-making. Flying a real airplane with an instructor belongs
+  to a future Aviation Piloting ladder; flying models belongs to RC Airplane
+  Flying and the RC Aviation field ladder; uncrewed aircraft rules for work
+  belong to Remote Pilot Certificate and Drone Operations. Written to United
+  States (FAA) rules; other countries' authorities teach the same subjects with
+  different rules.
+rungs:
+- slug: how-airplanes-fly
+  name: How Airplanes Fly
+- slug: charts-airspace-and-weather
+  name: Charts, Airspace and Weather
+- slug: planning-a-flight
+  name: Planning a Flight
+- slug: knowledge-test-ready
+  name: Ready for the Knowledge Test
+counts_toward:
+- ladder: rc-aviation
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - aviation-piloting
+  - rc-aviation
+  - rc-airplane-flying
+  - remote-pilot-certificate
+  - aerospace-engineering
+  - meteorology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Private Pilot Airplane (PAR) airman knowledge test, passed
+  issuer: Federal Aviation Administration
+  rung: 4
+  url: https://www.faa.gov/training_testing/testing/acs
+  note: The top rung is written to sit at "ready to pass" the test, which the FAA measures against the Private Pilot Airplane ACS. Taking the test needs an instructor's endorsement or a completed home-study course and an approved testing center. A proposal until a maintainer confirms it.
+sources:
+- title: Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak
+  used_for: the subject list of every rung (aerodynamics, systems, instruments, weather, charts, navigation, regulations, human factors); cited, never copied
+- title: Private Pilot for Airplane Category Airman Certification Standards (FAA-S-ACS-6C)
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf
+  used_for: anchoring the top rung to the knowledge areas the FAA tests
+- title: Airman Certification Standards (index)
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/training_testing/testing/acs
+  used_for: locating the current ACS and the knowledge test it governs
+- title: Computer Testing Supplements (including the Airman Knowledge Testing Supplement for Sport Pilot, Recreational Pilot and Private Pilot)
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/training_testing/testing/supplements
+  used_for: the charts, figures and tables used on the test (rungs 2 to 4)
+- title: Airplane Flying Handbook (FAA-H-8083-3)
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook
+  used_for: drawing the line between ground knowledge (this ladder) and flight training (a future Aviation Piloting ladder)
+- title: Beginner's Guide to Aeronautics
+  publisher: NASA Glenn Research Center
+  url: https://www.grc.nasa.gov/www/k-12/airplane/
+  used_for: the first rung (parts of an airplane, the four forces)
+- title: Aviation merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/aviation
+  used_for: a youth starting point for the first two rungs (cited, never copied; our rung titles are our own)
+- title: Young Eagles free flights
+  publisher: Experimental Aircraft Association (EAA)
+  url: https://www.eaa.org/eaa/youth/free-ye-flights
+  used_for: youth entry into aviation and the follow-on ground school EAA offers Young Eagles
+- title: Aerospace Education, cadets
+  publisher: CAP (US Air Force Auxiliary)
+  url: https://www.gocivilairpatrol.com/programs/aerospace-education/cadets/
+  used_for: a youth program that teaches aerospace knowledge alongside orientation flights
+- title: High school aviation STEM curriculum (You Can Fly)
+  publisher: Aircraft Owners and Pilots Association (AOPA)
+  url: https://youcanfly.aopa.org/high-school/high-school-curriculum
+  used_for: calibrating rungs 2 to 4 against a school course that leads toward the private pilot knowledge test
+license: CC-BY-4.0
