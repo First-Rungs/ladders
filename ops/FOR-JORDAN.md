@@ -3,6 +3,11 @@
 Only five kinds of items belong here: rulings; promotion beyond Draft; anything sent in his name; money and accounts; Safety Gates. Each is a concrete question with options and a recommendation. When Jordan answers, move the item to `ops/LOG.md` with the date and his answer.
 
 ## Rulings
+- **Parent questionnaire on the home page, and the trust message** (raised 5 Dec 2026, branch `site/parent-questionnaire`). The questionnaire becomes the home page's primary action ("Find your child's top ten fields"); "Find a ladder" becomes the second button. It is not live until you approve the pull request. Research answers are stored only when the parent ticks an unticked box, without names or child numbers, with an age band and the month. That conflicts with the trust line "First Rungs holds no data about children". Options:
+  A. Approve the home page change; change the trust line everywhere to "First Rungs holds nothing that identifies a child"; research sharing stays opt-in (box unticked).
+  B. Approve as A, but tick the research box by default (more data; weaker consent, and harder to defend in legal review).
+  C. Approve the home page change but store no research answers at all, keeping "holds no data about children" as it stands.
+  Recommendation: A. Opt-in is the honest reading of "only for research", and "nothing that identifies a child" stays true. The pull request already uses that wording on /terms and /privacy; the other mentions (README, docs/MENTOR-CHECKS.md, /how-it-works) follow once you rule.
 - **What a reference ladder's rung page holds** (raised 4 Dec 2026 by the Mandarin Chinese draft). You ruled that a reference ladder maps every major standard side by side with no can-dos; the rung page itself was never defined. Options:
   A. No rung pages: the ladder page shows only the side-by-side table of standards.
   B. A light rung page (used in the Mandarin draft): a short summary in our own words, the standards' levels at that rung (linked, built from ladder.yaml), evidence (which tests show it), credentials and ways to learn. No can-dos, no "What it looks like" or "Not yet", since those would end up paraphrasing the standards.
@@ -25,6 +30,8 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 
 ## Money and accounts
+- **Stripe account for the $1 eleven-page report** (branch `site/parent-questionnaire`). Everything else is built; the Pay $1 button stays hidden until this is done, and sharing still unlocks the report. Steps: (1) at https://dashboard.stripe.com/register create an account in First Rungs' name with your personal details (not Patrol Family's), business type "Individual / sole proprietor", statement descriptor `FIRSTRUNGS.ORG`; (2) Developers → API keys → copy the Secret key; (3) Vercel → project `ladders` → Settings → Environment Variables → add `STRIPE_SECRET_KEY` = that key, for Production → Save → Redeploy. Notes: Stripe's fee on $1 is about 33 cents (2.9% + 30¢), so each sale nets about 67 cents; selling a digital report may bring sales tax duties in some states (for legal review).
+- **Research storage** (same branch): responses go to `research/questionnaire/` in the private First-Rungs/intake repo using the existing `GITHUB_TOKEN`. If that token was made with Issues permission only, add Contents: Read and write on First-Rungs/intake (GitHub → Settings → Developer settings → Fine-grained tokens → the token → Repository permissions → Contents → Read and write → Update). Until then research sends fail quietly and nothing else breaks.
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
 - **Create the mailbox conduct@firstrungs.org** (Code of Conduct reporting address) before announcing the repo.
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).

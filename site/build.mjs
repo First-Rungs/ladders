@@ -1,13 +1,14 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
-// Apache-2.0. No accounts, no data about children. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
+// Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import matter from 'gray-matter';
 import { FORMS, COMMON } from '../api/_forms.js';
-import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
+import { tokensCss, applyPlaceholders, themeSvg, semantic } from '../tools/tokens.mjs';
+import { buildQuestionnaire } from './questionnaire.mjs';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
@@ -260,7 +261,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
 <main id="main"><div class="wrap${wide ? ' wide' : ''}">${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}</div></main>
-<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
+<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
 <script>${THEME_JS}</script>
 </body></html>`;
 }
@@ -462,7 +463,8 @@ write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
 <p class="descriptor">${DESCRIPTOR}</p>
 <p class="lede">Open ladders describe what mastery takes in every field, and mentors you trust confirm each step. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
-<p class="actions"><a class="btn primary" href="#browse">Find a ladder</a> <a class="btn secondary" href="/how-it-works/#explore-commit-master">Explore, commit, master</a></p>
+<p class="actions"><a class="btn primary" href="/questionnaire/">Find your child's top ten fields</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
+<p class="hint">Free. About five minutes. No names. <a href="/how-it-works/#explore-commit-master">Explore, commit, master</a></p>
 </div><div class="hero-art" aria-hidden="true">${HERO_ICONS.map((id) => `<span class="tile">${iconImg(byId[id], 32)}</span>`).join('')}</div></section>
 
 <section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why mastery, why now</h2>
@@ -1032,7 +1034,7 @@ write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
 <p>AI and robots are taking the first rungs of more careers every year, and climbing higher as they grow more capable. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for children and teens, their parents and caregivers, and their mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
 <p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds no data about children: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
-<p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts and no data about children are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
+<p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts, and nothing that identifies a child, are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
 <h2 id="who">Who we are</h2>
 <p>First Rungs is built in the open by its contributors and run by the people who maintain its ladders. Each field is to have two or three domain maintainers: experts in the field who keep its ladders accurate and safe and approve every change. <a href="/governance/">How maintainers are chosen</a></p>
 <h3 id="domain-maintainers">Domain maintainers</h3>
@@ -1170,14 +1172,16 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 <h2>Adopters run their own programs</h2><p>Schools, clubs, companies, apps and anyone else who uses a ladder are responsible for their own programs, activities, staff, safety rules, insurance and claims. Using a ladder does not mean First Rungs has reviewed, approved or endorsed you, and you may not say that it has.</p>
 <h2>Links to others</h2><p>We point to institutions, books, videos, courses and tools that we don't control. Their content and terms are their own. Naming an institution is not an endorsement by it, or of it.</p>
 <h2>Using the ladders</h2><p>Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may copy, adapt and share them if you credit First Rungs and link to firstrungs.org. Code and schemas are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p>
-<h2>No accounts, no data about children</h2><p>No account is needed to use this site, and it holds no data about children. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>
+<h2>No accounts, nothing that identifies a child</h2><p>No account is needed to use this site, and it holds nothing that identifies a child. If you choose to share parent questionnaire answers for research, they are kept without names; see <a href="/privacy/#questionnaire">Privacy</a>. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>
 <h2 id="privacy">Privacy and analytics</h2><p>To see which pages people find useful, First Rungs counts visits with <a href="https://plausible.io/data-policy">Plausible Analytics</a>. Plausible uses no cookies and collects no personal data: it doesn't identify you, follow you to other sites, or store your IP address. We see only totals, such as how many people opened a page and which site sent them.</p>
 <ul><li><strong>Climb Card pages are never tracked.</strong> Pages under /card/ load no analytics and no other outside script, so a child's card link is never recorded.</li>
-<li><strong>The site holds no data about children.</strong> Mentor Checks and Climb Cards stay with the family and their apps, never with First Rungs.</li></ul>` }));
+<li><strong>The site holds nothing that identifies a child.</strong> Mentor Checks and Climb Cards stay with the family and their apps, never with First Rungs. Parent questionnaire answers stay in your browser unless you choose to share them for research, without names (<a href="/privacy/#questionnaire">Privacy</a>).</li></ul>` }));
 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
 fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
+// Parent questionnaire, its method page and the privacy notice (site/questionnaire.mjs, docs/QUESTIONNAIRE.md).
+buildQuestionnaire({ page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic });
 // ---------- Climb Cards: /card/ viewer and /card/demo/ (docs/MENTOR-CHECKS.md section 12) ----------
 // The viewer runs only in the browser: noindex, no referrer, no third-party code, and the card in the
 // link fragment never reaches a server. site/public/js/climb-card.js gets its styles, icons and badge

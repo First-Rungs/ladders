@@ -108,6 +108,9 @@ ways_to_learn:                 # 3+ distinct kinds
 7. Required body headings present: Summary, What it looks like, Evidence, Not yet.
 8. Reference ladders have external_standard and no can_dos.
 
+### Parent questionnaire
+- Every new field ladder adds a row to `catalog/field-interests.csv`: a three-letter Holland code from the interest profiles of the occupations it leads to, and six O*NET-SOC careers, each with its title in `catalog/careers.csv`. See docs/QUESTIONNAIRE.md. A field without a row is left out of the questionnaire's matches.
+
 ## How threads hand off
 - The repo `First-Rungs/ladders` is the single source of truth (pushed 4 Dec 2026). Every thread reads `ops/` first and delivers work as a pull request on a branch; nothing goes straight to main.
 - Scheduled runs cannot read the claude.ai Project. Everything a run needs lives in this repo: `ops/PACKET.md` (this file), `ops/QUEUE.md`, `ops/FOR-JORDAN.md`, `ops/LOG.md`, `ops/old-scale/`, `ops/ratified/`, `catalog/`.
