@@ -1,0 +1,247 @@
+id: gymnastics
+name: Gymnastics
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: gymnastics
+summary: >
+  Artistic gymnastics, from a first recreational class on mats to the
+  gymnastics of a senior national-team athlete. The levels are set by USA
+  Gymnastics; First Rungs only places them on one 0 to 100 scale, side by
+  side, and the level names are USA Gymnastics' own.
+why_it_matters: >
+  Gymnastics builds strength, flexibility, body awareness and the courage to
+  learn a skill one careful step at a time, and its basics carry into
+  diving, cheer, dance, trampoline, parkour and almost every other sport. It
+  is done by a person's own body, so no machine can do it for the learner;
+  what matters is patient practice, good coaching and the judgment to train
+  safely.
+scope: >
+  Women's and men's artistic gymnastics as USA Gymnastics, the national
+  governing body, organises it in the United States. Rung 5 is a first
+  recreational or preschool class, before any level. Rungs 10 to 80 follow
+  the USA Gymnastics Development Program levels (Level 1 to Level 10), with
+  finer rungs 5, 15 and 25 so the first compulsory levels each have a rung
+  of their own; the Xcel program and the men's Development Program sit
+  beside them as separate columns. Rungs 90 and 100 follow the elite
+  pathway (junior and senior elite and the national teams). High school
+  girls gymnastics under NFHS rules is shown as a single crosswalk proposal,
+  because NFHS writes the rules but sets no levels. Trampoline and
+  tumbling, rhythmic and acrobatic gymnastics have their own USA Gymnastics
+  programs and are not mapped in this draft; the Tumbling, Trampoline and
+  Parkour skill ladders are planned to count toward this ladder. Coaching
+  gymnasts belongs to Coaching, and the coach courses below are listed for
+  reference only. Every skill is learned in a gym from a qualified coach,
+  in order, on proper mats and with spotting; flips and inverted skills are
+  never tried at home or on hard ground. Beyond 100 (a note, not a rung):
+  Olympic and world championship results and a career in professional
+  shows or coaching.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard:
+  - name: USA Gymnastics Women's Development Program
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
+    note: >
+      The spine of this ladder. USA Gymnastics groups the levels as a
+      compulsory program (Level 1 to Level 5) and an optional program
+      (Level 6 to Level 10), as its Development Program update states. One
+      level is placed to a rung, with the first compulsory levels on the
+      finer rungs 10 to 30 because that is where most learners stay. Every
+      placement is First Rungs', not USA Gymnastics'. Level 10 was formerly
+      the top of the Junior Olympic (J.O.) program, a name many clubs still
+      use.
+    level_mapping:
+      - external_level: Level 1
+        rung: 10
+        note: the first compulsory level
+      - external_level: Level 2
+        rung: 15
+      - external_level: Level 3
+        rung: 20
+      - external_level: Level 4
+        rung: 25
+      - external_level: Level 5
+        rung: 30
+        note: the last compulsory level
+      - external_level: Level 6
+        rung: 40
+        note: the first optional level
+      - external_level: Level 7
+        rung: 50
+      - external_level: Level 8
+        rung: 60
+      - external_level: Level 9
+        rung: 70
+      - external_level: Level 10
+        rung: 80
+        note: the top of the Development Program; the usual level of gymnasts recruited to college teams (First Rungs' reading, unverified against an NCAA source)
+  - name: USA Gymnastics Women's Xcel program
+    publisher: USA Gymnastics
+    url: https://usagym.org/women/xcel/
+    note: >
+      An alternative competitive program that USA Gymnastics describes as
+      giving coaches and gymnasts more flexibility. Its six divisions are
+      named on USA Gymnastics' pages (Bronze, Silver, Gold, Platinum,
+      Diamond and Sapphire), but no page opened for this draft lists them
+      as one ranked order; the order below is the one clubs commonly use
+      and is unverified against USA Gymnastics' own text. USA Gymnastics
+      states no equivalence between Xcel divisions and Development Program
+      levels; every placement here is First Rungs' proposal.
+    level_mapping:
+      - external_level: Xcel Bronze
+        rung: 15
+      - external_level: Xcel Silver
+        rung: 20
+      - external_level: Xcel Gold
+        rung: 30
+      - external_level: Xcel Platinum
+        rung: 40
+      - external_level: Xcel Diamond
+        rung: 50
+      - external_level: Xcel Sapphire
+        rung: 60
+        note: the top Xcel division (order unverified; First Rungs' placement)
+  - name: USA Gymnastics Men's Development Program
+    publisher: USA Gymnastics
+    url: https://usagym.org/?p=94963
+    note: >
+      The men's program page ties Levels 1 and 2 to an essential-elements
+      curriculum, gives Levels 4 to 6 as basic routines, Level 7 as the
+      compulsory level that prepares for optionals, and Levels 8 to 10 as
+      optional levels, with two divisions offered at Levels 4 to 7. Level 3
+      is not described on that page and is not mapped (unverified). The page
+      itself speaks both of ten levels and of a seven-level competition
+      program. Placed beside the women's levels by stage, not by number.
+      Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Men's Level 1
+        rung: 10
+      - external_level: Men's Level 2
+        rung: 15
+      - external_level: Men's Level 4
+        rung: 20
+      - external_level: Men's Level 5
+        rung: 25
+      - external_level: Men's Level 6
+        rung: 30
+      - external_level: Men's Level 7
+        rung: 40
+        note: the compulsory level before the optional levels
+      - external_level: Men's Level 8
+        rung: 60
+        note: the first optional level; Level 8 and 9 gymnasts can be named to a junior national team
+      - external_level: Men's Level 9
+        rung: 70
+      - external_level: Men's Level 10
+        rung: 80
+        note: Level 10 gymnasts named to the Junior Elite Team sit at rung 90
+  - name: USA Gymnastics elite pathway (women's and men's artistic)
+    publisher: USA Gymnastics
+    url: https://usagym.org/women/elite/elite101/
+    note: >
+      Women reach elite through an elite compulsory qualifier and then an
+      elite optional or national qualifier meet, with scores set in USA
+      Gymnastics' yearly qualification chart; TOPs and Hopes are its early
+      talent identification programs. USA Gymnastics describes the
+      Development Program as a separate track with its own goals, so the
+      elite levels are placed by depth, not as the next numbered step.
+      Men's junior elite and senior elite names come from the men's
+      elite-track page. Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Hopes (women's)
+        rung: 80
+        url: https://usagym.org/women/elite/elite101/
+        note: a talent identification program for younger gymnasts, placed beside Level 10 (First Rungs' proposal; entry standards not read)
+      - external_level: Junior Elite (women's)
+        rung: 90
+        url: https://usagym.org/women/elite/elite101/
+      - external_level: Level 10 Junior Elite National Team (men's)
+        rung: 90
+        url: https://usagym.org/men/pathways/usag-elite-track/
+      - external_level: Senior Elite (women's)
+        rung: 100
+        url: https://usagym.org/women/elite/elite101/
+        note: senior national-team level; the goal of the elite program
+      - external_level: Senior Elite and Senior National Team (men's)
+        rung: 100
+        url: https://usagym.org/men/pathways/usag-elite-track/
+  - name: High school girls gymnastics (NFHS rules), crosswalk proposal
+    publisher: National Federation of State High School Associations (NFHS)
+    url: https://nfhs.org/stories/minimizing-risk-of-injury-focus-of-high-school-girls-gymnastics-rules-changes
+    note: >
+      NFHS publishes the playing rules for high school girls gymnastics but
+      sets no skill levels; state associations and schools decide any
+      divisions, and a team holds gymnasts of very different levels. Shown
+      as one entry, placed at the middle of the range a varsity gymnast
+      commonly covers. A crosswalk proposal only, the least certain column
+      here. Boys high school gymnastics is offered in few states and is not
+      mapped.
+    level_mapping:
+      - external_level: High school varsity girls gymnastics
+        rung: 40
+        note: First Rungs' proposal; a varsity team may hold gymnasts anywhere from about rung 20 to rung 80
+credential_crosswalk:
+  - credential: U100 Fundamentals of Gymnastics Instruction, U101 Safety and Risk Management, U110 U.S. Center for SafeSport Core Course, and a background check
+    issuer: USA Gymnastics
+    rung: 50
+    url: https://static.usagym.org/PDFs/Education/newhirekits/w_l810_teamcoach.pdf
+    note: Listed for reference; coaching belongs to Coaching. The membership requirements USA Gymnastics lists for a professional member coaching a women's optional team. A requirement to coach, not a gymnastics level; placed beside the first teaching credential on Skating and Alpine Skiing. Proposal until a maintainer confirms.
+  - credential: W200 Developmental Coaches Course, Hands-on Training
+    issuer: USA Gymnastics
+    rung: 60
+    url: https://static.usagym.org/PDFs/Education/newhirekits/w_l810_teamcoach.pdf
+    note: Listed for reference. Named in a USA Gymnastics new-hire kit; the kit does not say which courses are required. Proposal until the issuer or a maintainer confirms.
+  - credential: W300 Women's Junior Olympic Coaches Course
+    issuer: USA Gymnastics
+    rung: 70
+    url: https://static.usagym.org/PDFs/Education/newhirekits/w_l810_teamcoach.pdf
+    note: Listed for reference. Proposal until the issuer or a maintainer confirms.
+  - credential: W400 Women's National Coaches Course
+    issuer: USA Gymnastics
+    rung: 80
+    url: https://static.usagym.org/PDFs/Education/newhirekits/w_l810_teamcoach.pdf
+    note: Listed for reference. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Development Program update (women's)
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
+    used_for: the women's Development Program level names and their grouping (compulsory Level 1 to 5, optional Level 6 to 10), and the Xcel division names
+  - title: Xcel (women's)
+    publisher: USA Gymnastics
+    url: https://usagym.org/women/xcel/
+    used_for: Xcel as an alternative competitive program and its six division names
+  - title: Elite 101 (women's)
+    publisher: USA Gymnastics
+    url: https://usagym.org/women/elite/elite101/
+    used_for: the women's elite pathway (TOPs and Hopes, elite compulsory and optional qualifiers, junior and senior elite, national teams) and the Development Program as a separate track; rungs 80 to 100
+  - title: Men's Development Program
+    publisher: USA Gymnastics
+    url: https://usagym.org/?p=94963
+    used_for: the men's levels and their grouping, the two divisions at Levels 4 to 7, and the junior team programs
+  - title: Men's elite track
+    publisher: USA Gymnastics
+    url: https://usagym.org/men/pathways/usag-elite-track/
+    used_for: the men's junior elite national teams at Levels 8 to 10 and the senior elite and senior national team; rungs 90 and 100
+  - title: Minimizing risk of injury focus of high school girls gymnastics rules changes
+    publisher: National Federation of State High School Associations (NFHS)
+    url: https://nfhs.org/stories/minimizing-risk-of-injury-focus-of-high-school-girls-gymnastics-rules-changes
+    used_for: NFHS as the publisher of high school girls gymnastics rules, the equipment and matting rules as an example of safety in the rules, and the national participation figure in the dossier
+  - title: Team coach new-hire kit (women's Levels 8 to 10)
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/Education/newhirekits/w_l810_teamcoach.pdf
+    used_for: the coach membership requirements (U100, U101, U110, background check) and the coaching course names in the credential crosswalk and the safety notes
+  - title: Trampoline and Tumbling rules and policies, overview
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/T&T/Rules/Rules%20and%20Policies/i_overview.pdf
+    used_for: USA Gymnastics' five disciplines, and that a competitive coach must accompany athletes in training and competition (safety notes); its levels were not listed and are left to the Tumbling and Trampoline ladders
+license: CC-BY-4.0
