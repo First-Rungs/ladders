@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 2. [x] `basic-circuits` Basic Circuits (skill, authored; Technology; counts toward: electrical-trade, electronics (this batch); youth sources: merit badge: Electricity; **likely Safety Gate:** batteries only; no mains) — merged: [#134](https://github.com/First-Rungs/ladders/pull/134), review PASS WITH FIXES
 3. [x] `soldering` Soldering (skill, authored; Technology; counts toward: rc-aviation, electronics (this batch); youth sources: merit badge: Electronics; **likely Safety Gate:** heat and fumes (Robotics 35 pattern)) — merged: [#139](https://github.com/First-Rungs/ladders/pull/139), review PASS WITH FIXES
 4. [x] `broadcasting-and-podcasting` Broadcasting and Podcasting (field, authored; Language & communication; parent of: morse-code, amateur-radio; youth sources: merit badge: Radio) — merged: [#152](https://github.com/First-Rungs/ladders/pull/152), review PASS WITH FIXES
-5. [ ] `morse-code` Morse Code and Signals (skill, authored; Technology; counts toward: electronics (this batch), broadcasting-and-podcasting (this batch); youth sources: merit badge: Signs, Signals, and Codes)
+5. [x] `morse-code` Morse Code and Signals (skill, authored; Technology; counts toward: electronics (this batch), broadcasting-and-podcasting (this batch); youth sources: merit badge: Signs, Signals, and Codes) — merged: [#170](https://github.com/First-Rungs/ladders/pull/170), review PASS WITH FIXES
 6. [ ] `amateur-radio` Amateur Radio (skill, reference; Technology; counts toward: electronics (this batch), broadcasting-and-podcasting (this batch); reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Radio; merit badge: Signs, Signals, and Codes; **likely Safety Gate:** antennas near power lines; RF exposure)
 7. [ ] `drone-operations` Drone Operations (field, authored; Technology; parent of: drone-safety-test, fpv-flying, remote-pilot-certificate; **likely Safety Gate:** FAA rules, airspace)
 8. [ ] `drone-safety-test` Recreational Drone Safety (TRUST) (skill, reference; Technology; counts toward: rc-aviation, drone-operations (this batch); reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** FAA recreational test; reference)
@@ -44,6 +44,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - basic-circuits: add `basic-circuits` to `feeds` on electrical-trade and electronics.
 - soldering: add `soldering` to `feeds` on electronics and rc-aviation; ICON-MAP row `soldering,soldering`.
 - broadcasting-and-podcasting: add it to `feeds` on public-speaking and writing; institutions.csv rows for Society of Broadcast Engineers, College Broadcasters, Inc., Next Gen Journalism and NPR; confirm SBE CRO and CBT per-level placements (marked tentative).
+- morse-code: add `feeds: morse-code` on electronics (and optionally broadcasting-and-podcasting); the scope lines in electronics and broadcasting-and-podcasting still say Morse counts at about rungs 15 to 30, while the merged skill counts toward electronics 5 only (Broadcasting left out: its rungs 5 to 15 are voice recording); fix that wording; consider a 1.1.0 that also counts toward amateur-radio; institutions.csv rows for CWops (CW Academy) and Long Island CW Club if missing.
 
 ## Log
 
@@ -52,3 +53,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - basic-circuits: PR #134, PASS WITH FIXES (LED resistor reasoning added so Electronics 15 is fully met; coin-cell note matched to Poison Control); no gate (Review agrees); 4 drafting fetches, 4 review fetches.
 - soldering: PR #139, PASS WITH FIXES (rung 4 heart can-do made observable, credentials wording aligned); 7 drafting fetches, 6 review fetches.
 - broadcasting-and-podcasting: PR #152, PASS WITH FIXES (rung 100 scope, rung 40 emergency-alert wording, CBI award name); 16 drafting fetches, 9 review fetches.
+- morse-code: PR #170, PASS WITH FIXES (counts toward electronics 5 confirmed; signal-mirror safety line, US spelling); no gate (Review agrees); about 5 drafting fetches, 4 review fetches.
