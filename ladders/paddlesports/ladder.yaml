@@ -1,0 +1,183 @@
+id: paddlesports
+name: Paddlesports
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Paddling and rowing small boats safely and well, from a first supervised
+  paddle on calm water, through day trips, moving water and rescue training,
+  to teaching beginners, certifying instructors and leading on advanced water.
+why_it_matters: >
+  Water is the setting for some of the most rewarding outdoor skills and some of
+  the quickest dangers. A young person who learns paddlesports in order, with
+  certified instructors, gains a lifelong sport, a first job teaching or guiding,
+  and judgement that protects other people on the water.
+scope: >
+  Canoeing, kayaking, rowing and whitewater paddling, from first lessons to
+  instructor training and trip leadership. Rungs 0 to 35 are where most learners
+  will be: a first supervised paddle (5), a swimmer test and a guided capsize
+  drill (15), rescue order and re-entry practice (20), day trips (25), group
+  paddling on sheltered water (30) and first moving water (35). Swimming,
+  lifeguarding and facility work belong to the Swimming and Aquatics ladder,
+  which places light calm-water paddling at its rung 40. Leading and guiding
+  groups in general belongs to Outdoor Leadership and Guiding, which points to
+  this ladder for paddling trips. Fishing from a boat, sailing, motorboating and
+  towed water sports belong to their own ladders. Rescue techniques are never
+  taught here: every rescue skill is learned in a certifying course
+  (American Canoe Association, American Red Cross, a river safety provider or
+  another recognised agency) and judged by its instructor.
+  Beyond 100 (a note, not a rung): leading national instructor programs for
+  many years, writing course standards across disciplines, and research on
+  paddlesport safety.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [swimming, aquatics, outdoor-leadership-and-guiding]
+  feeds: []
+entry_prerequisites:
+  - ladder: swimming
+    rung: water-competent
+external_standard: null
+credential_crosswalk:
+  - credential: Canoeing merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/canoeing/
+    note: Opened in drafting. Needs the swimmer test first and covers Safety Afloat, strokes, rescues and capsize and re-entry. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Kayaking merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/kayaking/
+    note: Opened in the Swimming and Aquatics review and reused. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Rowing merit badge
+    issuer: Scouting America
+    rung: 25
+    url: https://www.scouting.org/merit-badges/rowing/
+    note: Opened in drafting. Needs the swimmer test for its on-water work; covers safety, fitting a life jacket, rowing, rigging and a swamped-boat drill. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Whitewater merit badge
+    issuer: Scouting America
+    rung: 35
+    url: https://www.scouting.org/merit-badges/whitewater/
+    note: Opened in drafting. Needs the Canoeing or Kayaking badge first; covers the river scale, Class I and Class II trips, river rescue basics and helmets. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Swimmer classification (Scouting America swimmer test)
+    issuer: Scouting America
+    rung: 15
+    url: https://www.scouting.org/cub-scout-activities/swimmers-test
+    note: Opened for the Swimming ladder and reused. A proposal until a maintainer confirms it.
+  - credential: Level 1 and Level 2 skills and beginner courses (canoe, kayak)
+    issuer: American Canoe Association
+    rung: 30
+    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
+    note: ACA states that its levels describe the paddling environment, not the instructor's experience. Course names (Introduction, Essentials of Canoe or Kayak Touring) are seen in the issuer's search listings, not opened page by page. Level 1 sits at rungs 10 to 20 and Level 2 at rung 30. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 3 River Canoeing or River Kayaking skills
+    issuer: American Canoe Association
+    rung: 40
+    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
+    note: Seen in the issuer's course listings, not opened. A proposal until the ACA or a maintainer confirms it.
+  - credential: Entry instructor certificate (Level 1 or Level 2, canoe or kayak)
+    issuer: American Canoe Association
+    rung: 60
+    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
+    note: The policies page lists canoe, kayak, SUP, raft, packrafting and safety and rescue disciplines and says only Instructor Trainers and Instructor Trainer Educators can certify new instructors. Minimum ages and prerequisites are set by the ACA. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 3 instructor, River Canoeing or River Kayaking
+    issuer: American Canoe Association
+    rung: 70
+    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
+    note: The page names Level 3 River Kayaking. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 5 instructor, River Canoe and River Kayak
+    issuer: American Canoe Association
+    rung: 80
+    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
+    note: The page names Level 5 River Canoe and River Kayak. Level 4 details were not opened. A proposal until the ACA or a maintainer confirms it.
+  - credential: Instructor Trainer (IT)
+    issuer: American Canoe Association
+    rung: 90
+    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
+    note: The page says Instructor Trainers certify new instructors and sets their yearly teaching duties. Selection is set by the ACA. A proposal until the ACA or a maintainer confirms it.
+  - credential: Instructor Trainer Educator (ITE)
+    issuer: American Canoe Association
+    rung: 100
+    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
+    note: The page names the role and says it certifies new instructors alongside Instructor Trainers; its own requirements were not opened. A proposal until the ACA or a maintainer confirms it.
+  - credential: Paddlesport Leader (sheltered water) and Paddlesport Instructor
+    issuer: British Canoeing
+    rung: 60
+    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
+    note: Side reference, as listed by a UK outdoor centre; British Canoeing's own pages were not opened. A proposal until British Canoeing or a maintainer confirms it.
+  - credential: Moderate Leader and Moderate Water Coach Award
+    issuer: British Canoeing
+    rung: 70
+    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
+    note: Side reference. A proposal until British Canoeing or a maintainer confirms it.
+  - credential: Advanced Leader and Advanced Water Coach Award
+    issuer: British Canoeing
+    rung: 80
+    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
+    note: Side reference. A proposal until British Canoeing or a maintainer confirms it.
+  - credential: Performance Coach Award
+    issuer: British Canoeing
+    rung: 100
+    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
+    note: Side reference. A proposal until British Canoeing or a maintainer confirms it.
+  - credential: Coach certification Level 1 (rowing)
+    issuer: US Rowing
+    rung: 60
+    url: https://usrowing.org/the-launch/coaching-education/certification-requirements
+    note: The page says coaches must complete levels; level names and contents were not opened. A proposal until US Rowing or a maintainer confirms it.
+  - credential: Coach certification Level 2 (rowing)
+    issuer: US Rowing
+    rung: 70
+    url: https://usrowing.org/the-launch/coaching-education/certification-requirements
+    note: Level contents not opened. A proposal until US Rowing or a maintainer confirms it.
+  - credential: Level 3 high performance coach certification (rowing)
+    issuer: US Rowing
+    rung: 90
+    url: https://usrowing.org/the-launch/coaching-education/certification-requirements
+    note: Level 3 is named in the issuer's listings; its contents were not opened. A proposal until US Rowing or a maintainer confirms it.
+sources:
+  - title: For ACA Instructors (certified instructor policies)
+    publisher: American Canoe Association
+    url: https://americancanoe.org/education/for-aca-instructors/certified-instructor-policies/
+    used_for: defining rungs 60 to 100 (instructor, Instructor Trainer and Instructor Trainer Educator roles; cited, never copied)
+  - title: Scale of River Difficulty (Safety Code of American Whitewater)
+    publisher: American Whitewater
+    url: https://americanwhitewater.org/resources/repository/Scale%20of%20River%20Difficulty%20Safety%20Code%202024.pdf
+    used_for: rungs 35 to 100 (the class names, and the point that ratings are rough guides needing a margin in cold, high or remote water)
+  - title: Canoeing merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/canoeing/
+    used_for: rungs 15 and 20 (topics only; cited, never copied)
+  - title: Whitewater merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/whitewater/
+    used_for: rungs 35 and 40 (topics only; cited, never copied)
+  - title: Rowing merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/rowing/
+    used_for: rung 25 (topics only; cited, never copied)
+  - title: Wearing your life jacket
+    publisher: U.S. Coast Guard Boating Safety
+    url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+    used_for: the life jacket line on every rung (wear it always, even on calm days; fit)
+  - title: Paddlesport qualification pathways
+    publisher: Glenmore Lodge
+    url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/
+    used_for: side reference for rungs 60 to 100 (British Canoeing leader and coach award names)
+  - title: Coach certification requirements
+    publisher: US Rowing
+    url: https://usrowing.org/the-launch/coaching-education/certification-requirements
+    used_for: side reference for rowing coaching at rungs 60 to 90
+  - title: Kayaking merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/kayaking/
+    used_for: rung 20 (opened in the Swimming and Aquatics review and reused)
+  - title: Swimmer Test
+    publisher: Scouting America
+    url: https://www.scouting.org/cub-scout-activities/swimmers-test
+    used_for: rung 15 (opened for the Swimming ladder and reused)
+license: CC-BY-4.0
