@@ -36,4 +36,4 @@ A result slip or certificate for one of these levels, or a teacher's word that t
 
 ## Safety
 
-Classes are taught by a qualified ballet teacher on a floor with some give (a sprung or floating dance floor), not on concrete or tile over concrete. No one presses a young dancer into turnout, splits or a deep stretch.
+Classes are taught by a qualified ballet teacher on a floor with some give (a sprung or floating dance floor), not on concrete or tile over concrete. No one presses a dancer into turnout, splits or a deep stretch.
