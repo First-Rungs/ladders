@@ -6,8 +6,8 @@ title: Beat and Circle
 can_dos:
   - id: folk-and-social-dance-1-head-1
     facet: head
-    text: "Can listen to a dance tune and say whether it is fast or slow and whether it moves in twos or fours (a reel, march or polka) or in threes (a waltz), clapping the strong beat to show it."
-    mentor_check: "Play a reel and a waltz; ask which is which, which is faster, and watch them clap the strong beat of each."
+    text: "Can listen to a dance tune and say whether it is fast or slow, loud or soft, and in twos or fours (a reel, march or polka) or in threes (a waltz), clapping the strong beat and saying how the tune makes them want to move."
+    mentor_check: "Play a reel and a waltz; ask which is which, which is faster or louder and how each makes them want to move, and watch them clap the strong beat of each."
   - id: folk-and-social-dance-1-head-2
     facet: head
     text: "Can watch a step being shown and say which part of the body leads it and which way it travels: into the circle, out, to the left or right, or along the line."
@@ -62,7 +62,7 @@ A whole tune danced on the beat and a circle or line dance followed to the end, 
 Steps drift off the beat after a few bars; cannot tell a waltz from a reel; lets go of the circle or stops when the leader changes the step; talks or runs about while the leader is showing a step; dances in socks on a polished floor.
 
 ## How a mentor checks it
-- `folk-and-social-dance-1-head-1`: Play a reel and a waltz; ask which is which, which is faster, and watch them clap the strong beat of each.
+- `folk-and-social-dance-1-head-1`: Play a reel and a waltz; ask which is which, which is faster or louder and how each makes them want to move, and watch them clap the strong beat of each.
 - `folk-and-social-dance-1-head-2`: Show three steps and ask, for each, what leads and where it goes.
 - `folk-and-social-dance-1-hands-1`: Play a full tune and watch whether every step lands on the beat and the turns come with the phrase.
 - `folk-and-social-dance-1-hands-2`: Watch them in a circle or line dance led by someone else, from first step to last.

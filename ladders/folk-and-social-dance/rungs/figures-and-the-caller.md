@@ -22,8 +22,8 @@ can_dos:
     mentor_check: "Ask the caller to drop out once the dance is going, and watch the learner through to the end."
   - id: folk-and-social-dance-2-hands-3
     facet: hands
-    text: "Can dance a step-hop and a polka or schottische step, balancing on one foot through each hop and landing softly with bent knees."
-    mentor_check: "Watch a few phrases of each step and listen for quiet landings with bent knees."
+    text: "Can dance a step-hop and a polka or schottische step, landing each hop softly with bent knees, and hold a still balance on one foot for a count of eight at the end of a phrase."
+    mentor_check: "Watch a few phrases of each step, listen for quiet landings with bent knees, and watch a held balance on one foot for eight counts."
   - id: folk-and-social-dance-2-heart-1
     facet: heart
     text: "Can stay quiet while the caller teaches, keep the line or set tidy so others can move, and help a lost dancer back to place with a point or a word rather than a pull."
@@ -61,14 +61,14 @@ At a community contra dance the learner listens through the walk-through, then d
 A full contra or square dance danced to the end, including a stretch without calls, seen by a caller, teacher or experienced dancer (mentor-attested).
 
 ## Not yet
-Knows the figures in the walk-through but loses them at full speed; starts figures early or late; stops dancing when the calls stop; lands hops with straight knees; talks over the caller or tugs lost dancers into place.
+Knows the figures in the walk-through but loses them at full speed; starts figures early or late; stops dancing when the calls stop; lands hops with straight knees or wobbles off a held balance; talks over the caller or tugs lost dancers into place.
 
 ## How a mentor checks it
 - `folk-and-social-dance-2-head-1`: Call six figures in any order and watch them show each; ask how many beats two of them take.
 - `folk-and-social-dance-2-head-2`: Play a tune; ask them to count a phrase aloud and say where the next figure would begin.
 - `folk-and-social-dance-2-hands-1`: Watch a full dance after the walk-through; note whether they rejoin quickly after any slip.
 - `folk-and-social-dance-2-hands-2`: Ask the caller to drop out once the dance is going, and watch the learner through to the end.
-- `folk-and-social-dance-2-hands-3`: Watch a few phrases of each step and listen for quiet landings with bent knees.
+- `folk-and-social-dance-2-hands-3`: Watch a few phrases of each step, listen for quiet landings with bent knees, and watch a held balance on one foot for eight counts.
 - `folk-and-social-dance-2-heart-1`: Ask the caller or teacher how the learner behaves across several dances, and watch how they help a lost neighbour.
 
 ## Safety

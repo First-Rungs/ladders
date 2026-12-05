@@ -36,7 +36,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: book
-    title: "Contra Dance Calling, a Basic Text, by Tony Parkes (Hands Four Productions; first chapter free, listed by CDSS)"
+    title: "Contra Dance Calling, a Basic Text, by Tony Parkes (Hands Four Productions; a free chapter as a PDF, listed by CDSS)"
     url: "https://hands4.com/wp-content/uploads/2017/07/Contra-Dance-Calling.pdf"
     sponsor: false
   - kind: program
