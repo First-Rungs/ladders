@@ -71,7 +71,7 @@ external_standard:
       Three licence classes, each a written exam taken in order: Technician
       (35 questions), General (35 questions, after Technician) and Amateur
       Extra (50 questions, after General), drawn from public question pools
-      that NCVEC revises on a set cycle. Exams are given by teams of three
+      that NCVEC revises on a set cycle. Exams are given by teams of at least three
       accredited volunteer examiners. The FCC sets no lower limit on how young a licensee may be. Accredited
       volunteer examiners hold a General licence or higher. Placements are
       First Rungs' own.
@@ -152,7 +152,7 @@ sources:
   - title: Volunteer Examiners
     publisher: ARRL VEC
     url: https://www.arrl.org/volunteer-examiners
-    used_for: rung 5 (General or higher, accreditation, teams of three examiners)
+    used_for: rung 5 (General or higher, accreditation, teams of at least three examiners)
   - title: UK Amateur Licensing
     publisher: RSGB
     url: https://rsgb.org/main/operating/licensing-novs-visitors/uk-licensing/
@@ -168,7 +168,7 @@ sources:
   - title: Title 47, Part 97, Amateur Radio Service
     publisher: Electronic Code of Federal Regulations
     url: https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97
-    used_for: the rules behind the safety notes (station RF exposure evaluation) and the control operator rule at rung 1 (link not opened)
+    used_for: the rules behind the safety notes (station RF exposure evaluation), the control operator rule at rung 1, and the volunteer examiner rules at rung 5 (section 97.509 opened in review; the rest not opened)
   - title: Youth
     publisher: ARRL
     url: https://www.arrl.org/youth

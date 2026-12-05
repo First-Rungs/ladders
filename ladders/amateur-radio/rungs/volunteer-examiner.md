@@ -6,12 +6,8 @@ rung: 5
 title: Volunteer Examiner
 prerequisites:
   - ladder: amateur-radio
-    rung: full-licence
-next:
-  - ladder: electronics
-    rung: 30
-  - ladder: broadcasting-and-podcasting
-    rung: 30
+    rung: upgraded-licence
+next: []
 credentials:
   - credential: ARRL VEC Volunteer Examiner accreditation
     issuer: ARRL VEC
@@ -37,7 +33,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner serves the amateur service by examining new operators: accredited as a volunteer examiner by a Volunteer Examiner Coordinator such as the ARRL VEC, they sit on the team of three that gives and grades licence exams. Accreditation needs a General licence or higher, and which exams an examiner may give depends on their own licence class, so this rung follows the Full Licence. The FCC sets its own rules for who may serve, including that volunteer examiners are adults.
+The learner serves the amateur service by examining new operators: accredited as a volunteer examiner by a Volunteer Examiner Coordinator such as the ARRL VEC, they sit on the team of at least three that gives and grades licence exams. Accreditation needs a General licence or higher, so this rung can follow the Upgraded Licence; which exams an examiner may give depends on their own licence class, and only an Amateur Extra holder may give every exam. It is a service role placed last, as the instructor rung is on other reference ladders, not a licence above the Full Licence. The FCC sets its own rules for who may serve, including that volunteer examiners are adults, so most learners reach this rung after school.
 
 ## Evidence
 
