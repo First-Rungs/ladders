@@ -1,0 +1,192 @@
+id: technical-theater
+name: Technical Theater
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: technical-theater
+summary: >
+  The work that makes a live show happen behind the actors: lighting, sound,
+  scenery and props, and stage management. It runs from making shadows with a
+  flashlight and sound effects for a story, through crewing and then
+  designing or stage managing school productions, past Safety Gates for power
+  tools, work at height and the fly rail, to leading a department in a
+  professional season at the level of a strong MFA graduate in technical
+  direction, design or stage management.
+why_it_matters: >
+  Every play, concert, dance and event depends on people who light it, make
+  it heard, build it and run it safely and on time. Consoles and software now
+  generate patches, cue lists and microphone mixes, so the technicians who
+  climb are the ones who can judge that work, fix it under pressure, lead a
+  crew and keep people safe.
+scope: >
+  Four strands: lighting (instruments, control, design), sound (systems,
+  playback, mixing, design), scenery and props (reading drawings, building,
+  painting, technical direction, stage machinery awareness) and stage
+  management (paperwork, rehearsals, calling the show, production
+  management). Rigging, work at height and stage power appear as awareness and
+  Safety Gates; no rung teaches rigging, fall-protection or electrical
+  procedures, which stay with qualified people. Costumes, wigs and makeup
+  belong to the tailoring and costume ladders; acting belongs to Theater
+  Acting; live concert audio and recording belong to Audio Production;
+  projection and video design are touched only as part of show control.
+  Stage Lighting and Sound (a skill ladder in the catalog) will count toward
+  rungs here once drafted.
+  Safety Gates: rung 25 (first power tools and stepladders in the scene shop),
+  rung 45 (work above stepladder height and near stage power) and rung 55 (the
+  counterweight fly rail). Each is signed by a qualified adult; federal and
+  state youth-labor rules and the theater's own policy apply on every rung
+  that involves paid or job-site work.
+  Mastery framing: 0 to 50 explores (shows at home and school, crewing every
+  department); 50 to 80 commits (designing, stage managing, a BFA or a
+  stagehand apprenticeship); 90 to 100 is master level (MFA depth, leading a
+  department in a professional season).
+  Beyond 100 (a note, not a rung): ETCP rigging or entertainment electrician
+  certification for someone whose work is rigging or power (it asks for
+  documented field experience and, for rigging, a minimum age, so it usually
+  comes at or past 100), production manager of a large theater or tour,
+  designing on Broadway or for major opera and dance companies, and heading a
+  university design and production program.
+rungs: [0, 10, 20, 25, 30, 40, 45, 50, 55, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [audio-production, filmmaking, carpentry, electrical-trade]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Drama and Theater project portfolio or performance, judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, South Dakota State University Extension)
+    rung: 30
+    url: https://extension.sdstate.edu/4-h-drama-theater-project
+    note: About rungs 20 to 30, depending on the member's years in the project and how much of it is technical work. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Junior Thespian (middle school)
+    issuer: International Thespian Society, Educational Theatre Association
+    rung: 30
+    url: https://schooltheatre.org/international-thespian-society/
+    note: About this rung for a member inducted through technical work (induction points count production as well as performance). Matches Theater Acting. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Thespian induction (high school)
+    issuer: International Thespian Society, Educational Theatre Association
+    rung: 40
+    url: https://schooltheatre.org/international-thespian-society/
+    note: About this rung for a member inducted through technical work. Matches Theater Acting. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Theater merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/theater/
+    note: About this rung when earned through the design or technical options; the badge also covers acting and directing. Matches Theater Acting. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: International Thespian Excellence Awards (Thespys), a technical category (lighting, sound or scenic design, stage management and others), Superior rating
+    issuer: Educational Theatre Association
+    rung: 50
+    url: https://thespys.secure-platform.com/a/page/how-to-enter
+    note: About rungs 50 to 60; a final-round Superior reads closer to 60. Each technical category asks for real design or management paperwork (the lighting design entry, for example, asks for a scaled light plot, an instrument schedule and a presentation). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: International Thespian Excellence Awards (Thespys), a technical category, Superior rating in the final round at the International Thespian Festival
+    issuer: Educational Theatre Association
+    rung: 60
+    url: https://thespys.secure-platform.com/a/page/how-to-enter
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Accepted as an apprentice in a stagehand apprenticeship (for example, IATSE Local One or a registered Stagehand JATC)
+    issuer: IATSE locals and joint apprenticeship committees
+    rung: 70
+    url: https://iatselocalone.org/become-a-member
+    note: About this rung. Entry is competitive (Local One admits by a skills assessment); acceptance shows readiness to train, not the finished trade. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: BFA in theatre design and technology from a NAST-accredited program (for example, Utah State University)
+    issuer: NAST-accredited colleges and universities
+    rung: 80
+    url: https://artsci.usu.edu/theatre-arts/assessments/design-and-tech-emphasis.php
+    note: About this rung for a strong graduate (literature and history, artistic and technical projects with a specialty, written and visual communication, leadership and service, portfolio and business practice, professionalism). Proposal until a maintainer confirms.
+  - credential: Completed stagehand apprenticeship (for example, the registered Stagehand JATC, three years, 6,000 hours on the job and 432 hours of related instruction)
+    issuer: IATSE locals and joint apprenticeship committees
+    rung: 80
+    url: https://slcc.edu/satts/programs/apprenticeship-stagehand-jatc.aspx
+    note: About this rung for crew skill across departments; it does not by itself cover design or stage management. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: MFA in technical direction, design or stage management (for example, Yale Technical Design and Production, Kent State Theatre Design and Technology, Carnegie Mellon Stage and Production Management)
+    issuer: Universities and conservatories, many NAST-accredited
+    rung: 100
+    url: https://www.drama.yale.edu/training/technical-design-production/plan-of-study/
+    note: About this rung for a strong graduate who has also led a department in a season; the degree alone is not the rung. Proposal until a maintainer confirms.
+  - credential: Actors' Equity Association membership (as a stage manager)
+    issuer: Actors' Equity Association
+    rung: 100
+    url: https://actorsequity.org/join
+    note: About this rung for the stage management strand. Membership comes from professional work under an Equity contract, through a sister union, or through Open Access with proof of paid work; it shows professional standing, not this rung by itself. Matches Theater Acting. Proposal until a maintainer confirms.
+  - credential: ETCP Certified Rigger, Theatre
+    issuer: Entertainment Technician Certification Program (ESTA)
+    rung: 100
+    url: https://etcp.esta.org/certify/certify_rigger.html
+    note: At or past this rung, for the rigging specialty only. Candidates need eligibility points from documented work experience, training and degrees, and the program invites experienced riggers of at least the minimum age it sets, so most people earn it after 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ETCP Certified Entertainment Electrician
+    issuer: Entertainment Technician Certification Program (ESTA)
+    rung: 100
+    url: https://etcp.esta.org/certify/certify_electrical.html
+    note: At or past this rung, for the stage power specialty only. Candidates need eligibility points from documented work experience, training, licenses and degrees, so most people earn it after 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Theatre at a Glance (National Core Arts Standards)
+    publisher: National Coalition for Core Arts Standards
+    url: https://www.nationalartsstandards.org/sites/default/files/Theatre%20at%20a%20Glance%20-%20new%20copyright%20info.pdf
+    used_for: rungs 0 to 60 (the grade-band progression of creating, performing and responding in theatre; pre-K at 0, high school proficient to accomplished at about 50, advanced at 60)
+  - title: Technical Design and Production MFA, plan of study
+    publisher: David Geffen School of Drama at Yale University
+    url: https://www.drama.yale.edu/training/technical-design-production/plan-of-study/
+    used_for: defining rungs 90 and 100 (structural design for the stage, electricity, rigging, shop technology, safety culture, drafting and technical design, physics of stage machinery, production planning and technical management, technical writing, professional work assignments and a thesis)
+  - title: Theatre Design and Technology MFA, program learning outcomes
+    publisher: Kent State University
+    url: https://catalog.kent.edu/colleges/ca/thea/theatre-design-technology-mfa/
+    used_for: defining rungs 90 and 100 for design and technical direction (concept to finished design, full working drawings, text and music analysis, current technology, health and safety in production, professional ethics; concentrations in lighting, scene, costume and technical direction)
+  - title: Stage and Production Management MFA
+    publisher: Carnegie Mellon University School of Drama
+    url: https://drama.cmu.edu/academics/graduate-programs/stage-production-management/
+    used_for: defining rungs 90 and 100 for stage management (stage and production management together, communication and leadership, production technology, several concurrent production assignments each term, a portfolio showcase)
+  - title: BFA Design and Technology emphasis, program learning outcomes
+    publisher: Utah State University, Theatre Arts (NAST-accredited)
+    url: https://artsci.usu.edu/theatre-arts/assessments/design-and-tech-emphasis.php
+    used_for: defining rungs 70 and 80 (outcomes aligned with NAST guidelines, covering literature and history, broad technical knowledge with a specialty, written and visual communication, informal leadership and time management, portfolio and business practice, professionalism)
+  - title: Stagehand JATC apprenticeship
+    publisher: Salt Lake Community College
+    url: https://slcc.edu/satts/programs/apprenticeship-stagehand-jatc.aspx
+    used_for: placing a completed stagehand apprenticeship at rung 80 (three years, 6,000 hours on the job, at least 432 hours of related instruction; props, scenery, sound, lighting and facilities)
+  - title: Become a member
+    publisher: IATSE Local One
+    url: https://iatselocalone.org/become-a-member
+    used_for: placing acceptance into a stagehand apprenticeship at rung 70 (a competitive skills assessment, two to three years of hands-on training in theaters, studios and shops, leading to membership)
+  - title: Get Certified, Rigger (Arena and Theatre) and Entertainment Electrician
+    publisher: Entertainment Technician Certification Program, ESTA
+    url: https://etcp.esta.org/certify/certify_rigger.html
+    used_for: placing ETCP certification at or past rung 100 (eligibility points from work experience, training and degrees; experienced riggers above a minimum age; courses outside a degree do not count) and keeping rigging and power as Safety Gates rather than taught procedures
+  - title: Get Certified, Entertainment Electrician
+    publisher: Entertainment Technician Certification Program, ESTA
+    url: https://etcp.esta.org/certify/certify_electrical.html
+    used_for: placing ETCP Entertainment Electrician at or past rung 100 (eligibility points from work experience, training, licenses and degrees)
+  - title: Thespys, Lighting Design category
+    publisher: Educational Theatre Association
+    url: https://thespys.secure-platform.com/a/page/lighting-design
+    used_for: the depth of a high school design entry at rungs 50 and 60 (a scaled light plot with an instrument key and title block, design statement and research, instrument schedule, magic sheet, described cues or renderings, and a short presentation)
+  - title: International Thespian Excellence Awards (Thespys), how to enter
+    publisher: Educational Theatre Association
+    url: https://thespys.secure-platform.com/a/page/how-to-enter
+    used_for: placing a Superior rating at about 50 and a final-round Superior at about 60, as on Theater Acting
+  - title: International Thespian Society
+    publisher: Educational Theatre Association
+    url: https://schooltheatre.org/international-thespian-society/
+    used_for: placing Junior Thespian at about 30 and Thespian induction at about 40 for members inducted through technical work
+  - title: Theater merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/theater/
+    used_for: placing the badge at rung 40 through its design and technical options, with theater safety, as on Theater Acting
+  - title: 4-H Drama and Theater project
+    publisher: South Dakota State University Extension
+    url: https://extension.sdstate.edu/4-h-drama-theater-project
+    used_for: rungs 10 to 30 (youth drama projects, including stagecraft, at club and fair level)
+  - title: How to join
+    publisher: Actors' Equity Association
+    url: https://actorsequity.org/join
+    used_for: the Actors' Equity note at rung 100 for stage managers
+  - title: What jobs are off-limits for youth (child labor rules)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the youth-labor notes at rungs 40 and 45 (hazardous occupations orders on power-driven hoists and lifts and power-driven saws for minors in paid work)
+license: CC-BY-4.0
