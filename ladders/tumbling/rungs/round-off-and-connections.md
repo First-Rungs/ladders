@@ -93,4 +93,4 @@ Tumbling is learned in a gym or class led by a qualified coach (for a USA Gymnas
 
 ## Credentials
 
-None at this rung. USA Gymnastics' Trampoline and Tumbling preparatory levels begin around here; see Walkovers and a Floor Routine.
+None at this rung. USA Gymnastics' Trampoline and Tumbling preparatory levels are listed at the top rung, Walkovers and a Floor Routine, without tying a level to any one rung.

@@ -6,7 +6,7 @@ title: Walkovers and a Floor Routine
 can_dos:
 - id: tumbling-4-head-1
   facet: head
-  text: Can say in plain words what a coach or judge looks for in a tumbling skill (straight legs, pointed toes, a tight body, control and a still landing), and point out one of these in a video of their own pass recorded in class.
+  text: Can say in plain words what a coach or judge looks for in a tumbling skill (straight legs, pointed toes, a tight body, control and a still landing), and point out one of these in a video of their own pass that the coach or a parent recorded in class and does not post online.
   mentor_check: Watch a class video of the learner's pass together and ask them to name one thing done well and one to fix.
 - id: tumbling-4-hands-1
   facet: hands
@@ -22,7 +22,7 @@ can_dos:
   mentor_check: Watch the routine at a showcase or meet and check each part is there and the learner holds the start and finish poses.
 - id: tumbling-4-heart-1
   facet: heart
-  text: Can show a newer learner a body shape or a floor rule and cheer on teammates, while leaving all spotting to the coach.
+  text: Can show a newer learner a body shape or a floor rule, by demonstrating or in words and without holding or supporting them, and cheer on teammates, while leaving all spotting to the coach.
   mentor_check: Ask the coach whether the learner helps newer learners with shapes and rules and never tries to spot them.
 prerequisites:
 - ladder: tumbling
@@ -34,7 +34,7 @@ safety:
 - can_do: tumbling-4-hands-1
   why: Walkovers and kickovers are inverted skills; they are learned with a qualified coach spotting, on mats, and done alone only when the coach says so. Never at home or on a backyard trampoline.
 - can_do: tumbling-4-hands-2
-  why: Front limbers and walkovers load the back and wrists; the coach decides readiness and flexibility work is never forced.
+  why: Front limbers and walkovers are inverted skills that load the back and wrists; they are learned with a qualified coach spotting, on mats, and done alone only when the coach says so. Flexibility work is never forced.
 - can_do: tumbling-4-heart-1
   why: Learners never spot each other; spotting takes training, and a learner who tries it can hurt both people.
 credentials:
@@ -90,7 +90,7 @@ Still needs the coach's spot for the walkover; stops between skills in the routi
 ## Safety
 
 - `tumbling-4-hands-1`: Walkovers and kickovers are inverted skills; they are learned with a qualified coach spotting, on mats, and done alone only when the coach says so. Never at home or on a backyard trampoline.
-- `tumbling-4-hands-2`: Front limbers and walkovers load the back and wrists; the coach decides readiness and flexibility work is never forced.
+- `tumbling-4-hands-2`: Front limbers and walkovers are inverted skills that load the back and wrists; they are learned with a qualified coach spotting, on mats, and done alone only when the coach says so. Flexibility work is never forced.
 - `tumbling-4-heart-1`: Learners never spot each other; spotting takes training, and a learner who tries it can hurt both people.
 
 Tumbling is learned in a gym or class led by a qualified coach (for a USA Gymnastics club, a professional member who meets its safety, safeguarding and background-check requirements; a parent or caregiver can ask the club to confirm this before a first class), on proper mats. Every skill is learned in order, with the coach spotting until the coach says the learner is ready. Rolls, cartwheels, handstands, walkovers and every other upside-down skill are never practised at home, on a backyard trampoline, on furniture or on hard ground, and never learned from a video alone. Learners never spot one another. Do not tumble when dizzy or overtired. Stop and tell the coach about any pain that lasts. After a blow to the head, stop for the day and return only when a health professional clears it. This follows the Gymnastics ladder's rung 0 safety pattern; no separate Safety Gate is needed at this rung.
