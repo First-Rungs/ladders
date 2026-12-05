@@ -1,0 +1,79 @@
+id: herping
+name: Reptiles and Amphibians
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Finding, watching and identifying wild frogs, toads, salamanders, turtles, lizards and snakes without catching them, from telling a reptile from an amphibian and spotting them near home to identifying a range of local species by sight, call and sign, knowing their habitats, food webs and seasons, joining frog-call surveys, and sending checked records to community science projects while keeping the animals, their habitats and the learner safe.
+why_it_matters: Reptiles and amphibians are among the most threatened animals on Earth, and many are quiet, hidden or active at night, so the learner who can find them by ear and by habitat, record them honestly and protect them from disease and disturbance is doing real conservation work. Apps now suggest a species from a photo or a call; the observer who can check that suggestion, keep a clean record and leave the animal where it was is the one herpetology needs.
+scope: 'Watching and identifying wild reptiles and amphibians outdoors: what makes an amphibian and a reptile, metamorphosis and life cycles, field marks and look-alikes, frog and toad calls, the local venomous snakes (and venomous lizards where they live) and what to do after a bite, searching likely habitat with an adult who lifts and replaces any cover object, frog-call listening surveys such as FrogWatch USA, laws that protect many species, disease biosecurity (chytrid, Bsal, ranavirus, snake fungal disease), road and habitat threats, habitat needs, food webs and seasons, and community science (iNaturalist, HerpMapper, FrogWatch USA, state herp atlases). This ladder is no-handling throughout: wild frogs, salamanders, turtles, lizards and snakes are watched and photographed, never caught, picked up, moved or kept, so it needs no Safety Gate of its own; supervised capture and handling inside a licensed project wait for the Ecology and Wildlife Biology rung 35 gate. Keeping a pet reptile or amphibian belongs to Pet Care; collecting, captive breeding and the herp trade are out of scope; population ecology, survey design, habitat management and wildlife law in depth belong to the Ecology and Wildlife Biology field ladder above it. The top rung meets every can-do of Ecology and Wildlife Biology rung 20 for reptiles and amphibians.'
+rungs:
+- slug: first-frogs-and-reptiles
+  name: First Frogs and Reptiles
+- slug: field-marks-and-frog-calls
+  name: Field Marks and Frog Calls
+- slug: surveys-and-safe-searching
+  name: Surveys and Safe Searching
+- slug: herps-through-the-year
+  name: Reptiles and Amphibians Through the Year
+counts_toward:
+- ladder: ecology-and-wildlife-biology
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - ecology-and-wildlife-biology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Reptile and Amphibian Study merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/reptile-and-amphibian-study/
+  note: About the top rung (Reptiles and Amphibians Through the Year), matching the field ladder's placement of this badge at Ecology and Wildlife Biology rung 20. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement; this ladder asks for no handling or keeping of animals.
+sources:
+- title: Reptile and Amphibian Study merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/reptile-and-amphibian-study/
+  used_for: the youth range of reptile and amphibian study (identification, habitat and diet, protected species and state licensing, venomous snakes and lizards and what to do after a bite; keeping a live animal is one of two options, the other being regular observation at a zoo, aquarium or nature center); cited, never copied; opened by the Independent Review
+- title: FrogWatch USA
+  publisher: Association of Zoos and Aquariums
+  url: https://www.aza.org/frogwatch
+  used_for: a family-open community science program in which trained volunteers listen for frog and toad calls at local wetlands on evenings in the breeding season and submit data to a national database; chapters led by zoos, aquariums and nature centers (rungs 3 and 4)
+- title: North American Amphibian Monitoring Program
+  publisher: U.S. Geological Survey
+  url: https://www.usgs.gov/centers/eesc/science/north-american-amphibian-monitoring-program
+  used_for: the shape of a calling survey (fixed listening period after dark at set stops, a calling index for each species, weather limits, a frog-call quiz for observers); the national program closed after its 2015 season, so it is a model, not a program to join (rung 3)
+- title: Partners in Amphibian and Reptile Conservation (PARC)
+  publisher: Partners in Amphibian and Reptile Conservation
+  url: https://parcplace.org/
+  used_for: the national partnership of agencies, zoos, museums, universities and conservation groups; habitat management guidelines and education resources such as Amphibian Week and Wild Turtle Week (rungs 3 and 4)
+- title: Herpetofaunal Disease Factsheets and Resources
+  publisher: Partners in Amphibian and Reptile Conservation, National Disease Task Team
+  url: https://parcplace.org/species/herpetofaunal-disease-resources/
+  used_for: chytridiomycosis (Bd), Bsal, ranavirus and snake fungal disease; field equipment disinfection and between-site biosecurity; public reporting of sick or dying animals through the Herpetofaunal Disease Alert System (rung 3 safety and biosecurity can-do)
+- title: Venomous Snakes (outdoor workers)
+  publisher: Centers for Disease Control and Prevention, NIOSH
+  url: https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html
+  used_for: snakebite first aid at a knowledge level (get emergency care at once, stay calm and still, remove rings; never cut, suck, use a tourniquet or ice; never handle a venomous snake, even a dead one) and avoiding bites (rung 2 and safety entries)
+- title: Reptiles and Amphibians (Healthy Pets)
+  publisher: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html
+  used_for: Salmonella carried by reptiles and amphibians and their water, handwashing, and why the youngest children do not touch them or their habitats (safety entries)
+- title: HerpMapper
+  publisher: HerpMapper
+  url: https://www.herpmapper.org/
+  used_for: a volunteer-run non-profit community science database for reptile and amphibian records, shared with research and conservation partners and not showing point locations publicly (rung 4); the site refused automated fetches in review, so this was confirmed from secondary sources only
+- title: iNaturalist
+  publisher: California Academy of Sciences and National Geographic Society
+  url: https://www.inaturalist.org/
+  used_for: the automation check (photo and sound suggestions the learner checks against a field guide) and a general community science record (rungs 2 to 4); cited, not opened in this draft
+- title: 7 Ways to Watch Wildlife Safely
+  publisher: National Park Service
+  url: https://www.nps.gov/subjects/watchingwildlife/7ways.htm
+  used_for: distance, not feeding and signs of stress (rungs 1 and 4); opened for Mammals and Tracking
+license: CC-BY-4.0

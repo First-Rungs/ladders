@@ -11,8 +11,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `computer-science` Computer Science (field, authored; Technology; parent of: block-coding, python-basics, competitive-programming, cryptography-and-codes, app-making) · merged: [#297](https://github.com/First-Rungs/ladders/pull/297) · review: PASS WITH FIXES
-2. [ ] `block-coding` Block Coding (skill, authored; Technology; counts toward: computer-science (this batch); **likely Safety Gate:** sharing in online communities (online-activity pattern))
-3. [ ] `python-basics` Python Basics (skill, authored; Technology; counts toward: computer-science (this batch), software-development)
+2. [x] `block-coding` Block Coding (skill, authored; Technology; counts toward: computer-science (this batch); **likely Safety Gate:** sharing in online communities (online-activity pattern)) · merged: [#310](https://github.com/First-Rungs/ladders/pull/310) · review: PASS WITH FIXES
+3. [x] `python-basics` Python Basics (skill, authored; Technology; counts toward: computer-science (this batch), software-development) · merged: [#319](https://github.com/First-Rungs/ladders/pull/319) · review: PASS WITH FIXES
 4. [ ] `competitive-programming` Competitive Programming (skill, authored; Technology; counts toward: computer-science (this batch))
 5. [ ] `cryptography-and-codes` Codes and Ciphers (skill, authored; Technology; counts toward: computer-science (this batch), cybersecurity; youth sources: merit badge: Signs, Signals, and Codes)
 6. [ ] `app-making` App Making (skill, authored; Technology; counts toward: software-development, computer-science (this batch); **likely Safety Gate:** publishing apps and data from users)
@@ -39,6 +39,10 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 - `computer-science`: needs its own icon and an ICON-MAP row (borrows software-development); consider builds_on back-links to computer-science on software-development, cybersecurity, artificial-intelligence and data-science; software-development's AP CS Principles note could mention Computer Science places it at 30.
+- `block-coding`: ICON-MAP row (shares software-development); list block-coding under builds_on of computer-science.
+- `python-basics`: ICON-MAP row (shares software-development); list python-basics under builds_on of computer-science and software-development; coding-basics could point to python-basics.
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
+- `block-coding`: [#310](https://github.com/First-Rungs/ladders/pull/310), review PASS WITH FIXES, 4 web fetches.
+- `python-basics`: [#319](https://github.com/First-Rungs/ladders/pull/319), review PASS WITH FIXES, 2 web fetches.

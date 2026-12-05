@@ -1,0 +1,169 @@
+id: finance-and-investing
+name: Finance and Investing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: finance-and-investing
+summary: >
+  The professional field of money and markets: how companies are valued from
+  their financial statements, how firms raise and spend capital, how portfolios
+  of stocks, bonds and derivatives are built and their risks measured, and how
+  investment professionals serve clients under a code of ethics and a fiduciary
+  duty, to the depth of a finance master's and CFA Program Level III.
+why_it_matters: >
+  Savings, pensions and the companies that employ people all depend on capital
+  being priced and placed well. Young people who learn early how markets and
+  companies really work can tell sound investing from hype, and those who
+  commit to the field can manage other people's money with skill and honesty.
+scope: >
+  Finance as a profession: markets and how prices form, financial statement
+  analysis, valuation, corporate finance (capital budgeting, cost of capital,
+  raising money), fixed income, derivatives, portfolio construction and asset
+  allocation, risk measurement, performance measurement, regulation, ethics
+  and fiduciary duty, and advising clients on investments inside a regulated
+  firm. A household's own money (budgeting, saving, credit, insurance, taxes,
+  personal investing as a household decision and household financial planning)
+  is the Personal Finance ladder; the Saving and Investing skill ladder is a
+  personal taster that counts toward Personal Finance and overlaps the bottom
+  rungs here, so rungs 0 to 30 here look at companies and markets rather than at
+  the learner's own savings. A venture's own books, pricing and fundraising are
+  Entrepreneurship; recording and auditing are Accounting; the economy as a
+  whole is Economics; insurance and actuarial work, real estate, and the
+  mathematics and statistics underneath are their own ladders. Rungs up to 50
+  use simulated portfolios and case clients; no rung requires the learner to
+  invest real money, and no can-do gives investment advice or names a product.
+  Beyond 100 (a note, not a rung): the CFA charter, which adds 4,000 hours of
+  qualifying investment work over at least 36 months and CFA Institute
+  membership to the three exams; CFP certification, which needs supervised
+  experience; licensed portfolio management with discretion over client money;
+  and leading an investment team or research department.
+rungs: [0, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [personal-finance, mathematics, statistics, economics, accounting]
+  feeds: [entrepreneurship, actuarial-science, real-estate, insurance-and-risk, data-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: The Stock Market Game (a class or club round completed)
+    issuer: SIFMA Foundation
+    rung: 20
+    url: https://www.stockmarketgame.org/
+    note: About this rung (a simulated portfolio with a trade log, compared with the market). A participation, not a credential. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Wharton Global High School Investment Competition (team entry completed)
+    issuer: Wharton Global Youth Program, University of Pennsylvania
+    rung: 40
+    url: https://globalyouth.wharton.upenn.edu/investment-competition/about
+    note: About this rung (an investment policy statement for a case client and a simulated portfolio run to it). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Securities Industry Essentials (SIE) exam passed
+    issuer: FINRA
+    rung: 70
+    url: https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam
+    note: About this rung. Open without a sponsoring firm to anyone who meets FINRA's minimum age (18); the result stays valid for four years; on its own it does not qualify anyone to register or do securities business. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: CFA Institute Research Challenge (team member)
+    issuer: CFA Institute
+    rung: 70
+    url: https://www.cfainstitute.org/insights/events/research-challenge
+    note: About this rung (a research report and presentation on a public company, questioned by practitioners). Proposal until the issuer or a maintainer confirms.
+  - credential: CFA Program Level I exam passed
+    issuer: CFA Institute
+    rung: 80
+    url: https://www.cfainstitute.org/programs/cfa-program/curriculum
+    note: About this rung, the entry analyst. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SIE plus a FINRA qualification exam (such as Series 7 or Series 82)
+    issuer: FINRA
+    rung: 80
+    url: https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam
+    note: About this rung. Qualification exams need a sponsoring member firm, so they are taken on the job. Proposal until a maintainer confirms.
+  - credential: CFA Program Level II exam passed
+    issuer: CFA Institute
+    rung: 90
+    url: https://www.cfainstitute.org/programs/cfa-program/curriculum
+    note: About this rung (analyse and evaluate; valuation, fixed income and derivatives at depth). Proposal until the issuer or a maintainer confirms.
+  - credential: CFA Program Level III exam passed
+    issuer: CFA Institute
+    rung: 100
+    url: https://www.cfainstitute.org/programs/cfa-program/curriculum
+    note: About this rung (integrate and apply; portfolio construction, asset allocation, risk and a chosen pathway). Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in finance from a CFA Institute affiliated program
+    issuer: Accredited universities (example, Case Western Reserve University MFin)
+    rung: 100
+    url: https://bulletin.case.edu/management/banking-finance/finance-mfin/
+    note: About this rung for knowledge depth; rung 100 also needs the committee-tested valuation, portfolio, ethics and mentoring on its page. Proposal until a maintainer confirms.
+  - credential: CFA charter
+    issuer: CFA Institute
+    rung: 100
+    url: https://cfainstitute.org/en/programs/cfa/charter
+    note: About this rung as readiness of knowledge and ethics. The charter also needs 4,000 hours of qualifying work over at least 36 months and membership, so the full mark usually comes past 100 (see the Beyond 100 note). Proposal until the issuer or a maintainer confirms.
+  - credential: CFP certification
+    issuer: CFP Board
+    rung: 100
+    url: https://www.cfp.net/
+    note: Placed as on Personal Finance, as readiness of knowledge and judgment for the advising side of the field. Full certification also needs the exam, work experience and agreement to CFP Board's ethics standards, so the full mark usually comes past 100. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: CFA Program curriculum (levels, topic areas and Level III pathways)
+    publisher: CFA Institute
+    url: https://www.cfainstitute.org/programs/cfa-program/curriculum
+    used_for: defining rungs 70 to 100 (Level I describe, Level II analyse and evaluate, Level III integrate and apply; topic areas from quantitative methods to portfolio construction; pathways in portfolio management, private markets and private wealth)
+  - title: The CFA charter (requirements)
+    publisher: CFA Institute
+    url: https://cfainstitute.org/en/programs/cfa/charter
+    used_for: placing the charter past 100 (three exams, 4,000 hours of investment work over at least 36 months, membership)
+  - title: Code of Ethics and Standards of Professional Conduct
+    publisher: CFA Institute
+    url: https://cfainstitute.org/standards/professionals/code-ethics-standards
+    used_for: the ethics can-dos at 70, 90 and 100 (seven standards, from professionalism to conflicts of interest); headings cited, no text reused
+  - title: University Affiliation Program
+    publisher: CFA Institute
+    url: https://cfainstitute.org/universities/university-affiliation
+    used_for: rung 100 (degree programs broadly aligned with the CFA Program curriculum as a measure of master's depth)
+  - title: Master of Finance (MFin) program
+    publisher: Case Western Reserve University
+    url: https://bulletin.case.edu/management/banking-finance/finance-mfin/
+    used_for: rungs 90 and 100 (a CFA-affiliated MFin core of financial modelling, corporate financial analysis, investment management, derivatives and risk, fixed income, empirical finance and a capstone)
+  - title: CFA Institute Research Challenge
+    publisher: CFA Institute
+    url: https://www.cfainstitute.org/insights/events/research-challenge
+    used_for: rung 70 (university teams write a research report and present it to practitioners)
+  - title: Securities Industry Essentials (SIE) exam
+    publisher: FINRA
+    url: https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam
+    used_for: rungs 70 and 80 (SIE open without a firm; qualification exams need a sponsoring firm; neither alone permits securities business)
+  - title: CFP certification
+    publisher: CFP Board
+    url: https://www.cfp.net/
+    used_for: placing CFP certification at 100 and past it, matching Personal Finance
+  - title: Finfluencers, celebrities and social media
+    publisher: U.S. Securities and Exchange Commission (Investor.gov)
+    url: https://www.investor.gov/additional-resources/spotlight/directors-take/finfluencers-celebrities-social-media
+    used_for: rungs 10 and 30 (paid promotion, checking registration, red flags)
+  - title: Saving for college with UGMA and UTMA custodial accounts
+    publisher: FINRA
+    url: https://finra.org/investors/insights/saving-college-ugma-and-utma-custodial-accounts
+    used_for: the rung 40 money gate (an adult custodian, often but not always a parent, makes the investment decisions until the beneficiary reaches the age of majority)
+  - title: BrokerCheck
+    publisher: FINRA
+    url: https://brokercheck.finra.org/
+    used_for: rung 30 (checking an adviser's registration and record)
+  - title: The Stock Market Game
+    publisher: SIFMA Foundation
+    url: https://www.stockmarketgame.org/
+    used_for: rungs 10 and 20 (a simulated portfolio across stocks, bonds and funds, for school grades 4 to 12, with no real money)
+  - title: Wharton Global High School Investment Competition
+    publisher: Wharton Global Youth Program, University of Pennsylvania
+    url: https://globalyouth.wharton.upenn.edu/investment-competition/about
+    used_for: rung 40 (a case client, an investment policy statement and a simulated portfolio, judged on strategy rather than returns)
+  - title: Federal Reserve Education
+    publisher: Federal Reserve System
+    url: https://www.federalreserveeducation.org/
+    used_for: rungs 40 and 50 (economics and money resources by grade band; interest rates and the economy)
+  - title: National Standards for Personal Financial Education (2021)
+    publisher: Council for Economic Education and Jump$tart Coalition
+    url: https://jumpstart.org/education/national-standards/
+    used_for: the boundary with Personal Finance at rungs 0 to 30 (its investing standard covers the household side, so the bottom rungs here look at companies and markets)
+license: CC-BY-4.0

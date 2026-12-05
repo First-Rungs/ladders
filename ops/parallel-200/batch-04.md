@@ -24,8 +24,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `budgeting` Budgeting (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management) · merged: [PR #285](https://github.com/First-Rungs/ladders/pull/285), review: PASS WITH FIXES
 17. [x] `saving-and-investing` Saving and Investing (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management) · merged: [PR #290](https://github.com/First-Rungs/ladders/pull/290), review: PASS WITH FIXES
 18. [x] `starting-a-small-business` Starting a Small Business (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship; 4-H: Career Readiness) · merged: [PR #294](https://github.com/First-Rungs/ladders/pull/294), review: PASS WITH FIXES
-19. [ ] `selling` Selling (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Salesmanship)
-20. [ ] `bookkeeping` Bookkeeping (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship)
+19. [x] `selling` Selling (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Salesmanship) · merged: [PR #301](https://github.com/First-Rungs/ladders/pull/301), review: PASS WITH FIXES
+20. [x] `bookkeeping` Bookkeeping (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship) · merged: [PR #312](https://github.com/First-Rungs/ladders/pull/312), review: PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -124,6 +124,16 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - starting-a-small-business: add `starting-a-small-business` to `related_ladders.builds_on` (or the feeds list the parent uses for its skill ladders) on `ladders/entrepreneurship/ladder.yaml`; the skill counts toward Entrepreneurship rung 30.
 - starting-a-small-business: no ICON-MAP change needed; the existing row `starting-a-small-business,entrepreneurship` matches `icon: entrepreneurship` in ladder.yaml.
 - starting-a-small-business: catalog lists `management` as a second parent; no Management ladder is live, so counts_toward names Entrepreneurship only. Add Management when it exists.
+- selling: add `selling` to `related_ladders.feeds` on Entrepreneurship (parent; Selling counts toward its rung 10).
+- selling: once the Sales field ladder (batch 05) is live, add `counts_toward: {ladder: sales, rung: <its first-sale rung, likely 10 to 20>}` to Selling and `selling` to Sales' feeds; the catalog row already names `sales;entrepreneurship`.
+- selling: ICON-MAP row `selling,selling` (own icon: a price tag with a green hole and string).
+- selling: Negotiation (batch 05) is named in Selling's scope as its own skill ladder; cross-check scopes when it lands.
+- selling (Independent Review, PR #301): Starting a Small Business (live, PR #294) scope sends "marketing" to Selling, but Selling's scope sends marketing to Sales and Entrepreneurship; align the wording in one of the two (suggest: Starting a Small Business scope says "pitching and handling objections belong to Selling; marketing to Sales and Entrepreneurship").
+- selling (Independent Review): Sales field ladder is still not on main; the counts_toward follow-up above stays open.
+- bookkeeping: add `bookkeeping` to `related_ladders.feeds` (or the skills list) on `ladders/entrepreneurship/ladder.yaml`; Bookkeeping counts toward Entrepreneurship rung 20.
+- bookkeeping: ICON-MAP row `bookkeeping,bookkeeping` (own icon: a ledger book with a green check).
+- bookkeeping: add `bookkeeping` to `related_ladders.feeds` on `ladders/accounting/ladder.yaml` (Accounting is now live); Bookkeeping now counts toward Accounting rung 20 (added in Independent Review, PR #312). Accounting's scope line "A Bookkeeping skill ladder is planned to count toward rungs here" can then say it counts toward rung 20.
+- bookkeeping: institutions.csv rows for new credential issuers if not present: American Institute of Professional Bookkeepers (AIPB), Future Business Leaders of America (FBLA).
 
 ## Log
 
@@ -147,3 +157,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - budgeting: PR #285, review PASS WITH FIXES, 14 web fetches (draft and review).
 - saving-and-investing: PR #290, review PASS WITH FIXES, 18 web fetches (draft and review).
 - starting-a-small-business: PR #294, review PASS WITH FIXES, 15 web fetches (draft and review).
+- selling: PR #301, review PASS WITH FIXES, 15 web fetches (draft and review).
+- bookkeeping: PR #312, review PASS WITH FIXES, 17 web fetches (draft and review).
