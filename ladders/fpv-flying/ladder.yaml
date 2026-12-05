@@ -1,0 +1,87 @@
+id: fpv-flying
+name: FPV Flying
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: drone-operations
+summary: Flying small drones through their own camera, from first sessions on a simulator to line-of-sight acro, goggles flights with a visual observer, field repairs and tuning, and a first club race or freestyle session flown safely and lawfully.
+why_it_matters: 'First-person-view flying rewards hours of patient practice, teaches how radio links, video and flight controllers work together, and builds the habits every pilot needs: checklists, honest repairs, a spotter who is trusted, and care for the people nearby.'
+scope: 'First-person-view (FPV) flying of small multirotor drones, and FPV fixed-wing models where the same skills apply, as a recreational flyer: simulators, line-of-sight flying in acro mode, goggles flights with a visual observer, gate courses and club racing (MultiGP chapters, AMA-sanctioned events, collegiate and school leagues), basic repair, Betaflight setup and tuning, and beginner freestyle. Building a drone, soldering and choosing parts belong to RC Aircraft Building and Soldering; flying drones for work (photos, mapping, inspection) and the Part 107 certificate belong to Drone Operations and Remote Pilot Certificate; fixed-wing flying by sight belongs to RC Airplane Flying. Written for the United States first; rules elsewhere differ.'
+rungs:
+- slug: simulator-pilot
+  name: Simulator Pilot
+- slug: line-of-sight-pilot
+  name: Line-of-Sight Pilot
+- slug: goggles-with-an-observer
+  name: Goggles with an Observer
+- slug: repairs-and-tuning
+  name: Repairs and Tuning
+- slug: race-and-freestyle-pilot
+  name: Race and Freestyle Pilot
+counts_toward:
+- ladder: drone-operations
+  rung: 30
+- ladder: rc-aviation
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - drone-safety-test
+  feeds:
+  - drone-operations
+  - rc-aviation
+  - rc-aircraft-building
+  - soldering
+  - amateur-radio
+  - remote-pilot-certificate
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: TRUST completion certificate (The Recreational UAS Safety Test)
+  issuer: Federal Aviation Administration (through FAA-approved test administrators)
+  rung: 2
+  url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+  note: Required by US law before flying outdoors as a recreational flyer; the Line-of-Sight Pilot rung expects it passed. A proposal until a maintainer confirms it.
+- credential: Amateur radio license, Technician class or higher
+  issuer: Federal Communications Commission (exams by Volunteer Examiner teams, such as those of ARRL)
+  rung: 3
+  url: https://www.arrl.org/getting-your-technician-license
+  note: Needed in the US to transmit video on an analog FPV transmitter that is not certified for license-free use, or above a certified system's license-free power. Learners who fly only certified license-free systems in their certified settings do not need it. A proposal until a maintainer confirms it.
+sources:
+- title: Uncrewed Aircraft Operations Utilizing First Person View (document 550)
+  publisher: Academy of Model Aeronautics
+  url: https://Modelaircraft.Org/system/files/documents/550.pdf
+  used_for: FPV spotter beside the pilot for the whole flight, line-of-sight range, FCC-approved frequencies and licensing for some video systems (rungs 3 to 5; cited, never copied)
+- title: Recreational Flyers and Community-Based Organizations
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/uas/recreational_flyers
+  used_for: visual line of sight or a co-located visual observer in direct communication, registration weight, TRUST, airspace (rungs 2, 3 and 5)
+- title: The Recreational UAS Safety Test (TRUST)
+  publisher: Federal Aviation Administration
+  url: https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates
+  used_for: the knowledge test passed before outdoor flights (rung 2)
+- title: AMA Member Safety Handbook
+  publisher: Academy of Model Aeronautics
+  url: https://www.modelaircraft.org/files/100.pdf
+  used_for: propeller safety, LiPo charging and damaged packs, preflight checks (rungs 2 and 4)
+- title: MultiGP drone racing league (chapters, race classes, rule book, collegiate league, simulator series)
+  publisher: MultiGP
+  url: https://www.multigp.com/
+  used_for: the club race path, whoop and spec classes, simulator time trials (rungs 1 and 5)
+- title: Getting Your Technician License
+  publisher: ARRL, the national association for amateur radio
+  url: https://www.arrl.org/getting-your-technician-license
+  used_for: the amateur license needed for many analog video transmitters (rung 3)
+- title: Amateur Radio Service
+  publisher: Federal Communications Commission
+  url: https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service
+  used_for: the amateur service rules (Part 97) that apply to licensed video transmission (rung 3)
+- title: Betaflight (open-source flight control software) and its wiki
+  publisher: Betaflight project
+  url: https://betaflight.com/docs/wiki
+  used_for: flight modes, rates, failsafe and motor direction set in the configurator (rungs 1 and 4)
+license: CC-BY-4.0
