@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `cyber-hygiene` Cyber Hygiene (skill, authored; Technology; counts toward: cybersecurity; youth sources: merit badge: Cybersecurity; **likely Safety Gate:** online safety; ties to the Cybersecurity testing gate) · merged: [#128](https://github.com/First-Rungs/ladders/pull/128) · review: PASS WITH FIXES
 4. [x] `web-page-building` Web Page Building (skill, authored; Technology; counts toward: web-development; youth sources: merit badge: Digital Technology) · merged: [#141](https://github.com/First-Rungs/ladders/pull/141) · review: PASS WITH FIXES
 5. [x] `it-and-networking` IT Support and Networking (field, authored; Technology; parent of: computer-building; youth sources: merit badge: Digital Technology) · merged: [#142](https://github.com/First-Rungs/ladders/pull/142) · review: PASS WITH FIXES (Safety Gate held)
-6. [ ] `computer-building` Computer Building (skill, authored; Technology; counts toward: it-and-networking (this batch); youth sources: merit badge: Digital Technology; **likely Safety Gate:** power supplies opened by no one)
+6. [x] `computer-building` Computer Building (skill, authored; Technology; counts toward: it-and-networking (this batch); youth sources: merit badge: Digital Technology; **likely Safety Gate:** power supplies opened by no one) · merged: [#157](https://github.com/First-Rungs/ladders/pull/157) · review: PASS WITH FIXES
 7. [ ] `game-development` Game Development (field, authored; Technology; parent of: game-design-basics, esports; youth sources: merit badge: Game Design; merit badge: Competitive Gaming)
 8. [ ] `game-design-basics` Game Design Basics (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Game Design)
 9. [ ] `esports` Competitive Gaming (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Competitive Gaming; **likely Safety Gate:** online contact with strangers; screen time; **wording:** catalog display name copies the new "Competitive Gaming" merit badge title; name the ladder "Esports" and cite the badge as a source)
@@ -40,6 +40,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `cyber-hygiene`: add a cyber-hygiene back-link on cybersecurity (counts toward rung 10); the GenCyber link (public.cyber.mil/gencyber) now redirects to cyber.mil/gencyber with no readable content, and the two ladders name different runners: check and replace on both cybersecurity and cyber-hygiene.
 - `web-page-building`: add a web-page-building back-link on web-development (counts toward rung 20); ICON-MAP row `web-page-building,web-development`.
 - `it-and-networking`: point the CCNA and CCNP crosswalk URLs at Cisco's own page for each certification (both now land on the enterprise overview); add CompTIA, Cisco institutions rows if missing.
+- `computer-building`: ICON-MAP row `computer-building,computer-building` (new icon); optional back-link from it-and-networking to computer-building.
 
 ## Log
 
@@ -49,3 +50,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `cyber-hygiene`: [#128](https://github.com/First-Rungs/ladders/pull/128), review PASS WITH FIXES, 2 drafting + 4 review web fetches.
 - `web-page-building`: [#141](https://github.com/First-Rungs/ladders/pull/141), review PASS WITH FIXES, 1 drafting + 5 review web fetches.
 - `it-and-networking`: [#142](https://github.com/First-Rungs/ladders/pull/142), review PASS WITH FIXES (Safety Gate held), 5 drafting + 7 review web fetches.
+- `computer-building`: [#157](https://github.com/First-Rungs/ladders/pull/157), review PASS WITH FIXES, 0 drafting + review checks web fetches.
