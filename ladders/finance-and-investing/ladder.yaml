@@ -25,8 +25,8 @@ scope: >
   firm. A household's own money (budgeting, saving, credit, insurance, taxes,
   personal investing as a household decision and household financial planning)
   is the Personal Finance ladder; the Saving and Investing skill ladder is a
-  personal taster that counts toward the bottom rungs here and on Personal
-  Finance, so rungs 0 to 30 here look at companies and markets rather than at
+  personal taster that counts toward Personal Finance and overlaps the bottom
+  rungs here, so rungs 0 to 30 here look at companies and markets rather than at
   the learner's own savings. A venture's own books, pricing and fundraising are
   Entrepreneurship; recording and auditing are Accounting; the economy as a
   whole is Economics; insurance and actuarial work, real estate, and the
@@ -64,7 +64,7 @@ credential_crosswalk:
     issuer: FINRA
     rung: 70
     url: https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam
-    note: About this rung. Open to anyone who meets FINRA's eligibility rules without a sponsoring firm; on its own it does not qualify anyone to register or do securities business. Proposal until a maintainer confirms. Readiness, not requirement.
+    note: About this rung. Open without a sponsoring firm to anyone who meets FINRA's minimum age (18); the result stays valid for four years; on its own it does not qualify anyone to register or do securities business. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: CFA Institute Research Challenge (team member)
     issuer: CFA Institute
     rung: 70
@@ -142,10 +142,10 @@ sources:
     publisher: U.S. Securities and Exchange Commission (Investor.gov)
     url: https://www.investor.gov/additional-resources/spotlight/directors-take/finfluencers-celebrities-social-media
     used_for: rungs 10 and 30 (paid promotion, checking registration, red flags)
-  - title: Custodial accounts (glossary)
-    publisher: U.S. Securities and Exchange Commission (Investor.gov)
-    url: https://www.investor.gov/introduction-investing/investing-basics/glossary/custodial-accounts
-    used_for: the rung 40 money gate (an account a parent or guardian controls for a minor); the page opened but its definition text did not load for checking
+  - title: Saving for college with UGMA and UTMA custodial accounts
+    publisher: FINRA
+    url: https://finra.org/investors/insights/saving-college-ugma-and-utma-custodial-accounts
+    used_for: the rung 40 money gate (an adult custodian, often but not always a parent, makes the investment decisions until the beneficiary reaches the age of majority)
   - title: BrokerCheck
     publisher: FINRA
     url: https://brokercheck.finra.org/
