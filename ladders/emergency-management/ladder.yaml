@@ -97,7 +97,7 @@ credential_crosswalk:
     issuer: International Association of Emergency Managers
     rung: 90
     url: https://www.iaem.org/certification/intro
-    note: One example that meets the rung's certification can-do; graduate study in emergency management also meets it.
+    note: Asks for 200 hours of training, a supervisor's reference and the exam, without the CEM's degree, experience and contributions (IAEM initial certification requirements). One example that meets the rung's certification can-do; graduate study in emergency management also meets it.
   - credential: Master's degree in emergency management or a closely related field
     issuer: Colleges and universities
     rung: 100
@@ -107,15 +107,23 @@ credential_crosswalk:
     issuer: International Association of Emergency Managers
     rung: 100
     url: https://www.iaem.org/certification/intro
-    note: Asks for a degree, years of full-time emergency management experience, training, contributions to the profession and an exam, so it often comes at or after this rung. Not required.
+    note: In the United States asks for a bachelor's degree, three years of full-time emergency management experience (two with an emergency management degree), independently verified exercise or disaster experience, 200 hours of training, contributions to the profession and an exam (IAEM initial certification requirements), so it often comes at or after this rung. Not required.
 sources:
   - title: AEM and CEM certification
     publisher: International Association of Emergency Managers
     url: https://www.iaem.org/certification/intro
     used_for: defining rungs 90 and 100 (professional certification by knowledge, experience, training, education and contributions)
-  - title: NFPA 1600 standard page
+  - title: Initial certification requirements (AEM and CEM)
+    publisher: International Association of Emergency Managers
+    url: https://www.iaem.org/get-certified/Requirements/Initial-Certification-Requirements
+    used_for: AEM at 90 and CEM at or after 100 (requirements checked by the Independent Review)
+  - title: Community Emergency Response Team (CERT), including Teen CERT
+    publisher: FEMA
+    url: https://www.fema.gov/CERT
+    used_for: CERT and Teen CERT at rung 30
+  - title: NFPA 1660 standard page (NFPA 1660, first edition 2024, consolidated NFPA 1600, 1616 and 1620)
     publisher: National Fire Protection Association
-    url: https://www.nfpa.org/codes-and-standards/nfpa-1600-standard-development/1600
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1660-standard-development/1660
     used_for: the elements of an emergency management program (rungs 80 and 100); cited, never copied
   - title: Emergency and Disaster Health Systems master's
     publisher: University of Maryland, Baltimore County
