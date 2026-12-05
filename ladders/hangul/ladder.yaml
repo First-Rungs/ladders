@@ -1,0 +1,47 @@
+id: hangul
+name: Hangul
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: korean
+summary: Reading and writing the Korean alphabet, from the 24 basic letters and how they were designed, to building syllable blocks, to tense and aspirated sounds, compound vowels and final consonants, to reading signs, menus and picture books aloud and writing a short note.
+why_it_matters: Hangul is the door into Korean, and one of the few alphabets designed on purpose to be easy to learn. Once a learner reads it, every lesson, sign, menu, song lyric and book opens up, and they can stop leaning on romanised spellings that hide how Korean really sounds.
+scope: 'The Hangul alphabet: basic consonants and vowels, letter design, syllable blocks, plain, aspirated and tense consonants, compound vowels, final consonants, typing Hangul, common sound changes when reading aloud, and writing short notes with correct spacing. Vocabulary, grammar, speech levels and conversation belong to the Korean field ladder. Finishing this ladder counts toward Korean rung 10 for reading and writing the alphabet.'
+rungs:
+- slug: letters-and-sounds
+  name: Letters and Sounds
+- slug: syllable-blocks
+  name: Syllable Blocks
+- slug: tense-sounds-and-finals
+  name: Tense Sounds and Final Consonants
+- slug: reading-and-writing-hangul
+  name: Reading and Writing Hangul
+counts_toward:
+- ladder: korean
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - korean
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Hangeul
+  publisher: Korea.net (Korean Culture and Information Service)
+  url: https://www.korea.net/AboutKorea/Korean-Life/Hangeul
+  used_for: how the alphabet was designed (rung 1)
+- title: Korean-English Learners' Dictionary
+  publisher: National Institute of Korean Language
+  url: https://krdict.korean.go.kr/eng/
+  used_for: spelling and pronunciation audio (rungs 2 to 4)
+- title: King Sejong Institute
+  publisher: King Sejong Institute Foundation
+  url: https://www.ksif.or.kr/
+  used_for: beginner Korean classes that start with Hangul (rungs 3 and 4)
+license: CC-BY-4.0
