@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 2. [x] `simple-machines` Simple Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch)) — merged: [#307](https://github.com/First-Rungs/ladders/pull/307), review PASS WITH FIXES
 3. [ ] `brick-building` Brick Building and Construction Sets (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **wording:** name no toy brand)
 
-2. [ ] `simple-machines` Simple Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch))
+2. [x] `simple-machines` Simple Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch)) — merged: [#307](https://github.com/First-Rungs/ladders/pull/307), review PASS WITH FIXES
 3. [x] `brick-building` Brick Building and Construction Sets (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **wording:** name no toy brand) — merged: [#313](https://github.com/First-Rungs/ladders/pull/313), review PASS WITH FIXES
 4. [ ] `rc-cars` RC Cars (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **likely Safety Gate:** LiPo batteries (Robotics 35 pattern); streets)
 5. [ ] `rube-goldberg-machines` Chain-Reaction Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch))
@@ -52,3 +52,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - mechanical-engineering: drafted (15 rungs, 0 to 100 with 5, 15, 25, 35), Independent Review PASS WITH FIXES (rung 35 band saw contradiction, RECF title, FE discipline confirmed), merged as #300.
 - simple-machines: drafted (4 rungs, counts toward mechanical-engineering 10), Independent Review PASS WITH FIXES (movable pulley wording, moved Science Buddies link, Design Squad credit), merged as #307.
 - brick-building: drafted (5 rungs after review, counts toward mechanical-engineering 15), Independent Review PASS WITH FIXES (added a Levers, Pulleys and Ramps rung so the ladder meets field rungs 5 to 15 on its own; brand rule holds), merged as #313.
+- simple-machines: drafted (4 rungs, counts toward mechanical-engineering 10), Independent Review PASS WITH FIXES (movable pulley wording, moved Science Buddies link, Design Squad credit), merged as #307.
