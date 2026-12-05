@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `osha-10` Workplace Safety Card (OSHA 10) (skill, reference; Leadership & service; counts toward: occupational-safety (this batch); reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Safety; **likely Safety Gate:** reference; OSHA Outreach card) — PR #334, review PASS WITH FIXES
 15. [x] `welding` Welding (field, authored; Trades & making; parent of: welding-basics; youth sources: merit badge: Welding; **likely Safety Gate:** hot work, fumes, UV (federal youth hazardous-occupation rules)) — PR #352, review PASS WITH FIXES
 16. [x] `welding-basics` Welding Basics (skill, authored; Trades & making; counts toward: welding (this batch); youth sources: merit badge: Welding; **likely Safety Gate:** hot work, fumes, UV) — PR #364, review PASS WITH FIXES
-17. [ ] `civics-and-government` Civics and Government (field, authored; Leadership & service; parent of: citizenship, running-a-meeting; youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; 4-H: Service; **wording:** the catalog cites "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only)
+17. [x] `civics-and-government` Civics and Government (field, authored; Leadership & service; parent of: citizenship, running-a-meeting; youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; 4-H: Service; **wording:** the catalog cites "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only) — PR #379, review PASS WITH FIXES
 18. [ ] `citizenship` Citizenship (skill, authored; Leadership & service; counts toward: civics-and-government (this batch); youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; **wording:** catalog source lists "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only)
 19. [ ] `running-a-meeting` Running a Meeting (skill, authored; Leadership & service; counts toward: leadership, civics-and-government (this batch); youth sources: 4-H: Leadership Development)
 20. [ ] `fire-safety` Fire Safety (skill, authored; Leadership & service; counts toward: family-life (this batch); youth sources: merit badge: Fire Safety; **likely Safety Gate:** no live-fire training)
@@ -100,6 +100,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - Welding Basics: ICON-MAP row `welding-basics,welding`. Welding could list welding-basics in `feeds`. A later version could split rung 5, which carries all of Welding 30 and 35.
 
+- Civics and Government: ICON-MAP row `civics-and-government,civics-and-government`. Catalog: remove "merit badge: Citizenship in Society" from the civics-and-government and citizenship rows. Junior State of America closed (31 Aug 2024); not cited. Leadership, Debate and Rhetoric, Journalism and History could add back-links. institutions.csv candidates: NASPAA, Center for Civic Education, iCivics, CIRCLE (Tufts), The Congressional Award, Close Up Foundation.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -135,3 +137,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - welding: PR #352, PASS WITH FIXES, 17 drafting fetches, about 7 review fetches.
 
 - welding-basics: PR #364, PASS WITH FIXES, 4 drafting fetches, 5 review fetches.
+
+- civics-and-government: PR #379, PASS WITH FIXES, 24 drafting fetches, about 6 review fetches.
