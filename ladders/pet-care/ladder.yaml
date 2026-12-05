@@ -1,0 +1,93 @@
+id: pet-care
+name: Pet Care
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: pet-care
+summary: Looking after a small companion animal at home, from being gentle and safe around pets and helping with daily jobs, through choosing a pet and setting up its home, to running its care for weeks, keeping a month's record and making its life better.
+why_it_matters: A pet depends on its people every day. Caring for one teaches a young person routine, observation, hygiene and kindness to a creature that cannot speak for itself, and it is the first step toward animal care, training and veterinary work.
+scope: 'Everyday home care of small companion animals (cats, rabbits, guinea pigs and other small mammals, pet birds, fish, and reptiles and amphibians) and of a family dog at the basic level: needs, feeding, water, housing, cleaning, handling, hygiene and the germs pets share with people, choosing a pet, health watching, enrichment and records. Training a dog, walking dogs and caring for animals that are not the family''s own belong to Dog Care and Training and to the Animal Training and Care field ladder (rung 25 and above, with its rung 35 Safety Gate). Diagnosis, medicine and any medical procedure belong to Veterinary Medicine and the animal''s veterinarian: the learner never gives a pet medicine. Farm animals and backyard poultry belong to Livestock and Ranching and Raising Poultry; horses to Equestrian; wild animals to the ecology and wildlife ladders. Rescuing or keeping wild animals is out of scope.'
+rungs:
+- slug: gentle-and-safe
+  name: Gentle and Safe Around Pets
+- slug: daily-helper
+  name: Daily Pet Helper
+- slug: choosing-and-setting-up
+  name: Choosing a Pet and Its Home
+- slug: two-weeks-in-charge
+  name: Two Weeks in Charge
+- slug: month-of-care
+  name: A Month of Care and a Better Life
+counts_toward:
+- ladder: animal-training-and-care
+  rung: 20
+- ladder: veterinary-medicine
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - animal-training-and-care
+  - veterinary-medicine
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Pets merit badge
+  issuer: Scouting America
+  rung: 5
+  url: https://www.scouting.org/merit-badges/pets/
+  note: Care of a pet over months and knowing its needs. About rung 5 of this ladder (A Month of Care and a Better Life), which counts toward Animal Training and Care rung 20, where that ladder places the badge. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+- title: Animal Training and Care (field ladder)
+  publisher: First Rungs
+  url: https://github.com/First-Rungs/ladders/tree/main/ladders/animal-training-and-care
+  used_for: counts_toward placement (rungs 0 to 20 fully met; rung 25 dog training and the rung 35 Safety Gate left to the field ladder and Dog Care and Training) and the safety rules this ladder keeps in step with
+- title: Veterinary Medicine (field ladder)
+  publisher: First Rungs
+  url: https://github.com/First-Rungs/ladders/tree/main/ladders/veterinary-medicine
+  used_for: counts_toward placement (rungs 0 to 20 fully met; rung 30 body systems, zoonoses in depth and a youth animal health project left to the field ladder) and the rule that the learner never gives medicine
+- title: Pets and other animals (Healthy Pets, Healthy People)
+  publisher: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/healthy-pets/pets-animals/index.html
+  used_for: species pages and routine care (veterinary visits, vaccines, parasite control) at rungs 2 to 5; cited, never copied
+- title: Reptiles and Amphibians
+  publisher: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html
+  used_for: Salmonella and other germs from reptiles and amphibians, which households they are not advised for, cleaning habitats away from the kitchen and tank water down the toilet (safety entries at rungs 2 to 4)
+- title: Small Mammals
+  publisher: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/healthy-pets/about/small-mammals.html
+  used_for: germs from pet rodents and rabbits, rodents and pregnancy, washing a bite at once, holding animals away from the face, choosing a healthy animal, never releasing a pet outdoors (rungs 1 to 4)
+- title: Fish
+  publisher: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/healthy-pets/about/fish.html
+  used_for: aquarium hygiene, never releasing pet fish into ponds or rivers, rehoming, signs of healthy fish (rungs 2 and 3)
+- title: General pet care and Animal Poison Control
+  publisher: ASPCA
+  url: https://www.aspca.org/pet-care/general-pet-care
+  used_for: species care basics and foods and household items that harm pets (rungs 1 to 3)
+- title: Resources for pet owners
+  publisher: American Veterinary Medical Association
+  url: https://www.avma.org/resources-tools/pet-owners
+  used_for: routine veterinary care and choosing a pet (rungs 3 and 5)
+- title: 4-H Pets project (Pets 1, 2 and 3)
+  publisher: Washington State University Extension
+  url: https://extension.wsu.edu/yakima/4-h-pets-project/
+  used_for: the youth progression (choosing a suitable pet, feeding, housing, observing behavior) behind rungs 2 to 5; cited, never copied
+- title: 4-H Companion Animals
+  publisher: Utah State University Extension
+  url: https://extension.usu.edu/utah4h/programs/companion-animals.php
+  used_for: youth companion animal projects (rungs 2 to 5)
+- title: Pets merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/pets/
+  used_for: calibration only, through Animal Training and Care, which places it at rung 20; no wording reused and the title is never used as a rung name
+- title: Animal welfare (Five Freedoms)
+  publisher: World Organisation for Animal Health
+  url: https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-welfare/
+  used_for: what a pet needs to live well (rung 5)
+license: CC-BY-4.0
