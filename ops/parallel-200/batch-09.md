@@ -8,7 +8,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `cabinetmaking-and-furniture` Cabinetmaking and Furniture (field, authored; Trades & making; parent of: woodworking-basics, woodturning; youth sources: merit badge: Woodwork; merit badge: Wood Carving; **likely Safety Gate:** table saws and routers) — PR #133, review PASS WITH FIXES
 2. [x] `woodworking-basics` Woodworking Basics (skill, authored; Trades & making; counts toward: carpentry, cabinetmaking-and-furniture (this batch); youth sources: merit badge: Woodwork; **likely Safety Gate:** hand and power tools) — PR #145, review PASS WITH FIXES
-3. [ ] `woodturning` Woodturning (skill, authored; Trades & making; counts toward: cabinetmaking-and-furniture (this batch); **likely Safety Gate:** lathe)
+3. [x] `woodturning` Woodturning (skill, authored; Trades & making; counts toward: cabinetmaking-and-furniture (this batch); **likely Safety Gate:** lathe) — PR #160, review PASS WITH FIXES
 4. [ ] `family-life` Family Life and Home Management (field, authored; Leadership & service; parent of: home-repairs, fire-safety; youth sources: merit badge: Family Life; 4-H: Family and Consumer Science)
 5. [ ] `home-repairs` Home Repairs (skill, authored; Trades & making; counts toward: carpentry, electrical-trade, family-life (this batch); youth sources: merit badge: Home Repairs; **likely Safety Gate:** mains electricity and gas out of scope)
 6. [ ] `plumbing` Plumbing and Pipefitting (field, authored; Trades & making; parent of: plumbing-basics; youth sources: merit badge: Plumbing; **likely Safety Gate:** licensed trade; gas lines)
@@ -35,6 +35,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Woodworking Basics (draft, skill ladder, PR #145): drill and sander gate at rung 2 (First Power Tools).** The same gate as Carpentry 15 and Cabinetmaking and Furniture 15 (a mentor or qualified adult watches several times; glasses, ear and dust protection, work clamped, bits changed with power off); a learner cleared on either parent has met it. Blade saws (scroll saw, jigsaw, band saw) are optional at rungs 3 and 5, only with a qualified adult beside the learner every time; the table saw, router, jointer and planer are never used at any rung. Options: (a) approve as written, ruled with Carpentry 15; (b) also keep a qualified adult in the room for the sander at every rung; (c) hand tools only, which would place the skill at the parents' rung 10. Recommendation: (a); one ruling covers all three gates. Independent Review agrees. Pattern: Carpentry 15/35.
 
+- **Woodturning (draft, skill ladder, PR #160): lathe gate at rung 1 (Safe at the Lathe), again for bowls at rung 3.** Reuses the Cabinetmaking and Furniture rung 35 lathe gate: turning only with a qualified adult beside the learner until a mentor has watched safe set-up, stance and cuts several times and signs off; full face shield every time, hair and sleeves tied back, no gloves; a start-up check after the American Association of Woodturners' instructing guidance (tailstock and rest locked, work spun by hand, low start speed, out of the line of fire). Bowl work gets its own sign-off at rung 3, because blanks are heavier and fly further; blanks larger than the learner's sign-off need a qualified adult beside them every time; cracked or out-of-balance blanks are set aside and shown to the mentor, not turned. Later entries: bench grinder with an adult watching until sign-off (3); oily rags (3); glue-ups fully set before mounting (4); dust masks and any new kind of piece beside a qualified adult until signed off (5); the learner explains the start-up check to a beginner but never supervises a beginner at a running lathe (5). Federal youth-labor note on power-driven woodworking machines on rungs 1 and 5. Options: (a) approve as written, ruled with Cabinetmaking and Furniture 35; (b) drop the separate bowl sign-off; (c) a qualified adult beside the learner at every lathe session at every rung. Recommendation: (a); Independent Review agrees. Pattern: Cabinetmaking and Furniture 35 (after Carpentry 35).
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
@@ -43,6 +45,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - Woodworking Basics: ICON-MAP row `woodworking-basics,cabinetmaking-and-furniture`. Consider `feeds` entries on Carpentry and Cabinetmaking and Furniture if feeds lists include skills that count toward them. Optional: add the one-line sander youth-labor note to Carpentry 15 and Cabinetmaking 15 so the three gates read the same.
 
+- Woodturning: ICON-MAP row `woodturning,woodturning`; institutions.csv row for the American Association of Woodturners. Batch 09 will make a patch to Cabinetmaking and Furniture rung 35 (lathe entry to say "beside" and "several times" and "no gloves", and Evidence to accept Woodturning rung 3 for the lathe can-do) in its own small PR after the batch.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -50,3 +54,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - cabinetmaking-and-furniture: PR #133, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
 
 - woodworking-basics: PR #145, PASS WITH FIXES, 5 drafting fetches, 5 review fetches.
+
+- woodturning: PR #160, PASS WITH FIXES, 10 drafting fetches, 7 review fetches.
