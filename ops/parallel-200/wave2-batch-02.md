@@ -10,11 +10,11 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `gymnastics` Gymnastics (field, reference; Athletics; parent of: tumbling, trampoline, parkour; reference: map USA Gymnastics Development Program levels side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** spotting, apparatus, coach certification)
+1. [x] `gymnastics` Gymnastics (field, reference; Athletics; parent of: tumbling, trampoline, parkour; reference: map USA Gymnastics Development Program levels side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** spotting, apparatus, coach certification) · PR https://github.com/First-Rungs/ladders/pull/311 · review: PASS WITH FIXES
 2. [ ] `tumbling` Tumbling (skill, authored; Athletics; counts toward: gymnastics (this batch); **likely Safety Gate:** mats and spotting)
 3. [ ] `trampoline` Trampoline (skill, authored; Athletics; counts toward: gymnastics (this batch); **likely Safety Gate:** one jumper at a time, no flips without a coach)
 4. [ ] `parkour` Parkour (skill, authored; Athletics; counts toward: gymnastics (this batch), fitness-and-strength; **likely Safety Gate:** heights and rooftops never; coached gym first)
-5. [ ] `martial-arts` Martial Arts (field, authored; Athletics; parent of: karate, taekwondo, judo, wrestling, self-defense-basics; **likely Safety Gate:** sparring and contact; protective gear)
+5. [x] `martial-arts` Martial Arts (field, authored; Athletics; parent of: karate, taekwondo, judo, wrestling, self-defense-basics; **likely Safety Gate:** sparring and contact; protective gear) · PR https://github.com/First-Rungs/ladders/pull/316 · review: PASS WITH FIXES
 6. [ ] `karate` Karate (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring)
 7. [ ] `taekwondo` Taekwondo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring)
 8. [ ] `judo` Judo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** throws and falls; chokes and locks age limits)
@@ -35,9 +35,20 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
+- **Gymnastics (draft, reference field ladder 0.1.0, PR #311): coach, mats and spotting from rung 0; flips and release moves at rung 25; injury return at rung 50.** Pattern: the approved Dance acrobatics pattern and the Skiing/Snowboarding jumps pattern. As written, from rung 0: gymnastics only in a gym with a qualified coach (for a USA Gymnastics club, a professional member meeting its safety, safeguarding and background-check requirements, which a parent can ask the club to confirm before a first class), on proper mats; skills learned in order with the coach spotting until the coach says ready; flips, handsprings and inverted skills never at home, on a backyard trampoline, furniture or hard ground, and never learned from video alone; one gymnast at a time on a trampoline or tumble track; lasting pain reported to the coach; after a blow to the head, return only with a health professional's clearance. From rung 25: release moves, saltos and twists only under a qualified coach with landing mats, a pit or a spotting belt where the coach calls for one. From rung 50: training load set with the coach, with rest; return after injury only with a health professional's clearance; coaches complete safeguarding training. Options: (a) approve as written; (b) require a parent's check of the coach's credentials before a first class, not just allow it; (c) move the flips gate down to rung 15. Recommendation: (a). (Independent Review agrees with (a) after moving the trampoline, pain, video, head-blow and parent-check lines down to rung 0.)
+
+- **Martial Arts (draft, field ladder, PR #316): rung 25, first live practice.** Pattern: the Climbing belay-check pattern (a certified instructor decides readiness and signs off; a parent's word is not enough). As written: first sparring, randori, live wrestling or pressure-tested self-defense only in a class run by a certified or governing-body-registered instructor. The instructor decides readiness, matches partners by size, experience and skill, sets contact and stops rounds. Fitted gear as the art requires and a mouth guard at all times. Head contact discouraged, following AAP advice that children avoid blows to the head; where division rules allow any, the instructor keeps it light and controlled. Chokes, strangles and joint locks only where youth rules allow, under that instructor. Anyone with concussion signs stops until a doctor clears them. A parent knows when live practice begins and may watch. Also written in: no weight cutting (30, 70); skin checks and a doctor's clearance for rashes (15); competition with a referee and a first aider on site and a parent attending (30); helpers never counted as adults, plus SafeSport training and background checks (40 up); professional combat sport for adults only (80). Options: (a) approve as written; (b) also name the specific youth limits on chokes and joint locks per art once an expert confirms the USA Judo, USA Wrestling and NFHS rules; (c) require one live practice session watched by a parent before the gate opens. Recommendation: (a). (Independent Review agrees with (a); the head-contact line was tightened to match the AAP handout; (b) is a good follow-up after expert review.)
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
+- `gymnastics`: ICON-MAP row `gymnastics,gymnastics`; institutions.csv rows for USA Gymnastics and NFHS if missing; add `feeds` back-links to tumbling, trampoline and parkour once they merge; officiating placement left as an open question in the dossier.
+
+- `martial-arts`: ICON-MAP row `martial-arts,martial-arts`; institutions.csv rows for USA Karate, USA Taekwondo, USA Judo, USA Wrestling and the American Academy of Pediatrics if missing; add `feeds` back-links to karate, taekwondo, judo, wrestling and self-defense-basics once they merge.
+
 ## Log
 
+- `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
+
+- `martial-arts`: PR #316, PASS WITH FIXES, authored field 1.0.0, 69 can-dos; Safety Gate held

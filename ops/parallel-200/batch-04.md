@@ -22,9 +22,9 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `equestrian` Horsemanship and Equestrian (field, authored; Outdoors; parent of: horseback-riding; youth sources: merit badge: Horsemanship; 4-H: Animals: Horse/Pony; **likely Safety Gate:** riding: helmet, certified instructor) · merged: [PR #269](https://github.com/First-Rungs/ladders/pull/269), review: PASS WITH FIXES
 15. [x] `horseback-riding` Horseback Riding (skill, authored; Outdoors; counts toward: equestrian (this batch); youth sources: merit badge: Horsemanship; 4-H: Animals: Horse/Pony; **likely Safety Gate:** riding: helmet, certified instructor) · merged: [PR #277](https://github.com/First-Rungs/ladders/pull/277), review: PASS WITH FIXES
 16. [x] `budgeting` Budgeting (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management) · merged: [PR #285](https://github.com/First-Rungs/ladders/pull/285), review: PASS WITH FIXES
-17. [ ] `saving-and-investing` Saving and Investing (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management)
-18. [ ] `starting-a-small-business` Starting a Small Business (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship; 4-H: Career Readiness)
-19. [ ] `selling` Selling (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Salesmanship)
+17. [x] `saving-and-investing` Saving and Investing (skill, authored; Business & money; counts toward: personal-finance; youth sources: merit badge: Personal Management) · merged: [PR #290](https://github.com/First-Rungs/ladders/pull/290), review: PASS WITH FIXES
+18. [x] `starting-a-small-business` Starting a Small Business (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship; 4-H: Career Readiness) · merged: [PR #294](https://github.com/First-Rungs/ladders/pull/294), review: PASS WITH FIXES
+19. [x] `selling` Selling (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Salesmanship) · merged: [PR #301](https://github.com/First-Rungs/ladders/pull/301), review: PASS WITH FIXES
 20. [ ] `bookkeeping` Bookkeeping (skill, authored; Business & money; counts toward: entrepreneurship; youth sources: merit badge: Entrepreneurship)
 
 ## Held for Jordan
@@ -119,6 +119,17 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - budgeting: add `budgeting` to `related_ladders.builds_on` (or the skill list in `scope`) on `ladders/personal-finance/ladder.yaml`; Personal Finance's scope already names Budgeting as a skill ladder that counts toward it.
 - budgeting: ICON-MAP row `budgeting,budgeting` (own icon: envelope with a green bill; distinct from Personal Finance's piggy bank).
 - budgeting review: the FDIC Money Smart grades 6 to 8 link at `https://www.fdic.gov/resources/consumers/money-smart/teach-money-smart/money-smart-for-young-people/grades-6-8.html` returns an error; live `ladders/personal-finance/rungs/030.md` and `040.md` still use it (Budgeting now links grades 9 to 12 instead).
+- saving-and-investing: add `saving-and-investing` to `related_ladders.builds_on` (or the skill list in `scope`) on `ladders/personal-finance/ladder.yaml`; Personal Finance's scope already names Saving and Investing as a skill ladder that counts toward it.
+- saving-and-investing: ICON-MAP row `saving-and-investing,saving-and-investing` (own icon: a stack of coins beside a rising green growth curve; distinct from Personal Finance's piggy bank, Budgeting's envelope and Horticulture and Gardening's sprout).
+- starting-a-small-business: add `starting-a-small-business` to `related_ladders.builds_on` (or the feeds list the parent uses for its skill ladders) on `ladders/entrepreneurship/ladder.yaml`; the skill counts toward Entrepreneurship rung 30.
+- starting-a-small-business: no ICON-MAP change needed; the existing row `starting-a-small-business,entrepreneurship` matches `icon: entrepreneurship` in ladder.yaml.
+- starting-a-small-business: catalog lists `management` as a second parent; no Management ladder is live, so counts_toward names Entrepreneurship only. Add Management when it exists.
+- selling: add `selling` to `related_ladders.feeds` on Entrepreneurship (parent; Selling counts toward its rung 10).
+- selling: once the Sales field ladder (batch 05) is live, add `counts_toward: {ladder: sales, rung: <its first-sale rung, likely 10 to 20>}` to Selling and `selling` to Sales' feeds; the catalog row already names `sales;entrepreneurship`.
+- selling: ICON-MAP row `selling,selling` (own icon: a price tag with a green hole and string).
+- selling: Negotiation (batch 05) is named in Selling's scope as its own skill ladder; cross-check scopes when it lands.
+- selling (Independent Review, PR #301): Starting a Small Business (live, PR #294) scope sends "marketing" to Selling, but Selling's scope sends marketing to Sales and Entrepreneurship; align the wording in one of the two (suggest: Starting a Small Business scope says "pitching and handling objections belong to Selling; marketing to Sales and Entrepreneurship").
+- selling (Independent Review): Sales field ladder is still not on main; the counts_toward follow-up above stays open.
 
 ## Log
 
@@ -140,3 +151,6 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - equestrian: PR #269, review PASS WITH FIXES, 28 web fetches (draft and review).
 - horseback-riding: PR #277, review PASS WITH FIXES, 17 web fetches (draft and review).
 - budgeting: PR #285, review PASS WITH FIXES, 14 web fetches (draft and review).
+- saving-and-investing: PR #290, review PASS WITH FIXES, 18 web fetches (draft and review).
+- starting-a-small-business: PR #294, review PASS WITH FIXES, 15 web fetches (draft and review).
+- selling: PR #301, review PASS WITH FIXES, 15 web fetches (draft and review).
