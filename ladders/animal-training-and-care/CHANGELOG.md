@@ -9,3 +9,4 @@
 - Automation check: judging training advice from social media and AI tools at 80; judging AI and sensor tools before an organization relies on them at 100.
 - New icon `icons/animal-training-and-care.svg` (a dog's face with a Rung Green ball), drawn to brand/ICONS.md.
 - Status: draft.
+- Independent Review fixes (before merge): rung 30's project can-do no longer lists the merit badges (they sit at 20 and 25 in the crosswalk); rung 50 names the federal power-driven machinery rule for hired younger teens and drops the slip lead from its example; the apprenticeship crosswalk row now says what O*NET confirms and that the RAPIDS code and term are unconfirmed; 29 CFR 570.33 added as a source.

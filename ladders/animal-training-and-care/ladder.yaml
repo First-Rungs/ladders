@@ -97,11 +97,11 @@ credential_crosswalk:
     rung: 70
     url: https://www.ccpdt.org/certification/dog-trainer-certification/
     note: The field's base professional credential. At least 300 hours of dog training in the last three years, a signed attestation from a certificant, veterinarian or other approved professional, agreement to the Standards of Practice and Code of Ethics, and a multiple-choice exam. The issuer sets an adult minimum, so a learner may meet the rung's skills before they can hold the credential.
-  - credential: Animal Trainer registered apprenticeship (RAPIDS 0871), completed
+  - credential: Animal Trainer registered apprenticeship, completed
     issuer: U.S. Department of Labor registered apprenticeship sponsors
     rung: 70
     url: https://www.onetonline.org/link/summary/39-2011.00
-    note: The US registered apprenticeship for animal trainers (O*NET 39-2011.00). About this rung. The England level 4 Animal trainer apprenticeship standard (Skills England, ST0398) is the international comparator. Proposal until a maintainer confirms.
+    note: O*NET (39-2011.00) lists Animal Trainer as a title approved by the U.S. Department of Labor for registered apprenticeship; the catalog's RAPIDS code (0871) and the program's term are not yet confirmed. About this rung. The England level 4 Animal trainer apprenticeship standard (Skills England, ST0398) is the international comparator. Proposal until a maintainer confirms.
   - credential: Certified Professional Dog Trainer, Knowledge and Skills Assessed (CPDT-KSA)
     issuer: Certification Council for Professional Dog Trainers (CCPDT)
     rung: 80
@@ -231,4 +231,8 @@ sources:
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
     used_for: youth labor rules for paid animal care work (rung 50)
+  - title: 29 CFR 570.33, occupations that are prohibited to minors 14 and 15 years of age
+    publisher: Legal Information Institute, Cornell Law School (text of the U.S. Code of Federal Regulations)
+    url: https://www.law.cornell.edu/cfr/text/29/570.33
+    used_for: the power-driven machinery rule for hired younger teens in non-farm jobs, such as grooming clippers and dryers (rung 50)
 license: CC-BY-4.0
