@@ -10,6 +10,7 @@ import { FORMS, COMMON } from '../api/_forms.js';
 import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
+import { contributorNames } from '../tools/contributors.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
@@ -190,6 +191,8 @@ const plainLine = (l) => {
 // ---------- institutions the ladders point to: every credential issuer, ranked (tools/institutions.mjs, catalog/institutions.csv) ----------
 const INST = institutionTable(root);
 const institutions = INST.rows;
+// Contributors: people credited by name on any ladder, plus the founder (tools/contributors.mjs).
+const contributorCount = contributorNames(ladders).length;
 const canDoCount = ladders.reduce((n, l) => n + l.rungsData.reduce((m, r) => m + (r.can_dos || []).length, 0), 0);
 
 // ---------- layout ----------
@@ -391,7 +394,7 @@ const madeLine = () => `<ol class="madeline">${MADE_STEPS.map(([icon, label]) =>
 
 // Homepage pieces, shared with /design-system/.
 const resultItem = (l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`;
-const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a href="/how-it-works/#made">How we make them</a></p>`;
+const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><span><b>${n(contributorCount)}</b> ${contributorCount === 1 ? 'contributor' : 'contributors'}</span><a href="/how-it-works/#made">How we make them</a></p>`;
 const FOUNDER_FIGURE = `<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></figcaption></figure>`;
 const trustBand = () => `<section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
 <p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
