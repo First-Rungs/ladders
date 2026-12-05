@@ -22,8 +22,6 @@ rungs:
 counts_toward:
 - ladder: culinary-arts
   rung: 30
-- ladder: wilderness-skills
-  rung: 30
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -67,7 +65,7 @@ sources:
 - title: Bulletin 4279, Food Safety for Camping and Hiking
   publisher: University of Maine Cooperative Extension
   url: https://extension.umaine.edu/publications/4279e/
-  used_for: rungs 1, 2 and 5 (cooler below 40 °F, the danger zone and the two-hour limit, sealed raw meat, handwashing, thermometer, leftovers kept cold)
+  used_for: rungs 1, 2 and 5 (cooler below 40 °F, the danger zone and the two-hour limit, raw meat well wrapped and sealed, handwashing, thermometer, leftovers eaten only if kept cold)
 - title: Safe minimum internal temperatures
   publisher: FoodSafety.gov (U.S. Department of Health and Human Services, with USDA FSIS)
   url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
@@ -79,7 +77,7 @@ sources:
 - title: Portable Heaters and Camping Equipment (Carbon Monoxide Information Center)
   publisher: U.S. Consumer Product Safety Commission
   url: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment
-  used_for: rung 2 (no fuel-burning appliances in tents, campers or vehicles; carbon monoxide symptoms mistaken for flu)
+  used_for: rung 2 (carbon monoxide from fuel-burning camping equipment in tents, campers and vehicles; symptoms mistaken for a cold or flu). The page's own rule names heaters and lanterns while sleeping; this ladder's stricter rule (no stove, grill, lantern or heater lit in or near a tent, camper or car at any time) is First Rungs' own
 - title: Campfire safety
   publisher: Smokey Bear (USDA Forest Service, National Association of State Foresters and the Ad Council)
   url: https://smokeybear.com/campfire-safety

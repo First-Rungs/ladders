@@ -35,7 +35,7 @@ next:
 - ladder: culinary-arts
   rung: 40
 - ladder: wilderness-skills
-  rung: 40
+  rung: 20
 safety:
 - can_do: outdoor-cooking-5-head-2
   why: A serious allergy is confirmed with the camper or the camper's own adult before the trip, safe portions and tools are kept apart, and the adult in charge knows where the camper's medicine is.
