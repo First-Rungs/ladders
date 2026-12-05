@@ -6,12 +6,12 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `camping` Camping (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping)
-2. [ ] `hiking` Hiking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Hiking)
-3. [ ] `leave-no-trace` Leave No Trace (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping)
-4. [ ] `outdoor-cooking` Outdoor Cooking (skill, authored; Food & farming; counts toward: culinary-arts, wilderness-skills; youth sources: merit badge: Cooking; merit badge: Camping; **likely Safety Gate:** fire and stoves)
-5. [ ] `backpacking` Backpacking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Backpacking; **likely Safety Gate:** backcountry travel; ties to the pending backcountry gate)
-6. [ ] `geocaching` Geocaching (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Geocaching)
+1. [x] `camping` Camping (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping) · PR https://github.com/First-Rungs/ladders/pull/154 · review: PASS WITH FIXES
+2. [x] `hiking` Hiking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Hiking) · PR https://github.com/First-Rungs/ladders/pull/156 · review: PASS WITH FIXES
+3. [x] `leave-no-trace` Leave No Trace (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Camping) · PR https://github.com/First-Rungs/ladders/pull/159 · review: PASS WITH FIXES
+4. [x] `outdoor-cooking` Outdoor Cooking (skill, authored; Food & farming; counts toward: culinary-arts, wilderness-skills; youth sources: merit badge: Cooking; merit badge: Camping; **likely Safety Gate:** fire and stoves) · PR https://github.com/First-Rungs/ladders/pull/161 · review: PASS WITH FIXES
+5. [x] `backpacking` Backpacking (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Backpacking; **likely Safety Gate:** backcountry travel; ties to the pending backcountry gate) · PR https://github.com/First-Rungs/ladders/pull/163 · review: PASS WITH FIXES
+6. [x] `geocaching` Geocaching (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Geocaching) · PR https://github.com/First-Rungs/ladders/pull/165 · review: PASS WITH FIXES
 7. [ ] `fire-building` Fire Building (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Wilderness Survival; **likely Safety Gate:** fire; local fire rules)
 8. [ ] `wilderness-survival` Wilderness Survival (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Wilderness Survival; **likely Safety Gate:** overnight alone is out of scope; adult nearby)
 9. [ ] `conservation-and-natural-resources` Conservation and Natural Resources (field, authored; Outdoors; parent of: sustainability-practices; youth sources: merit badge: Soil and Water Conservation; merit badge: Fish and Wildlife Management; 4-H: Natural Resources)
@@ -31,10 +31,36 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
 
+- **Outdoor Cooking (draft, skill ladder, PR #161): rung 2 Stove Cook, camp stoves and fuel.** Pattern: Culinary Arts 15 (knives and heat), with the Wilderness Skills rung 30 stove rule. As written: a qualified adult stands beside the learner at a camp stove until a mentor has watched them set up, light, cook and shut down safely several times; after sign-off a qualified adult is still in camp. Until sign-off, an adult connects propane cylinders and canisters and fills, pumps and primes liquid-fuel stoves. Stoves are used only where the local fire rules of the day allow, outdoors, and never in or near a tent, vestibule, camper or car; the same goes for lanterns, heaters and grills (carbon monoxide). On the later rungs, an adult builds and lights every fire and charcoal fire and stays at it (rung 3). Only existing fire rings and grills are used, no lighter fluid goes on lit or warm coals, and fires are put out until cold (rung 3). An adult is at the cooking area for Dutch ovens, and two people move a large oven (rung 4). Every group camp has a qualified adult along, as at Wilderness Skills rung 20, and serious allergies are confirmed with the camper or the camper's adult (rung 5). Options: (a) approve as written; (b) set a firm number, such as three watched sessions, and keep fuel connection with an adult on every rung; (c) split the gate, so the stove clears at rung 2 and fuel handling clears at a later rung. Recommendation: (a). It follows the Culinary Arts rung 15 pattern (watched sessions, a mentor signs off) and the Wilderness Skills rung 30 stove rule, so it can be ruled with those gates. (Independent Review: agree with (a). Rule it together with the camp-stove lines at Culinary Arts 40 and Wilderness Skills 30, which also keep a qualified adult present. Carbon monoxide rule widened to lanterns, heaters and grills.)
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
+- `camping`: add `camping` to `feeds` on wilderness-skills; ICON-MAP row `camping,wilderness-skills`; add sibling batch-02 ladders to `related_ladders` once live.
+
+- `hiking`: add `hiking` to `feeds` on wilderness-skills (and consider map-and-compass); ICON-MAP row `hiking,hiking`; institutions.csv candidates: American Hiking Society, Wisconsin 4-H.
+
+- `leave-no-trace`: catalog display name "Leave No Trace" → "Low-Impact Outdoor Ethics" (the Center's program name; id unchanged); add `leave-no-trace` to `feeds` on wilderness-skills (and conservation-and-natural-resources once live); ICON-MAP row `leave-no-trace,leave-no-trace`; institutions.csv: Tread Lightly! if new. Idea for later: let `counts_toward` map single-strand skills (this, Map and Compass) rung by rung.
+
+- `outdoor-cooking`: add `feeds` back-links on culinary-arts and wilderness-skills; catalog lists wilderness-skills as a parent, show it as related only (no rung is fully met); ICON-MAP row `outdoor-cooking,outdoor-cooking`; institutions.csv candidate: University of Idaho Extension 4-H.
+
+- `backpacking`: add `feeds` back-links on wilderness-skills and camping; ICON-MAP row `backpacking,backpacking`; consider per-strand `counts_toward` in the schema (also raised for leave-no-trace).
+
+- `geocaching`: catalog display name "Geocaching" → "GPS Cache Hunting" (Groundspeak trademark; id unchanged); add `geocaching` to `feeds` on wilderness-skills and map-and-compass; ICON-MAP row `geocaching,geocaching`.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+
+- `camping`: PR #154, PASS WITH FIXES, about 8 web fetches drafting plus 7 in review; no gate
+
+- `hiking`: PR #156, PASS WITH FIXES, about 7 web fetches drafting plus 7 in review; no gate
+
+- `leave-no-trace`: PR #159, PASS WITH FIXES, about 9 web fetches drafting plus review checks; no gate
+
+- `outdoor-cooking`: PR #161, PASS WITH FIXES, about 9 web fetches drafting plus 4 in review; gate held (stove and fuel)
+
+- `backpacking`: PR #163, PASS WITH FIXES, 6 web fetches drafting plus 5 in review; no gate
+
+- `geocaching`: PR #165, PASS WITH FIXES, about 9 web fetches drafting plus 6 in review; no gate

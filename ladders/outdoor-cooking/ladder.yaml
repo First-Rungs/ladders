@@ -1,0 +1,89 @@
+id: outdoor-cooking
+name: Outdoor Cooking
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: outdoor-cooking
+summary: Cooking safely and well outdoors, from packing a cooler and helping in the camp kitchen, to cooking on a camp stove, over coals and in a Dutch oven, to planning, buying for and cooking a group camp's meals and leaving the site clean.
+why_it_matters: A young person who can feed a camp keeps people safe, warm and in good spirits outdoors. Cooking away from a kitchen teaches food safety, fire and fuel safety, planning and care for a group in a setting where nobody can run to the store or the sink.
+scope: 'Cooking at a campsite, a picnic area or a backyard: coolers and food safety outdoors (cold holding, cross-contamination, a food thermometer, handwashing), camp stoves, cooking over the coals of an existing fire ring or a charcoal grill, Dutch oven cooking, menus, shopping and budgets for a group camp, food storage away from animals, and outdoor dishwashing and cleanup. Building and lighting open fires belongs to the Fire Building skill ladder (not yet drafted), which carries its own Safety Gate; on this ladder an adult builds or lights any fire or charcoal. Lightweight trail stoves and meals in the backcountry belong to the Backpacking skill ladder (not yet drafted); this ladder cooks at a site reached by car or a short walk. Home cooking, knife skills and kitchen work belong to the Culinary Arts field ladder; camping, shelter and travel to the Wilderness Skills field ladder. Stoves and fires are used only under the local fire rules of the day, never in or near a tent.'
+rungs:
+- slug: camp-kitchen-helper
+  name: Camp Kitchen Helper
+- slug: stove-cook
+  name: Stove Cook
+- slug: coals-and-grill
+  name: Coals and Grill
+- slug: dutch-oven
+  name: Dutch Oven
+- slug: cooks-for-the-camp
+  name: Cooks for the Camp
+counts_toward:
+- ladder: culinary-arts
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - culinary-arts
+  - wilderness-skills
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: 4-H Dutch Oven Cooking, Unit 1
+  issuer: University of Idaho Extension (4-H Youth Development)
+  rung: 4
+  url: https://www.uidaho.edu/extension/publications/bul-0938
+  note: About this rung for basic Dutch oven cooking with coals. The project manual recommends that younger members wait because ovens are heavy and coals are hot. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+- credential: Camping merit badge (camp menu and cooking requirements only)
+  issuer: Scouting America
+  rung: 5
+  url: https://www.scouting.org/merit-badges/camping/
+  note: About this rung for the menu, food list, stove safety and camp-cooking requirements; the badge's camping, shelter and nights-out requirements belong to Wilderness Skills. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+- credential: Cooking merit badge (camp cooking requirements only)
+  issuer: Scouting America
+  rung: 5
+  url: https://www.scouting.org/merit-badges/cooking
+  note: About this rung for the camp-cooking part only; the whole badge also covers home and trail cooking and sits at Culinary Arts rung 40. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+- title: Cooking merit badge requirements
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/cooking
+  used_for: topics for rungs 2 to 5 (camp meals for a group, food safety, first aid for burns and cuts); cited, never copied
+- title: Camping merit badge requirements
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/camping/
+  used_for: rung 5 (a camp menu and food list for a group, protecting food from weather, animals and contamination) and rung 2 (safety of propane, butane and liquid fuel stoves and fuel storage); cited, never copied
+- title: 4-H Dutch Oven Cooking, Unit 1 (BUL-0938)
+  publisher: University of Idaho Extension
+  url: https://www.uidaho.edu/extension/publications/bul-0938
+  used_for: rung 4 (Dutch oven cooking as a 4-H project; heavy ovens and hot coals as the reason for adult helpers)
+- title: Bulletin 4279, Food Safety for Camping and Hiking
+  publisher: University of Maine Cooperative Extension
+  url: https://extension.umaine.edu/publications/4279e/
+  used_for: rungs 1, 2 and 5 (cooler below 40 °F, the danger zone and the two-hour limit, raw meat well wrapped and sealed, handwashing, thermometer, leftovers eaten only if kept cold)
+- title: Safe minimum internal temperatures
+  publisher: FoodSafety.gov (U.S. Department of Health and Human Services, with USDA FSIS)
+  url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  used_for: thermometer checks at rungs 2 to 5
+- title: 4 Steps to Food Safety
+  publisher: FoodSafety.gov
+  url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+  used_for: clean, separate, cook, chill at rungs 1 to 3
+- title: Portable Heaters and Camping Equipment (Carbon Monoxide Information Center)
+  publisher: U.S. Consumer Product Safety Commission
+  url: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment
+  used_for: rung 2 (carbon monoxide from fuel-burning camping equipment in tents, campers and vehicles; symptoms mistaken for a cold or flu). The page's own rule names heaters and lanterns while sleeping; this ladder's stricter rule (no stove, grill, lantern or heater lit in or near a tent, camper or car at any time) is First Rungs' own
+- title: Campfire safety
+  publisher: Smokey Bear (USDA Forest Service, National Association of State Foresters and the Ad Council)
+  url: https://smokeybear.com/campfire-safety
+  used_for: rung 3 (putting a fire ring out with water and stirring until cold to the touch; never leaving a fire that is still hot)
+- title: Leave No Trace Seven Principles
+  publisher: National Park Service
+  url: https://www.nps.gov/articles/leave-no-trace-seven-principles.htm
+  used_for: rungs 2 and 5 (waste, dishwater and food scraps packed out or disposed as the site requires)
+license: CC-BY-4.0

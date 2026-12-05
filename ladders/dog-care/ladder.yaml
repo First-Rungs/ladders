@@ -1,0 +1,127 @@
+id: dog-care
+name: Dog Care and Training
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: animal-training-and-care
+summary: >
+  Caring for a family dog and teaching it, with rewards, to live well with
+  people: from reading what a dog is saying and meeting dogs safely, through a
+  dog's daily care and first cues, to polite leash walks with an adult nearby
+  and two months of planned, logged care and training.
+why_it_matters: >
+  A dog depends on its family for food, health, exercise and the manners that
+  keep it welcome in the world. Caring for and training one with rewards
+  teaches a young person patience, observation and kindness, and it is the
+  usual first step toward animal training, animal care and veterinary work.
+scope: >
+  The care and reward-based training of the family's own dog: dog body
+  language and bite prevention, dog-specific daily care (feeding to body
+  condition, foods and household items that harm dogs, grooming, checks for
+  ticks, identification and licensing, exercise, heat and cold), teaching
+  first cues with food and play rewards, leash walking and public manners
+  with an adult nearby, a dog's life stages, local dog laws, and a two-month
+  care and training log with a simple written plan. General care of small
+  pets (cats, rabbits, small mammals, birds, fish, reptiles) belongs to Pet
+  Care and is not repeated here. Pet Care's first two rungs already teach
+  meeting animals safely, the loose-dog drill and daily feeding for any pet;
+  rungs 1 and 2 here go further for dogs only (reading a dog's whole body,
+  the knocked-down response, dog-specific dangers, body condition, grooming
+  checks and waste on walks), so a learner who has climbed Pet Care can move
+  through them quickly, and a learner who starts here needs nothing else
+  first. It follows humane, reward-based training as
+  the veterinary behavior organizations advise and never asks the learner to
+  use pain, fear, force, shock, prong or choke collars. Walking dogs that are
+  not the family's own, pet sitting and shelter work wait for the Animal
+  Training and Care field ladder's rung 35 Safety Gate and above. Diagnosis,
+  medicine and every medical procedure belong to the dog's veterinarian
+  (Veterinary Medicine). Dogs that guard things, have bitten or fear people
+  are worked with by an adult and a qualified trainer, not by the learner.
+  The top rung fully meets Animal Training and Care rung 25 ("cares for and
+  trains a family dog with rewards"); a full project year and the careers
+  knowledge of rung 30 are left to the field ladder.
+rungs:
+  - slug: reading-dogs
+    name: Reading Dogs and Meeting Them Safely
+  - slug: daily-dog-care
+    name: A Dog's Daily Care
+  - slug: first-cues
+    name: First Cues with Rewards
+  - slug: walks-and-manners
+    name: Leash Walks and Manners
+  - slug: two-months-with-a-dog
+    name: Two Months of Care and Training
+counts_toward:
+  - ladder: animal-training-and-care
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [pet-care]
+  feeds: [animal-training-and-care]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Dog Care merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/dog-care/
+    note: Two months of logged care, three cues shown, local dog laws and a visit to a veterinary hospital or shelter. About rung 5 of this ladder (Two Months of Care and Training), which counts toward Animal Training and Care rung 25, where that ladder places the badge. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AKC S.T.A.R. Puppy
+    issuer: American Kennel Club
+    rung: 5
+    url: https://www.akc.org/products-services/training-programs/canine-good-citizen/akc-star-puppy/test-items-pledge/
+    note: Earned by a puppy with its handler after a puppy class. Fits rung 5 when the family dog is a puppy and the learner did the training. Readiness, not requirement.
+sources:
+  - title: Animal Training and Care (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/animal-training-and-care
+    used_for: counts_toward placement (rungs 0 to 25 met; rung 30's full project year and careers knowledge left to the field ladder) and the safety rules this ladder keeps in step with (rungs 5, 25 and the rung 35 Safety Gate)
+  - title: Dogs (Healthy Pets, Healthy People)
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/about/dogs.html
+    used_for: germs dogs share with people, handwashing, waste pickup, daily tick checks, routine veterinary care and vaccines, and bite advice (rungs 1, 2 and 5); cited, never copied
+  - title: Rabies
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/rabies/
+    used_for: why every bite is told to an adult and why rabies vaccination is required (rungs 1 and 2)
+  - title: Preventing dog bites
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/pet-owners/dog-bite-prevention
+    used_for: dog body language, supervision of children, socialization and what to do when a dog approaches (rungs 1 and 4); cited, never copied
+  - title: General dog care
+    publisher: ASPCA
+    url: https://www.aspca.org/pet-care/dog-care/general-dog-care
+    used_for: feeding by life stage, grooming, lifting a dog, identification and licensing, exercise and never giving unprescribed medicine (rung 2)
+  - title: Position statements and handouts for the public
+    publisher: American Veterinary Society of Animal Behavior (AVSAB)
+    url: https://avsab.org/resources/position-statements/
+    used_for: humane, reward-based training and the harms of aversive methods (rungs 3 to 5); cited, never copied
+  - title: AVSAB Humane Dog Training Position Statement (summary page)
+    publisher: Purdue University Center for Canine Welfare
+    url: https://caninewelfare.centers.purdue.edu/resource/humane-dog-training-position-statement/
+    used_for: why the ladder uses rewards and never pain, fear or startle (rungs 3 and 5)
+  - title: Canine Good Citizen and S.T.A.R. Puppy
+    publisher: American Kennel Club
+    url: https://www.akc.org/dog-owners/training/canine-good-citizen/
+    used_for: recognized manners tests a learner can work toward (rungs 4 and 5); the CGC is placed at Animal Training and Care rung 40, past this ladder
+  - title: 4-H Dog Project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-dog-project
+    used_for: the youth dog project progression (care, obedience, records) behind rungs 2 to 5; cited, never copied
+  - title: 4-H dog project manual
+    publisher: American Kennel Club
+    url: https://www.akc.org/wp-content/uploads/2022/03/4-H-manual-FINAL-jan18-2022.pdf
+    used_for: youth dog care and first obedience (rungs 2 to 4)
+  - title: 4-H Companion Animals
+    publisher: Utah State University Extension
+    url: https://extension.usu.edu/utah4h/programs/companion-animals.php
+    used_for: youth companion animal projects (rungs 1 to 5)
+  - title: Dog Care merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/dog-care/
+    used_for: calibration of the top rung only (two months of logged care, cues, local laws, a veterinary or shelter visit); no wording reused and the title is never used as a rung name
+license: CC-BY-4.0

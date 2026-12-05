@@ -8,7 +8,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `scientific-investigation` Scientific Investigation (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; youth sources: 4-H: STEM) — [#126](https://github.com/First-Rungs/ladders/pull/126), review PASS WITH FIXES
 2. [x] `ecology-and-wildlife-biology` Ecology and Wildlife Biology (field, authored; Sciences & math; parent of: birding, insect-study, mammal-tracking, herping; youth sources: merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management) — [#144](https://github.com/First-Rungs/ladders/pull/144), review PASS WITH FIXES
-3. [ ] `birding` Birding (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Bird Study)
+3. [x] `birding` Birding (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Bird Study) — [#153](https://github.com/First-Rungs/ladders/pull/153), review PASS WITH FIXES
 4. [ ] `insect-study` Insect Study (skill, authored; Sciences & math; counts toward: biology, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Insect Study; **likely Safety Gate:** stings; collecting rules)
 5. [ ] `botany-and-plant-science` Botany and Plant Science (field, authored; Sciences & math; parent of: plant-identification; youth sources: merit badge: Plant Science; 4-H: Gardens and Plants)
 6. [ ] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science)
@@ -43,6 +43,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `ecology-and-wildlife-biology`: uses its existing icon (row already in ICON-MAP). Institutions to consider for institutions.csv: The Wildlife Society, Ecological Society of America, National Conservation Foundation (Envirothon). Catalog names for `insect-study` ("Insect Study"), `herping` ("Reptile and Amphibian Study") and `mammal-tracking` ("Mammal Study and Tracking") copy merit badge titles; the ladders use their own names (see those ladders' lines).
 
+- `birding`: ICON-MAP row `birding,birding`; add `birding` to `related_ladders.feeds` on ecology-and-wildlife-biology.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -50,3 +52,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `scientific-investigation`: [#126](https://github.com/First-Rungs/ladders/pull/126), PASS WITH FIXES; counts_toward left empty pending a partial-mapping ruling (Held for Jordan); 16 web fetches (8 draft, 8 review)
 
 - `ecology-and-wildlife-biology`: [#144](https://github.com/First-Rungs/ladders/pull/144), PASS WITH FIXES; rung 35 Safety Gate held for Jordan; 29 web calls (20 draft, 9 review)
+
+- `birding`: [#153](https://github.com/First-Rungs/ladders/pull/153), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20; no Safety Gate; 14 web fetches (8 draft, 6 review)
