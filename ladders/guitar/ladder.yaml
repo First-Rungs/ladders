@@ -1,0 +1,289 @@
+id: guitar
+name: Guitar
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: guitar
+summary: >
+  Playing the guitar, from a first song with a few chords to the playing a
+  top graduate of a master's degree in guitar performance brings to the stage,
+  the studio and the teaching room. The levels are set by the leading graded
+  music examination systems, classical and rock and pop; First Rungs only
+  places them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  The guitar is one of the instruments young people most often take up, and it can
+  carry a melody, accompany a singer or hold a band together. Machines can now
+  generate a backing track or play back any part note for note, so the
+  guitarists who matter most are the ones who shape a live performance, play
+  and listen with other people, arrange and improvise, and teach.
+scope: >
+  Guitar playing as the graded systems examine it, in two traditions side by
+  side: classical guitar (The Royal Conservatory Certificate Program and
+  ABRSM) and rock and pop guitar, acoustic or electric (Trinity College London
+  Rock & Pop and RSL Rockschool). The systems cover pieces or songs,
+  technique, reading or playing by ear, improvising and, at the higher
+  levels, theory and history. A learner may place higher on a classical
+  syllabus than a rock one, or the reverse, and higher in theory than in
+  playing; place each on its own, as the systems do. Instrument-neutral
+  musicianship, ensemble playing and performing as a whole belong to Music
+  Performance, which this ladder counts toward; rungs here line up with the
+  same rungs there. Skill ladders that will count toward the early rungs of
+  this ladder once drafted: Guitar Chords and Strumming, Electric Guitar,
+  Bass Guitar and Ukulele. Bass guitar and ukulele have graded syllabi of
+  their own, which are not mapped here; their skill ladders count toward
+  this ladder because the fretting, chord and rhythm skills carry over.
+  Jazz guitar as a specialty, lute and early plucked instruments, guitar
+  making and repair, and music teaching as a career belong to their own
+  ladders. Beyond 100 (a note, not a rung): prizes at international guitar
+  competitions, a performing or session career, an Artist Diploma or
+  doctorate in guitar, and years of teaching.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance, music-reading, songwriting]
+entry_prerequisites: []
+external_standard:
+  - name: The Royal Conservatory Certificate Program (Classical Guitar)
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      The spine of this ladder for classical guitar, common in Canada and the
+      United States. The guitar syllabus runs from Preparatory through Levels
+      1 to 10 to the Associate Diploma (ARCT); theory exams join the practical
+      from Level 5, and harmony and history from Level 9, for the full
+      certificate. Mapped by level name only; no syllabus content is used.
+      Levels are placed two to a rung, exactly as on Piano and Music
+      Performance. The placements are First Rungs', a proposal until the
+      issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Preparatory
+        rung: 10
+      - external_level: Level 1
+        rung: 20
+      - external_level: Level 2
+        rung: 20
+      - external_level: Level 3
+        rung: 30
+      - external_level: Level 4
+        rung: 30
+      - external_level: Level 5
+        rung: 40
+      - external_level: Level 6
+        rung: 40
+      - external_level: Level 7
+        rung: 50
+      - external_level: Level 8
+        rung: 50
+      - external_level: Level 9
+        rung: 60
+      - external_level: Level 10
+        rung: 60
+        note: reads closest to this rung; about the standard of a bachelor's degree entrance audition
+      - external_level: Associate Diploma (ARCT)
+        rung: 70
+        note: >
+          The highest level of the guitar syllabus that this draft confirmed;
+          placed with the piano ARCT. Mapped by level name; proposal until the
+          issuer or a maintainer confirms.
+  - name: Trinity College London Rock & Pop Grades and Diplomas (Guitar)
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    note: >
+      Rock and pop guitar, acoustic or electric, played to backing tracks:
+      Initial, Grades 1 to 8, then the Rock & Pop ATCL, LTCL and FTCL
+      diplomas. Trinity places the diplomas on the UK framework (ATCL at
+      Level 4, LTCL at Level 6, FTCL at Level 7) and likens them to first-year
+      undergraduate, final-year undergraduate and master's performance
+      standards. The Rock & Pop pages state no framework level for the
+      grades, so they are placed in step with ABRSM's and with Trinity's
+      classical grades on Piano, an assumption of First Rungs'. Mapped by level name; proposal until the
+      issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Initial
+        rung: 10
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 1
+        rung: 20
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 2
+        rung: 20
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 3
+        rung: 30
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 4
+        rung: 40
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 5
+        rung: 40
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 6
+        rung: 50
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 7
+        rung: 50
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 8
+        rung: 60
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Rock & Pop ATCL
+        rung: 70
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 4; likened by Trinity to a first-year undergraduate performance standard
+      - external_level: Rock & Pop LTCL
+        rung: 80
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 6; likened by Trinity to a final-year undergraduate performance standard
+      - external_level: Rock & Pop FTCL
+        rung: 90
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 7; likened by Trinity to a master's performance standard. One performance exam, so First Rungs places it at 90, reaching up to 100
+      - external_level: Rock & Pop FTCL
+        rung: 100
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: top of the Trinity Rock & Pop scale
+  - name: ABRSM Music Performance Grades and Diplomas (Guitar)
+    publisher: ABRSM (Associated Board of the Royal Schools of Music)
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: >
+      Classical guitar: Grades 1 to 8, then the ARSM, LRSM and FRSM
+      performance diplomas, which ABRSM places on the UK's Regulated
+      Qualifications Framework (Grades 1 to 3 at Level 1, 4 and 5 at Level 2,
+      6 to 8 at Level 3, ARSM at Level 4, LRSM at Level 6, FRSM at Level 7).
+      Placed exactly as on Piano. This draft did not confirm an Initial Grade
+      for guitar, so none is mapped. ABRSM's LRSM and FRSM specification
+      lists guitar among its string subjects; the ARSM, which those diplomas
+      progress from, is not listed by instrument there. Confirm the guitar
+      Initial Grade and ARSM before promotion. Mapped by grade name; proposal until the issuer or a
+      maintainer confirms.
+    level_mapping:
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+      - external_level: ARSM
+        rung: 70
+        note: RQF Level 4, the level of the first year of a bachelor's degree
+      - external_level: LRSM
+        rung: 80
+        note: RQF Level 6; ABRSM likens it to the final year of an undergraduate degree
+      - external_level: FRSM
+        rung: 90
+        note: RQF Level 7 (master's level); a single recital exam with a written or spoken submission, so First Rungs places it at 90, reaching up to 100
+      - external_level: FRSM
+        rung: 100
+        note: top of the ABRSM scale
+  - name: RSL Rockschool Graded Music Exams (Guitar)
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/graded-music-exams/
+    note: >
+      Rock and popular guitar: Debut (which RSL places at Entry Level 3, as
+      ABRSM places its Initial Grade) and Grades 1 to 8. Grades are placed in
+      step with ABRSM's and Trinity's. RSL's professional diplomas above Grade
+      8 are not mapped in this draft, because their names and levels were not
+      confirmed. Mapped by grade name; proposal until the issuer or a
+      maintainer confirms.
+    level_mapping:
+      - external_level: Debut
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+credential_crosswalk:
+  - credential: Music merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/music/
+    note: About this rung when earned on the guitar, the same rung Music Performance gives the badge on any instrument. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Music in Guitar Performance (NASM-accredited school)
+    issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
+    rung: 80
+    url: https://nasm.arts-accredit.org/
+    note: About this rung for a strong graduate, the same rung Music Performance and Piano give the bachelor's in performance. Proposal until a maintainer confirms.
+  - credential: ABRSM FRSM diploma (guitar)
+    issuer: ABRSM
+    rung: 90
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: Calibration, listed at 90 and reaching up to 100, as on Piano; Music Performance places the FRSM at 100. One recital exam with a written or spoken submission; the master's degree at rung 100 also asks for guitar literature, pedagogy and ensemble work. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Music in Guitar
+    issuer: Accredited universities and conservatories (example, Northwestern University Bienen School of Music)
+    rung: 100
+    url: https://www.music.northwestern.edu/academics/degrees/mm/strings-guitar
+    note: About this rung for a strong graduate (degree recitals, guitar history and literature, guitar pedagogy, guitar ensemble, music research), the same rung Music Performance gives the master's in performance. Proposal until a maintainer confirms.
+sources:
+  - title: Classical Guitar Syllabus, 2018 Edition (product page)
+    publisher: The Royal Conservatory of Music
+    url: https://shop.rcmusic.com/products/classical-guitar-syllabus-2018-edition
+    used_for: the span of the RCM guitar syllabus (Preparatory through the Associate Diploma, ARCT)
+  - title: RCM USA Guide to Examinations
+    publisher: The Royal Conservatory of Music
+    url: https://files.rcmusic.com/sites/default/files/RCM_USA_Guide-to-Examinations_Online.pdf
+    used_for: the RCM level structure for instruments other than piano (Preparatory, Levels 1 to 10, ARCT) and the theory, harmony and history exams that join the practical from Level 5
+  - title: Examinations
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    used_for: the RCM Certificate Program's home page (link for learners)
+  - title: Rock & Pop
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    used_for: the Rock & Pop range (Initial to Grade 8, then diplomas) and its instruments (guitar, bass, drums, keyboards, vocals)
+  - title: Rock & Pop Grades
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+    used_for: the Rock & Pop graded exams for guitar (link for learners)
+  - title: Rock & Pop Diplomas
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+    used_for: placing the Rock & Pop ATCL, LTCL and FTCL for guitar by Trinity's own framework levels and performance-standard comparisons
+  - title: Qualification Specification, Music Performance Grades
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/00-performance-grades-qual-spec-generic-parts-230728.pdf
+    used_for: the RQF levels of ABRSM's Grades 1 to 8 (as cited on Piano)
+  - title: Qualification Specification, Music Performance Diplomas from 2024 (LRSM and FRSM)
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-11/Performance%20LRSM%20and%20FRSM%20Qualification%20Specification%20from%202024%20English.pdf
+    used_for: placing ARSM, LRSM and FRSM (as cited on Piano)
+  - title: Graded Music Exams
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/graded-music-exams/
+    used_for: the Rockschool graded levels (Debut at Entry Level 3, Grades 1 to 8)
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: the youth source near rung 30 (cited, as on Music Performance)
+  - title: Master of Music in Guitar, degree requirements
+    publisher: Northwestern University Bienen School of Music
+    url: https://www.music.northwestern.edu/academics/degrees/mm/strings-guitar
+    used_for: defining rung 100 (degree recitals, guitar history and literature, guitar pedagogy, guitar ensemble, music research)
+license: CC-BY-4.0
