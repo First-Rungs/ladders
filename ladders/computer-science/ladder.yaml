@@ -1,0 +1,102 @@
+id: computer-science
+name: Computer Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: software-development
+summary: The science of computation, from sorting and following exact steps to algorithms, data structures, how computers and networks work and what can and cannot be computed, up to original work at master level.
+why_it_matters: Computer science explains why software works, how fast it can work and where its limits are. As AI tools write more routine code, the people who can reason about algorithms, correctness, data and the costs and risks of computing systems are the ones who can judge, direct and improve that work.
+scope: 'Computational thinking, algorithms and their efficiency, data structures, data representation, programming as a way to express computation, discrete mathematics and proof for computing, computer systems and networks, the theory of computation, and the impact of computing on people. Building and shipping software for users belongs to Software Development; security work to Cybersecurity; machine learning systems to Artificial Intelligence; analysis of data to Data Science. Skill ladders that count toward rungs here: Block Coding, Python Basics, Codes and Ciphers, App Making and Competitive Programming.'
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - software-development
+  - cybersecurity
+  - artificial-intelligence
+  - data-science
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: AP Computer Science Principles (exam score of 3 or higher)
+  issuer: College Board
+  rung: 30
+  url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles
+  note: About this rung for data, the internet, algorithms and the impact of computing. Sits at 40 on Software Development, which also asks for a released project. Proposal until a maintainer confirms. Readiness, not requirement.
+- credential: AP Computer Science A (exam score of 3 or higher)
+  issuer: College Board
+  rung: 40
+  url: https://apcentral.collegeboard.org/courses/ap-computer-science-a
+  note: About this rung for objects, arrays, searching and sorting; the efficiency and recursion can-dos need their own evidence. Proposal until a maintainer confirms.
+- credential: USA Computing Olympiad, promotion to the Silver or Gold division
+  issuer: USA Computing Olympiad (USACO)
+  rung: 50
+  url: https://usaco.org/
+  note: About this rung for algorithmic problem solving (Silver near the low end, Gold near the high end); the proof can-do needs its own evidence. Proposal until a maintainer confirms.
+- credential: Bachelor's degree in computer science
+  issuer: Accredited universities (curricula guided by ACM/IEEE-CS/AAAI CS2023)
+  rung: 70
+  url: https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
+  note: About this rung for knowledge depth. Proposal until a maintainer confirms.
+- credential: Master's degree in computer science (example, Stanford University MS in Computer Science)
+  issuer: Accredited universities (example, Stanford University)
+  rung: 100
+  url: https://bulletin.stanford.edu/programs/graduate/computer-science/master-of-science
+  note: About this rung for breadth and depth of knowledge; rung 100 also needs the original work on its page. Proposal until a maintainer confirms.
+sources:
+- title: CSTA K-12 Computer Science Standards (revised)
+  publisher: Computer Science Teachers Association
+  url: https://csteachers.org/wp-content/uploads/2025/03/csta-k-12-computer-science-standards-revised.pdf
+  used_for: the order of algorithms, data, networks, programs and the impacts of computing across the grade bands (rungs 0 to 30)
+- title: Computer Science Curricula 2023 (CS2023)
+  publisher: ACM, IEEE Computer Society and AAAI
+  url: https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
+  used_for: the knowledge areas of an undergraduate degree (algorithms, foundations of programming, systems, networking, theory, society and ethics) for rungs 50 to 70
+- title: CS Unplugged
+  publisher: University of Canterbury, New Zealand
+  url: https://www.csunplugged.org/en/
+  used_for: computing ideas without a computer (sorting, binary, searching, error detection) for rungs 0 to 25
+- title: Bebras Computational Thinking Challenge
+  publisher: Bebras USA and the international Bebras community
+  url: https://bebraschallenge.org/
+  used_for: short computational thinking tasks pitched at each school band, as a check on rungs 5 to 25
+- title: AP Computer Science Principles and AP Computer Science A course pages
+  publisher: College Board
+  url: https://apcentral.collegeboard.org/courses/ap-computer-science-principles
+  used_for: the high-school bar for rungs 30 and 40
+- title: USA Computing Olympiad
+  publisher: USACO
+  url: https://usaco.org/
+  used_for: the divisions of algorithmic problem solving used at rungs 40 and 50
+- title: 6.006 Introduction to Algorithms (Spring 2020)
+  publisher: MIT OpenCourseWare
+  url: https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/
+  used_for: the undergraduate algorithms bar at rungs 50 and 60
+- title: Master of Science in Computer Science
+  publisher: Stanford University
+  url: https://bulletin.stanford.edu/programs/graduate/computer-science/master-of-science
+  used_for: defining rung 100 (foundations, breadth, depth in a specialization and significant implementation)
+- title: Computer and Information Research Scientists (15-1221.00)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/15-1221.00
+  used_for: the tasks of professional and research work at rungs 80 to 100
+license: CC-BY-4.0
