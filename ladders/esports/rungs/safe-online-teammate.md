@@ -28,11 +28,11 @@ next:
   rung: team-player
 safety:
 - can_do: esports-2-hands-1
-  why: Online games put young people in contact with adults they do not know; privacy, chat, friend and spending controls are set with a parent, and talk with strangers stays in the game's own public channels.
+  why: Online games put young people in contact with adults they do not know; accounts are made within the platform's own sign-up rules, privacy, chat, friend and spending controls are set with a parent, and talk with strangers stays in the game's own public channels.
 credentials: []
 ways_to_learn:
 - kind: program
-  title: Competitive Gaming merit badge (Scouting America)
+  title: Competitive Gaming badge requirements, test lab (Scouting America)
   url: https://www.scouting.org/skills/merit-badges/test-lab/competitive-gaming
   sponsor: false
 - kind: website
@@ -64,4 +64,4 @@ Accepts every friend request; moves to private chats with strangers; trades item
 - `esports-2-heart-1`: Ask about a time someone was treated badly in a game and what they did.
 
 ## Safety
-Settings are chosen with a parent or caregiver. The learner never shares personal details, never moves to private or off-platform chats with people they do not know, and never meets an online player in person. Purchases and trades go through a parent.
+Accounts are made within each platform's own sign-up rules, and settings are chosen with a parent or caregiver. The learner never shares personal details, never moves to private or off-platform chats with people they do not know, and never meets an online player in person. Purchases and trades go through a parent.

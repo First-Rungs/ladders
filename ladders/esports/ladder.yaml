@@ -33,10 +33,10 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
-- title: Competitive Gaming merit badge
+- title: Competitive Gaming badge (test lab)
   publisher: Scouting America
   url: https://www.scouting.org/skills/merit-badges/test-lab/competitive-gaming
-  used_for: 'youth scope: tracking gaming, activity and sleep against recommendations and keeping a balanced schedule, privacy and safety controls, toxic behaviour online, team play with fair play, esports history and careers (rungs 1 to 4; cited, never copied; the ladder is named Esports and the badge is a source)'
+  used_for: 'youth scope from a test-lab (pilot) badge: gamer health and balance, privacy and safety settings set with a parent, team play with sportsmanship and communication, gaming history and careers (rungs 1 to 4; cited, never copied; the ladder is named Esports and the badge is a source, not a credential)'
 - title: There is more to competitive gaming than just playing videogames
   publisher: Scouting America (On Scouting)
   url: https://onscouting.org/2026/08/25/theres-more-to-competitive-gaming-than-just-playing-videogames/
@@ -49,6 +49,10 @@ sources:
   publisher: North America Scholastic Esports Federation (NASEF)
   url: https://www.nasef.org/parents
   used_for: scholastic clubs with coaches, a positive gaming culture and roles beyond playing (rungs 3 and 4)
+- title: Parental Controls for Video Games
+  publisher: Entertainment Software Rating Board (ESRB)
+  url: https://www.esrb.org/tools-for-parents/parental-controls/
+  used_for: chat, spending and privacy controls set with a parent (rung 2)
 - title: Game Development field ladder, rungs 0 and 5
   publisher: First Rungs
   url: https://firstrungs.org/ladders/game-development/

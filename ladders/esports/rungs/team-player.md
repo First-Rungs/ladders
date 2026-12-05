@@ -26,7 +26,9 @@ prerequisites:
 next:
 - ladder: esports
   rung: competitor-and-organizer
-safety: []
+safety:
+- can_do: esports-3-hands-1
+  why: Team voice chat puts the learner in live contact with other players; team play happens in a club, a school team or with players the family knows, using the controls set at Safe Online Teammate.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -34,7 +36,7 @@ ways_to_learn:
   url: https://www.nasef.org/parents
   sponsor: false
 - kind: program
-  title: Competitive Gaming merit badge (Scouting America)
+  title: Competitive Gaming badge requirements, test lab (Scouting America)
   url: https://www.scouting.org/skills/merit-badges/test-lab/competitive-gaming
   sponsor: false
 - kind: article

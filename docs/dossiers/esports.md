@@ -19,3 +19,7 @@
 - NASEF, For Parents and Guardians (opened this run)
 - Found by search, not opened: Scouting America Competitive Gaming badge test-lab page, NFHS esports pages
 - Not opened: AAP Family Media Plan, ESRB pages, Common Sense Education, O*NET 15-1255.01 (opened by the Game Development review)
+
+## Independent Review notes
+- The Scouting America page is a test-lab (pilot) badge page: Scouts complete it to give feedback and vote on whether it becomes an official merit badge. It is cited as a source only and no longer listed as a credential. Its health requirement details are not shown on the page; rung 1's sleep and activity content rests on the AAP Family Media Plan.
+- Opened in review: Scouting America test-lab page, NFHS esports page, NASEF parents page, ESRB parental controls page, AAP Family Media Plan page.

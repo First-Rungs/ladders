@@ -28,7 +28,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: program
-  title: Competitive Gaming merit badge (Scouting America)
+  title: Competitive Gaming badge requirements, test lab (Scouting America)
   url: https://www.scouting.org/skills/merit-badges/test-lab/competitive-gaming
   sponsor: false
 - kind: tool
