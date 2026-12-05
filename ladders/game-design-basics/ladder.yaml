@@ -1,0 +1,48 @@
+id: game-design-basics
+name: Game Design Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: game-development
+summary: Thinking like a game designer, from taking apart the games one plays and changing their rules on purpose to designing an original game in a notebook, building a prototype and improving it through playtests and a blind test.
+why_it_matters: Designing a game teaches systems thinking, clear writing and how to learn from other people's reactions. It needs no screen, and it is the first step toward game development, where the design work that AI tools cannot do alone is what matters most.
+scope: 'Game design for board, card, outdoor and simple digital games: analysing games, design vocabulary, rule changes and predictions, a design notebook, intellectual property, paper prototypes, playtests and blind tests. Programming games in an engine, art, audio, publishing and team production belong to the Game Development field ladder above it.'
+rungs:
+- slug: play-like-a-designer
+  name: Play Like a Designer
+- slug: change-the-rules
+  name: Change the Rules
+- slug: design-notebook
+  name: Design Notebook
+- slug: prototype-and-test
+  name: Prototype and Test
+counts_toward:
+- ladder: game-development
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - game-development
+  - coding-basics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Game Design merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/game-design
+  used_for: 'the shape of a finished skill: analysing games by goals, rules, resources and theme, design terms, intellectual property, changing rules and comparing predictions, a design notebook, prototypes tested repeatedly and blind tests with written instructions (all four rungs; cited, never copied)'
+- title: The Art of Game Design, A Book of Lenses
+  publisher: Jesse Schell (Schell Games)
+  url: https://www.schellgames.com/art-of-game-design
+  used_for: looking at a game through many design questions, and iterative prototyping (rungs 1 and 4)
+- title: Game Development field ladder, rungs 0 to 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/game-development/
+  used_for: calibration; the top rung here meets every can-do of the field's rung 20
+license: CC-BY-4.0
