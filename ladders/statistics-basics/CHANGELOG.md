@@ -1,0 +1,5 @@
+# Changelog — Data and Statistics Basics
+
+## 1.0.0 — 5 Dec 2026
+
+- First version, four named rungs: Count and Graph, Typical and Spread, Chance and Samples, Investigate a Question. Drafted with AI; status draft until a statistics educator reviews it. Counts toward Data Science rung 20. Shares the Statistics icon.
