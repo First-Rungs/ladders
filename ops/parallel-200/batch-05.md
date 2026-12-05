@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 2. [x] `sketching` Sketching (skill, authored; Arts; counts toward: illustration, drawing-and-painting (this batch); youth sources: merit badge: Art) — [PR #137](https://github.com/First-Rungs/ladders/pull/137), review: PASS WITH FIXES
 3. [x] `watercolor` Watercolor (skill, authored; Arts; counts toward: drawing-and-painting (this batch); youth sources: merit badge: Painting) — [PR #146](https://github.com/First-Rungs/ladders/pull/146), review: PASS WITH FIXES
 4. [x] `digital-illustration` Digital Illustration (skill, authored; Arts; counts toward: illustration, graphic-design; youth sources: merit badge: Art) — [PR #164](https://github.com/First-Rungs/ladders/pull/164) — [PR #164](https://github.com/First-Rungs/ladders/pull/164), review: PASS WITH FIXES
-5. [~] `logo-and-poster-design` Logo and Poster Design (skill, authored; Arts; counts toward: graphic-design; youth sources: merit badge: Graphic Arts) — PR #177
+5. [x] `logo-and-poster-design` Logo and Poster Design (skill, authored; Arts; counts toward: graphic-design; youth sources: merit badge: Graphic Arts) — [PR #177](https://github.com/First-Rungs/ladders/pull/177), review: PASS WITH FIXES
 6. [ ] `calligraphy-and-lettering` Calligraphy and Lettering (skill, authored; Arts; counts toward: graphic-design)
 7. [ ] `handwriting` Handwriting (skill, authored; Language & communication; counts toward: writing)
 8. [ ] `fiber-arts` Fiber Arts (knitting, crochet, weaving, quilting) (field, authored; Arts; parent of: knitting-and-crochet, quilting, basketry; youth sources: 4-H: Needle Arts; merit badge: Textile)
