@@ -1,0 +1,134 @@
+id: goat-raising
+name: Raising Goats
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: goat-raising
+summary: >
+  Raising a few dairy, meat, fiber or miniature goats well and safely, from
+  meeting goats calmly and learning the hygiene that keeps people healthy,
+  through shelter, fencing and daily chores, feeding a ruminant, health
+  checks, parasite scoring and hoof care, to helping with kidding and milking
+  beside an adult and keeping honest records through the goat year.
+why_it_matters: >
+  Goats are among the most common first livestock projects: small enough for
+  a young person to handle, clever enough to test every fence, and dependent
+  on their keeper every day. Raising them teaches routine, close observation,
+  hygiene, record keeping and care for animals that give milk, meat and
+  fiber, and it is a common first step into animal science, livestock farming
+  and veterinary work.
+scope: >
+  A small family or 4-H herd of goats (dairy, meat, fiber and miniature
+  breeds): goat behavior and calm handling, hygiene around goats, shelter,
+  fencing and companions, daily chores, catching, haltering and leading a
+  calm goat, ruminant digestion and feeding (browse, hay, grain, water and
+  loose goat minerals, with the copper difference between goats and sheep),
+  poisonous plants, weighing, body condition scoring and average daily gain,
+  body systems, health checks, the barber pole worm and FAMACHA eyelid
+  scoring, biosecurity, hoof trimming beside an adult, breeding season and
+  kidding beside an adult, colostrum, hand milking and milk hygiene, zoonoses
+  (orf, Q fever and the germs in raw milk), and season records. Showing goats
+  is left to Showing Livestock. Diagnosis, medicine, dewormers, vaccines,
+  disbudding, castration, culling and slaughter belong to the herd's
+  veterinarian or an experienced adult; the learner never gives medicine or
+  decides a treatment. Milk for drinking is pasteurized, as the CDC advises;
+  this ladder gives no advice on drinking raw milk and no rung asks the
+  learner to make cheese or sell milk. Bucks, especially in the breeding
+  season, and does with newborn young stay with adults, as on Livestock and
+  Ranching rung 35. Rung 1 needs no goats of the learner's own: any learner
+  can visit a 4-H club, a farm or a fair. Rungs 2 to 5 need goats the family
+  or a 4-H project keeps, with an adult responsible for them. Field ladders:
+  the top rung fully meets Animal Science rung 20 (comparing digestive
+  systems, nutrient classes on a feed tag, average daily gain, honest
+  records) and Livestock and Ranching rung 25 (ruminant digestion,
+  biosecurity, body condition scoring, leading a calm goat with an adult
+  beside the learner). Animal Science rung 25 (genetics, pedigrees and
+  judging classes) and Livestock and Ranching rung 30 (a full project season
+  shown at a fair, with quality assurance training) are the next steps.
+rungs:
+  - slug: meeting-goats
+    name: Meeting Goats
+  - slug: shelter-fence-and-chores
+    name: Shelter, Fence and Daily Chores
+  - slug: feeding-a-ruminant
+    name: Feeding a Ruminant
+  - slug: health-checks-and-hoof-care
+    name: Health Checks and Hoof Care
+  - slug: kidding-milk-and-the-goat-year
+    name: Kidding, Milk and the Goat Year
+counts_toward:
+  - ladder: animal-science
+    rung: 20
+  - ladder: livestock-and-ranching
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [pet-care]
+  feeds: [animal-science, livestock-and-ranching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H goat project (dairy, meat or pygmy goat; a first project year with records)
+    issuer: University of Minnesota Extension, Minnesota 4-H (one example of state 4-H goat projects)
+    rung: 5
+    url: https://extension.umn.edu/4-h-projects/4-h-dairy-goat-project
+    note: State 4-H goat projects cover management, health, feeding, milking, breeding, pedigrees, quality assurance and showing. A learner who finishes rung 5 here is ready for a first project year; fitting, showing, judging and the quality assurance training required to exhibit go further than this ladder. Projects vary by state and county. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FAMACHA certificate of competence (online or workshop training in scoring eyelid color for barber pole worm anemia)
+    issuer: Northeast Small Ruminant Parasite Control program, University of Rhode Island (with the American Consortium for Small Ruminant Parasite Control; cards through Louisiana State University)
+    rung: 4
+    url: https://web.uri.edu/sheepngoat/famacha/
+    note: The training sets its own minimum age and ends with an assessment and a demonstration video. Rung 4 here teaches what the score means and the check beside a trained adult; the certificate is the natural next step for a learner old enough to take it. Proposal until a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Livestock and Ranching (field ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/livestock-and-ranching/
+    used_for: counts_toward placement (rungs 0 to 25 met; rung 30 showing and quality assurance left to the field ladder and Showing Livestock) and the rung 35 rule that bucks and does with newborn young stay with adults
+  - title: Animal Science (field ladder, draft in review)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/animal-science/
+    used_for: counts_toward placement (rungs 10, 15 and 20 met; rung 25 genetics, pedigrees and judging left to the field ladder)
+  - title: Raising Poultry (skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/raising-poultry/
+    used_for: house style for a livestock skill ladder; hygiene and no-medicine rules kept in step
+  - title: 4-H dairy goat project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-dairy-goat-project
+    used_for: the youth progression behind rungs 2 to 5 (management, health, feeding, milking, breeding, pedigrees, quality assurance, record keeping; showing and judging as next steps); cited, never copied
+  - title: Online FAMACHA Certification (Northeast Small Ruminant Parasite Control)
+    publisher: University of Rhode Island
+    url: https://web.uri.edu/sheepngoat/famacha/
+    used_for: the barber pole worm as the main pasture parasite of goats, eyelid color scored against a five-category card to decide which goats an adult deworms, selective deworming to slow dewormer resistance, and the training route to the certificate (rung 4); cited, never copied
+  - title: Extension Activities (E (Kika) de la Garza American Institute for Goat Research)
+    publisher: Langston University
+    url: https://goats.langston.edu/extension-activities/
+    used_for: goat production handbooks, parasite and FAMACHA workshops and milk testing as next steps for learners and their adults (rungs 3 to 5); cited, never copied
+  - title: How to meet the mineral needs of livestock in mixed pastures
+    publisher: Oregon State University Extension Service
+    url: https://extension.oregonstate.edu/animals-livestock/beef/how-meet-mineral-needs-livestock-mixed-pastures
+    used_for: sheep are vulnerable to copper poisoning, so goat minerals are fed where sheep cannot reach them (rung 3); cited, never copied
+  - title: About Q fever
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/q-fever/about/index.html
+    used_for: Q fever carried by goats, sheep and cattle that look healthy, in birth products, urine, feces and milk, spread mainly by contaminated dust; people who are pregnant or have weak immune systems at higher risk; avoiding birthing and raw milk (rung 5); cited, never copied
+  - title: Raw Milk (Food Safety)
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/food-safety/foods/raw-milk.html
+    used_for: the germs raw milk can carry and pasteurization as the safe choice; the ladder says only that milk for drinking is pasteurized and points to this page (rung 5); cited, never copied
+  - title: Tips for Staying Healthy at Animal Exhibits
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/about/staying-healthy-at-animal-exhibits.html
+    used_for: hand washing after touching animals, no food, drink or pacifiers in animal areas, young children supervised at petting zoos and fairs (rungs 1 and 2); cited, never copied
+  - title: Understanding Flight Zone and Point of Balance for Low Stress Handling of Cattle, Sheep, and Pigs
+    publisher: Temple Grandin
+    url: https://grandin.com/behaviour/principles/flight.zone.html
+    used_for: flight zone and point of balance for moving goats calmly (rung 2); cited, never copied
+  - title: Supervised Agricultural Experience
+    publisher: National FFA Organization
+    url: https://www.ffa.org/sae/
+    used_for: a goat herd as an SAE project, a next step after rung 5; cited, never copied
+license: CC-BY-4.0
