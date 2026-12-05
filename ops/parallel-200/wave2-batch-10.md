@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `english-conversation` English Conversation (skill, authored; Language & communication; counts toward: english-as-an-additional-language (this batch); **likely Safety Gate:** online language-exchange partners) · [#378](https://github.com/First-Rungs/ladders/pull/378), PASS WITH FIXES
 11. [x] `latin-and-classical-greek` Latin and Classical Greek (field, authored; Language & communication; parent of: greek-and-roman-mythology, latin-roots) · [#390](https://github.com/First-Rungs/ladders/pull/390), PASS WITH FIXES
 12. [x] `greek-and-roman-mythology` Greek and Roman Mythology (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch)) · [#397](https://github.com/First-Rungs/ladders/pull/397), PASS WITH FIXES
-13. [ ] `latin-roots` Latin and Greek Word Roots (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch), reading)
+13. [x] `latin-roots` Latin and Greek Word Roots (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch), reading) · [#409](https://github.com/First-Rungs/ladders/pull/409), PASS WITH FIXES
 14. [ ] `fan-fiction` Fan Fiction (skill, authored; Language & communication; counts toward: creative-writing, writing; **likely Safety Gate:** posting online; age-rated sites)
 15. [ ] `book-reviewing` Book Reviewing (skill, authored; Language & communication; counts toward: reading, writing)
 16. [ ] `spelling` Spelling and Spelling Bees (skill, authored; Language & communication; counts toward: reading, writing)
@@ -53,6 +53,7 @@ english-as-an-additional-language: Cambridge English and TOEFL iBT rows in catal
 english-conversation: add to English as an Additional Language related_ladders; ICON-MAP row english-conversation,english-as-an-additional-language.
 latin-and-classical-greek: ICON-MAP row latin-and-classical-greek,latin-and-classical-greek; feeds back-links on Reading and History.
 greek-and-roman-mythology: back-links on Storytelling, Literature and Latin and Classical Greek; ICON-MAP row greek-and-roman-mythology,latin-and-classical-greek; ruling to add to the pending counts_toward question: may a skill count toward a field rung its top rung meets only in part (here it honestly claims only LCG 0)?
+latin-roots: back-links on Reading and Latin and Classical Greek; ICON-MAP row latin-roots,latin-and-classical-greek; batch file asked for counts toward Reading, which it meets only in part (see pending partial-claim ruling).
 
 ## Log
 - digital-content-creation: drafted, Independent Review PASS WITH FIXES (safety at 20, 30, 40 raised to the Broadcasting and Podcasting 35 and Web Development 20 gates; rung 50 safety entries; rung 60 certificate can-do replaced; icon play button centred), merged; one Safety Gate held; new icon.
@@ -67,3 +68,4 @@ English as an Additional Language merged (#373): reference field, Cambridge Engl
 English Conversation merged (#378): skill, 4 rungs, counts toward English as an Additional Language 40 (listening and speaking).
 Latin and Classical Greek merged (#390): authored field, 14 rungs, crosswalk NLE, NGE, AP Latin.
 Greek and Roman Mythology merged (#397): skill, 4 rungs, counts toward Latin and Classical Greek 0.
+Latin and Greek Word Roots merged (#409): skill, 4 rungs, counts toward Latin and Classical Greek 0; feeds Reading.
