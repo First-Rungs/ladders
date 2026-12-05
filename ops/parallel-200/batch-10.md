@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [x] `read-aloud` Reading Aloud (skill, authored; Language & communication; counts toward: reading, public-speaking; youth sources: merit badge: Reading) · [#135](https://github.com/First-Rungs/ladders/pull/135), PASS WITH FIXES
 5. [x] `debate-basics` Debate (skill, authored; Language & communication; counts toward: debate-and-rhetoric, public-speaking) · [#143](https://github.com/First-Rungs/ladders/pull/143), PASS WITH FIXES
 6. [x] `research-and-citation` Research and Citation (skill, authored; Language & communication; counts toward: writing, history, family-history; youth sources: merit badge: Scholarship) · [#147](https://github.com/First-Rungs/ladders/pull/147), PASS WITH FIXES
-7. [ ] `creative-writing` Creative Writing (field, authored; Language & communication; parent of: storytelling, poetry; youth sources: 4-H: Fine Arts)
+7. [x] `creative-writing` Creative Writing (field, authored; Language & communication; parent of: storytelling, poetry; youth sources: 4-H: Fine Arts) · [#168](https://github.com/First-Rungs/ladders/pull/168), PASS WITH FIXES
 8. [ ] `storytelling` Storytelling (skill, authored; Language & communication; counts toward: public-speaking, family-history, creative-writing (this batch); youth sources: merit badge: Communication)
 9. [ ] `poetry` Poetry (skill, authored; Language & communication; counts toward: creative-writing (this batch))
 10. [ ] `journalism` Journalism (field, authored; Language & communication; parent of: interviewing; youth sources: merit badge: Journalism)
@@ -40,6 +40,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `read-aloud`: `feeds` back-links on Reading and Public Speaking; ICON-MAP row `read-aloud,reading`.
 - `debate-basics`: `feeds` back-links on Debate and Rhetoric and Public Speaking; ICON-MAP row `debate-basics,debate-and-rhetoric`.
 - `research-and-citation`: `feeds` back-links on History and Writing; ICON-MAP row `research-and-citation,research-and-citation`; Digital Inquiry Group and ACRL to institutions.csv if absent.
+- `creative-writing`: `feeds` back-links on Writing and Reading; Writing's `feeds` already lists it. AWP and YoungArts to institutions.csv if absent. Rung 30 sits about five points above Writing 30 in the story strand; flagged in the review for expert calibration.
 
 ## Log
 
@@ -50,3 +51,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `read-aloud`: #135, PASS WITH FIXES, 2 searches drafting, 5 pages at review.
 - `debate-basics`: #143, PASS WITH FIXES, 1 search drafting, 2 pages at review.
 - `research-and-citation`: #147, PASS WITH FIXES, 3 searches drafting, 6 pages at review.
+- `creative-writing`: #168, PASS WITH FIXES, 2 searches drafting, 4 pages and 1 search at review.
