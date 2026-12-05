@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `literature` Literature (field, authored; Language & communication; parent of: book-discussion; youth sources: merit badge: Reading) — merged [#281](https://github.com/First-Rungs/ladders/pull/281), review: PASS WITH FIXES (can-dos that tracked Common Core wording rewritten; rung 100 credential moved off a doctoral page; credential notes reconciled with Reading and Writing)
 18. [x] `book-discussion` Book Discussion (skill, authored; Language & communication; counts toward: reading, literature (this batch); youth sources: merit badge: Reading) — merged [#299](https://github.com/First-Rungs/ladders/pull/299), review: PASS WITH FIXES (can-dos tightened so Reading 30 and Literature 5 are met whole; retired YALSA link replaced)
 19. [x] `accounting` Accounting (field, authored; Business & money) — merged [#292](https://github.com/First-Rungs/ladders/pull/292), review: PASS WITH FIXES (dead link replaced; rung 100 example tightened; AICPA Code claims softened as unverified)
-20. [ ] `photo-editing` Photo Editing (skill, authored; Arts; counts toward: photography, graphic-design; youth sources: merit badge: Photography)
+20. [x] `photo-editing` Photo Editing (skill, authored; Arts; counts toward: photography, graphic-design; youth sources: merit badge: Photography) — merged [#314](https://github.com/First-Rungs/ladders/pull/314), review: PASS WITH FIXES (Photography 0 can-dos added so rung 10 is met whole; off-topic 4-H link and book title fixed)
 
 ## Held for Jordan
 
@@ -93,6 +93,9 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - accounting: ICON-MAP row `accounting,accounting` (new icon drawn); institutions to consider: AICPA & CIMA, NASBA, IMA, AIPB, FBLA, PCAOB, COSO.
 - book-discussion: add `book-discussion` to `feeds` on reading and literature; ICON-MAP row `book-discussion,literature`.
 - book-discussion: YALSA's site (https://www.ala.org/yalsa) is being retired as YALSA and ALSC reunite; grep live ladders for that link and move them to https://www.ala.org/alsc.
+- photo-editing: add `photo-editing` to graphic-design `feeds` (photography already lists it); ICON-MAP row `photo-editing,photography`; the catalog row lists graphic-design as a parent, but Photo Editing honestly meets no Graphic Design rung whole, so move it to feeds there.
+- photo-editing: photography rungs/040.md titles a Routledge URL "The Photographer's Eye" but the link opens the Graphic Guide companion; fix title or URL.
+- photo-editing: institutions to consider: Adobe (Certified Professional), Professional Photographers of America, NPPA.
 
 ## Log
 
@@ -117,3 +120,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - literature: PR #281, PASS WITH FIXES, field ladder with finer rungs 5, 15, 25; one ruling (Reading and Literature overlap); about 12 drafting and 10 review web fetches.
 - accounting: PR #292, PASS WITH FIXES, licensed field (CPA about 80); held entry on money and records while a minor; about 12 drafting and 15 review web fetches.
 - book-discussion: PR #299, PASS WITH FIXES, counts toward reading 30 and literature 5; about 9 drafting and 6 review web fetches.
+- photo-editing: PR #314, PASS WITH FIXES, counts toward photography 10 (graphic-design not met whole; kept in feeds); about 6 drafting and 6 review web fetches. Batch 06 wave one complete: 20 of 20 merged.
