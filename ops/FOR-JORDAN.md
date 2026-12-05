@@ -21,11 +21,19 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
   C. Treat the credentialed veterinary technician as the field's licensed practice: 100 = a technician with a bachelor's and specialist-level depth (Veterinary Technician Specialist preparation), with the DVM past 100. Keeps a license inside 70 to 80, but makes the ladder a veterinary nursing ladder and leaves out the veterinarian the field is named for.
   Recommendation: A, ruled together with the matching Medicine ruling ("Where 100 sits for Medicine", queue item 57). It is the furthest point a highly capable learner reaches on the usual route, the DVM is a professional doctorate deeper than the master's that anchors Nursing 100, the CBVE framework, COE Standard 11, WOAH and RCVS day-one competences define this exact point concretely, and the license follows at graduation rather than years later. Nursing 70 (RN with a bachelor's), Medicine 70 (medical school entry) and Veterinary Medicine 70 (technician credential or DVM entry) then sit at the same point in a learner's schooling, and Veterinary Medicine and Medicine both put the graduating doctor at 100. Draft for queue item 58; see docs/dossiers/veterinary-medicine.md.
 
+- **The First Rungs app: may a parent mentor their own child above rung 30?** (raised 5 Dec 2026 by the app spec, docs/FAMILY-APP.md section 3). A parent can turn on the mentor side in the same app. Options:
+  A. No: the app refuses to answer, on its mentor side, a request its own parent side issued, so every check above 30 comes from an adult outside the family (used in the draft).
+  B. Yes, labelled: allowed, and the check is shown as "Mentor-checked by a family member".
+  C. Yes, unlabelled: a parent with mastery in the field counts like any mentor.
+  Recommendation: A. "Beyond 30 they need to find a mentor" reads as someone outside the family, and it keeps the upper rungs worth something to a coach or program that sees the Climb Card.
+- **The First Rungs app: its name** (raised 5 Dec 2026). Options: A. "First Rungs", at firstrungs.org/app/ (used in the draft); B. a separate app name. Recommendation: A, one name for the standard and its free app.
+
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 
 ## Money and accounts
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
+- **The First Rungs app, later (nothing to do yet):** publishing the web app at firstrungs.org/app/ needs your go-ahead and a legal review first (COPPA and similar laws, the privacy notice). Store builds need an Apple Developer Program account and a Google Play Console account in First Rungs' name; steps will come when the web app is ready. See docs/FAMILY-APP.md section 11.
 - **Create the mailbox conduct@firstrungs.org** (Code of Conduct reporting address) before announcing the repo.
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).
 
