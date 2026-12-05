@@ -20,13 +20,19 @@ can_dos:
   facet: heart
   text: Can present a place's history honestly, including hard chapters, in a way the community can discuss.
   mentor_check: Ask how they handled a hard chapter and how people responded.
+- id: local-history-4-heart-2
+  facet: heart
+  text: Can state the strongest version of a view of the town's past they disagree with, fairly enough that someone who holds it would accept the summary.
+  mentor_check: Ask them to explain the other view until a person who holds it would call it fair.
 prerequisites:
 - ladder: local-history
   rung: a-local-history-project
 next:
 - ladder: history
   rung: 50
-safety: []
+safety:
+- can_do: local-history-4-hands-2
+  why: While a minor, a parent or guardian knows the partner organisation, and meetings and site visits happen in public or staffed settings.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -65,4 +71,8 @@ A public contribution with sources and a partner organisation's note (mentor-att
 
 ## Not yet
 
-Shares local history only with friends; leaves out unwelcome chapters; posts claims without sources.
+Shares local history only with friends; leaves out unwelcome chapters; dismisses views without stating them fairly; posts claims without sources.
+
+## Safety
+
+While the learner is a minor, a parent or guardian knows which organisation they work with, and meetings and site visits happen in public or staffed settings.

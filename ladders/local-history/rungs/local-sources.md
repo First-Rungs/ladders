@@ -16,6 +16,10 @@ can_dos:
   facet: hands
   text: Can build a timeline of that place, checking each date in more than one source where possible.
   mentor_check: Check two dates on the timeline.
+- id: local-history-2-hands-3
+  facet: hands
+  text: Can check where an online or AI-written claim about the town's past comes from, and confirm or correct it from a primary source.
+  mentor_check: Show them an online claim about the town and watch how they trace it.
 - id: local-history-2-heart-1
   facet: heart
   text: Can ask permission before photographing private property or entering a building, and stay on public land otherwise.
@@ -55,7 +59,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner traces the history of a local building, street or business through several kinds of sources and builds a checked timeline.
+The learner traces the history of a local building, street or business through several kinds of sources, builds a checked timeline, and traces online claims about the town back to a primary source.
 
 ## What it looks like
 

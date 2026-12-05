@@ -14,12 +14,12 @@ can_dos:
   mentor_check: Look at the pair and the list.
 - id: local-history-1-hands-2
   facet: hands
-  text: Can ask an older neighbour or relative what the area was like when they were young, and note one change they describe.
+  text: Can ask an older relative, or a neighbour the family knows, what the area was like when they were young, and note one change they describe.
   mentor_check: Read the note and ask whom they asked.
 - id: local-history-1-heart-1
   facet: heart
-  text: Can say "the sign doesn't tell us" and ask what else they would like to know.
-  mentor_check: Ask what the marker left out.
+  text: Can point out something a marker or monument leaves out and ask a question about it that the sign does not answer.
+  mentor_check: Ask what the marker left out and what they would ask next.
 prerequisites: []
 next:
 - ladder: local-history
