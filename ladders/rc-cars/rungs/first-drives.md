@@ -30,7 +30,7 @@ next:
   rung: after-the-run
 safety:
 - can_do: rc-cars-1-heart-1
-  why: 'RC cars are fast, low and hard for drivers to see. They run only in a closed area an adult has chosen (a driveway with no traffic, an empty court or a track), never on streets or among traffic, and never toward people or animals. An adult is nearby for every session at this rung.'
+  why: 'RC cars are fast, low and hard for drivers to see. They run only in a closed area an adult has chosen (a driveway with no traffic, an empty court or a track), never on streets or among traffic, and never toward people or animals. An adult is nearby for every session, at this rung and on every rung after it.'
 - can_do: rc-cars-1-head-2
   why: 'A car switched on before its transmitter can run off at full speed. An adult shows the order and watches until the learner does it every time.'
 credentials: []
@@ -75,7 +75,7 @@ Steers the wrong way when the car drives toward them; drives at full throttle al
 
 ## Safety
 
-- `rc-cars-1-heart-1`: RC cars run only in a closed area an adult has chosen, never on streets or among traffic, and never toward people or animals. An adult is nearby for every session at this rung.
+- `rc-cars-1-heart-1`: RC cars run only in a closed area an adult has chosen, never on streets or among traffic, and never toward people or animals. An adult is nearby for every session, at this rung and on every rung after it.
 - `rc-cars-1-head-2`: Transmitter on first and off last, so the car never runs without a signal. An adult watches until the learner does it every time.
 - At this rung an adult plugs in, unplugs and charges the battery.
 

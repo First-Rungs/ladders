@@ -17,7 +17,10 @@ scope: >
   in depth belong to Electronics and Electric Motors; racing beyond a club
   race belongs to a future field. First-person-view driving with video goggles
   is left out. Counts toward Mechanical Engineering rung 25 (Tunes and
-  repairs a working machine). No brand is the subject of this ladder.
+  repairs a working machine): the top rung meets every rung 25 can-do, and
+  because field rungs are cumulative it lists Mechanical Engineering rung 20
+  as a prerequisite; rungs 1 to 3 are open without it. No brand is the
+  subject of this ladder.
 rungs:
 - slug: first-drives
   name: First Drives

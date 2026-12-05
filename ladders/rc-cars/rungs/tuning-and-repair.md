@@ -27,6 +27,8 @@ can_dos:
 prerequisites:
 - ladder: rc-cars
   rung: driving-a-course
+- ladder: mechanical-engineering
+  rung: 20
 next:
 - ladder: mechanical-engineering
   rung: 30
@@ -34,7 +36,7 @@ safety:
 - can_do: rc-cars-4-hands-1
   why: 'The battery is unplugged before any work on the car. Wheels and gears of a powered car can spin up suddenly and pinch fingers; a test of the drivetrain on the bench is done with the wheels off the ground and an adult present.'
 - can_do: rc-cars-4-hands-2
-  why: 'Motors and speed controllers get hot enough to burn after a hard run; let them cool before touching. Gearing that is too tall can overheat the motor, the speed controller and the battery; an adult still charges and stores lithium packs until the learner passes Mechanical Engineering rung 35.'
+  why: 'Test runs stay in a closed area away from streets, traffic and people, with an adult nearby. Motors and speed controllers get hot enough to burn after a hard run; let them cool before touching. Gearing that is too tall can overheat the motor, the speed controller and the battery; an adult still charges and stores lithium packs until the learner passes Mechanical Engineering rung 35.'
 credentials: []
 ways_to_learn:
 - kind: website
@@ -57,7 +59,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner works out gear ratios, reads the car's parts diagram, repairs a broken drivetrain and tunes the car one change at a time, keeping a log. Finishing this rung counts toward Mechanical Engineering rung 25 (Tunes and repairs a working machine).
+The learner works out gear ratios, reads the car's parts diagram, repairs a broken drivetrain and tunes the car one change at a time, keeping a log. Finishing this rung, on top of Mechanical Engineering rung 20, counts toward Mechanical Engineering rung 25 (Tunes and repairs a working machine). Field rungs build on each other, so rungs 0 to 20 of the field (taking apart, fair tests, simple machines, mechanisms, and measuring force and energy with hand tools) come first; the other Mechanical Engineering skill ladders are the usual way there.
 
 ## What it looks like
 
@@ -82,7 +84,7 @@ Changes the gearing and the tires at once; loses screws in the carpet; gears the
 ## Safety
 
 - `rc-cars-4-hands-1`: Battery unplugged before any work; bench tests with the wheels off the ground and an adult present.
-- `rc-cars-4-hands-2`: Let motors and speed controllers cool before touching. An adult still charges and stores lithium packs until Mechanical Engineering rung 35.
+- `rc-cars-4-hands-2`: Test runs stay in a closed area away from streets, traffic and people, with an adult nearby. Let motors and speed controllers cool before touching. An adult still charges and stores lithium packs until Mechanical Engineering rung 35.
 - Soldering motor or battery wires is not part of this ladder; it waits for the soldering gate at Mechanical Engineering and Robotics rung 35.
 
 ## Credentials

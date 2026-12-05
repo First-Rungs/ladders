@@ -83,7 +83,7 @@ Fast laps mixed with crashes; drives during a stop call; walks on the track whil
 
 - `rc-cars-3-heart-1`: Marshal only when the track or the adult in charge allows it, with closed shoes, eyes on the oncoming cars and feet on the course only where the rules say.
 - `rc-cars-3-hands-2`: An adult checks the failsafe with the learner before the car runs at a track or in a shared area.
-- Courses stay in closed areas away from streets and spectators. An adult still charges lithium packs (see Battery and After-Run Care).
+- Courses stay in closed areas away from streets, with spectators kept behind the track's barrier or well back, and an adult nearby. An adult still charges lithium packs (see Battery and After-Run Care).
 
 ## Credentials
 

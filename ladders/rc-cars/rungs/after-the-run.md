@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Show a photo of a swollen pack and ask what is wrong and what happens to it next.
 - id: rc-cars-2-head-2
   facet: head
-  text: Can explain why the car slows when its pack runs low and why the run stops when the speed controller's low-voltage cutoff acts, instead of driving on.
+  text: Can explain why the car slows when its pack runs low, and why the run ends when the speed controller's low-voltage cutoff acts instead of the learner driving on.
   mentor_check: Ask what the car does when the pack is nearly empty and what they do then.
 - id: rc-cars-2-hands-1
   facet: hands
@@ -34,7 +34,7 @@ safety:
 - can_do: rc-cars-2-hands-1
   why: 'Safety Gate. LiPo and other lithium packs can catch fire and burn very hot if charged wrongly, run too low, damaged or shorted. At this ladder an adult charges and stores packs with the matching charger, in a fire-safe bag or box on a non-flammable surface, never unattended. The learner charges alone only after a mentor signs off on Mechanical Engineering rung 35 (the Robotics rung 35 pattern).'
 - can_do: rc-cars-2-heart-1
-  why: 'A pack from a hard crash or a swollen pack is moved somewhere safe, away from anything that burns, and watched by an adult. It is never charged again and is taken to a battery recycling drop-off.'
+  why: 'A pack from a hard crash is moved somewhere safe, away from anything that burns, and watched by an adult before anyone handles or charges it again. A swollen, punctured or leaking pack is never charged again and is taken to a battery recycling drop-off.'
 - can_do: rc-cars-2-hands-2
   why: 'The battery is unplugged before anyone works on the car, so the wheels cannot spin up on fingers.'
 credentials: []
@@ -84,7 +84,7 @@ Keeps driving after the car slows; works on the car with the battery plugged in;
 ## Safety
 
 - `rc-cars-2-hands-1`: Safety Gate. Lithium packs can catch fire if charged wrongly, run too low, damaged or shorted. An adult charges and stores them with the matching charger, in a fire-safe bag or box on a non-flammable surface, never unattended, until a mentor signs off on Mechanical Engineering rung 35.
-- `rc-cars-2-heart-1`: A crashed or swollen pack is moved somewhere safe and watched by an adult, never charged again, and recycled at a battery drop-off.
+- `rc-cars-2-heart-1`: A pack from a hard crash is moved somewhere safe and watched by an adult before anyone handles or charges it again. A swollen, punctured or leaking pack is never charged again and is recycled at a battery drop-off.
 - `rc-cars-2-hands-2`: The battery is unplugged before anyone works on the car.
 
 ## Credentials
