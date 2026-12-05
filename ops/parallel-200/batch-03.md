@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 7. [x] `astronomy` Astronomy (field, authored; Sciences & math; parent of: telescope-observing; youth sources: merit badge: Astronomy; merit badge: Space Exploration) — [#215](https://github.com/First-Rungs/ladders/pull/215), review PASS WITH FIXES
 8. [x] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter) — [#225](https://github.com/First-Rungs/ladders/pull/225), review PASS WITH FIXES
 9. [x] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries) — [#245](https://github.com/First-Rungs/ladders/pull/245), review PASS WITH FIXES
-10. [~] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology) — PR pending
+10. [x] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology) — [#253](https://github.com/First-Rungs/ladders/pull/253), review PASS WITH FIXES
 11. [ ] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather)
 12. [ ] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather)
 13. [ ] `environmental-science` Environmental Science (field, authored; Sciences & math; youth sources: merit badge: Environmental Science; merit badge: Sustainability)
@@ -65,6 +65,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `earth-science-and-geology`: uses its existing icon (row already in ICON-MAP); add it to `related_ladders.feeds` on physics and chemistry; institutions.csv candidates: ASBOG, USA Earth Science Olympiad. The USGS National Geologic Map Database link (rungs 30, 80, 100) showed only a shutdown notice during review; recheck in the next link check.
 
+- `rock-and-mineral-identification`: ICON-MAP row `rock-and-mineral-identification,rock-and-mineral-identification`; add it to `related_ladders.feeds` on earth-science-and-geology. Patch for earth-science-and-geology rung 20: its 4-H STEM ways-to-learn title claims geology projects the page does not list; retitle or swap for the WSU 4-H Geology page.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -86,3 +88,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `telescope-observing`: [#225](https://github.com/First-Rungs/ladders/pull/225), PASS WITH FIXES; counts toward astronomy 20; no new Safety Gate (filtered solar viewing waits for astronomy 35); 11 web fetches
 
 - `earth-science-and-geology`: [#245](https://github.com/First-Rungs/ladders/pull/245), PASS WITH FIXES; rung 35 Safety Gate held; 20 web calls (12 draft, 8 review)
+
+- `rock-and-mineral-identification`: [#253](https://github.com/First-Rungs/ladders/pull/253), PASS WITH FIXES; counts toward earth-science-and-geology 20; no new Safety Gate; 12 web calls
