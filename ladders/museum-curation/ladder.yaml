@@ -1,0 +1,95 @@
+id: museum-curation
+name: Museum Curation and Conservation
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: museum-curation
+summary: >
+  Collecting, caring for, researching and showing objects so that people can
+  learn from them: from looking closely and starting a labelled collection, to
+  cataloguing, caring for and exhibiting it, to volunteering with museum
+  collections, cataloguing and interpreting them, installing exhibitions, and
+  working and leading as a curator or conservator.
+why_it_matters: >
+  Objects carry evidence and meaning that words alone cannot. Museums and
+  collectors decide what survives, how it is cared for and whose story it
+  tells. People who can look closely, research honestly, care for fragile
+  things and explain them to the public keep that evidence for everyone.
+scope: >
+  Collecting and collections care (coins, stamps and other hobby collections
+  through museum collections), cataloguing and databases, handling, storage and
+  preventive conservation, the agents of deterioration, condition reports,
+  exhibitions and interpretation, provenance, accession and deaccession, the
+  law and ethics on looted, stolen and sacred objects, collections policy,
+  loans, conservation treatment at professional levels, and museum leadership.
+  Archives and records belong to Archives and Records; family papers and photos
+  to Photo and Document Preservation; excavation to Archaeology; historical
+  argument to History. A Collecting skill ladder is planned to count toward
+  rungs here.
+  Beyond 100 (a note, not a rung): heading a curatorial or conservation
+  department, directing a museum, landmark exhibitions or treatments, and the
+  field's honours, such as Fellow of the American Institute for Conservation
+  (at least twelve years in the field).
+rungs: [0, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [collecting, archives-and-records, history, archaeology]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Collections merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/collections/
+    note: About this rung (building, organising, caring for and showing a collection). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Coin Collecting merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/coin-collecting/
+    note: About this rung (identification, grading, care and a small collection). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Stamp Collecting merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/stamp-collecting/
+    note: About this rung (identification, catalogues, mounting and a small display). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Professional Member
+    issuer: American Institute for Conservation
+    rung: 90
+    url: https://www.culturalheritage.org/about-professional-membership
+    note: About this rung for conservators. AIC asks for completed training, at least two years of independent professional practice after it, and a peer-reviewed application. Fellow status (at least twelve years in the field) is beyond 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Code of Ethics for Museums
+    publisher: American Alliance of Museums
+    url: https://www.aam-us.org/programs/ethics-standards-and-professional-practices/code-of-ethics/
+    used_for: the ethics strand from rung 50 to 100 (cited, never copied)
+  - title: Code of Ethics for Collections Professionals
+    publisher: American Alliance of Museums
+    url: https://www.aam-us.org/wp-content/uploads/2021/03/Code_Ethics_Collections_Professionals_2021_02_24.pdf
+    used_for: handling, registration, loans and conflicts of interest at rungs 40 to 70
+  - title: Agents of deterioration
+    publisher: Canadian Conservation Institute
+    url: https://www.canada.ca/en/conservation-institute/services/agents-deterioration.html
+    used_for: preventive conservation at rungs 40 to 60
+  - title: Professional membership and Fellows
+    publisher: American Institute for Conservation
+    url: https://www.culturalheritage.org/about-professional-membership
+    used_for: placing Professional Member at 90 and Fellow beyond 100
+  - title: Native American Graves Protection and Repatriation Act
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/nagpra/index.htm
+    used_for: law on Native American human remains and sacred objects at rungs 50 to 100
+  - title: Collections, Coin Collecting and Stamp Collecting merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/collections/
+    used_for: placing the three badges at rung 30 and shaping rungs 10 to 30
+  - title: Scouting and young collectors
+    publisher: American Numismatic Association
+    url: https://money.org/scouts
+    used_for: coin collecting resources at rungs 25 and 30
+license: CC-BY-4.0
