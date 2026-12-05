@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `photo-composition` Photo Composition (skill, authored; Arts; counts toward: photography, filmmaking; youth sources: merit badge: Photography) — [PR #342](https://github.com/First-Rungs/ladders/pull/342), review: PASS WITH FIXES
 18. [x] `collecting` Collecting (coins, stamps, collections) (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Coin Collecting; merit badge: Stamp Collecting; merit badge: Collections; **wording:** display name has parentheses; use "Collecting") — [PR #353](https://github.com/First-Rungs/ladders/pull/353), review: PASS WITH FIXES
 19. [x] `sales` Sales (field, authored; Business & money; parent of: negotiation; youth sources: merit badge: Salesmanship) — [PR #375](https://github.com/First-Rungs/ladders/pull/375), review: PASS WITH FIXES — [PR #375](https://github.com/First-Rungs/ladders/pull/375), review: PASS WITH FIXES
-20. [~] `negotiation` Negotiation (skill, authored; Business & money; counts toward: sales (this batch)) — [PR #391](https://github.com/First-Rungs/ladders/pull/391), review: PASS WITH FIXES
+20. [x] `negotiation` Negotiation (skill, authored; Business & money; counts toward: sales (this batch)) — [PR #391](https://github.com/First-Rungs/ladders/pull/391), review: PASS WITH FIXES — [PR #391](https://github.com/First-Rungs/ladders/pull/391), review: PASS WITH FIXES
 
 ## Held for Jordan
 
