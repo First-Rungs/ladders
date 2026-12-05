@@ -46,7 +46,7 @@ credential_crosswalk:
   issuer: College Board
   rung: 40
   url: https://apcentral.collegeboard.org/courses/ap-computer-science-a
-  note: About this rung for objects, arrays, searching and sorting; the efficiency and recursion can-dos need their own evidence. Proposal until a maintainer confirms.
+  note: About this rung for objects, arrays, searching and sorting; the efficiency and recursion can-dos need their own evidence. Sits at 50 on Software Development, which also asks for team and open source work; this ladder counts the computing knowledge alone, so it places the exam ten rungs lower. Proposal until a maintainer confirms. Readiness, not requirement.
 - credential: USA Computing Olympiad, promotion to the Silver or Gold division
   issuer: USA Computing Olympiad (USACO)
   rung: 50
@@ -56,7 +56,7 @@ credential_crosswalk:
   issuer: Accredited universities (curricula guided by ACM/IEEE-CS/AAAI CS2023)
   rung: 70
   url: https://csed.acm.org/wp-content/uploads/2025/11/CS2023-Report.htm
-  note: About this rung for knowledge depth. Proposal until a maintainer confirms.
+  note: About this rung for knowledge depth, the same rung as on Software Development. Proposal until a maintainer confirms. Readiness, not requirement.
 - credential: Master's degree in computer science (example, Stanford University MS in Computer Science)
   issuer: Accredited universities (example, Stanford University)
   rung: 100
@@ -94,7 +94,7 @@ sources:
 - title: Master of Science in Computer Science
   publisher: Stanford University
   url: https://bulletin.stanford.edu/programs/graduate/computer-science/master-of-science
-  used_for: defining rung 100 (foundations, breadth, depth in a specialization and significant implementation)
+  used_for: defining rung 100 (foundations, breadth across areas, a significant software implementation and optional depth specializations)
 - title: Computer and Information Research Scientists (15-1221.00)
   publisher: O*NET OnLine, U.S. Department of Labor
   url: https://www.onetonline.org/link/summary/15-1221.00
