@@ -1,0 +1,45 @@
+{
+  "protocol": "first-rungs-parent-check/0.1",
+  "type": "parent-check",
+  "check_id": "7d3e9b1a-4c2f-4e8d-9a6b-1c0d2e3f4a5b",
+  "learner_id": "0f6c2d4e-9a1b-4c3d-8e7f-6a5b4c3d2e1f",
+  "nickname": "Wren",
+  "issuer_app": {
+    "id": "org.firstrungs.app",
+    "name": "First Rungs",
+    "public_key": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "V18_viUk4RMaZaIq_ABWYqnR915h4HC5SHcZoddOcKc"
+    }
+  },
+  "ladder": {
+    "id": "public-speaking",
+    "version": "1.0.1",
+    "content_hash": "sha256:973a0bd8fb396d78f80a0b38c2facc1de8ab1810522c08ee55d8761189d0ef4c"
+  },
+  "results": [
+    {
+      "can_do_id": "public-speaking-10-hands-1",
+      "result": "yes",
+      "checked_at": "2026-11-21T19:10:00Z"
+    },
+    {
+      "can_do_id": "public-speaking-20-hands-1",
+      "result": "yes",
+      "checked_at": "2026-11-28T19:05:00Z"
+    },
+    {
+      "can_do_id": "public-speaking-20-heart-1",
+      "result": "not-yet",
+      "checked_at": "2026-11-28T19:06:00Z"
+    }
+  ],
+  "evidence_level": "parent-attested",
+  "created_at": "2026-11-28T19:06:00Z",
+  "proof": {
+    "alg": "Ed25519",
+    "created": "2026-11-28T19:06:00Z",
+    "signature": "nAw8nNOJzni4UUXXhE-9olj9kvAc5yj9aYTms9Uc35gBL4wkRgIq-8hS1mXRU4bNGopGO8RAAASq1moYzMBgDQ"
+  }
+}
