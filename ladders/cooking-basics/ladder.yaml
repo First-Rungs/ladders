@@ -66,7 +66,7 @@ credential_crosswalk:
     issuer: Wisconsin 4-H (UW–Madison Extension)
     rung: 5
     url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
-    note: About this rung (foodborne illness, safe thawing, rice and pasta dishes); its knife work belongs to Knife Skills. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (foodborne illness, rice and pasta dishes); its knife work belongs to Knife Skills, and its safe thawing and Nutrition Facts work are not on this ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
 sources:
   - title: Culinary Arts (field ladder), rungs 0 to 30
     publisher: First Rungs
@@ -105,8 +105,8 @@ sources:
     url: https://www.nfpa.org/education-and-research/home-fire-safety/cooking
     used_for: unattended cooking as the leading cause of kitchen fires, and stovetop fire safety (rung 3)
   - title: The Complete Cookbook for Young Chefs
-    publisher: America's Test Kitchen Kids (Sourcebooks)
-    url: https://www.penguinrandomhouse.com/books/576387/the-complete-cookbook-for-young-chefs-by-americas-test-kitchen-kids/
+    publisher: America's Test Kitchen Kids (Sourcebooks; publisher's product page)
+    url: https://shop.americastestkitchen.com/shop-all-products/cookbooks/kids-books/young-chefs-cookbook.html
     used_for: the range of first recipes young cooks take on, from no-cook to stovetop and oven (rungs 1 to 4); no wording reused
   - title: "merit badge: Cooking"
     publisher: Scouting America

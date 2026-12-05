@@ -31,7 +31,7 @@ credentials: []
 ways_to_learn:
   - kind: book
     title: "The Complete Cookbook for Young Chefs (America's Test Kitchen Kids)"
-    url: https://www.penguinrandomhouse.com/books/576387/the-complete-cookbook-for-young-chefs-by-americas-test-kitchen-kids/
+    url: https://shop.americastestkitchen.com/shop-all-products/cookbooks/kids-books/young-chefs-cookbook.html
     sponsor: false
   - kind: website
     title: "America's Test Kitchen Kids: recipes and kitchen basics"

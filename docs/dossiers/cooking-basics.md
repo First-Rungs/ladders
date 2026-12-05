@@ -19,6 +19,7 @@
 - Wisconsin 4-H, Cooking project curriculum: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/ (Cooking 101 and 201 topics)
 - NFPA, Cooking safety: https://www.nfpa.org/education-and-research/home-fire-safety/cooking (unattended cooking as leading cause; the page's fuller tips did not load)
 - USDA FSIS, Kitchen Thermometers: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/kitchen-thermometers (placement in the thickest part away from bone; ice-water check), found by search
-- Search for America's Test Kitchen Kids book pages; the Penguin Random House page for The Complete Cookbook for Young Chefs is reused from the live Smoothie Making ladder.
+- The Complete Cookbook for Young Chefs: the Penguin Random House link first reused from Smoothie Making opened a different book, so Independent Review replaced it with the publisher's product page: https://shop.americastestkitchen.com/shop-all-products/cookbooks/kids-books/young-chefs-cookbook.html
+- Indiana Department of Homeland Security, Cooking Safety tip sheet (credits NFPA), opened by Independent Review for the pan-fire steps the NFPA page did not show: https://www.in.gov/dhs/get-prepared/files/cooking-safety.pdf (slide a lid over the pan, turn off the stovetop, leave the lid on and do not carry the pan, never water)
 
 Reused from live, reviewed food ladders and not reopened: FoodSafety.gov 4 Steps and Leftovers, CDC Clean Hands, America's Test Kitchen Kids recipes and YouTube channel, Jacques Pépin Foundation channel, American Red Cross First Aid online, National 4-H programs page, Scouting America Cooking badge page (cited as "merit badge: Cooking", youth source only).

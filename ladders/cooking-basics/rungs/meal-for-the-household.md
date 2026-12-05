@@ -18,8 +18,8 @@ can_dos:
     mentor_check: "Watch them make a meal that includes raw meat or poultry."
   - id: cooking-basics-5-hands-3
     facet: hands
-    text: "Can finish the job by washing up, wiping the stove and counters, and putting leftovers in shallow, covered containers in the refrigerator within two hours, reheating them later until steaming hot."
-    mentor_check: "Look at the kitchen and the refrigerator an hour after the meal."
+    text: "Can finish the job by washing up, wiping the stove and counters, and putting leftovers in shallow, covered containers in the refrigerator within two hours, or one hour on a hot day, then reheating them later to the leftovers temperature on the food-safety chart."
+    mentor_check: "Look at the kitchen and the refrigerator an hour after the meal, and watch them reheat a leftover and check it with the thermometer."
   - id: cooking-basics-5-heart-1
     facet: heart
     text: "Can taste food while it cooks and adjust the salt or seasoning before serving, with a clean spoon for each taste."
@@ -64,7 +64,7 @@ ways_to_learn:
     sponsor: false
   - kind: book
     title: "The Complete Cookbook for Young Chefs (America's Test Kitchen Kids)"
-    url: https://www.penguinrandomhouse.com/books/576387/the-complete-cookbook-for-young-chefs-by-americas-test-kitchen-kids/
+    url: https://shop.americastestkitchen.com/shop-all-products/cookbooks/kids-books/young-chefs-cookbook.html
     sponsor: false
 ---
 

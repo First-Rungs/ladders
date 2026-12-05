@@ -6,8 +6,8 @@ title: Stovetop Basics
 can_dos:
   - id: cooking-basics-3-head-1
     facet: head
-    text: "Can explain why cooking is never left alone on a hot burner, and what to do if a pan catches fire: slide a lid over it, turn off the heat, and never pour water on it."
-    mentor_check: "Ask what they would do if oil in a pan caught fire, and why they stay at the stove."
+    text: "Can explain why cooking is never left alone on a hot burner, and what to do if a pan catches fire: slide a lid over it, turn off the heat, leave it covered and in place, and never pour water on it."
+    mentor_check: "Ask what they would do if oil in a pan caught fire, whether they would carry the pan outside, and why they stay at the stove."
   - id: cooking-basics-3-head-2
     facet: head
     text: "Can say what to do for a small burn, holding it under cool running water and telling an adult, and name the signs that a burn or cut needs a doctor."
