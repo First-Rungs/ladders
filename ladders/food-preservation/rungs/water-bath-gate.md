@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch them fill and close a full canner load and measure the headspace of two jars.
 - id: food-preservation-3-hands-2
   facet: hands
-  text: Can load jars on the rack of a boiling-water canner, keep them covered by water, start timing only at a full rolling boil, and lift them out upright with a jar lifter onto a towel.
+  text: Can load jars on the rack of a boiling-water canner, keep them covered by water, start timing only at a full rolling boil and restart the full time if the boil stops, and lift them out upright with a jar lifter onto a towel.
   mentor_check: Watch a full batch from loading to lifting out, with an adult in the kitchen.
 - id: food-preservation-3-hands-3
   facet: hands
@@ -63,7 +63,7 @@ ways_to_learn:
 
 ## Summary
 
-This rung is the Safety Gate for the boiling-water canner and hot jars. The learner knows which foods are acid enough for this method, adjusts processing time for elevation, fills and processes jars by a tested recipe, and knows first aid for a small burn. A mentor signs off the gate before the learner runs a boiling-water canner without an adult beside them.
+This rung is the Safety Gate for the boiling-water canner and hot jars. The learner knows which foods are acid enough for this method, adjusts processing time for elevation, fills and processes jars by a tested recipe, and knows first aid for a small burn. A mentor signs off the gate before the learner runs a boiling-water canner without an adult in the kitchen.
 
 ## What it looks like
 
@@ -75,8 +75,8 @@ A batch of jam or pickles processed by a named tested recipe, watched on several
 
 ## Not yet
 
-Starts the timer as soon as the jars go in; guesses at headspace; tilts jars to pour off water; plans to can green beans the same way; reaches into the canner without a jar lifter; hides a scald.
+Starts the timer as soon as the jars go in; keeps timing after the boil stops instead of restarting the full time; guesses at headspace; tilts jars to pour off water; plans to can green beans the same way; reaches into the canner without a jar lifter; hides a scald.
 
 ## Safety
 
-This rung is a Safety Gate. It follows the Culinary Arts rung 15 pattern for heat: a qualified adult is in the kitchen until a mentor has watched the learner fill, process and lift jars safely on several occasions, and the learner knows first aid for a small burn and asks for help when unsure. The adult moves a full canner on and off the stove. Only tested recipes are used. Oven canning, open-kettle canning and processing in a microwave or dishwasher are unsafe and are never used. The learner keeps meeting this gate on every rung above.
+This rung is a Safety Gate. It follows the Culinary Arts rung 15 pattern for heat: a qualified adult (a parent or other adult who has canned by tested recipes before) is in the kitchen until a mentor has watched the learner fill, process and lift jars safely on several occasions, and the learner knows first aid for a small burn and asks for help when unsure. The adult moves a full canner on and off the stove. Only tested recipes are used. Oven canning, open-kettle canning and processing in a microwave or dishwasher are unsafe and are never used. The learner keeps meeting this gate on every rung above.

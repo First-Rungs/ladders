@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Show them the household's canner and ask each question in turn.
 - id: food-preservation-5-hands-1
   facet: hands
-  text: Can pressure can a low-acid vegetable such as green beans from a tested USDA or National Center for Home Food Preservation recipe with a qualified adult, venting the canner for the full time, holding the pressure for the whole processing time, and letting it fall to zero on its own before opening.
+  text: Can pressure can a low-acid vegetable such as green beans from a tested USDA or National Center for Home Food Preservation recipe with a qualified adult, venting the canner for the full time, holding the pressure for the whole processing time (restarting the full time if it drops below the set pressure), and letting it fall to zero on its own and waiting the time the guide gives before opening.
   mentor_check: Watch a full batch from venting to opening the lid away from the face, with the qualified adult beside them.
 - id: food-preservation-5-hands-2
   facet: hands
@@ -36,7 +36,7 @@ safety:
 - can_do: food-preservation-5-hands-1
   why: A pressure canner holds steam far hotter than boiling water, and under-processed low-acid food can carry botulism toxin, which can kill. A qualified adult who has pressure canned before stands beside the learner for every batch at this rung; the learner never opens a canner that still holds pressure, and the adult signs off only after watching several full batches.
 - can_do: food-preservation-5-head-2
-  why: An untested or faulty dial gauge can read wrong and leave food under-processed. A dial gauge is tested each year, often free or at low cost through a local extension office, before the canner is used.
+  why: An untested or faulty dial gauge can read wrong and leave food under-processed. A dial gauge is tested at least once a year before use, often free or at low cost through a local extension office, and again if it has been dropped or looks damaged; a gauge that reads more than 2 pounds off is replaced.
 credentials: []
 ways_to_learn:
 - kind: book
@@ -63,7 +63,7 @@ This rung is the Safety Gate for pressure canning low-acid foods, the one home m
 
 ## What it looks like
 
-The learner has the household's dial gauge tested at the extension office before the season. With a qualified adult beside them, they pack green beans by a tested recipe, lock the lid, vent steam for the full time, set the pressure for their elevation, watch the gauge through the whole processing time and adjust the heat. When the time is up they turn off the heat, wait for the gauge to fall to zero on its own, and open the lid away from their face. Every step goes in the log.
+The learner has the household's dial gauge tested at the extension office before the season. With a qualified adult beside them, they pack green beans by a tested recipe, lock the lid, vent steam for the full time, set the pressure for their elevation, watch the gauge through the whole processing time and adjust the heat. When the time is up they turn off the heat, wait for the gauge to fall to zero on its own, remove the weight, wait the time the guide gives, and lift the lid away from their face. Every step goes in the log.
 
 ## Evidence
 
@@ -71,8 +71,8 @@ Several batches of a low-acid vegetable pressure canned by a named tested recipe
 
 ## Not yet
 
-Shortens the venting; lets the pressure dip and does not restart the timing; cools the canner under the tap to save time; uses a gauge that has not been tested; would can a vegetable in a boiling-water canner because a relative always did.
+Shortens the venting; lets the pressure dip and does not restart the timing; cools the canner under the tap or opens the vent early to save time; forces a lid whose lock has not dropped; uses a gauge that has not been tested; would can a vegetable in a boiling-water canner because a relative always did.
 
 ## Safety
 
-This rung is a Safety Gate. It follows the Culinary Arts rung 15 pattern for heat and adds a second condition: a qualified adult who has pressure canned before stands beside the learner for every batch until a mentor has watched several full batches, and the learner never runs a pressure canner alone at this rung. Low-acid foods are processed only in a pressure canner, only by tested recipes from the USDA, the National Center for Home Food Preservation or an extension service, with times and pressures set for elevation. Canning meat, poultry and fish is left to later study with an extension class.
+This rung is a Safety Gate. It follows the Culinary Arts rung 15 pattern for heat and adds a second condition: a qualified adult who has pressure canned before by tested USDA or National Center for Home Food Preservation methods stands beside the learner for every batch at this rung, a mentor signs off only after watching several full batches, and the learner never runs a pressure canner alone at this rung. Low-acid foods are processed only in a pressure canner, only by tested recipes from the USDA, the National Center for Home Food Preservation or an extension service, with times and pressures set for elevation. Canning meat, poultry and fish is left to later study with an extension class.

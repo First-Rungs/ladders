@@ -30,6 +30,6 @@
 - Search: extension Master Food Preserver programs.
 - Utah State University Extension, Master Food Preserver: https://extension.usu.edu/preserve-the-harvest/master-food-preserver (online Preserve the Harvest series and Canning 101; volunteer path after the course)
 
-Linked from opened NCHFP pages but not opened themselves: /how/freeze, /how/dry, /how/make-jam-jelly, /how/ferment, Find Your Elevation, Identifying and Handling Spoiled Canned Food, Connect With Local Experts, Guide Part 4. The elevation, venting, cool-down and yearly dial-gauge points rely on common NCHFP and USDA guidance and should be confirmed against the guide PDFs by the reviewer.
+Linked from opened NCHFP pages but not opened themselves: /how/freeze, /how/dry, /how/make-jam-jelly, /how/ferment, Find Your Elevation, Identifying and Handling Spoiled Canned Food, Connect With Local Experts, Guide Part 4. The elevation, venting, cool-down and yearly dial-gauge points rely on common NCHFP and USDA guidance and should be confirmed against the guide PDFs by the reviewer. Independent Review (PR #196) confirmed them against NCHFP's Using Pressure Canners and Using Boiling Water Canners pages, Connect With Local Experts (dial-gauge testing at extension offices) and Identifying and Handling Spoiled Canned Food.
 
 Already cited and checked on live ladders and reused here: FoodSafety.gov 4 Steps to Food Safety, Oregon State 4-H Family and Consumer Science projects, Wisconsin 4-H Food and Nutrition project, American Red Cross First Aid online.

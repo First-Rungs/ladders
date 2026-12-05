@@ -6,8 +6,8 @@ title: Preserving the Harvest
 can_dos:
 - id: food-preservation-4-head-1
   facet: head
-  text: Can check a home-canned jar before storing it and before opening it, and say why a jar with a loose lid, a bulge, a leak, spurting liquid, mold or an odd smell is thrown out without tasting.
-  mentor_check: Hand them three jars, one with an unsealed lid, and ask which to store, which to refrigerate and use, and what they would do with a doubtful one.
+  text: Can check a home-canned jar before storing it and before opening it, say that a jar which did not seal once cooled goes to the refrigerator to be eaten soon or is reprocessed as the tested recipe directs, and say why a stored jar with a loose lid, a bulge, a leak, spurting liquid, mold or an odd smell is never tasted and goes to an adult to dispose of.
+  mentor_check: Hand them three jars, one freshly cooled jar with an unsealed lid, and ask which to store and which to refrigerate and use; then ask what they would do with a jar found unsealed or bulging on the shelf months later.
 - id: food-preservation-4-head-2
   facet: head
   text: Can check a recipe from a website, an app or a family card against a tested source and say whether it is safe to use as written.
