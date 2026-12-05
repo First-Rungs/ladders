@@ -19,7 +19,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 11. [x] `ballet` Ballet (skill, reference; Arts; counts toward: dance; reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling) — merged [#219](https://github.com/First-Rungs/ladders/pull/219), review: PASS WITH FIXES (pointe and partnering safety aligned with the pending Dance gate; ISTD and RAD notes corrected)
 12. [x] `folk-and-social-dance` Folk and Social Dance (skill, authored; Arts; counts toward: dance) — merged [#228](https://github.com/First-Rungs/ladders/pull/228), review: PASS WITH FIXES (two can-dos tightened so Dance 10 and 20 are met whole; source scope narrowed)
 13. [x] `video-editing` Video Editing (skill, authored; Arts; counts toward: filmmaking; youth sources: merit badge: Moviemaking) — merged [#242](https://github.com/First-Rungs/ladders/pull/242), review: PASS WITH FIXES (credential notes corrected; AI-edit wording and STN contest description fixed)
-14. [ ] `animation` Animation (field, authored; Arts; parent of: stop-motion-animation; youth sources: merit badge: Animation)
+14. [x] `animation` Animation (field, authored; Arts; parent of: stop-motion-animation; youth sources: merit badge: Animation) — merged [#250](https://github.com/First-Rungs/ladders/pull/250), review: PASS WITH FIXES (rung 25 tool rules kept as an ordinary safety entry, not a gate; rung 100 crew can-do set at master's level; credentials placed consistently)
 15. [ ] `stop-motion-animation` Stop-motion Animation (skill, authored; Arts; counts toward: filmmaking, animation (this batch); youth sources: merit badge: Animation)
 16. [ ] `action-camera-filming` Action Camera Filming (skill, authored; Arts; counts toward: filmmaking, skiing-field; youth sources: merit badge: Moviemaking)
 17. [ ] `literature` Literature (field, authored; Language & communication; parent of: book-discussion; youth sources: merit badge: Reading)
@@ -75,6 +75,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - video-editing: add `video-editing` to filmmaking `feeds`; ICON-MAP row `video-editing,filmmaking`.
 - video-editing: institutions to consider: Blackmagic Design (DaVinci Resolve training), Adobe Certified Professional, American Cinema Editors, Student Television Network, Described and Captioned Media Program.
 - video-editing: optional: soften the Free Music Archive title "with clear licenses" here and on live ladders that use it; its homepage does not state license terms.
+- animation: filmmaking and illustration could add `animation` to `feeds`; game-development could add it to `builds_on`.
+- animation: institutions to consider: CalArts, USC School of Cinematic Arts, UCLA Animation Workshop, GOBELINS Paris, The Animation Guild (IATSE Local 839).
 
 ## Log
 
@@ -93,3 +95,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - ballet: PR #219, PASS WITH FIXES, reference skill ladder 0.1.0, counts toward dance 20; about 9 drafting and 8 review web fetches.
 - folk-and-social-dance: PR #228, PASS WITH FIXES, counts toward dance 30; about 8 drafting and 7 review web fetches.
 - video-editing: PR #242, PASS WITH FIXES, counts toward filmmaking 20; about 10 drafting and 7 review web fetches.
+- animation: PR #250, PASS WITH FIXES, field ladder with finer rungs 5, 15, 25; no gate (tools kept as ordinary safety entries, as Illustration 40 and Technical Theater 20); about 15 drafting and 11 review web fetches.
