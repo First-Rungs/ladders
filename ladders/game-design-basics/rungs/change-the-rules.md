@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Ask for the prediction before play.
 - id: game-design-basics-2-hands-1
   facet: hands
-  text: Can play a game as usual, then with one or more rule changes, and compare what happened with the prediction.
+  text: Can play a game as usual, then with one rule changed, and compare what happened with the prediction.
   mentor_check: Read their before-and-after notes.
 - id: game-design-basics-2-hands-2
   facet: hands
@@ -44,7 +44,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner changes a game's rules on purpose, predicts the effect, tests it with real players and compares the result with the prediction.
+The learner changes a game's rules on purpose, predicts the effect, tests it with real players and compares the result with the prediction. They write the changed rule so that a new player can follow it, and they let the players judge whether the change worked.
 
 ## What it looks like
 The learner adds a rule to tag that safe zones close after ten seconds, predicts more running, finds the youngest players now never get a turn as chaser, and changes it again.

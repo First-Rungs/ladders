@@ -26,7 +26,7 @@ prerequisites:
 next: []
 safety:
 - can_do: game-design-basics-4-hands-2
-  why: Blind tests bring in players from outside the family; they run in a group setting, such as a club or class, with a known adult present.
+  why: Blind tests bring in players from outside the family; they run in a group setting, such as a club or class, with a known adult present, never alone with adults the learner does not know.
 credentials:
 - credential: Game Design merit badge
   issuer: Scouting America
@@ -65,7 +65,7 @@ Tests only with friends who know the game; argues with testers; rewrites everyth
 - `game-design-basics-4-heart-1`: Ask a tester how the learner took feedback.
 
 ## Safety
-Playtests with people outside the family happen in group settings with a known adult present. Physical games address player safety in their rules and pieces.
+Playtests with people outside the family happen in group settings, such as a club, class or library, with a known adult present. Physical games address player safety in their rules and pieces.
 
 ## Credentials
 - Game Design merit badge (Scouting America), about this rung.

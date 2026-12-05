@@ -60,4 +60,4 @@ Judges games only as fun or boring; cannot say what a game's resources are; dism
 - `game-design-basics-1-heart-1`: Ask why someone else likes a game the learner does not.
 
 ## Safety
-Which games and screen time a child has is the parent's or caregiver's choice.
+Which games and screen time a child has is the parent's or caregiver's choice. Online games with chat or voice put the learner in contact with strangers; a parent or caregiver sets those settings, and the learner does not need online play for this rung.

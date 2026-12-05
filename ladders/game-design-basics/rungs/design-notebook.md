@@ -44,7 +44,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner designs an original game on paper before building anything, with a vision, reasons to play, rules, resources and sketches, and keeps it their own.
+The learner designs an original game on paper before building anything, with a vision, reasons to play, rules, resources and sketches, and keeps it their own. Each rule in the notebook has a stated purpose that serves the vision.
 
 ## What it looks like
 The learner's notebook for a co-operative card game about a town preparing for a flood sets out the vision, why friends would play it, the cards and rules, and sketches, with a note beside each rule saying what it is for.
