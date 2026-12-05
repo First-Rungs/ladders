@@ -6,9 +6,9 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `scientific-investigation` Scientific Investigation (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; youth sources: 4-H: STEM)
-2. [ ] `ecology-and-wildlife-biology` Ecology and Wildlife Biology (field, authored; Sciences & math; parent of: birding, insect-study, mammal-tracking, herping; youth sources: merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management)
-3. [ ] `birding` Birding (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Bird Study)
+1. [x] `scientific-investigation` Scientific Investigation (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; youth sources: 4-H: STEM) — [#126](https://github.com/First-Rungs/ladders/pull/126), review PASS WITH FIXES
+2. [x] `ecology-and-wildlife-biology` Ecology and Wildlife Biology (field, authored; Sciences & math; parent of: birding, insect-study, mammal-tracking, herping; youth sources: merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management) — [#144](https://github.com/First-Rungs/ladders/pull/144), review PASS WITH FIXES
+3. [x] `birding` Birding (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Bird Study) — [#153](https://github.com/First-Rungs/ladders/pull/153), review PASS WITH FIXES
 4. [ ] `insect-study` Insect Study (skill, authored; Sciences & math; counts toward: biology, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Insect Study; **likely Safety Gate:** stings; collecting rules)
 5. [ ] `botany-and-plant-science` Botany and Plant Science (field, authored; Sciences & math; parent of: plant-identification; youth sources: merit badge: Plant Science; 4-H: Gardens and Plants)
 6. [ ] `plant-identification` Plant Identification (skill, authored; Sciences & math; counts toward: wilderness-skills, botany-and-plant-science (this batch); youth sources: merit badge: Plant Science)
@@ -31,10 +31,26 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten batches finish.
 
+- **Ruling: can a practice-only skill ladder count toward a field rung it only partly meets? (Scientific Investigation; also likely Lab Safety and Technique, Microscopy and Mental Math later in this batch.)** Scientific Investigation teaches the practice of science (testable questions, fair tests, measuring, data, conclusions) and meets the practice can-dos of Biology 30, Chemistry 20 and Physics 30, but none of their subject-content can-dos (food webs, physical and chemical change, forces). Independent Review held that a skill counts only toward a rung its top rung fully meets, so the ladder ships with `counts_toward: []`, as First Aid does, and names the practice can-dos it meets in its scope. Options: (a) keep the strict rule: practice skills count toward nothing and are shown as related ladders; (b) allow a partial mapping: `counts_toward` with a `note` naming which can-dos of the rung it meets (schema change for the Site & Repo thread); (c) add the practice skills as `entry_prerequisites` or `builds_on` links on the science field ladders instead. Recommendation: (b); it shows families that this skill is real progress on the science ladders without overstating it, and the rung page can list the exact can-dos it covers.
+
+- **Safety Gate: Ecology and Wildlife Biology (draft, field ladder), rung 35, wild animal capture and handling. Pattern: Biology 35, with the permit holder in place of the lab supervisor.** Should a learner who is a minor ever hold or help process a wild animal (a bird at a banding station, a small mammal from a live trap, a salamander under a cover board) during a licensed project? Options: (a) approve as written: yes, but only within a licensed project, after the permit holder has watched over several sessions and signed off, only species and tasks the permit holder assigns, an adult always present, and never bats, carnivores, venomous species or animals acting strangely; (b) recording and equipment roles only while a minor: no holding any wild vertebrate until adulthood or a university project's own training; (c) as (a), but also require a current first aid certificate before the gate. Recommendation: (a). It follows the Biology 35 pattern, defers to the permit holder and the agencies that already regulate the work, and keeps the supervised banding stations and youth field programs where many wildlife biologists start; (b) is a fine tighter choice for adopters. (Independent Review agrees with (a).) Rungs 0 to 30 watch wild animals and never touch them; see docs/dossiers/ecology-and-wildlife-biology.md.
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
 
+- `scientific-investigation`: ICON-MAP row `scientific-investigation,scientific-investigation`. Add `scientific-investigation` to `related_ladders.feeds` (or builds_on) on biology, chemistry, physics and environmental-science once the partial-mapping ruling above is made; the catalog lists environmental-science as a target too.
+
+- `ecology-and-wildlife-biology`: uses its existing icon (row already in ICON-MAP). Institutions to consider for institutions.csv: The Wildlife Society, Ecological Society of America, National Conservation Foundation (Envirothon). Catalog names for `insect-study` ("Insect Study"), `herping` ("Reptile and Amphibian Study") and `mammal-tracking` ("Mammal Study and Tracking") copy merit badge titles; the ladders use their own names (see those ladders' lines).
+
+- `birding`: ICON-MAP row `birding,birding`; add `birding` to `related_ladders.feeds` on ecology-and-wildlife-biology.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
+
+- `scientific-investigation`: [#126](https://github.com/First-Rungs/ladders/pull/126), PASS WITH FIXES; counts_toward left empty pending a partial-mapping ruling (Held for Jordan); 16 web fetches (8 draft, 8 review)
+
+- `ecology-and-wildlife-biology`: [#144](https://github.com/First-Rungs/ladders/pull/144), PASS WITH FIXES; rung 35 Safety Gate held for Jordan; 29 web calls (20 draft, 9 review)
+
+- `birding`: [#153](https://github.com/First-Rungs/ladders/pull/153), PASS WITH FIXES; counts toward ecology-and-wildlife-biology 20; no Safety Gate; 14 web fetches (8 draft, 6 review)
