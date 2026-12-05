@@ -1,6 +1,6 @@
 // Draws the small bar charts for articles/<ladder-id>.md from CSV.
 // Usage: node tools/article-charts.mjs  → writes articles/data/<id>/<chart>.svg
-// Each articles/data/<id>/charts.json lists charts: {id, data, title, format: usd|pct, note}.
+// Each articles/data/<id>/charts.json lists charts: {id, data, title, format: usd|pct|pct0|num (pct0 = whole percents shown without a decimal, for sources that round), note}.
 // CSV columns used: label, value, highlight (1 = Rung Green, 0 = gray reference bar).
 // Apache-2.0.
 import fs from 'node:fs';
@@ -21,7 +21,7 @@ function csv(text) {
     return Object.fromEntries(cols.map((c, i) => [c, cells[i]]));
   });
 }
-const fmt = (v, f) => f === 'usd' ? `$${Math.round(v).toLocaleString('en-US')}` : `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1)}%`;
+const fmt = (v, f) => f === 'usd' ? `$${Math.round(v).toLocaleString('en-US')}` : f === 'num' ? Math.round(v).toLocaleString('en-US') : `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(f === 'pct0' && Number.isInteger(v) ? 0 : 1)}%`;
 
 export function chart(spec, rows) {
   const W = 400, padL = 4, padR = 70, rowH = 40, top = 8;
