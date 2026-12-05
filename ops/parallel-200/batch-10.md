@@ -22,8 +22,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `archives-and-records` Archives and Records (field, authored; Heritage & history; parent of: photo-and-document-preservation) · [#241](https://github.com/First-Rungs/ladders/pull/241), PASS WITH FIXES
 15. [x] `photo-and-document-preservation` Photo and Document Preservation (skill, authored; Heritage & history; counts toward: family-history, archives-and-records (this batch)) · [#246](https://github.com/First-Rungs/ladders/pull/246), PASS WITH FIXES
 16. [x] `museum-curation` Museum Curation and Conservation (field, authored; Heritage & history; youth sources: merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting) · [#251](https://github.com/First-Rungs/ladders/pull/251), PASS WITH FIXES
-17. [ ] `local-history` Local History (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: American Heritage)
-18. [ ] `railroading` Railroading (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Railroading)
+17. [x] `local-history` Local History (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: American Heritage) · [#259](https://github.com/First-Rungs/ladders/pull/259), PASS WITH FIXES
+18. [x] `railroading` Railroading (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Railroading) · [#265](https://github.com/First-Rungs/ladders/pull/265), PASS WITH FIXES
 19. [ ] `archaeology` Archaeology (field, authored; Heritage & history; parent of: archaeology-fieldwork; youth sources: merit badge: Archaeology; 4-H: Social Science; **likely Safety Gate:** site law and permits)
 20. [ ] `archaeology-fieldwork` Archaeology Fieldwork (skill, authored; Heritage & history; counts toward: archaeology (this batch); youth sources: merit badge: Archaeology; **likely Safety Gate:** permits; never dig without a licensed archaeologist)
 
@@ -51,6 +51,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `archives-and-records`: ICON-MAP row `archives-and-records,archives-and-records`; the catalog names Archives and Records as a counts-toward target of Record Research, which does not count toward it (decide); History places Certified Archivist at 100, this ladder at 90; add Academy of Certified Archivists and Society of American Archivists to institutions.csv.
 - `photo-and-document-preservation`: `feeds` back-links on Archives and Records (present) and Family History; partial fit with Family History 20 falls under the pending counts-toward ruling.
 - `museum-curation`: ICON-MAP row `museum-curation,museum-curation`; institutions.csv rows for American Institute for Conservation, American Alliance of Museums and American Numismatic Association; compare where Archives and Records, Museum Curation and History place the master's degree.
+- `local-history`: `feeds` back-link on History.
+- `railroading`: `feeds` back-link on History; ICON-MAP row `railroading,railroading`.
 
 ## Log
 
@@ -71,3 +73,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - archives-and-records: drafted, Independent Review PASS WITH FIXES (Certified Archivist has no prerequisites since the 2026 exam, rung 90 can-do rewritten; rung 100 brought to running a small archive or major program; DACS and checking machine-drafted description at 60; safety notes on mould and fasteners at 40 and nitrate negatives at 50), merged; no gate; new icon.
 - photo-and-document-preservation: drafted, Independent Review PASS WITH FIXES (enclosures must pass the PAT, stuck or long-wet photos left to a conservator, AIC labelling guidance, lossless masters, safety note on contacting archives as a minor), merged; no gate.
 - museum-curation: drafted, Independent Review PASS WITH FIXES (rungs 90 and 100 lowered to an early-career peak, AIC Fellow and department leadership moved beyond 100; credential corrected to AIC Professional Member; all ten agents of deterioration named; dust safety note at 60; icon vase seated on plinth), merged; no gate; new icon.
+- local-history: drafted, Independent Review PASS WITH FIXES (three can-dos added so History 40 is met in full: tracing an online or AI claim, sequence is not cause, stating an opposing view fairly; safety note at rung 4), merged; no gate.
+- railroading: drafted, Independent Review PASS WITH FIXES (History 30 met in full with causes and source-list can-dos; icon redrawn as a train front beside a signal; track safety aligned with Operation Lifesaver, stalled-car can-do added; model wiring note aligned with Electronics), merged; no gate; new icon.

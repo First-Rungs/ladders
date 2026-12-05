@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 8. [x] `telescope-observing` Telescope Observing (skill, authored; Sciences & math; counts toward: astronomy (this batch); youth sources: merit badge: Astronomy; **likely Safety Gate:** never look at the sun without a certified solar filter) — [#225](https://github.com/First-Rungs/ladders/pull/225), review PASS WITH FIXES
 9. [x] `earth-science-and-geology` Earth Science and Geology (field, authored; Sciences & math; parent of: rock-and-mineral-identification; youth sources: merit badge: Geology; 4-H: Physical Sciences; **likely Safety Gate:** field sites, rock hammers, mines and quarries) — [#245](https://github.com/First-Rungs/ladders/pull/245), review PASS WITH FIXES
 10. [x] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology) — [#253](https://github.com/First-Rungs/ladders/pull/253), review PASS WITH FIXES
-11. [ ] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather)
+11. [x] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather) — [#270](https://github.com/First-Rungs/ladders/pull/270), review PASS WITH FIXES
 12. [ ] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather)
 13. [ ] `environmental-science` Environmental Science (field, authored; Sciences & math; youth sources: merit badge: Environmental Science; merit badge: Sustainability)
 14. [ ] `mammal-tracking` Mammal Study and Tracking (skill, authored; Sciences & math; counts toward: wilderness-skills, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Mammal Study)
@@ -43,6 +43,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Safety Gate: Earth Science and Geology (draft, field ladder), rung 35, rock hammers, acid tests and field sites. Patterns: Robotics 35 (tools), Chemistry 25 (lab), Physics 35 (sign-off over several sessions).** After a qualified adult has watched several field days or lab sessions and signed off, may a minor use a rock hammer and chisel without that adult beside them, and run dilute hydrochloric acid tests in a school lab without close watching? Rules at every rung as written: safety glasses on everyone nearby during hammer work; never at a cliff, quarry face or overhang; an adult in charge of every trip; active quarries only on organized trips with the operator's permission; abandoned mines never entered; no collecting in national parks or where it is not allowed; vinegar only at home, no lab acid at home while a minor. Options: (a) approve as written; (b) as (a), but an adult stays within arm's reach for hammer work while a minor; (c) as (a), but acid tests stay teacher-only while a minor. Recommendation: (a); it matches the Robotics 35 and Chemistry 25 sign-offs, and (b) is a fine tighter choice for adopters. (Independent Review agrees with (a).)
 
+- **Safety Gate: Meteorology (draft, field ladder), rung 35, severe weather reporting and weather balloon launches. Pattern: Physics 35 / Astronomy 35 (qualified adult signs off).** Should a learner who is a minor report severe weather to the National Weather Service or CoCoRaHS after attending a SKYWARN class with a parent and being signed off by a qualified adult? As written, rungs 0 to 30 follow lightning, tornado, flood and heat safety and never go out in a storm; at rung 35 the learner watches only from home or a sturdy building with an adult present, reports from indoors once thunder is heard, waits half an hour after the last thunder before measuring hail, follows the local NWS office's own rules (some set a minimum age for spotters), and never chases storms while a minor. Balloon launches only as a helper in an organized program that follows FAA Part 101. Options: (a) approve as written; (b) as (a), but the adult sends the reports; (c) no severe weather reports while a minor. Recommendation: (a); reporting from shelter carries no added risk, and the local office's rules cover any age limit. (Independent Review agrees with (a).)
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
@@ -67,6 +69,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - `rock-and-mineral-identification`: ICON-MAP row `rock-and-mineral-identification,rock-and-mineral-identification`; add it to `related_ladders.feeds` on earth-science-and-geology. Patch for earth-science-and-geology rung 20: its 4-H STEM ways-to-learn title claims geology projects the page does not list; retitle or swap for the WSU 4-H Geology page.
 
+- `meteorology`: ICON-MAP row `meteorology,meteorology`; add it to `related_ladders.feeds` on physics.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -90,3 +94,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `earth-science-and-geology`: [#245](https://github.com/First-Rungs/ladders/pull/245), PASS WITH FIXES; rung 35 Safety Gate held; 20 web calls (12 draft, 8 review)
 
 - `rock-and-mineral-identification`: [#253](https://github.com/First-Rungs/ladders/pull/253), PASS WITH FIXES; counts toward earth-science-and-geology 20; no new Safety Gate; 12 web calls
+
+- `meteorology`: [#270](https://github.com/First-Rungs/ladders/pull/270), PASS WITH FIXES; rung 35 Safety Gate held; 20 web calls (12 draft, 8 review)
