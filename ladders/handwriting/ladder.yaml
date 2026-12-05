@@ -1,0 +1,66 @@
+id: handwriting
+name: Handwriting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: handwriting
+summary: Writing by hand clearly and at a useful pace, from a steady posture, a comfortable grasp and paper set for the writing hand, through printing every letter from the right starting point and neat print on the line, to a joined or cursive hand, and then using handwriting for notes, paper forms and personal letters and cards.
+why_it_matters: Keyboards, dictation and AI transcription now do much of the writing people once did by hand, yet notes, forms, cards, signatures and many exams are still handwritten. A young person who writes legibly without effort keeps their attention on what they are saying, can read the cursive of other people, and can judge when an app has misread their writing.
+scope: 'Everyday handwriting in the Latin alphabet: seating and posture, pencil grasp and pressure, paper position for left- and right-handed writers, print letter and numeral formation, letter size, line position and spacing, a joined or cursive style (any style a school or family uses, including joined italics), reading cursive written by others, speed with legibility, note-taking by hand, paper forms in block capitals, and handwritten letters, cards and envelopes. Composing longer pieces (stories, reports, arguments) belongs to the Writing ladder; touch typing belongs to Keyboarding; decorative and formal lettering with broad-edge, pointed and brush pens belongs to Calligraphy and Lettering. Handwriting in other scripts is not covered here. This ladder is not a diagnosis or a therapy plan: learners with fine-motor differences or dysgraphia climb it too, a mentor may accept typed, dictated or otherwise adapted work for a hands can-do where an occupational therapist, teacher or other professional advises it, and left-handed learners are never asked to change hands. No Safety Gate: the ladder uses pencils, pens and paper. Its safety entries cover writing pain that keeps coming back, real forms with personal details while a minor, and transcription apps.'
+rungs:
+- slug: ready-to-write
+  name: Ready to Write
+- slug: letters-from-the-start
+  name: Letters from the Start
+- slug: neat-on-the-line
+  name: Neat on the Line
+- slug: joined-and-fluent
+  name: Joined and Fluent
+- slug: writing-by-hand-for-real
+  name: Writing by Hand for Real
+counts_toward:
+- ladder: writing
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - writing
+  - calligraphy-and-lettering
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: 'Handwriting: posture and pencil grasp'
+  publisher: HSE (Health Service Executive, Ireland), children's disability services
+  url: https://www2.hse.ie/babies-children/disabilities/handwriting/posture-pencil-grasp/
+  used_for: seating, table height, paper tilt for each hand, the range of acceptable grasps and the test of comfort, pace and legibility before changing a grasp, and referral to occupational therapy (rung 1; cited, never copied)
+- title: 'Handwriting: legibility and pencil pressure'
+  publisher: HSE (Health Service Executive, Ireland), children's disability services
+  url: https://www2.hse.ie/babies-children/disabilities/handwriting/pencil-pressure/
+  used_for: letter size, line position, spacing and slant, signs of too much pressure, and speed without losing legibility (rungs 1, 3 and 4)
+- title: Helping left-handed writers
+  publisher: Surrey County Council
+  url: https://www.surreycc.gov.uk/schools-and-learning/schools/at-school/extra-support-for-your-child/helping-your-child-at-school/helping-left-handed-writers
+  used_for: paper position, grip, seating, light and tools for left-handed writers (rung 1 and the left-handed notes throughout)
+- title: FAQs to support Assembly Bill (AB) 446 (2023), cursive and joined italics instruction
+  publisher: California Department of Education
+  url: https://www.cde.ca.gov/CI/cr/cf/cursiveinstrufaqs.asp
+  used_for: an example of a state requiring handwriting instruction including cursive or joined italics, and leaving the style to schools (rung 4; no grade levels are carried into rung text)
+- title: 'Dysgraphia: accommodations and modifications'
+  publisher: Reading Rockets (WETA)
+  url: https://www.readingrockets.org/topics/learning-disabilities/articles/dysgraphia-accommodations-and-modifications
+  used_for: keyboarding, dictation, reduced copying and other accommodations, and occupational therapy for severe difficulty (the note on fine-motor differences and dysgraphia; rung 5 head)
+- title: Stages of writing
+  publisher: Reading Rockets (WETA)
+  url: https://www.readingrockets.org/classroom/looking-writing/stages-writing
+  used_for: how letter formation grows out of early marks and letter-like forms (rungs 1 and 2; reused from Writing)
+- title: The Palmer Method of Business Writing (A. N. Palmer)
+  publisher: Project Gutenberg (public domain)
+  url: https://gutenberg.org/ebooks/66476
+  used_for: a historical American cursive system built on posture, relaxed arm movement and drills for speed with legibility (rungs 4 and 5)
+license: CC-BY-4.0
