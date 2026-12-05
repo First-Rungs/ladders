@@ -1,0 +1,103 @@
+id: hiking
+name: Hiking
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: hiking
+summary: >
+  Day hiking on marked trails, from a first short walk with family to planning
+  and leading a long day hike for a group of peers with an adult along: pace,
+  water and food, layers, the Ten Essentials, trail markers and junctions,
+  weather and turnaround times, blisters, heat and cold, trail etiquette and
+  care for the group.
+why_it_matters: >
+  Hiking is the most common way young people meet wild places, and it builds
+  fitness, patience and judgment that no app can supply for them. A young
+  person who knows when to drink, when to add a layer and when to turn back is
+  safer outdoors and a better companion for everyone on the trail.
+scope: >
+  Day hikes on marked trails, always with an adult on the hike. Covers choosing
+  a trail, packing and carrying a daypack, the Ten Essentials, pace and rest,
+  water and food, layers, following trail markers and junctions on a trail map,
+  weather, turnaround times, blisters, heat and cold, trail etiquette and Leave
+  No Trace on the trail, and leading peers on a day hike. Navigation by map and
+  compass, topographic maps, bearings and off-trail travel belong to the Map and
+  Compass skill ladder. Overnight trips belong to the Camping and Backpacking
+  skill ladders and the Wilderness Skills field ladder. First aid itself belongs
+  to the First Aid skill ladder; this ladder covers only the hiking problems a
+  hiker prevents and spots early (blisters, heat, cold, thirst) and when to call
+  for help. Hiking without an adult is not part of this ladder: that step is
+  gated on the Wilderness Skills and Map and Compass ladders. Snow, avalanche
+  terrain, scrambling that needs hands and ropes, and stream crossings above the
+  knee are out of scope.
+rungs:
+  - slug: first-trail
+    name: First Trail Walk
+  - slug: prepared-day-hiker
+    name: Prepared Day Hiker
+  - slug: reads-the-day
+    name: Reads the Day
+  - slug: leads-a-day-hike
+    name: Plans and Leads a Day Hike
+counts_toward:
+  - ladder: wilderness-skills
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [wilderness-skills, map-and-compass, camping, backpacking]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Hiking merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/hiking/
+    note: About this rung for written hike plans approved beforehand, clothing and gear lists, training for longer hikes and a report after each hike. The badge's series of long continuous hikes goes further in distance than this rung asks. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Junior Ranger (National Park Service)
+    issuer: National Park Service
+    rung: 1
+    url: https://www.nps.gov/kids/become-a-junior-ranger.htm
+    note: A park activity program, not a hiking credential; many parks' Junior Ranger books include a short trail walk and trail manners. About this rung. A proposal until a maintainer confirms it.
+sources:
+  - title: Hiking merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/hiking/
+    used_for: rung 4 by topic only (written hike plan approved in advance, clothing and gear list, trail food, training for longer hikes, a report after each hike); never copied
+  - title: Ten Essentials
+    publisher: National Park Service
+    url: https://www.nps.gov/articles/10essentials.htm
+    used_for: the Ten Essentials categories named at rungs 2 to 4
+  - title: Hike Smart
+    publisher: National Park Service
+    url: https://home.nps.gov/articles/hiking-safety.htm
+    used_for: rungs 2 to 4 (knowing limits, slowest hiker sets the pace, turnaround time, trip plan left with someone, yielding on the trail, not relying on a phone)
+  - title: Trip Planning Guide
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/healthandsafety/trip-planning-guide.htm
+    used_for: trip plan and check-in at rungs 2 and 4
+  - title: Safety and First Aid (resource index)
+    publisher: American Hiking Society
+    url: https://americanhiking.org/safety-and-first-aid
+    used_for: rung 3 topics (blisters, dehydration, hot weather hiking, sun, lightning, ticks, lost outdoors)
+  - title: Hiking Curriculum Series
+    publisher: Wisconsin 4-H (University of Wisconsin-Madison Division of Extension)
+    url: https://4h.extension.wisc.edu/4h-resources/hiking-curriculum-series/
+    used_for: youth progression check (single-day hikes, clothing, packing a daypack, then multi-day trips, which this ladder leaves to Backpacking); cited, never copied
+  - title: The 7 Principles
+    publisher: Leave No Trace Center for Outdoor Ethics
+    url: https://lnt.org/7-principles
+    used_for: trail conduct can-dos at rungs 1 and 3 (stay on durable surfaces, pack out trash, leave what you find, respect wildlife, be considerate of other visitors); cited, never copied
+  - title: Backcountry lightning risk reduction
+    publisher: National Weather Service
+    url: https://www.weather.gov/media/owlie/backcountry_lightning.pdf
+    used_for: rung 3 weather and turnaround can-do and safety entry
+  - title: Tell someone your plan
+    publisher: Washington Trails Association
+    url: https://www.wta.org/go-outside/trail-smarts/tell-someone-your-plan
+    used_for: trip plan can-dos at rungs 2 and 4
+license: CC-BY-4.0

@@ -1,0 +1,40 @@
+# Hiking: source dossier (1.0.0 draft)
+
+**Kind and size.** An authored skill ladder with four named rungs, family Outdoors, as the catalog lists it (`hiking`, priority 2). It is the day-hiking strand of Wilderness Skills pulled out as a short climb, so families can work on it on ordinary weekend walks without camping or a compass course.
+
+**Scope.** Day hikes on marked trails, from a first short family walk to planning and leading a long day hike for peers with an adult along. Pace, water and food, layers, the Ten Essentials, trail markers and junctions on a trail map, weather and turnaround times, blisters, heat and cold, trail manners and group care. Out of scope and named in `scope`: navigation by map and compass, topographic maps and off-trail travel (Map and Compass, live); overnight trips (Camping and Backpacking, siblings in this batch, not yet live; and Wilderness Skills 20 and up); first aid itself (First Aid); snow, avalanche terrain, scrambling and deep stream crossings.
+
+**How the top rung was defined.** Plans and Leads a Day Hike: the learner writes a plan for peers (trail, distance and climb, time estimate from the group's own pace, turnaround time, bail-out point, gear and food list, trip plan for home), has the adult approve it, checks every pack, leads at the slowest hiker's pace with a sweep and head counts, changes the plan for a struggling hiker, and reports afterwards. The written plan approved in advance, the gear and clothing list, training for longer hikes and the report after each hike are the topics of Scouting America's Hiking merit badge (cited by topic, never copied). The badge's series of long continuous hikes is further in distance than this rung asks, so the badge sits at rung 4 as "about this rung" with that note. Group-pace, turnaround and trip-plan habits follow the National Park Service Hike Smart page and Trip Planning Guide.
+
+**Rungs.**
+- First Trail Walk (1): short marked trail with family, follows markers, carries own water and snack, stays inside the group, stop-and-stay-put with a whistle, stays on the trail and packs out trash, says when they need a stop. Calibrated against Wilderness Skills rung 0 and Map and Compass Finds North; this rung is deliberately concrete and welcoming, because most learners will start and many will stay here.
+- Prepared Day Hiker (2): Ten Essentials, daypack on a half-day hike, steady pace with breaks, layering, finding the place on a trail map at junctions, trip plan and check-in. This is the whole of Wilderness Skills rung 10.
+- Reads the Day (3): weather signs and the turnaround time, hot spots before blisters, early signs of dehydration, heat exhaustion and dangerous cold (recognize and get the adult, not treat), a full-day hike with real climbing on a food and water plan, trail manners (yielding, passing, switchbacks). Topics confirmed against the American Hiking Society's Safety and First Aid index (blisters, dehydration, hot weather hiking, sun, lightning, lost outdoors) and the National Weather Service backcountry lightning guide.
+- Plans and Leads a Day Hike (4): see above.
+
+**Counts toward: Wilderness Skills rung 10.** Rung 10, "Hikes a trail prepared", asks for the Ten Essentials, finding the place on a trail map from signs, markers and landmarks, layering, a half-day hike carrying own water, food and layers, and a trip plan with a check-in. Rung 2 here meets every one of those, and rung 4 goes well beyond them in day-hike planning and leading. Rung 20 ("Camps out and sleeps warm") is all overnight campcraft, and rung 30 is map and compass and stoves, none of which this ladder touches, so 10 is the honest target. The extra leading content of rung 4 shows up as `next` toward Wilderness Skills 20 and Map and Compass instead.
+
+**Sources and what each was used for.**
+- Scouting America, Hiking merit badge (https://www.scouting.org/merit-badges/hiking/): rung 4 topics and the credential crosswalk. Opened. Requirement wording not reused; the badge title is used only as the issuer's credential name.
+- National Park Service, Ten Essentials (https://www.nps.gov/articles/10essentials.htm): the ten categories named at rungs 2 to 4. Opened.
+- National Park Service, Hike Smart (https://home.nps.gov/articles/hiking-safety.htm): knowing limits, slowest hiker sets the pace, turnaround time, trip plan, yielding on the trail, phones are not a plan. Opened (the fetch resolved on the home.nps.gov host, so that host is cited).
+- National Park Service, Trip Planning Guide: trip plan at rungs 2 and 4. Already cited and checked by Wilderness Skills.
+- American Hiking Society, Safety and First Aid index (https://americanhiking.org/safety-and-first-aid): rung 3 topic list. Opened (an index of articles; the articles themselves were not opened).
+- Wisconsin 4-H, Hiking Curriculum Series (https://4h.extension.wisc.edu/4h-resources/hiking-curriculum-series/): youth progression check (single-day hikes, clothing and packing a daypack before multi-day trips). Opened. Its level titles use words First Rungs does not use, so only the series name is cited.
+- Leave No Trace Center for Outdoor Ethics, The 7 Principles: trail conduct at rungs 1 and 3. Cited, never copied; "Leave No Trace" is named only as the Center's own work. Already used by Wilderness Skills.
+- National Weather Service, Backcountry lightning risk reduction: rung 3 safety entry. Already used by Wilderness Skills.
+- Washington Trails Association, Tell someone your plan; USDA Forest Service, If You Get Lost; NOLS Backpacker's Field Manual (Open Library); CalTopo; REI and The Mountaineers YouTube channels; NPS Junior Ranger: ways to learn, all already used on live ladders.
+
+**Calibration notes.** Rungs 1 and 2 sit alongside Wilderness Skills 0 and 10 and reuse their structure (stop and stay put, whistle, pack, trip plan) without copying wording. Map and Compass Finds North overlaps on reading a park map at a junction; this ladder stops at trail maps and markers and hands bearings and topographic maps to Map and Compass. Rung 4 is about the size of Babysitting's or Map and Compass's top rungs: real responsibility for others, inside an adult's supervision.
+
+**Safety notes.** An adult is on every hike at every rung, and the ladder says so on every rung page. At rung 4 the learner leads, but a qualified adult approves the plan, answers for the group and can overrule any decision. Hiking without an adult is not part of this ladder: that step is gated on the Wilderness Skills rung 60 and Map and Compass Any Conditions gates, so no new Safety Gate is needed. Heat and cold can-dos ask the learner to recognize problems and get the adult, not to treat them; serious signs are named as emergencies and First Aid is named for treatment. Lightning guidance follows the National Weather Service. No open fires, no overnights.
+
+**Automation check.** Hiking apps now give distance, climb and an estimated time for any trail, and record tracks. The ladder does not ask the learner to produce those numbers; rung 4 asks them to judge an app's or guidebook's estimate against the map and their own group's real pace, and to say where it is likely to be wrong.
+
+**Open questions.**
+- Whether a fixed distance (the merit badge uses long continuous hikes) should appear at rung 3 or 4. Left out: distances vary too much by terrain and climb, and the rung text forbids numbers that read as targets.
+- Whether `counts_toward` should also name Wilderness Skills 0 for rung 1 alone. Not done: `counts_toward` names the rung the whole ladder meets.
+- An outdoor educator or hiking leader should review rung 3's heat and cold wording.
+
+## Web research used
+Fetched: Hiking merit badge page; NPS Ten Essentials; NPS Hike Smart; American Hiking Society Safety and First Aid; Wisconsin 4-H Hiking Curriculum Series. Searches: NPS Ten Essentials; American Hiking Society resources; 4-H hiking curriculum. Direct curl link checks are blocked from this session's proxy for these hosts; links were confirmed through the fetch tool or are already on live ladders.
