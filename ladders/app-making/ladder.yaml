@@ -1,0 +1,65 @@
+id: app-making
+name: App Making
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: software-development
+summary: Building apps for phones, tablets and the web, from a first screen with a button that does something to apps that remember data, are tested with real users and are released to people who use them.
+why_it_matters: Apps are how most people meet software every day. Making one teaches a learner to design for someone else, store data responsibly and finish and release something real, and it is one of the most common ways young people move from coding exercises to projects other people use.
+scope: 'Making apps with block-based app builders and beginner tools, then with a text language: screens, buttons and events, storing data, lists and multiple screens, designing and testing with users, accessibility, privacy and data, automated tests and releasing to real users through a parent-managed account while a minor. Web pages alone belong to Web Page Building; interface design craft to UX Design; production services to Software Development.'
+rungs:
+- slug: screens-and-buttons
+  name: Screens and Buttons
+- slug: apps-that-remember
+  name: Apps That Remember
+- slug: apps-for-someone
+  name: Apps for Someone
+- slug: release-to-real-users
+  name: Release to Real Users
+counts_toward:
+- ladder: software-development
+  rung: 40
+- ladder: computer-science
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - block-coding
+  feeds:
+  - software-development
+  - computer-science
+  - ux-design
+  - entrepreneurship
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: MIT App Inventor, Get Started and Beginner Tutorials
+  publisher: Massachusetts Institute of Technology
+  url: https://appinventor.mit.edu/explore/get-started.html
+  used_for: block-based app building on a phone or tablet for rungs 1 and 2
+- title: Congressional App Challenge
+  publisher: Congressional App Challenge (with the U.S. House of Representatives)
+  url: https://www.congressionalappchallenge.us/
+  used_for: a youth route that asks for an original app with a demo video (rungs 3 and 4)
+- title: Apple Developer Program enrollment help
+  publisher: Apple
+  url: https://developer.apple.com/support/enrollment/
+  used_for: the account holder must be of the legal age of majority in their region, so app store releases go through a parent-managed developer account while the learner is a minor (rung 4, Safety)
+- title: Web Content Accessibility Guidelines (WCAG) overview
+  publisher: W3C Web Accessibility Initiative
+  url: https://www.w3.org/WAI/standards-guidelines/wcag/
+  used_for: the accessibility checks at rungs 3 and 4
+- title: Children's Online Privacy Protection Rule, business guidance
+  publisher: U.S. Federal Trade Commission
+  url: https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy
+  used_for: why an app collects as little data as possible and none from children covered by the rule unless an adult has made sure its parental-consent rules are met (rung 4)
+- title: Software Development field ladder, rungs 20 and 40
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/software-development/
+  used_for: calibration; Apps for Someone meets rung 20 and the top rung meets every can-do of rung 40
+license: CC-BY-4.0
