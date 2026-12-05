@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 8. [x] `storytelling` Storytelling (skill, authored; Language & communication; counts toward: public-speaking, family-history, creative-writing (this batch); youth sources: merit badge: Communication) · [#176](https://github.com/First-Rungs/ladders/pull/176), PASS WITH FIXES
 9. [x] `poetry` Poetry (skill, authored; Language & communication; counts toward: creative-writing (this batch)) · [#184](https://github.com/First-Rungs/ladders/pull/184), PASS WITH FIXES
 10. [x] `journalism` Journalism (field, authored; Language & communication; parent of: interviewing; youth sources: merit badge: Journalism) · [#200](https://github.com/First-Rungs/ladders/pull/200), PASS WITH FIXES
-11. [ ] `interviewing` Interviewing (skill, authored; Language & communication; counts toward: family-history, journalism (this batch); youth sources: merit badge: Journalism; merit badge: Genealogy)
+11. [x] `interviewing` Interviewing (skill, authored; Language & communication; counts toward: family-history, journalism (this batch); youth sources: merit badge: Journalism; merit badge: Genealogy) · [#207](https://github.com/First-Rungs/ladders/pull/207), PASS WITH FIXES
 12. [ ] `building-a-family-tree` Building a Family Tree (skill, authored; Heritage & history; counts toward: family-history; youth sources: merit badge: Genealogy)
 13. [ ] `record-research` Record Research (skill, authored; Heritage & history; counts toward: family-history, history; youth sources: merit badge: Genealogy)
 14. [ ] `archives-and-records` Archives and Records (field, authored; Heritage & history; parent of: photo-and-document-preservation)
@@ -45,6 +45,7 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 - `storytelling`: `feeds` back-links on Public Speaking, Creative Writing, Family History and Oral History; ICON-MAP row `storytelling,storytelling`. Counts toward Public Speaking 20 only: the review removed the Creative Writing and Family History targets named in the batch list because both rungs ask for written or charted work a spoken ladder does not test.
 - `poetry`: `feeds` back-links on Creative Writing and Reading; ICON-MAP row `poetry,poetry`; Academy of American Poets to institutions.csv if absent.
 - `journalism`: `feeds` back-link on Writing already present; add `journalism` to `feeds` on Broadcasting and Podcasting and Photography if wanted; `photojournalism` is named in feeds but not in the catalog; confirm the SPJ Code of Ethics link (returned an error at review).
+- `interviewing`: add `interviewing` to `feeds` on Family History; the old SPJ Code link https://www.spj.org/ethicscode.asp is dead on Journalism and about seven other ladders, swap for https://www.spj.org/spj-code-of-ethics/ (not yet opened).
 
 ## Log
 
@@ -59,3 +60,4 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - `storytelling`: #176, PASS WITH FIXES, 2 searches drafting, 5 pages at review.
 - `poetry`: #184, PASS WITH FIXES, 2 searches drafting, 4 pages at review.
 - journalism: drafted, Independent Review PASS WITH FIXES (safety notes scoped to 20 and 25, source-meeting rule at 25, breaking-news note at 70, rung 100 to master level, contest name corrected), merged; one Safety Gate held.
+- interviewing: drafted, Independent Review PASS WITH FIXES (safety notes aligned with Journalism 25, 40 and 50, trauma interview safety entry, recording labelled for Family History 30, leading questions added to rung 1 to avoid repeating Oral History, SPJ link replaced), merged; no new gate.
