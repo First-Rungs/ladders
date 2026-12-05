@@ -1,0 +1,78 @@
+id: bread-baking
+name: Bread Baking
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: baking-and-pastry
+summary: >
+  Baking bread well and safely, from a first quick bread made with an adult at
+  the oven, to yeasted loaves, rolls and flatbreads made alone, to a sourdough
+  or crusty hearth loaf from a formula the learner wrote and can teach.
+why_it_matters: >
+  Bread is one of the oldest foods people share, and a young person who can
+  bake a good loaf can feed a household and give something real to a
+  neighbour. Machines already mix and bake bread at scale, so the skill that
+  lasts is judging a dough, reading a loaf and fixing what went wrong.
+scope: >
+  Bread at home: raw flour and dough safety, measuring and weighing, quick
+  breads (muffins, biscuits, soda bread, loaf breads), yeasted doughs,
+  kneading, rising and proofing, shaping loaves, rolls and braids, flatbreads,
+  baking to doneness with a thermometer, storing and freezing, and at the top
+  a sourdough or crusty hearth loaf and a formula of the learner's own. Pies,
+  cakes, cookies, laminated pastry and decorating belong to the Baking and
+  Pastry field ladder; savory cooking to Culinary Arts. Oven, mixer and knife
+  use follow the Baking and Pastry rung 15 Safety Gate (met on rung 2 here);
+  stovetop flatbreads follow the Culinary Arts rung 15 stove gate.
+rungs:
+  - slug: first-loaf
+    name: First Loaf, With Help
+  - slug: quick-breads
+    name: Quick Breads on Their Own
+  - slug: yeasted-loaf
+    name: A Yeasted Loaf
+  - slug: rolls-and-flatbreads
+    name: Rolls, Braids and Flatbreads
+  - slug: sourdough-and-own-formula
+    name: Sourdough and a Formula of Their Own
+counts_toward:
+  - ladder: baking-and-pastry
+    rung: 20
+  - ladder: culinary-arts
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [baking-and-pastry, culinary-arts]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: 4-H Cooking project curriculum (Cooking 101 to 401)
+    publisher: Wisconsin 4-H, UW–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    used_for: youth progression from measuring and doneness (101) to yeast bread, gluten and fats (301); rungs 1 to 3
+  - title: Baking 3 (EC113), a 4-H yeast bread project manual
+    publisher: North Dakota State University Extension (hosted by University of Idaho Extension 4-H)
+    url: https://www.uidaho.edu/-/media/UIdaho-Responsive/Files/Extension/4-H/projects/baking-103
+    used_for: the 4-H yeast bread sequence (ingredients and their roles, kneading, the fingertip test for a doubled dough, shaping loaves, rolls and novelty shapes, cooling, storing and freezing, judging a loaf and troubleshooting); rungs 3 to 5
+  - title: Handling Flour Safely, What You Need to Know
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know
+    used_for: flour as a raw food, no tasting raw dough or batter, no raw dough for play, handwashing and washing surfaces after flour (rung 1)
+  - title: How to tell if bread is done
+    publisher: King Arthur Baking Company
+    url: https://www.kingarthurbaking.com/blog/2023/05/31/how-to-tell-if-bread-is-done
+    used_for: doneness signs (colour, sound, feel, a thermometer as a second check against the recipe's target, cooling before slicing); rungs 3 to 5
+  - title: Bake for Good (learn, bake, share)
+    publisher: King Arthur Baking Company
+    url: https://www.kingarthurbaking.com/learn/bakeforgood
+    used_for: a free school bread program in which students learn the math and science of bread, bake two loaves and give one away, with a sourdough option for high school; the sharing and teaching can-dos at rungs 4 and 5 (a way to learn, not a credential)
+  - title: Fact Sheet #58, youth-labor rules for cooking and baking
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
+    used_for: the scope note that this ladder covers home baking only; commercial mixers and bakery work fall under youth-labor rules (Baking and Pastry rungs 15 and 50)
+license: CC-BY-4.0
