@@ -1,0 +1,51 @@
+id: hiragana-and-katakana
+name: Hiragana and Katakana
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: japanese
+summary: Reading and writing the two Japanese kana scripts, from the 46 basic hiragana with the right stroke order, to sound marks, small kana and long vowels, to katakana for borrowed words and names, to reading short graded readers and writing a short entry in kana.
+why_it_matters: Kana is the door into Japanese. Once a learner can read and write both scripts, every textbook, sign, menu, song lyric and beginner reader opens up, and they can stop leaning on romanised spellings that hide how Japanese really sounds.
+scope: 'The two kana scripts: hiragana and katakana, stroke order, sound marks, combined sounds, small tsu, long vowels, the long-sound bar, look-alike characters, typing kana, reading graded readers in kana and writing short entries. Kanji, grammar, vocabulary and speaking belong to the Japanese field ladder. Finishing this ladder counts toward Japanese rung 10 in reading and writing; the greetings, numbers and set phrases of that rung come from the field ladder''s own learning.'
+rungs:
+- slug: basic-hiragana
+  name: Basic Hiragana
+- slug: marks-and-small-kana
+  name: Marks and Small Kana
+- slug: katakana
+  name: Katakana
+- slug: reading-and-writing-kana
+  name: Reading and Writing in Kana
+counts_toward:
+- ladder: japanese
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - japanese
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: 'Irodori: Japanese for Life in Japan'
+  publisher: The Japan Foundation
+  url: https://www.irodori.jpf.go.jp/en/
+  used_for: kana within a free beginner course (rungs 1 to 4)
+- title: Japanese learning materials
+  publisher: The Japan Foundation
+  url: https://www.jpf.go.jp/e/project/japanese/education/resource/
+  used_for: kana learning materials, including the HIRAGANA/KATAKANA Memory Hint apps (rung 3)
+- title: Free graded readers in Japanese
+  publisher: NPO Tagengo Tadoku
+  url: https://tadoku.org/japanese/en/free-books-en/
+  used_for: reading short books in kana (rung 4)
+- title: 'Learn Hiragana: the ultimate guide'
+  publisher: Tofugu
+  url: https://www.tofugu.com/japanese/learn-hiragana/
+  used_for: learning to read the basic hiragana, sound marks, combined sounds and small tsu (rungs 1 and 2); the guide leaves handwriting and stroke order out
+license: CC-BY-4.0
