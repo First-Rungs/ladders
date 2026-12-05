@@ -51,7 +51,7 @@ ways_to_learn:
 The learner moves from imagination to measurement, sketching views of real objects with their sizes and modeling them accurately.
 
 ## What it looks like
-The learner measures the family's television remote with calipers, sketches it from three sides with every size marked, models it and checks that a printed outline lines up with the real remote.
+The learner measures the family's television remote with calipers, sketches it from three sides with every size marked, models it and checks that a paper printout of its outline lines up with the real remote.
 
 ## Evidence
 The measured sketch and the model (parent-attested or mentor-attested).

@@ -19,7 +19,7 @@ can_dos:
 - id: 3d-modeling-3-heart-1
   facet: heart
   text: Can keep a design tidy, with named features and versions, so another person could pick it up.
-  mentor_check: Open their model and ask a stranger to find one feature.
+  mentor_check: Open their model and ask another learner to find one feature.
 prerequisites:
 - ladder: 3d-modeling
   rung: measure-and-model
@@ -59,7 +59,7 @@ Leaves sketches unconstrained; deletes and redraws when a size changes; names no
 - `3d-modeling-3-head-1`: Ask what would break if a key size changed.
 - `3d-modeling-3-hands-1`: Look at the sketch constraints and the feature list.
 - `3d-modeling-3-hands-2`: Ask them to change one size live.
-- `3d-modeling-3-heart-1`: Open their model and ask a stranger to find one feature.
+- `3d-modeling-3-heart-1`: Open their model and ask another learner to find one feature.
 
 ## Safety
 Accounts on CAD platforms follow the platform's own rules for younger users and are set up with a parent or caregiver.

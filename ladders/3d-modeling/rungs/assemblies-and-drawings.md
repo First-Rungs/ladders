@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Move the assembly and check the fits.
 - id: 3d-modeling-4-hands-2
   facet: hands
-  text: Can make a dimensioned drawing with front, side and top views from the model that someone else could make a part from, and a shaded view that shows its form.
+  text: Can make a dimensioned drawing with front, side and top views from the model that someone else could make a part from, and set up a shaded perspective view that shows its form to someone who has not seen it.
   mentor_check: Hand the drawing to someone else and ask what they would make.
 - id: 3d-modeling-4-hands-3
   facet: hands
@@ -28,7 +28,9 @@ prerequisites:
 - ladder: 3d-modeling
   rung: parametric-parts
 next: []
-safety: []
+safety:
+- can_do: 3d-modeling-4-hands-3
+  why: The part is made on a 3D printer, laser cutter or CNC machine, which is run by a trained adult or makerspace staff member; the learner prepares the file and handles the part only once it is cool and finished.
 credentials: []
 ways_to_learn:
 - kind: tool
@@ -69,4 +71,4 @@ Models parts that cannot fit together; makes drawings without sizes; uses a down
 - `3d-modeling-4-heart-1`: Read their version notes and credits.
 
 ## Safety
-The learner prepares files; printers and cutters are run by a trained adult or staff member, following the Digital Fabrication ladder's rules.
+The learner prepares files; printers and cutters are run by a trained adult or staff member, following the Digital Fabrication ladder's rules. The learner prepares the file and handles the part only once it is cool and finished. Shared models are downloaded from a library a parent or mentor has approved.
