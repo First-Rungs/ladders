@@ -1,0 +1,145 @@
+id: bass-guitar
+name: Bass Guitar
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: guitar
+summary: >
+  Playing the electric bass guitar: the instrument and its amp, plucking with
+  alternating index and middle fingers and with a pick, fretting and muting,
+  root notes on the beat through a song's chord changes, root-fifth and
+  octave patterns, reading bass tab and simple bass clef notation, locking
+  with the kick drum in rock, pop and funk grooves, walking a simple line,
+  and, at the top, rehearsing and playing songs in a band.
+why_it_matters: >
+  The bass joins the drums to the harmony and holds a band together; when it
+  locks with the kick drum, a song feels steady. Apps can now write out tab
+  or generate a drum loop, so the bass players who matter are the ones who
+  listen, choose the notes that fit, judge a groove by ear and play in time
+  with people in a room.
+scope: >
+  The four-string electric bass and a bass amp or amp-modelling unit: the
+  parts of the bass, its pickups and controls; amp volume, gain and
+  equalizer; tuning and the order for switching gear on and off; posture and
+  strap height; plucking with alternating index and middle fingers and with
+  a pick; one finger per fret, fretting and muting with both hands; root
+  notes on the beat through a chord chart; root-fifth and octave patterns;
+  reading bass tab and the bass clef staff in the first frets, with simple
+  rhythms; locking with the kick drum; grooves in rock, pop and funk; a
+  simple walking line through a twelve-bar blues; playback and a made-up
+  answer phrase by ear; and rehearsing and playing songs with a drummer and
+  other players. A first slap and pop sound appears only as an optional
+  step on the grooves rung and is not a can-do. Upright (double) bass,
+  five- and six-string technique, jazz walking over song forms, reading in
+  higher positions and graded exam preparation belong to the Guitar field
+  ladder, which this ladder counts toward, and to Music Performance.
+  Chords and strumming belong to Guitar Chords and Strumming, and lead
+  guitar to Electric Guitar. Running a sound system or PA for an audience
+  belongs to Audio and Music Production (its rung 35 live sound Safety
+  Gate) and Stage Lighting and Sound; building or wiring amps and pedals
+  belongs to electronics ladders and is not taught here. Apps that write
+  tab or generate drum loops appear only as tools the learner directs and
+  judges. Safety: safe listening on every rung (World Health Organization,
+  NIOSH and NIDCD guidance), with earplugs in band rehearsal; an adult
+  checks mains-powered amps, cables and power strips before use, as on
+  Audio and Music Production rung 25; heavy bass amps and cabinets are
+  lifted with help or moved on a cart. While a minor, the learner plays for
+  an audience only at a school, family or youth event with a responsible
+  adult in charge, who, or someone signed off at Audio and Music Production
+  rung 35, sets up the sound system and its level limit; the learner runs a
+  sound system only after their own rung 35 sign-off, and any paid booking
+  while a minor needs a parent's or guardian's agreement. No separate
+  Safety Gate.
+rungs:
+  - slug: bass-and-amp
+    name: The Bass, the Amp and First Notes
+  - slug: fretting-and-changes
+    name: Fretting, Muting and Following the Changes
+  - slug: patterns-and-bass-clef
+    name: Root-Fifth, Octave and the Bass Clef
+  - slug: grooves-and-walking
+    name: Grooves, the Kick Drum and a Walking Line
+  - slug: playing-in-a-band
+    name: Playing in a Band
+counts_toward:
+  - ladder: guitar
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [guitar, music-performance, songwriting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Guitar (reference ladder), scope and rungs 10 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/guitar
+    used_for: choosing counts_toward (rung 20, where Trinity Rock & Pop and RSL Rockschool Grades 1 and 2 for guitar sit); the Guitar scope says bass has graded syllabi of its own that are not mapped there and that Bass Guitar counts toward the Guitar ladder because the fretting and rhythm skills carry over
+  - title: Guitar Chords and Strumming and Electric Guitar (skill ladders) and their reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/electric-guitar
+    used_for: the one-route reading (a skill may count toward a reference rung through one of its parallel routes when the rung's summary is met), the safety wording and the band rung's shape
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Rock & Pop Bass, Grade 2 (syllabus overview)
+    publisher: Trinity College London
+    url: https://sogtrinityrock.trinitycollege.co.uk/instruments/bass/grade2
+    used_for: calibrating the top rung against Guitar rung 20 through the parallel bass route (songs to backing tracks, a session-skills choice of playback or improvising, and slides, rests, rhythm and dynamics named as the level's skills); level names and skill headings only, never copied
+  - title: Rock & Pop Bass, Grade 3 (syllabus overview)
+    publisher: Trinity College London
+    url: https://sogtrinityrock.trinitycollege.co.uk/instruments/bass/grade3
+    used_for: showing why the ladder does not claim Guitar rung 30 (palm muting with a pick, articulation, syncopation and slides at that grade's standard across three songs)
+  - title: Rock & Pop
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    used_for: the Rock & Pop range and its instruments, bass among them (as cited on Guitar)
+  - title: Bass (graded exams, Premiere and Debut to Grade 8)
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/learn-bass/
+    used_for: RSL Debut and Grade 1 Bass (three pieces, scales, arpeggios and a riff, sight reading or improvisation, melodic and rhythmic recall, general musicianship questions), listed as a credential about the top rung and read alongside a mentor's check because the scales, arpeggios and musicianship questions are not taught here; exam headings only, never copied
+  - title: StudyBass
+    publisher: Andrew Pouska (Leading Tone Media)
+    url: https://www.studybass.com/
+    used_for: free bass lessons on technique, rhythm, the fretboard, chord tones, notation and tab, with a bass clef reading tutor (some practice tools for supporters only); listed under ways to learn
+  - title: Fender Play
+    publisher: Fender Musical Instruments
+    url: https://www.fender.com/en-US/fender-play.html
+    used_for: a paid subscription lesson app with a free trial, with lessons for bass as well as guitar and ukulele (as cited on Guitar Chords and Strumming); listed and labeled paid
+  - title: Music Will
+    publisher: Music Will
+    url: https://musicwill.org/
+    used_for: a nonprofit Modern Band music program in public schools; the school route to playing bass in a band
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on the staff, the bass clef and note values (reused from live ladders)
+  - title: Audio and Music Production (field ladder), rungs 25 and 35
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: the safe listening and mains-powered gear wording (rung 25), and the rung 35 live sound Safety Gate that governs any sound system the learner plays through
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: safe listening on every rung, as on DJing and Electric Guitar
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: safe listening notes, as on Audio and Music Production, DJing and Electric Guitar
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: rung 5 (limited levels and hearing protection where live music is played; the adult in charge sets the level limit)
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: a youth program a learner may use while climbing (cited as Scouting America's; not a title of this ladder)
+license: CC-BY-4.0
