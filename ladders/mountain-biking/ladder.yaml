@@ -1,0 +1,83 @@
+id: mountain-biking
+name: Mountain Biking
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: mountain-biking
+summary: Riding a mountain bike on dirt trails with control and judgment, from a bike check and a fitted helmet on a grass field, through green and blue trails with a coach, to planning and riding familiar trails with a buddy, fixing the bike beside the trail and caring for the trails themselves.
+why_it_matters: Trail riding builds strength, balance and nerve in the open air, and a learner who can read a trail, look after a bike and a buddy, and decide when to turn back is practising judgment that carries everywhere. Reading the trail, choosing the line and making the call stay human work, even with an app in the pocket.
+scope: 'Off-road riding on marked trails: bike check and fit, body position, braking and shifting on dirt, climbing, descending, cornering, small obstacles (roots, rocks, logs, small drops that are rolled), trail difficulty ratings, trail sharing and yielding, judging conditions and closures, trailside repairs (flat tire, broken chain), group riding and trail care. A coach or qualified adult rides with the learner through rung 4; adult-free trail riding with a buddy opens only at the rung 5 Safety Gate. Jumps, drops beyond small rollable features, bike parks and lift-served downhill riding are out of scope; they are taught only by a certified coach where built for them. Road riding, traffic, racing, coaching and bike repair beyond the trailside belong to the Cycling field ladder and the Bicycle Mechanics field ladder.'
+rungs:
+- slug: ready-to-ride
+  name: Ready to Ride
+- slug: green-trails
+  name: Green Trails
+- slug: blue-trails-with-a-coach
+  name: Blue Trails with a Coach
+- slug: trailside-ready
+  name: Trailside Ready
+- slug: trusted-on-the-trail
+  name: Trusted on the Trail
+counts_toward:
+- ladder: cycling
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - first-aid
+  feeds:
+  - cycling
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Cycling merit badge (mountain bike option)
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/cycling/
+  note: About this rung for the trail option (helmet and gear, a bike check, riding skills, first aid for riders, flat repair and maintenance, rides with a buddy, choosing trails to suit ability). The badge's road-law and intersection requirements belong to the Cycling field ladder. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+- title: Cycling merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/cycling/
+  used_for: rungs 1 to 4 (helmet fit, bike check, handling skills, first aid for riders, buddy system, trail option); cited by topic, never copied
+- title: Rules of the Trail
+  publisher: International Mountain Bicycling Association
+  url: https://www.imba.com/sites/default/files/content/resources/2020-09/IMBA_Posters_RulesoftheTrail_final.pdf
+  used_for: rungs 2 and 5 (open trails only, riding in control, yielding, care for the trail); cited, never copied
+- title: Trail Difficulty Rating System
+  publisher: IMBA Canada
+  url: https://imbacanada.com/trail-difficulty-rating-system/
+  used_for: rungs 2, 3 and 5 (green, blue and black symbols; what makes a trail harder; ratings compare trails only within one area)
+- title: NICA Programs Overview
+  publisher: National Interscholastic Cycling Association
+  url: https://nationalmtb.org/programs
+  used_for: rungs 3 and 4 (school and community teams, coached practices and ride groups as the main youth path)
+- title: NICA Coach Education Requirements
+  publisher: National Interscholastic Cycling Association
+  url: https://files.nationalmtb.org/hubfs/Web-Assets/National/PDF/Coach-Resources/NICA-Coach-Education-Requirements.pdf
+  used_for: who counts as a qualified coach in the safety entries (licensed coaches with first aid, CPR and on-the-bike skills training)
+- title: Online exclusive, bike instructor certification matters
+  publisher: SAM (Ski Area Management)
+  url: https://www.saminfo.com/archives/2020-2029/2020/july-2020/online-exclusive-bike-instructor-certification-matters
+  used_for: PMBIA and BICP as the main mountain bike instructor certifications; fundamentals before cornering in beginner progressions; certified instructors for bike-park teaching (jumps safety entry)
+- title: Trailforks
+  publisher: Trailforks
+  url: https://www.trailforks.com/
+  used_for: automation check (apps report ratings and conditions; the learner judges them against the trail itself), rungs 3 and 5
+- title: Bike safety tips
+  publisher: Safe Kids Worldwide
+  url: https://www.safekids.org/tip/bike-safety-tips
+  used_for: rung 1 (helmet fit check)
+- title: Bicycle safety
+  publisher: U.S. National Highway Traffic Safety Administration
+  url: https://www.nhtsa.gov/road-safety/bicycle-safety
+  used_for: helmet fit and wear on every ride
+- title: Repair Help
+  publisher: Park Tool
+  url: https://www.parktool.com/en-us/blog/repair-help
+  used_for: rung 4 (flat repair, chain repair with a quick link or chain tool)
+license: CC-BY-4.0
