@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sat 5 Dec 2026 — Coordinator: separation cleanup
+- Removed a supporter's business details from the sponsorship guardrail (PACKET.md) and its log entry; the ruling's terms are unchanged. Jordan (5 Dec): everything in this repository is public, so no context from other projects belongs here.
+- Web use: none.
 ## Sat 5 Dec 2026 — Ladder Factory: Cybersecurity 1.0.0, PASS WITH FIXES (PR #112)
 - Queue item 61. Authored field ladder, eleven rungs by tens, 51 can-dos. 0 keeps a password private and brings strange messages to a parent; 10 everyday defences; CyberPatriot, picoCTF and GenCyber through the lower and middle rungs; 40 ISC2 Certified in Cybersecurity and traffic capture on the learner's own network only; 50 CompTIA Security+ or a strong national CyberPatriot or picoCTF competitor; 60 responsible disclosure; 80 OSCP; 100 master's depth (CMU MSIS, JHU MSSI, NICE Framework, CSEC2017, NCAE-C), CISSP mapped with ISC2's experience rule (a learner at 100 usually holds Associate of ISC2). No attack techniques anywhere; every offensive can-do is an outcome on practice ranges, CTFs or written-authorized scope; entry alert triage reframed toward directing and judging automated detection. Icon `icons/cybersecurity.svg` (existing).
 - For Jordan: Safety Gate "Cybersecurity: one testing rule" shared with Artificial Intelligence rung 80 (recommend a; Independent Review agrees, slightly stricter for minors).
@@ -98,7 +101,7 @@
 - Home rebuilt for parents: hero, a real rung (Skiing, Blue Runs) from data, browse by eleven families with search, most-cited institutions (sources, not endorsements), how ladders are made with live counts, review call to action, four paths, founder excerpt. /ladders grouped by family with search; cards say skill or field in plain words, badges kept on ladder pages. New /safety and /terms (Draft, pending legal review), linked in the footer and every rung's Safety section. /about: founder note (approved), Origins and Supporters (pending Jordan approval). README credit line and PACKET guardrail updated per Jordan's 4 Dec decision. Checks, tests, build pass. No web use.
 
 ## Fri 4 Dec 2026 — Coordinator: ruling on sponsorship
-- Jordan (10:27 AM): once Patrol Family is a legal entity, he is happy for it to sponsor First Rungs. Recorded in PACKET.md guardrails: credit and disclosure like any sponsor, never content control or a private channel.
+- Jordan (10:27 AM): sponsors, the founding supporter included, get credit and disclosure like any sponsor, never content control or a private channel. Recorded in PACKET.md guardrails.
 
 ## Fri 4 Dec 2026 — Independent Review: snow field alignment (Snowboarding field 2.0.0, Alpine Skiing field 1.0.1), PR #83: PASS WITH FIXES
 - Rescale map checked by script against origin/main: all 61 old IDs once, every new ID exists and is targeted, `unchanged` rows identical, two `retired` with reasons; check.mjs (BASE_REF=origin/main) passes and the feed JSON carries the 61-row map. PSIA-AASI levels, CS 1/2, AIARE 1/Rescue/2 on the same rungs on both; gate at 60 on both; ratified Skiing and Snowboarding skill ladders unchanged, counts_toward rung 40 holds. Merged FOR-JORDAN backcountry entry well framed and tied to Wilderness Skills rung 60. Fixed: AIARE 2 prerequisite notes (a winter of experience is recommended, not required) on both. Merged main. Not merged. Web use: curl only. See docs/reviews/snow-field-alignment-review.md.
