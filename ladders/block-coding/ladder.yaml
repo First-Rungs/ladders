@@ -1,0 +1,59 @@
+id: block-coding
+name: Block Coding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: software-development
+summary: Programming by snapping blocks together, from a first picture sequence that moves a character to games and gadgets that react, keep score, make decisions and are built from named parts.
+why_it_matters: Block languages let a learner build real programs before they can type fast or spell every command. Events, loops, conditions and variables learned in blocks carry straight over to text languages, robots and games, and a finished project gives the learner something to show and share.
+scope: 'Programming in block languages such as ScratchJr, Scratch, MakeCode and Snap!: sequences, events, loops, conditions, variables, custom blocks, physical inputs and outputs on a small board, testing and sharing safely. Text languages belong to Python Basics and Coding Basics; robots to Robot Building; game design craft to Game Design Basics.'
+rungs:
+- slug: picture-blocks
+  name: Picture Blocks
+- slug: events-and-loops
+  name: Events and Loops
+- slug: sensors-and-lights
+  name: Sensors and Lights
+- slug: games-with-score
+  name: Games with Score
+counts_toward:
+- ladder: computer-science
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - computer-science
+  - python-basics
+  - coding-basics
+  - game-design-basics
+  - robot-building
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: CSTA K-12 Computer Science Standards (revised)
+  publisher: Computer Science Teachers Association
+  url: https://csteachers.org/wp-content/uploads/2025/03/csta-k-12-computer-science-standards-revised.pdf
+  used_for: the order of sequences, events, loops, conditions, variables and decomposition in the early grade bands (rungs 1 to 4)
+- title: Scratch, For Parents and Community Guidelines
+  publisher: MIT Media Lab, Scratch Foundation
+  url: https://scratch.mit.edu/help/parents/
+  used_for: how a family sets up and supervises a block-coding account and what the community expects when sharing and remixing (rungs 2 and 4, Safety)
+- title: Microsoft MakeCode for micro:bit
+  publisher: Microsoft and the Micro:bit Educational Foundation
+  url: https://makecode.microbit.org/
+  used_for: block programs that read buttons and sensors and drive lights and sound on a small board (rung 3)
+- title: Snap! Build Your Own Blocks
+  publisher: University of California, Berkeley
+  url: https://snap.berkeley.edu/about
+  used_for: custom blocks with inputs as the step toward functions (rung 4)
+- title: Computer Science field ladder, rungs 10 and 15
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/computer-science/
+  used_for: calibration; the top rung meets every can-do of the field's rung 15
+license: CC-BY-4.0
