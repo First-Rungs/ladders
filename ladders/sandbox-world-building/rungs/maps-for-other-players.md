@@ -29,6 +29,8 @@ prerequisites:
   rung: shared-worlds
 next: []
 safety:
+- can_do: sandbox-world-building-4-hands-2
+  why: Blind tests bring in players from outside the family. They happen in a group setting such as a club, class or library, or in a private invite-only world, with a known adult present, never alone with adults the learner does not know.
 - can_do: sandbox-world-building-4-heart-2
   why: Publishing a map means public accounts and comments; until the learner meets the platform's own sign-up rules it goes through a parent-managed account.
 credentials: []
@@ -38,8 +40,8 @@ ways_to_learn:
   url: https://www.scouting.org/merit-badges/game-design
   sponsor: false
 - kind: website
-  title: Minecraft Education lessons (Microsoft)
-  url: https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic
+  title: Minecraft Education lesson library, including build challenges (Microsoft), an example
+  url: https://education.minecraft.net/en-us/resources/explore-lessons
   sponsor: false
 - kind: book
   title: A Theory of Fun for Game Design (Raph Koster), on why players enjoy challenges
@@ -71,4 +73,4 @@ Tests only by playing it themselves; explains the map aloud instead of writing i
 - `sandbox-world-building-4-heart-2`: Look at where the map was shared and its credits.
 
 ## Safety
-As the rung before. Maps are shared only where the game's rules allow and, while the learner is under the platform's minimum age, through a parent-managed account; comments are read with a parent.
+As the rung before. Blind testers from outside the family play in a group setting such as a club, class or library, or in a private invite-only world, with a known adult present. Maps are shared only where the game's rules allow and, until the learner meets the platform's own sign-up rules, through a parent-managed account; comments are read with a parent.

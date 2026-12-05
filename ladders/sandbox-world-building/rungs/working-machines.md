@@ -30,8 +30,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: course
-  title: Minecraft 401, Let's get advanced with Redstone (Microsoft Learn)
-  url: https://learn.microsoft.com/en-us/training/modules/minecraft-401-get-advanced-with-redstone
+  title: Circuits (Khan Academy), for how switches, wires and lamps work in real circuits
+  url: https://www.khanacademy.org/science/physics/circuits-topic
   sponsor: false
 - kind: website
   title: Minecraft Boolean Logic lesson (Minecraft Education)

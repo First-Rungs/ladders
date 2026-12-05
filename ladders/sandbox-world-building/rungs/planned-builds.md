@@ -32,8 +32,8 @@ ways_to_learn:
   url: https://www.luanti.org/
   sponsor: false
 - kind: website
-  title: Minecraft Education lessons (Microsoft)
-  url: https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic
+  title: Minecraft Education lesson library, including build challenges (Microsoft), an example
+  url: https://education.minecraft.net/en-us/resources/explore-lessons
   sponsor: false
 - kind: course
   title: Geometry, for symmetry and measuring (Khan Academy)

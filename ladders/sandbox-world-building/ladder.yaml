@@ -7,7 +7,7 @@ version: 1.0.0
 icon: game-development
 summary: Building in open-ended block and sandbox games, from planned creative builds and in-game machines made from switches and logic to shared worlds with friends and playtested maps that other players enjoy.
 why_it_matters: Sandbox games are where many young people first plan, build and test something large. Building in them teaches design, spatial planning, logic circuits and teamwork, and making a map for others is a real step into game and level design.
-scope: 'Building in sandbox games such as block-building worlds: planned creative builds, in-game logic and machines, commands and simple scripting where the game offers them, collaborative worlds on private servers or realms, and designing, playtesting and sharing custom maps. Changing a game with mods belongs to Game Modding; whole games to Game Development; architecture outside games to Architecture.'
+scope: 'Building in sandbox games such as block-building worlds: planned creative builds, in-game logic and machines, commands and simple scripting where the game offers them, collaborative invite-only worlds on private servers or hosted realms (public servers are outside this ladder), and designing, playtesting and sharing custom maps. Changing a game with mods belongs to Game Modding; whole games to Game Development; architecture outside games to Architecture.'
 rungs:
 - slug: planned-builds
   name: Planned Builds
@@ -38,13 +38,13 @@ sources:
   publisher: Microsoft (Minecraft Education)
   url: https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic
   used_for: in-game logic circuits as a way into Boolean logic (rung 2; an example, not an endorsement)
-- title: Minecraft 401, Let's get advanced with Redstone
-  publisher: Microsoft Learn
-  url: https://learn.microsoft.com/en-us/training/modules/minecraft-401-get-advanced-with-redstone
-  used_for: simple circuits, switches and machines in a block world (rung 2)
-- title: Microsoft account privacy settings for Minecraft
-  publisher: Mojang Studios (Minecraft Help)
-  url: https://hopper.minecraft.net/help/guides/xbox-privacy/
+- title: Circuits
+  publisher: Khan Academy
+  url: https://www.khanacademy.org/science/physics/circuits-topic
+  used_for: the real circuits that in-game switches, wires and lamps model (rung 2)
+- title: Minecraft for parents
+  publisher: Mojang Studios
+  url: https://www.minecraft.net/en-us/parents
   used_for: the parent-set multiplayer, chat and privacy controls named at rungs 3 and 4 (an example of a platform's own controls)
 - title: Game Design merit badge
   publisher: Scouting America
