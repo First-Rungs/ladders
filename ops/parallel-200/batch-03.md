@@ -23,7 +23,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 15. [x] `herping` Reptile and Amphibian Study (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Reptile and Amphibian Study; **likely Safety Gate:** venomous species; handling laws; **wording:** catalog display name copies the "Reptile and Amphibian Study" badge title; name the ladder "Reptiles and Amphibians") — [#317](https://github.com/First-Rungs/ladders/pull/317), review PASS WITH FIXES
 16. [x] `lab-safety-and-technique` Lab Safety and Technique (skill, authored; Sciences & math; counts toward: chemistry, biology; youth sources: merit badge: Chemistry; **likely Safety Gate:** lab gate (Chemistry 25 / Biology 35 pattern)) — [#329](https://github.com/First-Rungs/ladders/pull/329), review PASS WITH FIXES
 17. [x] `microscopy` Microscopy (skill, authored; Sciences & math; counts toward: biology; youth sources: 4-H: Biological Sciences; **likely Safety Gate:** stains and slides; lab gate) — [#339](https://github.com/First-Rungs/ladders/pull/339), review PASS WITH FIXES
-18. [ ] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship)
+18. [~] `mental-math` Mental Math (skill, authored; Sciences & math; counts toward: mathematics; youth sources: merit badge: Scholarship) — PR pending
 19. [ ] `chess-play` Chess Play (skill, authored; Sciences & math; counts toward: chess; youth sources: merit badge: Chess)
 20. [ ] `nuclear-science-basics` Nuclear Science Basics (skill, authored; Sciences & math; counts toward: physics; youth sources: merit badge: Nuclear Science; **likely Safety Gate:** no sources at home (Physics pattern))
 

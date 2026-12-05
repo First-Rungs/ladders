@@ -1,0 +1,84 @@
+id: mental-math
+name: Mental Math
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Working with numbers in the head, quickly and flexibly: number bonds and place
+  value, adding and subtracting by making tens and breaking numbers apart, times
+  tables and division facts, fractions and decimals of everyday amounts, and
+  estimating, so the learner can tell at a glance whether an answer makes sense.
+why_it_matters: >
+  A learner who can reason with numbers in their head can check a bill, scale a
+  recipe or judge a claim on the spot, and is hard to fool. As calculators and AI
+  tools do more of the computing, knowing roughly what the answer should be is how
+  a person catches the mistakes those tools still make.
+scope: >
+  Mental calculation and number sense up to the end of the elementary grades:
+  number bonds, place value, mental addition and subtraction strategies, multiplication
+  and division facts, doubling and halving, breaking numbers apart, fractions and
+  decimals of everyday amounts, growing number patterns, area and perimeter worked out
+  in the head, rounding, estimation, rough "how many" (Fermi) estimates, and explaining
+  a strategy aloud. Written algorithms, algebra, ratio and proportional reasoning,
+  negative numbers and contest problem solving belong to the Mathematics field ladder
+  above it. Finishing the ladder meets every can-do of Mathematics rung 20, each in
+  full by one can-do here (see the dossier); it does not teach the measuring-with-a-ruler
+  and survey-graph can-dos of Mathematics rung 10, which the learner meets on the field
+  ladder. The MATHCOUNTS Countdown round, a fast mental round with no calculators, sits
+  above this ladder, around Mathematics rungs 30 to 40.
+rungs:
+  - slug: number-bonds
+    name: Number Bonds and Place Value
+  - slug: add-and-subtract
+    name: Adding and Subtracting in the Head
+  - slug: times-tables
+    name: Times Tables and Breaking Apart
+  - slug: fractions-and-decimals
+    name: Fractions and Decimals in the Head
+  - slug: estimate-and-check
+    name: Estimating and Checking
+counts_toward:
+  - ladder: mathematics
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - mathematics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Common Core State Standards for Mathematics
+    publisher: National Governors Association Center for Best Practices and Council of Chief State School Officers (hosted by CCSSO)
+    url: https://learning.ccsso.org/wp-content/uploads/2022/11/ADA-Compliant-Math-Standards.pdf
+    used_for: the order of the fluency expectations behind rungs 1 to 4 (adding and subtracting within 20 by mental strategies, within 100 and 1000 using place value, knowing all products of two one-digit numbers from memory, fractions on a number line, decimals to hundredths; area and perimeter of rectangles; multistep problems checked for reasonableness by mental computation and estimation)
+  - title: Developing Number Fluency - What, Why and How
+    publisher: NRICH, University of Cambridge
+    url: https://nrich.maths.org/10624
+    used_for: fluency as efficiency, accuracy and flexibility; choosing a method that suits the numbers, checking one method with another and explaining why a method works (rungs 2, 3 and 5)
+  - title: Number Talks (extract from the online course How to Learn Math for Teachers)
+    publisher: youcubed, Stanford Graduate School of Education
+    url: https://www.youcubed.org/resources/stanford-onlines-learn-math-teachers-parents-number-talks
+    used_for: number talks, in which learners share several mental methods for one problem (the heart can-dos of rungs 2 and 5)
+  - title: Principles and Standards for School Mathematics, process standards
+    publisher: National Council of Teachers of Mathematics
+    url: https://www.nctm.org/Standards-and-Positions/Principles-and-Standards/Process/
+    used_for: communicating and justifying mathematical thinking (the explaining can-dos)
+  - title: MATHCOUNTS Competition Series
+    publisher: MATHCOUNTS Foundation
+    url: https://www.mathcounts.org/programs/mathcounts-competition-series
+    used_for: the Countdown round (no calculators, at most 45 seconds a problem, grades 6 to 8) as the next step above rung 5, placed against Mathematics rungs 30 and 40
+  - title: Math Kangaroo USA
+    publisher: Math Kangaroo in USA
+    url: https://mathkangaroo.org/
+    used_for: a K to 12 problem-solving contest a learner at rungs 3 to 5 can try
+  - title: Scholarship merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/scholarship/
+    used_for: catalog youth source only; it covers school study habits rather than mental calculation, so no rung maps to it and no Scouting text is used
+license: CC-BY-4.0
