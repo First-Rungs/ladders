@@ -1,0 +1,48 @@
+id: latin-roots
+name: Latin and Greek Word Roots
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: latin-and-classical-greek
+summary: Using Latin and Greek word parts to understand English, from prefixes and suffixes, to common Latin roots, to Greek roots in science and maths, to tracing word histories and building root-based glossaries.
+why_it_matters: More than half of English words, and most of the long words in science, maths and other school subjects, come from Latin and Greek. A learner who knows the parts can work out thousands of new words, spell them and remember them.
+scope: 'English words built from Latin and Greek parts: prefixes, suffixes and roots, word families, working out meanings with context, science and maths terms, Greek and Latin pairs, word histories and etymology dictionaries, and root-based glossaries. Reading Latin or Greek themselves belongs to the Latin and Classical Greek field ladder; spelling rules to Spelling; reading comprehension to Reading. Finishing this ladder counts toward Latin and Classical Greek rung 0.'
+rungs:
+- slug: word-parts
+  name: Word Parts
+- slug: latin-roots
+  name: Latin Roots
+- slug: greek-roots
+  name: Greek Roots
+- slug: word-histories
+  name: Word Histories
+counts_toward:
+- ladder: latin-and-classical-greek
+  rung: 0
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - latin-and-classical-greek
+  - reading
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Root Words, Roots and Affixes
+  publisher: Reading Rockets
+  url: https://www.readingrockets.org/topics/spelling-and-word-study/articles/root-words-roots-and-affixes
+  used_for: teaching word parts (rungs 1 to 3)
+- title: National Classical Etymology Exam
+  publisher: National Junior Classical League
+  url: https://njcl.org/Online-Exams/National-Classical-Etymology
+  used_for: Latin and Greek derivatives at school level (rungs 2 to 4)
+- title: Online Etymology Dictionary
+  publisher: Douglas Harper
+  url: https://www.etymonline.com/
+  used_for: tracing word histories (rung 4)
+license: CC-BY-4.0
