@@ -1,0 +1,88 @@
+id: soldering
+name: Soldering
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Joining electronic parts and wires with solder safely and well, from setting
+  up a safe bench and making a first joint to building a working kit, then
+  removing, replacing and repairing parts without damaging the board.
+why_it_matters: >
+  Soldering turns a circuit on a breadboard into something that lasts, and it
+  is the hands-on skill behind repairing electronics, building models, robots
+  and radios, and many technician jobs. Machines solder most factory boards, so
+  the people who climb are the ones who can judge a joint, fix what a machine
+  or a person got wrong, and work safely.
+scope: >
+  Hand soldering and desoldering of through-hole parts and wires on
+  battery-powered or low-voltage projects, with a temperature-controlled or
+  simple pencil iron and lead-free solder. Surface-mount rework, workmanship
+  standards such as IPC J-STD-001 and IPC-A-610, and production soldering
+  belong to the Electronics field ladder above this one (about rungs 50 and
+  60). Plumbing (sweat) soldering of copper pipe belongs to Plumbing; brazing
+  and welding belong to Welding. Mains-powered equipment is never opened or
+  soldered at any rung of this ladder. Safety Gate: an adult is present for
+  every soldering session until a mentor signs the learner off at rung 4 (the
+  Robotics rung 35 and Electronics rung 20 pattern). Finishing this ladder
+  counts toward Electronics rung 20. It does not count toward an RC Aviation
+  rung: that ladder's rungs 10 to 30 are about building gliders and flying,
+  and none of them asks for soldering, though RC Aviation lists Soldering
+  among the ladders it builds on.
+rungs:
+  - slug: safe-bench
+    name: Safe Bench
+  - slug: first-joints
+    name: First Joints
+  - slug: working-kit
+    name: A Working Kit
+  - slug: rework-and-repair
+    name: Rework and Repair
+counts_toward:
+  - ladder: electronics
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [basic-circuits]
+  feeds: [electronics, robot-building, rc-aircraft-building, amateur-radio, rc-aviation, robotics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Electronics merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/electronics/
+    note: Partial. Its soldering and desoldering requirement and its safety requirement sit within this ladder; the badge also asks for schematics, digital and analog ideas, test equipment and careers, which the Electronics field ladder places at about rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Electronics merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electronics/
+    used_for: youth bottom and top of the skill (safety precautions, soldering and desoldering, protecting parts from heat); cited, never copied
+  - title: Adafruit Guide to Excellent Soldering
+    publisher: Adafruit Industries
+    url: https://learn.adafruit.com/adafruit-guide-excellent-soldering
+    used_for: tools, tip care, what a good joint looks like and common faults (rungs 1 to 3)
+  - title: "How to Solder: Through-Hole Soldering"
+    publisher: SparkFun Electronics
+    url: https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering
+    used_for: solder types, iron and accessories, first component, desoldering with wick and pump (rungs 1, 2 and 4)
+  - title: Soldering is Easy (comic book, CC BY-SA)
+    publisher: Mitch Altman, Andie Nordgren and Jeff Keyzer (MightyOhm)
+    url: https://mightyohm.com/blog/2011/04/soldering-is-easy-comic-book/
+    used_for: a beginner's sequence for the first joint (rung 2)
+  - title: Controlling health risks from rosin (colophony)-based solder flux fume (INDG249)
+    publisher: Health and Safety Executive (UK)
+    url: https://www.hse.gov.uk/pubns/indg249.htm
+    used_for: flux fume as a breathing hazard and fume extraction (Safety Gate on every rung)
+  - title: IPC certification programs (J-STD-001, IPC-A-610)
+    publisher: IPC
+    url: https://www.electronics.org/ipc-certifications
+    used_for: the industry credentials beyond the top rung (pointed to, not copied)
+  - title: Electronics field ladder, rungs 15 to 25
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electronics/
+    used_for: the rung 20 soldering gate this ladder counts toward
+license: CC-BY-4.0
