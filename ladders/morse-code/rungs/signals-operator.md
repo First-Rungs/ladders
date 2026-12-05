@@ -65,7 +65,7 @@ A practice conversation heard by a mentor, a message passed and checked across a
 
 ## Not yet
 
-Can send a conversation but must write every letter to follow one; skips the check that a passed message arrived word for word; fills a gap in a relayed message with a guess instead of asking for a repeat; connects a practice key to a transmitter without a licence; rushes a newer learner past letters they have not yet heard.
+Can send a conversation but must write every letter to follow one; skips the check that a passed message arrived word for word; fills a gap in a relayed message with a guess instead of asking for a repeat; connects a practice key to a transmitter without a license; rushes a newer learner past letters they have not yet heard.
 
 ## How a mentor checks it
 
@@ -77,8 +77,8 @@ Can send a conversation but must write every letter to follow one; skips the che
 
 ## Safety
 
-All Morse practice at this rung stays off the air: keys connect to oscillators, computers or apps, never to a transmitter. Sending on the air needs an amateur radio licence. Signal mirrors are aimed only at searchers who are looking for someone, never at drivers or as play, and distress signals are used only in a real emergency.
+All Morse practice at this rung stays off the air: keys connect to oscillators, computers or apps, never to a transmitter. Sending on the air needs an amateur radio license. Signal mirrors are practised by aiming at a fixed target, never at people, drivers or aircraft; in a real emergency they are aimed at searchers, including search aircraft. Distress signals are used only in a real emergency.
 
 ## Credentials
 
-None at this rung. A learner who wants to transmit on their own takes the amateur radio licence exam; that belongs to the Amateur Radio ladder.
+None at this rung. A learner who wants to transmit on their own takes the amateur radio license exam; that belongs to the Amateur Radio ladder.

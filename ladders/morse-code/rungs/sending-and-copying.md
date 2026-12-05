@@ -10,7 +10,7 @@ can_dos:
     mentor_check: Ask them to read out a written-down short contact and explain each abbreviation in it.
   - id: morse-code-4-head-2
     facet: head
-    text: Can explain that anyone may listen to Morse on the air without a licence but that sending on the air needs one, and keep a listening log of the time, frequency and call signs heard on a receiver or an online receiver.
+    text: Can explain that anyone may listen to Morse on the air without a license but that sending on the air needs one, and keep a listening log of the time, frequency and call signs heard on a receiver or an online receiver.
     mentor_check: Read their listening log and ask what they would need before they could answer one of the stations.
   - id: morse-code-4-hands-1
     facet: hands
