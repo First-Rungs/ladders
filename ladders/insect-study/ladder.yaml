@@ -1,0 +1,70 @@
+id: insect-study
+name: Insects and Their Lives
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Finding, watching and identifying insects, from telling an insect from a spider to identifying a range of local insects by order and species, knowing their life cycles, habitats, food webs and seasons, sending checked records to community science projects and running a fair test that leaves the insects unharmed.
+why_it_matters: Insects are the largest group of animals and the easiest to study close up, in any yard, park or schoolyard, so a young person who watches them carefully learns to observe, record honestly and test ideas. Apps now suggest an insect's name from a photo; the learner who can check that suggestion against a key, keep honest records and protect the insects is the one entomology and ecology need.
+scope: 'Watching, raising and identifying insects outdoors and at home: insect body parts and how insects differ from spiders and other arthropods, the main insect orders, complete and incomplete metamorphosis, raising a common insect through its life cycle, social and solitary insects, pollinators, decomposers, predators and pests, field guides, keys and identification apps, a labelled reference collection (photographs, or specimens only where collecting is allowed), community science surveys, a first fair test with live insects, and the ethics of collecting. Stinging insects, venomous spiders and stinging caterpillars are recognised and left alone, never handled. Beekeeping is its own skill ladder. Population ecology, survey design, habitat management and wildlife law in depth belong to the Ecology and Wildlife Biology field ladder; lab work and dissection belong to Biology from its rung 35 gate; pest control with pesticides belongs to Horticulture and Gardening. The top rung meets every can-do of Ecology and Wildlife Biology rung 20 for insects and every can-do of Biology rung 30.'
+rungs:
+- slug: first-insects
+  name: First Insects
+- slug: orders-and-life-cycles
+  name: Orders and Life Cycles
+- slug: colonies-helpers-and-stingers
+  name: Colonies, Helpers and Stingers
+- slug: insects-through-the-year
+  name: Insects Through the Year
+counts_toward:
+- ladder: ecology-and-wildlife-biology
+  rung: 20
+- ladder: biology
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - ecology-and-wildlife-biology
+  - biology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Insect Study merit badge
+  issuer: Scouting America
+  rung: 4
+  url: https://www.scouting.org/merit-badges/insect-study/
+  note: About the top rung (Insects Through the Year), matching Biology's placement of this badge at rung 30, which the top rung counts toward. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+- title: Insect Study merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/insect-study/
+  used_for: the youth range of insect study (anatomy, life cycles and raising an insect through metamorphosis, social and solitary insects, ecology, conservation and migration, collecting only with permission and returning what is taken); cited, never copied
+- title: Collecting insects and related arthropods
+  publisher: Oregon State University Extension Service
+  url: https://extension.oregonstate.edu/es/catalog/collecting-insects-related-arthropods
+  used_for: collecting methods, permission and permits to collect, the hazards of chemical killing jars, and freezing as the alternative (rung 3 and the Safety Gate); cited, never copied
+- title: '4-H Activities: How to Make an Insect Collection'
+  publisher: LSU AgCenter (Louisiana 4-H)
+  url: https://www.lsuagcenter.com/portals/our_offices/parishes/lafourche/features/4h/activities/how%20to%20make%20an%20insect%20collection
+  used_for: a 4-H insect collection project (labels with date, place and collector; sorting by order); cited, never copied
+- title: Monarch Larva Monitoring Project
+  publisher: Monarch Joint Venture (developed at the University of Minnesota)
+  url: https://mlmp.org/
+  used_for: a trained, repeated monitoring protocol for monarch eggs, larvae and milkweed (rung 4)
+- title: Monarch Watch
+  publisher: University of Kansas
+  url: https://monarchwatch.org/
+  used_for: monarch migration, tagging and rearing at home or in class (rungs 2 and 4)
+- title: Community science projects
+  publisher: Xerces Society for Invertebrate Conservation
+  url: https://xerces.org/community-science
+  used_for: insect surveys a learner can join (the Society's Bumble Bee Atlas, Bumble Bee Watch, Firefly Atlas and Western Monarch Count, and other projects it lists such as the Monarch Larva Monitoring Project and Odonata Central for dragonflies) (rung 4)
+- title: iNaturalist
+  publisher: California Academy of Sciences and National Geographic Society
+  url: https://www.inaturalist.org/
+  used_for: the automation check; photo suggestions the learner checks against a field guide or key, and a general community science record (rungs 2 to 4)
+license: CC-BY-4.0
