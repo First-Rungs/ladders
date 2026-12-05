@@ -10,8 +10,8 @@ can_dos:
   mentor_check: Point to lines on a plan and ask what each means.
 - id: floor-plan-drawing-3-hands-1
   facet: hands
-  text: Can make a neat instrument drawing of a floor plan with a straightedge, triangles and a compass, using the right line types.
-  mentor_check: Look at the drawing for line weights and neatness.
+  text: Can make a neat instrument drawing of a floor plan with a straightedge, triangles and a compass, using the right line types, including a hidden line for something overhead and a centre line.
+  mentor_check: Look at the drawing for line weights, neatness, a hidden line and a centre line.
 - id: floor-plan-drawing-3-hands-2
   facet: hands
   text: Can letter notes and a title block clearly enough that others can read every word.
@@ -51,7 +51,7 @@ ways_to_learn:
 The learner drafts a neat floor plan with instruments, standard line types and symbols, dimensions, lettering and a title block. They redraw from markups.
 
 ## What it looks like
-The learner drafts the family room with a straightedge and triangles, uses a compass for the door swings, dimensions each wall, letters a title block and redraws after a mentor circles a missing dimension.
+The learner drafts the family room with a straightedge and triangles, uses a compass for the door swings, shows the kitchen's upper cabinets with hidden lines and a window's centre line, dimensions each wall, letters a title block and redraws after a mentor circles a missing dimension.
 
 ## Evidence
 A drafted, dimensioned floor plan with a title block and a redrawn version after markups (mentor-attested).
@@ -61,7 +61,7 @@ One line weight for everything; missing dimensions; lettering others cannot read
 
 ## How a mentor checks it
 - `floor-plan-drawing-3-head-1`: Point to lines on a plan and ask what each means.
-- `floor-plan-drawing-3-hands-1`: Look at the drawing for line weights and neatness.
+- `floor-plan-drawing-3-hands-1`: Look at the drawing for line weights, neatness, a hidden line and a centre line.
 - `floor-plan-drawing-3-hands-2`: Ask someone else to read the notes.
 - `floor-plan-drawing-3-hands-3`: Check the symbols and two dimensions.
 - `floor-plan-drawing-3-heart-1`: Compare the marked and redrawn versions.

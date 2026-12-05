@@ -24,7 +24,9 @@ prerequisites:
 - ladder: floor-plan-drawing
   rung: drafted-plans
 next: []
-safety: []
+safety:
+- can_do: floor-plan-drawing-4-hands-1
+  why: Online CAD tools need an account. Accounts follow each service's own sign-up rules, a parent or school approves the account and sets its privacy and sharing controls, and until the learner meets a service's own sign-up rules, the work is shared only through a parent-managed or school-managed account.
 credentials: []
 ways_to_learn:
 - kind: tool
@@ -64,4 +66,4 @@ Draws everything on one layer; prints at a random size; shares a plan with the h
 - `floor-plan-drawing-4-heart-1`: Look at a shared plan for private details.
 
 ## Safety
-CAD accounts follow each service's own sign-up rules and a parent's or school's approval. Plans of the learner's own home are not shared publicly with the address or room uses that reveal where people sleep.
+Online CAD accounts follow each service's own sign-up rules. A parent or school approves the account and sets its privacy and sharing controls; until the learner meets a service's own sign-up rules, plans are shared only through a parent-managed or school-managed account. Plans of the learner's own home are not shared publicly with the address or room uses that reveal where people sleep.
