@@ -24,7 +24,13 @@ scope: >
   with an adult nearby, a dog's life stages, local dog laws, and a two-month
   care and training log with a simple written plan. General care of small
   pets (cats, rabbits, small mammals, birds, fish, reptiles) belongs to Pet
-  Care and is not repeated here. It follows humane, reward-based training as
+  Care and is not repeated here. Pet Care's first two rungs already teach
+  meeting animals safely, the loose-dog drill and daily feeding for any pet;
+  rungs 1 and 2 here go further for dogs only (reading a dog's whole body,
+  the knocked-down response, dog-specific dangers, body condition, grooming
+  checks and waste on walks), so a learner who has climbed Pet Care can move
+  through them quickly, and a learner who starts here needs nothing else
+  first. It follows humane, reward-based training as
   the veterinary behavior organizations advise and never asks the learner to
   use pain, fear, force, shock, prong or choke collars. Walking dogs that are
   not the family's own, pet sitting and shelter work wait for the Animal
@@ -54,7 +60,7 @@ contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
-  builds_on: []
+  builds_on: [pet-care]
   feeds: [animal-training-and-care]
 entry_prerequisites: []
 external_standard: null

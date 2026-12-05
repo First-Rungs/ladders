@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Watch the learner greet a calm dog whose owner has agreed, with their adult present."
   - id: dog-care-1-hands-2
     facet: hands
-    text: "Can show what to do when a loose dog comes near: stand still and quiet, arms in, eyes looking away, then back off slowly once it loses interest, and curl up with hands over the neck if knocked down."
+    text: "Can show what to do when a loose dog comes near: stand still and quiet, arms in, eyes looking away, then back off slowly once it loses interest, and curl into a ball with hands over the head and neck if knocked down."
     mentor_check: "Ask the learner to act out both responses as a drill."
   - id: dog-care-1-heart-1
     facet: heart
@@ -72,4 +72,4 @@ Hugs the family dog around the neck; pets a dog through a fence; reaches over a 
 - `dog-care-1-hands-2`: The loose-dog response is a drill, never practised on a real loose dog.
 - `dog-care-1-heart-1`: Every bite or scratch is washed and told to an adult at once.
 
-Most bites to young people come from dogs they know, often in their own home. This rung follows the Animal Training and Care field ladder's rungs 0 and 5: an adult is nearby whenever the learner is with a dog, and strays and wild animals are never touched.
+Children are the people dogs bite most often, and many bites come from dogs they know, including the family's own dog. This rung follows the Animal Training and Care field ladder's rungs 0 and 5: an adult is nearby whenever the learner is with a dog, and strays and wild animals are never touched.

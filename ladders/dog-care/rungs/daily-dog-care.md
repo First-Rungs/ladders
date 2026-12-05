@@ -36,7 +36,7 @@ safety:
   - can_do: dog-care-2-hands-2
     why: "An adult removes ticks and decides whether a cut or sore needs the veterinarian. Nail trimming, ear cleaning, bathing with products and clippers are adult jobs on this ladder. A dog that growls or stiffens when touched is handled by an adult and its veterinarian, because pain often lies behind it."
   - can_do: dog-care-2-hands-1
-    why: "Dog waste can carry worms and other germs, so it is picked up with a bag, binned and followed by handwashing with soap and running water. Raw food diets and raw chews are prepared only by an adult."
+    why: "Dog waste can carry worms and other germs, so it is picked up with a bag, binned and followed by handwashing with soap and running water. Public health advice is not to feed dogs a raw diet, because raw pet foods can carry Salmonella and Listeria; if the family feeds raw food or raw chews anyway, an adult prepares them and cleans up."
 credentials: []
 ways_to_learn:
   - kind: website
