@@ -1,0 +1,68 @@
+id: interviewing
+name: Interviewing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: journalism
+summary: Asking people questions to find out what they know, from writing open questions and interviewing someone at home, to interviewing people outside the family for a story, to interviewing experts and officials on the record and comparing accounts, to hard interviews that put findings to the people responsible or ask hurt people about painful events with care.
+why_it_matters: Most of what anyone learns about the world comes from asking people. A young person who can prepare, listen, follow up and represent others fairly gets better information for every report, story, family history or research project, and treats the people they ask with respect.
+scope: 'Information-gathering interviews for reporting, research and school work: open and follow-up questions, notes and exact quotes, research before the interview, consent to record, quote checking, on-the-record terms, experts and officials, comparing accounts, accountability interviews and care with people who have been through trauma. Recording life stories for an archive belongs to Oral History; job interviews belong to career ladders; audio production belongs to Broadcasting and Podcasting. Finishing this ladder counts toward Journalism rung 25 and Family History rung 30.'
+rungs:
+- slug: good-questions
+  name: Good Questions
+- slug: interview-for-a-story
+  name: An Interview for a Story
+- slug: experts-and-officials
+  name: Experts and Officials
+- slug: hard-interviews
+  name: Hard Interviews
+counts_toward:
+- ladder: journalism
+  rung: 25
+- ladder: family-history
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - journalism
+  - family-history
+  - oral-history
+  - broadcasting-and-podcasting
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Journalism merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/journalism/
+  used_for: interviewing for a news or feature story (rungs 1 to 3)
+- title: Genealogy merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/genealogy/
+  used_for: interviewing a relative (rung 1)
+- title: When interviewing sources, transparency is the key to trust
+  publisher: NPR Training
+  url: https://www.npr.org/sections/npr-training/2025/05/28/g-s1-64522/when-interviewing-sources-transparency-is-the-key-to-trust
+  used_for: openness about purpose and terms (rung 3)
+- title: Reporter's Recording Guide
+  publisher: Reporters Committee for Freedom of the Press
+  url: https://www.rcfp.org/reporters-recording-guide/
+  used_for: consent before recording (rung 2)
+- title: The art of the interview
+  publisher: Global Investigative Journalism Network
+  url: https://gijn.org/stories/the-art-of-the-interview/
+  used_for: planning hard and accountability interviews (rungs 3 and 4)
+- title: Keep these seven lessons in mind when interviewing trauma survivors
+  publisher: USC Annenberg Center for Health Journalism
+  url: https://centerforhealthjournalism.org/our-work/insights/keep-these-seven-lessons-mind-when-interviewing-trauma-survivors
+  used_for: care with people who have been through trauma (rung 4)
+- title: SPJ Code of Ethics
+  publisher: Society of Professional Journalists
+  url: https://www.spj.org/ethicscode.asp
+  used_for: minimising harm and being accountable (rungs 3 and 4), cited, never copied
+license: CC-BY-4.0
