@@ -1,0 +1,84 @@
+id: model-building
+name: Scale Model Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Building static scale models of aircraft, ships, vehicles, buildings and
+  scenery, from a first snap-fit kit or card model to a researched,
+  airbrushed and weathered model, and finally a kit-bashed or scratch-built
+  model or diorama shown at a contest or public display.
+why_it_matters: >
+  A scale model asks a young person to read a technical drawing, work
+  precisely with small tools, study a real machine closely and finish what
+  they start. Model builders often go on to design, engineering, museum and
+  making careers, and the habit of judging their own work against a
+  reference carries into all of them.
+scope: >
+  Static scale models: plastic kits of aircraft, ships, armor and cars; card
+  and wood models; railway and diorama scenery basics. It covers reading
+  instructions, removing and cleaning parts, gluing, filling and sanding,
+  brush and airbrush painting, decals, weathering, scale and research from
+  references, and kit-bashing, scratch-building and showing work. Models
+  that fly belong to RC Aircraft Building and the RC Aviation field ladder;
+  architectural and product design models lead toward Industrial Design;
+  model railroads as a whole hobby lead toward Railroading; 3D printing of
+  parts is its own skill ladder. Scale Model Building does not yet count
+  toward a field rung (see docs/dossiers/model-building.md).
+rungs:
+  - slug: first-kit
+    name: First Kit
+  - slug: glue-fill-and-paint
+    name: Glue, Fill and Paint
+  - slug: airbrush-and-weathering
+    name: Airbrush and Weathering
+  - slug: scratch-build-and-show
+    name: Scratch-Build and Show
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [rc-aircraft-building, rc-aviation, industrial-design, railroading, 3d-modeling, drawing-and-painting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Model Design and Building merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/model-design-and-building/
+    note: About this rung, in part. The badge asks for an original model built from the learner's own plans (kits are not allowed) and leans toward architectural, structural and mechanical models; the scratch-built work of rung 4 overlaps it, the kit skills of rungs 1 to 3 do not. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Award in a junior or regular category at an IPMS USA chapter, regional or national contest
+    issuer: International Plastic Modelers' Society / USA
+    rung: 4
+    url: https://nats.ipmsusa.org/2025-national-contest-rules
+    note: About this rung. Entering and taking critique is the rung; an award is not required. A proposal until a maintainer confirms it.
+sources:
+  - title: Model Design and Building merit badge (requirements page)
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/model-design-and-building/
+    used_for: youth bottom and the original-design strand at rung 4; tool safety, scale and presenting a model (cited, never copied)
+  - title: National Contest Rules
+    publisher: International Plastic Modelers' Society / USA
+    url: https://nats.ipmsusa.org/2025-national-contest-rules
+    used_for: what judges weigh (construction, finish, realism, scope), junior categories, out-of-box, conversion and scratch-built categories; anchors rungs 2 and 4
+  - title: Modeler's Guide to IPMS Contests
+    publisher: International Plastic Modelers' Society / USA
+    url: https://ipmsusa.org/about/competition-information/ipmsusa-modelers-guide-ipms-contests
+    used_for: how a modeler prepares for and enters a contest (rung 4)
+  - title: IPMS USA Competition Handbook
+    publisher: International Plastic Modelers' Society / USA
+    url: https://ipmsusa.org/about/competition-information/ipmsusa-competition-handbook
+    used_for: judging practice and categories (rungs 3 and 4)
+  - title: ACMI certification seals (AP and CL)
+    publisher: The Art and Creative Materials Institute
+    url: https://acmiart.org/acmi-seals
+    used_for: choosing water-based, non-toxic paints first and reading caution labels (rungs 1 to 3)
+  - title: Classroom art materials safety
+    publisher: The Art and Creative Materials Institute
+    url: https://acmiart.org/classroom-art-materials-safety
+    used_for: ventilation, labels and supervision with paints and solvents (rungs 2 and 3)
+license: CC-BY-4.0
