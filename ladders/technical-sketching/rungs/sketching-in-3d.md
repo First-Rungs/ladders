@@ -34,8 +34,8 @@ ways_to_learn:
   url: https://issuu.com/bis_publishers/docs/sketching_the_basics
   sponsor: false
 - kind: course
-  title: Pixar in a Box (Khan Academy)
-  url: https://www.khanacademy.org/computing/pixar
+  title: 'Lesson 1: Lines, Ellipses and Boxes (Drawabox, free)'
+  url: https://drawabox.com/lesson/1
   sponsor: false
 - kind: tool
   title: Isometric dot paper and a pencil, with Tinkercad to check shapes in 3D

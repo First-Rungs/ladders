@@ -31,9 +31,9 @@ ways_to_learn:
   title: Sketching, The Basics (Eissen and Steur, BIS Publishers)
   url: https://issuu.com/bis_publishers/docs/sketching_the_basics
   sponsor: false
-- kind: website
-  title: Geometry (Khan Academy)
-  url: https://www.khanacademy.org/math/geometry
+- kind: course
+  title: 'Lines: Using Your Arm (Drawabox, free)'
+  url: https://drawabox.com/lesson/1/2
   sponsor: false
 - kind: program
   title: Design Squad (PBS Kids)

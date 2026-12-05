@@ -8,10 +8,11 @@
 
 **Automation check.** AI image tools make polished renderings. Sketching here is a thinking and explaining tool; the top rung ties sketches to a user's needs and asks that others can follow the explanation.
 
-**Safety.** Pencil and paper; none beyond everyday care.
+**Safety.** Pencil and paper; none beyond everyday care. Interviewing or watching a user outside the family at Concept Sketches follows the Industrial Design rung 15 rule: a parent's permission, a known adult present, no private online messages with strangers.
 
 **Icon.** Shares the CAD and Drafting icon.
 
 ## Sources opened
 - Drafting: search results for Sketching, The Basics.
-- Reused from live ladders: Blueprint Reading, Inventing merit badge, Design Squad, IDSA, Tinkercad, TeachEngineering, Khan Academy.
+- Added in review: Drawabox Lesson 1 (Lines, Ellipses and Boxes) and its Lines: Using Your Arm section, in place of Khan Academy Geometry and Pixar in a Box.
+- Reused from live ladders: Blueprint Reading, Inventing merit badge, Design Squad, IDSA, Tinkercad, TeachEngineering.

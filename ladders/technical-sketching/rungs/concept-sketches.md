@@ -28,7 +28,9 @@ prerequisites:
 - ladder: technical-sketching
   rung: views-and-proportions
 next: []
-safety: []
+safety:
+- can_do: technical-sketching-4-hands-1
+  why: Interviews or observation of people outside the family are arranged with a parent's permission, with a known adult present, and never through private online messages with strangers.
 credentials: []
 ways_to_learn:
 - kind: book
@@ -69,4 +71,4 @@ Sketches one idea and stops; designs for themselves; sketches nobody else can fo
 - `technical-sketching-4-heart-1`: Ask how the user's needs changed their sketches.
 
 ## Safety
-None for this rung beyond everyday care.
+Interviewing or watching a user outside the family (`technical-sketching-4-hands-1`) is arranged with a parent's permission, with a known adult present, and never through private online messages with strangers. Sketching itself needs nothing beyond everyday care.
