@@ -1,0 +1,9 @@
+# Changelog — Basketry
+
+## 1.0.0 (5 Dec 2026)
+
+- First version, four named rungs: First Weaves, A Reed Basket, Twining and Coiling, and Handle, Rim and Tradition. Drafted with AI by parallel drafting thread 05; status draft until a basketry teacher, a 4-H reed craft leader or a tradition bearer reviews it.
+- Counts toward Heritage Crafts rung 20 and Fiber Arts rung 20 as the basketry part of each; the leather, braiding, rope, knitting, crochet, embroidery, loom and felting can-dos of those rungs are climbed on the field ladders (listed on rung 4).
+- Safety: no new Safety Gate. Knives, awls, pruners and side cutters wait for the Heritage Crafts rung 25 gate or are used by an adult; gathering happens with permission and an adult present (rung 3); selling and labelling follow the Indian Arts and Crafts Act (rung 4).
+- Automation check: rung 4 asks the learner to check a written pattern, including an AI-written one, before weaving it.
+- Shares the Heritage Crafts icon (`icon: heritage-crafts`, a woven basket).

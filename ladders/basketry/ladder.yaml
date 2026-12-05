@@ -1,0 +1,102 @@
+id: basketry
+name: Basketry
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: heritage-crafts
+summary: >
+  Making baskets by hand, from soaking reed and plaiting a first mat, through
+  a round reed basket with a base, stakes and weavers, to twining, coiling with
+  pine needles or grasses, and a basket from a written pattern with a handle
+  and a lashed rim, made from materials gathered with permission and labelled
+  with credit to the people and traditions the craft comes from.
+why_it_matters: >
+  Basketry is one of the oldest crafts in the world, and many communities keep
+  their own forms and materials alive through it. Machines and imports now copy
+  the look of a handmade basket, so the young person who knows the materials,
+  can check a pattern, builds a basket that holds, and credits its tradition
+  honestly keeps the craft and its people in view.
+scope: >
+  Hand basketry with soaked reed (round, flat and flat-oval), bought splint,
+  willow, pine needles, grasses and raffia: materials and soaking, plaiting,
+  stake-and-strand weaving with a base, stakes and weavers, the upsett, joins,
+  simple borders, twining, coiling, a handle set into the weave, a lashed rim,
+  care and storage, reading and checking written patterns, gathering natural
+  materials with permission and care, and the basketry traditions of named
+  communities, with honest labelling under the Indian Arts and Crafts Act.
+  Splitting oak or ash for splint, pounding black ash, harvesting with pruners
+  or knives, and notching handles with a knife or awl wait for the Heritage
+  Crafts rung 25 Safety Gate and belong to that ladder; chair seating (cane,
+  rush and splint) also belongs to Heritage Crafts; dyeing reed with heat
+  follows the Fiber Arts rung 25 gate. Sacred and community-owned forms are not
+  made or copied here. Finishing counts toward Heritage Crafts rung 20 and
+  Fiber Arts rung 20 as the basketry part of each: the top rung meets their
+  weaving and basket can-dos but not their leather, braiding, rope, knitting,
+  crochet, embroidery, loom or felting can-dos, which are climbed on the field
+  ladders (rung 4's Credentials section lists them).
+rungs:
+  - slug: first-weaves
+    name: First Weaves
+  - slug: a-reed-basket
+    name: A Reed Basket
+  - slug: twining-and-coiling
+    name: Twining and Coiling
+  - slug: handle-rim-and-tradition
+    name: Handle, Rim and Tradition
+counts_toward:
+  - ladder: heritage-crafts
+    rung: 20
+  - ladder: fiber-arts
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - heritage-crafts
+    - fiber-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Basketry merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/basketry/
+    note: About the top rung (basket types, weaves, a square and a round basket, tool hazards); its campstool seat is chair seating, which this ladder leaves to Heritage Crafts. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Basketry merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/basketry/
+    used_for: the youth scope of the ladder (tool and material hazards and first aid for cuts and scrapes, the plaited, coiled, ribbed and wicker kinds, three weaving methods, square and round baskets and a seat); cited, its title not used
+  - title: 4-H basketweaving guidelines
+    publisher: Michigan State University Extension
+    url: https://www.canr.msu.edu/uploads/234/90364/Basketweaving.pdf
+    used_for: the order of skills from beginner to advanced (measuring and marking spokes, a simple finished edge, then a rim, then dyeing and more complex work) behind rungs 1, 2 and 4
+  - title: 4-H Reed Craft project rules
+    publisher: Purdue Extension, Dubois County
+    url: https://extension.purdue.edu/county/dubois/4-h-project-rules/4-H-Project-Rules/reedcraft.html
+    used_for: evidence at rungs 2 and 4 (a finished reed basket at each level, more advanced each year, with a craft information card)
+  - title: "The Sweetgrass Basket: An African American Tradition"
+    publisher: The Henry Ford
+    url: https://www.thehenryford.org/collections/explore/articles/the-sweetgrass-basket-an-african-american-tradition
+    used_for: rungs 3 and 4 (Gullah Geechee coiled baskets from West African roots, built by sewing coils of rush and sweetgrass with palmetto, and passed down in families)
+  - title: What are Special Forest Products?
+    publisher: USDA Forest Service, Gifford Pinchot National Forest
+    url: https://www.fs.usda.gov//r06/giffordpinchot/forest-products/nonwood-products/what-are-special-forest-products
+    used_for: rung 3 safety and heart can-do (bark, boughs and grasses gathered on National Forest land usually need a permit held by an adult; rare plants are protected; harvest is limited so products stay available)
+  - title: The seven principles
+    publisher: Leave No Trace
+    url: https://lnt.org/7-principles
+    used_for: rung 3 (leaving a gathering place as it was found)
+  - title: The Indian Arts and Crafts Act of 1990
+    publisher: U.S. Department of the Interior, Indian Arts and Crafts Board
+    url: https://www.doi.gov/iacb/indian-arts-and-crafts-act-1990
+    used_for: rung 4 (no offer or sale that falsely suggests a basket is Indian-made)
+  - title: Programs (Little/Middle Folk School, Intergenerational Week, adult classes)
+    publisher: John C. Campbell Folk School
+    url: https://www.folkschool.org/programs/
+    used_for: ways to learn at rungs 2 and 4 (learning from a teacher in a craft school setting)
+license: CC-BY-4.0
