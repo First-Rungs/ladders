@@ -26,11 +26,15 @@ prerequisites:
 next:
 - ladder: disability-awareness
   rung: check-accessibility
-safety: []
+safety:
+- can_do: disability-awareness-2-hands-1
+  why: Conversations are only with people the family knows, with a parent's agreement, and the learner never presses anyone for private health details.
+- can_do: disability-awareness-2-hands-2
+  why: Visits happen with a parent or program leader.
 credentials: []
 ways_to_learn:
 - kind: book
-  title: Disability Visibility, Adapted for Young Adults (Alice Wong, editor, Delacorte Press)
+  title: Disability Visibility, Adapted for Young Adults (Alice Wong, editor, Ember)
   url: https://www.penguinrandomhouse.com/books/672995/disability-visibility-adapted-for-young-adults-by-edited-by-alice-wong/
   sponsor: false
 - kind: program

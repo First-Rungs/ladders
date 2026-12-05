@@ -32,7 +32,7 @@ ways_to_learn:
   url: https://www.scouting.org/merit-badges/disabilities-awareness/
   sponsor: false
 - kind: book
-  title: Disability Visibility, Adapted for Young Adults (Alice Wong, editor, Delacorte Press)
+  title: Disability Visibility, Adapted for Young Adults (Alice Wong, editor, Ember)
   url: https://www.penguinrandomhouse.com/books/672995/disability-visibility-adapted-for-young-adults-by-edited-by-alice-wong/
   sponsor: false
 - kind: website

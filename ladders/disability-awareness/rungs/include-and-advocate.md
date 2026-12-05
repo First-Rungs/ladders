@@ -22,7 +22,7 @@ can_dos:
   mentor_check: Ask about one adaptation and how they decided on it.
 - id: disability-awareness-4-heart-1
   facet: heart
-  text: Can include a quiet, struggling or disabled participant without singling them out.
+  text: Can include every participant, whether quiet, struggling or disabled, without singling anyone out.
   mentor_check: Ask how they included someone.
 prerequisites:
 - ladder: disability-awareness
@@ -31,6 +31,8 @@ next: []
 safety:
 - can_do: disability-awareness-4-hands-1
   why: An adult runs the session and stays in charge of the group; the learner leads one part.
+- can_do: disability-awareness-4-hands-3
+  why: Physical adaptations are agreed with the participant and the adult in charge, never guessed.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -42,7 +44,7 @@ ways_to_learn:
   url: https://www.scouting.org/merit-badges/disabilities-awareness/
   sponsor: false
 - kind: book
-  title: Disability Visibility, Adapted for Young Adults (Alice Wong, editor, Delacorte Press)
+  title: Disability Visibility, Adapted for Young Adults (Alice Wong, editor, Ember)
   url: https://www.penguinrandomhouse.com/books/672995/disability-visibility-adapted-for-young-adults-by-edited-by-alice-wong/
   sponsor: false
 - kind: website

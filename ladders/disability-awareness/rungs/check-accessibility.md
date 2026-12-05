@@ -6,7 +6,7 @@ title: Check Accessibility
 can_dos:
 - id: disability-awareness-3-head-1
   facet: head
-  text: Can explain in simple terms what the Americans with Disabilities Act requires of public places and why access matters.
+  text: Can explain in simple terms that the Americans with Disabilities Act is a civil rights law that protects disabled people from discrimination, including by public services and by businesses open to the public, and why access matters.
   mentor_check: Ask what the law is for.
 - id: disability-awareness-3-hands-1
   facet: hands
@@ -26,7 +26,11 @@ prerequisites:
 next:
 - ladder: disability-awareness
   rung: include-and-advocate
-safety: []
+safety:
+- can_do: disability-awareness-3-hands-1
+  why: Checks happen in public places with a parent or leader, without photographing people.
+- can_do: disability-awareness-3-hands-2
+  why: Messages to organizations are sent with a parent's agreement.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -42,7 +46,7 @@ ways_to_learn:
   url: https://www.scouting.org/merit-badges/disabilities-awareness/
   sponsor: false
 - kind: book
-  title: Disability Visibility, Adapted for Young Adults (Alice Wong, editor, Delacorte Press)
+  title: Disability Visibility, Adapted for Young Adults (Alice Wong, editor, Ember)
   url: https://www.penguinrandomhouse.com/books/672995/disability-visibility-adapted-for-young-adults-by-edited-by-alice-wong/
   sponsor: false
 ---
@@ -57,7 +61,7 @@ The learner checks the town library and a park with a simplified ADA checklist, 
 The completed checklists and the message sent (parent-attested).
 
 ## Not yet
-Notices only ramps; blames staff instead of suggesting fixes; checks without permission where photos are not allowed.
+Notices only ramps; blames staff instead of suggesting fixes; takes photos where they are not allowed.
 
 ## How a mentor checks it
 - `disability-awareness-3-head-1`: Ask what the law is for.
