@@ -41,8 +41,8 @@ ways_to_learn:
   url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
   sponsor: false
 - kind: course
-  title: Money Smart for Young People, grades 6 to 8 (FDIC)
-  url: https://www.fdic.gov/resources/consumers/money-smart/teach-money-smart/money-smart-for-young-people/grades-6-8.html
+  title: Money Smart for Young People, grades 9 to 12 (FDIC)
+  url: https://fdic.gov/consumer-resource-center/grades-9-12
   sponsor: false
 - kind: video
   title: Personal finance videos (Khan Academy)

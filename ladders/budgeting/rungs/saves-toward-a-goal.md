@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Ask them to show you their comparison for something they want, such as a backpack or a bike lock, and explain their choice.
 - id: budgeting-2-hands-1
   facet: hands
-  text: Can split money they receive into spending, saving and giving, using a split they chose, and keep to it for a month.
-  mentor_check: Ask to see where each part of the money went and how they chose the split.
+  text: Can split money they receive into spending, saving and giving, using a split they chose, keep to it for a month, and say why the cause they give to matters to them.
+  mentor_check: Ask to see where each part of the money went, how they chose the split and why they chose the cause they give to.
 - id: budgeting-2-hands-2
   facet: hands
   text: Can keep a goal chart that shows the goal, its price, the amount saved so far and the amount still needed, and update it each time they add money.

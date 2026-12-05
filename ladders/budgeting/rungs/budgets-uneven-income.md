@@ -7,7 +7,7 @@ can_dos:
 - id: budgeting-4-head-1
   facet: head
   text: Can explain why income from odd jobs, seasonal work or tips goes up and down, why some work pays more than other work, and why a budget for uneven income starts from a careful estimate rather than the best month.
-  mentor_check: Ask them to show you the income estimate in their budget and explain how they chose it.
+  mentor_check: Ask them to show you the income estimate in their budget and explain how they chose it, then ask why one kind of work they know pays more than another.
 - id: budgeting-4-hands-1
   facet: hands
   text: Can run a budget for a season of uneven income, such as a summer or a school term, that covers fixed costs first, saves from good weeks to cover slow ones, and is checked each month against what happened.
@@ -22,8 +22,8 @@ can_dos:
   mentor_check: Sit with them as they compare a month in the tool with their receipts, and ask them to show an error they found and how they fixed it.
 - id: budgeting-4-heart-1
   facet: heart
-  text: Can keep account numbers, passwords and login codes private, refuse to give them to an app, message or person a parent has not checked, and tell a trusted adult when someone asks for them or asks to be paid in an unusual way.
-  mentor_check: Ask them what they would do if a message offered easy money for their login or asked for payment by gift card; ask a parent whether they have checked an app with them first.
+  text: Can keep account numbers, passwords and login codes private, never give a login or verification code to anyone, enter account details only in an app or site a parent has checked, and tell a trusted adult when someone asks for them or asks to be paid by gift card, wire or another unusual way.
+  mentor_check: Ask them what they would do if a message offered easy money for their login, asked for a code sent to their phone or asked for payment by gift card; ask a parent whether they have checked an app with them first.
 prerequisites:
 - ladder: budgeting
   rung: runs-a-monthly-budget
@@ -59,7 +59,7 @@ The learner budgets a whole season when money does not arrive in the same amount
 
 ## What it looks like
 
-Over a summer of lawn mowing and dog walking, the learner plans from the income of their slowest weeks last year, not the busiest. They put part of a rainy week's shortfall on the savings from two busy weeks before it. A cousin's birthday and a fall team fee are on the plan from the first month, with a share set aside each month. When the budgeting spreadsheet files a bike tire under "food", they fix the category rule. A text offering a paid survey in return for their login goes straight to a parent.
+Over a summer of lawn mowing and dog walking, the learner plans from the income of their slowest weeks last year, not the busiest. They cover a rainy week's shortfall from what they saved in two busy weeks before it. A cousin's birthday and a fall team fee are on the plan from the first month, with a share set aside each month. When the budgeting spreadsheet files a bike tire under "food", they fix the category rule. A text offering a paid survey in return for their login goes straight to a parent.
 
 ## Evidence
 
@@ -71,4 +71,4 @@ Plans from the best week and runs short in the slow ones, is surprised by a birt
 
 ## Safety
 
-No Safety Gate. A parent or guardian opens and oversees any account in the learner's name and decides whether a budgeting app may link to it. Keeping account numbers, passwords and login codes private, and telling a trusted adult about messages that ask for them or for payment by gift card or wire, is ordinary care.
+No Safety Gate. A parent or guardian opens and oversees any account in the learner's name and decides whether a budgeting app may link to it. Keeping account numbers, passwords and login codes private, and telling a trusted adult about messages that ask for them or for payment by gift card or wire, is ordinary care. No real bank, app or company ever needs the learner to read out a verification code; anyone who asks for one should be treated as a scammer (Federal Trade Commission).

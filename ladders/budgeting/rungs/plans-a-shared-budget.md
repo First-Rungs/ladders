@@ -6,7 +6,7 @@ title: Plans a Shared Budget
 can_dos:
 - id: budgeting-5-head-1
   facet: head
-  text: Can compare two ways of organizing a budget, such as a set amount for each category kept apart, or giving every bit of expected income a job before the month starts, and say which suits a given family or group and why.
+  text: Can compare two ways of organizing a budget, such as a set amount for each category kept apart, or a zero-based budget in which planned spending, saving and giving add up exactly to the expected income, and say which suits a given family or group and why.
   mentor_check: Describe a family or club and ask which way of budgeting they would suggest and why.
 - id: budgeting-5-hands-1
   facet: hands

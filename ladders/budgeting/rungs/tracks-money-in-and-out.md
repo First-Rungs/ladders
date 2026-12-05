@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Ask to see the two weeks of entries and pick one; ask them to tell you about it.
 - id: budgeting-1-hands-2
   facet: hands
-  text: Can add up the money in and the money out at the end of the two weeks and say how much they have left.
+  text: Can add up the money in and the money out at the end of the two weeks and, starting from the money they had on the first day, say how much they have left.
   mentor_check: Watch them total both columns and check the result against the money they actually have.
 - id: budgeting-1-heart-1
   facet: heart
