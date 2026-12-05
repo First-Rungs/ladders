@@ -53,7 +53,7 @@ The learner moves from open layup to vacuum bagging, which presses the plies tog
 
 ## What it looks like
 
-The learner cuts carbon cloth on a clean board, wets it out on release film, lays peel ply and breather over it, seals the bag with tape and runs the pump. They chase a hiss around the tape with a gloved hand until the gauge holds steady with the pump off. Next day they peel the plate, trim it with a fine blade beside a shop vacuum, and write in the log what they would change.
+The learner cuts carbon cloth on a clean board, wets it out on release film, lays peel ply and breather over it, seals the bag with tape and runs the pump. They chase a hiss around the tape with a gloved hand until the gauge holds steady with the pump off. After the cure they peel the plate, trim it with a fine blade beside a shop vacuum, and write in the log what they would change.
 
 ## Evidence
 

@@ -18,9 +18,7 @@ rungs:
   name: Molds and Molded Parts
 - slug: inspect-test-and-repair
   name: Inspect, Test and Repair
-counts_toward:
-- ladder: rc-aviation
-  rung: 40
+counts_toward: []
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -63,7 +61,7 @@ sources:
 - title: Certified Composites Technician program
   publisher: American Composites Manufacturers Association
   url: https://acmanet.org/education/certified-composites-technician-program
-  used_for: the industry credential beyond the top rung and its specialty areas (open molding, vacuum infusion, repair)
+  used_for: the industry credential beyond the top rung and its specialty areas (for example open molding, vacuum infusion and wind blade repair)
 - title: Aviation Maintenance Technician Handbook, Airframe (FAA-H-8083-31B), chapter 7
   publisher: Federal Aviation Administration (listed in the Open Textbook Library)
   url: https://open.umn.edu/opentextbooks/textbooks/aviation-maintenance-technician-handbook-airframe-faa-h-8083-31b
@@ -75,5 +73,5 @@ sources:
 - title: RC Aviation field ladder, rungs 40 and 70
   publisher: First Rungs
   url: https://github.com/First-Rungs/ladders/tree/main/ladders/rc-aviation
-  used_for: calibrating counts_toward (rung 40) and the composite gate at rung 70
+  used_for: checking counts_toward (no rung is fully met; rung 40 is the next step and rung 70 holds the composite can-do) and the composite gate at rung 70
 license: CC-BY-4.0

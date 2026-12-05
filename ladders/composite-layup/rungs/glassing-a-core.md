@@ -56,7 +56,7 @@ The learner glasses a foam or balsa part, such as a wing center section or a sma
 
 ## What it looks like
 
-The learner fills the dents in a balsa wing center section, sands it fair and wipes it clean. They lay a light glass cloth strip across the joint, wet it from the middle outward with a small brush and a plastic spreader, and lift the extra resin off with paper towel. Next day they trim the edges, sand them thin, fill the weave with a light coat, and weigh the wing again to see what the glass added.
+The learner fills the dents in a balsa wing center section, sands it fair and wipes it clean. They lay a light glass cloth strip across the joint, wet it from the middle outward with a small brush and a plastic spreader, and lift the extra resin off with paper towel. Once the epoxy has fully cured, which can take days longer than it takes to feel hard, they trim the edges, sand them thin, fill the weave with a light coat, and weigh the wing again to see what the glass added.
 
 ## Evidence
 
