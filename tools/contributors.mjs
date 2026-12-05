@@ -52,6 +52,7 @@ export function expertContributorNames(ladder) {
 
 // community/contributors.yaml: people who agreed to be shown on the site.
 // Only entries with `consent: true` are returned. Anything else stays off the site.
+export const PHOTO = /^[a-z0-9]+(-[a-z0-9]+)*\.webp$/;
 export const LINKEDIN = /^https:\/\/(www\.)?linkedin\.com\/in\/[A-Za-z0-9_-]+\/?$/;
 export function loadPeople(root) {
   const f = path.join(root, 'community', 'contributors.yaml');
@@ -60,8 +61,12 @@ export function loadPeople(root) {
   // A link that is not a LinkedIn profile URL is dropped, never rendered.
   return list.filter((p) => p && p.consent === true && typeof p.name === 'string' && p.name.trim())
     .map((p) => {
-      const { linkedin, ...rest } = p;
-      return LINKEDIN.test(String(linkedin ?? '')) ? { ...rest, linkedin } : rest;
+      const { linkedin, photo, ...rest } = p;
+      const out = { ...rest };
+      if (LINKEDIN.test(String(linkedin ?? ''))) out.linkedin = linkedin;
+      // A photo shows only if its name is safe and the file is in site/public/people/.
+      if (PHOTO.test(String(photo ?? '')) && fs.existsSync(path.join(root, 'site', 'public', 'people', photo))) out.photo = photo;
+      return out;
     });
 }
 // Problems with the file, for tests and checks: missing fields, lengths, link format.
@@ -82,7 +87,11 @@ export function peopleProblems(root) {
     else if (p.summary.length > 200) out.push(`${at}: summary is over 200 characters`);
     if (p.linkedin !== undefined && !LINKEDIN.test(String(p.linkedin))) out.push(`${at}: linkedin must be https://www.linkedin.com/in/<id>/`);
     if (typeof p.consent !== 'boolean') out.push(`${at}: consent must be true or false`);
-    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'consent'].includes(x));
+    if (p.photo !== undefined) {
+      if (!PHOTO.test(String(p.photo))) out.push(`${at}: photo must be a file name like jane-doe.webp`);
+      else if (!fs.existsSync(path.join(root, 'site', 'public', 'people', p.photo))) out.push(`${at}: photo site/public/people/${p.photo} is missing`);
+    }
+    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'photo', 'consent'].includes(x));
     if (extra.length) out.push(`${at}: unknown field(s) ${extra.join(', ')}`);
   }
   return out;

@@ -77,6 +77,16 @@ test('community/contributors.yaml is well formed, and only consented people load
     { name: 'Dee Name', headline: 'x', summary: 'y', linkedin: 'javascript:alert(1)', consent: true },
   ] }));
   assert.equal(loadPeople(tmp)[0].linkedin, undefined, 'a non-LinkedIn link is dropped');
+  fs.writeFileSync(path.join(tmp, 'community', 'contributors.yaml'), YAML.stringify({ contributors: [
+    { name: 'Eve Photo', headline: 'x', summary: 'y', photo: 'eve.webp', consent: true },
+    { name: 'Fay Bad', headline: 'x', summary: 'y', photo: '../../etc/passwd', consent: true },
+  ] }));
+  assert.equal(loadPeople(tmp)[0].photo, undefined, 'a photo whose file is missing is dropped');
+  fs.mkdirSync(path.join(tmp, 'site', 'public', 'people'), { recursive: true });
+  fs.writeFileSync(path.join(tmp, 'site', 'public', 'people', 'eve.webp'), '');
+  assert.equal(loadPeople(tmp)[0].photo, 'eve.webp');
+  assert.equal(loadPeople(tmp)[1].photo, undefined, 'an unsafe photo name is dropped');
+  assert.match(peopleProblems(tmp).join('\n'), /Fay Bad\): photo must be a file name/);
   fs.rmSync(tmp, { recursive: true, force: true });
 });
 
@@ -93,6 +103,12 @@ test('homepage strip shows each consented contributor; /about puts Who we are ab
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
   const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   const strip = home.match(/<div class="pstrip"[\s\S]*?<\/div>/)[0];
+  for (const p of loadPeople(ROOT)) {
+    if (p.photo) {
+      assert.ok(strip.includes(`src="/people/${p.photo}"`), `${p.name} photo`);
+      assert.ok(fs.existsSync(path.join(dir, 'people', p.photo)), `${p.photo} is copied to the site`);
+    }
+  }
   for (const p of loadPeople(ROOT)) assert.ok(strip.includes(`<b class="pname">${p.name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</b>`), p.name);
   assert.ok(home.indexOf('class="statline"') < home.indexOf('class="pstrip"'), 'stat sits above the strip');
   const about = fs.readFileSync(path.join(dir, 'about', 'index.html'), 'utf8');
