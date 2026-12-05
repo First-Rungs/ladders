@@ -12,7 +12,7 @@
 
 **Automation check.** AI tools generate concept sketches and renderings in seconds. Rung 50 asks the learner to judge generated concepts for feasibility, originality and users' needs; rung 70 to direct AI tools and check output against real constraints; rung 100 to judge any proposal whoever or whatever made it.
 
-**Safety.** Rung 10 limits tools to scissors and glue. Rung 20 adds craft knives, hot glue and hand saws after a mentor shows and watches (Robotics rung 35 pattern). Rung 30 uses 3D printers, laser cutters and shop tools only after the space's own training with a supervisor; machine-specific rules sit on Digital Fabrication. Interviews outside the family (15) are arranged with a parent's permission. See the batch file if review proposes a gate.
+**Safety.** Rung 10 limits tools to scissors and glue. Rung 20 adds craft knives, hot glue and hand saws after a mentor shows and watches several times (a safety entry, like Illustration 40 and Graphic Design 40, not a gate). Rung 30 holds a Safety Gate for machines (Robotics rung 35 pattern): 3D printers and laser cutters only after the space's own training and several watched runs, a supervisor present every time while a minor, approved laser materials only; powered saws follow the Carpentry rung 35 gate. Interviews outside the family (15) are arranged with a parent's permission. Review proposed the rung 30 gate (docs/reviews/industrial-design.md).
 
 **Icon.** Its own icon, already drawn (`icons/industrial-design.svg`).
 
