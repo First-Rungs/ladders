@@ -1,0 +1,116 @@
+id: negotiation
+name: Negotiation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Reaching fair agreements with other people: telling what someone asks for
+  from why they want it, listening and asking questions, preparing a goal and
+  a walk-away point, creating options that help both sides, pointing to fair
+  standards, making and answering offers, saying no calmly, and closing with
+  an agreement written down and kept.
+why_it_matters: >
+  Every household, team, club, sale and first job runs on agreements. AI
+  tools can now draft an offer or play the other side in a practice talk, so
+  the lasting skills are understanding people, judging whether a deal is
+  good and fair, and owning the agreement one makes.
+scope: >
+  Everyday and early-working-life negotiation by the interest-based approach
+  developed at the Harvard Negotiation Project and taught by the Program on
+  Negotiation at Harvard Law School (cited, not paraphrased): interests
+  versus positions, listening and open questions, staying calm and
+  respectful, saying no and accepting a no, creating options for mutual
+  gain, objective standards of fairness, preparing (goals, the best
+  alternative to an agreement and a walk-away point, the other side's
+  interests), opening offers, counteroffers and concessions, closing,
+  writing the agreement down and keeping it. Settings are chores and screen
+  time at home, trades with friends, group decisions in a club or team, a
+  price at a yard sale or community fair, a paid chore for a neighbor the
+  family knows and the pay, hours and tasks of a first job. Automation
+  check: an AI tool may draft an offer or an agreement or play the
+  counterpart in practice; the learner judges every draft and owns the
+  agreement. Safety: while a minor, any negotiation over money or valuables
+  with adults outside the family or with strangers happens with a parent
+  present or with a parent's agreement first; no deal is made under
+  pressure; no deals are made online with strangers; bullying, threats and
+  harm are reported to a trusted adult, not negotiated. Helping two other
+  people settle a dispute as a neutral (peer mediation) belongs to the
+  Mediation and Conflict Resolution field ladder; contracts and legal
+  rights belong to Law; selling as a profession, including negotiating
+  with business buyers, belongs to Sales. Finishing this ladder counts
+  toward Sales rung 15 using the "part of a rung" reading: three of its
+  four can-dos are met, and the unmet can-dos of Sales rungs 0 to 15
+  (product knowledge, stand and fundraiser selling, telling a buyer when an
+  item is not a fit) are listed by ID on rung 4 and climbed on the field
+  ladder.
+rungs:
+  - slug: wants-and-reasons
+    name: Wants and Reasons
+  - slug: options-and-fair-standards
+    name: Options and Fair Standards
+  - slug: preparing-and-making-offers
+    name: Preparing and Making Offers
+  - slug: closing-and-keeping-agreements
+    name: Closing and Keeping Agreements
+counts_toward:
+  - ladder: sales
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - sales
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Sales (First Rungs field ladder), rungs 0 to 50
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/sales
+    used_for: >
+      calibration; the top rung meets three of four Sales rung 15 can-dos
+      and three lower Sales can-dos; the rest are listed on rung 4; Sales
+      30 and 50 (accepting a no, staying calm with a difficult customer,
+      walking away from a poor deal) are noted as later uses of the same
+      skills
+  - title: Harvard Negotiation Project
+    publisher: Program on Negotiation at Harvard Law School
+    url: https://www.pon.harvard.edu/research_projects/harvard-negotiation-project/hnp/
+    used_for: the interest-based approach the ladder follows and its key books (Getting to Yes; Difficult Conversations), cited, not paraphrased
+  - title: "Principled Negotiation: Focus on Interests to Create Value"
+    publisher: Program on Negotiation at Harvard Law School (Katie Shonk)
+    url: https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/
+    used_for: rungs 1 to 3 (people and problem, interests and positions, options for mutual gain, objective standards, the best alternative to an agreement); no wording reused
+  - title: BATNA (articles on the best alternative to a negotiated agreement)
+    publisher: Program on Negotiation at Harvard Law School
+    url: https://www.pon.harvard.edu/tag/batna
+    used_for: rung 3 (the best alternative as the measure of any deal, the walk-away point, estimating the other side's alternative while preparing)
+  - title: Getting to Yes, negotiating agreement without giving in (book)
+    publisher: Roger Fisher, William Ury and Bruce Patton (Open Library record)
+    url: https://openlibrary.org/works/OL1837566W
+    used_for: cited as the source of the interest-based method; its text is neither copied nor closely paraphrased
+  - title: Peer mediation (behaviour support toolkit)
+    publisher: New South Wales Department of Education (Australia)
+    url: https://education.nsw.gov.au/schooling/school-community/attendance-behaviour-and-engagement/behaviour-support-toolkit/support-for-teachers/restorative-practices/peer-mediation
+    used_for: rungs 1 and 2 (conflict resolution education in schools; listening and problem solving taught to students) and the safety note that bullying is an abuse of power, not a conflict between equals, and is not settled by negotiation or mediation
+  - title: JA Essential Skills for Work
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-essential-skills-for-work
+    used_for: rungs 2 and 4 (collaboration, active listening and professional writing in a simulated workplace); it does not name negotiation, so it is cited only for these skills
+  - title: JA Company Program
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-company-program
+    used_for: rung 2 (group decisions in a student-run company); reused from Sales
+  - title: YouthRules!
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: rung 4 (youth employment rules on hours and tasks apply whatever a first job's terms say); reused from live ladders; point only
+  - title: Selling stuff online? Here's how to avoid a scam
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam
+    used_for: rung 4 safety (why online deals with strangers are left out); reused from Sales; point only
+license: CC-BY-4.0
