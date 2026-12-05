@@ -17,7 +17,7 @@ For `<meta name="description">` and `og:description` (`desc` in `page()`). Each 
 | Page | Description |
 |---|---|
 | Home | Open ladders for every field, from 0 to master level at 100. Mentors you trust confirm each step, and the family keeps the record. Free to use. |
-| /how-it-works | How First Rungs works: field and skill ladders from 0 to 100, can-dos a mentor can check, Mentor Checks, and records the family keeps. |
+| /how-it-works | How First Rungs works: field ladders from 0 to 100, short skill ladders, can-dos a mentor can check, and records the family keeps. |
 | /about | First Rungs is an open standard of capability ladders for young people, their parents and caregivers, and mentors. Why it exists and who runs it. |
 | /contribute | Review a ladder, suggest a change, nominate an expert or map a credential. No account needed, and every contributor is credited by name. |
 
@@ -61,11 +61,11 @@ For the repository description, link previews and anyone sharing the site. Plain
 
 - First Rungs: open capability ladders for every field, from 0 to master level at 100. Free to use, cite and build on. firstrungs.org
 - What does mastery take in the thing your child loves? First Rungs writes it down, rung by rung. firstrungs.org
-- For schools and programs: one open standard for ladders and Mentor Checks, licensed CC BY 4.0, with permanent can-do IDs. firstrungs.org/how-it-works/#programs
+- For schools and programs: one open standard for ladders and Mentor Checks. Ladders are CC BY 4.0, and can-do IDs do not change within a major version. firstrungs.org/how-it-works/#programs
 
 ## Checks on this copy
 
-- Says "your child", "young people" and "children"; never "kid" or "kids" (ruled 4 Dec 2026).
-- Patrol Family is not named here. It stays only on /about (Origins, Supporters) and in the README credit line.
+- Names people as VOICE.md rules: "your child", "young people", "children" (ruled 4 Dec 2026).
+- No founding supporter or other project is named here. Supporters are credited only on /about (Origins, Supporters) and in the README credit line.
 - No hype words, no exclamation marks, no claim of endorsement or certification.
 - Every statement matches the site as of 5 Dec 2026: Draft labels, no data about children, CC BY 4.0, parent-chosen mentors.
