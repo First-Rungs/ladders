@@ -20,7 +20,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 8. [x] `sandbox-world-building` Sandbox World Building (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** multiplayer servers) · merged: [#341](https://github.com/First-Rungs/ladders/pull/341) · review: PASS WITH FIXES
 9. [x] `pixel-art` Pixel Art (skill, authored; Technology; counts toward: game-development; **likely Safety Gate:** sharing in online communities (online-activity pattern)) · merged: [#348](https://github.com/First-Rungs/ladders/pull/348) · review: PASS WITH FIXES
 10. [x] `robotics-competitions` Robotics Competitions (skill, authored; Technology; counts toward: robotics; **likely Safety Gate:** tools, batteries and moving robots (Robotics 35 pattern); travel to events) · merged: [#354](https://github.com/First-Rungs/ladders/pull/354) · review: PASS WITH FIXES
-11. [ ] `using-ai-tools` Using AI Tools Well (skill, authored; Technology; counts toward: artificial-intelligence; **likely Safety Gate:** age terms of AI services; privacy)
+11. [x] `using-ai-tools` Using AI Tools Well (skill, authored; Technology; counts toward: artificial-intelligence; **likely Safety Gate:** age terms of AI services; privacy) · merged: [#366](https://github.com/First-Rungs/ladders/pull/366) · review: PASS WITH FIXES
 12. [ ] `cad-and-drafting` CAD and Drafting (field, authored; Technology; parent of: technical-sketching, floor-plan-drawing; youth sources: merit badge: Drafting)
 13. [ ] `technical-sketching` Technical Sketching (skill, authored; Technology; counts toward: cad-and-drafting (this batch), industrial-design)
 14. [ ] `architecture` Architecture (field, authored; Arts; parent of: floor-plan-drawing, architectural-models, room-design; youth sources: merit badge: Architecture)
@@ -46,6 +46,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `sandbox-world-building`: list sandbox-world-building on game-development, game-modding and architecture related ladders.
 - `pixel-art`: game-development and animation could list pixel-art in related ladders.
 - `robotics-competitions`: robotics could list robotics-competitions and robot-building in related ladders.
+- `using-ai-tools`: artificial-intelligence and ai-literacy could list using-ai-tools in related ladders; ICON-MAP row (shares artificial-intelligence).
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
@@ -58,3 +59,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `sandbox-world-building`: [#341](https://github.com/First-Rungs/ladders/pull/341), review PASS WITH FIXES, 4 web fetches.
 - `pixel-art`: [#348](https://github.com/First-Rungs/ladders/pull/348), review PASS WITH FIXES, 4 web fetches.
 - `robotics-competitions`: [#354](https://github.com/First-Rungs/ladders/pull/354), review PASS WITH FIXES, 3 web fetches.
+- `using-ai-tools`: [#366](https://github.com/First-Rungs/ladders/pull/366), review PASS WITH FIXES, 2 web fetches.
