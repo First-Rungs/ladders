@@ -10,11 +10,12 @@
 
 **Automation check.** Live translation apps can now carry a conversation; the ladder asks the learner to stay in English, explain around missing words and ask for repetition rather than switch to an app.
 
-**Safety Gate.** Rung 4 hands-2: online conversation partners. As written, any online partner comes through a school, class, library or program a parent approves, never an open site or app; calls with a parent or teacher nearby, on a platform within its sign-up rules or a parent-managed account; no personal details and no private messages outside the program; never meeting in person. In-person partners are family, classmates, teachers, tutors and groups the school, library or family knows. Rung 4 hands-1 has a parent nearby for calls. Held for Jordan.
+**Safety Gate.** Rung 4 hands-2: online conversation partners. As written (after review), any online partner comes through a school, class, library or organised program that a parent approves and that has a named adult in charge and its own conduct rules, never an open language-exchange, chat or matching site or app, even one a parent picks; calls with a parent or teacher nearby, on a platform within its sign-up rules or a parent-managed account; no personal details and no private messages outside the program; never meeting in person. In-person partners are family, classmates, teachers, tutors and groups the school, library or family knows. Rung 4 hands-1 has a parent nearby for calls. Held for Jordan.
 
 **Icon.** Shares the English as an Additional Language icon.
 
 ## Sources opened
-- No new pages opened. LearnEnglish, USA Learns, VOA Learning English and the Britannica Dictionary are reused from the English as an Additional Language ladder (checked at its review). ELLLO was not opened.
+- While drafting: no new pages opened. LearnEnglish, USA Learns, VOA Learning English and the Britannica Dictionary are reused from the English as an Additional Language ladder (checked at its review).
+- At review: ELLLO (free listening lessons by CEFR level, A1 to C1, with a Natural Conversations section of named speakers from many countries; run by Todd Beuckens as elllo productions; it also links a separate student community, which this ladder does not point to). USA Learns (free, published by the Sacramento County Office of Education, written for adults; teaches speaking and listening among other skills). The Council of Europe level-descriptions page (live; its tables did not render in the fetched text).
 
-Web use: none while drafting.
+Web use: none while drafting; three pages opened at review (a fourth failed to load).

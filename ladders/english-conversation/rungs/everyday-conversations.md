@@ -15,7 +15,7 @@ can_dos:
 - id: english-conversation-2-hands-2
   facet: hands
   text: Can keep a short conversation going about routines, school and interests by asking follow-up questions.
-  mentor_check: Hold a three-minute chat and count their follow-up questions.
+  mentor_check: Hold a three-minute chat and note whether they ask follow-up questions without being prompted.
 - id: english-conversation-2-heart-1
   facet: heart
   text: Can take turns, listen to the end of what someone says, and show interest with responses such as "Really?" and "That sounds fun."
@@ -30,7 +30,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: course
-  title: USA Learns (free online English courses)
+  title: USA Learns (free online English courses, written for adults)
   url: https://www.usalearns.org/
   sponsor: false
 - kind: website

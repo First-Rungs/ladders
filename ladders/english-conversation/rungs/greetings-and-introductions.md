@@ -28,7 +28,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: course
-  title: USA Learns (free online English courses)
+  title: USA Learns (free online English courses, written for adults)
   url: https://www.usalearns.org/
   sponsor: false
 - kind: website

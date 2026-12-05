@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Listen to the call or a role-play.
 - id: english-conversation-4-hands-2
   facet: hands
-  text: Can hold a ten-minute conversation on a familiar topic with a fluent speaker through a school, class, library or program a parent approves, and understand most of it.
-  mentor_check: Ask the partner or teacher how it went.
+  text: Can hold a ten-minute conversation on a familiar topic with a fluent speaker through a school, class, library or organised program a parent approves, following what is said and keeping the talk going without switching languages.
+  mentor_check: Ask the partner or teacher whether the learner followed the talk and kept it going in English.
 - id: english-conversation-4-heart-1
   facet: heart
   text: Can help a newer English learner join a conversation, by speaking clearly and checking they understand.
@@ -28,7 +28,7 @@ next:
   rung: 50
 safety:
 - can_do: english-conversation-4-hands-2
-  why: 'Safety Gate, practice partners: the learner practises conversation with family, classmates, teachers, tutors and groups the school, library or family knows. Any online conversation partner is arranged through a school, class, library or program a parent approves, never found by the learner on an open site or app; calls happen with a parent or teacher nearby, on a platform within its own sign-up rules or through a parent-managed account; no personal details (full name, school, address, location, phone number or social accounts) are shared and there are no private messages outside the program; and the learner never meets anyone from online in person.'
+  why: 'Safety Gate, practice partners: the learner practises conversation with family, classmates, teachers, tutors and groups the school, library or family knows. Any online conversation partner is arranged through a school, class, library or organised program that a parent approves and that has a named adult in charge and its own conduct rules, never found on an open language-exchange, chat or matching site or app; calls happen with a parent or teacher nearby, on a platform within its own sign-up rules or through a parent-managed account; no personal details (full name, school, address, location, phone number or social accounts) are shared and there are no private messages outside the program; and the learner never meets anyone from online in person.'
 credentials: []
 ways_to_learn:
 - kind: video
@@ -44,7 +44,7 @@ ways_to_learn:
   url: https://learnenglish.britishcouncil.org/
   sponsor: false
 - kind: course
-  title: USA Learns (free online English courses)
+  title: USA Learns (free online English courses, written for adults)
   url: https://www.usalearns.org/
   sponsor: false
 ---
@@ -67,4 +67,4 @@ Speaks to a principal as to a friend; avoids calls; finds partners on open apps.
 
 ## Safety
 
-Safety Gate, practice partners: the learner practises conversation with family, classmates, teachers, tutors and groups the school, library or family knows. Any online conversation partner is arranged through a school, class, library or program a parent approves, never found by the learner on an open site or app; calls happen with a parent or teacher nearby, on a platform within its own sign-up rules or through a parent-managed account; no personal details (full name, school, address, location, phone number or social accounts) are shared and there are no private messages outside the program; and the learner never meets anyone from online in person.
+Safety Gate, practice partners: the learner practises conversation with family, classmates, teachers, tutors and groups the school, library or family knows. Any online conversation partner is arranged through a school, class, library or organised program that a parent approves and that has a named adult in charge and its own conduct rules, never found on an open language-exchange, chat or matching site or app; calls happen with a parent or teacher nearby, on a platform within its own sign-up rules or through a parent-managed account; no personal details (full name, school, address, location, phone number or social accounts) are shared and there are no private messages outside the program; and the learner never meets anyone from online in person.
