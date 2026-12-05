@@ -53,3 +53,14 @@ test('every character in ladder names is in the share-image font', async () => {
   }
   assert.deepEqual([...missing], []);
 });
+
+test('the homepage carries one Organization block naming every account in site/social.json', () => {
+  const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const org = blocks.filter((b) => b['@type'] === 'Organization');
+  assert.equal(org.length, 1);
+  const { accounts } = JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'social.json'), 'utf8'));
+  for (const a of accounts) assert.ok(org[0].sameAs.includes(a.url), `sameAs has ${a.url}`);
+  const [w, h] = pngSize(path.join(dir, org[0].logo.replace('https://firstrungs.org/', '')));
+  assert.equal(w, h, 'logo is square');
+});

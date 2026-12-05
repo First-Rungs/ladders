@@ -1,0 +1,7 @@
+{
+  "$description": "First Rungs' own social accounts, shown as icon links in the site header (mobile: in the menu) and as sameAs on the homepage. Order is the order shown. Remove an entry to hide it.",
+  "accounts": [
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/company/firstrungs/" },
+    { "name": "Facebook", "icon": "facebook", "url": "https://www.facebook.com/firstrungs" }
+  ]
+}

@@ -236,6 +236,15 @@ const THEME_JS = `
 })();`;
 const MOON = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>`;
 const SUN = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>`;
+// First Rungs' social accounts (site/social.json): icon links in the header, text links in the mobile menu.
+const SOCIAL = JSON.parse(fs.readFileSync(path.join(here, 'social.json'), 'utf8')).accounts || [];
+const SOCIAL_GLYPH = {
+  linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>',
+  facebook: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21.5v-7.6h2.55l.38-2.96H13.5V9.05c0-.86.24-1.44 1.47-1.44h1.57V4.96a21 21 0 0 0-2.29-.12c-2.27 0-3.82 1.38-3.82 3.93v2.17H7.87v2.96h2.56v7.6z"/></svg>',
+};
+for (const a of SOCIAL) if (!SOCIAL_GLYPH[a.icon]) throw new Error(`site/social.json: no header glyph for icon "${a.icon}" (add one to SOCIAL_GLYPH)`);
+const SOCIAL_ICONS = SOCIAL.length ? `<span class="hsocial">${SOCIAL.map((a) => `<a href="${esc(a.url)}" rel="me noopener" aria-label="First Rungs on ${esc(a.name)}" title="First Rungs on ${esc(a.name)}">${SOCIAL_GLYPH[a.icon]}</a>`).join('')}</span>` : '';
+const SOCIAL_MENU = SOCIAL.map((a) => `<a class="msocial" href="${esc(a.url)}" rel="me noopener">First Rungs on ${esc(a.name)}</a>`).join('');
 const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-theme-toggle>${uiIcon('moon', MOON)}${uiIcon('sun', SUN)}</button>`;
 // Breadcrumbs drop "Home /": the logo already goes home.
 const HOME = '<a href="/">Home</a>';
@@ -256,9 +265,9 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap${wide ? ' wide' : ''}"><a class="brand" href="/">${MARK}first rungs</a>
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
-${THEME_TOGGLE}
+${SOCIAL_ICONS}${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
-<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
+<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a>${SOCIAL_MENU}</nav></details></div></div></header>
 <main id="main"><div class="wrap${wide ? ' wide' : ''}">${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}</div></main>
 <footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
 <script>${THEME_JS}</script>
@@ -455,7 +464,9 @@ ${madeLine()}
 ${STAT_LINE}
 ${peopleStrip()}</section>`;
 
-write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
+// Organization data for search engines, with First Rungs' social accounts (site/social.json) as sameAs.
+const ORG_LD = `\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: 'First Rungs', url: `${SITE_URL}/`, logo: `${SITE_URL}/brand/logo-1080.png`, description: SITE_LINE, sameAs: ['https://github.com/First-Rungs', ...SOCIAL.map((a) => a.url)] }).replace(/</g, '\\u003c')}</script>`;
+write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, head: ORG_LD, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
 <h1>What was your child born to do?</h1>
