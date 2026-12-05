@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch the learner edit and save the mix, then find it again by its file name.
 - id: djing-5-heart-1
   facet: heart
-  text: Can write a full tracklist naming every artist, track and remixer, share it with the mix, and upload the mix only through a parent-managed account to a platform whose own terms say it licenses DJ mixes, or with music they have the right to share.
+  text: Can write a full tracklist naming every artist, track and remixer, share it with the mix, and upload the mix only with a parent's or guardian's approval, to a platform whose own terms say it licenses DJ mixes, and through a parent-managed account while younger than the platform allows.
   mentor_check: Ask the learner to show the tracklist and the platform's terms, and ask a parent how the account is managed.
 - id: djing-5-heart-2
   facet: heart
@@ -42,7 +42,7 @@ safety:
 - can_do: djing-5-hands-1
   why: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance).
 - can_do: djing-5-heart-1
-  why: Mix sites are online services. Accounts are made within each service's own sign-up rules, a parent sets privacy, contact and spending controls, and while the learner is younger than the service allows, mixes are shared only through a parent-managed account. The learner posts no personal details (full name, school, home location or photos that show them), and no one else's voice or music without permission.
+  why: Mix sites are online services. Accounts are made within each service's own sign-up rules, a parent sets privacy, contact and spending controls, and while the learner is younger than the service allows, mixes are shared only through a parent-managed account. The learner posts no personal details (full name, school, home location or photos that show them), no one else's voice without permission, and no mix on a platform whose terms do not cover the music in it.
 - can_do: djing-5-heart-2
   why: Recordings of people can be shared further than anyone meant, and laws on recording people differ by place. While the learner is a minor, a parent or guardian approves before any recording of a person is posted or sent beyond the family or class, and recordings carry no full names, school or home location.
 credentials: []
@@ -75,7 +75,7 @@ The learner records a mix from tracks they bought, since their app will not reco
 An edited, recorded mix with its tracklist, and the parent-managed upload if one was made, checked by a mentor (mentor-attested).
 
 ## Not yet
-The introduction is noisy, clipped or recorded next to a speaker; the mix starts with silence; files are saved as untitled copies; no tracklist; uploads to any site from the learner's own account; records friends without asking.
+The introduction is noisy, clipped or recorded next to a speaker; the mix starts with silence; files are saved as untitled copies; no tracklist; uploads to any site, or without a parent's approval; records friends without asking.
 
 ## How a mentor checks it
 - `djing-5-head-1`: Ask the learner why a test recording picked up a background noise and how they would avoid it.
@@ -87,7 +87,7 @@ The introduction is noisy, clipped or recorded next to a speaker; the mix starts
 
 ## Safety
 - `djing-5-hands-1`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance).
-- `djing-5-heart-1`: Mix sites are online services. Accounts are made within each service's own sign-up rules, a parent sets privacy, contact and spending controls, and while the learner is younger than the service allows, mixes are shared only through a parent-managed account. The learner posts no personal details (full name, school, home location or photos that show them), and no one else's voice or music without permission.
+- `djing-5-heart-1`: Mix sites are online services. Accounts are made within each service's own sign-up rules, a parent sets privacy, contact and spending controls, and while the learner is younger than the service allows, mixes are shared only through a parent-managed account. The learner posts no personal details (full name, school, home location or photos that show them), no one else's voice without permission, and no mix on a platform whose terms do not cover the music in it.
 - `djing-5-heart-2`: Recordings of people can be shared further than anyone meant, and laws on recording people differ by place. While the learner is a minor, a parent or guardian approves before any recording of a person is posted or sent beyond the family or class, and recordings carry no full names, school or home location.
 
 ## Credentials
