@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "Watch a before-and-after test of one blade change and ask which source gave more power and under what conditions."
   - id: solar-power-projects-4-heart-1
     facet: heart
-    text: "Can keep every project on its own small panels and batteries, never connecting a panel, battery or inverter to a wall outlet or the home's wiring, and explain why home and rooftop solar systems are installed by licensed electricians."
+    text: "Can keep every project on its own small panels and batteries, never connecting a panel, battery or inverter to a wall outlet or the home's wiring, and explain why home and rooftop solar systems are designed and installed by licensed professionals, permitted and inspected under the local electrical code, and connected only with the utility's approval."
     mentor_check: "Ask what the learner would say to a friend who wants to plug a panel into the wall, and watch how they power their builds."
 prerequisites:
   - ladder: solar-power-projects
@@ -34,9 +34,9 @@ next:
     rung: 25
 safety:
   - can_do: solar-power-projects-4-heart-1
-    why: "Safety Gate. Wall (mains) voltage can kill, and a panel, battery or inverter tied into a home's wiring can push power back into lines that workers believe are dead. No rung of this ladder connects to an outlet or to building wiring, and no grid-tie or plug-in inverter is used. Home and rooftop systems are designed, installed and inspected by licensed electricians under the local electrical code and the utility's rules (the Electrical Trade rung 45 pattern)."
+    why: "Safety Gate. Wall (mains) voltage can kill, and a panel, battery or inverter tied into a home's wiring can push power back into lines that workers believe are dead. No rung of this ladder connects to an outlet or to building wiring, and no grid-tie or plug-in inverter is used. Home and rooftop systems are designed and installed by licensed professionals, permitted and inspected under the local electrical code, and connected only with the utility's approval (the Electrical Trade rung 45 pattern)."
   - can_do: solar-power-projects-4-hands-1
-    why: "Safety Gate. Energy storage at this rung is a capacitor, or nickel-metal-hydride cells charged through a ready-made solar charging circuit. Lithium packs, lead-acid batteries and soldering wait for the Electrical Engineering rung 35 Safety Gate (the Robotics rung 35 pattern). If anything gets hot, swells or smells, the learner disconnects the panel and tells an adult."
+    why: "Safety Gate. Energy storage at this rung is a small capacitor, kept from short circuits, or nickel-metal-hydride cells charged through a ready-made solar charging circuit. Lithium packs, lead-acid batteries and soldering wait for the Electrical Engineering rung 35 Safety Gate (the Robotics rung 35 pattern). If anything gets hot, swells or smells, the learner disconnects the panel and tells an adult."
   - can_do: solar-power-projects-4-hands-2
     why: "Spinning blades can cut and fling parts. Blades are light, the learner stands to the side of the turbine, and a box fan used as wind is set up and switched by an adult, with eye protection on for everyone close by."
 credentials: []
@@ -54,7 +54,7 @@ ways_to_learn:
     url: https://openstax.org/details/books/physics
     sponsor: false
   - kind: website
-    title: "Home and workplace electrical safety (Electrical Safety Foundation)"
+    title: "Home and workplace electrical safety (Electrical Safety Foundation International, ESFI)"
     url: https://www.esfi.org/
     sponsor: false
 ---
@@ -63,7 +63,7 @@ ways_to_learn:
 The top of this skill ladder. The learner chooses series or parallel connections, builds a device that runs on its own panel and stores energy for later, and tests a small wind turbine beside it. With Electrical Engineering rung 15 as a prerequisite, finishing it counts toward Electrical Engineering rung 20.
 
 ## What it looks like
-The learner wires two small panels in series to run a fountain pump in a bowl of water, then builds a garden light that charges its cells by day and glows after dark. For a local wind and solar challenge they build a turbine from a kit, test three blade pitches in front of a box fan an adult has set up, and compare the best turbine reading with the panel's noon reading. When a friend suggests plugging a panel into the wall, the learner explains why only a licensed electrician connects solar to a house.
+The learner wires two small panels in series to run a fountain pump in a bowl of water, then builds a garden light that charges its cells by day and glows after dark. For a local wind and solar challenge they build a turbine from a kit, test three blade pitches in front of a box fan an adult has set up, and compare the best turbine reading with the panel's noon reading. When a friend suggests plugging a panel into the wall, the learner explains why solar is connected to a house only by licensed professionals, with a permit, an inspection and the utility's approval.
 
 ## Evidence
 A mentor watches the solar device run, the blade test and the comparison, and hears the explanations (mentor-attested); a KidWind Challenge entry or a science fair project supports it.
@@ -79,8 +79,8 @@ Wires panels in series when the motor needs more current; cannot say where the l
 - `solar-power-projects-4-heart-1`: Ask what the learner would say to a friend who wants to plug a panel into the wall, and watch how they power their builds.
 
 ## Safety
-- `solar-power-projects-4-heart-1` (Safety Gate): Wall (mains) voltage can kill, and a panel, battery or inverter tied into a home's wiring can push power back into lines that workers believe are dead. No rung of this ladder connects to an outlet or to building wiring, and no grid-tie or plug-in inverter is used. Home and rooftop systems are designed, installed and inspected by licensed electricians under the local electrical code and the utility's rules (the Electrical Trade rung 45 pattern).
-- `solar-power-projects-4-hands-1` (Safety Gate): Energy storage at this rung is a capacitor, or nickel-metal-hydride cells charged through a ready-made solar charging circuit. Lithium packs, lead-acid batteries and soldering wait for the Electrical Engineering rung 35 Safety Gate (the Robotics rung 35 pattern). If anything gets hot, swells or smells, the learner disconnects the panel and tells an adult.
+- `solar-power-projects-4-heart-1` (Safety Gate): Wall (mains) voltage can kill, and a panel, battery or inverter tied into a home's wiring can push power back into lines that workers believe are dead. No rung of this ladder connects to an outlet or to building wiring, and no grid-tie or plug-in inverter is used. Home and rooftop systems are designed and installed by licensed professionals, permitted and inspected under the local electrical code, and connected only with the utility's approval (the Electrical Trade rung 45 pattern).
+- `solar-power-projects-4-hands-1` (Safety Gate): Energy storage at this rung is a small capacitor, kept from short circuits, or nickel-metal-hydride cells charged through a ready-made solar charging circuit. Lithium packs, lead-acid batteries and soldering wait for the Electrical Engineering rung 35 Safety Gate (the Robotics rung 35 pattern). If anything gets hot, swells or smells, the learner disconnects the panel and tells an adult.
 - `solar-power-projects-4-hands-2`: Spinning blades can cut and fling parts. Blades are light, the learner stands to the side of the turbine, and a box fan used as wind is set up and switched by an adult, with eye protection on for everyone close by.
 
 The eye-safety rule from rung 1 still holds whenever a panel is outdoors.

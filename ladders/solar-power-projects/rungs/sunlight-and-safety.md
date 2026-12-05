@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Watch the learner run the device, then ask them to make it slow down without touching the motor."
   - id: solar-power-projects-1-hands-2
     facet: hands
-    text: "Can build a box solar oven from cardboard, foil and clear plastic following a guide, aim it at the sun, and show with a thermometer that it gets warmer inside than an empty box in the shade."
+    text: "Can build a box solar oven from cardboard, foil and clear plastic following a guide, aim it at the sun, and show with a thermometer that it gets warmer inside than a plain closed box set beside it in the sun."
     mentor_check: "Read the two thermometer readings with the learner and ask why the oven is warmer."
   - id: solar-power-projects-1-heart-1
     facet: heart
