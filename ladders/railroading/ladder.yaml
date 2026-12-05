@@ -1,0 +1,56 @@
+id: railroading
+name: Railroading
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: railroading
+summary: Understanding railroads and their history, from naming trains and staying safe and legal around tracks, to how signals, switches, crews and timetables make a railroad work, to how railroads changed places and lives, to a substantial model railroad or history project and today's rail careers.
+why_it_matters: Railroads built towns, moved armies and harvests, and still carry much of a country's freight. Learning how they work and what they changed joins engineering, geography and history, and track safety may save the learner's life.
+scope: 'Kinds and parts of trains and track, rail safety and trespass, signals, switches, crew roles, timetables and freight movements, railroad history (land grants, builders, towns, workers), rail museums and heritage railways, model railroad operation and railroad careers. General historical method belongs to History; local history beyond the railroad belongs to Local History; electronics and wiring belong to their own ladders. Finishing this ladder counts toward History rung 30.'
+rungs:
+- slug: trains-and-track-safety
+  name: Trains and Track Safety
+- slug: how-railroads-work
+  name: How Railroads Work
+- slug: railroads-in-history
+  name: Railroads in History
+- slug: a-railroading-project
+  name: A Railroading Project
+counts_toward:
+- ladder: history
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - history
+  - local-history
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Railroading merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/railroading/
+  used_for: safety, operations, history, model railroading and careers (all rungs); about rung 4
+- title: Operation Lifesaver
+  publisher: Operation Lifesaver, Inc.
+  url: https://oli.org/kids
+  used_for: track safety and trespass (rungs 1 and 4)
+- title: Railroad maps, 1828 to 1900
+  publisher: Library of Congress
+  url: https://www.loc.gov/collections/railroad-maps-1828-to-1900
+  used_for: railroad history and primary sources (rung 3)
+- title: Railroad map index
+  publisher: U.S. National Archives
+  url: https://archives.gov/research/cartographic/railroad-list
+  used_for: finding historic railroad maps (rung 3)
+- title: Beginners guide
+  publisher: National Model Railroad Association
+  url: https://www.nmra.com/node/4367
+  used_for: model railroading (rung 4)
+license: CC-BY-4.0
