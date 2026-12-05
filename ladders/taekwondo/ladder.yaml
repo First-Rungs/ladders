@@ -1,0 +1,93 @@
+id: taekwondo
+name: Taekwondo
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: taekwondo
+summary: >
+  Taekwondo as a beginner learns it in a school or club: the etiquette of the
+  dojang, stances, blocks and above all kicks, step sparring and target
+  kicking with a partner, a first poomsae and the rules of the sport, and
+  first controlled kyorugi (sparring) under a certified instructor, with
+  matched partners, fitted gear and a mouth guard.
+why_it_matters: >
+  Taekwondo teaches young people balance, flexibility, self-control and
+  respect for partners, and gives steady practice toward a clear standard.
+  Judging when a student is ready to spar or to break a board, matching
+  partners and keeping contact safe stays human work for a qualified
+  instructor.
+scope: >
+  Taekwondo in the Kukkiwon and World Taekwondo tradition (Olympic-style) at
+  the beginner and early intermediate stage: dojang etiquette, stances,
+  blocks and the basic kicks, safe falling, step sparring and holding and
+  kicking targets, a first Taegeuk poomsae from memory, a first board break
+  under the instructor where the school's grading includes one, the rules of
+  kyorugi and poomsae as labels, and first controlled kyorugi. Learners in
+  other taekwondo traditions (for example ITF-style schools, which use other
+  patterns and rules) can use the same rungs with their school's forms. First
+  Rungs teaches no technique; every kick, strike, block, fall, break and
+  partner drill is learned from and checked by a qualified instructor. Belt
+  colors and gup grades are labels set by each school; poom and dan ranks
+  are issued by the Kukkiwon; the rules of USA Taekwondo (the national
+  governing body) and World Taekwondo are named as labels only. First Rungs
+  neither fixes a belt order nor awards a rank. Breaking anything outside
+  class, breaking bricks, tiles or stacks, weapons, full-contact fighting and
+  competition (which belongs to the Martial Arts field ladder from rung 30)
+  are out of scope. The top rung,
+  Controlled Kyorugi, sits under the Martial Arts field ladder's Safety Gate
+  at rung 25 (applied to kyorugi; no separate gate). Competing in
+  tournaments, intermediate rank, black belt (poom or dan) and coaching
+  belong to the Martial Arts field ladder from rung 30 up. Counts toward
+  Martial Arts rung 25 (see the dossier).
+rungs:
+  - slug: first-classes-and-dojang-etiquette
+    name: First Classes and Dojang Etiquette
+  - slug: stances-blocks-and-basic-kicks
+    name: Stances, Blocks and Basic Kicks
+  - slug: step-sparring-and-target-kicking
+    name: Step Sparring and Target Kicking
+  - slug: first-poomsae-breaking-and-the-rules
+    name: First Poomsae, Breaking and the Rules
+  - slug: controlled-kyorugi
+    name: Controlled Kyorugi
+counts_toward:
+  - ladder: martial-arts
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - martial-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Martial arts (parent guidance handout)
+    publisher: American Academy of Pediatrics
+    url: https://www.aap.org/globalassets/publications/coya/martial-arts.1.0.pdf
+    used_for: safety entries on every rung and the Safety Gate on the top rung (head contact discouraged, fitted gear and mouth guard for sparring, concussion return only after a doctor); already cited on the Martial Arts field ladder, not refetched
+  - title: Kyorugi Competition Rules
+    publisher: USA Taekwondo
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt18952dcbc6109846/65fc44a3f2a2920e2ebf720f/2024_USATKD_Kyorugi_Rules_v2_3_21_24.pdf
+    used_for: rung 4 and 5 rules knowledge as labels (electronic trunk protector and sensor socks, scores of rising value for punches, kicks, head kicks and turning kicks, head attacks with the foot only, kinds of prohibited acts, protective equipment, division and belt groupings); never copied
+  - title: Equipment and Hygiene Standards
+    publisher: USA Taekwondo
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt7d76acf6ac4a5543/695fb74773606bb1cdc2be7c/USATKD_Equipment_and_Hygiene_Standards.pdf
+    used_for: rung 1 grooming (short nails, no jewelry, hair tied back) and rung 5 gear list (trunk protector, head protector, forearm and shin guards, groin guard, mouth guard, gloves, sensor socks); poom collars as a label
+  - title: Poomsae Competition Rules and Interpretation
+    publisher: World Taekwondo
+    url: https://www.worldtaekwondo.org/att_file/documents/Poomsae%20Competition%20Rules%20and%20Interpretation%20(In%20force%20as%20of%20September%2030%202024).pdf
+    used_for: rung 4 knowledge that recognized poomsae are judged on accuracy and on presentation (speed and power, rhythm, expression of energy), and the Taegeuk series as the recognized beginner forms; never copied
+  - title: UK Kukkiwon Office Dan Grading process guide
+    publisher: British Taekwondo
+    url: https://www.britishtaekwondo.org.uk/wp-content/uploads/2024/07/UK-Kukkiwon-Office-Dan-Grading-process-guide.pdf
+    used_for: confirming that poom (the junior black belt rank) and dan ranks are certified by the Kukkiwon, with minimum times between grades; used only for the scope note that black belt sits above this ladder
+  - title: Coach Education Program
+    publisher: USA Taekwondo
+    url: https://www.usatkd.org/v2-coaching/coach-education-program
+    used_for: what a certified taekwondo coach holds, for the Safety Gate's "certified instructor"; already cited on the Martial Arts field ladder, not refetched
+license: CC-BY-4.0

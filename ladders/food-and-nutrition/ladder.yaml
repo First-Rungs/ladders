@@ -1,0 +1,87 @@
+id: food-and-nutrition
+name: Food and Nutrition
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: food-and-nutrition
+summary: Knowing what food does for the body and sharing that knowledge well, from naming the food groups and making a simple snack, to preparing simple dishes safely, reading labels and judging food claims and ads, to presenting a dish to judges or an audience and helping with community food access.
+why_it_matters: Food is the most common youth project in 4-H because everyone eats and most of what young people hear about food comes from advertising, influencers and guesswork. A young person who knows what foods do, prepares food safely, sees through a sales pitch and can explain a dish to others is ready for the Nutrition and Dietetics field and for a lifetime of steadier choices.
+scope: 'What foods and nutrients do in the body, simple snacks and dishes prepared safely, food safety basics, allergens, food and culture, reading Nutrition Facts labels and package claims, judging food advertising, influencer posts and AI answers about food, food demonstrations and team food challenges, and community food access such as food banks and school meals. It follows the shape of the 4-H Foods and Nutrition project. Planning meals for a day or a week, shopping lists and food budgets belong to the Meal Planning skill ladder; blended drinks to Smoothie Making; knife and stove technique to the Culinary Arts field ladder; nutrition science and dietetics practice to the Nutrition and Dietetics field ladder. No diets, weight goals, calorie counts or body talk for the learner: this ladder is about food groups, nutrients, taste, culture and safety. It is not medical advice: an allergy plan, a medical diet or a worry about disordered eating belongs to a doctor or a registered dietitian nutritionist.'
+rungs:
+- slug: knows-the-food-groups
+  name: Knows the Food Groups
+- slug: prepares-simple-dishes-safely
+  name: Prepares Simple Dishes Safely
+- slug: reads-labels-and-claims
+  name: Reads Labels and Claims
+- slug: shares-food-knowledge
+  name: Shares Food Knowledge
+counts_toward:
+- ladder: nutrition
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - nutrition
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Food and Nutrition Project
+  publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+  url: https://4h.extension.wisc.edu/opportunities/projects/family-home-health/food-and-nutrition-project/
+  used_for: the overall shape of the ladder (food groups, food safety, preparing food, food and culture, sharing what was learned), cited, never copied
+- title: 4-H Food Challenge
+  publisher: Florida 4-H, University of Florida IFAS Extension
+  url: https://florida4h.ifas.ufl.edu/projects/healthy-living/4-h-food-challenge
+  used_for: the team food challenge format (an assigned dish from set ingredients and equipment, judged on food safety, teamwork and time and resource management, then a five-minute presentation and questions from judges; adult Team Captains coach each team) at rung 4
+- title: 'Florida 4-H Food Challenge: Youth Guide (4H440)'
+  publisher: University of Florida IFAS Extension (EDIS)
+  url: https://ask.ifas.ufl.edu/publication/4H440
+  used_for: what a food presentation covers (MyPlate, nutrients and what they do, preparation, safety steps, servings and cost per serving) at rung 4
+- title: MyPlate
+  publisher: U.S. Department of Agriculture
+  url: https://www.myplate.gov/
+  used_for: the five food groups at rungs 1 and 2 (the 2025-2030 guidelines now lead with a pyramid graphic but keep the same groups)
+- title: Dietary Guidelines for Americans, 2025-2030
+  publisher: U.S. Department of Agriculture and U.S. Department of Health and Human Services
+  url: https://realfood.gov/
+  used_for: whole foods compared with highly processed foods made from them (rung 1) and food groups as the basis of balance at every rung
+- title: 4 Steps to Food Safety
+  publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+  url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+  used_for: clean, separate, cook and chill, and the two-hour rule for cold foods (rungs 2 and 4)
+- title: 'Food Allergies: What You Need to Know'
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
+  used_for: the nine major food allergens and "Contains" statements (rungs 2 and 4)
+- title: How to Understand and Use the Nutrition Facts Label
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label
+  used_for: serving size, added sugars, sodium and fiber, and comparing two foods (rung 3)
+- title: Label Claims for Conventional Foods and Dietary Supplements
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/label-claims-conventional-foods-and-dietary-supplements
+  used_for: the difference between nutrient content claims, health claims and structure/function claims (rung 3)
+- title: 5 Unhealthy Ways Digital Ads May Be Targeting Your Child
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://www.healthychildren.org/English/family-life/Media/Pages/5-Unhealthy-Ways-Digital-Ads-May-Be-Targeting-Your-Child.aspx
+  used_for: influencer endorsements, ads inside games and apps, and teaching young people to spot and question food ads (rung 3)
+- title: Kids Eat Right
+  publisher: Academy of Nutrition and Dietetics
+  url: https://www.eatright.org/for-kids
+  used_for: youth nutrition education from registered dietitian nutritionists, including its articles on putting health ahead of weight (rungs 1 and 3); the no-diets, no-body-talk rule is First Rungs' own house rule
+- title: National Eating Disorders Association
+  publisher: National Eating Disorders Association (NEDA)
+  url: https://www.nationaleatingdisorders.org/
+  used_for: where parents and caregivers find help when they worry about disordered eating (safety notes on every rung); no diagnosis is asked of the learner or the mentor
+- title: Feeding America
+  publisher: Feeding America
+  url: https://www.feedingamerica.org/
+  used_for: the national food bank network, finding a local food bank, and volunteering to sort and pack food (rung 4)
+license: CC-BY-4.0
