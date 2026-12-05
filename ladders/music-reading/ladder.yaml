@@ -1,0 +1,104 @@
+id: music-reading
+name: Music Reading
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: music-reading
+summary: >
+  Reading staff notation, from counting a steady beat and clapping simple
+  rhythms to naming notes in the treble and bass clefs, following key and time
+  signatures, dynamics and the common markings, and sight-reading a short,
+  simple piece on any instrument or with the voice.
+why_it_matters: >
+  Written notation lets a musician learn a piece without hearing it first,
+  play in a band, orchestra or choir, and share music with people they will
+  never meet. Apps can now scan a page and play it back, so the reader who
+  matters is the one who can follow the page in real time, check what a
+  machine made of it, and turn the marks into music.
+scope: >
+  Reading Western staff notation, instrument-neutral: beat, note and rest
+  values, simple and compound time signatures, pitch in the treble and bass
+  clefs with ledger lines, sharps, flats and naturals, major key signatures
+  up to two sharps or two flats, dynamics, tempo and articulation markings,
+  repeats and endings, and sight-reading a short, simple melody on the
+  learner's own instrument or voice. Instrument technique, ensemble playing,
+  playing by ear and performing belong to Music Performance and the
+  instrument ladders (Piano); harmony, analysis and writing music belong to a
+  future Music Composition and Songwriting ladder; tablature, chord charts and
+  jazz lead sheets are touched only to say how they differ from the staff.
+  Finishing this ladder counts toward Music Performance rung 20 and Piano
+  rung 20. It meets every reading can-do of Music Performance rungs 10, 20 and
+  30 (music-performance-10-head-2, 20-head-1, 20-hands-1 and 30-head-1); the
+  technique, ensemble and performing can-dos of those rungs are not part of
+  it. On Piano, the graded boards place theory on its own, and the top rung
+  here reads at about their first theory grades, which Piano places at rung 20.
+rungs:
+  - slug: beat-and-rhythm
+    name: Beat and Rhythm
+  - slug: notes-on-the-staff
+    name: Notes on the Staff
+  - slug: keys-time-and-markings
+    name: Keys, Time and Markings
+  - slug: sight-reading
+    name: Sight-Reading
+counts_toward:
+  - ladder: music-performance
+    rung: 20
+  - ladder: piano
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance, piano]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: ABRSM Music Theory Grade 1
+    issuer: ABRSM
+    rung: 3
+    url: https://www.abrsm.org/en-gb/music-theory
+    note: Mapped by grade name only; no syllabus content is used. About the Keys, Time and Markings rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ABRSM Music Theory Grade 2
+    issuer: ABRSM
+    rung: 4
+    url: https://www.abrsm.org/en-gb/music-theory
+    note: Mapped by grade name only. About the top rung for its written side; the theory exam does not test sight-reading. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: RCM Celebrate Theory, Preparatory and Level 1
+    issuer: The Royal Conservatory
+    rung: 4
+    url: https://www.rcmusic.com/learning/celebrate-theory/faqs
+    note: Mapped by level name only, in step with Music Performance and Piano rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: the youth bottom of the ladder; its first requirement asks the Scout to read the signs and terms of the score of a piece they perform (cited, no requirement text reused); Music Performance places the badge at rung 30
+  - title: Qualification Specification, Music Theory Grades
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-09/Music%20Theory%20Qual%20Spec%20April%202023%20%5B2023%20rebrand%5D.pdf
+    used_for: calibrating rungs 3 and 4 against Theory Grades 1 to 3 (clefs, keys, time signatures, note values and terms by grade; Grades 1 to 3 at RQF Level 1); no wording reused
+  - title: Music Theory
+    publisher: ABRSM
+    url: https://www.abrsm.org/en-gb/music-theory
+    used_for: link for learners to the theory grades; abrsm.org web pages refuse scripted link checks
+  - title: Celebrate Theory FAQs
+    publisher: The Royal Conservatory
+    url: https://www.rcmusic.com/learning/celebrate-theory/faqs
+    used_for: the RCM theory levels (Preparatory, Levels 1 to 8 and above) and its online theory tool, named as a way to learn
+  - title: Fundamentals of Music Theory (open textbook)
+    publisher: University of Edinburgh, listed in the Open Textbook Library
+    url: https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-music-theory
+    used_for: the order of topics (staff, notes, rhythm and metre, keys and time signatures) and a free book for learners
+  - title: Music Performance (field ladder), rungs 10, 20 and 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: choosing counts_toward; the reading can-dos this ladder must meet
+  - title: Piano (reference ladder), rungs 20 and 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/piano
+    used_for: choosing counts_toward (graded boards place theory and playing separately; first grades at rung 20)
+license: CC-BY-4.0
