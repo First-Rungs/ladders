@@ -1,0 +1,89 @@
+id: morse-code
+name: Morse Code and Signals
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Sending and reading messages without speech: Morse code by sound, light and
+  key, semaphore flags, the phonetic alphabet, distress signals and simple
+  ciphers, up to holding a steady Morse conversation by key and passing a
+  message accurately across a distance.
+why_it_matters: >
+  Signals carry a message when voices, phones and networks cannot: across a
+  valley, through noise, in an emergency. Learning them trains careful
+  listening, exact copying and the patience to check that a message arrived
+  as it was sent, habits every radio operator, pilot and rescuer relies on.
+scope: >
+  International Morse code learned by sound and sent by tapping, light and a
+  practice key with an oscillator or app, built up to a steady conversational
+  pace; semaphore and other flag and light signals; the international
+  phonetic (spelling) alphabet; calls for help by whistle, light, mirror and
+  ground markings; and simple ciphers. All practice stays off the air, with
+  oscillators, apps, lights and flags; listening to Morse on a receiver is
+  included. Sending on the air needs a license and belongs to Amateur Radio. The first practice-sounder circuit is the only
+  electronics here; deeper circuit work belongs to Basic Circuits and the
+  Electronics field ladder. Finishing this ladder counts toward Electronics
+  rung 5 (the Letters by Ear rung builds and troubleshoots a battery, key and
+  buzzer circuit). It does not count toward Broadcasting and Podcasting: no
+  rung there is fully met, since its early rungs ask for voice recording,
+  interviews and scripts.
+rungs:
+  - slug: first-signals
+    name: First Signals
+  - slug: letters-by-ear
+    name: Letters by Ear
+  - slug: flags-lights-and-codes
+    name: Flags, Lights and Codes
+  - slug: sending-and-copying
+    name: Sending and Copying Messages
+  - slug: signals-operator
+    name: Signals Operator
+counts_toward:
+  - ladder: electronics
+    rung: 5
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - amateur-radio
+    - electronics
+    - broadcasting-and-podcasting
+    - emergency-preparedness
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Signs, Signals, and Codes merit badge
+    issuer: Scouting America
+    rung: 3
+    url: https://www.scouting.org/merit-badges/signs-signals-and-codes/
+    note: Overlaps rungs 1 to 3 (distress signals, Morse code, secret codes) but also covers sign languages, braille, trail and sports signals that this ladder leaves out. Related, not equivalent. A proposal until a maintainer confirms it.
+sources:
+  - title: Learning Morse Code
+    publisher: ARRL, the national association for amateur radio
+    url: https://www.arrl.org/learning-morse-code
+    used_for: learning by sound, the Koch and Farnsworth methods, code practice oscillators and practice resources (rungs 2 to 5; cited, never copied)
+  - title: Recommendation ITU-R M.1677-1, International Morse code
+    publisher: International Telecommunication Union
+    url: https://www.itu.int/rec/R-REC-M.1677-1-200910-I/
+    used_for: the international standard for Morse characters, procedure signals and spacing (rungs 2 to 5)
+  - title: CW Academy
+    publisher: CWops
+    url: https://cwops.org/cw-academy/
+    used_for: the shape of adult Morse training from beginner to conversational sending (rungs 4 and 5)
+  - title: Long Island CW Club, youth program and class levels
+    publisher: Long Island CW Club
+    url: https://www.longislandcwclub.org/kids
+    used_for: a youth route through Morse classes from first letters to operating (rungs 2 to 5)
+  - title: Signs, Signals, and Codes merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/signs-signals-and-codes/
+    used_for: the youth bottom of the ladder (distress signals, Morse, codes); cited, never copied, and not used as a rung title
+  - title: Electronics field ladder, rung 5
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electronics/
+    used_for: the counts_toward target, met by the practice-sounder can-dos at rung 2
+license: CC-BY-4.0
