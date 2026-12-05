@@ -8,4 +8,5 @@
 - Automation check: checking AI flags on radiographs and voice-recorded charts at 70; checking AI evidence summaries against the studies at 80; checking or correcting a tool's draft note at 90; judging digital and AI tools before a practice relies on them at 100.
 - The Oral Health skill ladder (drafted in the same change) counts toward rung 20.
 - New icon `icons/dentistry.svg` (a molar with a Rung Green sparkle), drawn to brand/ICONS.md and shared with Oral Health.
+- Independent Review (5 Dec 2026): rung 50 safety note and gate text now say that states differ on clinical dental work and radiography while a minor (stating no age), and its example no longer implies after-school work everywhere.
 - Status: draft.
