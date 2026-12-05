@@ -18,7 +18,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `food-and-nutrition` Food and Nutrition (skill, authored; Food & farming; counts toward: nutrition; youth sources: 4-H: Foods and Nutrition; **likely Safety Gate:** no diets or weight goals for the learner) · merged: [PR #377](https://github.com/First-Rungs/ladders/pull/377), review: PASS WITH FIXES
 7. [x] `dog-showing-and-agility` Dog Showing and Agility (skill, authored; Food & farming; counts toward: animal-training-and-care; youth sources: 4-H: Dog; **likely Safety Gate:** bites and unfamiliar dogs; jumps sized to the dog) · merged: [PR #389](https://github.com/First-Rungs/ladders/pull/389), review: PASS WITH FIXES
 8. [x] `food-science` Food Science (field, authored; Food & farming; parent of: kitchen-science; youth sources: 4-H: Foods; **likely Safety Gate:** heat, allergens, lab safety) · merged: [PR #399](https://github.com/First-Rungs/ladders/pull/399), review: PASS WITH FIXES
-9. [ ] `cooking-basics` Cooking Basics (skill, authored; Food & farming; counts toward: culinary-arts; youth sources: 4-H: Foods and Nutrition; **likely Safety Gate:** knives and heat (Culinary Arts 15 pattern))
+9. [x] `cooking-basics` Cooking Basics (skill, authored; Food & farming; counts toward: culinary-arts; youth sources: 4-H: Foods and Nutrition; **likely Safety Gate:** knives and heat (Culinary Arts 15 pattern)) · merged: [PR #411](https://github.com/First-Rungs/ladders/pull/411), review: PASS WITH FIXES
 10. [ ] `kitchen-science` Kitchen Science (skill, authored; Food & farming; counts toward: food-science (this batch); **likely Safety Gate:** heat and chemicals)
 11. [ ] `cake-decorating` Cake Decorating (skill, authored; Food & farming; counts toward: baking-and-pastry)
 12. [ ] `cookie-baking` Cookie Baking (skill, authored; Food & farming; counts toward: baking-and-pastry; **likely Safety Gate:** oven)
@@ -88,6 +88,11 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - food-science: credentials. IFT's Certified Food Scientist page says the program has been sunset (confirmed in Independent Review); CFS is dropped from the crosswalk and rung 90 now lists the Research Chefs Association's Certified Culinary Scientist (active; B.S. in food science plus culinary experience, three years' R&D and an exam). Institutions.csv row for the Research Chefs Association if credential issuers are listed there.
 - food-science: institutions.csv rows if missing: Institute of Food Technologists (IFT-approved degrees), Food Safety Preventive Controls Alliance (PCQI training), International HACCP Alliance (accredited HACCP courses), National FFA Organization (Food Science and Technology CDE).
 - food-science: when `kitchen-science` merges, add it to related ladders here; its target is about rungs 15 to 25.
+- None for Cooking Basics (draft, PR #411).
+- cooking-basics: no new Safety Gate (Independent Review agrees). Rungs 3 to 5 reuse the approved Culinary Arts rung 15 knife-and-stove pattern as safety entries: an adult in the kitchen until a mentor or qualified adult has watched safe stove work several times (handles in, lid within reach; lid on, heat off, leave it covered, never water); an adult drains heavy pots until the learner lifts them steadily; an adult cuts or the recipe uses soft or ready-cut food until the learner is cleared for a chef's knife (Knife Skills); rung 4 lists Culinary Arts 15 as a prerequisite and adds watched oven sessions (dry mitts, not towels); an adult in the home for the first full meals (rung 5); an adult checks labels for a serious food allergy (rungs 2 and 5). Rung 1 has no heat and no sharp knives. If the coordinator lists it in ops/FOR-JORDAN.md, it belongs as one line under the Culinary Arts 15 gate.
+- cooking-basics: back-link on culinary-arts: name Cooking Basics (counts toward rung 20, the general on-ramp) among the skill ladders in its scope note or `related_ladders`, and consider pointing Culinary Arts rung 0 or 10 `next`/ways to learn to it.
+- cooking-basics: ICON-MAP row `cooking-basics,culinary-arts` (shares the field's icon).
+- smoothie-making (live): the Penguin Random House URL for The Complete Cookbook for Young Chefs (`penguinrandomhouse.com/books/576387/...`) in rungs `first-blend` and `own-recipe` now opens a different book; replace it with https://shop.americastestkitchen.com/shop-all-products/cookbooks/kids-books/young-chefs-cookbook.html (Cooking Basics review).
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
@@ -98,3 +103,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - food-and-nutrition: PR #377, review PASS WITH FIXES, 17 web fetches (draft and review).
 - dog-showing-and-agility: PR #389, review PASS WITH FIXES, 17 web fetches (draft and review).
 - food-science: PR #399, review PASS WITH FIXES, 29 web fetches (draft and review).
+- cooking-basics: PR #411, review PASS WITH FIXES, 14 web fetches (draft and review).
