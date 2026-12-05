@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Ask which setting they would change for a stronger part.
 - id: 3d-printing-2-hands-1
   facet: hands
-  text: Can prepare a model in a slicer, choosing how it sits on the bed, whether it needs supports and suitable settings for the material.
+  text: Can prepare a model in a slicer, judging whether the slicer's automatic orientation and supports suit the part, changing them when they do not, and choosing settings suitable for the material.
   mentor_check: Watch them slice a model.
 - id: 3d-printing-2-hands-2
   facet: hands
@@ -30,7 +30,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: course
-  title: Prusa Academy (Prusa Research; some courses paid)
+  title: Prusa Academy (Prusa Research; beginner courses free with some printers, others paid)
   url: https://help.prusa3d.com/article/prusa-academy_326256
   sponsor: false
 - kind: website

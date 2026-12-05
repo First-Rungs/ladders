@@ -24,7 +24,9 @@ prerequisites: []
 next:
 - ladder: 3d-printing
   rung: slice-and-prepare
-safety: []
+safety:
+- can_do: 3d-printing-1-hands-1
+  why: Model-sharing sites have user accounts, comments and messages; the learner searches with an adult, does not make an account and does not reply to or message other users.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -60,4 +62,4 @@ Reaches toward the nozzle; downloads any model without checking what it is or wh
 - `3d-printing-1-heart-1`: Ask what they learned from a failed print.
 
 ## Safety
-An adult or trained staff member starts, watches and stops the printer. The learner keeps hands away from the nozzle, bed and moving parts, waits for parts to cool and stands back in a ventilated room, as NIOSH advises.
+An adult or trained staff member starts, watches and stops the printer. The learner keeps hands away from the nozzle, bed and moving parts, waits for parts to cool and stands back in a ventilated room, as NIOSH advises. Model-sharing sites are searched with an adult; the learner does not make an account or message other users.

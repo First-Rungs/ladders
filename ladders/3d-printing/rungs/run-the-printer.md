@@ -28,13 +28,13 @@ next:
   rung: parts-that-work
 safety:
 - can_do: 3d-printing-3-hands-1
-  why: 'First rung where the learner runs the printer: only after the space''s own induction, with a supervisor present every time while a minor.'
+  why: 'Safety Gate. First rung where the learner runs the printer: only after the space''s own induction and after a supervisor has watched the learner run it several times, with a supervisor present every time while the learner is a minor.'
 - can_do: 3d-printing-3-hands-2
-  why: Clogs are cleared only with the printer stopped and the nozzle cool, as NIOSH advises.
+  why: Clogs are cleared only with the printer turned off and the nozzle left to cool, as NIOSH advises; nothing is reached into while the printer runs.
 credentials: []
 ways_to_learn:
 - kind: course
-  title: Prusa Academy (Prusa Research; some courses paid)
+  title: Prusa Academy (Prusa Research; beginner courses free with some printers, others paid)
   url: https://help.prusa3d.com/article/prusa-academy_326256
   sponsor: false
 - kind: article
@@ -66,4 +66,4 @@ Starts a printer without induction; changes several settings at once; leaves fai
 - `3d-printing-3-heart-1`: Ask the space's staff about the learner.
 
 ## Safety
-The printer is run only after the makerspace's, library's or school's own induction, and while the learner is a minor a supervisor is present every time. Printers run in a ventilated room; the learner keeps hands out while the printer moves, and clears clogs only with the printer stopped and the nozzle cool. Resin printers are outside this ladder and follow the Digital Fabrication rung 50 rules.
+This rung holds a Safety Gate for machines, following the Robotics rung 35 pattern and matching the Digital Fabrication rung 30 gate. The printer is run only after the makerspace's, library's or school's own induction and after a supervisor has watched the learner run it several times; while the learner is a minor a supervisor is present every time. Printers run in a ventilated room; the learner keeps hands out while the printer moves, and clears clogs only with the printer turned off and the nozzle left to cool. Resin printers are outside this ladder and follow the Digital Fabrication rung 50 rules.

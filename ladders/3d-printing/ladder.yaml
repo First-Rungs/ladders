@@ -38,14 +38,18 @@ sources:
   publisher: NIOSH, Centers for Disease Control and Prevention
   url: https://www.cdc.gov/niosh/docs/2024-103/pdfs/2024-103.pdf
   used_for: 'safety on every rung: ventilation, distance from running printers, hot nozzles and beds, clearing clogs only when cool (cited, never copied)'
-- title: Exploring 4-H 3-D Printing and Design, Spark Activity
+- title: Exploring 3D Design, Spark Sheet (Illinois 4-H 3-D Printing and Design project)
   publisher: University of Illinois Extension 4-H
   url: https://4h.extension.illinois.edu/media/1748/download?inline=true
-  used_for: how 3D printers work and printing designs that solve everyday problems (rungs 1 and 4)
-- title: Prusa Academy and Material guide
+  used_for: the design-to-print sequence, printer vocabulary and printing designs that solve everyday problems (rungs 1 and 4)
+- title: Prusa Academy
   publisher: Prusa Research
   url: https://help.prusa3d.com/article/prusa-academy_326256
-  used_for: the order of practical skills, slicing settings, materials and common print problems (rungs 2 and 3)
+  used_for: a maker's online course library for printing practice (rungs 2 and 3)
+- title: Material guide
+  publisher: Prusa Research
+  url: https://help.prusa3d.com/category/material-guide_220
+  used_for: filament properties, such as PLA for easy printing and PETG for toughness and temperature resistance (rungs 3 and 4)
 - title: Digital Fabrication rungs 15 to 30
   publisher: First Rungs
   url: https://firstrungs.org/ladders/3d-fabrication/

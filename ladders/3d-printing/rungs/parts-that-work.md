@@ -28,7 +28,9 @@ prerequisites:
 - ladder: 3d-printing
   rung: run-the-printer
 next: []
-safety: []
+safety:
+- can_do: 3d-printing-4-hands-2
+  why: Printing follows the Run the Printer Safety Gate. Supports are removed with pliers, flush cutters or a deburring tool, cutting away from the body, and sanding is done wet or with a dust mask in a ventilated space, after a mentor has shown the learner how.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -44,7 +46,7 @@ ways_to_learn:
   url: https://help.prusa3d.com/category/material-guide_220
   sponsor: false
 - kind: course
-  title: Prusa Academy (Prusa Research; some courses paid)
+  title: Prusa Academy (Prusa Research; beginner courses free with some printers, others paid)
   url: https://help.prusa3d.com/article/prusa-academy_326256
   sponsor: false
 ---
@@ -69,4 +71,4 @@ Prints without measuring; stops after one version; uses whatever filament is loa
 - `3d-printing-4-heart-1`: Read their version notes.
 
 ## Safety
-Printers follow the Run the Printer rules. Supports are removed with pliers or a deburring tool, cutting away from the body, and sanding of printed parts is done wet or with a dust mask in a ventilated space.
+Printers follow the Run the Printer rules. Supports are removed with pliers or a deburring tool, cutting away from the body, and sanding of printed parts is done wet or with a dust mask in a ventilated space, after a mentor has shown the learner how.
