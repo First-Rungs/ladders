@@ -1,0 +1,221 @@
+id: audio-production
+name: Audio and Music Production
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: audio-production
+summary: >
+  Capturing, shaping and delivering sound: recording, editing, mixing and
+  mastering music and spoken audio, running live sound, and making sound for
+  film, video and games. It runs from naming sounds and making a first
+  recording on a tablet, through multitrack projects in free apps and a
+  Safety Gate for first live sound, to leading professional records,
+  soundtracks and live productions at the level of a strong master's
+  graduate in sound recording, music technology or music production.
+why_it_matters: >
+  Almost everything people hear on a screen, a stage or a speaker was
+  recorded, mixed or reinforced by someone who knew how. Software and AI now
+  separate stems, clean dialogue and offer automatic mixes and masters, so
+  the engineers and producers who climb are the ones who can direct those
+  tools, judge their results by ear and fix what they get wrong.
+scope: >
+  Six strands: listening, acoustics and the science of sound; recording and
+  signal flow; editing; mixing and mastering; live sound reinforcement; and
+  sound for picture and games. Music and spoken audio are both in scope.
+  Writing music belongs to Music Composition and Songwriting, performing it to
+  Music Performance and the instrument ladders; this ladder asks the learner
+  to record and shape other people's performances and their own. Running a
+  whole theatrical production (lighting, scenery, stage management) belongs to
+  Technical Theater, which shares live sound at school level; directing and
+  editing pictures belongs to Filmmaking; planning, hosting and publishing
+  shows belongs to a Broadcasting and Podcasting ladder (catalogued for a
+  later batch); radio transmission belongs to the radio and electronics
+  ladders. Two skill ladders in the catalog, Home Recording and Stage
+  Lighting and Sound, will count toward rungs here once drafted.
+  Safety: safe listening on every rung (World Health Organization and NIOSH
+  guidance); mains-powered gear checked by an adult from rung 25; a Safety
+  Gate at rung 35 (first live sound for an audience, signed by a qualified
+  adult). No rung teaches rigging or electrical procedures: flying speakers,
+  rigging points and stage power distribution stay with qualified riggers and
+  electricians on every rung, as on Technical Theater.
+  Automation: from rung 50 the learner uses stem separation, noise reduction
+  and assistive mixing and mastering as tools they direct and judge; rungs
+  70 to 100 check, decide when to trust, and set rules for machine-made work.
+  Mastery framing: 0 to 50 explores (free apps, school media rooms, clubs,
+  school shows); 50 to 80 commits (a music technology degree, an
+  apprenticeship or first studio and venue work); 90 to 100 is master level
+  (master's depth, leading professional projects).
+  Beyond 100 (a note, not a rung): Grammy or other industry recognition for
+  engineering or production, chief engineer of a major studio or tour,
+  SBE senior certifications, Audio Engineering Society fellowship, and
+  teaching in a university program.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [technical-theater]
+  feeds: [filmmaking]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Radio merit badge (Radio Broadcasting option), Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/radio
+    note: About this rung when earned through the Radio Broadcasting option, which includes recording a short program with music, news and station identification; the rest of the badge covers radio science, licensing and careers. Matches the other merit badges placed at 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: International Thespian Excellence Awards (Thespys), Sound Design, Superior rating
+    issuer: Educational Theatre Association
+    rung: 50
+    url: https://thespys.secure-platform.com/a/page/sound-design
+    note: About this rung, matching the technical categories on Technical Theater. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Avid Certified Specialist, Pro Tools
+    issuer: Avid
+    rung: 50
+    url: https://www.avid.com/learning/certification
+    note: Mapped by name only. Avid describes its Specialist level as entry level, checking core skills for job readiness; it shows tool skill, not the whole rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Dante Certification Level 1
+    issuer: Audinate
+    rung: 50
+    url: https://www.audinate.com/press/audinate-launches-completely-revamped-dante-training-program/
+    note: Mapped by name only; the first of three levels of Audinate's networked audio training. Shows networked audio basics, not the whole rung. Proposal until the issuer or a maintainer confirms.
+  - credential: International Thespian Excellence Awards (Thespys), Sound Design, Superior rating in the final round
+    issuer: Educational Theatre Association
+    rung: 60
+    url: https://thespys.secure-platform.com/a/page/sound-design
+    note: About this rung, matching Technical Theater. Proposal until the issuer or a maintainer confirms.
+  - credential: Dante Certification Level 2
+    issuer: Audinate
+    rung: 60
+    url: https://www.audinate.com/press/audinate-launches-completely-revamped-dante-training-program/
+    note: Mapped by name only. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Broadcast Technologist (CBT)
+    issuer: Society of Broadcast Engineers
+    rung: 60
+    url: https://sbe.org/sections/cert_index.php
+    note: Mapped by name only, for the broadcast side of the field. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship as an audio operator (RAPIDS 0879), accepted
+    issuer: U.S. Department of Labor registered apprenticeship sponsors
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung for a first-year apprentice, matching first-year apprentices on Carpentry and Electrical Trade. Programs vary by sponsor. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Avid Certified Professional, Pro Tools (Music or Post)
+    issuer: Avid
+    rung: 70
+    url: https://www.avid.com/learning/certification
+    note: Mapped by name only; Avid's workflow-specific level, formerly called Operator. Proposal until the issuer or a maintainer confirms.
+  - credential: Dante Certification Level 3
+    issuer: Audinate
+    rung: 70
+    url: https://www.audinate.com/press/audinate-launches-completely-revamped-dante-training-program/
+    note: Mapped by name only. Proposal until the issuer or a maintainer confirms.
+  - credential: Wwise-101 Certification
+    issuer: Audiokinetic
+    rung: 70
+    url: https://www.audiokinetic.com/courses/wwise101
+    note: Mapped by name only, for the game audio strand. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor of Music in Music Technology (for example, NYU Steinhardt), strong graduate
+    issuer: Universities and colleges
+    rung: 80
+    url: https://bulletins.nyu.edu/undergraduate/culture-education-human-development/programs/music-technology-bm
+    note: About this rung for a strong graduate with a portfolio of led projects; the degree alone is not the rung. Proposal until a maintainer confirms.
+  - credential: Completed registered apprenticeship as an audio operator
+    issuer: U.S. Department of Labor registered apprenticeship sponsors
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung for live and broadcast operation, matching the journeyperson at 80 on other trades; it may not cover studio production or mastering. Proposal until a maintainer confirms.
+  - credential: Avid Certified Expert, Pro Tools
+    issuer: Avid
+    rung: 90
+    url: https://www.avid.com/learning/certification
+    note: Mapped by name only; Avid's top level for product expertise. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Audio Engineer (CEA)
+    issuer: Society of Broadcast Engineers
+    rung: 90
+    url: https://sbe.org/sections/cert_index.php
+    note: Mapped by name only, at or past this rung; SBE's engineer-level certifications ask for documented experience, so most people earn it after 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Music in Sound Recording (for example, McGill University)
+    issuer: Universities and conservatories
+    rung: 100
+    url: https://coursecatalogue.mcgill.ca/en/graduate/music/sound-recording-non-thesis-mmus/
+    note: About this rung for a strong graduate who has also led professional projects; the degree alone is not the rung. Proposal until a maintainer confirms.
+  - credential: Master of Music in Music Technology (for example, NYU Steinhardt)
+    issuer: Universities and conservatories
+    rung: 100
+    url: https://bulletins.nyu.edu/graduate/culture-education-human-development/programs/music-technology-mm
+    note: About this rung for a strong graduate who has also led professional projects. Proposal until a maintainer confirms.
+  - credential: Master of Music in Music Production (for example, Berklee)
+    issuer: Universities and conservatories
+    rung: 100
+    url: https://online.berklee.edu/music-degrees/graduate/music-production
+    note: About this rung for a strong graduate who has also led professional projects. Proposal until a maintainer confirms.
+  - credential: Producers & Engineers Wing membership
+    issuer: Recording Academy
+    rung: 100
+    url: https://www.grammy.com/membership/producers-engineers-wing/
+    note: Mapped by name only, at or past this rung. Membership reflects professional recording work and shows standing in the field, not this rung by itself. Proposal until a maintainer confirms.
+sources:
+  - title: Sound Recording (Non-Thesis) (M.Mus.)
+    publisher: Schulich School of Music, McGill University
+    url: https://coursecatalogue.mcgill.ca/en/graduate/music/sound-recording-non-thesis-mmus/
+    used_for: defining rungs 90 and 100 (technical ear training, recording theory and practice in studio and hall, analysis of recordings, audio post-production for video, mastering and restoration, immersive sound, a production workshop)
+  - title: Music Technology (MM)
+    publisher: NYU Steinhardt
+    url: https://bulletins.nyu.edu/graduate/culture-education-human-development/programs/music-technology-mm
+    used_for: defining rungs 90 and 100 (digital signal theory, advanced musical acoustics, computer music, a thesis that advances the field; careers in engineering, post-production, mastering, game audio and research)
+  - title: Master of Music in Music Production
+    publisher: Berklee Online
+    url: https://online.berklee.edu/music-degrees/graduate/music-production
+    used_for: defining rungs 80 to 100 (critical listening and studio design, advanced mixing, mastering for streaming and physical formats, psychoacoustics, audio for visual media, business of independent production, a culminating project)
+  - title: Music Technology (BM)
+    publisher: NYU Steinhardt
+    url: https://bulletins.nyu.edu/undergraduate/culture-education-human-development/programs/music-technology-bm
+    used_for: placing a strong bachelor's graduate at rung 80 and degree study at 70 (search result; page not opened in drafting)
+  - title: Radio merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/radio
+    used_for: placing the badge at rung 30 through its Radio Broadcasting option (recording a short program; broadcast terms such as cue, fade and playlist; streaming and podcasts) and the equipment safety note
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: the safe listening notes on every rung and the rung 35 gate (limited and monitored levels, hearing protection, quiet zones, trained staff)
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: the safe listening notes (NIOSH recommended exposure limit and exchange rate) and the hearing duty at rungs 80 and 100
+  - title: Learning and certification
+    publisher: Avid
+    url: https://www.avid.com/learning/certification
+    used_for: mapping Pro Tools Specialist (50), Professional (70) and Expert (90) by name
+  - title: Audinate launches completely revamped Dante training program
+    publisher: Audinate
+    url: https://www.audinate.com/press/audinate-launches-completely-revamped-dante-training-program/
+    used_for: mapping Dante Certification Levels 1 to 3 (50, 60, 70) by name
+  - title: SBE certification
+    publisher: Society of Broadcast Engineers
+    url: https://sbe.org/sections/cert_index.php
+    used_for: mapping CBT (60) and CEA (90, at or past) by name
+  - title: The Producers & Engineers Wing
+    publisher: Recording Academy
+    url: https://www.grammy.com/membership/producers-engineers-wing/
+    used_for: the professional body at rung 100 (technical best practices and guidelines, sound quality, education)
+  - title: Audio Engineering Society student membership
+    publisher: Audio Engineering Society
+    url: https://aes2.org/?p=28608
+    used_for: the professional body for engineers from rung 60 (student membership, sections and events)
+  - title: Thespys, Sound Design category
+    publisher: Educational Theatre Association
+    url: https://thespys.secure-platform.com/a/page/sound-design
+    used_for: placing a Superior rating at about 50 and a final-round Superior at about 60, as on Technical Theater
+  - title: BandLab for Education 2.0 launch
+    publisher: BandLab Technologies
+    url: https://bandlabtechnologies.com/news/bandlab-for-education-2-0-launch/
+    used_for: rungs 10 to 25 (classroom recording studios that run on school laptops and Chromebooks with nothing to install)
+  - title: Technical Theater (First Rungs field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/technical-theater
+    used_for: calibration (sound cues at 20, Thespys at 50 and 60, apprenticeship rungs) and the Safety Gate pattern at rung 35 (Technical Theater rung 45)
+license: CC-BY-4.0
