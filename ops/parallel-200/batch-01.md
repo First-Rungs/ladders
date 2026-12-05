@@ -2,7 +2,7 @@
 
 Owner: parallel drafting thread 01. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
 
-Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
 
 ## Ladders
 
@@ -13,9 +13,9 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add 
 5. [ ] `canoeing` Canoeing (skill, authored; Outdoors; counts toward: paddlesports (this batch); youth sources: merit badge: Canoeing; **likely Safety Gate:** water: PFD, swimming prerequisite)
 6. [ ] `kayaking` Kayaking (skill, authored; Outdoors; counts toward: paddlesports (this batch); youth sources: merit badge: Kayaking; **likely Safety Gate:** water: PFD, swimming prerequisite)
 7. [ ] `rowing` Rowing (skill, authored; Outdoors; counts toward: paddlesports (this batch); youth sources: merit badge: Rowing; **likely Safety Gate:** water: PFD, swimming prerequisite)
-8. [ ] `fishing-and-angling` Fishing and Angling (field, authored; Outdoors; parent of: fishing, fly-fishing; youth sources: merit badge: Fishing; merit badge: Fly-Fishing; 4-H: Natural Resources; **likely Safety Gate:** water edge, hooks, licenses)
+8. [ ] `fishing-and-angling` Fishing and Angling (field, authored; Outdoors; parent of: fishing, fly-fishing; youth sources: merit badge: Fishing; merit badge: Fly Fishing; 4-H: Natural Resources; **likely Safety Gate:** water edge, hooks, licenses; **wording:** the merit badge is "Fly Fishing" (no hyphen); the catalog says "Fly-Fishing")
 9. [ ] `fishing` Fishing (skill, authored; Outdoors; counts toward: fishing-and-angling (this batch); youth sources: merit badge: Fishing; **likely Safety Gate:** water edge, hooks; state license rules)
-10. [ ] `fly-fishing` Fly Fishing (skill, authored; Outdoors; counts toward: fishing-and-angling (this batch); youth sources: merit badge: Fly-Fishing; **likely Safety Gate:** wading, hooks; **wording:** the merit badge is "Fly Fishing" (no hyphen); catalog source says "Fly-Fishing")
+10. [ ] `fly-fishing` Fly Fishing (skill, authored; Outdoors; counts toward: fishing-and-angling (this batch); youth sources: merit badge: Fly Fishing; **likely Safety Gate:** wading, hooks; **wording:** the merit badge is "Fly Fishing" (no hyphen); the catalog says "Fly-Fishing")
 11. [ ] `sailing` Sailing (field, authored; Outdoors; parent of: small-boat-sailing, knots-and-lashings; youth sources: merit badge: Small-Boat Sailing; **likely Safety Gate:** water: PFD, swimming prerequisite)
 12. [ ] `small-boat-sailing` Small-boat Sailing (skill, authored; Outdoors; counts toward: sailing (this batch); youth sources: merit badge: Small-Boat Sailing; **likely Safety Gate:** water: PFD, swimming prerequisite)
 13. [ ] `knots-and-lashings` Knots and Lashings (skill, authored; Outdoors; counts toward: wilderness-skills, sailing (this batch); youth sources: merit badge: Pioneering)

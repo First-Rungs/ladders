@@ -2,7 +2,7 @@
 
 Owner: parallel drafting thread 08. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
 
-Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
 
 ## Ladders
 
@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add 
 2. [ ] `ai-literacy` AI Literacy (skill, authored; Technology; counts toward: artificial-intelligence, writing, software-development; youth sources: merit badge: Artificial Intelligence)
 3. [ ] `cyber-hygiene` Cyber Hygiene (skill, authored; Technology; counts toward: cybersecurity; youth sources: merit badge: Cybersecurity; **likely Safety Gate:** online safety; ties to the Cybersecurity testing gate)
 4. [ ] `web-page-building` Web Page Building (skill, authored; Technology; counts toward: web-development; youth sources: merit badge: Digital Technology)
-5. [ ] `it-and-networking` IT Support and Networking (field, authored; Technology; parent of: cyber-hygiene, computer-building; youth sources: merit badge: Digital Technology)
+5. [ ] `it-and-networking` IT Support and Networking (field, authored; Technology; parent of: computer-building; youth sources: merit badge: Digital Technology)
 6. [ ] `computer-building` Computer Building (skill, authored; Technology; counts toward: it-and-networking (this batch); youth sources: merit badge: Digital Technology; **likely Safety Gate:** power supplies opened by no one)
 7. [ ] `game-development` Game Development (field, authored; Technology; parent of: game-design-basics, esports; youth sources: merit badge: Game Design; merit badge: Competitive Gaming)
 8. [ ] `game-design-basics` Game Design Basics (skill, authored; Technology; counts toward: game-development (this batch); youth sources: merit badge: Game Design)

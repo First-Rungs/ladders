@@ -2,7 +2,7 @@
 
 Owner: parallel drafting thread 03. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
 
-Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
 
 ## Ladders
 
@@ -18,7 +18,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add 
 10. [ ] `rock-and-mineral-identification` Rock and Mineral Identification (skill, authored; Sciences & math; counts toward: earth-science-and-geology (this batch); youth sources: merit badge: Geology)
 11. [ ] `meteorology` Meteorology (field, authored; Sciences & math; parent of: weather-observing; youth sources: merit badge: Weather)
 12. [ ] `weather-observing` Weather Observing (skill, authored; Sciences & math; counts toward: meteorology (this batch); youth sources: merit badge: Weather)
-13. [ ] `environmental-science` Environmental Science (field, authored; Sciences & math; parent of: scientific-investigation; youth sources: merit badge: Environmental Science; merit badge: Sustainability)
+13. [ ] `environmental-science` Environmental Science (field, authored; Sciences & math; youth sources: merit badge: Environmental Science; merit badge: Sustainability)
 14. [ ] `mammal-tracking` Mammal Study and Tracking (skill, authored; Sciences & math; counts toward: wilderness-skills, ecology-and-wildlife-biology (this batch); youth sources: merit badge: Mammal Study)
 15. [ ] `herping` Reptile and Amphibian Study (skill, authored; Sciences & math; counts toward: ecology-and-wildlife-biology (this batch); youth sources: merit badge: Reptile and Amphibian Study; **likely Safety Gate:** venomous species; handling laws; **wording:** catalog display name copies the "Reptile and Amphibian Study" badge title; name the ladder "Reptiles and Amphibians")
 16. [ ] `lab-safety-and-technique` Lab Safety and Technique (skill, authored; Sciences & math; counts toward: chemistry, biology; youth sources: merit badge: Chemistry; **likely Safety Gate:** lab gate (Chemistry 25 / Biology 35 pattern))

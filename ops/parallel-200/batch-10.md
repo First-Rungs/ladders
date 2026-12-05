@@ -2,7 +2,7 @@
 
 Owner: parallel drafting thread 10. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
 
-Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
 
 ## Ladders
 
@@ -19,9 +19,9 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add 
 11. [ ] `interviewing` Interviewing (skill, authored; Language & communication; counts toward: family-history, journalism (this batch); youth sources: merit badge: Journalism; merit badge: Genealogy)
 12. [ ] `building-a-family-tree` Building a Family Tree (skill, authored; Heritage & history; counts toward: family-history; youth sources: merit badge: Genealogy)
 13. [ ] `record-research` Record Research (skill, authored; Heritage & history; counts toward: family-history, history; youth sources: merit badge: Genealogy)
-14. [ ] `archives-and-records` Archives and Records (field, authored; Heritage & history; parent of: record-research, photo-and-document-preservation)
+14. [ ] `archives-and-records` Archives and Records (field, authored; Heritage & history; parent of: photo-and-document-preservation)
 15. [ ] `photo-and-document-preservation` Photo and Document Preservation (skill, authored; Heritage & history; counts toward: family-history, archives-and-records (this batch))
-16. [ ] `museum-curation` Museum Curation and Conservation (field, authored; Heritage & history; parent of: photo-and-document-preservation; youth sources: merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting)
+16. [ ] `museum-curation` Museum Curation and Conservation (field, authored; Heritage & history; youth sources: merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting)
 17. [ ] `local-history` Local History (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: American Heritage)
 18. [ ] `railroading` Railroading (skill, authored; Heritage & history; counts toward: history; youth sources: merit badge: Railroading)
 19. [ ] `archaeology` Archaeology (field, authored; Heritage & history; parent of: archaeology-fieldwork; youth sources: merit badge: Archaeology; 4-H: Social Science; **likely Safety Gate:** site law and permits)

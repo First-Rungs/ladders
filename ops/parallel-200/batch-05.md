@@ -2,7 +2,7 @@
 
 Owner: parallel drafting thread 05. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
 
-Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
 
 ## Ladders
 
@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add 
 8. [ ] `fiber-arts` Fiber Arts (knitting, crochet, weaving, quilting) (field, authored; Arts; parent of: knitting-and-crochet, quilting, basketry; youth sources: 4-H: Needle Arts; merit badge: Textile)
 9. [ ] `knitting-and-crochet` Knitting and Crochet (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Needle Arts)
 10. [ ] `quilting` Quilting (skill, authored; Arts; counts toward: fiber-arts (this batch); youth sources: 4-H: Sewing)
-11. [ ] `heritage-crafts` Heritage Crafts (field, authored; Heritage & history; parent of: calligraphy-and-lettering, quilting, basketry, leathercraft, wood-carving; youth sources: merit badge: Basketry; merit badge: Pioneering; merit badge: Leatherwork)
+11. [ ] `heritage-crafts` Heritage Crafts (field, authored; Heritage & history; parent of: basketry, leathercraft, wood-carving; youth sources: merit badge: Basketry; merit badge: Pioneering; merit badge: Leatherwork)
 12. [ ] `basketry` Basketry (skill, authored; Heritage & history; counts toward: heritage-crafts (this batch), fiber-arts (this batch); youth sources: merit badge: Basketry)
 13. [ ] `leathercraft` Leathercraft (skill, authored; Trades & making; counts toward: heritage-crafts (this batch); youth sources: merit badge: Leatherwork; **likely Safety Gate:** knives, dyes)
 14. [ ] `wood-carving` Wood Carving (skill, authored; Trades & making; counts toward: heritage-crafts (this batch); youth sources: merit badge: Wood Carving; **likely Safety Gate:** carving knives)

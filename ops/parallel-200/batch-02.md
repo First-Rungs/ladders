@@ -2,7 +2,7 @@
 
 Owner: parallel drafting thread 02. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
 
-Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
 
 ## Ladders
 
@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add 
 6. [ ] `geocaching` Geocaching (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Geocaching)
 7. [ ] `fire-building` Fire Building (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Wilderness Survival; **likely Safety Gate:** fire; local fire rules)
 8. [ ] `wilderness-survival` Wilderness Survival (skill, authored; Outdoors; counts toward: wilderness-skills; youth sources: merit badge: Wilderness Survival; **likely Safety Gate:** overnight alone is out of scope; adult nearby)
-9. [ ] `conservation-and-natural-resources` Conservation and Natural Resources (field, authored; Outdoors; parent of: leave-no-trace, sustainability-practices; youth sources: merit badge: Soil and Water Conservation; merit badge: Fish and Wildlife Management; 4-H: Natural Resources)
+9. [ ] `conservation-and-natural-resources` Conservation and Natural Resources (field, authored; Outdoors; parent of: sustainability-practices; youth sources: merit badge: Soil and Water Conservation; merit badge: Fish and Wildlife Management; 4-H: Natural Resources)
 10. [ ] `forestry` Forestry (field, authored; Outdoors; parent of: tree-identification; youth sources: merit badge: Forestry; **likely Safety Gate:** chainsaws and felling out of scope for minors)
 11. [ ] `tree-identification` Tree Identification (skill, authored; Outdoors; counts toward: forestry (this batch); youth sources: merit badge: Forestry)
 12. [ ] `sustainability-practices` Sustainability Practices (skill, authored; Sciences & math; counts toward: conservation-and-natural-resources (this batch); youth sources: merit badge: Sustainability)

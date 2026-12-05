@@ -2,13 +2,13 @@
 
 Owner: parallel drafting thread 06. Only this thread edits this file. Work top to bottom; a field ladder always comes before the skills that count toward it.
 
-Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged. Add the PR link and review verdict to the line when you tick it.
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
 
 ## Ladders
 
 1. [ ] `music-reading` Music Reading (skill, authored; Arts; counts toward: music-performance, piano; youth sources: merit badge: Music)
 2. [ ] `choir-singing` Choir Singing (skill, authored; Arts; counts toward: music-performance; youth sources: merit badge: Music)
-3. [ ] `music-composition` Music Composition and Songwriting (field, authored; Arts; parent of: music-reading, songwriting, home-recording; youth sources: merit badge: Music)
+3. [ ] `music-composition` Music Composition and Songwriting (field, authored; Arts; parent of: songwriting, home-recording; youth sources: merit badge: Music)
 4. [ ] `songwriting` Songwriting (skill, authored; Arts; counts toward: music-composition (this batch); youth sources: merit badge: Music)
 5. [ ] `audio-production` Audio and Music Production (field, authored; Arts; parent of: home-recording, stage-lighting-and-sound; youth sources: merit badge: Radio)
 6. [ ] `home-recording` Home Recording (skill, authored; Arts; counts toward: audio-production (this batch), music-composition (this batch); youth sources: merit badge: Radio)
