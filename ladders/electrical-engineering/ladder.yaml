@@ -48,11 +48,12 @@ scope: >
   qualified person in charge. No rung teaches live mains work or building
   wiring.
   Placement: the accredited bachelor's degree and the FE exam sit at 70, and
-  supervised work toward the Professional Engineer license at 80; 100 is a
+  engineering work reviewed by a senior or licensed engineer (a co-op,
+  internship or first job) at 80; 100 is a
   highly capable master's graduate in electrical engineering.
   Beyond 100 (a note, not a rung): the Professional Engineer license in
-  Electrical and Computer (Power, Electrical and Electronics, or Computer
-  Engineering), which most states grant only after years of supervised
+  Electrical and Computer (Power; Electronics, Controls, and Communications;
+  or Computer Engineering), which most states grant only after years of supervised
   experience; doctoral research that sets a specialty's direction; chief
   engineer for a utility, plant or product line; and writing the codes and
   standards others design to.
@@ -98,7 +99,7 @@ credential_crosswalk:
     rung: 70
     url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
     note: About this rung (ABET student outcomes and the program criteria for electrical and similarly named programs, which ask for probability and statistics, calculus, differential equations, linear algebra, complex variables and discrete mathematics, and breadth and depth across the field). Proposal until a maintainer confirms.
-  - credential: Fundamentals of Engineering (FE) exam, Electrical and Computer (Electrical and Electronics, Power, or Computer Engineering)
+  - credential: Fundamentals of Engineering (FE) exam, Electrical and Computer
     issuer: NCEES
     rung: 70
     url: https://ncees.org/exams/fe-exam/
@@ -160,11 +161,11 @@ sources:
   - title: FE exam
     publisher: NCEES
     url: https://ncees.org/exams/fe-exam/
-    used_for: rung 70 crosswalk (Electrical and Computer disciplines, namely Computer Engineering, Electrical and Electronics, and Power)
+    used_for: rung 70 crosswalk (one FE Electrical and Computer exam covering circuits, electronics, power, electromagnetics, control, communications, digital and computer systems)
   - title: PE exam
     publisher: NCEES
     url: https://ncees.org/exams/pe-exam/
-    used_for: rung 80 and the Beyond 100 note (Electrical and Computer disciplines; licensure after supervised experience)
+    used_for: rung 80 and the Beyond 100 note (three PE Electrical and Computer exams, Power; Electronics, Controls, and Communications; and Computer Engineering, meant for engineers with about four years of experience after college)
   - title: NFPA 70E, Standard for Electrical Safety in the Workplace
     publisher: National Fire Protection Association
     url: https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e
