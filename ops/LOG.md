@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
+- /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
+- Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).
+- Independent Review (docs/reviews/mentor-guide.md): PASS WITH FIXES (Back link hidden in print; gated rungs at or below 30 now say the gate is affirmed). Web use: none.
+
 ## Sun 6 Dec 2026 — Ladder Factory: Aviation Maintenance 1.0.0 (branch ladder/aviation-maintenance)
 - Queue empty of unclaimed items, so the Factory took the next catalog priority-2 ladder not reserved by ops/parallel-200: aviation-maintenance (queue item 66). 14 rungs (finer 25, 35, 75), 67 can-dos; FAA A&P certificate at 75, CAET at 60, CAET-Advanced, A&P apprenticeship and EASA Part-66 B1/B2 at 80, Part-66 C at 90, Inspection Authorization judgment at 100. First job at 50 (helper, apprentice). Existing icon used. field-interests row (RCI) and three careers added.
 - Independent Review (docs/reviews/aviation-maintenance.md): FIX AND RESUBMIT (stale AET credential, ungated rung 70 test-range can-do, missing Safety Gates item), fixed once, then PASS. Nine Safety Gates added to ops/FOR-JORDAN.md for Jordan.
