@@ -17,9 +17,9 @@ workforce_entry:
 ```
 
 - **rung**: one of the ladder's rungs (check 11 fails otherwise).
-- **roles**: one to four entry-level job titles in plain words, lower case except proper names, singular ("apprentice electrician", not "Apprentice Electricians"). The site writes them as "as a prep cook or line cook".
+- **roles**: one to four entry-level job titles in plain words, lower case except proper names, singular ("apprentice electrician", not "Apprentice Electricians"). The site writes them as "as a prep cook or a line cook"; each role must read correctly after "a" or "an".
 - **basis.method**:
-  - `rung-text`: the rung's own can-dos, evidence or credentials already name the entry role or apprenticeship.
+  - `rung-text`: the rung's own summary, can-dos, evidence or credentials already name the entry role or apprenticeship, or describe the work of that role as a new hire.
   - `credential`: the license, certificate or apprenticeship admission that opens entry-level work sits at this rung.
   - `job-data`: entry requirements published by a leading institution or labor-market source, such as O*NET job zones and the U.S. Bureau of Labor Statistics Occupational Outlook Handbook ("how to become one").
 - **basis.note**: one or two sentences, in First Rungs' own words, on why the first job sits here. Never copy a source's text.

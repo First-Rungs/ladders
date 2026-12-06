@@ -331,7 +331,7 @@ const familyBody = (f) => `${f.fields.length ? `<ul class="fgroups">${f.fields.m
 const firstJob = (l) => (l.size === 'field' && l.workforce_entry && l.rungsData.some((r) => r.rung === l.workforce_entry.rung) ? l.workforce_entry : null);
 const isFirstJob = (l, n) => Number.isInteger(n) && firstJob(l)?.rung === n;
 const orList = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} or ${xs[xs.length - 1]}`);
-const withArticle = (w) => `${/^(?:[aeio]|u(?!ni|s[eu]))/i.test(w) ? 'an' : 'a'} ${w}`;
+const withArticle = (w) => `${/^(?:[aio]|e(?!u)|u(?!ni|s[eu]|t[ie]|r[aeiou]))/i.test(w) ? 'an' : 'a'} ${w}`;
 const firstJobText = (l) => `A typical entry-level hire in ${l.name} starts at about this rung, as ${orList(firstJob(l).roles.map(withArticle))}.`;
 const FIRST_JOB_TAG = `<span class="fjtag">${ui('first-job', 16)}First job</span>`;
 // The 0–100 track on field ladder pages (and on their rung pages, with the current rung lit).
