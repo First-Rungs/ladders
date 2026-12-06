@@ -575,3 +575,12 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .orgname{font-size:var(--font-size-lg)}.orgtag{font-size:var(--font-size-sm);color:var(--text)}
 .orgurl{margin-top:auto;padding-top:var(--space-1);font-size:var(--font-size-sm);overflow-wrap:anywhere}
 .orgcard.join{border-style:dashed;background:transparent}.orgcard.join .orgbanner{border-bottom-style:dashed;background:transparent}
+
+/* Definition tooltip (term() in site/build.mjs): hover, keyboard focus or tap shows the definition. */
+.term{position:relative;display:inline-block}
+.term-btn{display:inline-flex;align-items:center;gap:var(--space-1);padding:0;border:0;background:none;font:inherit;color:inherit;cursor:help;text-decoration:underline dotted;text-underline-offset:var(--space-0-5)}
+.term-btn svg{color:var(--text-muted)}
+.term-tip{position:absolute;left:0;top:calc(100% + var(--space-1-5));z-index:var(--z-menu);width:max-content;max-width:var(--size-grid-chip);padding:var(--space-2-5) var(--space-3);background:var(--surface-raised);color:var(--text);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--radius-lg);box-shadow:var(--shadow-menu);font-size:var(--font-size-xs);font-weight:var(--font-weight-regular);line-height:var(--font-line-height-snug);visibility:hidden;opacity:0;transition:opacity var(--motion-duration-fast) var(--motion-easing-standard)}
+.term-tip::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:calc(var(--space-1-5) + var(--border-hairline))}
+.term:hover .term-tip,.term:focus-within .term-tip,.term.open .term-tip{visibility:visible;opacity:1}
+.term.shut .term-tip{visibility:hidden;opacity:0}
