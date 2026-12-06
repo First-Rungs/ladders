@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Independent Review: Home Education 1.0.0 (#769)
+- PASS WITH FIXES (docs/reviews/home-education.md): removed the two nonprofit state-law trackers so the ladder links only the U.S. Department of Education state index and the state's own text; rung 40 gate recorded as the ratified Teaching and Tutoring gate. Merged as Draft; two new gates held for Jordan.
+
+## Sun 6 Dec 2026 — Job 17: Home Education 1.0.0 draft (unpaid callings U4, branch ladder/home-education)
+- Catalog, breadth, field-interests (SCA), field-riasec and field-traits rows in the same branch. Field ladder, 11 rungs, 43 can-dos; 100 = trains home-educating parents and co-op leaders with master's depth (ruling 8b); 80 = leads a co-op or learning community; 50 = plans and runs a full year and meets the state's requirements from its own guidance. State rules vary: rung 50 links to the U.S. Department of Education's state-by-state index and to two nonprofit trackers from different viewpoints, and never summarizes law. First job at 70 (co-op or hybrid program instructor, tutor). Three new Safety Gates (40, 70, 80) held in ops/FOR-JORDAN.md. New icon. Full site build could not run here (out of memory); CI builds it. needs review: #769 (no reviewer subagent in this run; not merged). Web: 2 searches, 2 fetches, about 35 link checks.
+
 ## Sun 6 Dec 2026 — Independent Review: Mentoring 1.0.0 (#768)
 - PASS WITH FIXES (docs/reviews/mentoring.md): rung 50 and 60 gates aligned with Scouting America youth protection (no private one-to-one contact with a minor mentee, messages copied to a parent, youth protection training for adult mentors); gates at 20 to 40 recorded as the ratified Teaching and Tutoring gate; "MENTOR's Elements recommend". Merged as Draft; four new gates held for Jordan.
 

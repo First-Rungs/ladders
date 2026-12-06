@@ -295,6 +295,7 @@ export const LADDER_IDS = new Set([
   'hitting',
   'hockey-goaltending',
   'hockey-skills',
+  'home-education',
   'home-escape-planning',
   'home-recording',
   'home-repairs',
