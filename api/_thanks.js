@@ -66,7 +66,7 @@ If you practise your field at master level, you can help look after its ladders.
 ${VIDEO_PAGE}
 
 First Rungs
-Automation is taking out the first career rungs. Prepare your young ones early to go beyond them.
+Automation is taking out the first career rungs. Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.
 ${SITE}
 
 You received this one message because you gave your email address on a form at firstrungs.org. It does not add you to a mailing list. Your address is seen only by Ladder Maintainers, who use it only for a follow-up question about your contribution. If you did not send this form, you can ignore this message.
@@ -94,7 +94,7 @@ ${p("If you practise your field at master level, you can help look after its lad
 ${p(a(VIDEO_PAGE, 'Watch the video: Become a Ladder Maintainer'), 'margin-top:12px')}
 </td></tr>
 <tr><td style="padding:24px 0 0;border-top:1px solid ${COLORS.rule}">
-${p(`<b>First Rungs</b><br>Automation is taking out the first career rungs. Prepare your young ones early to go beyond them.<br>${a(SITE, 'firstrungs.org')}`, `font-size:14px;color:${COLORS.muted}`)}
+${p(`<b>First Rungs</b><br>Automation is taking out the first career rungs. Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.<br>${a(SITE, 'firstrungs.org')}`, `font-size:14px;color:${COLORS.muted}`)}
 ${p('You received this one message because you gave your email address on a form at firstrungs.org. It does not add you to a mailing list. Your address is seen only by Ladder Maintainers, who use it only for a follow-up question about your contribution. If you did not send this form, you can ignore this message.', `font-size:13px;color:${COLORS.muted}`)}
 </td></tr></table></td></tr></table></body></html>`;
   return { subject, text, html };
