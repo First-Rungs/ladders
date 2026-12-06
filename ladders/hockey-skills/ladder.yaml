@@ -1,0 +1,95 @@
+id: hockey-skills
+name: Hockey Stickhandling and Shooting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: ice-hockey
+summary: >
+  The puck skills of ice hockey: holding and fitting a stick, stickhandling
+  with the eyes up, passing and receiving, the wrist, snap and backhand
+  shots, protecting the puck from a defender, and using all of it in
+  small-area games and in real games, always in full gear with a helmet and
+  full cage on the ice.
+why_it_matters: >
+  Puck skills are what most young players practice on their own, on the ice
+  and at home, and they turn skating into hockey. Choosing in a split second
+  whether to carry, pass, protect or shoot is judgment that no machine makes
+  for the player.
+scope: >
+  Stickhandling, passing and receiving, shooting (forehand sweep, wrist,
+  snap and backhand shots, and getting shots through to the net in games)
+  and puck protection, learned on the ice with a coach and practised at
+  home with a ball or a puck on a shooting pad in a safe place. Skater
+  skills only: goaltending (stance, movement, saves, rebound control and a
+  goaltender's puck handling) is not covered here and is met within the
+  Ice Hockey field ladder or a later goaltending skill ladder. Skating is
+  learned on the Ice Skating skill ladder; rules, positions, team systems,
+  competitive contact and body checking belong to the Ice Hockey field
+  ladder (ice-hockey), as do slap shots and one-timers from the point at
+  speed. Counts toward Ice Hockey rung 30 for the puck-skills strand only:
+  each rung fully meets the puck-skills can-dos of one or two field rungs
+  (rung 1 meets 10 hands-2 and hands-3; rung 2 meets 10 hands-4 and 15
+  hands-2 to hands-4 for skaters; rung 3 meets 20 hands-2 and hands-3 and 25
+  hands-2 and hands-3 for skaters; rung 4 meets 30 hands-2 and hands-3 for
+  skaters, proved in games or scrimmage). Skating, rules and conduct at
+  those field rungs are not met by this ladder. USA Hockey's American
+  Development Model (ADM) skill progressions and Hockey Canada's puck
+  control pathway are used as labels and for the order of skills only;
+  First Rungs copies none of their text. Full gear with a HECC-certified
+  helmet and full facemask (cage or shield) and a neck laceration protector
+  is worn on the ice at every rung, as on the Ice Hockey field ladder.
+rungs:
+- slug: stick-and-puck
+  name: Stick and Puck
+- slug: passes-and-first-shots
+  name: Passes on the Move and First Shots
+- slug: shots-and-puck-protection
+  name: Wrist, Snap and Backhand Shots and Puck Protection
+- slug: puck-skills-in-games
+  name: Puck Skills in Games
+counts_toward:
+- ladder: ice-hockey
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - ice-skating
+  feeds:
+  - ice-hockey
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: "10U: Developing sick mitts and saucy paws (ADM feature on stickhandling)"
+  publisher: USA Hockey American Development Model
+  url: https://www.admkids.com/news_article/show/862038
+  used_for: stickhandling with the eyes up in changing settings and against a defender rather than only around still cones, skills introduced early and applied at speed later, and practice off the ice with balls (rungs 1 to 4)
+- title: "10U: Nontraditional training and staying active at home (ADM feature)"
+  publisher: USA Hockey American Development Model
+  url: https://www.admkids.com/news_article/show/1100368
+  used_for: stickhandling at home with a tennis, golf or lacrosse ball (home practice at rungs 1 and 2); it gives no safety guidance for home shooting, so the home safety lines are First Rungs' own
+- title: 8U hockey development model (parent guide)
+  publisher: USA Hockey American Development Model
+  url: https://portal.usahockey.com/cx/vice-president/hockey-development/8u_parent_guide.pdf
+  used_for: small-area games on part of the ice, which give each player more puck touches and quicker decisions (rungs 1 and 2)
+- title: Puck control (development programs overview, PDF)
+  publisher: Hockey Canada
+  url: https://cdn.hockeycanada.ca/hockey-canada/Hockey-Programs/Players/Downloads/2020/puck-control-overview-e.pdf
+  used_for: the order of puck skills (stationary, then moving, then against one defender, then two against one), puck protection after first puck control, and small-area skills (rungs 1 to 4; labels and order only)
+- title: Official rules (rulebook PDF, including Section Three on equipment)
+  publisher: USA Hockey
+  url: https://portal.usahockey.com/forms/cx/usah-rulebook.pdf
+  used_for: helmet and full facemask on the ice at every rung (cited by the live Ice Hockey ladder; not reopened)
+- title: Neck laceration protectors required (news article)
+  publisher: USA Hockey
+  url: https://www.usahockey.com/news_article/show/1314371
+  used_for: the neck laceration protector in the gear line (cited by the live Ice Hockey ladder; not reopened)
+- title: Playing rules and casebook
+  publisher: USA Hockey
+  url: https://cdn1.sportngin.com/attachments/document/787c-3383243/2025-29_USAH_Playing_Rules___Casebook.pdf
+  used_for: high-sticking and stick-safety rules behind the heart can-dos (cited by the live Ice Hockey ladder; not reopened)
+license: CC-BY-4.0

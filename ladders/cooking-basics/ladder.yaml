@@ -1,0 +1,115 @@
+id: cooking-basics
+name: Cooking Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: culinary-arts
+summary: >
+  The first steps of cooking, done safely: from a clean, careful start and a
+  no-cook recipe made with help, through measuring and following a recipe,
+  stovetop and oven basics and the food thermometer, to cooking a simple meal
+  for the household and leaving the kitchen clean.
+why_it_matters: >
+  Cooking is a skill for life, and it starts small: clean hands, a recipe read
+  to the end, and one dish made well. A young person who can put a safe, simple
+  meal on the table helps feed the household and has the ground every other
+  food skill builds on.
+scope: >
+  The general on-ramp to home cooking: kitchen safety and hygiene, reading and
+  following a recipe, measuring, no-cook dishes, stovetop basics (boiling and
+  draining pasta, scrambling eggs, cooking rice, a simple sauté), oven basics
+  (roasting vegetables, a sheet-pan meal), the food thermometer and safe
+  internal temperatures, cleaning up and storing leftovers, and cooking a
+  simple meal of two or three parts for the household. It points to the
+  specialized ladders rather than repeating them: knife technique belongs to
+  Knife Skills, weekly menus and food budgets to Meal Planning, bread to Bread
+  Baking, blended drinks to Smoothie Making, food groups and labels to Food and
+  Nutrition, dishes from other traditions to World Cuisines, canning and
+  drying to Food Preservation, food-handler certificates to Food Safety and
+  Handling, and the cooking field as a whole to Culinary Arts. Stovetop and
+  oven work follows the Culinary Arts rung 15 knife-and-stove gate; until a
+  learner is cleared for a chef's knife, an adult cuts or the recipe uses soft
+  or ready-cut food. Deep-frying and any pan of hot oil deeper than a thin
+  film are outside this ladder; they wait for the hot-oil work of Culinary
+  Arts rung 50. Microwave use appears only for reheating leftovers.
+rungs:
+  - slug: first-recipe
+    name: Clean Hands, First Recipe
+  - slug: follows-a-recipe
+    name: Measures and Follows a Recipe
+  - slug: stovetop-basics
+    name: Stovetop Basics
+  - slug: oven-and-thermometer
+    name: Oven Basics and the Thermometer
+  - slug: meal-for-the-household
+    name: A Simple Meal for the Household
+counts_toward:
+  - ladder: culinary-arts
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [culinary-arts, knife-skills, meal-planning, world-cuisines, bread-baking, food-preservation]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Cooking 101
+    issuer: Wisconsin 4-H (UW–Madison Extension)
+    rung: 2
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    note: About this rung (germs, measuring and mixing, a family table); its adult-helped browning and baking reach into rungs 3 and 4. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Cooking 201
+    issuer: Wisconsin 4-H (UW–Madison Extension)
+    rung: 5
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    note: About this rung (foodborne illness, rice and pasta dishes); its knife work belongs to Knife Skills, and its safe thawing and Nutrition Facts work are not on this ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Culinary Arts (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/culinary-arts/
+    used_for: the rung this ladder counts toward (20), the knife-and-stove Safety Gate at rung 15 that rungs 3 to 5 follow, and the hot-oil work at rung 50 that this ladder leaves out
+  - title: 4-H Cooking project curriculum (Cooking 101 to 401)
+    publisher: Wisconsin 4-H, University of Wisconsin–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    used_for: the youth order of topics (germs and measuring first, then foodborne illness, safe thawing, rice and pasta) behind rungs 1 to 5; cited, never copied
+  - title: 4-H Healthy Living programs
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/
+    used_for: the 4-H Foods and Nutrition project area as the largest youth home for first cooking (rungs 1 and 2)
+  - title: Safe Minimum Internal Temperatures
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+    used_for: the temperatures for poultry, ground meat, whole cuts, fish, egg dishes and leftovers (rungs 3, 4 and 5)
+  - title: Kitchen Thermometers
+    publisher: USDA Food Safety and Inspection Service
+    url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/kitchen-thermometers
+    used_for: where to place the probe and how to check a thermometer in ice water (rung 4)
+  - title: 4 Steps to Food Safety
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+    used_for: clean, separate, cook and chill (rungs 1, 2 and 5)
+  - title: Leftovers, the gift that keeps on giving
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving
+    used_for: chilling, storing and reheating leftovers (rung 5)
+  - title: Clean Hands
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/clean-hands
+    used_for: when and how to wash hands (rung 1)
+  - title: Cooking safety
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/education-and-research/home-fire-safety/cooking
+    used_for: unattended cooking as the leading cause of kitchen fires, and stovetop fire safety (rung 3)
+  - title: The Complete Cookbook for Young Chefs
+    publisher: America's Test Kitchen Kids (Sourcebooks; publisher's product page)
+    url: https://shop.americastestkitchen.com/shop-all-products/cookbooks/kids-books/young-chefs-cookbook.html
+    used_for: the range of first recipes young cooks take on, from no-cook to stovetop and oven (rungs 1 to 4); no wording reused
+  - title: "merit badge: Cooking"
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cooking/
+    used_for: youth source only, for first aid for kitchen burns and cuts and cooking for others; no wording or structure reused
+license: CC-BY-4.0

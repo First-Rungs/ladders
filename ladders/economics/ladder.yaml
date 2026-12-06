@@ -1,0 +1,202 @@
+id: economics
+name: Economics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: economics
+summary: >
+  Understanding how people, firms and governments choose when they cannot have
+  everything: from noticing that every choice gives something up, to explaining
+  prices, money, trade and the whole economy, to modeling markets and policy
+  with graphs and data, and, at master level, answering new economic questions
+  with theory and evidence the way a top graduate of a master's program in
+  economics does.
+why_it_matters: >
+  Prices, wages, jobs, interest rates and public budgets shape every household
+  and every community. AI tools now produce economic charts and forecasts in
+  seconds; young people who can reason about trade-offs, read the evidence and
+  tell a sound claim from a weak one are needed in business, government and
+  public life.
+who_masters:
+  summary: >
+    People who master economics tend to keep asking why people and markets
+    behave as they do, to work calmly with incomplete evidence, and to try new
+    ways of answering a question. The work is mostly investigation with data,
+    models and writing, and it rewards independent thinking and results that
+    hold up under review. Each habit is practised on the rungs, not handed out
+    in advance.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 20 the learner explains why a price tends to rise or fall and tracks one over several weeks, and at rung 60 runs a first regression and asks why it may not show cause and effect.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner changes a forecast when new data contradict it, and at rung 80 states the uncertainty around a finding in a brief for a decision-maker.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 70 the learner weighs several methods for estimating cause and effect, and at rung 100 chooses a fitting approach for a new question and explains the trade-offs.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 25 the learner reports a mistake in a market game that went in their own favour, and at rung 70 reports a result that does not support the hypothesis as plainly as one that does.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3011.00]
+workforce_entry:
+  rung: 70
+  roles: ["research assistant", "economic analyst"]
+  basis:
+    method: job-data
+    note: "Most economist posts ask for a graduate degree, but some entry roles, chiefly in government and research support, open to a bachelor's graduate with strong economics, statistics and mathematics, which is rung 70. The analyst work done in such a role, forecasts and briefs for decision-makers, is rung 80."
+    sources:
+      - title: "Economists: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm#tab-4
+      - title: "19-3011.00 - Economists"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-3011.00
+scope: >
+  The economy and economic reasoning: scarcity, choice and opportunity cost,
+  incentives, producers and consumers, specialization and trade, markets,
+  prices, supply and demand, competition and market power, labor markets,
+  money, banks and the central bank, inflation, unemployment and output,
+  growth, government budgets, taxes and market failure, international trade
+  and exchange rates, game theory and behavioral economics, and the data,
+  statistics and research methods economists use to test ideas.
+  Neighbouring ladders: a household's own money (earning, budgeting, saving,
+  credit, personal investing) is Personal Finance; starting and running a
+  venture is Entrepreneurship; recording and auditing an organization's books
+  is Accounting; valuing companies, building portfolios and advising investors
+  is Finance and Investing; how government works and how people take part is
+  Civics and Government; the mathematics and statistics underneath are their
+  own ladders. This ladder asks what each choice means for the economy, not
+  what the learner should do with their own money. Money Basics and Stock
+  Market Basics (skill ladders) are expected to count toward rungs 10 to 25.
+  Neutrality: economics is full of policy questions on which careful people
+  disagree. No can-do favours a party, candidate, ideology or policy, and no
+  rung asks the learner to hold or share a political view; mentors judge
+  accuracy, use of evidence, fairness to each side and the line between what
+  is and what should be, never the side taken.
+  Money: market games, trading pits and auctions use tokens or play money,
+  and stock simulations use no real money and are never linked to a bank
+  account or payment card (as Finance and Investing rung 20). No rung asks the
+  learner to open an account, invest, trade or make a real money decision, and
+  no can-do gives investment advice. Any real-money investing while a minor
+  follows Finance and Investing rung 40 (a custodial account held by an adult
+  custodian who decides each trade). No rung asks for a family's or a child's
+  own financial figures to be shared; surveys use anonymous answers.
+  Beyond 100 (a note, not a rung): the Certified Business Economist credential
+  from NABE, which adds two years of applied work, an exam and required
+  courses; a doctorate in economics and an independent research record; and leading the economics work of a central
+  bank, ministry, international organization or large firm.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [mathematics]
+  feeds: [money-basics, stock-market-basics, personal-finance, finance-and-investing, entrepreneurship, civics-and-government]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: American Business merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/american-business
+    note: About this rung for its economic-system parts only (free enterprise, how interest rates, taxes and government spending affect business, effects on local and global economies); its finance, labor-law and case-study parts belong to Accounting and Entrepreneurship, which also place it at 40. The can-dos are written on different tasks. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Economics Challenge, David Ricardo division (state round)
+    issuer: Council for Economic Education
+    rung: 40
+    url: https://nec.councilforeconed.org/
+    note: Team competition for first-year economics students in micro, macro and the world economy; a strong state result signals the head can-dos at 40. Proposal until the issuer or a maintainer confirms.
+  - credential: AP Microeconomics exam (passing score)
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-microeconomics
+    note: Head can-dos on markets, costs and competition at rung 50; the rung also needs the hands and heart can-dos. Proposal until the issuer or a maintainer confirms.
+  - credential: AP Macroeconomics exam (passing score)
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-macroeconomics
+    note: Head can-dos on output, inflation, the financial sector and policy at rung 50. Proposal until the issuer or a maintainer confirms.
+  - credential: National Economics Challenge, Adam Smith division
+    issuer: Council for Economic Education
+    rung: 50
+    url: https://nec.councilforeconed.org/
+    note: For AP, IB and honors students; reaching the semifinals or finals signals rung 50 knowledge in depth. Proposal until the issuer or a maintainer confirms.
+  - credential: National High School Fed Challenge (team research paper)
+    issuer: Federal Reserve System
+    rung: 50
+    url: https://www.federalreserve.gov/aboutthefed/educational-tools/national-high-school-fed-challenge.htm
+    note: Teams in grades 9 to 12 write an economics research paper on the year's theme, judged by the Federal Reserve Bank of New York; no prior economics course is required. A strong paper signals the rung 50 team analysis can-do; the rung's questioning part is checked by a teacher or mentor. Proposal until the issuer or a maintainer confirms.
+  - credential: College Fed Challenge (team monetary policy presentation)
+    issuer: Federal Reserve System
+    rung: 70
+    url: https://www.federalreserve.gov/aboutthefed/educational-tools/college-fed-challenge-overview.htm
+    note: About rungs 60 to 70. Undergraduate teams present current conditions, a forecast, risks and a monetary policy recommendation, then answer judges' questions. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in economics
+    issuer: Accredited universities
+    rung: 70
+    url: https://www.aeaweb.org/resources/students
+    note: Knowledge depth for rung 70; the rung also needs the practice on its page. Proposal until a maintainer confirms.
+  - credential: Master's degree in economics or applied economics (MA or MS)
+    issuer: Accredited universities
+    rung: 100
+    url: https://sjsu.edu/economics/for-econ-faculty/plo-graduate.php
+    note: One worked example of master's program outcomes (advanced micro and macro, research methods, a specialist area, an original study, communication); rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: M.A. in Economics, program learning outcomes
+    publisher: San José State University, Department of Economics
+    url: https://sjsu.edu/economics/for-econ-faculty/plo-graduate.php
+    used_for: one worked example, not the standard, used to define rung 100 and rung 90 (advanced micro and macro theory applied to policy, quantitative and qualitative research methods, an original study, a specialist area, communicating results); no wording reused
+  - title: CBE Candidate Information
+    publisher: National Association for Business Economics (NABE)
+    url: https://www.nabe.com/nabe/NABE/CBE/CBE_Candidate_Information.aspx
+    used_for: the Beyond 100 note (the professional credential needs two years of applied work, NABE membership, an exam and required courses)
+  - title: AP Microeconomics, course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-microeconomics
+    used_for: rung 50 (units from basic concepts to market failure; skills of principles and models, interpretation, working out outcomes, graphing)
+  - title: AP Macroeconomics, course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-macroeconomics
+    used_for: rung 50 (indicators and the business cycle, national income and prices, the financial sector, stabilization policy, the open economy)
+  - title: Council for Economic Education
+    publisher: Council for Economic Education
+    url: https://www.councilforeconed.org/
+    used_for: rungs 0 to 40 (K to 12 economics standards as background for the order of ideas; student competitions; EconEdLink lessons)
+  - title: National Economics Challenge
+    publisher: Council for Economic Education
+    url: https://nec.councilforeconed.org/
+    used_for: rungs 40 and 50 (two divisions by course level, team qualifier exam and finals)
+  - title: National High School Fed Challenge
+    publisher: Board of Governors of the Federal Reserve System
+    url: https://www.federalreserve.gov/aboutthefed/educational-tools/national-high-school-fed-challenge.htm
+    used_for: rung 50 (team economics research on a yearly theme, grades 9 to 12)
+  - title: Federal Reserve Education
+    publisher: Federal Reserve System
+    url: https://www.federalreserveeducation.org/
+    used_for: rungs 10 to 50 (classroom resources on money, banks and the central bank)
+  - title: Econ Lowdown
+    publisher: Federal Reserve Bank of St. Louis
+    url: https://www.econlowdown.org/
+    used_for: rungs 10 to 40 (free economics courses for students)
+  - title: American Business merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/american-business
+    used_for: rung 40 placement only (free enterprise, how interest rates, taxes and spending affect business); no wording reused
+  - title: Principles of Economics 3e
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/details/books/principles-economics-3e
+    used_for: rungs 30 to 60 (free introductory textbook as a way to learn)
+  - title: CORE Econ
+    publisher: CORE Econ
+    url: https://www.core-econ.org/
+    used_for: rungs 40 to 70 (free open textbooks, classroom experiments and data exercises as ways to learn; Experiencing Economics informs the market games at 15 and 25)
+  - title: JA BizTown
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-biztown
+    used_for: rungs 10 to 20 (a simulated town economy for elementary grades)
+license: CC-BY-4.0

@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: social-media-safety-1-hands-1
   why: The learner uses social media only through an account made within the platform's own sign-up rules; below its minimum sign-up requirement, only through a parent-managed account. In every case a parent sets privacy, comment, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

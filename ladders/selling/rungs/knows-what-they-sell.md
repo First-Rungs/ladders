@@ -25,6 +25,7 @@ next: [{ladder: selling, rung: listens-first}]
 safety:
   - can_do: selling-1-hands-1
     why: 'First buyers are family, friends and neighbors a parent knows, with a parent nearby; the learner does not approach strangers or go inside anyone''s home to make a sale.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

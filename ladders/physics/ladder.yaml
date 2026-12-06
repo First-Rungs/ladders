@@ -18,6 +18,45 @@ why_it_matters: >
   calculation, the physicists who matter are the ones who set up the right
   problem, design the test that would expose an error and judge whether a
   result can be trusted.
+who_masters:
+  summary: >
+    People who master physics tend to dig into why things move and change as
+    they do, try new ways to test an idea, and check their reasoning against
+    units, limits and data. The work is investigative and hands-on, mixing
+    experiment, mathematics and code, and it rewards achievement and
+    recognition for results that hold up. These habits are built on the rungs,
+    from racing toy cars down a ramp to defending original research, not
+    given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner says "I don't know yet, let's test it" when a guess turns out wrong, and at rung 90 reads a recent research paper, states its claim in plain words and judges whether the evidence supports it.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner designs an original investigation and writes a short program that steps a moving object forward in time, and at rung 100 designs tests for automated instruments, simulations and AI tools.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner records every reading, including ones that look wrong, and at rung 60 carries uncertainties through a calculation and says which measurement limits the result.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 50 the learner reports results honestly when they disagree with the prediction or the textbook, and at rung 100 reports every result that bears on a claim and credits others fairly.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 0 the learner rebuilds a fallen tower or ramp, changes one thing and tries again, and at rung 80 finishes an open-ended senior project from question to written and spoken report.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2012.00, 19-2011.00, 25-1054.00, 17-2161.00, 19-2032.00, 17-2071.00]
+workforce_entry:
+  rung: 80
+  roles: ["physics research assistant", "laboratory technician"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the work of a strong physics graduate, and most new physics bachelor's holders who go straight to work take technical jobs in the private sector or at a university, so a typical first hire starts here. Graduate study is rung 90."
+    sources:
+      - title: "Physics Bachelors Initial Employment, Academic Years 2023-24 and 2024-25"
+        publisher: "American Institute of Physics, Statistical Research Center"
+        url: https://www.aip.org/statistics/physics-bachelors-initial-employment-academic-years-2023-24-and-2024-25
 scope: >
   Four strands run through every rung: ideas (motion and forces, energy,
   electricity and magnetism, waves and light, heat, then quantum, relativity

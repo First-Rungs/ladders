@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: 3d-printing-1-hands-1
   why: Model-sharing sites have user accounts, comments and messages; the learner searches with an adult, does not make an account and does not reply to or message other users.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

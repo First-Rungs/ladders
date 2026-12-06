@@ -37,8 +37,7 @@ next:
 safety:
 - can_do: food-preservation-4-hands-1
   why: Blanching uses a large pot of boiling water. The Water-Bath Canning Gate (rung 3) covers it; an adult is near until a mentor has watched it.
-- can_do: food-preservation-4-head-1
-  why: A doubtful jar may hold botulism toxin, which can be deadly in a tiny taste. The learner does not taste or open it, and an adult disposes of it and cleans up as the National Center for Home Food Preservation directs.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

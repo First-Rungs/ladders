@@ -33,6 +33,7 @@ next: [{ladder: stop-motion-animation, rung: finished-short}]
 safety:
   - can_do: stop-motion-animation-4-hands-1
     why: Set building uses the same craft tools as the Puppets and Motion rung and follows its rules; lamps follow the Steady Rig rung. Small parts, pins and wire stay out of reach of younger children in the home.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: tool

@@ -18,6 +18,42 @@ why_it_matters: >
   lawful, recorded work keeps its evidence. Development, looting and climate
   change are erasing sites faster than ever, and people who can find, record
   and protect them, with the communities they belong to, keep that history.
+who_masters:
+  summary: >
+    People who master archaeology tend to ask what the evidence can and
+    cannot tell, look for new methods to answer old questions, record
+    every layer and find with care, and report finds and remains honestly,
+    as the law and descendant communities expect. The work rewards
+    independent investigation and fills the day with survey, excavation,
+    lab analysis, writing up results and working with the communities
+    whose past is studied. These habits are built on the rungs through
+    practice, not given at the start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks what an everyday object says about its user at rung 0, works through a site investigation to answer a question about how people lived at rung 20, and designs fieldwork as a professional at rung 80.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 20 the learner says what the evidence cannot tell instead of making up a story, and at rung 50 says where the evidence is weak and where other interpretations fit.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner bags, tags and photographs finds with a scale, at rung 40 completes level forms and draws a measured profile, and at rung 70 produces field records others rely on.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner reports a find without disturbing it and turns down digging without a permit at rung 25, and at rung 70 stops work and reports human remains as the law requires.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 60 the learner records site locations with GPS and mapping software, and at rung 100 brings new methods or ideas to a regional question.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3091.00, 25-4012.00, 25-4011.00, 19-3093.00, 25-1061.00, 19-4061.00]
+workforce_entry:
+  rung: 70
+  roles: ["archaeological field technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner works as a field technician, producing reliable records and drafting report sections, which is the usual first paid role in archaeology after a field school. Practising as a professional archaeologist who leads crews is rung 80."
 scope: >
   Context and stratigraphy, sites, survey, excavation, recording, mapping,
   dating, lab analysis and reports, site law (such as the Archaeological

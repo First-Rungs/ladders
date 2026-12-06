@@ -15,6 +15,40 @@ why_it_matters: >
   guesswork. People who can read the evidence, plan and shop for good meals,
   and help others eat well, without shame or fads, look after their families
   and their communities for life.
+who_masters:
+  summary: >
+    People who master nutrition tend to notice what each person needs from
+    food, reach out to people and groups, and check the evidence behind every
+    claim with care. The work joins science with teaching and counseling, and
+    it rewards good relationships with clients and the independence of
+    building one's own plans. These habits are built on the rungs, from
+    sorting foods into groups to practising as a new dietitian, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 40 the learner plans a meal for someone with an allergy, a faith practice or another need, and at rung 60 asks about a person's culture, budget and routines before suggesting any change.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 70 the learner teaches a short nutrition lesson to a group and changes it after checking what the group understood, and at rung 90 counsels clients with a recognized behavior-change method.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 100 the learner designs, runs and evaluates a nutrition program, argues for a change in food or nutrition policy with evidence, and mentors a nutrition student or intern.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 70 the learner changes a recipe for a need, such as less sodium or free of one allergen, and tests that it still works and tastes good.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner matches serving sizes before comparing two foods by their labels, and at rung 60 judges where a nutrient database's or an app's numbers could be wrong.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-1031.00, 29-2051.00, 19-1012.00, 21-1091.00, 35-1011.00, 21-1094.00]
+workforce_entry:
+  rung: 70
+  roles: ["dietetic technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70, Applies nutrition science, carries the Nutrition and Dietetics Technician, Registered credential, the paid role open before the registered dietitian credential. Supervised practice toward that credential is rung 90."
 scope: >
   Eating well, reading labels, planning and shopping for meals, food safety
   as it touches nutrition, nutrition science, judging evidence, community

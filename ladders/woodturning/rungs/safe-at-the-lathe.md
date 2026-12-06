@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: woodturning-1-hands-2
   why: 'Safety Gate. Lathes throw work, slam a tool down when it catches and wind in loose sleeves, hair, cords and jewelry. The learner turns only with a qualified adult beside them until a mentor has watched safe set-up, stance and cuts several times and signs off. A full face shield goes on every time the lathe runs; hair and sleeves are tied back and gloves are not worn. This is the same gate as the lathe on Cabinetmaking and Furniture rung 35. A wood lathe is a power-driven woodworking machine: federal youth-labor rules keep minors out of most paid work with these machines, with exemptions only for registered apprentices and student-learners; they do not cover home, school or club turning, where this gate still applies.'
+  tier: gate
 - can_do: woodturning-1-hands-3
   why: 'Safety Gate, as above: a qualified adult beside the learner and a face shield on every time until a mentor signs off. Catches come when the tool meets the wood before the rest or the bevel is not rubbing, so the learner starts with light cuts at low speed.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

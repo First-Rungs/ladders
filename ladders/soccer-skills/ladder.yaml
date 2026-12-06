@@ -1,0 +1,105 @@
+id: soccer-skills
+name: Soccer Ball Skills
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: soccer
+summary: >
+  The ball skills of soccer: moving the ball with both feet, ground passes
+  and first touch, beating a defender, shooting, juggling and bringing a
+  high ball under control, and using all of it in real games, with shin
+  guards on and no heading at any rung.
+why_it_matters: >
+  Ball skills are what young players practice most, at practice and on their
+  own, and they turn running about a field into playing soccer. Choosing in
+  a moment whether to dribble, pass or shoot is judgment that no machine
+  makes for the player.
+scope: >
+  Dribbling, passing and receiving on the ground, first touch from the air,
+  take-ons, shooting, juggling and the main restarts, learned in a
+  recreational or club program with a coach and practiced at home in a spot
+  a parent agrees to. Field-player skills: a goalkeeper's handling, diving
+  and distribution are left to the Goalkeeping skill ladder. There is no
+  heading on any rung of this ladder: a ball that drops toward the head is
+  played with the chest or let fall, and heading belongs to the Soccer field
+  ladder at rung 25, under U.S. Soccer's current heading guidance and the
+  league's rules. Tackling, offside, team tactics and refereeing also belong
+  to the Soccer field ladder. Counts toward Soccer rung 15: together the five
+  rungs fully meet every can-do of Soccer rungs 0, 5, 10 and 15 (gear, goal
+  safety, small-sided play, the basic restarts, positions, concussion signs
+  and heat), with no entry prerequisite, so a beginner can start here. The
+  goalkeeper route in Soccer 10 and 15 is met by the field-player route.
+  U.S. Soccer's game formats (4v4, 7v7, 9v9, 11v11) and coaching
+  guides and US Youth Soccer's recreational programs are used as labels and
+  for the order of skills only; First Rungs copies none of their text. Shin
+  guards covered by socks and the gear the league's rules require are worn
+  at every practice and game, and heat and concussion guidance follow U.S.
+  Soccer's Recognize to Recover and CDC HEADS UP.
+rungs:
+  - slug: ball-at-the-feet
+    name: Ball at the Feet
+  - slug: dribbling-and-ground-passes
+    name: Dribbling and Ground Passes
+  - slug: take-ons-and-close-shots
+    name: Take-ons, Passes on the Move and Close Shots
+  - slug: juggling-and-control-from-the-air
+    name: Juggling and Control from the Air
+  - slug: ball-skills-in-games
+    name: Ball Skills in Games
+counts_toward:
+  - ladder: soccer
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - soccer
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Game formats (4v4 to 11v11)
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/us-way/player-development/game/game-formats
+    used_for: the small-sided formats used as labels (4v4 at rung 2, 7v7 at rungs 3 and 5; the 3v3 named at rung 2 is a program choice, not a U.S. Soccer format)
+  - title: Coaching guide for 7v7 play
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/us-way/player-development/coaching-guide/u9-u10
+    used_for: both feet, one-against-one take-ons, changes of speed and direction, short passing and receiving at rungs 2 and 3, and 7v7 play at rung 5
+  - title: Sessions (video practice sessions with transcripts)
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/us-way/player-development/environment/sessions
+    used_for: ball-each activities, one-against-one dribbling and small-sided games at rungs 1 to 3 (video ways to learn)
+  - title: Key qualities of a player
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/us-way/player-development/player/key-qualities
+    used_for: technical execution (control, turning, one-against-one, passing, finishing) as the shape of the whole ladder, and decisions under pressure at rung 5
+  - title: Grassroots (FIFA Training Centre)
+    publisher: FIFA
+    url: https://www.fifatrainingcentre.com/en/practice/grassroots.php
+    used_for: ball control, dribbling and shooting articles for younger and older youth players, as free reading for coaches and parents at rungs 2 to 4
+  - title: Programs
+    publisher: US Youth Soccer
+    url: https://www.usyouthsoccer.org/programs
+    used_for: recreational and club programs where the rungs are learned (cited by the live Soccer ladder; not reopened)
+  - title: Coaching (grassroots courses by game format)
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/coaching
+    used_for: the grassroots course for a parent or volunteer coach at rung 5 (cited by the live Soccer ladder; not reopened)
+  - title: Laws of the Game
+    publisher: The IFAB
+    url: https://theifab.com/laws
+    used_for: restarts and handling at rungs 2, 3 and 5, and the required gear (pointed to, never restated; cited by the live Soccer ladder; not reopened)
+  - title: Recognize to Recover (environmental conditions; head and brain)
+    publisher: U.S. Soccer
+    url: https://www.recognizetorecover.org/environmental
+    used_for: heat, lightning and hydration at rungs 2 and 5, and concussion return to play at rung 4 (cited by the live Soccer ladder; not reopened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line at rung 4 (cited by the live Soccer ladder; not reopened)'
+license: CC-BY-4.0

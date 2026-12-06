@@ -16,6 +16,37 @@ why_it_matters: >
   being priced and placed well. Young people who learn early how markets and
   companies really work can tell sound investing from hype, and those who
   commit to the field can manage other people's money with skill and honesty.
+who_masters:
+  summary: >
+    People who master finance and investing tend to dig into how companies and
+    markets work, deal honestly with clients and numbers, check every figure,
+    and weigh decisions calmly when the future is uncertain. The work joins
+    investigation to enterprising, orderly analysis, and it rewards independent
+    judgment and results that can be measured. The learner builds each of these
+    habits on the rungs, from the first practice portfolio onward.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 25 the learner reads a company's annual report and asks why its numbers changed, and at rung 50 builds a valuation of a public company from its filings.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 20 the learner reports practice results with the losses included, and from rung 70 records where every number came from and corrects a mistake openly once the work is shared.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 30 the learner names what would change their mind about a company they pitch, and at rung 90 measures portfolio risk and says what each measure misses.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 25 the learner checks an AI summary's numbers against the report itself, and at rung 70 checks every formula in a linked three-statement model.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [13-2051.00, 13-2052.00, 41-3031.00, 11-3031.00, 15-2011.00, 13-2054.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior financial analyst", "investment analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where a strong finance graduate is ready for a first analyst job, with the SIE exam passed. Working as an entry analyst or adviser in training at a regulated firm is rung 80."
 scope: >
   Finance as a profession: markets and how prices form, financial statement
   analysis, valuation, corporate finance (capital budgeting, cost of capital,

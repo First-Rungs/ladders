@@ -29,8 +29,10 @@ next: [{ladder: bookkeeping, rung: keeps-the-books-for-a-season}]
 safety:
   - can_do: bookkeeping-4-hands-2
     why: 'Bank and payment accounts: a parent or guardian holds any business bank or payment account and gives the learner the statement; the learner does not hold the login, never shares account numbers or codes, and tells a parent at once about any charge nobody recognizes.'
+    tier: note
   - can_do: bookkeeping-4-hands-3
     why: 'Software and AI tools: only tools a parent has approved, with the parent controlling any link to a bank or payment account; customer names and account details are not pasted into a general AI chatbot.'
+    tier: note
 credentials:
   - credential: FBLA Accounting (competitive event)
     issuer: Future Business Leaders of America

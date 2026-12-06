@@ -16,6 +16,44 @@ why_it_matters: >
   trust a partner with their life and be trusted back, and turn around when
   the plan says so. Judging rock, anchors and people, and teaching others to
   climb safely, stays human work.
+who_masters:
+  summary: >
+    People who master climbing tend to take the lead for newer climbers, work
+    closely with a partner, keep their composure when a route or a day turns
+    hard, check every detail of the system and follow through on every belay.
+    The work is hands-on and often outdoors, and it rewards trust between
+    partners and the freedom to choose and plan one's own climbs. These habits
+    are built on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 60 the learner mentors a newer partner through partner checks and turning back without taking over, and at rung 90 runs a single-pitch climbing day for a group as a certified instructor.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 20 the learner does a partner check every single time, and at rung 70 leads multi-pitch routes with an equal partner, swapping leads and running each belay.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 35 the learner turns down a lead or a belay when tired or distracted, and at rung 70 turns back on a route when the plan says so, even close to the top.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner checks harness, knot and belay device before every climb, and at rung 55 builds anchors that pass a certified instructor's inspection.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 25 the learner gives the climber full attention for the whole climb, with no phone and eyes up, and says no to belaying when they cannot.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-9032.00, 33-9092.00, 27-2022.00, 39-7012.00, 49-9081.00, 37-3013.00]
+workforce_entry:
+  rung: 60
+  roles: ["climbing wall instructor", "climbing gym instructor"]
+  basis:
+    method: credential
+    note: "Rung 60 holds the top-rope climbing wall instructor certification, which allows a climber to instruct top-rope climbing on indoor walls, and gym instruction is a common first paid role in the field. Teaching lead climbing or coaching youth climbers is rung 70."
+    sources:
+      - title: "Climbing Wall Instructor"
+        publisher: "American Mountain Guides Association"
+        url: https://amga.com/climbing-wall-instructor/
 scope: >
   Rock climbing in gyms and outdoors: bouldering, top rope, sport and
   traditional (trad) leading, multi-pitch climbing, competition climbing as

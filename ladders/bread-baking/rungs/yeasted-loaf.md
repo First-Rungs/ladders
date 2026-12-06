@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: bread-baking-3-hands-1
     why: "Dough hooks can catch fingers, hair and loose sleeves. This is the mixer part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has watched them start on low, keep hands and tools out of the running bowl, and unplug before scraping or changing attachments, several times. Home and counter-top mixers only; commercial mixers come under youth-labor rules (Baking and Pastry rung 50). Kneading by hand needs no gate."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

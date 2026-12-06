@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: meal-planning-3-heart-2
   why: A serious food allergy follows the plan the person and their doctor already have. The learner confirms each meal with that person or their parent or caregiver; the learner does not decide alone what is safe.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

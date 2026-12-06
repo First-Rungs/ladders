@@ -1,0 +1,258 @@
+id: telecommunications
+name: Telecommunications and Low-Voltage Systems
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: telecommunications
+summary: >
+  Installing, testing and designing the cabling and low-voltage systems that
+  carry a building's and a town's communications and alerts: from noticing
+  the wiring behind a doorbell and a smoke alarm, through battery alarms,
+  network cables and lab cabling runs, two Safety Gates and an apprenticeship
+  in copper, fiber, security, audiovisual and fire alarm systems, to the
+  master level of a highly capable young designer or lead technician who
+  designs a building's communications distribution and leads the
+  commissioning of integrated systems.
+why_it_matters: >
+  Every school, hospital, office and home depends on cabling, fiber, cameras,
+  door access, sound and fire alarms that someone installed, tested and keeps
+  working, and fiber and wireless networks are still being built out to every
+  community. Design software and AI tools now draft layouts, schedules and
+  reports, so the people who climb are the ones who can do the hands-on work
+  safely, judge what the tools produce and stand behind life-safety systems.
+who_masters:
+  summary: >
+    People who master telecommunications and low-voltage work tend to check
+    every termination, label and test result, think about falls, power and
+    fiber shards before they start, and keep at a fault until they find it.
+    The work is hands-on and orderly, governed by standards and codes, and
+    rewards an employer that backs its technicians with training and room to
+    work on their own. These habits are built on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner crimps to a color order and labels both ends at rung 20, labels a lab run to a scheme at rung 40, and certifies and documents whole systems at rungs 70 and 80.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner leaves damaged wiring to an adult at rung 0, checks a ladder and what is behind a wall at rung 35, and stops work near anything energized at rung 45.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner keeps a tidy bench at rung 25, arrives on time with tools at rung 50, and takes a whole system from drawings to the owner's acceptance at rung 80.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner fixes a silent doorbell circuit at rung 10, reads a failed fiber trace at rung 70, and traces a fault that crosses systems at rung 80.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner redoes a cable that failed the tester at rung 20, records failed devices as found at rung 70, and treats a life-safety sign-off as a public trust at rung 100.
+  basis:
+    method: authored
+workforce_entry:
+  rung: 50
+  roles: ["cabling installer helper", "low-voltage installer helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level of a pre-apprentice or helper working on real installations under a technician. Working as a registered apprentice in copper, fiber and life-safety systems is rung 60."
+scope: >
+  Communications and low-voltage systems in and between buildings: structured
+  copper cabling, fiber optics (premises and outside plant), coaxial and
+  wireless infrastructure, pathways, grounding and bonding and firestopping
+  for communications, telecommunications line installation, security systems
+  (intrusion, video surveillance, access control), fire alarm installation,
+  testing and inspection, and audiovisual installation, with the standards
+  and codes that govern them (cited by name only, never quoted). Neighbouring
+  ladders: line-voltage building wiring, services and panels belong to
+  Electrical Trade; electric power lines to Power Line Work; configuring and
+  running networks, servers and users to IT Support and Networking; recording
+  and mixing sound to Audio and Music Production and stage systems to
+  Technical Theater; circuit design to Electronics. This ladder touches each
+  only as far as an installer needs it.
+  Safety: rungs 0 to 30 use battery kits, practice boards and bench systems
+  that an adult powers; real building systems are looked at, never opened.
+  Rung 35 is a Safety Gate for stepladders, fiber handling and drills in a
+  training lab, and rung 45 a Safety Gate before any job site, following the
+  approved Robotics 35, Technical Theater 45 and Electrical Trade 45
+  patterns. While the learner is a minor no rung has them work above
+  stepladder height, from lifts, in attics or crawlspaces, on roofs, poles or
+  towers, or in vaults and manholes; those tasks sit at adult rungs after the
+  employer's own training. Low-voltage installers never work inside power
+  panels or on power conductors. Fire alarm work is always under the
+  certified or licensed technician in charge. Federal and state youth-labor
+  rules apply on every rung that involves a job site.
+  Placement: 0 to 50 explores (kits, school labs, SkillsUSA, pre-apprenticeship
+  and entry certificates); 50 to 80 commits (a registered apprenticeship of
+  about three to four years, ending at journey level at 80, with any state
+  low-voltage, alarm or fire alarm license around 80); 90 to 100 is master
+  level (lead technician, then designer). Many states license low-voltage and
+  fire alarm contractors, with rules that differ widely; 100 is master-level
+  skill, and the paperwork may follow it.
+  Beyond 100 (a note, not a rung): NICET Fire Alarm Systems Level IV, which
+  asks for about ten years in the field; owning a low-voltage or fire alarm
+  contracting business; consulting design of large campuses, data centers
+  and transport systems; radio-frequency and tower engineering; and teaching
+  in a college program or apprenticeship.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [it-and-networking, construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Radio merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/radio/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Digital Technology merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/digital-technology
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-Hour Construction card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 45
+    url: https://www.osha.gov/training/outreach
+    note: Part of the job-site Safety Gate; the card alone does not open the gate. Proposal until a maintainer confirms.
+  - credential: BICSI Installer 1
+    issuer: BICSI
+    rung: 50
+    url: https://www.bicsi.org/education-certification/certification/cabling-installation/in1
+    note: Entry-level written and hands-on certificate for copper and coaxial installation. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Fiber Optic Technician (CFOT)
+    issuer: The Fiber Optic Association
+    rung: 50
+    url: https://thefoa.org/cfot.htm
+    note: Through an FOA-approved course, or by direct certification with about two years of documented field experience (then nearer rung 70). Proposal until the issuer or a maintainer confirms.
+  - credential: Data Cabling Installer or Fiber Optics Installer
+    issuer: ETA International
+    rung: 50
+    url: https://www.onetonline.org/link/localcert/49-9052.00
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Telecommunications Cabling (competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a state or national competitor. Proposal until the issuer or a maintainer confirms.
+  - credential: NICET Fire Alarm Systems Level I
+    issuer: NICET
+    rung: 60
+    url: https://www.nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/certification-requirements/
+    note: Asks for about six months of fire alarm experience, an exam and supervisor-verified tasks. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Alarm Technician Level I
+    issuer: Electronic Security Association
+    rung: 60
+    url: https://www.onetonline.org/link/certinfo/2310-A
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: BICSI Installer 2, Copper or Optical Fiber
+    issuer: BICSI
+    rung: 60
+    url: https://www.onetonline.org/link/localcert/49-9052.00
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: NICET Fire Alarm Systems Level II
+    issuer: NICET
+    rung: 70
+    url: https://www.nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/certification-requirements/
+    note: Asks for about two years of experience, at least one of them in fire alarm work, plus exams and verified tasks. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Technology Specialist (CTS)
+    issuer: AVIXA
+    rung: 70
+    url: https://www.avixa.org/cts-certification
+    note: The general audiovisual credential; CTS-I sits at 80 and CTS-D at 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Fiber Optic Specialist in Testing or Splicing
+    issuer: The Fiber Optic Association
+    rung: 70
+    url: https://www.thefoa.org/Certs.htm
+    note: Needs the CFOT first. Proposal until the issuer or a maintainer confirms.
+  - credential: Certificate of completion, registered installer technician or telecommunications apprenticeship
+    issuer: Program sponsor (for example an IBEW-NECA JATC using the electrical training ALLIANCE curriculum) with the DOL Office of Apprenticeship or a state apprenticeship agency
+    rung: 80
+    url: https://electricaltrainingalliance.org/training/installerTechnician
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: CTS-I (installation)
+    issuer: AVIXA
+    rung: 80
+    url: https://www.avixa.org/cts-certification
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: BICSI Technician
+    issuer: BICSI
+    rung: 90
+    url: https://www.bicsi.org/certifications/certification-types/cabling-installation/bicsi-technician-tech-certification/
+    note: For experienced installers who test, troubleshoot and lead field work. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Communications Distribution Designer (RCDD)
+    issuer: BICSI
+    rung: 100
+    url: https://www.bicsi.org/certifications/certification-types/registered-communications-distribution-designer-rcdd/
+    note: The leading design credential for communications distribution; its eligibility rules are in BICSI's certification handbook. Proposal until the issuer or a maintainer confirms.
+  - credential: NICET Fire Alarm Systems Level III
+    issuer: NICET
+    rung: 100
+    url: https://www.nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/certification-requirements/
+    note: Asks for about five years of experience, most of it in fire alarm work and including a year in a fire alarm technical management role, plus recommendations; reachable at the top of the scale only on the fastest routes, so the rung may be met in skill first. Level IV sits past 100. Proposal until the issuer or a maintainer confirms.
+  - credential: CTS-D (design)
+    issuer: AVIXA
+    rung: 100
+    url: https://www.avixa.org/cts-certification
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Security and Fire Alarm Systems Installers 49-2098.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/49-2098.00
+    used_for: tasks for the security and fire alarm strand (rungs 50 to 80)
+  - title: Telecommunications Equipment Installers and Repairers 49-2022.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/49-2022.00
+    used_for: tasks for the equipment and cabling strand (rungs 50 to 80)
+  - title: Certifications for telecommunications line installers and repairers 49-9052.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/localcert/49-9052.00
+    used_for: which credentials the field uses (FOA, ETA International, BICSI, SCTE, electrical training ALLIANCE)
+  - title: BICSI Installer 1, BICSI Technician and RCDD certification pages
+    publisher: BICSI
+    url: https://www.bicsi.org/education-certification/certification/cabling-installation/in1
+    used_for: entry certificate at rung 50, technician at 90 and the design credential at 100; cited, not copied
+  - title: Certified Fiber Optic Technician and FOA certifications
+    publisher: The Fiber Optic Association
+    url: https://thefoa.org/cfot.htm
+    used_for: fiber strand at rungs 30 to 70 and the CFOT and specialist placements
+  - title: Fiber optic safety
+    publisher: The Fiber Optic Association
+    url: https://www.thefoa.org/tech/safety.htm
+    used_for: fiber scraps, invisible light, splicing and site hazards at rungs 30 to 50 and the rung 35 Safety Gate
+  - title: Fire Alarm Systems certification requirements
+    publisher: National Institute for Certification in Engineering Technologies (NICET)
+    url: https://www.nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/certification-requirements/
+    used_for: experience, exams and verified tasks for Levels I to IV (rungs 60, 70, 100 and beyond)
+  - title: CTS certification
+    publisher: AVIXA
+    url: https://www.avixa.org/cts-certification
+    used_for: audiovisual strand (CTS at 70, CTS-I at 80, CTS-D at 100)
+  - title: Certified Alarm Technician Level I
+    publisher: Electronic Security Association (via O*NET OnLine)
+    url: https://www.onetonline.org/link/certinfo/2310-A
+    used_for: security strand entry credential at rung 60
+  - title: Installer Technician training
+    publisher: electrical training ALLIANCE (IBEW and NECA)
+    url: https://electricaltrainingalliance.org/training/installerTechnician
+    used_for: apprenticeship content at rungs 50 to 80 (structured cabling, fiber, security, AV and pathways)
+  - title: Telecommunications apprenticeships
+    publisher: Utah Department of Workforce Services, Apprenticeship
+    url: https://apprenticeship.utah.gov/future-apprentices/occupations/telecommunications/index.html
+    used_for: one state's example of a registered telecommunications apprenticeship of about three years (rungs 50 to 80)
+  - title: Telecommunications Cabling championship at SkillsUSA
+    publisher: Cabling Installation and Maintenance
+    url: https://cablinginstall.com/articles/2018/08/skillsusa-telecommunications-cabling-champions.html
+    used_for: high school and college contest tasks at rungs 40 and 50 (copper and fiber termination, testing, safety)
+  - title: "Fact Sheet #43: Child labor provisions for nonagricultural occupations"
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: youth-labor safety notes at rungs 45 and above (no ages stated in rung text)
+  - title: NFPA 70 (National Electrical Code) and NFPA 72 (National Fire Alarm and Signaling Code)
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards/free-access
+    used_for: code strand at rungs 40 to 100; cited by name only, never quoted
+license: CC-BY-4.0

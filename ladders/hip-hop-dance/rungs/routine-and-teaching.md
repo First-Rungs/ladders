@@ -31,10 +31,9 @@ can_dos:
 prerequisites: [{ladder: hip-hop-dance, rung: freestyle-cyphers-and-battles}]
 next: [{ladder: dance, rung: 40}]
 safety:
-  - can_do: hip-hop-dance-5-hands-2
-    why: "The learner teaches within a class, school, 4-H project or youth program with an adult in charge, follows the program's youth protection rules, and puts no power move, headspin, freeze, flip, drop, lift or aerial in a routine for others."
   - can_do: hip-hop-dance-5-heart-3
     why: "Video sites are online services. Accounts are made within each service's own sign-up rules, a parent sets privacy, contact and spending controls, and while the learner is younger than the service allows, videos are shared only through a parent-managed account. The learner posts no personal details (full name, school, home location), and no other dancer's face without that dancer's and their parent's agreement."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

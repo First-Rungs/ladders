@@ -28,11 +28,7 @@ prerequisites:
   - ladder: oral-health
     rung: protecting-teeth
 next: []
-safety:
-  - can_do: oral-health-5-hands-1
-    why: "An adult supervises any young child the learner helps, including the amount of toothpaste the child uses."
-  - can_do: oral-health-5-head-1
-    why: "Whether a person needs sealants or extra fluoride is decided by their dental team; how much fluoride is in public water is a decision for the community and its public health officials. The learner explains, and does not advise anyone what to use."
+safety: []
 credentials:
   - credential: "Dentistry merit badge"
     issuer: "Scouting America"

@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: home-repairs-4-hands-1
   why: Safety Gate. Drills grab and spin small pieces and catch loose sleeves, cords and hair. A qualified adult stays beside the learner until a mentor has watched them clamp the work, tie back loose things and change bits with the battery out or the plug pulled, several times. This is the same gate as Carpentry rung 15 and Woodworking Basics (First Power Tools); a learner cleared on either has met it.
+  tier: gate
 - can_do: home-repairs-4-head-3
   why: Wires and pipes run inside walls. Before every hole, an adult agrees the spot; the learner never drills directly above, below or beside an outlet or switch, and stops at once if the bit hits metal. Work above shoulder height uses a stepladder with an adult watching, as on Home Care Basics.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

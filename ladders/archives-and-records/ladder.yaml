@@ -16,6 +16,41 @@ why_it_matters: >
   created every day than ever before, most of it digital and easily lost or
   altered, so people who can decide what to keep, keep it trustworthy and make
   it findable protect families, communities and the public record.
+who_masters:
+  summary: >
+    People who master archives and records tend to check every item and
+    label closely, ask where records came from and what they can show, handle
+    them with care before acting, and keep the trust of donors, researchers
+    and the public. The work rewards orderly, conventional tasks done well
+    and fills the day with sorting, describing, preserving and helping
+    people find what they need. These habits are built on the rungs through
+    practice, not given at the start.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner inventories a family box item by item without changing its order at rung 20, names files so they sort and can be found at rung 25, and cites archive, collection, box and folder at rung 30.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner asks a relative what items are and notes who said so, at rung 40 learns why provenance and original order matter, and at rung 70 weighs how appraisal choices shape whose history survives.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner asks before touching a family paper at rung 0, asks before sharing scans of living people at rung 25, and sets aside items with personal details about living people at rung 40.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 50 the learner keeps to access restrictions when a visitor pushes, at rung 60 applies a code of ethics to a donor's request to remove records, and at rung 100 keeps records that tell uncomfortable truths open to all.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner answers a visitor's research question from the finding aids at hand, and at rung 100 sets an archive's direction through technological and funding changes no one can fully foresee.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-4011.00, 25-4022.00, 25-4012.00, 25-4013.00, 19-3093.00, 15-1242.00]
+workforce_entry:
+  rung: 70
+  roles: ["archives technician", "archives assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner works as an archives technician or assistant, processing collections and giving reference service in a paid or internship role. Practising as a newly qualified archivist with a master's degree is rung 80."
 scope: >
   Personal, family, community and institutional records in paper and digital
   form: handling and storage, inventories, digitisation and file naming, using

@@ -16,6 +16,41 @@ why_it_matters: >
   get them fixed. Cameras, sensors and AI tools now flag some hazards and draft
   hazard analyses, so the people who climb are the ones who can judge that
   work, earn workers' trust and lead the changes that prevent injuries.
+who_masters:
+  summary: >
+    People who master occupational safety tend to think before acting, take the
+    lead when other people's safety is at stake, report honestly what they
+    find, check every detail and follow through until a hazard is fixed. The
+    work mixes hands-on inspection with investigation and careful records, and
+    it rewards a workplace that backs its people, independence and good working
+    relationships. Each of these habits is practised on the rungs, from a walk-
+    through at home to leading a site's hazard assessment.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 0 the learner points out a spill or broken object without touching it, at rung 25 asks a supervisor before a task they have not been trained for, and at rung 45 steps back from a hazard on a job site.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 20 the learner leads a practice of an evacuation plan, at rung 50 leads a short safety talk, and at rung 70 leads a site's hazard assessment with the people who do the work.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 0 the learner tells an adult about a danger even when they caused it, and at rung 70 keeps to the profession's code of ethics when production pressure pushes the other way.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner walks through a home with a checklist and writes down every hazard, and at rung 40 inspects a school shop and ranks each finding by risk.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner checks later that a reported hazard was dealt with, and at rung 70 checks that the fixes from an incident investigation worked.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-5011.00, 19-5012.00, 17-2111.00, 47-4011.00, 33-2021.00, 11-9161.00]
+workforce_entry:
+  rung: 50
+  roles: ["safety technician", "safety assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Works as a safety technician in training, is where the learner is ready for a first job as a safety technician or assistant, working with a supervisor. Running core safety programs under a safety professional is rung 60."
 scope: >
   Workplace and community safety as a profession: finding and reporting
   hazards, protective gear, the order of controls (after NIOSH's hierarchy of

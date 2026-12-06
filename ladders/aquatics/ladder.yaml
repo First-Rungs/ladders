@@ -14,6 +14,39 @@ why_it_matters: >
   Drowning is quick and quiet, and no child is ever drown-proof. Someone who can
   swim well, watch over others, teach and run safe water has a first job open in
   almost every town and a lifelong way to protect the people around them.
+who_masters:
+  summary: >
+    People who master swimming and aquatics tend to take the lead, notice what
+    others need, follow through on every check and keep their composure when
+    the water or a crowd turns difficult. The work is hands-on and spent with
+    people, and it rewards close working relationships and the achievement of
+    keeping others safe. These habits are built on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: From rung 60 the learner sets the guard rotation, runs emergency drills and leads the debrief, and at rung 100 grows the next aquatics leaders by giving promising guards real responsibility.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 50 the learner helps a fearful child get comfortable in the water at the child's own pace, and at rung 80 helps a lifeguard candidate who has not passed plan how to try again.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 40 the learner guards a zone through a full rotation and keeps a certification current, and at rung 70 runs and records the pool's opening and closing safety checks.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 40 the learner enforces the rules calmly and kindly with swimmers who push back, and at rung 70 closes the pool when it is unsafe, even when people are waiting to swim.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 20 the learner keeps the buddy system for the whole swim, and at rung 60 runs a planned drill with the guard team and works through what to fix together.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [33-9092.00, 27-2022.00, 39-9032.00, 39-9031.00, 29-1128.00, 27-2021.00]
+workforce_entry:
+  rung: 40
+  roles: ["lifeguard"]
+  basis:
+    method: rung-text
+    note: "Rung 40 is the certified lifeguard who can work a stand, the role most people first hold at a pool or waterfront. Teaching children to swim as a Water Safety Instructor is rung 50."
 scope: >
   Swimming, water safety, lifeguarding, teaching swimming, aquatic facility
   operation (water quality, circulation, safety equipment) and aquatics

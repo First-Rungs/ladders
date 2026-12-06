@@ -30,9 +30,7 @@ prerequisites:
 next:
 - ladder: scientific-investigation
   rung: measuring-and-recording
-safety:
-- can_do: scientific-investigation-2-hands-2
-  why: Home tests use only household materials an adult has chosen, with an adult close by. Nothing is tasted, cleaners and medicines are never mixed or used, and adults handle hot water, heat and sharp tools.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

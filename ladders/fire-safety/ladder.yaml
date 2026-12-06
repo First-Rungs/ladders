@@ -1,0 +1,106 @@
+id: fire-safety
+name: Fire Safety
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fire-safety
+summary: >
+  Preventing fires and getting out of them safely: how fire starts and spreads,
+  stop, drop and roll, smoke alarms and a practised home escape plan, finding
+  and fixing fire hazards at home, how extinguishers work and when to leave
+  instead, fire safety in public buildings and at camp, wildfire readiness, and
+  teaching others.
+why_it_matters: >
+  A home fire can leave only a few minutes to get out, and most fire deaths
+  happen at home. A young person who knows the plan, keeps the alarms working
+  and spots hazards early makes a household safer, and takes a first step
+  toward fire service, fire inspection and safety work.
+scope: >
+  Fire prevention and escape for a household, a school, a club and a camp: the
+  fire triangle and tetrahedron; how fire and smoke spread; stop, drop and
+  roll; smoke alarms (testing them, where they go, and changing batteries with
+  an adult as on Home Repairs rung 1); a home escape plan with two ways out of
+  every room and a meeting place, and practice drills; calling the emergency
+  number; home hazards from cooking, heating, electrical cords, candles,
+  smoking materials, flammable liquids and lithium-ion batteries and chargers;
+  the response to a pan fire on the stove (lid on, heat off, never water), as
+  on Culinary Arts rung 15; classes of fire, extinguisher types and the PASS
+  steps; exits and alarms in public buildings; fire safety at camp; wildfire
+  readiness after Firewise USA and Ready, Set, Go!; and teaching others. The
+  learner never fights a fire. Extinguisher practice happens only on a
+  trainer-run simulator, a water-only trainer or at a demonstration run by a
+  fire department or a qualified fire safety trainer, never at a live fire. No
+  can-do lights a fire, uses matches, lighters or candles, or takes part in
+  live-fire training. Building, lighting and
+  putting out campfires belong to the Fire Building skill ladder and its own
+  gates; household emergency kits, alerts and sheltering to Emergency
+  Preparedness; first aid for burns to First Aid; firefighting, fire
+  inspection and fire protection as work to Emergency Management, Occupational
+  Safety and the fire service. Electrical repair and wiring are never part of
+  this ladder.
+rungs:
+- slug: fire-safety-basics
+  name: Fire Safety Basics
+- slug: alarms-and-escape-plan
+  name: Smoke Alarms and the Escape Plan
+- slug: home-hazard-check
+  name: Home Hazard Check
+- slug: extinguishers-and-public-buildings
+  name: Extinguishers, Public Buildings and Camp
+- slug: wildfire-and-teaching
+  name: Wildfire Readiness and Teaching Others
+counts_toward:
+- ladder: family-life
+  rung: 5
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - family-life
+  - emergency-preparedness
+  - occupational-safety
+  - emergency-management
+  - fire-building
+entry_prerequisites:
+- ladder: family-life
+  rung: 0
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Fire Safety merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/fire-safety/
+  used_for: the youth finishing level of the top rung (fire science, extinguishers, home fire safety and drills, public buildings, camp and wildland fire, fire-service careers); cited, never copied. The badge's own requirements include lighting a match, a candle and a campfire and demonstrating an extinguisher under its counselor; those parts are outside this ladder
+- title: Family Life and Home Management, Occupational Safety and Home Repairs ladders
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/family-life/
+  used_for: calibration and the counts_toward placement (Family Life 5, with Family Life 0 as the entry prerequisite), the smoke alarm battery rule (Home Repairs rung 1) and the pan-fire wording (Culinary Arts rung 15, Family Life rung 15)
+- title: Home fires
+  publisher: US Fire Administration (FEMA)
+  url: https://www.usfa.fema.gov/prevention/home-fires/
+  used_for: the main topics of home fire prevention and preparation (fire and smoke, smoke alarms, escape planning, electrical safety, at-risk people)
+- title: Home fire preparedness
+  publisher: American Red Cross
+  url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire.html
+  used_for: the short time to escape a home fire, smoke alarm placement and monthly testing, practising the plan, get out and stay out, and the Home Fire Campaign
+- title: Escape planning, Smoke alarms, Cooking and Lithium-ion batteries
+  publisher: National Fire Protection Association (NFPA)
+  url: https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning
+  used_for: escape plans, alarms, cooking fires and battery safety (pages reused from reviewed live ladders); cited, never copied
+- title: Sparky.org
+  publisher: National Fire Protection Association (NFPA)
+  url: https://www.sparky.org/
+  used_for: youth fire safety education (escape plan games, videos) at the first rungs
+- title: Firewise USA
+  publisher: National Fire Protection Association (NFPA)
+  url: https://www.nfpa.org/education-and-research/wildfire/firewise-usa
+  used_for: neighbours working together to live with wildfire (top rung)
+- title: Ready, Set, Go!
+  publisher: CAL FIRE (ReadyForWildfire.org)
+  url: https://www.readyforwildfire.org/
+  used_for: defensible space, home hardening, the go-bag and leaving early when told to evacuate (top rung)
+license: CC-BY-4.0

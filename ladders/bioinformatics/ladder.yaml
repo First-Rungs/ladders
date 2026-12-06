@@ -16,6 +16,41 @@ why_it_matters: >
   predict protein structures; the people who frame good questions, judge
   those tools against data, keep analyses honest and reproducible and protect
   the people behind genetic data are the ones the field needs.
+who_masters:
+  summary: >
+    People who master bioinformatics tend to dig into why a result came out as
+    it did, try new ways to put a biological question to data, and check every
+    step of their work closely. The work is investigative and orderly, joining
+    biology, code and statistics, and it rewards independent, careful analysis
+    that others can repeat. These habits are built on the rungs, from counting
+    the letters of a DNA sequence to defending a reproducible analysis, not
+    given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 10 the learner looks for the reason when the computer's answer and a hand count disagree, and at rung 60 explains why fast search tools take shortcuts that can miss matches.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner chooses a question and a public data set and carries out a complete analysis of their own, and at rung 90 builds or adapts a method and benchmarks it fairly against existing tools.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 30 the learner reports an identification with how certain it is and says when the data cannot support one, and at rung 60 judges which parts of a predicted protein structure to trust.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 15 the learner records the database and accession number of every sequence they use, and from rung 40 records every tool, version and setting so someone else can repeat the workflow.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 35 the learner keeps private genetic data out of shared places and refuses to analyze anyone's genome without consent, and at rung 90 raises research that could be misused with the institution before going on.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1029.01, 15-2099.01, 19-1042.00, 15-2051.00, 15-2041.00, 19-1029.03]
+workforce_entry:
+  rung: 80
+  roles: ["bioinformatics technician", "bioinformatics analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 80 is the level of a strong bachelor's graduate, ready for entry work as a bioinformatics technician or analyst. Rung 70 is contributing to research analysis as an undergraduate or student researcher."
 scope: >
   Sequence and structure analysis, public biological databases, sequencing
   data workflows (read quality, mapping, variant calling, gene expression),

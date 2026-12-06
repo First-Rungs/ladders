@@ -18,6 +18,40 @@ why_it_matters: >
   high-voltage systems. Scan tools and AI assistants now suggest many
   diagnoses, so the technicians who climb are the ones who can test, judge
   those suggestions, do careful hands-on work and teach it.
+who_masters:
+  summary: >
+    People who master automotive technology tend to test before they replace
+    a part, stay with a hard fault until the evidence explains it, and
+    follow the service procedure to the last torque figure. The work is
+    hands-on and practical, with a good deal of methodical checking, and it
+    rewards independence and the sense of a job done right. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 30 the learner treats a trouble code as a place to start testing, not a part to buy, and at rung 60 reasons from live scan data to the sensor, circuit or system at fault.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 70 the learner tracks down what went wrong on a comeback, and at rung 90 finds intermittent and network faults that take repeated, careful testing.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 5 the learner checks every outside light and writes down tire readings, and from rung 20 tightens each fastener to its specification and checks the work.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 15 the learner refuses to go under a car that is not on stands, at rung 25 leaves high-voltage parts alone, and at rung 80 verifies there is no voltage before servicing a hybrid or electric car.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner tells an owner what is urgent and what can wait without selling a repair, at rung 40 keeps an honest record of each test, and at rung 80 refuses to release an unsafe car.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-3023.00, 49-3021.00, 49-3031.00, 17-3027.01, 17-2141.02, 41-2022.00]
+workforce_entry:
+  rung: 50
+  roles: ["lube technician", "apprentice automotive technician"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner is ready for a first job in a shop, doing a full service and a starting-system diagnosis on their own, so a typical first hire starts here. Working as a paid entry-level technician who repairs the common systems is rung 60."
 scope: >
   The automotive service technician's trade for cars and light trucks:
   maintenance and inspection, tires and wheels, brakes, suspension and

@@ -27,8 +27,7 @@ next:
 safety:
 - can_do: herping-1-hands-1
   why: Outdoors with an adult who knows where the learner is, and an adult within reach near any water. Logs, rocks and boards are not turned over by the learner, because snakes and stinging animals shelter under them and the animals' homes are damaged. Hands are washed with soap and water after time by the water, because reptiles, amphibians and their water can carry Salmonella.
-- can_do: herping-1-heart-1
-  why: Wild reptiles and amphibians are never caught or picked up. Every snake is treated as one to keep away from until an adult who knows the local species says otherwise. Any bite is told to an adult at once; after a bite from a snake that may be venomous, the adult calls emergency services straight away.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

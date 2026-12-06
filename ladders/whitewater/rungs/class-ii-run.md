@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: whitewater-4-hands-1
   why: 'Safety Gate: Class II water only with a certified instructor, safety boaters and rescue gear, never fewer than three boats, helmets and fastened whitewater life jackets, on a river suited to the day''s flow. Cold, high or flooded water stops the trip. The learner never runs a river alone. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in, and nobody enters moving, flooded or cold water to help.'
+  tier: gate
 - can_do: whitewater-4-hands-2
   why: 'Group roles are held only with the instructor beside the learner and safety boaters in place; the learner does not lead or sweep a group without the instructor in charge.'
+  tier: gate
 - can_do: whitewater-4-hands-3
   why: 'Scouting, carrying and lining happen on the bank under the instructor''s direction, never into or above a hazard.'
+  tier: gate
 credentials:
 - credential: 'Whitewater merit badge'
   issuer: Scouting America

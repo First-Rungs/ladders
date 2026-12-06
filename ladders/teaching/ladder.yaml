@@ -6,6 +6,41 @@ status: draft
 version: 1.0.0
 summary: Helping other people learn, from showing a family member how to do something and tutoring in a program to planning lessons from learning science, earning a teaching license and leading teaching at master level.
 why_it_matters: Every field needs people who can explain, coach and check understanding, and schools face lasting shortages of teachers. AI tutors now explain and quiz on demand, so the field rewards people who build relationships, judge what a learner needs next, keep learners safe and design learning that lasts.
+who_masters:
+  summary: >
+    People who master teaching tend to notice what each learner needs, stay
+    encouraging through mistakes, reach out to learners and their families,
+    speak plainly about what is working and work well with colleagues. The work
+    is mostly helping people, with a creative side in designing lessons, and it
+    rewards service to others, good relations with colleagues and a sense of
+    accomplishment. Each of these habits is practised on the rungs, from
+    showing one person a task to leading colleagues.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 5 the learner listens to what the other person finds hard instead of talking over them, and at rung 30 adapts an activity for a participant who needs a different way in.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: From rung 0 the learner stays patient and kind when someone gets it wrong, and at rung 15 gives feedback that names what went well and one thing to try next.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 50 the learner builds trusting relationships with learners and their families within professional boundaries, and at rung 80 keeps in regular contact with families.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 40 the learner asks learners for honest feedback on a course and acts on it, and at rung 90 explains plainly what in their teaching caused the gains or the gaps.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 30 the learner assists a teacher or instructor through a full program, and at rung 90 leads colleagues in improving a shared course.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-2021.00, 25-2031.00, 25-3041.00, 25-2022.00, 21-1012.00, 25-9031.00]
+workforce_entry:
+  rung: 30
+  roles: ["teacher assistant", "classroom aide"]
+  basis:
+    method: rung-text
+    note: "Rung 30 describes working as an assistant through a full program, leading activities and small groups under a teacher's direction, which is the first paid role in teaching before a license. Earning an initial teaching license is rung 70."
 scope: 'Teaching and tutoring in homes, programs and schools: explaining and demonstrating, checking understanding, lesson and unit design, learning science, managing a group, inclusion and accommodations, assessment, working with families, safeguarding, licensure and professional growth. Care of young children belongs to Early Childhood and Childcare; coaching sport and leading groups to Leadership and coaching ladders. Tutoring and Teaching a Skill are skill ladders that count toward rungs here.'
 rungs:
 - 0

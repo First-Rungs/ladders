@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: fire-building-5-hands-1
   why: A ferrocerium rod throws sparks hot enough to burn skin and gear; strike it down and away into the tinder, inside the ring, with a mentor watching the first several times. Every rule of the rung 3 gate still applies, whatever the method. Fire for warmth or signals in an emergency is the Wilderness Survival skill ladder's, not this one's.
+  tier: gate
 - can_do: fire-building-5-hands-2
   why: An adult is present whenever the learner teaches another learner, and the younger learner lights a fire only with an adult beside them, as at rung 2. The learner who teaches does not stand in for that adult.
+  tier: gate
 credentials:
 - credential: Wilderness Survival merit badge (fire requirement only)
   issuer: Scouting America

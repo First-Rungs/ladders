@@ -30,9 +30,7 @@ prerequisites:
 next:
   - ladder: improv
     rung: perform-and-think-on-your-feet
-safety:
-  - can_do: improv-3-hands-1
-    why: "Scenes are played with the teacher or coach in the room. Physical action is mimed or kept to simple touch both partners agreed before the scene; no slaps, pushes, falls, lifts or play fighting, even when a scene seems to call for it, since these need a qualified fight director, as in Theater Acting."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

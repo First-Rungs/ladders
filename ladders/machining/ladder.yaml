@@ -1,0 +1,204 @@
+id: machining
+name: Machining and CNC
+kind: authored
+size: field
+status: draft
+version: 1.0.1
+icon: machining
+summary: >
+  Cutting metal and other materials into precise parts, safely and to the
+  drawing: from filing a strip of aluminum to a line, to setting up,
+  programming and running CNC mills and lathes as a journeyworker machinist,
+  to launching hard new parts into production, directing a shop's automated
+  machining and teaching the apprentices who come next.
+why_it_matters: >
+  Engines, aircraft, medical implants, phones and the machines that make
+  everything else start as machined parts. CAM software, probing and
+  unattended machining now do much of the routine work, so the machinists
+  who climb are the ones who can plan the process, judge and improve what
+  the machines and software do, and teach.
+who_masters:
+  summary: >
+    People who master machining tend to check every measurement against the
+    drawing, think a setup through before the spindle turns, and carry a job
+    through to a part that passes inspection. The work is hands-on and
+    orderly, and it rewards an employer that supports its machinists, room
+    to make one's own calls and good working conditions. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From measuring and marking by hand at rung 10, through holding tolerance on matching pieces at 30, to inspecting complex parts against the drawing at 70 and above.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner finishes a small project from a drawing, and from rung 60 carries each CNC job from setup to a part that passes inspection.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The Safety Gates at rungs 25 and 35 build the habit of checking the setup and guards before every powered cut, and senior rungs judge CAM programs and unattended runs before they start.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rungs 90 and 100 the learner cuts cycle time or scrap and proves it with numbers, and checks and improves what CAM and AI-made programs produce instead of accepting them.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-4041.00, 51-9161.00, 51-9162.00]
+workforce_entry:
+  rung: 50
+  roles: ["apprentice machinist", "CNC operator"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Completes a high school or pre-apprenticeship machining program, is the point of apprenticeship admission: the learner sets up CNC machines under supervision and works a full shift by a shop's rules. Programming and running new CNC jobs as a first-year apprentice is rung 60."
+scope: >
+  Machining as a trade, with CNC programming merged in: measuring and
+  inspection, materials, hand and bench work, drill presses, saws and
+  grinders, manual lathes and mills, CNC milling and turning, multi-axis
+  machining, CAM and hand programming, drawings and GD&T (ASME Y14.5 named,
+  never copied), workholding and fixtures, tool and die work, process
+  planning, process control, unattended machining, estimating and leading a
+  cell. Welding, blacksmithing and metalsmithing, Digital Fabrication (3D
+  printing, laser and CNC router), Manufacturing Technology and Mechanical
+  Engineering are their own ladders; this ladder touches each only as far as
+  a working machinist needs it. Metalworking Basics (skill ladder) counts
+  toward its lower rungs once drafted. Rungs 0 to 20 use hand tools only.
+  Two finer rungs are Safety Gates: drill press, band saw and bench grinder
+  (25), and manual lathe and milling machine (35), each first used beside a
+  qualified instructor in a school, training or makerspace shop. While the
+  learner is a minor, a powered machine tool is used at home only with a
+  qualified adult present who knows that machine. Federal youth-labor rules
+  on manufacturing work, power-driven machinery, metal-forming, punching and
+  shearing machines, power saws and hoists are noted on every rung where that
+  work appears.
+  Beyond 100 (a note, not a rung): SME Certified Manufacturing Engineer, a
+  manufacturing or mechanical engineering degree, running a machine shop or
+  a company's machining operations, and NIMS Level III or master credentials
+  across many processes.
+rungs: [0, 10, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [metalworking-basics, cad-and-drafting, 3d-fabrication]
+  feeds: [manufacturing-technology, mechanical-engineering, robotics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Metalwork merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/metalwork/
+    note: About this rung (metal properties and how heat and working change them, safety, a hand-made project in one of several metalworking crafts). It uses no machine tools. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NIMS Measurement, Materials & Safety
+    issuer: National Institute for Metalworking Skills
+    rung: 40
+    url: https://www.nims-skills.org/credentials
+    note: About this rung (the foundational NIMS machining credential). Proposal until the issuer or a maintainer confirms.
+  - credential: NIMS machining credentials, Level I (such as Milling I, Turning I, Drill Press I, Job Planning, Benchwork & Layout, CNC Mill Operations, CNC Lathe Operations)
+    issuer: National Institute for Metalworking Skills
+    rung: 50
+    url: https://www.nims-skills.org/credentials
+    note: About this rung when a learner holds several of them, as at the end of a strong high school or pre-apprenticeship program. NIMS credentials are modular and earned in any order. Proposal until the issuer or a maintainer confirms.
+  - credential: NIMS CNC Mill and CNC Lathe Programming, Setup & Operations
+    issuer: National Institute for Metalworking Skills
+    rung: 60
+    url: https://www.nims-skills.org/credentials
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, Machinist (first year)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: SkillsUSA CNC contest (strong state or national showing)
+    issuer: SkillsUSA
+    rung: 60
+    url: https://www.skillsusa.org/
+    note: About this rung for skill only, for a medal-level showing in a CNC milling or turning contest; the contest does not show shop work over time. Proposal until a maintainer confirms.
+  - credential: NIMS machining credentials, Level II (such as CNC Mill II, CNC Lathe II, Milling II, Turning II, Grinding II, EDM II)
+    issuer: National Institute for Metalworking Skills
+    rung: 70
+    url: https://www.nims-skills.org/credentials
+    note: About this rung when a learner holds several of them. Level II performance projects are timed. Proposal until the issuer or a maintainer confirms.
+  - credential: GDTP Technologist (ASME Y14.5)
+    issuer: ASME
+    rung: 70
+    url: https://www.asme.org/certification-accreditation/personnel-certification/gdtp-%28y14-5%29-geometric-dimensioning-and-tolerancing-professional-certification
+    note: About this rung for drawing reading only (the exam certifies reading and interpreting GD&T, with no experience requirement). Proposal until a maintainer confirms.
+  - credential: Registered apprenticeship, Machinist, completed (journeyworker)
+    issuer: U.S. Department of Labor and state apprenticeship agencies (examples, Massachusetts at 8,000 hours over four years and the Oregon Machinists standard at 6,000 hours)
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung on completion. Proposal until a maintainer confirms.
+  - credential: Certified Manufacturing Technologist (CMfgT)
+    issuer: SME
+    rung: 90
+    url: https://www.sme.org/training/technical-certification/
+    note: About this rung for manufacturing process knowledge; it does not show machining skill. Proposal until a maintainer confirms.
+  - credential: Registered apprenticeship, Tool and Die Maker, completed
+    issuer: U.S. Department of Labor and state apprenticeship agencies (example, Massachusetts at 8,000 hours over four years)
+    rung: 90
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung on completion. Proposal until a maintainer confirms.
+  - credential: GDTP Senior (ASME Y14.5)
+    issuer: ASME
+    rung: 100
+    url: https://www.asme.org/certification-accreditation/personnel-certification/gdtp-%28y14-5%29-geometric-dimensioning-and-tolerancing-professional-certification
+    note: About this rung for GD&T (selecting and applying controls and tolerance calculations; needs documented GD&T experience). Rung 100 needs the shop leadership on top. Proposal until a maintainer confirms.
+sources:
+  - title: Machining credentials (list by area and level)
+    publisher: National Institute for Metalworking Skills (NIMS)
+    url: https://isv.nims-skills.org/sts/public/credentials/1/list
+    used_for: rungs 40 to 70 (Measurement, Materials & Safety; Level I and II conventional and CNC credentials; CNC programming, setup and operations)
+  - title: Starter Guide, Machining Credentialing (Levels I and II)
+    publisher: National Institute for Metalworking Skills (NIMS)
+    url: https://www-d9.nims-skills.org/sites/default/files/media/document/Starter%20Guide%20-%20Machining%20Credentialing%20v2.1_0.pdf
+    used_for: how Level I and II differ (untimed and timed performance projects; modular credentials)
+  - title: Machinist apprentice
+    publisher: Commonwealth of Massachusetts, Division of Apprentice Standards
+    url: https://www.mass.gov/info-details/machinist-apprentice
+    used_for: rungs 60 to 80 (8,000 hours over four years, yearly related instruction, work processes from drills and lathes to grinders, heat treatment and bench work)
+  - title: Tool and Die Maker (Machine) apprenticeship
+    publisher: Commonwealth of Massachusetts, Division of Apprentice Standards
+    url: https://www.mass.gov/info-details/tool-and-die-maker-machine-apprenticeship
+    used_for: rung 90 (8,000 hours; dies and fixtures, grinding, heat treating; related instruction in shop math, materials and numerical control)
+  - title: Oregon Machinists apprenticeship standards (Machinist, RAPIDS 0296)
+    publisher: Oregon Bureau of Labor and Industries
+    url: https://www.oregon.gov/boli/apprenticeship/Standards/8017_0296.0.pdf
+    used_for: rungs 60 to 80 (6,000-hour term with related instruction each year; measurement, drilling, manual and CNC lathe and mill, grinding, bench work, layout and assembly)
+  - title: Machinists (51-4041.00), Computer Numerically Controlled Tool Programmers (51-9162.00), Computer Numerically Controlled Tool Operators (51-9161.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-4041.00
+    used_for: rungs 50 to 100 (core tasks) and the questionnaire's Holland code
+  - title: GDTP (Y14.5) Geometric Dimensioning and Tolerancing Professional certification
+    publisher: ASME
+    url: https://www.asme.org/certification-accreditation/personnel-certification/gdtp-%28y14-5%29-geometric-dimensioning-and-tolerancing-professional-certification
+    used_for: rungs 70 and 100 (Technologist reads and interprets; Senior selects and applies controls and needs documented experience)
+  - title: Y14.5 Dimensioning and Tolerancing
+    publisher: ASME
+    url: https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing
+    used_for: named as the GD&T standard at rungs 50 to 100; never quoted
+  - title: Technical certification
+    publisher: SME
+    url: https://www.sme.org/training/technical-certification/
+    used_for: rung 90 (Certified Manufacturing Technologist) and the Beyond 100 note (Certified Manufacturing Engineer)
+  - title: Metalwork merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/metalwork/
+    used_for: rung 20 (topics only); no wording reused
+  - title: SkillsUSA contests (CNC milling and turning contests)
+    publisher: SkillsUSA
+    url: https://www.skillsusa.org/
+    used_for: rung 60 (strong contest showing, skill only)
+  - title: Child labor provisions for nonagricultural occupations (Fact Sheet #43)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: youth-labor notes in Safety (manufacturing and power-driven machinery for younger teens; metal-forming, punching and shearing machines; apprentice and student-learner exemptions)
+  - title: "29 CFR 570.59, power-driven metal forming, punching and shearing machines"
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.59
+    used_for: which machines the metal-forming rule covers and leaves out
+  - title: YouthRules
+    publisher: U.S. Department of Labor
+    url: https://www.youthrules.gov/
+    used_for: where parents and learners look up the federal youth-labor rules
+license: CC-BY-4.0

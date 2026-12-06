@@ -14,6 +14,44 @@ why_it_matters: >
   the first rungs of careers. Everyone needs to use it wisely and check it; the
   people who can build it, judge it and keep it safe decide how it changes
   everyone else's work.
+who_masters:
+  summary: >
+    People who master artificial intelligence tend to experiment with new ways
+    to train and test a model, look into why it behaves as it does, and keep
+    working when the data is messy and the answer is unclear. The days are
+    spent investigating and testing, with careful and orderly records, and the
+    work rewards results that can be shown to hold up. Each of these habits
+    grows on the rungs through practice.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 10 the learner trains a small sorter of their own, at rung 40 trains and tests a first model in code, and at rung 60 makes changes to get a failed training run to learn."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 20 the learner learns how machines take in the world as numbers, and at rung 60 follows neural networks down to the math instead of treating them as a black box."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "From rung 50 the learner works with real, messy data and says plainly where a model falls short, and at rung 70 puts a model into use and explains how they would notice the real data drifting from the training data."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "From rung 0 the learner checks what an AI tool says, and at rung 40 keeps test data separate and looks for the pattern in the mistakes the model makes."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 50 the learner writes an honest note of what their model cannot do, and at rung 80 measures unfair gaps without hiding the trade-off and recommends holding back a system the evidence says is not safe enough."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-1221.00, 15-2051.00, 15-1252.00, 17-2199.08, 15-2051.01, 15-2021.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior machine learning engineer", "junior data scientist"]
+  basis:
+    method: job-data
+    note: "Rung 70 is where the learner takes a model from the notebook to real users with traceable data, testing and an honest model card, the skill employers expect of a new machine learning hire with a bachelor's degree. Owning evaluation and security of AI systems is rung 80."
+    sources:
+      - title: "Data Scientists (15-2051.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/15-2051.00
 scope: >
   How AI works (sensing, representing, reasoning, learning, interacting), using
   AI tools wisely and critically (checking outputs, privacy, honest use),

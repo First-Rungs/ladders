@@ -29,8 +29,7 @@ next: [{ladder: entrepreneurship, rung: 40}]
 safety:
   - can_do: starting-a-small-business-5-hands-1
     why: 'Growing the business: before anyone is paid to help, a parent or guardian checks federal and state child labor rules (U.S. Department of Labor YouthRules); before the business grows, a parent or qualified adviser checks whether its income brings tax duties (Internal Revenue Service, self-employed tax center) or needs a license.'
-  - can_do: starting-a-small-business-5-head-2
-    why: No money, account details or personal information go to any business offer, kit or coach without a parent or guardian checking it first.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

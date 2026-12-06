@@ -16,6 +16,41 @@ why_it_matters: >
   confidence, and judging snow, terrain and your own limits is practice for
   judgment everywhere. Seeing why a rider's turn works, and helping them feel
   the change, stays human work that a camera or app can only support.
+who_masters:
+  summary: >
+    People who master snowboarding tend to notice which first-timer is cold or
+    scared, guide less able riders and newer instructors, back off a feature
+    or run that is beyond them, share decisions with partners in the
+    backcountry and keep at hard skills such as riding switch. The work mixes
+    riding, park and teaching on the mountain, and it rewards close working
+    ties with students and fellow instructors. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 50 the learner keeps first-timers warm, safe and learning and notices who is scared, and at rung 70 shapes a lesson around what a young child or a nervous adult wants from the day.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner leads a less able rider down a run at their pace, and at rung 90 runs a training clinic for newer instructors.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 30 the learner turns back or takes the easier way when a run or feature is beyond them, and at rung 90 takes feedback from an examiner without defending.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 60 the learner agrees a plan and a turnaround time with partners and speaks up when a slope feels wrong, and at rung 80 tours as a full partner who shares decisions.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps trying after falls while learning both edges, and at rung 30 takes on riding switch and ice, crud and slush.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [33-9092.00, 27-2022.00, 27-2021.00, 39-9031.00, 39-7012.00, 29-9091.00]
+workforce_entry:
+  rung: 50
+  roles: ["snowboard instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where a rider starts to teach first-timers in a ride school, the work of a new snowboard instructor. Teaching through the intermediate zone at about Level II is rung 70."
 scope: >
   Snowboarding at resorts and in the backcountry: all-mountain and freeride
   riding, terrain park and freestyle, teaching and coaching, and avalanche

@@ -24,13 +24,7 @@ prerequisites: []
 next:
 - ladder: insect-study
   rung: orders-and-life-cycles
-safety:
-- can_do: insect-study-1-hands-1
-  why: Outdoors with an adult who knows where the learner is. An adult lifts large logs and rocks. A learner with a known sting allergy goes out only with their epinephrine plan in place and an adult who knows it.
-- can_do: insect-study-1-hands-2
-  why: Never point a hand lens at the sun or look at the sun through it; a lens can hurt the eyes and focused sunlight can start a fire.
-- can_do: insect-study-1-heart-1
-  why: Stinging insects, hairy or spiny caterpillars and spiders are watched, never picked up; some sting or bite, and some caterpillar hairs cause painful rashes. A sting or bite is told to an adult straight away.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: tool

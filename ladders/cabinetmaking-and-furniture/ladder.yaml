@@ -15,6 +15,40 @@ why_it_matters: >
   well-made pieces last for generations. CNC machines and design software now
   cut and plan much of the work, so the makers who climb are the ones who can
   design, judge that work, fit and finish by hand, and teach.
+who_masters:
+  summary: >
+    People who master cabinetmaking and furniture tend to try new designs
+    and jigs, measure and fit each part to a close tolerance, and think
+    through every machine cut before making it. The work is hands-on with a
+    strong creative side, and it rewards a shop that stands behind its
+    makers, room to work alone and good ties with clients and fellow makers.
+    These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 60 the learner builds a jig or template that makes a repeated cut safer or more accurate, and at rung 90 designs and makes a master piece of original design.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 10 the learner marks square lines and reads a rule to a fine mark, at rung 40 fits a door with even gaps, and at rung 50 cuts parts to a drawing's tolerance.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 35 the learner checks a machine before each cut and says no to a cut that feels unsafe, and at rung 45 stops another person about to make an unsafe cut.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps at a crooked cut or a joint that does not close, and at rung 30 pares hand-cut joints until they close without gaps.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 50 the learner builds a cabinet that meets set tolerances for size, square and gaps, and at rung 90 sets the quality standard for a shop's work and checks finished pieces against it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-7011.00, 51-7021.00, 47-2031.00, 51-7042.00, 27-1021.00, 27-1025.00]
+workforce_entry:
+  rung: 50
+  roles: ["cabinet shop helper", "apprentice cabinetmaker"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner is ready for paid work in a cabinet shop or a pre-apprenticeship, reading shop drawings and building a cabinet to tolerance. Working at shop pace like a first-year apprentice is rung 60."
 scope: >
   Fine furniture and cabinet shops: wood as a material and how it moves,
   drawing and design, hand tools and sharpening, the shop machines and their

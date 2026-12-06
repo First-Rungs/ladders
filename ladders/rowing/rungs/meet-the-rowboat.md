@@ -31,6 +31,7 @@ next:
 safety:
 - can_do: rowing-1-hands-2
   why: Everything at this rung happens on land, at a dock or at the shore, with a qualified adult within reach. The learner enters a rowboat only when the adult in charge says so, in a fastened life jacket, and never alone. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

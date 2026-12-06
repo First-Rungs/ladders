@@ -1,0 +1,53 @@
+id: room-design
+name: Room Design
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: architecture
+summary: Arranging and designing rooms that work for the people in them, from setting up one's own space and choosing colours and light to planning a layout to scale and carrying out a room makeover for someone else within a budget.
+why_it_matters: Most people will arrange, furnish or renovate rooms many times in their lives. Designing a room teaches a learner to understand how people use a space, plan before moving heavy things, work within a budget and make a place safer, calmer and easier to use.
+scope: 'Interior room design at home or school: how people use a room, layout and circulation, colour, light and mood, measured plans with furniture, storage, accessibility and safety (anchoring furniture, clear exits), mood boards, budgets and small makeovers with an adult. Whole buildings belong to Architecture; drawing plans in depth to Floor Plan Drawing; building and painting work to the trades ladders.'
+rungs:
+- slug: my-space
+  name: My Space
+- slug: colour-light-and-mood
+  name: Colour, Light and Mood
+- slug: plan-before-moving
+  name: Plan Before Moving
+- slug: room-makeover
+  name: Room Makeover
+counts_toward:
+- ladder: architecture
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - floor-plan-drawing
+  feeds:
+  - architecture
+  - painting-a-room
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: 4-H Interior Design and Home Environment projects (examples, University of Illinois Extension and University of Minnesota Extension)
+  publisher: 4-H (Cooperative Extension)
+  url: https://4h.extension.illinois.edu/ways-participate/projects/interior-design
+  used_for: the youth project route for colour, lighting, planning a space around needs, floor plans, design boards and design budgets (rungs 1 to 4)
+- title: Interior Design STAR event
+  publisher: FCCLA (Family, Career and Community Leaders of America)
+  url: https://fcclainc.org/sites/default/files/Interior%20Design_1.pdf
+  used_for: a youth competition that asks for a design that meets a client's needs, with floor plans and design boards (rung 4; the budget comes from the 4-H project)
+- title: Anchor It, furniture and TV tip-over prevention
+  publisher: U.S. Consumer Product Safety Commission
+  url: https://www.anchorit.gov/
+  used_for: anchoring furniture with drawers, doors or shelves and televisions to the wall when rearranging a room (rungs 3 and 4, Safety)
+- title: Architecture field ladder, rung 15
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/architecture/
+  used_for: calibration; Plan Before Moving meets every can-do of the field's rung 15
+license: CC-BY-4.0

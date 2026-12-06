@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: woodturning-3-hands-1
   why: Bench grinders throw sparks and grit and can grab a tool. Eye protection and the wheel guards stay in place, the tool rest is set close to the wheel, and a qualified adult watches sharpening until a mentor signs off.
+  tier: gate
 - can_do: woodturning-3-hands-2
   why: 'Bowl blanks are heavier than spindles and fly further if they come loose. The rung 1 Safety Gate applies again to bowl work: a qualified adult beside the learner until a mentor has watched mounting, speed choice, stance and bowl cuts several times. Blanks larger than the mentor has signed off are turned only with a qualified adult beside the learner every time; blanks with cracks, loose knots, bark or poor balance are set aside and shown to the mentor, not turned.'
+  tier: gate
 - can_do: woodturning-3-hands-3
   why: Rags with oil finishes can catch fire on their own as they dry. They are laid flat outdoors or kept in a closed metal can, and finishes are used with airflow as the label says.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

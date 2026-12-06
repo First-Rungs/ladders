@@ -1,0 +1,104 @@
+id: flight-simulation
+name: Flight Simulation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: aviation-piloting
+summary: >
+  Flying a light airplane on a home flight simulator the way a student pilot
+  learns to fly a real one, from the controls and instruments to a planned
+  cross-country flight by visual rules, with checklists, charts and radio
+  calls.
+why_it_matters: >
+  A home simulator lets a young person test an interest in flying, and build
+  the habits pilots live by (plan, check, fly precisely, decide honestly),
+  long before a first paid lesson. It also shows clearly what a simulator
+  cannot teach, which is why real flight training stays with an instructor.
+scope: >
+  Flying a single-engine light airplane on a home flight simulator with a
+  joystick or yoke, and rudder pedals where the family has them: controls and
+  instruments, how a wing makes lift, straight-and-level flight, climbs,
+  descents and turns, checklists, the traffic pattern, takeoffs, landings and
+  go-arounds, reading VFR sectional charts and basic weather reports,
+  radio phraseology practised without transmitting on real frequencies, and a
+  planned cross-country flight by visual flight rules in the simulator.
+  Online multiplayer networks with simulated air traffic control are
+  optional. No simulator brand is the subject of this ladder; any simulator
+  that models a light airplane, its instruments and real-world charts will
+  do. Home simulator time is not logged flight time under FAA rules: only
+  training from an authorized instructor in a device the FAA has qualified or
+  approved can be logged, and then as training time, toward a certificate
+  (14 CFR 61.4 and 61.51).
+  Real flying belongs to the Aviation (Piloting) field ladder, the knowledge
+  test to Aviation Ground School, flying models (including RC simulators) to
+  RC Airplane Flying, and designing aircraft to Aerospace Engineering.
+  Written to United States (FAA) rules and terms.
+rungs:
+  - slug: controls-and-instruments
+    name: Controls and Instruments
+  - slug: climbs-turns-and-checklists
+    name: Climbs, Turns and Checklists
+  - slug: pattern-takeoffs-and-landings
+    name: The Pattern, Takeoffs and Landings
+  - slug: charts-weather-and-radio
+    name: Charts, Weather and Radio
+  - slug: simulated-cross-country
+    name: A Simulated Cross-Country
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [aviation-piloting, ground-school, rc-airplane-flying, aerospace-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Aviation (Piloting) reference field ladder, rungs 0 to 30, and its review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/aviation-piloting
+    used_for: choosing counts_toward; rung 15 names a simulated flight, charts, weather and airports, and rungs 5 and 10 are real flights, so no rung is met whole (see the dossier)
+  - title: 14 CFR 61.4, qualification and approval of flight simulators and flight training devices
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.4
+    used_for: the note that only devices the FAA has qualified or approved count toward part 61 training
+  - title: 14 CFR 61.51, pilot logbooks
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.51
+    used_for: the note that simulator or training device time is logged only with an authorized instructor's endorsement
+  - title: Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak
+    used_for: lift, controls, flight instruments, charts and weather (rungs 1, 2 and 4); cited, never copied
+  - title: Airplane Flying Handbook (FAA-H-8083-3)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/airplane_handbook
+    used_for: the order of basic flight maneuvers, the traffic pattern, takeoffs, landings and go-arounds (rungs 1 to 3); cited, never copied
+  - title: Aeronautical Information Manual, chapter 4, section 2, radio communications phraseology and techniques
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html
+    used_for: the phonetic alphabet, numbers and the shape of a radio call (rungs 3 and 4)
+  - title: VFR raster charts (digital sectional and terminal area charts)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/
+    used_for: current sectional charts for rungs 4 and 5
+  - title: Computer Testing Supplements
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/training_testing/testing/supplements
+    used_for: the chart legend and sample sectional excerpts for practice (rung 4)
+  - title: Aviation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/aviation
+    used_for: a youth starting point that includes a simulator flight option (cited, never copied; our rung titles are our own)
+  - title: High school aviation STEM curriculum (You Can Fly)
+    publisher: Aircraft Owners and Pilots Association (AOPA)
+    url: https://youcanfly.aopa.org/high-school/high-school-curriculum
+    used_for: calibrating rungs 4 and 5 against a school course
+  - title: User Agreement
+    publisher: VATSIM
+    url: https://cdn.vatsim.net/policy-documents/User%20Agreement%20v1.5.pdf
+    used_for: an example of an online network's own minimum age and real-name rule (online-network safety notes, rungs 4 and 5)
+license: CC-BY-4.0

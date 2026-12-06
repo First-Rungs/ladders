@@ -33,10 +33,9 @@ next:
 - ladder: culinary-arts
   rung: 10
 safety:
-- can_do: meal-planning-4-hands-1
-  why: Any step in the prep schedule that uses a knife or heat is done by someone who has met Culinary Arts rung 15, or with an adult; planning the step does not mean the learner does it.
 - can_do: meal-planning-4-heart-1
   why: A serious food allergy follows the plan the guest and their doctor already have; the guest or their parent or caregiver confirms the meal before it is served.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

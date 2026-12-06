@@ -1,27 +1,35 @@
-# Contributors shown on firstrungs.org: the homepage contributor strip and, for
-# maintainers, "Who we are" on /about. This repository is public, so add a person
+# Ladder Maintainers and expert reviewers shown on firstrungs.org: the homepage rows,
+# /reviewers/ and, for Ladder Maintainers, "Who we are" on /about. This repository is public, so add a person
 # only after they have agreed to be listed with exactly this text and link.
 #
 # Fields
 #   name      (required) as the person wants it shown; match the name used in
 #             ladder.yaml credits so they are counted once
 #   headline  (required) role and organization, in their own words; at most 80 characters
-#   summary   (required) a short professional summary they wrote or approved; at most 200 characters
+#   summary   (optional) a short professional summary they wrote or approved; at most 200 characters
 #   linkedin  (optional) their public profile, https://www.linkedin.com/in/<id>/
 #   photo     (optional) a square photo they supplied for the site, saved as
 #             site/public/people/<file>.webp (168 by 168 pixels); without one the
 #             card shows their initials
+#   github    (optional) their GitHub login, so commits made under another name
+#             still count toward their contributions on /reviewers/
 #   consent   (required) true only once they have agreed to this entry; anything
 #             else keeps them off the site
 #
 # Never copy text from a profile without the person's agreement, and never add
-# contact details beyond the profile link. Domain maintainers are listed in each
+# contact details beyond the profile link. Ladder Maintainers are listed in each
 # ladder's `maintainers` field, and their names show on /maintainers/ and /about
 # from there; their entry here, with consent, adds the summary and link.
 contributors:
   - name: Jordan Clive
-    headline: Founder and maintainer, First Rungs
+    headline: Founder and Ladder Maintainer, First Rungs
     summary: Father of four, Eagle Scout, former Lead Designer at the Linux Foundation, and entrepreneur.
     linkedin: https://www.linkedin.com/in/jordanclive/
     photo: jordan-clive.webp
+    github: jordancclive
+    consent: true
+  # Agreed to be credited by name through the review form (issue 418). Name and
+  # role only: no summary, link or photo until she supplies and approves them.
+  - name: Samantha Clive
+    headline: Expert reviewer, Hiking
     consent: true

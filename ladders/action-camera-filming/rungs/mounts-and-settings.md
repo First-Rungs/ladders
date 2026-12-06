@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: action-camera-filming-2-hands-1
     why: A camera on a helmet can change how the helmet protects in a fall, and some helmet makers advise against any attachment. The learner follows the helmet maker's guidance; where it is unclear, a parent or guardian decides and the camera goes on a chest or handlebar mount instead. A parent, guardian or coach checks the first fitting of each mount. Pole mounts are never swung near other people or used on a lift.
+    tier: gate
   - can_do: action-camera-filming-2-heart-1
     why: The camera never comes before the activity. The learner films only on terrain they already handle safely without a camera, keeps Your Responsibility Code on the slope (National Ski Areas Association), starts, stops and checks the camera only when stopped in a safe place, never films while riding on roads or in traffic, and follows the supervision of the sport itself (in water, a lifeguard on duty or a qualified adult present, as on Swimming). No recording device is ever used in locker rooms, changing areas or restrooms.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

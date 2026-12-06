@@ -17,6 +17,40 @@ why_it_matters: >
   and can disagree without contempt. AI tools can now produce convincing
   claims and summaries in seconds, so a young person who can check sources,
   weigh every side fairly and take part lawfully is needed in every community.
+who_masters:
+  summary: >
+    People who master civics and government tend to dig into how institutions
+    really work, take the lead in public work, reason calmly when the evidence
+    is incomplete and deal honestly with facts and with people of every view.
+    The work blends investigation with persuading, organizing and serving the
+    public, and it rewards achievement and independent judgment. These habits
+    grow through practice on the rungs, not as gifts.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 15 the learner helps run a fair vote in a class or club, and from rung 80 plans and runs a public engagement process and, at rung 90, leads a policy project across parties to a decision.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner finds the answer to a question about government in a founding document, and at rung 40 traces an online claim to its original source and checks it.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 80 the learner evaluates a public program and names what else could explain the change, and at rung 100 says how confident the findings of a policy analysis are.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 30 the learner writes to an elected official's office and serves a local charity, and at rung 80 reaches people who are usually not heard in a public process.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 50 the learner corrects their own factual mistake in front of others, and at rung 90 never misstates data, even under pressure.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-1031.00, 19-3094.00, 23-1011.00, 11-9151.00, 27-3031.00, 19-3011.00]
+workforce_entry:
+  rung: 70
+  roles: ["legislative aide", "policy assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is entry-level public-service work at the level of a political science or public policy graduate, or an intern or junior staff member in a legislature or agency. The core work of a policy analyst or public administrator is rung 80."
 scope: >
   How government and public institutions work and how people take part in
   them: rules and laws, rights and responsibilities, the branches and levels
