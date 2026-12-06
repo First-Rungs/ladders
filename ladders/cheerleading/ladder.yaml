@@ -15,6 +15,33 @@ why_it_matters: >
   up, to lead a crowd and to train hard in a sport where every athlete
   matters. Judging when a stunt group is ready, keeping a team safe and
   leading a crowd stay human work.
+who_masters:
+  summary: >
+    People who master cheerleading tend to stay positive under pressure, trust
+    skill they have practised and had checked, follow through for their team,
+    set a high bar and take the lead. The sport is physical, social and
+    expressive, and it rewards close teamwork and the achievement of hitting a
+    routine together. These habits are built on the rungs, not given.
+  habits:
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 20 the learner stays positive and keeps cheering when the team is losing or a skill falls, and at rung 30 settles nerves before a performance with a routine of their own.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 25 the learner performs a harder stunt only after the coach's progression and clearance, and declines a skill they are not yet ready for.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner keeps a season's commitment, arriving on time and telling the coach early about a missed practice, because one missing athlete changes every stunt group.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: From rung 30 the learner reads the score sheet and names what to fix, and at rung 50 hits a full intermediate-to-advanced routine across a season.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner teaches a younger athlete a drill, and at rung 50 acts as captain, running warm-ups and speaking up for a teammate who is struggling.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00, 27-2022.00, 27-2032.00, 39-9031.00, 29-9091.00, 27-2031.00]
 scope: >
   School and game-day cheer, youth recreation cheer, all star (club) cheer,
   college spirit squads and national-team cheer, with competition, coaching,

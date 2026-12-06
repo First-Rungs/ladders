@@ -18,6 +18,34 @@ why_it_matters: >
   Reading a horse, riding it well and teaching others to do the same stays
   human work, and it starts with a young person who learns to walk up to a
   horse safely.
+who_masters:
+  summary: >
+    People who master riding and horse care tend to stay calm and positive
+    when a ride or a show goes wrong, keep going through the slow work of
+    training a horse, and turn up for a horse's care every day. The work is
+    physical and outdoors, much of it with horses and the riders who learn
+    from them, and it rewards close working relationships and visible
+    progress. These habits are built on the rungs, not given.
+  habits:
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 30 the learner accepts the judge's placing and thanks the people who helped, and at rung 50 takes a trainer's correction without excuses and helps newer riders.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 60 the learner schools a green horse over several months under a professional's eye, and at rung 100 keeps horses and riders improving over several seasons.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: From rung 0 the learner stays calm and quiet around horses, and at rung 40 stops a ride when the horse is tired, sore or upset, even when it means not winning.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner practises an emergency dismount at rung 25, learns what to do after a kick, fall or loose horse at rung 35, and rides a planned test or course in regional competition at rung 50.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner comes to the barn on schedule and does the agreed chores without reminders, and at rung 50 works a full season as a stable hand.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-2011.00, 39-2021.00, 27-2021.00, 27-2022.00, 29-1131.00, 45-2093.00]
 scope: >
   Horse care and stable management, ground handling, riding across
   disciplines and seats (English and Western, including dressage, hunters and

@@ -31,11 +31,13 @@ tailoring-and-sewing,Tailoring and Sewing,field,authored,Trades & making,,51-605
 leatherwork,Leatherwork,field,authored,Trades & making,,51-6041.00,48,n,merit badge: Leatherwork,,3,
 blacksmithing-and-metalsmithing,Blacksmithing and Metalsmithing,field,authored,Trades & making,,51-4022.00,48,n,merit badge: Metalwork,,3,No exact O*NET match; forging code used
 jewelry-making,Jewelry Making,field,authored,Trades & making,,51-9071.00,48,n,,,3,
+precision-instruments-and-horology,"Precision Instruments, Watches and Clocks",field,authored,Trades & making,,49-9064.00;49-9061.00,47,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 glassworking,Glassworking,field,authored,Trades & making,,51-9195.04,50;48,n,,,3,
 culinary-arts,Culinary Arts,field,authored,Food & farming,,35-1011.00;35-2014.00,12,y: Cook (Any Ind) (RAPIDS 0090),merit badge: Cooking; 4-H: Foods,,1,Deep-domain parent (smoothie-making counts toward it); strong youth on-ramp; kitchen automation pressures entry line-cook work
 baking-and-pastry,Baking and Pastry,field,authored,Food & farming,,51-3011.00,12,y: Baker (Bake Produce) (RAPIDS 0028),merit badge: Cooking; 4-H: Foods,,2,
 butchery,Butchery and Meat Cutting,field,authored,Food & farming,,51-3021.00,12,n,,,3,
 printing-and-bookbinding,Printing and Bookbinding,field,authored,Trades & making,,51-5112.00;51-5113.00,10;48,n,merit badge: Graphic Arts,,3,
+sign-making,Sign Making and Graphics Installation,field,authored,Trades & making,,,10;50,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 locksmithing,Locksmithing,field,authored,Trades & making,,49-9094.00,47,y: Locksmith (RAPIDS 0289),,,3,
 instrument-making-and-repair,Musical Instrument Making and Repair,field,authored,Trades & making,,49-9063.00,47;50,n,,,3,
 solar-installation,Solar Installation,field,authored,Trades & making,,47-2231.00,46;15,n,merit badge: Energy; merit badge: Sustainability,,3,NABCEP credentials map upper rungs
@@ -55,6 +57,7 @@ animation,Animation,field,authored,Arts,,27-1014.00,50;11,n,merit badge: Animati
 graphic-design,Graphic Design,field,authored,Arts,,27-1024.00,50,n,merit badge: Graphic Arts,,1,Strong youth on-ramp; entry production design highly AI-exposed
 industrial-design,Industrial and Product Design,field,authored,Arts,,27-1021.00,50,n,merit badge: Inventing; merit badge: Model Design and Building,,2,
 fashion-design,Fashion Design,field,authored,Arts,,27-1022.00,50;19,n,4-H: Sewing,,3,
+modeling,Modeling,skill,authored,Arts,fashion-design,,,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv); Safety Gate (agencies and minors)
 interior-design,Interior Design,field,authored,Arts,,27-1025.00,50;04,n,4-H: Family and Consumer Science,,3,
 architecture,Architecture,field,authored,Arts,,17-1011.00;17-3011.00,04,n,merit badge: Architecture,,2,
 landscape-architecture,Landscape Architecture,field,authored,Arts,,17-1012.00,04,n,merit badge: Landscape Architecture,,3,
@@ -76,6 +79,7 @@ statistics,Statistics,field,authored,Sciences & math,,15-2041.00,27,n,,,2,
 physics,Physics,field,authored,Sciences & math,,19-2012.00,40,n,merit badge: Nuclear Science; 4-H: Physical Sciences,,2,
 chemistry,Chemistry,field,authored,Sciences & math,,19-2031.00;19-4031.00,40,n,merit badge: Chemistry; 4-H: Physical Sciences,,2,
 biology,Biology,field,authored,Sciences & math,,19-1029.04;19-4021.00,26,n,merit badge: Insect Study; 4-H: Biological Sciences,,2,
+physiology-and-pharmacology,Physiology and Pharmacology,field,authored,Sciences & math,,19-1042.00;19-1029.04;25-1042.00,26,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 genetics-and-molecular-biology,Genetics and Molecular Biology,field,authored,Sciences & math,,19-1029.03;19-1029.02,26,n,,,3,
 microbiology,Microbiology,field,authored,Sciences & math,,19-1022.00,26,n,,,3,
 ecology-and-wildlife-biology,Ecology and Wildlife Biology,field,authored,Sciences & math,,19-1023.00,26;03,n,merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management,,2,
@@ -94,10 +98,12 @@ forensic-science,Forensic Science,field,authored,Sciences & math,,19-4092.00,43;
 medicine,Medicine,field,authored,Health & care,,29-1215.00;29-1216.00,51,n,merit badge: Health Care Professions,,2,Re-filed into Health & care (eleven families ruled 4 Dec 2026)
 nursing,Nursing,field,authored,Health & care,,29-1141.00;29-2061.00,51,n,merit badge: Health Care Professions,,2,Re-filed into Health & care (eleven families ruled 4 Dec 2026)
 dentistry,Dentistry,field,authored,Health & care,,29-1021.00;29-1292.00,51,n,merit badge: Dentistry,,3,
+optometry-and-vision-care,Optometry and Vision Care,field,authored,Health & care,,29-1041.00;29-2081.00;29-2057.00,51,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 pharmacy,Pharmacy,field,authored,Health & care,,29-1051.00;29-2052.00,51,n,,,3,Pharmacy technician entry work automating
 veterinary-medicine,Veterinary Medicine,field,authored,Health & care,,29-1131.00;29-2056.00,01;51,n,merit badge: Veterinary Medicine; 4-H: Biological Sciences,,2,
 nutrition,Nutrition and Dietetics,field,authored,Health & care,,29-1031.00;29-2051.00,19;51,n,4-H: Foods; merit badge: Cooking,,2,Deep-domain parent (smoothie-making counts toward it)
 physical-therapy-and-rehabilitation,Physical and Occupational Therapy,field,authored,Health & care,,29-1123.00;29-1122.00;31-2021.00,51,n,,,3,
+chiropractic-and-osteopathy,Chiropractic and Osteopathy,field,authored,Health & care,,29-1011.00,51,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv); licensed chiropractic and UK osteopathy; US osteopathic physicians stay on medicine
 public-health,Public Health,field,authored,Health & care,,21-1091.00;19-1041.00,51,n,merit badge: Public Health,,3,
 medical-laboratory-science,Medical Laboratory Science,field,authored,Health & care,,29-2011.00;29-2012.00,51,n,,,3,Lab automation high
 medical-imaging,Medical Imaging,field,authored,Health & care,,29-2034.00;29-2032.00,51,n,,,3,
@@ -177,6 +183,7 @@ real-estate,Real Estate,field,authored,Business & money,,41-9022.00;41-9021.00,5
 insurance-and-risk,Insurance and Risk,field,authored,Business & money,,13-2053.00;13-2054.00,52,n,,,3,
 actuarial-science,Actuarial Science,field,authored,Business & money,,15-2011.00,27;52,n,,,3,
 hospitality-management,Hospitality and Food Service Management,field,authored,Business & money,,11-9081.00;11-9051.00,52;12,n,,,3,
+gaming-and-recreation-operations,"Gaming, Amusement and Recreation Operations",field,authored,Business & money,,39-1014.00;39-3091.00;39-3011.00;39-3012.00;39-1013.00,31;52,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv); Safety Gate (gambling)
 event-planning,Event Planning,field,authored,Business & money,,13-1121.00,52,n,,,3,
 retail-and-customer-service,Retail and Customer Service,field,authored,Business & money,,41-2031.00;43-4051.00,52,n,,,3,A common first job; customer-service work highly AI-exposed
 office-administration,Office Administration,field,authored,Business & money,,43-6014.00;43-9061.00,52,n,,,3,Highly AI-exposed
@@ -197,6 +204,7 @@ sailing,Sailing,field,authored,Outdoors,,53-5011.00,36;49,n,merit badge: Small-B
 seamanship-and-boating,Seamanship and Boating,field,authored,Outdoors,,53-5021.00;53-5022.00,49,n,merit badge: Motorboating; merit badge: Water Sports,,3,USCG credentials anchor upper rungs
 fishing-and-angling,Fishing and Angling,field,authored,Outdoors,,45-3031.00,03;36,n,merit badge: Fishing; merit badge: Fly-Fishing; 4-H: Natural Resources,,3,
 shooting-sports,Shooting Sports and Archery,field,authored,Outdoors,,,36,n,merit badge: Archery; merit badge: Rifle Shooting; merit badge: Shotgun Shooting; 4-H: Shooting Sports,,3,Safety Gate field
+hunting-and-game-management,Hunting and Game Management,field,authored,Outdoors,,,03,n,4-H: Shooting Sports,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv); Safety Gate field
 equestrian,Horsemanship and Equestrian,field,authored,Outdoors,,39-2011.00,01;36,n,merit badge: Horsemanship; 4-H: Animals: Horse/Pony,,3,US Pony Clubs levels may map
 cycling,Cycling,field,authored,Athletics,,,31;36,n,merit badge: Cycling,,3,
 running-and-athletics,Running and Track and Field,field,authored,Athletics,,27-2021.00,31,n,merit badge: Athletics; merit badge: Multisport,,3,
@@ -582,3 +590,4 @@ slam-poetry,Spoken Word Poetry,skill,authored,Language & communication,public-sp
 bioinformatics,Bioinformatics,field,authored,Sciences & math,,19-1029.01;15-2099.01,26;11,n,,,2,Biology and computing together; ISCB curriculum competencies anchor the top
 machine-learning,Machine Learning,skill,authored,Technology,artificial-intelligence;data-science,,,n,merit badge: Artificial Intelligence,,2,Hands-on taster for the ML strand of Artificial Intelligence
 oral-health,Oral Health,skill,authored,Health & care,dentistry,,,n,merit badge: Dentistry,,2,Beginner taster for Dentistry
+tourism-recreation-and-sport-management,"Tourism, Recreation and Sport Management",field,authored,Business & money,,11-9072.00;39-9032.00;39-7011.00;39-7012.00;41-3041.00;13-1011.00,03.0207;31.0101;31.0301;31.0504;31.0508;52.0903;52.1905;52.1906,n,merit badge: Sports; DECA: Hospitality and Tourism; DECA: Sports and Entertainment Marketing,,2,Added for ops/parallel-200 wave three batch 10 (catalog/coverage/new-ladders.csv)

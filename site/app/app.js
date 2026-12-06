@@ -215,13 +215,13 @@ async function ladderView(lid, id) {
     const pend = c.requests.filter((x) => x.status === 'open' && x.request.ladder.id === id && x.request.can_do_ids.some((cid) => r.can_dos.some((cd) => cd.id === cid))).length;
     const rows = r.can_dos.map((cd) => {
       const s = p.state[cd.id] || { parent: null, mentors: [] };
-      const gated = P.isGated(L, cd.id);
+      const gated = P.isGated(L, cd.id), high = gated && P.isHighRisk(L, cd.id);
       const status = s.mentors.length ? `<span class="state mentor">${icon('mentor-check')}Mentor-checked by ${h(s.mentors.join(', '))}</span>`
         : s.parent === 'yes' ? `<span class="state parent">${icon('can-dos')}Checked by you${mine ? '' : ' (a mentor checks this rung)'}</span>`
         : s.parent === 'not-yet' ? `<span class="state notyet">${icon('not-yet')}Not yet</span>` : '';
       const actions = mine && !s.mentors.length && s.parent !== 'yes'
-        ? `<div class="acts"><button class="btn primary sm" type="button" data-act="pcheck" data-r="yes" data-cd="${h(cd.id)}"${gated ? ' data-gated="1"' : ''}>Yes, I've seen this</button><button class="btn secondary sm" type="button" data-act="pcheck" data-r="not-yet" data-cd="${h(cd.id)}">Not yet</button></div>` : '';
-      return `<li class="checkrow"><p class="cdtext"><span class="facet ${h(cd.facet)}">${icon(`facet-${cd.facet}`)}<span class="vh">${FACET[cd.facet]}: </span></span>${h(cd.text)}</p>${gated ? `<p class="gate">${icon('safety-gate')}Safety Gate: ${h(P.gateWhy(L, cd.id))}</p>` : ''}${status}${actions}</li>`;
+        ? `<div class="acts"><button class="btn primary sm" type="button" data-act="pcheck" data-r="yes" data-cd="${h(cd.id)}"${gated ? ' data-gated="1"' : ''}>${gated ? 'Yes, I saw it done safely' : 'Yes, I\'ve seen this'}</button><button class="btn secondary sm" type="button" data-act="pcheck" data-r="not-yet" data-cd="${h(cd.id)}">Not yet</button></div>` : '';
+      return `<li class="checkrow"><p class="cdtext"><span class="facet ${h(cd.facet)}">${icon(`facet-${cd.facet}`)}<span class="vh">${FACET[cd.facet]}: </span></span>${h(cd.text)}</p>${gated ? `<p class="gate">${icon('safety-gate')}<span><b>${high ? 'High-risk Safety Gate' : 'Safety Gate'}.</b> ${h(P.gateWhy(L, cd.id))}</span></p>` : P.noteOf(L, cd.id) ? `<p class="how">${icon('safety')}<span><b>Note for parents.</b> ${h(P.noteOf(L, cd.id))}</span></p>` : ''}${status}${actions}</li>`;
     }).join('');
     const reached = p.reached === r;
     return `<details class="rungbox"${r === firstOpen ? ' open' : ''}><summary><span class="rnum">${h(L.ladder.size === 'skill' ? r.order : r.rung)}</span><span class="rt"><b>${h(r.title || '')}</b><small>${mine ? 'You can check this rung' : 'A mentor checks this rung'}${reached ? ' · highest rung reached' : ''}${pend ? ` · ${pend} request open` : ''}</small></span></summary>
@@ -232,26 +232,35 @@ async function ladderView(lid, id) {
 <p class="hint">You check rungs up to 30 yourself. Above 30, an adult who has mastered ${h(L.ladder.name.toLowerCase())} checks them.</p>
 <div class="rungs" data-lid="${h(lid)}" data-ladder="${h(id)}">${rungs}</div>`);
 }
-async function parentCheck(lid, id, cdId, result, gated) {
+async function parentCheck(lid, id, cdId, result, gated, btn) {
   const c = child(lid);
   const [L, e] = await Promise.all([feedLadder(id), entryOf(id)]);
   let safety_gate;
   if (gated && result === 'yes') {
     const why = P.gateWhy(L, cdId);
-    const ok = await confirmGate(why);
-    if (!ok) return;
-    safety_gate = { affirmed: true, statement: `I meet this Safety Gate's qualified-adult condition: ${why}`.slice(0, 280) };
+    if (P.isHighRisk(L, cdId)) { if (!(await confirmGate(why))) return; }
+    else if (!(st.settings.gate_ok || []).includes(`${id}@${e.content_hash}`)) return gateAsk(btn, cdId);
+    safety_gate = { affirmed: true, statement: P.gateStatement(why) };
   }
   const pc = await P.makeParentCheck({ family: await family(), learner: c.learner, ladderEntry: e, ladder: L, results: [{ can_do_id: cdId, result, ...(safety_gate ? { safety_gate } : {}) }] });
   c.parent_checks.push(pc); await saveChildren();
   const y = window.scrollY; await render(); window.scrollTo(0, y);
 }
+// Standard gates: asked once per ladder, inline in the row, never as a pop-up.
+function gateAsk(btn, cdId) {
+  const acts = btn && btn.closest('.acts');
+  if (!acts) return;
+  acts.outerHTML = `<div class="gateask" role="group" aria-label="Safety Gate"><p>Marking this yes also confirms its Safety Gate: you meet the condition above and saw it done safely. On this ladder you are asked once; after this, one tap covers both.</p>
+<p class="acts"><button class="btn primary sm" type="button" data-act="gate-ok" data-cd="${h(cdId)}">Confirm and check</button><button class="btn secondary sm" type="button" data-act="gate-cancel">Cancel</button></p></div>`;
+  const b = document.querySelector(`.gateask [data-cd="${CSS.escape(cdId)}"]`); if (b) b.focus();
+}
+// High-risk gates (physical danger): confirmed every time.
 function confirmGate(why) {
   return new Promise((res) => {
     const d = document.getElementById('dialog');
-    d.innerHTML = `<form method="dialog"><h2>${icon('safety-gate')}Safety Gate</h2><p>${h(why)}</p><p>A qualified adult teaches this, watches it done and confirms it before the learner tries it alone.</p>
-<label class="tick"><input type="checkbox" required name="ok"> I meet this condition, and I saw it done safely.</label>
-<p class="acts"><button class="btn primary" value="yes">Confirm</button><button class="btn secondary" value="no" formnovalidate>Cancel</button></p></form>`;
+    d.innerHTML = `<form method="dialog"><h2>${icon('safety-gate')}High-risk Safety Gate</h2><p>${h(why)}</p><p>Mark this yes only if you meet this condition and saw it done safely.</p>
+<p class="acts"><button class="btn primary" value="yes">I meet it and saw it done safely</button><button class="btn secondary" value="no">Cancel</button></p></form>`;
+    d.returnValue = '';
     d.onclose = () => res(d.returnValue === 'yes');
     d.showModal();
   });
@@ -444,17 +453,17 @@ async function mentorCheck() {
   const rows = req.can_do_ids.map((cid) => {
     const rung = P.rungOf(L, cid); const cd = rung && rung.can_dos.find((x) => x.id === cid);
     if (!cd) return `<li class="checkrow"><p class="cdtext">${h(cid)}</p><p class="hint">No longer on this ladder.</p></li>`;
-    const gated = P.isGated(L, cid);
+    const gated = P.isGated(L, cid), high = gated && P.isHighRisk(L, cid);
     return `<li class="checkrow" data-cd="${h(cid)}"><p class="cdtext"><span class="facet ${h(cd.facet)}">${icon(`facet-${cd.facet}`)}<span class="vh">${FACET[cd.facet]}: </span></span>${h(cd.text)}</p>
 ${cd.mentor_check ? `<p class="how">${icon('mentor-check')}How to check: ${h(cd.mentor_check)}</p>` : ''}
-${gated ? `<p class="gate">${icon('safety-gate')}Safety Gate: ${h(P.gateWhy(L, cid))}</p><label class="tick"><input type="checkbox" name="gate-${h(cid)}"> I meet this Safety Gate's qualified-adult condition.</label>` : ''}
+${gated ? `<p class="gate">${icon('safety-gate')}<span><b>${high ? 'High-risk Safety Gate' : 'Safety Gate'}.</b> ${h(P.gateWhy(L, cid))}</span></p>${high ? `<label class="tick"><input type="checkbox" name="gate-${h(cid)}"> I meet this condition and saw it done safely.</label>` : ''}` : P.noteOf(L, cid) ? `<p class="how">${icon('safety')}<span><b>Safety note.</b> ${h(P.noteOf(L, cid))}</span></p>` : ''}
 <div class="seg" role="radiogroup" aria-label="Result"><label><input type="radio" name="r-${h(cid)}" value="yes"> Yes</label><label><input type="radio" name="r-${h(cid)}" value="not-yet"> Not yet</label><label><input type="radio" name="r-${h(cid)}" value="" checked> Did not see it</label></div>
 <details class="notebox"><summary>Add a note</summary><label class="vh" for="n-${h(cid)}">Note for the parent</label><textarea id="n-${h(cid)}" name="n-${h(cid)}" maxlength="280" rows="2"></textarea></details></li>`;
   }).join('');
   view(`<p class="eyebrow">Mentor Check</p><h1>${h(req.kid_nickname)} · ${h(L.ladder.name)}</h1>
 <p class="hint">Asked by a parent using ${h(req.issuer_app.name)} · open until ${h(fmtDate(req.expires_at))}</p>
 ${major ? '<div class="notice warn"><p>This ladder has had a major update since the request was made. Ask the parent to send a new request.</p></div>' : changed ? '<div class="notice"><p>The ladder\'s wording has been updated since this request was made. The meaning of each can-do is the same.</p></div>' : ''}
-<form data-form="mentor-check" class="form"><ul class="checklist">${rows}</ul>
+<form data-form="mentor-check" class="form">${req.can_do_ids.some((cid) => P.isGated(L, cid) && !P.isHighRisk(L, cid)) ? `<label class="tick gateall"><input type="checkbox" name="gate-all"> For each can-do I mark yes that has a standard Safety Gate, I meet its condition and saw it done safely.</label>` : ''}<ul class="checklist">${rows}</ul>
 <p class="hint">Notes go to the parent. Leave out the child's name, school and any place.</p>
 <p><button class="btn primary" type="submit">Sign and hand back</button></p></form>`);
 }
@@ -469,8 +478,9 @@ async function signRecord(form) {
     const note = (form.querySelector(`[name="n-${CSS.escape(cid)}"]`) || {}).value;
     if (note && note.trim()) r.note = note.trim().slice(0, 280);
     if (P.isGated(L, cid) && v === 'yes') {
-      if (!form.querySelector(`[name="gate-${CSS.escape(cid)}"]`).checked) return flash('Affirm the Safety Gate before marking a gated can-do yes.', 'err');
-      r.safety_gate = { affirmed: true, statement: `I meet this Safety Gate's qualified-adult condition: ${P.gateWhy(L, cid)}`.slice(0, 280) };
+      const box = P.isHighRisk(L, cid) ? form.querySelector(`[name="gate-${CSS.escape(cid)}"]`) : form.querySelector('[name="gate-all"]');
+      if (!box || !box.checked) return flash('Confirm the Safety Gate before marking a gated can-do yes.', 'err');
+      r.safety_gate = { affirmed: true, statement: P.gateStatement(P.gateWhy(L, cid)) };
     }
     results.push(r);
   }
@@ -501,7 +511,9 @@ document.addEventListener('click', async (ev) => {
   try {
     if (act === 'start') { st.settings = { sides: [t.dataset.side], side: t.dataset.side }; await saveSettings(); return go(t.dataset.side === 'mentor' ? '#/m/setup' : '#/'); }
     if (act === 'side') { st.settings.side = t.dataset.side; await saveSettings(); return go(t.dataset.side === 'mentor' ? '#/m' : '#/'); }
-    if (act === 'pcheck') return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, t.dataset.r, !!t.dataset.gated);
+    if (act === 'pcheck') return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, t.dataset.r, !!t.dataset.gated, t);
+    if (act === 'gate-ok') { const e = await entryOf(box.dataset.ladder); st.settings.gate_ok = [...new Set([...(st.settings.gate_ok || []), `${box.dataset.ladder}@${e.content_hash}`])]; await saveSettings(); return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, 'yes', true, t); }
+    if (act === 'gate-cancel') { const y = window.scrollY; await render(); return window.scrollTo(0, y); }
     if (act === 'ask') return ask(box.dataset.lid, box.dataset.ladder, t.dataset.rung);
     if (act === 'share') return share(t.dataset.text, t.dataset.url);
     if (act === 'copy') return copy(t.dataset.url);

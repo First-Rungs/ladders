@@ -16,6 +16,33 @@ why_it_matters: >
   how well they live depends on people who understand them. Training and care
   work joins science, patient hands and kindness, and it starts with a young
   person who greets a dog safely and keeps a pet's water fresh.
+who_masters:
+  summary: >
+    People who master animal training and care tend to notice what an animal
+    or its owner needs, ask for help when a case is beyond them, and keep up
+    the daily care they have promised. The work is mostly hands-on, with
+    animals and the people who live with them, and it rewards good working
+    relationships. These habits are built on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: From rung 5 the learner reads an animal's body signs for space, by rung 25 ends a training session at the first sign of stress, and at rung 60 coaches an owner until the owner can do an exercise at home.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: At rung 30 the learner says when a problem is beyond them and asks for a qualified trainer or veterinarian, and from rung 60 refers cases outside their skill and explains why.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner keeps up a pet's daily care with an adult checking at rung 15, takes full charge of it at rung 20, and works regular supervised shifts in animal care at rung 50.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 35 the learner turns down an unsure task and explains it calmly, and at rung 40 stays calm and kind with a frightened shelter animal.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner keeps a care record and acts on it, and at rung 40 checks a dog's coat, skin, ears, eyes and nails and reports what is found.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-2011.00, 39-2021.00, 29-2056.00, 31-9096.00, 33-9011.00, 19-1023.00]
 scope: >
   The care, handling, behavior and training of companion and working animals:
   dogs, cats and small pets at home; bite prevention and hygiene; reward-based

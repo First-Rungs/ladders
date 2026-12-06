@@ -1,0 +1,139 @@
+ladder,name,category,batch
+animation,Animation,Arts,arts-1
+architecture,Architecture,Arts,arts-1
+audio-production,Audio and Music Production,Arts,arts-1
+ceramics,Ceramics and Pottery,Arts,arts-1
+comics-and-cartooning,Comics and Cartooning,Arts,arts-1
+dance,Dance,Arts,arts-1
+drawing-and-painting,Drawing and Painting,Arts,arts-2
+fiber-arts,"Fiber Arts (knitting, crochet, weaving, quilting)",Arts,arts-2
+filmmaking,Filmmaking and Video,Arts,arts-2
+graphic-design,Graphic Design,Arts,arts-2
+illustration,Illustration,Arts,arts-2
+industrial-design,Industrial and Product Design,Arts,arts-2
+music-composition,Music Composition and Songwriting,Arts,arts-3
+music-performance,Music Performance,Arts,arts-3
+photography,Photography,Arts,arts-3
+technical-theater,"Technical Theater (lighting, sound, sets)",Arts,arts-3
+theater-acting,Theater and Acting,Arts,arts-3
+drums-and-percussion,Drums and Percussion,Arts,arts-3
+guitar,Guitar,Arts,arts-4
+piano,Piano,Arts,arts-4
+violin-and-strings,Violin and Strings,Arts,arts-4
+voice-singing,Voice and Singing,Arts,arts-4
+aquatics,Swimming and Aquatics,Athletics,athletics-1
+cheerleading,Cheerleading,Athletics,athletics-1
+climbing,Rock Climbing,Athletics,athletics-1
+cycling,Cycling,Athletics,athletics-1
+fitness-and-strength,Fitness and Strength Training,Athletics,athletics-1
+ice-hockey,Ice Hockey,Athletics,athletics-1
+martial-arts,Martial Arts,Athletics,athletics-1
+running-and-athletics,Running and Track and Field,Athletics,athletics-2
+skateboarding,Skateboarding and Wheel Sports,Athletics,athletics-2
+skiing-field,Alpine Skiing,Athletics,athletics-2
+snowboarding-field,Snowboarding,Athletics,athletics-2
+soccer,Soccer,Athletics,athletics-2
+figure-skating,Skating,Athletics,athletics-2
+gymnastics,Gymnastics,Athletics,athletics-2
+accounting,Accounting,Business & money,business
+economics,Economics,Business & money,business
+entrepreneurship,Entrepreneurship,Business & money,business
+finance-and-investing,Finance and Investing,Business & money,business
+personal-finance,Personal Finance,Business & money,business
+project-management,Project Management,Business & money,business
+sales,Sales,Business & money,business
+animal-science,Animal Science,Food & farming,food
+baking-and-pastry,Baking and Pastry,Food & farming,food
+crop-farming,Crop Farming,Food & farming,food
+culinary-arts,Culinary Arts,Food & farming,food
+food-science,Food Science,Food & farming,food
+horticulture-and-gardening,Horticulture and Gardening,Food & farming,food
+livestock-and-ranching,Livestock and Ranching,Food & farming,food
+dentistry,Dentistry,Health & care,health
+early-childhood-and-childcare,Early Childhood and Childcare,Health & care,health
+emergency-medical-services,Emergency Medical Services,Health & care,health
+medicine,Medicine,Health & care,health
+nursing,Nursing,Health & care,health
+nutrition,Nutrition and Dietetics,Health & care,health
+veterinary-medicine,Veterinary Medicine,Health & care,health
+archaeology,Archaeology,Heritage & history,heritage
+archives-and-records,Archives and Records,Heritage & history,heritage
+family-history,Family History,Heritage & history,heritage
+heritage-crafts,Heritage Crafts,Heritage & history,heritage
+history,History,Heritage & history,heritage
+museum-curation,Museum Curation and Conservation,Heritage & history,heritage
+broadcasting-and-podcasting,Broadcasting and Podcasting,Language & communication,language-1
+creative-writing,Creative Writing,Language & communication,language-1
+debate-and-rhetoric,Debate and Rhetoric,Language & communication,language-1
+digital-content-creation,Digital Content Creation,Language & communication,language-1
+journalism,Journalism,Language & communication,language-1
+latin-and-classical-greek,Latin and Classical Greek,Language & communication,language-1
+literature,Literature,Language & communication,language-2
+public-speaking,Public Speaking,Language & communication,language-2
+writing,Writing,Language & communication,language-2
+american-sign-language,American Sign Language,Language & communication,language-2
+english-as-an-additional-language,English as an Additional Language,Language & communication,language-2
+french,French,Language & communication,language-2
+japanese,Japanese,Language & communication,language-3
+korean,Korean,Language & communication,language-3
+mandarin-chinese,Mandarin Chinese,Language & communication,language-3
+spanish,Spanish,Language & communication,language-3
+civics-and-government,Civics and Government,Leadership & service,service
+emergency-management,Emergency Management,Leadership & service,service
+family-life,Family Life and Home Management,Leadership & service,service
+firefighting,Firefighting,Leadership & service,service
+occupational-safety,Occupational Safety,Leadership & service,service
+teaching,Teaching and Tutoring,Leadership & service,service
+animal-training-and-care,Animal Training and Care,Outdoors,outdoors-1
+conservation-and-natural-resources,Conservation and Natural Resources,Outdoors,outdoors-1
+equestrian,Horsemanship and Equestrian,Outdoors,outdoors-1
+fishing-and-angling,Fishing and Angling,Outdoors,outdoors-1
+forestry,Forestry,Outdoors,outdoors-1
+landscaping,Landscaping and Grounds,Outdoors,outdoors-1
+outdoor-leadership-and-guiding,Outdoor Leadership and Guiding,Outdoors,outdoors-2
+paddlesports,"Paddlesports (canoe, kayak, whitewater)",Outdoors,outdoors-2
+sailing,Sailing,Outdoors,outdoors-2
+seamanship-and-boating,Seamanship and Boating,Outdoors,outdoors-2
+wilderness-skills,"Wilderness Skills (camping, backpacking, navigation)",Outdoors,outdoors-2
+astronomy,Astronomy,Sciences & math,sciences-1
+bioinformatics,Bioinformatics,Sciences & math,sciences-1
+biology,Biology,Sciences & math,sciences-1
+botany-and-plant-science,Botany and Plant Science,Sciences & math,sciences-1
+chemistry,Chemistry,Sciences & math,sciences-1
+earth-science-and-geology,Earth Science and Geology,Sciences & math,sciences-1
+ecology-and-wildlife-biology,Ecology and Wildlife Biology,Sciences & math,sciences-1
+environmental-science,Environmental Science,Sciences & math,sciences-2
+marine-biology,Marine Biology,Sciences & math,sciences-2
+mathematics,Mathematics,Sciences & math,sciences-2
+meteorology,Meteorology,Sciences & math,sciences-2
+physics,Physics,Sciences & math,sciences-2
+psychology,Psychology,Sciences & math,sciences-2
+chess,Chess,Sciences & math,sciences-2
+aerospace-engineering,Aerospace Engineering,Technology,technology-1
+artificial-intelligence,Artificial Intelligence,Technology,technology-1
+cad-and-drafting,CAD and Drafting,Technology,technology-1
+civil-engineering,Civil Engineering,Technology,technology-1
+computer-science,Computer Science,Technology,technology-1
+cybersecurity,Cybersecurity,Technology,technology-1
+data-science,Data Science and Analytics,Technology,technology-1
+drone-operations,Drone Operations,Technology,technology-2
+electrical-engineering,Electrical Engineering,Technology,technology-2
+electronics,Electronics,Technology,technology-2
+game-development,Game Development,Technology,technology-2
+it-and-networking,IT Support and Networking,Technology,technology-2
+mechanical-engineering,Mechanical Engineering,Technology,technology-2
+rc-aviation,RC Aviation,Technology,technology-2
+robotics,Robotics,Technology,technology-3
+software-development,Software Development,Technology,technology-3
+ux-design,User Experience Design,Technology,technology-3
+web-development,Web Development,Technology,technology-3
+aviation-piloting,Aviation (Piloting),Technology,technology-3
+3d-fabrication,"Digital Fabrication (3D printing, laser, CNC router)",Trades & making,trades-1
+automotive-technology,Automotive Technology,Trades & making,trades-1
+bicycle-mechanics,Bicycle Mechanics,Trades & making,trades-1
+cabinetmaking-and-furniture,Cabinetmaking and Furniture,Trades & making,trades-1
+carpentry,Carpentry,Trades & making,trades-1
+electrical-trade,Electrical Trade,Trades & making,trades-2
+plumbing,Plumbing and Pipefitting,Trades & making,trades-2
+tailoring-and-sewing,Tailoring and Sewing,Trades & making,trades-2
+welding,Welding,Trades & making,trades-2
