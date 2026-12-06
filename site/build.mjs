@@ -737,13 +737,25 @@ const REVIEW_JS = `
   function save(){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='website')o[k]=v});o.credit=f.elements.credit.checked?'1':'';localStorage.setItem(key,JSON.stringify(o))}catch(e){}}
   try{var saved=JSON.parse(localStorage.getItem(key)||'null');if(saved){Object.keys(saved).forEach(function(k){var els=f.querySelectorAll('[name="'+k+'"]');els.forEach(function(el){if(el.type==='radio'){el.checked=(el.value===saved[k])}else if(el.type==='checkbox'){el.checked=!!saved[k]}else{el.value=saved[k]}})})}}catch(e){}
   f.addEventListener('input',save);f.addEventListener('change',save);
+  var warned='';
   f.addEventListener('submit',function(ev){
     ev.preventDefault();
     var fd=new FormData(f), msg=document.getElementById('rv-msg'), btn=f.querySelector('button.send');
+    var open=[].filter.call(f.querySelectorAll('.rv-cd'),function(c){return !fd.get('v-'+c.dataset.id)});
+    var noEmail=!String(fd.get('email')||'').trim();
+    var sig=open.length+'|'+noEmail;
+    if((open.length||noEmail)&&warned!==sig){
+      warned=sig;var parts=[];
+      if(open.length)parts.push(open.length+(open.length===1?' can-do has':' can-dos have')+' no answer. Choose Keep, Change or Remove for each one you have looked at; any left blank are sent as not reviewed.');
+      if(noEmail)parts.push('Without an email we cannot thank you or ask a follow-up question. It is never published.');
+      msg.className='notice';msg.textContent=parts.join(' ')+' Press Send my review again to send as it is.';
+      if(open.length){open[0].scrollIntoView({block:'center'});}else{f.elements.email.focus();}
+      return;
+    }
     var rungs=[].map.call(f.querySelectorAll('.rv-rung'),function(r){
       var k=r.dataset.key;
       return {label:r.dataset.label,title:r.dataset.title,pitch:fd.get('pitch-'+k)||'',missing:fd.get('missing-'+k)||'',
-        canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'keep',note:fd.get('n-'+id)||''}})};
+        canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'',note:fd.get('n-'+id)||''}})};
     });
     var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',
       credit:!!fd.get('credit'),overall:fd.get('overall')||'',website:fd.get('website')||'',elapsedSeconds:Math.round((Date.now()-t0)/1000),rungs:rungs};
@@ -763,7 +775,7 @@ for (const l of ladders) {
     return `<fieldset class="rv-rung" data-key="${esc(r.key)}" data-label="${esc(label)}" data-title="${esc(r.title)}">
 <legend class="tag">${esc(label)}</legend><h3 class="mt-0">${esc(r.title)}</h3><p class="hint">${esc(summaryOf(r))} <a href="/ladders/${l.id}/${r.key}/" target="_blank" rel="noopener">See the full rung</a></p>
 ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-text="${esc(c.text)}"><span class="facet ${c.facet}">${ui(`facet-${c.facet}`, 20)}${FACET[c.facet]}</span><p>${inline(c.text)}</p>
-<div class="rv-opts">${['keep', 'change', 'remove'].map((v) => `<label><input type="radio" name="v-${esc(c.id)}" value="${v}"${v === 'keep' ? ' checked' : ''}>${v[0].toUpperCase() + v.slice(1)}</label>`).join('')}</div>
+<div class="rv-opts">${['keep', 'change', 'remove'].map((v) => `<label><input type="radio" name="v-${esc(c.id)}" value="${v}">${v[0].toUpperCase() + v.slice(1)}</label>`).join('')}</div>
 <textarea name="n-${esc(c.id)}" placeholder="Suggested wording, or why (optional)" rows="2"></textarea></div>`).join('')}
 <p class="hint mt-s"><strong>Is this rung pitched right?</strong></p>
 <div class="rv-opts">${[['easy', 'Too easy for its place'], ['right', 'About right'], ['hard', 'Too hard for its place']].map(([v, t]) => `<label><input type="radio" name="pitch-${esc(r.key)}" value="${v}">${t}</label>`).join('')}</div>
@@ -771,11 +783,11 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
   }).join('');
   write(`ladders/${l.id}/review`, page({ title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 <h1>Review ${esc(l.name)}</h1>
-<p class="lede">Know ${esc(l.name.toLowerCase())} well? Go through the ladder rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, keep it, change it or remove it, and tell us what\'s missing.'} It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
+<p class="lede">Know ${esc(l.name.toLowerCase())} well? Go through the ladder rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
 <form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
 <label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
-<label class="f" for="rv-email">Email (optional, never published)</label><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
+<label class="f" for="rv-email">Your email <span class="hint opt">(recommended)</span></label><p class="hint">Never published. Only so we can thank you and ask a follow-up question.</p><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
 <label class="check"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <h2>The rungs</h2>${rungHtml}
@@ -1175,6 +1187,7 @@ const GLOSSARY = [
   ['evidence', 'Evidence levels', 'How a rung was confirmed: <strong>parent-attested</strong> (a parent saw it), <strong>mentor-attested</strong> (a mentor confirmed it in a <a href="#mentor-check">Mentor Check</a>) or <strong>credentialed</strong> (an issuing institution certified it). Adopters show which applies.'],
   ['mentor-check', 'Mentor Check', 'A check in which a trusted adult, chosen by a parent, watches or asks and then records <strong>yes</strong> or <strong>not yet</strong> for specific can-dos. The result is a signed record that belongs to the family. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.'],
   ['safety-gate', 'Safety Gate', 'A mark on a can-do that carries real risk. A parent, certified instructor or other qualified adult teaches the skill, watches it done and confirms it before the learner does it alone. Each gate states why it is there. A Safety Gate is a reminder, not a safety plan. <a href="/safety/">About Safety Gates</a>.'],
+  ['rungs-not-ages', 'Rungs, not ages', 'First Rungs places each can-do by what the learner can do, never by age, and the standard asks no one\'s age. Young people reach the same rung at very different ages, and an age line would hold some back and push others on too early. Readiness is judged by the adults around the learner: a parent or caregiver decides what a child is ready for and who mentors them, a <a href="#safety-gate">Safety Gate</a> has a qualified adult teach and watch a risky skill before the learner does it alone, and where a course, program, employer or law sets a minimum age, that rule always applies. <a href="/safety/#rungs-not-ages">Safety and age rules</a>.'],
   ['climb-card', 'Climb Card', 'A portable display, made by a parent, of the mentor-checked rungs a child has reached, verified in the browser of whoever opens it. It is off until the parent makes one; the parent chooses what goes on it and who receives the link, and it expires. <a href="/card/demo/">See a demo</a>.'],
   ['status', 'Draft, Under review, Expert reviewed', 'The status of a ladder. <strong>Draft</strong>: written and checked by a separate reviewer, but not yet reviewed by named experts in the field; everything written with AI begins as a Draft. <strong>Under review</strong>: named experts in the field are reviewing it. <strong>Expert reviewed</strong>: named experts have reviewed it rung by rung, and the Draft label is removed.'],
   ['version', 'Version', 'Every ladder has a semantic version (for example 1.0.1). A <strong>patch</strong> changes wording without changing meaning; a <strong>minor</strong> version adds can-dos or rungs; a <strong>major</strong> version re-scales the ladder and publishes a map from old can-do IDs to new ones. Can-do IDs do not change within a major version.'],
@@ -1197,6 +1210,7 @@ write('safety', page({ title: 'Safety', desc: 'What Safety Gates are, and who is
 <li><strong>Qualified instructors teach risky skills.</strong> Where a field has certified instructors, lifeguards, guides, coaches or licensed trades people, learn from them and follow their direction.</li>
 <li><strong>Local rules come first.</strong> Follow the rules of the place you are in: the resort, the pool, the gym, the shop, the park, and the law.</li>
 <li><strong>Programs that adopt a ladder</strong> run their own activities and are responsible for their own safety rules, staff and insurance.</li></ul>
+<h2 id="rungs-not-ages">Rungs, not ages</h2><p>Ladders set no ages. A rung describes what the learner can do, and young people reach it at very different ages. Readiness is for the adults around the learner to judge: parents and caregivers decide what a child is ready for, Safety Gates bring in a qualified adult for risky skills, and any minimum age set by a course, program, employer, venue or law always applies, whatever rung the learner has reached.</p>
 <h2>Ladders with Safety Gates</h2>
 ${gated.length ? `<p>${gated.length} ladders have at least one gate. Each gate is shown on the can-do it governs.</p><div class="gatelist">${gated.map(({ l, rungs }) => `<details class="about"><summary>${ui('safety-gate', 20)}<span>${esc(l.name)} <span class="count">${l.size === 'skill' ? 'skill' : 'field'} · ${plural(rungs.reduce((m, r) => m + r.safety.length, 0), 'gate', 'gates')} on ${plural(rungs.length, 'rung', 'rungs')}</span></span></summary><ul>${rungs.map((r) => `<li><a href="/ladders/${l.id}/${r.key}/#${esc(r.safety[0].can_do)}">${esc(rungPos(l, r))}: ${esc(r.title)}</a></li>`).join('')}</ul><p class="hint"><a href="/ladders/${l.id}/">The ${esc(l.name)} ladder</a></p></details>`).join('')}</div>` : '<p>No ladder has a Safety Gate yet.</p>'}
 <h2>Something unsafe on a rung?</h2><p>Tell us right away: <a href="/contribute/suggest/">suggest a change</a> and say it is about safety. Safety fixes go first. Read the <a href="/terms/">terms of use</a> too.</p>` }));
