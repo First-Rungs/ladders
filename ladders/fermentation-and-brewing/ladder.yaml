@@ -1,0 +1,315 @@
+id: fermentation-and-brewing
+name: Fermentation and Brewing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: fermentation-and-brewing
+summary: >
+  The science and craft of fermentation: the yeasts and bacteria that make
+  bread, yogurt, pickles, kombucha, beer, wine and cider, and the
+  sanitation, process control, sensory evaluation, food safety and growing
+  of grapes, apples and hops behind them, from a first jar of sauerkraut to
+  the master level of a highly capable young brewer, winemaker or
+  fermentation scientist with the depth of a master's degree in
+  viticulture and enology or fermentation science.
+why_it_matters: >
+  Fermented foods and drinks are some of the oldest and most widely made
+  foods in the world, and fermentation now also makes medicines, enzymes
+  and new proteins. Sensors, software and AI now predict fermentations and
+  flag faults, so the people who climb are the ones who understand the
+  living process, judge what the instruments and models say, and keep the
+  product safe for the people who eat and drink it.
+who_masters:
+  summary: >
+    People who master fermentation and brewing tend to ask why a
+    fermentation behaved as it did, measure and record with care, think
+    about microbes, pressure, gas and chemicals before they act, and keep
+    trying small changes to make a product better. The work mixes hands-on
+    production with laboratory science and rewards patience across long
+    processes. These habits are built on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks why the yeast balloon grew at rung 5, names the microbes behind each ferment at rung 25 and completes original fermentation research at rung 100.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner weighs salt for a tested recipe at rung 10, repeats sugar, pH and acid readings at rung 40 and runs routine quality checks at rung 70.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner throws out a batch that might be unsafe at rung 20, refrigerates pressurised bottles at rung 30 and follows carbon dioxide and confined-space rules at rungs 45 and 70.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: The learner changes one thing after tasters' feedback at rung 50, designs and scales a recipe at rung 80 and develops a new product at rung 100.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner keeps a ferment log every day at rung 10, keeps batch records for a market production at rung 50 and runs a season's production and quality program at rung 90.
+  basis:
+    method: authored
+scope: >
+  Fermentation science and craft: yeasts, lactic and acetic acid bacteria
+  and other fermentation microbes; sanitation; process control and
+  measurement; sensory evaluation; quality and food safety; non-alcoholic
+  ferments (bread and sourdough, yogurt and cultured dairy, sauerkraut,
+  kimchi and pickles, kombucha, ginger and root beer sodas, vinegar);
+  growing grapes, cider apples and hops (viticulture and its neighbours);
+  and, at adult rungs only, brewing, winemaking and cider making (enology
+  and brewing science). Neighbouring ladders: Food Science (general food
+  chemistry, processing and product development), Food Preservation
+  (canning and drying, with its own canner gates), Culinary Arts and Baking
+  and Pastry (cooking and baking craft), Microbiology, Chemistry and
+  Biology (general science with their own lab gates), Horticulture and
+  Gardening and Crop Farming (growing in general), and Hospitality
+  Management (service). Distilling spirits is restricted by federal and state
+  law and is outside this ladder except as an adult industry topic; serving alcohol is
+  left to hospitality.
+  Safety: rungs 0 to 50 involve no alcoholic drink of any kind. They use
+  tested non-alcoholic ferments, grape, apple and hop growing, laboratory
+  microbiology at biosafety level 1, sensory work with juices, teas, soft
+  drinks and aroma standards in water, and process science. Rung 15 reuses
+  the Culinary Arts and Baking and Pastry rung 15 gates (stove, oven,
+  knives); rung 20 sets the home ferment food-safety rules (tested recipes,
+  botulism risks from low-acid foods sealed away from air and from garlic
+  or herbs in oil, when in doubt throw it out, never taste to test, canning
+  only under the Food Preservation gates); rung 30 sets the household rule
+  for kombucha and fermented sodas (pressure in sealed bottles, alcohol
+  that can pass the federal alcohol line in the bottle); rung 35 reuses the
+  Chemistry rung 25 and Biology rung 35 lab gates; rung 45 is a Safety Gate
+  for non-alcoholic production floors and vineyards (carbon dioxide, hot
+  liquids, cleaning chemicals, pressure, youth-labor rules, stop-work).
+  Rung 60 is an adult Safety Gate: making, tasting or handling alcoholic
+  drinks starts there and only once the learner may legally drink alcohol
+  where they live, and only where local law allows the work. Every alcohol
+  can-do on rungs 60 to 100 carries that rule. No ages are stated; the
+  stricter rule applies. A learner who is not yet allowed to drink keeps
+  climbing the non-alcoholic strands and waits at rung 50 for the adult
+  rungs.
+  Placement: 0 to 50 explores (home ferments, 4-H and FFA projects, school
+  labs, grower work, non-alcoholic production); 50 to 80 commits (adult
+  home brewing and winemaking, technician work, a bachelor's degree in
+  fermentation science or viticulture and enology at 70, brewer or
+  assistant winemaker at 80); 90 to 100 is master level (head brewer,
+  winemaker or production lead, then the depth of a thesis master's).
+  Beyond 100 (a note, not a rung): the Master Cicerone and Master
+  Sommelier titles, doctoral research and running a winery, brewery or
+  research program.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [food-science, food-preservation, biology, chemistry, horticulture-and-gardening]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Food and Nutrition or food preservation project with a ferment
+    issuer: State 4-H programs through land-grant university Extension (example, Wisconsin 4-H)
+    rung: 20
+    url: https://4h.extension.wisc.edu/projects/family-home-health/food-and-nutrition-project/
+    note: About rungs 10 to 30, depending on the project. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ServSafe Food Handler
+    issuer: National Restaurant Association
+    rung: 40
+    url: https://www.servsafe.com/ServSafe-Food-Handler
+    note: Food-safety knowledge only, matching the Food Science placement. Proposal until a maintainer confirms.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 45
+    url: https://www.osha.gov/training/outreach
+    note: Supporting evidence for the rung 45 gate; the card alone does not open it. Proposal until a maintainer confirms.
+  - credential: FFA Food Science and Technology Career Development Event (state level)
+    issuer: National FFA Organization and state FFA associations
+    rung: 50
+    url: https://www.ffa.org/?p=172643
+    note: Same placement as Food Science (objective test, food safety, sensory triangle tests and aroma identification, team product development). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Beer Server (Level 1)
+    issuer: Cicerone Certification Program
+    rung: 60
+    url: https://www.cicerone.org/us-en/certifications
+    note: Tasting and service credential; on this ladder it sits at the adult rungs. Proposal until the issuer or a maintainer confirms.
+  - credential: WSET Level 1 or Level 2 Award in Wines, Beer or Spirits
+    issuer: Wine & Spirit Education Trust
+    rung: 60
+    url: https://wsetglobal.com/qualifications
+    note: Tasting credential; Level 2 reaches toward rung 70. Adult rungs only on this ladder. Proposal until the issuer or a maintainer confirms.
+  - credential: Introductory Sommelier Course and Examination
+    issuer: Court of Master Sommeliers, Americas
+    rung: 60
+    url: https://www.mastersommeliers.org/certification/exams/exam-faqs/
+    note: Tasting and service credential, listed as a tasting credential only; the Court sets its own minimum for candidates. Proposal until the issuer or a maintainer confirms.
+  - credential: Foundation in Brewing
+    issuer: Chartered Institute of Brewers and Distillers
+    rung: 60
+    url: https://www.cibd.org.uk/learning-qualifications/brewing-qualifications/
+    note: Entry brewing knowledge for new brewers and non-technical staff. Proposal until the issuer or a maintainer confirms.
+  - credential: Accredited basic HACCP course certificate
+    issuer: Course providers accredited by the International HACCP Alliance
+    rung: 60
+    url: https://haccpalliance.org/faq/
+    note: Course completion, not competence; about rungs 50 to 60, as on Food Science. Proposal until a maintainer confirms.
+  - credential: Certified Cicerone (Level 2)
+    issuer: Cicerone Certification Program
+    rung: 70
+    url: https://www.cicerone.org/us-en/certifications
+    note: Tasting credential for people whose work centres on beer. Proposal until the issuer or a maintainer confirms.
+  - credential: BJCP Recognized or Certified beer judge rank
+    issuer: Beer Judge Certification Program
+    rung: 70
+    url: https://www.bjcp.org/exam-certification/exam-program-overview/
+    note: Online entrance exam, then a tasting exam of six beers; Certified also needs judging experience. Proposal until the issuer or a maintainer confirms.
+  - credential: WSET Level 3 Award in Wines
+    issuer: Wine & Spirit Education Trust
+    rung: 70
+    url: https://wsetglobal.com/qualifications
+    note: Tasting credential. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Sommelier Examination
+    issuer: Court of Master Sommeliers, Americas
+    rung: 70
+    url: https://www.mastersommeliers.org/certification/exams/exam-faqs/
+    note: Tasting and service credential, listed as a tasting credential only. Proposal until the issuer or a maintainer confirms.
+  - credential: General Certificate in Brewing
+    issuer: Chartered Institute of Brewers and Distillers
+    rung: 70
+    url: https://www.cibd.org.uk/learning-qualifications/brewing-qualifications/
+    note: For brewers without formal brewing science study. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in fermentation science or viticulture and enology (examples, Oregon State University's Fermentation Science or Enology and Viticulture options; Cornell University's Viticulture and Enology major)
+    issuer: Accredited universities
+    rung: 70
+    url: https://catalog.oregonstate.edu/college-departments/agricultural-sciences/food-science-technology/food-science-sustainable-technologies-bs-hbs/fermentation-science-option/
+    note: About this rung on graduation for a strong student with internships, matching the Food Science placement of a bachelor's at 70. Proposal until a maintainer confirms.
+  - credential: Preventive Controls for Human Food training (PCQI)
+    issuer: Food Safety Preventive Controls Alliance
+    rung: 70
+    url: https://www.fspca.net/pc-human-food-preventive-controls-qualified-individual
+    note: About rungs 60 to 70, the same placement as Food Science; course completion, not competence. Proposal until a maintainer confirms.
+  - credential: Diploma in Brewing
+    issuer: Chartered Institute of Brewers and Distillers
+    rung: 80
+    url: https://www.cibd.org.uk/learning-qualifications/brewing-qualifications/
+    note: Deeper brewing science for working brewers. Proposal until the issuer or a maintainer confirms.
+  - credential: BJCP National beer judge rank
+    issuer: Beer Judge Certification Program
+    rung: 80
+    url: https://www.bjcp.org/exam-certification/exam-program-overview/
+    note: Adds the written proficiency exam and more judging experience. Proposal until the issuer or a maintainer confirms.
+  - credential: WBA Master Brewer Program
+    issuer: Siebel Institute of Technology and Doemens Academy (World Brewing Academy)
+    rung: 90
+    url: https://siebelinstitute.com/courses/advanced-level/wba-master-brewer-program
+    note: A full-time twenty-week program in Chicago and Munich for brewers moving into head brewer and manager roles. Proposal until the issuer or a maintainer confirms.
+  - credential: WSET Level 4 Diploma in Wines
+    issuer: Wine & Spirit Education Trust
+    rung: 90
+    url: https://wsetglobal.com/qualifications
+    note: Tasting credential at expert level. Proposal until the issuer or a maintainer confirms.
+  - credential: Advanced Cicerone (Level 3)
+    issuer: Cicerone Certification Program
+    rung: 90
+    url: https://www.cicerone.org/us-en/certifications
+    note: Tasting credential. Proposal until the issuer or a maintainer confirms.
+  - credential: Advanced Sommelier Course and Examination
+    issuer: Court of Master Sommeliers, Americas
+    rung: 90
+    url: https://www.mastersommeliers.org/certification/exams/exam-faqs/
+    note: Tasting and service credential, listed as a tasting credential only. Proposal until the issuer or a maintainer confirms.
+  - credential: M.S. in Viticulture and Enology
+    issuer: University of California, Davis (one example)
+    rung: 100
+    url: https://catalog.ucdavis.edu/departments-programs-degrees/viticulture-enology-graduate-group/viticulture-enology-ms/
+    note: Advanced study of grapevine genetics and physiology, wine chemistry, microbiology and sensory science, and winemaking engineering. About this rung with the practice on the rung page. Proposal until a maintainer confirms.
+  - credential: Thesis M.S. in food science with fermentation research
+    issuer: Oregon State University (one example)
+    rung: 100
+    url: https://foodsci.oregonstate.edu/foodsci/graduate-program-learning-outcomes-ms
+    note: Same reference degree as Food Science rung 100, with a fermentation thesis. Proposal until a maintainer confirms.
+  - credential: Master Brewer
+    issuer: Chartered Institute of Brewers and Distillers
+    rung: 100
+    url: https://www.cibd.org.uk/learning-qualifications/brewing-qualifications/
+    note: The Institute's top brewing qualification; often earned after the top of this scale. Proposal until the issuer or a maintainer confirms.
+  - credential: BJCP Master beer judge rank
+    issuer: Beer Judge Certification Program
+    rung: 100
+    url: https://www.bjcp.org/exam-certification/exam-program-overview/
+    note: Tasting credential. Grand Master, Master Cicerone and Master Sommelier sit beyond 100. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Viticulture and Enology, Master of Science
+    publisher: University of California, Davis
+    url: https://catalog.ucdavis.edu/departments-programs-degrees/viticulture-enology-graduate-group/viticulture-enology-ms/
+    used_for: defining rung 100 (grapevine science, wine chemistry, microbiology and sensory science, winemaking engineering)
+  - title: Graduate program learning outcomes, M.S. in Food Science and Technology
+    publisher: Oregon State University
+    url: https://foodsci.oregonstate.edu/foodsci/graduate-program-learning-outcomes-ms
+    used_for: defining rung 100 (original research defended in a thesis), as on Food Science
+  - title: Fermentation Science option, B.S. in Food Science and Sustainable Technologies
+    publisher: Oregon State University
+    url: https://catalog.oregonstate.edu/college-departments/agricultural-sciences/food-science-technology/food-science-sustainable-technologies-bs-hbs/fermentation-science-option/
+    used_for: rung 70 (fermentation microbiology, sensory evaluation, beer, wine and spirits chemistry and production, packaging) and the field's scope across bread, dairy, vegetables and beverages
+  - title: Viticulture and Enology undergraduate major
+    publisher: Cornell University, College of Agriculture and Life Sciences
+    url: https://cals.cornell.edu/viticulture-enology/undergraduate-major
+    used_for: rung 70 (grape growing and winemaking with internships)
+  - title: Brewing qualifications
+    publisher: Chartered Institute of Brewers and Distillers
+    url: https://www.cibd.org.uk/learning-qualifications/brewing-qualifications/
+    used_for: brewing credential placements at rungs 60 to 100; cited, not copied
+  - title: WBA Master Brewer Program
+    publisher: Siebel Institute of Technology
+    url: https://siebelinstitute.com/courses/advanced-level/wba-master-brewer-program
+    used_for: rung 90 (head brewer and manager preparation)
+  - title: Cicerone certifications
+    publisher: Cicerone Certification Program
+    url: https://www.cicerone.org/us-en/certifications
+    used_for: beer tasting credential placements at rungs 60 to 100
+  - title: BJCP exam program overview
+    publisher: Beer Judge Certification Program
+    url: https://www.bjcp.org/exam-certification/exam-program-overview/
+    used_for: judge ranks and the tasting exam at rungs 70 to 100
+  - title: WSET qualifications
+    publisher: Wine & Spirit Education Trust
+    url: https://wsetglobal.com/qualifications
+    used_for: wine, beer and spirits tasting credentials at rungs 60 to 90
+  - title: Exam frequently asked questions
+    publisher: Court of Master Sommeliers, Americas
+    url: https://www.mastersommeliers.org/certification/exams/exam-faqs/
+    used_for: the four sommelier levels, listed as tasting credentials at rungs 60 to 90 and beyond 100
+  - title: General kombucha information
+    publisher: Alcohol and Tobacco Tax and Trade Bureau
+    url: https://www.ttb.gov/regulated-commodities/beverage-alcohol/kombucha/kombucha-general
+    used_for: kombucha above the federal alcohol line is an alcohol beverage, and alcohol can keep rising in the bottle (rungs 30, 45 and 50; no figures quoted in rung text)
+  - title: Home-canned foods and botulism
+    publisher: Centers for Disease Control and Prevention
+    url: https://cdc.gov/botulism/prevention/home-canned-foods.html
+    used_for: low-acid foods, pressure canning, garlic and herbs in oil, discarding bulging or leaking containers and never tasting to test (rung 20)
+  - title: Fermenting
+    publisher: National Center for Home Food Preservation, University of Georgia (USDA-funded)
+    url: https://nchfp.uga.edu/how/ferment
+    used_for: tested fermentation recipes and signs of spoilage (rungs 10 to 30)
+  - title: FDA Food Code
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/retail-food-protection/fda-food-code
+    used_for: time and temperature control foods, including garlic-in-oil mixtures, and food safety at events and production (rungs 20 and 50)
+  - title: Carbon dioxide, NIOSH Pocket Guide to Chemical Hazards
+    publisher: Centers for Disease Control and Prevention, NIOSH
+    url: https://www.cdc.gov/niosh/npg/npgd0103.html
+    used_for: carbon dioxide hazards in fermentation rooms, tanks and cellars (rungs 45 to 90)
+  - title: 27 CFR 25.205, production of beer for personal or family use
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/27/25/205
+    used_for: federal home brewing limits for adults (rung 60; no ages stated in rung text)
+  - title: 27 CFR 24.75, wine for personal or family use
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/27/24.75
+    used_for: federal home winemaking limits for adults (rung 60)
+  - title: Food Science and Technology Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/?p=172643
+    used_for: sensory and food safety skills at rungs 40 and 50
+  - title: Fact Sheet 58, youth-labor rules for cooking and baking
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
+    used_for: youth-labor limits on production floors at rung 45
+license: CC-BY-4.0

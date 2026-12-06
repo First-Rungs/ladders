@@ -46,6 +46,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-1011.00, 29-1131.00, 29-2056.00, 11-9013.00, 19-4012.00, 25-1041.00]
+workforce_entry:
+  rung: 50
+  roles: ["research farm assistant", "livestock research assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner works a season as an assistant on a research team at a university farm or research station, collecting data to a written protocol, the work of a typical first hire in animal science. Applying ration formulation, quantitative genetics and statistics is rung 60."
 scope: >
   The science behind kept animals (farm animals first, with companion,
   laboratory and working animals where the science is shared): anatomy and

@@ -48,6 +48,19 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-2041.00, 19-4042.00, 17-2081.00, 19-2043.00, 19-1031.00]
+workforce_entry:
+  rung: 70
+  roles: ["environmental science technician", "environmental field technician"]
+  basis:
+    method: job-data
+    note: "Environmental science technicians, who sample and test air, water and soil under a scientist's direction, usually hold at least a two-year degree in an environmental or public health subject, so a first job in the field starts at rung 70, the upper years of the degree with supervised internship work. The role of environmental scientist asks for the full bachelor's degree at rung 80."
+    sources:
+      - title: "Environmental Science and Protection Technicians: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/environmental-science-and-protection-technicians.htm#tab-4
+      - title: "Environmental Scientists and Specialists: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm#tab-4
 scope: >
   Environmental systems science. Five strands run through every rung:
   measuring the environment (air, water and soil quality, community science

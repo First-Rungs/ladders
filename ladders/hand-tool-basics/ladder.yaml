@@ -1,0 +1,79 @@
+id: hand-tool-basics
+name: Hand Tool Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: carpentry
+summary: >
+  Using the common hand tools safely and well: from naming them and helping
+  beside an adult, to measuring, marking and checking work with a tape, a
+  square and a level, to sawing, hammering, driving screws, cutting with a
+  utility knife and filing, to building a simple box or shelf from a drawing
+  and making small fixes at home.
+why_it_matters: >
+  Hammers, screwdrivers, saws and tapes are the first tools of every building
+  trade. A young person who uses them safely, checks their own work and keeps
+  a toolbox in order has taken the first steps of Carpentry and Construction
+  Management, and can judge whether a how-to video or an AI assistant's steps
+  are safe and right for the job.
+scope: >
+  Hand tools only: hammer and claw, flat and cross-head screwdrivers, awl and
+  hand-cranked drill for pilot holes, tape measure, combination or speed square,
+  spirit level, handsaw, clamps, utility knife, file,
+  pliers; eye protection, gloves and closed shoes; sharp-tool handling
+  (cutting away from the body, sharp edges kept sharp, blades covered or
+  retracted, tools carried points down and handed over handle first,
+  storage, clamping the work); reading a simple drawing, a first box or shelf,
+  and small household fixes reachable from the floor. The handsaw carries the
+  Carpentry rung 10 entry word for word. Power tools of every kind are out of
+  scope: drills, drivers and sanders wait for the Carpentry rung 15 gate, and
+  circular saws, miter saws and jigsaws for the Carpentry rung 35 gate; where
+  a project needs one, an adult or a learner who holds that sign-off does it,
+  and the rung 4 safety entries quote both gates word for word. Chisels,
+  planes and sharpening belong to Carpentry rung 30; ladders to Carpentry rung
+  40; anything wired or plumbed to Electrical Trade and Plumbing.
+rungs:
+  - slug: tool-helper
+    name: Tool Helper
+  - slug: measure-mark-and-check
+    name: Measure, Mark and Check
+  - slug: cut-drive-and-shape
+    name: Safe Cutting, Driving and Shaping
+  - slug: a-first-toolbox-project
+    name: A First Toolbox Project
+counts_toward:
+  - ladder: carpentry
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [carpentry]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Carpentry field ladder, rungs 0 to 35, and its review
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/carpentry/
+    used_for: calibration of every rung, the counts_toward placement (rungs 0 and 10 met whole; 15 needs power tools) and the safety wording carried word for word from rungs 0, 10, 15 and 35
+  - title: Hand Tools, General Hand Tool Operation (OSH Answers fact sheet)
+    publisher: Canadian Centre for Occupational Health and Safety
+    url: https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/general.html
+    used_for: right tool for the job, checking handles and striking faces before use, eye protection, well-fitting gloves, sharp edges kept sharp and covered, cutting away from the body, work held in a clamp or vise, carrying and handing over tools, storage (rungs 1, 3 and 4); cited, never copied
+  - title: Hand Tools fact sheet index (hammers, hand saw, screwdrivers, clamps, vises and more)
+    publisher: Canadian Centre for Occupational Health and Safety
+    url: https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/
+    used_for: pointer for learners and mentors to tool-by-tool fact sheets (rung 3)
+  - title: Hand and Power Tools (safety and health topic)
+    publisher: US Occupational Safety and Health Administration
+    url: https://www.osha.gov/hand-power-tools
+    used_for: the workplace view that misused or poorly kept hand tools cause serious injuries, and pointers to OSHA's construction and woodworking eTools (rung 4)
+  - title: Home Repairs merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/home-repairs/
+    used_for: a youth program for small household repairs (rung 4); pointed to only, its requirements did not load when opened and are not paraphrased
+license: CC-BY-4.0

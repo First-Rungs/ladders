@@ -43,6 +43,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [49-3091.00, 27-2021.00, 27-2022.00, 39-9031.00, 39-7012.00, 43-5021.00]
+workforce_entry:
+  rung: 60
+  roles: ["cycling instructor"]
+  basis:
+    method: credential
+    note: "Rung 60 holds the League Cycling Instructor certification, which allows a rider to teach the League's safe-riding classes to children and adults for a fee. Bike repair as a trade belongs to the Bicycle Mechanics ladder, and leading group rides or coaching as a licensed coach is rung 70."
+    sources:
+      - title: "League Cycling Instructor Certification Seminar"
+        publisher: "League of American Bicyclists"
+        url: https://bikeleague.org/wp-content/uploads/2025/01/League-Cycling-Instructor-Certification-Seminar_description_2025b.pdf
 scope: >
   Six strands run through every rung: riding skills (on road, path and trail),
   traffic safety, maintenance and repair, fitness and training (never weight

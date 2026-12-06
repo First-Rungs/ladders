@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [15-1212.00, 15-1299.04, 15-1299.05, 15-1299.06, 15-1244.00, 33-3021.06]
+workforce_entry:
+  rung: 70
+  roles: ["security analyst", "SOC analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is real security work in an organization under a lead, at the level of a strong intern or a new graduate, so a first security job starts here. Leading an assessment or a response is rung 80."
 scope: >
   Security principles and cryptography, defending systems (hardening,
   monitoring, detection and incident response), finding weaknesses on
