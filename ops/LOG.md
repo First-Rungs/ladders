@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
+- Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
+
+## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
+- Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
+- `tools/career-data.mjs` builds `catalog/career-data.csv`. Career cards now show how hard each career is to get into and what the work rewards; pay and outlook follow once the BLS files land.
 ## Sun 6 Dec 2026 — Automation exposure extended to every O*NET occupation
 - catalog/automation-exposure.csv now covers all 1,016 O*NET 30.0 occupations (catalog/onet-occupations.csv) plus every listed career: 1,017 codes, 422 higher, 460 some, 66 lower, 69 unrated (49 All Other and 19 military codes no source rates, plus retired code 25-9011.00). Unrated rows are marked `unrated`; pages show "not rated".
 
