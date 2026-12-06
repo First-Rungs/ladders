@@ -78,8 +78,10 @@ export function careerPages(ctx) {
 .cp-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:var(--space-3);margin:0 0 var(--space-6);padding:0;list-style:none}
 .cp-facts li{border:var(--border-hairline) solid var(--border);border-radius:var(--radius-xl);padding:var(--space-3)}
 .cp-facts b{display:block;font-size:var(--font-size-xs);color:var(--text-muted);font-weight:var(--font-weight-regular)}
+.cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr));margin:0 0 var(--space-6)}
 .cp-kind{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}`;
   const CAREER_CSS_ALL = `\nbody{--accent:var(--career-accent);--accent-soft:var(--career-accent-soft);--accent-border:var(--career-accent-border);--accent-icon:var(--career-accent);--link:var(--career-accent);--link-hover:var(--career-accent);--eyebrow:var(--career-accent);--focus-ring:var(--career-accent);--track-fill:var(--career-accent);--rung-track-fill:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--card-border-hover:var(--career-accent);--zone-commit:var(--career-accent-border);--rung-track-zone-commit:var(--career-accent-border);--zone-master:var(--career-accent);--rung-track-zone-master:var(--career-accent);--field-ladder-bg:var(--career-accent-soft);--field-ladder-border:var(--career-accent-border);--field-ladder-accent:var(--career-accent)}`;
+  const skillsFor = (f) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === f.id)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
   const DOMAIN = { skill: 'skill', knowledge: 'knowledge' };
   const basisText = (e) => !e.basis.length ? 'O*NET gives no rating for a related element for this career, so this ladder gets the lowest band.' : `O*NET importance: ${e.basis.map((r) => `${esc(r.element)} (${DOMAIN[r.domain]}) ${r.importance}`).join(', ')}`;
   const bandBar = (lo, hi, label) => `<span class="cp-band" role="img" aria-label="${esc(label)}" style="--lo:${pct(lo)};--w:${pct(hi - lo)}"><b></b></span><span class="cp-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></span>`;
@@ -109,9 +111,9 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
     const body = `<p class="eyebrow">Career · pilot</p>
 <h1>${esc(c.title)}</h1>
 <div class="banner">${ui('status-draft', 20)}<p><strong>Pilot for review.</strong> One of five trial career pages. The targets are a guide, not a hiring rule; employers set their own requirements, and any minimum age set by law or an employer always applies.</p></div>
-<p class="lede">Where a young person should stand on First Rungs ladders to start work as ${esc(c.role)}, and how to build that experience before an employer will pay for it.</p>
+<p class="lede">No career has a ladder of its own. The field and skill ladders below best prepare a young person for work as ${esc(c.role)}, and the same ladders lead to many other careers. This page shows how far up each one to climb, and how to build that experience before an employer will pay for it.</p>
 <ul class="cp-facts">
-<li><b>Main field ladder</b><a href="/ladders/${l.id}/">${esc(l.name)}</a></li>
+<li><b>Field ladder that prepares you most</b><a href="/ladders/${l.id}/">${esc(l.name)}</a></li>
 ${fj ? `<li><b>First job in the field</b>${rungLink(l, fj.rung)}: ${esc(fjRung?.title || '')}${esc(roleText(fj.roles, fjRung))}</li>` : ''}
 ${entry ? `<li><b>Entry as ${esc(c.role.replace(/^an? /, ''))}</b>${rungLink(l, entry.rung)}: ${esc(entryRung?.title || '')}</li>` : ''}
 ${jr ? `<li><b>Definitely job ready</b>${rungLink(l, jr.rung)}: ${esc(jrRung?.title || '')}</li>` : ''}
@@ -120,16 +122,19 @@ ${a.overall_band ? `<li><b>AI and robots</b>${esc(AUTO[a.overall_band] || a.over
 ${t.styles ? `<li><b>Work habits O*NET rates highest</b>${esc(t.styles.split(';').join(', '))}</li>` : ''}
 ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', '))}</li>` : ''}
 </ul>
-<h2 id="main-ladder">1. The main field ladder</h2>
-<p>${esc(l.name)} is the ladder this career climbs. ${fj ? `A typical entry-level hire in the field starts at about rung ${fj.rung}.${entry ? ` Work as ${esc(c.role)} starts at rung ${entry.rung}.` : ''} First Rungs' aim is for a young person to be past the first job by the time they look for work.` : ''}</p>
+<h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
+<p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
+<ul class="chips cp-loose cp-prep">${[[l, 'Field ladder that prepares you most'], ...c.foundations.map((e) => [byId[e.ladder], `Foundation · aim for ${e.band[0]}–${e.band[1]}`]), ...c.supporting.map((e) => [byId[e.ladder], `Supporting · aim for ${e.band[0]}–${e.band[1]}`])].map(([x, m]) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-field', 14)}${esc(m)}</small></span></a></li>`).join('')}${skillsFor(l).map((x) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-skill', 14)}Skill ladder · counts toward ${esc(l.name)}</small></span></a></li>`).join('')}</ul>
+<h2 id="main-ladder">1. The field ladder that prepares you most</h2>
+<p>The ${esc(l.name)} field ladder prepares a young person for this career and for others in the same field. ${fj ? `A typical entry-level hire in the field starts at about rung ${fj.rung}.${entry ? ` Work as ${esc(c.role)} starts at rung ${entry.rung}.` : ''} First Rungs' aim is for a young person to be past the first job by the time they look for work.` : ''}</p>
 ${jr ? `<p><b>Definitely job ready at rung ${jr.rung}.</b> ${esc(jr.basis)}</p>` : ''}
 ${rungTrack(l)}
 ${l.who_masters?.summary ? `<p class="cp-what"><b>Who masters it.</b> ${esc(String(l.who_masters.summary).trim())} <a href="/ladders/${l.id}/#who-masters">More</a></p>` : ''}
 <h2 id="foundations">2. Foundation ladders</h2>
-<p>Every career draws on the same foundations. These are the target bands for this one.</p>
+<p>Field ladders every career draws on. These are the target bands for this one.</p>
 <ul class="cp-list">${c.foundations.map((e) => targetItem(e, { group: true })).join('')}</ul>
-<h2 id="supporting">3. Supporting ladders</h2>
-<p>Other field ladders this career rates as important, highest first.</p>
+<h2 id="supporting">3. Supporting field ladders</h2>
+<p>Other field ladders that build what this career rates as important, highest first.</p>
 <ul class="cp-list">${c.supporting.map((e) => targetItem(e)).join('') || '<li>None rated 50 or more.</li>'}</ul>
 ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladder:</b> ${c.gaps.map((r) => `${esc(r.element)} (${r.importance})`).join(', ')}.</p>` : ''}
 <h2 id="experience">4. Build experience before the job</h2>
@@ -157,15 +162,15 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
   const careerChip = (r, f) => {
     const p = pilotBy[r.onet_soc];
     const band = auto[r.onet_soc]?.overall_band;
-    const meta = [p ? 'Career page (pilot)' : (r.fit === 'direct' ? 'Climbs this ladder directly' : 'Partly covered by this ladder'), BANDNAME[band] || ''].filter(Boolean).join(' · ');
+    const meta = [p ? 'Career page (pilot)' : (f ? (r.fit === 'direct' ? `Prepared by ${f.name}` : `Partly prepared by ${f.name}`) : 'No field ladder yet'), BANDNAME[band] || ''].filter(Boolean).join(' · ');
     const href = p ? `/careers/${p.slug}/` : (f ? `/ladders/${f.id}/` : `https://www.onetonline.org/link/summary/${esc(r.onet_soc)}`);
-    return `<a class="chip${p ? ' ready' : ''}" href="${href}" data-text="${careerText(r, f)}" data-tags="${tagsOf(r)}">${f ? iconImg(f, 28) : ui('first-job', 28)}<span><b>${esc(r.title)}</b><small>${esc(meta)}</small></span></a>`;
+    return `<a class="chip dest${p ? ' ready' : ''}" href="${href}" data-text="${careerText(r, f)}" data-tags="${tagsOf(r)}">${ui('first-job', 24)}<span><b>${esc(r.title)}</b><small>${esc(meta)}</small></span></a>`;
   };
   const umbrellaCard = (f, rows) => {
     const fj = firstJob(f);
-    return `<a class="fcard" href="/ladders/${f.id}/" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span><span class="kchip field">${ui('first-job', 16)}Career field</span><span class="fname">${esc(f.name)}</span></span></span>
-<span class="fline">Careers that climb the ${esc(f.name)} ladder.</span>${rungBar(f)}
-<span class="fmeta"><span><b>${rows.length}</b> ${rows.length === 1 ? 'career' : 'careers'}</span>${fj ? `<span>First job at rung <b>${fj.rung}</b></span>` : ''}</span></a>`;
+    return `<a class="fcard" href="/ladders/${f.id}/" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span><span class="kchip field">${ui('first-job', 16)}Career field</span><span class="fname">${esc(f.name)} careers</span></span></span>
+<span class="fline">Careers the ${esc(f.name)} field ladder prepares a young person for.</span>
+<span class="fmeta"><span><b>${rows.length}</b> ${rows.length === 1 ? 'career' : 'careers'}</span><span>${ui('ladder-field', 14)}Prepared by the ${esc(f.name)} ladder</span></span></a>`;
   };
   const group = (id) => { const f = byId[id]; const rows = umbrellas[id].sort((a, b) => a.title.localeCompare(b.title)); return `<li class="fgroup" data-fgroup>${umbrellaCard(f, rows)}<ul class="chips" aria-label="Careers in ${esc(f.name)}">${rows.map((r) => `<li data-item>${careerChip(r, f)}</li>`).join('')}</ul></li>`; };
   const fams = famNames.map((name) => ({ name, slug: familySlug(name), ids: Object.keys(umbrellas).filter((id) => byId[id].family === name).sort((a, b) => byId[a].name.localeCompare(byId[b].name)) }));
@@ -183,18 +188,18 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 --field-ladder-bg:var(--career-accent-soft);--field-ladder-border:var(--career-accent-border);--field-ladder-accent:var(--career-accent);--track-fill:var(--career-accent);--zone-commit:var(--career-accent-border);
 --field-card-bg:var(--career-accent-soft);--field-card-border:var(--career-accent-border);--field-card-border-hover:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--rung-track-fill:var(--career-accent);--rung-track-zone-commit:var(--career-accent-border);--zone-master:var(--career-accent);--rung-track-zone-master:var(--career-accent);
 --chip-field-bg:var(--career-accent);--kind-chip-field-bg:var(--career-accent-soft);--kind-chip-field-border:var(--career-accent-border);--button-primary-bg:var(--career-accent);--button-primary-bg-hover:var(--career-accent);--button-secondary-text:var(--career-accent);--button-border:var(--career-accent);--card-border-hover:var(--career-accent);--input-border-focus:var(--career-accent);--theme-toggle-hover-border:var(--career-accent);--tile-bg:var(--career-accent-soft);--rung-head-bg:var(--career-accent);--rung-badge-rail-hover:var(--career-accent)}
-.chip.ready{border-color:var(--career-accent)}`;
+.chip.dest{border-left:var(--border-rail) solid var(--career-accent-border);background:var(--surface)}.chip.dest svg{flex-shrink:0}.chip.ready{border-color:var(--career-accent);border-left-color:var(--career-accent)}`;
   const idx = `<h1>Careers</h1>
-<p class="lede">${n(totalCareers)} careers from O*NET, grouped under the field ladder each one climbs. Each career will get a page showing how far up which ladders it takes, and how to build that experience before the first job.</p>
+<p class="lede">${n(totalCareers)} careers from O*NET. Careers are destinations, not ladders: young people climb field and skill ladders, then choose where to take what they have mastered. Each career sits under the field ladder that best prepares for it, and its page shows which other field and skill ladders help, how far up each, and how to build experience before the first job.</p>
 <div class="banner">${ui('status-draft', 20)}<p><strong>Preview.</strong> Five career pages are ready as a pilot. The rest link to their field ladder until their pages are built.</p></div>
 <form class="search" role="search" data-career-search action="/careers/" method="get"><label for="q-careers">Search the careers</label><div class="sbox"><input id="q-careers" type="search" name="q" autocomplete="off" placeholder="Try nurse, electrician, designer, pilot"><button type="submit">Search</button></div>
 <fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${FILTERS.map(([v, t], i) => `<label><input type="radio" name="ckind" value="${v}"${i ? '' : ' checked'}><span>${t}</span></label>`).join('')}</fieldset><p class="hint" id="c-status" role="status" aria-live="polite"></p></form>
-<nav class="famjump" aria-label="Categories">${fams.map((f) => `<a href="#${f.slug}">${familyImg({ slug: f.slug }, 24)}${esc(f.name)}</a>`).join('')}<a href="#waiting">Waiting for a ladder</a></nav>
+<nav class="famjump" aria-label="Categories">${fams.map((f) => `<a href="#${f.slug}">${familyImg({ slug: f.slug }, 24)}${esc(f.name)}</a>`).join('')}<a href="#waiting">${ui('first-job', 24)}No ladder yet</a></nav>
 <p class="hint" id="c-empty" hidden>No career matches that yet.</p>
 <div id="all-careers">${fams.map((f) => { const count = f.ids.reduce((m, id) => m + umbrellas[id].length, 0); return `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg({ slug: f.slug }, 36)}${esc(f.name)} <span class="count">${f.ids.length} ${f.ids.length === 1 ? 'field' : 'fields'} · ${count} ${count === 1 ? 'career' : 'careers'}</span></h2>
 <ul class="fgroups">${f.ids.map(group).join('')}</ul></section>`; }).join('')}
-<section class="family" id="waiting" data-group aria-labelledby="h-waiting"><h2 id="h-waiting">Waiting for a field ladder <span class="count">${waiting.length} careers</span></h2>
-<p class="cp-what">These careers have no field ladder of their own yet. They link to O*NET OnLine until one is built.</p>
+<section class="family" id="waiting" data-group aria-labelledby="h-waiting"><h2 id="h-waiting">No field ladder prepares for these yet <span class="count">${waiting.length} careers</span></h2>
+<p class="cp-what">No live field ladder prepares for these careers yet. They link to O*NET OnLine until one does.</p>
 <ul class="chips cp-loose">${waiting.sort((a, b) => a.title.localeCompare(b.title)).map((r) => `<li data-item>${careerChip(r, null)}</li>`).join('')}</ul></section></div>
 <h2 id="method">How career pages set their targets</h2>
 <ol>
