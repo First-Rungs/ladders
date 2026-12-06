@@ -1,0 +1,96 @@
+id: project-management
+name: Project Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: planning-a-service-project
+summary: Getting a piece of work with a clear goal done on time, within budget and with the people involved, from following a list of steps and planning one's own week to running group projects and events, leading professional projects and programmes, and advancing the practice at master level.
+why_it_matters: Almost every job, club, team and household runs projects, and most go wrong in the same ways, through unclear goals, missed steps, poor estimates, ignored risks and people left out. AI tools can now draft schedules and status reports in seconds, so the field rewards people who can agree a goal with others, judge what is realistic, spot trouble early and keep a team together until the work is done.
+scope: 'Planning and running projects of any kind: goals and scope, breaking work into tasks, estimating, scheduling and dependencies, budgets, risks, roles and communication, plan-based and agile approaches, tracking and changing a plan, closing and learning from a project, and leading project teams, programmes and portfolios. Personal time habits are the Time Management skill; events in depth are the Planning an Event skill; service projects are Planning a Service Project; leading people in general belongs to Leadership; building a business to Entrepreneurship; construction projects in depth to Construction Management. Skill ladders that count toward rungs here: Time Management and Planning an Event.'
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - leadership
+  - entrepreneurship
+  - construction-management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Personal Management merit badge
+  issuer: Scouting America
+  rung: 10
+  url: https://www.scouting.org/merit-badges/personal-management
+  note: About this rung for its time management requirement (a prioritised to-do list, a week's schedule, a diary of plan against what happened). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+- credential: Certified Associate in Project Management (CAPM)
+  issuer: Project Management Institute
+  rung: 40
+  url: https://www.pmi.org/capm
+  note: Entry certification after secondary school and project management education, with no experience required. Proposal until a maintainer confirms.
+- credential: Project Management Professional (PMP)
+  issuer: Project Management Institute
+  rung: 60
+  url: https://www.pmi.org/certifications/project-management-pmp
+  note: Needs years of experience leading projects plus project management education. Proposal until a maintainer confirms.
+- credential: Program Management Professional (PgMP)
+  issuer: Project Management Institute
+  rung: 80
+  url: https://www.pmi.org/certifications/program-management-pgmp
+  note: For people who lead programmes of related projects. Proposal until a maintainer confirms.
+sources:
+- title: PMIEF educational materials (Project Management Skills for Life, the Tower Game and more)
+  publisher: PMI Educational Foundation
+  url: https://www.pmi.org/pmi-educational-foundation/library
+  used_for: free project management learning for young people (planning, tasks, time, teamwork and reflecting; rungs 5 to 30)
+- title: Personal Management merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/personal-management
+  used_for: the youth bar for planning a week and comparing plan with what happened (rung 10; cited, never copied)
+- title: Risk Management for 4-H Youth Development Work
+  publisher: UF/IFAS Extension, University of Florida
+  url: https://edis.ifas.ufl.edu/publication/4H299
+  used_for: listing what could go wrong at a youth event, judging likelihood and harm, deciding what to do and reviewing afterwards (rungs 20 to 30)
+- title: The Scrum Guide
+  publisher: Ken Schwaber and Jeff Sutherland (scrumguides.org)
+  url: https://scrumguides.org/scrum-guide.html
+  used_for: the agile approach of short cycles, reviews and retrospectives (rungs 30 to 60)
+- title: Certified Associate in Project Management (CAPM)
+  publisher: Project Management Institute
+  url: https://www.pmi.org/capm
+  used_for: what an entry-level practitioner knows (fundamentals, agile and plan-based approaches, business analysis; rung 40)
+- title: Project Management Professional (PMP)
+  publisher: Project Management Institute
+  url: https://www.pmi.org/certifications/project-management-pmp
+  used_for: the experienced practitioner's bar of education plus years leading projects (rungs 50 to 60)
+- title: Project Management (1.040)
+  publisher: MIT OpenCourseWare
+  url: https://ocw.mit.edu/courses/1-040-project-management-spring-2009/
+  used_for: university-level planning, finance, evaluation and organisation of large projects (rungs 50 to 80)
+- title: Project Management Specialists (13-1082.00)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/13-1082.00
+  used_for: the tasks of professional practice at rungs 40 to 100
+- title: Information Technology Project Managers (15-1299.09)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/15-1299.09
+  used_for: project management in technology work at rungs 40 to 100
+license: CC-BY-4.0
