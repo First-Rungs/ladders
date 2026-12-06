@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Sun 6 Dec 2026 — Job 23: Growth strategy and Field of the week (branch site/field-of-the-week)
-- docs/GROWTH.md (crowdsourcing experts field by field); home-page Field of the week from catalog/field-of-week.csv (first pick Writing, top of the needs ranking), tools/field-of-week.mjs, /contribute/connect/ (Connector how-to), YouTube feature form (/contribute/youtube/), tests/field-of-week.test.mjs. Built on site/needs-contributors (#770); merge #770 first. needs review: #PRNUM (no reviewer subagent in this run). Web: none.
+- docs/GROWTH.md (crowdsourcing experts field by field); home-page Field of the week from catalog/field-of-week.csv (first pick Writing, top of the needs ranking), tools/field-of-week.mjs, /contribute/connect/ (Connector how-to), YouTube feature form (/contribute/youtube/), tests/field-of-week.test.mjs. Built on site/needs-contributors (#770); merge #770 first. needs review: #779 (no reviewer subagent in this run). Web: none.
 
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Building Maintenance, Cleaning and Facility Services 1.0.0 draft (branch parallel-03/building-maintenance-and-services)
 - Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md): youth-labor wording at 40 and 50 matched to 29 CFR 570; rung 100 recalibrated to a complex site; SMA link fixed. Merged as Draft, gates at 25 to 60 held for Jordan.
