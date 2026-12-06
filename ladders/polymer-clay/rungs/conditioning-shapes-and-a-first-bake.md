@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Show three clays and ask how each one becomes hard, then ask the learner to point to a sculpture in a book or nearby and say why it counts as one.
 - id: polymer-clay-1-head-2
   facet: head
-  text: Can say the baking rules before a first bake, an adult runs the oven at the temperature on the package, never higher, never in a microwave, with the window open or a fan on, and that clay which smokes or smells sharp has burnt.
+  text: 'Can say the baking rules before a first bake: an adult runs the oven at the temperature on the package, never higher, never in a microwave, with the window open or a fan on, and that clay which smokes or smells sharp has burnt.'
   mentor_check: Ask the learner to tell the baking rules in their own words and what to do if the room smells sharp.
 - id: polymer-clay-1-hands-1
   facet: hands
