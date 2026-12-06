@@ -4,6 +4,23 @@
 - Six fixes approved by Jordan (6 Dec): O*NET 31.0 six-score profile per field (catalog/field-riasec.csv, tools/field-riasec.mjs; 28 fields derived from listed careers, noted), correlation matching, ties by answer hash not alphabet, related-field cap (at most three closely related together), confidence level, parent adjustments, optional teen version (sends nothing), one "why" line naming the answers. Fields that can reach a top ten (199 fields): 154 before over 20,000 random answer sets, 198 after, and all 199 with answers shaped to each field.
 - needs review: #743. This run had no Agent tool, so no separate Independent Review subagent could run; not merged. Review brief: scoring logic, O*NET data sourcing, privacy (no new requests, teen version and adjustments never sent), phone at 375 px.
 
+## Sun 6 Dec 2026 — Skills wave: Hurdles 1.0.0 draft (branch skills-wave/hurdles)
+- Four-rung authored skill ladder, counts toward Running and Track and Field 10; no Safety Gate (notes only). Dossier docs/dossiers/hurdles.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
+## Sun 6 Dec 2026 — Skills wave: Hockey Goaltending 1.0.0 draft (branch skills-wave/hockey-goaltending)
+- Four-rung authored skill ladder, counts toward Ice Hockey 30 (goaltender route of the puck-skills strand); 5 Safety Gate entries held for Jordan. Dossier docs/dossiers/hockey-goaltending.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
+## Sun 6 Dec 2026 — Skills wave: catalog rows for batch 05 (branch catalog/skills-wave-batch-05)
+- Four Tier 2 skill rows (hockey-goaltending, hurdles, rhythmic-gymnastics, artistic-swimming) and ops/skills-wave/batch-05.md; api/_ladders.js regenerated. Tier 1 of GAPS.md is fully claimed. Drafts in PRs #725 to #728; two Safety Gate patterns added to ops/FOR-JORDAN.md. needs review: #719, #725, #726, #727, #728 (no Agent tool in this run). Web use: none for the rows.
+
+## Sun 6 Dec 2026 — Site & Repo: career sources README fixed (branch data/career-sources, PR #707)
+- data/README.md now matches the files on the branch: credits the O*NET 31.0 Database (and the 30.2 Database for Work Values), drops the BLS lines for files that are not there and the cut-off "May 20" year, and names the three BLS files still to be added by hand (data/bls/oews-national-may<YYYY>.xlsx, ep-occupation.xlsx, ep-onet-crosswalk.xlsx). The workflow writes the same README. Lands the O*NET, GSS and Census source files on main.
+- needs review: #707 (this run could not start a separate Independent Review subagent; not merged).
+
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Personal Safety and Crime Prevention 1.0.0 (branch parallel-09/personal-safety, PR #731)
+- Draft skill ladder, five rungs, 24 can-dos; counts toward Security Management 15 (catalog's Family Life not met; follow-up filed). Parent notes only, no Safety Gate.
+- needs review: #731 (no separate Independent Review subagent in this run; not merged). Web use: about 6 fetches, curl link checks.
+
 ## Sun 6 Dec 2026 — Opportunity Research: Cosmetology and Barbering article (PR #742)
 - articles/cosmetology.md with pay and growth charts (articles/data/cosmetology/). Sources: the BLS Handbook (barbers, hairstylists and cosmetologists; skincare specialists; manicurists and pedicurists; May 2025 wages, 2025–35 projections), Texas TDLR as one state licensing example, and AI exposure bands from catalog/automation-exposure.csv. This was the only unclaimed field ladder without an article. Independent Review: PASS WITH FIXES (docs/reviews/cosmetology-article.md; an uncited apps claim was removed, the rung 50 entry role and a BLS competition point were reworded, and the all-jobs pay source was clarified). Web use: 4 searches and 6 fetches by the drafter, plus 5 fetches by the reviewer. A blank in the site build to note: cosmetology has no catalog/field-interests.csv row yet, so the questionnaire leaves it out.
 
@@ -41,6 +58,10 @@
 - Rule in brand/DESIGN-RULES.md ("Page tops and headings"); test checks every built page.
 - Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
 - Independent Review (docs/reviews/page-tops.md): PASS WITH FIXES (heading label classes, missing ledes on opportunities pages, rule text, stronger test; fixed)
+
+## Sun 6 Dec 2026 — Site & Repo: Foundations & life skills, one category (branch site/life-skills)
+- Requested by Jordan. The Foundation ladders category becomes "Foundations & life skills", with two subheads. The list now lives in one file, catalog/foundations.csv (id, group, one-line reason), which career pages can read too: the six foundations plus 16 proposed life skills (Fitness and Strength Training, Family Life and Home Management, Cooking Basics, Food and Nutrition, First Aid, CPR and AED, Swimming, Fire Safety, Emergency Preparedness, Home Repairs, Safe Driving, Time Management, Mindfulness and Focus, Cyber Hygiene, Social Media Safety, Citizenship). Each also stays in its own category and is counted once. The list is a proposal for Jordan's ruling.
+- Independent Review: PASS WITH FIXES (category name in house style, Foundations and Life skills subheads, added Emergency Preparedness, Mindfulness and Focus and Cyber Hygiene).
 
 ## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
 
@@ -630,6 +651,9 @@
 - 6 Dec 2026: Jordan ruled the Safety Gate tiers, option (a): adopt the tiers and the list as proposed (PR #516). Ladders merged since the audit keep untiered entries, which count as gates, until a follow-up sweep tiers them.
 - 6 Dec 2026: Independent review of PR #625 (User Experience Design 2.0.0): PASS (docs/reviews/ux-design-2-0-0.md). Major bump, IDs, CHANGELOG, "Not yet" line and head, hands and heart on every rung confirmed.
 - 6 Dec 2026: Jordan approved every held Safety Gate and ruling as recommended in one decision (274 items: 249 approved, 25 settled by the Safety Gate tiers; 55 of them set new precedent). Record: ops/ratified/held-safety-gates-2026-12-06.csv. FOR-JORDAN Safety Gates cleared; batch files' held sections marked ruled.
+- 6 Dec 2026: Opportunities articles arts-4 (Guitar, Piano, Violin and Strings, Voice and Singing) merged as PR #716, and language-3 (Japanese, Korean, Mandarin Chinese, Spanish) as PR #734, both after their independent reviews.
+- 6 Dec 2026: Opportunities articles for the six service field ladders (Civics and Government, Emergency Management, Family Life and Home Management, Firefighting, Occupational Safety, Teaching and Tutoring) drafted in PR #724; held until a separate Independent Review checks every number.
+
 - 6 Dec 2026: Messaging follow-up (branch site/messaging-followup, approved by Jordan 6 Dec 3:49 AM; Independent Review PASS WITH FIXES, docs/reviews/messaging-followup.md): nine ladder summaries no longer call a skill ladder a "taster" or "first taste" (patch 1.0.1 each: Citizenship, Finance and Investing, Home Repairs, Machine Learning, Magic Tricks, Oral Health, Robot Building, Rock Climbing Basics, Welding Basics); two catalog notes and the PUSH.md repo description updated. Articles already carried current messaging. Video lines are in #695.
 - 6 Dec 2026: Football (flag and tackle) drafted (parallel wave 2 batch 01, job 3 resume), PR #740. needs review: #740 (no reviewer subagent in this run). New Safety Gates held for Jordan.
 - 6 Dec 2026: Independent Review of Football (flag and tackle), PR #740: PASS WITH FIXES (icon redraw reverted to the brand thread's icon); merged as Draft with its Safety Gates held for Jordan.

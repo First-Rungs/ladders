@@ -18,7 +18,8 @@ Branch: questionnaire/scoring-fixes, reviewed at f70b7ddc.
 ## Tests and coverage
 
 - tests/questionnaire.test.mjs: 23 of 23 pass, including no alphabetical tie bias, every field reaching a top ten, the cap, confidence, adjustments, the teen version and the build tool.
-- Coverage re-measured with a separate script over 20,000 random answer sets (seeded; answers 1 to 5, and again 0 to 5 with "Not sure"): `q1` 154 of 199 fields, `q2` 198 of 199 (only electrical-trade never appears at random; it does with answers shaped to it). The figures in docs/QUESTIONNAIRE.md and ops/LOG.md are right.
+- Coverage re-measured with a separate script over 20,000 random answer sets (seeded; answers 1 to 5, and again 0 to 5 with "Not sure"): `q1` 154 of 199 fields, `q2` 198 of 199, as the PR states (only electrical-trade never appears at random; it does with answers shaped to it).
+- **Fix made (reviewer).** Merging main brought one new field, petroleum-engineering. `tools/field-riasec.mjs` was rerun so `catalog/field-riasec.csv` and `catalog/career-interests.csv` cover all 200 fields (its profile is the mean of its six O*NET occupations), and the coverage figures in docs/QUESTIONNAIRE.md were re-measured on 200 fields: `q1` 155, `q2` 199. Questionnaire tests: 23 of 23 pass after the merge.
 - `node tools/check.mjs`: all checks passed. `node site/build.mjs`: built. The full `npm test` run locally hit one failure on this memory-starved machine after about 600 seconds, outside the questionnaire tests; the CI `checks` run is the authority.
 
 ## Privacy
