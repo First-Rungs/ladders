@@ -33,10 +33,10 @@ next:
 safety:
   - can_do: pet-care-4-hands-1
     why: "Before hands go into a tank, the heater, filter and lights are switched off at the plug the way an adult has shown, and plugs and cords are never touched with wet hands. Feeder rodents for snakes and other reptiles, live or frozen, are handled by an adult. Reptiles and amphibians do not roam the house. Anything that seems wrong goes to the adult on the daily check."
+    tier: note
   - can_do: pet-care-4-hands-2
     why: "Only family pets that know the learner and that an adult says are calm to handle. Rabbits and small rodents are held low over a soft surface, because a fall can break their backs or legs. Reptiles and amphibians are handled only with an adult, and hands are washed straight after. A bite or scratch is washed and told to an adult at once."
-  - can_do: pet-care-4-hands-3
-    why: "A look-over is for noticing, not treating. Anything that seems wrong goes to an adult, who decides whether to call the veterinarian."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -28,9 +28,7 @@ prerequisites: []
 next:
   - ladder: cookie-baking
     rung: batch-on-their-own
-safety:
-  - can_do: cookie-baking-1-hands-2
-    why: "Ovens and hot trays cause burns. On this rung an adult preheats the oven and puts the tray in and takes it out; the learner meets the Baking and Pastry rung 15 Safety Gate on the next rung before handling the oven or a mixer."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

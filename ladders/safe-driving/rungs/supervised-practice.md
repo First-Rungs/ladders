@@ -33,10 +33,13 @@ next:
 safety:
   - can_do: safe-driving-4-hands-1
     why: "Safety Gate: the learner drives only while holding a valid learner's permit, with a licensed supervising adult who meets the state's rules seated beside them, and only where, when and how the state allows. First drives are in an empty lot with the owner's permission, never on a public road. The supervising adult decides when the learner moves from the lot to quiet streets. This ladder does not replace a state-approved driver education course or the state's own licensing; where the state or the family requires driver education with a certified instructor, that comes first."
+    tier: gate
   - can_do: safe-driving-4-hands-2
     why: "The supervising adult chooses every route and decides when the learner is ready for busier roads, highways, night or rain. The learner never drives without the supervising adult, never carries passengers the permit does not allow, and never drives a vehicle the family has not approved."
+    tier: gate
   - can_do: safe-driving-4-heart-1
     why: "The supervising adult stays sober, rested and off the phone during every practice drive, so they can take over or call a stop at any moment."
+    tier: gate
 credentials:
   - credential: "Learner's permit (instruction permit) under the state's graduated driver licensing"
     issuer: The learner's state motor vehicle agency

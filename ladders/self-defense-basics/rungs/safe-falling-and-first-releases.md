@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: self-defense-basics-3-hands-1
     why: "Falls are taught by the instructor on proper mats, from sitting or squatting first and from standing only when the low falls are done well. A fall that hurts the head, neck or shoulder ends practice for the day and is told to a parent."
+    tier: gate
   - can_do: self-defense-basics-3-hands-2
     why: "Partner drills are set and watched by the instructor, with matched partners at slow speed. Releases work against the thumb or the grip and never twist a joint; no neck grabs, chokes, throws or joint locks are part of this ladder. Skills are never practiced at home on siblings, at school or with friends."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: video

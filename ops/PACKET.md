@@ -14,7 +14,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
   Licensed fields (ruled 4 Dec 2026): 100 = master-level practice; the base license sits around 70–80.
 - **Kind:** authored (First Rungs writes it) or reference (a leading institution's standard, mapped to 0–100, never rewritten or copied; no authored can-dos).
 - **Size:** field ladder (working-life sized, always 0–100, a rung at least every 10, finer where needed) or skill ladder (merit-badge sized, 3–5 named rungs, counts toward field-ladder rungs). Many skills have both.
-- **Every rung has its own page:** number and title · summary (2–3 sentences) · 3–6 can-dos, head, hands and heart each present, each yes/no observable, each with a stable ID · evidence · what it looks like · not-yet signs · prerequisites and next · how a mentor checks it (one line per can-do) · safety (can-dos needing a qualified adult, and why) · credentials matching the rung · ways to learn (3+ kinds: book, video, course, program, tool; checked links; sponsors labelled).
+- **Every rung has its own page:** number and title · summary (2–3 sentences) · 3–6 can-dos, head, hands and heart each present, each yes/no observable, each with a stable ID · evidence · what it looks like · not-yet signs · prerequisites and next · how a mentor checks it (one line per can-do) · safety (Safety Gates and parent notes, each with why and tier; see Safety tiers) · credentials matching the rung · ways to learn (3+ kinds: book, video, course, program, tool; checked links; sponsors labelled).
 - **Writing rules:** every can-do starts with "Can"; concrete verbs; no points, percentages or ages in rung text; formal, plain words a young reader can follow and a master would accept; the standard calls the person climbing "the learner"; "child"/"children" are allowed and "kid"/"kids" are not (ruled 4 Dec 2026, brand/VOICE.md).
 - **Authoring order:** scope the field → research the top first (define 100 concretely from master's program outcomes, professional competency frameworks, licensing/apprenticeship standards, top instructor certifications; youth programs for the bottom) → anchor 100, 50, 0 → then 20 and 80 → then the rest → finer rungs where a leap is too big or a safety step needs its own gate → quality checks (originality vs sources; calibration vs neighbouring fields; automation check: any can-do AI or robots now do routinely is reframed toward directing, judging or improving that work).
 - **First job (field ladders, added 6 Dec 2026).** Every new field ladder places `workforce_entry`: the rung where a typical entry-level hire in the field stands, one to three entry job titles and a basis (the rung's own text, or an entry credential or published entry requirements with sources). Choose the rung where the learner is first ready to be hired into the field's own paid, supervised work. Leave it unset only where the field has no paid entry role of its own, and say why in the PR. Method and limits: `docs/FIRST-JOB.md` (check 11).
@@ -24,6 +24,17 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 - **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is named only on /about (Origins, Supporters), in the README credit line, and as plain entries in `community/adopters.yaml` (the homepage adopters and backers row and /adopt/) and `community/apps.yaml` (/apps/), ruled 6 Dec 2026: the card's banner, name, tagline and link are the organization's own; the frame and everything around it stay First Rungs'; never in ladders, rung pages or ladder credits; ladder credits name "First Rungs".
 - **Licenses:** CC BY 4.0 (ladders), Apache 2.0 (schemas, code).
 - **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); nothing that identifies a child anywhere (the parent questionnaire's anonymous research answers are the only data about children kept: no names, age band and month only, ruled by Jordan 6 Dec 2026); sponsors get credit, never content control. Ruled 4 Dec 2026: once Patrol Family is a legal entity it may become a sponsor on exactly these terms (credited and disclosed like any sponsor, no special say, uses the public feed and contribution forms like any adopter). Sponsorship goes to First Rungs' own legal home once it has one, not to Jordan personally.
+
+### Safety tiers (ruled by Jordan 6 Dec 2026)
+
+Mark a can-do in `safety` only when it needs one, and give every entry a `tier` (`npm run check` lists any entry without one; a missing tier counts as a gate):
+
+- **`tier: gate` — a Safety Gate.** Only for real physical or serious risk in what the learner does with their hands: water (swimming, boats, wading, pool chemicals), fire, heat and hot tools, blades and sharp or power tools, heights, vehicles and traffic, animals that bite or kick, chemicals and lab work, mains electricity, high voltage, lithium batteries, lasers, contact sport and impact, firearms and archery, backcountry and overnight trips, meeting people outside the family in person or working for clients, patient care, and real legal risk such as testing other people's systems. A qualified adult teaches it, watches it done and confirms it; a Mentor Check needs an affirmed gate.
+- **`tier: note` — a parent note.** Something a parent should know or set up, with no hands-on danger: setting up a device, app or account; app settings; privacy and location; posting or publishing online; contact with people only online; screen time, volume, posture and eye strain; asking before using family equipment; wellbeing and medical disclaimers. Shown with the can-do; never gated or confirmed.
+- **No entry.** Everything else. Do not gate a Head or Heart can-do that only explains or recognizes a hazard, a can-do whose only risk is ordinary daily life, or a can-do that only repeats general supervision ("an adult is nearby"). Do not add an entry just to say a can-do follows another rung's gate; gate the can-do that does the risky thing.
+
+When unsure between gate and note for something with real physical risk, choose gate and say so in the review. Write each `why` for its tier: a gate names the hazard and the adult; a note says what the parent sets up or watches for, in one or two sentences.
+
 
 ## Repo file format (ruled by Jordan, 4 Dec 2026)
 The Template leaves "YAML or Markdown with front matter" open. Default until Jordan rules: **one folder per ladder, YAML header plus one Markdown file per rung with YAML front matter.**
@@ -89,7 +100,7 @@ can_dos:
     mentor_check: Ask … / Watch …
 prerequisites: [{ladder: leadership, rung: 40}]
 next: [{ladder: leadership, rung: 60}]
-safety: []                     # [{can_do: id, why: …}] or empty
+safety: []                     # [{can_do: id, why: …, tier: gate|note}] or empty; see Safety tiers
 credentials: []                # [{credential, issuer, url}]
 ways_to_learn:                 # 3+ distinct kinds
   - kind: book                 # book | video | course | program | tool | website | article

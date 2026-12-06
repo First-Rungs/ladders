@@ -30,11 +30,7 @@ prerequisites:
 next:
 - ladder: fire-extinguisher-use
   rung: fight-or-leave
-safety:
-- can_do: fire-extinguisher-use-2-hands-1
-  why: Checks are visual and done where the extinguisher hangs, with an adult; the learner does not lift heavy units off the hook, remove the pin or open a cabinet with a break-glass front. Servicing, recharging and pressure testing are for a certified technician only.
-- can_do: fire-extinguisher-use-2-hands-2
-  why: Adults handle chargers, heaters, electrical fixes and the mounting of extinguishers; the learner reports and does not touch a swollen or damaged battery.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

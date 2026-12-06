@@ -35,12 +35,13 @@ next:
 safety:
 - can_do: plumbing-basics-1-hands-2
   why: "Hot tap water can scald in seconds. An adult sets the water heater's temperature; the learner never changes it."
-- can_do: plumbing-basics-1-head-2
-  why: "Gas leaks can explode. The learner never searches for a leak or touches a gas appliance or valve; they leave first and call from outside."
+  tier: gate
 - can_do: plumbing-basics-1-hands-3
   why: "Chemical drain cleaners are labelled Danger and burn skin and eyes; only an adult uses them, and the learner does not plunge a drain where one has been poured. Gloves go on for toilets and drains."
+  tier: note
 - can_do: plumbing-basics-1-hands-1
   why: "A main shut-off, or any valve that is stiff, corroded or in a crawl space, is turned by an adult. Water and electricity never meet: the learner does not touch anything plugged in while standing in water."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

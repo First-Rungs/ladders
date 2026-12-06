@@ -30,11 +30,7 @@ prerequisites:
 next:
   - ladder: simple-machines
     rung: machine-finder
-safety:
-  - can_do: simple-machines-3-hands-1
-    why: Loads stay small and are never lifted over anyone; the pulley hangs from a secure point an adult has checked, never from a light fitting or a curtain rod.
-  - can_do: simple-machines-3-heart-1
-    why: An adult checks every hanging point before a load goes on.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

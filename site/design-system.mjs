@@ -320,7 +320,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   const reference = ladders.find((l) => l.kind === 'reference');
   const fr = demoField.rungsData;
   const dr = h.demoRung, di = fr.indexOf(dr);
-  const gated = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r }))).find(({ r }) => (r.safety || []).length);
+  const gated = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r }))).find(({ r }) => (r.safety || []).some((s) => (s.tier || 'gate') === 'gate'));
   const credRung = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r, items: l.kind === 'reference' ? [] : h.credentialItems((h.bodySections(r.body).find((x) => x.title === 'Credentials') || {}).text) }))).find((x) => x.items.length);
   const waysRung = fr.find((r) => (r.ways_to_learn || []).length) || dr;
   const sr = skill.rungsData, si = Math.min(1, sr.length - 1);
@@ -344,6 +344,13 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   if (gated) comp('c-gate', 'Safety Gate badge', `gateBadge() from ${gated.l.id}, ${gated.l.size === 'skill' ? `rung ${gated.r.order}` : `rung ${gated.r.rung}`}`, `<div class="cando">${h.gateBadge(gated.r.safety[0].why)}</div><p class="safety-line">${ui('safety-gate', 20)}<span>One can-do here has a Safety Gate, marked above: a qualified adult confirms it first.</span></p>`);
   comp('c-rhead', 'Rung page heading with the big rung number', `rungHead(byId['${demoField.id}'], rung ${dr.rung}) · rungHead(byId['${skill.id}'], rung ${sr[si].order})`, `${h.rungHead(demoField, dr, 'p')}${h.rungHead(skill, sr[si], 'p')}`, 'The number leads the page so the reader always knows which rung they are on. Shown here with a paragraph in place of the page h1.');
   comp('c-rlist', 'Rung list on a ladder page', `rungList(byId['${skill.id}'])`, h.rungList(skill), 'The first section after the ladder heading. Each rung is one link card: title, one-line summary, chevron.');
+  {
+    const onet = [demoField, ...ladders].find((l) => l.size === 'field' && l.who_masters?.basis?.method === 'onet-careers');
+    const authored = ladders.find((l) => l.size === 'field' && l.who_masters?.basis?.method === 'authored');
+    // The demo keeps its own heading id so the page has no duplicate IDs.
+    const demo = (l, n) => h.whoMastersBlock(l).replace(/who-h/g, `ds-who-h${n}`);
+    if (onet) comp('c-who', 'Who masters this field', `whoMastersBlock(byId['${onet.id}'])${authored ? ` · whoMastersBlock(byId['${authored.id}'])` : ''}`, `<span class="ds-label">Drawn from O*NET careers, with the credit line</span>${demo(onet, 1)}${authored ? `<span class="ds-label">Authored from the ladder's own rungs</span>${demo(authored, 2)}` : ''}`, 'Field ladder pages only, after the track and the mastery block. Habits that grow on the rungs, never gifts (docs/WHO-MASTERS.md).');
+  }
   comp('c-acc', 'Section accordion', "accordion(id, icon, title, body, meta)", h.accordion('ds-acc', 'ways-to-learn', 'Ways to learn', h.waysList(waysRung.ways_to_learn || []), `${(waysRung.ways_to_learn || []).length} links`), 'Secondary rung-page sections (How to tell, Safety, Credentials, Ways to learn) fold under their headings. A link to a section anchor opens it.');
   comp('c-tell', 'How-to-tell rows', `tellSection(${demoField.id} rung ${dr.rung})`, h.tellSection(demoField, dr));
   comp('c-ways', 'Ways to learn', `waysList(${demoField.id} rung ${waysRung.rung})`, h.waysList(waysRung.ways_to_learn || []));
@@ -358,7 +365,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-quote', 'Founder quote', 'FOUNDER_FIGURE', h.FOUNDER_FIGURE);
   comp('c-trust', 'Trust band', 'trustBand()', h.trustBand());
   comp('c-made', 'Made band', 'madeBand()', h.madeBand());
-  comp('c-people', 'Contributor strip', 'peopleStrip()', h.peopleStrip());
+  comp('c-people', 'Maintainers and expert reviewers', 'peopleStrip()', h.peopleStrip());
   comp('c-adopters', 'Adopters and backers band', 'adoptersBand()', h.adoptersBand([{ name: 'Example Academy', role: 'adopter', tagline: 'Hands-on learning since 1950.', url: 'https://example.org' }]), 'Organization cards: the banner carries the organization\'s own brand; name, tagline and link rows are its own words; the frame stays First Rungs\'. Shown with a placeholder organization (no banner, so the plain band). Then the dashed call to adopt.');
   comp('c-stats', 'Stats strip', 'STAT_LINE', h.STAT_LINE);
   comp('c-steps', 'Step strips', 'madeLine() · checkSteps()', `${h.madeLine()}${h.checkSteps()}`);

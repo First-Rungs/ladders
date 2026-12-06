@@ -35,10 +35,10 @@ next:
 safety:
 - can_do: swimming-1-hands-2
   why: 'At this rung all water time is in shallow water with an adult within arm''s reach, or in a lesson run by a certified swim instructor. A learner who can float in shallow water is not safe in deep water.'
+  tier: gate
 - can_do: swimming-1-hands-3
   why: 'An adult checks every life jacket: it must be approved for use (in the US, US Coast Guard-approved), the right size and snug. Arm floats and pool toys are not life jackets.'
-- can_do: swimming-1-head-1
-  why: 'Never swim alone, at any rung. Water time starts only when a lifeguard or a qualified adult is present and watching, not reading or on a phone.'
+  tier: gate
 credentials:
 - credential: Learn-to-Swim Levels 1 and 2
   issuer: American Red Cross

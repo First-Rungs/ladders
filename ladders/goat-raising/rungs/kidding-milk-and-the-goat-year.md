@@ -39,10 +39,13 @@ next:
 safety:
   - can_do: goat-raising-5-hands-1
     why: "An experienced adult is in charge of every kidding and stays beside the learner; assisting a difficult birth, handling the afterbirth and anything inside the doe are the adult's or the veterinarian's. Birth fluids and afterbirths can carry Q fever even from goats that look healthy, so the learner wears gloves and washes well afterwards. As the CDC advises, people who are pregnant or have a weak immune system stay away from kidding and ask a doctor about their risk. A doe with newborn young can butt hard; the adult stays between her and the learner."
+    tier: gate
   - can_do: goat-raising-5-hands-2
     why: "Raw milk can carry germs that make people seriously ill. Milk from the family's goats is pasteurized before anyone drinks it, as the CDC advises; this ladder gives no other advice on raw milk, and milk leaves the family only with an adult under state rules. Milk from a doe under treatment is thrown away for the time the veterinarian or label sets, which the adult decides."
+    tier: gate
   - can_do: goat-raising-5-heart-1
     why: "Bucks, especially in the breeding season, stay with adults, as on Livestock and Ranching rung 35. Disbudding, castration, culling and slaughter are done by a veterinarian or an experienced adult; the learner's part is the plan and the conversation."
+    tier: note
 credentials:
   - credential: "4-H dairy goat project (a first project year with records; meat goat and other goat projects vary by state)"
     issuer: "University of Minnesota Extension, Minnesota 4-H (one example of state 4-H goat projects)"

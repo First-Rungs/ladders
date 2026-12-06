@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: woodworking-basics-5-hands-1
   why: 'This rung uses only the tools signed off below it: hand tools, a drill/driver and a random-orbit sander. A scroll saw, jigsaw or band saw is used only with a qualified adult beside the learner every time, as on the Plan and Build from a Drawing rung. If an adult mills stock on a table saw, router, jointer or planer for the project, the learner stays clear of the machine and does not feed or catch parts. Federal youth-labor rules keep minors out of most paid work with power-driven woodworking machines, with exemptions only for registered apprentices and student-learners; they do not cover home or school projects, where these safety entries still apply.'
+  tier: gate
 - can_do: woodworking-basics-5-heart-1
   why: The learner teaches only the hand-tool skills they have met themselves, with an adult in the room, and does not supervise a younger learner on any power tool.
+  tier: gate
 credentials:
 - credential: Woodwork merit badge
   issuer: Scouting America

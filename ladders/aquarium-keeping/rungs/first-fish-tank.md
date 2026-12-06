@@ -31,8 +31,10 @@ next:
 safety:
 - can_do: aquarium-keeping-1-hands-1
   why: "An adult sets up and plugs in the heater, filter, air pump and light, on an outlet protected by a ground-fault circuit interrupter (GFCI) that the adult checks, with a drip loop in every cord so water cannot run down to the plug. Everything is unplugged before hands go in the tank, plugs are handled only with dry hands, and the learner never opens, wires or repairs aquarium equipment."
+  tier: note
 - can_do: aquarium-keeping-1-heart-1
   why: "Fish and tank water can carry germs that make people sick, including Salmonella and the skin infection called fish tank granuloma. Hands are washed with soap and water after any tank work, gloves are worn when cleaning the tank or when the learner has a cut or scratch, and tank water is emptied into a toilet, bathtub or laundry sink that is cleaned afterwards, never into the kitchen sink or a storm drain. A cut that turns red, swollen or painful after tank work is shown to a doctor, who is told about the fish. Children too young to wash their hands well on their own do not clean the tank or handle its equipment."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

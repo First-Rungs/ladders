@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: knife-skills-2-hands-1
   why: A serrated knife can skip off a tomato skin or a hard crust. An adult is in the kitchen until a mentor has watched the learner slice safely several times.
+  tier: gate
 - can_do: knife-skills-2-hands-2
   why: Paring knives are small and sharp, and cutting in the hand is a common cause of deep cuts. An adult is in the kitchen, and all paring work at this rung is done on the board.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

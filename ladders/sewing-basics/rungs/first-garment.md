@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: sewing-basics-4-hands-1
   why: Fabric shears are kept sharp and stay on the table, not in a lap. A rotary cutter, if used, is closed every time it is put down and used first with a mentor beside the learner, on a cutting mat with a ruler.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

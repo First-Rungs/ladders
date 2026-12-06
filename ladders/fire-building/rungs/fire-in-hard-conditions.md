@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: fire-building-4-hands-1
   why: 'Wind carries sparks and embers far beyond the ring. If it is windy enough to need a shield for the match, check again whether a fire should be lit at all, keep it very small, and put it out at once if sparks leave the ring. The rung 3 gate still applies: an adult in camp, no fire during a burn ban or red flag warning, water and a shovel at hand, no accelerants.'
+  tier: gate
 - can_do: fire-building-4-hands-2
   why: A fire pan and its ash stay hot long after the flames go out and can scorch the ground or melt gear. Use it only where the land manager requires or allows it, on sand or a fire blanket, and soak the ash until it is cold before it goes into a container.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

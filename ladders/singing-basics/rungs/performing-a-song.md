@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: singing-basics-5-hands-2
     why: "A microphone and sound system run on mains power and can make sound loud enough to harm hearing. The learner sings only into a microphone that the adult in charge, or someone signed off at Audio and Music Production rung 35, has set up and set to a level limit (WHO safe listening venue standard); the learner does not plug in, move speakers or change the system's settings, keeps drinks away from the gear, never uses a damaged cable, and stays out of the speakers' path to avoid feedback and loud sound. The learner sings at a comfortable volume and lets the system do the work instead of pushing the voice to be heard. The learner sets up or runs a sound system only after their own rung 35 sign-off on that ladder."
+    tier: note
   - can_do: singing-basics-5-hands-1
     why: "While a minor, the learner sings for an audience only at a school, family, youth or community event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. That adult sets the sound level. Where a sound system is used, that adult, or someone signed off at Audio and Music Production rung 35, sets its power, speaker and cable positions and the event's level limit (WHO safe listening venue standard); the learner sings only into the microphone that person gives them and sets up or runs the system only after their own rung 35 sign-off on that ladder. Any recording of the performance is shared only by a parent or guardian, through a parent-managed account and with no personal details. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules."
+    tier: note
 credentials:
   - credential: "Trinity Singing Grade 1"
     issuer: "Trinity College London"

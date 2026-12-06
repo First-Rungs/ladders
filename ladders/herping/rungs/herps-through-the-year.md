@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: herping-4-hands-1
   why: Outdoors with an adult who knows where the learner is, with tick checks after brush and an adult within reach near water. Wild reptiles and amphibians are watched, never caught, handled, moved or kept; venomous snakes are never approached, stinging insects are kept away from, and bats and wild mammals found while searching are never handled, because they can carry rabies. Only an adult lifts cover objects and puts them back, following the previous rung's rules where venomous snakes may live. Hands are washed afterward (Salmonella). No capture or handling at this rung; Ecology and Wildlife Biology rung 35 is the gate for supervised handling inside a licensed project.
+  tier: note
 - can_do: herping-4-hands-2
   why: Community science accounts are set up by a parent within the service's own rules, and records do not share the learner's home location; a record from home is entered with a general location or by the parent. Night and roadside surveys follow the previous rung's rules (an adult, reflective gear, off the road).
+  tier: note
 - can_do: herping-4-heart-1
   why: A turtle or snake on a road is reported to the adult, who decides whether it is safe and legal to help; the learner never steps into traffic. Sick, injured or dead animals are reported, not picked up.
+  tier: note
 credentials:
 - credential: Reptile and Amphibian Study merit badge
   issuer: Scouting America

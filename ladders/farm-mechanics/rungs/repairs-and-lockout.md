@@ -37,14 +37,19 @@ next:
 safety:
 - can_do: farm-mechanics-4-hands-2
   why: 'Safety Gate. A mentor or qualified adult watches the learner use the drill and the bench grinder several times, with safety glasses and a face shield, the wheel checked for cracks, the wheel guard on and the tool rest set close to the wheel, standing to one side as it starts, work clamped or held on the rest, and no gloves near the spinning wheel, before the learner uses them without an adult beside them; an adult is always in the shop. The blade is blocked with a wood block and the spark plug wire is off before any wrench goes on it.'
+  tier: gate
 - can_do: farm-mechanics-4-heart-1
   why: 'Safety Gate. A mentor confirms over several repairs that the learner locks out every machine before reaching in, and never works under a raised implement or loader unless it is lowered or held up by the stands or blocks the manual names. Until then an adult stays beside the learner for every repair. Repairs at this rung are on small engines, mowers, carts and compact tractors only; diesel engine work, hydraulic hoses and fittings under pressure, large tractor tires and split rims, welding and anything inside a PTO-driven implement are left to trained adults.'
+  tier: gate
 - can_do: farm-mechanics-4-hands-1
   why: Hot oil burns. The engine is warm, not hot, before draining, and the machine is locked out and on level ground. Used oil is never poured on the ground.
+  tier: gate
 - can_do: farm-mechanics-4-hands-3
   why: The battery's negative cable is disconnected before electrical work, and battery acid and gas are handled only with eye protection and an adult present. Tires are inflated with a gauge to the pressure on the sidewall, never more.
+  tier: gate
 - can_do: farm-mechanics-4-head-2
   why: The learner decides between stopping and calling for help; anything beyond a simple, manual-listed cause goes to the adult or a technician. Paid work is stricter than this gate. Federal hazardous farm task rules bar hired younger teens from driving larger tractors and from starting, stopping, adjusting, feeding or otherwise handling many powered farm machines while they run, except on a farm their parents own or run or with a 4-H or vocational agriculture certificate for the tractor or machines they were trained on; in non-farm jobs such as a repair shop, federal rules bar them from power-driven machinery. State rules can be stricter.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website
