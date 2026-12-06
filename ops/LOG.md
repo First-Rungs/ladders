@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: one button (branch site/one-button)
+- Third approved look change from the design-system audit. `.btn` is the one button (pill, thick border, 44px tall) in two styles (primary, secondary) and two sizes (regular, `.btn.sm`, moved from app.css with `.btn.danger`). Form submit buttons now match the primary button's border and padding; "Show all mentor checks" is the small secondary button. Rule in brand/DESIGN-RULES.md (Buttons), with a test.
+- Web use: none.
+
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
 - Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
 - Independent Review (docs/reviews/one-search-box.md): PASS.
