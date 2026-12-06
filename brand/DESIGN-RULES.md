@@ -11,8 +11,8 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 ## Accessibility
 
-- Every page starts with a "Skip to content" link to `<main id="main">`.
-- Text for screen readers only uses `.vh`. Never hide text with `display:none` when a screen reader should read it.
+- Every page starts with a "Skip to content" link to its main content (`<main id="main">` on the site, `#app` in the app).
+- Text for screen readers only uses `.vh`. Never hide text with `display:none` when a screen reader should read it. A `.vh` input (a file picker behind a styled label) stays where it is in the page, so focusing it does not scroll.
 - Decorative icons carry `aria-hidden="true"`. An icon that carries meaning has a text label next to it or in `.vh`. Color is never the only signal: a status chip always has a word.
 - Every `<nav>` has an `aria-label`. The current page in a navigation list carries `aria-current="page"`.
 - Content that changes without a page load (search results, form results, the app's views) sits in a live region (`role="status"` or `aria-live="polite"`).
@@ -23,7 +23,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 ## Dark mode
 
 - The theme is chosen before the page paints: the visitor's saved choice (`fr-theme` in local storage), then the device setting, then light.
-- Without JavaScript the page follows light and the theme toggle is hidden.
+- Without JavaScript the page follows the device setting (the CSS carries both themes under `prefers-color-scheme`) and the theme toggle is hidden.
 - Pages use semantic tokens only, so both themes come from the same CSS. Inline icons use `currentColor` and `--accent-icon`, so they follow the theme.
 
 ## Motion
