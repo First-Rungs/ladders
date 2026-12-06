@@ -80,6 +80,7 @@ pre{overflow-x:auto;background:var(--surface-sunken);border:var(--border-hairlin
 .fline{color:var(--text-muted);font-size:var(--font-size-sm);line-height:var(--page-line-height);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;min-height:calc(2em * var(--page-line-height))}
 .fpath{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--text)}
 .fmeta{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-3);color:var(--text-muted);font-size:var(--font-size-2xs);margin-top:auto}
+.fcard .rbar{margin:0 0 var(--space-1)}
 .fmeta b{color:var(--text)}
 .chips{list-style:none;padding:0;margin:0;display:grid;gap:var(--space-1-5)}
 .chips.loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr));margin:var(--space-2) 0 var(--space-4)}
@@ -99,7 +100,6 @@ pre{overflow-x:auto;background:var(--surface-sunken);border:var(--border-hairlin
 .zones small{font-size:inherit;letter-spacing:normal;text-transform:none}
 .zones .z-explore{left:0}.zones .z-commit{left:50%;padding-left:var(--space-1-5);border-left:var(--border-thick) solid var(--rung-track-zone-commit)}.zones .z-master{right:0;font-weight:var(--font-weight-bold);color:var(--rung-track-zone-label-master)}
 .track .zones{margin:0 var(--space-2) var(--space-2)}
-.rbar .zl{position:absolute;left:0;right:0;top:calc(100% + var(--space-1-5))}.rbar .zl small{display:none}
 .rbar{position:relative;display:block;height:var(--rung-track-height-sm);border-radius:var(--radius-pill);background:var(--zone-rail);margin:var(--space-1) 0 var(--space-5)}
 .rbar i{position:absolute;top:50%;left:var(--at);width:var(--rung-track-dot-sm);height:var(--rung-track-dot-sm);margin:calc(var(--rung-track-dot-sm) / -2) 0 0 calc(var(--rung-track-dot-sm) / -2);border-radius:50%;background:var(--rung-track-tick)}
 .rbar i.feed{width:var(--rung-track-dot-md);height:var(--rung-track-dot-md);margin:calc(var(--rung-track-dot-md) / -2) 0 0 calc(var(--rung-track-dot-md) / -2);background:var(--rung-track-fill);box-shadow:0 0 0 var(--border-thick) var(--field-card-bg)}

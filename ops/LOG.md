@@ -76,6 +76,9 @@
 - Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
 - Independent Review (docs/reviews/page-tops.md): PASS WITH FIXES (heading label classes, missing ledes on opportunities pages, rule text, stronger test; fixed)
 
+## Sun 6 Dec 2026 — Site & Repo: tidier field-ladder cards; no repo link on draft articles (branch site/card-tidy)
+- Requested by Jordan. Field-ladder cards drop the Foundations, Commit and Master words under the rung line; the rung and skill-ladder counts now sit above the line with the rest of the text, and the line closes the card as a decorative, still accurate, element. The Draft banner on "What finishing this ladder opens up" pages no longer links to the article's GitHub source; the footer Source link remains.
+
 ## Sun 6 Dec 2026 — Site & Repo: Foundations & life skills, one category (branch site/life-skills)
 - Requested by Jordan. The Foundation ladders category becomes "Foundations & life skills", with two subheads. The list now lives in one file, catalog/foundations.csv (id, group, one-line reason), which career pages can read too: the six foundations plus 16 proposed life skills (Fitness and Strength Training, Family Life and Home Management, Cooking Basics, Food and Nutrition, First Aid, CPR and AED, Swimming, Fire Safety, Emergency Preparedness, Home Repairs, Safe Driving, Time Management, Mindfulness and Focus, Cyber Hygiene, Social Media Safety, Citizenship). Each also stays in its own category and is counted once. The list is a proposal for Jordan's ruling.
 - Independent Review: PASS WITH FIXES (category name in house style, Foundations and Life skills subheads, added Emergency Preparedness, Mindfulness and Focus and Cyber Hygiene).
