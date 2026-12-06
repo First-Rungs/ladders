@@ -10,6 +10,7 @@ export const LADDER_IDS = new Set([
   'actuarial-science',
   'advertising-and-promotion',
   'aerospace-engineering',
+  'agricultural-and-biosystems-engineering',
   'ai-literacy',
   'air-transport-operations',
   'allied-health-technology',
