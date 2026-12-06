@@ -7,6 +7,25 @@
 ## Sun 6 Dec 2026 — Site & Repo: career data with BLS outlook and median pay (branch careers/full-data-pass)
 - catalog/career-data.csv for all 1,016 careers: O*NET 31.0 Job Zones, 30.2 Work Values, GSS satisfaction bands, plus BLS Employment Projections 2025-35 (change percent, openings a year; 961 careers) and the OEWS May 2025 median annual wage (955 careers) from the BLS table "Occupational projections, 2025-35, and worker characteristics, 2025" (830 line items, transcribed through WebFetch into data/bls/ep-occupational-projections-2025-35.csv on data/career-sources). Lowest and highest tenth of pay stay blank until the OEWS workbook is downloaded on Jordan's Mac. catalog/career-profiles/onet-importance.csv: 61,814 O*NET 31.0 ratings for 910 careers.
 
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Community Volunteering 1.0.0 (branch parallel-09/community-volunteering, PR #736)
+- Draft skill ladder, four rungs, 17 can-dos; counts toward Leadership 20. Safety Gates at rungs 2 and 3 (adults outside the family at an organization) held for Jordan.
+- needs review: #736 (no separate Independent Review subagent in this run; not merged). Web use: about 8 fetches, curl link checks.
+
+## Sun 6 Dec 2026 — Coordinator: unpaid callings approved; Family & home category (PR #525, branch catalog/unpaid-callings)
+- Jordan's rulings (6 Dec 2026): build all 50 callings (8a: B); for adult callings, 100 is a master practitioner who trains others, at any age (8b: A, now in ops/PACKET.md and catalog/coverage/UNPAID-CALLINGS.md); a Family & home category (8c: A).
+- Family & home added to the catalog: family-life moves in from Leadership & service; questionnaire FAMILIES list and docs say seventeen categories; new family icon. The proposal's twelve family and home rows now carry the Family & home category.
+- All 50 callings queued in ops/QUEUE.md (U1 to U50, rank order). Web use: none.
+
+## Sun 6 Dec 2026 — Catalog & Taxonomy: unpaid and volunteer callings (branch catalog/unpaid-callings)
+- Jordan asked for a researched list of unpaid callings and volunteer roles (parenting, caregiving, homeschooling, faith, mentoring and more). `catalog/coverage/unpaid-callings.csv` ranks 50: 39 new, 3 broaden an existing ladder (religious-ministry, coaching, firefighting), 8 already catalogued. Built from the CEV, ATUS, ILO/ICATUS and ICNPO classifications; three research subagents; independent review before merge. Nothing drafted; the Ladder Factory queues rows after Jordan picks. Two rulings raised in `UNPAID-CALLINGS.md`.
+
+## Sun 6 Dec 2026 — Skills wave: Rhythmic Gymnastics 1.0.0 draft (branch skills-wave/rhythmic-gymnastics)
+- Four-rung authored skill ladder, counts toward Gymnastics 5 (the reference ladder maps no rhythmic levels yet); no Safety Gate (notes only). Dossier docs/dossiers/rhythmic-gymnastics.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
+## Sun 6 Dec 2026 — Site & Repo: Conducting icon (branch site/conducting-icon)
+- The Conducting field ladder gets its own drawn icon (a conductor with a raised baton) in place of the generic ladder icon, in the icon style guide's stroke and accent colors.
+- Icons batch 4 (#718) then merged a different Conducting drawing (a baton and a note). This branch keeps the conductor figure, so the PR is a choice between the two drawings for Jordan.
+
 ## Sun 6 Dec 2026 — Site & Repo: career data with BLS outlook and median pay (branch careers/full-data-pass, PR #720)
 - catalog/career-data.csv for all 1,016 careers: O*NET 31.0 Job Zones, 30.2 Work Values, GSS satisfaction bands, plus BLS Employment Projections 2025-35 (change percent, openings a year; 961 careers) and the OEWS May 2025 median annual wage (955 careers) from the BLS table "Occupational projections, 2025-35, and worker characteristics, 2025" (830 line items, transcribed through WebFetch into data/bls/ep-occupational-projections-2025-35.csv on data/career-sources). Lowest and highest tenth of pay stay blank until the OEWS workbook is downloaded on Jordan's Mac. catalog/career-profiles/onet-importance.csv: 61,814 O*NET 31.0 ratings for 910 careers.
 - needs review: #720 (this run could not start a separate Independent Review subagent; the author's own spot-check of 8 rows against the BLS page matched, which does not replace the review). Not merged.
