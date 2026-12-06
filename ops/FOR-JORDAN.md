@@ -26,6 +26,8 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 ## Rulings
 - None open.
 
+- **Scouting America on the mentor program list (PR #774, held).** brand/VOICE.md says Scouting America appears only as a cited credential issuer. Your 6 Dec brief named merit badge counselors, so the draft /mentor-programs/ list includes "Scouting America: merit badge counselors" and "Exploring (Scouting America)". Options: A. keep both and add a line to VOICE.md allowing Scouting America as a listed mentor program; B. keep merit badge counselors only; C. drop both. Recommendation: A. Both are long-running programs that screen their adult volunteers, and the listing links to them without borrowing their words.
+
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 

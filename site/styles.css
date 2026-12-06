@@ -613,3 +613,10 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .term-tip::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:calc(var(--space-1-5) + var(--border-hairline))}
 .term:hover .term-tip,.term:focus-within .term-tip,.term.open .term-tip{visibility:visible;opacity:1}
 .term.shut .term-tip{visibility:hidden;opacity:0}
+/* Mentor programs (/mentor-programs/, Draft): one card per program; one column on narrow screens. */
+.mprogs{list-style:none;padding:0;margin:var(--space-3) 0 var(--space-5);display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3)}
+.mprog{background:var(--surface);border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);padding:var(--card-padding-mobile);min-width:0}
+.mprog p{margin:0 0 var(--space-1-5)}.mprog p:last-child{margin-bottom:0}.mprog-name{font-weight:var(--font-weight-bold);overflow-wrap:anywhere}
+.mprog-meta .tag{margin-bottom:var(--space-1)}
+.mprog-sec h2>svg.ui{margin-right:var(--space-2);vertical-align:middle}
+@media (max-width: token(breakpoint.sm)){.mprogs{grid-template-columns:1fr}}
