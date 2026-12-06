@@ -35,7 +35,11 @@ const one = (w) => {
 const PERSON = /(ers|ors|ists|ysts|ants|ents|ians|ives|aries|mechanics|eons|chefs|cooks|clerks|pilots|guards|aides|judges|coaches|nurses|models|athletes|architects|paralegals|postmasters|superintendents)$/i;
 const singularTitle = (t) => {
   if (/--/.test(t) || /,\s*(and|or)\s|\ball other\b/i.test(t)) return t;
-  const [head, ...rest] = t.split(', ');
+  let [head, ...rest] = t.split(', ');
+  // "First-Line Supervisors of Retail Sales Workers": only the people before "of" become singular.
+  let tail = '';
+  const ofAt = head.match(/^(.+?)( of .+)$/);
+  if (ofAt && PERSON.test(ofAt[1].split(' ').pop())) [head, tail] = [ofAt[1], ofAt[2]];
   if (/\b(of|in|for|to|on|with|except|by|from)\b/i.test(head)) return t;
   const parts = head.split(' and ');
   const last = (p) => p.split(/[ -]/).pop();
@@ -47,7 +51,7 @@ const singularTitle = (t) => {
   if (rest.some((r) => !/^(Including|Except)\b/.test(r) && PERSON.test(last(r)))) return t;
   if (parts.slice(0, -1).some((p) => one(last(p)) !== null && !PERSON.test(last(p)))) return t;
   const job = parts.map((p, i) => one(last(p)) !== null && (i === parts.length - 1 || PERSON.test(last(p))));
-  return [parts.map((p, i) => (i ? (job[i] && job[i - 1] ? ' or ' : ' and ') : '') + (job[i] ? sing(p) : p)).join(''), ...rest].join(', ');
+  return [parts.map((p, i) => (i ? (job[i] && job[i - 1] ? ' or ' : ' and ') : '') + (job[i] ? sing(p) : p)).join('') + tail, ...rest].join(', ');
 };
 
 export function careerProfiles({ root, byId }) {
