@@ -1,0 +1,96 @@
+id: know-your-rights
+name: Knowing Your Rights
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Knowing, in general terms, what rights people have and where they come up
+  in daily life: what a right is and the duty that goes with it, the Bill of
+  Rights or the learner's own country's charter in plain words, rights at
+  school, as a shopper and online, how to stay calm and polite if stopped by
+  police, and how to find trusted public sources and real legal help for
+  themselves or a friend.
+why_it_matters: >
+  Young people meet rules, contracts, platforms and officials long before
+  they study law. Knowing in general what their rights and duties are, and
+  where real help comes from, lets a young person act calmly and fairly, and
+  is the everyday side of Law and of Civics and Government.
+scope: >
+  General education about rights for young people: rules, laws, rights and
+  duties; the Bill of Rights and other countries' equivalents; rights at
+  school (described generally, with the school's own handbook as the
+  authority); consumer rights (receipts, returns, scams); privacy and
+  platform terms online; what young people are generally taught to do if
+  stopped by police; trusted public sources; and pointing a friend to a
+  lawyer, legal aid or the state bar's lawyer referral service. This ladder
+  never gives legal advice, and rights differ by country, state and school.
+  It stays politically neutral and takes no side on contested questions.
+  Sensitive areas beyond the basics, such as immigration status, family
+  court, juvenile court or a real charge, are left out on purpose: the
+  ladder only points the family to legal aid or a licensed lawyer for them.
+  Courts, legal reasoning and the law as a career belong to the Law field
+  ladder; how government works and elections belong to Civics and
+  Government; trials as a competition belong to Mock Trial; online safety in
+  depth belongs to Social Media Safety; avoiding danger belongs to Personal
+  Safety.
+rungs:
+  - slug: what-a-right-is
+    name: What a Right Is
+  - slug: the-bill-of-rights-in-plain-words
+    name: The Bill of Rights in Plain Words
+  - slug: rights-at-school
+    name: Rights at School
+  - slug: rights-as-a-shopper-and-online
+    name: Rights as a Shopper and Online
+  - slug: police-stops-trusted-sources-and-real-help
+    name: Police Stops, Trusted Sources and Real Help
+counts_toward:
+  - ladder: law
+    rung: 10
+  - ladder: civics-and-government
+    rung: 5
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [law, civics-and-government]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Law field ladder, rungs 0 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/law/
+    used_for: the counts_toward placement (rungs 0, 5 and 10 met whole; rung 15 needs how an idea becomes a law), the Law 25 can-do on everyday places where rights come up, and the no-legal-advice note
+  - title: Civics and Government field ladder, rungs 0 to 15
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/civics-and-government/
+    used_for: the counts_toward placement (rungs 0 and 5 met whole; rung 10 needs elected leaders' titles, a public place paid for by taxes and caring for a shared public space)
+  - title: 'The Bill of Rights: A Transcription'
+    publisher: U.S. National Archives
+    url: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+    used_for: the text of the first ten amendments, read by the learner in the original (rung 2); never quoted here
+  - title: Do I Have a Right? (game)
+    publisher: iCivics
+    url: https://www.icivics.org/games/do-i-have-right
+    used_for: a free game in which the player runs a law firm, decides whether clients have a constitutional right and matches them with a lawyer (rung 2); pointed to only
+  - title: 'Know Your Rights: Stopped by Police'
+    publisher: American Civil Liberties Union
+    url: https://www.aclu.org/know-your-rights/stopped-by-police
+    used_for: an example of public civil-liberties education on police stops that families may read (rung 5); pointed to only, in First Rungs' own words, alongside state bar guides
+  - title: I Need Legal Help
+    publisher: Legal Services Corporation
+    url: https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help
+    used_for: finding the local legal aid office by address or city (rung 5)
+  - title: "Buyer's Remorse: The FTC's Cooling-Off Rule May Help"
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help
+    used_for: an example of a return right set by law for some sales, beside store return policies (rung 4); reused from a reviewed live ladder
+  - title: What's a verification code and why would someone ask me for it?
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it
+    used_for: a common scam sign (rung 4); reused from a reviewed live ladder
+license: CC-BY-4.0
