@@ -6,7 +6,7 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 
 ## Checks
 1. **Build and tests.** `npm ci`, `npm test` (42 pass, 0 fail), `node tools/check.mjs` (all pass, after merging main), `node site/build.mjs` (18 ladders) all pass.
-2. **Format.** 12 rungs (0 to 100 by tens plus 45), 57 can-dos, 4 to 6 per rung, head, hands and heart on every rung. IDs follow `electrical-trade-<rung>-<facet>-<n>` (plain name; no skill ladder holds it). Every can-do starts with "Can" and has a mentor check. No ages, percentages, points, "children" or Patrol Family words in rung text. Version 1.0.0 is right for a first release. Founding maintainer credit matches the other ladders.
+2. **Format.** 12 rungs (0 to 100 by tens plus 45), 57 can-dos, 4 to 6 per rung, head, hands and heart on every rung. IDs follow `electrical-trade-<rung>-<facet>-<n>` (plain name; no skill ladder holds it). Every can-do starts with "Can" and has a mentor check. No ages, percentages, points, "children" or borrowed brand words in rung text. Version 1.0.0 is right for a first release. Founding maintainer credit matches the other ladders.
 3. **Links.** All rung and ladder URLs resolve (200) or refuse scripted requests with 403 as on earlier reviews (scouting.org, osha.gov, dol.gov, esfi.org, skillsusa.org, commerce.utah.gov, ibewlocal26.org); the DOL fact sheet, Utah licensing page and Electricity merit badge page all opened in a browser fetch. Open Library was unreachable from this session (proxy dropped the connection), as on earlier reviews; the book IDs were not re-checked.
 4. **Originality.** Can-dos, summaries and bodies are First Rungs' own words. No merit badge, NCCER, SkillsUSA, NEC or NFPA 70E text is reused.
 

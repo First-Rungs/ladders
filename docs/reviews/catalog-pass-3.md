@@ -23,7 +23,7 @@ Branch `catalog/queue-44-63`. Not a ladder: checked the family re-file, the `ski
 - Cosmetic: branch name says 44–63, items are 45–64. No change.
 
 ## Format and separation
-No ages, percentages or points added; "kids" used; no Patrol Family words; no kid data.
+No ages, percentages or points added; "kids" used; no borrowed brand words; no kid data.
 
 ## Checks
 `npm ci`, `npm test` (42 pass), `node tools/check.mjs` (41 ladders, all checks passed), `node site/build.mjs` (41 ladders, 400 rung pages) all pass.
