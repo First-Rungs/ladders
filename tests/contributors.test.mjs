@@ -53,6 +53,15 @@ test('the homepage counts expert reviewers from the ladder files', () => {
   assert.match(home, new RegExp(`<span><b>${count.toLocaleString('en-US')}</b> ${word}</span>`));
   assert.match(home, /<section class="hsec made-sec" aria-labelledby="made-h"><h2 id="made-h">How every ladder is made<\/h2>/);
   assert.match(home, /Expert maintained/);
+  // The review form asks who referred the reviewer (optional) and sends it.
+  const form = fs.readFileSync(path.join(dir, 'ladders', 'hiking', 'review', 'index.html'), 'utf8');
+  assert.match(form, /<label class="f" for="rv-ref">Who referred you\? <span class="hint opt">\(optional\)<\/span><\/label>/);
+  assert.match(form, /<input id="rv-ref" type="text" name="referredBy" maxlength="120"/);
+  assert.ok(!/id="rv-ref"[^>]*required/.test(form), 'optional');
+  assert.match(form, /referredBy:fd\.get\('referredBy'\)/);
+  // "Referred by" shows on the public credit where both people consented (community/contributors.yaml).
+  const revs = fs.readFileSync(path.join(dir, 'reviewers', 'index.html'), 'utf8');
+  assert.match(revs, /<b>Samantha Clive<\/b>.*?Referred by Jordan Clive/s);
   for (const id of fs.readdirSync(ldir).filter((x) => fs.existsSync(path.join(ldir, x, 'ladder.yaml')))) {
     const l = YAML.parse(fs.readFileSync(path.join(ldir, id, 'ladder.yaml'), 'utf8'));
     const k = expertReviewerNames([l]).length;
@@ -90,6 +99,39 @@ test('community/contributors.yaml is well formed, and only consented people load
   assert.equal(loadPeople(tmp)[0].photo, 'eve.webp');
   assert.equal(loadPeople(tmp)[1].photo, undefined, 'an unsafe photo name is dropped');
   assert.match(peopleProblems(tmp).join('\n'), /Fay Bad\): photo must be a file name/);
+  fs.rmSync(tmp, { recursive: true, force: true });
+});
+
+test('referred_by: optional, a name, and shown only when both people consented', () => {
+  const live = YAML.parse(fs.readFileSync(path.join(ROOT, 'community', 'contributors.yaml'), 'utf8')).contributors;
+  const by = Object.fromEntries(live.map((p) => [p.name, p.referred_by]));
+  assert.equal(by['Jordan Clive'], 'Jordan Clive');
+  assert.equal(by['Samantha Clive'], 'Jordan Clive');
+  assert.equal(loadPeople(ROOT).find((p) => p.name === 'Samantha Clive').referred_by, 'Jordan Clive');
+  const tmp = mkTmp('fr-ref-');
+  fs.mkdirSync(path.join(tmp, 'community'));
+  const put = (list) => fs.writeFileSync(path.join(tmp, 'community', 'contributors.yaml'), YAML.stringify({ contributors: list }));
+  put([
+    { name: 'Ada Example', headline: 'x', referred_by: 'ben  sample', consent: true },
+    { name: 'Ben Sample', headline: 'x', referred_by: 'Ben Sample', consent: true },
+    { name: 'Cy Person', headline: 'x', consent: true },
+  ]);
+  assert.deepEqual(peopleProblems(tmp), []);
+  const ok = Object.fromEntries(loadPeople(tmp).map((p) => [p.name, p.referred_by]));
+  assert.deepEqual(ok, { 'Ada Example': 'Ben Sample', 'Ben Sample': 'Ben Sample', 'Cy Person': undefined }, 'shown as the referrer\'s listed name; self-referral allowed; optional');
+  put([
+    { name: 'Ada Example', headline: 'x', referred_by: 'Dee Private', consent: true },
+    { name: 'Ben Sample', headline: 'x', referred_by: 'Eve Unsure', consent: true },
+    { name: 'Eve Unsure', headline: 'x', consent: false },
+    { name: 'Fay Odd', headline: 'x', referred_by: '', consent: true },
+    { name: 'Gus Long', headline: 'x', referred_by: 'y'.repeat(121), consent: true },
+  ]);
+  const problems = peopleProblems(tmp).join('\n');
+  assert.match(problems, /Ada Example\): referred_by must name a person listed here with consent: true/);
+  assert.match(problems, /Ben Sample\): referred_by must name a person listed here with consent: true/);
+  assert.match(problems, /Fay Odd\): referred_by, when given, must be a name/);
+  assert.match(problems, /Gus Long\): referred_by is over 120 characters/);
+  assert.ok(loadPeople(tmp).every((p) => p.referred_by === undefined), 'never shown unless the referrer consented');
   fs.rmSync(tmp, { recursive: true, force: true });
 });
 
