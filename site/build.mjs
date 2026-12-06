@@ -1592,5 +1592,11 @@ self.addEventListener('fetch', (e) => {
     body: `${body}\n<script src="/js/climb-card.js"></script><script>${SEARCH_JS}</script><script>${RUNG_JS}</script><script>${DS_JS}</script>` }));
 }
 
+// ---------- /careers/: pilot career pages (site/careers.mjs, docs/CAREER-PAGES.md); noindex, linked from nowhere else ----------
+{
+  const { careerPages } = await import('./careers.mjs');
+  careerPages({ root, byId, esc, page, write, rungTrack, firstJob, orList, withArticle, iconImg, ui, draftChip, pct, ZONES });
+}
+
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);
 console.log(`Built ${ladders.length} ladders, ${count} rung pages → site/dist`);
