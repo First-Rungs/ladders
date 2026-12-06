@@ -1,6 +1,6 @@
 # Project Management: source dossier (1.0.0)
 
-**What 100 means.** Master's depth with a senior practitioner's responsibility: original methods or research peers recognise as advancing how projects are planned and led, governing how AI planning and reporting tools are used, and developing future project leaders. O*NET 13-1082.00 (Project Management Specialists) and 15-1299.09 (Information Technology Project Managers) give professional tasks.
+**What 100 means.** Master's depth with a senior practitioner's responsibility: an original, master's-level study or method improvement defended before experienced practitioners, governing how AI planning and reporting tools are used, and developing future project leaders. O*NET 13-1082.00 (Project Management Specialists) and 15-1299.09 (Information Technology Project Managers) give professional tasks.
 
 **The bottom.** Rungs 0 to 30 move from finishing a small job with a picture list, to planning one's own week (the Personal Management merit badge's time management requirement, cited only, sits near 10), running a small group project with a task board, planning an event with a budget and risk list (UF/IFAS 4-H risk management guide), leading a project with stakeholders and a schedule with dependencies, and managing a months-long team project with change control and retrospectives. The PMI Educational Foundation's free materials (Project Management Skills for Life, the Tower Game) are the main youth resource.
 
@@ -16,4 +16,5 @@
 
 ## Sources opened
 - Drafting: PMIEF educational materials library, PMI CAPM page, PMI PMP page, MIT OCW 1.040, O*NET 13-1082.00, Personal Management merit badge (requirement 8), UF/IFAS 4H299, HealthyChildren.org time management article.
-- Not opened: PgMP page, Scrum Guide, Google certificate on Coursera, GanttProject, Trello, Simon & Schuster book page, O*NET 15-1299.09 (search results only).
+- Opened at Independent Review: PMI CAPM, PMP and PgMP pages (PgMP page served only its renewal text), O*NET 13-1082.00, NCPMI visual supports page.
+- Not opened: Scrum Guide, Google certificate on Coursera, GanttProject, Trello, Simon & Schuster book page, O*NET 15-1299.09 (search results only).

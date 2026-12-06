@@ -45,7 +45,7 @@ credential_crosswalk:
   issuer: Project Management Institute
   rung: 40
   url: https://www.pmi.org/capm
-  note: Entry certification after secondary school and project management education, with no experience required. Proposal until a maintainer confirms.
+  note: Entry certification after secondary school and project management education, with no experience required; covers fundamentals, business analysis, agile and plan-based approaches. Proposal until a maintainer confirms.
 - credential: Project Management Professional (PMP)
   issuer: Project Management Institute
   rung: 60
@@ -69,6 +69,10 @@ sources:
   publisher: UF/IFAS Extension, University of Florida
   url: https://edis.ifas.ufl.edu/publication/4H299
   used_for: listing what could go wrong at a youth event, judging likelihood and harm, deciding what to do and reviewing afterwards (rungs 20 to 30)
+- title: Visual supports for routines, schedules and transitions
+  publisher: National Center for Pyramid Model Innovations (University of South Florida)
+  url: https://www.challengingbehavior.org/document/visual-supports-for-routines-schedules-and-transitions/
+  used_for: picture routine cards and visual schedules for young learners (rung 0)
 - title: The Scrum Guide
   publisher: Ken Schwaber and Jeff Sutherland (scrumguides.org)
   url: https://scrumguides.org/scrum-guide.html
@@ -81,6 +85,10 @@ sources:
   publisher: Project Management Institute
   url: https://www.pmi.org/certifications/project-management-pmp
   used_for: the experienced practitioner's bar of education plus years leading projects (rungs 50 to 60)
+- title: Program Management Professional (PgMP)
+  publisher: Project Management Institute
+  url: https://www.pmi.org/certifications/program-management-pgmp
+  used_for: the programme leader's bar (rung 80)
 - title: Project Management (1.040)
   publisher: MIT OpenCourseWare
   url: https://ocw.mit.edu/courses/1-040-project-management-spring-2009/
