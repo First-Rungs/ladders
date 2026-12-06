@@ -1,0 +1,99 @@
+id: throwing-and-catching
+name: Throwing and Catching
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: throwing-and-catching
+summary: >
+  Throwing and catching for baseball, fast-pitch softball and football: soft
+  tosses caught with both hands, an overhand throw to a partner, a throw on a
+  line or a spiral, accurate throws to a base or a moving receiver, and the
+  throws and catches of real games, with arm care at every step.
+why_it_matters: >
+  Throwing and catching are the first skills of three of the most played
+  school sports, and the base of every other skill in them. A young person
+  who can put a ball where it needs to go, and catch what comes back, is
+  ready for any position and any team.
+scope: >
+  Throwing and catching with a baseball or softball, or with a football, in
+  recreational, school and club play, learned with a coach in practice and
+  league games. The learner climbs with the ball of the learner's own sport;
+  each hands can-do names what it asks with each ball, and a rung counts
+  toward a field ladder only when it is met with that field's ball. A
+  learner who plays both sports meets each rung once with each ball. Counts
+  toward two field ladders, for their throwing and catching strand only.
+  Baseball and Softball rung 20: rung 1 fully meets
+  baseball-and-softball-00-hands-1, rung 2 meets 05-hands-1, rung 3 meets
+  10-hands-1, rung 4 meets 15-hands-1 and rung 5 meets 20-hands-1 (the
+  base-coverage half of 20-hands-1 is also met on Fielding and Catching rung
+  4). Football (flag and tackle) rung 20: rung 1 meets
+  american-football-00-hands-1, rung 2 meets 05-hands-1, rung 3 meets
+  10-hands-1, rung 4 meets 15-hands-1 and rung 5 meets 20-hands-1. Fielding
+  batted balls belongs to Fielding and Catching; pitching to Pitching; flag
+  play to Flag Football; the toughest throws of a position and passing
+  against top competition to the field ladders from rung 25. First Rungs
+  teaches no throwing or catching technique; drill names from Little League
+  University and NFL FLAG are labels only.
+rungs:
+  - slug: soft-tosses-and-two-hand-catches
+    name: Soft Tosses and Two-Hand Catches
+  - slug: overhand-throws-and-catching-on-the-move
+    name: Overhand Throws and Catching on the Move
+  - slug: a-throw-on-a-line-or-a-spiral
+    name: A Throw on a Line or a Spiral
+  - slug: accurate-throws-and-game-speed-catches
+    name: Accurate Throws and Game-Speed Catches
+  - slug: game-throws-and-catches
+    name: Game Throws and Catches
+counts_toward:
+  - ladder: baseball-and-softball
+    rung: 20
+  - ladder: american-football
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - baseball-and-softball
+    - american-football
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Infield Drill Progression (content provided by USA Baseball)
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/infield-drill-progression/
+    used_for: throwing to a base after fielding at rungs 3 and 4 (labels only; no text copied)
+  - title: Throwing Mechanics (softball video)
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/softball-throwing-mechanics/
+    used_for: a way to learn the overhand throw at rungs 2 and 3 (pointed to; no technique restated)
+  - title: Tee ball fun fielding drills
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/tee-ball-fun-fielding-drills/
+    used_for: first catching games at rung 1 (labels only)
+  - title: Safety Code for Little League (Little League Rulebook, Appendix B)
+    publisher: Little League
+    url: https://www.littleleague.org/playing-rules/appendices/appendix-b/
+    used_for: coach-run practice and spacing behind the gates at rungs 2 to 5 (pointed to, never restated)
+  - title: Pitch Smart
+    publisher: MLB and USA Baseball
+    url: https://www.mlb.com/pitch-smart
+    used_for: arm care for a learner who also pitches, at rungs 4 and 5 (pointed to; no count or rest day restated)
+  - title: Flag Football Drills
+    publisher: NFL FLAG
+    url: https://www.nflflag.com/football-drills
+    used_for: quarterback and receiver drill groups at rungs 2 to 5 (labels only)
+  - title: How to Play Flag Football
+    publisher: NFL FLAG
+    url: https://nflflag.com/flag-football-rules/how-to-play-flag-football
+    used_for: forward passes and the no-contact rule behind the football can-dos at rungs 3 to 5 (pointed to, never restated)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: a ball to the face or head at rungs 2 to 5 (cited by live ladders; returned 403 to this run's proxy, unverified)
+license: CC-BY-4.0
