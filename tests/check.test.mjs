@@ -180,6 +180,14 @@ test('check 4 fires on a renamed ladder without its redirect, its major bump or 
   }
 });
 
+test('check 4: a rescale map in a ladder whose id starts with the deleted id does not count as a rename', () => {
+  const dir = gitRepoWithValid();
+  fs.writeFileSync(path.join(dir, 'ladders/example-skill/rescale-map.csv'), 'old_id,new_id,wording\nexample-skill-old-1,example-skill-1,"moved, then renamed"\n');
+  fs.rmSync(path.join(dir, 'ladders/example-field'), { recursive: true });
+  const { errors } = runChecks('ladders', { baseRef: 'HEAD', cwd: dir });
+  assert.ok(errors.some((e) => e.check === 4 && /ladder removed/.test(e.msg)), errors.map((e) => e.msg).join('\n'));
+});
+
 test('check 4 still fires when a ladder is deleted with no rename', () => {
   const dir = gitRepoWithValid();
   fs.rmSync(path.join(dir, 'ladders/example-skill'), { recursive: true });

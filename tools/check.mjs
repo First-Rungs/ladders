@@ -450,16 +450,18 @@ const canDoIds = (l) => new Set(l.rungFiles.flatMap((rf) => (Array.isArray(rf.da
 function readRescaleMap(dir) {
   const f = path.join(dir, 'rescale-map.csv');
   if (!fs.existsSync(f)) return null;
+  const split = (r) => [...r.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map((m) => (m[1] !== undefined ? m[1].replace(/""/g, '"') : m[2]));
   const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
-  const cols = head.split(',').map((c) => c.trim());
+  const cols = split(head).map((c) => c.trim());
   const oi = cols.indexOf('old_id'), ni = cols.indexOf('new_id');
   if (oi < 0 || ni < 0) return null;
-  return new Map(rows.filter(Boolean).map((r) => r.split(',')).map((v) => [String(v[oi] || '').trim(), String(v[ni] || '').trim()]));
+  return new Map(rows.filter(Boolean).map(split).map((v) => [String(v[oi] || '').trim(), String(v[ni] || '').trim()]));
 }
 function renamedLadder(oldId, base, ladders, top) {
-  for (const l of ladders) {
-    const map = readRescaleMap(l.dir);
-    if (!map || ![...map.keys()].some((k) => k.startsWith(`${oldId}-`))) continue;
+  // Candidates map at least one of the old ladder's exact IDs; prefer one that maps them all.
+  const cands = ladders.map((l) => [l, readRescaleMap(l.dir)]).filter(([, m]) => m && [...base.ids].some((x) => m.has(x)));
+  cands.sort(([, a], [, b]) => [...base.ids].filter((x) => b.has(x)).length - [...base.ids].filter((x) => a.has(x)).length);
+  for (const [l, map] of cands.slice(0, 1)) {
     const problems = [];
     const missing = [...base.ids].filter((x) => !map.has(x));
     if (missing.length) problems.push(`ladder renamed to ${l.id}: ladders/${l.id}/rescale-map.csv does not map ${missing.join(', ')}`);
