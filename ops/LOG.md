@@ -3,6 +3,9 @@
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
 - Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
 - Independent Review (docs/reviews/one-search-box.md): PASS.
+## Sun 6 Dec 2026 — Site & Repo: check 4 accepts a renamed ladder (branch tools/check-renamed-ladders)
+- For the Chain-Reaction Machines rename (PR 610): check 4 read a renamed folder as a deleted ladder. A ladder whose old folder is gone now passes when a current ladder's rescale-map.csv maps every old can-do ID to an ID it has, its major version went up, and vercel.json permanently redirects /ladders/<old>/ to /ladders/<new>/. Anything short of that names what is missing. Tested on fixtures and on PR 610 merged with main (check passes; without the change, 23 problems).
+- Independent Review (docs/reviews/check-renamed-ladders.md): PASS WITH FIXES (prefix match on old IDs; now exact IDs, quote-aware CSV, extra test).
 - Web use: none.
 
 ## Sun 6 Dec 2026 — First job markers: 54 more field ladders from O*NET, BLS, professional bodies and rung text
@@ -52,6 +55,12 @@
 
 ## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
 - Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
+
+## Sun 6 Dec 2026 — Site & Repo: rung page icon, current-section menu, Ladders filter
+- Jordan asked that rung pages not look generic. The big rung number now carries the ladder's own icon in a circle on its lower right corner (borrowed icons and the fallback ladder icon follow iconFor). Three-digit numbers get room so the circle never covers a digit. New tokens: rung-head icon-circle, icon-circle-sm, icon-bg, icon-border, num-size-sm-wide.
+- The header menu now marks the current section (Ladders, How it works, Contribute, About): green, bold and underlined, with aria-current="page" on the section page and "true" on its sub-pages, in the desktop bar and the phone menu.
+- /ladders/ gains a filter: All ladders (default), Field ladders, Skill ladders. It combines with search and the category links, and the choice is kept in the address (?kind=field or ?kind=skill, with ?q=). On phones the small ladder icon in the rung-position line is hidden, since the big number now carries the ladder's icon.
+- Independent Review: PASS WITH FIXES (log wording, fresh screenshots), applied.
 
 ## Sun 6 Dec 2026 — Site & Repo: rung links lead every ladder page
 - Two prospective contributors scrolled past the rung links on ladder pages. The rung list now comes straight after the ladder heading, each rung a whole-row link card; the 0 to 100 track, mastery block and standards follow it, and "Why it matters" joins the About disclosures.
@@ -544,3 +553,5 @@
 - Coordinator's recommendations adopted pending Jordan's override: rung reached = highest fully checked rung; cards carry mentor display names, never notes (records travel in a notes-free "card form" signed by the mentor as `card_proof`); 90-day default expiry; parent app or parent-held key may sign.
 - Demo card regenerated from a fixed clock (4 Dec 2026): Bear at Software Development rung 70, Reading rung 40, Skiing complete. Field-ladder rung tracks now space uneven rungs (50/55) with a minimum gap.
 - Independent review of PR #93: PASS WITH FIXES (docs/reviews/climb-card.md). `card_proof` keeps notes off cards and binds each card record to the mentor's signed check (no result, ladder or version swap). Fixes: main's example request and record re-signed from a fixed clock (4 Dec 2026, new `tools/mentor-check-example.mjs`) with a `card_proof`; `expires_at` now required; unlisted records flagged; badges only for verified, unexpired cards; spec counts corrected. Open for Jordan: whether card records must be tied to the family (open question 5); until then the spec says plainly that a card is a copy.
+- 6 Dec 2026: Safety Gate tiers drafted (branch safety/gate-tiers): `tier: gate|note` in the rung schema, parent notes rendered inline with no confirm, Ladder Factory guidance in ops/PACKET.md (Safety tiers), every existing gate classified (1728 gate entries including 4 added on hands-on can-dos, 949 note, 682 removed). Held for Jordan's ruling.
+- 6 Dec 2026: Jordan ruled the Safety Gate tiers, option (a): adopt the tiers and the list as proposed (PR #516). Ladders merged since the audit keep untiered entries, which count as gates, until a follow-up sweep tiers them.

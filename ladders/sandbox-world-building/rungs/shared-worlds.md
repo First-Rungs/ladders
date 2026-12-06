@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: sandbox-world-building-3-head-1
   why: Multiplayer worlds mean online contact. A parent or caregiver sets up or approves the server or realm, its invite list and the chat settings. A world hosted on a home computer is set up by a parent, who decides whether it can be reached from outside the home.
+  tier: note
 - can_do: sandbox-world-building-3-heart-1
   why: Players may be unkind or ask for personal details; the learner tells a parent and never shares personal information.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -34,13 +34,7 @@ prerequisites:
 next:
 - ladder: horticulture-and-gardening
   rung: 35
-safety:
-- can_do: gardening-4-heart-1
-  why: Home canning and other preserving that could carry food poisoning risk is done with an adult using a tested recipe from Extension or the USDA, never an improvised one.
-- can_do: gardening-4-hands-2
-  why: Saved seeds are labelled and stored away from food and younger children. Treated seeds are never saved, eaten or given away.
-- can_do: gardening-4-hands-1
-  why: The garden stays a hand-tool garden. Turning a large plot with a tiller, mowing paths or any power equipment is not part of this ladder; it waits for the Horticulture and Gardening rung 35 Safety Gate with a mentor or qualified adult. Every fertilizer and pesticide is still applied by an adult.
+safety: []
 credentials:
 - credential: Gardening merit badge
   issuer: Scouting America

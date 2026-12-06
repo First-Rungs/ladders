@@ -33,8 +33,7 @@ next:
 safety:
 - can_do: motorboating-1-hands-2
   why: Life jacket fastened and worn the whole time afloat; the learner never goes afloat alone; a qualified adult or instructor is in charge of the boat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer. First time afloat only with a capable adult operator, in calm, shallow, warm water, in daylight, with no towing and no speed runs. The engine is off and the boat tied up for boarding and leaving.
-- can_do: motorboating-1-head-2
-  why: The learner stays away from the propeller and the fuel dock at all times and never touches the motor controls.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

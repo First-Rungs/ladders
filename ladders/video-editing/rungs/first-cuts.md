@@ -49,6 +49,7 @@ safety:
   why: Filming pulls attention into the screen. An adult is present when the learner
     films near streets, parking lots or water, and the learner stays off the roadway
     (as on Filmmaking and Video rung 10).
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

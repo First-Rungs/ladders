@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: leave-no-trace-3-hands-1
     why: Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip), as on Wilderness Skills rungs 20 to 40. Store food, trash and scented items as the site requires so animals cannot reach them.
+    tier: gate
   - can_do: leave-no-trace-3-hands-2
     why: Human waste spreads illness. Dig with a trowel, keep hand sanitiser or soap and water with the toilet kit, and wash hands every time. An adult checks the site is far enough from water and camp the first few times.
-  - can_do: leave-no-trace-3-head-2
-    why: This ladder does not teach building, lighting or putting out fires. Where fires are allowed, a qualified adult runs any fire; under a fire ban none is lit, and stoves may be limited too. Any fire-building skill ladder carries its own Safety Gate.
+    tier: note
 credentials:
   - credential: Camping merit badge (outdoor ethics requirements only)
     issuer: Scouting America

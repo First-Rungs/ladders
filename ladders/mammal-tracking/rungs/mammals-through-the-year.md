@@ -33,10 +33,10 @@ next:
 safety:
 - can_do: mammal-tracking-4-hands-1
   why: Outdoors with an adult who knows where the learner is, with tick checks after long grass or brush. Wild mammals are watched, never handled; bats are never touched, and scat, bones and carcasses are never handled with bare hands. No live-trapping or handling at this rung; Ecology and Wildlife Biology rung 35 is the gate for supervised capture inside a licensed project.
+  tier: note
 - can_do: mammal-tracking-4-hands-2
   why: Community science accounts are set up by a parent within the service's own rules, and records do not share the learner's home location; a record from home is entered with a general location or by the parent. Trail cameras are placed only with the landowner's permission.
-- can_do: mammal-tracking-4-heart-1
-  why: Never approach a large mammal, a den or a mother with young. An animal acting strangely, such as one active by day that is normally nocturnal, unafraid, stumbling or aggressive, is avoided and reported to an adult, who can call animal control, the local health department or the state wildlife agency.
+  tier: note
 credentials:
 - credential: Mammal Study merit badge
   issuer: Scouting America

@@ -37,12 +37,13 @@ next:
 safety:
 - can_do: lifesaving-2-hands-1
   why: 'Throwing assists are practised in a guarded pool or waterfront with a lifeguard or certified lifesaving instructor running the drill. The rescuer stays on the deck or shore; a throw line is never tied to the rescuer.'
+  tier: gate
 - can_do: lifesaving-2-hands-2
   why: 'Everyone in the boat wears a fitted, fastened life jacket. Boat assists are practised only on calm, guarded water with a certified instructor in charge, under rules such as Scouting America''s Safety Afloat. The ladder names the assist; the course teaches it.'
+  tier: gate
 - can_do: lifesaving-2-hands-3
   why: 'Clothed-swim drills happen only in a guarded pool with a lifeguard or certified instructor watching, and the learner holds a strong-strokes level of swimming first. Never practised alone or in open water.'
-- can_do: lifesaving-2-head-2
-  why: 'Cold-water knowledge is for staying safe and helping from shore or a boat. A learner never enters cold water to rescue anyone.'
+  tier: gate
 credentials:
 - credential: Basic Water Rescue
   issuer: American Red Cross

@@ -24,8 +24,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making) — [#572](https://github.com/First-Rungs/ladders/pull/572), review PASS WITH FIXES
 13. [x] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#586](https://github.com/First-Rungs/ladders/pull/586), review PASS WITH FIXES
 14. [x] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#603](https://github.com/First-Rungs/ladders/pull/603), review PASS WITH FIXES
-15. [ ] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics)
-16. [ ] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics)
+15. [x] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics) — [#614](https://github.com/First-Rungs/ladders/pull/614), review PASS WITH FIXES
+16. [x] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics) — [#628](https://github.com/First-Rungs/ladders/pull/628), review PASS WITH FIXES
 17. [ ] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics)
 18. [ ] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics)
 19. [ ] `chess-tactics` Chess Tactics (skill, authored; Sciences & math; counts toward: chess)
@@ -78,6 +78,9 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - world-geography: the CIA World Factbook was sunset (CIA notice); check every live ladder that cites it or National Geographic MapMaker: geography ; consider a UNGEGN institutions row; expert note on 'seven continents' teaching conventions.
 
 - map-making: ICON-MAP row `map-making,geography`; replace the National Geographic MapMaker link on geography rung 20 (now redirects); Map and Compass scope could name Map Making.
+- speedcubing: ICON-MAP row `speedcubing,speedcubing`; consider adding `speedcubing` to mathematics `feeds`. Ruling (same as the partial-mapping ruling held in wave one): speedcubing counts toward no Mathematics rung under the strict rule.
+
+- logic-puzzles: ICON-MAP row `logic-puzzles,logic-puzzles`; optional mathematics `feeds` back-link; expert to check the rung-2 NRICH problem's difficulty.
 
 ## Log
 
@@ -108,3 +111,6 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `world-geography`: [#586](https://github.com/First-Rungs/ladders/pull/586), world-geography drafted (6 web calls) and independently reviewed (6); counts toward Geography 15; no gate
 
 - `map-making`: [#603](https://github.com/First-Rungs/ladders/pull/603), map-making drafted (6 web calls) and independently reviewed (6); counts toward Geography 20; no gate
+- `speedcubing`: [#614](https://github.com/First-Rungs/ladders/pull/614), speedcubing drafted (7 web calls, one over cap) and independently reviewed (6); counts_toward [] under the strict rule, partial overlap named in scope; no gate
+
+- `logic-puzzles`: [#628](https://github.com/First-Rungs/ladders/pull/628), logic-puzzles drafted (6 web calls) and independently reviewed (6); counts_toward [] under the strict rule, partial overlap named in scope; no gate

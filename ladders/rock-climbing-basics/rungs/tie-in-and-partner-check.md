@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: rock-climbing-basics-3-hands-1
     why: "First Rungs does not teach knots or rope work. The tie-in knot is learned from a qualified instructor, and a trained adult checks the harness and knot before every climb until an instructor clears the learner. After that, partners still check each other every time."
+    tier: gate
   - can_do: rock-climbing-basics-3-hands-3
     why: "Spotting is learned from an instructor on low problems over mats. A spotter protects the head and shoulders and never tries to catch a falling climber; the learner does not spot anyone on high problems."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: video

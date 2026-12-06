@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: beat-making-3-hands-3
   why: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance).
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

@@ -320,6 +320,7 @@ onet_soc,title
 51-4191.00,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic"
 51-4193.00,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic"
 51-5111.00,Prepress Technicians and Workers
+51-5112.00,Printing Press Operators
 51-6011.00,Laundry and Dry-Cleaning Workers
 51-6021.00,"Pressers, Textile, Garment, and Related Materials"
 51-6031.00,Sewing Machine Operators
@@ -330,14 +331,17 @@ onet_soc,title
 51-7021.00,Furniture Finishers
 51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
 51-8031.00,Water and Wastewater Treatment Plant and System Operators
+51-9012.00,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders"
 51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers"
 51-9071.00,Jewelers and Precious Stone and Metal Workers
 51-9081.00,Dental Laboratory Technicians
 51-9083.00,Ophthalmic Laboratory Technicians
+51-9111.00,Packaging and Filling Machine Operators and Tenders
 51-9151.00,Photographic Process Workers and Processing Machine Operators
 51-9161.00,Computer Numerically Controlled Tool Operators
 51-9162.00,Computer Numerically Controlled Tool Programmers
 51-9195.05,"Potters, Manufacturing"
+51-9196.00,"Paper Goods Machine Setters, Operators, and Tenders"
 53-2011.00,"Airline Pilots, Copilots, and Flight Engineers"
 53-2012.00,Commercial Pilots
 53-2021.00,Air Traffic Controllers
@@ -475,3 +479,7 @@ onet_soc,title
 49-9061.00,Camera and Photographic Equipment Repairers
 49-9062.00,Medical Equipment Repairers
 51-9123.00,"Painting, Coating, and Decorating Workers"
+29-1291.00,Acupuncturists
+29-1299.01,Naturopathic Physicians
+29-1129.00,"Therapists, All Other"
+29-9099.00,"Healthcare Practitioners and Technical Workers, All Other"

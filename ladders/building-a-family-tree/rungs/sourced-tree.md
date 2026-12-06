@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: building-a-family-tree-2-heart-1
   why: While a minor, a parent sets up or approves any online genealogy account, and living people stay private.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

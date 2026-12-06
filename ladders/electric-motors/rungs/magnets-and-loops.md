@@ -35,8 +35,7 @@ next:
 safety:
   - can_do: electric-motors-1-hands-1
     why: Use alkaline AA, C or D cells or a battery box made for the kit, never a wall adapter. A bare wire straight across a battery gets hot fast; unhook it if anything feels warm.
-  - can_do: electric-motors-1-heart-1
-    why: Small strong magnets and coin or button cells are dangerous if swallowed; an adult keeps them and the learner never leaves them where a younger child can reach. Suspected swallowing is an emergency (call a poison center or emergency services).
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

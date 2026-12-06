@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: small-animal-care-3-hands-1
     why: "Rabbits that kick while lifted can break their backs, and their back nails scratch deeply. The learner lifts only calm animals, low over a table or while seated, wearing long sleeves, with an adult nearby until the adult judges the hold is safe. Animals that bite or struggle are handled by adults, and scratches are washed and reported."
+    tier: gate
   - can_do: small-animal-care-3-hands-2
     why: "The adult or the veterinarian decides every treatment and gives every medicine. Overgrown teeth are trimmed only by a veterinarian or trained technician. An animal with bald, scaly or crusty patches may have ringworm, a skin fungus people catch by touch, so it is checked with gloves and hands are washed after every animal, as the CDC advises."
+    tier: note
   - can_do: small-animal-care-3-hands-3
     why: "Nail trimming only with an adult holding the animal or beside the learner. A cut into the quick bleeds and hurts, so the adult stops the bleeding with a styptic powder kept ready, and dark nails are trimmed by the adult."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

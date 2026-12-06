@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: self-defense-basics-4-hands-1
     why: "Strikes are thrown only at pads or kick shields held by the instructor or a trained assistant, never at a partner's body or head, at the speed and power the instructor sets. The pad holder is an adult or a trained assistant chosen by the instructor. Wrists stay straight and knuckles are protected as the instructor teaches; any hand or wrist pain ends the round."
+    tier: gate
   - can_do: self-defense-basics-4-hands-2
     why: "The series is drilled with a cooperative, matched partner at the speed the instructor sets. A hug from behind is released without throwing the partner, and getting up from the ground happens on mats."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

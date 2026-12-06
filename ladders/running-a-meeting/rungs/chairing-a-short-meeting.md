@@ -35,10 +35,9 @@ next:
   - ladder: running-a-meeting
     rung: motions-and-votes
 safety:
-  - can_do: running-a-meeting-3-hands-1
-    why: Meetings of a youth group are held where the program allows, with an adult leader present as the program's youth protection rules require; the learner chairs, but the adult leader stays responsible for the group.
   - can_do: running-a-meeting-3-hands-2
     why: Invitations go through the group's approved channels, for a meeting in the group's usual place or approved online link; the learner does not invite anyone to a private home or a private online room, and does not post members' details publicly.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: game-modding-4-heart-1
   why: Publishing a mod means public accounts and comments from strangers; while under the platform's minimum age, it goes through a parent-managed account.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

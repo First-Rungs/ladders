@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: rc-cars-4-hands-1
   why: 'The battery is unplugged before any work on the car. Wheels and gears of a powered car can spin up suddenly and pinch fingers; a test of the drivetrain on the bench is done with the wheels off the ground and an adult present.'
+  tier: gate
 - can_do: rc-cars-4-hands-2
   why: 'Test runs stay in a closed area away from streets, traffic and people, with an adult nearby. Motors and speed controllers get hot enough to burn after a hard run; let them cool before touching. Gearing that is too tall can overheat the motor, the speed controller and the battery; an adult still charges and stores lithium packs until the learner passes Mechanical Engineering rung 35.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

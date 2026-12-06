@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: woodworking-basics-3-hands-2
   why: Carving knives and spokeshaves slip. The work is clamped or held in a vise, cuts go away from the body and the free hand stays behind the edge; a cut-resistant glove on the holding hand is a good idea for knife work. An adult watches until the mentor signs off.
+  tier: gate
 - can_do: woodworking-basics-3-hands-3
   why: Some finishes give off fumes or catch fire. Work with good airflow, follow the label and let an adult handle oily rags, which can heat up and burn if bunched.
+  tier: gate
 - can_do: woodworking-basics-3-hands-1
   why: Curves and miters on this rung are cut with hand saws. A scroll saw, jigsaw or band saw is optional here and used only with a qualified adult beside the learner every time; signing off blade power tools belongs to Carpentry and Cabinetmaking and Furniture rung 35. The learner does not use a table saw, router, jointer or planer at any rung of this skill.
+  tier: gate
 credentials:
 - credential: 4-H Woodworking, Making the Cut (Level 2)
   issuer: 4-H (Colorado State University Extension example)

@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: singing-basics-4-hands-1
     why: "Backing tracks and headphones can be loud. The learner keeps headphones and speakers at a comfortable volume (WHO safe listening guidance), takes listening breaks, and for a younger learner an adult sets a volume limit on the device. Singing louder to be heard over a backing track strains the voice: the learner turns the track down instead. The vocal care and range notes from the earlier rungs still apply."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

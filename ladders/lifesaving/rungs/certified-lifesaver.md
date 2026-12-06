@@ -37,14 +37,13 @@ next:
 safety:
 - can_do: lifesaving-4-hands-1
   why: 'Every rescue in the award, including unconscious and submerged victims and spinal injury management, is learned, practised and judged only in the certified course, in a guarded pool with the instructor present. This ladder names the award; it never teaches its techniques. Until certified as a lifeguard, the learner helps in a real emergency only by calling, reaching, throwing and rowing.'
-- can_do: lifesaving-4-hands-2
-  why: 'CPR is learned and certified in a course from a recognised provider; this ladder only points to it. The certificate must be current.'
+  tier: gate
 - can_do: lifesaving-4-hands-3
   why: 'The evaluation''s timed swim and deep-water retrieval are practised and tested only with a lifeguard watching. Never practise breath-holding or deep dives alone: blackout underwater can happen without warning.'
+  tier: gate
 - can_do: lifesaving-4-heart-1
   why: 'A lookout or rescue helper adds to a lifeguard or qualified adult supervisor and never replaces one. Group swims still need a qualified adult in charge, under rules such as Scouting America''s Safe Swim Defense.'
-- can_do: lifesaving-4-heart-2
-  why: 'A lifesaving award is not a lifeguard certification. Guarding a pool, beach or waterfront needs a current lifeguard certificate from a recognised agency, which sets its own entry requirements.'
+  tier: gate
 credentials:
 - credential: Lifesaving merit badge
   issuer: Scouting America
