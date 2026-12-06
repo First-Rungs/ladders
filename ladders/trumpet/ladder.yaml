@@ -1,0 +1,203 @@
+id: trumpet
+name: Trumpet
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: wind-and-brass
+summary: >
+  Starting the trumpet: a rented or borrowed B flat trumpet held well and
+  cared for, with valves oiled and the water emptied, a steady buzz and a
+  clear sound on the first notes, tunes by memory and by ear, reading the
+  treble clef staff as a B flat instrument in the keys a beginning band
+  uses, notes on one fingering moved by the lips and air, articulation, tone
+  and dynamics without pressure, and playing a part with others in a
+  beginning school or community band, brass ensemble or recital.
+why_it_matters: >
+  The trumpet is one of the instruments young people most often choose when
+  a school band program begins, and it leads the brass in bands, orchestras
+  and jazz groups. Its first rungs teach breath and lip control, careful
+  listening, steady daily practice with rest, and playing in balance with
+  others. Tuners and fingering apps can now show a pitch or a fingering, so
+  what counts is a player who shapes the sound with air and buzz, guards the
+  lips and the ears, and plays well with a group.
+scope: >
+  The B flat trumpet as a first instrument (the cornet is played the same
+  way at this level), from the first lesson to about the level of a
+  beginning school band or an ABRSM, RCM or Trinity Grade or Level 1 to 2:
+  renting or borrowing a trumpet, with the mouthpiece size left to the
+  teacher; the parts of the trumpet and how the sound starts; the hold and
+  posture; lip and mouthpiece buzzing and the first notes, tongued; tunes by
+  memory and by ear; reading the treble clef staff, written and concert
+  pitch, and the written keys of C, F and G major (the band's concert B flat,
+  E flat and F); notes on one fingering moved by the buzz and air, and slow
+  slurs between them; slurs, legato and staccato, and dynamics without
+  pressure; correcting pitch with the lips or a slide; a made-up answer to a
+  phrase; practice to a plan with rests for the lips; tuning by the main
+  slide; valve oil, slides and the water key; and playing a part with others
+  and for an audience. The upper register beyond the staff, endurance work,
+  transposition, jazz styles, solo repertoire and graded exam preparation
+  belong to Wind and Brass Instruments, which this ladder counts toward.
+  Bugle calls on the valveless bugle are Bugling; this ladder shares its
+  first buzzing and open notes and adds the valves, reading and band
+  playing. Instrument-neutral performance as a whole belongs to Music
+  Performance; the recorder, marching band and other wind and brass
+  instruments have their own ladders (Flute and Clarinet are drafted in the
+  same batch); instrument repair belongs to its own ladder. Leading
+  institutions are cited, never copied: ABRSM, The Royal Conservatory of
+  Music, Trinity College London, the International Trumpet Guild and the
+  National Association for Music Education. Safety, as on Wind and Brass
+  Instruments, Recorder and Marching Band: one's own mouthpiece, never
+  shared, the water key emptied onto a cloth and not onto others, with a
+  school or loan trumpet cleaned and its mouthpiece disinfected by an adult
+  before it passes on, and no playing with an active cold sore or a chest
+  or throat infection (Louisiana Department of Health and Cal Poly
+  University Bands hygiene guidance); light mouthpiece pressure, rest for
+  tired lips and stopping when the lips, jaw or teeth hurt (the lip and
+  embouchure notes of Wind and Brass Instruments); breath and rest,
+  stopping if light-headed; hearing for the learner and those nearby, with
+  the bell pointed away from others, moderate volume or a practice mute at
+  home and earplugs in loud band rehearsals (NIDCD, NIOSH and World Health
+  Organization safe listening guidance); performances only at lessons,
+  recitals and school, youth or community concerts with a responsible adult
+  in charge, played acoustically; recordings kept in the family or shared
+  through a parent-managed account. No can-do needs a qualified adult beyond
+  the learner's own teacher, so there is no Safety Gate.
+rungs:
+  - slug: fit-care-and-first-sounds
+    name: Fit, Care and the First Sounds
+  - slug: first-notes-and-tunes
+    name: First Notes and Tunes by Ear
+  - slug: reading-and-first-scales
+    name: Reading the Staff and the First Scales
+  - slug: tone-articulation-and-expression
+    name: Tone, Articulation and Expression
+  - slug: playing-in-a-band
+    name: Playing in a Beginning Band or Ensemble
+counts_toward:
+  - ladder: wind-and-brass
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [wind-and-brass, music-performance, marching-band]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Trinity College London Initial (Trumpet)
+    issuer: Trinity College London
+    rung: 3
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/brass
+    note: >
+      Mapped by level name only. Wind and Brass Instruments places Trinity
+      Initial at its rung 10, which this ladder passes by rung 3; Trinity
+      examines trumpet from Initial. ABRSM has no Initial Grade for brass.
+      The exam also has set pieces and other tests that this ladder does not
+      teach in full, so a pass is read alongside a mentor's check. A proposal
+      until a maintainer confirms.
+  - credential: RCM Preparatory (Trumpet)
+    issuer: The Royal Conservatory of Music
+    rung: 3
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      Mapped by level name only; Wind and Brass Instruments places RCM
+      Preparatory at its rung 10 for clarinet and trumpet. Read alongside a
+      mentor's check. A proposal until a maintainer confirms.
+  - credential: ABRSM Grade 1 or 2 (Trumpet)
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2023-10/Brass%202023%20Practical%20syllabus%20(0%20ALL)%2020230907.pdf
+    note: >
+      Mapped by level name only. Wind and Brass Instruments places ABRSM
+      Grades 1 and 2 at its rung 20, the rung this ladder counts toward. The
+      exams also ask for set scales, sight-reading and aural tests that this
+      ladder does not teach in full, so a pass is read alongside a mentor's
+      check of the top rung. A proposal until a maintainer confirms.
+  - credential: Trinity College London Grade 1 or 2 (Trumpet)
+    issuer: Trinity College London
+    rung: 5
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/brass
+    note: >
+      Mapped by level name only, as for ABRSM above; Wind and Brass
+      Instruments places Trinity Grades 1 and 2 at its rung 20. Read alongside
+      a mentor's check. A proposal until a maintainer confirms.
+  - credential: RCM Level 1 or 2 (Trumpet)
+    issuer: The Royal Conservatory of Music
+    rung: 5
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      Mapped by level name only; Wind and Brass Instruments places RCM Levels
+      1 and 2 at its rung 20. Theory exams join the practical only from Level
+      5. Read alongside a mentor's check. A proposal until a maintainer
+      confirms.
+sources:
+  - title: Wind and Brass Instruments (reference field ladder), scope, rungs 0 to 30, sources and review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/wind-and-brass
+    used_for: choosing counts_toward (rung 20, where ABRSM and Trinity Grades 1 and 2 and RCM Levels 1 and 2 sit; short pieces in a few keys and a modest range, clean tonguing and slurs, a steady pulse and a clear tone, read from notation; a seat in a beginning band named as evidence), showing why rung 30 is not met, the hygiene, breath, hearing and lip notes, and the icon
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Bugling, Recorder, Marching Band, String Orchestra Playing and Drum Kit Basics (skill ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/bugling
+    used_for: the shape, depth and calibration of a first-instrument skill ladder, the boundary with Bugling, and the hygiene, hearing and audience-play wording reused from Recorder and Marching Band
+  - title: Practical Grades Brass Syllabus from 2023
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/Brass%202023%20Practical%20syllabus%20(0%20ALL)%2020230907.pdf
+    used_for: trumpet examined at Grades 1 to 8 and no Initial Grade for brass (as recorded on Wind and Brass Instruments); level names only, no syllabus text used
+  - title: Brass graded exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/brass
+    used_for: trumpet examined from Initial to Grade 8 (as recorded on Wind and Brass Instruments); level names only
+  - title: Trumpet Syllabus, 2013 Edition (product page) and the Certificate Program examinations
+    publisher: The Royal Conservatory of Music
+    url: https://shop.rcmusic.com/products/trumpet-syllabus-2013-edition
+    used_for: the span of the RCM trumpet syllabus (Preparatory to ARCT), as recorded on Wind and Brass Instruments; level names only
+  - title: Brass Techniques and Pedagogy, 2nd edition (Brian Weidner)
+    publisher: PALNI Open Press (Butler University), CC BY-NC-SA 4.0
+    url: https://pressbooks.palni.org/brasstechniquesandpedagogy/
+    used_for: a free open textbook with chapters on posture, breathing and embouchure, tone on the mouthpiece, instrument care and the trumpet, listed under rungs 1 and 4; no text used
+  - title: Resources Offered by ITG
+    publisher: International Trumpet Guild
+    url: https://trumpetguild.net/resources
+    used_for: the professional association for trumpet players (competitions including a division for younger players, a journal for members, links), listed under rung 2
+  - title: 2014 Music Standards, Ensemble Strand
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: calibrating rung 5 against the Novice ensemble performance standards (as on String Orchestra Playing)
+  - title: Music for All
+    publisher: Music for All
+    url: https://musicforall.org/programs/
+    used_for: band programs listed under rung 5 (as on Marching Band)
+  - title: Infection Control and Musical Instruments
+    publisher: Louisiana Department of Health, Office of Public Health
+    url: https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/ICMusicalInstruments.pdf
+    used_for: the hygiene notes (reused from Wind and Brass Instruments and Recorder)
+  - title: Instrument Hygiene (Band Handbook)
+    publisher: Cal Poly University Bands
+    url: https://mband.calpoly.edu/handbook/instrument_hygiene.html
+    used_for: a current check of the hygiene notes (reused from Wind and Brass Instruments and Recorder); listed under rung 1
+  - title: Soft Tissue Issues and Considerations in Woodwind and Brass Musicians (Fiona Collins)
+    publisher: Colgate Oral Health Network
+    url: https://www.colgateoralhealthnetwork.com/?p=40378
+    used_for: the lip and embouchure notes (mouthpiece force, lip fatigue, sores that do not heal), as cited on Wind and Brass Instruments
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIDCD)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: the hearing notes on rung 5 (as on Marching Band and Drum Kit Basics)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on rhythm and the treble clef (reused from live ladders)
+  - title: Developing Your Musicianship
+    publisher: Berklee College of Music (Coursera)
+    url: https://www.coursera.org/learn/develop-your-musicianship
+    used_for: a free-to-enroll course on reading and rhythm (reused from live ladders)
+license: CC-BY-4.0

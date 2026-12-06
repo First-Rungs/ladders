@@ -1,0 +1,80 @@
+{
+  "title": "Review a ladder: an orientation for expert reviewers",
+  "voice": "af_heart",
+  "page": "reviewer.html",
+  "poster": "scale",
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        "AI and robots are taking the first rungs of many careers.",
+        "The work that is left rewards real mastery.",
+        "First Rungs helps young people climb past those first rungs in the field they choose, before their first job."
+      ]
+    },
+    {
+      "id": "scale",
+      "lines": [
+        "First Rungs is an open standard that describes what mastery takes in every field.",
+        {
+          "text": "Each field ladder runs from 0, knowing nothing, to 100, master level.",
+          "say": "Each field ladder runs from zero, knowing nothing, to one hundred, master level."
+        },
+        "Young people choose a field, build its foundations, and climb it past entry level toward master level."
+      ]
+    },
+    {
+      "id": "rung",
+      "lines": [
+        "Each rung lists a few can-dos, across head, hands and heart.",
+        "A mentor the family trusts watches each one, and says yes, or not yet."
+      ]
+    },
+    {
+      "id": "draft",
+      "lines": [
+        "Every ladder starts as a Draft.",
+        "Each one is researched, drafted and checked independently before it is published.",
+        "The next step is review by people who practice the field.",
+        "That step needs you."
+      ]
+    },
+    {
+      "id": "review",
+      "lines": [
+        "If you know a field well, review its ladder.",
+        "Go through it rung by rung. For each can-do, choose keep, change or remove, and say what is missing.",
+        "You do not need an account."
+      ]
+    },
+    {
+      "id": "matters",
+      "lines": [
+        "Helping can take as little as five minutes, such as a suggested change to one rung.",
+        "Young people will use it to get past the first rungs of your field before they start work.",
+        "They need to know that people who practice the field stand behind the ladder."
+      ]
+    },
+    {
+      "id": "credit",
+      "lines": [
+        "Your review is handled in the open.",
+        "If you choose, you are credited by name on the ladder.",
+        "The ladders are free and openly licensed, for any family, school or program to use."
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        {
+          "text": "Pick a ladder in your field, and start your review at firstrungs.org/contribute.",
+          "say": "Pick a ladder in your field, and start your review at first rungs dot org, slash contribute."
+        },
+        "Help young people reach their first job already past the first rungs of your field."
+      ]
+    }
+  ],
+  "pronounce": {
+    "can-dos": "can-do's"
+  }
+}

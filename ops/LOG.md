@@ -1,8 +1,24 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Ladder Factory: Aviation Maintenance 1.0.0 (branch ladder/aviation-maintenance)
+- Queue empty of unclaimed items, so the Factory took the next catalog priority-2 ladder not reserved by ops/parallel-200: aviation-maintenance (queue item 66). 14 rungs (finer 25, 35, 75), 67 can-dos; FAA A&P certificate at 75, CAET at 60, CAET-Advanced, A&P apprenticeship and EASA Part-66 B1/B2 at 80, Part-66 C at 90, Inspection Authorization judgment at 100. First job at 50 (helper, apprentice). Existing icon used. field-interests row (RCI) and three careers added.
+- Independent Review (docs/reviews/aviation-maintenance.md): FIX AND RESUBMIT (stale AET credential, ungated rung 70 test-range can-do, missing Safety Gates item), fixed once, then PASS. Nine Safety Gates added to ops/FOR-JORDAN.md for Jordan.
+- Web use: about 20 content fetches and 3 searches across drafting and review, plus scripted status checks on cited links.
+
+## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
+
+- Every running-text block (ledes, steps, notes, founder note, search box and results, quiz panels, videos, charts, dialogs, the climb card) now stops at one measure, `--layout-measure` (680px). The old 560, 640 and 720 widths and the home measure token are gone; diagrams and stat lines use the content column.
+- Rule added to brand/DESIGN-RULES.md ("Text width") and a test that every max-width is a layout width or a grid size.
+- Chart figures keep their own graphic size (`size.chart`, 560px) so chart labels stay near body size.
+- Change 5 of the six look changes from the design audit, approved by Jordan in the project thread.
+- Independent Review (docs/reviews/one-measure.md): PASS WITH FIXES (chart labels would grow; rule text overclaimed; test now also bans literal widths; fixed)
+
 ## Sun 6 Dec 2026 — Site & Repo: one button (branch site/one-button)
 - Third approved look change from the design-system audit. `.btn` is the one button (pill, thick border, 44px tall) in two styles (primary, secondary) and two sizes (regular, `.btn.sm`, moved from app.css with `.btn.danger`). Form submit buttons now match the primary button's border and padding; "Show all mentor checks" is the small secondary button. Rule in brand/DESIGN-RULES.md (Buttons), with a test.
 - Independent Review (docs/reviews/one-button.md): PASS (empty lines left in app.css removed).
+## Sun 6 Dec 2026 — Site & Repo: two cards only (branch site/two-cards)
+- Fourth approved look change from the design-system audit. Every card now uses the card tokens (radius 14px, padding 20px, 16px on phones) or the field-card tokens (radius 18px): the homepage rung example (was 18px corners, 32px padding), the founder note (was a borderless wash), paths, people cards, review rungs, family tiles, the app's choices (thick border to hairline) and prompts, the homepage rung track and the Climb Card's ladder tiles. Insets (code, citations, notices, fieldsets) are panels at 12px. Rule in brand/DESIGN-RULES.md (Cards), with a test.
+- Independent Review (docs/reviews/two-cards.md): PASS WITH FIXES (.pcard phone padding lost to rule order; fixed).
 - Web use: none.
 
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
