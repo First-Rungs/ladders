@@ -1,0 +1,74 @@
+id: student-government
+name: Student Government
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >-
+  Taking part in and helping lead a school's student government: from class votes and fair rules, to running an honest campaign, serving on a council, planning events and service with an adviser, and acting as an officer who chairs meetings and carries students' views to the principal or school board.
+why_it_matters: >-
+  A student council is the first elected body most young people sit in. It teaches them to speak for people who did not vote for them, keep promises, run a fair vote and accept a result, which are first habits of Civics and Government and of Leadership.
+scope: >-
+  Class and school student government in elementary, middle and high school: what a council is for and what stays with the principal, teachers and school board; school elections, secret ballots and honest campaigns; council meetings, motions and minutes; representing classmates; planning events and service projects with an adult adviser; officer roles, chairing, records and handing over; and presenting a student proposal to the principal or a public school board meeting. Each school writes its own council constitution and election rules, and the learner follows those. Summer and state programs that simulate government (Boys State and Girls State, YMCA Youth and Government, Model United Nations) are pointed to as next steps, not taught here. The ladder is politically neutral: mentors judge fairness, honesty and follow-through, never the side a learner takes. How government works belongs to Civics and Government; running ordinary meetings belongs to Running a Meeting; service projects in depth belong to Planning a Service Project; leading people in general belongs to Leadership.
+icon: student-government
+rungs:
+- slug: class-voice-and-fair-rules
+  name: Class Voice and Fair Rules
+- slug: running-for-office
+  name: Running for Office
+- slug: serving-on-the-council
+  name: Serving on the Council
+- slug: events-and-service
+  name: Events and Service
+- slug: officer-and-voice-to-the-school
+  name: Officer and Voice to the School
+counts_toward:
+- ladder: civics-and-government
+  rung: 15
+- ladder: leadership
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - civics-and-government
+  - leadership
+  - running-a-meeting
+  - planning-a-service-project
+  - model-un
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Civics and Government field ladder, rungs 0 to 25
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/civics-and-government/
+  used_for: the counts_toward placement (rungs 0 to 15 met whole; rung 20 needs the three branches of government, local, state and national services, finding the learner's own representatives and a founding document), and where a public school board meeting sits (rung 25, not claimed)
+- title: Leadership field ladder, rungs 0 to 40
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/leadership/
+  used_for: the counts_toward placement (rungs 0 to 30 met whole; rung 40 needs a recurring activity peers return to, a hard group plan sized so most finish, asking people why they came back, and giving the newest member a real part, which the top rung touches but does not meet whole)
+- title: About the National Association of Student Councils
+  publisher: National Association of Student Councils (National Principals Association)
+  url: https://nasc.principals.org/about/
+  used_for: the national organization serving elementary, middle and high school student councils, with adviser resources, leadership development programs, a National Council of Excellence award and national conferences (rungs 1, 3 and 5); pointed to only
+- title: About Boys State and Boys Nation
+  publisher: The American Legion
+  url: https://www.legion.org/get-involved/youth-programs/boys-state-boys-nation/about-boys-state-boys-nation
+  used_for: 'a next step after the top rung: a week-long program for high school juniors chosen by Legion posts, who run a mock state government with elections, legislative sessions and courts; Girls State is the American Legion Auxiliary''s parallel program (rung 5 ways to learn)'
+- title: Youth and Government
+  publisher: YMCA of the USA
+  url: https://www.ymca.org/what-we-do/youth-development/education-leadership/government
+  used_for: 'a next step: state model-government programs where teens propose and debate bills in a simulated legislature (rung 5 ways to learn)'
+- title: Robert's Rules of Order Newly Revised In Brief
+  publisher: Robert's Rules Association
+  url: https://robertsrules.com/books/newly-revised-3rd-in-brief-edition/
+  used_for: the authorized short guide to parliamentary procedure for council meetings (rungs 3 and 5); no wording reused
+- title: iCivics
+  publisher: iCivics
+  url: https://www.icivics.org/
+  used_for: nonpartisan games and lessons on elections, rights and government (rungs 1 and 2)
+license: CC-BY-4.0
