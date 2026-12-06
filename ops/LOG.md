@@ -1,5 +1,13 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: one page top and heading scale (branch site/page-tops)
+
+- Every page opens with breadcrumb, optional eyebrow, one h1 and one lede. The home title is the single larger h1; skill ladder pages and the app now use the standard h1. `.tagline` and `.fkind` are folded into `.eyebrow`; the 404 page gains a lede.
+- Breadcrumbs only below the top level: removed from /glossary/, /mentor-checks/, /maintainers/ and /card/. Call sites use the one `HOME` constant.
+- Two h2 levels (section, band: `.hsec`, `.band`, `.rungs-sec` share one rule) and one h3. Dropped `h2.h-sm` and the size overrides on rung accordions, dialogs, `.trust`, `.fblock` and the rung demo.
+- Rule in brand/DESIGN-RULES.md ("Page tops and headings"); test checks every built page.
+- Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
+
 ## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
 
 - Every running-text block (ledes, steps, notes, founder note, search box and results, quiz panels, videos, charts, dialogs, the climb card) now stops at one measure, `--layout-measure` (680px). The old 560, 640 and 720 widths and the home measure token are gone; diagrams and stat lines use the content column.

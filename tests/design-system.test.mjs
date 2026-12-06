@@ -135,3 +135,24 @@ test('text widths use the one measure', () => {
   for (const w of widths) assert.match(w, /^--(layout-(container|content|measure)|size-grid-[a-z]+|size-chart)$/, `${w} is a layout width`);
   assert.doesNotMatch(sheets, /max-width:(?!\s*(?:none|100%|var\(|token\())/, 'no literal max-width');
 });
+
+// Page tops and headings (brand/DESIGN-RULES.md): crumbs below the top level only, one eyebrow, one h1, no heading-size classes.
+test('page tops follow the one pattern', () => {
+  const dist = path.join(ROOT, 'site', 'dist');
+  if (!fs.existsSync(path.join(dist, 'index.html'))) execFileSync('node', [path.join(ROOT, 'site', 'build.mjs')], { stdio: 'ignore' });
+  const pages = [];
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html') pages.push(f); } };
+  walk(dist);
+  assert.ok(pages.length > 20);
+  for (const f of pages) {
+    const rel = path.relative(dist, path.dirname(f));
+    const html = fs.readFileSync(f, 'utf8');
+    if (rel === 'app' || rel === 'design-system') continue;
+    const depth = rel ? rel.split(path.sep).length : 0;
+    assert.equal(/class="crumbs"/.test(html), depth >= 2, `/${rel}/ has a breadcrumb only if it is below the top level`);
+    assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `/${rel}/ has one h1`);
+    assert.doesNotMatch(html, /class="(tagline|fkind)"|class="h-sm"/, `/${rel}/ uses .eyebrow, not an older label`);
+  }
+  const css = ['styles.css', 'app.css'].map((s) => fs.readFileSync(path.join(ROOT, 'site', s), 'utf8')).join('\n');
+  assert.doesNotMatch(css, /\.(tagline|fkind)\{|h2\.h-sm|body\.app h1\{|\.lhead\.skill h1\{/);
+});
