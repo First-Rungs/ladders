@@ -31,8 +31,7 @@ next:
 safety:
   - can_do: catapults-and-trebuchets-1-hands-2
     why: Only soft, light objects are launched, such as pom-poms, foam balls or paper balls. Small items are kept from younger children, who can choke on them. Stretched rubber bands can snap, so eye protection is worn when a band is under strain.
-  - can_do: catapults-and-trebuchets-1-heart-1
-    why: Launchers are never aimed at people, animals, windows or screens. An adult is present for every launch round, on this rung and every later one.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

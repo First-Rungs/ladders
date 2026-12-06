@@ -35,10 +35,13 @@ next:
 safety:
 - can_do: food-and-nutrition-4-hands-1
   why: Any sharp-knife, stove or oven step in a demonstration or challenge follows the Culinary Arts rung 15 Safety Gate, or a qualified adult is beside the learner. In the 4-H Food Challenge the team's adult Team Captains or a 4-H leader supervise, and electric burners are used only as the contest's rules allow.
+  tier: note
 - can_do: food-and-nutrition-4-hands-2
   why: Serving food to the public can spread illness and allergens. The learner serves only under an adult organizer who follows the event's and the local health department's rules.
+  tier: note
 - can_do: food-and-nutrition-4-heart-1
   why: Pantry and food bank work is done under the organization's own supervision and youth volunteer rules.
+  tier: note
 credentials:
 - credential: 4-H Food Challenge or food demonstration contest participation (county or state level)
   issuer: 4-H (Cooperative Extension, land-grant universities)

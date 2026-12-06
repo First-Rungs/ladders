@@ -33,10 +33,10 @@ next:
 safety:
 - can_do: tumbling-4-hands-1
   why: Walkovers and kickovers are inverted skills; they are learned with a qualified coach spotting, on mats, and done alone only when the coach says so. Never at home or on a backyard trampoline.
+  tier: gate
 - can_do: tumbling-4-hands-2
   why: Front limbers and walkovers are inverted skills that load the back and wrists; they are learned with a qualified coach spotting, on mats, and done alone only when the coach says so. Flexibility work is never forced.
-- can_do: tumbling-4-heart-1
-  why: Learners never spot each other; spotting takes training, and a learner who tries it can hurt both people.
+  tier: gate
 credentials:
 - credential: Trampoline and Tumbling Development Program, tumbling event, preparatory levels (Levels 1 to 4)
   issuer: USA Gymnastics

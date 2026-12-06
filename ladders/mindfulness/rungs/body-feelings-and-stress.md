@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: mindfulness-2-hands-1
   why: 'A breathing, grounding or body scan practice is a way to settle and pay attention, not a treatment, and it is always optional: the learner may keep their eyes open, skip a part or stop at any time. If a practice brings up distress, the learner stops and tells a trusted adult. Distress that lasts, panic, thoughts of self-harm or the effects of a frightening experience are for the child''s pediatrician or family doctor, the school counselor or a licensed mental health professional, never for a practice alone. Wellbeing rule: no rung diagnoses, treats or gives clinical advice, and the learner never diagnoses or treats themselves or anyone else. A parent or caregiver who is worried about a child''s mood, worry, stress, attention, behaviour or safety goes to the child''s pediatrician or family doctor, the school counselor or a licensed mental health professional. In the US, anyone can call or text 988 (the 988 Suicide and Crisis Lifeline), including about someone else; call 911 if someone is in immediate danger.'
+  tier: note
 - can_do: mindfulness-2-head-1
   why: 'Wellbeing rule: no rung diagnoses, treats or gives clinical advice, and the learner never diagnoses or treats themselves or anyone else. A parent or caregiver who is worried about a child''s mood, worry, stress, attention, behaviour or safety goes to the child''s pediatrician or family doctor, the school counselor or a licensed mental health professional. In the US, anyone can call or text 988 (the 988 Suicide and Crisis Lifeline), including about someone else; call 911 if someone is in immediate danger.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

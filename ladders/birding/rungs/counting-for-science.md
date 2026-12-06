@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: birding-4-hands-1
   why: Outdoors with an adult who knows where the learner is. Birds are watched, not handled; capture or banding happens only within a licensed project (see Ecology and Wildlife Biology rung 35). The learner knows the local venomous snakes and stinging insects and keeps away from them.
+  tier: note
 - can_do: birding-4-hands-2
   why: Community science accounts are set up by a parent within the service's own rules, and records do not share the learner's home location; a count at home is entered with a general location or by the parent.
+  tier: note
 credentials:
 - credential: Bird Study merit badge
   issuer: Scouting America

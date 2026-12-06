@@ -33,10 +33,10 @@ next:
 safety:
 - can_do: food-and-nutrition-2-hands-1
   why: Safety Gate (Culinary Arts 15 pattern). Dishes at this rung need no stove or oven, and cutting is limited to soft foods with a table knife on a board that does not slide. Any sharp-knife (including a small paring knife), stove, oven or microwave step is done with a qualified adult beside the learner until a mentor has signed off Culinary Arts rung 15.
+  tier: note
 - can_do: food-and-nutrition-2-hands-2
   why: Raw meat and eggs carry germs that cause food poisoning. An adult is present whenever the learner handles them.
-- can_do: food-and-nutrition-2-heart-1
-  why: Allergic reactions can be severe. When someone has a serious allergy, that person or their parent or caregiver checks the dish and its labels before it is served.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

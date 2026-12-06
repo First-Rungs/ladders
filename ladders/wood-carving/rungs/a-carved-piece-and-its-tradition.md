@@ -39,10 +39,13 @@ next:
 safety:
 - can_do: wood-carving-4-hands-1
   why: Knives, gouges and the chip knife follow the rung 2 and rung 3 rules. The hook knife follows the rung 2 Safety Gate and is first used with a mentor watching, because its curved edge can reach the holding hand; the bowl is carved with the cut toward a stop and the glove on. Splitting a branch with an axe or froe, roughing a blank with a hatchet, and bandsaw cuts are done by an adult at this rung. Green wood is cut only with the landowner's permission, never more than the plant can spare, and tree felling and chainsaw work are left to qualified adults.
+  tier: gate
 - can_do: wood-carving-4-hands-2
   why: Spoons and anything that touches food get a food-safe finish, such as a pure oil or beeswax, chosen with an adult. Rags soaked in drying oils such as linseed or tung oil can heat up and catch fire, so an adult handles them or checks that they are laid flat outdoors to dry or sealed in a closed metal container with water. Paints and finishes follow the label for airflow and clean-up.
+  tier: note
 - can_do: wood-carving-4-heart-1
   why: Giving or selling carvings while a minor happens with a parent or guardian's agreement, through a fair, club or shop the family knows, without posting the learner's full name, school or address online. When teaching, the beginner carves soap with a wooden or plastic tool, not a knife, and an adult is in the room.
+  tier: note
 credentials:
 - credential: Wood Carving merit badge (about this rung)
   issuer: Scouting America

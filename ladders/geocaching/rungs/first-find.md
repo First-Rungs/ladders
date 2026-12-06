@@ -31,8 +31,10 @@ next:
 safety:
 - can_do: geocaching-1-hands-1
   why: At this rung an adult is along on every search, in town as well as in parks and woods. The adult picks the cache (low difficulty and terrain, daylight, away from roads, cliffs and water) and holds any account and the phone. If separated, the learner stops, stays put and blows a whistle.
+  tier: gate
 - can_do: geocaching-1-hands-2
   why: Hiding spots can hold sharp edges, broken glass, stinging insects, ticks or poison ivy. Look before reaching in, use a stick to check dark holes, and never put a hand where it cannot be seen.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

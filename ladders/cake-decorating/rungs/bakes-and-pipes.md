@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: cake-decorating-2-hands-1
     why: "Ovens, hot racks and hot pans cause burns. The Baking and Pastry rung 15 Safety Gate applies: a qualified adult is in the kitchen until a mentor has watched the learner preheat, load and unload the oven safely several times."
+    tier: gate
   - can_do: cake-decorating-2-hands-2
     why: "Mixer beaters can catch fingers, hair and loose sleeves. The Baking and Pastry rung 15 Safety Gate applies: a qualified adult is beside the learner until a mentor has watched them start on low, keep hands and tools out of the running bowl, and unplug before scraping or changing beaters, several times. Home and counter-top mixers only."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

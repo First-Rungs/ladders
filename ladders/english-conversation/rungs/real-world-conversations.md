@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: english-conversation-4-hands-2
   why: 'Safety Gate, practice partners: the learner practises conversation with family, classmates, teachers, tutors and groups the school, library or family knows. Any online conversation partner is arranged through a school, class, library or organised program that a parent approves and that has a named adult in charge and its own conduct rules, never found on an open language-exchange, chat or matching site or app; calls happen with a parent or teacher nearby, on a platform within its own sign-up rules or through a parent-managed account; no personal details (full name, school, address, location, phone number or social accounts) are shared and there are no private messages outside the program; and the learner never meets anyone from online in person.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: video

@@ -27,8 +27,7 @@ next:
 safety:
 - can_do: birding-1-hands-2
   why: Never look toward the sun through binoculars; it can damage the eyes. Outdoors with an adult who knows where the learner is.
-- can_do: birding-1-heart-1
-  why: Wild birds, their nests and eggs are watched, never touched. In the United States, native birds are protected under the Migratory Bird Treaty Act, so feathers, nests and eggs are photographed and left, even when found on the ground. Sick or injured birds are reported to an adult, not picked up.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

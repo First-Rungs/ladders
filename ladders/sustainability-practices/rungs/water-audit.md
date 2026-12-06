@@ -34,13 +34,7 @@ prerequisites:
 next:
   - ladder: sustainability-practices
     rung: energy-and-getting-around
-safety:
-  - can_do: sustainability-practices-2-head-2
-    why: An adult opens any meter pit, cover or box. Meter pits can hold insects or snakes and their lids are heavy; the learner reads the dial once the adult has opened it.
-  - can_do: sustainability-practices-2-hands-2
-    why: An adult lifts the toilet tank lid, which is heavy and breakable, and does any repair. The learner adds the food colouring and watches.
-  - can_do: sustainability-practices-2-hands-3
-    why: Storm drains, ditches and creeks are looked at from a safe place with an adult. The learner never climbs into a drain or culvert and stays back from moving water, especially after rain.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

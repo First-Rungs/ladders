@@ -39,10 +39,10 @@ next:
 safety:
 - can_do: fire-building-3-hands-1
   why: Safety Gate. Campfires cause burns and start wildfires. A qualified adult stands beside the learner at the fire until a mentor has watched them check the day's rules, build, light, tend and put out a fire cold, safely, several times, and signs the gate off. After sign-off an adult is always in camp; the learner never lights a fire during a burn ban or a red flag warning or where the local fire rules of the day forbid it; a bucket of water and a shovel are beside the ring before the first match; the circle around the ring is cleared, well away from tents and low branches; the fire is never left unattended; and no accelerant is ever used. A fire that grows beyond the ring means calling the adult and the emergency number at once, not fighting it alone.
-- can_do: fire-building-3-head-2
-  why: 'Matches and lighters are kept in a dry, closed container with the learner''s gear and are never handed to younger children. Reporting a wildfire comes before trying to put it out: get clear, then call the emergency number with the location.'
+  tier: gate
 - can_do: fire-building-3-hands-2
   why: Any warmth under the back of the hand means the fire is not out and nobody leaves it. Burying coals under dirt or sand only hides them; use water and stir until the whole ring is cold.
+  tier: gate
 credentials:
 - credential: Firem'n Chit
   issuer: Scouting America

@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: rc-aircraft-building-4-hands-1
   why: CA glue bonds skin in seconds and its fumes sting the eyes and airways; covering irons are hot enough to burn. CA is used with ventilation, eye protection and debonder at hand, and an adult is present until a mentor has watched the learner use CA and the iron safely (the Robotics rung 35 pattern for tools).
+  tier: gate
 - can_do: rc-aircraft-building-4-hands-2
   why: A pack in a crashed model may be damaged and can catch fire later. It is unplugged, moved to a fire-safe container away from anything that burns and watched before anyone decides whether it is safe to keep, as the AMA Member Safety Handbook advises.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

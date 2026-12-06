@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: letter-writing-3-hands-1
   why: 'Safety Gate, pen pals: the learner writes to people they or their family already know, or to pen pals found only through a school or class exchange, or a program a parent approves that is run by a school, library or established organisation with a named adult in charge, its own conduct rules and adults reading the letters; never through an open pen pal, chat or matching site or app. With a pen pal the family does not already know, a parent or teacher reads letters both ways; letters go through the school or program address, never the learner''s home address; no personal details (full name, home address, phone number, social accounts or photos of the learner) are shared beyond what the school or program itself shares; email or messages go only through a school or program account or a parent-managed account, within the service''s own sign-up rules, and there are no private messages outside the program; and the learner never arranges to meet a pen pal: any meeting in person is a visit arranged by both schools or both families, with adults present.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

@@ -33,8 +33,10 @@ next: [{ladder: stage-lighting-and-sound, rung: lights-and-the-plot}]
 safety:
   - can_do: stage-lighting-and-sound-1-hands-1
     why: Battery lamps, or a lamp or stage light an adult has set up and checked; stage lights and work lamps get hot, and the learner does not touch a light that has been on. An adult checks cords, plugs and power strips before use; the learner keeps drinks away from gear and never opens equipment or uses a damaged cable or plug.
+    tier: gate
   - can_do: stage-lighting-and-sound-1-heart-2
     why: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIOSH safe listening guidance, as on Audio and Music Production).
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

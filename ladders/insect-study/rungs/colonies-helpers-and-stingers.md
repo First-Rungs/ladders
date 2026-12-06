@@ -33,10 +33,7 @@ next:
 safety:
 - can_do: insect-study-3-hands-1
   why: 'Safety Gate. Photographs are the default. Specimens are taken only where collecting is allowed, of common unprotected species, with an adult who agrees. A specimen is killed only by freezing, with a parent; no chemical killing jar is made or used at home at any rung while the learner is a minor, and in a 4-H, school or museum program any chemical jar is prepared and handled by the adult leader. Sweeping or dipping with a net near water only with an adult close by.'
-- can_do: insect-study-3-hands-2
-  why: Stinging insects, venomous spiders and stinging caterpillars are recognised from a distance and never handled. A learner with a known sting allergy carries their epinephrine as their doctor directs and the adults with them know the plan. Signs of a serious reaction (trouble breathing, swelling of the face or throat, hives spreading over the body, dizziness) mean calling emergency help at once.
-- can_do: insect-study-3-heart-1
-  why: Collecting rules are checked with the land manager before any collecting; national parks and many reserves forbid it without a permit, and private land needs the owner's permission.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

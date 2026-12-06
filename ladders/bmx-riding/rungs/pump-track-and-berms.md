@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: bmx-riding-3-hands-2
     why: Wheels stay on the ground at this rung. Rollers and low banks are pumped and rolled, never jumped; the start hill, jumps and drop-ins wait for the coached session at the top rung. Full-face helmet, gloves, long sleeves and long pants on every track and park session.
-  - can_do: bmx-riding-3-heart-1
-    why: First visits to a pump track, BMX track or skatepark happen with an adult, at quiet times or a track's practice or beginner session, following the posted rules.
+    tier: gate
   - can_do: bmx-riding-3-hands-3
     why: Gentle slopes and low banks only, with no traffic at the bottom and an adult watching.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

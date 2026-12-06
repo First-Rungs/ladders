@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: ai-literacy-1-hands-1
   why: Chatbots and voice assistants keep what is said to them, and many require a parent's permission for younger users. A parent or caregiver chooses and sets up the tool and stays beside the learner.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

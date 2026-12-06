@@ -33,8 +33,10 @@ next: [{ladder: stop-motion-animation, rung: scenes-and-sound}]
 safety:
   - can_do: stop-motion-animation-3-hands-1
     why: Wire cutters, a craft knife and a glue gun can cut or burn. A mentor or parent shows each tool and watches the learner use it several times before the learner works without an adult in the room. Craft knives are used on a cutting mat, cutting away from the body, and closed or capped when put down; a low-temperature glue gun is preferred, set on its stand and unplugged after use. Lamps follow the Steady Rig rung.
+    tier: gate
   - can_do: stop-motion-animation-3-hands-3
     why: Reference is recorded at home or with friends who agree to be filmed. It stays private and is not posted online.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

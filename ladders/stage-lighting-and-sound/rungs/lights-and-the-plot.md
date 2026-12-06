@@ -31,14 +31,12 @@ can_dos:
 prerequisites: [{ladder: stage-lighting-and-sound, rung: booth-and-backstage}]
 next: [{ladder: stage-lighting-and-sound, rung: sound-cues}]
 safety:
-  - can_do: stage-lighting-and-sound-2-head-1
-    why: Stage lights are heavy and get very hot. The learner looks at and handles lights only on the floor or on a floor stand, unplugged and cool, with an adult nearby.
   - can_do: stage-lighting-and-sound-2-hands-1
     why: Gel goes into a light only while the light is unplugged and cool and at floor level; scissors or a cutting tool an adult has approved. Any light above floor level gets its gel from a qualified adult, or from a learner who has passed the Technical Theater rung 45 Safety Gate.
+    tier: gate
   - can_do: stage-lighting-and-sound-2-hands-2
     why: Battery LEDs only, never a mains lamp or open flame inside a prop. Hand tools only (scissors, ruler, a low-temperature glue gun) with an adult nearby; craft knives are used only by an adult or a learner the adult has checked out, cutting away from the body on a cutting mat (as on Technical Theater rung 20).
-  - can_do: stage-lighting-and-sound-2-heart-1
-    why: Falls, dropped objects and stage power are among the most serious hazards in a theater. Work above stepladder height, hanging and focusing lights on electrics, booms or catwalks, and any change to stage power distribution stay with qualified people under the Technical Theater rung 45 Safety Gate; stepladders wait for the Technical Theater rung 25 Safety Gate. This ladder teaches none of them.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

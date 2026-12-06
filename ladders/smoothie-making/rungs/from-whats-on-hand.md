@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: smoothie-making-3-hands-2
   why: For a guest with a serious allergy, a parent or the guest's own adult confirms the ingredients and labels; a mistake can cause a dangerous reaction.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

@@ -31,10 +31,9 @@ next:
 - ladder: fire-safety
   rung: alarms-and-escape-plan
 safety:
-- can_do: fire-safety-1-head-2
-  why: The learner never uses matches, lighters, candles or heaters on this ladder and never lights a fire. Lighting campfires belongs to the Fire Building skill ladder and its gates. Matches and lighters found by the learner are handed to an adult, not tried.
 - can_do: fire-safety-1-hands-1
   why: Stop, drop and roll is practised only on a clear, soft floor or grass, never near real flame. Any burn beyond a small one goes to an adult and, if serious, to emergency help (First Aid).
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: wheel-throwing-3-hands-1
   why: 'Trimming tools are sharp: fingers stay behind the cutting edge, the pot is fixed in place before the wheel turns, and the wheel is stopped before checking the foot. Wheel use follows rung 1.'
+  tier: gate
 - can_do: wheel-throwing-3-hands-3
   why: Dry scraps are soaked whole in water, never crushed, broken up dry or sieved dry, so no dust rises; buckets are covered and spills wet-mopped. A well-fitting N95 or P2 respirator is worn if the adult judges a task dusty, such as scraping dried clay off plaster bats. Heavy buckets of wet reclaim are lifted with an adult's help.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

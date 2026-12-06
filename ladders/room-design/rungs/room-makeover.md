@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: room-design-4-hands-2
   why: Moving heavy furniture, climbing, drilling, paint and electrical work carry injury risks; adults lift heavy items with the learner, use any ladder or drill, fix anchors into the wall, supervise any painting and make any electrical change.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

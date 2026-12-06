@@ -33,12 +33,12 @@ next:
   - ladder: electrical-engineering
     rung: 25
 safety:
-  - can_do: solar-power-projects-4-heart-1
-    why: "Safety Gate. Wall (mains) voltage can kill, and a panel, battery or inverter tied into a home's wiring can push power back into lines that workers believe are dead. No rung of this ladder connects to an outlet or to building wiring, and no grid-tie or plug-in inverter is used. Home and rooftop systems are designed and installed by licensed professionals, permitted and inspected under the local electrical code, and connected only with the utility's approval (the Electrical Trade rung 45 pattern)."
   - can_do: solar-power-projects-4-hands-1
     why: "Safety Gate. Energy storage at this rung is a small capacitor, kept from short circuits, or nickel-metal-hydride cells charged through a ready-made solar charging circuit. Lithium packs, lead-acid batteries and soldering wait for the Electrical Engineering rung 35 Safety Gate (the Robotics rung 35 pattern). If anything gets hot, swells or smells, the learner disconnects the panel and tells an adult."
+    tier: note
   - can_do: solar-power-projects-4-hands-2
     why: "Spinning blades can cut and fling parts. Blades are light, the learner stands to the side of the turbine, and a box fan used as wind is set up and switched by an adult, with eye protection on for everyone close by."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

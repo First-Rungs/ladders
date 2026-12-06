@@ -26,9 +26,7 @@ prerequisites:
 next:
   - ladder: brick-building
     rung: levers-and-pulleys
-safety:
-  - can_do: brick-building-3-hands-1
-    why: Loads stay light, such as coins, washers or small bags of rice, and close to the table, so nothing heavy falls on feet or hands when the structure gives way.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

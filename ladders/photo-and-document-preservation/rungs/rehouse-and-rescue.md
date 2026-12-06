@@ -27,10 +27,9 @@ next:
 - ladder: photo-and-document-preservation
   rung: a-preservation-plan
 safety:
-- can_do: photo-and-document-preservation-3-heart-1
-  why: Mould, vinegar-smelling film and old nitrate negatives can harm health or burn; the learner stops, keeps them apart and tells an adult, who seeks a conservator.
 - can_do: photo-and-document-preservation-3-hands-2
   why: Wet-item rescue is done with an adult, after electrical and other hazards are made safe.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: read-aloud-3-hands-1
   why: Reading to children outside the family happens only where a parent, teacher or librarian is in charge of the children and present; the learner is a helper, not the person responsible for them.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

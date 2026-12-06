@@ -274,7 +274,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   const reference = ladders.find((l) => l.kind === 'reference');
   const fr = demoField.rungsData;
   const dr = h.demoRung, di = fr.indexOf(dr);
-  const gated = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r }))).find(({ r }) => (r.safety || []).length);
+  const gated = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r }))).find(({ r }) => (r.safety || []).some((s) => (s.tier || 'gate') === 'gate'));
   const credRung = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r, items: l.kind === 'reference' ? [] : h.credentialItems((h.bodySections(r.body).find((x) => x.title === 'Credentials') || {}).text) }))).find((x) => x.items.length);
   const waysRung = fr.find((r) => (r.ways_to_learn || []).length) || dr;
   const sr = skill.rungsData, si = Math.min(1, sr.length - 1);

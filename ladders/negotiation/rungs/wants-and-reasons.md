@@ -26,9 +26,7 @@ can_dos:
     mentor_check: 'Ask a parent or teacher about a recent heated talk, or role-play one and watch what the learner does when it heats up.'
 prerequisites: []
 next: [{ladder: negotiation, rung: options-and-fair-standards}]
-safety:
-  - can_do: negotiation-1-hands-1
-    why: 'Bullying, threats and harm are not disagreements to negotiate. Bullying is an abuse of power, not a conflict between equals (New South Wales Department of Education, peer mediation guidance), so the learner tells a trusted adult instead of trying to talk it out alone.'
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

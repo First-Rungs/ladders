@@ -31,8 +31,10 @@ next:
 safety:
 - can_do: slam-poetry-4-hands-1
   why: 'Safety Gate, open mics and slams: while a minor, the learner performs only at school, library, youth-program or all-ages events that a parent or teacher has agreed to, with a responsible adult present. Adults-only venues are outside this ladder while the learner is a minor, and at an all-ages event where alcohol is served a parent or guardian stays with the learner throughout. The learner leaves the venue with the adult who brought them, and does not share a home address, school, phone number or social accounts with audience members. Recording or posting a performance online follows the Digital Content Creation publishing gate. Poems are often personal: a mentor reads or hears a poem as writing, not as a diagnosis, and if a poem says the learner or someone else is unsafe, the mentor follows the school or program''s safeguarding steps.'
+  tier: note
 - can_do: slam-poetry-4-hands-2
   why: The same Safety Gate on open mics and slams applies when a group piece is performed for an audience; another minor in the group appears in any recording or post only with their own parent's agreement.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

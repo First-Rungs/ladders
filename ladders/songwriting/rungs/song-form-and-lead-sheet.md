@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: songwriting-4-hands-3
     why: A parent or guardian decides whether a demo with the learner's voice or name is uploaded or shared beyond the family, and on which service.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

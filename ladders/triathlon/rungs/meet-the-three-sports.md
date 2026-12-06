@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: triathlon-1-hands-1
   why: The pool swim happens in a lane set by a lifeguard or coach, who watches the whole time; the learner never swims alone. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
+  tier: gate
 - can_do: triathlon-1-hands-2
   why: Bike practice is on a closed, car-free area with an adult in charge, helmet buckled before the learner touches the bike. Riding on roads open to cars is not part of this ladder; it waits for the Cycling ladder's rung 35 traffic can-dos, and even then only with a helmet and a qualified adult.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

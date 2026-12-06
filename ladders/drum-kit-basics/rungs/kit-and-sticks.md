@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: drum-kit-basics-1-hands-1
     why: "Wrists, hands and forearms can be strained by a tight grip or a badly placed kit. The learner sets up so that drums and cymbals are within easy reach, warms up, keeps a relaxed grip, and stops and tells a teacher if wrists, hands or forearms hurt."
+    tier: note
   - can_do: drum-kit-basics-1-hands-2
     why: "Safety Gate (proposed). Loud sound can damage hearing for good, and an acoustic drum kit is loud at close range. A teacher or mentor shows the learner how to fit earplugs, checks the fit, and watches them worn for a whole practice before the learner practises on an acoustic kit without an adult present; from then on earplugs or other hearing protection are worn at every acoustic practice and rehearsal, with quiet breaks (NIDCD, NIOSH and World Health Organization safe listening guidance). A cracked or splintered stick is replaced, because pieces can fly."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website
