@@ -8,11 +8,12 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { runChecks, voiceProblems, checkVoiceFiles } from '../tools/check.mjs';
+import { mkTmp } from './tmpdir.mjs';
 
 const FIX = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures');
 const checksFired = (errors) => new Set(errors.map((e) => e.check));
 const tmpCopy = (src) => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-'));
+  const dir = mkTmp('firstrungs-');
   fs.cpSync(src, path.join(dir, 'ladders'), { recursive: true });
   return dir;
 };
@@ -188,7 +189,7 @@ test('check 9 allows quotations, code, URLs and proper names', () => {
 test('check 9 runs over site copy, docs and templates, and the repository passes', () => {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   assert.deepEqual(checkVoiceFiles(root), []);
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-voice-'));
+  const dir = mkTmp('firstrungs-voice-');
   fs.mkdirSync(path.join(dir, 'docs'));
   fs.writeFileSync(path.join(dir, 'docs', 'X.md'), 'Fine line.\nOur kids love this expedition.\n');
   fs.writeFileSync(path.join(dir, 'README.md'), 'Founded and maintained by Jordan Clive. Founding supporter: Patrol Family (credit only).\nPatrol Family again.\n');
