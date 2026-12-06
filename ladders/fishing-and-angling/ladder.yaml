@@ -14,6 +14,33 @@ why_it_matters: >
   to real work as an instructor, guide, captain, fisheries technician or
   conservation professional. A young person who learns the rules, the water
   and the fish together keeps both a lifelong pastime and a healthy fishery.
+who_masters:
+  summary: >
+    People who master fishing and angling tend to make sound choices about
+    water where the fish cannot be seen, change the plan when conditions
+    shift, and keep at one fishery for seasons. The work is outdoors and
+    hands-on, often away from close supervision, and it rewards independence
+    and steady improvement. These habits are built on the rungs, not given.
+  habits:
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 20 the learner picks a bait and rig for fish that cannot be seen, and at rung 30 plans a day around season, light and water temperature, then logs what to change.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 35 the learner reads a flow report and forecast and decides to go, wait or stay home, and at rung 40 switches method when the first plan fails on the water.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: Patience starts at rung 5, and at rung 50 the learner fishes one fishery across seasons and shows in a log what has been learned.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 15 the learner checks which fish the rules allow to be kept, at rung 40 reports catches to an agency or club program, and at rung 70 puts the fishery's health ahead of a client's wish for a catch.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner helps teach at a beginner clinic at rung 50, teaches a group as an instructor at rung 60, and leads partners on a habitat or access project at rung 90.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [45-3031.00, 33-3031.00, 19-1023.00, 19-4021.00, 39-7012.00, 11-9013.00]
 scope: >
   Recreational and professional angling in fresh and salt water: tackle and
   knots, casting, reading water and fish, rules and licenses, handling and

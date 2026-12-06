@@ -1,0 +1,35 @@
+# Review: Aquarium Keeping 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review (did not write the draft). Working tree, uncommitted.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (168 tests, 0 failures; the known `tests/videos.test.mjs` failure did not appear, so no stash comparison was needed), `npm run check` (381 ladders, all pass), `node site/build.mjs` (381 ladders, 2886 rung pages) all pass, before and after the fixes.
+2. **Format.** 4 named rungs (First Fish Tank, Setting Up and Cycling, Stocking and Steady Care, Tank Keeper), 5, 5, 5 and 6 can-dos; head, hands and heart on every rung; IDs use the rung order (`aquarium-keeping-4-hands-1`). Every can-do starts with "Can", is observable and has a mentor check. No ages, percentages, points, "kid(s)", Patrol Family idiom or hype. Catalog row exists (`catalog/catalog.csv`, under marine-biology).
+3. **Rung logic.** First tank with an adult → setup and fishless cycling → stocking, quarantine and a weekly routine → a planted or simple marine/brackish tank run for weeks or months. Each is a real step; the setup rung is where the hazards are, and it carries them.
+4. **Sources (5 fetches).** CDC Healthy Pets, Fish: confirmed (Salmonella, mycobacteriosis / fish tank granuloma, handwashing, gloves with cuts or rough rocks, wash cuts and see a doctor if red, painful, warm or swollen and mention the fish, children under 5 kept from tank cleaning, dump water in a bathtub, laundry sink or outside rather than the kitchen sink, never release, rehome through a hobbyist, aquarium, school, zoo or veterinarian). UF IFAS 4H433: confirmed (filtration types, nitrogen cycle of three to four weeks, test guide and blank data tables, regular partial water changes, acclimation, compatibility); it starts the cycle with a first fish and says nothing on electrical safety (see findings). Cited-unopened links now opened: 4-H STEM (loads; general STEM, no aquatic project named), Monterey Bay Aquarium teen courses (loads; free ocean and conservation courses, not aquarium care, as the dossier says), OpenStax Chemistry 2e (loads; free). Purdue 4-H-447-W and Habitattitude were opened by the drafter and not re-opened here: unverified by this review.
+5. **Originality.** Wording is First Rungs' own; the top rung deliberately restates Marine Biology 15 (our own text). No Scouting text, no merit badge name as a ladder or rung name.
+6. **Automation check.** Sound: readings and routines can be automated; judging the animals, deciding what a reading means and acting on it, choosing stock and refusing release stay human, and the can-dos ask for exactly those.
+
+## Points checked hardest
+- **Counts toward Marine Biology 15: fully met.** Each of the six can-dos is restated on rung 4 as a superset: head-1 adds hardness and plants; head-2 adds examples from the learner's logs; hands-1 asks for temperature plus two of pH, ammonia, nitrite, nitrate (all within Marine Biology's list) over several weeks or months with what each means, and salinity for marine or brackish tanks; hands-2 keeps schedule, home/classroom/volunteer, right feeding, daily checks and a care log, and adds a beyond-first-tank system; heart-1 and heart-2 add drains, rehoming routes and plants. Nothing in the top rung is narrower than the field rung.
+- **Electrical safety: follows Robotics 35 and Marine Biology 15.** Adult sets up and plugs in all equipment on a GFCI outlet the adult checks, drip loop on every cord, unplugged before hands go in, plugs only with dry hands, the learner never opens, wires or repairs equipment. Present on every rung that puts hands in or near the tank (1 hands-1, 2 hands-1, 3 hands-1, 4 hands-2). Weight, stand and glass handled by an adult (rung 2).
+- **Hygiene: follows CDC.** Handwashing, gloves, cuts, doctor told about the fish, young children kept from tank cleaning (without an age, as the rules require). One inconsistency fixed (finding 1).
+- **No-release ethics: on rungs 1, 3 (sourcing) and 4, with rehoming routes.** Tightened so tank water cannot go outdoors or down a storm drain (finding 1).
+- **Test strips only at home vs Marine Biology 15's "reagent kits with an adult nearby".** The draft follows Environmental Science 15 to 30 ("No lab chemicals or reagent test kits are used at home at any rung while a minor; pH strips and dip test strips (no liquid reagents) are used only with an adult"), which is the stricter, more recent house rule. Dip strips read pH, ammonia, nitrite and nitrate, and a hydrometer or refractometer reads salinity, so Marine Biology 15 stays fully reachable. I agree with the dossier's option (a) for this ladder, with (c) as the long-term rule, and with aligning Marine Biology 15's safety note as a follow-up. This is a consistency question for the Coordinator / Jordan; it is not added to `ops/FOR-JORDAN.md` by this review (outside the files this review may touch).
+- **Icon.** A rectangular tank with a water line, an ink fish and one green plant. Rendered at 64 and 24 px beside pet-care (round bowl, green fish), marine-biology (tail over waves), tide-pooling (pool with star), fishing-and-angling and fly-fishing: not confusable; reads at 24 px, though the fish is small. Style rules met (48 grid, ink stroke 2.25, one green idea, title).
+
+## Findings, ranked
+1. **Where tank water goes contradicted itself (fixed).** Rung 4 heart-1 said tank water is never released into any "drain", while the safety text only said "away from the kitchen sink", and CDC's own advice is a bathtub, laundry sink or outside. Now: tank water goes into a toilet, bathtub or laundry sink that is cleaned afterwards, never the kitchen sink or a storm drain; heart-1 says "storm drain"; rung 4 Not yet says creek, pond or storm drain rather than "outdoors"; rung 1 heart-1 adds that animals are never flushed.
+2. **Cycling method differs from the cited UF book (dossier fixed).** UF 4H433 starts the cycle with a first fish; the ladder cycles before any animal goes in (as Marine Biology 15 requires). The choice is right; the dossier now says so rather than implying the source agrees.
+3. **Test strips vs reagent kits (open, for the Coordinator).** Marine Biology 15's safety note should be aligned with Environmental Science; follow-up for that ladder.
+4. **4-H STEM link is general (minor, not changed).** It names no aquatic project; acceptable as a program route. A state 4-H aquatic science project page would be a stronger link in a minor version.
+5. **Purdue 4-H-447-W is old (minor).** The dossier already limits it to range; kept.
+
+## Fixes made
+- `ladders/aquarium-keeping/rungs/*.md`: tank water disposal clarified in every safety entry and body; rung 4 heart-1 "storm drain"; rung 4 Not yet; rung 1 heart-1 adds no flushing.
+- `docs/dossiers/aquarium-keeping.md`: UF fish-in cycling noted against the ladder's fishless cycling; disposal rule and its sources stated.
+
+## Ready to merge
+Yes, as a Draft. Finding 3 goes to the queue as a Marine Biology 15 follow-up.

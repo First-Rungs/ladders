@@ -1,0 +1,98 @@
+id: chiropractic-and-osteopathy
+name: Chiropractic and Osteopathy
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: medicine
+summary: Caring for the spine, joints and muscles as licensed chiropractors and osteopaths do, from moving well and protecting one's back to the anatomy of the body in motion, judging the evidence for manual care, supervised clinical training and the licensed, evidence-based practice of a Doctor of Chiropractic or a registered osteopath.
+why_it_matters: Back and neck pain are among the most common reasons people miss school or work, and most of it is helped by sound advice, movement and good judgement about when something is serious. Claims about manual therapy range from well supported to unfounded, so the field rewards people who examine carefully, spot warning signs, follow the evidence honestly, ask before they touch and explain clearly. AI tools can now read scans and draft exercise plans, which makes judging and explaining their output part of the work.
+scope: 'The licensed professions of chiropractic (Doctor of Chiropractic in the United States and many other countries) and osteopathy as practised in the United Kingdom and elsewhere outside the United States: the anatomy and function of the spine, joints, muscles and nerves; posture, movement and load; common musculoskeletal problems; the examination and history, warning signs and referral; the evidence for and against manual therapies; exercise and advice; ethics, consent and honest claims; and the education, exams and registration for each profession. This ladder says what a learner can do and points to the programs that teach it; it never teaches a manipulation, a manual technique, a drug or a dose. Hands-on care of people happens only inside an accredited program or a licensed practice. US osteopathic physicians (DO) are on the Medicine ladder; physiotherapy is Physical and Occupational Therapy; massage and other bodywork belong to Complementary and Integrative Health.'
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - biology
+  - first-aid
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: NBCE Part I
+  issuer: National Board of Chiropractic Examiners
+  rung: 60
+  url: https://nbce.org/links-to-nbce-exams
+  note: Basic sciences exam taken during chiropractic school. Proposal until a maintainer confirms. Readiness, not requirement.
+- credential: NBCE Parts II to IV and a state chiropractic license
+  issuer: National Board of Chiropractic Examiners and state chiropractic boards
+  rung: 80
+  url: https://nbce.org/links-to-nbce-exams
+  note: The base license to practise as a Doctor of Chiropractic in the United States. Proposal until a maintainer confirms.
+- credential: Registration with the General Osteopathic Council
+  issuer: General Osteopathic Council (UK)
+  rung: 80
+  url: https://www.osteopathy.org.uk/becoming-an-osteopath/becoming-an-osteopath-overview/training/
+  note: The legal requirement to practise as an osteopath in the UK, after a recognised qualification. Proposal until a maintainer confirms.
+sources:
+- title: Student information
+  publisher: Council on Chiropractic Education
+  url: https://www.cce-usa.org/studentinfo.html
+  used_for: accreditation of Doctor of Chiropractic programs and the directory of accredited programs (rungs 50 to 80)
+- title: Links to NBCE exams
+  publisher: National Board of Chiropractic Examiners
+  url: https://nbce.org/links-to-nbce-exams
+  used_for: the national exams for chiropractic licensure (rungs 60 to 80)
+- title: Becoming an osteopath, training
+  publisher: General Osteopathic Council
+  url: https://www.osteopathy.org.uk/becoming-an-osteopath/becoming-an-osteopath-overview/training/
+  used_for: recognised qualifications and registration for UK osteopaths (rungs 50 to 80)
+- title: Low back pain and sciatica in over 16s, recommendations (NG59)
+  publisher: National Institute for Health and Care Excellence
+  url: https://www.nice.org.uk/guidance/ng59/chapter/Recommendations
+  used_for: what the evidence supports for manual therapy and exercise (rungs 40 to 100)
+- title: Spinal manipulation, what you need to know
+  publisher: National Center for Complementary and Integrative Health
+  url: https://www.nccih.nih.gov/health/spinal-manipulation-what-you-need-to-know
+  used_for: the evidence and the risks of spinal manipulation, in plain words (rungs 40 to 70)
+- title: O*NET OnLine, Chiropractors (29-1011.00)
+  publisher: U.S. Department of Labor, Employment and Training Administration
+  url: https://www.onetonline.org/link/summary/29-1011.00
+  used_for: professional tasks at the top rungs and the who masters block (O*NET 31.0)
+license: CC-BY-4.0
+who_masters:
+  summary: People who master chiropractic and osteopathy tend to notice what a patient needs, work well with other health professionals and think carefully before acting, because hands-on care can help or harm. They are usually honest about what the evidence supports and careful with detail in examinations and records. The rungs below grow each habit, from asking before touching to examining patients under supervision.
+  habits:
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: The learner asks before touching anyone and accepts a no at rung 20, learns how a health professional explains and asks before any examination at rung 30 and explains findings and options to a patient in plain words before any care at rung 70.
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: The learner interviews people across the health team at rung 30, works in a clinic team under a licensed practitioner at rung 50, refers patients to a doctor or other professional at rung 80 and manages complex cases with doctors and physiotherapists at rung 90.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: The learner stops and tells an adult about pain at rung 10, learns the warning signs that need a doctor at rung 30 and screens for red flags before any treatment at rung 70.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: The learner weighs what the evidence does and does not support at rung 40 and makes only honest claims to patients and in advertising at rung 80.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: The learner labels each part of a spinal segment model correctly at rung 40, records examination findings exactly at rung 60 and keeps complete, exact patient records at rung 80.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 29-1011.00

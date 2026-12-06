@@ -17,6 +17,32 @@ why_it_matters: >
   closely trains attention to grammar, evidence and meaning. Machines can now
   produce rough translations, so the people who matter are those who can read
   the original, judge a translation and explain what a text really says.
+who_masters:
+  summary: >
+    People who master Latin and Classical Greek tend to ask why a form or a
+    word works as it does, stay with a hard passage when its meaning is not
+    yet clear, check every ending before settling on a reading, and keep a
+    steady reading habit over years. The work rewards independent study and
+    achievement and fills the day with reading, translating, looking things
+    up and explaining texts to others. These habits are built on the rungs
+    through practice, not given at the start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks what an old word means at rung 0, looks up names in a classical dictionary at rung 30, and writes a research paper from the original language and scholarship at rung 80.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 25 the learner keeps going through a hard passage using context, at rung 60 reads unseen passages at sight with a few notes, and at rung 80 reads moderately difficult passages at sight in both languages.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner translates a passage showing how each form fits, and at rung 40 checks a machine or published translation against the original for misread forms.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner practises a word list a few times a week at rung 10, keeps a weekly reading habit of set lines at rung 50, and reads widely across authors with a lexicon at rung 70.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-1124.00, 19-3093.00, 19-3091.00, 25-4012.00, 27-3091.00, 23-1011.00]
 scope: >
   Reading, understanding, translating and, at the higher rungs, composing and
   teaching classical Latin and Ancient Greek (Attic and Homeric), with the

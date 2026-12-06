@@ -16,6 +16,35 @@ why_it_matters: >
   collectors decide what survives, how it is cared for and whose story it
   tells. People who can look closely, research honestly, care for fragile
   things and explain them to the public keep that evidence for everyone.
+who_masters:
+  summary: >
+    People who master museum curation tend to look closely at every object
+    and record, keep asking where things came from and what they mean, think
+    through the risks before moving or treating anything, and keep honest
+    records others can trust. The work rewards careful, orderly effort and
+    good working relationships, and fills the day with cataloguing, research,
+    collections care and building exhibitions with a team. These habits are
+    built on the rungs through practice, not given at the start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner says what an object was used for and why at rung 0, researches one item's maker, date and use at rung 25, and checks how an object came to be offered at rung 50.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner gives each item a catalogue number and full record, at rung 40 writes a condition report with photographs, and at rung 50 catalogues objects to a museum's database standard.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner looks with eyes, not hands, at rung 0, supports items from underneath at rung 20, follows a museum's handling rules at rung 40, and at rung 70 knows when treatment should be left alone.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 60 the learner plans and installs an exhibition with a team and assists a conservator, and at rung 90 leads a small team with lenders and a budget.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner credits lenders and returns loans in the same condition at rung 30, follows a museum code of ethics at rung 70, and documents every decision so others can understand it at rung 80.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-4012.00, 25-4013.00, 25-4011.00, 19-3093.00, 39-7011.00]
 scope: >
   Collecting and collections care (coins, stamps and other hobby collections
   through museum collections), cataloguing and databases, handling, storage and
