@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-"Athletes and sports competitors",66710,1,26500,742310,27-2021,"BLS OOH Athletes and Sports Competitors (Pay; May 2025)"
-"Coaches and scouts",47320,1,28790,98860,27-2022,"BLS OOH Coaches and Scouts (Pay; May 2025)"
-"Fitness trainers and instructors",47160,1,28800,83100,39-9031,"BLS OOH Fitness Trainers and Instructors (Pay; May 2025)"
-"Self-enrichment teachers",46800,1,,,25-3021,"BLS OOH Data for Occupations Not Covered in Detail (Pay; May 2025)"
-"Umpires, referees and other sports officials",40710,1,26540,82960,27-2023,"BLS OOH Umpires, Referees, and Other Sports Officials (Pay; May 2025)"
-All jobs in the US,50980,0,,,,BLS OOH Entertainment and Sports Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Athletes and sports competitors,66710,1,26500,742310,27-2021,27-2021.00,BLS OOH Athletes and Sports Competitors (Pay; May 2025)
+Coaches and scouts,47320,1,28790,98860,27-2022,27-2022.00,BLS OOH Coaches and Scouts (Pay; May 2025)
+Fitness trainers and instructors,47160,1,28800,83100,39-9031,39-9031.00,BLS OOH Fitness Trainers and Instructors (Pay; May 2025)
+Self-enrichment teachers,46800,1,,,25-3021,,BLS OOH Data for Occupations Not Covered in Detail (Pay; May 2025)
+"Umpires, referees and other sports officials",40710,1,26540,82960,27-2023,27-2023.00,"BLS OOH Umpires, Referees, and Other Sports Officials (Pay; May 2025)"
+All jobs in the US,50980,0,,,,,BLS OOH Entertainment and Sports Occupations home (May 2025)

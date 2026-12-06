@@ -20,7 +20,7 @@ numbers_as_of: December 2026
 
 ## Three jobs where water safety and swimming are the work
 
-These are the nearest jobs that BLS counts. Lifeguarding is the main paid job built on the skills of this ladder. Recreation workers may specialize in swimming, and coaches include swim coaches, though BLS does not count swim coaches on their own. Coaching as a career belongs to the Coaching ladder.
+These are the nearest jobs that BLS counts. Lifeguarding is the main paid job built on the skills of this ladder. Recreation workers may specialize in swimming, and coaches include swim coaches, though BLS does not count swim coaches on their own. Coaching as a career belongs to a Coaching ladder.
 
 ![Middle pay, May 2025, for three jobs near aquatics compared with all jobs](data/aquatics/pay.svg)
 
@@ -63,6 +63,7 @@ BLS now writes the effects of AI into its ten-year forecasts. Here is what its n
 - **BLS does not name AI for these jobs.** The Handbook pages for lifeguards and related workers, recreation workers and coaches do not mention AI (pages updated 27 Aug and 14 Sep 2026, linked above). The 2025–35 news release does not name personal care and service or protective service jobs among the groups where AI shapes its forecast ([BLS news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm)).
 - **Coaching sits in a group BLS does name.** Coaches are counted in the arts, design, entertainment, sports and media group. BLS says generative AI "may limit demand for some jobs" in that group ([BLS news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm)), and lists it as one of the groups where most of the AI-related changes in its forecasts are concentrated ([BLS fact sheet on AI impacts, Aug 2026](https://www.bls.gov/emp/factsheets/ai-impacts.htm)). BLS still expects coaching jobs to grow 6% (table above).
 - **Look up any job.** Alongside its 2025–35 forecasts, BLS sorts each job it forecasts into four levels of exposure (low, moderate, high and very high) to what it calls Super Intelligence, "also known as artificial intelligence or AI." BLS says exposure "does not imply job loss, productivity gains, automation probability, or wage effects" ([BLS AI exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm), updated 30 Nov 2026).
+- **AI and robots, job by job.** First Rungs sorts jobs into three bands of exposure to AI and robots (higher, some and lower): some exposure for coaches and scouts; recreation workers; and lifeguards and other recreational protective service workers. Exposure means current AI or robots can already do or speed up much of a job's work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first. The bands draw on research by OpenAI and the University of Pennsylvania (*GPTs are GPTs*), Microsoft Research (*Working with AI*) and Anthropic (robot exposure index); see [how the bands are made](https://github.com/First-Rungs/ladders/blob/main/docs/AUTOMATION-EXPOSURE.md).
 <!-- automation-exposure -->
 
 None of this says what any one young person should do. Forecasts like these change every year, and this page will be updated when BLS publishes new ones.

@@ -1,5 +1,5 @@
-label,value,highlight,low10,high10,soc,source
-"Coaches and scouts",47320,1,28790,98860,27-2022,"BLS OOH Coaches and Scouts (Pay; May 2025)"
-"Recreation workers",36560,1,27600,50410,39-9032,"BLS OOH Recreation Workers (Pay; May 2025)"
-"Lifeguards and other recreational protective service workers",33580,1,25780,43970,33-9092,"BLS OOH Recreational Protective Service Workers (Pay; May 2025)"
-All jobs in the US,50980,0,,,,BLS OOH Entertainment and Sports Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Coaches and scouts,47320,1,28790,98860,27-2022,27-2022.00,BLS OOH Coaches and Scouts (Pay; May 2025)
+Recreation workers,36560,1,27600,50410,39-9032,39-9032.00,BLS OOH Recreation Workers (Pay; May 2025)
+Lifeguards and other recreational protective service workers,33580,1,25780,43970,33-9092,33-9092.00,BLS OOH Recreational Protective Service Workers (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Entertainment and Sports Occupations home (May 2025)
