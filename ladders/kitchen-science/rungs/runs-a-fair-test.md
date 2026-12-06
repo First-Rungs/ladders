@@ -10,7 +10,7 @@ can_dos:
     mentor_check: Describe an unfair test (one apple slice dipped in lemon juice on the counter, one plain slice in the fridge) and ask what is wrong with it and how to fix it.
   - id: kitchen-science-2-head-2
     facet: head
-    text: Can explain in plain words why a cut apple turns brown (a substance in the fruit reacts with the air) and why lemon juice or cold slows it.
+    text: Can explain in plain words why a cut apple turns brown (once the fruit is cut, an enzyme in it helps natural substances in the fruit react with oxygen in the air) and why lemon juice or cold slows it (the acid and the cold both slow the enzyme down).
     mentor_check: Ask why the inside of an apple browns after cutting and what the lemon juice does.
   - id: kitchen-science-2-hands-1
     facet: hands

@@ -38,7 +38,7 @@ safety:
   - can_do: kitchen-science-4-hands-1
     why: The investigation uses food-grade materials only and follows the rung 3 safety rules (the Culinary Arts and Baking and Pastry rung 15 gates for heat, an adult for any cooked sugar). A science fair's own rules also apply; a plan that needs lab chemicals, culturing microbes or any hazardous activity is not done at home and waits for a supervised lab (Food Science rung 35).
   - can_do: kitchen-science-4-heart-1
-    why: "Taste tests with family members follow the house rules: every taster's allergies confirmed with them or their adult, the allergen ingredients listed, and no tasters' names written down. Any investigation entered in a science fair that has other people taste, rate or answer questions counts as research with people under the Society for Science human participants rules: the plan is reviewed and approved by the fair's review committee before anyone tastes, with assent from each young participant and a parent's written permission."
+    why: "Taste tests with family members follow the house rules: every taster's allergies confirmed with them or their adult, the allergen ingredients listed, and no tasters' names written down. Any investigation entered in a science fair that has other people taste, rate or answer questions counts as research with people under the Society for Science human participants rules: the plan is reviewed and approved by an Institutional Review Board (IRB) set up by the school or fair before anyone is asked to take part, with assent from each young participant and a parent's written permission."
 credentials: []
 ways_to_learn:
   - kind: website
@@ -76,4 +76,4 @@ A complete investigation (plan, notebook, table, graph, conclusion and presentat
 Picks a question that cannot be tested ("which food is best?"); runs each condition once; leaves out failed trials; graphs without labels or units; writes a conclusion the data do not show; copies an explanation without checking it.
 
 ## Safety
-Food-grade materials only; heat and cooked sugar follow the rung 3 rules. A science fair plan that needs lab chemicals or culturing waits for a supervised lab. A taste test entered in a science fair goes through the fair's review committee first, under the Society for Science human participants rules; this is the same research-with-people rule as Psychology rung 25.
+Food-grade materials only; heat and cooked sugar follow the rung 3 rules. A science fair plan that needs lab chemicals or culturing waits for a supervised lab. A taste test entered in a science fair goes through an Institutional Review Board (IRB) set up by the school or fair before anyone is asked to take part, under the Society for Science human participants rules; this is the same research-with-people rule as Psychology rung 25.

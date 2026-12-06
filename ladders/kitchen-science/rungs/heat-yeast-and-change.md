@@ -10,12 +10,12 @@ can_dos:
     mentor_check: Ask why toast tastes different from bread and why onions turn sweet and brown in a pan, and listen for the two kinds of browning.
   - id: kitchen-science-3-head-2
     facet: head
-    text: Can explain what an emulsion, a gel and a crystal are, with a kitchen example of each, such as mustard holding a vinaigrette together, gelatin setting into a jelly, and sugar or salt crystals growing as water evaporates.
-    mentor_check: Ask them to name the kitchen example of each and say what holds it together or makes it form.
+    text: Can explain what an emulsion, a gel and a crystal are, with a kitchen example of each, such as mustard holding the oil and vinegar of a vinaigrette together when on their own they would separate, gelatin setting into a jelly, and sugar or salt crystals growing as water evaporates.
+    mentor_check: Ask them to name the kitchen example of each, why oil and vinegar separate on their own, and what holds each example together or makes it form.
   - id: kitchen-science-3-hands-1
     facet: hands
-    text: Can run a heated kitchen experiment with pan handles turned in, dry oven mitts and a food thermometer read correctly, such as tracking the temperature of water as it heats and boils or comparing bread toasted for different times, and can say what to do for a pan fire (lid on, heat off, never water) and a small burn.
-    mentor_check: Watch a whole heated experiment from setup to cleanup, then ask about a pan fire and a small burn.
+    text: Can run a heated kitchen experiment with pan handles turned in, dry oven mitts and a food thermometer read correctly, such as tracking the temperature of water as it heats and boils or comparing bread toasted for different times, and can say why steam and cooked sugar burn so badly, what to do for a pan fire (lid on, heat off, never water), and how to give first aid for a small burn or a small cut and when it needs an adult or a doctor.
+    mentor_check: Watch a whole heated experiment from setup to cleanup, then ask about steam and sugar burns, a pan fire, and first aid for a small burn or cut.
   - id: kitchen-science-3-hands-2
     facet: hands
     text: Can run a fair test with yeast, such as how water temperature changes how fast a balloon fills on a bottle of yeast, sugar and water, measuring the balloon or the foam at set times.
@@ -26,7 +26,7 @@ can_dos:
     mentor_check: Ask them to show the record and explain the result using the words emulsion, gel or thicken.
   - id: kitchen-science-3-heart-1
     facet: heart
-    text: Can name the major food allergens, check every taster's allergies before sharing, and stop and ask an adult when unsure about heat, a knife or an ingredient.
+    text: Can name the major food allergens, explain why even a tiny amount can harm someone who is allergic, check every taster's allergies before sharing, and stop and ask an adult when unsure about heat, a knife or an ingredient.
     mentor_check: Ask them to list the major allergens, then ask the adult who works with them whether the learner checks before sharing and asks when unsure.
 prerequisites:
   - ladder: kitchen-science

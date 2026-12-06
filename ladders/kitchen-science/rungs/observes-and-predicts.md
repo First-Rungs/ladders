@@ -6,7 +6,7 @@ title: Observes and Predicts
 can_dos:
   - id: kitchen-science-1-head-1
     facet: head
-    text: Can say what food is mostly made of (water, sugars and starches, proteins and fats) and name one food rich in each.
+    text: Can say what food is made of (water, sugars and starches, proteins, fats, and small amounts of vitamins and minerals) and name one food rich in each of the first four.
     mentor_check: Ask them to name a food rich in starch, one rich in protein and one rich in fat, and to say which food in the fridge is mostly water.
   - id: kitchen-science-1-head-2
     facet: head
@@ -18,7 +18,7 @@ can_dos:
     mentor_check: Do the experiment together and ask them to describe each stage as it happens.
   - id: kitchen-science-1-hands-2
     facet: hands
-    text: Can pour liquids such as honey, juice, water and oil into a clear glass, watch them settle into layers and say which is heaviest for its size.
+    text: Can pour liquids that do not mix, such as honey, juice and oil, into a clear glass, watch them settle into layers and say which is heaviest for its size.
     mentor_check: Ask them to predict the order of the layers before pouring, then compare the glass with the guess.
   - id: kitchen-science-1-heart-1
     facet: heart
