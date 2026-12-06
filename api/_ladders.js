@@ -211,6 +211,7 @@ export const LADDER_IDS = new Set([
   'flag-football',
   'flight-simulation',
   'floor-plan-drawing',
+  'flooring-and-insulation',
   'floral-design',
   'fly-fishing',
   'folk-and-social-dance',
