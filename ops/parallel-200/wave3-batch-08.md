@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `physiology-and-pharmacology` Physiology and Pharmacology (field, authored; Sciences & math; new-ladders row 8; **likely Safety Gate:** lab work with animals and chemicals)
+1. [x] `physiology-and-pharmacology` Physiology and Pharmacology (field, authored; Sciences & math; new-ladders row 8; **likely Safety Gate:** lab work with animals and chemicals) · merged: [#517](https://github.com/First-Rungs/ladders/pull/517) · review: PASS WITH FIXES
 2. [ ] `optometry-and-vision-care` Optometry and Vision Care (field, authored; Health & care; new-ladders row 18)
 3. [ ] `chiropractic-and-osteopathy` Chiropractic and Osteopathy (field, authored; Health & care; new-ladders row 28; hands-on practice on other people)
 4. [ ] `modeling` Modeling (skill, authored; Arts; counts toward: fashion-design; new-ladders row 38; **likely Safety Gate:** agencies, contracts and photo shoots with minors)
@@ -26,5 +26,7 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 ## Follow-ups
 
 Shared-file changes this batch needs (back-links on live ladders, ICON-MAP rows, catalog wording, trait tables). The coordinator applies them in the consolidation pass.
+- `physiology-and-pharmacology`: catalog/breadth.csv and catalog/field-interests.csv rows; feeds back-links on biology and chemistry, builds_on on medicine, pharmacy, veterinary-medicine; ICON-MAP row (shares biology); Biology 35 and Chemistry 25 could list Physiology and Pharmacology 40 as next.
 
 ## Log
+- `physiology-and-pharmacology`: [#517](https://github.com/First-Rungs/ladders/pull/517), review PASS WITH FIXES, 5 web fetches.
