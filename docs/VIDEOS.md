@@ -1,8 +1,24 @@
 # Orientation videos: scripts and storyboards
 
-Status: Draft. Two short narrated videos for people who might help build First Rungs. How they are rendered, and where they are shown, is in [tools/video/README.md](../tools/video/README.md). The narration below is generated from `video/contributor.json` and `video/maintainer.json`; keep the three in step. Words the voice would misread are respelled for it in each script's `pronounce` list ("can-dos" is spoken as "can-do's").
+Status: Draft. Three short narrated videos: one that welcomes new visitors, and two for people who might help build First Rungs. How they are rendered, and where they are shown, is in [tools/video/README.md](../tools/video/README.md). The narration below is generated from `video/visitor.json`, `video/contributor.json` and `video/maintainer.json`; keep the three in step. Words the voice would misread are respelled for it in each script's `pronounce` list ("can-dos" is spoken as "can-do's").
 
-The narration is a synthesized voice. Neither video uses the founder's face or voice, and neither speaks in the founder's name.
+The narration is a synthesized voice. None of the videos uses the founder's face or voice, or speaks in the founder's name.
+
+## Visitor orientation: welcome to First Rungs
+
+Audience and goal: a new visitor to the homepage; what First Rungs is for and how the site is organized (categories, field and skill ladders, rungs and can-dos, the three parts). It describes the site at the level of ideas, not page layout, so it stays true as pages change. Call to action: find a ladder.
+
+Running time: about 81 seconds.
+
+| Scene | On screen | Narration |
+|---|---|---|
+| hook (10 s) | Welcome title: "What was your child born to do?", then what First Rungs is for. | What was your child born to do? First Rungs is the reference tool that parents and caregivers can use to explore early with our young ones. |
+| why (13 s) | Why it matters now, in two lines, then the descriptor. | AI and robots are taking the first rungs of many careers. The work that is left rewards real mastery. So young people explore many fields early, then commit to one and climb toward mastery. |
+| categories (16 s) | The twelve category tiles with their icons, as on the homepage. | The site is a library of ladders. Each ladder describes what mastery takes in one field, and the ladders are grouped into categories, from the arts and athletics to technology and the trades. Search by name, or browse a category. |
+| ladders (10 s) | The 0 to 100 track with Explore, Commit and Master zones filling in; then four Culinary Arts skill ladders as chips. | A field ladder runs from 0, knowing nothing, to 100, master level. Skill ladders are short tasters that count toward a field. |
+| rung (9 s) | A rung card (Culinary Arts, rung 80) with Head, Hands and Heart can-dos; "Yes" and "Not yet" appear. | Each rung lists a few can-dos, across head, hands and heart. A mentor you trust watches each one, and says yes, or not yet. |
+| pillars (14 s) | The three parts with their icons, and the line that First Rungs holds no data about children. | So First Rungs has three parts: the ladders, Mentor Checks, where someone you trust confirms each can-do, and portable records that your family keeps, in any app. First Rungs never holds data about children. |
+| cta (9 s) | Call to action: "Find a field your child loves", a Find a ladder button and firstrungs.org. | Start with a field your child loves. Find a ladder at firstrungs.org. Explore every field, master one. |
 
 ## Contributor orientation: review a ladder
 
