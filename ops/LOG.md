@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: a career page for every career (branch careers/all-pages)
+- /careers/<slug>/ for every O*NET career a live field ladder prepares for, from the approved pilot template (site/careers.mjs, docs/CAREER-PAGES.md); the five pilot pages keep their hand-written content. Still hidden: noindex, linked from nowhere. Generated pages use the O*NET title, have no job-ready rung, and say "Coming" for experience ideas. Pay and outlook tiles show BLS figures where catalog/career-data.csv has them and "Coming" where not. Gaps list capped at six. Questionnaire report source line names OEWS and Employment Projections with their release years from the data.
+- Includes the career data pass (careers/full-data-pass). Held for Jordan: not merged.
+
 ## Sun 6 Dec 2026 — Site & Repo: career data with BLS outlook and median pay (branch careers/full-data-pass)
 - catalog/career-data.csv for all 1,016 careers: O*NET 31.0 Job Zones, 30.2 Work Values, GSS satisfaction bands, plus BLS Employment Projections 2025-35 (change percent, openings a year; 961 careers) and the OEWS May 2025 median annual wage (955 careers) from the BLS table "Occupational projections, 2025-35, and worker characteristics, 2025" (830 line items, transcribed through WebFetch into data/bls/ep-occupational-projections-2025-35.csv on data/career-sources). Lowest and highest tenth of pay stay blank until the OEWS workbook is downloaded on Jordan's Mac. catalog/career-profiles/onet-importance.csv: 61,814 O*NET 31.0 ratings for 910 careers.
 
