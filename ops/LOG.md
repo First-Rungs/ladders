@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Sun 6 Dec 2026 — Site & Repo: automation exposure and work styles on career cards (branch site/automation-line)
-- Career cards now show "AI and robots: higher/some/lower exposure" (Jordan's ruling, 6 Dec 2026; wording from the automation exposure thread) and "People who do well" from catalog/career-traits.csv. The source line is measured first so cards never run into it.
+- Career cards now show "AI and robots: higher/some/lower exposure" (Jordan's ruling, 6 Dec 2026; wording from the automation exposure thread); "People who do well" was already on main. The Job Zone 1 to 2 note was shortened to fit one line (catalog/career-data.csv rebuilt). The source line is measured first so cards never run into it.
 
 ## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
 - Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
