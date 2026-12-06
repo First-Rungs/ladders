@@ -43,6 +43,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-4021.00, 27-4031.00, 27-1011.00, 27-4032.00, 27-3023.00, 51-9151.00]
+workforce_entry:
+  rung: 70
+  roles: ["photography assistant", "junior photographer"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is the level at which a photographer works on professional shoots as an assistant or junior photographer, so a first paid photography job starts here. Running commissioned shoots for clients is rung 90."
 scope: >
   Still photography across portrait, event, documentary, product and staged
   work: seeing and composition, exposure and cameras, light (natural, flash and
