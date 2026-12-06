@@ -95,6 +95,10 @@ scope: >
   and industrial ironers only after the employer's training and where youth-
   labor rules allow (U.S. Department of Labor YouthRules, a pointer only; the
   ladder states no ages and gives no legal advice).
+  While the learner is a minor, paid housekeeping in private homes (50 and
+  60) happens only with an adult co-worker or supervisor from the employer in
+  the same home, never alone in the home of a customer the family does not
+  know.
   Placement: the first paid station sits at 50, skilled spotting, finishing
   and the first apprenticeship year at 60, leading a shift and the DLI CPD at
   70, and management (laundry and dry-cleaning manager, executive
@@ -151,16 +155,16 @@ credential_crosswalk:
     rung: 70
     url: https://dlionline.org/membership/knowledge/professional-certifications/
     note: About this rung (business management, customer service, fibres and fabrics, stain removal and the cleaning process). Same eligibility as the CED. Proposal until the issuer or a maintainer confirms.
-  - credential: Certified Executive Housekeeper (CEH)
+  - credential: Certified Environmental Services Executive (CESE), IEHA's core designation (formerly Certified Executive Housekeeper, CEH)
     issuer: International Executive Housekeepers Association
     rung: 70
-    url: https://www.ieha.org/
-    note: About this rung for the association's core designation, which supervisors and new managers take. Details not opened in this draft; check current names and requirements with IEHA. Proposal until the issuer or a maintainer confirms.
-  - credential: Registered Executive Housekeeper (REH)
+    url: https://www.onetonline.org/link/certinfo/8956-A
+    note: About this rung for supervisors and new managers. O*NET OnLine lists it at IEHA's core level (no degree or long experience required), by exam after an optional course, renewed every three years; IEHA's own site is being rebuilt within ISSA, so the current name is from O*NET. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Environmental Services Executive (RESE; formerly Registered Executive Housekeeper, REH)
     issuer: International Executive Housekeepers Association
     rung: 80
     url: https://www.onetonline.org/link/certinfo/8955-B
-    note: About this rung. O*NET OnLine lists it as Registered Environmental Services Executive, IEHA's highest designation, at an advanced level (an associate degree or higher plus more than two years of experience, or IEHA's core certification), by exam, renewed every three years. Proposal until the issuer or a maintainer confirms.
+    note: About this rung. O*NET OnLine lists it at an advanced level (an associate degree or higher plus more than two years of experience, or IEHA's core certification), by exam, renewed every three years. Proposal until the issuer or a maintainer confirms.
   - credential: Certified Professional Organizer (CPO)
     issuer: Board of Certification for Professional Organizers (developed by NAPO)
     rung: 80
@@ -189,11 +193,15 @@ sources:
   - title: Registered Environmental Services Executive (Registered Executive Housekeeper)
     publisher: O*NET OnLine certification finder (U.S. Department of Labor), for the International Executive Housekeepers Association
     url: https://www.onetonline.org/link/certinfo/8955-B
-    used_for: rung 80 (IEHA's highest designation, its level, education and experience requirements, exam and renewal)
-  - title: International Executive Housekeepers Association
-    publisher: IEHA
-    url: https://www.ieha.org/
-    used_for: rungs 70 and 80 (the association and its designations); home page not opened in this draft
+    used_for: rung 80 (IEHA's advanced designation, its level, education and experience requirements, exam and renewal)
+  - title: Certified Environmental Services Executive (formerly Certified Executive Housekeeper)
+    publisher: O*NET OnLine certification finder (U.S. Department of Labor), for the International Executive Housekeepers Association
+    url: https://www.onetonline.org/link/certinfo/8956-A
+    used_for: rung 70 (IEHA's core designation, its current name, level, exam and renewal)
+  - title: International Executive Housekeepers Association (now within ISSA)
+    publisher: ISSA
+    url: https://www.issa.com/ieha/
+    used_for: rungs 70 to 100 (the association; ieha.org now leads here while its site is rebuilt)
   - title: Certification
     publisher: National Association of Productivity and Organizing Professionals (NAPO), for the Board of Certification for Professional Organizers
     url: https://www.napo.net/page/Certification

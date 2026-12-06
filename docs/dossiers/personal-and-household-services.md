@@ -12,7 +12,7 @@
 
 **Low rungs (0 to 30).** Putting clothes away and pairing socks beside a parent (0); sorting by colour and fabric, checking pockets and folding to a pattern (5); reading care symbols, fibres and heat, organizing a closet and keeping it for a month, a weekly chore chart (10); the washer and dryer and safe stain tests on a hidden seam (15, gate); pressing, buttons and seams, a week of laundry (20); organizing and errands for a relative or neighbour with an adult present, privacy (25); checklists that say what done looks like, timing, 4-H or FCCLA project (30).
 
-**Middle and upper rungs.** 35 house-sitting and household-help tasks in a known family's home (gate); 40 a small service for known families and a guided visit to a laundry, dry cleaner or housekeeping department; 60 professional spotting, finishing, housekeeping to a written standard, organizing alongside a professional, DLI CED and the first Dry Cleaner apprenticeship year; 70 shift or crew lead, training, judging automated equipment, damage claims, CPD/CPW and IEHA CEH; 80 budgets, rules, staff and estates, REH, CPO, CGCP; 90 several sites or a large estate, system changes such as wet cleaning, training programmes.
+**Middle and upper rungs.** 35 house-sitting and household-help tasks in a known family's home (gate); 40 a small service for known families and a guided visit to a laundry, dry cleaner or housekeeping department; 60 professional spotting, finishing, housekeeping to a written standard, organizing alongside a professional, DLI CED and the first Dry Cleaner apprenticeship year; 70 shift or crew lead, training, judging automated equipment, damage claims, CPD/CPW and IEHA CESE; 80 budgets, rules, staff and estates, REH, CPO, CGCP; 90 several sites or a large estate, system changes such as wet cleaning, training programmes.
 
 **Automation check.** Folding machines, conveyors, robot vacuums, inventory and scheduling apps do routine work. Rung 70 judges automated output, 90 makes a case for system changes, 100 sets the standard for using automation and AI.
 
@@ -24,11 +24,11 @@
 
 ## Sources opened (10 web uses: 4 searches, 6 fetches)
 - Drycleaning and Laundry Institute, Professional certifications: CED, CPD, CPW, CGCP; eligibility, suggested experience, renewal.
-- O*NET OnLine certification finder, 8955-B: IEHA's highest designation (Registered Executive Housekeeper / Registered Environmental Services Executive), level, education, experience, exam, renewal.
+- O*NET OnLine certification finder, 8955-B and 8956-A: IEHA's advanced designation (Registered Environmental Services Executive, formerly Registered Executive Housekeeper) and core designation (Certified Environmental Services Executive, formerly Certified Executive Housekeeper), level, education, experience, exam, renewal (names updated in Independent Review; ieha.org now redirects to ISSA).
 - O*NET OnLine certification finder, 14153-A: CPO, exam on the BCPO body of knowledge, renewal.
 - NAPO, Certification: CPO eligibility (diploma, 1,000 paid hours in five years, exam, code of ethics), BCPO administers; NAPO's current name.
 - NMSU Guide C-502, Removing Clothing Stains: safety advice for stain removers.
 - FTC care labeling page: fetch failed (not cited).
 
 ## Reused from live ladders (not reopened)
-Family Life (Oregon 4-H FCS projects, FCCLA, merit badge: Family Life, Home Comforts), Sewing Basics (4-H Sewing project), YouthRules, OSHA Outreach and Young Workers, Apprenticeship.gov, SkillsUSA, Khan Academy Entrepreneurship, UNLV hospitality, Open Library searches. IEHA home page cited but not opened; the CEH placement at 70 is flagged for checking.
+Family Life (Oregon 4-H FCS projects, FCCLA, merit badge: Family Life, Home Comforts), Sewing Basics (4-H Sewing project), YouthRules, OSHA Outreach and Young Workers, Apprenticeship.gov, SkillsUSA, Khan Academy Entrepreneurship, UNLV hospitality, Open Library searches. ieha.org now redirects to ISSA's IEHA page, which lists no designations while the site is rebuilt; the CESE name and core level come from O*NET OnLine 8956-A (Independent Review).
