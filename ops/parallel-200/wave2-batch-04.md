@@ -28,7 +28,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `marketing` Marketing (field, authored; Business & money; parent of: advertising-and-promotion) · merged: [PR #475](https://github.com/First-Rungs/ladders/pull/475), review: PASS WITH FIXES
 17. [x] `advertising-and-promotion` Advertising and Promotion (skill, authored; Business & money; counts toward: marketing (this batch)) · merged: [PR #490](https://github.com/First-Rungs/ladders/pull/490), review: PASS WITH FIXES
 18. [x] `management` Management (field, authored; Business & money; parent of: customer-service) · merged: [PR #502](https://github.com/First-Rungs/ladders/pull/502), review: PASS WITH FIXES
-19. [ ] `customer-service` Customer Service (skill, authored; Business & money; counts toward: management (this batch))
+19. [x] `customer-service` Customer Service (skill, authored; Business & money; counts toward: management (this batch)) · merged: [PR #521](https://github.com/First-Rungs/ladders/pull/521), review: PASS WITH FIXES
 20. [ ] `pet-sitting` Pet Sitting (skill, authored; Business & money; counts toward: entrepreneurship; **likely Safety Gate:** working in other homes; parent agreement)
 
 ## Held for Jordan
@@ -136,6 +136,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - management: institutions.csv rows if missing: SHRM (SHRM-CP at 70, SHRM-SCP at 90), American Management Association (AMA-CPM at 80), Project Management Institute (CAPM, PMP; may already exist from Project Management). DECA, FBLA and Junior Achievement already have rows.
 - management: when customer-service merges, it is already listed in Management's `feeds`; Customer Service should set `counts_toward: [{ladder: management, rung: 20}]` (15 if its top rung stops short of running a shift).
 - management: `who_masters` now uses `basis: onet-careers` on the one catalog career (11-1021.00). When the field-interests row above lands, rerun `node tools/who-masters.mjs` and check whether the field's row (and so the habits) shifts with the added careers.
+- None for Customer Service (draft, PR #521). No new Safety Gate: serving the public reuses Entrepreneurship 10 and Management 20 (a trusted adult in charge and within sight, money counted with the adult, the adult keeps the cash box); difficult or aggressive customers go to the adult in charge at once and the learner never blocks, follows or stops anyone (as Sales 30, and Management's rule that safety concerns go to the adult); phone and written customer messages share no personal details, and written messages follow Digital Content Creation 20 (Esports and Game Development pattern); follow-up contact goes through the adult; paid work points to U.S. Department of Labor YouthRules only; any AI tool is adult-approved with no personal details entered. (Independent Review agrees that nothing is held: every safety entry reuses an approved pattern (Entrepreneurship 10, Management 20, Sales 30, Digital Content Creation 20). Review tightened the rung 2 phone slip (straight to the adult, no copy) and the rung 4 request log (no names, contact details, photos or descriptions of any customer, nothing about any child); neither is a new gate.)
+- customer-service: ICON-MAP row `customer-service,customer-service` (own icon: a service counter bell with a green speech bubble; distinct from Selling's tag, Negotiation's bubbles with arrows, Entrepreneurship's shopfront and Management's organization chart).
+- customer-service: institutions.csv rows if missing: NRF Foundation (RISE Up Customer Service and Sales credential, readiness at rung 5). FBLA, DECA and Junior Achievement already have rows.
+- customer-service: optionally add `customer-service` to `related_ladders.feeds` on Sales and Selling's scope as a neighbor (complaint handling after a sale stays there; complaint handling as the core skill is here).
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
@@ -156,3 +160,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - marketing: PR #475, review PASS WITH FIXES, 24 web fetches (draft and review).
 - advertising-and-promotion: PR #490, review PASS WITH FIXES, 14 web fetches (draft and review).
 - management: PR #502, review PASS WITH FIXES, 23 web fetches (draft and review).
+- customer-service: PR #521, review PASS WITH FIXES, 16 web fetches (draft and review).
