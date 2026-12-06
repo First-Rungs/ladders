@@ -1,0 +1,103 @@
+id: customer-service
+name: Customer Service
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: customer-service
+summary: >
+  Serving people well and calmly: from greeting and listening at a stand,
+  school store, library or volunteer desk, to polite phone and message
+  manners, answering questions and knowing when to ask the adult in charge,
+  handling a complaint and making it right within the rules someone else
+  sets, serving every customer with patience, following up, and leading a
+  short service shift with an adult.
+why_it_matters: >
+  Every shop, library, club and office depends on people who listen, stay
+  calm and keep their word. As AI answers more routine questions, the human
+  work that matters is noticing what a person really needs, judging when a
+  rule fits and bringing in the right person when it does not.
+scope: >
+  Customer service in places a young person can serve with an adult in
+  charge: a family or class stand, a school store, a library or museum desk,
+  a club table or a volunteer welcome desk. It covers greeting and listening,
+  polite face-to-face, phone and written-message manners, answering questions
+  and finding out, knowing when to ask an adult, handling a complaint calmly,
+  making it right with refunds or exchanges only within the policy an adult
+  sets, stepping away from difficult or aggressive customers and getting the
+  adult in charge, serving customers with disabilities, language differences
+  or little patience of their own, keeping a request log and following up,
+  and leading a short service shift (checklists, a helper rota, a handover
+  note). Asking for the sale, suggesting add-ons and answering buying
+  concerns belong to the Selling skill ladder and the Sales field ladder;
+  costs, prices and profit to Starting a Small Business; organizing work
+  and people in general to the Management field ladder, which this ladder
+  counts toward. The ladder never asks the learner to handle a conflict
+  alone, meet a customer alone, share personal details or work for pay
+  outside the rules of the U.S. Department of Labor's YouthRules and the
+  state; online customer messages follow Digital Content Creation rung 20.
+  It never recommends a company, platform or product.
+rungs:
+  - slug: greets-and-listens
+    name: Greets and Listens
+  - slug: answers-and-knows-when-to-ask
+    name: Answers and Knows When to Ask
+  - slug: handles-a-complaint-calmly
+    name: Handles a Complaint Calmly
+  - slug: serves-every-customer
+    name: Serves Every Customer
+  - slug: leads-a-service-shift
+    name: Leads a Service Shift
+counts_toward:
+  - ladder: management
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: FBLA Customer Service event (competed)
+    issuer: Future Business Leaders of America (FBLA)
+    rung: 5
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: Readiness only; an objective test and a role play for high school members that sits at and above this ladder's top rung, toward the Management field ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NRF Foundation RISE Up Customer Service and Sales credential
+    issuer: NRF Foundation
+    rung: 5
+    url: https://nrffoundation.org/riseup/credentials/customer-service-sales
+    note: Readiness only; an exam-based retail credential for learners in customer-facing roles that reaches beyond this ladder (it includes closing sales). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: RISE Up Customer Service and Sales credential
+    publisher: NRF Foundation
+    url: https://nrffoundation.org/riseup/credentials/customer-service-sales
+    used_for: calibrating the top rung against an industry credential for customer-facing roles (customer needs, satisfaction, problem-solving, teamwork); point only, no wording or structure reused
+  - title: High school competitive events (Customer Service role play)
+    publisher: Future Business Leaders of America (FBLA)
+    url: https://www.fbla.org/high-school/competitive-events/
+    used_for: calibrating rungs 3 to 5 against a judged customer-service role play for high school members
+  - title: Compete (competitive events)
+    publisher: DECA
+    url: https://www.deca.org/compete
+    used_for: youth program pointer for rungs 4 and 5 (role-play events in retail, hospitality and business management)
+  - title: "ADA Update: A Primer for Small Business"
+    publisher: U.S. Department of Justice, Civil Rights Division (ADA.gov)
+    url: https://www.ada.gov/resources/title-iii-primer
+    used_for: rung 4 (businesses communicate effectively with customers who have vision, hearing or speech disabilities, accept relay calls and admit service animals); point only, restated in First Rungs' own words, no legal advice
+  - title: JA Company Program
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-company-program
+    used_for: rung 5 (a student-run company with volunteer advisers, where customer service sits inside a real operation)
+  - title: 4-H Consumer Education and Money Management project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    used_for: rungs 1 and 3 (a youth project on being an informed consumer, the customer's side of a purchase); pointer only
+  - title: YouthRules
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: safety notes on paid work (hours and tasks for workers under the federal minimum); pointer only, no legal advice
+license: CC-BY-4.0
