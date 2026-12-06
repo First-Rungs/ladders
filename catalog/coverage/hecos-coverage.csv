@@ -61,7 +61,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100184,general or integrated engineering,mechanical-engineering;industrial-engineering,partial,mechanical-engineering,engineering-science,Best fit is new engineering science ladder; neighbouring ladder covers part
 100185,safety engineering,occupational-safety;industrial-engineering,partial,occupational-safety,,
 100186,emergency and disaster technologies,emergency-management;occupational-safety,partial,emergency-management,,
-100188,systems engineering,industrial-engineering,partial,,,BROADEN: broaden industrial-engineering to OR and systems
+100188,systems engineering,industrial-engineering,partial,,,BROADEN: industrial-engineering to OR and systems
 100190,mechanical engineering,mechanical-engineering,direct,mechanical-engineering,,
 100192,electromechanical engineering,mechatronics;electrical-engineering,direct,electrical-engineering,,
 100193,maintenance engineering,industrial-maintenance;mechanical-engineering,direct,mechanical-engineering,,
@@ -103,7 +103,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100253,podiatry,medicine;physical-therapy-and-rehabilitation,partial,medicine,podiatry,Best fit is new podiatry ladder; neighbouring ladder covers part
 100254,psychotherapy,counseling-and-social-work,direct,,,
 100255,speech and language therapy,speech-language-pathology,direct,,,
-100257,audiology,speech-language-pathology,partial,,,BROADEN: communication sciences and disorders incl. audiology
+100257,audiology,speech-language-pathology,partial,,,BROADEN: speech-language-pathology to communication sciences and disorders incl. audiology
 100258,clinical physiology,medicine,partial,medicine,allied-health-technology,Best fit is new allied health technology ladder; neighbouring ladder covers part
 100259,genetics,genetics-and-molecular-biology,direct,,,
 100260,healthcare science,medical-laboratory-science;medicine,partial,medicine,,
@@ -179,7 +179,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100401,financial mathematics,mathematics;finance-and-investing,partial,mathematics,,
 100402,mathematical modelling,mathematics,direct,mathematics,,
 100403,mathematics,mathematics,direct,mathematics,,
-100404,operational research,industrial-engineering,partial,,,BROADEN: broaden industrial-engineering to OR and systems
+100404,operational research,industrial-engineering,partial,,,BROADEN: industrial-engineering to OR and systems
 100405,pure mathematics,mathematics,direct,mathematics,,
 100406,statistics,statistics,direct,,,
 100413,analytical chemistry,chemistry,direct,chemistry,,
@@ -727,7 +727,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100729,scriptwriting,creative-writing;filmmaking,direct,creative-writing,,
 100730,poetry writing,creative-writing,direct,creative-writing,,
 100731,professional writing,technical-writing;writing,direct,writing,,
-100743,systems thinking,industrial-engineering;management,partial,,,BROADEN: broaden industrial-engineering to OR and systems
+100743,systems thinking,industrial-engineering;management,partial,,,BROADEN: industrial-engineering to OR and systems
 100758,British history,history,direct,history,,
 100759,Irish history,history,direct,history,,
 100760,Welsh history,history,direct,history,,

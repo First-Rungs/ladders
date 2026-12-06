@@ -51,11 +51,13 @@ CIP was the backbone because it is the most complete list of degree programs any
 
 | Ladder | Broaden to cover | Programs affected |
 |---|---|---|
-| `civics-and-government` | Political science, political theory and public policy research at rungs 60 to 100 | 21 CIP, plus HECoS politics |
-| `military-service` | Military science and professional military education | 17 |
-| `speech-language-pathology` | Communication sciences and disorders, including audiology | 4 CIP, 1 HECoS |
-| `sociology-and-anthropology` | Demography and population studies | 5 |
-| `industrial-engineering` | Operations research and systems engineering | 5 |
+| `civics-and-government` | Political science, political theory and public policy research at rungs 60 to 100 | 7 CIP, 14 HECoS, 1 ISCED-F |
+| `military-service` | Military science, strategic studies and professional military education | 18 CIP |
+| `speech-language-pathology` | Communication sciences and disorders, including audiology | 3 CIP, 1 HECoS |
+| `sociology-and-anthropology` | Demography and population studies | 3 CIP, 1 HECoS |
+| `industrial-engineering` | Operations research and systems engineering | 2 CIP, 3 HECoS |
+
+Each affected row carries a note starting "BROADEN:".
 
 ### Then: add new ladders
 
