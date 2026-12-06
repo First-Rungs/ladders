@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-## Sun 6 Dec 2026 — Ladder Factory: Parenting 1.0.0, PASS (unpaid callings U1; PRs #761 catalog, LADDERPR ladder)
+## Sun 6 Dec 2026 — Ladder Factory: Parenting 1.0.0, PASS (unpaid callings U1; PRs #761 catalog, #762 ladder)
 - Queue item 67 is a scope question for Catalog & Taxonomy, so the Factory took U1. Catalog row first (#761: catalog, breadth, field-interests SCI, field-riasec, field-traits). Field ladder, 12 rungs (finer 25), 61 can-dos; 100 = trains others in parenting education (Incredible Years trainer, full CFLE, master's depth) per ruling 8b; 80 = accredited facilitator of an evidence-based program; 50 = full charge of a child's daily care. First job at 70 (family support worker), with a ruling raised for all unpaid callings. Rungs 20 and 25 reuse the approved Babysitting gates; four new Safety Gates (50 sole charge, 50 car seats, 70 and 80 work with other families) added to ops/FOR-JORDAN.md. New icon (adult cradling a baby).
 - Independent Review (docs/reviews/parenting.md): PASS, no fixes. Follow-ups: let rung 60 be met through supervised work with families; Babysitting counts_toward Parenting 25; First Aid prerequisite at 25. Main's field-traits.csv and career-traits.csv are stale against tools/who-masters.mjs (full regeneration is a Site & Repo job).
 - Web use: about 26 searches and fetches drafting, 4 fetches reviewing, plus curl link checks.
