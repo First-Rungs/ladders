@@ -8,8 +8,6 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 
 ## Rulings
 
-- **Automation exposure bands for every career** (raised 6 Dec 2026; method in `docs/AUTOMATION-EXPOSURE.md`, data in `catalog/automation-exposure.csv`). Each career gets a band (higher, some or lower exposure to AI and robots) built from three openly licensed measures: OpenAI and UPenn's "GPTs are GPTs", Microsoft Research's "Working with AI", and Anthropic's robot exposure index. Rule on: (1) the method (AI part relative to other jobs, robot part on its own scale, overall = the higher of the two); (2) the card line "AI and robots: higher exposure" and the one-sentence explanation that exposure is not job loss. Nothing shows on the site until ruled.
-
 - **What a reference ladder's rung page holds** (raised 4 Dec 2026 by the Mandarin Chinese draft). You ruled that a reference ladder maps every major standard side by side with no can-dos; the rung page itself was never defined. Options:
   A. No rung pages: the ladder page shows only the side-by-side table of standards.
   B. A light rung page (used in the Mandarin draft): a short summary in our own words, the standards' levels at that rung (linked, built from ladder.yaml), evidence (which tests show it), credentials and ways to learn. No can-dos, no "What it looks like" or "Not yet", since those would end up paraphrasing the standards.
