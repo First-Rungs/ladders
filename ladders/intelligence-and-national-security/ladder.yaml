@@ -1,0 +1,139 @@
+id: intelligence-and-national-security
+name: Intelligence and National Security
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: intelligence-and-national-security
+summary: >
+  Turning information into sound judgments that protect a country: from telling
+  what was seen apart from what was guessed and checking a claim against a
+  second source, through open-source analysis of public events, structured
+  analytic techniques and college study, ROTC or a service academy, to the top
+  of the field: a master analyst with master's-level knowledge who leads analysis
+  that decision makers rely on, keeps automated tools honest and keeps the work
+  within the law and its oversight.
+why_it_matters: >
+  Leaders make decisions about war and peace, disasters and threats on the
+  strength of analysis, and analysis is only as good as the honesty and care
+  behind it. The habits start early: check the source, say how sure you are and
+  keep other people's private lives private.
+workforce_entry:
+  rung: 70
+  roles: ["entry-level intelligence analyst", "research analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is the first hire as an analyst, usually after a bachelor's degree and the security process the position requires. Paid student internships and co-ops sit at rung 60 and are student roles, not entry jobs."
+scope: >
+  Intelligence analysis and the study of national security as public, lawful
+  careers: evaluating sources, reading maps, imagery and data, structured
+  analytic techniques, estimative language, writing and briefing, the
+  organization of a country's intelligence and national security agencies, and
+  the laws, oversight and ethics that limit them. Routes into the field are the
+  published ones: degree programs, ROTC, the service academies, civilian
+  student internships and co-ops, and cleared civil service. The ladder never
+  teaches covert collection, surveillance of people, evasion of security
+  measures or how to defeat a polygraph or background investigation, and no rung
+  below the adult rungs gathers information about any private person: open-source
+  practice uses public events, places and organizations only. Classified work
+  begins only inside an agency or employer, after its own security process
+  (rung 60 is a Safety Gate). Citizenship, age, clearance and medical rules are
+  the agencies' own, as each publishes them; the ladder states none. The rungs
+  follow US institutions; other countries have their own. Neighbours:
+  International Relations holds diplomacy, world politics and security studies
+  as policy analysis; Cybersecurity holds defending systems; Law Enforcement holds
+  policing and criminal investigation, including criminal intelligence units;
+  Military Service and Leadership holds service in the armed forces; Geography
+  and GIS hold mapping; Emergency Management holds disaster response; the
+  language ladders hold the languages this ladder asks for but does not measure;
+  Codes and Ciphers is a skill ladder. Master level: an entry analyst with a
+  bachelor's degree at 70, an experienced analyst who leads products at 80,
+  graduate study at 90, and 100 is master's-level practice. Beyond 100 (a note,
+  not a rung): senior analytic leadership built over many years, such as leading
+  a national estimate or an agency's analytic directorate.
+who_masters:
+  summary: >
+    People who master intelligence analysis tend to be curious, comfortable with
+    incomplete answers and scrupulously honest. They keep asking what else could
+    explain the evidence, make careful judgments before every fact is in, record
+    exactly what the sources say and think before they act. They tend to value
+    steady, well-run work and real achievement, and the rungs build each of these
+    habits by practice.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Checking a claim against a second source at rung 10, tracing an image to where it first appeared at 15 and testing competing explanations at 40 grow the habit of asking what else is true.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: Stating a judgment with words of estimative probability at rung 30 and telling a senior reader what is still unknown at 80 make it normal to decide well with partial evidence.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: Presenting each side fairly at rung 20, keeping an honest personal record for the security process at 50 and giving unwelcome conclusions plainly at 100 build honest analysis.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: Describing an image exactly at rung 5, listing every source in a brief at 20 and checking a tool's output against the original at 70 make careful work routine.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: Keeping practice to public matters at rung 25, handling controlled information by the rules at 60 and setting checks on automated tools at 90 teach the learner to weigh risks before moving.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [33-3021.06, 19-3094.00, 15-1212.00, 17-1021.00, 15-2051.00, 27-3091.00]
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [international-relations, geography]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Criminal Intelligence Certified Analyst (CICA)
+    issuer: International Association of Law Enforcement Intelligence Analysts
+    rung: 100
+    url: https://www.ialeia.org/certification_tiers.php
+    note: At or beyond this rung. It asks for full-time work as an analyst, a qualifying course and, with a bachelor's degree, three years of experience, then an exam. It serves criminal intelligence analysts most, so it also fits Law Enforcement. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Students and internships; Security clearance process; Career fields
+    publisher: US Intelligence Community (IntelligenceCareers.gov)
+    url: https://www.intelligencecareers.gov/security-clearance-process
+    used_for: rungs 50 to 70 (student programs, the clearance process after a conditional offer, analyst careers)
+  - title: Student programs
+    publisher: Central Intelligence Agency
+    url: https://www.cia.gov/careers/student-programs/
+    used_for: rung 60 (paid internships and co-ops for full-time college students, with a medical and security process)
+  - title: Psychology of Intelligence Analysis, Richards J. Heuer Jr.
+    publisher: CIA Center for the Study of Intelligence
+    url: https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/
+    used_for: rungs 40 to 100 (thinking traps and competing hypotheses)
+  - title: Words of Estimative Probability, Sherman Kent
+    publisher: CIA Center for the Study of Intelligence
+    url: https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability/
+    used_for: rung 30
+  - title: Certification tiers and CICA requirements
+    publisher: International Association of Law Enforcement Intelligence Analysts
+    url: https://www.ialeia.org/certification_tiers.php
+    used_for: rung 100 crosswalk
+  - title: Master of Arts in Security Studies
+    publisher: Georgetown University
+    url: https://ssp.georgetown.edu/
+    used_for: the shape of rungs 90 and 100 (master's-level study)
+  - title: National Security Language Initiative for Youth
+    publisher: US Department of State
+    url: https://www.nsliforyouth.org/
+    used_for: rung 30 (critical-language study for high school students)
+  - title: Checkology
+    publisher: News Literacy Project
+    url: https://checkology.org/
+    used_for: rungs 10 and 15
+  - title: CyberPatriot competition overview
+    publisher: Air & Space Forces Association
+    url: https://www.uscyberpatriot.org/competition/Competition-Overview
+    used_for: rung 30
+  - title: Superforecasting, Philip E. Tetlock and Dan Gardner
+    publisher: Crown (Penguin Random House)
+    url: https://www.penguinrandomhouse.com/books/227815/superforecasting-by-philip-e-tetlock-and-dan-gardner/
+    used_for: rungs 30 and 90 (calibrated judgment)
+license: CC-BY-4.0
