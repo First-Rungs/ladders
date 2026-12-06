@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Independent Review: Mentoring 1.0.0 (#768)
+- PASS WITH FIXES (docs/reviews/mentoring.md): rung 50 and 60 gates aligned with Scouting America youth protection (no private one-to-one contact with a minor mentee, messages copied to a parent, youth protection training for adult mentors); gates at 20 to 40 recorded as the ratified Teaching and Tutoring gate; "MENTOR's Elements recommend". Merged as Draft; four new gates held for Jordan.
+
+## Sun 6 Dec 2026 — Job 17: Mentoring 1.0.0 draft (unpaid callings U3, branch ladder/mentoring)
+- Catalog, breadth, field-interests (SCE), field-riasec and field-traits rows in the same branch; Residential Advisors added to catalog/careers.csv. Field ladder, 11 rungs, 42 can-dos; 100 = trains mentor trainers and program leaders, EMCC Master Practitioner or equivalent, master's depth (ruling 8b); 80 = designs and runs a program to MENTOR's Elements; 50 = screened, trained volunteer mentor who judges skill fairly (Mentor Checks). First job at 70 (match support specialist). Seven new Safety Gates (20 to 80) held in ops/FOR-JORDAN.md. New icon. Full site build could not run here (out of memory); CI builds it. needs review: #768 (no reviewer subagent in this run; not merged). Web: 1 search, 3 fetches, about 35 link checks.
+
 ## Sun 6 Dec 2026 — Independent Review: Family Caregiving 1.0.0 (#767)
 - PASS WITH FIXES (docs/reviews/family-caregiving.md): rung 40 medicine-chart gate made a parent note (no hands-on risk; medicine rule moved into the rung 50 and 60 gates); class leader timing corrected to 15 months; icon redrawn with a cane so it is not confused with Mentoring. Merged as Draft; seven new gates held for Jordan.
 
