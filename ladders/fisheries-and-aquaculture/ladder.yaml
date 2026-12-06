@@ -45,6 +45,12 @@ who_masters:
     how_it_grows: Counting methods at rung 30, an original study at 50 and stock assessment models at 80 to 100 ask the learner to find out why a population or farm behaves as it does.
   basis:
     method: authored
+workforce_entry:
+  rung: 60
+  roles: ["fisheries technician", "aquaculture technician"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is a completed season as a fisheries or aquaculture technician under a supervisor, the usual first job in the field. Graduating ready for professional practice is rung 70."
 scope: >
   Fisheries science and management and aquaculture production: fish biology
   and life cycles, water quality, fish health and biosecurity, fishing and

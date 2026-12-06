@@ -43,6 +43,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-2011.00, 27-2012.00, 25-1121.00, 27-3011.00, 27-3043.00, 27-2032.00]
+workforce_entry:
+  rung: 80
+  roles: ["actor", "understudy"]
+  basis:
+    method: rung-text
+    note: "Rung 80 is the level at which an actor is ready for professional work, about that of a strong BFA acting graduate. Acting at professional company level is rung 100."
 scope: >
   Acting craft across five strands: voice, movement, text and character,
   ensemble, and audition, with directing scenes and coaching actors added at

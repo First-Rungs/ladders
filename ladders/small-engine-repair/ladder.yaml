@@ -48,6 +48,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [49-3053.00]
+workforce_entry:
+  rung: 50
+  roles: ["small engine mechanic trainee", "shop helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level of readiness for a first job or placement in a power equipment repair shop. Working as an apprentice or new technician under a journey-level technician is rung 60."
 scope: >
   The small engine technician's trade: outdoor power equipment (mowers,
   string trimmers, blowers, edgers, snow blowers, tillers, generators, ride-on
