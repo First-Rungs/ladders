@@ -121,6 +121,15 @@ jobs:
           if os.path.exists('data/bls/ep-onet-crosswalk.xlsx'):
               bls += ["- data/bls/ep-onet-crosswalk.xlsx: BLS Employment Projections crosswalk from O*NET-SOC to SOC codes.",
                       "  Public domain. https://www.bls.gov/emp/"]
+          if os.path.exists('data/bls/ep-occupational-projections-2025-35.csv'):
+              bls += ["- data/bls/ep-occupational-projections-2025-35.csv: from the BLS Employment Projections table \"Occupational",
+                      "  projections, 2025-35, and worker characteristics, 2025\" (https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm),",
+                      "  line items only: SOC code, employment change percent 2025-35, annual average openings 2025-35 (thousands) and",
+                      "  median annual wage 2025 (from OEWS May 2025; blank where BLS prints a dash). Transcribed from the web table on",
+                      "  2026-12-06 because bls.gov refuses file downloads from these sessions. Public domain."]
+          if not [x for x in bls if 'oews-national-may' in x or 'ep-occupation.xlsx' in x]:
+              bls += ["- Still to add by hand: data/bls/oews-national-may<YYYY>.xlsx (OEWS national, for the lowest and highest tenth",
+                      "  of pay), data/bls/ep-occupation.xlsx and data/bls/ep-onet-crosswalk.xlsx, each with its sheets as CSV."]
           if not bls:
               bls = ["- data/bls/: not here yet. bls.gov refuses automated downloads, so the BLS files are added by hand:",
                      "  data/bls/oews-national-may<YYYY>.xlsx (OEWS national, the newest May release), data/bls/ep-occupation.xlsx",
