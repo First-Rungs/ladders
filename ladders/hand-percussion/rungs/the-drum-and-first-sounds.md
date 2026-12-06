@@ -40,7 +40,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: website
-    title: "Smithsonian Folkways, free lesson plans built on recordings by musicians of the traditions, many on drumming and rhythm"
+    title: "Smithsonian Folkways, free lesson plans built on recordings by musicians of the traditions, some on rhythm and West African song"
     url: https://folkways.si.edu/lesson-plans
     sponsor: false
   - kind: tool

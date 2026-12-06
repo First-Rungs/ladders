@@ -46,7 +46,9 @@ scope: >
   pain, bruising or swelling), hearing protection in loud groups (World
   Health Organization, NIOSH and NIDCD guidance), retuning of rope or lug
   drums by a teacher or adult, and audience play at school, family or
-  community events with an adult in charge. No Safety Gate.
+  community events with an adult in charge, never at an adult venue or where
+  alcohol is served (the Audio and Music Production rung 35 pattern). No new
+  Safety Gate.
 rungs:
   - slug: the-drum-and-first-sounds
     name: The Drum, the Hands and First Sounds
@@ -83,7 +85,7 @@ sources:
   - title: "Braiding Rhythms: The Role of Bell Patterns in West African and Afro-Caribbean Music (lesson plan)"
     publisher: Smithsonian Folkways Recordings
     url: https://folkways.si.edu/braiding-rhythms-the-role-of-bell-patterns-in-west-african-and-afro-caribbean-music/tools-for-teaching/smithsonian
-    used_for: rung 3 (rumba clave, cascara and bell patterns, credited to Yoruba, Ga and Afro-Cuban traditions, and how these rhythms crossed to the Caribbean); topics only, never copied
+    used_for: rung 3 (rumba clave, cascara and bell patterns, credited to Yoruba, Ga and Afro-Cuban traditions, the five-stroke pattern called son clave in Afro-Cuban music, and how these rhythms crossed to the Caribbean); topics only, never copied
   - title: Musical Rhythms to Learn, Love, and Share
     publisher: Smithsonian Folkways Recordings (Patricia Shehan Campbell, University of Washington)
     url: https://folkways.si.edu/musical-rhythms-to-learn-love-and-share/music/article/smithsonian
@@ -91,7 +93,7 @@ sources:
   - title: Free Resources for the Classroom (lesson plans)
     publisher: Smithsonian Folkways Recordings
     url: https://folkways.si.edu/lesson-plans
-    used_for: ways to learn (free lesson plans built on recordings by musicians of the traditions; reused from live ladders)
+    used_for: ways to learn (free lesson plans built on recordings by musicians of the traditions, some on rhythm and West African song; reused from live ladders)
   - title: Village Music Circles
     publisher: Village Music Circles (founded by Arthur Hull)
     url: https://villagemusiccircles.com/
@@ -99,7 +101,7 @@ sources:
   - title: Afro-Cuban Drums (online course)
     publisher: Berklee Online
     url: https://online.berklee.edu/courses/afro-cuban-drums
-    used_for: ways to learn on rung 4, as a paid next step (clave, cascara, tumbao and other Afro-Cuban patterns, taught for drum set and percussion)
+    used_for: ways to learn on rung 4, as a paid next step (clave, cascara, tumbao and other Afro-Cuban patterns, taught on the drum set with conga, timbales and bell parts adapted to it)
   - title: Music Theory Lessons and Exercises
     publisher: musictheory.net
     url: https://www.musictheory.net/
@@ -108,6 +110,30 @@ sources:
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/music/
     used_for: a youth program a learner may use while climbing (cited as Scouting America's; not a title of this ladder)
+  - title: Jembe (collection record)
+    publisher: The Metropolitan Museum of Art
+    url: https://www.metmuseum.org/art/collection/search/503286
+    used_for: rung 3 and scope (the jembe as a Malinke, that is Mande, goblet drum of the Upper Niger region, tied to numu blacksmith traditions); facts only, never copied
+  - title: Jembe (Grinnell College Musical Instrument Collection)
+    publisher: Grinnell College
+    url: https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1525
+    used_for: rung 3 and scope (the jembe as a drum of the Mande-speaking Maninka and Susu peoples; its early history little documented); facts only
+  - title: Conga Drum (collection record)
+    publisher: The Metropolitan Museum of Art
+    url: https://www.metmuseum.org/art/collection/search/918112
+    used_for: rung 3 and scope (the modern conga developed from earlier Afro-Cuban instruments); facts only
+  - title: Bongos (Grinnell College Musical Instrument Collection)
+    publisher: Grinnell College
+    url: https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1237
+    used_for: rung 3 and scope (wooden-shell bongos came into being in Cuba and are tied to Afro-Cuban dance music); facts only
+  - title: "Peruvian Cajón: the history and importance of one of the most surprising instruments in the world"
+    publisher: Peru.info (Marca Perú, PromPerú)
+    url: https://peru.info/en-us/talent/news/6/25/peruvian-cajon--the-history-and-importance-of-one-of-the-most-surprising-instruments-in-the-world
+    used_for: rung 3 and scope (the cajón made by Africans enslaved in colonial Lima when their drums were banned, its modern form given by the Afro-Peruvian musician Porfirio Vásquez, and its standing as Peruvian national cultural heritage); facts only
+  - title: Cajón lessons from a master
+    publisher: Goshen College (Peru study-service term)
+    url: https://www.goshen.edu/peru/?p=21047
+    used_for: a second check on the cajón's Peruvian origin and its place in Afro-Peruvian music; facts only
   - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
     publisher: National Institute on Deafness and Other Communication Disorders (NIH)
     url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing

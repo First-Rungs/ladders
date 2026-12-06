@@ -14,8 +14,8 @@ can_dos:
     mentor_check: "Show two or three bars of simple rhythm and have the learner clap and count them."
   - id: hand-percussion-2-hands-1
     facet: hands
-    text: "Can play bass, tone and slap with each hand so the three sounds are clearly different, then play them in short repeated patterns with the hands alternating."
-    mentor_check: "Ask for four of each stroke with each hand, then a pattern such as two bass, two tone, two slap, and listen for three distinct sounds."
+    text: "Can play bass, tone and slap with each hand so the three sounds are clearly different, then play them in short repeated patterns with the hands alternating, against a steady pulse at a slow and a moderate tempo without speeding up or losing the sound of each stroke."
+    mentor_check: "Ask for four of each stroke with each hand, then a pattern such as two bass, two tone, two slap against a metronome or clapped pulse, slow and then a little faster, and listen for three distinct sounds and steady time."
   - id: hand-percussion-2-hands-2
     facet: hands
     text: "Can play a simple pattern of one or two bars from memory that mixes the three strokes, repeating it several times while keeping the beat steady."
@@ -40,7 +40,7 @@ ways_to_learn:
     url: https://www.musictheory.net/
     sponsor: false
   - kind: website
-    title: "Smithsonian Folkways, free lesson plans built on recordings by musicians of the traditions, many on drumming and rhythm"
+    title: "Smithsonian Folkways, free lesson plans built on recordings by musicians of the traditions, some on rhythm and West African song"
     url: https://folkways.si.edu/lesson-plans
     sponsor: false
   - kind: program
@@ -64,7 +64,7 @@ The tone and the slap sound the same; the bass is played near the edge; one hand
 ## How a mentor checks it
 - `hand-percussion-2-head-1`: Ask the learner to show and explain each stroke on the drum, then play one stroke at a time and ask which it was.
 - `hand-percussion-2-head-2`: Show two or three bars of simple rhythm and have the learner clap and count them.
-- `hand-percussion-2-hands-1`: Ask for four of each stroke with each hand, then a pattern such as two bass, two tone, two slap, and listen for three distinct sounds.
+- `hand-percussion-2-hands-1`: Ask for four of each stroke with each hand, then a pattern such as two bass, two tone, two slap against a metronome or clapped pulse, slow and then a little faster, and listen for three distinct sounds and steady time.
 - `hand-percussion-2-hands-2`: Ask for a pattern the learner knows and listen for the right strokes and a steady beat through several repeats.
 - `hand-percussion-2-heart-1`: Ask a parent whether practice happens most days, and ask the learner what they practiced and how they warm up.
 

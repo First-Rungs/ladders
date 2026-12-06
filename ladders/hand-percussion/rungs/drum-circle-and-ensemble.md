@@ -22,11 +22,11 @@ can_dos:
     mentor_check: "Ask the learner to play the break as the group changes section, and watch the start and the stop cut."
   - id: hand-percussion-4-heart-1
     facet: heart
-    text: "Can prepare for a group session with a simple practice plan of warm-up, hard spot and part, and afterwards say what got better."
+    text: "Can practice alone before a group session with a simple plan of warm-up, hard spot and part, and afterwards say what got better."
     mentor_check: "Ask what the learner worked on before the last session and what improved."
   - id: hand-percussion-4-heart-2
     facet: heart
-    text: "Can play with the group for an audience at a school, family or community event, keep playing through a slip, play no louder than the group, leave space for others and help a newcomer find the pulse."
+    text: "Can play with the group for an audience at a school, family, youth or community event, keep playing through a slip, play no louder than the group, leave space for others and help a newcomer find the pulse."
     mentor_check: "Watch the performance and ask the leader or another player how the learner listened and helped others."
 prerequisites:
   - ladder: hand-percussion
@@ -38,13 +38,13 @@ next:
     rung: 30
 safety:
   - can_do: hand-percussion-4-hands-1
-    why: "Many drums played together in a room are loud, and loud sound can damage hearing for good. The learner wears earplugs made for music, or foam earplugs fitted as the packet shows, for the whole session, takes quiet breaks, and moves away from the loudest drums; the leader or adult in charge keeps the group's level down (World Health Organization, NIOSH and NIDCD safe listening guidance). Long sessions tire the hands: the learner warms up, plays relaxed, rests between pieces, and stops and tells an adult about pain, bruising, swelling or numbness."
+    why: "Many drums played together in a room are loud, and loud sound can damage hearing for good. The learner wears earplugs made for music, or foam earplugs fitted as the packet shows, for the whole session, takes quiet breaks, and moves away from the loudest drums; the leader or adult in charge keeps the group's level down (World Health Organization, NIOSH and NIDCD safe listening guidance). Long sessions tire the hands: the learner warms up, plays relaxed, rests between pieces, and stops and tells an adult about pain, bruising, swelling or numbness. A parent or caregiver goes with the learner to any public or community drum circle."
   - can_do: hand-percussion-4-heart-2
-    why: "While a minor, the learner plays for an audience only at a school, family or community event with a responsible adult present and in charge, who sets the sound level (WHO safe listening venue standard). Any sound system is set up by that adult or by someone signed off at Audio and Music Production rung 35, and the learner wears earplugs near the drums and speakers. Any paid booking while a minor needs the agreement of a parent or guardian."
+    why: "While a minor, the learner plays for an audience only at a school, family, youth or community event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. That adult sets the group's sound level (WHO safe listening venue standard). Hand drums need no power; if a sound system is used, that adult or someone signed off at Audio and Music Production rung 35 sets its power, speaker and cable positions and the level limit, and the learner sets up or runs it only after their own rung 35 sign-off on that ladder. The learner wears earplugs near the drums and speakers. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules."
 credentials: []
 ways_to_learn:
   - kind: program
-    title: "Village Music Circles, founded by Arthur Hull: community drum circles and a calendar of events (its facilitator trainings are for adults)"
+    title: "Village Music Circles, founded by Arthur Hull: community drum circles and a calendar of events, attended with a parent or caregiver (its facilitator trainings are beyond this ladder)"
     url: https://villagemusiccircles.com/
     sponsor: false
   - kind: article
@@ -52,7 +52,7 @@ ways_to_learn:
     url: https://folkways.si.edu/musical-rhythms-to-learn-love-and-share/music/article/smithsonian
     sponsor: false
   - kind: course
-    title: "Afro-Cuban Drums (Berklee Online; paid, for credit or not): clave, cascara, tumbao and Afro-Cuban styles, a further step after this ladder"
+    title: "Afro-Cuban Drums (Berklee Online; paid, for credit or not): clave, cascara, tumbao and Afro-Cuban styles, taught on the drum set with conga, timbales and bell parts adapted to it; a further step after this ladder"
     url: https://online.berklee.edu/courses/afro-cuban-drums
     sponsor: false
   - kind: article
@@ -82,5 +82,5 @@ Plays louder than the group to be heard; drifts onto a neighbor's part; misses t
 - `hand-percussion-4-heart-2`: Watch the performance and ask the leader or another player how the learner listened and helped others.
 
 ## Safety
-- `hand-percussion-4-hands-1`: Many drums played together in a room are loud, and loud sound can damage hearing for good. The learner wears earplugs made for music, or foam earplugs fitted as the packet shows, for the whole session, takes quiet breaks, and moves away from the loudest drums; the leader or adult in charge keeps the group's level down (World Health Organization, NIOSH and NIDCD safe listening guidance). Long sessions tire the hands: the learner warms up, plays relaxed, rests between pieces, and stops and tells an adult about pain, bruising, swelling or numbness.
-- `hand-percussion-4-heart-2`: While a minor, the learner plays for an audience only at a school, family or community event with a responsible adult present and in charge, who sets the sound level (WHO safe listening venue standard). Any sound system is set up by that adult or by someone signed off at Audio and Music Production rung 35, and the learner wears earplugs near the drums and speakers. Any paid booking while a minor needs the agreement of a parent or guardian.
+- `hand-percussion-4-hands-1`: Many drums played together in a room are loud, and loud sound can damage hearing for good. The learner wears earplugs made for music, or foam earplugs fitted as the packet shows, for the whole session, takes quiet breaks, and moves away from the loudest drums; the leader or adult in charge keeps the group's level down (World Health Organization, NIOSH and NIDCD safe listening guidance). Long sessions tire the hands: the learner warms up, plays relaxed, rests between pieces, and stops and tells an adult about pain, bruising, swelling or numbness. A parent or caregiver goes with the learner to any public or community drum circle.
+- `hand-percussion-4-heart-2`: While a minor, the learner plays for an audience only at a school, family, youth or community event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. That adult sets the group's sound level (WHO safe listening venue standard). Hand drums need no power; if a sound system is used, that adult or someone signed off at Audio and Music Production rung 35 sets its power, speaker and cable positions and the level limit, and the learner sets up or runs it only after their own rung 35 sign-off on that ladder. The learner wears earplugs near the drums and speakers. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules.

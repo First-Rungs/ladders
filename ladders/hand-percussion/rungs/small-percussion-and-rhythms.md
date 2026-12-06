@@ -42,7 +42,7 @@ ways_to_learn:
     url: https://folkways.si.edu/braiding-rhythms-the-role-of-bell-patterns-in-west-african-and-afro-caribbean-music/tools-for-teaching/smithsonian
     sponsor: false
   - kind: website
-    title: "Smithsonian Folkways, free lesson plans built on recordings by musicians of the traditions, many on drumming and rhythm"
+    title: "Smithsonian Folkways, free lesson plans built on recordings by musicians of the traditions, some on rhythm and West African song"
     url: https://folkways.si.edu/lesson-plans
     sponsor: false
   - kind: tool
