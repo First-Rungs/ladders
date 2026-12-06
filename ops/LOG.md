@@ -3,6 +3,14 @@
 ## Sun 6 Dec 2026 — Skills wave: Rhythmic Gymnastics 1.0.0 draft (branch skills-wave/rhythmic-gymnastics)
 - Four-rung authored skill ladder, counts toward Gymnastics 5 (the reference ladder maps no rhythmic levels yet); no Safety Gate (notes only). Dossier docs/dossiers/rhythmic-gymnastics.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
 
+## Sun 6 Dec 2026 — Site & Repo: Conducting icon (branch site/conducting-icon)
+- The Conducting field ladder gets its own drawn icon (a conductor with a raised baton) in place of the generic ladder icon, in the icon style guide's stroke and accent colors.
+- Icons batch 4 (#718) then merged a different Conducting drawing (a baton and a note). This branch keeps the conductor figure, so the PR is a choice between the two drawings for Jordan.
+
+## Sun 6 Dec 2026 — Site & Repo: career data with BLS outlook and median pay (branch careers/full-data-pass, PR #720)
+- catalog/career-data.csv for all 1,016 careers: O*NET 31.0 Job Zones, 30.2 Work Values, GSS satisfaction bands, plus BLS Employment Projections 2025-35 (change percent, openings a year; 961 careers) and the OEWS May 2025 median annual wage (955 careers) from the BLS table "Occupational projections, 2025-35, and worker characteristics, 2025" (830 line items, transcribed through WebFetch into data/bls/ep-occupational-projections-2025-35.csv on data/career-sources). Lowest and highest tenth of pay stay blank until the OEWS workbook is downloaded on Jordan's Mac. catalog/career-profiles/onet-importance.csv: 61,814 O*NET 31.0 ratings for 910 careers.
+- needs review: #720 (this run could not start a separate Independent Review subagent; the author's own spot-check of 8 rows against the BLS page matched, which does not replace the review). Not merged.
+
 ## Sun 6 Dec 2026 — Site & Repo: career pages read the Foundations and Life Skills list (branch site/careers-foundations)
 - site/careers.mjs drops its hard-coded FOUNDATIONS and FALLBACK lists and reads catalog/foundations.csv, the list the homepage and Ladders page show; still only ladders the career needs at rung 30 or above. The five pilot careers list the same ladders at the same bands as before; the small label above each now reads Foundations or Life skills instead of Communication, Money and the like. docs/CAREER-PAGES.md updated.
 
