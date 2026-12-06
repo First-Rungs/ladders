@@ -1,6 +1,6 @@
-label,value,highlight,low10,high10,soc,source
-Computer and information systems managers,175140,1,107550,297510,11-3021,BLS OOH Computer and Information Systems Managers (Pay; May 2025)
-Computer network architects,134050,1,79900,202680,15-1241,BLS OOH Computer Network Architects (Pay; May 2025)
-Information security analysts,129180,1,75090,199850,15-1212,BLS OOH Information Security Analysts (Pay; May 2025)
-Network and computer systems administrators,99130,1,62640,155050,15-1244,BLS OOH Network and Computer Systems Administrators (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Computer and Information Technology Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Computer and information systems managers,175140,1,107550,297510,11-3021,11-3021.00,BLS OOH Computer and Information Systems Managers (Pay; May 2025)
+Computer network architects,134050,1,79900,202680,15-1241,15-1241.00,BLS OOH Computer Network Architects (Pay; May 2025)
+Information security analysts,129180,1,75090,199850,15-1212,15-1212.00,BLS OOH Information Security Analysts (Pay; May 2025)
+Network and computer systems administrators,99130,1,62640,155050,15-1244,15-1244.00,BLS OOH Network and Computer Systems Administrators (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Computer and Information Technology Occupations home (May 2025)

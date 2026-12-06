@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Database architects,139500,1,86240,204000,15-1243,BLS OOH Database Administrators and Architects (Pay; May 2025)
-Data scientists,120230,1,67240,199130,15-2051,BLS OOH Data Scientists (Pay; May 2025)
-Statisticians,105650,1,64000,174050,15-2041,BLS OOH Mathematicians and Statisticians (Pay; May 2025)
-Database administrators,104620,1,60230,163320,15-1242,BLS OOH Database Administrators and Architects (Pay; May 2025)
-Operations research analysts,88940,1,57060,159910,15-2031,BLS OOH Operations Research Analysts (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Math Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Database architects,139500,1,86240,204000,15-1243,15-1243.00,BLS OOH Database Administrators and Architects (Pay; May 2025)
+Data scientists,120230,1,67240,199130,15-2051,15-2051.00,BLS OOH Data Scientists (Pay; May 2025)
+Statisticians,105650,1,64000,174050,15-2041,15-2041.00,BLS OOH Mathematicians and Statisticians (Pay; May 2025)
+Database administrators,104620,1,60230,163320,15-1242,15-1242.00,BLS OOH Database Administrators and Architects (Pay; May 2025)
+Operations research analysts,88940,1,57060,159910,15-2031,15-2031.00,BLS OOH Operations Research Analysts (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Math Occupations home (May 2025)
