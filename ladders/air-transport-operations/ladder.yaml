@@ -1,0 +1,212 @@
+id: air-transport-operations
+name: Air Transport Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Moving aircraft, passengers and cargo safely and on time, apart from flying
+  and fixing the aircraft: from knowing who helps a flight leave and arrive,
+  through listening to air traffic control and planning a turnaround on
+  paper, to certified work in one of the field's strands (air traffic control,
+  flight dispatch and airline operations control, airport and airfield
+  operations, ramp and ground handling, and cabin crew), and at the top to
+  leading an operation across those strands through a major disruption and
+  improving its safety from the evidence.
+why_it_matters: >
+  Every flight depends on people the passengers rarely see: the controller who
+  keeps aircraft apart, the dispatcher who shares the decision to go, the
+  airfield crew who keep the runway clear and the cabin crew who lead an
+  evacuation. The habits the field asks for, such as checking before acting,
+  speaking up about a hazard and staying steady when plans fall apart, serve a
+  young person in any work, and decision-support software is making the
+  people who can judge it more valuable, not less.
+who_masters:
+  summary: >
+    People who master air transport operations tend to stay steady and
+    courteous when traffic, weather or passengers put them under pressure,
+    and to check before they act because a small slip can travel a long way.
+    They usually like clear procedures and practical, hands-on work, adjust
+    calmly when the plan changes, and step forward to coordinate others when
+    a shift goes wrong. Each of these is a habit the rungs build, from a
+    radio role-play to leading an operation through a disruption.
+  habits:
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner practises keeping clear speech in timed simulations at rung 30, works busy shifts alone at rung 70 and holds the standard through irregular operations and emergencies at rung 80.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: It starts with staying behind airport fences at rung 10 and naming airside hazards before a tour at rung 25, and grows into stopping unsafe work on the ramp at rung 50 and passing a problem up when it goes beyond a certificate's limits at rung 70.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: The learner stays polite through a delay at rung 5, takes a trainer's correction and uses it on the next shift at rung 60, and keeps standard words and procedures during a disruption at rung 80.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: The learner rebuilds a go, delay or cancel recommendation when the weather changes at rung 30 and re-plans with other strands during irregular operations at rung 80.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner leads a position or shift and trains newcomers at rung 90 and leads a whole operation across strands through a major disruption at rung 100.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-3071.00, 53-1044.00, 53-2021.00, 53-2022.00, 53-2031.00, 53-6032.00]
+scope: >
+  Everything that moves aircraft, passengers and cargo safely apart from flying
+  and fixing the aircraft, in five strands: air traffic control; flight
+  dispatch and airline operations control; airport and airfield operations;
+  ramp and ground handling (aircraft service attendants, baggage and cargo
+  loading, pushback); and cabin crew and their supervisors. Rungs 0 to 40 are
+  shared by all five strands and are done at home, at school, in public
+  airport areas, on organized tours and youth aviation programs, with public
+  flight and weather data, recorded or live radio where listening is lawful,
+  and simulators. From rung 50 the learner works in one strand and names it;
+  rungs 50 to 100 read the same in each strand. Boundaries: flying the
+  aircraft and every pilot certificate belong to Aviation (Piloting), a
+  reference ladder mapped to the FAA's Airman Certification Standards;
+  inspecting and repairing aircraft and the FAA mechanic certificate belong to
+  Aviation Maintenance; uncrewed aircraft belong to Drone Operations;
+  aircraft rescue and firefighting belongs to Firefighting; passenger
+  screening and airport policing belong to the security and law enforcement
+  ladders; freight networks beyond the airport belong to Supply Chain and
+  Logistics. This ladder points to the FAA (the air traffic control tower
+  operator certificate and controller qualification, the aircraft dispatcher
+  certificate and the flight attendant certificate of demonstrated
+  proficiency), ICAO, Airports Council International (ACI) and the American
+  Association of Airport Executives (AAAE) by name only; their standards and
+  course titles are their own. Licensed and certificated work: the strand's
+  base certificate or qualification sits at 70, as Jordan's ruling on
+  licensed fields asks, and 100 is a master practitioner who leads an
+  operation across strands. First Rungs runs no activity: airside areas
+  (ramps, aprons, taxiways and runways) are never entered without the
+  airport's authorization and an escort, or the learner's own airport badge
+  and training, and no one transmits on an aviation radio frequency without
+  the right license or authority. Beyond 100 (a note, not a rung): air
+  traffic facility manager, airline director of operations, airport
+  director, the AAAE Accredited Airport Executive designation and the
+  ACI-ICAO International Airport Professional designation.
+icon: air-transport-operations
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [ground-school, meteorology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Aviation Career Education (ACE) Academy
+    issuer: Federal Aviation Administration, with local sponsoring organizations
+    rung: 25
+    url: https://www.faa.gov/education/ace_academy/
+    note: A summer program for K-12 students that explores aviation careers, including air traffic control and airport management. Dates, costs and age rules are set by each sponsor. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Aviation merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/aviation
+    note: Same badge Aviation (Piloting) uses for its low rungs. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cadet program aerospace education achievements
+    issuer: CAP, the US Air Force Auxiliary
+    rung: 30
+    url: https://www.gocivilairpatrol.com/programs/cadets
+    note: Cadets meet aviation careers and airports through the program. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Airport Certified Employee (ACE) Airfield Operations, Communications Center Operations or Airport Security
+    issuer: American Association of Airport Executives (AAAE)
+    rung: 60
+    url: https://aaae.org/your-career/ace-programs
+    note: Specialty certifications for airport staff; ACE Airfield Operations needs an exam and renews every three years through continuing education. The airport operations strand's first certification. About this rung.
+  - credential: Flight attendant certificate of demonstrated proficiency
+    issuer: Federal Aviation Administration
+    rung: 60
+    url: https://www.law.cornell.edu/uscode/text/49/44728
+    note: Required of every flight attendant on an air carrier aircraft with 20 or more seats; issued after the carrier reports that the learner has finished its FAA-approved training, and names the airplane group it covers. Required at this rung in the cabin crew strand.
+  - credential: Associate or bachelor's degree from an Air Traffic Collegiate Training Initiative (AT-CTI) school, or the FAA's qualifying work experience, with a passing ATSA test
+    issuer: Colleges in the FAA AT-CTI program; Federal Aviation Administration
+    rung: 60
+    url: https://www.bls.gov/ooh/transportation-and-material-moving/air-traffic-controllers.htm
+    note: Routes into FAA controller hiring as the Bureau of Labor Statistics describes them; the FAA also sets citizenship, medical, security and age limits for applicants (https://www.faa.gov/air-traffic-controller-qualifications). The FAA Academy follows hiring. About this rung in the air traffic strand.
+  - credential: Air traffic control tower operator certificate (14 CFR part 65) and full certification on the positions of a facility
+    issuer: Federal Aviation Administration
+    rung: 70
+    url: https://www.bls.gov/ooh/transportation-and-material-moving/air-traffic-controllers.htm
+    note: After the FAA Academy, controllers train on the job at their facility, usually for more than a year, before they are certified to work positions alone. Required at this rung in the air traffic strand.
+  - credential: Aircraft dispatcher certificate (14 CFR part 65, subpart C)
+    issuer: Federal Aviation Administration
+    rung: 70
+    url: https://www.law.cornell.edu/cfr/text/14/65.53
+    note: A knowledge test, a practical test and the FAA's experience or approved-course route; the FAA sets a minimum age for the knowledge test and a higher one for the certificate. Required at this rung in the dispatch strand.
+  - credential: Certified Member (C.M.)
+    issuer: American Association of Airport Executives (AAAE)
+    rung: 80
+    url: https://aaae.org/aae
+    note: Earned by passing the same multiple-choice exam the Accredited Airport Executive program uses. About this rung in the airport operations strand.
+  - credential: Accredited Airport Executive (A.A.E.)
+    issuer: American Association of Airport Executives (AAAE)
+    rung: 100
+    url: https://aaae.org/aae
+    note: Needs years of public airport employment, a degree or more years of airport work in its place, the exam, a writing requirement and a panel interview, so for most people it comes after 100. Not required.
+  - credential: International Airport Professional (IAP), through the Airport Management Professional Accreditation Programme (AMPAP)
+    issuer: Airports Council International (ACI) and ICAO
+    rung: 100
+    url: https://aci.aero/programs-and-services/global-training/ampap
+    note: An executive program for people already in airport management roles, so it usually comes after 100. Not required.
+sources:
+  - title: Air traffic controllers, Occupational Outlook Handbook
+    publisher: US Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/transportation-and-material-moving/air-traffic-controllers.htm
+    used_for: the controller pathway (AT-CTI degree or experience, ATSA, FAA Academy, more than a year of on-the-job training, tower operator certificate under part 65) behind rungs 50 to 70 of the air traffic strand
+  - title: Air Traffic Controller Qualifications
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/air-traffic-controller-qualifications
+    used_for: hiring rules (citizenship, education or experience, ATSA, medical, security, clear English, the FAA's age limit) and the two to three years of training after the Academy, at rungs 50 to 70
+  - title: 14 CFR 65.53, Aircraft dispatchers, eligibility requirements
+    publisher: Legal Information Institute, Cornell Law School (text of the Code of Federal Regulations)
+    url: https://www.law.cornell.edu/cfr/text/14/65.53
+    used_for: the dispatcher certificate's knowledge test, practical test, English and minimum-age rules, placing the certificate at rung 70
+  - title: 49 USC 44728, Flight attendant certification
+    publisher: Legal Information Institute, Cornell Law School (text of the US Code)
+    url: https://www.law.cornell.edu/uscode/text/49/44728
+    used_for: the flight attendant certificate of demonstrated proficiency (FAA-issued after the carrier's approved training; names an airplane group) at rung 60
+  - title: ACE programs (Airport Certified Employee)
+    publisher: American Association of Airport Executives
+    url: https://aaae.org/your-career/ace-programs
+    used_for: the airport operations strand's specialty certifications at rung 60
+  - title: Airport Certified Employee, Airfield Operations (certification record)
+    publisher: O*NET OnLine, US Department of Labor
+    url: https://www.onetonline.org/link/certinfo/5604-C
+    used_for: ACE Airfield Operations needs an exam and renews every three years through continuing education
+  - title: Accredited Airport Executive (A.A.E.) Program
+    publisher: American Association of Airport Executives
+    url: https://aaae.org/aae
+    used_for: the C.M. exam at rung 80 and the A.A.E. requirements that place it after 100
+  - title: Airport Management Professional Accreditation Programme (AMPAP)
+    publisher: Airports Council International, jointly with ICAO
+    url: https://aci.aero/programs-and-services/global-training/ampap
+    used_for: defining the top of the field (airport management across economics, planning, operations, safety and security, and ICAO Standards and Recommended Practices) at rung 100 and the IAP designation beyond it
+  - title: Pilot/Controller Glossary
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/index.html
+    used_for: standard radio words at rungs 10 and 15; pointed to, never copied
+  - title: Aviation Career Education (ACE) Academy
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/education/ace_academy/
+    used_for: a youth program anchor at rung 25 (career exploration including air traffic control and airport management)
+  - title: LiveATC.net
+    publisher: LiveATC.net
+    url: https://www.liveatc.net/
+    used_for: listening to air traffic control at rung 15, where listening is lawful
+  - title: What jobs are off limits for youth
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the youth employment rules and hazardous occupations orders named at rung 50
+  - title: Aviation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/aviation
+    used_for: a youth program anchor at rung 30; cited, never copied
+  - title: O*NET work styles, interests and work values for the field's six careers
+    publisher: National Center for O*NET Development, US Department of Labor (via catalog/field-traits.csv)
+    url: https://www.onetcenter.org/database.html
+    used_for: the who_masters block (Air Traffic Controllers, Airfield Operations Specialists, Flight Attendants, Aircraft Service Attendants, First-Line Supervisors of Passenger Attendants, Transportation, Storage and Distribution Managers)
+license: CC-BY-4.0
