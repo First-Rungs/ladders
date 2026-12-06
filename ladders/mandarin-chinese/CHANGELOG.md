@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.2 (6 Dec 2026)
+- AP Chinese Language and Culture checked against the College Board's course and exam description (ACTFL Intermediate to Pre-Advanced, an intermediate college course): rung 50 stands, now with its basis written in the note and the description added as a source. No rung moved.
+
 ## 0.1.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

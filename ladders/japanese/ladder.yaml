@@ -3,7 +3,7 @@ name: Japanese
 kind: reference
 size: field
 status: draft
-version: 0.1.0
+version: 0.1.1
 icon: japanese
 summary: >
   Using Japanese, from a first greeting and the first kana to the Japanese a
@@ -190,7 +190,8 @@ credential_crosswalk:
     issuer: College Board
     rung: 50
     url: https://apstudents.collegeboard.org/courses/ap-japanese-language-and-culture
-    note: About this rung for a strong score, the same placement as the other AP world language exams on First Rungs. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: >
+      About this rung for a strong score. The College Board's course and exam description places the course in ACTFL's Intermediate to Pre-Advanced range and calls it about equal to an intermediate college course; a strong score is read at the top of that range, Intermediate High. AP French, German, Italian and Spanish Language, described as Intermediate to Advanced, sit one rung higher, at 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ACTFL Oral Proficiency Interview (OPI)
     issuer: ACTFL, through Language Testing International
     rung: 60
@@ -225,9 +226,13 @@ sources:
   - title: AP Japanese Language and Culture
     publisher: College Board
     url: https://apstudents.collegeboard.org/courses/ap-japanese-language-and-culture
-    used_for: the AP Japanese course and exam (rung 50 proposal)
+    used_for: the AP Japanese course and exam (rung 50)
   - title: Japanese Translation and Interpretation, MA
     publisher: Middlebury Institute of International Studies at Monterey
     url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/overview/japanese
     used_for: defining rung 100 (the Japanese track of the program the French, Spanish and Mandarin rung 100 are set against)
+  - title: AP Japanese Language and Culture Course and Exam Description
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/media/pdf/ap-japanese-language-and-culture-course-and-exam-description.pdf
+    used_for: placing the AP Japanese Language and Culture exam (the course's stated ACTFL range, Intermediate to Pre-Advanced, and its intermediate college equivalent)
 license: CC-BY-4.0

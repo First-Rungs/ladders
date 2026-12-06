@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.2 (6 Dec 2026)
+- AP Spanish Language and Culture moves from rung 50 to rung 60. The College Board's course and exam description places the course in ACTFL's Intermediate to Advanced range (an upper-intermediate college course), so a strong score is read at Advanced Low, rung 60; AP Chinese and AP Japanese, described as Intermediate to Pre-Advanced, stay at 50. The course and exam description is added as a source; rung pages 50 and 60 updated to match.
+
 ## 0.1.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

@@ -3,7 +3,7 @@ name: Spanish
 kind: reference
 size: field
 status: draft
-version: 0.1.1
+version: 0.1.2
 icon: spanish
 summary: >
   Using Spanish, from a first greeting to the Spanish a top graduate of a
@@ -207,9 +207,10 @@ credential_crosswalk:
     note: Each state or district sets its own bar, so the rung varies; it may sit about here. Proposal until a maintainer confirms.
   - credential: AP Spanish Language and Culture exam
     issuer: College Board
-    rung: 50
+    rung: 60
     url: https://apstudents.collegeboard.org/courses/ap-spanish-language-and-culture
-    note: About this rung for a strong score. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: >
+      About this rung for a strong score. The College Board's course and exam description places the course in ACTFL's Intermediate to Advanced range and calls it about equal to an upper-intermediate college course; a strong score is read where that range reaches Advanced (Advanced Low). AP Chinese and AP Japanese, described as Intermediate to Pre-Advanced, sit one rung lower, at 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ACTFL Oral Proficiency Interview (OPI)
     issuer: ACTFL, through Language Testing International
     rung: 60
@@ -270,4 +271,8 @@ sources:
     publisher: College Board
     url: https://apcentral.collegeboard.org/pdf/ap-spanish-literature-and-culture-course-and-exam-description.pdf
     used_for: placing the AP Spanish Literature exam (the course's stated ACTFL range)
+  - title: AP Spanish Language and Culture Course and Exam Description
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/media/pdf/ap-spanish-language-and-culture-course-and-exam-description.pdf
+    used_for: placing the AP Spanish Language and Culture exam (the course's stated ACTFL range, Intermediate to Advanced, and its upper-intermediate college equivalent)
 license: CC-BY-4.0

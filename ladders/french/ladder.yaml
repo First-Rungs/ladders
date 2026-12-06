@@ -3,7 +3,7 @@ name: French
 kind: reference
 size: field
 status: draft
-version: 0.1.0
+version: 0.1.1
 icon: french
 summary: >
   Using French, from a first greeting to the French a top graduate of a
@@ -257,9 +257,10 @@ credential_crosswalk:
     note: Each state or district sets its own bar, so the rung varies; it may sit about here. Proposal until a maintainer confirms.
   - credential: AP French Language and Culture exam
     issuer: College Board
-    rung: 50
+    rung: 60
     url: https://apstudents.collegeboard.org/courses/ap-french-language-and-culture
-    note: About this rung for a strong score, the same placement as AP Spanish Language and Culture. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: >
+      About this rung for a strong score. The College Board's course and exam description places the course in ACTFL's Intermediate to Advanced range and calls it about equal to an upper-intermediate college course; a strong score is read where that range reaches Advanced (Advanced Low). AP Chinese and AP Japanese, described as Intermediate to Pre-Advanced, sit one rung lower, at 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ACTFL Oral Proficiency Interview (OPI)
     issuer: ACTFL, through Language Testing International
     rung: 60
@@ -335,4 +336,8 @@ sources:
     publisher: Middlebury Institute of International Studies at Monterey
     url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/how-to-apply
     used_for: defining rung 100 (near-native command of both working languages at entry)
+  - title: AP French Language and Culture Course and Exam Description
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/media/pdf/ap-french-language-and-culture-course-and-exam-description.pdf
+    used_for: placing the AP French Language and Culture exam (the course's stated ACTFL range, Intermediate to Advanced, and its upper-intermediate college equivalent)
 license: CC-BY-4.0

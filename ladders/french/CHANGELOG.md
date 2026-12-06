@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- AP French Language and Culture moves from rung 50 to rung 60. The College Board's course and exam description places the course in ACTFL's Intermediate to Advanced range (an upper-intermediate college course), so a strong score is read at Advanced Low, rung 60; AP Chinese and AP Japanese, described as Intermediate to Pre-Advanced, stay at 50. The course and exam description is added as a source; rung pages 50 and 60 updated to match.
+
 ## 0.1.0 (4 Dec 2026)
 - First draft. The third reference ladder, built to the same structure as Spanish and Mandarin Chinese: it maps five standards side by side onto 0 to 100 and authors no can-dos.
 - DELF and DALF (A1 to C2, with DELF Prim A1.1 to A2 and DELF junior and scolaire A1 to B2), the TCF and TEF (A1 to C2), the CEFR (A1 to C2) and the ACTFL Proficiency Guidelines 2024 (Novice Low to Distinguished), each level named and linked to its publisher, never its descriptor text.
