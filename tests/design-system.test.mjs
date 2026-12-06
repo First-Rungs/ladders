@@ -138,8 +138,7 @@ test('text widths use the one measure', () => {
 
 // Page tops and headings (brand/DESIGN-RULES.md): crumbs below the top level only, one eyebrow, one h1, no heading-size classes.
 test('page tops follow the one pattern', () => {
-  const dist = path.join(ROOT, 'site', 'dist');
-  execFileSync('node', [path.join(ROOT, 'site', 'build.mjs')], { stdio: 'ignore' });
+  const dist = dir;
   const pages = [];
   const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html') pages.push(f); } };
   walk(dist);
