@@ -141,10 +141,24 @@ export function fieldTraits(codes, careers) {
   for (const code of used) for (const [k, s] of Object.entries(careers.get(code).styles)) ids[k] = s.id;
   const styles = Object.entries(styleMeans)
     .sort(([a, x], [b, y]) => y - x || (distinctCount[b] || 0) - (distinctCount[a] || 0) || a.localeCompare(b))
-    .map(([name, v]) => ({ name, id: ids[name], v: round(v), distinctive: distinctCount[name] || 0 }));
+    .map(([name, v]) => ({ name, id: ids[name], v: round(v), mean: v, distinctive: distinctCount[name] || 0 }));
   const interests = mean((c) => c.interests);
   const values = Object.entries(mean((c) => c.values)).sort(([, x], [, y]) => y - x).map(([name, v]) => ({ name, v: round(v) }));
   return { used, styles, interests, values };
+}
+
+// Each style's mean Work Style Impact over every occupation in the release with Work Styles data, each counted once.
+export function styleBaseline(careers) {
+  const base = {};
+  for (const c of careers.values()) for (const [k, s] of Object.entries(c.styles)) (base[k] ||= []).push(s.v);
+  return Object.fromEntries(Object.entries(base).map(([k, vs]) => [k, vs.reduce((a, b) => a + b, 0) / vs.length]));
+}
+
+// Styles the field rates above the all-occupation baseline: lift = unrounded field mean minus baseline, rounded once
+// to two places; lifts that round to zero or below are left out; largest first (then by name), at most five.
+export function distinctiveStyles(styles, baseline, n = 5) {
+  return styles.map((s) => ({ ...s, exact: s.mean - (baseline[s.name] ?? 0) })).map((s) => ({ ...s, lift: round(s.exact) }))
+    .filter((s) => s.lift > 0).sort((a, b) => b.exact - a.exact || a.name.localeCompare(b.name)).slice(0, n);
 }
 
 // ---------- writing ----------
@@ -161,9 +175,7 @@ export function run({ onetDir = newestRelease(), root_ = root, write = true } = 
   const riasec = (m) => (Object.keys(m).length ? Object.values(INTEREST_KEYS).map((k) => `${k}:${round(m[k] ?? 0)}`).join(';') : '');
   const fields = fieldCareers(root_);
   // Baseline: each style's mean impact over every occupation in the release, so a field's distinctive styles stand out.
-  const base = {};
-  for (const c of careers.values()) for (const [k, s] of Object.entries(c.styles)) (base[k] ||= []).push(s.v);
-  const baseline = Object.fromEntries(Object.entries(base).map(([k, vs]) => [k, vs.reduce((a, b) => a + b, 0) / vs.length]));
+  const baseline = styleBaseline(careers);
   const wanted = new Set([...fields.values()].flat());
   const careerRows = [...wanted].sort().map((code) => {
     const c = careers.get(code);
@@ -182,8 +194,7 @@ export function run({ onetDir = newestRelease(), root_ = root, write = true } = 
     return {
       id, onet_release: release, values_release: valuesRelease, careers: t.used.join(';'),
       styles: t.styles.slice(0, 7).map((s) => `${s.id} ${s.name}:${s.v}`).join(';'),
-      distinctive: t.styles.map((s) => ({ ...s, lift: round(s.v - (baseline[s.name] ?? 0)) })).filter((s) => s.lift > 0)
-        .sort((a, b) => b.lift - a.lift || a.name.localeCompare(b.name)).slice(0, 5).map((s) => `${s.id} ${s.name}:+${s.lift}`).join(';'),
+      distinctive: distinctiveStyles(t.styles, baseline).map((s) => `${s.id} ${s.name}:+${s.lift}`).join(';'),
       interests: riasec(t.interests),
       values: t.values.slice(0, 3).map((v) => `${v.name}:${v.v}`).join(';'),
       note: t.used.length < codes.length ? `${codes.length - t.used.length} listed career(s) have no data in this release` : '',
