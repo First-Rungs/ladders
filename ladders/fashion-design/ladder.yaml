@@ -17,6 +17,33 @@ why_it_matters: >
   tools, trend data and 3D simulation now produce design options on request, so
   the designers who climb are the ones who research, judge and fit those options
   against real bodies, real makers and a clear ethic.
+who_masters:
+  summary: >
+    People who master fashion design tend to try new shapes and materials,
+    adjust a design calmly when a fitting or a customer calls for change, and
+    work closely with the people who make and wear the clothes. The work is
+    strongly artistic and hands-on, and it rewards achievement and the freedom
+    to follow one's own ideas. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 15 the learner restyles a used garment from a sketch, and at rung 50 turns a basic pattern into a new shape and develops a capsule collection.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 40 the learner designs for customers whose taste and body differ from their own, and at rung 50 changes a design after a fitting for a sound reason rather than defend it.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner drapes a design in muslin on a dress form, finds the lines while working and then trues them into a paper pattern.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 70 the learner writes a complete tech pack with measurements and construction details, and at rung 90 reads fit and gives precise corrections.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 70 the learner works through an internship or team project, and at rung 90 designs a line inside a brand team with patternmakers, sample makers and fit models.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1022.00]
 scope: >
   Fashion design as a design discipline: research, trend and concept; sketching
   and fashion illustration; fabric, fiber and color; pattern-making and draping

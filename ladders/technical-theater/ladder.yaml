@@ -19,6 +19,34 @@ why_it_matters: >
   generate patches, cue lists and microphone mixes, so the technicians who
   climb are the ones who can judge that work, fix it under pressure, lead a
   crew and keep people safe.
+who_masters:
+  summary: >
+    People who master technical theater tend to find new ways to make a show
+    look and sound right, adjust calmly when something changes in tech or mid-
+    performance, and put every cue and set piece exactly where it belongs. The
+    work is hands-on and shared with a crew, and it rewards strong working
+    relationships and the independence to run a department. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner designs lighting, sound or scenery for a school production, and at rung 60 turns a script's needs into a design concept they can explain to a director.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 50 the learner takes a note during tech and shows the change by the next run, and at rung 60 traces a common tech problem such as a dead channel or feedback and fixes it or sends it to the right person.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner shifts set pieces onto their spike marks in low light, and at rung 60 drafts a light plot, sound plot or ground plan to a standard scale.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner arrives on time for every crew call, and at rung 40 holds one crew position through a full run and hands it over with clear written notes.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 20 the learner stays calm and carries on when a cue goes wrong, and at rung 50 calls every cue of a performance on time.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1027.00, 27-4015.00, 27-4014.00, 39-5091.00, 39-3092.00, 27-2012.00]
 scope: >
   Four strands: lighting (instruments, control, design), sound (systems,
   playback, mixing, design), scenery and props (reading drawings, building,

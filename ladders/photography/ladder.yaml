@@ -16,6 +16,33 @@ why_it_matters: >
   generate and retouch images in seconds, so the photographers who matter are
   the ones who can be there, see and direct real moments and people, judge and
   finish the work, and keep it honest about what is real.
+who_masters:
+  summary: >
+    People who master photography tend to try new viewpoints and approaches,
+    adjust quickly when light and people change, and check color, tone and files
+    with care. The work is artistic and hands-on, and it rewards independence
+    and the achievement of finished pictures. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 10 the learner photographs one subject from high, low and close viewpoints and picks the best, and at rung 60 revises the approach to a series after each round of critique.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 50 the learner covers an event and catches the key moments as they happen, and at rung 80 chooses tools and approach to fit portrait, documentary, product or staged work.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner matches color and tone across a set, and at rung 60 makes a print that matches the edit using a calibrated screen.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 40 the learner backs up, names and sorts every photo so any one can be found, and at rung 50 delivers an edited event gallery by the agreed date.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 70 the learner anticipates a photographer's needs as an assistant, and at rung 80 takes a self-directed project from idea to a finished body of work.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-4021.00, 27-4031.00, 27-1011.00, 27-4032.00, 27-3023.00, 51-9151.00]
 scope: >
   Still photography across portrait, event, documentary, product and staged
   work: seeing and composition, exposure and cameras, light (natural, flash and

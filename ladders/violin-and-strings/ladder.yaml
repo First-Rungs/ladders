@@ -17,6 +17,34 @@ why_it_matters: >
   any part in tune, so the string players who matter most are the ones who
   shape a sound with the bow, play in tune and in time with a section and an
   ensemble, lead from a chair, and teach.
+who_masters:
+  summary: >
+    People who master a bowed string instrument tend to perform with trust in
+    what slow practice has built, play closely with others in sections and
+    chamber groups, and return to hard passages until they hold. The work is
+    artistic and shared, on stage, in the orchestra and in the teaching room,
+    and it rewards good working relationships and achievement. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 60 the learner plays a program across styles at a degree audition standard, and at rung 70 a full recital, on the strength of what practice has made secure.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 50 the learner sight-reads section parts with confidence, and at rung 80 brings orchestral and chamber experience and the musicianship to lead a section.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner works at playing in tune in more keys, and at rung 40 learns to shift between positions and add vibrato, each built by returning to it many times.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner shapes tone, vibrato and bow speed to play with expression, finding how each change alters a phrase.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: Graded exams from rung 10 give the learner practice playing before an examiner, and the public recitals of rungs 70 to 100 build on it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2042.00]
 scope: >
   Violin, viola, cello and double bass playing as the graded systems examine
   it: ABRSM's bowed strings grades and diplomas (the spine of this ladder),

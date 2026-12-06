@@ -17,6 +17,34 @@ why_it_matters: >
   frames and turn out routine motion, so the animators who matter are the ones
   whose acting choices, timing and storytelling are their own, and who can
   judge and direct the tools instead of being replaced by them.
+who_masters:
+  summary: >
+    People who master animation tend to try new ways of showing movement and
+    story, keep working while a film is still taking shape, and check their work
+    frame by frame until the motion reads. The day is mostly spent making images
+    by hand and on screen, and the work rewards independence and the
+    satisfaction of finishing something hard. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: From rung 30 the learner finishes pieces in two different techniques and compares them, and by rung 100 makes films with a voice of their own.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rungs 30 and 50 the learner starts from a rough storyboard and animatic and changes the pacing and shots as the film takes shape.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 25 the learner steps through films frame by frame and fixes what does not work, and at rung 40 matches mouth shapes to recorded dialogue.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 60 the learner cuts a demo reel with the strongest work first, and by rung 80 works to studio standard in one specialty.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 40 the learner delivers a part of a group animation by the agreed date, and at rung 70 tracks a shot schedule so the team knows where each shot stands.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1014.00, 15-1255.01, 27-1024.00, 27-1013.00, 27-4032.00, 27-1011.00]
 scope: >
   Animation in three main techniques, hand-drawn and digital 2D, stop-motion,
   and 3D computer animation, plus experimental forms. It covers the classic

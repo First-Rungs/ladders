@@ -19,6 +19,34 @@ why_it_matters: >
   separate stems, clean dialogue and offer automatic mixes and masters, so
   the engineers and producers who climb are the ones who can direct those
   tools, judge their results by ear and fix what they get wrong.
+who_masters:
+  summary: >
+    People who master audio production tend to try new ways of shaping sound,
+    adjust calmly when a room, a performer or a piece of gear changes the plan,
+    and listen closely enough to catch small faults. The work is hands-on and
+    creative, done with equipment and in sessions with artists, and it rewards
+    independence and a finished piece that people can hear. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 20 the learner tries a change a listener suggests, and by rung 100 completes a project that advances practice, such as a new technique or tool.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rungs 35 and 40 the learner runs sound for live events, where rooms, performers and feedback change the plan, and keeps the event going.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 15 the learner watches levels so nothing clips, and at rung 90 hears and names small differences in level, balance, distortion and noise.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner keeps a session named, saved and backed up so someone else could open it, and at rung 40 arrives early, sound checks and keeps to the plan for the event.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 60 the learner mixes a mid-size event under a crew chief, and at rung 90 draws the best performance from artists under deadline.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-4014.00, 27-4011.00, 27-2041.00, 27-4012.00, 27-3011.00, 27-2012.00]
 scope: >
   Six strands: listening, acoustics and the science of sound; recording and
   signal flow; editing; mixing and mastering; live sound reinforcement; and
