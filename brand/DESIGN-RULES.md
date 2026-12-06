@@ -57,3 +57,13 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 - Two cards only. The **card** (`--card-*`: surface, hairline border, `--card-radius`, `--card-padding`, `--card-padding-mobile` at `sm`) holds anything that stands on its own: rung examples, paths, people, review rungs, the founder note, the app's choices and prompts. The **field card** (`--field-card-*`: field tint, `--field-card-radius`) holds a field ladder and its rung track. A compact tile in a grid (family links, "made by" items) is a card with the mobile padding.
 - Insets inside a page (code, citation lines, form groups, notices, video frames) are panels, not cards: sunken or plain background, hairline border, `--radius-xl`.
+
+## Text width
+
+- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
+
+## Page tops and headings
+
+- Every page opens the same way: the breadcrumb, an optional eyebrow (`.eyebrow`, the one small uppercase label above a title), one `h1`, then one lede (`.lede`) before the first section. Ladder and rung pages may set their status lines (reviewers, "counts toward") between the title and the lede. Pages rendered from a repository document (the contributing guide, governance, the code of conduct, the questionnaire method) open with the document's own text instead of a lede. The home page title is the single larger `h1`, followed by the brand descriptor line before its lede; every other page, ladder pages and the app included, uses the standard `h1`.
+- Breadcrumbs appear on every page below the top level and on no top-level page. In the app, the views below the app's home carry a Home crumb back to it. On the site the trail leaves out Home, because the logo already goes home.
+- Two `h2` levels: the page section `h2`, and the band `h2` that heads a full band of the home page or a ladder's rung list (`.hsec`, `.band`, `.rungs-sec`). One `h3`. Headings take their size from the element. The one heading style class is `.subhead`, the small uppercase label over a short list (people, waiting requests, fields).

@@ -3,7 +3,7 @@
    tools/check-tokens.mjs scans this file too. New components here are shown on /design-system/. Apache-2.0. */
 body.app{min-height:100vh;display:flex;flex-direction:column}
 body.app main{flex:1;padding:var(--space-6) 0 calc(var(--size-touch) + var(--space-12))}
-body.app h1{font-size:var(--font-size-5xl)}
+
 body.app #app:focus{outline:none}
 .apphead .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);min-height:var(--header-height)}
 
@@ -87,10 +87,10 @@ body.app .notice{background:var(--surface-sunken)}
 .handoff{background:var(--accent-soft);border:var(--border-hairline) solid var(--accent-border);border-radius:var(--card-radius);padding:var(--card-padding);margin:var(--space-4) 0}
 .handoff p{margin:0}
 .setsec{margin:0 0 var(--space-8)}
-dialog{max-width:var(--max-width-note);border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);background:var(--surface);color:var(--text);padding:var(--space-6)}
+dialog{max-width:var(--layout-measure);border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);background:var(--surface);color:var(--text);padding:var(--space-6)}
 dialog::backdrop{background:var(--text);opacity:var(--opacity-faint)}
-dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--space-3);font-size:var(--font-size-2xl)}
-.flash{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--size-touch) + var(--space-8));z-index:var(--z-menu);max-width:var(--max-width-note);padding:var(--space-3) var(--space-5);border-radius:var(--radius-pill);background:var(--text);color:var(--bg);font-size:var(--font-size-sm);box-shadow:var(--shadow-menu)}
+dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--space-3)}
+.flash{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--size-touch) + var(--space-8));z-index:var(--z-menu);max-width:var(--layout-measure);padding:var(--space-3) var(--space-5);border-radius:var(--radius-pill);background:var(--text);color:var(--bg);font-size:var(--font-size-sm);box-shadow:var(--shadow-menu)}
 .flash.err{background:var(--error-text);color:var(--error-bg)}
 .flash.warn{background:var(--draft-text);color:var(--draft-bg)}
 @media (min-width: token(breakpoint.md)){.welcome .choices{grid-template-columns:1fr 1fr}}
@@ -101,7 +101,7 @@ dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--sp
 .fieldrow .badge{display:inline-block;margin-top:var(--space-1);max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:top;padding:var(--space-0-5) var(--space-2);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);white-space:nowrap}
 /* Home: each child, each field's progress and next step, requests waiting on a mentor */
 .child{margin:var(--space-6) 0 0}
-.childhead{margin:0 0 var(--space-3);font-size:var(--font-size-xl)}
+.childhead{margin:0 0 var(--space-3)}
 .childhead a{display:inline-flex;align-items:center;gap:var(--space-3);color:var(--text);text-decoration:none}
 .childhead .avatar{display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold)}
 .fieldsum{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4)}
