@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `treehouse-and-fort-building` Treehouse and Fort Building (skill, authored; Trades & making; counts toward: construction-management (this batch), carpentry; **likely Safety Gate:** heights, ladders, power tools) — PR #620, review PASS WITH FIXES
 11. [x] `painting-a-room` Painting a Room (skill, authored; Trades & making; counts toward: construction-management (this batch); **likely Safety Gate:** ladders, old lead paint) — PR #638, review PASS WITH FIXES
 12. [x] `car-detailing` Car Washing and Detailing (skill, authored; Trades & making; counts toward: automotive-technology) — PR #657, review PASS WITH FIXES
-13. [ ] `law` Law (field, authored; Leadership & service; parent of: mock-trial, know-your-rights; youth sources: merit badge: Law)
+13. [x] `law` Law (field, authored; Leadership & service; parent of: mock-trial, know-your-rights; youth sources: merit badge: Law) — PR #666, review PASS WITH FIXES
 14. [ ] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch))
 15. [ ] `know-your-rights` Knowing Your Rights (skill, authored; Leadership & service; counts toward: law (this batch), civics-and-government)
 16. [ ] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers)
@@ -127,6 +127,14 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Car Washing and Detailing: counts_toward is Automotive Technology 5 under the strict rule (rungs 0 and 5 met can-do for can-do; mapping in docs/dossiers/car-detailing.md). Rung 10 fails on fluid checks, the oil dipstick and wiper blades. The Independent Review kept 5: 1-head-2 (dashboard warning lights) now ends with telling the adult about a lit light seen while cleaning the inside, and 1-hands-1 (sockets, a wrench) is tied to an adult taking off a license plate or its frame to clean behind it, so both are detailing tasks that keep the parent's full wording. No partial-rung claim. Car Care and Maintenance (`automotive-maintenance`) is a skill ladder, so it is not a counts_toward target.
 - Car Washing and Detailing: no EPA page found that names car washing and storm drains; a state or municipal stormwater page on car wash fundraisers could be added to rung 5 ways to learn and sources once one is opened.
 
+- Law: ICON-MAP row `law,law` (new icons/law.svg: scales of justice, Rung Green pans).
+- Law: add the field-interests row from /home/user/frtools/w2/fi13.txt to catalog/field-interests.csv (Jordan approved). Paralegals (23-2011.00), Judges (23-1023.00), Judicial Law Clerks (23-1012.00) and Law Teachers, Postsecondary (25-1112.00) are not in catalog/careers.csv, so the row uses six codes that are (Lawyers; Arbitrators, Mediators and Conciliators; Compliance Officers; Legislators; Political Scientists; Financial Examiners). Better row once those careers are added: `law,ECI,23-1011.00;23-2011.00;23-1023.00;23-1012.00;23-1022.00;25-1112.00,linked-occupations`. Until the row lands, the site build prints "no interest profile ... law".
+- Law: add `law` to `feeds` on civics-and-government (law lists it in `builds_on`); optionally add `law` to `feeds` on criminal-justice-and-corrections and debate-and-rhetoric, which law lists in its own `feeds`.
+- Law: institutions.csv candidates American Bar Association, Law School Admission Council, National Conference of Bar Examiners, NALA The Paralegal Association, National Federation of Paralegal Associations, Street Law Inc.
+- Law: NFPA PCCE (CRP, entry level, rung 50) and PACE (RP, experienced, rung 70) confirmed by the Independent Review on https://www.paralegals.org/page/pace-pcce; the crosswalk now links that page. The Law merit badge page still served a stored event announcement on review, not the requirements; confirm the rung 30 placement against the current requirements.
+- Law: the `law` row in catalog/field-traits.csv averages C 4.94, E 4.72, I 4.71, so the Holland code CEI would follow the data more closely than the approved ECI; consider at consolidation.
+- Law: the catalog row's note ("Paralegal and document review highly AI-exposed") fits; rung 50 frames that work as supervised drafting and flagging judgment calls, and rung 70 as directing and checking AI tools.
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
@@ -152,3 +160,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - painting-a-room: PR #638, PASS WITH FIXES, Fetched: EPA RRP rules, EPA lead-safe DIY, EPA indoor air VOCs, Painting merit badge, OSHA HazCom.
 
 - car-detailing: PR #657, PASS WITH FIXES, Fetched: EPA stormwater and nonpoint-source pages, eCFR 29 CFR 570.34.
+
+- law: PR #666, PASS WITH FIXES, Fetched: Law merit badge, Street Law, NCBE, LSAC, ABA, NALA, NFPA PACE/PCCE.
