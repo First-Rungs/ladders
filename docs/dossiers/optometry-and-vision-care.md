@@ -10,7 +10,7 @@
 
 **Automation check.** AI tools now read retinal photographs. Rung 70 asks the learner to judge tool output against their own examination; rung 100 asks them to set a clinic's rules for those tools.
 
-**Safety.** Never teaches a clinical procedure, a drug or a dose. Sun, eclipse and laser safety at 0 to 30; a focusing lens is pointed only at paper. Dissection at 40 follows the approved Biology 35 lab pattern (a prerequisite). Screening help at 40 is logistics only, with trained adults doing tests. Work in an optical shop or practice at 50 follows state law, the employer's rules and labour law for minors, under a licensed optician or optometrist. Clinical work at 60 to 70 happens only in accredited programs under faculty. No new Safety Gate is proposed.
+**Safety.** Never teaches a clinical procedure, a drug or a dose. Sun, eclipse and laser safety at 0 to 30; a focusing lens is pointed only at paper. Dissection at 40 follows the approved Biology 35 lab pattern (a prerequisite). Screening help at 40 is logistics only, with trained adults doing tests. Work in an optical shop or practice at 50 follows the state's opticianry law, the employer's rules and federal and state youth labor rules, under a licensed optician or optometrist; a minor runs no powered lens-lab machines, frame warmers or tint baths unless the law and training allow it, and never puts anything in or on a person's eye. ABO-NCLE requires candidates to be adults with a high school diploma or equivalent; the COA needs an accredited assisting program or supervised work for an eye physician. Licensed scope at 80 (what an optometrist may treat and prescribe) is set by each state; the ladder teaches no procedure, drug or dose. Clinical work at 60 to 70 happens only in accredited programs under faculty. No new Safety Gate is proposed.
 
 **Who masters.** basis onet-careers, O*NET 31.0: 29-1041.00 (Optometrists). The trait table branch does not carry this code yet, because it was not in the catalog when the table was built; the styles were read from O*NET OnLine's summary for 29-1041.00: Intellectual Curiosity, Cautiousness, Integrity, Attention to Detail, Dependability. Dependability was skipped as generic. The trait table should be rebuilt now that the catalog row lists 29-1041.00, 29-2081.00 and 29-2057.00.
 
@@ -18,3 +18,4 @@
 
 ## Sources opened
 - Drafting: O*NET OnLine 29-1041.00 summary; web searches for NBEO exam information, ABO-NCLE Basic Certification, IJCAHPO COA, AOA optometry careers page and ASCO.
+- Independent Review: ABO-NCLE certification page (eligibility), IJCAHPO COA page (eligibility routes), NBEO exams page (Parts I to III), AOA optometry careers page, O*NET certification summary for the American Board of Optometry Diplomate.
