@@ -29,10 +29,9 @@ next:
 - ladder: small-engine-basics
   rung: how-an-engine-runs
 safety:
-- can_do: small-engine-basics-1-hands-1
-  why: An adult does all the work on the machine, with the engine off and cool and the spark plug wire pulled off. While any engine is running, the learner stays well away, as the American Academy of Pediatrics advises for younger children near mowers. Gasoline cans are stored where the learner cannot reach them.
 - can_do: small-engine-basics-1-hands-2
   why: An adult pulls the spark plug wire and checks the engine is cool before the learner cleans it. The learner keeps hands away from the blade and the underside of the deck, which stay adult work until rung 5 (and even then are done only with an adult beside the learner), and never handles fuel.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

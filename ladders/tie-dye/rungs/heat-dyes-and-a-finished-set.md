@@ -39,10 +39,10 @@ next:
 safety:
 - can_do: tie-dye-4-hands-1
   why: 'Dyeing with hot water or on a stove follows the Fiber Arts rung 25 Safety Gate: while the learner is a minor, only with an adult''s agreement and products the adult has chosen; pots, spoons and measures kept for dyeing only, never for food; gloves, and a dust mask when measuring dye or mordant powders; good airflow; alum is the mordant at this rung, and copper, chrome and tin mordants are not used; an adult lifts or helps lift heavy pots of hot water, and wet yarn cools before it is squeezed. The same rules apply to any hot wax for batik.'
-- can_do: tie-dye-4-hands-2
-  why: 'Dyeing at room temperature follows the Fashion Design rung 25 Safety Gate (dye or tie-dye a garment), which ties to Fiber Arts rung 25: while the learner is a minor, only with an adult''s agreement and with dyes and soda ash the adult has chosen; gloves (nitrile or rubber), eye protection such as goggles, an apron and old clothes; outdoors or in a room with good airflow; no eating or drinking at the dye table; cups, spoons, buckets, bottles and measures used for dye or soda ash are labelled and never used for food again; dyes and soda ash stored labelled and out of reach of younger children and pets. Soda ash is caustic and dye splashes irritate eyes: a splash in the eye is rinsed with plenty of clean water at once, for about fifteen minutes as the safety data sheet says, and an adult is told. Follow the manufacturer''s instructions and safety data sheet for each product. Photos of a person wearing the set follow the photo rule of the Fashion Design rung 25 Safety Gate (the person''s agreement, and a parent''s when the person is a minor), and posting them online follows the online part of the Comics and Cartooning rung 25 Safety Gate.'
+  tier: gate
 - can_do: tie-dye-4-heart-1
   why: AI image tools are used only within each service's own sign-up rules, through a tool the school provides or a parent approves and sets up, as on Using AI Tools. The learner can meet this can-do by judging an image someone else generated, with no account of their own.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

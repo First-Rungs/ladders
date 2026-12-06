@@ -35,10 +35,10 @@ next:
 safety:
   - can_do: pet-sitting-1-hands-1
     why: "Droppings, litter, cage and tank water can carry germs that make people sick. Reptiles, amphibians and backyard poultry often carry Salmonella, so the learner cleans their homes only with an adult and always washes afterward. Anyone who is pregnant leaves cat litter to someone else. If a pet eats something it should not, an adult calls the veterinarian or an animal poison line at once."
+    tier: note
   - can_do: pet-sitting-1-hands-2
     why: "Only family pets that know the learner and that an adult says are calm to handle. Rabbits and small rodents are held low over a soft surface, because a fall can break their backs or legs."
-  - can_do: pet-sitting-1-heart-1
-    why: "Any bite or scratch that breaks the skin is washed with soap and running water and told to an adult at once. The adult decides on medical care and on any report. The learner never gives a pet medicine."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website
