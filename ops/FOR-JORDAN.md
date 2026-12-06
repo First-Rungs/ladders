@@ -31,12 +31,6 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   C. Keep it on hold and decide later.
   Recommendation: A, web only. It proves the protocols work without an account or a server, and it costs nothing in stores; B is the right choice if you want First Rungs to stay a standard with no product of its own.
 
-- **Podiatry: does the 6 Dec doctoral exception extend to podiatric medicine?** (wave three batch 09, before drafting). Podiatry is a four-year doctoral school (DPM) after a bachelor's degree, then residency and a state license, the same shape as Medicine; the ruling names only Medicine, Veterinary Medicine and Dentistry.
-  A. Extend it: 100 is the graduating podiatric physician, school entry at 70, the license past 100.
-  B. Use the 4 Dec licensed-fields rule: 100 is master-level practice, the base license around 70 to 80.
-  C. Extend it to every doctoral-entry health profession (podiatry, optometry, pharmacy and the like).
-  Recommendation: A; C if more doctoral health fields are coming. Detail: ops/parallel-200/wave3-batch-09.md, Held for Jordan.
-
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 

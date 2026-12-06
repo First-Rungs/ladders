@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: Podiatry under the doctoral exception (branch parallel-09/wave3-batch-file)
+- **Does the 6 Dec doctoral exception extend to Podiatry? A, extend it.** 100 is the graduating podiatric physician ready for residency, entry to podiatric medical school at 70, the full license past 100, said in the scope note. Applied by precedent of the 6 Dec doctoral-fields ruling (Coordinator, 6 Dec); Jordan may overrule. Podiatry (DPM, then residency, then a state license) has the same shape as Medicine. Added to the doctoral exception list in ops/PACKET.md; removed from ops/FOR-JORDAN.md Rulings.
+
 ## Sun 6 Dec 2026 — Parallel drafting 09: wave three batch file (branch parallel-09/wave3-batch-file)
 - Created ops/parallel-200/wave3-batch-09.md from coverage rows 9, 19, 29, 39, 49, 59, 69 and 79, with the eight catalog and breadth rows and api/_ladders.js regenerated. One ruling for Jordan before drafting (whether the doctoral exception covers Podiatry). needs review: #747 (no reviewer subagent in this run). Web use: none.
 
