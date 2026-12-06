@@ -1,5 +1,22 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026, 3:49 AM Mountain — Jordan's rulings (branch coordinator/rulings-6dec-0349)
+- needs review: #730, #115, #741, #525 (Job 11 had no Agent tool for a separate Independent Review, so it opened or refreshed them and did not merge; the next run that can start a review subagent reviews and lands them).
+- **Where 100 sits for Medicine, Veterinary Medicine and Dentistry: A.** 100 is the graduating doctor (a graduating medical student ready for residency, a graduating veterinarian, a graduating dentist); entry to the doctoral school sits at 70; the full license sits past 100. Written into the licensed-fields rule in ops/PACKET.md as the one exception; the three scope notes now say so (Medicine, Veterinary Medicine and Dentistry 1.0.1, no change to rungs or can-dos).
+- **Reference ladder rung pages: B,** the light rung page, as live. Recorded in ops/PACKET.md.
+- **Reading vs Literature: A.** A minor version of Reading trims its scope to reading for meaning, reading widely and the first steps of literary study, and its rungs 70 to 100 name Literature as the fuller ladder for advanced literary study; every rung, can-do ID and credential placement stays (separate PR).
+- **Gunsmithing: A,** host it as drafted (its rung 35 gate was already approved, instructor only).
+- **New Safety Gates since the 6 Dec approval: A, approved as written.** Skills-wave batch 02 (high and triple jump landings, shot put and discus, outdoor bouldering) and the nine Aviation Maintenance gates; 12 rows appended to ops/ratified/held-safety-gates-2026-12-06.csv.
+- **First Rungs app: name A, "First Rungs".** Jordan is not sure First Rungs needs a mobile app at all: app store builds are on hold; whether to publish the minimal web reference app is an open question in ops/FOR-JORDAN.md.
+- **Careers accent: blue (A).**
+- **Unpaid callings:** build all 50 (8a: B); for adult callings, 100 is a master practitioner who trains others, at any age (8b: A); add a "Family & home" category (8c: A). Applied in PR #525.
+- **Questionnaire scoring:** all six proposed fixes approved (built by another job).
+- **Approved and merging (Job 1):** UX Design 2.0.0 (#625), the maintainer path (#124), the disclosure and adopter rule (#699), the videos with the new tagline (#695). The roadmap (#114) was removed by Jordan and closed. conduct@firstrungs.org: done.
+- **Mentor video:** the 3:50 script; drop the *10 to 25* cover and show the book's title as text; no permission request.
+- **Done by Jordan:** the intake token (Contents: Read and write on First-Rungs/intake) and Facebook's Scrape Again for firstrungs.org.
+- **Later:** social accounts. **Removed, never remind:** the expert-contact ladder links (Jordan sends them himself).
+- **Not now (parked in ops/FOR-JORDAN.md, not raised in digests):** legal review, USPTO trademark search, the GitHub repo description, a bot account.
+
 ## Sun 6 Dec 2026 — Job 12: questionnaire scoring fixes q2 (branch questionnaire/scoring-fixes)
 - Six fixes approved by Jordan (6 Dec): O*NET 31.0 six-score profile per field (catalog/field-riasec.csv, tools/field-riasec.mjs; 28 fields derived from listed careers, noted), correlation matching, ties by answer hash not alphabet, related-field cap (at most three closely related together), confidence level, parent adjustments, optional teen version (sends nothing), one "why" line naming the answers. Fields that can reach a top ten (199 fields): 154 before over 20,000 random answer sets, 198 after, and all 199 with answers shaped to each field.
 - needs review: #743. This run had no Agent tool, so no separate Independent Review subagent could run; not merged. Review brief: scoring logic, O*NET data sourcing, privacy (no new requests, teen version and adjustments never sent), phone at 375 px.
