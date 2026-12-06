@@ -1,0 +1,99 @@
+id: futsal
+name: Futsal
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: soccer
+summary: >
+  Five-a-side soccer on a hard court with a smaller, low-bounce ball: sole
+  control, firm passes along the floor, beating a defender in tight space,
+  passing and moving so the team keeps rotating, quick kick-ins, defending
+  with the team's foul count in mind, and the idea of the flying
+  goalkeeper.
+why_it_matters: >
+  Futsal gives every player many more touches than the outdoor game and
+  rewards close control and quick decisions, so it is a common winter and
+  off-season choice for young soccer players. Reading space on a small
+  court in a moment is the player's own judgment.
+scope: >
+  Futsal as a beginner learns it in a recreational or club futsal program
+  or a winter league: the futsal ball, sole control, passing and receiving
+  along the floor, small-court rotation, the futsal restarts (kick-in, goal
+  clearance, corner kick), accumulated fouls and the flying goalkeeper as
+  ideas a player can explain, and indoor court safety. General soccer ball
+  skills (juggling, control from the air, outdoor shooting and passing) are
+  left to the Soccer Ball Skills ladder and are not repeated here, and a
+  goalkeeper's handling and diving to the Goalkeeping ladder. There is no
+  heading on any rung: heading belongs to the Soccer field ladder at rung
+  25, under its Safety Gate. Indoor soccer with walls and boards is not
+  futsal and is not covered. Counts toward Soccer rung 10: the Soccer field
+  ladder allows futsal to share its rungs where a coach confirms the fit,
+  and together the four rungs fully meet every can-do of Soccer rungs 0, 5
+  and 10 in futsal's own terms (a kick-in where Soccer names a throw-in, a
+  goal clearance where it names a goal kick), with no entry prerequisite.
+  Soccer rung 15 is not met, because it asks for a legal throw-in, a goal
+  kick and control of a ball dropping from the air, which futsal does not
+  use. U.S. Soccer, US Youth Soccer and US Youth Futsal are used as labels
+  and for the order of skills only; First Rungs copies none of their text,
+  and the Futsal Laws of the Game are pointed to, never restated. Shin
+  guards and court shoes are worn at every practice and game, and heat and
+  concussion guidance follow U.S. Soccer's Recognize to Recover, the Korey
+  Stringer Institute and CDC HEADS UP.
+rungs:
+  - slug: first-futsal-session
+    name: First Futsal Session
+  - slug: sole-control-and-the-futsal-ball
+    name: Sole Control and the Futsal Ball
+  - slug: small-court-rotation
+    name: Small-Court Rotation
+  - slug: kick-ins-fouls-and-the-flying-goalkeeper
+    name: Kick-ins, Fouls and the Flying Goalkeeper
+counts_toward:
+  - ladder: soccer
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - soccer
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Learn about futsal
+    publisher: US Youth Soccer
+    url: https://www.usyouthsoccer.org/?p=6144
+    used_for: five a side with a goalkeeper, unlimited substitutions, a basketball-sized hard court without walls, a smaller and less bouncy ball, and futsal as an off-season development format (scope and rungs 1 and 2)
+  - title: The ball
+    publisher: US Youth Futsal
+    url: https://usyouthfutsal.com/the-ball
+    used_for: the futsal ball's size and low bounce, receiving close to the foot and striking firmly (rungs 1 and 2)
+  - title: Ten basic futsal rules
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/soccer-forward/resource-hub/10-basic-futsal-rules
+    used_for: kick-ins, goal clearances, restarts, fouls and no slide tackles as the topics of rungs 3 and 4 (pointed to, never restated)
+  - title: Futsal Laws of the Game (current edition) and futsal referee education
+    publisher: U.S. Soccer
+    url: https://ussoccer.com/stories/2025/10/futsal-lotg
+    used_for: where the learner and a parent find the current laws (kick-in, accumulated fouls, goalkeeper) at rungs 3 and 4 (pointed to, never restated)
+  - title: Sessions (video practice sessions with transcripts)
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/us-way/player-development/environment/sessions
+    used_for: ball-each activities and small-sided games at rungs 1 to 3 (cited by the live Soccer Ball Skills ladder; not reopened)
+  - title: Recognize to Recover (environmental conditions; head and brain)
+    publisher: U.S. Soccer
+    url: https://www.recognizetorecover.org/environmental
+    used_for: heat and concussion return to play at every rung (cited by the live Soccer ladder; not reopened)
+  - title: Korey Stringer Institute
+    publisher: University of Connecticut
+    url: https://koreystringer.institute.uconn.edu/
+    used_for: heat in hot gyms at rungs 1, 2 and 4 (cited by the live Running and Track and Field ladder; not reopened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line at rungs 3 and 4 (cited by the live Soccer ladder; not reopened)'
+license: CC-BY-4.0
