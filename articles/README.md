@@ -7,3 +7,5 @@ One article per ladder, written by the Opportunity Research thread: what reachin
 - A line of the form `![alt](data/<ladder-id>/<chart>.svg)` is inlined as SVG by `site/build.mjs`, which publishes the article at `/ladders/<ladder-id>/opportunities/` and links it from the ladder page.
 
 Articles are CC BY 4.0, like the ladders. They point to the institutions whose data they use and never copy their text.
+
+**Backfill in progress.** The field ladder ids in `ops/opportunities-backfill/claims.csv` are claimed by the parallel opportunities backfill (brief: `ops/opportunities-backfill/BRIEF.md`). The daily Opportunity Research run skips them.

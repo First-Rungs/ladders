@@ -549,6 +549,7 @@ export const LADDER_IDS = new Set([
   'tie-dye',
   'tile-and-stone-setting',
   'time-management',
+  'tourism-recreation-and-sport-management',
   'trampoline',
   'translation-and-interpreting',
   'tree-identification',
