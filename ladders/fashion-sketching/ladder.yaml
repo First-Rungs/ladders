@@ -33,21 +33,22 @@ scope: >
   Fashion Design field ladder, Sewing Basics and Tailoring and Sewing; drawing
   from observation in general to Sketching; digital painting in general to
   Digital Illustration; illustration for a reader to Illustration.
-  Counts toward Fashion Design rung 30 as the sketching and presentation part
-  of that rung, using the "part of a rung" reading from
-  docs/reviews/knitting-and-crochet.md. The top rung, with the rungs below it,
-  meets fashion-design-30-head-1 and -30-hands-1 (design principles and a
-  planned group of coordinated pieces with board, color story, swatches and
-  flats), every can-do of field rung 10 (-10-head-1, -10-hands-1, -10-hands-2,
-  -10-heart-1), every can-do of field rung 5 (-05-head-1, -05-hands-1,
-  -05-hands-2, -05-heart-1) and -00-heart-1. Not met here: -00-head-1,
-  -00-hands-1 and -00-hands-2 (naming garments' uses, laying out a real outfit,
-  sorting real clothes); every can-do of the making and safety rungs 15, 20 and
-  25 (-15-head-1, -15-hands-1, -15-hands-2, -15-heart-1, -20-head-1,
-  -20-hands-1, -20-hands-2, -20-heart-1, -25-head-1, -25-hands-1, -25-hands-2,
-  -25-hands-3, -25-heart-1); and -30-hands-2 and -30-heart-1 (making the
-  outfit and showing it at a revue). These are climbed on the field ladder,
-  Sewing Basics or Tailoring and Sewing. This ladder raises no new Safety Gate:
+  Counts toward Fashion Design rung 10 (Sketches garment ideas and knows
+  fabrics), the highest field rung this ladder meets whole on its own strand
+  without skipping a rung below it, using the "part of a rung" reading from
+  docs/reviews/knitting-and-crochet.md, docs/reviews/collecting.md and
+  docs/reviews/comic-making.md. Met: every can-do of field rung 10
+  (-10-head-1, -10-hands-1, -10-hands-2, -10-heart-1), every can-do of field
+  rung 5 (-05-head-1, -05-hands-1, -05-hands-2, -05-heart-1) and -00-heart-1.
+  Not met here: -00-head-1, -00-hands-1 and -00-hands-2 (naming garments'
+  uses, laying out a real outfit, sorting real clothes). Rung 30 is not
+  claimed: the top rung also meets fashion-design-30-head-1 and -30-hands-1
+  (design principles and a planned group of coordinated pieces with board,
+  color story, swatches and flats), which a mentor signing Fashion Design 30
+  may count, but no can-do of the making and safety rungs 15, 20 and 25 is
+  met, nor -30-hands-2 and -30-heart-1 (making the outfit and showing it at a
+  revue). These are climbed on the field ladder, Sewing Basics or Tailoring
+  and Sewing. This ladder raises no new Safety Gate:
   online posting follows the Comics and Cartooning rung 25 gate, craft knives
   the Drawing and Painting rung 25 gate, and photos of real people the photo
   rule of the Fashion Design rung 25 gate.
@@ -62,7 +63,7 @@ rungs:
     name: Flats, a Set of Looks and a Board
 counts_toward:
   - ladder: fashion-design
-    rung: 30
+    rung: 10
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
