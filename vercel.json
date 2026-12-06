@@ -133,6 +133,11 @@
       "source": "/icons/rube-goldberg-machines.svg",
       "destination": "/icons/chain-reaction-machines.svg",
       "permanent": true
+    },
+    {
+      "source": "/og/ladders/rube-goldberg-machines.png",
+      "destination": "/og/ladders/chain-reaction-machines.png",
+      "permanent": true
     }
   ]
 }
