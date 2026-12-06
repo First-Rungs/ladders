@@ -60,8 +60,8 @@ scope: >
   and Pastry (cooking and baking craft), Microbiology, Chemistry and
   Biology (general science with their own lab gates), Horticulture and
   Gardening and Crop Farming (growing in general), and Hospitality
-  Management (service). Distilling spirits needs a federal permit and is
-  outside this ladder except as an adult industry topic; serving alcohol is
+  Management (service). Distilling spirits is restricted by federal and state
+  law and is outside this ladder except as an adult industry topic; serving alcohol is
   left to hospitality.
   Safety: rungs 0 to 50 involve no alcoholic drink of any kind. They use
   tested non-alcoholic ferments, grape, apple and hop growing, laboratory
@@ -180,6 +180,11 @@ credential_crosswalk:
     rung: 70
     url: https://catalog.oregonstate.edu/college-departments/agricultural-sciences/food-science-technology/food-science-sustainable-technologies-bs-hbs/fermentation-science-option/
     note: About this rung on graduation for a strong student with internships, matching the Food Science placement of a bachelor's at 70. Proposal until a maintainer confirms.
+  - credential: Preventive Controls for Human Food training (PCQI)
+    issuer: Food Safety Preventive Controls Alliance
+    rung: 70
+    url: https://www.fspca.net/pc-human-food-preventive-controls-qualified-individual
+    note: About rungs 60 to 70, the same placement as Food Science; course completion, not competence. Proposal until a maintainer confirms.
   - credential: Diploma in Brewing
     issuer: Chartered Institute of Brewers and Distillers
     rung: 80
@@ -190,11 +195,6 @@ credential_crosswalk:
     rung: 80
     url: https://www.bjcp.org/exam-certification/exam-program-overview/
     note: Adds the written proficiency exam and more judging experience. Proposal until the issuer or a maintainer confirms.
-  - credential: Preventive Controls for Human Food training (PCQI)
-    issuer: Food Safety Preventive Controls Alliance
-    rung: 80
-    url: https://www.fspca.net/pc-human-food-preventive-controls-qualified-individual
-    note: Food safety plans for production; Food Science places it at 60 to 70, and here it sits with production leadership at 80. Proposal until a maintainer confirms.
   - credential: WBA Master Brewer Program
     issuer: Siebel Institute of Technology and Doemens Academy (World Brewing Academy)
     rung: 90
