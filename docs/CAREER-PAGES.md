@@ -1,6 +1,6 @@
 # Career pages: how far to climb which ladders, and how to get there before the first job
 
-Status: Draft, for Jordan's review. Five hand-written pilot pages plus one generated page for every other O*NET career that a live field ladder prepares for. Not linked from the site; pages are noindex.
+Status: Draft, for Jordan's review. Five hand-written pilot pages plus one generated page for every other O*NET career that a live field ladder prepares for. Public since 6 Dec 2026 (Jordan): indexed, listed in /sitemap.xml, and linked as "Careers" in the main navigation.
 
 ## What a career page answers
 
