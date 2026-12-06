@@ -208,8 +208,6 @@ export const VOICE_ALLOW = [
 export const VOICE_FILE_ALLOW = {
   'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: Patrol Family\b/g],
   'site/build.mjs': [/\bPatrol Family\b/g, /patrolfamily\.com/g],
-  // The narration of the videos as last rendered. The video re-cut with the new tagline and purpose lines removes these.
-  'docs/VIDEOS.md': [/explore many fields(?: early| on the lower rungs)/g, /Skill ladders are short tasters/g, /Explore every field[,.]? [Mm]aster one\./g],
 };
 export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
   let t = String(text ?? '')

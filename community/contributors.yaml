@@ -1,5 +1,5 @@
-# Maintainers and expert reviewers shown on firstrungs.org: the homepage rows,
-# /reviewers/ and, for maintainers, "Who we are" on /about. This repository is public, so add a person
+# Ladder Maintainers and expert reviewers shown on firstrungs.org: the homepage rows,
+# /reviewers/ and, for Ladder Maintainers, "Who we are" on /about. This repository is public, so add a person
 # only after they have agreed to be listed with exactly this text and link.
 #
 # Fields
@@ -17,12 +17,12 @@
 #             else keeps them off the site
 #
 # Never copy text from a profile without the person's agreement, and never add
-# contact details beyond the profile link. Domain maintainers are listed in each
+# contact details beyond the profile link. Ladder Maintainers are listed in each
 # ladder's `maintainers` field, and their names show on /maintainers/ and /about
 # from there; their entry here, with consent, adds the summary and link.
 contributors:
   - name: Jordan Clive
-    headline: Founder and maintainer, First Rungs
+    headline: Founder and Ladder Maintainer, First Rungs
     summary: Father of four, Eagle Scout, former Lead Designer at the Linux Foundation, and entrepreneur.
     linkedin: https://www.linkedin.com/in/jordanclive/
     photo: jordan-clive.webp
