@@ -39,8 +39,8 @@ scope: >
   Teaching; leading a choir (choral conducting), voice science, speech
   therapy and medical care of the voice are not mapped here. Safety: every rung page
   carries the same safety notes, written after the National Institute on
-  Deafness and Other Communication Disorders' voice care guidance and choral
-  teaching guidance on changing voices: rest and water, no forcing of range
+  Deafness and Other Communication Disorders' voice care guidance and an open
+  voice pedagogy textbook's guidance on changing voices: rest and water, no forcing of range
   or volume, care while the voice changes, and stopping and telling a
   teacher when the voice is hoarse or singing hurts. This reference ladder
   authors no can-dos, so it has no Safety Gate. Beyond 100 (a note, not a
@@ -108,7 +108,7 @@ external_standard:
     note: >
       The classical spine of this ladder in the United Kingdom and many other
       countries. Singing has Grades 1 to 8, in practical and performance
-      forms; ABRSM offers no Initial Grade for singing. The singing documents
+      forms; ABRSM offers no Initial Grade for singing (its Initial Grade is for piano, bowed strings and drum kit only). The singing documents
       opened for this draft state no framework level, so the grades are
       placed by the levels ABRSM gives its graded exams in general and in
       step with Piano and Guitar. ABRSM's LRSM and FRSM specification lists
@@ -155,8 +155,8 @@ external_standard:
     publisher: Trinity College London
     url: https://www.trinitycollege.com/qualifications/music/grade-exams/singing/new-singing-syllabus
     note: >
-      Trinity's classical and jazz graded exams for singing, with musical
-      theater and popular songs among the choices: Initial and Grades 1 to 8.
+      Trinity's graded exams for singing, with classical, musical theater,
+      folk and contemporary songs among the choices: Initial and Grades 1 to 8.
       The page states no framework level for the grades, so they are placed
       in step with ABRSM's and with Trinity's classical grades on Piano, an
       assumption of First Rungs'. Trinity's classical performance diplomas
@@ -304,11 +304,15 @@ sources:
   - title: Singing Practical Grades Qualification Specification
     publisher: ABRSM
     url: https://www.abrsm.org/sites/default/files/2023-10/Singing%20Practical%20Grades%20Qualification%20Specification_0.pdf
-    used_for: ABRSM Singing Grades 1 to 8 (no Initial Grade); grade names only
+    used_for: ABRSM Singing Grades 1 to 8; grade names only
+  - title: About Performance Grades
+    publisher: ABRSM
+    url: https://www.abrsm.org/en-gb/performance-grades/about-performance-grades
+    used_for: confirming that ABRSM's Initial Grade is offered for piano, bowed strings and drum kit only, so not for singing
   - title: Music Performance Grades, Singing syllabus
     publisher: ABRSM
     url: https://www.abrsm.org/sites/default/files/2023-09/12-performance-grades-qual-spec-singing-230303.pdf
-    used_for: confirming the singing Performance Grades also run Grades 1 to 8 with no Initial Grade
+    used_for: confirming the singing Performance Grades also run Grades 1 to 8
   - title: Qualification Specification, Music Performance Grades
     publisher: ABRSM
     url: https://www.abrsm.org/sites/default/files/2023-10/00-performance-grades-qual-spec-generic-parts-230728.pdf
@@ -320,7 +324,7 @@ sources:
   - title: New Singing syllabus
     publisher: Trinity College London
     url: https://www.trinitycollege.com/qualifications/music/grade-exams/singing/new-singing-syllabus
-    used_for: the Trinity Singing range, Initial to Grade 8, with musical theater songs among the choices; no framework level or diploma named
+    used_for: the Trinity Singing range, Initial to Grade 8, with classical, musical theater, folk and contemporary songs among the choices; no framework level or diploma named
   - title: Rock & Pop
     publisher: Trinity College London
     url: https://trinitycollege.com/qualifications/music/rock-and-pop
@@ -344,13 +348,13 @@ sources:
   - title: Music merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/music/
-    used_for: the youth source near rung 30 (cited, as on Music Performance and Guitar)
+    used_for: the youth source near rung 30 (cited, as on Music Performance and Guitar); its first requirement lets the Scout sing or play, so singing counts; no requirement text reused
   - title: Taking Care of Your Voice
     publisher: National Institute on Deafness and Other Communication Disorders (NIH)
     url: https://www.nidcd.nih.gov/health/taking-care-your-voice
-    used_for: the vocal health notes on every rung (rest, water, not straining the voice, seeing a doctor when hoarseness lasts); reused from Choir Singing
-  - title: Vocal Techniques, chapter 9, Adolescent Singers (open textbook on Kansas State University Libraries' Pressbooks)
-    publisher: Kansas State University Libraries (Pressbooks)
+    used_for: the vocal health notes on every rung (water, vocal rest, not singing over noise or while hoarse, seeing a doctor about lasting hoarseness); reopened in review. The warm-up note is general teaching practice, not from this page
+  - title: Vocal Techniques for the Instrumentalist, chapter 9, Adolescent Singers (Amy Rosine, edited by Sandra Mosteller; open textbook, CC BY-NC 4.0)
+    publisher: New Prairie Press, Kansas State University Libraries
     url: https://kstatelibraries.pressbooks.pub/vocal-techniques/?p=32
-    used_for: the changing-voice notes on every rung (voice change in all young singers is normal; comfortable range, moderate volume, no forcing, rests)
+    used_for: the changing-voice notes on every rung (voice change in all young singers is normal; comfortable range, moderate volume, no forcing, breaks); summarized in First Rungs' own words
 license: CC-BY-4.0
