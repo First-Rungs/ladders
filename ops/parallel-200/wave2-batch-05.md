@@ -20,7 +20,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 8. [x] `cosplay` Cosplay (skill, authored; Arts; counts toward: fashion-design (this batch); **likely Safety Gate:** hot glue and foam tools; events with strangers) — [PR #538](https://github.com/First-Rungs/ladders/pull/538), review: PASS WITH FIXES
 9. [x] `embroidery` Embroidery and Cross-Stitch (skill, authored; Arts; counts toward: fiber-arts) — [PR #544](https://github.com/First-Rungs/ladders/pull/544), review: PASS WITH FIXES
 10. [ ] `jewelry-making` Jewelry Making (field, authored; Trades & making; parent of: friendship-bracelets, beading; **likely Safety Gate:** torches and soldering at higher rungs)
-11. [~] `friendship-bracelets` Friendship Bracelets (skill, authored; Trades & making; counts toward: jewelry-making (this batch), fiber-arts) — PR #581
+11. [x] `friendship-bracelets` Friendship Bracelets (skill, authored; Trades & making; counts toward: jewelry-making (this batch), fiber-arts) — [PR #581](https://github.com/First-Rungs/ladders/pull/581), review: PASS WITH FIXES
 12. [ ] `beading` Beading (skill, authored; Trades & making; counts toward: jewelry-making (this batch); **likely Safety Gate:** small parts around young siblings)
 13. [ ] `sculpture` Sculpture (field, authored; Arts; parent of: polymer-clay, origami, paper-crafts, candle-making; youth sources: merit badge: Sculpture; **likely Safety Gate:** carving tools, kilns, welding at higher rungs)
 14. [ ] `polymer-clay` Polymer Clay (skill, authored; Arts; counts toward: sculpture (this batch); **likely Safety Gate:** oven curing)
