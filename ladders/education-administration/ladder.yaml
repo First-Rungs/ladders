@@ -1,0 +1,156 @@
+id: education-administration
+name: Education Administration
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: education-administration
+summary: >-
+  Running schools, districts and colleges so that students learn and are safe: from
+  helping with a classroom job and following school rules, through student council,
+  school committees and supervised work in school and college offices, to teaching
+  or student-affairs work and, at master level, leading a school improvement plan,
+  a budget, a schedule and a staff the way a top graduate of a master's program
+  in educational leadership or student affairs does.
+why_it_matters: >-
+  Every school and college depends on leaders who set direction, hire and grow teachers,
+  keep students safe and spend public money well. Scheduling, enrollment and data
+  reports are increasingly automated; young people who can read the data, judge
+  what those systems get wrong and lead adults through change are the administrators
+  schools will need.
+who_masters:
+  summary: >-
+    People who master education administration tend to keep their commitments, work
+    closely with others and notice what students, families and staff need. They
+    usually reach out to people readily and take the lead when a group needs direction.
+    The rungs build these habits through practice, from a classroom job to leading
+    a whole school through change.
+  habits:
+  - {habit: Following through, work_style: 1.D.3.c, how_it_grows: 'The learner does
+      a class job every week at 5, finishes the event tasks they took on at 15,
+      hands over records cleanly at 25 and reports what a whole-school change achieved
+      at 100.'}
+  - {habit: Working well with others, work_style: 1.D.2.d, how_it_grows: 'The learner
+      shares out event jobs at 15, works under a supervisor in an office at 50,
+      leads a team of colleagues to a shared goal at 80 and leads change with staff,
+      families and students at 100.'}
+  - {habit: Noticing what others need, work_style: 1.D.2.c, how_it_grows: 'The learner
+      welcomes a new student at 10, includes left-out classmates at 15, stays courteous
+      with an upset parent at 50 and puts students'' learning and safety first at
+      100.'}
+  - {habit: Reaching out to people, work_style: 1.D.2.f, how_it_grows: 'The learner
+      carries other students'' views to the council at 20, speaks for students on
+      a district group at 40 and presents to families and high school groups at
+      70.'}
+  - {habit: Taking the lead, work_style: 1.D.1.i, how_it_grows: 'The learner leads
+      an agenda item at 20, runs a school-wide event at 30, leads peers as a resident
+      assistant at 60 and leads an improvement project as an intern administrator
+      at 90.'}
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [11-9032.00, 11-9033.00, 11-9031.00, 25-9031.00, 21-1012.00, 25-2031.00]
+workforce_entry:
+  rung: 70
+  roles: [admissions counselor, student activities or program coordinator]
+  basis: {method: rung-text, note: 'Rung 70 is where the learner, with a bachelor''s
+      degree, holds a first paid role in a school, district or college office, such
+      as admissions counselor or program coordinator, the usual entry into administration;
+      school building leadership needs teaching experience and a master''s first.'}
+scope: >-
+  Education administration as a field: leading and running early childhood centers,
+  schools, districts, colleges and universities; vision, goals and improvement planning;
+  instructional leadership (curriculum, assessment, supervision and evaluation of
+  teachers); school and student services (attendance, discipline, special education
+  compliance in outline, counseling and student affairs, admissions and enrollment);
+  operations (schedules, transportation, facilities, safety and emergency plans);
+  school finance and budgets; education law and policy in outline (student privacy,
+  equal access, due process); data use; family and community engagement; and governance
+  (school boards, trustees, accreditation). Neighbouring ladders: classroom teaching
+  is Teaching and Tutoring, which this ladder builds on and never repeats; running
+  meetings is Running a Meeting; leading people in general is Leadership; public
+  budgets and policy in general belong to Public Administration (catalogued) and
+  Civics and Government; counseling as a practice is not taught here.
+
+  Safety and privacy: on rungs 0 to 40 the learner works with other students only
+  inside organized programs, under the school's or program's rules, with staff in
+  charge (Teaching rungs 20 to 40), and handles no student records; surveys are
+  anonymous and run with a staff sponsor. Rung 50 is the first access to real student
+  records and the first work with students on the learner's own, only as a trained,
+  supervised employee, intern or program student (see its Safety Gate). Worries
+  about a student's safety always go to the staff member in charge; the learner
+  never investigates. The ladder gives no legal advice.
+
+  Master level: rung 100 is a highly capable graduate of a master's program in educational
+  leadership, with its supervised internship, at the depth of the National Educational
+  Leadership Preparation (NELP) standards and the Professional Standards for Educational
+  Leaders (PSEL, 2015), or of a master's program in higher education and student
+  affairs with a graduate assistantship, ready for an assistant principal, dean
+  or coordinator role. Beyond 100 (a note, not a rung): the state principal or administrator
+  license where it needs years of teaching first, the principalship itself, district
+  leadership and the superintendent's license, a doctorate (EdD or PhD) and leading
+  a college.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+- {name: First Rungs, role: founding maintainer (drafted with AI)}
+related_ladders:
+  builds_on: [teaching, leadership, running-a-meeting, civics-and-government]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- {credential: Initial or preliminary state teaching license, issuer: State education
+    agencies, rung: 70, url: 'https://learning.ccsso.org/educator-standards', note: The
+    usual first step toward school building leadership; the Teaching ladder places
+    it at 70. Learners on the college route skip it. Proposal until a maintainer
+    confirms.}
+- {credential: 'School Leaders Licensure Assessment (SLLA, Praxis 6990)', issuer: ETS,
+  rung: 100, url: 'https://www.ets.org/praxis/site/test-takers/tests/school-leaders-licensure-assessment.html',
+  note: Used by many states for the first administrator license; it measures entry-level
+    school leaders against the PSEL standards. Some states use their own exams.
+    Proposal until the issuer or a maintainer confirms.}
+- {credential: Master's degree in educational leadership (with internship) or in
+    higher education and student affairs, issuer: Universities (educational leadership
+    programs are often accredited by CAEP against the NELP standards), rung: 100,
+  url: 'https://caepnet.org/', note: 'The state administrator license usually also
+    needs years of teaching or school experience, so it sits past 100 for most learners.
+    Proposal until a maintainer confirms.'}
+sources:
+- {title: 'National Educational Leadership Preparation (NELP) Program Standards,
+    building level (2018)', publisher: National Policy Board for Educational Administration
+    (NPBEA), url: 'https://www.npbea.org/nelp/', used_for: 'defining rungs 90 and
+    100 (vision and improvement, ethics, equity, learning and instruction, community,
+    operations and management, building staff capacity, and the internship); read
+    through the ETS alignment table below, because the NPBEA page refuses scripted
+    requests; no wording reused'}
+- {title: NELP building-level standards alignment (PASL), publisher: ETS, url: 'https://ets.org/content/dam/ets-org/pdfs/pasl/nelp-building-level-standards-alignment.pdf',
+  used_for: the content of the NELP building-level standards at 90 and 100}
+- {title: 'Professional Standards for Educational Leaders (PSEL, 2015)', publisher: NPBEA,
+  url: 'https://www.npbea.org/psel/', used_for: 'rungs 80 to 100 (ten standards
+    for practising leaders); page refuses scripted requests, unverified'}
+- {title: School Leaders Licensure Assessment (6990), publisher: ETS, url: 'https://www.ets.org/praxis/site/test-takers/tests/school-leaders-licensure-assessment.html',
+  used_for: placing the SLLA at 100 (measures entry-level school leaders against
+    the standards)}
+- {title: Professional Competency Areas for Student Affairs Educators, publisher: 'ACPA:
+    College Student Educators International and NASPA', url: 'https://www.myacpa.org/',
+  used_for: the higher education route at 80 to 100 (not opened while drafting;
+    unverified)}
+- {title: Family Educational Rights and Privacy Act (FERPA), publisher: 'U.S. Department
+    of Education, Student Privacy Policy Office', url: 'https://studentprivacy.ed.gov/ferpa',
+  used_for: 'student records at 50 and later, as a pointer only'}
+- {title: CAEP accreditation, publisher: Council for the Accreditation of Educator
+    Preparation, url: 'https://caepnet.org/', used_for: program accreditation at
+    100}
+- {title: National Association of Student Councils, publisher: NASSP, url: 'https://www.nasc.us/',
+  used_for: student council at rungs 20 to 40}
+- {title: 'Education Administrators, Kindergarten through Secondary', publisher: O*NET
+    OnLine (U.S. Department of Labor), url: 'https://www.onetonline.org/link/summary/11-9032.00',
+  used_for: catalog careers and calibration of rungs 70 to 100}
+- {title: Teaching and Tutoring field ladder, publisher: First Rungs, url: 'https://firstrungs.org/ladders/teaching/',
+  used_for: the youth-protection pattern at rungs 20 to 50 and the teaching license
+    at 70}
+- {title: Health Administration field ladder, publisher: First Rungs, url: 'https://firstrungs.org/ladders/health-administration/',
+  used_for: 'the rung 50 pattern for other people''s records, applied here to student
+    records'}
+license: CC-BY-4.0
