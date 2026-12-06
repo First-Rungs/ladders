@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: held Safety Gates approved, 10:45 AM (branch coordinator/gates-1045)
+- **The 13 Safety Gates held on Family Caregiving (7, PR #767), Mentoring (4, PR #768) and Home Education (2, PR #769): approved as written by Jordan, 6 Dec 2026, 10:45 AM.** 13 rows appended to ops/ratified/held-safety-gates-2026-12-06.csv; the three items moved out of ops/FOR-JORDAN.md Safety Gates; the three dossiers' "held" lines now point to the record.
+- PR #786. Independent Review: PASS (docs/reviews/gates-1045.md).
+
 ## Sun 6 Dec 2026 — Independent Review: Growth strategy and Field of the week (#779)
 - PASS WITH FIXES (docs/reviews/field-of-the-week.md): inline links in the home section no longer break one per line; YouTube channel worded as not open yet; Connectors list ranked by accepted reviews; newsletter left to Jordan (Kit), FOR-JORDAN entry cut to one line on the YouTube channel. npm test 286/286.
 
