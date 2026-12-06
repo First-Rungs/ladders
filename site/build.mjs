@@ -225,7 +225,7 @@ const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.loc
 // Foundations (Jordan, 6 Dec 2026): the field ladders every career page draws on, shown as a category first on the homepage
 // and on /ladders. Each also stays in its own category, so it appears twice; the copy carries data-dup and is not counted twice.
 const FOUNDATION_IDS = ['leadership', 'writing', 'public-speaking', 'reading', 'entrepreneurship', 'personal-finance'];
-const foundations = (() => { const fields = FOUNDATION_IDS.map(liveField).filter(Boolean); return { name: 'Foundations', slug: 'foundations', fields, loose: [], skillCount: 0, ladders: fields, foundation: true }; })();
+const foundations = (() => { const fields = FOUNDATION_IDS.map(liveField).filter(Boolean); return { name: 'Foundation ladders', slug: 'foundations', fields, loose: [], skillCount: 0, ladders: fields, foundation: true }; })();
 const shownFamilies = foundations.fields.length ? [foundations, ...families] : families;
 const familyIcon = (f) => fs.existsSync(path.join(iconDir, `family-${f.slug}.svg`)) ? `family-${f.slug}` : 'ladder';
 const familyImg = (f, size) => svgIcon(`${familyIcon(f)}.svg`, size);
@@ -355,7 +355,7 @@ const fieldCard = (f) => {
 <span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span></a>`;
 };
 const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
-const familyBody = (f) => f.foundation ? `<p class="hint">Every career draws on these. Each one also appears in its own category.</p><ul class="fgroups">${f.fields.map((x) => `<li class="fgroup" data-fgroup data-dup>${fieldCard(x)}</li>`).join('')}</ul>` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
+const familyBody = (f) => f.foundation ? `<p class="hint">The field ladders that career pages draw on. Each one also appears in its own category.</p><ul class="fgroups">${f.fields.map((x) => `<li class="fgroup" data-fgroup data-dup>${fieldCard(x)}</li>`).join('')}</ul>` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
 // First job (workforce_entry, docs/FIRST-JOB.md): the rung where a typical entry-level hire in the field stands.
 const firstJob = (l) => (l.size === 'field' && l.workforce_entry && l.rungsData.some((r) => r.rung === l.workforce_entry.rung) ? l.workforce_entry : null);
 const isFirstJob = (l, n) => Number.isInteger(n) && firstJob(l)?.rung === n;
@@ -619,7 +619,7 @@ ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
-<p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued.</p>
+<p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued. The foundation ladders come first and also appear in their own categories.</p>
 <p class="legend">${kindChip({ size: 'field' })} From knowing nothing, past entry level, to master level: 0 to 100. ${kindChip({ size: 'skill' })} One skill within a field. Counts toward a rung of its field ladder.</p>
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true })}
 <nav class="famjump" aria-label="Categories">${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
@@ -1606,7 +1606,7 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   let js = fs.readFileSync(path.join(here, 'app', 'app.js'), 'utf8');
   js = fill(js, '/*@ICONS*/{}', JSON.stringify(icons));
   js = fill(js, "/*@SITE*/'https://firstrungs.org'", JSON.stringify(SITE_URL));
-  // Categories as on the homepage: the same tiles, icons and order of ladders within each (familyTiles, families).
+  // Categories as on the homepage: the same tiles, icons and order of ladders within each (familyTiles, families). The app leaves out the Foundation ladders tile: its six ladders are already in their own categories there.
   js = fill(js, '/*@FAMILIES*/[]', JSON.stringify(families.map((f) => ({ name: f.name, slug: f.slug, icon: familyImg(f, 40), ids: f.ladders.map((l) => l.id) }))));
   fs.writeFileSync(path.join(appDir, 'app.js'), js);
   for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(appDir, f));
