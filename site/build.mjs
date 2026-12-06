@@ -224,14 +224,20 @@ const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.loc
   .filter((f) => f.ladders.length);
 // Foundations (Jordan, 6 Dec 2026): the field ladders every career page draws on, shown as a category first on the homepage
 // and on /ladders. Each also stays in its own category, so it appears twice; the copy carries data-dup and is not counted twice.
-const FOUNDATION_IDS = ['leadership', 'writing', 'public-speaking', 'reading', 'entrepreneurship', 'personal-finance'];
-// Life skills everyone needs (Jordan, 6 Dec 2026: grouped with the foundations in one category). Field ladders first, then skill ladders.
-const LIFE_SKILL_IDS = ['fitness-and-strength', 'family-life', 'cooking-basics', 'food-and-nutrition', 'first-aid', 'cpr', 'swimming', 'fire-safety', 'home-repairs', 'safe-driving', 'time-management', 'social-media-safety', 'citizenship'];
+// Foundations & life skills (Jordan, 6 Dec 2026): catalog/foundations.csv (id, group foundation|life-skill, reason) is the one list;
+// career pages read it too. Shown first on the homepage and /ladders; each ladder also stays in its own category.
+const foundationRows = (() => {
+  const f = path.join(root, 'catalog', 'foundations.csv');
+  if (!fs.existsSync(f)) return [];
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = splitCsvRow(head);
+  return rows.filter(Boolean).map((r) => Object.fromEntries(splitCsvRow(r).map((v, i) => [cols[i], v]))).filter((r) => byId[r.id]);
+})();
 const foundations = (() => {
-  const all = [...FOUNDATION_IDS, ...LIFE_SKILL_IDS].map((id) => byId[id]).filter(Boolean);
-  const fields = all.filter((l) => l.size === 'field');
-  const loose = all.filter((l) => l.size === 'skill');
-  return { name: 'Foundations and Life Skills', slug: 'foundations', fields, loose, skillCount: loose.length, ladders: [...fields, ...loose], foundation: true };
+  const pick = (g) => foundationRows.filter((r) => r.group === g).map((r) => byId[r.id]);
+  const found = pick('foundation'); const life = pick('life-skill');
+  const all = [...found, ...life];
+  return { name: 'Foundations & life skills', slug: 'foundations', found, life, fields: all.filter((l) => l.size === 'field'), loose: all.filter((l) => l.size === 'skill'), skillCount: all.filter((l) => l.size === 'skill').length, ladders: all, foundation: true };
 })();
 const shownFamilies = foundations.fields.length ? [foundations, ...families] : families;
 const familyIcon = (f) => fs.existsSync(path.join(iconDir, `family-${f.slug}.svg`)) ? `family-${f.slug}` : 'ladder';
@@ -362,7 +368,8 @@ const fieldCard = (f) => {
 <span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span></a>`;
 };
 const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
-const familyBody = (f) => f.foundation ? `<p class="hint">Foundations are prerequisites, to some degree, for a successful career in any field. Life skills are the ones everyone needs. Each ladder here also appears in its own category.</p><ul class="fgroups">${f.fields.map((x) => `<li class="fgroup" data-fgroup data-dup>${fieldCard(x)}</li>`).join('')}</ul>${f.loose.length ? `<div data-fgroup data-dup><p class="subhead">Skill ladders</p><ul class="chips loose">${f.loose.map((x) => `<li data-item>${skillChip(x)}</li>`).join('')}</ul></div>` : ''}` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
+const foundationPart = (title, list) => { const fl = list.filter((l) => l.size === 'field'); const sk = list.filter((l) => l.size === 'skill'); return `<div data-group data-dup><p class="subhead">${title}</p>${fl.length ? `<ul class="fgroups">${fl.map((x) => `<li class="fgroup" data-fgroup>${fieldCard(x)}</li>`).join('')}</ul>` : ''}${sk.length ? `<div data-fgroup><ul class="chips loose">${sk.map((x) => `<li data-item>${skillChip(x)}</li>`).join('')}</ul></div>` : ''}</div>`; };
+const familyBody = (f) => f.foundation ? `<p class="hint">Foundations are prerequisites, to some degree, for a successful career in any field. Life skills are the ones everyone needs. Each ladder here also appears in its own category.</p>${foundationPart('Foundations', f.found)}${foundationPart('Life skills', f.life)}` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
 // First job (workforce_entry, docs/FIRST-JOB.md): the rung where a typical entry-level hire in the field stands.
 const firstJob = (l) => (l.size === 'field' && l.workforce_entry && l.rungsData.some((r) => r.rung === l.workforce_entry.rung) ? l.workforce_entry : null);
 const isFirstJob = (l, n) => Number.isInteger(n) && firstJob(l)?.rung === n;
