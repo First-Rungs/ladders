@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-College agricultural sciences teachers,98700,1,,,25-1041,BLS OOH Postsecondary Teachers (Pay; May 2025)
-Soil and plant scientists,78850,1,,,19-1013,BLS OOH Agricultural and Food Scientists (Pay; May 2025)
-Foresters,76400,1,50790,109700,19-1032,BLS OOH Conservation Scientists and Foresters (Pay; May 2025)
-Conservation scientists,73010,1,47550,110410,19-1031,BLS OOH Conservation Scientists and Foresters (Pay; May 2025)
-Biological technicians,57510,1,40330,84940,19-4021,BLS OOH Biological Technicians (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Physicists and Astronomers (Pay; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+College agricultural sciences teachers,98700,1,,,25-1041,25-1041.00,BLS OOH Postsecondary Teachers (Pay; May 2025)
+Soil and plant scientists,78850,1,,,19-1013,19-1013.00,BLS OOH Agricultural and Food Scientists (Pay; May 2025)
+Foresters,76400,1,50790,109700,19-1032,19-1032.00,BLS OOH Conservation Scientists and Foresters (Pay; May 2025)
+Conservation scientists,73010,1,47550,110410,19-1031,19-1031.00,BLS OOH Conservation Scientists and Foresters (Pay; May 2025)
+Biological technicians,57510,1,40330,84940,19-4021,19-4021.00,BLS OOH Biological Technicians (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Physicists and Astronomers (Pay; May 2025)

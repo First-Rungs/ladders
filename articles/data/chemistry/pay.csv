@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Chemical engineers,125040,1,79420,182880,17-2041,BLS OOH Chemical Engineers (Pay; May 2025)
-Materials scientists,117790,1,66820,197290,19-2032,BLS OOH Chemists and Materials Scientists (Pay; May 2025)
-College chemistry teachers,93250,1,,,25-1052,BLS OOH Postsecondary Teachers (Pay; May 2025)
-Chemists,91240,1,58460,160830,19-2031,BLS OOH Chemists and Materials Scientists (Pay; May 2025)
-Chemical technicians,60390,1,41740,92040,19-4031,BLS OOH Chemical Technicians (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Physicists and Astronomers (Pay; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Chemical engineers,125040,1,79420,182880,17-2041,17-2041.00,BLS OOH Chemical Engineers (Pay; May 2025)
+Materials scientists,117790,1,66820,197290,19-2032,19-2032.00,BLS OOH Chemists and Materials Scientists (Pay; May 2025)
+College chemistry teachers,93250,1,,,25-1052,25-1052.00,BLS OOH Postsecondary Teachers (Pay; May 2025)
+Chemists,91240,1,58460,160830,19-2031,19-2031.00,BLS OOH Chemists and Materials Scientists (Pay; May 2025)
+Chemical technicians,60390,1,41740,92040,19-4031,19-4031.00,BLS OOH Chemical Technicians (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Physicists and Astronomers (Pay; May 2025)
