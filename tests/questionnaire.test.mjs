@@ -184,3 +184,14 @@ test('the twelve categories match the site', () => {
   const fams = new Set(parseCsv(fs.readFileSync(path.join(root, 'catalog', 'catalog.csv'), 'utf8')).map((r) => r.family).filter(Boolean));
   for (const f of FAMILIES) assert.ok(fams.has(f), f);
 });
+
+test('career facts: every listed career has a row, zones 1 to 5, values in plain words', async () => {
+  const { loadCareerData } = await import('../site/questionnaire.mjs');
+  const data = loadCareerData(root);
+  for (const r of rows) for (const code of r.careers.split(';').filter(Boolean)) {
+    const d = data[code.trim()];
+    assert.ok(d, code);
+    if (d.zone !== null) assert.ok(d.zone >= 1 && d.zone <= 5, code);
+    for (const v of d.values) assert.match(v, /^[A-Z][a-z ]+$/, code);
+  }
+});

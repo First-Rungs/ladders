@@ -16,6 +16,33 @@ why_it_matters: >
   life and work closely with others under pressure. AI can now generate voices
   and faces, so live actors who bring presence, judgment and trust to a room,
   and who guard their own likeness, matter more, not less.
+who_masters:
+  summary: >
+    People who master theater acting tend to try new choices in rehearsal, work
+    closely with other actors and the people in the room, and walk on stage
+    trusting what rehearsal has built. The work is strongly artistic and social,
+    and it rewards achievement, independence and good working relationships.
+    These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner takes a redirect at an audition and tries something clearly different right away, and at rung 90 creates a solo piece from interviews or their own material.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: From rung 10 the learner builds on a partner's idea instead of blocking it, at rung 50 leads a cast warm-up, and at rung 90 teaches a beginning acting class.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 30 the learner performs a memorized monologue without a script, and at rung 50 performs two contrasting monologues at an audition within the time given.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 60 the learner moves between a classical and a contemporary piece back to back, and at rung 100 adjusts a leading role to each house and each scene partner.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 40 the learner shows up on time, is off book by the date set and gives the last show the same energy as the first.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2011.00, 27-2012.00, 25-1121.00, 27-3011.00, 27-3043.00, 27-2032.00]
 scope: >
   Acting craft across five strands: voice, movement, text and character,
   ensemble, and audition, with directing scenes and coaching actors added at
