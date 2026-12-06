@@ -72,9 +72,9 @@ export const STRENGTH_ITEMS = [
 export const ITEMS = [...INTEREST_ITEMS, ...STRENGTH_ITEMS];
 export const ITEM_IDS = ITEMS.map((i) => i.id);
 
-// The field families a child may already return to on their own (the site's sixteen categories).
+// The field families a child may already return to on their own (the site's seventeen categories).
 export const FAMILIES = [
-  'Arts', 'Athletics', 'Business & money', 'Education', 'Food & farming', 'Health & care', 'Heritage & history',
+  'Arts', 'Athletics', 'Business & money', 'Education', 'Family & home', 'Food & farming', 'Health & care', 'Heritage & history',
   'Hospitality & tourism', 'Language & communication', 'Leadership & service', 'Outdoors', 'Public safety & law',
   'Sciences & math', 'Technology', 'Trades & making', 'Transportation & logistics',
 ];

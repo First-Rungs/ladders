@@ -77,6 +77,61 @@
 
 Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec); items 45–64 from the third pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
 
+## Unpaid callings (approved by Jordan 6 Dec 2026: build all 50, in this order)
+
+From `catalog/coverage/unpaid-callings.csv` (rank order). For every adult calling, 100 is a master practitioner who trains others, at any age (ruling 8b; ops/PACKET.md). Family rows go in the Family & home category. A new id needs its catalog row (and breadth and interest-profile rows for fields) in a separate small PR before drafting. `existing` rows: check the live ladder covers the calling and log it; `broaden` rows: a minor version of the existing ladder.
+
+U1. [ ] parenting (field, Family & home). Parenting.
+U2. [ ] family-caregiving (field, Family & home). Family Caregiving.
+U3. [ ] mentoring (field, Leadership & service). Mentoring.
+U4. [ ] home-education (field, Family & home). Home Education.
+U5. [ ] religious-ministry (field, Leadership & service; broaden: religious-ministry). Faith Leadership and Ministry.
+U6. [ ] family-life (field, Family & home; existing: family-life). Family Life and Home Management.
+U7. [ ] coaching (field, Athletics; broaden: coaching). Coaching.
+U8. [ ] becoming-a-father (skill, Family & home). Fatherhood.
+U9. [ ] becoming-a-mother (skill, Family & home). Motherhood.
+U10. [ ] youth-group-leadership (skill, Leadership & service). Youth Group Leadership.
+U11. [ ] firefighting (field, Leadership & service; broaden: firefighting). Firefighting.
+U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting.
+U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
+U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
+U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
+U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
+U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
+U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
+U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
+U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
+U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
+U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
+U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
+U24. [ ] election-work (skill, Leadership & service). Election Work.
+U25. [ ] board-service (skill, Leadership & service). Board Service.
+U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership.
+U27. [ ] fundraising (skill, Business & money). Fundraising.
+U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
+U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
+U30. [ ] worship-music-leadership (skill, Arts). Worship Music Leadership.
+U31. [ ] youth-ministry (skill, Leadership & service). Youth Ministry.
+U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
+U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
+U34. [ ] tutoring (skill, Leadership & service; existing: tutoring). Tutoring.
+U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
+U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
+U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
+U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
+U39. [ ] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener).
+U40. [ ] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding.
+U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
+U42. [ ] sports-officiating (skill, Athletics; existing: sports-officiating). Sports Officiating.
+U43. [ ] community-volunteering (skill, Leadership & service; existing: community-volunteering). Community Volunteering.
+U44. [ ] service-club-leadership (skill, Leadership & service). Service Club Leadership.
+U45. [ ] habitat-building (skill, Trades & making). Home Building for Others.
+U46. [ ] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy.
+U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
+U48. [ ] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness.
+U49. [ ] budgeting (skill, Business & money; existing: budgeting). Budgeting.
+U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
+
 ## Protocol work
 
 1. [~] **The First Rungs app, a minimal reference app (parent and mentor sides):** spec docs/FAMILY-APP.md, learner record and parent checks docs/LEARNER-RECORD.md (Jordan, 5 Dec). Jordan ruled 6 Dec that it is a minimal reference app: it shows the protocols working end to end and leaves everything else to apps built on First Rungs (docs/FAMILY-APP.md section 1). Order of work in docs/FAMILY-APP.md section 10. Claimed by the app thread.

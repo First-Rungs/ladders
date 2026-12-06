@@ -1,6 +1,6 @@
 # Unpaid and volunteer callings
 
-`unpaid-callings.csv` lists 50 unpaid callings and volunteer roles that could become First Rungs ladders: parenting, caregiving, homemaking, home education, faith leadership, mentoring, coaching, civic service, emergency response and stewardship. It is a proposal list. No ladder in it is drafted, and the Ladder Factory queues rows only after they are picked.
+`unpaid-callings.csv` lists 50 unpaid callings and volunteer roles that could become First Rungs ladders: parenting, caregiving, homemaking, home education, faith leadership, mentoring, coaching, civic service, emergency response and stewardship. Jordan approved all 50 on 6 Dec 2026; they are queued in ops/QUEUE.md in rank order. No ladder in it is drafted yet.
 
 ## Columns
 
@@ -24,10 +24,11 @@ The areas were checked against how official surveys sort unpaid work, so the lis
 
 Every scale figure comes from a page that was opened; the doc linked from the pull request lists the URLs.
 
-## Rulings this list raises
+## Rulings (Jordan, 6 Dec 2026)
 
-1. Where 100 sits for callings climbed mostly as adults (parenting, foster care, court advocacy). Recommendation: keep the scale; rungs 0 to 50 cover what a young person can do now, and upper rungs are climbed as an adult.
-2. Whether Family & home becomes a thirteenth category for parenting, caregiving, home education, family life, babysitting and childcare.
+1. **Which to build: all 50** (8a: B). Every row is queued in ops/QUEUE.md in rank order. Rows marked `existing` need no new ladder (the queue item checks the live ladder covers the calling); rows marked `broaden` widen the existing ladder.
+2. **Where 100 sits for adult callings** (8b: A). For callings climbed mostly as adults (parenting, foster and adoptive parenting, family caregiving, court advocacy, ministry and the like), 100 is a master practitioner who trains others in the calling, at any age. The lower rungs still cover what a young person can do now, and nothing on the ladder ties a rung to an age.
+3. **A Family & home category** (8c: A). Added to the catalog (family-life moved in; see catalog/NOTES.md, sixth pass). The family and home rows of this list (parenting, the caregiving skills, home education, homemaking, grandparenting, partnership and marriage, and the rest marked `Family & home`) go there.
 
 ## Neutrality
 
