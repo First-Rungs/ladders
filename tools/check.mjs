@@ -31,6 +31,9 @@
 //                     a gift for, prodigy, talent).
 //                     A field ladder without the block fails (WHO_MASTERS_REQUIRED); the
 //                     message points to its row in catalog/field-traits.csv. See docs/WHO-MASTERS.md.
+//  11 first job       workforce_entry (optional) is on field ladders only, its rung is one of the
+//                     ladder's rungs, and its roles and note pass the wording and voice checks.
+//                     See docs/FIRST-JOB.md.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -281,6 +284,18 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
       for (const w of fixedTraitProblems(s)) add(headerFile, 10, `${label} contains ${w}`);
     }
   }
+  // 11 first job (field ladders, optional): where a typical entry-level hire stands. See docs/FIRST-JOB.md.
+  const fj = h.workforce_entry;
+  if (fj && typeof fj === 'object') {
+    if (isSkill) add(headerFile, 11, 'workforce_entry belongs on field ladders only');
+    else if (Number.isInteger(fj.rung) && Array.isArray(h.rungs) && !h.rungs.includes(fj.rung)) add(headerFile, 11, `workforce_entry rung ${fj.rung} is not in ladder.yaml rungs`);
+    const texts = [...(Array.isArray(fj.roles) ? fj.roles.map((x, i) => [`workforce_entry role ${i + 1}`, x]) : []), ['workforce_entry basis note', fj.basis?.note]];
+    for (const [label, s] of texts) {
+      if (typeof s !== 'string') continue;
+      for (const w of wordingProblems(s)) add(headerFile, 5, `${label} contains ${w}`);
+      for (const w of voiceProblems(s)) add(headerFile, 9, `${label} contains ${w}`);
+    }
+  }
   // 9 voice in the rest of the header's own words (not the titles of outside works or credentials)
   for (const c of Array.isArray(h.credential_crosswalk) ? h.credential_crosswalk : []) {
     if (c && typeof c.note === 'string') for (const w of voiceProblems(c.note)) add(headerFile, 9, `credential_crosswalk note for "${c.credential}" contains ${w}`);
@@ -510,6 +525,10 @@ if (isMain) {
   if (!WHO_MASTERS_REQUIRED && process.argv.length <= 2 && fs.existsSync('ladders')) {
     const missing = listLadderDirs(path.resolve('ladders')).map(readLadder).filter((l) => l.header?.size === 'field' && !l.header?.who_masters).length;
     if (missing) console.log(`Notice: ${missing} field ladder${missing === 1 ? '' : 's'} without who_masters yet (docs/WHO-MASTERS.md).`);
+  }
+  if (process.argv.length <= 2 && fs.existsSync('ladders')) {
+    const noJob = listLadderDirs(path.resolve('ladders')).map(readLadder).filter((l) => l.header?.size === 'field' && !l.header?.workforce_entry).length;
+    if (noJob) console.log(`Notice: ${noJob} field ladder${noJob === 1 ? '' : 's'} without a first-job marker (workforce_entry) yet (docs/FIRST-JOB.md).`);
   }
   if (total) { console.log(`\n${total} problem${total === 1 ? '' : 's'} found.`); process.exit(1); }
   console.log('All checks passed.');

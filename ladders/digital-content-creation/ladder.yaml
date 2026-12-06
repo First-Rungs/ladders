@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-3043.00, 27-4032.00, 13-1161.01, 27-3031.00, 27-4021.00, 11-2021.00]
+workforce_entry:
+  rung: 70
+  roles: ["content producer", "social media coordinator"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is the first rung that describes paid work, as a content producer or social media coordinator delivering to briefs, deadlines and budgets for an employer or client. Producing approved content for an organisation under a supervisor is rung 50, and leading content at bachelor's depth is rung 80."
 scope: >
   Creating and publishing digital content across video, writing, audio and
   images for online audiences: audience and purpose, planning, formats, editing

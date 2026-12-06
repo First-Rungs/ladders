@@ -46,6 +46,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-1023.00]
+workforce_entry:
+  rung: 70
+  roles: ["marine field technician", "research technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70, Works as a marine field and lab technician, is the first paid place on a research team: running a field season to protocol and keeping research animals and seawater systems. A bachelor's-level command of marine science is rung 80."
 scope: >
   Marine and coastal life and the ocean conditions that shape it: identifying
   marine organisms and knowing their natural history, tides, currents, seawater

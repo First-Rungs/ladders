@@ -35,6 +35,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [25-2021.00, 25-2031.00, 25-3041.00, 25-2022.00, 21-1012.00, 25-9031.00]
+workforce_entry:
+  rung: 30
+  roles: ["teacher assistant", "classroom aide"]
+  basis:
+    method: rung-text
+    note: "Rung 30 describes working as an assistant through a full program, leading activities and small groups under a teacher's direction, which is the first paid role in teaching before a license. Earning an initial teaching license is rung 70."
 scope: 'Teaching and tutoring in homes, programs and schools: explaining and demonstrating, checking understanding, lesson and unit design, learning science, managing a group, inclusion and accommodations, assessment, working with families, safeguarding, licensure and professional growth. Care of young children belongs to Early Childhood and Childcare; coaching sport and leading groups to Leadership and coaching ladders. Tutoring and Teaching a Skill are skill ladders that count toward rungs here.'
 rungs:
 - 0
