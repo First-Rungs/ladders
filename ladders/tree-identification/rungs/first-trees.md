@@ -28,13 +28,7 @@ prerequisites: []
 next:
   - ladder: tree-identification
     rung: leaves-bark-and-fruit
-safety:
-  - can_do: tree-identification-1-head-2
-    why: "Poison ivy and poison oak cause itching rashes on touch, and their smoke harms the lungs if burned. The learner looks before touching any plant, does not touch hairy vines on trunks, and washes skin and clothes after any contact."
-  - can_do: tree-identification-1-hands-2
-    why: "Tree walks happen with an adult who knows where the learner is. The learner checks for ticks afterward and does not climb trees to reach leaves."
-  - can_do: tree-identification-1-heart-1
-    why: "Many seeds, nuts and berries of trees and shrubs are poisonous, and some look like food. Nothing is tasted. If the learner may have eaten any part of a plant, an adult calls the poison center at once (in the United States, 1-800-222-1222)."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program

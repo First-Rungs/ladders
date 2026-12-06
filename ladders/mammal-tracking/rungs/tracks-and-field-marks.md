@@ -31,10 +31,9 @@ next:
 - ladder: mammal-tracking
   rung: trails-signs-and-cameras
 safety:
-- can_do: mammal-tracking-2-hands-1
-  why: Outdoors with an adult who knows where the learner is. Tracks are measured where they lie; nothing is dug up, and burrows and dens are left alone. Tick checks after walks in long grass or brush.
 - can_do: mammal-tracking-2-hands-2
   why: Any app account is set up by a parent within the service's own rules, and saved observations do not show the learner's home location.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

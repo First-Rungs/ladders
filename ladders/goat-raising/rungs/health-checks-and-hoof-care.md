@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: goat-raising-4-hands-2
     why: "Hoof shears are sharp and goats kick and pull their feet away. The learner trims only with an adult beside them, the goat held on a stand or by the adult, and a cut-resistant glove on the hand holding the foot. The adult does the first cuts on badly overgrown or infected feet, and a bleeding hoof is the adult's to treat. Shears are closed and stored after use."
+    tier: gate
   - can_do: goat-raising-4-hands-1
     why: "The adult or the herd's veterinarian decides every treatment and gives every dewormer, vaccine or medicine; the learner records and reports. A goat with sores on its lips (orf) is checked with gloves and hands are washed after every goat."
+    tier: gate
   - can_do: goat-raising-4-heart-1
     why: "Goats that are sick, newly arrived or back from a show stay apart, and the learner washes and changes boots after working with them, as on Livestock and Ranching rung 25."
+    tier: note
 credentials:
   - credential: "FAMACHA certificate of competence (barber pole worm eyelid scoring)"
     issuer: "Northeast Small Ruminant Parasite Control program, University of Rhode Island (training for the American Consortium for Small Ruminant Parasite Control system)"

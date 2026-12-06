@@ -33,8 +33,10 @@ next: [{ladder: home-recording, rung: room-and-microphone}]
 safety:
   - can_do: home-recording-1-heart-1
     why: "Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance)."
+    tier: note
   - can_do: home-recording-1-heart-2
     why: Recordings of people can be shared further than anyone meant, and laws on recording people differ by place; some require the agreement of everyone recorded. While the learner is a minor, a parent or guardian approves before any recording of a person is posted or sent beyond the family or class, and recordings carry no full names, school or home location.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

@@ -39,10 +39,10 @@ next:
 safety:
   - can_do: string-orchestra-5-hands-1
     why: "Strings are under high tension and can snap. The learner tunes with the fine tuners only (on a double bass, the geared machine heads, turned the way the teacher showed), slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked."
-  - can_do: string-orchestra-5-hands-2
-    why: "Concert days are long. The learner rests the arms and hands between run-throughs, drinks water, and stops and tells the teacher if playing starts to hurt, rather than playing through pain. Concerts on this rung are school, youth or community orchestra concerts with a teacher, conductor or other responsible adult in charge; the orchestra plays acoustically, and any microphones or sound system are set up and run by adults."
+    tier: note
   - can_do: string-orchestra-5-hands-3
     why: "A cello or double bass is large and easy to damage or drop. The learner carries it in its case, by the handle and with the endpin in, never by the neck alone, and asks for a second person or a trolley where it is heavy, on stairs or in a crowd."
+    tier: note
 credentials:
   - credential: "ABRSM Grade 1 or 2 (violin, viola, cello or double bass)"
     issuer: "ABRSM"

@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: handwriting-1-hands-1
   why: 'Pain that keeps coming back. If writing often hurts, or the learner grips very hard and tires quickly, a parent asks the school or a doctor whether an occupational therapist should look at it before more practice is added.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

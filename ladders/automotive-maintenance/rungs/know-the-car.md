@@ -31,10 +31,10 @@ next:
 safety:
   - can_do: automotive-maintenance-1-heart-1
     why: "A cooling fan can start on its own with the engine off, engines and exhaust pipes stay hot long after a drive, and a raised car can fall. At this rung the learner stays at the adult's side, keeps hands out of the engine bay while the engine is running or hot, and never goes under a raised car."
+    tier: gate
   - can_do: automotive-maintenance-1-head-1
     why: "Hybrid and electric cars carry high-voltage systems, marked by orange cables and warning labels, that can kill and do not switch off with the key. The learner never touches orange cables, high-voltage parts or their service disconnects at any rung of this skill."
-  - can_do: automotive-maintenance-1-hands-2
-    why: "The car is washed parked, with the engine off and cool and the parking brake set. Car-wash soap is used, not dish soap or household cleaners, and screens are cleaned with a soft cloth, never sprayed directly."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -31,10 +31,9 @@ next:
   - ladder: wilderness-survival
     rung: shelter-and-signals
 safety:
-  - can_do: wilderness-survival-2-head-2
-    why: Cold and wet together can bring on hypothermia, and heat can bring on heat illness, faster than many people expect. Any learner who is shivering hard, confused, very tired, dizzy or has a headache in the heat tells the adult at once; the adult decides what to do and calls for help if needed (see the First Aid ladder and the National Weather Service).
   - can_do: wilderness-survival-2-hands-2
     why: A plastic bag is only ever worn with the head and face outside it, as a poncho with a hole an adult has cut for the head. Keep spare bags away from younger children.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

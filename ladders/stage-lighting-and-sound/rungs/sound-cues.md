@@ -33,6 +33,7 @@ next: [{ladder: stage-lighting-and-sound, rung: console-and-microphones}]
 safety:
   - can_do: stage-lighting-and-sound-3-hands-2
     why: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIOSH safe listening guidance, as on Audio and Music Production). Mains-powered gear can shock or start a fire; an adult checks cords, plugs and power strips before use, and the learner never opens equipment or chains power strips together.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: cyber-hygiene-4-hands-2
   why: Home routers, smart speakers, cameras and other connected devices belong to the household, and a wrong change can lock the family out or cut off the internet. The parent or caregiver who owns the device is present, agrees to the change and keeps the new password.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

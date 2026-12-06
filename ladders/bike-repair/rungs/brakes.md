@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: bike-repair-3-hands-1
   why: Brakes are the most important job on a bike. An adult checks every brake, wheel, seatpost and torque job the learner does before anyone rides the bike, at every rung of this skill. Test rides are in a car-free lot, in a fitted helmet; riding on roads follows the Cycling rung 35 Safety Gate.
+  tier: gate
 - can_do: bike-repair-3-hands-2
   why: Disc rotors get hot and have sharp edges. The learner lets them cool, keeps fingers out of the caliper while the wheel turns, and keeps oil and lube off rotors and pads. Hydraulic brakes are checked but never opened, bled or refilled in this skill.
+  tier: gate
 credentials:
 - credential: Cycling merit badge
   issuer: Scouting America

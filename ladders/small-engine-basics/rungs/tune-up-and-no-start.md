@@ -37,12 +37,16 @@ next:
 safety:
 - can_do: small-engine-basics-5-head-2
   why: Spark testing uses a spark tester, never a hand on the wire. Checks on the fuel system are done outdoors on a cool engine with the fuel shut off. No fuel or starting spray is poured or sprayed into the carburetor. Taking the carburetor apart and replacing a starter rope wait for Small Engine Repair rung 30.
+  tier: gate
 - can_do: small-engine-basics-5-hands-1
   why: Safety Gate. A mentor or qualified adult watches the learner disconnect and reconnect a battery and start and test-run an engine outdoors, several times each, before the learner does these without an adult beside them. Blade work is different. The American Academy of Pediatrics advises that blade adjustments are done by an adult, and Lawn Care keeps blade changing with an adult, so after this sign-off the learner removes and refits a blade only on a stopped, cool mower with the plug wire off (or the key or battery out) and the blade blocked, with the mentor or qualified adult beside them every time. Doing blade work without an adult beside them waits for the rung 35 shop gate, in a school or training shop. A cracked, bent or worn-thin blade is replaced, never straightened or welded; blade sharpening on a bench grinder waits for rung 35 in a shop. This is the Small Engine Repair rung 25 gate, and the rung numbers in it are that ladder's; the rung 35 shop gate lies beyond this ladder. A learner signed off on either ladder has met it.
+  tier: gate
 - can_do: small-engine-basics-5-hands-2
   why: 'Battery work: eye protection, no flame or sparks nearby, and charging in a well-aired place with a charger an adult has set up. A swollen, cracked or leaking battery and every lithium-ion battery pack are left to an adult and never opened.'
+  tier: gate
 - can_do: small-engine-basics-5-hands-3
   why: 'Engines run only outdoors, never in a garage, shed, basement or near open windows, even with a door open, because exhaust carries carbon monoxide (the CDC warns never to run a generator in a garage, even with the doors open). The muffler stays hot for a long time after a run. Test runs are not mowing: mowing a lawn follows Landscaping and Grounds rung 25, and riding machines are driven only by those trained to drive them. Work on the family''s own machines and on a training engine in a club or class is the setting for this ladder; on a training engine the club leader or teacher is present and the program''s rules apply. Paid work is stricter. In non-farm jobs, federal rules bar hired younger teens from maintenance and repair of machines and equipment and from operating power-driven machinery such as mowers and trimmers, and bar every hired minor from operating, helping on, setting up, repairing or cleaning chain saws, with narrow exemptions for registered apprentices and student-learners. Farm work follows separate farm rules, and state rules can be stricter still. Repair work for neighbours or customers follows the Small Engine Repair rung 35 gate.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

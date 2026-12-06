@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: dog-showing-and-agility-5-hands-1
     why: "Every event follows the rules of the earlier rungs: family dog only, an adult at the event, a dog's length from other dogs, the heat plan, agility only within the rung 4 Safety Gate, and the event's own health and vaccination rules. Hands are washed after handling dogs and before eating."
+    tier: gate
   - can_do: dog-showing-and-agility-5-heart-1
     why: "Fear, reactivity and aggression are handled by an adult with a qualified trainer or behavior consultant and the dog's veterinarian, because pain or illness often lies behind them. The learner never uses pain, fear, force or aversive collars."
+    tier: note
 credentials:
   - credential: "4-H Dog Project (county and state levels)"
     issuer: "4-H (Cooperative Extension)"

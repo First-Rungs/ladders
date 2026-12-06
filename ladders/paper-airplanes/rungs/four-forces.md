@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: paper-airplanes-2-hands-1
     why: "Straw and balloon rockets are aimed only at targets, never at people, with an adult present (Aerospace Engineering rung 5)."
+    tier: note
   - can_do: paper-airplanes-2-heart-1
     why: "Burst or uninflated latex balloons can choke young children. An adult blows up the balloons for young learners and clears every piece away afterwards (Aerospace Engineering rung 0)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

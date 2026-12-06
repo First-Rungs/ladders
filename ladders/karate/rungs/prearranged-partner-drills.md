@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: karate-3-hands-1
     why: "Partner drills are set and watched by a qualified instructor. Strikes stop short of the partner, with no contact to the head or face, and sweeps are practiced only onto proper mats once the learner falls safely."
+    tier: gate
   - can_do: karate-3-heart-2
     why: "Skin infections spread by skin-to-skin contact on mats. A learner with a suspicious rash or sore stays off the mat until a doctor clears them."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

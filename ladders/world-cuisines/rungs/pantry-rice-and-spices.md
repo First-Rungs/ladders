@@ -39,8 +39,10 @@ next:
 safety:
   - can_do: world-cuisines-2-hands-1
     why: "Stovetop work. It follows the Culinary Arts rung 15 knife-and-stove gate: an adult is in the kitchen until a mentor has watched the learner cook safely on the stove several times. Steam from a lifted lid scalds; the lid is tipped away from the face."
+    tier: gate
   - can_do: world-cuisines-2-hands-2
     why: "A dry pan heats fast and spices scorch and smoke within moments; chili seeds and dust sting eyes and skin. The Culinary Arts rung 15 gate applies, hands are washed after handling chilies, and a spice grinder is unplugged before it is opened or cleaned."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

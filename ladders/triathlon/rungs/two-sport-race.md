@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: triathlon-2-hands-2
   why: Group riding happens only on a closed course with a marshal or qualified adult in charge and the helmet fastened; never on roads open to traffic.
+  tier: gate
 - can_do: triathlon-2-hands-3
   why: The learner races only in an event that has lifeguards on any swim and officials on the course, and never swims alone. Helmets are fastened before mounting. A bike leg is on a closed course or one that the race has made traffic-free. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
-- can_do: triathlon-2-head-2
-  why: The learner heeds the heat plan of the race director and stops and reports at once if feeling hot, dizzy or unwell.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

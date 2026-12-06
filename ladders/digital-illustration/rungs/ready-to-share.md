@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: digital-illustration-5-head-2
   why: AI image tools. The learner uses an AI image tool only where the tool's own rules allow it for young users and a parent or teacher agrees, through an account the adult controls. They do not upload photos of real people, their own face or another artist's work to it, and they do not use it to imitate a living artist's style on purpose.
+  tier: note
 - can_do: digital-illustration-5-heart-2
   why: Posting work online while a minor. A parent or caregiver agrees to each site or app before the learner posts, comments are limited or turned off where possible, and the learner shares no full name, school, face, location or contact details, including in the author field of the file. Contests and shows are entered with a parent or guardian handling the forms.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

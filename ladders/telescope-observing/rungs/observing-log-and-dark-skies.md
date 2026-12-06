@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: telescope-observing-4-hands-1
   why: Night observing away from home is done with a parent, caregiver or other trusted adult, or at a club or school event with adults in charge. Dress for the cold, carry a red light, and keep away from roads, water and drop-offs at dark sites.
+  tier: note
 - can_do: telescope-observing-4-hands-2
   why: Binoculars and telescopes are pointed only at night targets, and capped or put away in daylight. Large telescopes on heavy mounts are set up and carried with an adult.
+  tier: gate
 - can_do: telescope-observing-4-heart-1
   why: Looking at the Sun through binoculars, a telescope or a camera without a certified solar filter can blind in an instant, and the damage does not heal. Eclipse glasses and handheld viewers that meet ISO 12312-2 are for the eyes alone, checked for scratches or holes before each use and used with an adult; they are never held in front of any optics. Filtered solar telescope viewing is not part of this ladder; it waits for the Astronomy rung 35 Safety Gate, or happens only at a club, school or observatory session where a qualified adult has fitted a full-aperture solar filter.
+  tier: note
 credentials:
 - credential: Sky Puppy observing program (the League's introductory program for young observers)
   issuer: Astronomical League

@@ -39,8 +39,10 @@ next:
 safety:
   - can_do: cooking-basics-4-hands-1
     why: "Oven racks, pans and the door glass burn on contact, and a damp mitt or towel lets heat through as steam. Oven mitts, not towels. The Culinary Arts rung 15 gate applies; an adult is in the kitchen for the first oven sessions until a mentor has watched the learner load and unload a hot oven safely several times."
+    tier: gate
   - can_do: cooking-basics-4-hands-4
     why: "Raw meat carries germs. Hands are washed after handling it, raw meat goes on its own board or plate, and the meat is checked with a thermometer before anyone eats it."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

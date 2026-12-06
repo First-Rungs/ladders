@@ -27,8 +27,10 @@ next:
 safety:
   - can_do: model-rocketry-1-hands-1
     why: Model rocket motors and igniters carry real risk of burns. At this rung an adult handles igniters and the launch controller, and every launch follows the National Association of Rocketry Model Rocket Safety Code with commercial certified motors only.
+    tier: gate
   - can_do: model-rocketry-1-heart-1
     why: Standing back and waiting out a misfire keeps people clear of a motor that may still ignite. The adult in charge decides when anyone approaches the pad.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

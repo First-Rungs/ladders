@@ -29,6 +29,7 @@ next:
 safety:
   - can_do: cheer-jumps-and-motions-3-hands-2
     why: "Stretching comes after the warm-up, never on cold muscles. Each stretch goes to a gentle pull, not pain, and is held without bouncing. No teammate or adult pushes the learner further into a split or straddle than the learner can reach alone, and pain that lasts is reported to the coach."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

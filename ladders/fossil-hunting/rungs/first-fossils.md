@@ -24,9 +24,7 @@ prerequisites: []
 next:
 - ladder: fossil-hunting
   rung: where-fossils-are-found
-safety:
-- can_do: fossil-hunting-1-heart-1
-  why: While a minor, the learner looks for fossils outdoors with a parent, caregiver or other trusted adult, or on a school, club or museum trip with adults in charge. They pick up loose pieces only, stay back from cliffs, steep banks and water, and wash hands after handling rocks and soil. Nothing is collected in a national park.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: article

@@ -1,6 +1,6 @@
 # Canoeing: source dossier (1.0.0 draft)
 
-**Kind and size.** The catalog lists `canoeing` as an authored skill ladder in Outdoors that counts toward `paddlesports`. Four named rungs: Meet the Canoe, Paddle Tandem, Paddle Solo, Canoe Confidently. Four is enough because the Paddlesports field rungs 0 to 20 already hold a dozen can-dos about the same steps, and a skill ladder is a taster. The rungs follow the same sequence in canoe-only terms.
+**Kind and size.** The catalog lists `canoeing` as an authored skill ladder in Outdoors that counts toward `paddlesports`. Four named rungs: Meet the Canoe, Paddle Tandem, Paddle Solo, Canoe Confidently. Four is enough because the Paddlesports field rungs 0 to 20 already hold a dozen can-dos about the same steps, and a skill ladder covers one skill within a field. The rungs follow the same sequence in canoe-only terms.
 
 **What the top means.** Canoe Confidently is an introductory canoeing course completed: solo and tandem strokes on sheltered flatwater, the order of help, swamped-canoe re-entry and a rescue-bag throw in a certified course, and noticing a tired or cold partner. It matches the Scouting America Canoeing merit badge topics and the American Canoe Association Level 1 Introduction to Canoeing (flat, sheltered water within swimming distance of shore). It does not include touring, overnight trips, tows over distance, river or whitewater work, which sit at ACA Level 2 and above.
 

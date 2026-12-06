@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: room-design-2-hands-2
   why: Lamps and cords can trip, shock or burn; the learner unplugs a lamp before moving it, keeps cords out of walkways and from under rugs, and lets bulbs cool, with an adult changing any bulb.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

@@ -34,11 +34,7 @@ prerequisites:
 next:
 - ladder: motorboating
   rung: run-a-small-outboard
-safety:
-- can_do: motorboating-3-hands-1
-  why: A float plan is left with a person ashore who knows when to call for help; it never replaces a qualified adult aboard.
-- can_do: motorboating-3-head-3
-  why: Overboard procedures are learned as outcomes in the course; the learner does not enter the water to practice a rescue and helps in a real emergency only by calling, reaching, throwing and rowing in a life jacket.
+safety: []
 credentials:
 - credential: State boater education card, earned through a NASBLA-approved course
   issuer: State boating agency

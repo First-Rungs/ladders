@@ -37,12 +37,7 @@ next:
 safety:
   - can_do: basketball-shooting-2-hands-1
     why: "Shooting at a home, driveway or park hoop is never required. It happens only at a hoop a parent agrees to, away from the street and parked cars, with an adult at home or nearby; a ball that rolls toward the street is left for an adult to fetch."
-  - can_do: basketball-shooting-2-hands-2
-    why: "Shooting happens in drills the coach sets up. Players waiting for a turn stand behind the line the coach marks, out of the path of balls coming off the rim, and nobody walks under the basket to fetch a ball while others are still shooting at it."
-  - can_do: basketball-shooting-2-hands-3
-    why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor under and around the basket is dry and clear of loose balls before shooting starts."
-  - can_do: basketball-shooting-2-heart-1
-    why: "Heat illness is prevented by the adults who run the session: water breaks, shade or a cool gym, and stopping play when it is too hot, following the program's heat policy and the Korey Stringer Institute's heat guidance. The learner drinks at every break and tells an adult at once about dizziness, headache, nausea or cramps."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video

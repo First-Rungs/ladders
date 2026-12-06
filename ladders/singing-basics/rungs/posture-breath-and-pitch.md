@@ -28,9 +28,7 @@ prerequisites: []
 next:
   - ladder: singing-basics
     rung: range-diction-and-a-first-song
-safety:
-  - can_do: singing-basics-1-hands-1
-    why: "The voice is made of small muscles and soft tissue that tire and can be hurt by strain. The learner drinks water while singing, rests the voice after shouting, cheering or long practice, and does not sing over loud noise or while hoarse, tired or ill (National Institute on Deafness and Other Communication Disorders voice care guidance). A teacher shows a gentle warm-up, and practice stays short at first. If the voice turns hoarse, or singing feels painful or tight, the learner stops and tells a teacher or parent; hoarseness that does not clear is a reason to see a doctor."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: smoothie-making-2-hands-1
   why: Safety Gate. A parent or mentor watches the learner make a smoothie alone and confirms they keep hands and tools out of the running jar before they use the blender unsupervised.
+  tier: gate
 - can_do: smoothie-making-2-hands-2
   why: Unplugging before reaching into the jar is the rule that prevents the worst blender cuts; a mentor sees it done, not just said.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

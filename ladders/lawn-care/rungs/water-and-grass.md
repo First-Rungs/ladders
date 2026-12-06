@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: lawn-care-2-head-2
     why: Heat, sun, ticks and stinging insects are the first hazards of lawn work. The learner works with an adult nearby, takes breaks in the shade, checks for ticks afterward and tells an adult at once about a sting, a rash or feeling dizzy. A learner with a known sting allergy works only with an adult who knows the plan and has the prescribed medicine on hand.
+    tier: note
   - can_do: lawn-care-2-hands-1
     why: Sprinkler timers and controllers wired to mains power are set by an adult. If a lawn product has just gone down, the learner waters only when the adult says the label allows it and stays off the treated lawn for the time the label gives.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

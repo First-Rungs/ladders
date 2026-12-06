@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: esports-2-hands-1
   why: Online games put young people in contact with adults they do not know; accounts are made within the platform's own sign-up rules, privacy, chat, friend and spending controls are set with a parent, and talk with strangers stays in the game's own public channels.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: model-building-1-hands-1
   why: "Hobby knives and side cutters are sharp: an adult is present for the first sessions and confirms that the learner cuts on a mat, away from the body and fingers, with a fresh blade and a closed cap or holder between cuts."
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: tool

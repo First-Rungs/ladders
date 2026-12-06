@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: bmx-riding-4-hands-1
     why: On flat, car-free ground, over chalk lines and soft objects only, with an adult watching and full gear on. Hopping onto or off features in the park, and every jump, waits for the coached session at the top rung.
+    tier: gate
   - can_do: bmx-riding-4-hands-3
     why: Drilled on flat ground only. The first start from a track's start hill or start gate happens in the coached session at the top rung.
+    tier: gate
   - can_do: bmx-riding-4-hands-4
     why: An adult checks that every bolt is tight and the brake works before the next ride.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program
