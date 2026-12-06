@@ -1,0 +1,104 @@
+id: snare-drum-and-rudiments
+name: Snare Drum and Rudiments
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: drums-and-percussion
+summary: >
+  Playing the concert snare drum: the parts of the drum and matched grip,
+  accents and quiet taps, the first rudiments from the Percussive Arts
+  Society's list, closed and open rolls, flams and drags, reading snare parts
+  with dynamics, caring for the snares and heads, and holding the snare part
+  in a school band or percussion ensemble.
+why_it_matters: >
+  The snare drum is where most school percussionists start, and its
+  rudiments are the hands every drummer builds on, on the kit, in a drum
+  line or in an orchestra. Counting a long rest, coming in on the
+  conductor's cue and fitting a roll to the band are judgments made live,
+  by ear, with other players.
+scope: >
+  The concert snare drum and practice pad, played with sticks in matched
+  grip: the parts of the drum, set-up height, strokes and accents, counting,
+  the first rudiments in each of the Percussive Arts Society's four families
+  (rolls, diddles, flams and drags), the closed multiple-bounce roll and the
+  open double-stroke roll, reading snare parts on the percussion clef with
+  dynamics, sight-reading a few bars, setting the snares and keeping the
+  heads in order, and playing in a school concert band or percussion
+  ensemble. The Percussive Arts Society's rudiment list is pointed to by
+  name and link; First Rungs reproduces none of its sheet, sticking or
+  notation. The drum kit (beats, fills, kit set-up) belongs to Drum Kit
+  Basics; marching, drill and drum line cadences to Marching Band; hand
+  drums to Hand Drums and Percussion; timpani, tuned percussion, traditional
+  grip, the full list of rudiments at speed and higher graded exams to the
+  Drums and Percussion field ladder and Music Performance. ABRSM's and
+  Trinity College London's snare drum grades are used as labels only; no
+  syllabus text is used. Counts toward Drums and Percussion rung 20 on its
+  classical snare drum route (the parent places snare drum as its own
+  subject) and toward Music Performance rung 20, met whole. Safety: hearing
+  protection when playing the drum itself (World Health Organization, NIOSH
+  and NIDCD guidance), relaxed hands and stopping on wrist pain, cracked
+  sticks replaced, heavy cases carried by two, and audience play only at
+  school, family or youth events with an adult in charge. No Safety Gate:
+  every entry is a parent note.
+rungs:
+  - slug: pad-sticks-and-the-snare
+    name: The Pad, the Sticks and the Snare Drum
+  - slug: strokes-counting-and-first-rudiments
+    name: Strokes, Counting and First Rudiments
+  - slug: rolls-flams-and-drags
+    name: Rolls, Flams and Drags
+  - slug: reading-snare-parts
+    name: Reading Snare Parts and Dynamics
+  - slug: in-the-percussion-section
+    name: Playing in the Percussion Section
+counts_toward:
+  - ladder: drums-and-percussion
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [drums-and-percussion, music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: ABRSM Percussion, Snare Drum Grade 2
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2023-10/Percussion%20Practical%20Syllabus_0.pdf
+    note: About the top rung, read with a teacher's check; the ladder prepares the level, not the exam's set pieces or aural tests.
+sources:
+  - title: International Drum Rudiments
+    publisher: Percussive Arts Society
+    url: https://pas.org/resources/rudiments
+    used_for: the forty rudiments in four families (rolls, diddles, flams, drags) named at rungs 2 and 3, and the free sheet the learner is pointed to (named and linked, never reproduced)
+  - title: Percussion Practical Syllabus (PDF)
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/Percussion%20Practical%20Syllabus_0.pdf
+    used_for: snare drum as its own graded subject from Grade 1 (no Initial grade for percussion), with pieces, rudiment-based studies, short sight-reading with loud and soft markings, and grace notes from Grade 2; used to place rungs 4 and 5 (no text copied)
+  - title: The 40 Essential Rudiments
+    publisher: Vic Firth Artists & Education
+    url: https://ae.vicfirth.com/education/40-essential-rudiments/
+    used_for: a free page per rudiment with links to lesson videos, as a way to learn at rungs 2 and 3
+  - title: Percussion 101
+    publisher: Vic Firth Artists & Education
+    url: https://ae.vicfirth.com/education/percussion-101/
+    used_for: video lessons on concert snare drum and school percussion, as a way to learn at rungs 1, 3 and 5
+  - title: Percussion grade exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/percussion
+    used_for: snare drum within Trinity's percussion grades at rungs 4 and 5 (cited by the live Drums and Percussion ladder; not reopened)
+  - title: Musicians face higher risk of hearing loss
+    publisher: NIDCD Noisy Planet
+    url: https://noisyplanet.nidcd.nih.gov/have-you-heard/musicians-face-higher-risk-of-hearing-loss
+    used_for: hearing protection at every rung (cited by live drum ladders; not reopened)
+  - title: Music Standards, Ensemble strand (PDF)
+    publisher: NAfME
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: a check that rung 5 is a beginning school ensemble level (cited by the live Marching Band ladder; not reopened)
+license: CC-BY-4.0

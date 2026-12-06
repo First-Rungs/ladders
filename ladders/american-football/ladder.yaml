@@ -1,0 +1,161 @@
+id: american-football
+name: Football (flag and tackle)
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: american-football
+summary: >
+  Playing, coaching and officiating American football in its flag and tackle
+  forms: from a first flag session pulling flags and catching a soft pass,
+  through flag leagues and the choice of flag or tackle, a set role on a
+  school or club team, and college and adult play, to a core role in a top
+  professional league or on a senior national flag team.
+why_it_matters: >
+  Football is one of the most played school sports, and flag football is the
+  fastest-growing team sport among younger players. It asks every player to
+  learn an assignment, trust ten teammates and keep self-control in a
+  physical game. Video and tracking tools now break down every snap, but
+  reading a play as it unfolds, leading a huddle and deciding when a player
+  should sit out stay human work.
+
+who_masters:
+  summary: >
+    People who master football tend to set a high bar for their own play,
+    keep working through setbacks over long seasons, and trust the work they
+    have done when a game is on the line. They usually stay steady under
+    pressure, keep their temper inside a physical game, and can be relied
+    on to do their assignment on every play. None of this is fixed: the
+    rungs build each habit from the first session onward.
+  habits:
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: The learner sets one measured goal for an off-season at 35, holds a position group to the coach's standard at 50, and chooses the learner's own development targets at 80.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner learns a second position at 15, works through a losing season at 30, and comes back from setbacks across a college or adult season at 60.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: The learner runs the called play on every snap at 20, makes the key play of the learner's position in close games at 40, and carries a game plan against top opponents at 90.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner reports a knock even in a close game at 15, keeps poise after a turnover at 40, and leads the huddle in the final minutes at 70.
+    - habit: Keeping one's temper
+      work_style: 1.D.4.b
+      how_it_grows: The learner accepts a penalty call without arguing at 20, plays every whistle within the rules at 25, and settles teammates after a hard hit or an official's call at 50.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00]
+
+scope: >
+  American football as played in flag and tackle forms, in recreational,
+  school, club, college, adult, professional and national-team play, with
+  coaching and officiating beside them. Rungs 0 to 20 are flag football for
+  every learner, because flag is how most young players start and it
+  teaches the whole game without tackling or blocking. From rung 25 the
+  learner climbs in flag or in tackle, as the family chooses: every can-do
+  from 25 up is written so that it applies to either, and tackle contact
+  appears only inside a Safety Gate. The flag path reaches 100 through
+  school and club flag, adult flag and the U.S. flag national teams; flag
+  football joins the Olympic Games program for Los Angeles 2028. Rules are
+  the current rulebook of the learner's league (NFL FLAG, the league's own,
+  or the NFHS football rules for school tackle and the state association's
+  rules), pointed to and never restated. Rungs 0 to 30 carry most of the
+  detail. Their can-dos fall into strands: throwing and catching (0 hands-1,
+  5 hands-1, 10 hands-1, 15 hands-1, 20 hands-1), flag play (0 hands-2, 5
+  hands-2, 10 hands-2, 15 hands-2, 20 hands-2), rules and game sense, and
+  conduct and care, written so that the Flag Football and Throwing and
+  Catching skill ladders can count toward rungs 15 to 20. Youth pathway
+  names are labels only: NFL FLAG and recreational flag leagues around 0 to
+  15; competitive flag and first tackle seasons at 20 to 25; middle school,
+  club and junior varsity at 25 to 30; high school varsity under the state
+  association and NFHS rules at 35 to 50, with USA Football talent
+  identification and junior national team events near 50; college football
+  (NCAA, NAIA, junior college) and adult flag at 60 to 70; professional
+  football and the senior flag national teams at 80 to 90; a core role in a
+  top professional league or on a senior national flag team at an IFAF
+  World Championship or the Olympic Games at 100. Coaching and officiating
+  sit beside the playing path: helping at younger players' practices or
+  officiating flag games (30), USA Football's youth coach education (50).
+  No workforce_entry is set: professional play is not an entry-level job,
+  and coaching or officiating roles are not borrowed for this field.
+  Strength and conditioning, sports medicine and sports officiating as
+  careers belong to their own ladders. First Rungs teaches no blocking,
+  tackling or other contact technique.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "Flag Officials Course"
+    issuer: "USA Football"
+    rung: 30
+    url: https://usafootball.com/flag-officials-course
+    note: "Optional: one of the ways to meet the rung 30 can-do on helping younger players. The course page was opened; its requirements and minimum age are set by USA Football and were not shown in the page text read (unverified). A proposal until the issuer or a maintainer confirms it."
+  - credential: "HEADS UP to Youth Sports online concussion training (certificate of completion)"
+    issuer: "CDC"
+    rung: 30
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    note: "Concussion training many leagues ask helpers and coaches to complete. The page returned 403 to the drafting thread's proxy and is cited by live ladders; unverified here. A proposal until a maintainer confirms it."
+  - credential: "Youth Coach Course"
+    issuer: "USA Football"
+    rung: 50
+    url: https://usafootball.com/youth-coach-course
+    note: "About this rung, where the learner first helps coach younger players beside an adult. Course content and requirements were not shown in the page text read (unverified). A proposal until the issuer or a maintainer confirms it."
+sources:
+  - title: Health and Safety (concussion, sudden cardiac arrest, heat, emergency action plans, equipment fitting, athlete protection)
+    publisher: USA Football
+    url: https://usafootball.com/health-safety
+    used_for: the topics behind the gates and notes at rungs 0 to 35 (pointed to, never restated)
+  - title: Parent and Guardian Resources
+    publisher: USA Football
+    url: https://usafootball.com/athletes-parents/parent-resources
+    used_for: parent-facing ways to learn at rungs 0 to 25
+  - title: Flag National Teams
+    publisher: USA Football
+    url: https://usafootball.com/national-team/flag-national-teams
+    used_for: the flag path to national teams at 50 to 100 (labels only)
+  - title: Flag football is coming to the Olympics
+    publisher: USA Football
+    url: https://usafootball.com/media/8604/flag-football-is-coming-to-the-olympics
+    used_for: flag football on the Los Angeles 2028 Olympic program (scope and rung 100)
+  - title: Youth Coach Course and Flag Officials Course
+    publisher: USA Football
+    url: https://usafootball.com/youth-coach-course
+    used_for: coaching and officiating credentials at 30 and 50 (the officials course is https://usafootball.com/flag-officials-course)
+  - title: NFL FLAG
+    publisher: NFL
+    url: https://www.nflflag.com/
+    used_for: recreational flag leagues at rungs 0 to 15 (labels only)
+  - title: Play Football
+    publisher: NFL
+    url: https://www.nfl.com/playfootball/
+    used_for: youth programs and where young players start (labels only)
+  - title: Football rules publications
+    publisher: NFHS
+    url: https://nfhs.org/sports/football/rules
+    used_for: where school tackle rules are found at rungs 20 to 50 (pointed to, never restated)
+  - title: International Federation of American Football (IFAF)
+    publisher: IFAF
+    url: https://americanfootball.sport/
+    used_for: world championships for flag and tackle at 90 and 100 (labels only)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: concussion recognition at 15 and the "when in doubt, sit them out" line (cited by live ladders; returned 403 to this run's proxy, unverified)
+  - title: Heat acclimatization
+    publisher: Korey Stringer Institute
+    url: https://koreystringer.institute.uconn.edu/heat-acclimatization/
+    used_for: heat illness prevention at rungs 5, 25 and 35
+  - title: Guidance on resistance training for children and teens
+    publisher: HealthyChildren.org (American Academy of Pediatrics)
+    url: https://www.healthychildren.org/English/news/Pages/Guidance-on-Resistance-Training-for-Children.aspx
+    used_for: supervised strength training at rung 35
+license: CC-BY-4.0

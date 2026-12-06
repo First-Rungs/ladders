@@ -1,0 +1,22 @@
+# Personal Safety and Crime Prevention: source dossier (1.0.0)
+
+**What finishing means.** A skill ladder, not a career. The top rung is a young person who surveys their own home with an adult using a checklist, ranks three fixes and carries out one the adult agrees to, explains four ideas from designing places to discourage crime, teaches younger children a calm safety lesson and keeps the home's weak points private. Below that sit trusted adults, checking first and calling for help (rung 1); keys, codes and answering the door (rung 2); noticing and reporting (rung 3); and the safe response out in public, online tricks, outing plans and refusing friends' pressure (rung 4).
+
+**Situations, not fear.** NCMEC's KidSmartz page (opened) advises teaching children to recognise and respond to unsafe situations rather than to fear strangers as a type of person; helpful strangers include store workers, police officers and parents with children, and most abducted children are taken by someone they know. The ladder follows that approach in its own words: the check-first rule (1-head-2), trusted helpers including strangers in roles (1-head-1), telling an adult when anyone asks for a secret (1-heart-1). It does not copy KidSmartz's "4 Rules".
+
+**Wave-two note 8 (wellbeing-adjacent).** No rung diagnoses, treats or gives legal advice. Parent notes say where to go: the emergency number if a child is in danger, the state child abuse hotline or a doctor (1-head-2); the platform and NCMEC's CyberTipline (opened) and the police for sexual image requests or threats (4-head-2). Physical self-defense is out of scope and left to Self-Defense Basics with qualified instructors; no can-do has the learner confront, follow, investigate or catch anyone.
+
+**Counts toward Security Management 15 (strict rule from docs/reviews/lawn-care.md).** Every can-do of Security Management 0, 5, 10 and 15 is met:
+- 0: `head-1` trusted adults and how to find one, by 1-head-1; `head-2` people first, noticing and telling, by 1-head-3; `hands-1` exits, office and staff in a familiar building, by 1-hands-2; `heart-1` telling an adult straight away when something feels wrong, by 1-heart-1.
+- 5: keys and codes private (2-head-1); lock and check with a parent (2-hands-1); answer the door the family's way, never let a stranger in (2-hands-2); say no to a friend or stranger and tell a parent (2-heart-1).
+- 10: actions versus looks (3-head-1); describe a short scene with clothing, height and direction (3-hands-1); report calmly starting with where they are (3-hands-2) and call the emergency number in a real emergency (1-hands-1, 3-head-2); keep to facts, "I am not sure", no rumours (3-heart-1).
+- 15: four design ideas (5-head-1); checklist walk-through with an adult (5-hands-1); rank three fixes and do one (5-hands-2); share without frightening younger family members and keep weak points private (5-heart-1).
+Security Management 20 fails on the kinds of security work, a private officer's limited powers and a career report; 25's safe-response can-do is met by 4-head-1 but no part of a rung is claimed.
+
+**Not claimed: Family Life.** The catalog row names `family-life` as the parent field. Family Life 0 needs household jobs, putting things away, handwashing, thanking someone and respect for other families' ways, which are not personal safety; adding them would pad the ladder, so no Family Life rung is claimed (Follow-ups: change the catalog's parent field to `security-management`). Law Enforcement (drafted in this batch, PR #723, not yet on main) rungs 0 to 10 are largely met too; a maintainer may add it once that ladder merges.
+
+**Sources.** KidSmartz, NetSmartz and the CyberTipline (NCMEC, opened); NCPC home and neighbourhood tips (opened); the International CPTED Association (opened) for the four design ideas, stated in First Rungs' words; the Crime Prevention merit badge page (opened in the Law Enforcement draft) for a topic check only; 911.gov (reused; refuses curl); ReportFraud.ftc.gov (opened).
+
+**Safety.** No Safety Gate: nothing here carries hands-on risk beyond ordinary daily life, and outings are set by the parent. Parent notes on 1-head-2 (where to go for help), 2-hands-2 (door, phone and home-alone rules are the parent's), 4-head-2 (accounts, controls and reporting), 4-hands-1 (where and with whom the child may go), 5-hands-1 (own home only, adult leads, no going out alone at night).
+
+**Web use.** About 6 fetches while drafting, plus curl link checks.

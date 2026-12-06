@@ -3,7 +3,7 @@ name: Machine Learning
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Teaching a computer to make predictions from examples and testing it
   honestly, from training a first sorter with a no-code tool to a first model
@@ -17,7 +17,7 @@ why_it_matters: >
   testing it fairly, spotting a result that is too good to be true, and saying
   plainly who it may fail.
 scope: >
-  A hands-on taster of the machine learning strand of the Artificial
+  A hands-on skill ladder in the machine learning strand of the Artificial
   Intelligence field ladder: learning from labelled examples with a no-code
   tool; a first classifier and a first fitted line in a Python notebook with a
   standard library; training, validation and test data; baselines,
