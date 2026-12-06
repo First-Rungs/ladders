@@ -431,6 +431,7 @@ export const LADDER_IDS = new Set([
   'precision-instruments-and-horology',
   'printing-and-bookbinding',
   'project-management',
+  'prosthetics-and-orthotics',
   'psychology',
   'public-administration',
   'public-health',
