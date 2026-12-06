@@ -1,0 +1,565 @@
+// The First Rungs app (Draft v0.1): a parent side and a mentor side in one offline-capable web app.
+// docs/FAMILY-APP.md is the spec. Everything stays on the device (site/app/store.js); the only network
+// requests are GETs for the app's own files and the public ladder feed. No analytics, no third-party code.
+// Apache-2.0.
+import * as P from './protocol.js';
+import * as S from './store.js';
+
+const ICONS = /*@ICONS*/{};
+const SITE = /*@SITE*/'https://firstrungs.org';
+const app = document.getElementById('app');
+const nav = document.getElementById('tabs');
+const sideSwitch = document.getElementById('side');
+const RETURN_LINK = location.origin + '/app/';
+
+// ---------- helpers ----------
+const h = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const icon = (n) => ICONS[n] || '';
+const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
+const go = (hash) => { if (location.hash === hash) render(); else location.hash = hash; };
+const flash = (msg, kind = 'ok') => { const el = document.getElementById('flash'); el.textContent = msg; el.className = `flash ${kind}`; el.hidden = false; clearTimeout(flash.t); flash.t = setTimeout(() => { el.hidden = true; }, 4000); };
+const rungName = (ladder, r) => ladder.ladder.size === 'skill' ? `Rung ${r.order}: ${r.title || r.name || r.slug}` : `Rung ${r.rung}${r.title ? `: ${r.title}` : ''}`;
+const fmtDate = (iso) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+function download(name, obj) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' }));
+  a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function pickFile() {
+  return new Promise((res) => {
+    const i = document.createElement('input'); i.type = 'file'; i.accept = '.json,application/json';
+    i.onchange = () => { const f = i.files[0]; if (!f) return res(null); if (f.size > 1024 * 1024) { flash('That file is too large.', 'err'); return res(null); } f.text().then((t) => { try { res(JSON.parse(t)); } catch { flash('That file is not readable JSON.', 'err'); res(null); } }); };
+    i.click();
+  });
+}
+async function share(text, url) {
+  if (navigator.share) { try { await navigator.share({ text, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  await copy(url);
+}
+async function copy(text) { try { await navigator.clipboard.writeText(text); flash('Link copied.'); } catch { prompt('Copy this link:', text); } }
+
+// ---------- state ----------
+const st = { settings: null, family: null, mentor: null, children: [], inbox: [], pendingRequest: null, handBack: null, made: null };
+async function load() {
+  [st.settings, st.family, st.mentor, st.children, st.inbox] = await Promise.all([S.get('settings'), S.get('family'), S.get('mentor'), S.get('children'), S.get('inbox')]);
+  st.children = st.children || []; st.inbox = st.inbox || [];
+}
+const saveSettings = () => S.set('settings', st.settings);
+const saveChildren = () => S.set('children', st.children);
+const saveInbox = () => S.set('inbox', st.inbox);
+const child = (lid) => st.children.find((c) => c.learner.learner_id === lid);
+// A mentor revoked for any child is refused for every child.
+const revokedKeys = () => st.children.flatMap((k) => k.mentors).filter((m) => m.status === 'revoked').map((m) => m.public_key);
+async function family() { if (!st.family) { st.family = await P.newKeys(); await S.set('family', st.family); } return st.family; }
+
+// ---------- feed (same origin, cached by the service worker for offline use) ----------
+let indexP; const ladderP = new Map();
+const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('feed'); return r.json(); }).catch((e) => { indexP = null; throw e; }));
+const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('feed'); return r.json(); }).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
+const entryOf = async (id) => (await feedIndex()).ladders.find((l) => l.id === id);
+const iconSrc = (e) => { try { return new URL(e.icon_url).pathname; } catch { return '/icons/ladder.svg'; } };
+const tile = (e) => `<span class="tile"><img src="${h(iconSrc(e))}" alt="" width="28" height="28"></span>`;
+const offline = '<div class="notice err"><p>The ladders could not be loaded. Connect to the internet once, and the app keeps the ladders you open for offline use.</p></div>';
+
+// ---------- chrome: side switch and tabs ----------
+function chrome(side) {
+  const both = st.settings && st.settings.sides.length === 2;
+  sideSwitch.hidden = !both;
+  sideSwitch.innerHTML = both ? ['parent', 'mentor'].map((s) => `<button type="button" data-act="side" data-side="${s}" aria-pressed="${s === side}">${s === 'parent' ? 'Parent' : 'Mentor'}</button>`).join('') : '';
+  const tabs = !st.settings ? [] : side === 'parent'
+    ? [['#/', 'Children', 'can-dos'], ['#/inbox', `Inbox${st.inbox.length ? ` <b class="count">${st.inbox.length}</b>` : ''}`, 'evidence'], ['#/mentors', 'Mentors', 'mentor-check'], ['#/settings', 'Settings', 'menu']]
+    : [['#/m', 'Check', 'mentor-check'], ['#/m/fields', 'My fields', 'ladder-field'], ['#/settings', 'Settings', 'menu']];
+  const hh = location.hash || '#/';
+  const here = ['#/inbox', '#/mentors', '#/settings', '#/m/fields'].find((t) => hh.startsWith(t)) || (hh.startsWith('#/m/setup') ? '#/m/fields' : hh.startsWith('#/m') ? '#/m' : '#/');
+  nav.hidden = !tabs.length;
+  nav.innerHTML = tabs.map(([href, label, ic]) => `<a href="${href}"${here === href ? ' aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></a>`).join('');
+}
+
+// ---------- router ----------
+async function render() {
+  const hash = location.hash || '#/';
+  // Incoming links: a request for the mentor side (#r=), a record for the parent side (#k=).
+  if (hash.startsWith('#r=') || hash.startsWith('#k=')) {
+    const payload = hash.slice(3);
+    history.replaceState(null, '', location.pathname); // clear the fragment from the address bar
+    return hash[1] === 'r' ? incomingRequest(payload) : incomingRecord(payload);
+  }
+  if (!st.settings) return welcome();
+  const parts = hash.slice(2).split('/').map(decodeURIComponent);
+  const mentorRoute = parts[0] === 'm';
+  const side = mentorRoute ? 'mentor' : (parts[0] === 'settings' ? st.settings.side : 'parent');
+  if (!st.settings.sides.includes(side)) return go(st.settings.side === 'mentor' ? '#/m' : '#/');
+  if (side !== st.settings.side && parts[0] !== 'settings') { st.settings.side = side; await saveSettings(); }
+  chrome(side);
+  app.setAttribute('aria-busy', 'true');
+  try {
+    if (mentorRoute) {
+      if (!st.mentor && parts[1] !== 'setup') return mentorSetup();
+      if (parts[1] === 'setup' || parts[1] === 'fields') return mentorSetup();
+      if (parts[1] === 'check') return mentorCheck();
+      if (parts[1] === 'done') return mentorDone();
+      return mentorHome();
+    }
+    if (parts[0] === 'settings') return settings();
+    if (parts[0] === 'inbox') return inbox(parts[1]);
+    if (parts[0] === 'mentors') return mentors();
+    if (parts[0] === 'add') return addChild();
+    if (parts[0] === 'child' && child(parts[1])) {
+      if (parts[2] === 'explore') return explore(parts[1]);
+      if (parts[2] === 'ladder') return ladderView(parts[1], parts[3]);
+      if (parts[2] === 'ask') return askDone(parts[1]);
+      return childView(parts[1]);
+    }
+    return children();
+  } finally { app.removeAttribute('aria-busy'); app.focus({ preventScroll: true }); window.scrollTo(0, 0); }
+}
+const view = (html) => { app.innerHTML = html; };
+
+// ---------- welcome ----------
+function welcome() {
+  chrome(null);
+  view(`<section class="welcome"><p class="eyebrow">The First Rungs app</p><h1>Climb the first rungs early.</h1>
+<p class="lede">Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.</p>
+<div class="choices">
+<button class="choice" type="button" data-act="start" data-side="parent">${icon('can-dos')}<b>I'm a parent or caregiver</b><span>Follow each child's climb and check the lower rungs yourself.</span></button>
+<button class="choice" type="button" data-act="start" data-side="mentor">${icon('mentor-check')}<b>I'm a mentor</b><span>Check can-dos in one or two fields you have mastered, when a family asks.</span></button>
+</div>
+<p class="hint">You can turn on the other side later in Settings. Free, no account, no ads. Everything stays on this device. <a href="${SITE}/mentor-checks/">How Mentor Checks work</a></p></section>`);
+}
+
+// ---------- parent: children ----------
+async function children() {
+  const rows = await Promise.all(st.children.map(async (c) => {
+    const ids = c.exploring || [];
+    let line = ids.length ? `${ids.length} ${ids.length === 1 ? 'field' : 'fields'}` : 'No fields yet';
+    try {
+      const idx = await feedIndex();
+      const names = ids.map((id) => (idx.ladders.find((l) => l.id === id) || {}).name).filter(Boolean);
+      if (names.length) line = names.slice(0, 3).join(', ') + (names.length > 3 ? ` and ${names.length - 3} more` : '');
+    } catch {}
+    return `<li><a class="card kidcard" href="#/child/${h(c.learner.learner_id)}"><span class="avatar" aria-hidden="true">${h([...c.learner.nickname][0].toUpperCase())}</span><span><b>${h(c.learner.nickname)}</b><small>${h(line)}</small></span>${icon('chevron-right')}</a></li>`;
+  }));
+  view(`<h1>Your children</h1>
+${st.children.length ? `<ul class="stack">${rows.join('')}</ul>` : '<p class="lede">Add each child under a nickname. The app keeps their climb on this device only.</p>'}
+<p><a class="btn primary" href="#/add">Add a child</a></p>`);
+}
+function addChild() {
+  view(`<p class="crumbs"><a href="#/">Children</a></p><h1>Add a child</h1>
+<form data-form="add" class="form"><label for="nick">Nickname</label>
+<input type="text" id="nick" name="nick" maxlength="24" required autocomplete="off" autocapitalize="words" spellcheck="false">
+<p class="hint">Not your child's real name. A nickname you will recognise, such as "Bear" or "Number 2". It is the only thing that names your child anywhere in the app, and mentors see it.</p>
+<p><button class="btn primary" type="submit">Add</button></p></form>`);
+}
+async function childView(lid) {
+  const c = child(lid);
+  let list = '';
+  try {
+    const idx = await feedIndex();
+    const items = await Promise.all((c.exploring || []).map(async (id) => {
+      const e = idx.ladders.find((l) => l.id === id); if (!e) return '';
+      let meta = '';
+      try { const L = await feedLadder(id); const p = P.progress(c, L); meta = `${p.reached ? `Rung ${p.reached.rung != null ? p.reached.rung : p.reached.order} reached · ` : ''}${p.checked} of ${p.total} can-dos checked`; } catch { meta = 'Open once online to see progress'; }
+      return `<li><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${h(meta)}</small></span>${icon('chevron-right')}</a></li>`;
+    }));
+    list = items.join('');
+  } catch { list = offline; }
+  const open = c.requests.filter((e) => e.status === 'open').length;
+  view(`<p class="crumbs"><a href="#/">Children</a></p><h1>${h(c.learner.nickname)}</h1>
+${(c.exploring || []).length ? `<h2 class="subhead">Fields being explored</h2><ul class="stack">${list}</ul>` : `<p class="lede">Explore every field, master one. Start with a few fields ${h(c.learner.nickname)} loves.</p>`}
+<p><a class="btn primary" href="#/child/${h(lid)}/explore">Explore a field</a></p>
+${open ? `<p class="hint">${open} mentor ${open === 1 ? 'request is' : 'requests are'} waiting for an answer.</p>` : ''}`);
+}
+async function explore(lid) {
+  let idx; try { idx = await feedIndex(); } catch { return view(offline); }
+  const c = child(lid);
+  const fams = {};
+  for (const l of idx.ladders) (fams[l.family || 'Other'] = fams[l.family || 'Other'] || []).push(l);
+  const order = Object.keys(fams).sort();
+  view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p><h1>Explore a field</h1>
+<label class="vh" for="q">Search the ladders</label><input id="q" class="search" type="search" placeholder="Search the ladders" data-filter autocomplete="off">
+${order.map((f) => `<section class="famgrp" data-group><h2 class="subhead">${h(f)}</h2><ul class="stack">${fams[f].sort((a, b) => (a.size === b.size ? a.name.localeCompare(b.name) : a.size === 'field' ? -1 : 1)).map((e) => `<li data-item data-text="${h((e.name + ' ' + f).toLowerCase())}"><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(e.id)}" data-act="explore-add" data-id="${h(e.id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${e.size === 'field' ? 'Field ladder, 0 to 100' : 'Skill ladder'}${e.kind === 'reference' ? ' · maps outside standards' : ''}${(c.exploring || []).includes(e.id) ? ' · exploring' : ''}</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul></section>`).join('')}`);
+}
+
+// ---------- parent: a ladder for one child ----------
+async function ladderView(lid, id) {
+  const c = child(lid);
+  let L, e; try { [L, e] = await Promise.all([feedLadder(id), entryOf(id)]); } catch { return view(offline); }
+  if (!(c.exploring || []).includes(id)) { c.exploring = [...(c.exploring || []), id]; await saveChildren(); }
+  const back = `<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p>`;
+  const head = `<div class="lhead">${tile(e)}<div><h1>${h(L.ladder.name)}</h1><p class="hint">${L.ladder.size === 'field' ? 'Field ladder' : 'Skill ladder'} · ${h(L.ladder.status === 'draft' ? 'Draft' : L.ladder.status)} · <a href="${h(e.page_url)}">Ladder page</a></p></div></div>`;
+  if (L.ladder.kind === 'reference') {
+    return view(`${back}${head}<div class="notice"><p>This ladder maps the levels of leading standards side by side, and has no can-dos to check. Its ladder page shows which level sits on each rung, and where to be assessed.</p></div>`);
+  }
+  const p = P.progress(c, L);
+  const firstOpen = L.rungs.find((r) => (r.can_dos || []).length && r !== p.reached && !(r.can_dos || []).every((cd) => { const s = p.state[cd.id]; return s && (s.mentors.length || (P.parentMayCheckRung(L, r) && s.parent === 'yes')); }));
+  const rungs = L.rungs.filter((r) => (r.can_dos || []).length).map((r) => {
+    const mine = P.parentMayCheckRung(L, r);
+    const pend = c.requests.filter((x) => x.status === 'open' && x.request.ladder.id === id && x.request.can_do_ids.some((cid) => r.can_dos.some((cd) => cd.id === cid))).length;
+    const rows = r.can_dos.map((cd) => {
+      const s = p.state[cd.id] || { parent: null, mentors: [] };
+      const gated = P.isGated(L, cd.id);
+      const status = s.mentors.length ? `<span class="state mentor">${icon('mentor-check')}Mentor-checked by ${h(s.mentors.join(', '))}</span>`
+        : s.parent === 'yes' ? `<span class="state parent">${icon('can-dos')}Checked by you${mine ? '' : ' (a mentor checks this rung)'}</span>`
+        : s.parent === 'not-yet' ? `<span class="state notyet">${icon('not-yet')}Not yet</span>` : '';
+      const actions = mine && !s.mentors.length && s.parent !== 'yes'
+        ? `<div class="acts"><button class="btn primary sm" type="button" data-act="pcheck" data-r="yes" data-cd="${h(cd.id)}"${gated ? ' data-gated="1"' : ''}>Yes, I've seen this</button><button class="btn secondary sm" type="button" data-act="pcheck" data-r="not-yet" data-cd="${h(cd.id)}">Not yet</button></div>` : '';
+      return `<li class="checkrow"><p class="cdtext"><span class="facet ${h(cd.facet)}">${icon(`facet-${cd.facet}`)}<span class="vh">${FACET[cd.facet]}: </span></span>${h(cd.text)}</p>${gated ? `<p class="gate">${icon('safety-gate')}Safety Gate: ${h(P.gateWhy(L, cd.id))}</p>` : ''}${status}${actions}</li>`;
+    }).join('');
+    const reached = p.reached === r;
+    return `<details class="rungbox"${r === firstOpen ? ' open' : ''}><summary><span class="rnum">${h(L.ladder.size === 'skill' ? r.order : r.rung)}</span><span class="rt"><b>${h(r.title || '')}</b><small>${mine ? 'You can check this rung' : 'A mentor checks this rung'}${reached ? ' · highest rung reached' : ''}${pend ? ` · ${pend} request open` : ''}</small></span></summary>
+<ul class="checklist">${rows}</ul>${mine ? '' : `<p class="askrow"><button class="btn secondary" type="button" data-act="ask" data-rung="${h(r.key)}">${icon('mentor-check')}Ask a mentor to check this rung</button></p>`}</details>`;
+  }).join('');
+  view(`${back}${head}
+<p class="progress"><b>${p.reached ? h(rungName(L, p.reached)) : "No rung reached yet"}</b><span>${p.checked} of ${p.total} can-dos checked</span></p>
+<p class="hint">You check rungs up to 30 yourself. Above 30, an adult who has mastered ${h(L.ladder.name.toLowerCase())} checks them.</p>
+<div class="rungs" data-lid="${h(lid)}" data-ladder="${h(id)}">${rungs}</div>`);
+}
+async function parentCheck(lid, id, cdId, result, gated) {
+  const c = child(lid);
+  const [L, e] = await Promise.all([feedLadder(id), entryOf(id)]);
+  let safety_gate;
+  if (gated && result === 'yes') {
+    const why = P.gateWhy(L, cdId);
+    const ok = await confirmGate(why);
+    if (!ok) return;
+    safety_gate = { affirmed: true, statement: `I meet this Safety Gate's qualified-adult condition: ${why}`.slice(0, 280) };
+  }
+  const pc = await P.makeParentCheck({ family: await family(), learner: c.learner, ladderEntry: e, ladder: L, results: [{ can_do_id: cdId, result, ...(safety_gate ? { safety_gate } : {}) }] });
+  c.parent_checks.push(pc); await saveChildren();
+  const y = window.scrollY; await render(); window.scrollTo(0, y);
+}
+function confirmGate(why) {
+  return new Promise((res) => {
+    const d = document.getElementById('dialog');
+    d.innerHTML = `<form method="dialog"><h2>${icon('safety-gate')}Safety Gate</h2><p>${h(why)}</p><p>A qualified adult teaches this, watches it done and confirms it before the learner tries it alone.</p>
+<label class="tick"><input type="checkbox" required name="ok"> I meet this condition, and I saw it done safely.</label>
+<p class="acts"><button class="btn primary" value="yes">Confirm</button><button class="btn secondary" value="no" formnovalidate>Cancel</button></p></form>`;
+    d.onclose = () => res(d.returnValue === 'yes');
+    d.showModal();
+  });
+}
+async function ask(lid, id, rungKey) {
+  const c = child(lid);
+  const [L, e] = await Promise.all([feedLadder(id), entryOf(id)]);
+  const r = L.rungs.find((x) => String(x.key) === String(rungKey));
+  const p = P.progress(c, L);
+  const ids = r.can_dos.map((cd) => cd.id).filter((cid) => !(p.state[cid] && p.state[cid].mentors.length)).slice(0, 30);
+  if (!ids.length) return flash('Every can-do on this rung is already mentor-checked.');
+  const request = await P.makeRequest({ family: await family(), learner: c.learner, ladderEntry: e, canDoIds: ids, link: RETURN_LINK });
+  c.requests.push({ status: 'open', request }); await saveChildren();
+  st.made = { lid, request, ladderName: L.ladder.name, rung: rungName(L, r), page: e.page_url };
+  go(`#/child/${encodeURIComponent(lid)}/ask`);
+}
+function askDone(lid) {
+  const m = st.made;
+  if (!m || m.lid !== lid) return go(`#/child/${encodeURIComponent(lid)}`);
+  const link = `${location.origin}/app/#r=${P.packRequest(m.request)}`;
+  const text = `Would you check ${m.request.kid_nickname} on ${m.ladderName}, ${m.rung}? Open this link in the First Rungs app (free, no account):`;
+  view(`<p class="crumbs"><a href="#/child/${h(lid)}/ladder/${h(m.request.ladder.id)}">${h(m.ladderName)}</a></p><h1>Ask a mentor</h1>
+<p class="lede">Send this link to an adult you trust who has mastered ${h(m.ladderName.toLowerCase())}, the way you usually reach them.</p>
+<div class="handoff"><p><b>${h(m.rung)}</b><br><span class="hint">${m.request.can_do_ids.length} can-dos · open until ${h(fmtDate(m.request.expires_at))}</span></p>
+<p class="acts"><button class="btn primary" type="button" data-act="share" data-text="${h(text)}" data-url="${h(link)}">Share the link</button><button class="btn secondary" type="button" data-act="copy" data-url="${h(link)}">Copy</button><button class="btn secondary" type="button" data-act="save-request">Save as a file</button></p></div>
+<h2 class="subhead">Who makes a good mentor</h2>
+<p>Someone who has mastered the field: a teacher, coach, tradesperson or professional your family already knows. The <a href="${h(m.page)}">ladder page</a> lists the credentials and institutions that mark mastery in ${h(m.ladderName.toLowerCase())}. First Rungs never suggests a person; you choose.</p>
+<p class="hint">The mentor checks with the First Rungs app and sends a link back. Open it on this device and the checks land in your inbox for you to accept.</p>`);
+}
+
+// ---------- parent: incoming records and the inbox ----------
+async function incomingRecord(payload) {
+  if (!st.settings || !st.settings.sides.includes('parent')) { st.settings = st.settings || { sides: ['parent'], side: 'parent' }; if (!st.settings.sides.includes('parent')) st.settings.sides.push('parent'); await saveSettings(); }
+  let rec; try { rec = await P.unpackRecord(payload); } catch (e) { location.hash = '#/inbox'; return flash(e.message || 'This link could not be read.', 'err'); }
+  await receive(rec);
+}
+async function receive(rec) {
+  if (!P.validRecord(rec)) { flash('That is not a valid First Rungs check record.', 'err'); return go('#/inbox'); }
+  if (!st.inbox.some((x) => x.record.record_id === rec.record_id)) { st.inbox.push({ record: rec, received_at: P.now() }); await saveInbox(); }
+  go(`#/inbox/${encodeURIComponent(rec.record_id)}`);
+}
+async function inbox(recordId) {
+  if (!recordId) {
+    view(`<h1>Inbox</h1>${st.inbox.length ? `<ul class="stack">${st.inbox.map((x) => `<li><a class="card fieldrow" href="#/inbox/${h(x.record.record_id)}"><span class="avatar" aria-hidden="true">${icon('mentor-check')}</span><span><b>${h(x.record.mentor.display_name)}</b><small>${h(x.record.results.length)} can-dos for ${h(x.record.kid_nickname)} · ${h(fmtDate(x.received_at))}</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul>` : '<p class="lede">Checks from mentors arrive here for you to accept. Open the link a mentor sends back on this device, or open a record file.</p>'}
+<p class="acts"><button class="btn secondary" type="button" data-act="open-record">Open a record file</button><button class="btn secondary" type="button" data-act="paste-record">Paste a link</button></p>`);
+    return;
+  }
+  const item = st.inbox.find((x) => x.record.record_id === recordId);
+  if (!item) return go('#/inbox');
+  const rec = item.record;
+  const c = st.children.find((k) => k.requests.some((e) => e.request.request_id === rec.request_id));
+  let problems = [], L = null;
+  if (!c) problems = ['This record answers a request this app did not send, or one that was deleted.'];
+  else {
+    try { L = await feedLadder(rec.ladder.id); } catch {}
+    const v = await P.verifyRecord(rec, c.requests, { ladder: L, revokedKeys: revokedKeys(), received: item.received_at });
+    problems = v.problems;
+  }
+  const known = c && c.mentors.find((m) => P.sameKey(m.public_key, rec.mentor.public_key));
+  const sameName = c && st.children.flatMap((k) => k.mentors).find((m) => !P.sameKey(m.public_key, rec.mentor.public_key) && m.display_name.toLowerCase() === rec.mentor.display_name.toLowerCase());
+  const fp = await P.fingerprint(rec.mentor.public_key);
+  const text = (cid) => { const cd = L && L.rungs.flatMap((r) => r.can_dos || []).find((x) => x.id === cid); return cd ? cd.text : cid; };
+  view(`<p class="crumbs"><a href="#/inbox">Inbox</a></p><h1>Checks from ${h(rec.mentor.display_name)}</h1>
+<p class="hint">For ${h(rec.kid_nickname)} · ${h(L ? L.ladder.name : rec.ladder.id)} · key ${h(fp)}</p>
+${problems.length ? `<div class="notice err"><p><b>This record cannot be accepted.</b></p><ul>${problems.map((x) => `<li>${h(x)}</li>`).join('')}</ul></div>` : ''}
+${sameName ? `<div class="notice warn"><p><b>Key changed.</b> You have had checks from a mentor named ${h(sameName.display_name)} before, signed with a different key. Confirm with them in person, or by a channel you already trust, that this is really them.</p></div>` : !known && !problems.length ? `<div class="notice"><p>This is the first check from ${h(rec.mentor.display_name)}. Make sure it is the adult you asked. You can compare the key above with the one on their app.</p></div>` : ''}
+<ul class="checklist">${rec.results.map((r) => `<li class="checkrow"><p class="cdtext">${h(text(r.can_do_id))}</p><span class="state ${r.result === 'yes' ? 'mentor' : 'notyet'}">${icon(r.result === 'yes' ? 'mentor-check' : 'not-yet')}${r.result === 'yes' ? 'Yes' : 'Not yet'}</span>${r.note ? `<p class="note">${h(r.note)}</p>` : ''}</li>`).join('')}</ul>
+<p class="acts">${problems.length ? '' : `<button class="btn primary" type="button" data-act="accept" data-id="${h(rec.record_id)}">Accept</button>`}<button class="btn secondary" type="button" data-act="reject" data-id="${h(rec.record_id)}">${problems.length ? 'Remove' : 'Reject'}</button></p>
+${problems.length ? '' : '<p class="hint">Rejecting leaves the request open, so you can send it again.</p>'}`);
+}
+async function accept(recordId) {
+  const item = st.inbox.find((x) => x.record.record_id === recordId);
+  const rec = item.record;
+  const c = st.children.find((k) => k.requests.some((e) => e.request.request_id === rec.request_id));
+  const L = await feedLadder(rec.ladder.id).catch(() => null);
+  const v = await P.verifyRecord(rec, c.requests, { ladder: L, revokedKeys: revokedKeys(), received: item.received_at });
+  if (!v.ok) return flash(v.problems[0], 'err');
+  c.mentor_records.push(rec);
+  c.requests.find((e) => e.request.request_id === rec.request_id).status = 'answered';
+  if (!c.mentors.some((m) => P.sameKey(m.public_key, rec.mentor.public_key))) c.mentors.push({ display_name: rec.mentor.display_name, public_key: rec.mentor.public_key, status: 'trusted', first_seen_at: P.now() });
+  st.inbox = st.inbox.filter((x) => x.record.record_id !== recordId);
+  await Promise.all([saveChildren(), saveInbox()]);
+  flash('Checks accepted.');
+  go(`#/child/${encodeURIComponent(c.learner.learner_id)}/ladder/${encodeURIComponent(rec.ladder.id)}`);
+}
+
+// ---------- parent: mentors ----------
+async function mentors() {
+  const all = [];
+  for (const c of st.children) for (const m of c.mentors) {
+    let row = all.find((x) => P.sameKey(x.public_key, m.public_key));
+    if (!row) all.push(row = { ...m, kids: [] });
+    row.kids.push(c.learner.nickname);
+    if (m.status === 'revoked') row.status = 'revoked';
+  }
+  const rows = await Promise.all(all.map(async (m) => `<li class="card mrow"><span><b>${h(m.display_name)}</b><small>Checked ${h(m.kids.join(', '))} · key ${h(await P.fingerprint(m.public_key))}${m.status === 'revoked' ? ' · revoked' : ''}</small></span>${m.status === 'revoked' ? '' : `<button class="btn secondary sm" type="button" data-act="revoke" data-x="${h(m.public_key.x)}">Revoke</button>`}</li>`));
+  view(`<h1>Mentors</h1>${all.length ? `<ul class="stack">${rows.join('')}</ul>` : '<p class="lede">The mentors who have checked your children appear here.</p>'}
+<p class="hint">Revoking a mentor refuses any further checks from them and closes their open requests. The checks they already made stay, unless you delete the child's record. First Rungs never finds or suggests mentors; you choose who mentors your child.</p>`);
+}
+async function revoke(x) {
+  if (!confirm('Revoke this mentor? Further checks from them will be refused, and their open requests closed.')) return;
+  for (const c of st.children) {
+    for (const m of c.mentors) if (m.public_key.x === x) m.status = 'revoked';
+  }
+  // A request does not name its mentor, so open requests that this mentor answered before are left; the record check refuses their key.
+  await saveChildren(); render();
+}
+
+// ---------- settings ----------
+function settings() {
+  const s = st.settings;
+  view(`<h1>Settings</h1>
+<section class="setsec"><h2 class="subhead">Sides</h2>
+<label class="tick"><input type="checkbox" data-act="toggle-side" data-side="parent"${s.sides.includes('parent') ? ' checked' : ''}${s.sides.length === 1 && s.sides[0] === 'parent' ? ' disabled' : ''}> Parent side: your children and their climb</label>
+<label class="tick"><input type="checkbox" data-act="toggle-side" data-side="mentor"${s.sides.includes('mentor') ? ' checked' : ''}${s.sides.length === 1 && s.sides[0] === 'mentor' ? ' disabled' : ''}> Mentor side: check can-dos in your fields when a family asks</label>
+<p class="hint">The two sides keep separate data. Your mentor side never sees your own children, and checks above rung 30 for your own children come from another adult.</p></section>
+${s.sides.includes('parent') ? `<section class="setsec"><h2 class="subhead">Your children's records</h2>
+<p>Save a child's record as a file to keep a backup, move to another app, or share with another caregiver, who opens it in their First Rungs app.</p>
+<ul class="stack">${st.children.map((c) => `<li class="card mrow"><span><b>${h(c.learner.nickname)}</b><small>${c.parent_checks.length} parent checks · ${c.mentor_records.length} mentor records</small></span><span class="acts"><button class="btn secondary sm" type="button" data-act="export" data-lid="${h(c.learner.learner_id)}">Save file</button><button class="btn secondary sm danger" type="button" data-act="delete-child" data-lid="${h(c.learner.learner_id)}">Delete</button></span></li>`).join('')}</ul>
+<p><button class="btn secondary" type="button" data-act="import">Open a child's record file</button></p></section>` : ''}
+<section class="setsec"><h2 class="subhead">Privacy</h2>
+<p>Everything stays on this device. First Rungs never receives your children's data, runs no accounts, shows no ads and tracks nothing. The app downloads only the public ladders. Clearing this site's data in your browser deletes everything in the app, so save your children's records first.</p>
+<p><button class="btn secondary danger" type="button" data-act="wipe">Delete everything on this device</button></p></section>
+<p class="hint">First Rungs app, Draft v0.1. Open source under Apache 2.0. <a href="${SITE}/mentor-checks/">Mentor Checks</a> · <a href="${SITE}/safety/">Safety</a></p>`);
+}
+async function importFile() {
+  const doc = await pickFile(); if (!doc) return;
+  const ladders = {};
+  if (doc && typeof doc === 'object') for (const id of P.ladderIdsIn(doc)) { try { ladders[id] = await feedLadder(id); } catch {} }
+  let read; try { read = await P.readLearnerRecord(doc, { ladders }); } catch (e) { return flash(e.message, 'err'); }
+  const prev = child(read.child.learner.learner_id);
+  if (prev) {
+    if (!confirm(`Merge this file into ${prev.learner.nickname}'s record? Checks from both are kept.`)) return;
+    Object.assign(prev, P.mergeLearner(prev, read.child));
+  } else {
+    if (!confirm(`Add ${read.child.learner.nickname} from this file?`)) return;
+    const ids = new Set([...read.child.parent_checks, ...read.child.mentor_records].map((d) => d.ladder.id));
+    st.children.push({ ...read.child, exploring: [...ids] });
+  }
+  await saveChildren();
+  flash(read.problems.length ? `Imported, but ${read.problems.length} item(s) did not verify and were left out.` : 'Imported.', read.problems.length ? 'warn' : 'ok');
+  render();
+}
+
+// ---------- mentor side ----------
+async function mentorSetup() {
+  let idx; try { idx = await feedIndex(); } catch { return view(offline); }
+  const m = st.mentor || { display_name: '', fields: [] };
+  const fields = idx.ladders.filter((l) => l.size === 'field' && l.kind !== 'reference').sort((a, b) => a.name.localeCompare(b.name));
+  view(`<h1>${st.mentor ? 'My fields' : 'Set up the mentor side'}</h1>
+<form data-form="mentor" class="form">
+<label for="dn">How families will see you</label><input type="text" id="dn" name="dn" maxlength="60" required value="${h(m.display_name)}" placeholder="For example, Coach Dana" autocomplete="off">
+<p class="hint">Shown to the parent with every check you make. No account, no profile, no contact details.</p>
+<fieldset><legend>Your fields: one or two in which you have earned mastery</legend>
+<label class="vh" for="fq">Search fields</label><input id="fq" class="search" type="search" placeholder="Search fields" data-filter autocomplete="off">
+<div class="fieldpick" data-group>${fields.map((f) => `<label class="tick" data-item data-text="${h(f.name.toLowerCase())}"><input type="checkbox" name="field" value="${h(f.id)}"${m.fields.includes(f.id) ? ' checked' : ''} data-act="limit2"> ${h(f.name)}</label>`).join('')}</div></fieldset>
+<label class="tick"><input type="checkbox" name="affirm" required${st.mentor ? ' checked' : ''}> I have mastered these fields and can judge each can-do on their ladders.</label>
+<p><button class="btn primary" type="submit">Save</button></p></form>
+<p class="hint">You can check these fields, and the skill ladders that count toward them. Change them at any time; never more than two at once.</p>`);
+}
+function mentorHome() {
+  view(`<h1>Check a learner</h1>
+<p class="lede">When a parent asks you to check their child, they send you a link. Open it on this device and the checks appear here.</p>
+<form data-form="paste-request" class="form"><label for="rq">Or paste the link here</label><input type="text" id="rq" name="rq" required autocomplete="off" placeholder="https://firstrungs.org/app/#r=…"><p><button class="btn primary" type="submit">Open</button></p></form>
+<p class="hint">You check only ${h(st.mentor.fields.length === 1 ? 'your field' : 'your two fields')}. The app keeps nothing about the child after you hand the checks back.</p>`);
+}
+async function incomingRequest(payload) {
+  let req; try { req = P.unpackRequest(payload); } catch { await ensureSide('mentor'); location.hash = '#/m'; return flash('This link could not be read. Ask the parent to send it again.', 'err'); }
+  st.pendingRequest = req;
+  await ensureSide('mentor');
+  location.hash = st.mentor ? '#/m/check' : '#/m/setup';
+  if (location.hash === '#/m/check' || location.hash === '#/m/setup') render();
+}
+async function ensureSide(side) {
+  st.settings = st.settings || { sides: [side], side };
+  if (!st.settings.sides.includes(side)) st.settings.sides.push(side);
+  st.settings.side = side; await saveSettings();
+}
+async function mentorCheck() {
+  const req = st.pendingRequest;
+  if (!req) return go('#/m');
+  const bad = await P.checkRequest(req);
+  if (bad) return view(`<h1>Check a learner</h1><div class="notice err"><p>${h(bad)}</p></div><p><a class="btn secondary" href="#/m">Back</a></p>`);
+  if (st.family && P.sameKey(req.issuer_app.public_key, st.family.jwk)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request comes from your own parent side. Checks above rung 30 for your own children come from another adult you trust.</p></div><p><a class="btn secondary" href="#/m">Back</a></p>`);
+  let L, e; try { [L, e] = await Promise.all([feedLadder(req.ladder.id), entryOf(req.ladder.id)]); } catch { return view(offline); }
+  if (!L) return view(`<div class="notice err"><p>This ladder is no longer published.</p></div>`);
+  if (!P.inMentorFields(L, st.mentor.fields)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request is for ${h(L.ladder.name)}, which is not one of your fields. You check only the fields you have mastered. Tell the parent, so they can ask someone else.</p></div><p><a class="btn secondary" href="#/m/fields">My fields</a></p>`);
+  const changed = e && e.content_hash !== req.ladder.content_hash;
+  const major = e && e.version.split('.')[0] !== req.ladder.version.split('.')[0];
+  const rows = req.can_do_ids.map((cid) => {
+    const rung = P.rungOf(L, cid); const cd = rung && rung.can_dos.find((x) => x.id === cid);
+    if (!cd) return `<li class="checkrow"><p class="cdtext">${h(cid)}</p><p class="hint">No longer on this ladder.</p></li>`;
+    const gated = P.isGated(L, cid);
+    return `<li class="checkrow" data-cd="${h(cid)}"><p class="cdtext"><span class="facet ${h(cd.facet)}">${icon(`facet-${cd.facet}`)}<span class="vh">${FACET[cd.facet]}: </span></span>${h(cd.text)}</p>
+${cd.mentor_check ? `<p class="how">${icon('mentor-check')}How to check: ${h(cd.mentor_check)}</p>` : ''}
+${gated ? `<p class="gate">${icon('safety-gate')}Safety Gate: ${h(P.gateWhy(L, cid))}</p><label class="tick"><input type="checkbox" name="gate-${h(cid)}"> I meet this Safety Gate's qualified-adult condition.</label>` : ''}
+<div class="seg" role="radiogroup" aria-label="Result"><label><input type="radio" name="r-${h(cid)}" value="yes"> Yes</label><label><input type="radio" name="r-${h(cid)}" value="not-yet"> Not yet</label><label><input type="radio" name="r-${h(cid)}" value="" checked> Did not see it</label></div>
+<details class="notebox"><summary>Add a note</summary><label class="vh" for="n-${h(cid)}">Note for the parent</label><textarea id="n-${h(cid)}" name="n-${h(cid)}" maxlength="280" rows="2"></textarea></details></li>`;
+  }).join('');
+  view(`<p class="eyebrow">Mentor Check</p><h1>${h(req.kid_nickname)} · ${h(L.ladder.name)}</h1>
+<p class="hint">Asked by a parent using ${h(req.issuer_app.name)} · open until ${h(fmtDate(req.expires_at))}</p>
+${major ? '<div class="notice warn"><p>This ladder has had a major update since the request was made. Ask the parent to send a new request.</p></div>' : changed ? '<div class="notice"><p>The ladder\'s wording has been updated since this request was made. The meaning of each can-do is the same.</p></div>' : ''}
+<form data-form="mentor-check" class="form"><ul class="checklist">${rows}</ul>
+<p class="hint">Notes go to the parent. Leave out the child's name, school and any place.</p>
+<p><button class="btn primary" type="submit">Sign and hand back</button></p></form>`);
+}
+async function signRecord(form) {
+  const req = st.pendingRequest;
+  const L = await feedLadder(req.ladder.id);
+  const results = [];
+  for (const cid of req.can_do_ids) {
+    const v = (form.querySelector(`[name="r-${CSS.escape(cid)}"]:checked`) || {}).value;
+    if (!v) continue;
+    const r = { can_do_id: cid, result: v };
+    const note = (form.querySelector(`[name="n-${CSS.escape(cid)}"]`) || {}).value;
+    if (note && note.trim()) r.note = note.trim().slice(0, 280);
+    if (P.isGated(L, cid) && v === 'yes') {
+      if (!form.querySelector(`[name="gate-${CSS.escape(cid)}"]`).checked) return flash('Affirm the Safety Gate before marking a gated can-do yes.', 'err');
+      r.safety_gate = { affirmed: true, statement: `I meet this Safety Gate's qualified-adult condition: ${P.gateWhy(L, cid)}`.slice(0, 280) };
+    }
+    results.push(r);
+  }
+  if (!results.length) return flash('Mark at least one can-do.', 'err');
+  const record = await P.makeRecord({ mentor: st.mentor, request: req, results });
+  st.handBack = { record, request: req, ladderName: L.ladder.name };
+  st.pendingRequest = null;
+  go('#/m/done');
+}
+async function mentorDone() {
+  const hb = st.handBack;
+  if (!hb) return go('#/m');
+  const methods = hb.request.return.methods;
+  const link = methods.includes('link') && hb.request.return.link ? `${hb.request.return.link}#k=${await P.packRecord(hb.record)}` : null;
+  view(`<p class="eyebrow">Mentor Check</p><h1>Hand back to the parent</h1>
+<p class="lede">Your checks for ${h(hb.request.kid_nickname)} on ${h(hb.ladderName)} are signed. Send them back to the parent the way their request reached you.</p>
+<div class="handoff"><p class="acts">${link ? `<button class="btn primary" type="button" data-act="share" data-text="${h(`Checks for ${hb.request.kid_nickname} on ${hb.ladderName}. Open this link in the First Rungs app to accept them:`)}" data-url="${h(link)}">Share the link</button><button class="btn secondary" type="button" data-act="copy" data-url="${h(link)}">Copy</button>` : ''}${methods.includes('file') ? '<button class="btn secondary" type="button" data-act="save-record">Save as a file</button>' : ''}</p>
+${link ? `<p class="hint">The link opens on ${h(new URL(hb.request.return.link).host)}, the parent's app, and carries your notes to the parent through the chat or mail service you send it by.</p>` : ''}</div>
+<p><button class="btn secondary" type="button" data-act="mentor-finish">Done</button></p>
+<p class="hint">When you tap Done, the app forgets this request and your checks. It keeps nothing about the child.</p>`);
+}
+
+// ---------- events ----------
+document.addEventListener('click', async (ev) => {
+  const t = ev.target.closest('[data-act]'); if (!t) return;
+  const act = t.dataset.act;
+  const box = t.closest('[data-lid]');
+  try {
+    if (act === 'start') { st.settings = { sides: [t.dataset.side], side: t.dataset.side }; await saveSettings(); return go(t.dataset.side === 'mentor' ? '#/m/setup' : '#/'); }
+    if (act === 'side') { st.settings.side = t.dataset.side; await saveSettings(); return go(t.dataset.side === 'mentor' ? '#/m' : '#/'); }
+    if (act === 'pcheck') return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, t.dataset.r, !!t.dataset.gated);
+    if (act === 'ask') return ask(box.dataset.lid, box.dataset.ladder, t.dataset.rung);
+    if (act === 'share') return share(t.dataset.text, t.dataset.url);
+    if (act === 'copy') return copy(t.dataset.url);
+    if (act === 'save-request') return download(`first-rungs-request-${st.made.request.kid_nickname}.json`, st.made.request);
+    if (act === 'save-record') return download(`first-rungs-checks-${st.handBack.request.kid_nickname}.json`, st.handBack.record);
+    if (act === 'mentor-finish') { st.handBack = null; return go('#/m'); }
+    if (act === 'open-record') { const rec = await pickFile(); if (rec) return receive(rec); return; }
+    if (act === 'paste-record') { const s = prompt('Paste the link the mentor sent:'); if (!s) return; const i = s.indexOf('#k='); if (i < 0) return flash('That link does not carry a check record.', 'err'); try { return receive(await P.unpackRecord(s.slice(i + 3).trim())); } catch (e) { return flash(e.message || 'That link could not be read.', 'err'); } }
+    if (act === 'accept') return accept(t.dataset.id);
+    if (act === 'reject') { st.inbox = st.inbox.filter((x) => x.record.record_id !== t.dataset.id); await saveInbox(); flash('Removed.'); return go('#/inbox'); }
+    if (act === 'revoke') return revoke(t.dataset.x);
+    if (act === 'export') { const c = child(t.dataset.lid); return download(`${c.learner.nickname}.firstrungs.json`, await P.exportLearnerRecord(c, await family())); }
+    if (act === 'import') return importFile();
+    if (act === 'delete-child') { const c = child(t.dataset.lid); if (!confirm(`Delete ${c.learner.nickname} and every check on this device? Save a file first if you want to keep it.`)) return; st.children = st.children.filter((k) => k !== c); await saveChildren(); return render(); }
+    if (act === 'wipe') { if (!confirm('Delete everything in the First Rungs app on this device? This cannot be undone.')) return; await S.wipe(); Object.assign(st, { settings: null, family: null, mentor: null, children: [], inbox: [] }); return go('#/'); }
+    if (act === 'explore-add') return; // the link navigates; the ladder view adds the field
+  } catch (e) { console.error(e); flash(e.message || 'Something went wrong.', 'err'); }
+});
+document.addEventListener('change', async (ev) => {
+  const t = ev.target;
+  if (t.dataset.act === 'limit2') {
+    const boxes = [...t.form.querySelectorAll('[name="field"]')];
+    const n = boxes.filter((b) => b.checked).length;
+    for (const b of boxes) b.disabled = !b.checked && n >= 2;
+  }
+  if (t.dataset.act === 'toggle-side') {
+    const s = t.dataset.side;
+    st.settings.sides = t.checked ? [...new Set([...st.settings.sides, s])] : st.settings.sides.filter((x) => x !== s);
+    if (!st.settings.sides.includes(st.settings.side)) st.settings.side = st.settings.sides[0];
+    await saveSettings();
+    if (s === 'mentor' && t.checked && !st.mentor) return go('#/m/setup');
+    render();
+  }
+});
+document.addEventListener('input', (ev) => {
+  const t = ev.target; if (!t.matches('[data-filter]')) return;
+  const q = t.value.trim().toLowerCase();
+  for (const el of app.querySelectorAll('[data-item]')) el.hidden = !!q && !el.dataset.text.includes(q);
+  for (const g of app.querySelectorAll('[data-group]')) g.hidden = ![...g.querySelectorAll('[data-item]')].some((x) => !x.hidden);
+});
+document.addEventListener('submit', async (ev) => {
+  const f = ev.target; if (!f.dataset.form) return;
+  ev.preventDefault();
+  try {
+    if (f.dataset.form === 'add') {
+      const nick = f.nick.value.trim().slice(0, 24); if (!nick) return;
+      st.children.push({ learner: { learner_id: P.uuid(), nickname: nick }, parent_checks: [], requests: [], mentor_records: [], mentors: [], cards: [], exploring: [] });
+      await saveChildren(); await family();
+      return go(`#/child/${encodeURIComponent(st.children[st.children.length - 1].learner.learner_id)}/explore`);
+    }
+    if (f.dataset.form === 'mentor') {
+      const fields = [...f.querySelectorAll('[name="field"]:checked')].map((b) => b.value);
+      if (fields.length < 1 || fields.length > 2) return flash('Choose one or two fields.', 'err');
+      const keys = st.mentor ? { privateKey: st.mentor.privateKey, jwk: st.mentor.jwk } : await P.newKeys();
+      st.mentor = { ...keys, display_name: f.dn.value.trim().slice(0, 60), fields, affirmed_at: P.now() };
+      await S.set('mentor', st.mentor);
+      flash('Saved.');
+      return go(st.pendingRequest ? '#/m/check' : '#/m');
+    }
+    if (f.dataset.form === 'paste-request') {
+      const s = f.rq.value; const i = s.indexOf('#r=');
+      if (i < 0) return flash('That link does not carry a check request.', 'err');
+      try { st.pendingRequest = P.unpackRequest(s.slice(i + 3).trim()); } catch { return flash('That link could not be read.', 'err'); }
+      return go('#/m/check');
+    }
+    if (f.dataset.form === 'mentor-check') return signRecord(f);
+  } catch (e) { console.error(e); flash(e.message || 'Something went wrong.', 'err'); }
+});
+window.addEventListener('hashchange', render);
+
+// ---------- start ----------
+(async () => {
+  if (!globalThis.crypto || !crypto.subtle || !window.indexedDB) { view('<div class="notice err"><p>This browser cannot run the First Rungs app. Try a current version of Safari, Chrome, Edge or Firefox.</p></div>'); return; }
+  try { await crypto.subtle.generateKey({ name: 'Ed25519' }, false, ['sign']); } catch { view('<div class="notice err"><p>This browser cannot make the signatures the app needs. Update it to a current version and try again.</p></div>'); return; }
+  await load();
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/app/sw.js', { scope: '/app/' }).catch(() => {});
+  render();
+})();

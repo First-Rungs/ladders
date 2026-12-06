@@ -1,0 +1,92 @@
+id: self-defense-basics
+name: Self-Defense Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: self-defense-basics
+summary: >
+  Self-defense as a beginner learns it in a class run by a qualified
+  instructor: noticing surroundings and setting boundaries, using a strong
+  voice, getting away and getting help, falling safely, simple releases from
+  grabs practiced with a cooperative partner, a few simple strikes on pads
+  only, and short scenario practice the instructor sets up and watches.
+why_it_matters: >
+  Self-defense taught well gives young people calm confidence: they notice
+  what is around them, say no clearly, leave early and find a trusted adult.
+  Judging when a learner is ready for scenario practice, and keeping that
+  practice safe and free of fear, stays human work for a qualified instructor.
+scope: >
+  A beginner self-defense course or the self-defense strand of a martial arts
+  school, taught by a qualified instructor: awareness, boundaries, voice and
+  body language, getting away and getting help (escape is always the goal),
+  safe falling on mats, releases from wrist, clothing and from-behind grabs
+  learned with a cooperative partner, a few simple strikes on pads held by
+  the instructor or a trained assistant, and short scenario practice under
+  that instructor. First Rungs teaches no technique; every fall, release,
+  strike and scenario is learned from and checked by the instructor. Out of
+  scope: weapons of any kind (no weapon is used, carried or defended against
+  in this ladder), chokes, joint locks, throws and sparring, which belong to
+  the single-art ladders and the Martial Arts field ladder; legal advice on
+  the use of force, which no rung gives; and care after harm, which no rung
+  gives (each rung says where a parent or caregiver turns for help). Personal
+  safety without physical skills (online safety, body safety at home,
+  safety plans for getting around) is left to other ladders. The top rung,
+  Scenario Practice Under an Instructor, sits under the Martial Arts field
+  ladder's Safety Gate at rung 25 (applied to pressure-tested scenarios; no
+  separate gate). Counts toward Martial Arts rung 25 (see the dossier).
+rungs:
+  - slug: first-classes-awareness-and-boundaries
+    name: First Classes, Awareness and Boundaries
+  - slug: voice-distance-and-getting-help
+    name: Voice, Distance and Getting Help
+  - slug: safe-falling-and-first-releases
+    name: Safe Falling and First Releases
+  - slug: pad-strikes-and-a-set-of-escapes
+    name: Pad Strikes and a Set of Escapes
+  - slug: scenario-practice-under-an-instructor
+    name: Scenario Practice Under an Instructor
+counts_toward:
+  - ladder: martial-arts
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - martial-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: KidSmartz (child safety and abduction prevention program)
+    publisher: National Center for Missing & Exploited Children
+    url: https://www.missingkids.org/education/kidsmartz
+    used_for: the move away from fear-based "stranger danger" toward judging behavior and practicing simple rules (checking first, taking a friend, saying no, telling a trusted adult), and taking action to get away; used as a label and a way to learn on rungs 1, 2 and 5, never copied
+  - title: What adults need to know about child safety (article)
+    publisher: Kidpower International
+    url: https://www.kidpower.org/library/article/adults-need-to-know/
+    used_for: practicing skills rather than only hearing warnings, avoiding fear, boundaries and a loud voice followed by getting to safety; used for the order of rungs 1 and 2 and for the heart can-dos, never copied
+  - title: Teaching kids to be smart about strangers
+    publisher: Nemours KidsHealth
+    url: https://kidshealth.org/en/parents/stranger-smarts.html
+    used_for: finding a safe helper (a person in uniform or a store worker), trusting a feeling of unease and telling a trusted adult; medically reviewed parent guidance; used on rungs 1 and 2
+  - title: Home and neighborhood crime prevention tips
+    publisher: National Crime Prevention Council
+    url: https://www.ncpc.org/resources/home-neighborhood-safety/
+    used_for: a parent-facing source on neighborhood safety, named as a way to learn on rung 2
+  - title: Martial arts (parent guidance handout)
+    publisher: American Academy of Pediatrics
+    url: https://www.aap.org/globalassets/publications/coya/martial-arts.1.0.pdf
+    used_for: safety entries on every rung and the Safety Gate on the top rung (instruction suited to the child, avoiding blows to the head, concussion return only after a doctor); already cited on the Martial Arts field ladder, not refetched
+  - title: Calling 911
+    publisher: Nemours KidsHealth
+    url: https://kidshealth.org/en/kids/911.html
+    used_for: when and how to call 911 (rungs 1, 2 and 5); already cited on live ladders, not refetched
+  - title: Basics and ukemi video resources
+    publisher: United States Judo Federation
+    url: https://www.usjf.com/video-resources/basics-ukemi-video-resources/
+    used_for: a way to learn safe back and side falls on rung 3; already cited on the Judo ladder, not refetched
+license: CC-BY-4.0

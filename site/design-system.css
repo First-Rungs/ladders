@@ -94,3 +94,4 @@
   .ds-cell-light,.ds-cell-dark{border-radius:var(--radius-md)}
   .ds-ruler span{font-size:var(--font-size-3xs);padding:0 var(--space-1) var(--space-1)}
 }
+.ds-demo .tabs{position:static}
