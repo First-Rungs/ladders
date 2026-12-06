@@ -19,7 +19,7 @@
 #
 # Listing is credit only. Adopters and backers have no say in what the ladders
 # contain, and a listing does not mean First Rungs has reviewed or endorsed
-# their programs (see /terms/). Every card is drawn in First Rungs' own style:
+# their programs (stated on the homepage row and /adopt/; adopters' own duties are in /terms/). Every card is drawn in First Rungs' own style:
 # no brand colors, typefaces or slogans from the organization.
 #
 # Patrol Family: listed here by Jordan's ruling of 6 Dec 2026, as a plain
@@ -27,8 +27,8 @@
 # README credit line.
 adopters:
   - name: Patrol Family
-    role: adopter and backer
+    role: adopter
     kind: Family app
-    line: Founding supporter of First Rungs. Uses the public ladder feed like any adopter.
+    line: Founding supporter of First Rungs.
     url: https://patrolfamily.com
     consent: true

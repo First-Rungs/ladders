@@ -78,8 +78,8 @@ export const FORMS = {
   adopt: {
     path: 'adopt',
     page: 'adopt',
-    title: 'Tell us you have adopted First Rungs',
-    lede: 'Using the ladders, the feed or Mentor Checks? Tell us how, and whether we may list you as an adopter or backer.',
+    title: 'Tell us you use or back First Rungs',
+    lede: 'Using the ladders, the feed or Mentor Checks, or want to support the work? Tell us how, and whether we may list you as an adopter or backer.',
     issueTitle: (d) => `[Adopter] ${d.organization}`,
     labels: ['adopter'],
     fields: {

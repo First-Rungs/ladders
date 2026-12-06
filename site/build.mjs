@@ -519,9 +519,9 @@ const ADOPTER_ROLE_LABEL = { adopter: 'Adopter', backer: 'Backer', 'adopter and 
 const adopterCard = (a) => `<li class="pcard adopter"><span class="avwrap">${a.logo ? `<img class="avatar logo" src="/adopters/${esc(a.logo)}" alt="" width="56" height="56" loading="lazy" decoding="async">` : `<span class="avatar" aria-hidden="true">${esc(initials(a.name))}</span>`}</span><b class="pname">${esc(a.name)}</b><span class="phead">${esc(ADOPTER_ROLE_LABEL[a.role])} · ${esc(a.kind)}</span>${a.line ? `<p>${esc(a.line)}</p>` : ''}<a class="plink" href="${esc(a.url)}" rel="noopener">Website${vh(` of ${esc(a.name)}`)}</a></li>`;
 const adoptCard = `<li class="pcard join"><span class="avatar" aria-hidden="true">+</span><b class="pname">Adopt First Rungs</b><p>Use the ladders in your school, program or app. Free and open, with no permission needed.</p><a class="plink" href="/adopt/">How to adopt</a></li>`;
 const ADOPTERS_HINT = 'A listing is credit only. Adopters and backers have no say in what the ladders contain, and First Rungs has not reviewed or endorsed their programs.';
-const adoptersBand = () => `<section class="hsec adopters-sec" aria-labelledby="adopters-h"><h2 id="adopters-h">Adopters and backers</h2>
+const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" aria-labelledby="adopters-h"><h2 id="adopters-h">Adopters and backers</h2>
 <p class="sub">Schools, programs and apps that use First Rungs, and the organizations that support it.</p>
-<div class="pstrip" role="region" aria-label="Adopters and backers" tabindex="0"><ul>${adopters.map(adopterCard).join('')}${adoptCard}</ul></div>
+<div class="pstrip" role="region" aria-label="Adopters and backers" tabindex="0"><ul>${list.map(adopterCard).join('')}${adoptCard}</ul></div>
 <p class="hint">${ADOPTERS_HINT}</p></section>`;
 
 write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
@@ -967,9 +967,9 @@ write(FORMS.adopt.page, page({ title: 'Adopt First Rungs', desc: 'Use First Rung
 ${adoptWays()}
 <h2 id="not">${ui('safety-gate', 24)}What it does not mean</h2>
 <ul><li>Adopting does not mean First Rungs has reviewed, approved or endorsed your program, and you may not say that it has. Adopters run their own programs and are responsible for their own activities, staff, safety rules and insurance (<a href="/terms/">terms</a>).</li>
-<li>Records stay with the family. First Rungs never holds data about children, and adopters keep to the privacy duties in the <a href="/developers/mentor-checks/">Mentor Checks guide</a>.</li>
+<li>Records stay with the family. First Rungs holds nothing that identifies a child, and apps that use Mentor Checks keep to the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a> in the Mentor Checks guide.</li>
 <li>Adopters and backers get credit, never a say in what the ladders contain. Changes go through the same <a href="/contribute/">open contribution process</a> as everyone else's.</li></ul>
-<h2 id="back">${ui('nominate', 24)}Back First Rungs</h2><p>Organizations can also support the work: in kind, such as expert time for ladder reviews, or as sponsors once First Rungs has its own legal home. Backers are credited and disclosed like any sponsor, on the same terms as adopters.</p>
+<h2 id="back">${ui('nominate', 24)}Back First Rungs</h2><p>Organizations can also support the work: in kind, such as expert time for ladder reviews, or as sponsors once First Rungs has its own legal home. Backers are credited and disclosed like any sponsor: credit only, never a say in what the ladders contain (<a href="/governance/">governance</a>).</p>
 ${adopters.length ? `<h2 id="listed">Adopters and backers</h2><ul class="pgrid">${adopters.map(adopterCard).join('')}</ul><p class="hint">${ADOPTERS_HINT}</p>` : ''}
 <h2 id="tell-us">${ui('contribute', 24)}${esc(FORMS.adopt.title)}</h2><p>${esc(FORMS.adopt.lede)} Your note becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
 ${formHtml('adopt', FORMS.adopt)}` }));
