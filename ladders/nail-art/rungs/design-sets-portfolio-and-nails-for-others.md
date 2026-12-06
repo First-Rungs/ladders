@@ -6,7 +6,7 @@ title: Design Sets, a Portfolio and Nails for Others
 can_dos:
 - id: nail-art-4-head-1
   facet: head
-  text: Can explain the difference between cleaning, disinfecting and sterilizing, why a disinfectant must stay wet for the time its label gives, and why emery boards, buffers and wooden sticks are kept for one person or thrown away.
+  text: Can tell apart washing a nail tool with soap, disinfecting it with a product left wet on it for the full contact time on its label, and sterilizing it, and say why emery boards, buffers and wooden sticks cannot be disinfected and so belong to one person or go in the bin.
   mentor_check: Ask them to explain the three words and read the contact time off a disinfectant label, then ask what happens to a used emery board.
 - id: nail-art-4-head-2
   facet: head
@@ -14,11 +14,11 @@ can_dos:
   mentor_check: Ask the learner to talk through one design idea and the changes they would make; a photo from a book or magazine may stand in if no app is used.
 - id: nail-art-4-hands-1
   facet: hands
-  text: 'Can set up and break down a clean nail station: a fresh towel or drape, tools from a clean container, used tools into a separate labelled one, a new emery board for each person, and the surface wiped with a disinfectant an adult has chosen.'
+  text: Can lay out a nail station that is clean for each person, with a fresh towel under the hands, metal tools taken from a closed clean container and dropped after use into a labelled one for used tools, and a new emery board opened for each person, then wipe the table down afterwards with the disinfectant an adult has chosen.
   mentor_check: Watch them set up and clear a station from start to finish.
 - id: nail-art-4-hands-2
   facet: hands
-  text: Can paint a friend's or family member's nails with that person's agreement and a parent's, in an open room with an adult present, first checking the hands for broken skin or a sore, swollen finger, asking before touching, saying what comes next and stopping when asked.
+  text: Can paint a friend's or family member's nails once that person and a parent have agreed, in an open room with an adult present, looking over the hands first for cuts, broken skin or a sore, swollen finger, asking before taking a hand, saying each step before doing it, and stopping when asked.
   mentor_check: Watch one session with a friend or family member and ask that person afterwards how it felt.
 - id: nail-art-4-hands-3
   facet: hands
@@ -26,7 +26,7 @@ can_dos:
   mentor_check: Look through the portfolio with the learner and ask them to pick their best set and say why.
 - id: nail-art-4-heart-1
   facet: heart
-  text: Can run a short consultation that asks what a person wants, repeats it back, and says honestly what they can and cannot do yet, including saying no to gel, acrylic or nail glue.
+  text: Can talk with a person before painting their nails, asking which design and colors they want, saying the plan back to check it, and saying plainly what the learner cannot do yet, turning down gel, acrylic or nail glue.
   mentor_check: Play the client and ask for gel extensions, and listen to how they answer and what they offer instead.
 prerequisites:
 - ladder: nail-art
