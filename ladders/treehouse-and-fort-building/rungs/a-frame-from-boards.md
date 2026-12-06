@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: treehouse-and-fort-building-3-hands-2
     why: 'The Carpentry rung 10 entry applies, word for word: Hand saws cut fingers. The board is always clamped, the free hand stays behind the saw, and an adult is within reach until the learner clamps every time without being reminded. A sign-off on Carpentry, Construction Management or Hand Tool Basics for the same entry counts here.'
+    tier: gate
   - can_do: treehouse-and-fort-building-3-hands-3
     why: 'Glasses go on before hammering. Pilot holes are made with an awl or a hand drill; holes drilled with a drill/driver are made by an adult, or by a learner who holds the Carpentry rung 15 sign-off, and that entry applies, word for word: Drills can grab and spin small pieces and catch loose clothing or hair. A qualified adult stays beside the learner until a mentor has watched them clamp the work, tie back loose things and change bits with the power off, several times. The frame is built flat on the ground; standing up a framed wall follows the Carpentry rung 40 entry, word for word: Raising a wall can fall on people. A qualified adult runs the lift and bracing every time at this rung.'
+    tier: gate
 credentials:
   - credential: 4-H Woodworking, Measuring Up (Level 1)
     issuer: 4-H (Colorado State University Extension example)
