@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: tie-dye-3-hands-1
   why: 'Measuring dye powder and soda ash: dust from reactive dye powder can irritate and, with repeated breathing, can cause allergy in some people. The learner measures powders only after the Fashion Design rung 25 Safety Gate is signed, with an adult present the first several times, outdoors or with good airflow and no fan blowing across the table, wearing gloves, eye protection and the dust respirator the product''s safety data sheet asks for (the Jacquard sheet names a NIOSH-approved dust respirator: a well-fitting N95 or P2, never a loose paper mask). Powders are pasted with a little water before more is added, lids go back on at once, and spills are wiped damp, never swept dry. Until then an adult mixes every powder and the learner works with liquid dye.'
+  tier: gate
 - can_do: tie-dye-3-hands-2
   why: 'Dyeing at room temperature follows the Fashion Design rung 25 Safety Gate (dye or tie-dye a garment), which ties to Fiber Arts rung 25: while the learner is a minor, only with an adult''s agreement and with dyes and soda ash the adult has chosen; gloves (nitrile or rubber), eye protection such as goggles, an apron and old clothes; outdoors or in a room with good airflow; no eating or drinking at the dye table; cups, spoons, buckets, bottles and measures used for dye or soda ash are labelled and never used for food again; dyes and soda ash stored labelled and out of reach of younger children and pets. Soda ash is caustic and dye splashes irritate eyes: a splash in the eye is rinsed with plenty of clean water at once, for about fifteen minutes as the safety data sheet says, and an adult is told. Follow the manufacturer''s instructions and safety data sheet for each product.'
+  tier: gate
 - can_do: tie-dye-3-hands-3
   why: 'Dyeing at room temperature follows the Fashion Design rung 25 Safety Gate (dye or tie-dye a garment), which ties to Fiber Arts rung 25: while the learner is a minor, only with an adult''s agreement and with dyes and soda ash the adult has chosen; gloves (nitrile or rubber), eye protection such as goggles, an apron and old clothes; outdoors or in a room with good airflow; no eating or drinking at the dye table; cups, spoons, buckets, bottles and measures used for dye or soda ash are labelled and never used for food again; dyes and soda ash stored labelled and out of reach of younger children and pets. Soda ash is caustic and dye splashes irritate eyes: a splash in the eye is rinsed with plenty of clean water at once, for about fifteen minutes as the safety data sheet says, and an adult is told. Follow the manufacturer''s instructions and safety data sheet for each product.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website
