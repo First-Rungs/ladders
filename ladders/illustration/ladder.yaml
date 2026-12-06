@@ -16,6 +16,33 @@ why_it_matters: >
   spot images in seconds, so the illustrators who matter are the ones who draw
   from observation and research, have a vision of their own, can judge and
   direct generated work, and handle originality and rights honestly.
+who_masters:
+  summary: >
+    People who master illustration tend to try new approaches, start from a
+    brief that leaves much open, and research what they cannot see before they
+    draw it. The work is strongly artistic and mostly independent, and it
+    rewards achievement and the freedom to build a voice of one's own. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner renders one subject in several media, and at rung 60 makes a series that shows them trying new approaches and dropping some.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner asks about what a brief leaves open and restates the job before starting, and at rung 60 follows a question through a series as the idea changes.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 60 the learner illustrates a subject they cannot see directly, such as a scene from history or a process in science, which asks for research first.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner meets the deadline for a piece someone else is counting on and says early if it will slip, and at rung 80 delivers a professional commission from brief to final art.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 20 the learner adds to a sketchbook most weeks without being reminded, and at rung 90 keeps a self-initiated project going for months without a client and finishes it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1013.00, 27-1024.00, 27-1014.00, 27-1011.00, 15-1255.01, 27-1022.00]
 scope: >
   Drawing and image-making that communicates, traditional and digital: editorial,
   picture books and other books for children, comics and sequential art, concept art,

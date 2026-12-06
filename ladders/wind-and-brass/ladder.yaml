@@ -1,0 +1,298 @@
+id: wind-and-brass
+name: Wind and Brass Instruments
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: wind-and-brass
+summary: >
+  Playing a woodwind or brass instrument, from a first steady note to the
+  playing a top graduate of a master's degree in wind performance brings to
+  the stage, the band, the orchestra and the teaching room. The levels are set
+  by the leading graded music examination systems; First Rungs only places
+  them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  Woodwind and brass players carry the school band, the orchestra, the jazz
+  ensemble, the brass band and the ceremony. Machines can now play back any
+  part in tune, so the players who matter most are the ones who shape a sound
+  with their own breath, blend and balance in a section, lead from a chair,
+  and teach the next player.
+scope: >
+  Woodwind (recorder, flute, oboe, clarinet, bassoon, saxophone) and brass
+  (trumpet, cornet, flugelhorn, horn, tenor horn, trombone, baritone,
+  euphonium, tuba) playing as the graded systems examine it: ABRSM's woodwind
+  and brass grades and performance diplomas (the spine of this ladder), The
+  Royal Conservatory Certificate Program for clarinet and trumpet, and Trinity
+  College London's woodwind and brass grades. The systems cover pieces,
+  technique (scales and articulation), sight-reading, aural work and, at the
+  higher levels, a full recital, with theory joining the practical exams in
+  the RCM program. A learner may place higher on one instrument than another,
+  or higher in theory than in playing; place each on its own, as the systems
+  do. Skills that count toward this ladder: Bugling (live), and Recorder and
+  Marching Band once drafted. Instrument-neutral musicianship, ensemble
+  playing and performing as a whole belong to Music Performance; rungs here
+  line up with the same rungs there, and with Piano, Guitar, Drums and
+  Percussion, Violin and Strings and Voice and Singing. Jazz exams (ABRSM Jazz
+  and Trinity Jazz Woodwind), bagpipes, harmonica and folk wind instruments,
+  instrument making and repair, and music teaching as a career belong to
+  their own ladders or are not mapped in this draft. Safety: every rung page
+  carries the same notes on breath and rest, mouthpiece and reed hygiene,
+  lip and embouchure strain, hearing in loud bands (World Health Organization
+  and NIOSH safe listening guidance, as on Drums and Percussion) and carrying
+  heavy instruments; the hygiene notes follow the Louisiana Department of
+  Health's guidance on infection control and musical instruments, checked
+  against Cal Poly University Bands' current instrument hygiene page, and the
+  lip and embouchure notes were checked against a review of lip and soft
+  tissue problems in woodwind and brass players. This
+  reference ladder authors no can-dos, so it has no Safety Gate. Beyond 100 (a
+  note, not a rung): orchestral and military band positions, prizes at
+  international wind and brass competitions, a solo or chamber career, an
+  Artist Diploma or doctorate in wind performance, and years of teaching.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance, music-reading]
+entry_prerequisites: []
+external_standard:
+  - name: ABRSM Practical Grades and Performance Diplomas (Woodwind and Brass)
+    publisher: ABRSM (Associated Board of the Royal Schools of Music)
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: >
+      The spine of this ladder. ABRSM's woodwind specification (from 2026)
+      examines descant recorder at Grades 1 to 5 and treble recorder, flute,
+      oboe, clarinet, bassoon and saxophone at Grades 1 to 8; its brass
+      syllabus (from 2023) examines horn, trumpet, cornet, soprano cornet,
+      flugelhorn, tenor horn, trombone, baritone, euphonium and tuba at Grades
+      1 to 8 and bass trombone at Grades 6 to 8. Both state that there is no
+      Initial Grade for these instruments, and ABRSM's About Performance
+      Grades page names Initial Grade for piano, bowed strings and drum kit
+      only, so ABRSM sets no level at rung 10 here, as on Guitar. ABRSM places
+      the grades on the UK's Regulated Qualifications Framework (Grades 1 to 3
+      at Level 1, 4 and 5 at Level 2, 6 to 8 at Level 3). Above them come the
+      ARSM (Level 4), LRSM (Level 6, likened by ABRSM to the final year of an
+      undergraduate degree) and FRSM (Level 7, likened to a master's degree)
+      performance diplomas; the LRSM and FRSM specification lists recorder,
+      flute, oboe, clarinet, bassoon, saxophone, horn, trumpet, cornet,
+      flugelhorn, tenor horn, trombone, bass trombone, baritone, euphonium and
+      tuba among its subjects. The ARSM is not listed by instrument there, so
+      it is mapped at 70 as on Guitar, Violin and Strings and Voice and
+      Singing, an assumption to confirm before promotion. Placed exactly as on
+      Piano and Guitar. Mapped by level name only; no syllabus content is
+      used. The placements are First Rungs', a proposal until the issuer or a
+      maintainer confirms.
+    level_mapping:
+      - external_level: Grade 1
+        rung: 20
+        url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+        note: woodwind and brass; RQF Level 1; ABRSM offers no Initial Grade for these instruments
+      - external_level: Grade 2
+        rung: 20
+        url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+      - external_level: Grade 3
+        rung: 30
+        url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+      - external_level: Grade 4
+        rung: 40
+        url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+      - external_level: Grade 5
+        rung: 40
+        url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+        note: the top grade for descant recorder
+      - external_level: Grade 6
+        rung: 50
+        url: https://www.abrsm.org/sites/default/files/2023-10/Brass%202023%20Practical%20syllabus%20(0%20ALL)%2020230907.pdf
+        note: RQF Level 3; the first grade for bass trombone
+      - external_level: Grade 7
+        rung: 50
+        url: https://www.abrsm.org/sites/default/files/2023-10/Brass%202023%20Practical%20syllabus%20(0%20ALL)%2020230907.pdf
+      - external_level: Grade 8
+        rung: 60
+        url: https://www.abrsm.org/sites/default/files/2023-10/Brass%202023%20Practical%20syllabus%20(0%20ALL)%2020230907.pdf
+      - external_level: ARSM
+        rung: 70
+        note: RQF Level 4, the level of the first year of a bachelor's degree; not confirmed by instrument (assumption)
+      - external_level: LRSM
+        rung: 80
+        note: RQF Level 6; ABRSM likens it to the final year of an undergraduate degree; woodwind and brass subjects listed
+      - external_level: FRSM
+        rung: 90
+        note: RQF Level 7 (master's level); a single recital exam with a written or spoken submission, so First Rungs places it at 90, reaching up to 100
+      - external_level: FRSM
+        rung: 100
+        note: top of the ABRSM scale
+  - name: The Royal Conservatory Certificate Program (Clarinet and Trumpet)
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      Common in Canada and the United States. The RCM's current Clarinet
+      Syllabus and Trumpet Syllabus each run from Preparatory to the Associate
+      Diploma (ARCT); as for other instruments, the levels between are Levels
+      1 to 10, theory exams join the practical from Level 5, and harmony and
+      history from Level 9, for the full certificate. RCM syllabi for other
+      woodwind and brass instruments (flute, saxophone and others) were not
+      confirmed in this draft and are not mapped. Levels are placed two to a
+      rung, exactly as on Piano, Guitar and Music Performance. Mapped by level
+      name only; no syllabus content is used. The placements are First Rungs',
+      a proposal until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Preparatory
+        rung: 10
+      - external_level: Level 1
+        rung: 20
+      - external_level: Level 2
+        rung: 20
+      - external_level: Level 3
+        rung: 30
+      - external_level: Level 4
+        rung: 30
+      - external_level: Level 5
+        rung: 40
+      - external_level: Level 6
+        rung: 40
+      - external_level: Level 7
+        rung: 50
+      - external_level: Level 8
+        rung: 50
+      - external_level: Level 9
+        rung: 60
+      - external_level: Level 10
+        rung: 60
+        note: reads closest to this rung; about the standard of a bachelor's degree entrance audition
+      - external_level: Associate Diploma (ARCT)
+        rung: 70
+        note: the top of the clarinet and trumpet syllabi as listed by the RCM; placed with the piano and guitar ARCT
+  - name: Trinity College London Graded Exams (Woodwind and Brass)
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    note: >
+      Trinity's woodwind syllabus examines flute, clarinet and recorder from
+      Initial to Grade 8 and oboe, bassoon and saxophone from Grade 1 to Grade
+      8 (woodwind page above). Its brass syllabus (on the brass page that
+      the brass credentials link to) examines trumpet, cornet and flugelhorn, euphonium
+      and baritone, and trombone from Initial to Grade 8; horn, tenor horn and
+      tuba from Grade 1; and soprano cornet and bass trombone at Grades 6 to 8.
+      Both syllabi place Initial at RQF Entry Level 3, Grades 1 to 3 at Level
+      1, 4 and 5 at Level 2 and 6 to 8 at Level 3, the same as ABRSM, so the
+      grades are placed in step with ABRSM's, as on Piano and Guitar. Both
+      name the ATCL, LTCL and FTCL diplomas as the next step after Grade 8;
+      they were not confirmed by instrument in this draft and are not mapped
+      here (Piano maps them for piano). Mapped by level name only; no syllabus
+      content is used. The placements are First Rungs', a proposal until the
+      issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Initial
+        rung: 10
+        url: https://trinitycollege.com/resource?id=7385
+        note: RQF Entry Level 3; flute, clarinet, recorder, trumpet (cornet, flugelhorn), euphonium (baritone) and trombone only
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+credential_crosswalk:
+  - credential: Music merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/music/
+    note: About this rung when earned on a woodwind or brass instrument, the same rung Music Performance gives the badge on any instrument. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Music in Wind or Brass Performance (NASM-accredited school)
+    issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
+    rung: 80
+    url: https://nasm.arts-accredit.org/
+    note: About this rung for a strong graduate, the same rung Music Performance, Piano and Guitar give the bachelor's in performance. Proposal until a maintainer confirms.
+  - credential: ABRSM FRSM diploma (woodwind or brass)
+    issuer: ABRSM
+    rung: 90
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: Calibration, listed at 90 and reaching up to 100, as on Piano, Guitar and Violin and Strings; Music Performance places the FRSM at 100. One recital exam with a written or spoken submission; the master's degree at rung 100 also asks for ensemble work every term, chamber music, repertoire and pedagogy study and music research. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Music in Wind and Percussion Performance
+    issuer: Accredited universities and conservatories (example, Northwestern University Bienen School of Music)
+    rung: 100
+    url: https://www.music.northwestern.edu/academics/degrees/mm/winds-percussion
+    note: About this rung for a strong graduate (applied study, two degree recitals, a major ensemble every term, chamber music, solo, repertoire and pedagogy study, music research), the same rung Music Performance gives the master's in performance. Proposal until a maintainer confirms.
+sources:
+  - title: Practical Music Grades, Woodwind Qualification Specification from 2026
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+    used_for: the woodwind instruments and their grade ranges (descant recorder Grades 1 to 5; treble recorder, flute, oboe, clarinet, bassoon, saxophone Grades 1 to 8), no Initial Grade, and the RQF level of each grade
+  - title: Practical Grades Brass Syllabus from 2023
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/Brass%202023%20Practical%20syllabus%20(0%20ALL)%2020230907.pdf
+    used_for: the brass instruments and their grade ranges, no Initial Grade, and the RQF level of each grade
+  - title: About Performance Grades
+    publisher: ABRSM
+    url: https://www.abrsm.org/en-gb/performance-grades/about-performance-grades
+    used_for: confirming that ABRSM's Initial Grade is for piano, bowed strings and drum kit only
+  - title: Qualification Specification, Music Performance Diplomas from 2024 (LRSM and FRSM)
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-11/Performance%20LRSM%20and%20FRSM%20Qualification%20Specification%20from%202024%20English.pdf
+    used_for: confirming the woodwind and brass LRSM and FRSM subjects, and placing ARSM, LRSM and FRSM by RQF level
+  - title: Clarinet Syllabus, 2014 Edition (product page)
+    publisher: The Royal Conservatory of Music
+    url: https://shop.rcmusic.com/products/clarinet-syllabus-2014-edition
+    used_for: the span of the RCM clarinet syllabus (Preparatory to ARCT)
+  - title: Trumpet Syllabus, 2013 Edition (product page)
+    publisher: The Royal Conservatory of Music
+    url: https://shop.rcmusic.com/products/trumpet-syllabus-2013-edition
+    used_for: the span of the RCM trumpet syllabus (Preparatory to ARCT)
+  - title: RCM USA Guide to Examinations
+    publisher: The Royal Conservatory of Music
+    url: https://files.rcmusic.com/sites/default/files/RCM_USA_Guide-to-Examinations_Online.pdf
+    used_for: the RCM level structure for instruments other than piano (Preparatory, Levels 1 to 10, ARCT) and the theory, harmony and history exams that join the practical (as cited on Guitar and Violin and Strings)
+  - title: Woodwind Syllabus, digital and face-to-face graded exams
+    publisher: Trinity College London
+    url: https://trinitycollege.com/resource?id=7385
+    used_for: the Trinity woodwind instruments and ranges (Initial for flute, clarinet and recorder; Grades 1 to 8 for all six), the RQF levels, and the diplomas named as the next step
+  - title: Brass Syllabus, digital and face-to-face graded exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/resource?id=8403
+    used_for: the Trinity brass instruments and ranges (Initial for trumpet, euphonium and trombone), the RQF levels, and the diplomas named as the next step
+  - title: Brass graded exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/brass
+    used_for: the Trinity brass exams page the brass credentials link to (soprano cornet, trumpet, cornet, flugelhorn, tenor horn, French horn, trombone, bass trombone, euphonium, baritone, tuba and basses), linking the brass syllabus
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: the youth source near rung 30 (cited, as on Music Performance)
+  - title: Master of Music, Wind and Percussion Performance, degree requirements
+    publisher: Northwestern University Bienen School of Music
+    url: https://www.music.northwestern.edu/academics/degrees/mm/winds-percussion
+    used_for: defining rung 100 (six units of applied study, a major ensemble all six quarters, chamber music, solo, repertoire and pedagogy study, music research, two MM recitals, a theory diagnostic)
+  - title: Infection Control and Musical Instruments
+    publisher: Louisiana Department of Health, Office of Public Health, Infectious Disease Epidemiology Section
+    url: https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/ICMusicalInstruments.pdf
+    used_for: the hygiene notes on every rung (own mouthpiece and reed, no sharing, cleaning a shared instrument before it passes on, not playing with an active cold sore or respiratory infection); an older document, so checked against the current Cal Poly page below
+  - title: Instrument Hygiene (Band Handbook)
+    publisher: Cal Poly University Bands
+    url: https://mband.calpoly.edu/handbook/instrument_hygiene.html
+    used_for: a current check of the hygiene notes (own mouthpiece where possible, reeds never shared, mouthpieces swabbed and dried after playing, shared instruments disinfected before another player uses them)
+  - title: Soft Tissue Issues and Considerations in Woodwind and Brass Musicians (Fiona Collins)
+    publisher: Colgate Oral Health Network
+    url: https://www.colgateoralhealthnetwork.com/?p=40378
+    used_for: checking the lip and embouchure notes (mouthpiece force on the lips, lip pain and fatigue in brass players, lip sores and cold sores set off by playing, referral for problems that persist)
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: the hearing notes on every rung (as on Drums and Percussion)
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: the hearing notes on every rung (as on Drums and Percussion)
+license: CC-BY-4.0

@@ -9,11 +9,12 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { historyContributions, loadContributions, contributionsFor, topTenPercent, isBot, loginFromEmail } from '../tools/contributions.mjs';
 import { loadPeople } from '../tools/contributors.mjs';
+import { mkTmp } from './tmpdir.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 function fixtureRepo() {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-git-'));
+  const dir = mkTmp('fr-git-');
   const g = (...a) => execFileSync('git', ['-C', dir, ...a], { stdio: 'pipe', env: { ...process.env, GIT_CONFIG_GLOBAL: '/dev/null' } });
   g('init', '-q');
   const commit = (name, email, file, lines, msg) => {
@@ -65,7 +66,7 @@ test('matching by GitHub login or name, and the top 10% rule', () => {
 });
 
 test('/contributors/ lists consented people by activity and is linked from the footer', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-contrib-page-'));
+  const dir = mkTmp('fr-contrib-page-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
   const page = fs.readFileSync(path.join(dir, 'contributors', 'index.html'), 'utf8');
   const listed = [...page.matchAll(/<b class="pname">([^<]+)<\/b>/g)].map((m) => m[1]);

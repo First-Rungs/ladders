@@ -7,9 +7,10 @@ import os from 'node:os';
 import path from 'node:path';
 import YAML from 'yaml';
 import { analyse, normName } from '../tools/calibration.mjs';
+import { mkTmp } from './tmpdir.mjs';
 
 function makeRoot(ladders) {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-calib-'));
+  const root = mkTmp('firstrungs-calib-');
   for (const l of ladders) {
     const dir = path.join(root, l.id);
     fs.mkdirSync(path.join(dir, 'rungs'), { recursive: true });

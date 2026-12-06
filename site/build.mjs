@@ -1418,6 +1418,8 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   let js = fs.readFileSync(path.join(here, 'app', 'app.js'), 'utf8');
   js = fill(js, '/*@ICONS*/{}', JSON.stringify(icons));
   js = fill(js, "/*@SITE*/'https://firstrungs.org'", JSON.stringify(SITE_URL));
+  // Categories as on the homepage: the same tiles, icons and order of ladders within each (familyTiles, families).
+  js = fill(js, '/*@FAMILIES*/[]', JSON.stringify(families.map((f) => ({ name: f.name, slug: f.slug, icon: familyImg(f, 40), ids: f.ladders.map((l) => l.id) }))));
   fs.writeFileSync(path.join(appDir, 'app.js'), js);
   for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(appDir, f));
   // Home-screen icons: the open-ladder mark on white, drawn from the same SVG as the site's mark.
