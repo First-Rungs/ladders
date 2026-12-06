@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [ ] `special-education` Special Education (field, authored; Education; new-ladders row 3; licensed field: the initial special education teaching license near 70; **likely Safety Gate:** working with children with disabilities, including physical assistance, under a licensed teacher)
 2. [ ] `health-informatics` Health Informatics (field, authored; Technology; new-ladders row 13; health information management, medical coding and clinical informatics; sits beside health-administration; **likely Safety Gate:** none expected; patient privacy rules as notes)
-3. [~] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals)
+3. [!] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals) · PR https://github.com/First-Rungs/ladders/pull/733 · needs review: #733 (no reviewer subagent in this run)
 4. [ ] `intelligence-and-national-security` Intelligence and National Security (field, authored; Public safety & law; new-ladders row 33; analysis from open sources only below adult rungs; **likely Safety Gate:** none expected; legal limits on collecting information about people)
 5. [ ] `building-maintenance-and-services` Building Maintenance, Cleaning and Facility Services (field, authored; Trades & making; new-ladders row 43; **likely Safety Gate:** cleaning chemicals, ladders, power equipment, youth-labor rules)
 6. [ ] `rail-operations` Rail Operations (field, authored; Transportation & logistics; new-ladders row 53; **likely Safety Gate:** railroad property and track, Operation Lifesaver rules)
@@ -30,3 +30,5 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - `soil-science`: ICON-MAP row `soil-science,soil-science`; `feeds: [soil-science]` on earth-science-and-geology; consider composting `counts_toward` soil-science rung 10 or 20; Crop Farming could name this boundary; calibration: APSS at 70 here and 80 in Conservation and Natural Resources; institutions: Soil Science Society of America, American Society of Agronomy, USDA NRCS, GLOBE, ISRIC.
 
 ## Log
+
+- `soil-science`: PR #733, needs review, field ladder, 14 rungs, 52 can-dos, gates at 25, 40 and 50
