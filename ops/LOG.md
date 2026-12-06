@@ -4,6 +4,14 @@
 - Queue empty of unclaimed items, so the Factory took the next catalog priority-2 ladder not reserved by ops/parallel-200: aviation-maintenance (queue item 66). 14 rungs (finer 25, 35, 75), 67 can-dos; FAA A&P certificate at 75, CAET at 60, CAET-Advanced, A&P apprenticeship and EASA Part-66 B1/B2 at 80, Part-66 C at 90, Inspection Authorization judgment at 100. First job at 50 (helper, apprentice). Existing icon used. field-interests row (RCI) and three careers added.
 - Independent Review (docs/reviews/aviation-maintenance.md): FIX AND RESUBMIT (stale AET credential, ungated rung 70 test-range can-do, missing Safety Gates item), fixed once, then PASS. Nine Safety Gates added to ops/FOR-JORDAN.md for Jordan.
 - Web use: about 20 content fetches and 3 searches across drafting and review, plus scripted status checks on cited links.
+## Sun 6 Dec 2026 — Site & Repo: one page top and heading scale (branch site/page-tops)
+
+- Every page opens with breadcrumb, optional eyebrow, one h1 and one lede. The home title is the single larger h1; skill ladder pages and the app now use the standard h1. `.tagline` and `.fkind` are folded into `.eyebrow`; the 404 page gains a lede.
+- Breadcrumbs only below the top level: removed from /glossary/, /mentor-checks/, /maintainers/ and /card/. Call sites use the one `HOME` constant.
+- Two h2 levels (section, band: `.hsec`, `.band`, `.rungs-sec` share one rule) and one h3. Dropped `h2.h-sm` and the size overrides on rung accordions, dialogs, `.trust`, `.fblock` and the rung demo.
+- Rule in brand/DESIGN-RULES.md ("Page tops and headings"); test checks every built page.
+- Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
+- Independent Review (docs/reviews/page-tops.md): PASS WITH FIXES (heading label classes, missing ledes on opportunities pages, rule text, stronger test; fixed)
 
 ## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
 
@@ -21,6 +29,10 @@
 - Independent Review (docs/reviews/two-cards.md): PASS WITH FIXES (.pcard phone padding lost to rule order; fixed).
 - Web use: none.
 
+## Sun 6 Dec 2026 — Site & Repo: Foundations category first (branch site/foundations)
+- Requested by Jordan. A Foundation ladders category comes first on the homepage tiles and on /ladders (section and jump link): Leadership, Writing, Public Speaking, Reading, Entrepreneurship and Personal Finance, the field ladders every career page draws on. Each also stays in its own category, so it appears twice; the Foundations copy is marked `data-dup` so search and filter counts do not count it twice.
+- Independent Review (docs/reviews/foundations.md): PASS WITH FIXES (renamed "Foundation ladders" to avoid the zone label, lede, app comment, hint wording).
+- Hint reworded at Jordan's request: "These ladders are prerequisites, to some degree, for a successful career in any field."
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
 - Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
 - Independent Review (docs/reviews/one-search-box.md): PASS.
@@ -33,6 +45,9 @@
 - Four research drafters placed the first job from published entry requirements (method job-data or credential, sources cited); four separate reviewers opened every source and checked rungs and scope (docs/reviews/first-job-researched.md): PASS WITH FIXES in all four (Cycling to cycling instructor; Wilderness Skills and Geography to unset, their careers belong to other ladders; History back to research; notes reworded where they echoed sources).
 - Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
 - Unset fields with no paid entry role of their own (languages, several instruments and sports, hobby crafts) go to Jordan as one ruling. Web use: about 60 fetches across drafting and review.
+
+## Sun 6 Dec 2026 — Site & Repo: skill ladders A to Z when filtered
+- Jordan found the Skill filter on /ladders/ confusing in its parent-ladder groupings. Choosing Skill ladders now shows one flat list, A to Z, and hides the category links; search works inside it and ?kind=skill still restores it. All and Field are unchanged.
 
 ## Sun 6 Dec 2026 — Site & Repo: interest profiles for 32 field ladders (branch site/field-interest-rows)
 - Main's questionnaire test failed: 34 of 168 field ladders had no row in catalog/field-interests.csv. Added rows for the 32 still missing. Careers: the ladder's own catalog O*NET codes, topped up to six by judgment where it listed fewer (basis `authored`), every code checked against O*NET 31.0. Holland codes computed from O*NET 31.0 Career Interest Types (OI scores averaged over the six careers, top three). 64 new careers added to catalog/careers.csv and catalog/career-data.csv.

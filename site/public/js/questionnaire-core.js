@@ -72,10 +72,11 @@ export const STRENGTH_ITEMS = [
 export const ITEMS = [...INTEREST_ITEMS, ...STRENGTH_ITEMS];
 export const ITEM_IDS = ITEMS.map((i) => i.id);
 
-// The field families a child may already return to on their own (the site's twelve categories).
+// The field families a child may already return to on their own (the site's sixteen categories).
 export const FAMILIES = [
-  'Arts', 'Athletics', 'Business & money', 'Food & farming', 'Health & care', 'Heritage & history',
-  'Language & communication', 'Leadership & service', 'Outdoors', 'Sciences & math', 'Technology', 'Trades & making',
+  'Arts', 'Athletics', 'Business & money', 'Education', 'Food & farming', 'Health & care', 'Heritage & history',
+  'Hospitality & tourism', 'Language & communication', 'Leadership & service', 'Outdoors', 'Public safety & law',
+  'Sciences & math', 'Technology', 'Trades & making', 'Transportation & logistics',
 ];
 
 // Weights. Interest leads; picked-up-quickly adds to it (Tracey & Ward 1998 measured both).
