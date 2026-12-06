@@ -2,6 +2,7 @@
 
 ## Sun 6 Dec 2026 — Site & Repo: 44px tap targets (branch site/tap-targets)
 - Jordan approved the six look changes from the design-system audit (6 Dec). First: header links, the logo, breadcrumbs, kind chips, rung-track dots, sort buttons, copy buttons, family and home pills and card links now answer to a 44px tap area through an invisible ::before hit area, so nothing moves (screenshot diff on /, /institutions/ and a rung page: no change beyond sub-pixel anti-aliasing). Rule in brand/DESIGN-RULES.md, test in tests/design-system.test.mjs.
+- Independent Review (docs/reviews/tap-targets.md): PASS WITH FIXES (rung-track dot hit areas overlapped at 390px; now 44px tall only, every dot center resolves to its own link at 390 and 1440).
 - Web use: none.
 
 ## Sun 6 Dec 2026 — Opportunities backfill: wave 1 (40 articles)

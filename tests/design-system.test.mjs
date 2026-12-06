@@ -89,5 +89,6 @@ test('small controls carry the 44px hit area', () => {
   const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
   const m = css.match(/([^{}]+)\{content:"";position:absolute;left:50%;top:50%;width:max\(100%,var\(--size-touch\)\);height:max\(100%,var\(--size-touch\)\)/);
   assert.ok(m, 'hit-area rule present');
-  for (const sel of ['nav.top a', '.crumbs a', 'a.kchip', '.track li a', '.sortbtn', '.cid']) assert.ok(m[1].split(',').map((x) => x.trim()).includes(`${sel}::before`), `${sel} has a hit area`);
+  assert.match(css, /\.track li a::before\{[^}]*height:max\(100%,var\(--size-touch\)\)/, 'rung-track dots get a 44px-tall hit area');
+  for (const sel of ['nav.top a', '.crumbs a', 'a.kchip', '.sortbtn', '.cid']) assert.ok(m[1].split(',').map((x) => x.trim()).includes(`${sel}::before`), `${sel} has a hit area`);
 });
