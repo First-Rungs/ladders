@@ -10,7 +10,7 @@ summary: >
   reading labels and taking cloth apart, to spinning, weaving, knitting,
   felting and dyeing by hand, to small batches, fabric testing and training-lab
   machines, to running production cells, quality systems, technical textiles
-  and plants at the depth of a master's degree in textiles.
+  and product development at the level of a recognised master practitioner.
 why_it_matters: >
   Every garment, towel, seat belt, filter and surgical gown is made in a mill
   or plant by people working with machines. Automated knitting, cutting,
@@ -20,8 +20,8 @@ why_it_matters: >
 who_masters:
   summary: >
     People who master textile and apparel manufacturing tend to think before
-    they act around fast machines, hot liquids and chemicals, check work
-    closely against a specification, and finish what the shift promised. The
+    they act around fast machines, hot liquids and chemicals, finish what the shift
+    promised, and check work closely against a specification. The
     work is strongly hands-on and orderly, and it rewards a supportive
     workplace and good relationships with the people on the line. These
     habits are built on the rungs, not given.
@@ -29,12 +29,12 @@ who_masters:
     - habit: Thinking before acting
       work_style: 1.D.3.a
       how_it_grows: At rung 20 the learner keeps dye tools apart from food and leaves hot liquid to an adult, at rung 40 uses training-lab machines only after sign-off, and at rung 70 works under lockout and tagout when troubleshooting a line.
-    - habit: Attention to detail
-      work_style: 1.D.3.b
-      how_it_grows: At rung 30 the learner inspects items against a checklist, at rung 40 measures a garment against a specification sheet, and at rung 60 reads control charts and judges shade in a light booth.
     - habit: Following through
       work_style: 1.D.3.c
       how_it_grows: At rung 25 the learner finishes a matching batch for a set date, and at rung 70 plans a shift's orders and hands over cleanly to the next shift.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner inspects items against a checklist, at rung 40 measures a garment against a specification sheet, and at rung 60 reads control charts and judges shade in a light booth.
     - habit: Sticking with hard problems
       work_style: 1.D.1.h
       how_it_grows: At rung 10 the learner tries again when hand-spun yarn breaks, and at rung 60 traces a recurring defect to its cause instead of fixing each fault as it comes.
@@ -67,8 +67,8 @@ scope: >
   plant-floor work is observation, simulation or a supervised training
   program while the learner is a minor.
   Beyond 100 (a note, not a rung): the Textile Institute's Fellowship
-  (CText FTI), a doctorate in textiles, leading a manufacturing company or a
-  standards committee, and years of teaching textile engineering at
+  (CText FTI), a doctorate in textiles, managing a whole plant, leading a
+  manufacturing company or a standards committee, and years of teaching textile engineering at
   university level.
 rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
@@ -100,7 +100,7 @@ credential_crosswalk:
   - credential: Bachelor's degree in textile technology, textile engineering or a related field
     issuer: Accredited universities (example, NC State Wilson College of Textiles)
     rung: 70
-    url: https://catalog.ncsu.edu/graduate/textiles/textiles/textiles-ms/
+    url: https://catalog.ncsu.edu/undergraduate/textiles/
     note: About this rung on completion with internships. Proposal until a maintainer confirms.
   - credential: Licentiateship of the Textile Institute (LTI)
     issuer: The Textile Institute
@@ -111,12 +111,12 @@ credential_crosswalk:
     issuer: Accredited universities (example, NC State Wilson College of Textiles)
     rung: 100
     url: https://catalog.ncsu.edu/graduate/textiles/textiles/textiles-ms/
-    note: About this rung on completion (thirty credits with concentrations in textile technology, textile management, design or branding, and supervised or thesis research). Proposal until a maintainer confirms.
+    note: About this rung on completion with industry experience, as a label for the depth of knowledge; the degree alone does not make a master practitioner (thirty credits with specializations in textile technology, textile management, design and fashion or branding and retail, and supervised or thesis research). Proposal until a maintainer confirms.
   - credential: Chartered Associateship of the Textile Institute (CText ATI)
     issuer: The Textile Institute
-    rung: 100
+    rung: 90
     url: https://www.textileinstitute.org/professional-development/professional-qualifications/
-    note: About this rung (extensive, advanced understanding with a specialism, and two to ten years of experience depending on route); the Fellowship (CText FTI) sits beyond 100. Proposal until the issuer or a maintainer confirms.
+    note: About rung 90 (a broad, high level of knowledge with a specialism, and two to ten years of experience depending on route; the Institute rates it equal to a good honours degree, so it marks a chartered practitioner rather than a master); the Fellowship (CText FTI, a major personal contribution to the industry) sits beyond 100. Proposal until the issuer or a maintainer confirms.
 sources:
   - title: M.S. Textiles (catalog entry)
     publisher: Wilson College of Textiles, NC State University
@@ -125,7 +125,7 @@ sources:
   - title: Professional qualifications (LTI, CText ATI, CText FTI)
     publisher: The Textile Institute
     url: https://www.textileinstitute.org/professional-development/professional-qualifications/
-    used_for: rungs 80 to 100 and beyond 100 (experience and depth asked for each grade)
+    used_for: rungs 80 and 90 and beyond 100 (experience and depth asked for each grade)
   - title: AATCC home page (test methods, learning modules, student chapters)
     publisher: AATCC (American Association of Textile Chemists and Colorists)
     url: https://www.aatcc.org/
