@@ -140,7 +140,7 @@ export const noteOf = (ladder, canDoId) => { for (const r of ladder.rungs) for (
 export const gateWhy = (ladder, canDoId) => { const s = gateEntry(ladder, canDoId); return s ? s.why : null; };
 // A high-risk gate (tier: gate, or a why that opens "Safety Gate.") is confirmed on every check; an untagged gate once per ladder (FAMILY-APP.md section 4).
 export const isHighRisk = (ladder, canDoId) => { const s = gateEntry(ladder, canDoId); return !!s && (s.tier === 'gate' || /^Safety Gate\b/.test(s.why || '')); };
-export const gateStatement = (why) => `I meet this Safety Gate's qualified-adult condition: ${why}`.slice(0, 280);
+export const gateStatement = (why) => `I meet this Safety Gate's condition and saw it done safely: ${why}`.slice(0, 280);
 export const ladderRef = (entry) => ({ id: entry.id, version: entry.version, content_hash: entry.content_hash });
 // A mentor may check a ladder that is one of their fields, or a skill ladder counting toward one (FAMILY-APP.md section 5).
 export const inMentorFields = (ladder, fields) => fields.includes(ladder.ladder.id) || (ladder.ladder.counts_toward || []).some((r) => fields.includes(r.ladder));

@@ -239,7 +239,7 @@ async function parentCheck(lid, id, cdId, result, gated, btn) {
   if (gated && result === 'yes') {
     const why = P.gateWhy(L, cdId);
     if (P.isHighRisk(L, cdId)) { if (!(await confirmGate(why))) return; }
-    else if (!(st.settings.gate_ok || []).includes(id)) return gateAsk(btn, cdId);
+    else if (!(st.settings.gate_ok || []).includes(`${id}@${e.content_hash}`)) return gateAsk(btn, cdId);
     safety_gate = { affirmed: true, statement: P.gateStatement(why) };
   }
   const pc = await P.makeParentCheck({ family: await family(), learner: c.learner, ladderEntry: e, ladder: L, results: [{ can_do_id: cdId, result, ...(safety_gate ? { safety_gate } : {}) }] });
@@ -260,6 +260,7 @@ function confirmGate(why) {
     const d = document.getElementById('dialog');
     d.innerHTML = `<form method="dialog"><h2>${icon('safety-gate')}High-risk Safety Gate</h2><p>${h(why)}</p><p>Mark this yes only if you meet this condition and saw it done safely.</p>
 <p class="acts"><button class="btn primary" value="yes">I meet it and saw it done safely</button><button class="btn secondary" value="no">Cancel</button></p></form>`;
+    d.returnValue = '';
     d.onclose = () => res(d.returnValue === 'yes');
     d.showModal();
   });
@@ -462,7 +463,7 @@ ${gated ? `<p class="gate">${icon('safety-gate')}<span><b>${high ? 'High-risk Sa
   view(`<p class="eyebrow">Mentor Check</p><h1>${h(req.kid_nickname)} · ${h(L.ladder.name)}</h1>
 <p class="hint">Asked by a parent using ${h(req.issuer_app.name)} · open until ${h(fmtDate(req.expires_at))}</p>
 ${major ? '<div class="notice warn"><p>This ladder has had a major update since the request was made. Ask the parent to send a new request.</p></div>' : changed ? '<div class="notice"><p>The ladder\'s wording has been updated since this request was made. The meaning of each can-do is the same.</p></div>' : ''}
-<form data-form="mentor-check" class="form">${req.can_do_ids.some((cid) => P.isGated(L, cid) && !P.isHighRisk(L, cid)) ? `<label class="tick gateall"><input type="checkbox" name="gate-all"> For each can-do I mark yes that has a Safety Gate, I meet its condition and saw it done safely.</label>` : ''}<ul class="checklist">${rows}</ul>
+<form data-form="mentor-check" class="form">${req.can_do_ids.some((cid) => P.isGated(L, cid) && !P.isHighRisk(L, cid)) ? `<label class="tick gateall"><input type="checkbox" name="gate-all"> For each can-do I mark yes that has a standard Safety Gate, I meet its condition and saw it done safely.</label>` : ''}<ul class="checklist">${rows}</ul>
 <p class="hint">Notes go to the parent. Leave out the child's name, school and any place.</p>
 <p><button class="btn primary" type="submit">Sign and hand back</button></p></form>`);
 }
@@ -511,7 +512,7 @@ document.addEventListener('click', async (ev) => {
     if (act === 'start') { st.settings = { sides: [t.dataset.side], side: t.dataset.side }; await saveSettings(); return go(t.dataset.side === 'mentor' ? '#/m/setup' : '#/'); }
     if (act === 'side') { st.settings.side = t.dataset.side; await saveSettings(); return go(t.dataset.side === 'mentor' ? '#/m' : '#/'); }
     if (act === 'pcheck') return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, t.dataset.r, !!t.dataset.gated, t);
-    if (act === 'gate-ok') { st.settings.gate_ok = [...new Set([...(st.settings.gate_ok || []), box.dataset.ladder])]; await saveSettings(); return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, 'yes', true, t); }
+    if (act === 'gate-ok') { const e = await entryOf(box.dataset.ladder); st.settings.gate_ok = [...new Set([...(st.settings.gate_ok || []), `${box.dataset.ladder}@${e.content_hash}`])]; await saveSettings(); return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, 'yes', true, t); }
     if (act === 'gate-cancel') { const y = window.scrollY; await render(); return window.scrollTo(0, y); }
     if (act === 'ask') return ask(box.dataset.lid, box.dataset.ladder, t.dataset.rung);
     if (act === 'share') return share(t.dataset.text, t.dataset.url);
