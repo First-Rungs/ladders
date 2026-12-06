@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (wave three): Engineering Science 1.0.0 draft (branch parallel-09/engineering-science)
+- Field ladder, 14 rungs, 55 can-dos, first job at 70 (junior engineer, engineer in training; ABET degree and FE), master-level integrated design at 100, PE beyond 100; gates reuse Mechanical Engineering 20 to 70. needs review: #ENGSCI (no reviewer subagent in this run). Web: 2 pages read, about 35 URL checks.
+
 ## Sun 6 Dec 2026 — Parallel drafting 09: wave three batch file (branch parallel-09/wave3-batch-file)
 - Created ops/parallel-200/wave3-batch-09.md from coverage rows 9, 19, 29, 39, 49, 59, 69 and 79, with the eight catalog and breadth rows and api/_ladders.js regenerated. One ruling for Jordan before drafting (whether the doctoral exception covers Podiatry). Web use: none.
 
