@@ -8,6 +8,19 @@ summary: >
   Placeholder summary of what mastery means in this made-up ladder.
 why_it_matters: >
   Placeholder reason this ladder matters.
+who_masters:
+  summary: >
+    People who master this made-up field tend to practise steadily and play for others.
+    The rungs build both habits.
+  habits:
+    - habit: Sticking with hard problems
+      how_it_grows: Returning to a hard passage with one change, from rung 20.
+    - habit: Trusting practised skill
+      how_it_grows: Playing for an examiner, from rung 40.
+    - habit: Reaching out to people
+      how_it_grows: Playing in a group, from rung 60.
+  basis:
+    method: authored
 scope: >
   Placeholder scope. Test fixture only.
 rungs:
