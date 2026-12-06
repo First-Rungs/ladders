@@ -922,7 +922,7 @@ const guideRung = (l, r) => {
   const item = (c) => `<li class="mg-item" id="${esc(c.id)}"><span class="mg-box" aria-hidden="true"></span><div class="mg-body"><p class="mg-cd"><span class="facet ${c.facet}">${ui(`facet-${c.facet}`, 20)}${FACET[c.facet]}</span> ${inline(c.text)}</p>
 ${c.mentor_check && !shared ? `<p class="mg-check">${ui('mentor-check', 20)}<span><b>Check:</b> ${inline(c.mentor_check)}</span></p>` : ''}${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${notes.has(c.id) ? noteBadge(notes.get(c.id)) : ''}<p class="mg-id"><code>${esc(c.id)}</code></p></div></li>`;
   return `<section class="mg-rung" aria-labelledby="mg-${esc(r.key)}"><h2 id="mg-${esc(r.key)}"><a href="/ladders/${l.id}/${r.key}/">${label}: ${esc(r.title)}</a>${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}</h2>
-<p class="hint">${parentCanCheck(l, r) ? 'A parent can check this rung.' : 'A mentor the parent trusts checks this rung.'}</p><ul class="mg-list">${cds.map(item).join('')}</ul>
+<p class="hint">${parentCanCheck(l, r) ? (isGated(r) ? 'A parent can check this rung, affirming its Safety Gate first.' : 'A parent can check this rung.') : 'A mentor the parent trusts checks this rung.'}</p><ul class="mg-list">${cds.map(item).join('')}</ul>
 ${shared ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks every can-do at this rung</b> ${inline(shared)}</span></p>` : ''}</section>`;
 };
 for (const l of ladders.filter(hasGuide)) {
