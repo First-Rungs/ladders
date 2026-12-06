@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Ask them to show and explain the stop signals."
   - id: wrestling-3-hands-1
     facet: hands
-    text: "Can drill a single-leg and a double-leg takedown on a cooperative partner of similar size at the speed the coach sets, keeping the head up, finishing the partner to the mat under control, and letting go at once on a whistle or stop call every time."
+    text: "Can drill a single-leg and a double-leg takedown on a cooperative partner of similar size at the speed the coach sets, keeping the head up, finishing the partner to the mat under control, and letting go at once on a whistle, the coach's stop call or the partner's tap or call, every time."
     mentor_check: "The coach watches several repetitions of each takedown and signs them off."
   - id: wrestling-3-hands-2
     facet: hands
@@ -35,7 +35,7 @@ next:
   - ladder: wrestling
     rung: escapes-reversals-and-pins
 safety:
-  - can_do: wrestling-3-hands-2
+  - can_do: wrestling-3-hands-1
     why: "Takedowns are drilled under the coach, on proper mats, with a cooperative partner of similar size who already falls safely (rung 2). The partner is finished to the mat under control, never lifted and dropped or slammed, and never driven onto the head or neck. A fall that hurts the head, neck or shoulder ends practice and is told to a parent."
 credentials: []
 ways_to_learn:
@@ -74,7 +74,7 @@ Shoots with the head down and the eyes on the mat; lifts a partner high and drop
 - `wrestling-3-heart-2`: Ask the coach what kind of drilling partner the learner is.
 
 ## Safety
-- `wrestling-3-hands-2`: Takedowns are drilled under the coach, on proper mats, with a cooperative partner of similar size who already falls safely (rung 2). The partner is finished to the mat under control, never lifted and dropped or slammed, and never driven onto the head or neck. A fall that hurts the head, neck or shoulder ends practice and is told to a parent.
+- `wrestling-3-hands-1`: Takedowns are drilled under the coach, on proper mats, with a cooperative partner of similar size who already falls safely (rung 2). The partner is finished to the mat under control, never lifted and dropped or slammed, and never driven onto the head or neck. A fall that hurts the head, neck or shoulder ends practice and is told to a parent.
 
 ## Credentials
 None at this rung.

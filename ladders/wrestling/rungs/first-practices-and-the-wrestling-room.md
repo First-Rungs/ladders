@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Ask them to explain three room rules and the reason for each."
   - id: wrestling-1-hands-1
     facet: hands
-    text: "Can arrive with clean practice clothes, clean wrestling shoes carried in a bag, short clean nails, no jewelry and long hair tied back, check their own skin, and tell the coach about any cut, rash or sore before stepping on the mat."
+    text: "Can arrive with clean practice clothes, clean wrestling shoes carried in a bag and put on and laced without help, short clean nails, no jewelry and long hair tied back, check their own skin, and tell the coach about any cut, rash or sore before stepping on the mat."
     mentor_check: "Check before a few practices, and ask how they check their skin."
   - id: wrestling-1-hands-2
     facet: hands
@@ -26,16 +26,16 @@ can_dos:
     mentor_check: "Watch how quickly they stop when the coach calls it."
   - id: wrestling-1-heart-1
     facet: heart
-    text: "Can stay with practice to the end, shake hands with a partner before and after a drill, and accept a coach's correction without arguing and try the change."
+    text: "Can stay with practice to the end, wait for a turn and keep hands to themselves until a drill calls for a partner, shake hands with a partner before and after a drill, and accept a coach's correction without arguing and try the change."
     mentor_check: "Ask the coach how the first weeks went."
 prerequisites: []
 next:
   - ladder: wrestling
     rung: stance-motion-and-safe-falls
 safety:
-  - can_do: wrestling-1-hands-2
+  - can_do: wrestling-1-hands-1
     why: "Practices at this rung are run by the coach. A parent or guardian signs the club's or school's forms (school teams also ask for a sports physical), tells the coach about any health condition and stays nearby for the first practices. A learner with a suspicious rash or sore stays off the mat until a doctor clears them, as school and governing-body rules require, because skin infections spread on shared mats."
-  - can_do: wrestling-1-hands-3
+  - can_do: wrestling-1-hands-2
     why: "Rolls and bridges are led by the coach on proper mats. Bridges rest on the shoulders and feet and are never pushed onto the top of the head."
 credentials: []
 ways_to_learn:
@@ -78,8 +78,8 @@ Walks on the mat in street shoes; hides a rash to avoid missing practice; keeps 
 - `wrestling-1-heart-1`: Ask the coach how the first weeks went.
 
 ## Safety
-- `wrestling-1-hands-2`: Practices at this rung are run by the coach. A parent or guardian signs the club's or school's forms (school teams also ask for a sports physical), tells the coach about any health condition and stays nearby for the first practices. A learner with a suspicious rash or sore stays off the mat until a doctor clears them, as school and governing-body rules require, because skin infections spread on shared mats.
-- `wrestling-1-hands-3`: Rolls and bridges are led by the coach on proper mats. Bridges rest on the shoulders and feet and are never pushed onto the top of the head.
+- `wrestling-1-hands-1`: Practices at this rung are run by the coach. A parent or guardian signs the club's or school's forms (school teams also ask for a sports physical), tells the coach about any health condition and stays nearby for the first practices. A learner with a suspicious rash or sore stays off the mat until a doctor clears them, as school and governing-body rules require, because skin infections spread on shared mats.
+- `wrestling-1-hands-2`: Rolls and bridges are led by the coach on proper mats. Bridges rest on the shoulders and feet and are never pushed onto the top of the head.
 
 ## Credentials
 None at this rung.
