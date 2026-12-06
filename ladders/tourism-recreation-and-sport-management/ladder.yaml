@@ -1,0 +1,111 @@
+id: tourism-recreation-and-sport-management
+name: Tourism, Recreation and Sport Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: tourism-recreation-and-sport-management
+summary: >
+  Planning and running the places, programs, trips and sports events where
+  people play and travel: from following the rules of a game and helping plan
+  a family outing, to running games and programs for younger children, leading
+  program days, budgeting and planning for risk, managing a season, a venue or a
+  major event, and directing a parks department, destination organisation or
+  athletic program at the level of an experienced director with a master's
+  degree.
+why_it_matters: >
+  Parks, pools, leagues, tours and big games are where most people spend their
+  free time and where many towns earn their living. Someone has to plan them,
+  keep them safe, pay for them and make them open to everyone, while caring for
+  the residents and places that host them. Booking and scheduling tools now do
+  much of the routine work, so what counts is judgement: reading a crowd and
+  the weather, weighing visitors against residents, and leading people.
+scope: >
+  Managing recreation, parks, sport and tourism: games and programs for
+  younger children, trip planning, events and tournaments, visitor experience,
+  promotion, budgets, risk plans, community and environmental impact, legal
+  duties, facility and season scheduling, staff supervision, program
+  evaluation, economic impact, strategy, crisis leadership, funding and
+  standards. Siblings with their own ladders: Event Planning (planning events
+  in general), Hospitality and Food Service Management (hotels and
+  restaurants), Coaching (teaching athletes), Outdoor Leadership and Guiding
+  (leading groups outdoors) and Arts and Entertainment Management (arts venues
+  and performers). This ladder does not repeat their can-dos.
+  Beyond 100 (a note, not a rung): leading a national sport or tourism body,
+  an Olympic or world championship organising committee, or a university
+  department in the field.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - event-planning
+  - hospitality-management
+  - coaching
+  - outdoor-leadership-and-guiding
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Travel Associate
+  issuer: The Travel Institute
+  rung: 70
+  url: https://www.thetravelinstitute.com/travel-agent-certification/cta-certified-travel-associate/
+- credential: Certified Park and Recreation Professional
+  issuer: National Recreation and Park Association
+  rung: 80
+  url: https://www.nrpa.org/certification/cprp-and-cpre-eligibility-updates/
+who_masters:
+  summary: >
+    People who master this field tend to reach out to people easily, plan
+    for what could go wrong and stay steady when it does. They usually like
+    organising others and adjusting on the day. The rungs build each of these
+    habits, from running a game for younger children to leading an
+    organisation through a storm.
+  habits:
+  - habit: Reaching out to people
+    work_style: 1.D.2.f
+    how_it_grows: The learner welcomes visitors at rung 30, runs programs for younger children at 40 and consults residents and staff from rung 60.
+  - habit: Adjusting to change
+    work_style: 1.D.1.f
+    how_it_grows: Weather plans at rung 50, schedule clashes at 70 and crisis recovery at 90 ask the learner to change plans calmly.
+  - habit: Taking the lead
+    work_style: 1.D.1.i
+    how_it_grows: From running a game at rung 20 to leading a program day at 50 and a division at 80, each rung hands the learner more people to lead.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Site checks at rung 50, risk plans at 60 and legal duties at 70 build the habit of planning for what could go wrong.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: Complaints at rung 50, a season of staff at 70 and a crisis at 90 ask the learner to keep calm when things go wrong.
+  basis:
+    method: authored
+sources:
+- title: Recreation workers
+  publisher: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook
+  url: https://www.bls.gov/ooh/personal-care-and-service/recreation-workers.htm
+  used_for: entry roles and their usual entry education (rungs 40 and 50)
+- title: CPRP and CPRE eligibility updates
+  publisher: National Recreation and Park Association
+  url: https://www.nrpa.org/certification/cprp-and-cpre-eligibility-updates/
+  used_for: degree and experience paths to the CPRP exam (rungs 70 and 80)
+- title: Certified Travel Associate
+  publisher: The Travel Institute
+  url: https://www.thetravelinstitute.com/travel-agent-certification/cta-certified-travel-associate/
+  used_for: enrolment through a year selling travel or a proficiency exam, then coursework and a proctored exam (rung 70)
+- title: Global Code of Ethics for Tourism
+  publisher: UN Tourism
+  url: https://www.untourism.int/global-code-of-ethics-for-tourism
+  used_for: tourism's effects on host communities and the environment (rungs 60 to 100)
+- title: Project Play
+  publisher: Aspen Institute Sports and Society Program
+  url: https://projectplay.org/
+  used_for: youth sport access and quality (rungs 20 to 40)
+- title: Commission on Sport Management Accreditation
+  publisher: COSMA
+  url: https://www.cosmaweb.org/
+  used_for: accredited sport management degrees and accreditation work (rungs 70 and 100)
+license: CC-BY-4.0
