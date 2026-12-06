@@ -328,10 +328,10 @@ const countsTowardText = (s, { links = false } = {}) => (s.counts_toward || []).
 const skillMeta = (s) => { const ct = countsTowardText(s); return ct ? `Counts toward ${ct}` : `Skill ladder · ${s.rungsData.length} rungs`; };
 const zoneLabels = (cls = 'zones') => `<span class="${cls}" aria-hidden="true">${ZONES.map(([k, name, a, b]) => `<span class="z-${k}">${name}<small> ${a}–${b}</small></span>`).join('')}</span>`;
 const rungBar = (f) => { const feeds = new Set(feedersOf(f).flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === f.id).map((c) => c.rung))); return `<span class="rbar" aria-hidden="true">${fieldRungs(f).map((n) => `<i${feeds.has(n) ? ' class="feed"' : ''} style="--at:${pct(n)}"></i>`).join('')}${zoneLabels('zones zl')}</span>`; };
-const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" data-text="${searchText(s)}"${attrs}>${iconImg(s, 28)}<span><b>${esc(s.name)}</b><small>${ui('ladder-skill', 14)}${vh('Skill ladder. ')}${skillMeta(s)}</small></span></a>`;
+const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" data-text="${searchText(s)}" data-kind="skill"${attrs}>${iconImg(s, 28)}<span><b>${esc(s.name)}</b><small>${ui('ladder-skill', 14)}${vh('Skill ladder. ')}${skillMeta(s)}</small></span></a>`;
 const fieldCard = (f) => {
   const feeders = feedersOf(f);
-  return `<a class="fcard" href="/ladders/${f.id}/" data-text="${searchText(f)}" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span>${kindChip(f, { link: false })}<span class="fname">${esc(f.name)}</span></span></span>
+  return `<a class="fcard" href="/ladders/${f.id}/" data-text="${searchText(f)}" data-kind="field" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span>${kindChip(f, { link: false })}<span class="fname">${esc(f.name)}</span></span></span>
 <span class="fline" title="${esc(plainLine(f))}">${esc(plainLine(f))}</span>${rungBar(f)}
 <span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span></a>`;
 };
@@ -358,24 +358,32 @@ const SEARCH_JS = `
     var items=[].slice.call(scope.querySelectorAll('[data-text]'));
     var empty=document.getElementById(box.getAttribute('data-empty'));
     var status=document.getElementById(box.getAttribute('data-status'));
-    var q0=new URLSearchParams(location.search).get('q'); if(q0&&!input.value) input.value=q0;
+    var params=new URLSearchParams(location.search), q0=params.get('q'); if(q0&&!input.value) input.value=q0;
+    var kinds=[].slice.call(box.querySelectorAll('input[name=kind]')), k0=params.get('kind');
+    kinds.forEach(function(r){if(r.value===k0)r.checked=true});
+    function kind(){var c=kinds.filter(function(r){return r.checked})[0];return c?c.value:'all'}
+    function remember(){if(!kinds.length)return;try{var u=new URL(location.href),q=input.value.trim(),k=kind();if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');if(k!=='all')u.searchParams.set('kind',k);else u.searchParams.delete('kind');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}
     function run(){
-      var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n=0;
+      var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n=0, k=kind(), filtering=words.length||k!=='all';
       function box(el){return el.closest('[data-item]')||el}
       function shown(g){return [].some.call(g.querySelectorAll('[data-text]'),function(e){return !box(e).hidden})}
-      items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all';box(el).hidden=!hit;if(hit)n++});
-      if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c)c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)})}
+      items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||el.getAttribute('data-kind')===k);box(el).hidden=!hit;if(hit)n++});
+      if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)})}
       else{scope.hidden=!words.length}
-      if(empty) empty.hidden=!(words.length&&!n);
-      if(status) status.textContent=words.length?(n+' '+(n===1?(form.getAttribute('data-noun1')||'ladder matches'):(form.getAttribute('data-noun2')||'ladders match'))):'';
+      if(empty) empty.hidden=!(filtering&&!n);
+      remember();
+      if(status) status.textContent=(k!=='all'&&!words.length)?(n+' '+k+' '+(n===1?'ladder':'ladders')):filtering?(n+' '+(n===1?(form.getAttribute('data-noun1')||'ladder matches'):(form.getAttribute('data-noun2')||'ladders match'))):'';
     }
     input.addEventListener('input',run);
+    kinds.forEach(function(r){r.addEventListener('change',run)});
     if(mode==='all') box.addEventListener('submit',function(e){e.preventDefault();run()});
     run();
   });
 })();`;
-const searchBox = ({ mode, scope, empty, status, label, action, placeholder = 'Try skiing, cooking, robots, writing', noun = ['ladder matches', 'ladders match'] }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}" data-empty="${empty}" data-status="${status}" data-noun1="${noun[0]}" data-noun2="${noun[1]}" action="${action}" method="get">
-<label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="${placeholder}"><button type="submit">Search</button></div><p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
+// Kind filter on /ladders/: All (default), Field, Skill. Works with the search words; state kept in ?kind=.
+const KIND_FILTER = `<fieldset class="kindfilter"><legend class="vh">Show</legend>${[['all', 'All ladders'], ['field', 'Field ladders'], ['skill', 'Skill ladders']].map(([v, t], i) => `<label><input type="radio" name="kind" value="${v}"${i ? '' : ' checked'}><span>${v === 'all' ? '' : ui(`ladder-${v}`, 16)}${t}</span></label>`).join('')}</fieldset>`;
+const searchBox = ({ mode, scope, empty, status, label, action, placeholder = 'Try skiing, cooking, robots, writing', noun = ['ladder matches', 'ladders match'], kinds = false }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}" data-empty="${empty}" data-status="${status}" data-noun1="${noun[0]}" data-noun2="${noun[1]}" action="${action}" method="get">
+<label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="${placeholder}"><button type="submit">Search</button></div>${kinds ? KIND_FILTER : ''}<p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const familyTiles = (hrefBase, list = families) => `<ul class="famgrid">${list.map((f) => { const counts = [f.fields.length ? `${f.fields.length} field` : '', f.skillCount ? `${f.skillCount} skill` : ''].filter(Boolean).join(' \u00b7 '); const full = [f.fields.length ? plural(f.fields.length, 'field ladder', 'field ladders') : '', f.skillCount ? plural(f.skillCount, 'skill ladder', 'skill ladders') : ''].filter(Boolean).join(' and '); return `<li><a class="fam" href="${hrefBase}#${f.slug}">${familyImg(f, 40)}<span class="ft"><b>${esc(f.name)}</b><span class="fc" aria-hidden="true">${counts}</span>${vh(full)}</span></a></li>`; }).join('')}</ul>`;
 
@@ -551,7 +559,7 @@ ${madeBand()}
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
 <p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued.</p>
 <p class="legend">${kindChip({ size: 'field' })} Explore it, then master it: 0, knowing nothing, to 100, master level. ${kindChip({ size: 'skill' })} A taste of the field — counts toward its path to mastery.</p>
-${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/' })}
+${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true })}
 <nav class="famjump" aria-label="Categories">${families.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
 <div id="all-ladders">${families.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : ''].filter(Boolean).join(' · ')}</span></h2>

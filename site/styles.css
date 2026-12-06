@@ -193,6 +193,14 @@ table{border-collapse:collapse;width:100%;font-size:var(--font-size-sm)}td,th{bo
 form.search{margin:0 0 var(--space-4);max-width:var(--max-width-prose)}form.search label{display:block;font-weight:var(--font-weight-bold);margin-bottom:var(--space-1-5)}
 .sbox{display:flex;gap:var(--space-2)}.sbox input{flex:1;min-width:0;font:inherit;background:var(--input-bg);color:var(--input-text);border:var(--border-thick) solid var(--input-border);border-radius:var(--radius-xl);padding:var(--space-2-5) var(--space-3-5)}.sbox input:focus{border-color:var(--input-border-focus)}
 .sbox button{font:inherit;font-weight:var(--font-weight-bold);background:var(--button-neutral-bg);color:var(--button-neutral-text);border:0;border-radius:var(--radius-xl);padding:0 var(--space-4-5);cursor:pointer}
+.kindfilter{display:flex;flex-wrap:wrap;gap:var(--space-2);margin:var(--space-3) 0 var(--space-1);padding:0;border:0}
+.kindfilter label{position:relative;cursor:pointer}
+.kindfilter input{position:absolute;opacity:0;width:var(--border-hairline);height:var(--border-hairline)}
+.kindfilter span{display:inline-flex;align-items:center;gap:var(--space-1-5);min-height:var(--size-touch);padding:0 var(--space-4);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--radius-pill);font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);color:var(--text)}
+.kindfilter label:hover span{border-color:var(--accent)}
+.kindfilter input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--accent-text)}
+.kindfilter input:checked+span svg.ui{color:var(--accent-text);--accent-icon:var(--accent-text);--ink-icon:var(--accent-text)}
+.kindfilter input:focus-visible+span{outline:var(--border-focus) solid var(--focus-ring);outline-offset:var(--border-focus)}
 .results{list-style:none;padding:0;margin:0 0 var(--space-5);max-width:var(--max-width-prose);border:var(--border-hairline) solid var(--border);border-radius:var(--radius-xl)}
 .results li{border-top:var(--border-hairline) solid var(--border)}.results li:first-child{border-top:0}
 .results a{display:flex;gap:var(--space-3);align-items:center;padding:var(--space-2-5) var(--space-3-5);color:var(--text);text-decoration:none}.results a:hover b{color:var(--link)}
