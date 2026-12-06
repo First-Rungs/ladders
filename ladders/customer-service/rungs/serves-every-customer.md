@@ -28,7 +28,7 @@ prerequisites: [{ladder: customer-service, rung: handles-a-complaint-calmly}]
 next: [{ladder: customer-service, rung: leads-a-service-shift}]
 safety:
   - can_do: customer-service-4-hands-2
-    why: 'The log holds requests, not customers'' personal details. Any follow-up call or message to a customer is made by the adult in charge or through the organization''s adult-managed account (Digital Content Creation rung 20); the learner never contacts or visits a customer on their own.'
+    why: 'The log holds requests, not people: no names, contact details, photos or descriptions of any customer, and nothing about any child. Any contact details a follow-up needs stay with the adult in charge in the organization''s own system. Any follow-up call or message to a customer is made by the adult in charge or through the organization''s adult-managed account (Digital Content Creation rung 20); the learner never contacts or visits a customer on their own.'
 credentials: []
 ways_to_learn:
   - kind: website
@@ -71,4 +71,4 @@ Talks louder instead of clearer; speaks to a companion instead of the customer; 
 
 ## Safety
 
-No Safety Gate. Follow-up contact with customers goes through the adult in charge or an adult-managed account, and the log holds no personal details. The ADA.gov primer is a pointer to how businesses serve customers with disabilities, not legal advice.
+No Safety Gate. Follow-up contact with customers goes through the adult in charge or an adult-managed account. The log holds requests only: no names, contact details, photos or descriptions of any customer and nothing about any child; contact details stay with the adult. The ADA.gov primer is a pointer to how businesses serve customers with disabilities, not legal advice.

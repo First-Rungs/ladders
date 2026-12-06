@@ -28,7 +28,7 @@ prerequisites: [{ladder: customer-service, rung: greets-and-listens}]
 next: [{ladder: customer-service, rung: handles-a-complaint-calmly}]
 safety:
   - can_do: customer-service-2-hands-2
-    why: 'On the phone the learner never says they are alone, never gives a home address, school or schedule, and passes any call that feels wrong, asks for personal details or asks to meet to the adult in charge at once.'
+    why: 'On the phone the learner never says they are alone, never gives a home address, school or schedule, and passes any call that feels wrong, asks for personal details or asks to meet to the adult in charge at once. The message slip goes straight to the adult; the learner keeps no copy and no list of callers.'
   - can_do: customer-service-2-hands-3
     why: 'Written customer messages follow Digital Content Creation rung 20: they go through an account the adult in charge or a parent manages, within the platform''s own sign-up rules; the adult approves each reply; the learner shares no personal details, moves no conversation to a private channel and never arranges to meet anyone.'
 credentials: []
@@ -73,4 +73,4 @@ Guesses or makes up an answer; promises a refund or an exception; takes a phone 
 
 ## Safety
 
-No Safety Gate. Phone calls are answered only with the adult in charge's permission and nearby, and no personal details are given out. Written customer messages follow Digital Content Creation rung 20: an adult-managed account, each reply approved, no private channels and no meetings.
+No Safety Gate. Phone calls are answered only with the adult in charge's permission and nearby, no personal details are given out, and each message slip goes straight to the adult with no copy kept. Written customer messages follow Digital Content Creation rung 20: an adult-managed account, each reply approved, no private channels and no meetings.
