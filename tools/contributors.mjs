@@ -87,11 +87,12 @@ export function peopleProblems(root) {
     else if (p.summary.length > 200) out.push(`${at}: summary is over 200 characters`);
     if (p.linkedin !== undefined && !LINKEDIN.test(String(p.linkedin))) out.push(`${at}: linkedin must be https://www.linkedin.com/in/<id>/`);
     if (typeof p.consent !== 'boolean') out.push(`${at}: consent must be true or false`);
+    if (p.github !== undefined && !/^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/.test(String(p.github))) out.push(`${at}: github must be a GitHub login`);
     if (p.photo !== undefined) {
       if (!PHOTO.test(String(p.photo))) out.push(`${at}: photo must be a file name like jane-doe.webp`);
       else if (!fs.existsSync(path.join(root, 'site', 'public', 'people', p.photo))) out.push(`${at}: photo site/public/people/${p.photo} is missing`);
     }
-    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'photo', 'consent'].includes(x));
+    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'photo', 'github', 'consent'].includes(x));
     if (extra.length) out.push(`${at}: unknown field(s) ${extra.join(', ')}`);
   }
   return out;
