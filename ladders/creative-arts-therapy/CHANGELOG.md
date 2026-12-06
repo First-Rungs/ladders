@@ -7,4 +7,5 @@
 - Safety Gates: rung 25 (volunteering where people receive care) and rung 60 (clinical contact only as an adult student in an approved degree program under a credentialed supervisor). Rungs 70 and 100 add practice within the credential and state law.
 - Credentials: Disabilities Awareness merit badge at 15; Art, Music or Theater merit badge at 20; MT-BC and CTRS at 70; ATR-P, R-DMT and a master's degree at 100. Full registration, board certification and state licensure sit beyond 100.
 - who_masters drawn from catalog/field-traits.csv (O*NET 31.0, six careers).
+- Independent Review fixes before merge: rung 70 now names both routes (bachelor's internship and MT-BC or CTRS, or the first practicum of an approved master's program); the scope names play, horticultural and animal-assisted therapy and arts in health; rung 20 keeps the adult leader present throughout; recreational therapy programs in the clinical gate no longer need an accreditation not all of them hold.
 - Credit: First Rungs, founding maintainer (drafted with AI).
