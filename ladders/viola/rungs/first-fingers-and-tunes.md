@@ -45,8 +45,8 @@ ways_to_learn:
     url: https://www.americanviolasociety.org/
     sponsor: false
   - kind: program
-    title: "Learn Strings (American String Teachers Association: student resources and string camps)"
-    url: https://www.astastrings.org/site/learn-strings
+    title: "American String Teachers Association (ASTA): string teaching and learning resources"
+    url: https://www.astastrings.org/
     sponsor: false
 ---
 
