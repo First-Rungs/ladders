@@ -28,7 +28,7 @@ prerequisites: [{ladder: flight-simulation, rung: charts-weather-and-radio}]
 next: [{ladder: ground-school, rung: charts-airspace-and-weather}, {ladder: aviation-piloting, rung: 15}]
 safety:
   - can_do: flight-simulation-5-heart-1
-    why: A home simulator flight is practice only. Under 14 CFR 61.4 and 61.51, only training from an authorized instructor in a device the FAA has qualified or approved can be logged toward a certificate; real flying is always with an FAA-certificated flight instructor or a program's screened volunteer pilot, with a parent's or guardian's permission.
+    why: A home simulator flight is practice only. Under 14 CFR 61.4 and 61.51, only training from an authorized instructor in a device the FAA has qualified or approved can be logged, and then as training time, toward a certificate; real flying is always with an FAA-certificated flight instructor or a program's screened volunteer pilot, with a parent's or guardian's permission.
   - can_do: flight-simulation-5-hands-1
     why: When flown on an online network, the account and contact rules on the rung before apply unchanged.
 credentials: []
@@ -77,7 +77,7 @@ Flies the magenta line on the GPS and cannot find the position on the chart; cop
 
 ## Safety
 
-This rung is the top of practice at home. Time on a home simulator is not logged flight time under FAA rules (14 CFR 61.4 and 61.51): only training from an authorized instructor in a device the FAA has qualified or approved is logged. A learner who wants to fly for real goes up only with a parent's or guardian's permission, as a passenger with a program's screened volunteer pilot (such as EAA Young Eagles, or the cadet program of CAP, the US Air Force Auxiliary) or in a lesson with an FAA-certificated flight instructor. The online-network notes on the rung before still apply.
+This rung is the top of practice at home. Time on a home simulator is not logged flight time under FAA rules (14 CFR 61.4 and 61.51): only training from an authorized instructor in a device the FAA has qualified or approved is logged, and then as training time, not flight time. A learner who wants to fly for real goes up only with a parent's or guardian's permission, as a passenger with a program's screened volunteer pilot (such as EAA Young Eagles, or the cadet program of CAP, the US Air Force Auxiliary) or in a lesson with an FAA-certificated flight instructor. The online-network notes on the rung before still apply.
 
 ## Credentials
 

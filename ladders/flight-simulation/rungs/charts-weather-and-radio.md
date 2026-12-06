@@ -23,7 +23,7 @@ can_dos:
   - id: flight-simulation-4-heart-1
     facet: heart
     text: Can follow the family's rules for any online flying network, using an account set up with a parent within the network's own sign-up rules, sharing no personal details beyond what those rules require, and telling a parent about anything uncomfortable.
-    mentor_check: Ask the learner and a parent to show the account settings they chose together and say what the learner would do if another user asked for personal details.
+    mentor_check: Ask the learner and a parent to show the account settings they chose together (or, where the family uses no network, the rules they agreed) and say what the learner would do if another user asked for personal details.
 prerequisites: [{ladder: flight-simulation, rung: pattern-takeoffs-and-landings}]
 next: [{ladder: flight-simulation, rung: simulated-cross-country}]
 safety:
@@ -73,7 +73,7 @@ Uses an old chart without noticing; reads the cloud height in a METAR as height 
 - `flight-simulation-4-head-2`: Hand over today's METAR and ask for a plain reading and a VFR call.
 - `flight-simulation-4-hands-1`: Play the controller and listen for correct readbacks.
 - `flight-simulation-4-hands-2`: Give a taxi route on a diagram and watch for the stop at the hold-short line.
-- `flight-simulation-4-heart-1`: Ask the learner and a parent to show the account settings and say what the learner would do if asked for personal details.
+- `flight-simulation-4-heart-1`: Ask the learner and a parent to show the account settings (or the rules they agreed, where the family uses no network) and say what the learner would do if asked for personal details.
 
 ## Safety
 

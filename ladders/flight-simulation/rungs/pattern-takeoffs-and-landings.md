@@ -28,7 +28,7 @@ prerequisites: [{ladder: flight-simulation, rung: climbs-turns-and-checklists}]
 next: [{ladder: flight-simulation, rung: charts-weather-and-radio}]
 safety:
   - can_do: flight-simulation-3-hands-3
-    why: Radio calls are practised aloud in the room, with a partner or on an online network's simulated frequencies only; nothing is ever transmitted on a real aviation frequency without the licence and authority to do so.
+    why: Radio calls are practised aloud in the room, with a partner or on an online network's simulated frequencies only; nothing is ever transmitted on a real aviation frequency.
 credentials: []
 ways_to_learn:
   - kind: book
