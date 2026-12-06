@@ -3,7 +3,7 @@ name: String Orchestra Playing
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: violin-and-strings
 summary: >
   Playing violin, viola, cello or double bass in a string orchestra, from
@@ -88,10 +88,10 @@ sources:
     publisher: ABRSM
     url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
     used_for: the four bowed string instruments and the grade names placed at Violin and Strings 20, listed as a credential about the top rung; level names only, never copied
-  - title: Learn Strings
+  - title: American String Teachers Association
     publisher: American String Teachers Association (ASTA)
-    url: https://www.astastrings.org/site/learn-strings
-    used_for: the professional body for string teachers in the United States; its student resources and directory of string camps, listed under ways to learn
+    url: https://www.astastrings.org/
+    used_for: the professional body for string teachers in the United States, listed under ways to learn (its former Learn Strings student page no longer loads, checked 6 Dec 2026)
   - title: ASTA Certificate Advancement Program (ASTACAP)
     publisher: American String Teachers Association (ASTA)
     url: https://www.astastrings.org/site/astacap
