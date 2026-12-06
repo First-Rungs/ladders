@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: stock-market-basics-3-hands-1
     why: Practice only, as Finance and Investing rung 20. The simulation runs through a school, a club or a platform a parent or guardian approves, within that platform's own rules on who may join, uses no real money, and is never linked to a bank account or a payment card.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

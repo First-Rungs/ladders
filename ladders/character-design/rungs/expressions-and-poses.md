@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: character-design-2-hands-2
   why: Gesture drawing in public places, such as a park or museum, is done with a parent or mentor nearby, from a respectful distance, and drawings of people who can be recognized are not posted without their agreement.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: video

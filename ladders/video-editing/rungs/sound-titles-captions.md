@@ -54,6 +54,7 @@ safety:
     speakers at a comfortable volume and takes listening breaks; for a younger learner
     an adult sets a volume limit on the device (NIDCD Noisy Planet guidance, as
     on Home Recording).
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

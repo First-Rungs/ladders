@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: improv-4-hands-1
     why: "Shows run with the program's adult coach or teacher present, on a playing space that adult has checked (edges, steps, platforms, wings). Contact stays to simple touch both partners agreed before the scene (a handshake, a hand on a shoulder); no slaps, pushes, falls, lifts, carrying or play fighting, which need a qualified fight director, as in Theater Acting."
+    tier: note
   - can_do: improv-4-heart-1
     why: "The adult coach sets the content limits for each audience before the show, checks the touch partners have agreed and may stop a scene; these limits are not left to the players alone."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

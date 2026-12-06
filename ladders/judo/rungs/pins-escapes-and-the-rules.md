@@ -37,8 +37,7 @@ next:
 safety:
   - can_do: judo-4-hands-1
     why: "Pins are learned from a qualified instructor with a cooperative partner of similar size and weight. Weight stays off the partner's head, neck and face, no hold or turnover bends or cranks the partner's neck, and the hold is let go at once on a tap or matte."
-  - can_do: judo-4-head-2
-    why: "Chokes, strangles and armlocks are not part of this rung. USA Judo's youth rules allow them only in older categories and only under a qualified instructor (see the dossier)."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

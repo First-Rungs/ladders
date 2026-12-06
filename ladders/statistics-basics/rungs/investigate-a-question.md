@@ -31,8 +31,10 @@ next: []
 safety:
 - can_do: statistics-basics-4-hands-1
   why: Collecting data from people outside the family needs a responsible adult's approval first, such as a teacher's or a parent's; the survey asks nothing sensitive.
+  tier: note
 - can_do: statistics-basics-4-heart-1
   why: Responses stay anonymous and private and are deleted when the work is done; a responsible adult checks this.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

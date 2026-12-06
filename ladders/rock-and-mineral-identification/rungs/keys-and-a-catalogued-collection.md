@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: rock-and-mineral-identification-4-hands-1
   why: 'Hardness tests use small samples and the learner''s own simple tools, with eye protection where a sample can chip; glass test plates have smooth or taped edges. At home the fizz test uses household vinegar only. Dilute hydrochloric acid is a lab chemical: in this skill only a teacher uses it, in a school lab, and no lab acid is used at home at any rung while a minor.'
+  tier: note
 - can_do: rock-and-mineral-identification-4-hands-3
   why: The learner picks up loose pieces only; a rock hammer or chisel is used only with a qualified adult beside them and safety glasses on everyone nearby. Hammer work without an adult beside the learner waits for the Earth Science and Geology rung 35 Safety Gate.
+  tier: gate
 - can_do: rock-and-mineral-identification-4-heart-1
   why: 'Field visits are made with a parent, caregiver or other trusted adult, or on a school, club or museum trip with adults in charge, while the learner is a minor. Cliffs, quarry faces and steep slopes are seen from a safe distance, never climbed or stood beneath; abandoned mines and tunnels are never entered at any rung. Collecting is done only where it is allowed: with the landowner''s permission on private land, within the posted limits on other public land, and never in a national park, where collecting rocks, minerals and fossils is generally against the law. Fossils with backbones and human-made objects such as arrowheads are left in place and reported.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

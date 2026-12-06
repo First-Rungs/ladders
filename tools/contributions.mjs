@@ -1,6 +1,6 @@
 // Contributions measured from the repository's git history: lines changed (added plus
-// deleted) per person, overall and per ladder. Used to order contributors on ladder
-// pages and on /contributors/.
+// deleted) per person, overall and per ladder. Used to order maintainers and expert
+// reviewers on ladder pages and on /reviewers/.
 //
 // Contributors are the people who submit the forms (reviews, nominations, suggested
 // changes); those are credited in each ladder's contributors_and_reviewers, not here.

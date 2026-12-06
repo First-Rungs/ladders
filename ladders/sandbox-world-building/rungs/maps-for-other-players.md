@@ -31,8 +31,10 @@ next: []
 safety:
 - can_do: sandbox-world-building-4-hands-2
   why: Blind tests bring in players from outside the family. They happen in a group setting such as a club, class or library, or in a private invite-only world, with a known adult present, never alone with adults the learner does not know.
+  tier: note
 - can_do: sandbox-world-building-4-heart-2
   why: Publishing a map means public accounts and comments; until the learner meets the platform's own sign-up rules it goes through a parent-managed account.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

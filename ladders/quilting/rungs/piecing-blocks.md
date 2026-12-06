@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: quilting-3-heart-1
   why: Machine piecing follows the Sewing Basics Machine Basics gate (a parent or mentor watches the learner sew at the machine, at a speed they control with fingers to the side of the presser foot, and press with a hot iron, before the learner uses either alone). The machine is switched off before hands go near the needle or bobbin. A learner who has cleared that gate on Sewing Basics has cleared it here.
+  tier: gate
 - can_do: quilting-3-hands-3
   why: The iron is stood on its heel when set down, its cord kept out of walkways, and it is unplugged by the plug when done. A hot iron is never left face down or within reach of younger children.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

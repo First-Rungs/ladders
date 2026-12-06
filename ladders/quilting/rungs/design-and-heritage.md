@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: quilting-5-heart-2
   why: A learner who teaches does not hand the rotary cutter to a beginner who has not cleared the rung 2 gate; beginners cut with scissors and templates. Teaching in a club or class follows that group's youth-protection rules.
+  tier: gate
 - can_do: quilting-5-heart-1
   why: Giving to a quilt drive or selling while a minor happens with a parent or guardian's agreement, through a group the family knows, without posting the learner's full name, school or address online.
+  tier: note
 credentials:
 - credential: 4-H Quilting exhibit, judged at a county or state fair
   issuer: 4-H (Cooperative Extension; example, University of Minnesota Extension)

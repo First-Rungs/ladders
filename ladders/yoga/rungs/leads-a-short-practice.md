@@ -39,14 +39,9 @@ next:
   - ladder: strength-training
     rung: bodyweight-basics
 safety:
-  - can_do: yoga-4-head-1
-    why: "Headstands, shoulder stands, full lotus, deep back bends, forceful or held breathing and heated rooms are out of scope for this ladder and are learned, if at all, only from a qualified yoga teacher in a class. So are aerial (hammock) yoga and partner or acrobatic poses in which one person lifts or bears another's weight."
-  - can_do: yoga-4-head-2
-    why: "A learner with a health condition (for example asthma, a heart condition, a joint, hip, knee or back problem, a balance problem, or an eye condition such as glaucoma) or a recent injury, and a parent or caregiver, ask the learner's doctor which poses fit, and tell the yoga teacher before class. Yoga is not a treatment and is never a reason to wait before seeing a doctor. If the learner or someone they practise with has pain or a health condition, a parent or caregiver goes to the learner's doctor, who may refer them to a physical therapist or another specialist."
   - can_do: yoga-4-hands-1
     why: "An adult is present whenever the learner leads someone else. The learner leads only poses they have practised themselves, asks the other person about injuries or health conditions before starting, and does not lead anyone who has an injury or condition until that person's doctor or teacher has said which poses fit."
-  - can_do: yoga-4-hands-2
-    why: "The learner never pushes, pulls or presses on another person to deepen a pose; cues are in words and demonstration only."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

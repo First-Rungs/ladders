@@ -1,4 +1,4 @@
-// Vercel function: a contributor manages how they are credited (docs/PEOPLE.md).
+// Vercel function: a reviewer manages how they are credited (docs/PEOPLE.md).
 // No account and no password: they ask for a link by email, and the link works
 // for one hour. With it they can change their shown name, choose not to be named,
 // or delete everything held about them.
@@ -21,7 +21,7 @@ const EXPIRED = `<p>This link has expired or is not valid.</p>${ASK}`;
 const STATUS = { pending: 'Not confirmed', confirmed: 'Confirmed' };
 
 // At most 3 manage emails per address per day (per instance), so no one can fill a
-// contributor's inbox. Only a salted hash of the address is kept, in memory.
+// reviewer's inbox. Only a salted hash of the address is kept, in memory.
 const SALT = randomBytes(16);
 const asked = new Map();
 function addressAllowed(email, now = Date.now()) {
@@ -36,7 +36,7 @@ function addressAllowed(email, now = Date.now()) {
 export const ANSWER_MS = 1500;
 
 export default async function handler(req, res) {
-  if (!peopleEnabled()) return sendPage(res, 404, 'Not switched on yet', '<p>Managing contributor details is not switched on yet.</p>');
+  if (!peopleEnabled()) return sendPage(res, 404, 'Not switched on yet', '<p>Managing reviewer details is not switched on yet.</p>');
   const store = defaultStore();
 
   if (req.method === 'GET') {
@@ -53,7 +53,7 @@ export default async function handler(req, res) {
 <label for="n">Name to credit</label><input id="n" type="text" name="name" maxlength="120" value="${esc(person.name)}">
 <label><input type="checkbox" name="credit" value="yes"${person.credit ? ' checked' : ''}> Credit me by name</label>
 <button type="submit">Save</button></form>
-<h2>Delete my details</h2><p>Removes your email address, name and the record of your contributions from First Rungs' contributor records. The public issues you sent stay, as published. To have one taken down, reply to it or suggest a change.</p>
+<h2>Delete my details</h2><p>Removes your email address, name and the record of your contributions from First Rungs' reviewer records. The public issues you sent stay, as published. To have one taken down, reply to it or suggest a change.</p>
 <form method="post" action="/api/manage/"><input type="hidden" name="t" value="${esc(t)}"><input type="hidden" name="action" value="delete">
 <label><input type="checkbox" name="sure" value="yes" required> Yes, delete my details</label><button type="submit">Delete</button></form>`);
   }
@@ -83,7 +83,7 @@ export default async function handler(req, res) {
       if (d.sure !== 'yes') return sendPage(res, 400, 'Nothing deleted', '<p>Tick the box to confirm, then press Delete.</p>');
       const r = await applyManage(store, t, { delete: true });
       if (!r.ok) return sendPage(res, 400, 'Link not valid', EXPIRED);
-      return sendPage(res, 200, 'Deleted', '<p>Your details are deleted from First Rungs\' contributor records. The public pages update at the next refresh.</p>');
+      return sendPage(res, 200, 'Deleted', '<p>Your details are deleted from First Rungs\' reviewer records. The public pages update at the next refresh.</p>');
     }
     const r = await applyManage(store, t, { name: str(d.name), credit: d.credit === 'yes' });
     if (!r.ok) return sendPage(res, 400, 'Link not valid', EXPIRED);

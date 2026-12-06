@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: lawn-care-5-head-2
     why: A parent or caregiver knows and agrees to every customer and address before work starts, is part of agreeing the price, and knows when the learner is due home. The learner does not go inside a customer's house or car, and money is handled as the parent agrees.
+    tier: note
   - can_do: lawn-care-5-hands-1
     why: Mowing follows the rung 3 gate. String trimmers, power edgers, blowers and hedge trimmers wait for the Landscaping and Grounds rung 35 gate, and riding mowers for its rung 60. Learners never mix, load or apply pesticides, herbicides or fertilizers, including weed-and-feed products and organic ones, and stay off a lawn for the time a product's label gives. Paid work is stricter than yard work at home. In non-farm jobs, federal rules bar hired younger teens from running any power-driven mower, trimmer, edger or cutter, and bar every hired minor from operating, helping on, setting up or cleaning chain saws and wood chippers, with narrow exemptions for registered apprentices and student-learners. Farm and nursery work follows separate farm rules. State rules can be stricter still.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

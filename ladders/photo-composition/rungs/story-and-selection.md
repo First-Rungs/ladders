@@ -39,8 +39,10 @@ next:
 safety:
   - can_do: photo-composition-4-heart-2
     why: 'Posting online while a minor: the learner posts photos or clips only on accounts and sites a parent or guardian has agreed to, turns off location tags, and leaves out full names, schools, addresses and daily routines. Photos of younger children are not posted without their parent or caregiver''s agreement. If someone shares an altered or explicit image of the learner or anyone they know, the learner tells a parent or trusted adult, who can use a platform''s removal process (U.S. Federal Trade Commission guidance).'
+    tier: note
   - can_do: photo-composition-4-head-1
     why: 'Generative edits of real people: the learner never uses AI tools to put a real person in a scene they were not in, change their body or make an image that could embarrass or harm them, even as a joke. A photo story is a true record, so nothing in it is staged or altered in a way that misleads.'
+    tier: note
 credentials:
   - credential: '4-H Photography, Level 1 (Photography Basics), project completed and exhibited'
     issuer: '4-H (Cooperative Extension; example, University of Illinois Extension)'

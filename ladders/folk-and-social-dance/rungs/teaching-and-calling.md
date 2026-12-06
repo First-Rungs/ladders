@@ -33,6 +33,7 @@ next: [{ladder: dance, rung: 40}]
 safety:
   - can_do: folk-and-social-dance-5-hands-1
     why: "The learner teaches or calls within a school, program or community dance with an adult in charge, chooses dances without spins, dips or lifts for beginners, and does not add moves the group has not been taught."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

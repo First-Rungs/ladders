@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: tide-pooling-3-hands-1
   why: Shore visits happen with an adult present. The learner never turns their back on the sea, watches for sneaker waves and an incoming tide that can cut off a path, stays off wet, weedy rock edges and keeps attention on the water while looking down at a guide or a phone. Stinging and spiny animals are identified by eye, not by touch.
+  tier: gate
 - can_do: tide-pooling-3-hands-2
   why: App and community science accounts are set up by a parent within the service's own rules, and records do not share the learner's home location. Phones go in a waterproof case or stay with the adult near the water.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

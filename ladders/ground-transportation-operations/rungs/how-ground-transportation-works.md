@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: ground-transportation-operations-2-heart-1
     why: "A parent or caregiver arranges and attends the interview, in a public place, at a school career day or by video. Any visit to a depot, yard, warehouse or rail facility follows that site's visitor rules with a staff guide; the learner does not ride in a cab or on equipment unless the company's own observer rules allow it and a parent has agreed in writing."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

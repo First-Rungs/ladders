@@ -84,7 +84,7 @@ export const WEIGHTS = { interest: 0.75, strength: 0.25 };
 export const LETTER_WEIGHTS = [3 / 6, 2 / 6, 1 / 6];
 // Added when the parent says the child already returns to the field's family on their own.
 export const FAMILY_BONUS = 0.4;
-// At most this many fields from one family in the top ten, so the list spans fields to explore.
+// At most this many fields from one family in the top ten, so the list spans fields to compare.
 export const MAX_PER_FAMILY = 3;
 export const TOP_N = 10;
 
@@ -149,8 +149,8 @@ export function whyLine(pick) {
   const parts = [];
   if (pick.shared.length === 2) parts.push(`Fits your child's two strongest interests: ${typeName(pick.shared[0]).toLowerCase()} and ${typeName(pick.shared[1]).toLowerCase()}.`);
   else if (pick.shared.length === 1) parts.push(`Fits one of your child's strongest interests: ${typeName(pick.shared[0]).toLowerCase()}.`);
-  else if (pick.flat) parts.push('The answers show no clear leaning yet, so this is part of a broad first list to try.');
-  else parts.push('Widens the list beyond your child\'s strongest interests, so there is more to explore.');
+  else if (pick.flat) parts.push('The answers show no clear leaning yet. Read the higher rungs together to see which field draws your child.');
+  else parts.push('A close fit outside your child\'s strongest interests, worth comparing.');
   if (pick.familyPicked) parts.push(`Your child already returns to ${pick.field.family.toLowerCase()} on their own.`);
   return parts.join(' ');
 }
