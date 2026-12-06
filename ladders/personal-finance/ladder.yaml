@@ -44,6 +44,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [13-2052.00, 13-2071.00, 13-2072.00, 13-2082.00, 13-2053.00, 11-3031.00]
+workforce_entry:
+  rung: 70
+  roles: ["tax preparer"]
+  basis:
+    method: job-data
+    note: "Rung 70 is where the learner understands household income tax and prepares returns for others after certification as a volunteer preparer, and paid entry tax preparation most often asks for a high school diploma with training, so a typical first hire as a tax preparer starts here. Counseling another household through its money is rung 80 and above."
+    sources:
+      - title: "Tax Preparers (13-2082.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/13-2082.00
 scope: >
   A household's own money: earning income and reading pay, spending and
   budgeting, saving, investing as a household decision, credit and debt,
