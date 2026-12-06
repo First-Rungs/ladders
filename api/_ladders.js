@@ -243,6 +243,7 @@ export const LADDER_IDS = new Set([
   'graphic-design',
   'greek-and-roman-mythology',
   'ground-school',
+  'ground-transportation-operations',
   'guitar',
   'guitar-chords',
   'gymnastics',
