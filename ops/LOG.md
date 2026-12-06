@@ -3,6 +3,10 @@
 ## Sun 6 Dec 2026 — Ruling: contributors are tied to a verified email (branch site/email-verified-contributors)
 - Founder's rulings: credit goes to the person who sends a form, tied to their email by a confirm link, with no accounts; records kept in the private intake repo (not a hosted database). Built switched off behind PEOPLE_ENABLED (docs/PEOPLE.md): confirm and manage links, private store, public export (community/form-contributions.json), credit only for maintainer-accepted contributions, weekly cap, per-address limit, throwaway-address block, copy check, revoke; "How credit works" on /contribute/, /contribute/maintain/, every form and /privacy/.
 
+## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
+- Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
+- `tools/career-data.mjs` builds `catalog/career-data.csv`. Career cards now show how hard each career is to get into and what the work rewards; pay and outlook follow once the BLS files land.
+
 ## Sun 6 Dec 2026 — Jordan's ruling: automation exposure bands approved as drafted
 - Method `ae1` and wording approved for the site: card line "AI and robots: higher, some or lower exposure" plus the sentence that exposure is not job loss (docs/AUTOMATION-EXPOSURE.md). Questionnaire cards and opportunities articles may now read catalog/automation-exposure.csv.
 

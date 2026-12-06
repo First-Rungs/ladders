@@ -17,6 +17,33 @@ why_it_matters: >
   AI now sort most transactions; young people who can check that work, judge
   the hard questions and stand by the truth of the numbers are the accountants
   the world needs.
+who_masters:
+  summary: >
+    People who master accounting tend to be honest with the numbers, careful
+    before they act and exact in every entry, and they follow through until the
+    records agree. The work is mostly orderly records, checks and rules, and it
+    rewards good working relationships with colleagues and clients and room to
+    work on one's own. These habits are built rung by rung, not given.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 5 the learner reports a count that does not match instead of changing the figures, and from rung 30 corrects every error with a dated entry that leaves the original in view.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 50 the learner reviews what software or an AI tool has sorted before accepting it, and from rung 80 asks for evidence before accepting a client's or colleague's explanation.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 15 the learner checks a running balance against the cash each month, and at rung 30 traces a trial balance that is out until the error is found.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 15 the learner keeps the record up without reminders, and at rung 50 keeps a real organization's books and reconciles its bank account every month for at least three months.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 60 the learner looks up what they do not know in an authoritative source, and at rung 80 researches an unfamiliar question in the standards and writes a short memo with the answer.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [13-2011.00, 43-3031.00, 13-2082.00, 11-3031.01, 13-2061.00, 13-2041.00]
 scope: >
   Recording transactions, the accounting equation and double entry, the
   accounting cycle and financial statements, managerial and cost accounting,

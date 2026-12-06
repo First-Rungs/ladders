@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `landscaping` Landscaping and Grounds (field, authored; Outdoors; parent of: lawn-care, composting, landscape-design-basics; **likely Safety Gate:** mowers, trimmers, chemicals) — PR #459, review PASS WITH FIXES
 2. [x] `lawn-care` Lawn Care (skill, authored; Outdoors; counts toward: landscaping (this batch); **likely Safety Gate:** mowers: age rules, shoes, eye and hearing protection) — PR #478, review PASS WITH FIXES
-3. [ ] `composting` Composting (skill, authored; Outdoors; counts toward: landscaping (this batch), gardening)
+3. [x] `composting` Composting (skill, authored; Outdoors; counts toward: landscaping (this batch), gardening) — PR #511, review PASS WITH FIXES
 4. [ ] `landscape-design-basics` Landscape Design Basics (skill, authored; Outdoors; counts toward: landscaping (this batch))
 5. [ ] `small-engine-repair` Small Engine Repair (field, authored; Trades & making; parent of: small-engine-basics, go-kart-building; youth sources: 4-H: Engineering; **likely Safety Gate:** fuel, blades, exhaust)
 6. [ ] `small-engine-basics` Small Engine Basics (skill, authored; Trades & making; counts toward: small-engine-repair (this batch); **likely Safety Gate:** fuel and blades; spark plug off)
@@ -54,8 +54,15 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Lawn Care: counts_toward landscaping 10 under the full cumulative rule (every can-do of Landscaping 0 to 10 met; the Independent Review tightened rung 1 and 4 wording so rungs 0 and 5 are met can-do for can-do). Rung 25 is met whole by rung 3 and most of 15, 20 and 30; the unmet can-dos are bed and shrub work (`landscaping-15-hands-1` pruning, `landscaping-20-hands-1` shrub planting, part of `landscaping-20-head-1`, the beds part of `landscaping-30-hands-1`). Review kept 10: ops/PACKET.md has no "part of a rung" rule and ops/parallel-200/README.md says "fully meets". Only if the Coordinator adopts a general partial-rung rule across wave two would 25 be revisited.
 - Lawn Care: institutions.csv candidates Clemson Cooperative Extension HGIC, University of New Hampshire Extension (University of Minnesota Extension and Wisconsin 4-H likely already present).
 
+- Composting: ICON-MAP row `composting,composting` (new icons/composting.svg: slatted bin, compost mound, Rung Green worm).
+- Composting: counts_toward is landscaping 10 and horticulture-and-gardening 10, not `gardening`. The batch line and catalog row name `gardening`, but Gardening is a skill ladder and WAVE-2 note says skills count toward fields only; fix the catalog row's parent_field from `landscaping;gardening` to `landscaping;horticulture-and-gardening` and the batch line wording. Both placements meet every can-do of the field's rungs 0 to 10 (strict rule as in docs/reviews/lawn-care.md); Landscaping 15 (pruning, edging, label reading, first aid) and Horticulture 20 (pollination, soil texture, a season's bed) are not composting and are not claimed. No entry prerequisite needed.
+- Composting: add `composting` to `feeds` on Landscaping and Grounds and Horticulture and Gardening if they list their skills; optionally a related link from Gardening (makes compost at its rung 3) and Lawn Care (clippings).
+- Composting: institutions.csv candidates US Environmental Protection Agency (if absent), Cornell Waste Management Institute (Cornell University), NC State Extension.
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
 
 - lawn-care: PR #478, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.
+
+- composting: PR #511, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.

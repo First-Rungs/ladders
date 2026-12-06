@@ -1411,7 +1411,7 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   const { loadTokens } = await import('../tools/tokens.mjs');
   const appDir = path.join(out, 'app');
   fs.mkdirSync(appDir, { recursive: true });
-  const APP_ICONS = ['can-dos', 'evidence', 'mentor-check', 'menu', 'ladder-field', 'chevron-right', 'not-yet', 'safety-gate', 'facet-head', 'facet-hands', 'facet-heart'];
+  const APP_ICONS = ['can-dos', 'evidence', 'mentor-check', 'menu', 'ladder-field', 'chevron-right', 'not-yet', 'safety-gate', 'safety', 'facet-head', 'facet-hands', 'facet-heart'];
   const icons = Object.fromEntries(APP_ICONS.map((n) => [n, ui(n, 20)]));
   const appCss = applyPlaceholders(fs.readFileSync(path.join(here, 'app.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
   const fill = (src, marker, value) => { if (!src.includes(marker)) throw new Error(`app.js: missing ${marker}`); return src.replace(marker, () => value); };

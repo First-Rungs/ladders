@@ -17,6 +17,34 @@ why_it_matters: >
   is done by a person's own body, so no machine can do it for the learner;
   what matters is patient practice, good coaching and the judgment to train
   safely.
+who_masters:
+  summary: >
+    People who master gymnastics tend to set a high bar, stay positive through
+    missed skills, trust what they have practised with a coach, stick with
+    hard skills over years and work well in a gym full of others. The sport is
+    physical and closely coached, and it rewards achievement and the
+    relationships of a team and its coaches. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 40 the learner and coach build optional routines to the program's requirements, and each rung after it up to rung 100 asks for harder skills.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: From rung 30 the learner has a season of meets behind them, and each meet gives practice in setting a missed skill aside and moving on to the next event.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: From rung 25 the learner learns harder skills in order with a coach spotting, so each new attempt rests on steps already practised.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: By rung 50 the learner has committed real years to the sport, repeating skills through each compulsory and optional level.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 5 the learner follows a coach's directions in a group class, and from rung 50 could begin to help with beginners' classes under a qualified coach.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00, 27-2022.00, 39-9031.00, 29-9091.00, 29-1123.00, 27-2031.00]
 scope: >
   Women's and men's artistic gymnastics as USA Gymnastics, the national
   governing body, organises it in the United States. Rung 5 is a first
