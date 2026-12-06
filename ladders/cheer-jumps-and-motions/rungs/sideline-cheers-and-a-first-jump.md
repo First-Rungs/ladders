@@ -7,7 +7,7 @@ can_dos:
   - id: cheer-jumps-and-motions-2-head-1
     facet: head
     text: "Can name the stunt-group roles (base, back spot, front spot, flyer) and say why every stunt needs a spotter, a coach watching and a mat or other approved surface, so that they know where to stand and when to keep clear while teammates stunt."
-    mentor_check: "Ask them to point out each role at a practice and say why it matters."
+    mentor_check: "Ask them to point out each role at a practice, or in a photo or video of a stunt group, and say why it matters."
   - id: cheer-jumps-and-motions-2-head-2
     facet: head
     text: "Can name and describe the shape of at least five cheer jumps, such as tuck, spread eagle, herkie, toe touch, pike and hurdler."
@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "Watch three jumps and check each landing."
   - id: cheer-jumps-and-motions-2-heart-1
     facet: heart
-    text: "Can count out loud with the group, call ready or stop clearly, and tell the coach at once when they are not ready or something hurts."
+    text: "Can count out loud with the group, call ready, down or stop clearly, and tell the coach at once when they are not ready or something hurts."
     mentor_check: "Listen during a drill, then ask the coach whether the learner speaks up."
 prerequisites:
   - ladder: cheer-jumps-and-motions
@@ -71,7 +71,7 @@ Lands jumps with straight legs or feet apart; motions blur on the last counts of
 
 ## How a mentor checks it
 
-- `cheer-jumps-and-motions-2-head-1`: Ask them to point out each role at a practice and say why it matters.
+- `cheer-jumps-and-motions-2-head-1`: Ask them to point out each role at a practice, or in a photo or video of a stunt group, and say why it matters.
 - `cheer-jumps-and-motions-2-head-2`: Name five jumps and ask the learner to describe or show the shape of each in the air, standing still with the arms.
 - `cheer-jumps-and-motions-2-hands-1`: Watch the cheer and check that motions hit and stop on the count.
 - `cheer-jumps-and-motions-2-hands-2`: Watch three jumps and check each landing.
@@ -81,7 +81,7 @@ Lands jumps with straight legs or feet apart; motions blur on the last counts of
 
 - `cheer-jumps-and-motions-2-hands-2`: First jumps are taught by the coach after the warm-up, on mats, a sprung floor or another surface the coach chooses. The learner lands on both feet with knees bent; landing on straight legs or on hard ground jars the knees and back.
 
-Every rung of this ladder follows the Cheerleading ladder's rung 0 safety pattern. Cheer practice happens in a class or team led by a coach the program has trained in cheer safety. For school teams many state associations, districts and schools require USA Cheer safety training; a parent or caregiver can ask the program to confirm the coach's training before a first class. Jumps are learned at practice with that coach present, on mats, a sprung floor or another surface the coach chooses. Extra jump practice away from practice happens only as the coach assigns it, on flat, dry, cushioned ground such as grass, never on concrete, a trampoline or a wet floor. Lifts, stunts, pyramids and tumbling are outside this ladder; they happen only when the coach is present and leading them, on mats or another surface the rules allow, with spotters in place, and are never tried at home, at a sleepover, on a trampoline, on hard ground or from a video alone. A parent or guardian signs the program's forms and tells the coach about any health condition. Pain that lasts is reported to the coach. After a blow to the head the learner stops for the day and returns only when a health professional clears it, following the program's concussion protocol. No separate Safety Gate is needed at this rung.
+Every rung of this ladder follows the Cheerleading ladder's rung 0 safety pattern. Cheer practice happens in a class or team led by a coach the program has trained in cheer safety. For school teams many state associations, districts and schools require USA Cheer safety training; a parent or caregiver can ask the program to confirm the coach's training before a first class. Jumps are learned at practice with that coach present, on mats, a sprung floor or another surface the coach chooses. Extra jump practice away from practice happens only as the coach assigns it, on flat, dry, cushioned ground such as grass, never on concrete, a trampoline or a wet floor. Stretching comes after the warm-up, to a gentle pull and never to pain, held still without bouncing, and no one pushes the learner further into a stretch than the learner reaches alone. The learner cheers from the chest rather than screaming, drinks water, rests a tired voice and uses a megaphone instead of shouting over noise; a parent takes hoarseness that does not go away to a doctor. Lifts, stunts, pyramids and tumbling are outside this ladder; they happen only when the coach is present and leading them, on mats or another surface the rules allow, with spotters in place, and are never tried at home, at a sleepover, on a trampoline, on hard ground or from a video alone. A parent or guardian signs the program's forms and tells the coach about any health condition. Pain that lasts is reported to the coach. After a blow to the head the learner stops for the day and returns only when a health professional clears it, following the program's concussion protocol. No separate Safety Gate is needed at this rung.
 
 ## Credentials
 

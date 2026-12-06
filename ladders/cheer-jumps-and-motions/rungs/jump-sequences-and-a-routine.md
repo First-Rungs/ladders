@@ -18,8 +18,8 @@ can_dos:
     mentor_check: "Watch the sequence with the group from the front."
   - id: cheer-jumps-and-motions-5-hands-2
     facet: hands
-    text: "Can perform the jump and motion sections of a full routine or sideline set at a competition, showcase or game, including at least two different jumps with height and hit positions, in time with the team."
-    mentor_check: "Watch a competition, showcase or recorded run-through."
+    text: "Can perform the jump and motion sections of a full routine, such as a competition, halftime or showcase routine, including at least two different jumps with height and hit positions, in time with the team."
+    mentor_check: "Watch a competition, halftime or showcase performance, or a recorded run-through of the full routine."
   - id: cheer-jumps-and-motions-5-heart-1
     facet: heart
     text: "Can keep their commitment through a season: arrive on time, keep up conditioning and stretching, and tell the coach early about a missed practice, because one missing athlete changes every formation."
@@ -59,7 +59,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner links three jumps with motions in time with the team and hits the jump and motion sections of a full routine or sideline set in front of judges or a crowd. The learner reads feedback, keeps a season's commitment and handles nerves. This rung completes the Cheerleading ladder's jumps-and-motions strand through rung 30.
+The learner links three jumps with motions in time with the team and hits the jump and motion sections of a full routine in front of judges or a crowd. The learner reads feedback, keeps a season's commitment and handles nerves. This rung completes the Cheerleading ladder's jumps-and-motions strand through rung 30.
 
 ## What it looks like
 
@@ -67,7 +67,7 @@ At a regional competition the team's jump section comes up: the learner hits a t
 
 ## Evidence
 
-Competition results, a showcase or game performance, or a recorded routine, with the coach's confirmation of the learner's sections (mentor-attested). A parent sees the performance (parent-attested).
+Competition results, a halftime or showcase performance, or a recorded run-through of the full routine, with the coach's confirmation of the learner's sections (mentor-attested). A parent sees the performance (parent-attested).
 
 ## Not yet
 
@@ -78,7 +78,7 @@ Jumps lose height or arms by the third jump; lands out of time with the team; se
 - `cheer-jumps-and-motions-5-head-1`: Ask them to explain the warm-up and the landing.
 - `cheer-jumps-and-motions-5-head-2`: Ask them to walk through the score sheet or notes with you.
 - `cheer-jumps-and-motions-5-hands-1`: Watch the sequence with the group from the front.
-- `cheer-jumps-and-motions-5-hands-2`: Watch a competition, showcase or recorded run-through.
+- `cheer-jumps-and-motions-5-hands-2`: Watch a competition, halftime or showcase performance, or a recorded run-through of the full routine.
 - `cheer-jumps-and-motions-5-heart-1`: Ask the coach about the learner's season.
 - `cheer-jumps-and-motions-5-heart-2`: Watch the learner before and after the awards or the performance.
 
@@ -86,7 +86,7 @@ Jumps lose height or arms by the third jump; lands out of time with the team; se
 
 - `cheer-jumps-and-motions-5-hands-1`: Repeated jumps load the knees, hips and back. The coach sets how many jump repetitions a practice holds, after a full warm-up, on mats, a sprung floor or another surface the coach chooses, never on concrete or a wet floor. Pain that lasts is reported to the coach and checked by a health professional before jumping again.
 
-Every rung of this ladder follows the Cheerleading ladder's rung 0 safety pattern. Cheer practice happens in a class or team led by a coach the program has trained in cheer safety. For school teams many state associations, districts and schools require USA Cheer safety training; a parent or caregiver can ask the program to confirm the coach's training before a first class. Jumps are learned at practice with that coach present, on mats, a sprung floor or another surface the coach chooses. Extra jump practice away from practice happens only as the coach assigns it, on flat, dry, cushioned ground such as grass, never on concrete, a trampoline or a wet floor. Lifts, stunts, pyramids and tumbling are outside this ladder; they happen only when the coach is present and leading them, on mats or another surface the rules allow, with spotters in place, and are never tried at home, at a sleepover, on a trampoline, on hard ground or from a video alone. A parent or guardian signs the program's forms and tells the coach about any health condition. Pain that lasts is reported to the coach. After a blow to the head the learner stops for the day and returns only when a health professional clears it, following the program's concussion protocol. This ladder has no Safety Gate: it holds no stunts, pyramids, tosses or tumbling. A learner on a team that stunts meets the Cheerleading rung 25 Safety Gate through the Cheer Stunting ladder.
+Every rung of this ladder follows the Cheerleading ladder's rung 0 safety pattern. Cheer practice happens in a class or team led by a coach the program has trained in cheer safety. For school teams many state associations, districts and schools require USA Cheer safety training; a parent or caregiver can ask the program to confirm the coach's training before a first class. Jumps are learned at practice with that coach present, on mats, a sprung floor or another surface the coach chooses. Extra jump practice away from practice happens only as the coach assigns it, on flat, dry, cushioned ground such as grass, never on concrete, a trampoline or a wet floor. Stretching comes after the warm-up, to a gentle pull and never to pain, held still without bouncing, and no one pushes the learner further into a stretch than the learner reaches alone. The learner cheers from the chest rather than screaming, drinks water, rests a tired voice and uses a megaphone instead of shouting over noise; a parent takes hoarseness that does not go away to a doctor. Lifts, stunts, pyramids and tumbling are outside this ladder; they happen only when the coach is present and leading them, on mats or another surface the rules allow, with spotters in place, and are never tried at home, at a sleepover, on a trampoline, on hard ground or from a video alone. A parent or guardian signs the program's forms and tells the coach about any health condition. Pain that lasts is reported to the coach. After a blow to the head the learner stops for the day and returns only when a health professional clears it, following the program's concussion protocol. This ladder has no Safety Gate: it holds no stunts, pyramids, tosses or tumbling. A learner on a team that stunts meets the Cheerleading rung 25 Safety Gate through the Cheer Stunting ladder.
 
 ## Credentials
 
