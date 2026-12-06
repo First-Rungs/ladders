@@ -1,6 +1,6 @@
 # First Rungs Mentor Checks protocol, draft v0.1
 
-**Status: Draft v0.1.** The core choices are decided (ruled 4 Dec 2026, see [Decided](#15-decided)); the details are open for comment until v1.0. Suggest changes by pull request or at <https://firstrungs.org/contribute/suggest/>. A plain-language summary for parents and mentors is at <https://firstrungs.org/mentor-checks/>; an engineer's adoption guide with tested code is at <https://firstrungs.org/developers/mentor-checks/>.
+**Status: Draft v0.1.** The core choices are decided (ruled 4 Dec 2026, see [Decided](#15-decided)); the details are open for comment until v1.0. Section 18 is a separate Draft for v0.2 (organization-issued mentor credentials), not final, and changes nothing in v0.1. Suggest changes by pull request or at <https://firstrungs.org/contribute/suggest/>. A plain-language summary for parents and mentors is at <https://firstrungs.org/mentor-checks/>; an engineer's adoption guide with tested code is at <https://firstrungs.org/developers/mentor-checks/>.
 
 Mentor Checks are one of First Rungs' three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). First Rungs holds nothing that identifies a child.
 
@@ -287,7 +287,7 @@ Ruled by the maintainer on 4 Dec 2026, and reflected in the sections above:
 
 ## 16. Open questions
 
-1. **Mentor identity:** display name and key only, or allow an optional verifiable credential for gated can-dos (for example, a lifeguard certificate)?
+1. **Mentor identity:** display name and key only, or allow an optional verifiable credential for gated can-dos (for example, a lifeguard certificate)? (Section 18, a Draft for v0.2, proposes organization-issued mentor credentials; it does not yet cover gate qualifications.)
 2. **Note length:** 280 characters, or shorter to discourage personal details?
 3. **Binding a request to a known mentor:** add an optional `mentor_public_key` to the request, so a parent who already knows a mentor's key can refuse records from anyone else who got the link?
 4. **Large records offline:** split a record across several QR codes, or require a file when it does not fit one?
@@ -301,6 +301,117 @@ Decided direction, not yet specified in detail. v0.1 documents stay valid alongs
 1. **Bind each check to the requesting family app's key (decided, ruled by the maintainer 4 Dec 2026).** Only the family whose app asked for a check can put it on a card. The direction: the request's `issuer_app.public_key` (or its thumbprint) is copied into the record and covered by the mentor's signature, card form included, and a viewer counts a record only on a card signed by that same key. To work out in v0.2: what happens when a parent app loses or rotates its key (for example, the old key signs a hand-over to the new one, or the parent re-requests checks), and how a card signed by a key the parent holds (`issuer.kind` `parent`) can carry checks the family app requested. The nickname rule (section 12) stays as a second check.
 2. **Align records with W3C Verifiable Credentials 2.0 and Open Badges 3.0** (section 6), so each `yes` can travel as its own credential and a card can become a verifiable presentation, held in a wallet. The family app key binding above should map onto the credential's subject and holder, not sit beside them.
 3. **Name RFC 8785 as the canonicalisation rule** (section 6).
+4. **Organization-issued mentor credentials** (proposed 6 Dec 2026; Draft, not final): an organization that screens its own adults signs an "approved mentor" credential for a mentor's key, and each record and Climb Card shows whether the mentor was organization-credentialed or parent-vouched. See section 18.
+
+## 18. Draft v0.2: organization-issued mentor credentials
+
+> **Draft, not final.** This section proposes an addition for protocol v0.2. It is open for comment and may change before v1.0. Nothing in it changes how v0.1 requests, records or Climb Cards work: a v0.1 document is read, verified and shown exactly as sections 4 to 12 say, and conformance to v0.1 (section 13) needs nothing from this section. Proposed 6 Dec 2026, after the maintainer chose (6 Dec 2026) to let First Rungs support mentorships without running sign-ups, matching or background checks itself.
+
+### 18.1 Why, and what First Rungs does not do
+
+Many parents want a mentor who has been screened by an organization they already trust. Many organizations already screen the adults who work with young people: youth programs, mentoring nonprofits, schools, employers and family apps. This section lets such an organization say, in a signed credential, that it has approved one mentor for some ladders. The mentor's app then attaches that credential to the check records the mentor signs, and the family can see which path applied.
+
+First Rungs still runs no sign-up, matching, screening or background check, keeps no list of mentors or of approved organizations, and holds nothing about mentors or children. **Responsibility for a mentor stays where the trust comes from:** with the organization that screened and approved the mentor, or with the parent who chose and vouches for the mentor. A credential is the organization's statement, not First Rungs'. First Rungs does not endorse any organization or person by defining this format.
+
+### 18.2 Two paths
+
+Every v0.2 check record names the path by which the family came to trust its mentor:
+
+| Path | `mentor.path` | Who vouches for the mentor | What the record carries |
+|---|---|---|---|
+| **Parent-vouched** | `parent-vouched` | The parent, who chose the mentor | The mentor's display name and key, as in v0.1 |
+| **Organization-credentialed** | `org-credentialed` | The organization that screened the mentor, and the parent, who still chose to ask | The same, plus the organization's signed credential (`mentor.credential`) |
+
+Parent-vouched is the default and is complete on its own. It is not a lesser check: the parent knows the mentor, and the protocol records what that mentor saw. An organization credential adds a second voice; it never replaces the parent's choice. A parent app MUST NOT require the organization-credentialed path, except where the parent turns that on for their own family.
+
+### 18.3 The issuer and its published key
+
+- An **issuer** is an organization that screens its own adults by its own policy and signs mentor credentials. First Rungs sets no rule for how it screens. The criteria narrative in each credential (18.4) says, in general terms, what the issuer requires.
+- **Issuer identity is its web domain.** The issuer's `id` MUST be an `https` URL on a host the organization controls. Fetching that URL MUST return the organization's **issuer document**: an Open Badges 3.0 `Profile` with its `name`, `url` and a `verificationMethod` list of its signing keys, each a `Multikey` holding an Ed25519 public key in `publicKeyMultibase` (W3C Data Integrity EdDSA Cryptosuites v1.0, section 2.1.1). The RECOMMENDED location is `https://<domain>/.well-known/first-rungs/mentor-issuer.json`. (Registering that well-known name, per RFC 8615, is an open question, 18.10.) Schema: `$defs/issuerDocument` in [`schema/mentor-credential.schema.json`](../schema/mentor-credential.schema.json). Example: [`docs/examples/mentor-credential-issuer.example.json`](examples/mentor-credential-issuer.example.json).
+- A credential's `proof.verificationMethod` MUST be the issuer `id` followed by `#` and a key identifier listed in the issuer document, so the key and the issuer share one origin. Open Badges 3.0 section 8.5 requires verifiers to dereference a key from an HTTP URL; this rule is one way of doing that.
+- An issuer rotates keys by adding the new key to its document. It SHOULD keep a retired key listed for as long as credentials signed with it are still valid, and SHOULD revoke those credentials (18.5) if the key may have been stolen.
+- What the parent sees is the issuer's name and its domain. A parent app MUST show both and MUST NOT present a credential as more than "approved by" that organization.
+
+### 18.4 The credential
+
+A mentor credential is a W3C Verifiable Credential (Verifiable Credentials Data Model v2.0, a W3C Recommendation of 15 May 2025, <https://www.w3.org/TR/vc-data-model-2.0/>) and an Open Badges 3.0 `OpenBadgeCredential` (1EdTech Open Badges 3.0, final release, document version 1.4.5 of 29 June 2026, <https://www.imsglobal.org/spec/ob/v3p0>). The First Rungs profile narrows it as follows. Schema: [`schema/mentor-credential.schema.json`](../schema/mentor-credential.schema.json) (draft). Example: [`docs/examples/mentor-credential.example.json`](examples/mentor-credential.example.json), signed for a made-up organization with a throwaway key by `tools/mentor-credential-example.mjs`; `tests/mentor-credential.test.mjs` checks it against the draft schema and verifies its proof. It also passes the Open Badges 3.0 JSON schema as published by 1EdTech (checked 6 Dec 2026; not yet run through the 1EdTech validator).
+
+| Member | Rule |
+|---|---|
+| `@context` | `https://www.w3.org/ns/credentials/v2`, then the Open Badges 3.0 context, then `https://firstrungs.org/ns/mentor-credential/v0.2` (the context that defines the two First Rungs terms below; to be published with this draft). |
+| `id` | `urn:uuid:` and a random UUID, never derived from anything about the mentor. |
+| `type` | Contains `VerifiableCredential`, `OpenBadgeCredential` and `FirstRungsMentorCredential`. |
+| `name` | The credential's name, for example "Approved mentor". |
+| `issuer` | `id` (as in 18.3), `type` `Profile`, `name`, `url`. Nothing else: no address, phone or email. |
+| `validFrom`, `validUntil` | Both REQUIRED. `validUntil` MUST NOT be more than three years after `validFrom`, and SHOULD match the issuer's own re-screening cycle. |
+| `credentialSubject.id` | The `did:key` of the Ed25519 public key that the mentor's app signs check records with (<https://w3c-ccg.github.io/did-key-spec/>, a W3C Credentials Community Group draft). This binds the credential to one mentor key, not to a person's name or account. |
+| `credentialSubject.type` | `AchievementSubject`. |
+| `credentialSubject.mentorDisplayName` | How the mentor wants families to name them, 1 to 40 characters. It MUST equal the `mentor.display_name` of every record the credential is attached to. |
+| `credentialSubject.mentorScope` | Where the approval applies: `{ "all": true }` for every ladder, or `ladders` (ladder IDs from the feed) and/or `categories` (category slugs). A category slug is the feed's `family` name in lower case, with `&` written as `and` and every run of other characters that are not letters or digits written as one hyphen ("Trades & making" is `trades-and-making`). |
+| `credentialSubject.achievement` | `id` (an `https` URL at the issuer's domain), `type` `Achievement`, `name`, `description`, and `criteria.narrative`: how the issuer screens and approves mentors, in general terms. |
+| `credentialStatus` | REQUIRED: a `BitstringStatusListEntry` with `statusPurpose` `revocation` (W3C Bitstring Status List v1.0, a W3C Recommendation of 15 May 2025, <https://www.w3.org/TR/vc-bitstring-status-list/>). |
+| `proof` | A `DataIntegrityProof` with `cryptosuite` `eddsa-jcs-2022` and `proofPurpose` `assertionMethod` (W3C Data Integrity EdDSA Cryptosuites v1.0, section 3.3, a W3C Recommendation of 15 May 2025, <https://www.w3.org/TR/vc-di-eddsa/>). That suite canonicalises with RFC 8785, the same rule section 6 uses, so a parent app needs no JSON-LD processing to verify it. |
+
+**No personal data beyond the display name.** A credential MUST NOT carry the mentor's legal name, email, phone, address, photo, birthdate, any identifier the issuer uses internally, or the result of any background check, and MUST NOT carry anything about any child. The schema refuses every other member. The issuer keeps its own screening records under its own policies and the law that applies to it; none of that travels.
+
+### 18.5 Issuing, expiry and revocation
+
+1. **Issuing.** The mentor's app shows the mentor's public key (or its `did:key`) to the issuer, for example as a QR code. The issuer screens the mentor its own way, signs a credential for that key, and hands it back as a file, a QR code or a link. The mentor app stores it on the device beside the key. A mentor MAY hold credentials from more than one issuer.
+2. **Expiry.** A credential is valid from `validFrom` to `validUntil`. An expired credential is not deleted from records already signed (18.6); it simply no longer applies to new checks.
+3. **Revocation.** The issuer revokes a credential by setting its bit in the status list named in `credentialStatus`. Status lists MUST be served from the issuer's own origin, MUST be at least 131,072 entries long (the Bitstring Status List minimum, which gives group privacy), and indexes SHOULD be assigned at random. Fetching the list tells the issuer that someone checked one of its credentials, never which one.
+4. **A lost or replaced key** means the issuer revokes the old credential and signs a new one for the new key.
+
+### 18.6 How a check record shows the path
+
+A v0.2 check record (`protocol` `first-rungs-mentor-check/0.2`) carries `mentor.path`, and, when the path is `org-credentialed`, `mentor.credential`: the whole credential, as signed. Schema: `$defs/recordMentor` in the draft credential schema. Everything else in the record works as in v0.1.
+
+- A mentor app MUST set `path` to `org-credentialed` only when it holds a credential whose subject is its own key, that is valid at the time of signing, and whose scope covers the request's ladder; otherwise `parent-vouched`. The mentor app SHOULD let the mentor choose which credential to attach, or none.
+- The credential is part of the record, so the mentor's `proof` and `card_proof` (section 6) cover it. It stays in the record's card form.
+- A credential adds about 2 KB, so a record that carries one may not fit one QR code (section 4); the mentor app then offers a file or a link.
+
+**Verifying the path.** For an `org-credentialed` record, the parent app MUST, in addition to section 6:
+
+1. check the credential against the schema;
+2. fetch the issuer document from the issuer `id` over HTTPS, without cookies, and verify the proof with the key named in `proof.verificationMethod`;
+3. check that `credentialSubject.id` is the `did:key` of the record's `mentor.public_key`, and that `mentorDisplayName` equals `mentor.display_name`;
+4. check that the record's `created_at` falls between `validFrom` and `validUntil`;
+5. check the status list, and treat a revoked credential as not applying;
+6. check that the scope covers the record's ladder: `all`, the ladder's ID, or the slug of the ladder's `family` in the feed.
+
+If every check passes, the parent app shows the record as **checked by** the mentor's display name, **approved by** the issuer's name and domain. If any check fails, or the parent app cannot reach the issuer, it MUST NOT drop or reject the record for that reason alone: it shows it as parent-vouched, with the reason ("approval could not be checked", "approval expired", "approval withdrawn by the issuer", "outside the approval's scope"), and the parent decides. A credential never stands in for the parent's confirmation (section 4, step 6) and never satisfies a Safety Gate: a gated can-do still needs the mentor's own affirmation (section 8).
+
+A parent app MAY let the parent keep a list of issuers they trust and MAY flag records from other issuers. First Rungs publishes no such list.
+
+### 18.7 How a Climb Card shows the path
+
+A Climb Card carries records in their card form, so an `org-credentialed` record carries its credential. A v0.2 viewer:
+
+- MUST show each record's path in words: "Checked by Coach Dana, chosen by the family" for parent-vouched, and "Checked by Coach Dana, approved by Example Youth Mentoring Program (mentors.example.org)" for a credential that verifies;
+- MAY fetch the issuer document and the status list from the issuer's origin, as GET requests without cookies or referrer. This widens the network rule of section 12, which otherwise allows only the ladder feed. A viewer that does not fetch them, or cannot, MUST show "approval not checked" rather than "approved by";
+- MUST show a credential that was valid on the check date but has since expired as "approved by ... at the time of the check", and a revoked one as "approval withdrawn by the issuer";
+- MUST count the record toward the rung reached by the same rules whichever path applied (section 12). The path changes what the viewer says about the mentor, not what the record counts for.
+
+A badge (section 12) does not show paths. As with every card, the viewer presents the card as mentor-attested and shared by the family, never as a credential First Rungs issued.
+
+### 18.8 Conformance (draft)
+
+- A **v0.2 mentor app** MUST set `mentor.path` on every v0.2 record, and MUST attach a credential only as 18.6 allows.
+- A **v0.2 parent app** MUST verify the path as in 18.6 and show it to the parent before the parent confirms a record.
+- A **v0.2 viewer** MUST show the path as in 18.7.
+- **Issuers** MUST meet 18.3 to 18.5. An issuer is responsible for its own screening and for the law that applies to it.
+
+### 18.9 Relation to the v0.2 roadmap
+
+Binding each check to the family app's key (section 17, item 1) and expressing each `yes` as its own Open Badges credential (section 17, item 2) are separate pieces of v0.2. Mentor credentials fit beside them: the issuer vouches for the mentor's key, the mentor's key signs the check, and the family's key signs the card.
+
+### 18.10 Open questions for this draft
+
+1. **Cryptosuite.** `eddsa-jcs-2022` keeps verification free of JSON-LD processing. Open Badges 3.0's examples use `eddsa-rdfc-2022`, and its conformance tests are limited to the Data Integrity EdDSA suite; should verifiers also accept `eddsa-rdfc-2022`, and does the 1EdTech validator accept `eddsa-jcs-2022`?
+2. **Well-known name.** Register `first-rungs` under RFC 8615 well-known URIs, or let each issuer choose its URL? Should `did:web` (a W3C Credentials Community Group draft) be allowed as an issuer `id`?
+3. **Maximum validity.** Three years, or shorter?
+4. **Parent requests.** Add an optional request member that asks for an organization-credentialed mentor, or one from named issuers?
+5. **Safety Gates.** Can a credential carry the qualification a gate asks for (for example, a lifeguard certificate), so the gate affirmation points to it? (Related to open question 1 in section 16.)
+6. **Publishing the context.** `https://firstrungs.org/ns/mentor-credential/v0.2` is named but not yet served; it ships when this draft is accepted.
 
 ---
 Schemas, examples and this spec: Apache 2.0. Comments and changes welcome by pull request.
