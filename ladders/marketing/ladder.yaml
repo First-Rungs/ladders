@@ -1,0 +1,156 @@
+id: marketing
+name: Marketing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: marketing
+summary: >
+  Understanding customers and bringing the right offering to them honestly:
+  from noticing who an ad is for, to planning with the four Ps, running
+  approved surveys and building a brand, to running campaigns with real
+  budgets, and, at master level, leading an organization's marketing strategy
+  with research and care for customers' trust the way a top graduate of a
+  master's program in marketing does.
+why_it_matters: >
+  Every school, nonprofit, shop and company has to understand the people it
+  serves and tell them what it offers. AI tools now write ad copy, make images
+  and target audiences in seconds; young people who can judge what customers
+  need, test claims against evidence and keep marketing honest and fair are
+  needed to direct that work.
+scope: >
+  Marketing as a field: advertising literacy, customers and needs, the four Ps
+  (product, price, place, promotion), segments, targeting and positioning,
+  market research and survey ethics, branding, integrated campaigns, digital
+  and social marketing and their ethics (endorsement disclosure, dark
+  patterns, privacy), consumer behavior, marketing analytics and testing,
+  marketing law (truth in advertising and the Federal Trade Commission's rules,
+  advertising to children and the Children's Advertising Review Unit of BBB
+  National Programs, children's privacy under COPPA, commercial email), DECA
+  marketing events, high school marketing courses, college degrees, the
+  American Marketing Association's PCM certifications and the automation
+  check (AI drafts copy, images and targeting; the marketer directs, checks
+  and owns the result).
+  Neighbouring ladders: selling person to person and sales careers are Sales
+  and the Selling skill ladder; starting and running a venture is
+  Entrepreneurship and Starting a Small Business; visual identity, logos and
+  layout as a craft are Graphic Design; making and publishing content for an
+  audience is Digital Content Creation (with Social Media Safety for the
+  learner's own safety online); reporting the news is Journalism; how markets
+  and prices work across the economy is Economics. This ladder asks what the
+  customer needs and how the offering should reach them, and links to those
+  ladders rather than repeating them. The Advertising and Promotion skill
+  ladder is expected to count toward rungs 15 to 25 (most likely 20, the
+  four-Ps plan with a promotion carried out).
+  Research with people: no rung collects data about children. From rung 25 a
+  survey is approved by a parent or teacher, asked only of agreeing adults at
+  first, with consent and anonymous answers (Safety Gate, the live Psychology 25
+  pattern); from rung 50 studies follow the school's or competition's rules
+  with an adult sponsor, and from rung 70 they go through ethics review.
+  Posting online follows Digital Content Creation rung 20 (parent-managed or
+  organization accounts, adviser approval). Selling at a stand follows Sales
+  rung 10 and Entrepreneurship rung 10. No rung sets a sales or income target,
+  and the ladder never recommends a product, platform or company; brand names
+  appear only as examples where needed.
+  Beyond 100 (a note, not a rung): serving as chief marketing officer of a
+  large organization, doctoral research and teaching in marketing, and many
+  years of building brands and developing marketing leaders.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [economics, sales, entrepreneurship]
+  feeds: [advertising-and-promotion, graphic-design, digital-content-creation]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: DECA Principles of Marketing event (competed)
+    issuer: DECA
+    rung: 40
+    url: https://www.deca.org/compete
+    note: Principles events are for first-year DECA members; a competed event signals the head and hands can-dos of a first high school marketing course at 40. Proposal until the issuer or a maintainer confirms.
+  - credential: DECA marketing series event or Integrated Marketing Campaign event (competed)
+    issuer: DECA
+    rung: 50
+    url: https://www.deca.org/compete
+    note: Marketing Communications, Sports and Entertainment Marketing and the other marketing series role-plays, the marketing team decision making events, and the Integrated Marketing Campaign written events (event, product, service). A strong competed result signals the campaign and research can-dos at 50; the rung's research approval and ethics parts are checked by a teacher or mentor. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in marketing or business with a marketing major
+    issuer: Accredited universities
+    rung: 70
+    url: https://www.ama.org/certifications/marketing-management-certification/
+    note: Knowledge depth for rung 70, as bachelor's degrees sit at 70 on Economics and Civics and Government; the rung also needs the client work on its page. The linked AMA page names a bachelor's degree with several years of marketing work as one suggested background for its certification. Proposal until a maintainer confirms.
+  - credential: AMA PCM Digital Marketing or Content Marketing certification
+    issuer: American Marketing Association
+    rung: 80
+    url: https://www.ama.org/pcm/
+    note: Shorter self-paced online learning tracks (the AMA also lists a longer Digital Marketing Expert track); they signal the digital and content parts of a working marketer's knowledge at 80, not the whole rung. Proposal until the issuer or a maintainer confirms.
+  - credential: AMA PCM Marketing Management certification
+    issuer: American Marketing Association
+    rung: 90
+    url: https://www.ama.org/certifications/marketing-management-certification/
+    note: No formal entry requirement, but the AMA suggests a bachelor's degree and four years of marketing work, a master's degree and two years, or five years of marketing work; its exam covers strategy, research and analytics, pricing, customer behavior and positioning. Signals the head can-dos at 90; leading strategy is checked on the rung page. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in marketing (MS) or an MBA with a marketing concentration
+    issuer: Accredited universities
+    rung: 100
+    url: https://catalog.depaul.edu/programs/marketing-ms
+    note: One worked example of master's program outcomes (applying marketing concepts to business problems, analysis and decisions, communication, ethical judgment; core courses in marketing management, market research, analytics, strategy and consumer behavior); rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: MS in Marketing, learning outcomes and core courses
+    publisher: DePaul University
+    url: https://catalog.depaul.edu/programs/marketing-ms
+    used_for: one worked example, not the standard, used to define rungs 90 and 100 (marketing concepts applied to business problems, analysis, communication, ethics; market research, analytics, strategy, consumer behavior); no wording reused
+  - title: Professional Certified Marketer (PCM) certifications
+    publisher: American Marketing Association
+    url: https://www.ama.org/pcm/
+    used_for: rung 80 placement of the digital and content marketing tracks
+  - title: PCM Marketing Management certification
+    publisher: American Marketing Association
+    url: https://www.ama.org/certifications/marketing-management-certification/
+    used_for: rung 90 placement (suggested background of degree plus years of work; exam domains of strategy, research and analytics, pricing, customer behavior and positioning)
+  - title: DECA high school competitive events
+    publisher: DECA
+    url: https://www.deca.org/compete
+    used_for: rungs 40 and 50 (Principles of Marketing for first-year members; marketing series, team decision making and Integrated Marketing Campaign events)
+  - title: Advertising and Marketing Basics
+    publisher: Federal Trade Commission
+    url: https://ftc.gov/business-guidance/advertising-marketing/advertising-marketing-basics
+    used_for: rungs 15, 40, 50 and 80 (claims must be truthful, not deceptive or unfair, and backed by evidence)
+  - title: Truth In Advertising
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/news-events/topics/truth-advertising
+    used_for: rungs 0 to 40 (honest claims as a way to learn; reused from Sales)
+  - title: Disclosures 101 for Social Media Influencers
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers
+    used_for: rungs 40 and 80 (disclosing paid endorsements; reused from live ladders)
+  - title: Children's Advertising Review Unit (CARU)
+    publisher: BBB National Programs
+    url: "https://bbbprograms.org/programs/all-programs/children's-advertising-review-unit"
+    used_for: rungs 5, 40, 80 and 100 (self-regulatory advertising and privacy guidelines for advertising directed to children, and its COPPA safe harbor); no wording reused
+  - title: Children's privacy
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy
+    used_for: rungs 60 and 80 (COPPA; reused from live ladders)
+  - title: Code of Standards and Ethics
+    publisher: Insights Association
+    url: https://www.insightsassociation.org/About-Us/Code-of-Standards
+    used_for: rungs 25, 70, 90 and 100 (consent, privacy, care with children and keeping research apart from selling); no wording reused
+  - title: Human participants rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/human-participants/
+    used_for: the rung 25 Safety Gate and rung 50 (approval before recruiting, consent, no identifying data; as on Psychology 25)
+  - title: Principles of Marketing
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/details/books/principles-marketing
+    used_for: rungs 20 to 100 (free introductory textbook as a way to learn; the order of topics from the four Ps to research, branding and digital marketing)
+  - title: JA BizTown and JA Company Program
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-company-program
+    used_for: rungs 10 to 30 (simulated and student-run companies as ways to learn; reused from live ladders)
+  - title: Digital citizenship curriculum
+    publisher: Common Sense Education
+    url: https://www.commonsense.org/education/digital-citizenship
+    used_for: rungs 0 to 25 (media and advertising literacy lessons as a way to learn)
+license: CC-BY-4.0
