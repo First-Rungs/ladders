@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (6 Dec 2026)
+- Scope note: records the ruling of 6 Dec 2026 on where 100 sits in Medicine, Veterinary Medicine and Dentistry (100 is the graduating doctor, school entry at 70, the full license past 100). No change to rungs or can-dos.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale. 100 is a graduating general dentist: a DDS or DMD from a CODA-accredited program, finished or in its final term, a passing Integrated National Board Dental Examination, the clinical licensure exam (such as ADEX) where the state requires one, and the ADEA competencies for the new general dentist. Placement is a proposal pending Jordan's ruling ("Where 100 sits for Dentistry", to be ruled with Medicine and Veterinary Medicine).
 - Twelve rungs (0 to 100 by tens, plus 15), 59 can-dos. Rung titles: 0 Brushes with help and tells when a tooth hurts; 10 Looks after their own teeth each day; 15 Understands a dental visit; 20 Knows how teeth decay and how to protect them; 30 Explores the dental team and community oral health; 40 Sees dentistry up close; 50 Trained dental assistant under a dentist (Safety Gate); 60 Pre-dental student with real dental experience; 70 Registered dental hygienist or entering dental school; 80 Dental student in the preclinical sciences; 90 Dental student treating patients in the school clinic; 100 Day-one general dentist (master level).

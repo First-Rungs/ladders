@@ -209,7 +209,7 @@ test('check 9 flags "kid"/"kids" in every form', () => {
   }
 });
 
-test('check 9 flags Patrol Family idiom and hype words', () => {
+test('check 9 flags borrowed idiom and hype words', () => {
   for (const [t, re] of [['our next mission', /mission/], ['a patrol of four', /patrol/], ['a troop meeting', /troop/], ['lead expeditions', /expedition/],
     ['an adventure', /adventure/], ['a quest', /quest/], ['bold agency', /bold agency/], ['a powerful tool', /hype/], ['an awesome result', /hype/], ['super easy', /hype/]]) {
     assert.ok(voiceProblems(t).some((w) => re.test(w)), `${t} -> ${voiceProblems(t)}`);
@@ -237,19 +237,53 @@ test('check 9 runs over site copy, docs and templates, and the repository passes
   const dir = mkTmp('firstrungs-voice-');
   fs.mkdirSync(path.join(dir, 'docs'));
   fs.writeFileSync(path.join(dir, 'docs', 'X.md'), 'Fine line.\nOur kids love this expedition.\n');
-  fs.writeFileSync(path.join(dir, 'README.md'), 'Founded and maintained by Jordan Clive. Founding supporter: Patrol Family (credit only).\nPatrol Family again.\n');
+  fs.writeFileSync(path.join(dir, 'README.md'), 'Founded and maintained by Jordan Clive. Founding supporter: Example Patrol Co (credit only).\nExample Patrol Co again.\n');
   const errs = checkVoiceFiles(dir);
   assert.deepEqual(errs.map((e) => e.file).sort(), ['README.md:2', 'docs/X.md:2', 'docs/X.md:2'].sort());
 });
 
-test('site/build.mjs names Patrol Family only inside the /about page', () => {
+test('site/build.mjs names the founding supporter only inside the /about page', () => {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const src = fs.readFileSync(path.join(root, 'site', 'build.mjs'), 'utf8');
+  const credit = fs.readFileSync(path.join(root, 'README.md'), 'utf8').match(/^Founded and maintained by Jordan Clive\. Founding supporter: ([^(.]+?) \(/m);
+  assert.ok(credit, 'README credit line');
+  const name = credit[1];
   const start = src.indexOf("write('about'");
   const end = src.indexOf('}));', start);
   assert.ok(start > 0 && end > start);
   const outside = src.slice(0, start) + src.slice(end);
-  assert.equal(/Patrol Family|patrolfamily\.com/i.test(outside), false);
+  assert.equal(outside.includes(name), false);
+  assert.equal(src.split(name).length - 1, 1);
+});
+
+test('the founding supporter is named only in the four ruled places', () => {
+  // Ruled by Jordan 5 and 6 Dec 2026: the README credit line, /about (Supporters), the homepage adopters and
+  // backers row (community/adopters.yaml, also on /adopt/) and /apps/ (community/apps.yaml). Nowhere else.
+  // Internal records (ops/, docs/reviews/) and this test folder are not scanned.
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const credit = fs.readFileSync(path.join(root, 'README.md'), 'utf8').match(/^Founded and maintained by Jordan Clive\. Founding supporter: ([^(.]+?) \(/m);
+  assert.ok(credit, 'README credit line');
+  const name = credit[1];
+  const host = name.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const re = new RegExp(`${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}|${host}\\.`, 'i');
+  const skip = new Set(['.git', 'node_modules', 'ops', 'tests', 'dist']);
+  const text = /\.(md|mjs|js|json|ya?ml|csv|html|css|svg|txt|xml)$/i;
+  const found = {};
+  const walk = (rel) => {
+    for (const e of fs.readdirSync(path.join(root, rel), { withFileTypes: true })) {
+      const r = rel ? `${rel}/${e.name}` : e.name;
+      if (e.isDirectory()) { if (!skip.has(e.name) && r !== 'docs/reviews') walk(r); continue; }
+      if (!text.test(e.name)) continue;
+      fs.readFileSync(path.join(root, r), 'utf8').split('\n').forEach((ln) => { if (re.test(ln)) (found[r] ||= []).push(ln.trim()); });
+    }
+  };
+  walk('');
+  assert.deepEqual(Object.keys(found).sort(), ['README.md', 'community/adopters.yaml', 'community/apps.yaml', 'site/build.mjs']);
+  assert.equal(found['README.md'].length, 1, 'README: the credit line only');
+  assert.deepEqual(found['site/build.mjs'], [`<p>${name}: founding supporter.</p>`], '/about: the Supporters line only');
+  for (const f of ['community/adopters.yaml', 'community/apps.yaml']) {
+    for (const ln of found[f]) assert.match(ln, /^-?\s*(name|maker|url):/, `${f}: only in an entry's name, maker or url (${ln})`);
+  }
 });
 
 test('adopters and backers: consented entries with their own name, tagline and link, and banners that exist', () => {
