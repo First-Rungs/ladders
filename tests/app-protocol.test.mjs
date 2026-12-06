@@ -26,11 +26,12 @@ const ladderOf = (id) => {
   const rungs = fs.readdirSync(dir).map((f) => matter(fs.readFileSync(path.join(dir, f), 'utf8')).data);
   return { ladder, rungs };
 };
+const LADDERS = { 'public-speaking': ladderOf('public-speaking') };
 const entry = (l) => ({ id: l.ladder.id, version: l.ladder.version, content_hash: 'sha256:' + '0'.repeat(64) });
 const firstCanDo = (l, pred) => l.rungs.filter(pred).flatMap((r) => r.can_dos || []).find((c) => !P.isGated(l, c.id));
 
 test('reads the published learner record example and keeps everything in it', async () => {
-  const { child, problems } = await P.readLearnerRecord(load('docs/examples/learner-record.example.json'));
+  const { child, problems } = await P.readLearnerRecord(load('docs/examples/learner-record.example.json'), { ladders: LADDERS });
   assert.deepEqual(problems, []);
   assert.equal(child.parent_checks.length, 1);
   assert.equal(child.mentor_records.length, 1);
@@ -39,7 +40,7 @@ test('reads the published learner record example and keeps everything in it', as
 test('a changed learner record is reported, and a changed check inside it is left out', async () => {
   const doc = load('docs/examples/learner-record.example.json');
   doc.parent_checks[0].results[2].result = 'yes';
-  const { child, problems } = await P.readLearnerRecord(doc);
+  const { child, problems } = await P.readLearnerRecord(doc, { ladders: LADDERS });
   assert.equal(child.parent_checks.length, 0);
   assert.ok(problems.length >= 2);
 });
@@ -92,7 +93,7 @@ test('a request goes out and a record comes back by link, and the parent app ver
   const child = { learner, parent_checks: [], requests: [{ status: 'answered', request }], mentor_records: [got], mentors: [{ display_name: mentor.display_name, public_key: mk.jwk, status: 'trusted', first_seen_at: P.now() }], cards: [] };
   const exported = await P.exportLearnerRecord(child, family);
   valid('learner-record', exported);
-  const read = await P.readLearnerRecord(exported);
+  const read = await P.readLearnerRecord(exported, { ladders: { 'public-speaking': ps } });
   assert.deepEqual(read.problems, []);
   const prog = P.progress(read.child, ps);
   assert.deepEqual(prog.state[ids[0]].mentors, ['Ms. Okafor']);
@@ -119,4 +120,53 @@ test('merging keeps every check once and revocation wins', () => {
   assert.equal(m.parent_checks.length, 2);
   assert.equal(m.mentors[0].status, 'revoked');
   assert.throws(() => P.mergeLearner(base, { ...other, learner: { learner_id: 'b', nickname: 'Wren' } }));
+});
+
+test('records and requests of the wrong shape are refused before anything uses them', async () => {
+  const rec = load('docs/examples/learner-record.example.json').mentor_records[0];
+  assert.equal(P.validRecord(rec), true);
+  assert.equal(P.validRecord({ ...rec, results: { length: '<img src=x onerror=alert(1)>' } }), false);
+  assert.equal(P.validRecord({ ...rec, mentor: { display_name: '<b>x</b>'.repeat(20), public_key: rec.mentor.public_key } }), false);
+  assert.equal(P.validRecord({ ...rec, results: [rec.results[0], rec.results[0]] }), false);
+  const req = load('docs/examples/learner-record.example.json').requests[0].request;
+  assert.equal(P.validRequest(req), true);
+  assert.equal(P.validRequest({ ...req, return: { methods: ['link'], link: 'javascript:alert(1)' } }), false);
+  assert.equal(P.validRequest({ ...req, return: { methods: ['link'], link: 'https://evil.example/?x=1' } }), false);
+  assert.equal(P.validRequest({ ...req, expires_at: P.plusDays(req.created_at, 31) }), false);
+  const v = await P.verifyRecord({ ...rec, results: 'x' }, [{ status: 'open', request: req }]);
+  assert.equal(v.ok, false);
+});
+
+test('without its ladder, a record is not accepted (Safety Gates must be checked)', async () => {
+  const doc = load('docs/examples/learner-record.example.json');
+  const v = await P.verifyRecord(doc.mentor_records[0], doc.requests, { imported: true });
+  assert.equal(v.ok, false);
+  const { child } = await P.readLearnerRecord(doc, { ladders: {} });
+  assert.equal(child.parent_checks.length, 0);
+  assert.equal(child.mentor_records.length, 0);
+});
+
+test('a changed card signature is caught', async () => {
+  const family = await P.newKeys(), mk = await P.newKeys();
+  const ps = LADDERS['public-speaking'];
+  const ids = ps.rungs.find((r) => r.rung === 40).can_dos.map((c) => c.id).slice(0, 1);
+  const request = await P.makeRequest({ family, learner: { learner_id: P.uuid(), nickname: 'Wren' }, ladderEntry: entry(ps), canDoIds: ids, link: 'https://firstrungs.org/app/' });
+  const rec = await P.makeRecord({ mentor: { display_name: 'M', ...mk }, request, results: [{ can_do_id: ids[0], result: 'yes', note: 'Good.' }] });
+  const other = await P.makeRecord({ mentor: { display_name: 'M', ...mk }, request, results: [{ can_do_id: ids[0], result: 'not-yet', note: 'Not yet.' }] });
+  const forged = { ...rec, card_proof: other.card_proof };
+  assert.equal((await P.verifyRecord(forged, [{ status: 'open', request }], { ladder: ps })).ok, false);
+});
+
+test('an imported file cannot bring in parent checks above the ceiling or extra details about the child', async () => {
+  const family = await P.newKeys();
+  const ps = LADDERS['public-speaking'];
+  const learner = { learner_id: P.uuid(), nickname: 'Wren' };
+  const high = ps.rungs.find((r) => r.rung === 40).can_dos[0].id;
+  const forged = await P.sign({ protocol: 'first-rungs-parent-check/0.1', type: 'parent-check', check_id: P.uuid(), learner_id: learner.learner_id, nickname: 'Wren', issuer_app: { ...P.APP, public_key: family.jwk }, ladder: entry(ps), results: [{ can_do_id: high, result: 'yes', checked_at: P.now() }], evidence_level: 'parent-attested', created_at: P.now() }, family.privateKey);
+  const doc = await P.sign({ protocol: 'first-rungs-learner-record/0.1', type: 'learner-record', learner: { ...learner, birthdate: '2015-01-01' }, holder: { ...P.APP, public_key: family.jwk }, parent_checks: [forged], requests: [], mentor_records: [], mentors: [{ display_name: 7 }], cards: [], exported_at: P.now() }, family.privateKey);
+  const { child, problems } = await P.readLearnerRecord(doc, { ladders: { 'public-speaking': ps } });
+  assert.equal(child.parent_checks.length, 0);
+  assert.deepEqual(Object.keys(child.learner).sort(), ['learner_id', 'nickname']);
+  assert.equal(child.mentors.length, 0);
+  assert.ok(problems.length >= 1);
 });

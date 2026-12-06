@@ -37,8 +37,12 @@ test('the app page is noindex, no-referrer, and loads no analytics or outside co
     for (const m of src.matchAll(/<link [^>]*rel="(?:stylesheet|preload|modulepreload|manifest|icon)"[^>]*href="(?:https?:)?\/\/([^"/]+)/g)) assert.fail(`${f} loads from ${m[1]}`);
     assert.doesNotMatch(src, /\bfetch\(\s*['"`]https?:/, `${f} fetches another origin`);
   }
+  const csp = (html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)">/) || [])[1];
+  assert.ok(csp, 'Content-Security-Policy meta tag');
+  assert.match(csp, /default-src 'self'/); assert.match(csp, /connect-src 'self'/); assert.doesNotMatch(csp, /script-src[^;]*unsafe-inline/);
   const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'));
   const h = vercel.headers.find((x) => x.source === '/app/(.*)');
+  assert.ok(h.headers.some((x) => x.key === 'X-Frame-Options' && x.value === 'DENY'));
   assert.ok(h && h.headers.some((x) => x.key === 'X-Robots-Tag') && h.headers.some((x) => x.key === 'Referrer-Policy' && x.value === 'no-referrer'));
 });
 

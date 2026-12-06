@@ -44,14 +44,59 @@ const MAX_B64 = 64 * 1024, MAX_RAW = 256 * 1024;
 export async function packRecord(doc) { return b64u(await pipe(enc.encode(JSON.stringify(doc)), new CompressionStream('deflate-raw'))); }
 export async function unpackRecord(s) {
   if (s.length > MAX_B64) throw new Error('This link is too large to be a check record.');
-  const raw = await pipe(unb64u(s), new DecompressionStream('deflate-raw'));
-  if (raw.length > MAX_RAW) throw new Error('This link is too large to be a check record.');
+  // Read with a byte counter and stop past the limit, so a small link cannot expand into a huge one.
+  const reader = new Blob([unb64u(s)]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();
+  const chunks = []; let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.length;
+    if (size > MAX_RAW) { await reader.cancel(); throw new Error('This link is too large to be a check record.'); }
+    chunks.push(value);
+  }
+  const raw = new Uint8Array(size); let at = 0; for (const c of chunks) { raw.set(c, at); at += c.length; }
   return JSON.parse(new TextDecoder().decode(raw));
 }
 export const packRequest = (doc) => b64u(enc.encode(JSON.stringify(doc)));
 export function unpackRequest(s) {
   if (s.length > MAX_B64) throw new Error('This link is too large to be a check request.');
   return JSON.parse(new TextDecoder().decode(unb64u(s)));
+}
+
+// ---------- shape checks (untrusted links and files are checked before anything else touches them) ----------
+const str = (v, min = 1, max = 200) => typeof v === 'string' && v.length >= min && v.length <= max;
+const date = (v) => str(v, 1, 40) && !Number.isNaN(Date.parse(v));
+export const validJwk = (k) => !!k && typeof k === 'object' && k.kty === 'OKP' && k.crv === 'Ed25519' && str(k.x, 1, 100);
+const validLadderRef = (l) => !!l && typeof l === 'object' && str(l.id, 1, 100) && str(l.version, 1, 40) && str(l.content_hash, 1, 100);
+const validProof = (p) => !!p && typeof p === 'object' && p.alg === 'Ed25519' && str(p.signature, 1, 200);
+export function validRecord(r) {
+  if (!r || typeof r !== 'object' || r.protocol !== P.mentor || r.type !== 'mentor-check-record') return false;
+  if (![r.record_id, r.request_id, r.request_hash, r.issuer_app_id].every((v) => str(v)) || !date(r.created_at)) return false;
+  if (!str(r.kid_nickname, 1, 24) || !r.mentor || !str(r.mentor.display_name, 1, 60) || !validJwk(r.mentor.public_key)) return false;
+  if (!validLadderRef(r.ladder) || !validProof(r.proof) || (r.card_proof !== undefined && !validProof(r.card_proof))) return false;
+  if (!Array.isArray(r.results) || r.results.length < 1 || r.results.length > 30) return false;
+  const ids = new Set();
+  for (const x of r.results) {
+    if (!x || !str(x.can_do_id, 1, 120) || ids.has(x.can_do_id) || !['yes', 'not-yet'].includes(x.result) || !date(x.checked_at)) return false;
+    if (x.note !== undefined && !str(x.note, 0, 280)) return false;
+    if (x.safety_gate !== undefined && !(x.safety_gate && x.safety_gate.affirmed === true && str(x.safety_gate.statement, 1, 280))) return false;
+    ids.add(x.can_do_id);
+  }
+  return true;
+}
+export function validRequest(r) {
+  if (!r || typeof r !== 'object' || r.protocol !== P.mentor || r.type !== 'mentor-check-request') return false;
+  if (!str(r.request_id) || !date(r.created_at) || !date(r.expires_at) || !str(r.kid_nickname, 1, 24) || !validLadderRef(r.ladder) || !validProof(r.proof)) return false;
+  if (Date.parse(r.expires_at) - Date.parse(r.created_at) > 30 * DAY || Date.parse(r.expires_at) < Date.parse(r.created_at)) return false;
+  if (!r.issuer_app || !str(r.issuer_app.id) || !str(r.issuer_app.name, 1, 60) || !validJwk(r.issuer_app.public_key)) return false;
+  if (!Array.isArray(r.can_do_ids) || r.can_do_ids.length < 1 || r.can_do_ids.length > 30 || !r.can_do_ids.every((c) => str(c, 1, 120))) return false;
+  if (!r.return || !Array.isArray(r.return.methods) || !r.return.methods.every((m) => ['https', 'qr', 'file', 'link'].includes(m))) return false;
+  if (r.return.link !== undefined && !safeReturnLink(r.return.link)) return false;
+  return true;
+}
+// A return link must be https (or a local test server), with no query string or fragment.
+export function safeReturnLink(link) {
+  try { const u = new URL(link); return (u.protocol === 'https:' || (u.protocol === 'http:' && u.hostname === 'localhost')) && !u.search && !u.hash && !link.includes('#') && !link.includes('?'); } catch { return false; }
 }
 
 // ---------- keys and signatures ----------
@@ -112,9 +157,13 @@ export async function makeParentCheck({ family, learner, ladderEntry, ladder, re
 // LEARNER-RECORD.md section 5. ladder: the feed's current ladder (used for the ceiling and gates).
 export async function verifyParentCheck(pc, learnerId, ladder) {
   const problems = [];
+  if (!pc || typeof pc !== 'object' || pc.protocol !== P.check || pc.type !== 'parent-check' || !str(pc.check_id) || !pc.issuer_app || !validJwk(pc.issuer_app.public_key) || !validLadderRef(pc.ladder) || !validProof(pc.proof)
+    || !Array.isArray(pc.results) || pc.results.length < 1 || pc.results.length > 30 || !pc.results.every((r) => r && str(r.can_do_id, 1, 120) && ['yes', 'not-yet'].includes(r.result))) return ['not a valid parent check'];
+  if (!ladder) return ['its ladder could not be loaded to check the parent ceiling and Safety Gates'];
+  if (pc.ladder.id !== ladder.ladder.id) problems.push('checked against another ladder');
   if (!(await verifySig(pc, pc.issuer_app && pc.issuer_app.public_key))) problems.push('signature does not verify');
   if (pc.learner_id !== learnerId) problems.push('made for another child');
-  if (ladder) for (const r of pc.results) {
+  for (const r of pc.results) {
     const rung = rungOf(ladder, r.can_do_id);
     if (!rung) problems.push(`${r.can_do_id} is no longer on this ladder`);
     else if (!parentMayCheckRung(ladder, rung)) problems.push(`${r.can_do_id} needs a mentor`);
@@ -134,7 +183,7 @@ export async function makeRequest({ family, learner, ladderEntry, canDoIds, link
 }
 // Mentor side: checks a request before showing it (MENTOR-CHECKS.md section 4, step 3).
 export async function checkRequest(req, at = now()) {
-  if (!req || req.protocol !== P.mentor || req.type !== 'mentor-check-request') return 'This is not a First Rungs check request.';
+  if (!validRequest(req)) return 'This is not a valid First Rungs check request. Ask the parent for a new link.';
   if (!(await verifySig(req, req.issuer_app && req.issuer_app.public_key))) return 'This request has been changed since it was signed. Ask the parent for a new link.';
   if (Date.parse(at) > Date.parse(req.expires_at)) return 'This request has expired. Ask the parent for a new link.';
   if (Date.parse(req.created_at) - Date.parse(at) > 5 * 60000) return 'This request is dated in the future. Check the date on this device.';
@@ -156,8 +205,9 @@ export async function makeRecord({ mentor, request, results }) {
 // Returns { ok, request, problems }. received: when the parent app got it (the mentor's clock is not trusted alone).
 export async function verifyRecord(rec, requests, { ladder, revokedKeys = [], received = now(), imported = false } = {}) {
   const problems = [];
-  if (!rec || rec.protocol !== P.mentor || rec.type !== 'mentor-check-record') return { ok: false, problems: ['This is not a First Rungs check record.'] };
-  if (!(await verifySig(rec, rec.mentor && rec.mentor.public_key))) problems.push('The mentor\'s signature does not verify.');
+  if (!validRecord(rec)) return { ok: false, problems: ['This is not a valid First Rungs check record.'] };
+  if (!(await verifySig(rec, rec.mentor.public_key))) problems.push('The mentor\'s signature does not verify.');
+  if (rec.card_proof && !(await verifySig(rec, rec.mentor.public_key, 'card_proof'))) problems.push('Its card signature does not verify.');
   const entry = requests.find((e) => e.request.request_id === rec.request_id);
   const req = entry && entry.request;
   if (!req) return { ok: false, problems: [...problems, 'This record answers a request this app did not send, or one that was deleted.'] };
@@ -169,7 +219,8 @@ export async function verifyRecord(rec, requests, { ladder, revokedKeys = [], re
   if (!(c >= Date.parse(req.created_at) && c <= Date.parse(req.expires_at))) problems.push('It was signed outside the request\'s dates.');
   if (!imported && Date.parse(received) > Date.parse(req.expires_at)) problems.push('It arrived after the request expired.');
   if (revokedKeys.some((k) => sameKey(k, rec.mentor.public_key))) problems.push('It is signed by a mentor you revoked.');
-  if (ladder) for (const r of rec.results) if (isGated(ladder, r.can_do_id) && !(r.safety_gate && r.safety_gate.affirmed)) problems.push(`A gated can-do (${r.can_do_id}) has no affirmed Safety Gate.`);
+  if (!ladder) problems.push('The ladder could not be loaded to check its Safety Gates. Connect once and open this record again.');
+  else for (const r of rec.results) if (isGated(ladder, r.can_do_id) && !(r.safety_gate && r.safety_gate.affirmed)) problems.push(`A gated can-do (${r.can_do_id}) has no affirmed Safety Gate.`);
   return { ok: problems.length === 0, request: req, problems };
 }
 
@@ -213,22 +264,36 @@ export async function exportLearnerRecord(child, family) {
   }, family.privateKey);
 }
 // Verifies a learner record file and everything in it. Keeps what verifies; reports the rest.
-export async function readLearnerRecord(doc) {
-  if (!doc || doc.protocol !== P.learner || doc.type !== 'learner-record') throw new Error('This is not a First Rungs learner record.');
+// ladders: { [id]: the feed's ladder JSON } for every ladder the file names; items whose ladder is missing are left out.
+export async function readLearnerRecord(doc, { ladders = {} } = {}) {
+  if (!doc || doc.protocol !== P.learner || doc.type !== 'learner-record' || !doc.learner || !str(doc.learner.learner_id, 1, 100) || !str(doc.learner.nickname, 1, 24)) throw new Error('This is not a First Rungs learner record.');
   const problems = [];
-  if (!(await verifySig(doc, doc.holder && doc.holder.public_key))) problems.push('The file has been changed since it was exported.');
+  if (!doc.holder || !(await verifySig(doc, doc.holder.public_key))) problems.push('The file has been changed since it was exported.');
   const lid = doc.learner.learner_id;
   const parent_checks = [];
-  for (const pc of doc.parent_checks || []) { const p = await verifyParentCheck(pc, lid); if (p.length) problems.push(`A parent check was left out: ${p.join(', ')}.`); else parent_checks.push(pc); }
-  const requests = [];
-  for (const e of doc.requests || []) { if (await verifySig(e.request, e.request.issuer_app.public_key)) requests.push(e); else problems.push('A request was left out: its signature does not verify.'); }
-  const mentor_records = [];
-  for (const rec of doc.mentor_records || []) {
-    const v = await verifyRecord(rec, requests, { imported: true });
-    if (v.ok) mentor_records.push(rec); else problems.push(`A record from ${rec.mentor ? rec.mentor.display_name : 'a mentor'} was left out: ${v.problems.join(' ')}`);
+  for (const pc of Array.isArray(doc.parent_checks) ? doc.parent_checks : []) {
+    const p = await verifyParentCheck(pc, lid, pc && pc.ladder && ladders[pc.ladder.id]);
+    if (p.length) problems.push(`A parent check was left out: ${p.join(', ')}.`); else parent_checks.push(pc);
   }
-  return { child: { learner: { ...doc.learner }, parent_checks, requests, mentor_records, mentors: doc.mentors || [], cards: doc.cards || [] }, problems };
+  const requests = [];
+  for (const e of Array.isArray(doc.requests) ? doc.requests : []) {
+    if (e && ['open', 'answered', 'withdrawn', 'expired'].includes(e.status) && validRequest(e.request) && await verifySig(e.request, e.request.issuer_app.public_key)) requests.push({ status: e.status, request: e.request });
+    else problems.push('A request was left out: it is not valid or its signature does not verify.');
+  }
+  const mentor_records = [], answered = new Set();
+  for (const rec of Array.isArray(doc.mentor_records) ? doc.mentor_records : []) {
+    const who = rec && rec.mentor && typeof rec.mentor.display_name === 'string' ? rec.mentor.display_name : 'a mentor';
+    if (rec && answered.has(rec.request_id)) { problems.push(`A second record from ${who} for the same request was left out.`); continue; }
+    const v = await verifyRecord(rec, requests, { imported: true, ladder: rec && rec.ladder && ladders[rec.ladder.id] });
+    if (v.ok) { mentor_records.push(rec); answered.add(rec.request_id); } else problems.push(`A record from ${who} was left out: ${v.problems.join(' ')}`);
+  }
+  const mentors = (Array.isArray(doc.mentors) ? doc.mentors : []).filter((m) => m && str(m.display_name, 1, 60) && validJwk(m.public_key) && ['trusted', 'revoked'].includes(m.status) && date(m.first_seen_at))
+    .map((m) => ({ display_name: m.display_name, public_key: { kty: 'OKP', crv: 'Ed25519', x: m.public_key.x }, status: m.status, first_seen_at: m.first_seen_at }));
+  const cards = (Array.isArray(doc.cards) ? doc.cards : []).filter((c) => c && str(c.card_id) && date(c.created_at) && date(c.expires_at)).map((c) => ({ card_id: c.card_id, created_at: c.created_at, expires_at: c.expires_at }));
+  return { child: { learner: { learner_id: lid, nickname: doc.learner.nickname }, parent_checks, requests, mentor_records, mentors, cards }, problems };
 }
+// The ladder IDs a learner record file names, so an app can load them before reading it.
+export const ladderIdsIn = (doc) => [...new Set([...(doc.parent_checks || []), ...(doc.mentor_records || [])].map((d) => d && d.ladder && d.ladder.id).filter((id) => str(id, 1, 100)))];
 // Union by ID; revocation wins (LEARNER-RECORD.md section 6). Both must be the same learner.
 export function mergeLearner(a, b) {
   if (a.learner.learner_id !== b.learner.learner_id) throw new Error('These are different children.');
@@ -244,7 +309,7 @@ export function mergeLearner(a, b) {
     ...a,
     parent_checks: by(a.parent_checks, b.parent_checks, (x) => x.check_id),
     requests: [...reqs.values()],
-    mentor_records: by(a.mentor_records, b.mentor_records, (x) => x.record_id),
+    mentor_records: by(a.mentor_records, b.mentor_records, (x) => x.request_id), // one record per request: the first kept
     mentors: [...mentors.values()],
     cards: by(a.cards || [], b.cards || [], (x) => x.card_id),
   };

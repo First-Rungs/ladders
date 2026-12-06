@@ -49,6 +49,8 @@ const saveSettings = () => S.set('settings', st.settings);
 const saveChildren = () => S.set('children', st.children);
 const saveInbox = () => S.set('inbox', st.inbox);
 const child = (lid) => st.children.find((c) => c.learner.learner_id === lid);
+// A mentor revoked for any child is refused for every child.
+const revokedKeys = () => st.children.flatMap((k) => k.mentors).filter((m) => m.status === 'revoked').map((m) => m.public_key);
 async function family() { if (!st.family) { st.family = await P.newKeys(); await S.set('family', st.family); } return st.family; }
 
 // ---------- feed (same origin, cached by the service worker for offline use) ----------
@@ -146,7 +148,7 @@ function addChild() {
   view(`<p class="crumbs"><a href="#/">Children</a></p><h1>Add a child</h1>
 <form data-form="add" class="form"><label for="nick">Nickname</label>
 <input type="text" id="nick" name="nick" maxlength="24" required autocomplete="off" autocapitalize="words" spellcheck="false">
-<p class="hint">Not your child's real name. A nickname you'll recognise, such as "Bear" or "Number 2". It is the only thing that names your child anywhere in the app, and mentors see it.</p>
+<p class="hint">Not your child's real name. A nickname you will recognise, such as "Bear" or "Number 2". It is the only thing that names your child anywhere in the app, and mentors see it.</p>
 <p><button class="btn primary" type="submit">Add</button></p></form>`);
 }
 async function childView(lid) {
@@ -270,13 +272,13 @@ async function incomingRecord(payload) {
   await receive(rec);
 }
 async function receive(rec) {
-  if (!rec || rec.type !== 'mentor-check-record') { flash('That is not a First Rungs check record.', 'err'); return go('#/inbox'); }
+  if (!P.validRecord(rec)) { flash('That is not a valid First Rungs check record.', 'err'); return go('#/inbox'); }
   if (!st.inbox.some((x) => x.record.record_id === rec.record_id)) { st.inbox.push({ record: rec, received_at: P.now() }); await saveInbox(); }
   go(`#/inbox/${encodeURIComponent(rec.record_id)}`);
 }
 async function inbox(recordId) {
   if (!recordId) {
-    view(`<h1>Inbox</h1>${st.inbox.length ? `<ul class="stack">${st.inbox.map((x) => `<li><a class="card fieldrow" href="#/inbox/${h(x.record.record_id)}"><span class="avatar" aria-hidden="true">${icon('mentor-check')}</span><span><b>${h(x.record.mentor.display_name)}</b><small>${x.record.results.length} can-dos for ${h(x.record.kid_nickname)} · ${h(fmtDate(x.received_at))}</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul>` : '<p class="lede">Checks from mentors arrive here for you to accept. Open the link a mentor sends back on this device, or open a record file.</p>'}
+    view(`<h1>Inbox</h1>${st.inbox.length ? `<ul class="stack">${st.inbox.map((x) => `<li><a class="card fieldrow" href="#/inbox/${h(x.record.record_id)}"><span class="avatar" aria-hidden="true">${icon('mentor-check')}</span><span><b>${h(x.record.mentor.display_name)}</b><small>${h(x.record.results.length)} can-dos for ${h(x.record.kid_nickname)} · ${h(fmtDate(x.received_at))}</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul>` : '<p class="lede">Checks from mentors arrive here for you to accept. Open the link a mentor sends back on this device, or open a record file.</p>'}
 <p class="acts"><button class="btn secondary" type="button" data-act="open-record">Open a record file</button><button class="btn secondary" type="button" data-act="paste-record">Paste a link</button></p>`);
     return;
   }
@@ -288,8 +290,7 @@ async function inbox(recordId) {
   if (!c) problems = ['This record answers a request this app did not send, or one that was deleted.'];
   else {
     try { L = await feedLadder(rec.ladder.id); } catch {}
-    const revokedKeys = c.mentors.filter((m) => m.status === 'revoked').map((m) => m.public_key);
-    const v = await P.verifyRecord(rec, c.requests, { ladder: L, revokedKeys, received: item.received_at });
+    const v = await P.verifyRecord(rec, c.requests, { ladder: L, revokedKeys: revokedKeys(), received: item.received_at });
     problems = v.problems;
   }
   const known = c && c.mentors.find((m) => P.sameKey(m.public_key, rec.mentor.public_key));
@@ -309,7 +310,7 @@ async function accept(recordId) {
   const rec = item.record;
   const c = st.children.find((k) => k.requests.some((e) => e.request.request_id === rec.request_id));
   const L = await feedLadder(rec.ladder.id).catch(() => null);
-  const v = await P.verifyRecord(rec, c.requests, { ladder: L, revokedKeys: c.mentors.filter((m) => m.status === 'revoked').map((m) => m.public_key), received: item.received_at });
+  const v = await P.verifyRecord(rec, c.requests, { ladder: L, revokedKeys: revokedKeys(), received: item.received_at });
   if (!v.ok) return flash(v.problems[0], 'err');
   c.mentor_records.push(rec);
   c.requests.find((e) => e.request.request_id === rec.request_id).status = 'answered';
@@ -361,7 +362,9 @@ ${s.sides.includes('parent') ? `<section class="setsec"><h2 class="subhead">Your
 }
 async function importFile() {
   const doc = await pickFile(); if (!doc) return;
-  let read; try { read = await P.readLearnerRecord(doc); } catch (e) { return flash(e.message, 'err'); }
+  const ladders = {};
+  if (doc && typeof doc === 'object') for (const id of P.ladderIdsIn(doc)) { try { ladders[id] = await feedLadder(id); } catch {} }
+  let read; try { read = await P.readLearnerRecord(doc, { ladders }); } catch (e) { return flash(e.message, 'err'); }
   const prev = child(read.child.learner.learner_id);
   if (prev) {
     if (!confirm(`Merge this file into ${prev.learner.nickname}'s record? Checks from both are kept.`)) return;
@@ -468,7 +471,7 @@ async function mentorDone() {
   view(`<p class="eyebrow">Mentor Check</p><h1>Hand back to the parent</h1>
 <p class="lede">Your checks for ${h(hb.request.kid_nickname)} on ${h(hb.ladderName)} are signed. Send them back to the parent the way their request reached you.</p>
 <div class="handoff"><p class="acts">${link ? `<button class="btn primary" type="button" data-act="share" data-text="${h(`Checks for ${hb.request.kid_nickname} on ${hb.ladderName}. Open this link in the First Rungs app to accept them:`)}" data-url="${h(link)}">Share the link</button><button class="btn secondary" type="button" data-act="copy" data-url="${h(link)}">Copy</button>` : ''}${methods.includes('file') ? '<button class="btn secondary" type="button" data-act="save-record">Save as a file</button>' : ''}</p>
-${link ? '<p class="hint">The link carries your notes to the parent through the chat or mail service you send it by.</p>' : ''}</div>
+${link ? `<p class="hint">The link opens on ${h(new URL(hb.request.return.link).host)}, the parent's app, and carries your notes to the parent through the chat or mail service you send it by.</p>` : ''}</div>
 <p><button class="btn secondary" type="button" data-act="mentor-finish">Done</button></p>
 <p class="hint">When you tap Done, the app forgets this request and your checks. It keeps nothing about the child.</p>`);
 }
