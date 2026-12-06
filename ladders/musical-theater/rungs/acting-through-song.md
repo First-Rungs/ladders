@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Ask the learner to cross the room as themselves and then as the character, then watch the song for the body and a steady focus."
   - id: musical-theater-2-hands-2
     facet: hands
-    text: "Can speak the dialogue that leads into a song and then sing the song, facing out, so the back row hears every word of both without shouting."
+    text: "Can speak a few lines of the dialogue that leads into a song and then sing the song, facing out, so the back row hears every word of both without shouting."
     mentor_check: "Sit in the back row and listen for every spoken and sung word, and for a voice that carries without strain."
   - id: musical-theater-2-hands-3
     facet: hands
@@ -22,8 +22,8 @@ can_dos:
     mentor_check: "Watch the song and ask two watchers to name the object afterwards."
   - id: musical-theater-2-heart-1
     facet: heart
-    text: "Can offer an idea for a moment in a song or scene, and try a castmate's idea fully and build on it before arguing for their own."
-    mentor_check: "Watch a staging session and see whether the learner offers an idea and plays a partner's idea through first."
+    text: "Can offer an idea for staging a moment in a song (a look, a move or a pause on a chosen lyric or beat of the music), and try a castmate's or the director's idea for that moment fully and build on it before arguing for their own."
+    mentor_check: "Watch the staging of a song and see whether the learner offers an idea tied to a lyric or beat and plays another person's idea through first."
 prerequisites:
   - ladder: musical-theater
     rung: telling-a-story-in-song
@@ -72,7 +72,7 @@ Sings the notes with a blank face; stands as themselves whatever the role; looks
 - `musical-theater-2-hands-1`: Ask the learner to cross the room as themselves and then as the character, then watch the song for the body and a steady focus.
 - `musical-theater-2-hands-2`: Sit in the back row and listen for every spoken and sung word, and for a voice that carries without strain.
 - `musical-theater-2-hands-3`: Watch the song and ask two watchers to name the object afterwards.
-- `musical-theater-2-heart-1`: Watch a staging session and see whether the learner offers an idea and plays a partner's idea through first.
+- `musical-theater-2-heart-1`: Watch the staging of a song and see whether the learner offers an idea tied to a lyric or beat and plays another person's idea through first.
 
 ## Safety
 - `musical-theater-2-hands-1`: Character movement stays to walking, standing and gestures: no falls, lifts or play fighting. The adult leading the session clears the space of trip hazards first, as on Theater Acting rung 20.

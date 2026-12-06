@@ -11,11 +11,11 @@ can_dos:
   - id: musical-theater-5-hands-1
     facet: hands
     text: "Can audition with the sixteen bars and the monologue: introduce themselves and both pieces, set the tempo with the accompanist, sing the cut in character, perform the memorized monologue without a script, and try either again a new way when the panel gives a redirection."
-    mentor_check: "Run a mock audition with an accompanist or track, follow the monologue with the script in hand, and give one redirection."
+    mentor_check: "Run a mock audition before a small panel with an accompanist or track, follow the monologue with the script in hand, and give one redirection."
   - id: musical-theater-5-hands-2
     facet: hands
-    text: "Can sing two contrasting show songs from memory (such as a ballad and an up-tempo song from different eras), each wider in range than their first show song, with steady pitch and the character's story clear."
-    mentor_check: "Listen to both songs for steady pitch across the wider range, and ask how the two differ in style and story."
+    text: "Can sing two contrasting show songs from memory (such as a ballad and an up-tempo song from different eras), each wider in range than their first show song, with steady pitch, playing each as its own character with a different want and a different turn of thought."
+    mentor_check: "Listen to both songs for steady pitch across the wider range, watch for two different characters, and ask how the songs differ in style, want and turn."
   - id: musical-theater-5-hands-3
     facet: hands
     text: "Can play a role or ensemble part through every performance of a school or youth musical, keeping lines, lyrics, blocking, choreography and entrances, and carrying on in character after a slip."
@@ -26,8 +26,8 @@ can_dos:
     mentor_check: "Watch the warm-up and backstage during a performance."
   - id: musical-theater-5-heart-2
     facet: heart
-    text: "Can give a castmate a kind, specific note about one moment, and take a note from the director, music director, choreographer or a castmate without arguing and use it at the next show."
-    mentor_check: "Listen to a notes session and watch the next performance for the note."
+    text: "Can give a castmate a kind, specific note about one moment in a song or number, and in a notes session take the acting, music and dance notes given by the director, music director and choreographer without arguing, and use each at the next show."
+    mentor_check: "Listen to a notes session and watch the next performance for each note taken."
 prerequisites:
   - ladder: musical-theater
     rung: moving-while-singing
@@ -40,7 +40,7 @@ safety:
   - can_do: musical-theater-5-hands-1
     why: "While a minor, the learner auditions only for a school, youth or community program a parent or guardian knows about, with that adult's agreement, and with the program's adults in charge. Nobody pays to audition for an unknown casting agent, and no personal details, photos or videos go to one. Any self-tape or online audition is sent by a parent or guardian through a parent-managed account. A program's audition room has a second adult or an open door."
   - can_do: musical-theater-5-hands-3
-    why: "While a minor, the learner performs only in a production run by a school, youth or community program with responsible adults in charge of rehearsals, backstage and changing areas, never at an adult venue or an event where alcohol is served. The adult responsible for the stage checks platforms, stairs, trapdoors and wings, keeps the cast off fly rails, catwalks and ladders, and runs any haze, strobe or other effects; scenery moves only when an adult directs it, and any slap, fall or fight is staged by a qualified fight director (Theater Acting and Technical Theater terms). Microphones, including body microphones, are set up by the adult in charge of sound or someone signed off at Audio and Music Production rung 35, who sets the level limit (WHO safe listening venue standard); the learner sings at a comfortable volume, does not change settings, and runs sound only after their own rung 35 sign-off. Any help fitting a body microphone happens in an open area with another adult nearby, and the learner places the pack and microphone themselves where they can. Recordings are shared only by a parent or guardian through a parent-managed account. Any paid or professional production while a minor needs a parent's or guardian's agreement and follows local child-performer and youth-employment rules."
+    why: "While a minor, the learner performs only in a production run by a school, youth or community program with responsible adults in charge of rehearsals, backstage and changing areas, never at an adult venue or an event where alcohol is served. The adult responsible for the stage checks platforms, stairs, trapdoors and wings, keeps the cast off fly rails, catwalks and ladders, and runs any haze, strobe or other effects; scenery moves only when an adult directs it, and any slap, fall or fight is staged by a qualified fight director (Theater Acting and Technical Theater terms). Microphones, including body microphones, are set up by the adult in charge of sound or someone signed off at Audio and Music Production rung 35, who sets the level limit (WHO safe listening venue standard); the learner sings at a comfortable volume, does not change settings, and runs sound only after their own rung 35 sign-off. Body microphones: the learner clips the pack belt on and threads the cable under their own costume themselves; the adult in charge of sound, or a crew member that adult assigns, helps only with the microphone's position and tape at the cheek, hairline or collar, in an open area of the dressing room or wings with a second adult in sight, never alone behind a closed door, and stops at once if the learner or a parent asks. Recordings are shared only by a parent or guardian through a parent-managed account. Any paid or professional production while a minor needs a parent's or guardian's agreement and follows local child-performer and youth-employment rules."
   - can_do: musical-theater-5-hands-2
     why: "Vocal care continues: a longer run or a wider range is built over weeks, high or loud notes and belting are never forced, and the learner stops and tells the teacher when singing hurts."
 credentials:
@@ -62,8 +62,8 @@ ways_to_learn:
     url: https://openlibrary.org/works/OL4397318W
     sponsor: false
   - kind: video
-    title: "Backstage (videos on auditions and self-tapes)"
-    url: https://www.youtube.com/@Backstage
+    title: "National Theatre (videos on acting, voice and making theater)"
+    url: https://www.youtube.com/@NationalTheatre
     sponsor: false
   - kind: program
     title: "Broadway Junior, shortened musicals that schools and youth theaters stage (Music Theatre International)"
@@ -93,15 +93,15 @@ Brings a whole song with no cut marked, or a cut that sits too high; apologizes 
 
 ## How a mentor checks it
 - `musical-theater-5-head-1`: Ask the learner why they chose each piece, then look at the marked sheet music as an accompanist would.
-- `musical-theater-5-hands-1`: Run a mock audition with an accompanist or track, follow the monologue with the script in hand, and give one redirection.
-- `musical-theater-5-hands-2`: Listen to both songs for steady pitch across the wider range, and ask how the two differ in style and story.
+- `musical-theater-5-hands-1`: Run a mock audition before a small panel with an accompanist or track, follow the monologue with the script in hand, and give one redirection.
+- `musical-theater-5-hands-2`: Listen to both songs for steady pitch across the wider range, watch for two different characters, and ask how the songs differ in style, want and turn.
 - `musical-theater-5-hands-3`: Watch at least two performances and note lines, lyrics, moves, entrances and how a slip is handled.
 - `musical-theater-5-heart-1`: Watch the warm-up and backstage during a performance.
-- `musical-theater-5-heart-2`: Listen to a notes session and watch the next performance for the note.
+- `musical-theater-5-heart-2`: Listen to a notes session and watch the next performance for each note taken.
 
 ## Safety
 - `musical-theater-5-hands-1`: While a minor, the learner auditions only for a school, youth or community program a parent or guardian knows about, with that adult's agreement, and with the program's adults in charge. Nobody pays to audition for an unknown casting agent, and no personal details, photos or videos go to one. Any self-tape or online audition is sent by a parent or guardian through a parent-managed account. A program's audition room has a second adult or an open door.
-- `musical-theater-5-hands-3`: While a minor, the learner performs only in a production run by a school, youth or community program with responsible adults in charge of rehearsals, backstage and changing areas, never at an adult venue or an event where alcohol is served. The adult responsible for the stage checks platforms, stairs, trapdoors and wings, keeps the cast off fly rails, catwalks and ladders, and runs any haze, strobe or other effects; scenery moves only when an adult directs it, and any slap, fall or fight is staged by a qualified fight director (Theater Acting and Technical Theater terms). Microphones, including body microphones, are set up by the adult in charge of sound or someone signed off at Audio and Music Production rung 35, who sets the level limit (WHO safe listening venue standard); the learner sings at a comfortable volume, does not change settings, and runs sound only after their own rung 35 sign-off. Any help fitting a body microphone happens in an open area with another adult nearby, and the learner places the pack and microphone themselves where they can. Recordings are shared only by a parent or guardian through a parent-managed account. Any paid or professional production while a minor needs a parent's or guardian's agreement and follows local child-performer and youth-employment rules.
+- `musical-theater-5-hands-3`: While a minor, the learner performs only in a production run by a school, youth or community program with responsible adults in charge of rehearsals, backstage and changing areas, never at an adult venue or an event where alcohol is served. The adult responsible for the stage checks platforms, stairs, trapdoors and wings, keeps the cast off fly rails, catwalks and ladders, and runs any haze, strobe or other effects; scenery moves only when an adult directs it, and any slap, fall or fight is staged by a qualified fight director (Theater Acting and Technical Theater terms). Microphones, including body microphones, are set up by the adult in charge of sound or someone signed off at Audio and Music Production rung 35, who sets the level limit (WHO safe listening venue standard); the learner sings at a comfortable volume, does not change settings, and runs sound only after their own rung 35 sign-off. Body microphones: the learner clips the pack belt on and threads the cable under their own costume themselves; the adult in charge of sound, or a crew member that adult assigns, helps only with the microphone's position and tape at the cheek, hairline or collar, in an open area of the dressing room or wings with a second adult in sight, never alone behind a closed door, and stops at once if the learner or a parent asks. Recordings are shared only by a parent or guardian through a parent-managed account. Any paid or professional production while a minor needs a parent's or guardian's agreement and follows local child-performer and youth-employment rules.
 - `musical-theater-5-hands-2`: Vocal care continues: a longer run or a wider range is built over weeks, high or loud notes and belting are never forced, and the learner stops and tells the teacher when singing hurts.
 
 ## Credentials

@@ -22,8 +22,8 @@ can_dos:
     mentor_check: "Run the role's scenes with the script in your hand and note any missed lines, cues or entrances."
   - id: musical-theater-3-heart-1
     facet: heart
-    text: "Can come to music rehearsal with the score, a pencil and the last notes learned, mark changes as the music director gives them, and save questions for the moment the music director asks for them."
-    mentor_check: "Watch a music rehearsal for the score and pencil, the marking of changes and the timing of questions."
+    text: "Can come to music rehearsal with the score, a pencil and their part learned since the last call, follow silently in the score while the music director works with other characters or the ensemble, and come in on the right bar when their part is called."
+    mentor_check: "Watch a music rehearsal for the score and pencil, the part learned, quiet attention while others work, and an entrance on the right bar."
 prerequisites:
   - ladder: musical-theater
     rung: acting-through-song
@@ -63,14 +63,14 @@ Cast as the baker in a youth production, the learner arrives at the first music 
 A director, music director or mentor watches music and staging rehearsals, checks the script and score for pencil marks, and runs the role off book (mentor-attested).
 
 ## Not yet
-Learns the line only by copying the track, and cannot find a phrase on the page; writes notes in pen or not at all; does the move differently each time; misses entrances; comes without the score or asks questions while the music director is working with another part.
+Learns the line only by copying the track, and cannot find a phrase on the page; writes notes in pen or not at all; does the move differently each time; misses entrances; comes without the score, or chats or loses the place while the music director works with another part.
 
 ## How a mentor checks it
 - `musical-theater-3-head-1`: Point to areas of the stage and to marks in the script and vocal score, and ask what each is called.
 - `musical-theater-3-hands-1`: Give the starting note for an unheard phrase, listen to the first try, then hear the learned line at the next rehearsal.
 - `musical-theater-3-hands-2`: Give one blocking note and one music note, check the pencil marks, and watch the next rehearsal.
 - `musical-theater-3-hands-3`: Run the role's scenes with the script in your hand and note any missed lines, cues or entrances.
-- `musical-theater-3-heart-1`: Watch a music rehearsal for the score and pencil, the marking of changes and the timing of questions.
+- `musical-theater-3-heart-1`: Watch a music rehearsal for the score and pencil, the part learned, quiet attention while others work, and an entrance on the right bar.
 
 ## Safety
 - `musical-theater-3-hands-2`: Blocking on a real stage brings edges, steps, platforms and dark wings. The adult responsible for the stage checks them before the learner uses them, keeps learners off fly rails, catwalks and ladders, and the learner moves scenery only when an adult directs it, as the Theater Acting and Technical Theater ladders require. Any slap, push, fall or fight, even a pretend one, is left out unless a qualified fight director stages it.

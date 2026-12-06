@@ -94,7 +94,7 @@ credential_crosswalk:
     issuer: London Academy of Music and Dramatic Art (LAMDA)
     rung: 5
     url: https://www.lamda.ac.uk/lamda-exams/explore-exams/qualifications/musical-theatre/
-    note: About this rung. The first levels ask for songs sung from memory and, above entry level, answers to questions about the performance; spoken character pieces leading into songs come at higher levels. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+    note: About this rung. Entry Level asks for one song from memory and Level 1 for two contrasting songs, each with questions about the performance; spoken character pieces leading into songs come at higher levels. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
   - credential: ABRSM Singing for Musical Theatre, Grade 1 (Practical Grades)
     issuer: ABRSM
     rung: 5
@@ -104,7 +104,7 @@ credential_crosswalk:
     issuer: International Thespian Society, Educational Theatre Association
     rung: 5
     url: https://schooltheatre.org/international-thespian-society/
-    note: About this rung for a member inducted through performing in school musicals; induction can also be earned through technical work. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+    note: About this rung for a member inducted for performing in school musicals; induction is by points for theater work in performance or production, set by the society. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
 sources:
   - title: Voice and Singing (reference field ladder), rungs 10 to 30, and the Singing Basics, Guitar Chords and Bass Guitar reviews
     publisher: First Rungs
@@ -141,7 +141,7 @@ sources:
   - title: Musical Theatre graded exams
     publisher: London Academy of Music and Dramatic Art (LAMDA)
     url: https://www.lamda.ac.uk/lamda-exams/explore-exams/qualifications/musical-theatre/
-    used_for: the first levels' parts (songs from memory, then questions on the performance; character pieces leading into songs at higher levels) for the rung 5 credential note
+    used_for: the first levels' parts (one song, then two contrasting songs, from memory, with questions on the performance; character pieces leading into songs at higher levels) for the rung 5 credential note
   - title: International Thespian Society
     publisher: Educational Theatre Association
     url: https://schooltheatre.org/international-thespian-society/

@@ -18,8 +18,8 @@ can_dos:
     mentor_check: "Ask the learner where the breaths go, then watch and listen to the verse danced and sung."
   - id: musical-theater-4-hands-3
     facet: hands
-    text: "Can move in character in a group number, as the person, animal or thing the show calls for, keep their spacing mark, and freeze in the final picture on the last note."
-    mentor_check: "Watch a run of the number for character in the movement, spacing and a still final picture on the button."
+    text: "Can move in character in a group number, playing an animal or a thing (such as a monkey, a tree or a clock) in that number or in a class movement exercise, keep their spacing mark, and freeze in the final picture on the last note."
+    mentor_check: "Watch a run of the number, or the class exercise, for an animal or thing in the movement, spacing and a still final picture on the button."
   - id: musical-theater-4-heart-1
     facet: heart
     text: "Can come to the next rehearsal with the choreography practised, and help a castmate find a missed count without taking over or calling out in front of the group."
@@ -34,7 +34,7 @@ next:
     rung: 20
 safety:
   - can_do: musical-theater-4-hands-1
-    why: "Dance after a warm-up the teacher or choreographer leads, in a clear space, on a floor that is not slippery (no socks on smooth floors), with jumps on a sprung or wooden floor rather than concrete or tile over concrete. No one presses a dancer into splits, turnout or a stretch. Lifts, aerials, flips, cartwheels and other acrobatic tricks are outside every rung of this ladder; they are learned only from a qualified teacher with mats and spotting (Dance field ladder, rungs 30 and 50). Pain means stopping and telling the adult in charge."
+    why: "Dance after a warm-up the teacher or choreographer leads, in a clear space, on a floor that is not slippery (no socks on smooth floors), with jumps on a sprung or wooden floor rather than concrete or tile over concrete. No one presses a dancer into splits, turnout or a stretch. Lifts, aerials, flips, cartwheels and other acrobatic tricks are outside every rung of this ladder: acrobatic tricks are learned only from a qualified teacher with mats and spotting (Dance field ladder, rung 30), and lifts and partnering only from a qualified teacher, with spotters, on a sprung floor (Dance field ladder, rung 50). Pain means stopping and telling the adult in charge."
   - can_do: musical-theater-4-hands-3
     why: "Group numbers are staged on a floor or stage the program's responsible adult has checked (edges, steps, platforms, room for the formation). Spacing marks keep dancers apart; no one is pulled, carried or lifted."
 credentials:
@@ -76,11 +76,11 @@ Cannot count the steps; watches a neighbour to find the next move; the voice goe
 - `musical-theater-4-head-1`: Ask the learner to name, show and count five steps, then ask why the warm-up and the floor matter.
 - `musical-theater-4-hands-1`: Teach or watch a choreographer teach a short combination, then watch the group run it with the music.
 - `musical-theater-4-hands-2`: Ask the learner where the breaths go, then watch and listen to the verse danced and sung.
-- `musical-theater-4-hands-3`: Watch a run of the number for character in the movement, spacing and a still final picture on the button.
+- `musical-theater-4-hands-3`: Watch a run of the number, or the class exercise, for an animal or thing in the movement, spacing and a still final picture on the button.
 - `musical-theater-4-heart-1`: Watch the start of the next rehearsal and any moment where a castmate is lost.
 
 ## Safety
-- `musical-theater-4-hands-1`: Dance after a warm-up the teacher or choreographer leads, in a clear space, on a floor that is not slippery (no socks on smooth floors), with jumps on a sprung or wooden floor rather than concrete or tile over concrete. No one presses a dancer into splits, turnout or a stretch. Lifts, aerials, flips, cartwheels and other acrobatic tricks are outside every rung of this ladder; they are learned only from a qualified teacher with mats and spotting (Dance field ladder, rungs 30 and 50). Pain means stopping and telling the adult in charge.
+- `musical-theater-4-hands-1`: Dance after a warm-up the teacher or choreographer leads, in a clear space, on a floor that is not slippery (no socks on smooth floors), with jumps on a sprung or wooden floor rather than concrete or tile over concrete. No one presses a dancer into splits, turnout or a stretch. Lifts, aerials, flips, cartwheels and other acrobatic tricks are outside every rung of this ladder: acrobatic tricks are learned only from a qualified teacher with mats and spotting (Dance field ladder, rung 30), and lifts and partnering only from a qualified teacher, with spotters, on a sprung floor (Dance field ladder, rung 50). Pain means stopping and telling the adult in charge.
 - `musical-theater-4-hands-3`: Group numbers are staged on a floor or stage the program's responsible adult has checked (edges, steps, platforms, room for the formation). Spacing marks keep dancers apart; no one is pulled, carried or lifted.
 
 ## Credentials
