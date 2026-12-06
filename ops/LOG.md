@@ -3,6 +3,10 @@
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Special Education 1.0.0 draft (branch parallel-03/special-education)
 - Field ladder, 14 rungs, 58 can-dos, licensed-fields scale (initial license 70, master's practice 100), first job at 50. New Safety Gates held for Jordan (25 to 60). needs review: this run had no reviewer subagent, so the PR is open and unmerged. Web: about 85 URL checks, 4 page reads.
 
+## Sun 6 Dec 2026 — Site & Repo: career sources README fixed (branch data/career-sources, PR #707)
+- data/README.md now matches the files on the branch: credits the O*NET 31.0 Database (and the 30.2 Database for Work Values), drops the BLS lines for files that are not there and the cut-off "May 20" year, and names the three BLS files still to be added by hand (data/bls/oews-national-may<YYYY>.xlsx, ep-occupation.xlsx, ep-onet-crosswalk.xlsx). The workflow writes the same README. Lands the O*NET, GSS and Census source files on main.
+- needs review: #707 (this run could not start a separate Independent Review subagent; not merged).
+
 ## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Personal Safety and Crime Prevention 1.0.0 (branch parallel-09/personal-safety, PR #731)
 - Draft skill ladder, five rungs, 24 can-dos; counts toward Security Management 15 (catalog's Family Life not met; follow-up filed). Parent notes only, no Safety Gate.
 - needs review: #731 (no separate Independent Review subagent in this run; not merged). Web use: about 6 fetches, curl link checks.
