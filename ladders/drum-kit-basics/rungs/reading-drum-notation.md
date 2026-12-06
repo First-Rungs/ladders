@@ -48,7 +48,7 @@ ways_to_learn:
     url: https://www.rslawards.com/learn-drums/
     sponsor: false
   - kind: book
-    title: "Stick Control: Snare Drum Book, George Lawrence Stone (Stone Percussion Books, sold by Alfred Music)"
+    title: "Stick Control: Snare Drum Book, George Lawrence Stone (Stone Percussion Books, sold by Alfred Music; a paid book)"
     url: https://www.alfred.com/stick-control/p/00-32749/
     sponsor: false
 ---
