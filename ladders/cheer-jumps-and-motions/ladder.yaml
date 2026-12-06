@@ -1,0 +1,95 @@
+id: cheer-jumps-and-motions
+name: Cheer Jumps and Motions
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cheerleading
+summary: >
+  The ground skills of cheer in a coached program: sharp arm motions,
+  chants and sideline cheers in a strong, healthy voice, cheer jumps with
+  sound technique and landings, the flexibility and warm-up behind them,
+  leading a crowd, and the jump and motion sections of a full routine.
+why_it_matters: >
+  Leading a crowd asks a young person to stand in front of others, use a
+  clear voice and read the moment of a game. Clean motions and jumps teach
+  precision, timing with a group and patient practice, and they are the
+  part of cheer every team member performs.
+scope: >
+  Cheer motions (high V, low V, T, broken T, touchdown, punch, daggers and
+  others), chants and sideline cheers, voice care and crowd leading with
+  signs, poms or a megaphone, a short dance or band-music section, cheer
+  jumps (tuck, spread eagle, herkie, toe touch, pike and hurdler) with
+  their prep, hit and landing, flexibility and warm-up for jumps, linking
+  jumps to motions, and the jump and motion sections of a full routine or
+  sideline set. Belongs to the Cheerleading field ladder and meets its
+  jumps-and-motions strand from rung 10 to rung 30. First Rungs never
+  teaches technique; jumps are learned at practice led by a coach trained
+  in cheer safety, on a surface the coach chooses. Stunts, pyramids and
+  tosses belong to Cheer Stunting and the Cheerleading ladder; tumbling to
+  the Tumbling skill ladder. Rule and level names (the NFHS spirit rules
+  written with USA Cheer for school teams, and the U.S. All Star Federation
+  levels for all star teams) are labels used as examples only.
+rungs:
+  - slug: motions-and-a-first-chant
+    name: Motions and a First Chant
+  - slug: sideline-cheers-and-a-first-jump
+    name: Sideline Cheers and a First Jump
+  - slug: jump-technique-and-flexibility
+    name: Jump Technique and Flexibility
+  - slug: leading-the-crowd
+    name: Leading the Crowd
+  - slug: jump-sequences-and-a-routine
+    name: Jump Sequences and a Routine
+counts_toward:
+  - ladder: cheerleading
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - cheerleading
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: History of cheerleading
+    publisher: USA Cheer
+    url: https://usacheer.org/history-of-cheerleading
+    used_for: cheer's roots in leading crowds from the sideline, and motions, signs, poms and megaphones as tools that help a crowd keep time (rungs 2 and 4)
+  - title: Sideline inclusion
+    publisher: USA Cheer
+    url: https://usacheer.org/inclusion-opportunities-in-cheer/sideline-inclusion
+    used_for: a school sideline spirit team as a setting for chants, motions and crowd leading with an adult advisor, and stunting and tumbling kept to mats with spotting (rungs 2 and 4; ways to learn)
+  - title: High school cheer (programs, rules and safety)
+    publisher: USA Cheer
+    url: https://usacheer.org/high-school-cheer
+    used_for: the school setting and the shared NFHS and USA Cheer rule book at rung 4 (already cited by the Cheerleading ladder)
+  - title: Safety training
+    publisher: USA Cheer
+    url: https://usacheer.org/safety/safety-training
+    used_for: coach safety training named in the coached-setting lines on every rung; concussion resources (already cited by the Cheerleading ladder)
+  - title: Spirit coaches responsibilities
+    publisher: National Federation of State High School Associations (NFHS)
+    url: https://nfhs.org/resources/sports/spirit-coaches-responsibilities
+    used_for: coach approval of new skills and warm-up before practice (rungs 1 and 3; already cited by the Cheer Stunting ladder)
+  - title: Stretching (for teens)
+    publisher: Nemours KidsHealth
+    url: https://kidshealth.org/en/teens/stretching.html
+    used_for: warming up before stretching, moving stretches in the warm-up and held stretches afterwards, no bouncing, stretching to gentle tension rather than pain (rungs 1, 3 and 5)
+  - title: Taking care of your voice
+    publisher: National Institute on Deafness and Other Communication Disorders (NIDCD)
+    url: https://www.nidcd.nih.gov/health/taking-care-your-voice
+    used_for: water, avoiding screaming and talking over noise, resting a tired voice, using amplification, and hoarseness as a reason to see a doctor (rungs 1 and 4)
+  - title: Safety protections for cheerleaders
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://healthychildren.org/English/news/Pages/safety-protections-for-cheerleaders-AAP-updates-policy-recommendations.aspx
+    used_for: trained coaches, surfaces and concussion awareness (safety notes; already cited by the Cheerleading ladder)
+  - title: Cheerleading safety handout
+    publisher: National Athletic Trainers' Association
+    url: https://www.nata.org/sites/default/files/cheerleading-safety-handout.pdf
+    used_for: surfaces, ground-first progressions and access to medical care (already cited by the Cheerleading ladder)
+license: CC-BY-4.0
