@@ -1,0 +1,107 @@
+id: cookie-baking
+name: Cookie Baking
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cookie-baking
+summary: >
+  Baking cookies well and safely, from scooping a first batch of drop cookies
+  with an adult at the oven, to drop, bar, rolled, sliced and sandwich cookies
+  made alone and understood well enough to make them chewy or crisp on
+  purpose, to a scaled, labelled batch for a bake sale and a plate ready to be
+  judged at a fair.
+why_it_matters: >
+  A plate of cookies is often the first thing a young person bakes alone and
+  the first thing they give away. Machines already make cookies by the
+  million, so the skill that lasts is judging a batch, finding out why it went
+  wrong and baking honestly for people with allergies.
+scope: >
+  Cookies at home and for 4-H and county fair exhibits: raw flour and dough
+  safety, measuring by cup and by weight, drop cookies, bar cookies, rolled
+  and cut-out cookies, slice-and-bake logs, sandwich cookies, simple glazes
+  and icing, cookie science (butter temperature, creaming, sugar, eggs and
+  leaveners, spread, chew and crisp), baking-sheet and oven management
+  (lining, spacing, rotating, cooling sheets between batches, cooling racks),
+  storing, freezing and shipping, scaling a recipe, adapting a recipe to leave
+  out eggs or nuts and labelling it honestly, a bake sale batch with ingredient
+  and allergen labels, and a fair entry judged against an extension score
+  card. Piped decoration, detailed royal icing work, fondant and cakes belong
+  to the Cake Decorating skill ladder; breads to Bread Baking; pies, pastry and
+  the field as a whole to Baking and Pastry; general cooking to Cooking
+  Basics. Oven, mixer and knife use follow the Baking and Pastry rung 15
+  Safety Gate (met on rung 2 here); any stovetop melting follows the Culinary
+  Arts rung 15 stove gate. Selling follows the organizer's and the state's own
+  rules for home-baked food; this ladder points to them and gives no legal
+  advice. Home kitchens only; bakery work and commercial mixers fall under
+  federal youth-labor rules, as on Baking and Pastry.
+rungs:
+  - slug: first-batch
+    name: A First Batch, With Help
+  - slug: batch-on-their-own
+    name: A Batch on Their Own
+  - slug: cookie-science
+    name: Cookie Science, Chewy and Crisp
+  - slug: rolled-sliced-sandwich
+    name: Rolled, Sliced and Sandwich Cookies
+  - slug: bake-sale-and-fair
+    name: A Bake Sale Batch and a Fair Plate
+counts_toward:
+  - ladder: baking-and-pastry
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [baking-and-pastry, cake-decorating]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: 4-H Cooking project curriculum (Cooking 101 to 401)
+    publisher: Wisconsin 4-H, UW–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    used_for: youth progression from measuring, mixing and doneness (101) upward; rungs 1 and 2
+  - title: 4-H Foods Judging Guide (cookies section)
+    publisher: Nebraska Extension, University of Nebraska–Lincoln
+    url: https://extension.unl.edu/sites/unl.edu.ianr.extension/files/media/file/Food%20Judging%20Guide.pdf
+    used_for: the kinds of cookie (drop, bar, rolled, refrigerator and others), what a well-made cookie of each kind looks and feels like, and common faults with their likely causes (spread, dark bottoms, tough or dry texture, uneven bar height); rungs 3 to 5
+  - title: 4-H 791A Cookies score sheet
+    publisher: Purdue University Extension, Indiana 4-H
+    url: https://www.extension.purdue.edu/4-H/_docs/projects/foods/baked-scorecards/4-h-791a-cookies.pdf
+    used_for: what a county fair judge looks at on a plate of cookies (outside and inside characteristics, appearance and aroma, a complete recipe card); rung 5
+  - title: Cookie chemistry (what makes a cookie chewy, crisp or crunchy)
+    publisher: King Arthur Baking Company
+    url: https://www.kingarthurbaking.com/blog/2016/03/14/cookie-chemistry
+    used_for: side-by-side tests of sugar, fat and bake time for chewy and crisp cookies; the rung 3 test-batch can-do (a way to learn; brand named as an example only)
+  - title: Why are my cookies spreading?
+    publisher: King Arthur Baking Company
+    url: https://www.kingarthurbaking.com/blog/2023/12/19/why-are-my-cookies-spreading
+    used_for: causes of spread (soft butter, ratios, old leaveners, an oven not yet hot, greased or hot sheets, unchilled dough) and weighing ingredients; rungs 2 and 3
+  - title: Handling Flour Safely, What You Need to Know
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know
+    used_for: flour as a raw food, no tasting raw cookie dough, washing hands and surfaces (rung 1)
+  - title: Raw flour and dough (Food Safety)
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/food-safety/foods/no-raw-dough.html
+    used_for: checking the rung 1 raw dough can-do against CDC's advice
+  - title: Food Allergies (the nine major food allergens and how labels declare them)
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/food-labeling-nutrition/food-allergies
+    used_for: the nine major allergens including sesame, declaring them in the ingredient list or a Contains statement, naming the tree nut, cross-contact, and advisory statements being voluntary and truthful; rungs 4 and 5
+  - title: Labeling cottage food items
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/cottage-food/labeling-cottage-food-items
+    used_for: an example of what one state's cottage food rules ask on a label (name, date baked, ingredients, allergens, a homemade statement); a pointer only, since rules differ by state (rung 5)
+  - title: Mailing food gifts (You Asked It!)
+    publisher: Kansas State University, Department of Grain and Food Science
+    url: https://www.k-state.edu/news/you-asked-it/articles/2023/10/mailing-food-gifts-2.html
+    used_for: which cookies post well (firm, chewy and bar cookies; nothing with cream cheese or dairy-heavy fillings) and packing them back to back in a tin inside a cushioned box; rung 5 (found in review)
+  - title: Fact Sheet #58, youth-labor rules for cooking and baking
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
+    used_for: the scope note that this ladder covers home baking only
+license: CC-BY-4.0

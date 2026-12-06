@@ -1,0 +1,97 @@
+id: manga-drawing
+name: Manga Drawing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: manga-drawing
+summary: >
+  Drawing in the manner of Japanese manga: faces and expressions built from a
+  simple construction, figures in everyday and chibi proportions, hair and
+  clothing folds, hatching, screentone, speed lines and effects, and a short
+  manga page in the Japanese right-to-left reading order, grounded in drawing
+  from life and in respect for the tradition.
+why_it_matters: >
+  Manga brings many young people to drawing, and its visual
+  language rewards close looking at real faces, bodies and cloth. Apps can now
+  add tone and effects and AI can imitate a style, so the artist who matters
+  draws from observation, designs their own characters, judges what any tool
+  adds, and credits the Japanese tradition they learn from.
+scope: >
+  Drawing in a manga or anime-influenced style, by hand or digitally: manga face
+  construction in front and three-quarter view, expressions and the symbols
+  manga uses for feelings, figure proportions in head lengths (everyday and
+  chibi), hair as large locks, clothing folds, hatching and cross-hatching,
+  screentone by hand, from cut sheets or digital, speed and focus lines, and a
+  single manga page in right-to-left reading order with lettered balloons.
+  Studying from life (a mirror, people, animals, objects) runs beside studying
+  from manga. Respect for the tradition is part of the skill: the learner
+  credits manga's Japanese origins, uses original characters for work shown as
+  their own, and keeps fan art of published characters for practice and
+  sharing with credit, never for sale. That is a First Rungs rule for the
+  climb, not legal advice on copyright. Making whole comics (scripts,
+  thumbnails, pacing over several pages, minicomics and zines) belongs to Comic
+  Making; designing characters in depth (model sheets, turnarounds, silhouettes,
+  costume and cast design) belongs to Character Design; animation belongs to
+  the Animation field ladder; long-form manga, publishing and the comics
+  business belong to the Comics and Cartooning field ladder. Counts toward
+  Comics and Cartooning rung 15: the top rung, with the rungs below it, meets
+  every can-do of field rungs 0, 5, 10 and 15. Also counts toward Drawing and
+  Painting rung 15 as the drawing part of that rung: the painting can-dos
+  drawing-and-painting-00-hands-2, -05-head-1, -05-hands-1, -05-heart-1,
+  -10-hands-2 and -15-hands-2 (spreading and mixing paint, cleaning a painting
+  station, painting a scene, tints and shades) are not met here and are climbed
+  on Drawing and Painting or Watercolor. Craft knives for tone sheets follow the
+  Drawing and Painting rung 25 Safety Gate; dip pens and India ink, online
+  posting and public events follow the Comics and Cartooning rung 25 Safety
+  Gate; this ladder raises no new gate.
+rungs:
+  - slug: faces-and-expressions
+    name: Faces and Expressions
+  - slug: figures-hair-and-clothes
+    name: Figures, Hair and Clothes
+  - slug: tone-lines-and-effects
+    name: Tone, Lines and Effects
+  - slug: a-short-manga-page
+    name: A Short Manga Page
+counts_toward:
+  - ladder: comics-and-cartooning
+    rung: 15
+  - ladder: drawing-and-painting
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [sketching]
+  feeds: [comics-and-cartooning, drawing-and-painting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Comics and Cartooning and Drawing and Painting field ladders, rungs 0 to 30 and their rung 25 Safety Gates
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/comics-and-cartooning/
+    used_for: the counts_toward placements, the can-do by can-do match, and the safety rules tied to the two rung 25 gates
+  - title: The Citi exhibition Manga
+    publisher: The British Museum
+    url: https://www.britishmuseum.org/whats_on/exhibitions/manga.aspx
+    used_for: manga as a Japanese visual narrative art with worldwide reach, behind the respect-for-the-tradition can-dos (rung 4 head-2 and heart-1)
+  - title: Kyoto International Manga Museum (Highlighting Japan, August 2024)
+    publisher: Government of Japan, Public Relations Office
+    url: https://www.gov-online.go.jp/hlj/en/august_2024/august_2024-04.html
+    used_for: manga as a tradition studied and preserved in Japan (a museum and library founded by Kyoto Seika University, which has a Faculty of Manga, and the City of Kyoto), behind rung 4
+  - title: Creating a manga character (Chie Kutsuwada)
+    publisher: Scottish Book Trust
+    url: https://www.scottishbooktrust.com/uploads/store/mediaupload/7597/file/Creating%20a%20manga%20character%20resource%20May%202023.pdf
+    used_for: rung 1 (face construction from a circle and guidelines, studying expressions in a mirror, using feeling symbols sparingly, no single correct manga style); cited, never copied
+  - title: A Brief Introduction to Manga for Teachers, Part 2 (Kapil Vasudev)
+    publisher: The Ohio State University Libraries, Manga blog
+    url: https://library.osu.edu/site/manga/?p=1233
+    used_for: rungs 1 and 4 (right-to-left then top-to-bottom reading of panels and balloons, faces and symbols such as veins and sweat drops carrying feeling, a personal-story manga activity)
+  - title: An Online Resource for Drawing Manga, inking
+    publisher: Too Corporation
+    url: https://www.too.com/manga/en/inking.html
+    used_for: rung 3 (the manga production stages, dip-pen nibs, drawing pens and brush pens for inking, and manga screens as a separate stage)
+license: CC-BY-4.0
