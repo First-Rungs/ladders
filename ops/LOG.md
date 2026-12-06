@@ -8,6 +8,12 @@
 ## Sun 6 Dec 2026 — Catalog & Taxonomy: unpaid and volunteer callings (branch catalog/unpaid-callings)
 - Jordan asked for a researched list of unpaid callings and volunteer roles (parenting, caregiving, homeschooling, faith, mentoring and more). `catalog/coverage/unpaid-callings.csv` ranks 50: 39 new, 3 broaden an existing ladder (religious-ministry, coaching, firefighting), 8 already catalogued. Built from the CEV, ATUS, ILO/ICATUS and ICNPO classifications; three research subagents; independent review before merge. Nothing drafted; the Ladder Factory queues rows after Jordan picks. Two rulings raised in `UNPAID-CALLINGS.md`.
 
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Health Informatics 1.0.0 draft (branch parallel-03/health-informatics)
+- Field ladder, 14 rungs, 52 can-dos, first job at 50 (medical records specialist, medical coder), RHIT/RHIA/CCS at 70, master's practice at 100. One gate held for Jordan (rung 50, real patient records). needs review: no reviewer subagent in this run. Web: about 65 URL checks, 2 page reads.
+
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Special Education 1.0.0 draft (branch parallel-03/special-education)
+- Field ladder, 14 rungs, 58 can-dos, licensed-fields scale (initial license 70, master's practice 100), first job at 50. New Safety Gates held for Jordan (25 to 60). needs review: this run had no reviewer subagent, so the PR is open and unmerged. Web: about 85 URL checks, 4 page reads.
+
 ## Sun 6 Dec 2026 — Coordinator: Reading 1.2.0 trims its scope (branch ladder/reading-1-2)
 - Jordan's ruling (6 Dec 2026, Reading vs Literature, A): Reading covers reading for meaning, reading widely and the first steps of literary study; rungs 70 to 100 name Literature as the fuller ladder for advanced literary study. Every rung, can-do ID and credential placement kept. Literature 1.0.1 records the ruled boundary in its scope note. Web use: none.
 
