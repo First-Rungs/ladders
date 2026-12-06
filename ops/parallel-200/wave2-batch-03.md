@@ -29,7 +29,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics) — [#654](https://github.com/First-Rungs/ladders/pull/654), review PASS WITH FIXES
 18. [x] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics) — [#662](https://github.com/First-Rungs/ladders/pull/662), review PASS WITH FIXES
 19. [x] `chess-tactics` Chess Tactics (skill, authored; Sciences & math; counts toward: chess) — [#681](https://github.com/First-Rungs/ladders/pull/681), review PASS WITH FIXES
-20. [ ] `science-fair-projects` Science Fair Projects (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; **likely Safety Gate:** chemicals, animals and people in projects follow fair rules)
+20. [~] `science-fair-projects` Science Fair Projects (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; **likely Safety Gate:** chemicals, animals and people in projects follow fair rules) — PR pending
 
 ## Held for Jordan
 
