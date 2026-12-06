@@ -203,6 +203,7 @@ export const LADDER_IDS = new Set([
   'fire-safety',
   'firefighting',
   'first-aid',
+  'fisheries-and-aquaculture',
   'fishing',
   'fishing-and-angling',
   'fitness-and-strength',
