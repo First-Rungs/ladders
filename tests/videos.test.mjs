@@ -36,6 +36,10 @@ test('videos are placed on the homepage, Contribute and Become a maintainer, and
   assert.ok(home.indexOf('/video/visitor.mp4') < home.indexOf('/video/reviewer.mp4'), 'the visitor video comes first');
   assert.ok(home.indexOf('id="why-h"') < home.indexOf('/video/visitor.mp4'), 'the visitor video sits below Why mastery, why now');
   assert.match(home, /<figure class="vid full"><video[^>]*poster="\/video\/visitor\.jpg"/, 'the visitor video spans the full body width');
+  assert.ok(!home.includes('id="see-rung"'), 'the See a rung section is gone (Jordan, 6 Dec)');
+  const visitor = JSON.parse(fs.readFileSync(path.join(root, 'video', 'visitor.json'), 'utf8'));
+  assert.equal(visitor.poster, 'ladders', 'the visitor video rests on the 0 to 100 field ladder');
+  assert.ok(visitor.poster_at > 0, 'the poster is taken partway into the ladders scene, before the skill ladders appear');
   assert.match(contribute, /src="\/video\/reviewer\.mp4"/);
   assert.match(contribute, /href="\/contribute\/maintain\/"/);
   assert.match(maintain, /src="\/video\/maintainer\.mp4"/);
