@@ -220,3 +220,15 @@ test('adopters and backers: consented entries only, drawn in First Rungs style, 
   const pf = adopters.find((a) => /^Patrol Family$/i.test(a.name));
   if (pf) assert.equal(pf.logo, undefined, 'Patrol Family is a plain listing (ruled 6 Dec 2026): no logo');
 });
+
+test('apps directory: consented entries with known protocol parts, a data line, and no logo', () => {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const { apps = [] } = YAML.parse(fs.readFileSync(path.join(root, 'community', 'apps.yaml'), 'utf8')) || {};
+  for (const a of apps) {
+    assert.ok(a.name && a.maker && a.url && a.data, `${a.name}: required fields`);
+    assert.ok(['listed', 'under-review'].includes(a.status), `${a.name}: status`);
+    for (const u of a.uses || []) assert.ok(['feed', 'learner-record', 'mentor-checks', 'climb-card'].includes(u), `${a.name}: uses ${u}`);
+    assert.deepEqual(voiceProblems(a.data), [], `${a.name}: data line is in the First Rungs voice`);
+    assert.equal(a.logo, undefined, `${a.name}: app cards are drawn in First Rungs' style, no logos`);
+  }
+});

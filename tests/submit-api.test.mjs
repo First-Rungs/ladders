@@ -76,3 +76,14 @@ test('adopt form: files a public [Adopter] issue and checks its link and choices
   assert.equal((await call({ ...b, listing: 'Maybe' })).code, 400);
   assert.equal((await call({ ...b, org_type: '' })).code, 400);
 });
+test('app form: files a public [App] issue for review and reserves no shared field', async () => {
+  const { FORMS } = await import('../api/_forms.js');
+  for (const k of ['kind', 'website', 'name', 'email', 'credit', 'elapsedSeconds', 'ladderName']) assert.ok(!Object.hasOwn(FORMS.app.fields, k), `app form must not use "${k}"`);
+  const b = { kind: 'app', elapsedSeconds: 30, app_name: 'Example App', maker: 'Example Co', app_url: 'https://example.org', platforms: 'Web', uses: 'The feed', data: 'On the device', privacy_url: 'https://example.org/privacy', messaging: 'No', email: 'm@example.org' };
+  const r = await call(b);
+  assert.equal(r.j.ok, true);
+  assert.equal(r.calls[0].body.title, '[App] Example App');
+  assert.deepEqual(r.calls[0].body.labels, ['app-review', 'from-website']);
+  assert.equal((await call({ ...b, messaging: 'Maybe' })).code, 400);
+  assert.equal((await call({ ...b, privacy_url: 'no' })).code, 400);
+});

@@ -91,4 +91,22 @@ export const FORMS = {
       listing: { label: 'May we list you on firstrungs.org?', type: 'select', required: true, options: ['Yes, list our name and link', 'Not yet'], hint: 'A listing is credit only. We confirm the exact wording with you before anything is published.' },
     },
   },
+  app: {
+    path: 'app',
+    page: 'apps',
+    title: 'Submit your app for review',
+    lede: 'Built an app on the ladder feed, learner records or Mentor Checks? Submit it, and First Rungs leadership reviews it against the criteria above before it is listed.',
+    issueTitle: (d) => `[App] ${d.app_name}`,
+    labels: ['app-review'],
+    fields: {
+      app_name: { label: 'App name', type: 'text', required: true, max: 120 },
+      maker: { label: 'Who makes it', type: 'text', required: true, max: 160 },
+      app_url: { label: 'Its public page', type: 'url', required: true, max: 500, hint: 'Starting with https://' },
+      platforms: { label: 'Where it runs', type: 'text', required: true, max: 200, hint: 'For example iPhone, Android, web.' },
+      uses: { label: 'Which parts of First Rungs it uses', type: 'textarea', required: true, max: 2000, hint: 'The ladder feed, learner records, Mentor Checks, Climb Cards. Say which versions.' },
+      data: { label: 'Where it keeps family data', type: 'textarea', required: true, max: 3000, hint: 'On the device, in your own cloud, or both; what is kept about children; how a family exports or deletes it.' },
+      privacy_url: { label: 'Privacy policy', type: 'url', required: true, max: 500 },
+      messaging: { label: 'Can mentors or other adults contact a child through the app?', type: 'select', required: true, options: ['No', 'Yes'] },
+    },
+  },
 };

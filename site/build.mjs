@@ -527,7 +527,8 @@ const ADOPTERS_HINT = 'A listing is credit only. Adopters and backers have no sa
 const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" aria-labelledby="adopters-h"><h2 id="adopters-h">Adopters and backers</h2>
 <p class="sub">Schools, programs and apps that use First Rungs, and the organizations that support it.</p>
 <div class="pstrip" role="region" aria-label="Adopters and backers" tabindex="0"><ul>${list.map(adopterCard).join('')}${adoptCard}</ul></div>
-<p class="hint">${ADOPTERS_HINT}</p></section>`;
+<p class="hint">${ADOPTERS_HINT}</p>
+<p><a href="/apps/">See the apps built on First Rungs</a></p></section>`;
 
 write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
 <section class="hero2"><div>
@@ -974,10 +975,36 @@ ${adoptWays()}
 <ul><li>Adopting does not mean First Rungs has reviewed, approved or endorsed your program, and you may not say that it has. Adopters run their own programs and are responsible for their own activities, staff, safety rules and insurance (<a href="/terms/">terms</a>).</li>
 <li>Records stay with the family. First Rungs holds nothing that identifies a child, and apps that use Mentor Checks keep to the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a> in the Mentor Checks guide.</li>
 <li>Adopters and backers get credit, never a say in what the ladders contain. Changes go through the same <a href="/contribute/">open contribution process</a> as everyone else's.</li></ul>
+<p>Building an app? See <a href="/apps/">apps built on First Rungs</a>, and submit yours for review there.</p>
 <h2 id="back">${ui('nominate', 24)}Back First Rungs</h2><p>Organizations can also support the work: in kind, such as expert time for ladder reviews, or as sponsors once First Rungs has its own legal home. Backers are credited and disclosed like any sponsor: credit only, never a say in what the ladders contain (<a href="/governance/">governance</a>).</p>
 ${adopters.length ? `<h2 id="listed">Adopters and backers</h2><ul class="pgrid">${adopters.map(adopterCard).join('')}</ul><p class="hint">${ADOPTERS_HINT}</p>` : ''}
 <h2 id="tell-us">${ui('contribute', 24)}${esc(FORMS.adopt.title)}</h2><p>${esc(FORMS.adopt.lede)} Your note becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
 ${formHtml('adopt', FORMS.adopt)}` }));
+
+// ---------- /apps/: apps built on First Rungs (Jordan, 6 Dec 2026) ----------
+// The First Rungs app first (docs/FAMILY-APP.md), linked only once site/app.json publishes it; then community/apps.yaml.
+const APP_LIVE = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
+const APP_USES = { feed: ['The ladder feed', '/developers/'], 'learner-record': ['Learner records', `${REPO}/blob/main/docs/LEARNER-RECORD.md`], 'mentor-checks': ['Mentor Checks', '/developers/mentor-checks/'], 'climb-card': ['Climb Cards', '/card/demo/'] };
+const APP_STATUS = { listed: 'Listed', 'under-review': 'Under review' };
+const apps = (YAML.parse(fs.readFileSync(path.join(root, 'community', 'apps.yaml'), 'utf8'))?.apps || [])
+  .filter((a) => a && a.consent === true && a.name && a.maker && a.url && a.data && APP_STATUS[a.status] && (a.uses || []).every((u) => APP_USES[u]))
+  .sort((a, b) => (a.status === b.status ? 0 : a.status === 'listed' ? -1 : 1) || String(a.name).localeCompare(String(b.name)));
+const usesLine = (uses) => uses.map((u) => `<a href="${APP_USES[u][1]}">${APP_USES[u][0]}</a>`).join(' · ');
+const appCard = (a) => `<li class="pcard app"><span class="avwrap"><span class="avatar" aria-hidden="true">${esc(initials(a.name))}</span></span><b class="pname">${esc(a.name)}</b><span class="phead">${esc([APP_STATUS[a.status], (a.platforms || []).join(', ')].filter(Boolean).join(' · '))}</span>${a.maker !== a.name ? `<p>By ${esc(a.maker)}</p>` : ''}<p><b>Uses:</b> ${usesLine(a.uses || [])}</p><p><b>Your data:</b> ${esc(a.data)}</p><a class="plink" href="${esc(a.url)}" rel="noopener">Website${vh(` of ${esc(a.name)}`)}</a></li>`;
+const FR_APP_CARD = `<li class="pcard app own"><span class="avwrap"><span class="avatar" aria-hidden="true">${ui('ladder-field', 24)}</span></span><b class="pname">First Rungs app</b><span class="phead">${APP_LIVE ? 'Free' : 'Coming soon'} · Web, works offline</span><p><b>The most private option.</b> Everything stays on your device. First Rungs runs no account or sync server, and no other service stores your family's data.</p><p><b>The trade-off:</b> no cloud sync or backup. To back up a child's record or share it with another caregiver, you export a file. Clearing the app's data deletes it.</p><p><b>Uses:</b> ${usesLine(['feed', 'learner-record', 'mentor-checks'])}</p>${APP_LIVE ? '<a class="plink" href="/app/">Open the app</a>' : `<a class="plink" href="${REPO}/blob/main/docs/FAMILY-APP.md">Read the app spec (Draft)</a>`}</li>`;
+write(FORMS.app.page, page({ title: 'Apps', desc: 'Apps built on First Rungs: the ladder feed, learner records and Mentor Checks. The First Rungs app keeps everything on your device; other apps are reviewed before they are listed.', crumbs: HOME, body: `
+<h1>Apps built on First Rungs</h1><p class="lede">Any app can use the ladders and the open protocols. These are the apps that do, so your family can choose the one that fits.</p>
+<ul class="pgrid">${FR_APP_CARD}${apps.map(appCard).join('')}</ul>
+<p class="hint">A listing means First Rungs leadership has checked the app against the criteria below. It is not an endorsement, and each app's maker is responsible for its own privacy duties. Apps that keep learner records use the open format, so a family can move its records between them.</p>
+<h2 id="criteria">${ui('mentor-check', 24)}How apps are reviewed</h2><p>First Rungs leadership reviews every app before it is listed, and again when it changes how it uses the protocols. An app is listed when:</p>
+<ul><li><strong>It follows the protocols.</strong> It reads the <a href="/developers/">ladder feed</a> and keeps can-do IDs and versions intact; Mentor Checks, learner records and Climb Cards follow their specifications.</li>
+<li><strong>It protects children's privacy.</strong> It meets the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a>, keeps no more about a child than the protocols need, and has a plain privacy policy. Its maker is responsible for its duties under children's privacy law, such as COPPA in the United States.</li>
+<li><strong>Parents stay in charge.</strong> No mentor matching and no messaging between mentors and children. Parents and caregivers choose who mentors their child.</li>
+<li><strong>Records can leave.</strong> A family can export its records in the open format and delete them.</li>
+<li><strong>It is honest about status.</strong> It shows each ladder's Draft or Expert reviewed status, and never says First Rungs has endorsed it.</li></ul>
+<p><b>Statuses:</b> <em>Under review</em> while leadership checks a submission; <em>Listed</em> once it meets the criteria. An app that stops meeting them is removed.</p>
+<h2 id="submit">${ui('contribute', 24)}${esc(FORMS.app.title)}</h2><p>${esc(FORMS.app.lede)} Your submission becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
+${formHtml('app', FORMS.app)}` }));
 
 const PICK_JS = `(function(){var f=document.getElementById('pick');if(!f)return;f.hidden=false;f.addEventListener('submit',function(e){e.preventDefault();var v=f.elements.ladder.value;if(v)location.href='/ladders/'+v+'/review/';else f.elements.ladder.focus()})})();`;
 write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
