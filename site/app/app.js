@@ -36,7 +36,7 @@ function pickFile() {
 }
 async function share(text, url) {
   if (navigator.share) { try { await navigator.share({ text, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
-  await copy(url);
+  await copy(text ? `${text} ${url}` : url);
 }
 async function copy(text) { try { await navigator.clipboard.writeText(text); flash('Link copied.'); } catch { prompt('Copy this link:', text); } }
 
@@ -207,24 +207,28 @@ ${!idx && st.children.length ? offlineView() : ''}
 const inviteCard = () => `<div class="invitecard"><p><b>Invite a mentor</b>A mentor connects through a link you send them. Choose a child and a field, and the app makes the link.</p><p><a class="btn primary" href="#/invite">${icon('mentor-check')}Invite a mentor</a></p></div>`;
 async function invite() {
   if (!st.children.length) return view(`<p class="crumbs"><a href="#/">Home</a></p><h1>Invite a mentor</h1><p class="lede">Add a child first. Then choose a field, and the app makes a link to send a mentor.</p><p><a class="btn primary" href="#/add">Add a child</a></p>`);
-  let idx; try { idx = await feedIndex(); } catch { return view(offlineView()); }
+  const head = '<p class="crumbs"><a href="#/">Home</a></p><h1>Invite a mentor</h1>';
+  let idx; try { idx = await feedIndex(); } catch { return view(head + offlineView()); }
   const blocks = await Promise.all(st.children.map(async (c) => {
     const lid = c.learner.learner_id;
+    let offline = false;
     const rows = (await Promise.all((c.exploring || []).map(async (id) => {
       const e = idx.ladders.find((l) => l.id === id); if (!e) return '';
-      let L; try { L = await feedLadder(id); } catch { return ''; }
+      let L; try { L = await feedLadder(id); } catch { offline = true; return ''; }
       if (L.ladder.kind === 'reference') return '';
+      const open = openRequests(c).find((x) => x.request.ladder.id === id);
+      if (open) return requestRow(c, open);
       const p = P.progress(c, L);
       const r = L.rungs.find((x) => (x.can_dos || []).length && !P.parentMayCheckRung(L, x) && x.can_dos.some((cd) => !(p.state[cd.id] && p.state[cd.id].mentors.length)));
       if (!r) return '';
       return `<li class="card invrow" data-lid="${h(lid)}" data-ladder="${h(id)}">${tile(e)}<span><b>${h(e.name)}</b><small>A mentor checks ${h(rungName(L, r))}</small></span><button class="btn primary sm" type="button" data-act="ask" data-rung="${h(r.key)}">Make the link</button></li>`;
     }))).join('');
-    return `<h2 class="subhead">${h(c.learner.nickname)}</h2>${rows ? `<ul class="stack">${rows}</ul>` : `<p class="hint">Choose a field for ${h(c.learner.nickname)} first.</p><p><a class="btn secondary sm" href="#/child/${h(lid)}/explore">Explore a field</a></p>`}`;
+    return `<h2 class="subhead">${h(c.learner.nickname)}</h2>${rows ? `<ul class="stack">${rows}</ul>` : offline ? offlineView() : (c.exploring || []).length ? `<p class="hint">No rung in ${h(c.learner.nickname)}'s fields is waiting for a mentor.</p>` : `<p class="hint">Choose a field for ${h(c.learner.nickname)} first.</p><p><a class="btn secondary sm" href="#/child/${h(lid)}/explore">Explore a field</a></p>`}`;
   }));
-  view(`<p class="crumbs"><a href="#/">Home</a></p><h1>Invite a mentor</h1>
+  view(`${head}
 <p class="lede">A mentor is an adult you trust who has mastered the field. Choose the field below; the app makes a link for the next rung a mentor checks. Send it by text, email or chat. The mentor opens it in the First Rungs app, checks, and sends a link back.</p>
 ${blocks.join('')}
-<p class="hint">The link carries the child's nickname and the can-dos to check, nothing else. It works for 14 days.</p>`);
+<p class="hint">The link carries the child's nickname and the can-dos to check; nothing else about the child. It works for 14 days.</p>`);
 }
 function addChild() {
   view(`<p class="crumbs"><a href="#/">Home</a></p><h1>Add a child</h1>
@@ -521,10 +525,10 @@ async function mentorHome() {
 <p class="acts">${link ? `<button class="btn primary sm" type="button" data-act="share" data-text="${h(handBackText(x))}" data-url="${h(link)}">Send the link to the parent</button><button class="btn secondary sm" type="button" data-act="copy" data-url="${h(link)}">Copy</button>` : ''}<a class="btn secondary sm" href="#/m/done/${h(x.record.record_id)}">More</a></p></li>`;
   }))).join('');
   const toCheck = st.work.pending.map((req) => `<li><a class="card fieldrow" href="#/m/check/${h(req.request_id)}"><span class="avatar" aria-hidden="true">${icon('mentor-check')}</span><span><b>${h(req.kid_nickname)}${idx ? ` · ${h((idx.ladders.find((l) => l.id === req.ladder.id) || { name: req.ladder.id }).name)}` : ''}</b><small>${req.can_do_ids.length} can-dos to check · open until ${h(fmtDate(req.expires_at))}</small></span>${icon('chevron-right')}</a></li>`).join('');
-  const names = m.fields.map((id) => (idx && idx.ladders.find((l) => l.id === id) || { name: id }).name);
+  const names = m.fields.map((id) => (idx && idx.ladders.find((l) => l.id === id) || { name: id.replace(/-/g, ' ') }).name);
   const shareText = `I can check ${names.join(' and ')} in the First Rungs app (free, no account). Open it, add your child, choose ${names.length === 1 ? 'the field' : 'a field'}, tap "Invite a mentor", and send me the link it makes.`;
   view(`<p class="eyebrow">Mentor</p><h1>${h(m.display_name)}</h1>
-<div class="invitecard"><p><b>Share with a family</b>A family connects with you by sending you a link from their app. Send them the app, and they can ask you.</p><p class="acts"><button class="btn primary" type="button" data-act="share" data-text="${h(shareText)}" data-url="${h(`${location.origin}/app/`)}">Share with a family</button><button class="btn secondary" type="button" data-act="copy" data-url="${h(`${location.origin}/app/`)}">Copy</button></p></div>
+<div class="invitecard"><p><b>Share with a family</b>A family connects with you by sending you a link from their app. Send them the app, and they can ask you.</p><p class="acts"><button class="btn primary" type="button" data-act="share" data-text="${h(shareText)}" data-url="${h(`${location.origin}/app/`)}">Share with a family</button><button class="btn secondary" type="button" data-act="copy" data-url="${h(`${shareText} ${location.origin}/app/`)}">Copy</button></p></div>
 ${sendBack ? `<h2 class="subhead">Send back to the parent</h2><ul class="stack">${sendBack}</ul>` : ''}
 ${toCheck ? `<h2 class="subhead">To check</h2><ul class="stack">${toCheck}</ul>` : ''}
 <h2 class="subhead">Your ${m.fields.length === 1 ? 'field' : 'fields'}</h2><ul class="stack">${fields}</ul>
