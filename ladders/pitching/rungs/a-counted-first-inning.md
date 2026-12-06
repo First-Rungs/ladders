@@ -6,8 +6,8 @@ title: "A Counted First Inning"
 can_dos:
 - id: pitching-3-head-1
   facet: head
-  text: "Can show a parent where Pitch Smart (for baseball) or the league's current rules and the coach's plan (for softball) set the learner's limits, and explain why pitches thrown for every team, showcase and lesson count toward one total."
-  mentor_check: "Ask the learner to find the guidance for the learner's own division and explain the one-total rule."
+  text: "Can show a parent where Pitch Smart (for baseball) or the league's current rules and the coach's plan (for softball) set the learner's limits, and explain why pitching for every team and showcase across the year is kept in one record."
+  mentor_check: "Ask the learner to find the guidance for the learner's own division and explain why all pitching goes in one record."
 - id: pitching-3-hands-1
   facet: hands
   text: "Can pitch an inning in a game or a simulated inning in practice, keep a written count of the learner's own pitches with a parent, and stop at the limit the coach sets."
@@ -28,7 +28,7 @@ next:
   rung: pitching-in-games
 safety:
 - can_do: pitching-3-hands-1
-  why: "Pitching workload is a Safety Gate. Baseball pitchers follow MLB and USA Baseball's Pitch Smart guidelines and the league's own pitching rules, which the learner and a parent read in their current form; First Rungs restates no pitch count and no rest day. Pitch Smart is written for baseball: a fast-pitch softball pitcher follows the league's current rules and the coach's workload plan. A qualified coach decides when and how long the learner pitches and counts every pitch; pitches thrown for other teams, showcases and lessons count toward the same total, so the parent keeps one record across all of them. Arm, elbow or shoulder pain means stopping at once and telling the coach and a parent, with return only when a licensed health professional clears it. The catcher receiving pitches wears full catcher's gear. First Rungs teaches no pitching delivery and no grip."
+  why: "Pitching workload is a Safety Gate. Baseball pitchers follow MLB and USA Baseball's Pitch Smart guidelines and the league's own pitching rules, which the learner and a parent read in their current form; First Rungs restates no pitch count and no rest day. Pitch Smart is written for baseball: a fast-pitch softball pitcher follows the league's current rules and the coach's workload plan. A qualified coach decides when and how long the learner pitches and counts every pitch; Pitch Smart asks the parent and the learner to follow its guidelines across every league, team and showcase over the whole year, so the parent keeps one record of all pitching, lessons and extra throwing included. Arm, elbow or shoulder pain means stopping at once and telling the coach and a parent, with return only when a licensed health professional clears it. The catcher receiving pitches wears full catcher's gear. First Rungs teaches no pitching delivery and no grip."
   tier: gate
 - can_do: pitching-3-hands-2
   why: "Pitchers' fielding is coach-taught: the glove comes up for a ball hit back, and covering first base is practised at walking speed before game speed. When the learner pitches batting practice, the coach decides whether to use a protective screen in front of the pitcher; a ball hit back at the pitcher is a known hazard, and a hard-hit ball to the head means off for the day per CDC HEADS UP."
@@ -66,13 +66,13 @@ The written pitch counts and a coach's note on games (mentor-attested).
 Does not know where the limits come from; keeps no count; pitches for two teams on the same weekend without telling either coach; turns away from balls hit back.
 
 ## How a mentor checks it
-- `pitching-3-head-1`: Ask the learner to find the guidance for the learner's own division and explain the one-total rule.
+- `pitching-3-head-1`: Ask the learner to find the guidance for the learner's own division and explain why all pitching goes in one record.
 - `pitching-3-hands-1`: Compare the learner's written count with the coach's after a game or simulated inning.
 - `pitching-3-hands-2`: Watch a pitchers' fielding drill or a game.
 - `pitching-3-heart-1`: Ask a parent how the count and rest days have gone over the last few weeks.
 
 ## Safety
-- `pitching-3-hands-1`: Pitching workload is a Safety Gate. Baseball pitchers follow MLB and USA Baseball's Pitch Smart guidelines and the league's own pitching rules, which the learner and a parent read in their current form; First Rungs restates no pitch count and no rest day. Pitch Smart is written for baseball: a fast-pitch softball pitcher follows the league's current rules and the coach's workload plan. A qualified coach decides when and how long the learner pitches and counts every pitch; pitches thrown for other teams, showcases and lessons count toward the same total, so the parent keeps one record across all of them. Arm, elbow or shoulder pain means stopping at once and telling the coach and a parent, with return only when a licensed health professional clears it. The catcher receiving pitches wears full catcher's gear. First Rungs teaches no pitching delivery and no grip.
+- `pitching-3-hands-1`: Pitching workload is a Safety Gate. Baseball pitchers follow MLB and USA Baseball's Pitch Smart guidelines and the league's own pitching rules, which the learner and a parent read in their current form; First Rungs restates no pitch count and no rest day. Pitch Smart is written for baseball: a fast-pitch softball pitcher follows the league's current rules and the coach's workload plan. A qualified coach decides when and how long the learner pitches and counts every pitch; Pitch Smart asks the parent and the learner to follow its guidelines across every league, team and showcase over the whole year, so the parent keeps one record of all pitching, lessons and extra throwing included. Arm, elbow or shoulder pain means stopping at once and telling the coach and a parent, with return only when a licensed health professional clears it. The catcher receiving pitches wears full catcher's gear. First Rungs teaches no pitching delivery and no grip.
 - `pitching-3-hands-2`: Pitchers' fielding is coach-taught: the glove comes up for a ball hit back, and covering first base is practised at walking speed before game speed. When the learner pitches batting practice, the coach decides whether to use a protective screen in front of the pitcher; a ball hit back at the pitcher is a known hazard, and a hard-hit ball to the head means off for the day per CDC HEADS UP.
 
 ## Credentials
