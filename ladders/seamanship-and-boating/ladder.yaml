@@ -43,6 +43,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [53-5021.00, 53-5022.00, 53-5011.00, 49-3051.00, 53-5031.00, 33-3031.00]
+workforce_entry:
+  rung: 50
+  roles: ["deckhand"]
+  basis:
+    method: job-data
+    note: "Rung 50 is crewing larger powerboats on longer trips under a qualified captain, standing watch and logging sea time, the work of a deckhand, and entry deckhand jobs ask for little formal schooling, so a typical first paid role starts here. The base captain's license is rung 70."
+    sources:
+      - title: "Sailors and Marine Oilers (53-5011.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/53-5011.00
 scope: >
   Powered recreational boating and general seamanship: passenger safety, life
   jackets, boat parts, the state boater education course and card, engine

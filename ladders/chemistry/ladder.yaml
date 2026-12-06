@@ -45,6 +45,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-2031.00, 19-4031.00, 17-2041.00, 19-2032.00, 29-2011.00, 29-1051.00]
+workforce_entry:
+  rung: 70
+  roles: ["chemical technician", "laboratory technician"]
+  basis:
+    method: job-data
+    note: "Rung 70 is where the learner handles organic and analytical lab work and is ready to join a research group, which matches the associate's degree or college lab training usually asked of a new chemical technician. The breadth of an approved bachelor's degree, which opens chemist roles, is rung 80."
+    sources:
+      - title: "Chemical Technicians (19-4031.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-4031.00
 scope: >
   Four strands run through every rung: ideas (particles, bonding, reactions,
   energy, rates and equilibrium, then the five areas of analytical,

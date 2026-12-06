@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [29-1131.00, 29-2056.00, 31-9096.00, 19-1011.00, 19-1042.00, 39-2021.00]
+workforce_entry:
+  rung: 50
+  roles: ["veterinary assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the first hands-on work in a veterinary practice as a trained veterinary assistant under a veterinarian, the usual first paid role before any credential. Credentialed veterinary technician work is rung 70."
 scope: >
   The health and welfare of animals as veterinarians and their teams care for
   it: everyday pet care, how animal bodies work and fail, disease shared

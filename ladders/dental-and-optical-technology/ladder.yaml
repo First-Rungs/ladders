@@ -1,0 +1,192 @@
+id: dental-and-optical-technology
+name: Dental, Optical and Prosthetic Technology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: dental-and-optical-technology
+summary: >
+  Making the crowns, bridges, dentures, appliances and eyeglasses that
+  dentists and eye doctors prescribe: from shaping a tooth in clay and
+  measuring a pair of glasses, to safe work in a school lab, building models
+  and edging lenses in a program, working as a certified dental technician
+  or a certified and licensed optician, and leading a lab at master level
+  across several specialties.
+why_it_matters: >
+  A crown that fits, a denture that lets someone eat, and glasses made
+  exactly to a prescription change daily life for the people who wear them.
+  Design software, mills, printers and lens generators now do much of the
+  cutting, so what counts is the technician's eye: reading the prescription,
+  directing the machines, judging every piece before it leaves the lab, and
+  working closely with the dentist or optician.
+scope: >
+  Dental laboratory technology (models, wax patterns, crowns and bridges,
+  ceramics, dentures, partial dentures, orthodontic appliances, implant
+  restorations and the digital workflow from scan to milled or printed work)
+  and ophthalmic laboratory technology and opticianry (lens materials and
+  design, surfacing, edging and mounting lenses, verifying glasses, and
+  fitting and dispensing eyewear and contact lenses under the optician's
+  certification and license). The dental prosthetics in the name are the
+  teeth and appliances a dental lab makes. Artificial limbs and braces, and
+  the medical appliance technicians who make them, belong to Prosthetics and
+  Orthotics. Care of patients' mouths (impressions, try-ins, cleaning and
+  treatment) belongs to Dentistry, which also covers dental assisting and
+  dental hygiene; eye examinations and the doctor's role belong to Optometry
+  and Vision Care, which also maps the optician's entry certification from
+  the eye-care side. Lab chemistry belongs to Chemistry; general 3D design
+  belongs to 3D Modeling and CAD and Drafting. A technician on this ladder
+  never works in a patient's mouth, and fits eyewear on a person only under
+  supervision until licensed. Rung 70 is the base certification or license
+  (the CDT, or a state optician license; where a state has none, ABO and
+  NCLE certification with independent dispensing), with ABO and NCLE basic
+  and the Recognized Graduate one rung below at 60; 100 is master-level
+  practice across several specialties with lab leadership and teaching.
+  Beyond 100 (a note, not a rung): owning a lab, serving on certification
+  boards, research and publication.
+workforce_entry:
+  rung: 50
+  roles: [dental laboratory trainee, optical laboratory trainee]
+  basis:
+    method: rung-text
+    note: Rung 50 describes a trainee completing routine cases in one specialty with a technician checking each case, which is how most dental and optical labs take on new hires before any certificate; a graduate producing whole cases is rung 60.
+rungs: [0, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - chemistry
+  - 3d-modeling
+  feeds:
+  - dentistry
+  - optometry-and-vision-care
+  - prosthetics-and-orthotics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Dentistry merit badge
+  issuer: Scouting America
+  rung: 20
+  url: https://www.scouting.org/merit-badges/dentistry/
+  note: Teeth, oral health and dental careers; about this rung (Dentistry places it at its own rung 20). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+- credential: Recognized Graduate (RG)
+  issuer: National Board for Certification in Dental Laboratory Technology
+  rung: 60
+  url: https://nbccert.org/certificants/recognized-graduate-dental-technician
+  note: A written exam for students of an NBC-recognized accredited dental technology program, taken within a year of graduation; it stands in for the CDT's written comprehensive exam if the CDT follows within four years of graduation. Proposal until a maintainer confirms.
+- credential: ABO and NCLE Basic certification
+  issuer: American Board of Opticianry and National Contact Lens Examiners
+  rung: 60
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Basic-Certification.aspx
+  note: Two separate written exams, ABO for eyeglasses and NCLE for contact lenses, open from age eighteen with a diploma and no required experience. Placed with the Recognized Graduate, one rung below the CDT and the state optician license, which add a practical exam or a license. Optometry and Vision Care maps ABO Basic at its own rung 50 because its base license (Doctor of Optometry) sits at 80. Proposal until a maintainer confirms.
+- credential: Certified Dental Technician (CDT)
+  issuer: National Board for Certification in Dental Laboratory Technology
+  rung: 70
+  url: https://nbccert.org/become-a-cdt
+  note: Written comprehensive (or Recognized Graduate), written specialty and practical exams in one of seven specialties (ceramics, complete dentures, crown and bridge, digital workflow, implants, orthodontics, partial dentures), all passed within four years. The base certification on this ladder. Proposal until a maintainer confirms.
+- credential: State optician license (where a state requires one)
+  issuer: State boards (for example the California State Board of Optometry)
+  rung: 70
+  url: https://optometry.ca.gov/optician/abo_ncle.html
+  note: Many states license opticians, often requiring the ABO and NCLE exams; certification alone is not a license (California registers spectacle and contact lens dispensers separately). Where a state has no license, ABO and NCLE certification with independent dispensing meets this rung. Proposal until a maintainer confirms.
+- credential: CDT Technologist
+  issuer: National Board for Certification in Dental Laboratory Technology
+  rung: 80
+  url: https://nbccert.org/enhance-your-cdt
+  note: A designation for a CDT who graduated from an accredited dental technology program and has years of practical experience (fewer with a degree). Proposal until a maintainer confirms.
+- credential: ABO and NCLE Advanced certification
+  issuer: American Board of Opticianry and National Contact Lens Examiners
+  rung: 80
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Advanced-Certification.aspx
+  note: Requires basic certification held through one recertification period, further experience and advanced study. Proposal until a maintainer confirms.
+- credential: Additional CDT specialties
+  issuer: National Board for Certification in Dental Laboratory Technology
+  rung: 90
+  url: https://nbccert.org/enhance-your-cdt
+  note: A CDT who passes the written and practical exams of a further specialty; several specialties with lab leadership and teaching point toward rung 100. Proposal until a maintainer confirms.
+- credential: Master CDT
+  issuer: National Board for Certification in Dental Laboratory Technology
+  rung: 100
+  url: https://nbccert.org/enhance-your-cdt
+  note: Certification in five of the seven CDT specialties, held by very few technicians; master-level breadth on the dental side. Proposal until a maintainer confirms.
+who_masters:
+  summary: >
+    People who master this field tend to notice the smallest error, think
+    before they cut, grind or heat, and finish every case they promised.
+    They usually enjoy careful work with their hands and clear standards,
+    and they keep at a piece until it fits. The rungs build each habit, from
+    measuring glasses to the millimetre to rejecting a machine-made crown
+    with a thin margin.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Measuring to the millimetre at rung 10, finding the wrong lens with a lensmeter at 30 and judging every machine-made piece at 70 train the eye that fit depends on.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Naming lab hazards at rung 25, waiting for a tool sign-off at 35 and calling the prescriber before changing a design at 60 build the habit of checking first.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Logging work at rung 30 and meeting the deadlines a dentist or optician depends on at 50 make reliability part of the job.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Redoing a carving at rung 15, remaking work that misses the prescription at 40 and solving the hardest cases at 90 and 100 build patience with slow, exact work.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Recording mistakes in the lab notebook at rung 30, telling the prescriber what material was used at 70 and owning a mistake at 80 make honesty a working habit.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 51-9081.00
+    - 51-9083.00
+    - 29-2081.00
+    - 51-9071.00
+    - 51-9061.00
+    - 51-1011.00
+sources:
+- title: CDT application and exam process
+  publisher: National Board for Certification in Dental Laboratory Technology
+  url: https://nbccert.org/become-a-cdt
+  used_for: the CDT's three exams, its seven specialties and its four-year window (rung 70)
+- title: Recognized Graduate (RGs)
+  publisher: National Board for Certification in Dental Laboratory Technology
+  url: https://nbccert.org/certificants/recognized-graduate-dental-technician
+  used_for: the Recognized Graduate exam and designation (rung 60)
+- title: Enhance your CDT
+  publisher: National Board for Certification in Dental Laboratory Technology
+  url: https://nbccert.org/enhance-your-cdt
+  used_for: further specialties, CDT Technologist and Master CDT (rungs 80 to 100)
+- title: ABO-NCLE Basic certification
+  publisher: American Board of Opticianry and National Contact Lens Examiners
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Basic-Certification.aspx
+  used_for: the optician's entry certification (rung 60)
+- title: ABO-NCLE Advanced certification exams
+  publisher: American Board of Opticianry and National Contact Lens Examiners
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Advanced-Certification.aspx
+  used_for: advanced certification after basic certification and a recertification period (rung 80); master-level designations toward rung 100
+- title: Dental and ophthalmic laboratory technicians and medical appliance technicians
+  publisher: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook
+  url: https://www.bls.gov/ooh/production/dental-and-ophthalmic-laboratory-technicians-and-medical-appliance-technicians.htm
+  used_for: the work, training routes (on-the-job, certificate and associate programs), important qualities, and automation (3D printing and automated lens equipment) behind the automation check (rungs 20 to 70)
+- title: Commission on Dental Accreditation
+  publisher: American Dental Association
+  url: https://coda.ada.org/
+  used_for: accredited dental laboratory technology programs (rungs 50 and 60)
+- title: About COA
+  publisher: Commission on Opticianry Accreditation
+  url: https://coaccreditation.com/about-coa/
+  used_for: accredited opticianry and ophthalmic laboratory programs (rungs 50 and 60)
+- title: Dentistry hazard control and prevention
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/dentistry/hazard-control-prevention
+  used_for: lab hazards and controls (Safety Gates at rungs 25 and 35)
+- title: Safety guidance for middle and high school chemistry
+  publisher: American Chemical Society
+  url: https://www.acs.org/education/policies/middle-and-high-school-chemistry/safety.html
+  used_for: school lab rules (Safety Gate at rung 25, Chemistry 25 pattern)
+- title: MSc Dental Technology
+  publisher: Queen Mary University of London
+  url: https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/121471.html
+  used_for: master's-depth dental technology as one anchor for rung 100
+license: CC-BY-4.0

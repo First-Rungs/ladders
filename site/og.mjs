@@ -126,6 +126,13 @@ export function ladderSvg(l, { iconSvg, kindLabel, line, tagline, descriptor, ru
     const lab = (a, t, end) => `<text x="${end ? px(100) - 4 : px(a)}" y="${sy + 56}" font-size="24" fill="${C.muted}"${end ? ' text-anchor="end"' : ''}>${esc(t)}</text>`;
     scale = `${seg(0, 50, C.green, '.35')}${seg(50, 80, C.green, '.7')}${seg(80, 90, C.rule)}${seg(90, 100, C.green)}`
       + `${lab(0, 'Explore 0–50')}${lab(50, 'Commit 50–80')}${lab(90, 'Master 90–100', true)}`;
+    // First job (workforce_entry): a tick through the bar at that rung, labelled above it.
+    const fj = l.workforce_entry;
+    if (fj && Number.isInteger(fj.rung)) {
+      const fx = px(fj.rung); const t = 'First job'; const tw = textWidth(t, 22, 700);
+      const lx = Math.max(textX, Math.min(px(100) - tw, fx - tw / 2));
+      scale += `<path d="M${fx} ${sy - 10}V${sy + 30}" stroke="${C.ink}" stroke-width="4" stroke-linecap="round"/><text x="${lx}" y="${sy - 18}" font-size="22" font-weight="700" fill="${C.ink}">${t}</text>`;
+    }
   }
   return svgDoc(`${wordmark(x, 64)}
 <text x="${OG_W - 80}" y="100" text-anchor="end" font-size="26" fill="${C.muted}">${esc(meta)}</text>

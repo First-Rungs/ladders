@@ -41,6 +41,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [35-1011.00, 35-2014.00, 11-9051.00, 35-1012.00, 51-3011.00, 19-1012.00]
+workforce_entry:
+  rung: 50
+  roles: [prep cook]
+  basis:
+    method: rung-text
+    note: Rung 50 is the set of foundations a professional kitchen expects of a new cook, so a typical first kitchen job, prepping under a cook or chef, starts here. Holding a station through service as a line cook is rung 60.
 scope: >
   Savory cooking at home, outdoors and in professional kitchens: knife and heat
   safety, food safety, cooking methods, stations and service, menus and food

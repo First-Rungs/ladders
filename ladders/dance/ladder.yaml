@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-2031.00, 27-2032.00, 25-1121.00, 39-9031.00, 27-2012.00, 27-2011.00]
+workforce_entry:
+  rung: 80
+  roles: ["dancer", "dance teacher"]
+  basis:
+    method: rung-text
+    note: "Rung 80 is the professional entry standard, the level of a strong graduate of a professional dance program who can also teach a safe class, so a first paid dancing or teaching job starts here. Dancing a full company season is rung 90."
 scope: >
   Every style a dancer may train in: ballet, modern and contemporary, jazz,
   tap, hip hop, and folk, cultural and social dance. Five strands run through
