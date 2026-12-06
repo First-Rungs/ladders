@@ -51,7 +51,7 @@ Occupational health and safety specialists are expected to grow fastest, by abou
 ## Degrees and credentials
 
 - **FEMA's free courses.** The FEMA Emergency Management Institute offers free independent-study courses, such as [IS-100.C, Introduction to the Incident Command System](https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en) and [IS-700.B, An Introduction to the National Incident Management System](https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en).
-- **Professional certification.** The International Association of Emergency Managers grants the [Associate Emergency Manager (AEM) and Certified Emergency Manager (CEM)](https://www.iaem.org/certification/intro) credentials.
+- **Professional certification.** The International Association of Emergency Managers grants the [Associate Emergency Manager (AEM) and Certified Emergency Manager (CEM)](https://www.iaem.org/get-certified/) credentials.
 - **The ladder's own crosswalk.** The Emergency Management ladder maps youth programs and credentials to rungs, from FEMA's IS-100.C (about rung 25), the Emergency Preparedness and Search and Rescue merit badges (Scouting America), a Red Cross first aid and CPR certificate, CERT or Teen CERT training and IS-700.B (about rung 30), through further FEMA courses at rungs 40 to 60, to the AEM (about rung 90) and a master's degree in emergency management or a closely related field (rung 100). The CEM asks for years of full-time experience and often comes at or after rung 100. These are proposals until the issuers confirm them. See the [Emergency Management ladder page](/ladders/emergency-management/).
 
 ## How AI and robots are changing the first rungs
