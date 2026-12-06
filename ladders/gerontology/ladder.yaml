@@ -1,0 +1,196 @@
+id: gerontology
+name: Gerontology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: gerontology
+summary: >
+  Understanding aging and serving older adults well: from listening to a
+  grandparent's story and helping with a video call, through intergenerational
+  visits, Dementia Friends and supervised work in aging services, to running
+  programs for older adults and, at master level, joining the biology,
+  psychology and sociology of aging to research, practice and policy the way
+  a top graduate of a master's program in gerontology does.
+why_it_matters: >
+  Families, towns and whole countries now have more older people than ever,
+  and most of them want to stay connected, safe and in charge of their own
+  lives. Sensors, reminder apps and AI companions are arriving in homes and
+  care settings; young people who understand aging, respect older adults'
+  choices and can judge what those tools do well and badly are needed to
+  direct them.
+who_masters:
+  summary: >
+    People who master gerontology tend to notice what others need, speak
+    plainly and kindly, and reach out to people of every generation. They
+    usually work well in teams that join several professions and follow
+    through on the small, regular tasks older adults count on. The rungs
+    build these habits through practice, from a grandparent's interview to
+    leading change across a community.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner chooses letters and readings that suit adult readers at 15, speaks so a person with hearing loss can follow at 25, talks patiently with a person living with dementia at 30 and changes a program because of what participants say at 60.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: The learner asks permission before recording at 5, explains a study plainly to every participant at 40 and handles complaints openly and reports safety concerns without delay at 80.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: The learner helps a relative stay in touch at 10, leads an activity on intergenerational visits at 20, volunteers over a season at 40 and convenes a community partnership at 90.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: The learner follows activities staff's lead at 20, works under a named supervisor at 50 and gives credit to colleagues from social work, nursing, recreation and administration at 70.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner comes back for three or more visits at 20, keeps a volunteer role for a season at 40, keeps an agency's check-in schedule at 50 and closes a program's year with an annual report at 80.
+  basis: {method: onet-careers, onet_release: "31.0", careers: [21-1022.00, 21-1093.00, 29-1125.00, 11-9111.00, 21-1091.00, 19-1042.00]}
+scope: >
+  Gerontology as a field: the study of aging and later life across biology
+  (cells, senses, long-term conditions), psychology (memory, emotion,
+  wellbeing) and sociology (families, work, retirement, attitudes and
+  ageism); the places older adults live and get support (home, retirement
+  communities, assisted living, nursing homes, adult day programs, senior
+  centers); aging services and policy (the Older Americans Act and the aging
+  network of Area Agencies on Aging, Social Security, Medicare and Medicaid
+  long-term services, in outline); falls prevention, hearing loss and
+  technology for older adults; dementia-friendly and age-friendly
+  communities; intergenerational programs; long-term care administration;
+  ethics of later life; and applied research and evaluation with older
+  adults. Neighbouring ladders: hands-on care of patients and residents
+  (personal care, lifting, medicines, clinical tasks) belongs to Nursing and
+  the other clinical ladders, and this ladder never teaches one; the science
+  of mind in general is Psychology; running health services in general is
+  Health Administration, and this ladder adds only what is specific to
+  long-term care and aging services; recording life stories in depth is the
+  Oral History skill ladder and Family History; household caregiving is
+  Family Life. Public Health (catalogued) covers population health beyond
+  later life. Sociology, Social Work and Caregiving are not live; when they
+  are drafted they should link here.
+  Safety and dignity: on rungs 0 to 40 the learner never gives personal care,
+  lifts or moves anyone, or does a medical task; visits to care homes and
+  senior centers happen only through the facility's own volunteer program or
+  an activity it has agreed with a school or club, under its rules and
+  minimum ages, with staff or the group's adult leader present; the learner
+  collects no personal or health information about older people; interviews
+  happen with a parent present and the family keeps any recording; research
+  with people from rung 40 follows the Psychology rung 25 Safety Gate. Rung
+  50 is the first work with older adults outside the family and the first
+  access to their information, only as a trained, supervised employee,
+  intern or program student (see its Safety Gate). The ladder never
+  diagnoses and gives no legal, financial or medical advice; families are
+  pointed to the older person's doctor, the Eldercare Locator and Adult
+  Protective Services.
+  Master level: rung 100 is a highly capable graduate of a master's program
+  in gerontology (MA or MS, or a related master's with a gerontology
+  specialization) with a supervised practicum or capstone, at the depth of
+  the Gerontological Society of America's competencies for gerontology
+  education. Beyond 100 (a note, not a rung): a doctorate in gerontology or
+  aging research, fellowship in the Gerontological Society of America,
+  running a large care organization or a state aging agency.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [oral-history, psychology, nursing, health-administration]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Dementia Friend (information session completed)
+    issuer: Dementia Friends USA (USAging)
+    rung: 30
+    url: https://dfamerica.org/overview-and-5-key-messages/
+    note: Open to anyone of any age, online or at a live session; it signals the awareness and small action on rung 30, not the rest of the rung. Dementia Friends Champions, who lead sessions, train through their state program. Proposal until the issuer or a maintainer confirms.
+  - credential: Associate degree in gerontology
+    issuer: Colleges (GSA's AGHE Program of Merit recognizes some programs)
+    rung: 60
+    url: https://www.geron.org/Resources/Program-of-Merit
+    note: Knowledge depth for rung 60; the rung also needs the supervised session and technology judgment on its page. The Program of Merit is a voluntary quality designation, not accreditation. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in gerontology (or a minor or certificate with a related degree)
+    issuer: Colleges and universities (GSA's AGHE Program of Merit recognizes some programs)
+    rung: 70
+    url: https://www.geron.org/Resources/Program-of-Merit
+    note: Bachelor's degrees sit at 70 on Health Administration and Management; the rung also needs the practicum and needs assessment on its page. Proposal until a maintainer confirms.
+  - credential: Nursing home administrator license
+    issuer: State licensing boards (national exam by NAB, the National Association of Long Term Care Administrator Boards)
+    rung: 80
+    url: https://www.nabweb.org/
+    note: Only for learners who run a nursing home; the state issues the license, usually after a degree, an administrator-in-training placement and the national and state exams (requirements vary by state). Licensed base at about 80, as the packet rules for licensed fields. Proposal until the issuer or a maintainer confirms.
+  - credential: Health Services Executive (HSE) qualification
+    issuer: NAB
+    rung: 90
+    url: https://nabweb.org/hse-faq
+    note: A national qualification across nursing home, assisted living and home and community based services lines; the education route needs a bachelor's degree from an HSE-accredited program, an administrator-in-training placement of at least 1,000 hours and the national line-of-service exams, and the state still issues the license. Signals the long-term care leadership part of 90. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in gerontology (MA or MS), or a related master's with a gerontology specialization
+    issuer: Universities (GSA's AGHE Program of Merit recognizes some programs)
+    rung: 100
+    url: https://www.geron.org/Resources/Program-of-Merit
+    note: Rung 100 also needs the capstone, policy proposal and data rules on its page. A doctorate and GSA fellowship sit past 100. Proposal until a maintainer confirms.
+sources:
+  - title: Gerontology Competencies for Undergraduate and Graduate Education (2025)
+    publisher: Gerontological Society of America (Academy for Gerontology in Higher Education)
+    url: https://www.geron.org/Portals/0/files/Resources/GSA%20Gerontology%20Competencies%20for%20Undergraduate%20and%20Graduate%20Education_2025_Final.pdf
+    used_for: defining rungs 60 to 100 (core competencies in biological, psychological and sociological aging, research, ethics, communication and interdisciplinary practice; selective areas such as program development and policy); no wording reused
+  - title: Program of Merit
+    publisher: Gerontological Society of America (AGHE)
+    url: https://www.geron.org/Resources/Program-of-Merit
+    used_for: degree levels (associate, bachelor's, master's, certificates) placed at 60, 70 and 100
+  - title: NAB home and HSE frequently asked questions
+    publisher: National Association of Long Term Care Administrator Boards
+    url: https://nabweb.org/hse-faq
+    used_for: placing the nursing home administrator license at 80 and the HSE qualification at 90
+  - title: Dementia Friends USA overview
+    publisher: Dementia Friendly America (USAging)
+    url: https://dfamerica.org/overview-and-5-key-messages/
+    used_for: rung 30 (Dementia Friends session open to anyone) and the dementia-friendly community work at 90
+  - title: Older adult falls, key points
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/falls/about/index.html
+    used_for: rung 25 (falls as the leading cause of injury death for older adults; prevention tools; STEADI for clinicians) and rung 60
+  - title: Health topics A to Z
+    publisher: National Institute on Aging
+    url: https://www.nia.nih.gov/health
+    used_for: rungs 10 to 30 (social isolation, hearing loss, falls, dementia, caregiving) as reading for families
+  - title: Human participants rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/human-participants/
+    used_for: research with people at rung 40, following the Psychology rung 25 Safety Gate (not opened while drafting; live in Psychology)
+  - title: U.S. Administration for Community Living and the Eldercare Locator
+    publisher: U.S. Department of Health and Human Services
+    url: https://acl.gov/
+    used_for: aging services and the Older Americans Act at rungs 50 to 80, and the referral line on safety entries (not opened while drafting)
+  - title: Alzheimer's Association
+    publisher: Alzheimer's Association
+    url: https://www.alz.org/
+    used_for: a pointer for families at rung 30 (not opened while drafting)
+  - title: AARP
+    publisher: AARP
+    url: https://www.aarp.org/
+    used_for: a pointer for older adults and families on technology, staying in touch and caregiving at rung 10 (not opened while drafting)
+  - title: Generations United
+    publisher: Generations United
+    url: https://www.gu.org/
+    used_for: intergenerational programs at rungs 0 to 20 (not opened while drafting)
+  - title: Healthcare Social Workers and Social and Human Service Assistants
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/21-1022.00
+    used_for: catalog careers and calibration of rungs 50 to 80 (not opened while drafting)
+  - title: Nursing field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/nursing/
+    used_for: the non-clinical volunteer pattern at rungs 20 and 40 and the boundary with personal and clinical care
+  - title: Health Administration field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/health-administration/
+    used_for: the rung 50 pattern for other people's information and long-term care administration as a neighbour
+  - title: Psychology field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/psychology/
+    used_for: the rung 25 research-with-people Safety Gate reused at rung 40
+  - title: "merit badge: Genealogy"
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/genealogy/
+    used_for: a youth program that includes interviewing an older relative, cited as a source only (not opened while drafting)
+license: CC-BY-4.0

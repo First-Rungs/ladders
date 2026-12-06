@@ -238,6 +238,7 @@ export const LADDER_IDS = new Set([
   'geocaching',
   'geography',
   'german',
+  'gerontology',
   'gis-and-mapping',
   'glassworking',
   'glazing',
