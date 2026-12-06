@@ -65,7 +65,7 @@ export default async function handler(req, res) {
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ ok: false, error: 'That email address looks incomplete.' });
 
   const rungs = Array.isArray(d.rungs) ? d.rungs.slice(0, 40) : [];
-  let kept = 0, changed = 0, removed = 0;
+  let kept = 0, changed = 0, removed = 0, unreviewed = 0;
   const sections = [];
   for (const r of rungs) {
     if (!r || typeof r !== 'object') continue;
@@ -73,11 +73,16 @@ export default async function handler(req, res) {
     const cds = Array.isArray(r.canDos) ? r.canDos.slice(0, 12) : [];
     for (const c of cds) {
       if (!c || typeof c !== 'object') continue;
-      if (!CANDO.test(clean(c.id, 120)) || !VERDICTS.has(c.verdict)) continue;
+      if (!CANDO.test(clean(c.id, 120))) continue;
       const note = clean(c.note, 2000);
-      if (c.verdict === 'keep') kept++; else if (c.verdict === 'change') changed++; else removed++;
-      if (c.verdict === 'keep' && !note) continue;
-      lines.push(`- **${c.verdict.toUpperCase()}** \`${c.id}\`: ${safe(c.text, 400)}${note ? `\n${quote(note)}` : ''}`);
+      // No choice and no note: reported as not reviewed, never counted as kept.
+      // A note with no choice is treated as a suggested change.
+      const verdict = c.verdict || (note ? 'change' : '');
+      if (!verdict) { unreviewed++; continue; }
+      if (!VERDICTS.has(verdict)) continue;
+      if (verdict === 'keep') kept++; else if (verdict === 'change') changed++; else removed++;
+      if (verdict === 'keep' && !note) continue;
+      lines.push(`- **${verdict.toUpperCase()}** \`${c.id}\`: ${safe(c.text, 400)}${note ? `\n${quote(note)}` : ''}`);
     }
     const pitch = PITCH[r.pitch];
     const missing = clean(r.missing, 2000);
@@ -90,7 +95,7 @@ export default async function handler(req, res) {
   const body = [
     `**Reviewer:** ${shownName}`,
     `**Experience in this field:**\n${quote(expertise)}`,
-    `**Summary:** ${kept} kept, ${changed} to change, ${removed} to remove.`,
+    `**Summary:** ${kept} kept, ${changed} to change, ${removed} to remove${unreviewed ? `, ${unreviewed} not reviewed (left blank)` : ''}.`,
     sections.length ? `## By rung\n\n${sections.join('\n\n')}` : '_No rung-level changes suggested._',
     overall ? `## Overall\n\n${quote(overall)}` : '',
     `---\nSent through the review form on firstrungs.org. Maintainers: reply here; the reviewer's contact details, if they left any, are in the private intake repo. ${credit ? 'They agreed to be credited by name.' : 'Do not credit them by name.'}`,

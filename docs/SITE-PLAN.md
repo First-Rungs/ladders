@@ -34,7 +34,7 @@ Not built yet. This page is the plan.
 | `/news` | Short updates (Markdown in `docs/news/`) |
 | `/license` | CC BY 4.0 for content, Apache 2.0 for code, how to credit |
 | `/trademark` | How the First Rungs name and mark may be used |
-| `/privacy` | No accounts, no data about children, what the forms collect and why |
+| `/privacy` | No accounts, nothing that identifies a child, what the forms collect and why |
 | `/conduct` | Code of Conduct (Contributor Covenant 2.1) and how to report |
 
 ## Forms

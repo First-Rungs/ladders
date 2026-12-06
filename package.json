@@ -11,16 +11,18 @@
   "scripts": {
     "check": "node tools/check.mjs",
     "linkcheck": "node tools/linkcheck.mjs",
-    "test": "node --test tests/check.test.mjs tests/calibration.test.mjs tests/review-api.test.mjs tests/submit-api.test.mjs tests/api-guard.test.mjs tests/tokens.test.mjs tests/mentor-check.test.mjs tests/learner-record.test.mjs tests/mentor-check-quickstart.test.mjs tests/climb-card.test.mjs tests/institutions.test.mjs tests/design-system.test.mjs tests/contributors.test.mjs tests/social.test.mjs tests/breadth.test.mjs tests/thanks.test.mjs tests/videos.test.mjs tests/contributions.test.mjs",
+    "test": "node --test tests/check.test.mjs tests/calibration.test.mjs tests/review-api.test.mjs tests/submit-api.test.mjs tests/api-guard.test.mjs tests/tokens.test.mjs tests/mentor-check.test.mjs tests/learner-record.test.mjs tests/app-protocol.test.mjs tests/app-build.test.mjs tests/mentor-check-quickstart.test.mjs tests/climb-card.test.mjs tests/institutions.test.mjs tests/design-system.test.mjs tests/contributors.test.mjs tests/social.test.mjs tests/breadth.test.mjs tests/thanks.test.mjs tests/videos.test.mjs tests/contributions.test.mjs tests/questionnaire.test.mjs",
     "build:site": "node site/build.mjs",
     "calibration": "node tools/calibration.mjs",
     "check:tokens": "node tools/check-tokens.mjs"
   },
   "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
     "@resvg/resvg-js": "^2.6.2",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "gray-matter": "^4.0.3",
+    "pdf-lib": "^1.17.1",
     "yaml": "^2.9.1"
   }
 }

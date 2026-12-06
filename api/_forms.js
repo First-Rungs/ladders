@@ -11,7 +11,7 @@
 
 export const COMMON = {
   name: { label: 'Your name', type: 'text', max: 120, hint: 'Leave blank to stay anonymous.' },
-  email: { label: 'Your email', type: 'email', max: 200, private: true, hint: 'Never published. You may receive one thank-you message, and a maintainer may ask a follow-up question. No mailing list.' },
+  email: { label: 'Your email', type: 'email', max: 200, private: true, recommended: true, hint: 'Never published. Only so we can thank you and ask a follow-up question.' },
 };
 
 export const FORMS = {

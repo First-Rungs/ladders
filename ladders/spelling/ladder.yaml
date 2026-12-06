@@ -1,0 +1,54 @@
+id: spelling
+name: Spelling and Spelling Bees
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: writing
+summary: Spelling English well, from spelling short words by sound, to patterns, rules and common irregular words, to meaning, word parts and origins, to competing in classroom and school spelling bees, and on to language-of-origin strategies for unfamiliar words.
+why_it_matters: Good spelling makes writing easy to read and frees the writer to think about ideas. Learning why words are spelled as they are teaches the history and structure of English, and spelling bees add focus, practice habits and composure in front of an audience.
+scope: 'Spelling English: sounds and letters, patterns and rules, irregular words, proofreading, homophones, prefixes, suffixes and roots, dictionaries and spell-checkers, spelling bee rules, study lists, competing, composure and language-of-origin patterns. Handwriting belongs to Handwriting; word meanings from Latin and Greek to Latin and Greek Word Roots; reading to Reading. Finishing this ladder counts toward Writing rung 10.'
+rungs:
+- slug: spelling-by-sound
+  name: Spelling by Sound
+- slug: patterns-and-rules
+  name: Patterns and Rules
+- slug: meaning-and-origins
+  name: Meaning and Origins
+- slug: spelling-bees
+  name: Spelling Bees
+- slug: language-of-origin
+  name: Language of Origin
+counts_toward:
+- ladder: writing
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - writing
+  - reading
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Invented Spelling and Spelling Development
+  publisher: Reading Rockets
+  url: https://www.readingrockets.org/topics/spelling-and-word-study/articles/invented-spelling-and-spelling-development
+  used_for: how spelling develops from sounds to patterns (rungs 1 and 2)
+- title: How Spelling Supports Reading
+  publisher: Reading Rockets
+  url: https://www.readingrockets.org/topics/early-literacy-development/articles/how-spelling-supports-reading
+  used_for: patterns, meaning and spelling (rungs 2 and 3)
+- title: Spelling Bee 101
+  publisher: Scripps National Spelling Bee
+  url: https://www.spellingbee.com/sites/default/files/inline-files/Spelling%20Bee%20101.pdf
+  used_for: how bees work and how to prepare (rungs 4 and 5)
+- title: Scripps National Spelling Bee
+  publisher: Scripps National Spelling Bee
+  url: https://spellingbee.com/
+  used_for: school, regional and national bees and official word lists (rungs 4 and 5)
+license: CC-BY-4.0
