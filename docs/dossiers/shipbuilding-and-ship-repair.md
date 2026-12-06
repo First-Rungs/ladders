@@ -48,6 +48,6 @@
 Web use: 14 calls (6 searches, 8 page fetches). The agent proxy refused direct curl to every site, so links were checked through the fetch tool or reused from live ladders.
 
 ## Open questions
-- RAPIDS codes for Shipfitter, Shipwright and Marine Rigger to confirm in the catalog row.
+- RAPIDS codes: confirmed by the review from the Department of Labor shipbuilding apprenticeship occupation list (Shipfitter 0513, Shipwright Ship and Boat 0979, Rigger Ship and Boat Building 0473) and written into the catalog row.
 - Whether a future "Small Boat Building" skill ladder should count toward rung 25, and a marine technology field for boatyard systems work.
 - A maintainer with yard experience should confirm the 50/60 split (helper work first, confined-space entry second) against real yard practice.
