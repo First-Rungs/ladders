@@ -96,7 +96,7 @@ Other sources:
 5. Placing the new bullet before `<!-- automation-exposure -->` breaks the brief's rule that the marker comes directly after the BLS exposure bullet. The new rule is in the task, so the brief should change to match.
 
 ## Web use
-18 page fetches, no searches. BLS: 14 Handbook pages (two refetched to read one table row or one sentence; those refetches came from the 15-minute cache), the 2025–35 news release and the AI impacts fact sheet. MIT DSpace for Acemoglu and Restrepo. The exposure categories page and Table 1.2 were not refetched; they are shared numbers checked in earlier reviews. No page was left unverified.
+19 page fetches, no searches. BLS: 14 Handbook pages (two refetched to read one table row or one sentence; those refetches came from the 15-minute cache), the 2025–35 news release and the AI impacts fact sheet. MIT DSpace for Acemoglu and Restrepo. The exposure categories page and Table 1.2 were not refetched; they are shared numbers checked in earlier reviews. No page was left unverified.
 
 ## Ready to merge
 Yes, as Drafts, once the `checks` run succeeds.
