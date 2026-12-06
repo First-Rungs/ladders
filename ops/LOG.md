@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Job 17: Family Caregiving 1.0.0 draft (unpaid callings U2, branch ladder/family-caregiving)
+- Catalog, breadth, field-interests (SCI), field-riasec and field-traits rows in the same branch; Personal Care Aides and Home Health Aides added to catalog/careers.csv. Field ladder, 11 rungs, 49 can-dos; 100 = master trainer of an evidence-based caregiver program with master's depth (ruling 8b); 80 = certified class leader (Powerful Tools for Caregivers); 50 = shared main care of a relative. First job at 50 (personal care aide, companion caregiver). Eight new Safety Gates (30 to 80) held in ops/FOR-JORDAN.md. New icon. `Powerful Tools for Caregivers` added to VOICE_ALLOW (program name, not hype). Full site build could not run here (out of memory); CI builds it. needs review: #PR (no reviewer subagent in this run; not merged). Web: 3 searches, 1 fetch, about 60 link checks.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Building Maintenance, Cleaning and Facility Services 1.0.0 draft (branch parallel-03/building-maintenance-and-services)
 - Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md): youth-labor wording at 40 and 50 matched to 29 CFR 570; rung 100 recalibrated to a complex site; SMA link fixed. Merged as Draft, gates at 25 to 60 held for Jordan.
 - Field ladder, 14 rungs, 51 can-dos, first job at 40 (custodian, housekeeping attendant), maintenance technician at 50, facility manager at 80, master's-level facility management at 100, IFMA CFM at or beyond 100. New Safety Gates at 25, 30, 40, 50 and 60 held for Jordan. needs review: #760 (no reviewer subagent in this run). Web: about 10 pages read (2 searches, 2 fetches), about 45 URL checks.

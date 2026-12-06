@@ -208,6 +208,7 @@ export const LADDER_IDS = new Set([
   'esports',
   'essay-writing',
   'event-planning',
+  'family-caregiving',
   'family-history',
   'family-life',
   'fan-fiction',
