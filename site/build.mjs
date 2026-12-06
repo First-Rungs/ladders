@@ -1,6 +1,7 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
+import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -829,7 +830,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <h2>The rungs</h2>${rungHtml}
 <h2>Overall</h2><textarea name="overall" placeholder="Anything else: rungs missing between these, better sources, safety, how the whole ladder reads. (optional)" rows="4"></textarea>
-<p class="hint privacy">${PRIVACY_LINE}</p>
+<p class="hint privacy">${PRIVACY_LINE} ${CREDIT_LINE}</p>
 <p><button class="send" type="submit">Send my review</button></p><div id="rv-msg" role="status"></div></form>
 <script>${REVIEW_JS}</script>` }));
 }
@@ -936,7 +937,7 @@ ${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
 ${field('name', COMMON.name)}${field('email', COMMON.email)}
 <label class="check"><input type="checkbox" name="credit" checked> Credit me by name if I left one</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="hint privacy">${PRIVACY_LINE}</p>
+<p class="hint privacy">${PRIVACY_LINE} ${CREDIT_LINE}</p>
 <p><button class="send" type="submit">Send</button></p><div id="cf-msg" role="status"></div></form>
 <script>${FORM_JS}</script>` }));
 }
@@ -957,6 +958,7 @@ ${videoBlock('contributor', 'Review a ladder: a short orientation')}
 <li>${ui('feed', 28)}<span><a href="${REPO}"><b>Work in the source</b></a> Developers can work directly in the repository.</span></li>
 </ul>
 <h2 id="maintain">${ui('nominate', 24)}Become a maintainer</h2><p>Already reviewed a ladder, and practice the field at master's level? Maintainers look after the ladders of one field and keep them accurate and safe. <a href="/contribute/maintain/">How reviewers become maintainers</a>.</p>
+${creditSection()}
 <h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to that ladder's maintainers once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <script>${PICK_JS}</script>` }));
 
@@ -967,6 +969,7 @@ ${videoBlock('maintainer', 'Become a maintainer: a short orientation')}
 <p>Maintaining a field ladder and its skill ladders can take as little as five minutes a month. It is public, credited work on an open standard, which can show leadership in your field.</p>
 <h2>Who can become one</h2><p>Someone who works, or has worked, at the top of the ladder (rung 80 or above on a field ladder, or the last rung of a skill ladder), shown by a public professional record; who has reviewed a ladder in the field; who accepts the <a href="/conduct/">code of conduct</a> and the open license; who declares any interest that could bias a decision; and who can acknowledge review requests within 14 days and take part in the six-monthly activity check.</p>
 <p>Maintainers are named on their field ladder's page and cannot be anonymous; each agrees to this in writing before being listed. The step-by-step <a href="${REPO}/pull/124">maintainer path</a> is a Draft, open for comment.</p>
+${MAINTAIN_CREDIT}
 <p class="actions"><a class="btn primary" href="/contribute/nominate/">Nominate yourself</a> <a class="btn secondary" href="/governance/">How maintainers are chosen</a></p>` }));
 
 // Docs pages, built from the repo's own files so the site and the repo never drift apart.
