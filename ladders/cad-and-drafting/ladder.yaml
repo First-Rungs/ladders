@@ -6,6 +6,34 @@ status: draft
 version: 1.0.0
 summary: Making the drawings and computer models that tell people exactly how to build something, from measuring and drawing to scale to dimensioned views, CAD models and drawing sets, tolerances and setting the drawing standards others work to.
 why_it_matters: Every bridge, house, machine and circuit board is built from drawings and models that must be exact and readable by others. AI and automation now produce routine drafts quickly, so the field rewards people who can read, check and correct drawings, apply standards and tolerances and decide what a drawing must say.
+who_masters:
+  summary: >
+    People who master CAD and drafting tend to check every line and number,
+    look for better ways to make and manage drawings, and dig into why a part
+    is drawn and toleranced as it is. The work is hands-on and orderly,
+    turning ideas into exact drawings that others build from, and it rewards
+    careful work done independently to a standard. These habits grow on the
+    rungs with practice; they are not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "From rung 5 the learner checks measurements before drawing, at rung 25 checks their own dimensioned drawing before handing it in, and at rung 80 checks a team's drawings before release."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 40 the learner builds efficient CAD habits, at rung 80 sets up the templates and automation others use, and at rung 90 brings in better tools with evidence that they help."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 10 the learner turns an object to get a view right, and at rung 70 works out tolerances from what the part has to do."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "From rung 50 the learner produces complete drawing sets to a deadline, and at rung 60 carries drawings through checking, release and change control."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "From rung 30 the learner records each revision on the drawing, and at rung 70 owns their errors openly."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-3011.00, 17-3012.00, 17-3013.00, 17-1011.00, 17-2051.00, 17-2141.00]
 scope: 'Technical sketching and drawing, scale, orthographic, section and pictorial views, dimensioning and tolerancing to standards (such as ASME Y14.5), 2D CAD and 3D parametric CAD, assemblies and drawing sets, discipline drafting (mechanical, architectural and civil, electrical), building information modeling, checking and revision control, and CAD standards and management. Designing what is drawn belongs to the engineering, architecture and design ladders; making parts to Digital Fabrication. Skill ladders that count toward rungs here: Technical Sketching and Floor Plan Drawing.'
 rungs:
 - 0

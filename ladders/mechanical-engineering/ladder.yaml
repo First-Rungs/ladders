@@ -15,6 +15,34 @@ why_it_matters: >
   so the engineers who climb are the ones who understand forces, energy and
   materials well enough to set the problem, judge the answer and keep people
   safe.
+who_masters:
+  summary: >
+    People who master mechanical engineering tend to try new designs, dig into
+    how machines behave, and hold their work to a high standard. The work is
+    hands-on and investigative, building, measuring and analysing real
+    machines, and it rewards safe, well-supported work and the chance to work
+    independently. Each of these habits grows with practice on the rungs, from
+    the first simple machine on.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 5 the learner tries again after a build fails, and at rung 30 takes an original device from a stated problem to a tested, improved prototype."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 20 the learner measures a throwing machine one variable at a time to explain how it behaves, and at rung 25 takes apart, repairs and tunes a real small machine."
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: "From rung 50 the learner shows the calculation behind each component choice, and at rung 80 takes a subsystem through to a verified product."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 25 the learner logs each change to a machine, at rung 30 keeps a notebook another person can follow, and at rung 60 checks analysis software with hand calculations."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At the Safety Gate of rung 35 the learner shows a mentor safe use of each tool and switches machines off before reaching in, and at rung 80 gets test plans approved before testing."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2141.00, 17-3027.00, 17-2011.00, 17-2199.08, 17-2112.00, 17-3013.00]
 scope: >
   The engineering of machines and mechanical systems: simple machines and
   mechanisms, statics and dynamics, mechanics of materials, machine design,
