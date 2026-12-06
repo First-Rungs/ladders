@@ -18,7 +18,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `karate` Karate (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring) · PR https://github.com/First-Rungs/ladders/pull/363 · review: PASS WITH FIXES
 7. [x] `taekwondo` Taekwondo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring) · PR https://github.com/First-Rungs/ladders/pull/385 · review: PASS WITH FIXES
 8. [x] `judo` Judo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** throws and falls; chokes and locks age limits) · PR https://github.com/First-Rungs/ladders/pull/407 · review: PASS WITH FIXES
-9. [ ] `wrestling` Wrestling (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** weight cutting never; skin infections)
+9. [x] `wrestling` Wrestling (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** weight cutting never; skin infections) · PR https://github.com/First-Rungs/ladders/pull/431 · review: PASS WITH FIXES
 10. [ ] `self-defense-basics` Self-Defense Basics (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** partner drills and strikes)
 11. [x] `ice-hockey` Ice Hockey (field, authored; Athletics; parent of: hockey-skills; **likely Safety Gate:** body checking age rules (USA Hockey), full gear) · PR https://github.com/First-Rungs/ladders/pull/388 · review: PASS WITH FIXES
 12. [x] `hockey-skills` Hockey Stickhandling and Shooting (skill, authored; Athletics; counts toward: ice-hockey (this batch); **likely Safety Gate:** helmet with cage) · PR https://github.com/First-Rungs/ladders/pull/412 · review: PASS WITH FIXES
@@ -46,6 +46,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - **Parkour (draft, skill ladder 1.0.0, PR #402, rung 4 and every rung): ground level only; wall run-up; outdoor practice.** Pattern: the Gymnastics rung 0 pattern on every rung, the Skiing/Snowboarding jumps pattern (a qualified adult decides readiness) for the wall run-up, and the Fitness and Strength Training rung 10 "an adult along near roads or water" line for outdoor practice. As written: training in a coached gym or class first; a parent may ask about the coaches' certification and safeguarding training. Nothing the learner jumps from, lands on or balances on is higher than their own knee. Heights, rooftops, ledges, scaffolding and drops are never part of it; flips and spins are outside the ladder. Nothing is learned from video alone. The wall run-up happens only on a padded gym wall under a coach who decides readiness; the learner climbs up to sit, then climbs or steps down and never jumps down. Outdoor practice only for coach-cleared skills, at ground level, with a parent or coach present, on public ground where the place's rules allow it or with the owner's permission, away from traffic and water. Return after a head blow needs a health professional's clearance. Options: (a) approve as written; (b) drop outdoor practice entirely; (c) require the coach to hold a named parkour certification. Recommendation: (a). (Independent Review agrees with (a) as amended: sit-only top of the wall, rules of the place respected, pattern citation corrected.)
 
 - **Ruling: Judo (draft, skill ladder, PR #407), rung 5 First Randori: mouth guard.** Randori is covered by the held Martial Arts rung 25 gate, made judo-specific (mats with no gaps, groundwork randori before standing, controlled throws keeping the sleeve, no head-first diving, never throwing a partner who cannot breakfall, no throws the youth rules bar, chokes only from Juvenile (U15) and armlocks only from Cadet as in USA Judo youth events, randori only in class). One departure from the field gate: a mouth guard is worn where the club or event asks, not "at all times", because USA Judo's youth event rules set no mouth guard rule. Options: (a) accept the judo reading; (b) require a mouth guard in all randori, as the field gate does. Recommendation: (a). (Independent Review: USA Judo limits confirmed from the Youth Nationals packet; no separate gate needed.)
+
+- **Ruling: Wrestling (draft, skill ladder, PR #431), rung 5 First Live Wrestling: mouth guard (rule with the Judo ruling).** Live wrestling is covered by the held Martial Arts rung 25 gate. The rung 5 entry adds wrestling specifics: a certified school or USA Wrestling club coach; partners matched by weight, size and experience; headgear in every live round; no slams, forceful returns to the mat or illegal holds; no strikes, chokes or throat holds; concussion return only once a doctor clears it; rashes off the mat until a doctor clears them in writing; never at home, at school or with friends. Weight cutting is never done (a can-do and safety entry, not a gate). One change from the field gate: a mouth guard is worn where the school, club or event asks, always with braces, and is recommended in every live round. Options: (a) accept this, ruled together with Judo; (b) require one at all times. Recommendation: (a). (Independent Review: USA Wrestling folkstyle rules say mouth guards are not required and strongly recommended with braces; the NFHS ear guard rule is unverified.)
 
 ## Follow-ups
 
@@ -75,6 +77,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `hockey-skills`: add `hockey-skills` to `feeds` on ice-hockey; ICON-MAP row `hockey-skills,ice-hockey`; a hockey coach to confirm the stick-fit rule of thumb; a Goaltending skill ladder is an option for a later wave.
 
+- `wrestling`: add `wrestling` to `feeds` on martial-arts; ICON-MAP row `wrestling,wrestling`; institutions.csv rows for USA Wrestling and NFHS if missing; at the Martial Arts gate's next revision, align its mouth guard line with the Judo and Wrestling wording; confirm the NFHS ear guard rule.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -100,3 +104,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `judo`: PR #407, PASS WITH FIXES, skill, 30 can-dos, counts toward martial-arts 25; mouth guard ruling held
 
 - `hockey-skills`: PR #412, PASS WITH FIXES, skill, 23 can-dos, counts toward ice-hockey 30 (puck-skills strand, skaters)
+
+- `wrestling`: PR #431, PASS WITH FIXES, skill, 30 can-dos, counts toward martial-arts 25; mouth guard ruling held with Judo
