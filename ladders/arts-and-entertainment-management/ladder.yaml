@@ -9,9 +9,9 @@ summary: >
   Running the business side of the arts: from being a good audience and
   helping put on a home show, to front of house and the box office for school
   productions, running small festivals and grant applications, budgeting a
-  season, managing productions, venue days and emerging artists, and leading a
-  department of an arts organisation at the level of a highly capable young
-  professional with a master's degree in arts administration.
+  season, managing productions, venue days and emerging artists, and leading
+  new programs and research in an arts organisation at the level of a highly
+  capable young professional with a master's degree in arts administration.
 why_it_matters: >
   Every concert, play, exhibition and festival needs someone to book it, pay
   for it, sell it, keep the audience safe and treat the artists fairly. Small
@@ -29,9 +29,11 @@ scope: >
   Planning (events in general), Tourism, Recreation and Sport Management (sport
   and leisure), Marketing and Nonprofit and Community Service. This ladder does
   not repeat their can-dos.
-  Beyond 100 (a note, not a rung): directing an arts organisation or major
-  venue, IAVM's Certified Venue Executive (five years in the top two tiers of
-  a venue's leadership), and leading national arts policy.
+  Beyond 100 (a note, not a rung): leading a department, then directing an
+  arts organisation or major venue; IAVM's Certified Venue Professional
+  (three years in mid-level to senior venue management, then an exam) and
+  Certified Venue Executive (five years in the top two tiers of a venue's
+  leadership); leading national arts policy.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -48,18 +50,14 @@ related_ladders:
   - nonprofit-and-community-service
 entry_prerequisites: []
 external_standard: null
-credential_crosswalk:
-- credential: Certified Venue Professional
-  issuer: International Association of Venue Managers
-  rung: 100
-  url: https://iavm.org/cvp/
+credential_crosswalk: []
 who_masters:
   summary: >
     People who master this field tend to work well with many kinds of
     people, keep track of the details that make a show run, and keep going
     when money is short. They usually care about artists and audiences
     alike. The rungs build each habit, from crediting every helper in a
-    program to leading a department.
+    program to leading new work with a board and staff.
   habits:
   - habit: Working well with others
     work_style: 1.D.2.d
@@ -83,7 +81,7 @@ sources:
 - title: Certified Venue Professional
   publisher: International Association of Venue Managers
   url: https://iavm.org/cvp/
-  used_for: venue management competencies and the CVP (rung 100)
+  used_for: venue management competencies (rung 100); the CVP itself sits beyond 100
 - title: Certified Venue Executive
   publisher: International Association of Venue Managers
   url: https://iavm.org/cve/
