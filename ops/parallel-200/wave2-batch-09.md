@@ -26,7 +26,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch)) — PR #677, review PASS WITH FIXES
 15. [x] `know-your-rights` Knowing Your Rights (skill, authored; Leadership & service; counts toward: law (this batch), civics-and-government) — PR #685, review PASS WITH FIXES
 16. [x] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers) — PR #703, review PASS WITH FIXES
-17. [ ] `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership)
+17. [x] `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership) — PR #714, review PASS
 18. [ ] `law-enforcement` Law Enforcement (field, authored; Leadership & service; youth sources: merit badge: Crime Prevention; **likely Safety Gate:** ride-alongs and Explorer posts; no weapons)
 19. [ ] `personal-safety` Personal Safety and Crime Prevention (skill, authored; Leadership & service; counts toward: family-life; youth sources: merit badge: Crime Prevention)
 20. [x] `community-volunteering` Community Volunteering (skill, authored; Leadership & service; counts toward: leadership; **likely Safety Gate:** supervision by unfamiliar adults) — PR #736, review PASS WITH FIXES; Safety Gates at rungs 2 and 3 held for Jordan (merged as Draft)
@@ -162,6 +162,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Community Volunteering: add `community-volunteering` to `feeds` on the live Leadership ladder (counts toward Leadership 20) and to `builds_on` on Planning a Service Project.
 - Community Volunteering: institutions.csv candidates Youth Service America, Points of Light, Feeding America, United Way (211).
 
+- Student Government: brand/ICON-MAP.csv row `student-government,student-government` (new icon icons/student-government.svg, a ballot box with a green ballot and check).
+- Student Government: add `student-government` to `related_ladders.feeds` on the live Civics and Government and Leadership ladders (counts toward Civics and Government 15 and Leadership 30; mapping in docs/dossiers/student-government.md).
+- Student Government: institutions.csv candidates National Association of Student Councils (now under the National Principals Association), The American Legion (Boys State), American Legion Auxiliary (Girls State), YMCA Youth and Government.
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
@@ -197,3 +201,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - model-un: PR #703, PASS WITH FIXES, Fetched: NMUN, Best Delegate (UN Main Bodies and UNA-USA refused; reused links marked unverified).
 
 - community-volunteering: PR #736, PASS WITH FIXES (Independent Review), Fetched: Youth Service America, VolunteerMatch on Idealist, 211, Feeding America, Red Cross volunteer page, Points of Light, DoSomething.org.
+
+- student-government: PR #714, PASS (Independent Review), Fetched: NASC about page, Boys State, YMCA Youth and Government, Robert's Rules; link checks by curl.
