@@ -13,6 +13,9 @@
 - Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
 - Unset fields with no paid entry role of their own (languages, several instruments and sports, hobby crafts) go to Jordan as one ruling. Web use: about 60 fetches across drafting and review.
 
+## Sun 6 Dec 2026 — Site & Repo: skill ladders A to Z when filtered
+- Jordan found the Skill filter on /ladders/ confusing in its parent-ladder groupings. Choosing Skill ladders now shows one flat list, A to Z, and hides the category links; search works inside it and ?kind=skill still restores it. All and Field are unchanged.
+
 ## Sun 6 Dec 2026 — Site & Repo: interest profiles for 32 field ladders (branch site/field-interest-rows)
 - Main's questionnaire test failed: 34 of 168 field ladders had no row in catalog/field-interests.csv. Added rows for the 32 still missing. Careers: the ladder's own catalog O*NET codes, topped up to six by judgment where it listed fewer (basis `authored`), every code checked against O*NET 31.0. Holland codes computed from O*NET 31.0 Career Interest Types (OI scores averaged over the six careers, top three). 64 new careers added to catalog/careers.csv and catalog/career-data.csv.
 ## Sun 6 Dec 2026 — Site & Repo: 44px tap targets (branch site/tap-targets)
