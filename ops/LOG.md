@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Opportunities backfill: wave 1 (40 articles)
+- Six batches drafted and independently reviewed in parallel: athletics-1 (#564), language-1 (#565), trades-1 (#589), health (#590), technology-1 (#591), business (#592). No article rejected. Main review fixes: subject-specific college teacher forecasts, hedged BLS wording restored, crosswalk rungs aligned to ladder.yaml, exposure bands for broad job groups. Every article carries the approved automation exposure bands (docs/AUTOMATION-EXPOSURE.md). Brief updated with these lessons. Web use: about 60 searches and 330 fetches across drafting and review, throttled by the shared 100-an-hour fetch limit.
+
 ## Sun 6 Dec 2026 — Site & Repo: one layout standard for every page (branch site/layout-standard)
 - Jordan: header and body widths differed from page to page. New `component.layout` tokens (container 1120px, content 880px, measure 680px, gutter 20px / 18px at sm) and a Layout section on /design-system/ with the rule. Every page, the app included, now puts its header, body and footer in one container; page bodies sit in a left-aligned content column; grid pages (home, Ladders, Institutions, design system) use the whole container. Phone menu pads by the gutter. New test holds every built page to one container.
 - Independent Review (docs/reviews/layout-standard.md): PASS WITH FIXES (unclosed `.col` div; fixed, with a div-balance test).
