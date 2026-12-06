@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Check the list's total against the budget.
 - id: room-design-4-hands-2
   facet: hands
-  text: Can carry out the makeover with adults, such as rearranging, adding storage and changing textiles, and check that exits and paths stay clear and tall furniture is anchored.
+  text: Can carry out the makeover with adults, such as rearranging, adding storage and changing textiles, and check that exits and paths stay clear and furniture that could tip is anchored.
   mentor_check: Walk the finished room and check the paths and anchors.
 - id: room-design-4-hands-3
   facet: hands
@@ -30,7 +30,7 @@ prerequisites:
 next: []
 safety:
 - can_do: room-design-4-hands-2
-  why: Moving heavy furniture, climbing and anchoring to walls carry injury risks; adults lift heavy items with the learner, use any ladder and fix anchors into the wall.
+  why: Moving heavy furniture, climbing, drilling, paint and electrical work carry injury risks; adults lift heavy items with the learner, use any ladder or drill, fix anchors into the wall, supervise any painting and make any electrical change.
 credentials: []
 ways_to_learn:
 - kind: program
@@ -71,4 +71,4 @@ Designs for their own taste; goes over budget; leaves a bookcase unanchored or a
 - `room-design-4-heart-1`: Ask what the person said and what changed.
 
 ## Safety
-Adults lift heavy items with the learner and use any ladder or drill. Tall furniture and televisions are anchored to the wall. Painting follows the Painting a Room ladder's safety, and electrical changes are made only by a qualified adult.
+Adults lift heavy items with the learner, two people for anything large, and use any ladder or drill. Furniture with drawers, doors or shelves and televisions are anchored to the wall by an adult (CPSC Anchor It). Lamps are unplugged before moving and cords kept out of walkways. Any painting is done with an adult, in a ventilated room, with water-based paint; old paint is never sanded or scraped, because paint in older homes may contain lead. Electrical changes are made only by a qualified adult.

@@ -26,7 +26,9 @@ prerequisites:
 next:
 - ladder: room-design
   rung: plan-before-moving
-safety: []
+safety:
+- can_do: room-design-2-hands-2
+  why: Lamps and cords can trip, shock or burn; the learner unplugs a lamp before moving it, keeps cords out of walkways and from under rugs, and lets bulbs cool, with an adult changing any bulb.
 credentials: []
 ways_to_learn:
 - kind: course
@@ -62,4 +64,4 @@ Picks only favourite colours; puts a lamp where it glares; overrules the person 
 - `room-design-2-heart-1`: Ask about a choice they would not make but kept for someone else.
 
 ## Safety
-Lamps are moved only when unplugged, cords stay out of walkways and from under rugs, and bulbs are changed by an adult or with an adult.
+Lamps are moved only when unplugged, cords stay out of walkways and from under rugs, hot bulbs are left to cool, and bulbs are changed by an adult or with an adult. Nothing is plugged into a damaged cord or an overloaded extension lead.

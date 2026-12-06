@@ -62,4 +62,4 @@ Starts pushing furniture around with no plan; mixes scales; blames the tape meas
 - `room-design-3-heart-1`: Ask about a mistake they found.
 
 ## Safety
-Heavy furniture is moved by or with adults, lifting with the legs and two people for anything large. Tall furniture and televisions are anchored to the wall by an adult, as the Anchor It campaign advises.
+Heavy furniture is moved by or with adults, lifting with the legs and two people for anything large. Furniture with drawers, doors or shelves, such as dressers and bookcases, and televisions are anchored to the wall by an adult, as the U.S. Consumer Product Safety Commission's Anchor It campaign advises.
