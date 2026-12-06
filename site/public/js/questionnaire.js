@@ -1,8 +1,9 @@
 // The parent questionnaire page (/questionnaire/). Everything runs in the browser: answers and child
-// numbers are kept in this browser's localStorage and are sent nowhere, except that a parent who
-// ticks the research box sends the anonymous record from researchRecord() to /api/research.
+// numbers, parent adjustments and the teen version's answers are kept in this browser's localStorage and
+// are sent nowhere, except that a parent who ticks the research box (parent version only) sends the
+// anonymous record from researchRecord() to /api/research.
 // Reports are made here with report-pdf.js. Method: docs/QUESTIONNAIRE.md. Apache-2.0.
-import { TYPES, AGE_BANDS, ITEMS, recommend, whyLine, researchRecord } from './questionnaire-core.js';
+import { TYPES, AGE_BANDS, TEEN_AGE_BANDS, ITEMS, recommend, whyLine, researchRecord, confidenceLine, cleanAdjust } from './questionnaire-core.js';
 
 const KEY = 'fr-questionnaire';
 const SITE = 'https://firstrungs.org';
@@ -16,7 +17,8 @@ const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 const load = () => { try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.children) return s; } catch {} return { children: {} }; };
 const save = (s) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
 let state = load();
-const childOf = (n) => (state.children[n] ||= { age: null, answers: {}, families: [], research: true, done: false, unlocked: false, sent: false });
+const childOf = (n) => (state.children[n] ||= { age: null, answers: {}, families: [], research: true, done: false, unlocked: false, sent: false, form: 'parent', adjust: {} });
+const isTeen = (c) => c.form === 'teen';
 
 const form = $('#qz');
 const results = $('#qresults');
@@ -31,9 +33,17 @@ const loadFields = () => (fieldsPromise ||= fetch('/questionnaire/fields.json').
 // ---------- the form ----------
 function current() { return String($('#q-child').value); }
 
+// The teen version shows the same questions in the first person (questionnaire.mjs renders both wordings).
+function setForm(teen) {
+  form.classList.toggle('teen', teen);
+  $(`input[name=form][value="${teen ? 'teen' : 'parent'}"]`, form).checked = true;
+  if (teen) { const a = $('input[name=age]:checked', form); if (a && !TEEN_AGE_BANDS.includes(a.value)) a.checked = false; }
+}
+
 function fill(n) {
   const c = childOf(n);
   $$('input[type=radio]', form).forEach((i) => { i.checked = false; });
+  setForm(isTeen(c));
   $$('input[name=family]', form).forEach((i) => { i.checked = c.families.includes(i.value); });
   if (c.age) { const a = $(`input[name=age][value="${c.age}"]`, form); if (a) a.checked = true; }
   for (const [id, v] of Object.entries(c.answers)) { const r = $(`input[name="${id}"][value="${v}"]`, form); if (r) r.checked = true; }
@@ -42,11 +52,14 @@ function fill(n) {
 
 function readInto(n) {
   const c = childOf(n);
+  const who = $('input[name=form]:checked', form);
+  c.form = who && who.value === 'teen' ? 'teen' : 'parent';
+  if (isTeen(c)) c.research = false;
   const age = $('input[name=age]:checked', form);
   c.age = age ? age.value : null;
   for (const it of ITEMS) { const r = $(`input[name="${it.id}"]:checked`, form); if (r) c.answers[it.id] = Number(r.value); }
   c.families = $$('input[name=family]:checked', form).map((i) => i.value);
-  c.research = $('#q-research').checked;
+  c.research = !isTeen(c) && $('#q-research').checked;
   save(state);
 }
 
@@ -81,6 +94,7 @@ function next() {
 
 form.addEventListener('change', (e) => {
   if (e.target.id === 'q-child') { fill(current()); renderSaved(); return; }
+  if (e.target.name === 'form') setForm(e.target.value === 'teen');
   readInto(current());
 });
 $('[data-next]', form).addEventListener('click', next);
@@ -92,12 +106,13 @@ form.addEventListener('submit', async (e) => {
   const n = current(); const c = childOf(n);
   c.done = true;
   save(state);
-  if (c.research && !c.sent) sendResearch(c);
+  if (!isTeen(c) && c.research && !c.sent) sendResearch(c);
   await showResults(n);
 });
 
 // ---------- research (only when the parent ticked the box) ----------
 function sendResearch(c) {
+  if (isTeen(c)) return; // the teen version sends nothing
   const body = JSON.stringify(researchRecord({ answers: c.answers, families: c.families, ageBand: c.age }));
   fetch('/api/research', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true })
     .then((r) => { if (r.ok) { c.sent = true; save(state); } })
@@ -110,8 +125,8 @@ const ageLabel = (k) => (AGE_BANDS.find((a) => a.key === k) || {}).label || '';
 async function pickList(n) {
   const c = childOf(n);
   const data = await loadFields();
-  const rec = recommend(data.fields, c.answers, c.families);
-  for (const p of rec.picks) p.why = whyLine(p);
+  const rec = recommend(data.fields, c.answers, c.families, { adjust: c.adjust, ageBand: c.age });
+  for (const p of rec.picks) p.why = whyLine(p, c.form);
   return { data, ...rec };
 }
 
@@ -125,20 +140,33 @@ function shareLinks() {
   ];
 }
 
+// The profile, the confidence level and the ten fields: redrawn when a parent adjustment changes.
+function resultsBody(rec, c) {
+  const { picks, profile, confidence } = rec;
+  const teen = isTeen(c);
+  return `<h3>${teen ? 'What you choose to do' : 'What your child chooses to do'}</h3>
+<ul class="qbars">${TYPES.map((t) => `<li class="${profile.top.includes(t.key) ? 'top' : ''}"><span>${esc(t.name)}${profile.adjust[t.key] ? `<small> (${profile.adjust[t.key] > 0 ? 'seen more' : 'seen less'})</small>` : ''}<span class="vh">: ${profile.scores[t.key].toFixed(1)} out of 5${profile.top.includes(t.key) ? ', one of the three strongest' : ''}</span></span><i aria-hidden="true" style="--fill:${Math.round(((profile.scores[t.key] - 1) / 4) * 100)}%"></i></li>`).join('')}</ul>
+<p class="qconf qconf-${confidence.level}"><b>Confidence:</b> ${esc(confidenceLine(confidence))}</p>
+<h3>Ten fields that fit${teen ? '' : ' your child'}</h3>
+<ol class="qtop">${picks.map((p) => `<li><a href="/ladders/${esc(p.field.id)}/"><b>${esc(p.field.name)}</b></a> <small>${esc(p.field.family)}</small><p>${esc(p.why)}</p></li>`).join('')}</ol>`;
+}
+
 async function showResults(n) {
   const c = childOf(n);
   let rec;
   try { rec = await pickList(n); } catch { results.hidden = false; results.innerHTML = '<p class="notice err">The list of fields could not be loaded. Check your connection and try again.</p>'; return; }
-  const { picks, profile } = rec;
   form.hidden = true;
   results.hidden = false;
+  const teen = isTeen(c);
+  const adj = cleanAdjust(c.adjust);
   results.innerHTML = `<h2 id="qr-h" tabindex="-1">Top ten fields for Child ${esc(n)}</h2>
-<p class="hint">Age ${esc(ageLabel(c.age))}. Saved on this device only.</p>
-<h3>What your child chooses to do</h3>
-<ul class="qbars">${TYPES.map((t) => `<li class="${profile.top.includes(t.key) ? 'top' : ''}"><span>${esc(t.name)}<span class="vh">: ${profile.scores[t.key].toFixed(1)} out of 5${profile.top.includes(t.key) ? ', one of the three strongest' : ''}</span></span><i aria-hidden="true" style="--fill:${Math.round(((profile.scores[t.key] - 1) / 4) * 100)}%"></i></li>`).join('')}</ul>
-<h3>Ten fields that fit your child</h3>
-<ol class="qtop">${picks.map((p) => `<li><a href="/ladders/${esc(p.field.id)}/"><b>${esc(p.field.name)}</b></a> <small>${esc(p.field.family)}</small><p>${esc(p.why)}</p></li>`).join('')}</ol>
-<p class="hint">Read each field's higher rungs with your child and choose the one to climb. The aim is for your child to be past the first rungs of that field by the time they start work. Track the rungs your child reaches in <a href="/apps/">a mobile app</a>.</p>
+<p class="hint">Age ${esc(ageLabel(c.age))}${teen ? ', teen version' : ''}. Saved on this device only.</p>
+<div id="qr-body">${resultsBody(rec, c)}</div>
+<details class="qadjust"${Object.values(adj).some(Boolean) ? ' open' : ''}><summary>Adjust for what you have seen</summary>
+<p class="hint">For a parent or caregiver. If the answers missed an interest you have seen in your child, mark it as seen more or seen less. The list changes at once. The change stays on this device and is never sent.</p>
+${TYPES.map((t) => `<fieldset class="qi"><legend>${esc(t.name)}</legend><div class="qscale">${[[-1, 'Seen less'], [0, 'As answered'], [1, 'Seen more']].map(([v, l]) => `<label><input type="radio" name="adj-${t.key}" value="${v}"${adj[t.key] === v ? ' checked' : ''}><span>${l}</span></label>`).join('')}</div></fieldset>`).join('')}
+</details>
+<p class="hint">${teen ? 'Read each field\'s higher rungs and choose the one to climb, with a parent or mentor beside you.' : 'Read each field\'s higher rungs with your child and choose the one to climb. The aim is for your child to be past the first rungs of that field by the time they start work.'} Track the rungs ${teen ? 'you reach' : 'your child reaches'} in <a href="/apps/">a mobile app</a>.</p>
 <div class="qreport">
 <h3>Your report</h3>
 <p><button type="button" class="btn primary" data-pdf="1">Download the one-page report (PDF)</button></p>
@@ -173,6 +201,14 @@ results.addEventListener('click', async (e) => {
     $('#q-child').value = String(m); results.hidden = true; form.hidden = false; fill(String(m)); show(0); renderSaved();
   }
 });
+results.addEventListener('change', async (e) => {
+  const m = /^adj-([RIASEC])$/.exec(e.target.name || '');
+  if (!m) return;
+  const n = results.dataset.child; const c = childOf(n);
+  c.adjust = { ...cleanAdjust(c.adjust), [m[1]]: Number(e.target.value) };
+  save(state);
+  try { $('#qr-body', results).innerHTML = resultsBody(await pickList(n), c); } catch {}
+});
 results.addEventListener('submit', async (e) => {
   const f = e.target.closest('form[data-check]');
   if (!f) return;
@@ -200,12 +236,12 @@ async function download(n, full, button, rerr) {
   try {
     const c = childOf(n);
     if (full && !c.unlocked) throw new Error('locked');
-    const [{ data, picks, profile }, , , regular, bold, mod] = await Promise.all([
+    const [{ data, picks, profile, confidence }, , , regular, bold, mod] = await Promise.all([
       pickList(n), script('/js/vendor/pdf-lib.min.js'), script('/js/vendor/fontkit.umd.min.js'),
       bytes('/fonts/atkinson-hyperlegible-next-latin-400-normal.ttf'), bytes('/fonts/atkinson-hyperlegible-next-latin-700-normal.ttf'), import('./report-pdf.js'),
     ]);
     const monthYear = new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
-    const pdf = await mod.makeReport({ PDFLib: window.PDFLib, fontkit: window.fontkit, fonts: { regular, bold }, colors: data.meta.colors, child: { number: n, ageLabel: ageLabel(c.age) }, profile, picks, types: TYPES, full, monthYear });
+    const pdf = await mod.makeReport({ PDFLib: window.PDFLib, fontkit: window.fontkit, fonts: { regular, bold }, colors: data.meta.colors, child: { number: n, ageLabel: ageLabel(c.age), teen: isTeen(c) }, profile, picks, confidence: confidenceLine(confidence), types: TYPES, full, monthYear });
     const url = URL.createObjectURL(new Blob([pdf], { type: 'application/pdf' }));
     const a = document.createElement('a'); a.href = url; a.download = `first-rungs-child-${n}-${full ? 'eleven-page' : 'one-page'}-report.pdf`;
     document.body.appendChild(a); a.click(); a.remove();
