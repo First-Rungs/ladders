@@ -1,0 +1,155 @@
+id: mentoring
+name: Mentoring
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: mentoring
+summary: >
+  Helping another person grow through a lasting relationship: from learning
+  from someone older and showing a younger child how, through trained peer and
+  volunteer mentoring in structured programs and mentoring toward real skill,
+  to supporting matches, designing and evaluating mentoring programs, and
+  training the people who train mentors.
+why_it_matters: >
+  A steady mentor helps a young person stay in school, find their field and
+  climb it, yet many young people grow up without one. Mentors also confirm
+  the rungs young people climb, so a community needs people who mentor well
+  and people who can teach others to do it.
+who_masters:
+  summary: >
+    People who master mentoring tend to keep their commitments, notice what
+    the other person needs, work well with families and programs, stay hopeful
+    when progress is slow and say plainly what is and is not working. The work
+    is social above all, with a strong pull toward organizing and leading. Each
+    habit is practised on the rungs, from showing a younger cousin a knot to
+    training mentor trainers, not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner comes to every reading session for a term, and at rung 40 keeps a match going for a full year and ends it well.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 30 the learner listens more than they talk, and at rung 70 spots the warning signs of a struggling match.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 40 the learner keeps in touch with program staff and respects a mentee's family, and at rung 80 brings young people's voices into a program's design.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 10 the learner stays patient when a younger child gets it wrong, and at rung 70 handles hard conversations with mentors and families calmly.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 50 the learner gives kind, specific feedback and says "not yet" honestly in a Mentor Check, and at rung 90 tells programs what their evidence shows.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [21-1012.00, 21-1093.00, 25-3041.00, 13-1151.00, 11-9151.00, 39-9041.00]
+workforce_entry:
+  rung: 70
+  roles: ["match support specialist", "mentoring program coordinator"]
+  basis:
+    method: rung-text
+    note: "Mentoring itself is mostly volunteer work, but the field has paid work of its own: supporting other people's matches and running mentoring programs. Rung 70 (supporting a caseload of matches, delivering mentor training, handling hard conversations under a supervisor) is where a first paid job in a mentoring organization starts. Designing and running a program is rung 80."
+scope: >
+  Mentoring as a calling: youth, near-peer and peer mentoring, mentoring
+  toward skill and mastery in the mentor's own field, workplace mentoring, and,
+  from rung 70, mentoring as a profession (match support, program design,
+  evaluation, supervision and training mentors). It covers the relationship
+  itself (care, challenge, support, shared power, widening a mentee's world),
+  boundaries and youth protection, fair judgment of a mentee's skill, and how
+  quality programs are built, following MENTOR's Elements of Effective Practice
+  for Mentoring and the Search Institute's developmental relationships research
+  in First Rungs' own words. Mentors also run First Rungs Mentor Checks, so the
+  ladder asks for fair, honest judgment from rung 50.
+  Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): mentoring is
+  climbed mostly as an adult, so 100 is a master practitioner who trains others
+  in the calling, at any stage of life: someone who trains mentor trainers and
+  program leaders, with master's-level depth in mentoring and coaching, youth
+  development, education or social work, or master-level accreditation from a
+  mentoring and coaching body. The lower rungs cover what a young person can do
+  now (learning from elders, helping younger children, reading buddies, trained
+  peer mentoring), and no rung is tied to an age.
+  Neighbours: leading groups and organizations is Leadership; teaching and
+  tutoring as a profession are Teaching and Tutoring; teaching one skill is
+  Teaching a Skill; coaching sport is Coaching; counseling is Counseling and
+  Social Work. Professional coaching overlaps the top rungs and shares their
+  accreditations.
+  Beyond 100 (a note, not a rung): a doctorate and research on mentoring,
+  leading a national mentoring organization or standard, and shaping policy on
+  mentoring.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [tutoring, teaching-a-skill, community-volunteering]
+  feeds: [leadership, teaching, nonprofit-and-community-service, counseling-and-social-work]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Becoming a Better Mentor training (digital badge)
+    issuer: MENTOR
+    rung: 30
+    url: https://www.credly.com/org/mentor/badge/becoming-a-better-mentor-and-mentoring-mindset-trai
+    note: About this rung for the training can-do. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Screening and pre-match training of a structured mentoring program (for example Big Brothers Big Sisters)
+    issuer: Program providers
+    rung: 50
+    url: https://www.bbbs.org/get-involved/become-a-big/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: EIA Foundation or Practitioner (mentor or coach)
+    issuer: EMCC Global
+    rung: 80
+    url: https://emccglobal.org/home/accreditation/eia/
+    note: About this rung (Foundation from one year and 50 client hours; Practitioner from three years and 100 hours, with supervision). Proposal until the issuer or a maintainer confirms.
+  - credential: EIA Senior Practitioner (mentor or coach)
+    issuer: EMCC Global
+    rung: 90
+    url: https://emccglobal.org/home/accreditation/eia/
+    note: About this rung (five years, 250 client hours, 20 clients, with supervision). Proposal until the issuer or a maintainer confirms.
+  - credential: EIA Master Practitioner (mentor or coach)
+    issuer: EMCC Global
+    rung: 100
+    url: https://emccglobal.org/home/accreditation/eia/
+    note: About this rung (seven years, 500 client hours, 40 clients and a contribution to the profession, assessed by professional dialogue). Proposal until the issuer or a maintainer confirms.
+  - credential: MA Coaching and Mentoring Practice
+    issuer: Oxford Brookes University (example)
+    rung: 100
+    url: https://www.brookes.ac.uk/courses/postgraduate/coaching-and-mentoring-practice
+    note: About this rung for knowledge depth, together with experience training others; any comparable master's fits. Proposal until a maintainer confirms.
+sources:
+  - title: Elements of Effective Practice for Mentoring, fifth edition
+    publisher: MENTOR
+    url: https://mentoring.org/resource/elements-of-effective-practice-for-mentoring/
+    used_for: rungs 40 to 90 (program stages from recruitment to closure; the fifth edition's sixteen elements were not read in full, so no can-do rests on their wording)
+  - title: Developmental Relationships Framework
+    publisher: Search Institute
+    url: https://searchinstitute.org/developmental-relationships
+    used_for: rungs 20 to 60 (express care, challenge growth, provide support, share power, expand possibilities)
+  - title: EMCC Global Individual Accreditation (EIA)
+    publisher: EMCC Global
+    url: https://emccglobal.org/home/accreditation/eia/
+    used_for: defining rungs 80 to 100 (Foundation, Practitioner, Senior Practitioner and Master Practitioner levels)
+  - title: Becoming a Better Mentor
+    publisher: MENTOR
+    url: https://mentoring.org/resource/becoming-a-better-mentor/
+    used_for: rungs 30 to 50
+  - title: Become a Big
+    publisher: Big Brothers Big Sisters of America
+    url: https://www.bbbs.org/get-involved/become-a-big/
+    used_for: rung 50 (screened, trained volunteer mentors in a structured program)
+  - title: The Chronicle of Evidence-Based Mentoring
+    publisher: University of Massachusetts Boston
+    url: https://www.evidencebasedmentoring.org/
+    used_for: rungs 40, 80 and 90 (research on match length, early endings and program effects)
+  - title: Mentor Checks
+    publisher: First Rungs
+    url: https://firstrungs.org/mentor-checks/
+    used_for: rungs 50 and 60 (mentors confirming a learner's rung fairly)
+  - title: MA Coaching and Mentoring Practice
+    publisher: Oxford Brookes University
+    url: https://www.brookes.ac.uk/courses/postgraduate/coaching-and-mentoring-practice
+    used_for: defining rung 100 (master's depth)
+license: CC-BY-4.0

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first steps on the ice". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.0
 - First draft. A reference field ladder built to the same structure as Piano, French and American Sign Language: it maps the leading United States skating programs side by side onto 0 to 100 and authors no can-dos.
 - Learn to Skate USA (Snowplow Sam, Basic 1 to 6, Pre-Free Skate, Free Skate 1 to 6) fills the low rungs, with finer rungs 5, 15 and 25 so each pair of Basic levels has a rung of its own; the Ice Skating skill ladder is meant to count toward these rungs.
