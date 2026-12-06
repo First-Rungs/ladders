@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: new descriptor everywhere, 10:45 AM ruling (branch brand/descriptor-6dec)
+- "Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery." replaces the earlier 6 Dec descriptor in the lockup, footer, share image (three lines at 34px), README, VOICE, launch copy, thank-you email, check whitelist, PACKET and video sources; one DESCRIPTOR constant for hero and lockup. Visitor and reviewer videos re-rendered. PR #787. needs review: #787 (no reviewer subagent in this run).
+
 ## Sun 6 Dec 2026 — Independent Review: Home Education 1.0.0 (#769)
 - PASS WITH FIXES (docs/reviews/home-education.md): removed the two nonprofit state-law trackers so the ladder links only the U.S. Department of Education state index and the state's own text; rung 40 gate recorded as the ratified Teaching and Tutoring gate. Merged as Draft; two new gates held for Jordan.
 
