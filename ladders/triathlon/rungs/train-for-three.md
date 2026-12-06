@@ -37,8 +37,7 @@ next:
 safety:
 - can_do: triathlon-3-hands-1
   why: Swim sessions happen only with a lifeguard or qualified adult watching, never alone. Open-water practice happens only in a guarded area with a lifeguard on duty and a qualified adult in charge, with a buddy, and never as the learner's own plan. Rides are on closed, car-free paths with the helmet fastened and an adult in charge. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
-- can_do: triathlon-3-head-2
-  why: On hot or humid days an adult decides about shade, water and rest; the learner reports feeling unwell at once and does not train through dizziness.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

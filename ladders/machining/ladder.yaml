@@ -3,7 +3,7 @@ name: Machining and CNC
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: machining
 summary: >
   Cutting metal and other materials into precise parts, safely and to the
@@ -42,6 +42,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [51-4041.00, 51-9161.00, 51-9162.00]
+workforce_entry:
+  rung: 50
+  roles: ["apprentice machinist", "CNC operator"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Completes a high school or pre-apprenticeship machining program, is the point of apprenticeship admission: the learner sets up CNC machines under supervision and works a full shift by a shop's rules. Programming and running new CNC jobs as a first-year apprentice is rung 60."
 scope: >
   Machining as a trade, with CNC programming merged in: measuring and
   inspection, materials, hand and bench work, drill presses, saws and

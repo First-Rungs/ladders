@@ -1,0 +1,287 @@
+id: allied-health-technology
+name: Allied Health Technology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Running the equipment that measures, supports and protects patients beside
+  physicians and nurses: from counting a pulse and keeping hands clean, through
+  a first entry credential such as ECG technician or sterile processing
+  technician, an accredited program and the registry credential of one
+  discipline (respiratory therapy, cardiovascular, surgical, neurodiagnostic or
+  sleep technology, perfusion, sterile processing or health information), to the
+  top of the field: a master practitioner with master's-level depth in one
+  discipline who leads its practice in a department, decides how automated tools
+  are used and teaches the next technologists.
+why_it_matters: >
+  Behind every heart test, ventilator, operation and sleep study is a
+  technologist or therapist who sets up the equipment, checks what it says and
+  keeps the patient safe. The habits start early and at home: count carefully,
+  keep things clean, check the machine and speak up.
+workforce_entry:
+  rung: 50
+  roles: ["EKG technician", "sterile processing technician"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the first supervised work with patients or instruments, holding an entry credential such as ECG technician or sterile processing technician, which is how a typical first hire enters the field. Clinical rotation in an accredited technologist or therapist program is rung 60."
+scope: >
+  The technologist and therapist roles that run diagnostic and therapeutic
+  equipment beside clinicians: respiratory therapy and pulmonary function;
+  cardiovascular technology (ECG, stress and ambulatory monitoring, the
+  catheterization and electrophysiology labs); surgical technology and surgical
+  assisting; perfusion; neurodiagnostic technology (EEG, evoked potentials,
+  intraoperative and long-term monitoring); sleep technology; sterile processing
+  and endoscope reprocessing; and health information and documentation. Rungs 0
+  to 40 are shared across the disciplines; from 50 the learner works in one,
+  and the can-dos name examples from several. This ladder says what a learner
+  can do and points to the accredited programs, credentialing boards and state
+  licenses that teach, check and permit it; it never teaches a clinical
+  procedure. Care of real patients, work with patient equipment and handling of
+  used instruments happen only inside an accredited or state-approved training
+  program, under a licensed or credentialed supervisor, or under the learner's
+  own credential or license. Neighbours: X-ray, CT, MRI, nuclear medicine and
+  general, cardiac and vascular sonography belong to Medical Imaging (echo and
+  vascular sonography are named here only as a route some cardiovascular
+  technologists take); testing of blood, tissue and other specimens, including
+  phlebotomy, belongs to Medical Laboratory Science; clinic work by medical
+  assistants, including ECGs in a physician's office, belongs to Medical
+  Assisting; Nursing, Emergency Medical Services, Medicine and Pharmacy are
+  separate ladders, and physician assistant practice sits with Medicine, past
+  this ladder's top. Master level (ruled for licensed fields): the registry
+  credential of a discipline, with a state license where one is required, sits
+  at 70; an experienced practitioner at 80; an advanced specialty credential
+  with section leadership at 90; and 100 is master's-level practice in one
+  discipline (for example a master's in respiratory care, perfusion or health
+  informatics, or the Certified Clinical Perfusionist credential after a
+  graduate perfusion program) with leadership of a department's clinical
+  practice and teaching in an accredited program. Beyond 100 (a note, not a
+  rung): directing an accredited program, a doctorate and research, and
+  leading allied health services across a health system.
+who_masters:
+  summary: >
+    People who master allied health technology tend to be exact, careful and
+    steady members of a team. They check every reading, setting and label twice,
+    think through what could go wrong before they start, and fit their work into
+    a team around one patient. They tend to enjoy hands-on and investigative
+    work with clear procedures that helps people directly, and the rungs build
+    each of these habits by practice.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From counting a pulse for a full minute at rung 5 and checking a device against a hand count at 15, through the competency checklists of rung 60, to judging automated interpretations at 80, the learner checks every reading and setting before calling the work done.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: The learner does their share in a health club or HOSA chapter at rung 30, works under a supervisor at 50, works as one member of a procedure team on rotation and as a registered practitioner at 60 and 70, and precepts students at 80.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: Clean technique and the sharps rule at rung 25, the observer rules at 40, the Safety Gate at 50 and stopping a procedure when something is unsafe at 70 teach the learner to look for the risk first.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner keeps family health matters private at rung 5, owns up to breaking a clean area at 25, keeps patient details out of shadowing notes at 40 and reports findings and exposures exactly as they happened from 50 on.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: Sending any unusual rhythm strip to a qualified person at rung 40, taking a preceptor's correction mid-procedure at 60 and opening their own decisions to review at 90 grow the habit.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-1211.01, 25-1071.00, 29-1126.00, 29-2031.00, 29-2055.00, 29-2072.00, 29-9021.00, 29-9093.00, 31-9093.00, 31-9094.00]
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Health Care Professions merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    note: A career-awareness badge across the health professions (same place as Nursing and Emergency Medical Services). About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Either this or the AHA Heartsaver card meets the rung's certificate can-do (same as Nursing 30 and Emergency Medical Services 30).
+  - credential: Heartsaver First Aid CPR AED course completion card
+    issuer: American Heart Association
+    rung: 30
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+    note: Either this or the Red Cross certificate meets the rung's certificate can-do.
+  - credential: Certified Cardiographic Technician (CCT)
+    issuer: Cardiovascular Credentialing International
+    rung: 50
+    url: https://cci-online.org/credentials/certified-cardiographic-technician/
+    note: Entry credential for ECG, ambulatory monitoring and stress testing; open to students or graduates of a cardiovascular or allied health training program, people working in the field, or science graduates. One route through the rung 50 gate.
+  - credential: Certified Registered Central Service Technician (CRCST)
+    issuer: Healthcare Sterile Processing Association
+    rung: 50
+    url: https://myhspa.org/certification/become-certified/
+    note: Needs documented hands-on hours in a sterile processing department; the exam may be taken first, with provisional status until the hours are documented. One route through the rung 50 gate.
+  - credential: Certified Coding Associate (CCA)
+    issuer: AHIMA
+    rung: 50
+    url: https://www.ahima.org/certification-careers/certifications-overview/
+    note: Entry credential for the health information strand, which has no patient contact. About this rung.
+  - credential: BLS Provider course completion card
+    issuer: American Heart Association
+    rung: 50
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+    note: The professional CPR card employers and programs expect (same place as Nursing and Emergency Medical Services). Required at this rung.
+  - credential: Certified Respiratory Therapist (CRT) and Registered Respiratory Therapist (RRT), with a state respiratory care license
+    issuer: National Board for Respiratory Care; each state
+    rung: 70
+    url: https://www.nbrc.org/examinations/
+    note: The Therapist Multiple-Choice Examination leads to CRT, and with the Clinical Simulation Examination to RRT, after an accredited respiratory care program (CoARC accredits them). Most states license respiratory therapists. RRT, with the state license, meets the rung's credential can-do.
+  - credential: Certified Surgical Technologist (CST)
+    issuer: National Board of Surgical Technology and Surgical Assisting
+    rung: 70
+    url: https://www.nbstsa.org/cst-eligibility
+    note: Needs graduation from a CAAHEP- or ABHES-accredited surgical technology program (a military route also exists). Some states register or certify surgical technologists.
+  - credential: Registered Cardiovascular Invasive Specialist (RCIS)
+    issuer: Cardiovascular Credentialing International
+    rung: 70
+    url: https://cci-online.org/credentials/registered-cardiovascular-invasive-specialist/
+    note: Routes include an accredited invasive cardiovascular program, or another health science program plus a year of invasive work and a verified procedure log.
+  - credential: Registered Polysomnographic Technologist (RPSGT)
+    issuer: Board of Registered Polysomnographic Technologists
+    rung: 70
+    url: https://www.brpt.org/
+    note: BRPT's entry credential, the CPSGT, sits about rung 60. Eligibility pathways not opened; label only.
+  - credential: Registered EEG Technologist (R. EEG T.)
+    issuer: ABRET Neurodiagnostic Credentialing and Accreditation
+    rung: 70
+    url: https://www.abret.org/
+    note: Label only; ABRET's eligibility pathways were not opened. Its intraoperative and long-term monitoring credentials (CNIM, CLTM) sit about rung 90.
+  - credential: Registered Health Information Technician (RHIT)
+    issuer: AHIMA
+    rung: 70
+    url: https://www.ahima.org/certification-careers/certifications-overview/
+    note: Academic route through an accredited two-year program (CAHIIM accredits health information programs; not opened).
+  - credential: Advanced Cardiovascular Life Support (ACLS) and Pediatric Advanced Life Support (PALS)
+    issuer: American Heart Association
+    rung: 80
+    url: https://cpr.heart.org/en/
+    note: Many departments ask experienced practitioners for one or both. About this rung.
+  - credential: Adult Critical Care Specialist (ACCS), Neonatal/Pediatric Specialist (NPS) or Sleep Disorders Specialist (SDS)
+    issuer: National Board for Respiratory Care
+    rung: 90
+    url: https://www.nbrc.org/examinations/
+    note: Specialty credentials for credentialed respiratory therapists. One example that meets the rung's advanced credential can-do.
+  - credential: Certified Surgical First Assistant (CSFA)
+    issuer: National Board of Surgical Technology and Surgical Assisting
+    rung: 90
+    url: https://www.nbstsa.org/
+    note: Eligibility not opened; label only. One example that meets the rung's advanced credential can-do.
+  - credential: Registered Cardiac Electrophysiology Specialist (RCES)
+    issuer: Cardiovascular Credentialing International
+    rung: 90
+    url: https://cci-online.org/
+    note: One example that meets the rung's advanced credential can-do.
+  - credential: Certification in Clinical Sleep Health (CCSH)
+    issuer: Board of Registered Polysomnographic Technologists
+    rung: 90
+    url: https://www.brpt.org/
+    note: Advanced credential for those who coordinate sleep patients' care and teach them. One example that meets the rung's advanced credential can-do.
+  - credential: Certified Instrument Specialist (CIS) or Certified Healthcare Leader (CHL)
+    issuer: Healthcare Sterile Processing Association
+    rung: 90
+    url: https://myhspa.org/certification/become-certified/
+    note: Both need a current CRCST. One example that meets the rung's advanced credential can-do.
+  - credential: Registered Health Information Administrator (RHIA)
+    issuer: AHIMA
+    rung: 90
+    url: https://www.ahima.org/certification-careers/certifications-overview/
+    note: Academic route through an accredited four-year program. One example that meets the rung's advanced credential can-do.
+  - credential: Certified Clinical Perfusionist (CCP)
+    issuer: American Board of Cardiovascular Perfusion
+    rung: 100
+    url: https://www.abcp.org/
+    note: Earned through ABCP's two examinations (Perfusion Basic Science and Clinical Applications in Perfusion) after an accredited perfusion program, most of them graduate programs. Perfusion has no step at 50; learners usually enter it after a science degree. One route that meets the rung's master's-level can-do.
+  - credential: Master's degree in respiratory care, perfusion, health informatics or a related field
+    issuer: Colleges and universities
+    rung: 100
+    url: https://www.caahep.org/students/find-an-accredited-program
+    note: Required at this rung, finished or in its final term, with leadership of a department's clinical practice. CAAHEP's program search lists accredited perfusion programs among others.
+sources:
+  - title: Examinations (CRT, RRT, CPFT, RPFT and specialty credentials)
+    publisher: National Board for Respiratory Care
+    url: https://www.nbrc.org/examinations/
+    used_for: the respiratory therapy credentials placed at 70 (CRT, RRT) and 90 (ACCS, NPS, SDS); cited, never copied
+  - title: NBSTSA home and CST eligibility
+    publisher: National Board of Surgical Technology and Surgical Assisting
+    url: https://www.nbstsa.org/cst-eligibility
+    used_for: CST after a CAAHEP- or ABHES-accredited program (rung 70); CSFA as an advanced credential (rung 90)
+  - title: Credentials, and the CCT and RCIS credential pages
+    publisher: Cardiovascular Credentialing International
+    url: https://cci-online.org/
+    used_for: CCT as an entry credential (rung 50), RCIS as a registry credential (rung 70), RCES as an advanced credential (rung 90); RCIS exam areas (radiation safety, sterile technique, emergency response) inform rungs 60 and 70
+  - title: Become certified (CRCST, CIS, CER, CHL)
+    publisher: Healthcare Sterile Processing Association
+    url: https://myhspa.org/certification/become-certified/
+    used_for: CRCST with documented hands-on hours and provisional status (rung 50); CIS and CHL (rung 90)
+  - title: BRPT home (CPSGT, RPSGT, CCSH)
+    publisher: Board of Registered Polysomnographic Technologists
+    url: https://www.brpt.org/
+    used_for: sleep technology credentials (CPSGT about 60, RPSGT 70, CCSH 90)
+  - title: ABRET home
+    publisher: ABRET Neurodiagnostic Credentialing and Accreditation
+    url: https://www.abret.org/
+    used_for: neurodiagnostic credentials named as labels only (rungs 70 and 90)
+  - title: ABCP home and examinations
+    publisher: American Board of Cardiovascular Perfusion
+    url: https://www.abcp.org/
+    used_for: the CCP and its two examinations (rung 100)
+  - title: Certifications overview
+    publisher: AHIMA
+    url: https://www.ahima.org/certification-careers/certifications-overview/
+    used_for: the health information strand (CCA at 50, RHIT at 70, RHIA at 90)
+  - title: Find an accredited program
+    publisher: Commission on Accreditation of Allied Health Education Programs
+    url: https://www.caahep.org/students/find-an-accredited-program
+    used_for: accredited allied health programs (rungs 40 to 100)
+  - title: Fact Sheet 43, child labor provisions for nonagricultural occupations
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: hazardous occupations orders on ionizing radiation (HO 6) and power-driven hoisting apparatus (HO 7), named on rungs 40 to 100
+  - title: 29 CFR 1910.1030, Bloodborne pathogens
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/29/1910.1030
+    used_for: employer bloodborne pathogens training at the rung 50 gate
+  - title: Field Assistance Bulletin 2011-3, child labor enforcement policy for power-driven patient lifts
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/whd/FieldBulletins/fab2011_3.htm
+    used_for: power-driven patient lifts under HO 7 and the narrow enforcement policy for trained minors, named on rungs 40 to 100
+  - title: Health information privacy
+    publisher: US Department of Health and Human Services
+    url: https://www.hhs.gov/hipaa/index.html
+    used_for: patient privacy (rungs 30 and 40)
+  - title: Heart and Circulatory System (for children)
+    publisher: Nemours KidsHealth
+    url: https://kidshealth.org/en/kids/heart.html
+    used_for: the heart in plain words (rungs 0 to 10)
+  - title: When and how to wash your hands
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/clean-hands/prevention/index.html
+    used_for: hand hygiene (rungs 0 and 25)
+  - title: HOSA-Future Health Professionals
+    publisher: HOSA-Future Health Professionals
+    url: https://hosa.org/
+    used_for: school chapters and competitive events for beginner health skills (rungs 25 to 40)
+  - title: Health Care Professions merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    used_for: career awareness across the health professions (rung 30)
+  - title: Explore Health Careers
+    publisher: Explore Health Careers
+    url: https://explorehealthcareers.org/
+    used_for: allied health career profiles in plain words (rungs 0, 20 and 30)
+  - title: Emergency Medical Services and Nursing (First Rungs field ladders)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/nursing/
+    used_for: calibration of rungs 30 to 100 and the rung 50 Safety Gate pattern
+license: CC-BY-4.0

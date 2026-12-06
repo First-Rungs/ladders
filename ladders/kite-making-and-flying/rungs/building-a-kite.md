@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: kite-making-and-flying-3-heart-1
     why: "Hobby knives cut and some glues give off fumes. An adult shows each tool and stays close until the learner uses it safely, in a ventilated room (Aerospace Engineering rung 10). A hot glue gun, if used, burns skin and is used only with an adult beside the learner."
-  - can_do: kite-making-and-flying-3-heart-2
-    why: "Wire, metal-coated and carbon lines conduct electricity from power lines and storms, and glass-coated fighting line cuts skin, people and birds. Only dry, non-conductive line is used at any rung."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

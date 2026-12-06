@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: microcontrollers-2-hands-2
   why: A multimeter on a wall outlet, or on the wrong setting, can fail and cause a shock or an arc. The learner measures only battery and USB circuits; mains work waits for Electronics rung 45 under a qualified person.
+  tier: note
 - can_do: microcontrollers-2-heart-1
   why: A wrong wire can short a battery pack or a USB port and make parts hot enough to burn, or damage the computer. Packs are small alkaline or nickel-metal-hydride cells, and an adult checks the first circuits before they are powered.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

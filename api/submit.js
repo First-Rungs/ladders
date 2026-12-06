@@ -1,5 +1,6 @@
 // Vercel serverless function for the website contribution forms (suggest a
-// change, nominate an expert, propose a new ladder, map a credential), so no one
+// change, nominate an expert, propose a new ladder, map a credential, tell us
+// you have adopted First Rungs), so no one
 // needs a GitHub account. Each submission becomes a public issue on
 // First-Rungs/ladders; anything private (email, a nominee's name and contact)
 // goes only to the private intake repo, linked to the public issue.
@@ -67,7 +68,7 @@ export default async function handler(req, res) {
   const credit = Boolean(name) && d.credit !== false;
   const ladderName = titleSafe(d.ladderName || values.ladder || '', 80);
 
-  const publicParts = [`**From:** ${credit ? safe(name, 120) : 'A contributor (not named)'}`];
+  const publicParts = [`**From:** ${credit ? safe(name, 120) : 'Someone (not named)'}`];
   const privateParts = [];
   for (const [key, f] of Object.entries(form.fields)) {
     const v = values[key];

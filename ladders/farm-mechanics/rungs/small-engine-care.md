@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: farm-mechanics-2-hands-1
   why: Work only on a cool engine with the spark plug wire pulled off and tucked away, so the engine cannot start while hands are near the blade or flywheel. An adult is in the shop. Starting or running the engine to test the work is done outdoors, never in a closed shop or garage, because the exhaust carries carbon monoxide, and by the adult or by the learner only with the adult beside them; running a walk-behind mower or tiller as a garden tool follows the Horticulture and Gardening rung 35 gate.
+  tier: gate
 - can_do: farm-mechanics-2-heart-1
   why: Gasoline vapour catches fire easily and is heavier than air. Fuelling is done outdoors, with an adult present, and spills are wiped up and the rags put in a closed metal can. Gasoline is never used to clean parts.
+  tier: gate
 - can_do: farm-mechanics-2-hands-2
   why: Draining fuel is done outdoors into an approved container with an adult, away from any flame, pilot light or running engine.
+  tier: gate
 credentials:
 - credential: 4-H Small Engines project, first level completed
   issuer: Land-grant university Extension 4-H (example, Wisconsin 4-H, University of Wisconsin-Madison Division of Extension)

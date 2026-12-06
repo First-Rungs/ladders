@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: 3d-printing-4-hands-2
   why: Printing follows the Run the Printer Safety Gate. Supports are removed with pliers, flush cutters or a deburring tool, cutting away from the body, and sanding is done wet or with a dust mask in a ventilated space, after a mentor has shown the learner how.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

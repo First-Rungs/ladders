@@ -29,6 +29,7 @@ next: [{ladder: home-recording, rung: interface-and-gain}]
 safety:
   - can_do: home-recording-2-hands-1
     why: "Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

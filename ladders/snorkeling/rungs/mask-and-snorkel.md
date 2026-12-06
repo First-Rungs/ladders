@@ -31,10 +31,13 @@ next:
 safety:
 - can_do: snorkeling-1-head-2
   why: Breathing fast before a breath-hold and breath-holding games can cause a blackout underwater that comes without warning (the approved Swimming and Aquatics snorkeling rule, Swimming and Aquatics rung 50). No rung asks for breath-hold dives.
+  tier: note
 - can_do: snorkeling-1-hands-2
   why: First practice happens in a pool or calm, shallow, lifeguarded water where the learner can stand, with a buddy and an adult watching from within reach. The entry prerequisite is the Swimming ladder's Deep-Water Swimmer rung, because a snorkeler soon drifts into water over their head.
+  tier: gate
 - can_do: snorkeling-1-heart-1
   why: A snorkeler is never in the water alone. An adult who is watching and not snorkeling stays responsible for the session.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

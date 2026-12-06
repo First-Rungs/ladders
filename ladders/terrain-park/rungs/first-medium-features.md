@@ -39,12 +39,13 @@ next:
 safety:
 - can_do: terrain-park-4-hands-1
   why: 'The rung 2 Safety Gate applies to every step up in size: the first medium jump only in a coached lesson or resort park program, after the coach confirms the step. Large and extra large features, the halfpipe and inverted tricks (flips) are beyond this ladder and belong to coached freestyle programs.'
+  tier: gate
 - can_do: terrain-park-4-hands-2
   why: The same gate for medium boxes and rails. Down rails and features with a gap onto them come only when the coach confirms each one.
+  tier: gate
 - can_do: terrain-park-4-hands-3
   why: A first spin is taught by a coach on flat snow, then on a small jump, never first on a medium one. Spins on medium features are beyond this ladder.
-- can_do: terrain-park-4-head-2
-  why: Protective gear lowers some risks and none to zero; it is never a reason to try a bigger feature. Helmet always, and never alone in the park.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

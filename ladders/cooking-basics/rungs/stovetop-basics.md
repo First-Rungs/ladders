@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: cooking-basics-3-hands-1
     why: "A full pot of boiling water is heavy and scalds. This rung follows the Culinary Arts rung 15 knife-and-stove gate: an adult is in the kitchen until a mentor or qualified adult has watched the learner cook safely on the stove several times. An adult drains the pot until the learner can lift it steadily with dry pot holders."
+    tier: gate
   - can_do: cooking-basics-3-hands-2
     why: "Steam from a lifted lid scalds. The lid is tipped away from the face. The Culinary Arts rung 15 gate applies."
+    tier: gate
   - can_do: cooking-basics-3-hands-3
     why: "Hot oil spits and can catch fire. The Culinary Arts rung 15 gate applies: lid on, heat off, never water. Only a thin film of oil; no deep or shallow frying on this ladder. Until a mentor has cleared the learner for a chef's knife (Knife Skills or Culinary Arts rung 15), an adult slices the vegetables or the recipe uses soft or ready-cut ones."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: catapults-and-trebuchets-5-hands-1
     why: Safety Gate, continued from Building a Trebuchet. Throwing machines launch only soft objects, such as foam balls or bean bags, down a clear lane, with an adult present; no one stands in the lane or in front of a loaded arm.
+    tier: gate
   - can_do: catapults-and-trebuchets-5-hands-2
     why: Hand saws and drills cut. An adult shows each tool and watches its first uses, with the work clamped and eye protection on. Power tools wait for Mechanical Engineering rung 35.
+    tier: gate
   - can_do: catapults-and-trebuchets-5-heart-1
     why: Launchers are never aimed at people, animals or property, and never launch over a road, a path or a neighbour's land.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

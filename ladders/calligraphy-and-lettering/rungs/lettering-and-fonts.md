@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: calligraphy-and-lettering-5-head-2
   why: AI tools. The learner uses an AI tool only within its own rules for young users, through an account a parent or teacher controls and agrees to; a mentor can supply the AI example instead, so no learner has to use one.
+  tier: note
 - can_do: calligraphy-and-lettering-5-heart-1
   why: Posting and sharing. A parent agrees to each place lettering is posted or given out, and the work carries no personal details such as a full name, school or address while the learner is a minor.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

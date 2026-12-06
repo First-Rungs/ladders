@@ -24,9 +24,7 @@ prerequisites: []
 next:
 - ladder: modeling
   rung: show-the-clothes
-safety:
-- can_do: modeling-1-hands-2
-  why: Practice photos are taken by a parent or trusted adult, in everyday clothes, and stay private; nothing is posted.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: article

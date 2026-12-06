@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: knife-skills-4-hands-1
   why: Dicing round, hard foods with a chef's knife is the work the Chef's Knife Gate (rung 3) covers. The learner has passed that gate, gives each food a flat side first, and works slowly until the cubes match.
+  tier: gate
 - can_do: knife-skills-4-hands-2
   why: Mincing and julienne bring the edge close to the fingers. The learner cuts slowly until the pieces are even, and adds speed only later.
+  tier: gate
 - can_do: knife-skills-4-hands-3
   why: Honing in the air, toward the body, is how many cuts happen. A mentor shows honing with the steel's tip down on the counter and watches it before the learner hones alone. Sharpening on a stone or a sharpener is done with an adult until a mentor has watched it.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

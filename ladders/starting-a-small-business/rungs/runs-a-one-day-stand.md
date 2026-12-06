@@ -29,8 +29,10 @@ next: [{ladder: starting-a-small-business, rung: writes-a-one-page-plan}]
 safety:
   - can_do: starting-a-small-business-2-hands-2
     why: 'Selling to the public: a parent or trusted adult stays within sight of the stand, an adult helps keep the money safe, and the learner never goes anywhere with a customer.'
+    tier: gate
   - can_do: starting-a-small-business-2-head-1
     why: 'Selling food: an adult checks local cottage food and bake sale rules first, and the learner follows the Food Safety and Handling ladder (Safe Food at Home) for clean hands and safe storage, and lists the ingredients on each item so buyers can check for allergens; any cutting or cooking follows that activity''s own ladder.'
+    tier: note
 credentials:
   - credential: Lemonade Day (taking part, stand run start to finish)
     issuer: Lemonade Day

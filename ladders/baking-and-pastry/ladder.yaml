@@ -42,6 +42,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [51-3011.00, 35-1011.00, 35-2014.00, 35-1012.00, 11-9051.00, 19-1012.00]
+workforce_entry:
+  rung: 50
+  roles: ["baker's assistant", "pastry assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the set of foundations a bakery or pastry kitchen expects of a new cook, so a typical first bakery job starts here. Holding the bread or pastry station through a full production day is rung 60."
 scope: >
   Baking and pastry at home and in bakeries, pastry kitchens and restaurants:
   oven, mixer and knife safety, food safety and allergens, breads and

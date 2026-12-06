@@ -29,8 +29,10 @@ next:
 safety:
   - can_do: soldering-3-hands-1
     why: A whole kit means a long session at a hot iron. An adult is present, with fresh air or a fume extractor, glasses and the iron in its stand, until the mentor sign-off at rung 4 (the Robotics rung 35 and Electronics rung 20 pattern). Kits are battery-powered or low-voltage only; nothing that plugs into a wall outlet is built or opened.
+    tier: gate
   - can_do: soldering-3-hands-2
     why: The battery or power supply is disconnected before any joint is reheated, so the iron never touches a live circuit and a short cannot heat a battery.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

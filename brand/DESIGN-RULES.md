@@ -1,0 +1,63 @@
+# First Rungs design rules
+
+The rules every page and the app follow, beyond the tokens. The design system page at /design-system/ renders this file in its Rules section, so change the rules here. Tokens live in brand/tokens.json; the layout rule is in `component.layout` there.
+
+## Focus
+
+- Every focusable element shows one focus ring: `outline: var(--border-focus) solid var(--focus-ring)`, offset `var(--border-focus)`. The rule is set once, on `:focus-visible`, in site/styles.css and site/climb-card.css.
+- Components do not draw their own focus outline. A component may add to the ring (a border color change on a card, for example) but never replaces or hides it.
+- A control built on a visually hidden input (the 1-to-5 scale, file pickers, segmented controls) shows the ring on the visible element next to the input.
+- A region that scrolls sideways is focusable (`tabindex="0"`), labelled, and shows the ring.
+
+## Accessibility
+
+- Every page starts with a "Skip to content" link to its main content (`<main id="main">` on the site, `#app` in the app).
+- Text for screen readers only uses `.vh`. Never hide text with `display:none` when a screen reader should read it. A `.vh` input (a file picker behind a styled label) stays where it is in the page, so focusing it does not scroll.
+- Decorative icons carry `aria-hidden="true"`. An icon that carries meaning has a text label next to it or in `.vh`. Color is never the only signal: a status chip always has a word.
+- Every `<nav>` has an `aria-label`. The current page in a navigation list carries `aria-current="page"`.
+- Content that changes without a page load (search results, form results, the app's views) sits in a live region (`role="status"` or `aria-live="polite"`).
+- One `<h1>` per page. Headings do not skip levels.
+- Every control and standalone link answers to at least `--size-touch` (44px) in both directions. Where the visible control is smaller (rung-track dots, chips, breadcrumbs, header links), an invisible `::before` hit area centered on it makes up the difference, so the look does not change; the selector list is under "Tap targets" in site/styles.css. Rung-track dots sit closer together than 44px on phones, so their hit area is 44px tall and as wide as the dot, so each dot keeps its own column. Text links inside sentences, lists of text links and table cells are exempt.
+- Text meets WCAG AA contrast in both themes; tests/tokens.test.mjs checks the token pairs.
+
+## Dark mode
+
+- The theme is chosen before the page paints: the visitor's saved choice (`fr-theme` in local storage), then the device setting, then light.
+- Without JavaScript the page follows the device setting (the CSS carries both themes under `prefers-color-scheme`) and the theme toggle is hidden.
+- Pages use semantic tokens only, so both themes come from the same CSS.
+- Icon and logo source files (icons/, the mark and the fallback sun and moon in site/build.mjs) are drawn in the two brand inks, #14181F and #0B7A53, so they also work as standalone files (the favicon, downloads). They are never inlined as drawn: `themeSvg()` in tools/tokens.mjs swaps the inks for `currentColor` and `var(--accent-icon)`, so every inline icon follows the theme. A new inline SVG goes through `themeSvg()` too.
+
+## Motion
+
+- Motion is for feedback only: hover, opening and closing, toggles. Nothing moves on its own, and video never plays automatically.
+- Transitions use the motion tokens (`--motion-duration-fast`, `--motion-duration-base`, `--motion-easing-standard`).
+- When a device asks for reduced motion (`prefers-reduced-motion: reduce`), every transition, animation and smooth scroll is switched off.
+
+## Print
+
+- Rung and ladder pages are meant to be printed and used as checklists.
+- Print hides the header, footer, skip link, theme toggle, copy buttons, the helpline and back and next links, opens every expandable section, and keeps each can-do on one page.
+
+## Messages: banner, notice or pop-up
+
+- **Banner** (`.banner`): the state of the page itself, shown at the top and always present while it holds. Example: the Draft banner on a ladder.
+- **Notice** (`.notice`, `.notice.ok`, `.notice.err`): the result of something the visitor did on the page, such as sending a form. It appears where the action happened, in a live region, and stays.
+- **Pop-up message** (`.flash` in the app): a short confirmation that disappears on its own, such as "Saved". Never use it for an error the visitor must act on; use a notice.
+
+## Fields
+
+- Every text field, search field, text area and select uses the one field style: `--input-*` tokens, a hairline border, `--input-radius`, and at least `--size-touch` tall. A search box is a field plus a primary button beside it (`.sbox`); it has no border, corner or type size of its own.
+
+## Buttons
+
+- One button, `.btn`: a pill with a thick border, at least `--size-touch` tall. Two styles: `.btn.primary` (filled, one per view for the main action) and `.btn.secondary` (outlined). Two sizes: regular and `.btn.sm`. `.btn.danger` marks an action that deletes.
+- Form submit buttons (`button.send`), the search button and "Show all mentor checks" (`.showall`) are the same button: primary, primary, and small secondary.
+
+## Cards
+
+- Two cards only. The **card** (`--card-*`: surface, hairline border, `--card-radius`, `--card-padding`, `--card-padding-mobile` at `sm`) holds anything that stands on its own: rung examples, paths, people, review rungs, the founder note, the app's choices and prompts. The **field card** (`--field-card-*`: field tint, `--field-card-radius`) holds a field ladder and its rung track. A compact tile in a grid (family links, "made by" items) is a card with the mobile padding.
+- Insets inside a page (code, citation lines, form groups, notices, video frames) are panels, not cards: sunken or plain background, hairline border, `--radius-xl`.
+
+## Text width
+
+- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.

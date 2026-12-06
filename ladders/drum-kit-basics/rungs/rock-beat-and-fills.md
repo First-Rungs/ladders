@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: drum-kit-basics-3-hands-3
     why: "Loud sound can damage hearing for good. Playing along to a recording tempts the learner to turn it up over the kit. The learner wears earplugs at the acoustic kit, keeps headphones or speakers at a comfortable volume and takes quiet breaks; for a younger learner an adult sets the volume limit on the device (NIDCD, NIOSH and World Health Organization safe listening guidance)."
+    tier: note
   - can_do: drum-kit-basics-3-heart-1
     why: "An electronic kit, its amplifier or a speaker runs on mains power. An adult checks cords, plugs and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and keeps headphones at the volume limit the adult set."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

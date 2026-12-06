@@ -39,10 +39,13 @@ next:
 safety:
 - can_do: water-skiing-and-wakeboarding-2-hands-1
   why: Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. A spotter other than the driver is always aboard. The learner never drives the towing boat on this ladder; a qualified adult drives. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  tier: gate
 - can_do: water-skiing-and-wakeboarding-2-hands-2
   why: The engine is off, with the cut-off lanyard on the driver, whenever a rider is at the boat, handling the rope or boarding. No one sits on the swim platform or back deck while the engine runs, because of the propeller and carbon monoxide.
+  tier: gate
 - can_do: water-skiing-and-wakeboarding-2-head-2
   why: Distances and the flag rule are set by the instructor and by state law; the learner never tows or spots in crowded water.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

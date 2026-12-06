@@ -1,0 +1,184 @@
+id: jewelry-making
+name: Jewelry Making
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: jewelry-making
+summary: >
+  Designing and making jewelry by hand: from stringing beads and shaping wire,
+  to sawing, soldering, setting stones and casting metal, to custom commissions
+  and an original body of work, to master bench skill and research at the depth
+  of an MFA in metals or a master bench jeweler certification.
+why_it_matters: >
+  Jewelry carries meaning across every culture, and well-made pieces last for
+  generations. Machines, CAD and 3D printing now produce models and castings on
+  request, so the makers who climb are the ones who design, judge and finish
+  that work by hand, set stones safely, and describe metals and gems honestly.
+who_masters:
+  summary: >
+    People who master jewelry making tend to try new forms and methods, check
+    the smallest join and setting under magnification, think before they light
+    a torch, and keep reworking a piece until it meets their own high bar. The
+    work is hands-on and artistic with a strong orderly side, and it rewards
+    achievement, recognition and good working conditions at the bench. These
+    habits are built on the rungs through practice, not given at the start.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 20 the learner sketches three ideas and tests one in scrap wire, at rung 50 builds a body of work that mixes methods, and at rung 100 shows an original voice.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner closes jump rings flush at rung 10, saws to the line and works through every grit at rung 30, and checks settings and seams under magnification from rung 60.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 25 the learner names each bench hazard and its rule before using the saw, rotary tools, torch or pickle, and at rung 40 checks whether a stone can take heat before soldering near it.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner credits a pattern source at rung 10, never calls plated metal silver at rung 20, labels stones as natural, lab-grown, imitation or treated at rung 40, and applies the FTC Jewelry Guides at rung 70.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner restarts a kinked wire piece at rung 15, keeps a bench notebook of mistakes at rung 30, and remakes a piece after critique at rung 80.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-9071.00]
+workforce_entry:
+  rung: 60
+  roles: ["bench jeweler", "jewelry repairer"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the level of a beginning bench jeweler, sizing and repairing rings, setting prong stones and taking in customers' pieces with records, which is the work a new hire at a jewelry store or repair shop is given. Custom commissions to a professional bench standard are rung 70."
+scope: >
+  Jewelry as a craft, art and trade: stringing and beading; wirework; cold
+  connections such as rivets; metal fabrication (sawing, piercing, filing,
+  forming and torch soldering); stone setting; lost-wax casting and mold-making;
+  CAD and 3D printing as design tools that the maker directs and judges;
+  finishing and polishing; metals, alloys and gemstone basics; quality marks
+  and honest claims under the FTC Jewelry Guides; repair and bench work for
+  customers; and pricing and selling. Enameling is named only as a pointer and
+  follows the Ceramics kiln and dust rules. Knotted cord and thread bracelets
+  are shared with Fiber Arts; forging and larger metalwork belong to
+  Blacksmithing and Metalsmithing and Welding; gemology beyond the bench
+  basics is credited through the GIA Graduate Gemologist; sculpture beyond
+  wearable scale belongs to Sculpture; running a business in depth belongs to
+  Entrepreneurship. Friendship Bracelets and Beading are skill ladders that
+  count toward this one.
+  Beyond 100 (a note, not a rung): decades of independent studio practice,
+  work in major museum collections, national craft fellowships and awards,
+  leading a graduate metals program, and training many bench jewelers to
+  master level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Metalwork merit badge (Silversmith or Founder option)
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/metalwork/
+    note: About this rung for the Silversmith option (two copper pieces, both with a soldered joint, one with a sawn part and one with a sunken part, cleaned and polished; requirements updated 2025; the badge also asks every Scout to temper a steel center punch, which belongs to Blacksmithing and Metalsmithing, not this ladder) and the Founder option (lead-free pewter cast in molds); Machining places the badge at 20 because it asks for no machine tools, and here sawing and soldering sit after the rung 25 Safety Gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: JA Certified Beginner Bench Jeweler (CBBJ)
+    issuer: Jewelers of America
+    rung: 60
+    url: https://www.jewelers.org/jewelry-careers/ja-certification/bench-certification
+    note: About this rung (about a year's bench experience; an online, open-book written exam and eight practical projects done at the candidate's bench or another chosen place under a proctor). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Graduate Jeweler diploma
+    issuer: GIA (Gemological Institute of America)
+    rung: 60
+    url: https://www.gia.edu/graduate-jeweler-program
+    note: About this rung on completion (a full-time, on-campus program that starts a bench career; fabrication of findings and finished pieces in base and precious metals, soldering, stone setting, laser welding, chain making, texture, polish and plated finishes, common repairs, safe tool use and metallurgy). Placed with the JA CBBJ, not above it, because it is an early-career diploma. Proposal until the issuer or a maintainer confirms.
+  - credential: JA Certified Bench Jeweler (CBJ)
+    issuer: Jewelers of America
+    rung: 80
+    url: https://www.jewelers.org/jewelry-careers/ja-certification/bench-certification
+    note: About this rung (two or more years' experience; the same written exam and seven practical projects). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in metals or jewelry (BFA), with a thesis body of work
+    issuer: Accredited art schools
+    rung: 80
+    url: https://cranbrookart.edu/programs/metalsmithing/
+    note: About this rung on completion; the link is to a graduate program that admits from such degrees. Proposal until a maintainer confirms.
+  - credential: Graduate Gemologist (GG) diploma
+    issuer: GIA (Gemological Institute of America)
+    rung: 90
+    url: https://www.gia.edu/graduate-gemologist
+    note: About this rung for gemology (identifying diamonds, colored stones, simulants, treatments and lab-grown stones, and grading with GIA systems); it is a gemology credential, not a bench credential, and meets only the head can-dos of rung 90. Proposal until the issuer or a maintainer confirms.
+  - credential: JA Certified Master Bench Jeweler (CMBJ)
+    issuer: Jewelers of America
+    rung: 100
+    url: https://www.jewelers.org/jewelry-careers/ja-certification/bench-certification
+    note: About this rung for bench mastery (the same written exam and six practical projects showing mastery at all skill levels); the research and original-voice can-dos are met by MFA-depth work. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MFA in metals or jewelry
+    issuer: Accredited art schools (examples, Cranbrook Academy of Art Metalsmithing; SUNY New Paltz Metal)
+    rung: 100
+    url: https://cranbrookart.edu/programs/metalsmithing/
+    note: About this rung on completion (Cranbrook, two years of full-time study built round critique, ending in the Graduate Degree Exhibition; SUNY New Paltz, contemporary jewelry and metalsmithing with casting, enameling, electroforming and digital fabrication). Proposal until a maintainer confirms.
+sources:
+  - title: Metalsmithing (MFA)
+    publisher: Cranbrook Academy of Art
+    url: https://cranbrookart.edu/programs/metalsmithing/
+    used_for: defining rung 100 (two years of full-time study centered on critique, work from handheld to architectural scale, a graduate degree exhibition)
+  - title: MFA, Metal
+    publisher: SUNY New Paltz, School of Fine and Performing Arts
+    url: https://terminal.newpaltz.edu/fpa/mfa/areas-of-study/metal/
+    used_for: rungs 80 to 100 (contemporary jewelry and metalsmithing; casting, enameling, electroforming, etching, digital fabrication; individual studios with soldering stations and fume hoods)
+  - title: Bench certification (CBBJ, CBJ, CMBJ)
+    publisher: Jewelers of America
+    url: https://www.jewelers.org/jewelry-careers/ja-certification/bench-certification
+    used_for: placing the three bench certification levels at rungs 60, 80 and 100 (experience expected, written exam, practical projects under a proctor)
+  - title: Graduate Jeweler program
+    publisher: GIA (Gemological Institute of America)
+    url: https://www.gia.edu/graduate-jeweler-program
+    used_for: rungs 30 to 60 and the crosswalk at 60 (a full-time, on-campus program; fabrication in base and precious metals, soldering, stone setting, finishes, common repairs, safe tool use and metallurgy; careers from bench jeweler to stone setter)
+  - title: Graduate Gemologist program
+    publisher: GIA (Gemological Institute of America)
+    url: https://www.gia.edu/graduate-gemologist
+    used_for: rungs 40 and 90 (gem identification, natural, treated and lab-grown stones, diamond and colored stone grading)
+  - title: Guides for the Jewelry, Precious Metals, and Pewter Industries (16 CFR Part 23)
+    publisher: U.S. Federal Trade Commission, via the Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/16/part-23
+    used_for: honest claims at rungs 20, 40, 50 and 70 (gold and silver content, vermeil, quality marks, the word diamond, treatments to diamonds, pearls and gemstones, misuse of natural, real and genuine); background, not legal advice
+  - title: Metalwork merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/metalwork/
+    used_for: rungs 15 to 30 (work-hardening and annealing; the Silversmith option's sawn and soldered copper pieces; the Founder option's lead-free pewter casting) and the crosswalk at rung 30
+  - title: Visual Arts Metal project
+    publisher: University of Illinois Extension, Illinois 4-H
+    url: https://4h.extension.illinois.edu/ways-participate/projects/visual-arts-metal
+    used_for: rungs 5 to 20 (bent wire, embossed and stamped metal at beginner level; wire-woven bracelets, pendants and rings at intermediate; etching with precautions at advanced)
+  - title: Fine metals safety
+    publisher: University of Vermont, Environmental Health and Safety
+    url: https://www.uvm.edu/safety/fine-metals-safety
+    used_for: the rung 25 Safety Gate (torch gases and combustibles, pickle as a mild corrosive used with copper tongs and ventilation and disposed of as lab waste, no lead solder, eye protection, guards on wheels, no loose clothing or jewelry near rotating tools, leather gloves and apron for hot work)
+  - title: Nickel allergy
+    publisher: American Academy of Pediatrics, HealthyChildren.org
+    url: https://www.healthychildren.org/English/health-issues/conditions/allergies-asthma/Pages/nickel-allergy.aspx
+    used_for: rung 10 (nickel allergy causes an itchy rash where metal touches the skin, including newly pierced ears; look for nickel-free labels; surgical-grade stainless steel, gold, silver or platinum are safer choices)
+  - title: Metals workshops
+    publisher: Penland School of Craft
+    url: https://penland.org/?p=1724
+    used_for: ways to learn from rung 30 (beginning to advanced workshops in jewelry and small objects, stone setting, casting, enameling, electroforming and engraving)
+  - title: GemKids videos
+    publisher: GIA (Gemological Institute of America)
+    url: https://gemkids.gia.edu/videos
+    used_for: ways to learn at rungs 0 to 40 (mineral hardness, inclusions and gem phenomena for young learners)
+  - title: The Complete Metalsmith (Tim McCreight)
+    publisher: Open Library record
+    url: https://openlibrary.org/works/OL2179874W
+    used_for: ways to learn from rung 15 (a standard bench handbook)
+  - title: Jewelers and Precious Stone and Metal Workers (51-9071.00)
+    publisher: O*NET (U.S. Department of Labor), via catalog/field-traits.csv
+    url: https://www.onetonline.org/link/summary/51-9071.00
+    used_for: who masters this field (work styles, interests and values)
+  - title: Ceramics, Robotics and Chemistry (field ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/ceramics
+    used_for: the kiln and dust rules for casting investment and enameling (Ceramics 25), and the gate patterns followed at rung 25
+license: CC-BY-4.0

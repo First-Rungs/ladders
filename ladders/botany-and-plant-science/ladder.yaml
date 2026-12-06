@@ -3,7 +3,7 @@ name: Botany and Plant Science
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: botany-and-plant-science
 summary: >
   Understanding and investigating plants, from noticing that a dandelion has
@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-1013.00, 19-4012.00, 19-1029.04, 19-1031.00, 19-1032.00, 11-9013.00]
+workforce_entry:
+  rung: 70
+  roles: ["botany technician", "plant science lab technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner can be trusted on a botany crew or in a plant lab, surveying rare plants and collecting seed to protocol, the work of a typical first hire. Independent plant research at bachelor's level is rung 80."
 scope: >
   Plants as a science: plant parts, identification and families, plant
   diversity and evolution, plant anatomy and physiology, photosynthesis,

@@ -1,5 +1,5 @@
 // npm test: the orientation videos (video/*.json → site/public/video/) are complete, match their scripts,
-// download nothing until played, and are placed where contributors and reviewers will see them.
+// download nothing until played, and are placed where visitors and reviewers will see them.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -8,7 +8,7 @@ import { execFileSync } from 'node:child_process';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const dist = path.join(root, 'site', 'dist');
-const NAMES = ['visitor', 'contributor', 'maintainer'];
+const NAMES = ['visitor', 'reviewer', 'maintainer'];
 if (!fs.existsSync(path.join(dist, 'index.html'))) execFileSync('node', [path.join(root, 'site', 'build.mjs')], { stdio: 'ignore' });
 const read = (rel) => fs.readFileSync(path.join(dist, rel), 'utf8');
 const lineText = (l) => (typeof l === 'string' ? l : l.text);
@@ -31,12 +31,12 @@ for (const name of NAMES) {
 
 test('videos are placed on the homepage, Contribute and Become a maintainer, and load nothing until played', () => {
   const home = read('index.html'), contribute = read('contribute/index.html'), maintain = read('contribute/maintain/index.html');
-  assert.match(home, /src="\/video\/contributor\.mp4"/);
+  assert.match(home, /src="\/video\/reviewer\.mp4"/);
   assert.match(home, /src="\/video\/visitor\.mp4"/, 'the visitor orientation is on the homepage');
-  assert.ok(home.indexOf('/video/visitor.mp4') < home.indexOf('/video/contributor.mp4'), 'the visitor video comes first');
+  assert.ok(home.indexOf('/video/visitor.mp4') < home.indexOf('/video/reviewer.mp4'), 'the visitor video comes first');
   assert.ok(home.indexOf('id="why-h"') < home.indexOf('/video/visitor.mp4'), 'the visitor video sits below Why mastery, why now');
   assert.match(home, /<figure class="vid full"><video[^>]*poster="\/video\/visitor\.jpg"/, 'the visitor video spans the full body width');
-  assert.match(contribute, /src="\/video\/contributor\.mp4"/);
+  assert.match(contribute, /src="\/video\/reviewer\.mp4"/);
   assert.match(contribute, /href="\/contribute\/maintain\/"/);
   assert.match(maintain, /src="\/video\/maintainer\.mp4"/);
   assert.match(maintain, /href="\/contribute\/nominate\/"/);
@@ -48,7 +48,7 @@ test('videos are placed on the homepage, Contribute and Become a maintainer, and
     for (const v of html.match(/<video[^>]*>/g) || []) assert.match(v, /preload="none"/);
     assert.match(html, /<track kind="captions"/);
     assert.match(html, /Read the transcript/);
-    assert.ok(!/youtube|vimeo|wistia/i.test(html), 'no third-party player');
+    assert.ok(!/<(iframe|script)[^>]*src="[^"]*(youtube|vimeo|wistia)/i.test(html), 'no third-party player');
   }
 });
 

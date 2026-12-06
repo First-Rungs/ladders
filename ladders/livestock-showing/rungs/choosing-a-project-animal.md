@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: livestock-showing-2-hands-1
     why: "Prospect animals are looked at from outside the pen or while the breeder holds them. The learner does not enter a pen of unhandled calves, pigs or lambs, or any pen with a breeding male or a dam with newborns, as on Livestock and Ranching rung 15."
+    tier: gate
   - can_do: livestock-showing-2-hands-2
     why: "The plan includes keeping a new animal apart from the family's other animals for a time when it arrives, with clean boots and separate buckets, and washing hands after every chore. An adult is responsible for the animal and makes every health decision with a veterinarian."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

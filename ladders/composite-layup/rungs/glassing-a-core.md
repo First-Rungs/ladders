@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: composite-layup-2-hands-1
   why: 'Wet layup puts more resin on the bench and the tools than a test mix does. Gloves, eye protection, ventilation and a qualified adult nearby stay in place.'
+  tier: gate
 - can_do: composite-layup-2-hands-2
   why: 'Sanding epoxy and glass makes fine dust that irritates skin and lungs, and dust from epoxy that is not yet fully cured raises the risk of sensitization. Sand only fully cured parts, with ventilation or dust extraction and a respirator rated for particulates, fitted and checked by an adult.'
+  tier: gate
 credentials:
 - credential: Composite Materials merit badge
   issuer: Scouting America

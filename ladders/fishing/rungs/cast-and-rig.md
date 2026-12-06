@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: fishing-3-hands-1
   why: Casting a hook toward other people can injure them. The learner casts only with the area clear, with an adult close by, and with eye protection as the adult requires.
+  tier: gate
 - can_do: fishing-3-hands-3
   why: Fish hooks are sharp and fish twist. The learner unhooks only small fish, with pliers or a hook remover, with the adult close by; deeply hooked or spiny fish go to the adult.
-- can_do: fishing-3-heart-1
-  why: A hook in skin is never pulled out by the learner or a friend. The learner stops and tells the adult, who gets proper help.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

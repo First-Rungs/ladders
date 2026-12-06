@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: telescope-observing-2-hands-2
   why: Night observing is done with a parent, caregiver or other trusted adult, or at a club or school event with adults in charge, with a red light and warm clothing.
+  tier: note
 - can_do: telescope-observing-2-heart-1
   why: Looking at or near the Sun through binoculars can blind in an instant, and the damage does not heal. Binoculars are capped or put away in daylight. Eclipse glasses that meet ISO 12312-2 are for the eyes alone, checked for scratches or holes and used with an adult, and are never held in front of binoculars.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

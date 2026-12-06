@@ -34,6 +34,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [17-1011.00, 17-3011.00, 17-1012.00, 27-1025.00, 11-9021.00, 17-2051.00]
+workforce_entry:
+  rung: 60
+  roles: ["architectural designer", "junior designer"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is where the learner completes an accredited professional degree and starts practice in a firm under a licensed architect, recording experience toward licensure. Running phases of real projects is rung 70, and the license itself is rung 80."
 scope: 'Architectural design of buildings and places: observing and analysing spaces, drawing and modelling, design studio process, site and climate, structure, materials, building systems and sustainability, accessibility and codes, history and theory, professional practice, licensure and leading projects. Drafting standards belong to CAD and Drafting; building structures to Civil Engineering; construction to Construction Management; interiors in depth to Interior Design. Skill ladders that count toward rungs here: Floor Plan Drawing, Architectural Models and Room Design.'
 rungs:
 - 0

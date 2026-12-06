@@ -35,10 +35,9 @@ next:
 - ladder: fly-fishing
   rung: read-the-water-and-hatch
 safety:
-- can_do: fly-fishing-2-head-1
-  why: "Casts go out only after the learner has looked behind and around, with no one inside the casting area. A practice fly with no hook is used until the instructor allows a real fly."
 - can_do: fly-fishing-2-hands-1
   why: "Eye protection and a hat on for every cast."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

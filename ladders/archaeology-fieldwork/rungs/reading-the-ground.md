@@ -24,9 +24,7 @@ prerequisites: []
 next:
 - ladder: archaeology-fieldwork
   rung: in-the-unit
-safety:
-- can_do: archaeology-fieldwork-1-heart-1
-  why: Never dig, collect or metal-detect on any archaeological site except under a professional archaeologist's supervision, with the landowner's permission and any permit the law requires; record and report instead, as Archaeology rung 25 requires. Human bones mean stop, leave everything in place, and an adult contacts the authorities.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: program

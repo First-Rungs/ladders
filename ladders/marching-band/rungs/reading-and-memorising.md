@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: marching-band-3-hands-2
     why: "When playing from memory outdoors, the rung 1 heat plan applies (Safety Gate proposed). Home and sectional practice on an acoustic drum or near the brass is done with earplugs and quiet breaks (NIDCD and NIOSH guidance)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

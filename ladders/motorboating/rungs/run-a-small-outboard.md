@@ -33,10 +33,10 @@ next: []
 safety:
 - can_do: motorboating-4-hands-2
   why: Life jacket fastened and worn the whole time afloat; the learner never goes afloat alone; a qualified adult or instructor is in charge of the boat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer. Operation only on calm water in daylight, with a qualified adult aboard who can take the controls at once, with the cut-off lanyard fastened to the operator whenever the engine runs, and only as state law allows. The learner never drives a boat that is towing a rider; that belongs to a later ladder. No one is in the water or at the stern while the engine runs.
+  tier: gate
 - can_do: motorboating-4-hands-1
   why: Fueling is done by an adult only, with ventilation checked as the course teaches; the learner does not fuel the boat on this ladder, even where a program's own rules allow it under its counselor.
-- can_do: motorboating-4-head-1
-  why: State law decides who may operate which boat; the learner and the adult check it with the state boating agency before any run.
+  tier: gate
 credentials:
 - credential: State boater education card, earned through a NASBLA-approved course
   issuer: State boating agency

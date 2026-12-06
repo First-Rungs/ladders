@@ -37,12 +37,13 @@ next:
 safety:
 - can_do: swimming-5-hands-1
   why: 'The deep-water retrieval and the timed swim are practised and tested only with a lifeguard watching. Never practise breath-holding or deep dives alone: blackout underwater can happen without warning.'
+  tier: gate
 - can_do: swimming-5-hands-2
   why: 'This ladder names the tow and the escape; it does not teach them. They are learned in the American Red Cross Lifeguarding course (or the Scouting America Lifesaving merit badge), with practice run by a certified lifeguard or lifeguard instructor and a willing practice victim. Until certified, a learner helps in a real emergency only by calling for help, reaching or throwing.'
-- can_do: swimming-5-hands-3
-  why: 'CPR is learned and certified in a course from a recognised provider; this ladder only points to it.'
+  tier: gate
 - can_do: swimming-5-heart-1
   why: 'A lookout adds to a lifeguard or qualified adult supervisor; it never replaces one. Group swims still need a qualified adult in charge.'
+  tier: gate
 credentials:
 - credential: Lifesaving merit badge
   issuer: Scouting America

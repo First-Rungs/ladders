@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: tide-pooling-2-hands-1
   why: The adult in charge makes the final call on going and on leaving; the learner plans to be off the rocks well before the tide turns and stays home when the surf forecast warns of high surf or sneaker waves. Paths around headlands and through arches can be cut off by a rising tide.
+  tier: note
 - can_do: tide-pooling-2-hands-2
   why: Mapping happens with an adult present. The learner never turns their back on the sea, stays off wet, weedy rock edges and away from the low-zone edge when waves are breaking, and keeps clear of cliff bases where rocks can fall.
+  tier: gate
 - can_do: tide-pooling-2-heart-1
   why: Only rocks small enough to lift easily are turned, rolled toward the learner, never away onto feet or other animals, and hands stay out from under them.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: tool

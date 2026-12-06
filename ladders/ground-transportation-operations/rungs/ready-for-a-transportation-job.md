@@ -34,11 +34,7 @@ next:
     rung: training-at-the-controls
   - ladder: occupational-safety
     rung: 30
-safety:
-  - can_do: ground-transportation-operations-4-head-2
-    why: "Federal youth-labor rules close the operation of forklifts and other power-driven hoisting to minors at work, with no student or apprentice exception, and close most driving on public roads and riding outside a vehicle as a helper, with one narrow exception for limited daytime driving. State rules can be stricter, and the stricter rule applies. The learner checks YouthRules and the state's labor office before taking any job near vehicles and tells a parent or trusted adult about a job that seems to break the rules."
-  - can_do: ground-transportation-operations-4-hands-1
-    why: "Safety Data Sheets are read, not acted on: the learner does not handle fuels, battery acid or other vehicle chemicals because they have read the sheet."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: course

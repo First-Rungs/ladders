@@ -1,0 +1,155 @@
+id: conducting
+name: Conducting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Leading choirs, bands, orchestras and other ensembles from the podium: from
+  following a leader and beating time to music, to leading warm-ups,
+  sectionals and short pieces in school, to directing an ensemble of one's
+  own and, at master level, conducting a full public program, preparing and
+  covering a professional ensemble's concerts as an assistant conductor, and
+  shaping seasons for the community an ensemble serves.
+why_it_matters: >
+  Every school band, church choir, community orchestra and youth ensemble
+  needs someone who can hear what is wrong, fix it in a few words and bring
+  a room of people to one shared performance. Software can now make practice
+  tracks and mark scores, so the leaders who matter are the ones who judge
+  those tools, run a rehearsal well and build ensembles people want to join.
+who_masters:
+  summary: >
+    People who master conducting tend to enjoy working with people, try new
+    ways to solve a musical problem, stay positive when a rehearsal or concert
+    goes wrong and take the lead without waiting to be asked. The work fills
+    rehearsal rooms, concert stages and classrooms, and it rewards good
+    relations with the musicians and the sense of a program well prepared.
+    These habits are built on the rungs, not given.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 15 the learner leads a song for a group for the first time, at rung 40 keeps every section of a small ensemble engaged, and at rung 80 builds an ensemble of their own.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner picks a rehearsal technique to fix one problem they hear, at rung 80 arranges music for the instruments or voices the group actually has, and at rung 100 builds seasons around a clear idea.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 15 the learner restarts a song calmly when it falls apart, and at rung 50 brings an ensemble back together with a clear cue when something goes wrong in concert.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 25 the learner runs warm-ups and sectionals for a director, at rung 60 assists with a young ensemble, and at rung 100 prepares and covers concerts for a music director.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner studies and marks the score before the first rehearsal, and at rung 40 writes a rehearsal plan with goals and times and runs the rehearsal to it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2041.00, 27-2042.00, 25-1121.00, 25-2031.00, 25-2022.00, 27-2012.00]
+workforce_entry:
+  rung: 70
+  roles: [school music teacher, band director, choir director]
+  basis:
+    method: rung-text
+    note: Rung 70 describes finishing a music or music education degree with conducting and, for school posts, a state teaching license, which is the usual entry to directing school ensembles. Part-time church and community posts can start nearer rung 60 or 70 without a license.
+scope: >
+  Leading musical ensembles from the front, in any tradition: choral, orchestral
+  and wind band conducting, and the leadership of school, church, community and
+  youth ensembles (including student leadership such as section leading and
+  drum major work). Five strands run through the rungs: gesture and baton
+  technique, score study and musicianship, rehearsal technique, repertoire and
+  programming, and leading people (safety, fairness, planning and the use of
+  technology). Playing or singing belongs to Music Performance and the
+  instrument and voice reference ladders; composition and full arranging to
+  Music Composition and Songwriting; classroom teaching craft and licensure in
+  general to Teaching. Choir Singing, Marching Band and String Orchestra are
+  skill ladders for ensemble members, not leaders. Beyond 100 (a note, not a
+  rung): a music directorship of a professional orchestra, opera company or
+  major choir, selection for showcases such as the League of American
+  Orchestras' Bruno Walter National Conductor Preview, international
+  conducting prizes, and doctoral study in conducting.
+rungs: [0, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [music-performance, music-reading, choir-singing, piano]
+  feeds: [teaching, music-composition, leadership]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: LCM DipLCM in Conducting
+    issuer: LCM Examinations, University of West London
+    rung: 60
+    url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
+    note: Mapped by diploma name and stated level only (the syllabus calls it consistent with a Level 4, first-year, undergraduate module; the candidate brings a live ensemble of at least eight). About rungs 60 to 65. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: LCM ALCM in Conducting
+    issuer: LCM Examinations, University of West London
+    rung: 70
+    url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
+    note: Mapped by diploma name and stated level only (consistent with a Level 5, second-year, undergraduate module). About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor of Music Education with a state teaching license
+    issuer: Accredited colleges (example, University of Kansas); licenses from state education agencies
+    rung: 70
+    url: https://catalog.ku.edu/music/bme/bme-music-education
+    note: About this rung for a strong graduate (conducting and rehearsal clinics in band, choir and orchestra, methods courses, student teaching, PreK-12 license). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: LCM LLCM in Conducting
+    issuer: LCM Examinations, University of West London
+    rung: 80
+    url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
+    note: Mapped by diploma name and stated level only (consistent with a Level 6, final-year, undergraduate module; an ensemble of at least twelve and a score discussion). About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: ACDA Student Conducting Masterclass, undergraduate selection
+    issuer: American Choral Directors Association
+    rung: 80
+    url: https://acda.org/wp-content/uploads/2026/05/ACDA-2027-Student-Conducting-Masterclass-Application-Information.pdf
+    note: Up to four undergraduate and four graduate conductors are chosen from video for the masterclass at the ACDA National Conference (2027 call; degree students, full or part time, who are ACDA members). An undergraduate selected reads about rungs 75 to 80. Proposal until a maintainer confirms.
+  - credential: ACDA Student Conducting Masterclass, graduate selection
+    issuer: American Choral Directors Association
+    rung: 90
+    url: https://acda.org/wp-content/uploads/2026/05/ACDA-2027-Student-Conducting-Masterclass-Application-Information.pdf
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Master of Music in Conducting (choral, orchestral or wind)
+    issuer: Accredited universities and conservatories (examples, UMKC Conservatory and Rice University)
+    rung: 100
+    url: https://catalog.umkc.edu/colleges-schools/conservatory/music/graduate/master-of-music/conducting/
+    note: About this rung for a strong graduate; rung 100 also asks for assistant-conductor work shown on its page. Proposal until a maintainer confirms.
+  - credential: LCM FLCM in Conducting
+    issuer: LCM Examinations, University of West London
+    rung: 100
+    url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
+    note: Mapped by diploma name and stated level only (equivalent to a master's-level module; a live ensemble of at least twenty and a wide range of styles). About this rung. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Master of Music, Conducting (choral, orchestral and wind areas)
+    publisher: University of Missouri-Kansas City Conservatory
+    url: https://catalog.umkc.edu/colleges-schools/conservatory/music/graduate/master-of-music/conducting/
+    used_for: defining rungs 90 and 100 (gesture, rehearsing and diagnosing faults, style periods, core repertory, analysis; a public performance and a rehearsal or lecture demonstration)
+  - title: MMus in Orchestral Conducting
+    publisher: Rice University
+    url: https://ga.rice.edu/programs-study/departments-programs/music/music/orchestral-conducting-mmus/
+    used_for: defining rung 100 (audition entry, podium work with the school's orchestra, score reading at the keyboard, orchestration, analysis tied to performance decisions)
+  - title: Bachelor of Music Education
+    publisher: University of Kansas
+    url: https://catalog.ku.edu/music/bme/bme-music-education
+    used_for: defining rung 70 (conducting and rehearsal clinics in band, choral and orchestra, choral and instrumental methods, inclusion, student teaching, PreK-12 licensure with a state exam)
+  - title: Diplomas in Conducting syllabus
+    publisher: LCM Examinations, University of West London
+    url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
+    used_for: placing DipLCM, ALCM, LLCM and FLCM by name and stated level (rungs 60, 70, 80 and 100); no syllabus wording reused
+  - title: 2027 Student Conducting Masterclass application information
+    publisher: American Choral Directors Association
+    url: https://acda.org/wp-content/uploads/2026/05/ACDA-2027-Student-Conducting-Masterclass-Application-Information.pdf
+    used_for: placing undergraduate and graduate selection (rungs 80 and 90; up to four of each, chosen from video)
+  - title: Bruno Walter National Conductor Preview
+    publisher: League of American Orchestras
+    url: https://americanorchestras.org/brunowalter
+    used_for: the Beyond 100 note (assistant, associate and fellow conductors poised for music directorships) and the assistant-conductor work at rung 100
+  - title: 2014 Music Standards
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/my-classroom/standards/
+    used_for: the ensemble strand behind rungs 20 to 50 (not reopened in drafting; cited as on Music Performance)
+  - title: Music Performance (First Rungs field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: calibration (high school top at 50 and 60, college study at 70 and 80, master's at 100) and its hearing and youth-protection safety patterns
+license: CC-BY-4.0

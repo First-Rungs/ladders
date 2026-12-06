@@ -35,6 +35,7 @@ next:
 safety:
   - can_do: saving-and-investing-4-heart-1
     why: A minor cannot open an investment account alone. Any real account, including a custodial account or a retirement account funded from the learner's own earned income, is opened and held by an adult custodian, usually a parent or guardian, who decides on it; this ladder gives no advice on any product.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: parkour-2-hands-2
   why: Rail and beam work stays at ground level (no higher than the learner's knee) in the gym or on a line on the floor; never on walls, railings over drops, curbs beside traffic or edges near water.
+  tier: gate
 - can_do: parkour-2-hands-3
   why: Bar work uses a low bar over a mat, with the feet close to the mat, under the coach; never on play structures, branches or anything without a mat below.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

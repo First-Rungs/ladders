@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: robot-building-3-hands-2
   why: Soldering irons are hot enough to burn skin and start fires, and flux fumes should not be breathed. An adult is present for early soldering, with ventilation, eye protection and a stand for the iron, until a mentor signs off (the Electronics rung 20 and Robotics rung 35 pattern). Lead-free solder is preferred; hands are washed afterwards.
+  tier: gate
 - can_do: robot-building-3-hands-3
   why: Lithium packs can catch fire if charged wrongly, damaged or shorted. A parent or mentor watches the learner charge and store packs several times, with a fire-safe bag or box and a clear surface ready, before the learner charges alone (the Robotics rung 35 and Electronics rung 25 pattern).
+  tier: gate
 - can_do: robot-building-3-hands-1
   why: A battery shorted by a loose wire can heat up fast. A mentor checks the learner's first wiring before power-up, and the battery stays switched off or unplugged while wires are moved.
+  tier: gate
 credentials:
 - credential: 'Junk Drawer Robotics, Level 3: Mechatronics'
   issuer: 4-H (UC Agriculture and Natural Resources)

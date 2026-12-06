@@ -30,9 +30,7 @@ prerequisites:
 next:
 - ladder: scientific-investigation
   rung: making-sense-of-data
-safety:
-- can_do: scientific-investigation-3-hands-1
-  why: Temperature measurements use warm tap water or the weather, not boiling water or a stove, unless an adult does the heating. Glass thermometers that contain mercury are not used.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

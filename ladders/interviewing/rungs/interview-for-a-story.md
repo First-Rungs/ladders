@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: interviewing-2-hands-1
   why: While a minor, interviews with people outside the family are arranged through a parent, teacher or adviser, happen in a public place, with that adult present or online through a school or club program, and contact with the source goes through that adult. The learner never meets someone known only from the internet.
+  tier: gate
 - can_do: interviewing-2-hands-2
   why: Recording law differs by place; the learner always tells the person and gets consent before recording, and keeps recordings private.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

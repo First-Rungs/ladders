@@ -31,6 +31,7 @@ next:
 safety:
 - can_do: food-preservation-1-hands-2
   why: Cucumbers and onions are sliced by an adult, or by the learner with a table or paring knife as the Knife Skills ladder describes. If the recipe uses a hot brine, an adult heats and pours it.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website
