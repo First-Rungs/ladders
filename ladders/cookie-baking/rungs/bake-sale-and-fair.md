@@ -14,11 +14,11 @@ can_dos:
     mentor_check: "Hand them the packages for a recipe and ask which allergens are in it, then ask how they would word the label for an egg-free batch made at home."
   - id: cookie-baking-5-hands-1
     facet: hands
-    text: "Can adapt a cookie recipe to leave out eggs or nuts, bake a test batch, and label it with the cookie's name, its ingredients and every major allergen it contains."
+    text: "Can adapt a cookie recipe to leave out eggs or nuts, bake a test batch, and label it with the cookie's name, its ingredients and every major allergen it contains, naming the kind of tree nut."
     mentor_check: "Taste the adapted cookie and read its label against the packages."
   - id: cookie-baking-5-hands-2
     facet: hands
-    text: "Can bake, cool, pack and label a batch for a bake sale or to post to someone, choosing cookies that keep well and packing them so they arrive whole, following the organizer's and the state's own rules for home-baked food."
+    text: "Can bake, cool, pack and label a batch for a bake sale or to post to someone, choosing firm or chewy cookies that keep well, leaving cream cheese and other dairy-heavy fillings out of anything posted, and packing them so they arrive whole, following the organizer's and the state's own rules for home-baked food."
     mentor_check: "Look at the packed batch and its labels, and ask which rules they checked and where."
   - id: cookie-baking-5-hands-3
     facet: hands
@@ -50,6 +50,10 @@ ways_to_learn:
   - kind: article
     title: "Labeling cottage food items, an example of one state's rules (University of Minnesota Extension)"
     url: https://extension.umn.edu/cottage-food/labeling-cottage-food-items
+    sponsor: false
+  - kind: article
+    title: "Mailing food gifts, which cookies travel well and how to pack them (Kansas State University, You Asked It!)"
+    url: https://www.k-state.edu/news/you-asked-it/articles/2023/10/mailing-food-gifts-2.html
     sponsor: false
   - kind: tool
     title: "4-H 791A Cookies score sheet (Purdue University Extension, Indiana 4-H)"

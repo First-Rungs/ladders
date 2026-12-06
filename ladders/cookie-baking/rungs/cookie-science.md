@@ -6,8 +6,8 @@ title: "Cookie Science, Chewy and Crisp"
 can_dos:
   - id: cookie-baking-3-head-1
     facet: head
-    text: "Can explain what baking soda, baking powder, eggs, butter and brown or white sugar each do in a cookie, and what happens to the dough when the butter is too soft or melted."
-    mentor_check: "Ask them about each ingredient, then ask why a batch made with very soft butter spread thin."
+    text: "Can explain what baking soda, baking powder, eggs, butter and brown or white sugar each do in a cookie, that the leaveners and eggs do the same jobs in a muffin or quick bread, and what happens to the dough when the butter is too soft or melted."
+    mentor_check: "Ask them about each ingredient, and what the baking powder and eggs do in a muffin, then ask why a batch made with very soft butter spread thin."
   - id: cookie-baking-3-head-2
     facet: head
     text: "Can name the likely causes of cookies that spread flat, turn out dark on the bottom, or come out dry and tough, and say what they would change next time."
@@ -70,7 +70,7 @@ A baking log with at least two side-by-side tests and a pan of bar cookies, look
 Changes three things at once and cannot say which one mattered; melts butter until it browns or spits when the recipe wanted it soft; cuts bars while hot so they crumble; blames the oven for every flat batch.
 
 ## How a mentor checks it
-- `cookie-baking-3-head-1`: Ask them about each ingredient, then ask why a batch made with very soft butter spread thin.
+- `cookie-baking-3-head-1`: Ask them about each ingredient, and what the baking powder and eggs do in a muffin, then ask why a batch made with very soft butter spread thin.
 - `cookie-baking-3-head-2`: Show them three faulty cookies, or describe them; ask for a cause and a fix for each.
 - `cookie-baking-3-hands-1`: Watch them weigh the ingredients for a batch and get the butter ready.
 - `cookie-baking-3-hands-2`: Look at the two batches side by side and ask what changed and why.

@@ -10,16 +10,16 @@ can_dos:
     mentor_check: "Ask all three questions; listen for steam through wet cloth, stopping and unplugging first, and dough starting to melt and spread on a hot sheet."
   - id: cookie-baking-2-hands-1
     facet: hands
-    text: "Can set the racks while the oven is cold, preheat it, put in and take out hot baking sheets with dry mitts, turn a sheet halfway through when the oven bakes unevenly, and move the cookies to a cooling rack."
-    mentor_check: "Watch a full batch from preheating to the cookies cooling on a rack."
+    text: "Can set the racks while the oven is cold, preheat it, put in and take out hot baking sheets with dry mitts, turn a sheet halfway through when the oven bakes unevenly, tell when a batch of drop cookies is done by the colour of the edges and the look of the centre, and move the cookies to a cooling rack."
+    mentor_check: "Watch a full batch from preheating to the cookies cooling on a rack, including the moment they decide the tray is done."
   - id: cookie-baking-2-hands-2
     facet: hands
-    text: "Can cream butter and sugar with a hand or stand mixer, with the bowl steady and the cord clear, starting on low, and stop and unplug it before scraping the bowl or changing beaters."
+    text: "Can cream butter and sugar with a hand or stand mixer, with a stand mixer's bowl locked in place (or a hand mixer's bowl held steady) and the cord clear, starting on low, and stop and unplug it before scraping the bowl or changing beaters."
     mentor_check: "Watch them make a dough from start to finish, then ask why they unplug before scraping."
   - id: cookie-baking-2-hands-3
     facet: hands
-    text: "Can bake a batch of drop cookies alone and tell when they are done by the colour of the edges and the look of the centre, and chop a chocolate bar or slice a pan of bars with a knife, keeping the other hand clear of the edge."
-    mentor_check: "Watch them decide when to take a tray out, then watch them chop chocolate for the next batch."
+    text: "Can chop a chocolate bar or nuts with a chef's knife and cut fruit, such as an apple for oatmeal cookies or dried apricots, with a paring knife on a steady board, keeping the other hand's fingers curled clear of the edge."
+    mentor_check: "Watch them chop chocolate and cut fruit for a batch."
   - id: cookie-baking-2-hands-4
     facet: hands
     text: "Can cool a burn from a hot sheet under cool running water, cover a small cut before going back to the dough, and say when either needs an adult or a doctor."
@@ -40,7 +40,7 @@ safety:
   - can_do: cookie-baking-2-hands-2
     why: "Mixer beaters can catch fingers, hair and loose sleeves. This is the mixer part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has watched them start on low, keep hands and tools out of the running bowl, and unplug before scraping or changing beaters, several times. Home and counter-top mixers only."
   - can_do: cookie-baking-2-hands-3
-    why: "Knives cause cuts. This is the knife part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has seen them cut safely several times."
+    why: "Knives cause cuts. This is the knife part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has seen them cut safely on several different foods."
 credentials: []
 ways_to_learn:
   - kind: website
@@ -62,7 +62,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner bakes a batch of drop cookies on their own. They run the oven and a home mixer, chop chocolate with a knife, manage the baking sheets so every tray bakes the same, know first aid for small burns and cuts, and ask for help when unsure. This rung meets the Baking and Pastry rung 15 Safety Gate.
+The learner bakes a batch of drop cookies on their own. They run the oven and a home mixer, chop chocolate and cut fruit with a knife, manage the baking sheets so every tray bakes the same, know first aid for small burns and cuts, and ask for help when unsure. This rung meets the Baking and Pastry rung 15 Safety Gate.
 
 ## What it looks like
 They set the rack in the middle of a cold oven and preheat it, cream softened butter and sugar on low and then medium, unplug the mixer to scrape the bowl, and fold in chocolate they chopped themselves. They bake one sheet while the next waits, turn it halfway when the back browns faster, slide the cookies onto a rack after a few minutes, and let the sheet cool before loading it again.
@@ -75,13 +75,13 @@ Grabs a hot sheet with a damp towel; reaches into the bowl while the beaters tur
 
 ## How a mentor checks it
 - `cookie-baking-2-head-1`: Ask all three questions; listen for steam through wet cloth, stopping and unplugging first, and dough starting to melt and spread on a hot sheet.
-- `cookie-baking-2-hands-1`: Watch a full batch from preheating to the cookies cooling on a rack.
+- `cookie-baking-2-hands-1`: Watch a full batch from preheating to the cookies cooling on a rack, including the moment they decide the tray is done.
 - `cookie-baking-2-hands-2`: Watch them make a dough from start to finish, then ask why they unplug before scraping.
-- `cookie-baking-2-hands-3`: Watch them decide when to take a tray out, then watch them chop chocolate for the next batch.
+- `cookie-baking-2-hands-3`: Watch them chop chocolate and cut fruit for a batch.
 - `cookie-baking-2-hands-4`: Ask them to show what they would do for a burn from a baking sheet and for a small cut.
 - `cookie-baking-2-heart-1`: Ask the adult who bakes with them whether the learner asks when unsure.
 
 ## Safety
 - `cookie-baking-2-hands-1`: Ovens, hot racks and hot baking sheets cause burns. This is the oven part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is in the kitchen until a mentor has watched the learner preheat, load, turn and unload the oven safely several times. A learner who has already passed that gate shows it once more here.
 - `cookie-baking-2-hands-2`: Mixer beaters can catch fingers, hair and loose sleeves. This is the mixer part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has watched them start on low, keep hands and tools out of the running bowl, and unplug before scraping or changing beaters, several times. Home and counter-top mixers only.
-- `cookie-baking-2-hands-3`: Knives cause cuts. This is the knife part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has seen them cut safely several times.
+- `cookie-baking-2-hands-3`: Knives cause cuts. This is the knife part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has seen them cut safely on several different foods.
