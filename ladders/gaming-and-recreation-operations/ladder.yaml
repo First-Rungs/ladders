@@ -1,0 +1,96 @@
+id: gaming-and-recreation-operations
+name: Gaming, Amusement and Recreation Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: tourism-recreation-and-sport-management
+summary: Running the places people go for fun, such as amusement parks, family entertainment centres, bowling centres, recreation facilities, sports venues and, for adults, casinos, from taking turns and helping at a school fair to guest service, ride and attraction safety, cash handling, supervising shifts and leading whole operations at master level.
+why_it_matters: Parks, venues and recreation centres employ large numbers of people, often in a first job, and every visit depends on someone keeping guests safe, money accurate and lines moving. Gambling in particular carries real harm, so the field needs people who follow the rules exactly, protect guests and staff and treat responsible gaming as part of the job. Scheduling, ticketing and fraud tools are increasingly automated, which rewards people who lead teams, stay calm with crowds and judge what the data shows.
+scope: 'Operating amusement parks and attractions, family entertainment centres, arcades, bowling and skating centres, recreation and community facilities, sports and event venues, and licensed gaming venues such as casinos: guest service, queues and ticketing, ride and attraction safety as an operator sees it, cash handling, accessibility, crowd and incident management, staffing and scheduling, budgets and revenue, regulations and compliance, and responsible gaming. For learners who are minors, gambling appears only as mathematics (probability and the house edge) and harm awareness; work on a gaming floor begins only when the learner reaches the threshold set by state gaming law and holds a gaming license. Designing and engineering rides is Mechanical Engineering; food and lodging is Hospitality and Food Service Management; event planning is Event Planning; coaching is Coaching; planning parks, sport and tourism programs is Tourism, Recreation and Sport Management.'
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - first-aid
+  feeds:
+  - hospitality-management
+  - tourism-recreation-and-sport-management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Adult and Pediatric First Aid/CPR/AED certificate
+  issuer: American Red Cross
+  rung: 30
+  url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+  note: Common requirement for guest-facing recreation jobs. Proposal until a maintainer confirms. Readiness, not requirement.
+- credential: IAAPA Certification (operations or safety)
+  issuer: IAAPA, the global association for the attractions industry
+  rung: 60
+  url: https://www.iaapa.org/education/certification
+  note: Industry certification for attractions professionals. Proposal until a maintainer confirms.
+- credential: Certified Park and Recreation Professional (CPRP)
+  issuer: National Recreation and Park Association
+  rung: 70
+  url: https://www.nrpa.org/certification/CPRP/
+  note: Professional certification for recreation managers; needs a degree or years of experience. Proposal until a maintainer confirms.
+sources:
+- title: YouthRules!
+  publisher: U.S. Department of Labor, Wage and Hour Division
+  url: https://www.dol.gov/agencies/whd/youthrules
+  used_for: the hours and tasks young workers may do (rungs 30 to 50)
+- title: IAAPA Certification
+  publisher: IAAPA
+  url: https://www.iaapa.org/education/certification
+  used_for: the attractions industry's operations and safety bar (rungs 50 to 80)
+- title: Responsible gambling resources
+  publisher: National Council on Problem Gambling
+  url: https://www.ncpgambling.org/responsible-gambling/resources/
+  used_for: gambling harm, help lines and responsible gaming practice (rungs 30 to 100)
+- title: Certified Park and Recreation Professional
+  publisher: National Recreation and Park Association
+  url: https://www.nrpa.org/certification/CPRP/
+  used_for: the recreation manager's bar (rung 70)
+- title: O*NET OnLine, Entertainment and Recreation Managers, Except Gambling (39-1014.00) and First-Line Supervisors of Gambling Services Workers (39-1013.00)
+  publisher: U.S. Department of Labor, Employment and Training Administration
+  url: https://www.onetonline.org/link/summary/39-1014.00
+  used_for: professional tasks at the top rungs and the who masters block (O*NET 31.0)
+license: CC-BY-4.0
+who_masters:
+  summary: People who master recreation and gaming operations tend to take the lead, enjoy being with people and work well in a team, because every shift runs on many hands. They usually stay steady when a line is long or a guest is upset, and are strictly honest with money and rules. The rungs below grow each habit, from running a school fair booth to managing an operation.
+  habits:
+  - habit: Taking the lead
+    work_style: 1.D.1.i
+    how_it_grows: The learner runs a fair booth with friends at rung 20, leads a shift of attendants at rung 50 and manages a department or venue at rungs 70 to 90.
+  - habit: Reaching out to people
+    work_style: 1.D.2.f
+    how_it_grows: The learner welcomes new players at rung 10, greets guests and handles complaints at rung 30, keeps a waiting crowd informed at rung 40 and builds relationships with the community, regulators and local groups at rung 80.
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: The learner shares a booth's jobs and its count with a partner at rung 20, hands over cleanly at shift change at rung 50 and coordinates security, maintenance and guest services at rung 60.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: The learner handles a complaint calmly at rung 30, keeps a crowd calm during a ride stop at rung 40 and leads the response to an incident at rung 60.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: The learner reports a booth's ticket count exactly at rung 20, balances a cash drawer at rung 40, keeps accurate records at rung 60 and leads an audit and fixes what it finds at rung 80.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 39-1014.00
+    - 39-1013.00
