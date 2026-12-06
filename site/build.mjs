@@ -329,7 +329,7 @@ ${THEME_TOGGLE}
 const lcName = (s) => String(s).split(' ').map((w) => (/^[A-Z0-9&]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
 const reviewMinutes = (l) => Math.max(10, l.rungsData.length * 4);
 // Draft ladder pages: a call to action for experts under the expert-reviewer count (Jordan, 6 Dec 2026).
-const expertCta = (l) => l.status === 'draft' ? `<section class="xcta" aria-labelledby="xcta-h"><h2 id="xcta-h">Are you an expert in ${esc(lcName(l.name))}?</h2><p>Offer a review of this ladder. It takes about ${reviewMinutes(l)} minutes, and you don't need an account.</p><p class="actions"><a class="btn primary" href="/ladders/${l.id}/review/">Review this ladder</a></p></section>` : '';
+const expertCta = (l) => l.status === 'draft' ? `<section class="xcta" aria-label="Expert review"><p class="xcta-q">Are you an expert in ${esc(lcName(l.name))}?</p><p>Offer a review of this ladder. It takes about ${reviewMinutes(l)} minutes. No account is needed.</p><p class="actions"><a class="btn primary" href="/ladders/${l.id}/review/">Review this ladder</a></p></section>` : '';
 const draftBanner = (l) => l.status === 'draft' ? `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft.</strong> Written and checked, but not yet reviewed by named experts in ${esc(lcName(l.name))}. <a href="/how-it-works/#status">What Draft means</a></p></div>` : '';
 const tags = (l) => `<span class="chiprow">${kindChip(l)}${refChip(l)}</span>`;
 const rungLabel = (l, r) => l.size === 'skill' ? `${r.order}` : `${r.rung}`;
