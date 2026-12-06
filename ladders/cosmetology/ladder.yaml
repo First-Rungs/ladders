@@ -1,0 +1,199 @@
+id: cosmetology
+name: Cosmetology and Barbering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: cosmetology
+summary: >
+  Caring for, cutting, coloring and styling hair, and the barber's craft of
+  clippers, fades and beards: from brushing one's own hair and keeping a comb
+  clean, to braiding, cutting and styling on mannequins, to supervised salon
+  and barbershop work, to a state cosmetology or barber license, to master
+  practice across every hair type, with chemistry, infection control, client
+  care and teaching at the depth of a master stylist or master barber.
+why_it_matters: >
+  Hair carries identity, culture and care, and people return to the person
+  they trust with it. Apps now preview styles and colors on request, so the
+  stylists and barbers who climb are the ones who listen, judge a real head of
+  hair, work safely with heat, blades and chemicals, and finish the work by
+  hand on every texture.
+who_masters:
+  summary: >
+    People who master cosmetology and barbering tend to enjoy people and keep
+    in touch with the clients they serve, keep their promises about time and
+    results, work well beside a team, and notice the small details of a
+    hairline, a section or a color. They care how a client feels in the chair
+    and stay steady when a day runs long. These habits are built on the rungs
+    through practice, not given at the start.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 20 the learner runs a short consultation that asks what a person wants, at rung 50 greets and settles clients on a salon floor, and from rung 70 builds a book of clients who come back.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner cleans and puts away every tool after each session from rung 10, keeps an infection-control log at rung 30, and keeps appointment times and service records from rung 50.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 40 the learner shares a station and a mannequin with classmates, at rung 50 assists stylists and barbers on a busy floor, and at rung 80 trains assistants.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner keeps braid sections even at rung 15, checks a guide and balance on a mannequin cut at rung 30, and times color, strand tests and patch tests exactly from rung 60.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner asks before touching anyone's hair from rung 5, adjusts to a client's comfort, culture and texture at rung 40, and refers scalp problems to a doctor at rung 60.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-5012.00, 39-5011.00]
+workforce_entry:
+  rung: 50
+  roles: ["salon assistant", "shampoo assistant"]
+  basis:
+    method: job-data
+    note: "Rung 50 is a student in a state-approved cosmetology or barbering program, or a registered apprentice, who can shampoo, rinse, prepare stations and assist stylists safely, which is the work O*NET lists for shampooers and assistants, an entry role that needs little preparation; cutting, coloring and styling clients on one's own license is rung 70. State rules on who may shampoo for pay, and youth employment rules, always apply."
+    sources:
+      - title: Shampooers (39-5093.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/39-5093.00
+      - title: Barbers, hairstylists, and cosmetologists, how to become one
+        publisher: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook
+        url: https://www.bls.gov/ooh/personal-care-and-service/barbers-hairstylists-and-cosmetologists.htm
+scope: >
+  Hair care, cutting, styling and chemical services, and barbering:
+  consultation; hair and scalp science; shampooing and conditioning; braiding,
+  twisting, locs and natural styling; thermal styling; haircutting with shears,
+  razors and clippers; fades, beard and mustache work; color, lightening,
+  relaxers, texturizers and permanent waves; wigs and hair additions;
+  infection control and the blood exposure procedure; state law; client
+  records; and running a chair, a salon or a barbershop. Every hair type and
+  texture is taught as equal, and the traditions of the communities that
+  built them are credited. Skin care, hair removal and nail care are named
+  only as the small parts of a cosmetology license that touch them; nail work
+  has its own skill ladder, Nail Art; skin care in depth belongs to an
+  esthetics ladder not yet drafted. Light character makeup for costumes stays
+  with Cosplay; stage makeup belongs to a costume ladder not yet drafted;
+  running a business in depth belongs to Entrepreneurship. Hair Braiding and
+  Nail Art are skill ladders that count toward this one. Nothing here is legal
+  advice: each state's board of cosmetology or barbering sets the hours,
+  exams, minimum ages and scope of practice, and the learner follows it.
+  Beyond 100 (a note, not a rung): decades behind the chair, leading a
+  school or an education team, setting state or national exam and safety
+  standards, judging international competitions, and training many stylists
+  and barbers to master level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Cosmetology or Barbering contest, SkillsUSA Championships (state level)
+    issuer: SkillsUSA
+    rung: 60
+    url: https://www.skillsusa.org/
+    note: About this rung for a contestant from a career and technical program (the cosmetology contest asks for a women's haircut, a creative updo and a blow-dry style on mannequins, an oral explanation, a written test and infection control at the station; the barbering contest asks for haircuts recreated from photographs and a freestyle design). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NIC national theory and practical examinations (cosmetology, barber)
+    issuer: National-Interstate Council of State Boards of Cosmetology, given by state boards (example, Virginia Board for Barbers and Cosmetology)
+    rung: 70
+    url: https://www.dpor.virginia.gov/sites/default/files/boards/BarberCosmo/VA_NIC_COS_CIB_2022.pdf
+    note: About this rung on passing (theory across infection control, science, hair care and chemical services, with smaller skin and nail parts; a practical with thermal curling, a razor and shear haircut, chemical waving, a patch and strand test, foil highlights, color retouch and a virgin relaxer with simulated products, and a blood exposure procedure). Many states use these exams; each state decides. Proposal until a maintainer confirms.
+  - credential: State cosmetology or barber license (example, Texas Cosmetology Operator or Class A Barber)
+    issuer: State boards (example, Texas Department of Licensing and Regulation)
+    rung: 70
+    url: https://tdlr.texas.gov/barbering-and-cosmetology/individuals/apply-cosmetologist.htm
+    note: The base license, placed at 70 as First Rungs places base licenses in licensed fields. Texas, as one example, asks for 1,000 hours at a licensed school and a written and a practical exam, and sets its own minimum age; hours, exams and ages differ from state to state, so the learner checks with their own state board. Not legal advice. Proposal until a maintainer confirms.
+  - credential: Registered Apprenticeship, Cosmetologist or Barber
+    issuer: U.S. Department of Labor (Apprenticeship.gov)
+    rung: 50
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung on admission (O*NET lists Cosmetologist and Barber as approved apprenticeship titles); some states accept an apprenticeship in place of school hours. Completion with a state license sits at 70. Proposal until a maintainer confirms.
+  - credential: Cosmetology job ready assessment
+    issuer: NOCTI
+    rung: 60
+    url: https://www.nocti.org/
+    note: About this rung for a secondary or postsecondary program completer. Proposal until the issuer or a maintainer confirms.
+  - credential: WorldSkills UK Hairdressing competition (national finalist)
+    issuer: WorldSkills UK
+    rung: 80
+    url: https://www.worldskillsuk.org/competitions/hairdressing/
+    note: About this rung for a national finalist (open to people working toward or recently holding a Level 2 or Level 3 qualification with limited industry experience; coloring, styling and cutting to a national standard of excellence). Proposal until a maintainer confirms.
+sources:
+  - title: Hairdressers, Hairstylists, and Cosmetologists (39-5012.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/39-5012.00
+    used_for: the tasks behind rungs 50 to 100 (consultation, cutting, thermal and chemical services, scalp care, wigs, records, training assistants), the job zone, and who masters this field
+  - title: Barbers (39-5011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/39-5011.00
+    used_for: the barbering tasks behind rungs 30 to 90 (draping, clipper and shear cuts, razor shaving of beards and necklines, beard and mustache shaping, cleaning and sterilizing tools) and who masters this field
+  - title: Shampooers (39-5093.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/39-5093.00
+    used_for: the first job at rung 50 (shampooing, rinsing color and perm solutions, restocking, sweeping hair, referring contagious scalp conditions to a doctor)
+  - title: Barbers, hairstylists, and cosmetologists
+    publisher: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook
+    url: https://www.bls.gov/ooh/personal-care-and-service/barbers-hairstylists-and-cosmetologists.htm
+    used_for: licensing in every state through a state-approved program and a state exam, continuing education, standing and chemical exposure, and the self-employed share that shapes rungs 70 to 90
+  - title: Apply for a Cosmetology Operator license; Apply for a Class A Barber license
+    publisher: Texas Department of Licensing and Regulation
+    url: https://tdlr.texas.gov/barbering-and-cosmetology/individuals/apply-cosmetologist.htm
+    used_for: one state's example of the base license at rung 70 (1,000 hours at a licensed school, a written exam after most of the hours, then a practical exam; the barber page at https://www.tdlr.texas.gov/barbering-and-cosmetology/individuals/apply-barber.htm sets the same hours for a Class A Barber)
+  - title: NIC cosmetology candidate information bulletin (Virginia)
+    publisher: Virginia Department of Professional and Occupational Regulation, with the National-Interstate Council of State Boards of Cosmetology
+    url: https://www.dpor.virginia.gov/sites/default/files/boards/BarberCosmo/VA_NIC_COS_CIB_2022.pdf
+    used_for: rungs 30 to 70 (exam domains and the practical tasks, including the patch and strand test, simulated chemical products and the blood exposure procedure)
+  - title: Cosmetology update, state contest
+    publisher: SkillsUSA Florida
+    url: https://www.skillsusafl.org/wp-content/uploads/2026/02/Cosmetology-Update-STATE-2026.pdf
+    used_for: rungs 40 to 60 and the crosswalk at 60 (mannequin haircut, updo and blow-dry, oral explanation, written test, infection control at the station)
+  - title: SkillsUSA Barbering manikins
+    publisher: SkillsUSA
+    url: https://www.skillsusa.org/wp-content/uploads/2024/04/SkillsUSA-Barbering-Manikins-2024.pdf
+    used_for: rungs 40 to 60 (barbering contest haircuts recreated from photographs and a freestyle design)
+  - title: Hairdressing competition
+    publisher: WorldSkills UK
+    url: https://www.worldskillsuk.org/competitions/hairdressing/
+    used_for: the crosswalk at rung 80 (national standard of excellence in coloring, styling and cutting)
+  - title: Hair dye and hair relaxers
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/consumers/women/hair-dye-and-hair-relaxers
+    used_for: the rung 25 Safety Gate and rungs 40 to 60 (a patch test left for two days before dyeing, gloves, following the directions and timing, never dyeing eyebrows or eyelashes, storing products away from children, formaldehyde in smoothing products, reporting reactions)
+  - title: Hair salons, facts about formaldehyde in hair products, protecting worker health
+    publisher: U.S. Occupational Safety and Health Administration
+    url: https://www.osha.gov/hair-salons/worker-health
+    used_for: the rung 25 Safety Gate and rung 60 (labels and safety data sheets, products that do not list formaldehyde, ventilation, gloves and eye protection, lower heat on flat irons and dryers)
+  - title: Hair salons fact sheet (formaldehyde)
+    publisher: New Jersey Department of Health
+    url: https://nj.gov/health/ceohs/documents/ceohs%20content/FS__Hair__Salons.pdf
+    used_for: rung 60 (formaldehyde released when smoothing products are heated, the names it hides under on labels, eye and skin wash equipment)
+  - title: Bloodborne pathogens standard (29 CFR 1910.1030)
+    publisher: U.S. Occupational Safety and Health Administration
+    url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030
+    used_for: the rung 25 Safety Gate and rung 50 (universal precautions, washing hands after gloves come off, sharps in closable puncture-resistant containers)
+  - title: About head lice
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/lice/about/head-lice.html
+    used_for: rungs 0 to 25 (combs, brushes, hair accessories and towels are not shared; lice found on a head mean stopping kindly and telling an adult)
+  - title: Strands of inspiration
+    publisher: National Museum of African American History and Culture, Smithsonian
+    url: https://nmaahc.si.edu/explore/stories/strands-of-inspiration
+    used_for: rungs 5 to 40 (braiding as a shared practice across generations, cornrows, Bantu knots and Fulani braids and the people they come from, natural hair, and the CROWN Act against hair discrimination)
+  - title: Hair love in children's lit
+    publisher: University of Illinois Urbana-Champaign, Social Sciences, Health, and Education Library
+    url: https://publish.illinois.edu/childrenslit/2025/10/01/hair-love-in-childrens-lit/
+    used_for: ways to learn at rungs 0 to 10 (picture books that celebrate many kinds of hair, including Hair Love and Don't Touch My Hair!)
+  - title: Milady Standard Cosmetology (Catherine M. Frangie, ed.)
+    publisher: Open Library record
+    url: https://openlibrary.org/isbn/1439059306
+    used_for: ways to learn from rung 20 (a standard school textbook)
+  - title: Fashion Design, Cosplay, Culinary Arts, Sewing Basics, Chemistry, Drawing and Painting and Heritage Crafts (ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/fashion-design
+    used_for: the gates and rules that rung 25 ties to (the Fashion Design 25 fitting rule, the Cosplay rung 5 consent rule, the Sewing Basics iron gate and Culinary Arts 15 heat pattern, the Chemistry 25 pattern, and the Drawing and Painting 25 and Heritage Crafts 25 blade rules)
+license: CC-BY-4.0
