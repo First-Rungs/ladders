@@ -1,0 +1,112 @@
+id: flooring-and-insulation
+name: Flooring, Insulation and Building Envelope
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: flooring-and-insulation
+summary: >
+  Installing floors and the insulation and air sealing that keep buildings
+  warm, dry and efficient: from noticing warm and cold places and caring for
+  floors, to testing insulation and finding drafts, measuring rooms, laying a
+  small floor and sealing gaps with an adult, crew work as a pre-apprentice,
+  apprenticeship, skilled installation, leading crews, diagnosing heat, air
+  and moisture problems, and leading high-performance work at the level of a
+  highly capable young master installer or envelope specialist.
+why_it_matters: >
+  Floors take every step a family makes, and the building envelope decides
+  whether a home is warm, dry, healthy and affordable to heat. Weatherization
+  and insulation are among the cheapest ways to cut energy use. Machines and
+  new materials keep changing the work, but each building is different, so
+  what counts is careful preparation, testing results, spotting hidden
+  hazards and judging moisture and air flow.
+scope: >
+  Flooring (carpet, resilient, wood, sanding and finishing) and insulation,
+  air sealing and weatherization of floors, walls, ceilings and mechanical
+  systems: warmth and drafts, floor types and care, fair tests, measuring and
+  ordering, scale plans, weatherstripping, R-value and moisture, floating
+  floors, air sealing, subfloor preparation, crew work and OSHA training,
+  the building envelope, lead and asbestos awareness, installation to
+  specification and code, testing with blower doors and straightedges,
+  estimating, crew leadership, diagnosis and high-performance projects.
+  Siblings with their own ladders: Tile and Stone Setting, Carpentry,
+  Drywall and Plastering, Roofing, HVAC and Refrigeration and Energy Systems.
+  This ladder does not repeat their can-dos.
+  Beyond 100 (a note, not a rung): running a contracting business, BPI's
+  Energy Auditor and Quality Control Inspector credentials with their
+  experience requirements, and training instructors for the trade.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - tile-and-stone-setting
+  - carpentry
+  - energy-systems
+  - construction-management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Lead-Safe Certified Renovator
+  issuer: U.S. Environmental Protection Agency
+  rung: 60
+  url: https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules
+- credential: Retrofit Installer Technician (Home Energy Professional)
+  issuer: Building Performance Institute
+  rung: 70
+  url: https://www.bpi.org/about/faqs/?category=faq-home-energy-professional-hep-certifications
+- credential: Crew Leader (Home Energy Professional)
+  issuer: Building Performance Institute
+  rung: 80
+  url: https://www.bpi.org/about/faqs/?category=faq-home-energy-professional-hep-certifications
+who_masters:
+  summary: >
+    People who master this field tend to follow through on every job, see
+    small gaps and uneven spots, think before they cut or tear out, and
+    keep at slow, physical work until it is right. They usually enjoy
+    hands-on work with clear standards. The rungs build each habit, from a
+    tissue-paper draft test to an airtightness target met on the first try.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Turning up and finishing on a crew at rung 50, completing jobs to code at 70 and handing over checked work at 80 make reliability a daily habit.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Scale plans at rung 30, expansion gaps at 40 and testing their own air sealing and flatness at 70 train an eye for small gaps.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Moisture tests at rung 50 and stopping work for lead or asbestos at 60 build the habit of checking before cutting.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Fixing their own defects at rung 60 and diagnosing moisture problems at 90 ask the learner to keep going until the cause is found.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 47-2041.00
+    - 47-2042.00
+    - 47-2043.00
+    - 47-2131.00
+    - 47-2132.00
+sources:
+- title: Home Energy Professional certifications
+  publisher: Building Performance Institute
+  url: https://www.bpi.org/about/faqs/?category=faq-home-energy-professional-hep-certifications
+  used_for: Energy Auditor, Quality Control Inspector, Retrofit Installer Technician and Crew Leader (rungs 70, 80 and beyond 100)
+- title: Heat and frost insulator apprenticeship
+  publisher: Wisconsin Department of Workforce Development
+  url: https://dwd.wisconsin.gov/apprenticeship/occupations/heat-n-frost-insulator.htm
+  used_for: about four years, on-the-job and related instruction hours, first aid and OSHA training (rungs 50 to 70)
+- title: Lead Renovation, Repair and Painting Program rules
+  publisher: U.S. Environmental Protection Agency
+  url: https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules
+  used_for: lead-safe work in homes built before 1978 (rung 60 and the Safety Gate)
+- title: Protect your family from exposures to asbestos
+  publisher: U.S. Environmental Protection Agency
+  url: https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos
+  used_for: leaving possible asbestos materials undisturbed (rung 60 and the Safety Gate)
+license: CC-BY-4.0
