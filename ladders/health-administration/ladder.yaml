@@ -105,16 +105,16 @@ credential_crosswalk:
     rung: 60
     url: https://www.ahima.org/certification-careers/certification-exams/rhit/
     note: Open to those who complete the associate-level requirements of a CAHIIM-accredited health information management program (early testing is possible). Signals the records and coding can-dos at 60. Proposal until the issuer or a maintainer confirms.
+  - credential: Oncology Data Specialist (ODS)
+    issuer: National Cancer Registrars Association
+    rung: 60
+    url: https://www.ncra-usa.org/eligibilitychart
+    note: Eligibility through an NCRA-accredited associate degree in cancer registry management with its practicum, an accredited certificate with practicum on top of associate-level study, or a year of full-time registry work; check the issuer's current routes. Associate-level, like the RHIT, so it signals the registry can-do at 60. Proposal until the issuer or a maintainer confirms.
   - credential: Registered Health Information Administrator (RHIA)
     issuer: AHIMA
     rung: 70
     url: https://www.ahima.org/certification-careers/certification-exams/rhia/
     note: Open to those who complete the bachelor's or master's requirements of a CAHIIM-accredited health information management program, or an approved post-baccalaureate certificate. Signals the health information part of rung 70. Proposal until the issuer or a maintainer confirms.
-  - credential: Oncology Data Specialist (ODS)
-    issuer: National Cancer Registrars Association
-    rung: 70
-    url: https://www.ncra-usa.org/eligibilitychart
-    note: Eligibility through an NCRA-accredited associate degree or certificate in cancer registry management with its practicum, or through about a year of full-time registry work; check the issuer's current routes. Signals the registry can-do at 70. Proposal until the issuer or a maintainer confirms.
   - credential: Bachelor's degree in health administration or health information management
     issuer: Accredited universities
     rung: 70
@@ -150,7 +150,7 @@ sources:
   - title: ODS eligibility chart
     publisher: National Cancer Registrars Association
     url: https://www.ncra-usa.org/eligibilitychart
-    used_for: placing the ODS credential at 70 and the registry can-dos at 60 and 70
+    used_for: placing the ODS credential and the registry can-do at 60 (associate-level routes, like the RHIT)
   - title: Competitive event guidelines
     publisher: HOSA-Future Health Professionals
     url: https://hosa.org/guidelines

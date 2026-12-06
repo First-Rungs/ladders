@@ -249,6 +249,7 @@ export const LADDER_IDS = new Set([
   'hand-tool-basics',
   'handwriting',
   'hangul',
+  'health-administration',
   'heavy-equipment-operation',
   'heritage-crafts',
   'heritage-of-scouting',
