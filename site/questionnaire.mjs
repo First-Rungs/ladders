@@ -34,7 +34,7 @@ export function loadCareerData(root) {
   for (const [code, styles] of Object.entries(traits)) data[code] = { ...(data[code] || {}), styles };
   // Automation exposure band per career (tools/automation-exposure.mjs; method in docs/AUTOMATION-EXPOSURE.md).
   const a = path.join(root, 'catalog', 'automation-exposure.csv');
-  if (fs.existsSync(a)) for (const r of parseCsv(fs.readFileSync(a, 'utf8'))) if (['higher', 'some', 'lower'].includes(r.overall_band)) data[r.onet_soc] = { ...(data[r.onet_soc] || {}), automation: r.overall_band };
+  if (fs.existsSync(a)) for (const r of parseCsv(fs.readFileSync(a, 'utf8'))) if (['higher', 'some', 'lower', 'unrated'].includes(r.overall_band)) data[r.onet_soc] = { ...(data[r.onet_soc] || {}), automation: r.overall_band };
   return data;
 }
 
