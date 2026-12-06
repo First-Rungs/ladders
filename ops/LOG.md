@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: disclosure and adopter rule, minimal reference app (branch coordinator/disclosure-adopter-rule)
+- Jordan approved the disclosure and adopter rule as drafted: feed-format changes need 30 days' notice, and the founder explains every format decision until two members of the steering group have no tie to any app built on First Rungs. Recorded in docs/FEED.md (new section "Changes to the feed format") and ops/PACKET.md. The page wording for /about, /governance (GOVERNANCE.md) and /apps/ is published separately by the Site & Repo task.
+- Jordan recorded the First Rungs app as a minimal reference app. Recorded in docs/FAMILY-APP.md (sections 1 and 10), docs/MENTOR-CHECKS.md section 14, ops/QUEUE.md (protocol work item 1) and ops/PACKET.md.
+- Steering group: left open; no members named.
+
 ## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
 - /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
 - Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).
