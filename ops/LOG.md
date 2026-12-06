@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Ladder Factory: Faith Leadership and Ministry 1.0.0 draft (unpaid callings U5, PR #790)
+- Broadens the catalog's religious-ministry row (renamed Faith Leadership and Ministry, as U1 to U4 keep catalog and ladder names the same); new field-interests (SEC) and field-riasec rows, field-traits row widened to six careers; Clergy, Directors of Religious Activities and Philosophy and Religion Teachers added to catalog/careers.csv. Field ladder, 11 rungs, 49 can-dos, neutral across traditions (several traditions' trainings side by side as examples, never doctrine or belief). 100 = forms and trains faith leaders (e.g. a CPE Certified Educator, with MDiv-equivalent depth; ruling 8b); 80 = ordained, commissioned or board-certified leader; 50 = trained lay leader of a ministry team and pastoral visitor. First job at 70 (religious education coordinator, youth ministry assistant, chaplain resident). Five new Safety Gates (50 to 90) held in ops/FOR-JORDAN.md. New icon (open doorway with a welcoming figure, no religious symbol). Independent Review: PASS WITH FIXES (docs/reviews/religious-ministry.md: careers.csv order, NDIN spelled out at 60, NDIN trainer course dropped as master-level evidence at 100, dossier examples aligned). Web: drafting about 8 searches, 3 fetches, about 120 link checks; review 0 searches, 7 curl reads, 51 link checks.
+
 ## Sun 6 Dec 2026 — Independent Review: interview video sign-up (#781)
 - PASS WITH FIXES (docs/reviews/kids-video-signup.md): both sign-up forms now build closed (disabled, no script) unless VIDEO_SIGNUP_OPEN=1 at build time, so nothing is saved or sent with the switch off; merged as Draft, pending legal review (ruling 1A).
 

@@ -1,0 +1,197 @@
+id: religious-ministry
+name: Faith Leadership and Ministry
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: religious-ministry
+summary: >
+  Serving and leading a faith community, lay or ordained, in any tradition:
+  from helping at gatherings and welcoming guests, through regular roles,
+  trained lay leadership, pastoral visiting and disaster spiritual care, to
+  serving as an ordained, commissioned or board-certified leader, leading a
+  community or chaplaincy service, and forming the leaders who follow.
+why_it_matters: >
+  Faith communities are among the most common places people volunteer, care
+  for one another and meet neighbours in a crisis, and most of their work is
+  done by lay members. A young person who learns to serve, listen, lead and
+  keep others safe there carries those skills into any field.
+who_masters:
+  summary: >
+    People who master faith leadership tend to notice what others need, say
+    plainly what is true, reach out to people, keep their commitments and keep
+    learning from others. The work is social above all, with a strong pull
+    toward leading and organizing. Each habit is practised on the rungs, from
+    welcoming a guest at the door to forming the next generation of leaders,
+    not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 40 the learner listens to a worried peer without trying to fix it, and at rung 70 sits with a dying patient's family and follows their wishes.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 50 the learner keeps confidences and says honestly when something must be passed on, and at rung 90 guides a community through a crisis with honesty.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 20 the learner welcomes a guest of another faith without pressing them, and at rung 90 builds partnerships with other traditions and civic bodies.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner shows up for a regular role all season or arranges a substitute, and at rung 60 coordinates a ministry for a full year and reports on it.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: At rung 70 the learner reflects with a supervisor on what they avoided in a hard visit, and at rung 80 keeps peer consultation going for years.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [21-2011.00, 21-2021.00, 25-1126.00, 11-9151.00, 21-1093.00, 21-1094.00]
+workforce_entry:
+  rung: 70
+  roles: ["religious education coordinator", "youth ministry assistant", "chaplain resident"]
+  basis:
+    method: rung-text
+    note: "Most ministry is volunteer work, but the field has paid work of its own. Rung 70 (running a religious education or youth program as staff, or giving supervised spiritual care in a Clinical Pastoral Education residency or ministry internship) is where a first paid role starts. Ordained, commissioned or board-certified service is rung 80."
+scope: >
+  Faith leadership and ministry as a calling, lay and ordained, in every
+  tradition: hospitality and welcome, regular roles in gatherings, assisting
+  in religious education, leading ministry teams, pastoral visiting and
+  listening, spiritual care in health care and disasters, preaching and
+  teaching at gatherings, governance and money, safeguarding and youth
+  protection, interfaith literacy and partnerships, and forming and training
+  other leaders. Lay and ordained roles in Christian, Jewish, Muslim, Hindu,
+  Buddhist, Sikh, Latter-day Saint, humanist and other communities climb the
+  same ladder. The ladder never favors a tradition, never teaches doctrine and
+  never requires belief; each tradition's own training appears only as an
+  example, several side by side. Rites and teaching content belong to each
+  tradition; the ladder asks only that the learner lead them well and with
+  respect for guests.
+  Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): ministry is
+  climbed mostly as an adult, so 100 is a master practitioner who trains others
+  in the calling, at any stage of life: someone who forms lay leaders,
+  chaplains or candidates for ordination, with master's-level depth (an
+  ATS-accredited Master of Divinity or a tradition's equivalent formation) and
+  standing as a trainer of leaders, such as a Clinical Pastoral Education
+  certified educator. Ordination, commissioning or board certification as a
+  chaplain sits at about 80. The lower rungs cover what a young person can do
+  now (helping at gatherings, greeting and ushering, youth roles, assisting in
+  religious education, serving on a team), and no rung is tied to an age.
+  Neighbours: leading groups in general is Leadership; mentoring one person is
+  Mentoring; teaching as a profession is Teaching; speaking to audiences is
+  Public Speaking; studying religions as a subject is Philosophy and Religious
+  Studies; counseling and therapy are Counseling and Social Work; service
+  outside a faith community is Community Volunteering. Religious education
+  teaching, pastoral care and volunteer chaplaincy, worship music, youth
+  ministry and interfaith cooperation are planned as skill ladders that count
+  toward this one.
+  Beyond 100 (a note, not a rung): a doctorate and research on ministry,
+  congregations or spiritual care, leading a tradition's national body or a
+  national chaplaincy organization, and setting the standards that form
+  leaders.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [community-volunteering, public-speaking, mentoring]
+  feeds: [leadership, teaching, counseling-and-social-work, emergency-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: teen Mental Health First Aid
+    issuer: National Council for Mental Wellbeing
+    rung: 40
+    url: https://www.mentalhealthfirstaid.org/population-focused-modules/teens/
+    note: About this rung for the listening can-do. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: A tradition's own lay leader training (for example United Methodist Certified Lay Servant courses)
+    issuer: Each tradition
+    rung: 50
+    url: https://umcdiscipleship.org/resources/lay-servant-ministries-advanced-courses
+    note: About this rung; each tradition's lay leader training is an example, none is preferred. Proposal until a maintainer confirms.
+  - credential: Spiritual Care Worker certification
+    issuer: National Disaster Interfaith Network
+    rung: 60
+    url: https://n-din.org/programs/trainings-workshops-seminars/
+    note: About this rung (basic level for lay leaders and caregivers, with an endorsement from the leader of their house of worship and FEMA IS-100). Proposal until the issuer or a maintainer confirms.
+  - credential: IS-0505 Concepts of Religious Literacy for Emergency Management
+    issuer: FEMA Emergency Management Institute
+    rung: 60
+    url: https://emilms.fema.gov/is_0505
+    note: About this rung for the religious literacy can-do. Proposal until a maintainer confirms.
+  - credential: One unit of Clinical Pastoral Education
+    issuer: ACPE accredited centers
+    rung: 70
+    url: https://acpe.edu/
+    note: About this rung (supervised spiritual care with group reflection). Proposal until a maintainer confirms.
+  - credential: Master of Divinity, or a tradition's equivalent formation, and ordination or commissioning
+    issuer: ATS-accredited schools; each tradition
+    rung: 80
+    url: https://www.ats.edu/files/galleries/standards_of_accreditation.pdf
+    note: About this rung (ATS sets the MDiv at no fewer than 72 semester credits with supervised ministry practice). Rabbinic, Islamic, Buddhist and other formation programs that prepare leaders to the same depth fit here. Proposal until a maintainer confirms.
+  - credential: Associate Certified Chaplain
+    issuer: Board of Chaplaincy Certification Inc. (APC)
+    rung: 80
+    url: https://www.apchaplains.org/bcci-site/qualifications-for-board-certified-associate-certified-chaplains/
+    note: A little below this rung (48 graduate credits, two CPE units, 2,000 hours of chaplaincy after CPE, faith group endorsement). Proposal until the issuer or a maintainer confirms.
+  - credential: Board Certified Chaplain
+    issuer: Board of Chaplaincy Certification Inc. (APC)
+    rung: 80
+    url: https://www.apchaplains.org/bcci-site/qualifications-for-board-certified-associate-certified-chaplains/
+    note: About this rung (72 graduate credits, four CPE units, 2,000 hours of chaplaincy after CPE, faith group endorsement, assessed against the common competencies by certified chaplains). Proposal until the issuer or a maintainer confirms.
+  - credential: Disaster Chaplain certification
+    issuer: National Disaster Interfaith Network
+    rung: 80
+    url: https://n-din.org/programs/trainings-workshops-seminars/
+    note: About this rung (advanced level for chaplains and credentialed religious leaders). Proposal until the issuer or a maintainer confirms.
+  - credential: Training for Trainers certification (disaster spiritual care)
+    issuer: National Disaster Interfaith Network
+    rung: 100
+    url: https://n-din.org/programs/trainings-workshops-seminars/
+    note: About this rung for the training can-do, together with master's depth. Proposal until the issuer or a maintainer confirms.
+  - credential: CPE Certified Educator
+    issuer: ACPE
+    rung: 100
+    url: https://acpe.edu/programs/cpe-educator-certification
+    note: About this rung (trains and supervises chaplains and spiritual care providers). Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Fast facts on American religion and Faith Communities Today
+    publisher: Hartford Institute for Religion Research
+    url: https://hirr.hartfordinternational.edu/fast-facts-on-american-religion/
+    used_for: scope and why it matters (about 373,000 US congregations, most of them small and run largely by lay members); rung 90 (using congregational research)
+  - title: Faith Communities Today
+    publisher: Hartford Institute for Religion Research
+    url: https://faithcommunitiestoday.org/
+    used_for: rungs 50 and 90 (lay leadership, governance and congregational research)
+  - title: Requirements and definitions for Board Certified and Associate Certified Chaplains
+    publisher: Board of Chaplaincy Certification Inc., Association of Professional Chaplains
+    url: https://www.apchaplains.org/bcci-site/qualifications-for-board-certified-associate-certified-chaplains/
+    used_for: defining rungs 70 and 80 (education, CPE units, endorsement, work hours and the common competencies, read as a summary; no can-do rests on their wording)
+  - title: Standards of Accreditation (Standard 4, Master of Divinity)
+    publisher: Association of Theological Schools, Commission on Accrediting
+    url: https://www.ats.edu/files/galleries/standards_of_accreditation.pdf
+    used_for: defining rungs 80 and 100 (heritage, cultural context, personal and spiritual formation, and religious and public leadership; at least 72 semester credits; supervised ministry practice)
+  - title: CPE educator certification
+    publisher: ACPE
+    url: https://acpe.edu/programs/cpe-educator-certification
+    used_for: defining rung 100 (certified educators who train chaplains)
+  - title: Disaster spiritual care training courses
+    publisher: National Disaster Interfaith Network
+    url: https://n-din.org/wp-content/uploads/2021/09/NDIN_Disaster_Spiritual_Care_Training_Courses.pdf
+    used_for: rungs 60, 80 and 100 (Spiritual Care Worker, Disaster Chaplain, Training for Trainers)
+  - title: "IS-0505: Concepts of Religious Literacy for Emergency Management"
+    publisher: FEMA Emergency Management Institute
+    url: https://emilms.fema.gov/is_0505
+    used_for: rung 60 (religious needs in a crisis)
+  - title: Interfaith America
+    publisher: Interfaith America
+    url: https://www.interfaithamerica.org/
+    used_for: rungs 40, 60 and 90 (interfaith literacy and cooperation; the site refuses automated link checks, so it is cited here and not listed in ways to learn)
+  - title: Certification standards for lay ecclesial ministers
+    publisher: Alliance for the Certification of Lay Ecclesial Ministers
+    url: https://www.lemcertification.org/standards
+    used_for: rungs 70 and 80 (one tradition's standards for professional lay ministers, as an example)
+  - title: Clergy; Directors, Religious Activities and Education
+    publisher: O*NET OnLine (USDOL/ETA)
+    url: https://www.onetonline.org/link/summary/21-2011.00
+    used_for: workforce_entry and who_masters (the field's careers)
+license: CC-BY-4.0
