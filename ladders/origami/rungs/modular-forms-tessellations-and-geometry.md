@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: origami-3-hands-2
   why: 'Scoring and trimming: pre-creasing and scoring with a blunt tool (a bone folder, an embossing stylus or an empty ballpoint pen) is ordinary care. Trimming squares with a craft knife and ruler, or scoring with the back of a craft knife, follows the craft-knife part of the Drawing and Painting rung 25 Safety Gate: a mentor or qualified adult shows safe cutting first and watches several sessions before the learner cuts without an adult beside them; cuts are made on a cutting mat, away from the body, and the blade is covered or retracted every time it is put down. Until then, squares are cut with child-safety scissors or trimmed by an adult.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program
