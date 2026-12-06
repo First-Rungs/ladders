@@ -831,6 +831,8 @@
 - 6 Dec 2026: Find a mentor program (branch site/mentor-programs): /mentor-programs/ and 17 category pages from catalog/mentor-programs.csv (31 programs, links checked), a section on each field ladder page, link from /mentor-checks/. Held for Jordan, preview https://ladders-git-site-mentor-programs-jordan-clives-projects.vercel.app/mentor-programs/. Web use: about 80 link checks by curl. needs review: #774 (no reviewer subagent in this run).
 - 6 Dec 2026: Compare page (/compare/, fields and careers side by side), PR #766. needs review: #766 (new page, held for Jordan).
 - 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.
+- 6 Dec 2026: Expert reviewer "Referred by" (branch community/referred-by): optional referred_by in community/contributors.yaml (checker: must name a consented person), optional "Who referred you?" on the review form (private intake and people store only), "Referred by <name>" on reviewer credits where both consented; Jordan Clive and Samantha Clive set to Jordan Clive. No leaderboard. PR #775. needs review: #775 (no reviewer subagent in this run); held for Jordan (new visible wording).
+
 - 6 Dec 2026: Decided (coordinator, option A; easy to undo; Jordan named Scouting America as a partner at 9:33 AM): /mentor-programs/ keeps both Scouting America entries (merit badge counselors, Exploring); brand/VOICE.md now allows Scouting America as a listed mentor program. Moved from FOR-JORDAN.md. PR #774.
 - 6 Dec 2026: Independent review of #774 (Find a mentor program pages): PASS WITH FIXES (Educators Rising ages), docs/reviews/mentor-programs-site.md. Still held for Jordan; not merged.
 
