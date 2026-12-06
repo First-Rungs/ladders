@@ -132,6 +132,26 @@ U48. [ ] emergency-preparedness (skill, Leadership & service; existing: emergenc
 U49. [ ] budgeting (skill, Business & money; existing: budgeting). Budgeting.
 U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
 
+## Career gaps (from docs/coverage/career-gaps.md, 6 Dec 2026)
+
+Field ladders that would take the most careers off the "No ladder yet" list on /careers/, ranked by yearly openings (BLS). Not yet approved by Jordan as a block; the Factory takes them after the unpaid callings unless he reorders. Items marked "new" need a catalog row (and breadth and interest-profile rows) in a separate small PR first. Ladders reserved in ops/parallel-200 wave three are not repeated here.
+
+G1. [ ] food-and-beverage-service (field, new). Food and Beverage Service: 5 careers, about 1,501,700 openings a year; most yearly openings of any gap (fast food and counter workers, waiters, hosts); needs a catalog row first, or Catalog & Taxonomy widens hospitality-management instead.
+G2. [ ] supply-chain-and-logistics (field). Supply Chain and Logistics: 21 careers, about 1,019,800 openings a year; the most careers of any gap, from stockers and freight movers to logisticians and supply chain managers.
+G3. [ ] retail-and-customer-service (field). Retail and Customer Service: 3 careers, about 827,200 openings a year; cashiers and customer service representatives, two of the largest first jobs.
+G4. [ ] office-administration (field). Office Administration: 13 careers, about 629,600 openings a year; receptionists, general office clerks and administrative assistants.
+G5. [ ] ground-transportation-operations (field, new). Ground Transportation Operations: 8 careers, about 507,600 openings a year; truck, bus, delivery and shuttle drivers; live only as a skill ladder, so Catalog & Taxonomy first decides: promote it or add a field parent with a new id.
+G6. [ ] manufacturing-technology (field). Manufacturing Technology: 18 careers, about 232,800 openings a year; team assemblers, production workers and machine operators across the production group.
+G7. [ ] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care.
+G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers, about 126,500 openings a year; operating engineers, industrial truck operators, crane and paving equipment operators.
+G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work.
+G10. [ ] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants.
+G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides.
+G12. [ ] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators.
+G13. [ ] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks.
+G14. [ ] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers.
+G15. [ ] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists.
+
 ## Protocol work
 
 1. [~] **The First Rungs app, a minimal reference app (parent and mentor sides):** spec docs/FAMILY-APP.md, learner record and parent checks docs/LEARNER-RECORD.md (Jordan, 5 Dec). Jordan ruled 6 Dec that it is a minimal reference app: it shows the protocols working end to end and leaves everything else to apps built on First Rungs (docs/FAMILY-APP.md section 1). Order of work in docs/FAMILY-APP.md section 10. Claimed by the app thread.
