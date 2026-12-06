@@ -821,3 +821,5 @@
 - 6 Dec 2026: Para Swimming drafted (skills wave batch 06, job 2b), PR #755. needs review: #755 (no reviewer subagent in this run). Safety Gates held for Jordan.
 - 6 Dec 2026: Goalball drafted (skills wave batch 06, job 2b), PR #757. needs review: #757 (no reviewer subagent in this run). New Safety Gate held for Jordan.
 - 6 Dec 2026: Opportunities articles wave5-2 drafted (Chiropractic and Osteopathy, Complementary and Integrative Health, Creative Arts Therapy, Gerontology, Midwifery, Optometry and Vision Care, Prosthetics and Orthotics, Criminal Justice and Corrections), PR #758. needs review: #758 (no reviewer subagent in this run).
+- 6 Dec 2026: Compare page (/compare/, fields and careers side by side), PR #766. needs review: #766 (new page, held for Jordan).
+- 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.

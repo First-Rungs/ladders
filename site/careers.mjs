@@ -24,7 +24,7 @@ export const careerSlug = (t) => t.toLowerCase().replace(/&/g, ' and ').replace(
 // Singular job title from an O*NET title where the change is mechanical ("Electrical Engineers" to
 // "Electrical Engineer", "Accountants and Auditors" to "Accountant or Auditor"); otherwise the title as O*NET gives it.
 const NOT_PLURAL = /(ss|us|is)$|^(sales|arts|sciences|services|operations|relations|communications|systems|goods|products|materials|parts|records|sports|games|foods|grounds|funds|customs|logistics|athletics|economics|physics|mathematics|graphics|electronics|robotics|mechatronics|genetics|news|mass|gas|promotions|benefits|activities|resources|utilities|industries|studies|humanities|technologies|forces|arms|lands|waters|wetlands|grounds|weights|means|series|species)$/i;
-const one = (w) => {
+export const one = (w) => {
   if (NOT_PLURAL.test(w) || !/s$/.test(w)) return null;
   if (/wives$/i.test(w)) return w.slice(0, -3) + 'fe';
   if (/[^aeiou]ies$/i.test(w)) return w.slice(0, -3) + 'y';
@@ -32,7 +32,7 @@ const one = (w) => {
   return w.slice(0, -1);
 };
 // An earlier part of "X and Y Workers" is a job of its own only when it names people ("Hunters and Trappers").
-const PERSON = /(ers|ors|ists|ysts|ants|ents|ians|ives|aries|mechanics|eons|chefs|cooks|clerks|pilots|guards|aides|judges|coaches|nurses|models|athletes|architects|paralegals|postmasters|superintendents)$/i;
+export const PERSON = /(ers|ors|ists|ysts|ants|ents|ians|ives|aries|mechanics|eons|chefs|cooks|clerks|pilots|guards|aides|judges|coaches|nurses|models|athletes|architects|paralegals|postmasters|superintendents)$/i;
 const singularTitle = (t) => {
   if (/--/.test(t) || /,\s*(and|or)\s|\ball other\b/i.test(t)) return t;
   let [head, ...rest] = t.split(', ');
@@ -229,6 +229,7 @@ ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', 
 ${payTile(f, c.onet_soc)}
 ${outlookTile(f)}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
 </ul>
+<p class="actions"><a class="btn secondary" href="/compare/?kind=careers&amp;c=${c.slug}">Compare with other careers</a></p>
 <h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
 <p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
 <ul class="chips cp-loose cp-prep">${[[l, 'Field ladder that prepares you most'], ...c.foundations.map((e) => [byId[e.ladder], `Foundations and Life Skills · aim for ${e.band[0]}–${e.band[1]}`]), ...c.supporting.map((e) => [byId[e.ladder], `Supporting · aim for ${e.band[0]}–${e.band[1]}`])].map(([x, m]) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-field', 14)}${esc(m)}</small></span></a></li>`).join('')}${skillsFor(l).map((x) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-skill', 14)}Skill ladder · counts toward ${esc(l.name)}</small></span></a></li>`).join('')}</ul>
@@ -297,6 +298,7 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
   const idx = `<h1>Careers</h1>
 <p class="lede">${n(totalCareers)} careers from O*NET. Careers are destinations, not ladders: young people climb field and skill ladders, then choose where to take what they have mastered. Each career sits under the field ladder that best prepares for it, and its page shows which other field and skill ladders help, how far up each, and how to build experience before the first job.</p>
 <div class="banner">${ui('status-draft', 20)}<p><strong>Preview.</strong> ${n(data.careers.length)} career pages, all drafts for review: five hand-written pilot pages and one built from O*NET ratings for every other career a field ladder prepares for. Careers with no field ladder yet link to O*NET OnLine.</p></div>
+<p class="actions"><a class="btn" href="/compare/?kind=careers">Compare careers side by side</a></p>
 <form class="search" role="search" data-career-search action="/careers/" method="get"><label for="q-careers">Search the careers</label><div class="sbox"><input id="q-careers" type="search" name="q" autocomplete="off" placeholder="Try nurse, electrician, designer, pilot"><button type="submit">Search</button></div>
 <fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${FILTERS.map(([v, t], i) => `<label><input type="radio" name="ckind" value="${v}"${i ? '' : ' checked'}><span>${t}</span></label>`).join('')}</fieldset><p class="hint" id="c-status" role="status" aria-live="polite"></p></form>
 <nav class="famjump" aria-label="Categories">${fams.map((f) => `<a href="#${f.slug}">${familyImg({ slug: f.slug }, 24)}${esc(f.name)}</a>`).join('')}<a href="#waiting">${ui('first-job', 24)}No ladder yet</a></nav>
