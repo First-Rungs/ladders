@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Independent Review: Family Caregiving 1.0.0 (#767)
+- PASS WITH FIXES (docs/reviews/family-caregiving.md): rung 40 medicine-chart gate made a parent note (no hands-on risk; medicine rule moved into the rung 50 and 60 gates); class leader timing corrected to 15 months; icon redrawn with a cane so it is not confused with Mentoring. Merged as Draft; seven new gates held for Jordan.
+
 ## Sun 6 Dec 2026 — Job 17: Family Caregiving 1.0.0 draft (unpaid callings U2, branch ladder/family-caregiving)
 - Catalog, breadth, field-interests (SCI), field-riasec and field-traits rows in the same branch; Personal Care Aides and Home Health Aides added to catalog/careers.csv. Field ladder, 11 rungs, 49 can-dos; 100 = master trainer of an evidence-based caregiver program with master's depth (ruling 8b); 80 = certified class leader (Powerful Tools for Caregivers); 50 = shared main care of a relative. First job at 50 (personal care aide, companion caregiver). Eight new Safety Gates (30 to 80) held in ops/FOR-JORDAN.md. New icon. `Powerful Tools for Caregivers` added to VOICE_ALLOW (program name, not hype). Full site build could not run here (out of memory); CI builds it. needs review: #767 (no reviewer subagent in this run; not merged). Web: 3 searches, 1 fetch, about 60 link checks.
 
