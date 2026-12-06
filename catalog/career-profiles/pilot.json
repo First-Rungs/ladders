@@ -9,6 +9,10 @@
       "title": "Electricians",
       "role": "an electrician",
       "primary": "electrical-trade",
+      "job_ready": {
+        "rung": 60,
+        "basis": "Rung 50 is ready to apply for an apprenticeship. At rung 60 the learner has already worked as an apprentice on real jobs under a journeyperson, so an electrical contractor would hire them without doubt. Working alone still needs the license at rung 80."
+      },
       "overrides": {},
       "experience": [
         {
@@ -104,6 +108,10 @@
       "title": "Registered Nurses",
       "role": "a registered nurse",
       "primary": "nursing",
+      "job_ready": {
+        "rung": 70,
+        "basis": "No one may work as a registered nurse without passing the NCLEX-RN and holding a state license, which is rung 70. Below it, the paid role is nursing assistant (rung 50)."
+      },
       "overrides": {},
       "experience": [
         {
@@ -210,6 +218,10 @@
       "title": "Software Developers",
       "role": "a software developer",
       "primary": "software-development",
+      "job_ready": {
+        "rung": 70,
+        "basis": "Rung 60 is where a typical junior hire starts. At rung 70 the learner has already shipped changes to a production system through tests, review and a pipeline, which is the core work of the job."
+      },
       "overrides": {
         "knowledge|Computers and Electronics": "computer-science",
         "skill|Programming": ""
@@ -336,6 +348,10 @@
       "title": "Accountants and Auditors",
       "role": "an accountant or auditor",
       "primary": "accounting",
+      "job_ready": {
+        "rung": 70,
+        "basis": "Rung 70 matches the end of a strong accounting bachelor's degree with supervised professional work in an internship, which is what employers hire entry accountants on. The next rung, the CPA Exam at 80, is for advancement, not entry."
+      },
       "overrides": {
         "knowledge|Economics and Accounting": ""
       },
@@ -442,6 +458,10 @@
       "title": "Graphic Designers",
       "role": "a graphic designer",
       "primary": "graphic-design",
+      "job_ready": {
+        "rung": 70,
+        "basis": "Rung 70 describes working as a junior designer: handing off production-ready files, meeting accessibility standards and working under a senior designer. A learner who has done that work is job ready."
+      },
       "overrides": {
         "knowledge|Computers and Electronics": "",
         "knowledge|Design": ""

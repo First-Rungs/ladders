@@ -79,7 +79,7 @@ export function careerPages(ctx) {
 .cp-facts li{border:var(--border-hairline) solid var(--border);border-radius:var(--radius-xl);padding:var(--space-3)}
 .cp-facts b{display:block;font-size:var(--font-size-xs);color:var(--text-muted);font-weight:var(--font-weight-regular)}
 .cp-kind{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}`;
-  const CAREER_CSS_ALL = `\nbody{--accent:var(--career-accent);--accent-soft:var(--career-accent-soft);--accent-border:var(--career-accent-border);--accent-icon:var(--career-accent);--link:var(--career-accent);--link-hover:var(--career-accent);--eyebrow:var(--career-accent);--focus-ring:var(--career-accent);--track-fill:var(--career-accent);--rung-track-fill:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--card-border-hover:var(--career-accent)}`;
+  const CAREER_CSS_ALL = `\nbody{--accent:var(--career-accent);--accent-soft:var(--career-accent-soft);--accent-border:var(--career-accent-border);--accent-icon:var(--career-accent);--link:var(--career-accent);--link-hover:var(--career-accent);--eyebrow:var(--career-accent);--focus-ring:var(--career-accent);--track-fill:var(--career-accent);--rung-track-fill:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--card-border-hover:var(--career-accent);--zone-commit:var(--career-accent-border);--rung-track-zone-commit:var(--career-accent-border);--zone-master:var(--career-accent);--rung-track-zone-master:var(--career-accent);--field-ladder-bg:var(--career-accent-soft);--field-ladder-border:var(--career-accent-border);--field-ladder-accent:var(--career-accent)}`;
   const DOMAIN = { skill: 'skill', knowledge: 'knowledge' };
   const basisText = (e) => !e.basis.length ? 'O*NET gives no rating for a related element for this career, so this ladder gets the lowest band.' : `O*NET importance: ${e.basis.map((r) => `${esc(r.element)} (${DOMAIN[r.domain]}) ${r.importance}`).join(', ')}`;
   const bandBar = (lo, hi, label) => `<span class="cp-band" role="img" aria-label="${esc(label)}" style="--lo:${pct(lo)};--w:${pct(hi - lo)}"><b></b></span><span class="cp-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></span>`;
@@ -102,6 +102,7 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
     const fj = firstJob(l);
     const f = facts[c.onet_soc] || {}, t = traits[c.onet_soc] || {}, a = auto[c.onet_soc] || {};
     const fjRung = fj ? l.rungsData.find((r) => r.rung === fj.rung) : null;
+    const jr = c.job_ready; const jrRung = jr ? l.rungsData.find((r) => r.rung === jr.rung) : null;
     const entry = c.entry || null; // the career's own entry point when it sits above the field's first job
     const entryRung = entry ? l.rungsData.find((r) => r.rung === entry.rung) : null;
     const roleText = (roles, r) => { const t = orList(roles.map(withArticle)); return r && roles.length === 1 && r.title.toLowerCase().includes(roles[0].toLowerCase()) ? '' : `, as ${t}`; };
@@ -113,6 +114,7 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
 <li><b>Main field ladder</b><a href="/ladders/${l.id}/">${esc(l.name)}</a></li>
 ${fj ? `<li><b>First job in the field</b>${rungLink(l, fj.rung)}: ${esc(fjRung?.title || '')}${esc(roleText(fj.roles, fjRung))}</li>` : ''}
 ${entry ? `<li><b>Entry as ${esc(c.role.replace(/^an? /, ''))}</b>${rungLink(l, entry.rung)}: ${esc(entryRung?.title || '')}</li>` : ''}
+${jr ? `<li><b>Definitely job ready</b>${rungLink(l, jr.rung)}: ${esc(jrRung?.title || '')}</li>` : ''}
 ${f.zone_note ? `<li><b>Typical preparation (O*NET job zone ${esc(f.job_zone)})</b>${esc(f.zone_note)}</li>` : ''}
 ${a.overall_band ? `<li><b>AI and robots</b>${esc(AUTO[a.overall_band] || a.overall_band)} · <a href="/glossary/">what this means</a></li>` : ''}
 ${t.styles ? `<li><b>Work habits O*NET rates highest</b>${esc(t.styles.split(';').join(', '))}</li>` : ''}
@@ -120,6 +122,7 @@ ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', 
 </ul>
 <h2 id="main-ladder">1. The main field ladder</h2>
 <p>${esc(l.name)} is the ladder this career climbs. ${fj ? `A typical entry-level hire in the field starts at about rung ${fj.rung}.${entry ? ` Work as ${esc(c.role)} starts at rung ${entry.rung}.` : ''} First Rungs' aim is for a young person to be past the first job by the time they look for work.` : ''}</p>
+${jr ? `<p><b>Definitely job ready at rung ${jr.rung}.</b> ${esc(jr.basis)}</p>` : ''}
 ${rungTrack(l)}
 ${l.who_masters?.summary ? `<p class="cp-what"><b>Who masters it.</b> ${esc(String(l.who_masters.summary).trim())} <a href="/ladders/${l.id}/#who-masters">More</a></p>` : ''}
 <h2 id="foundations">2. Foundation ladders</h2>
@@ -141,7 +144,7 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
   // ---------- /careers/: the index, laid out like /ladders/ ----------
   // Umbrella career fields use the field-ladder card (one per field ladder that careers climb);
   // the careers under each use the skill-ladder chip. Blue accent (semantic.career-accent) across the page.
-  const cov = csv('coverage/soc-coverage.csv');
+  const cov = csv('coverage/soc-coverage.csv').map((r) => ({ ...r, onet_soc: r.key }));
   const pilotBy = Object.fromEntries(data.careers.map((c) => [c.onet_soc, c]));
   const fieldOf = (r) => (r.live_ladders || '').split(';').find((id) => byId[id]?.size === 'field');
   const umbrellas = {};
@@ -160,25 +163,25 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
   };
   const umbrellaCard = (f, rows) => {
     const fj = firstJob(f);
-    return `<a class="fcard" href="/ladders/${f.id}/" data-text="${careerText({ title: rows.map((r) => r.title).join(' ') }, f)}" data-tags="umbrella" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span><span class="kchip field">${ui('first-job', 16)}Career field</span><span class="fname">${esc(f.name)}</span></span></span>
-<span class="fline">Careers that climb the ${esc(f.name)} ladder${fj ? `, with a first job at about rung ${fj.rung}` : ''}.</span>${rungBar(f)}
+    return `<a class="fcard" href="/ladders/${f.id}/" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span><span class="kchip field">${ui('first-job', 16)}Career field</span><span class="fname">${esc(f.name)}</span></span></span>
+<span class="fline">Careers that climb the ${esc(f.name)} ladder.</span>${rungBar(f)}
 <span class="fmeta"><span><b>${rows.length}</b> ${rows.length === 1 ? 'career' : 'careers'}</span>${fj ? `<span>First job at rung <b>${fj.rung}</b></span>` : ''}</span></a>`;
   };
   const group = (id) => { const f = byId[id]; const rows = umbrellas[id].sort((a, b) => a.title.localeCompare(b.title)); return `<li class="fgroup" data-fgroup>${umbrellaCard(f, rows)}<ul class="chips" aria-label="Careers in ${esc(f.name)}">${rows.map((r) => `<li data-item>${careerChip(r, f)}</li>`).join('')}</ul></li>`; };
   const fams = famNames.map((name) => ({ name, slug: familySlug(name), ids: Object.keys(umbrellas).filter((id) => byId[id].family === name).sort((a, b) => byId[a].name.localeCompare(byId[b].name)) }));
   const totalCareers = cov.length;
   const FILTERS = [['all', 'All careers'], ['page', 'Career pages'], ['lower', 'Lower AI exposure'], ['some', 'Some AI exposure'], ['higher', 'Higher AI exposure']];
-  const CAREER_JS = `(function(){var f=document.querySelector('[data-career-search]');if(!f)return;var q=f.querySelector('input[type=search]'),rs=[].slice.call(f.querySelectorAll('input[name=ckind]')),scope=document.getElementById('all-careers'),items=[].slice.call(scope.querySelectorAll('.chip[data-text]')),st=document.getElementById('c-status'),em=document.getElementById('c-empty');f.querySelector('fieldset').hidden=false;
+  const CAREER_JS = `(function(){var f=document.querySelector('[data-career-search]');if(!f)return;var q=f.querySelector('input[type=search]'),rs=[].slice.call(f.querySelectorAll('input[name=ckind]')),scope=document.getElementById('all-careers'),items=[].slice.call(scope.querySelectorAll('.chip[data-text]')),st=document.getElementById('c-status'),em=document.getElementById('c-empty');f.querySelector('fieldset').hidden=false;var P=new URLSearchParams(location.search);if(P.get('q'))q.value=P.get('q');rs.forEach(function(r){if(r.value===P.get('kind'))r.checked=true});
 function k(){var c=rs.filter(function(r){return r.checked})[0];return c?c.value:'all'}
 function run(){var w=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean),kk=k(),n=0;items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' '),tags=' '+el.getAttribute('data-tags')+' ',hit=w.every(function(x){return t.indexOf(' '+x.replace(/[^a-z0-9]+/g,''))>-1})&&(kk==='all'||tags.indexOf(' '+kk+' ')>-1);el.closest('[data-item]').hidden=!hit;if(hit)n++});
 [].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){g.hidden=![].some.call(g.querySelectorAll('.chip'),function(c){return !c.closest('[data-item]').hidden});var c=g.querySelector('.fcard');if(c)c.hidden=false});
 [].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=![].some.call(g.querySelectorAll('.chip'),function(c){return !c.closest('[data-item]').hidden})});
-var filtering=w.length||kk!=='all';em.hidden=!(filtering&&!n);st.textContent=filtering?(n+' '+(n===1?'career':'careers')):'';}
+var filtering=w.length||kk!=='all';em.hidden=!(filtering&&!n);st.textContent=filtering?(n+' '+(n===1?'career':'careers')):'';try{var u=new URL(location.href);if(q.value.trim())u.searchParams.set('q',q.value.trim());else u.searchParams.delete('q');if(kk!=='all')u.searchParams.set('kind',kk);else u.searchParams.delete('kind');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}
 q.addEventListener('input',run);rs.forEach(function(r){r.addEventListener('change',run)});f.addEventListener('submit',function(e){e.preventDefault();run()});run();})();`;
   const CAREER_CSS = `
 body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-soft:var(--career-accent-soft);--accent-border:var(--career-accent-border);--accent-icon:var(--career-accent);--link:var(--career-accent);--link-hover:var(--career-accent);--eyebrow:var(--career-accent);--focus-ring:var(--career-accent);--bg-wash:var(--career-accent-soft);
 --field-ladder-bg:var(--career-accent-soft);--field-ladder-border:var(--career-accent-border);--field-ladder-accent:var(--career-accent);--track-fill:var(--career-accent);--zone-commit:var(--career-accent-border);
---field-card-bg:var(--career-accent-soft);--field-card-border:var(--career-accent-border);--field-card-border-hover:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--rung-track-fill:var(--career-accent);--rung-track-zone-commit:var(--career-accent-border);
+--field-card-bg:var(--career-accent-soft);--field-card-border:var(--career-accent-border);--field-card-border-hover:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--rung-track-fill:var(--career-accent);--rung-track-zone-commit:var(--career-accent-border);--zone-master:var(--career-accent);--rung-track-zone-master:var(--career-accent);
 --chip-field-bg:var(--career-accent);--kind-chip-field-bg:var(--career-accent-soft);--kind-chip-field-border:var(--career-accent-border);--button-primary-bg:var(--career-accent);--button-primary-bg-hover:var(--career-accent);--button-secondary-text:var(--career-accent);--button-border:var(--career-accent);--card-border-hover:var(--career-accent);--input-border-focus:var(--career-accent);--theme-toggle-hover-border:var(--career-accent);--tile-bg:var(--career-accent-soft);--rung-head-bg:var(--career-accent);--rung-badge-rail-hover:var(--career-accent)}
 .chip.ready{border-color:var(--career-accent)}`;
   const idx = `<h1>Careers</h1>
