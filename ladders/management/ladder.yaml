@@ -20,28 +20,29 @@ why_it_matters: >
   the result are needed to direct it.
 who_masters:
   summary: >
-    People who master management tend to keep their promises, take charge of
-    getting work organized and stay steady when plans go wrong. They pay close
-    attention to the people they manage and adjust when conditions change. The
-    rungs build each of these habits through practice, from a job chart at home
-    to running a business unit.
+    People who master management tend to take the lead in getting work
+    organized, start the next useful job without waiting to be told and keep
+    going when the facts are not all in. They keep their promises and are
+    honest about results, including bad ones. The rungs build each of these
+    habits through practice, from a job chart at home to running a business
+    unit.
   habits:
-    - habit: Following through
-      work_style: 1.D.3.c
-      how_it_grows: The learner finishes and reports their own jobs at 0, follows up on every delegated action at 25, and answers for a unit's goals and budget at 80.
     - habit: Taking the lead
       work_style: 1.D.1.i
       how_it_grows: The learner plans who does what at 10, keeps a small team on track at 15 and manages volunteers and then an ongoing operation at 40 and 50.
-    - habit: Noticing what others need
-      work_style: 1.D.2.c
-      how_it_grows: The learner spots an overloaded teammate at 15, gives useful feedback at 30 and develops team members and other managers at 80 and 100.
-    - habit: Steady under pressure
-      work_style: 1.D.4.a
-      how_it_grows: The learner handles an unhappy customer at 20, settles a team conflict at 30 and explains hard decisions to the people affected at 90.
-    - habit: Adjusting to change
-      work_style: 1.D.1.f
-      how_it_grows: The learner swaps the rota when a helper drops out at 20, tests a change to how the work is done at 50 and leads change across several units at 90.
-  basis: {method: authored}
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: The learner moves work from an overloaded teammate before the deadline at 15, finds and tests a change to how the work is done at 50 and recommends a fix to a real organization's process at 70.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: The learner swaps the rota when a helper drops out at 20, judges what one week's figures can and cannot show at 50 and frames a new management problem at 100.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner finishes and reports their own jobs at 0, follows up on every delegated action at 25, and answers for a unit's goals and budget at 80.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner names what each teammate contributed at 15, reports a short till count the same day at 50 and stands by an ethical choice when it costs something at 100.
+  basis: {method: onet-careers, onet_release: "31.0", careers: [11-1021.00]}
 scope: >
   Management as a field: organizing and dividing work, plans and timelines for
   work that repeats, checklists and handovers, delegation and follow-up,
@@ -117,7 +118,7 @@ credential_crosswalk:
     issuer: Project Management Institute
     rung: 40
     url: https://www.pmi.org/capm
-    note: Signals the project part of the work only; placed at 40 to match Project Management rung 40. Proposal until a maintainer confirms.
+    note: Signals the project part of the work only; needs a secondary school diploma and 23 hours of project management education, no experience. Placed at 40 to match Project Management rung 40, so a learner usually earns it after the rest of this rung. Proposal until a maintainer confirms.
   - credential: DECA Human Resources Management Series or Business Services Operations Research event (competed)
     issuer: DECA
     rung: 50
@@ -128,11 +129,6 @@ credential_crosswalk:
     rung: 50
     url: https://www.fbla.org/high-school/competitive-events/
     note: Business Management is a role-play event (individual or team); Human Resource Management is an objective test. Signals knowledge at 50. Proposal until the issuer or a maintainer confirms.
-  - credential: Project Management Professional (PMP)
-    issuer: Project Management Institute
-    rung: 60
-    url: https://www.pmi.org/certifications/project-management-pmp
-    note: Signals the project part of the work only; placed at 60 to match Project Management rung 60. Proposal until a maintainer confirms.
   - credential: Bachelor's degree in business administration or management
     issuer: Accredited universities
     rung: 70
@@ -148,6 +144,11 @@ credential_crosswalk:
     rung: 80
     url: https://www.amanet.org/cpm
     note: For working managers; the exam covers professional effectiveness, relationship management (including delegation, coaching and conflict), business acumen and analytical skills. Signals the head can-dos at 80; managing a real team is checked on the rung page. Check the issuer's eligibility rules. Proposal until the issuer or a maintainer confirms.
+  - credential: Project Management Professional (PMP)
+    issuer: Project Management Institute
+    rung: 80
+    url: https://www.pmi.org/certifications/project-management-pmp
+    note: Signals the project part of the work only. PMI asks for 36 months leading projects after a four-year degree (60 months without one) plus 35 hours of project management education, so on this ladder it comes after the bachelor's degree at 70, beside the working manager at 80. Project Management places it at its own rung 60, where leading projects as a professional begins. Proposal until a maintainer confirms.
   - credential: SHRM Senior Certified Professional (SHRM-SCP)
     issuer: SHRM
     rung: 90
@@ -186,7 +187,7 @@ sources:
   - title: CAPM and PMP certifications
     publisher: Project Management Institute
     url: https://www.pmi.org/capm
-    used_for: rungs 40 and 60, matched to Project Management's placements
+    used_for: rung 40 (CAPM, matched to Project Management 40) and rung 80 (PMP, placed by its experience rule)
   - title: PMI Educational Foundation library
     publisher: PMI Educational Foundation
     url: https://www.pmi.org/pmi-educational-foundation/library
