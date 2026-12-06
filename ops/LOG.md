@@ -1,5 +1,16 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — App thread: the First Rungs app, first working build (previews only)
+- site/app/: an offline-capable web app with a parent side (children by nickname, every ladder from the feed, parent checks up to rung 30, Safety Gate affirmation, ask a mentor by link or file, inbox with verification and key-change warnings, mentors and revocation, export, import and merge of learner records, delete) and a mentor side (display name, one or two fields, open a request, check with each can-do's mentor-check line, sign, hand back by link or file; refuses other fields and the app's own family). site/app/protocol.js holds the protocol code; tests/app-protocol.test.mjs and tests/app-build.test.mjs.
+- Built from the site's tokens, fonts, icons and styles; site/app.css adds the side switch, check rows, child card, hand-off panel and tab bar, all shown on /design-system/. No analytics, noindex, no referrer.
+- site/app.json `publish: false`: production builds leave the app out; previews and local builds include it. Publishing waits on Jordan's go-ahead and legal review. Not yet built: QR codes, Climb Cards from the app, the optional lock.
+
+## Sun 6 Dec 2026 — Site & Repo: lessons from the first outside review (Hiking, #418)
+- The review form preselected Keep on every can-do, so a review with no can-do answers read as "23 kept". Can-dos now start blank; blanks are sent and reported as "not reviewed", and a note with no choice counts as a suggested change. Before sending, the form says once how many can-dos are blank and that there is no email, then sends on a second press.
+- Email is now "recommended" on the review and contribute forms, with the reason: so we can thank the reviewer and ask a follow-up question.
+- New "Rungs, not ages" entry on /glossary/#rungs-not-ages, a matching section on /safety/#rungs-not-ages, and a link from every review page. The reviewer had asked for an age prerequisite on Hiking.
+- ops/THREADS.md: Site & Repo triages `from-website` issues first in every run, queues fixes and drafts replies for Jordan to approve (no comments posted by threads).
+
 ## Sat 5 Dec 2026 — App thread: spec for the two-sided First Rungs app
 - Jordan asked for a free app with a parent side (check can-dos for a child in any field up to rung 30; beyond 30, ask a mentor) and a mentor side (one or two fields of earned mastery), switchable in one app, with the child as the core data object and an open way for other apps to use it.
 - docs/FAMILY-APP.md (product spec, order of work), docs/LEARNER-RECORD.md (parent checks within a rung-30 ceiling, and the learner record: the family's file for one child, verified and merged by any app), schema/parent-check.schema.json, schema/learner-record.schema.json, signed examples (tools/learner-record-example.mjs), tests/learner-record.test.mjs.
