@@ -14,6 +14,34 @@ why_it_matters: >
   inside. Design software and AI now draft schematics, layouts and code, so
   the people who climb are the ones who understand the physics well enough to
   judge that work, find faults, build safely and lead the design.
+who_masters:
+  summary: >
+    People who master electronics tend to try new circuit designs, dig into
+    how parts and signals behave, and check each connection and measurement
+    with care. The work is strongly hands-on, building, testing and repairing
+    real hardware, and it rewards a well-supported workplace and the freedom
+    to work on one's own. These habits grow on the rungs with practice, from
+    the first kit circuit on.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 30 the learner designs an electronics project of their own from schematic to soldered board, and at rung 40 designs and brings up their own circuit board."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner reads data sheets to learn how parts work, and at rung 35 finds faults by measuring rather than guessing."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "From rung 5 the learner checks connections one at a time, and at rung 60 builds and inspects to industry workmanship standards."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "From rung 10 the learner treats heat as a signal to stop, and at the Safety Gates of rungs 20 and 45 shows a mentor safe soldering and then the hazards and rules of mains-powered equipment."
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: "At rung 40 the learner finds faults methodically, and at rung 50 troubleshoots a board down to the failed part."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2072.00, 17-3023.00, 49-2094.00, 17-2061.00, 49-2022.00, 17-3024.00]
 scope: >
   Low-voltage electronics: circuits and components, measurement and test
   gear, soldering and assembly, microcontrollers and digital logic, analog

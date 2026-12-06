@@ -14,6 +14,34 @@ why_it_matters: >
   The people who matter most are the ones who can decide what to build, judge
   whether code is right and safe, keep systems running and teach others to do
   the same.
+who_masters:
+  summary: >
+    People who master software development tend to look for a cleaner way to
+    build each feature, trace a bug to its cause rather than guess, and make
+    progress on problems that start out unclear. The work is investigative and
+    orderly, building and testing systems with care, and it rewards
+    achievement and the freedom to work independently. Each of these habits
+    grows with practice on the rungs.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 40 the learner designs a project in parts and releases it to real users, and at rung 70 designs features across a whole system."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner reads error messages to find the cause, and at rung 80 diagnoses problems in a live service from data."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 60 the learner turns a vague request into written requirements and confirms them with the person asking, and at rung 90 plans large, unclear projects so value lands early."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "From rung 40 the learner protects a project with automated tests, and at rung 70 reviews other people's code well."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 40 the learner finishes projects and releases them, and at rung 80 maintains software that others depend on."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-1252.00, 15-1251.00, 15-1253.00, 15-1254.00, 15-1211.00, 15-1221.00]
 scope: >
   Designing, writing, testing, shipping, operating and maintaining software,
   alone, on teams and in open source, with security, privacy and ethics built

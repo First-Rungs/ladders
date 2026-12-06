@@ -3,6 +3,7 @@
 // shared with the browser, api/research.js and the tests; the page logic is
 // site/public/js/questionnaire.js and the PDF reports site/public/js/report-pdf.js.
 // Method and sources: docs/QUESTIONNAIRE.md. Apache-2.0.
+import { privacyForms } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
@@ -167,7 +168,7 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 <li><strong>What research is for.</strong> To learn how children's interests relate to fields, and to improve the questions and the matching. We publish only totals and patterns, never single responses.</li>
 <li><strong>Where it is kept.</strong> In a private repository that only First Rungs maintainers can open. We keep research responses for as long as they are useful for this research and delete them when they are not.</li></ul>
 <h2 id="sharing">Sharing First Rungs for the eleven-page report</h2><p>The share buttons open each site's own share page with a link to firstrungs.org. To unlock the eleven-page report you paste the link to your public post. First Rungs' server looks that post up once through the site's own public service (Bluesky's public API, X's embed service, or Meta's embed service for Facebook and Threads) and checks that it links to firstrungs.org. For X, it also follows each shortened t.co link in the post one step to see where it points. The site sees a request from First Rungs' server about that post, not your device. First Rungs does not store or log the link, your account name or the post, and the check is never linked to your questionnaire answers. To limit how often one visitor can ask, the server keeps a salted hash of your network address in memory for up to a day; it is never written down. Only the fact that the report is unlocked is kept, in your browser on that device.</p>
-<h2>Forms</h2><p>If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers. If you give an email, the site may send you one thank-you message through its email service, Resend, and adds you to no mailing list.</p>
+${privacyForms()}
 <h2>Questions</h2><p>Open an issue on <a href="https://github.com/First-Rungs/ladders/issues">GitHub</a> or use the <a href="/contribute/">contribution forms</a>.</p>` }));
 
   return { fields: fields.length, missing };

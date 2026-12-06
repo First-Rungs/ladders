@@ -1,5 +1,5 @@
 // npm test: contributions are measured from git history (lines changed per person,
-// bots skipped, co-authors credited), ranked, and shown on /contributors/ and ladder pages.
+// bots and AI-drafted commits skipped, co-authors credited), ranked, and shown on /contributors/ and ladder pages.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -24,7 +24,8 @@ function fixtureRepo() {
     g('-c', `user.name=${name}`, '-c', `user.email=${email}`, 'commit', '-q', '-m', msg);
   };
   commit('Ada Example', 'ada@example.com', 'ladders/chess/ladder.yaml', 5, 'Ada adds');
-  commit('Ben Sample', '42+bensample@users.noreply.github.com', 'ladders/chess/rungs/10.md', 3, 'Ben adds\n\nCo-authored-by: Ada Example <ada@example.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>');
+  commit('Ben Sample', '42+bensample@users.noreply.github.com', 'ladders/chess/rungs/10.md', 3, 'Ben adds\n\nCo-authored-by: Ada Example <ada@example.com>');
+  commit('Jordan Merger', 'jm@example.com', 'ladders/hiking/ladder.yaml', 40, 'AI draft merged by a person\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>');
   commit('First Rungs Coordinator', 'noreply@firstrungs.org', 'ops/LOG.md', 100, 'bot work');
   commit('dependabot[bot]', '49699333+dependabot[bot]@users.noreply.github.com', 'package.json', 50, 'bump');
   commit('Ben Sample', 'ben@example.com', 'package-lock.json', 1000, 'lockfile only');
@@ -32,7 +33,7 @@ function fixtureRepo() {
   return dir;
 }
 
-test('lines changed per person, bots skipped, co-authors credited, ladders tallied', () => {
+test('lines changed per person, bots and AI-drafted commits skipped, co-authors credited, ladders tallied', () => {
   const dir = fixtureRepo();
   const people = historyContributions(dir);
   assert.deepEqual(people.map((p) => [p.name, p.lines, p.ladders]), [
@@ -49,6 +50,7 @@ test('bot and login helpers', () => {
   assert.ok(!isBot('Claude Monet', 'claude@example.com'), 'a person named Claude is a person');
   assert.ok(isBot('First Rungs Coordinator', 'noreply@firstrungs.org'));
   assert.ok(isBot('vercel[bot]', 'x@y'));
+  assert.ok(isBot('Copilot', '198982749+Copilot@users.noreply.github.com'));
   assert.ok(!isBot('Jordan Clive', 'jordan@example.com'));
   assert.equal(loginFromEmail('5431582+JordanCClive@users.noreply.github.com'), 'jordancclive');
   assert.equal(loginFromEmail('a@b.com'), null);
@@ -63,6 +65,7 @@ test('matching by GitHub login or name, and the top 10% rule', () => {
   assert.deepEqual([...topTenPercent(ranked)], ['p0', 'p1', 'p2']);
   assert.deepEqual([...topTenPercent([{ name: 'Solo', lines: 1 }])], ['solo']);
   assert.deepEqual([...topTenPercent([{ name: 'Zero', lines: 0 }])], []);
+  assert.deepEqual([...topTenPercent([{ name: 'Reviewer', lines: 0, reviewed: 23 }, { name: 'Founder', lines: 0, reviewed: 0 }])], ['reviewer']);
 });
 
 test('/contributors/ lists consented people by activity and is linked from the footer', () => {

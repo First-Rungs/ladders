@@ -56,3 +56,7 @@ Sources: [GPTs-are-GPTs](https://github.com/openai/GPTs-are-GPTs), [working-with
 ## Fixes applied (6 Dec 2026)
 
 All fixes 1 to 9 applied: broad SOC fallback with `m:broad` flags (six careers now carry a Working with AI score), strict source parsing with byte-order-mark stripping, corrected β description, robot-index validation wording, CC BY 4.0 and full credits, tie wording, "reach most" wording, size-match wording, unrated career named, Canaries revision cited, parsing and fallback tests added. Counts now 141 higher, 156 some, 27 lower, 1 unrated.
+
+## Review of PR 513 (6 Dec 2026)
+
+PASS WITH FIXES. Listed careers unchanged except 25-9011.00 (blank to unrated); occupation list matches O*NET-SOC 2019 (1,016) and every source code; unrated count verified (49 All Other, 19 military, 25-9011.00). Fixes applied: unrated wording, retired-code wording, one-part-rated note (51-2099.00), "or is marked unrated". Follow-up: move 25-9011.00 to 25-4022.00 in catalog/careers.csv.

@@ -53,7 +53,7 @@ why_it_matters: >              # 1–2 sentences
 who_masters:                   # field ladders only (docs/WHO-MASTERS.md)
   summary: >                   # 2–3 sentences: what people who master it tend to be like
   habits:                      # 3–5: [{habit, work_style?, how_it_grows}], strongest first
-  basis: {method: onet-careers, onet_release: "30.3", careers: [...]}   # or {method: authored}
+  basis: {method: onet-careers, onet_release: "31.0", careers: [...]}   # copy from catalog/field-traits.csv   # or {method: authored}
 scope: >                       # boundaries; what belongs to neighbouring ladders
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]   # field: numbers; skill: list of {slug, name}
 counts_toward: []              # skill only: [{ladder: culinary-arts, rung: 20}]
