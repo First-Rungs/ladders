@@ -1,0 +1,301 @@
+id: drums-and-percussion
+name: Drums and Percussion
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: drums-and-percussion
+summary: >
+  Playing the drums and percussion, from a first steady beat on a drum kit or
+  snare drum to the playing a top graduate of a master's degree in percussion
+  performance brings to the stage, the studio and the teaching room. The
+  levels are set by the leading graded music examination systems, rock and
+  pop drum kit and classical percussion; First Rungs only places them on one
+  0 to 100 scale, side by side.
+why_it_matters: >
+  The drummer and the percussion section keep time for everyone else, in a
+  rock band, a jazz combo, an orchestra, a concert band or a marching band.
+  Machines can now program a flawless drum track, so the drummers and
+  percussionists who matter most are the ones who listen and lock in with
+  other players live, shape the feel of a performance, choose the right sound
+  for the music, and teach.
+scope: >
+  Drum kit and percussion playing as the graded systems examine it, in two
+  traditions side by side: rock and pop drum kit (Trinity College London Rock
+  & Pop and RSL Rockschool) and classical and orchestral percussion, with
+  drum kit as a separate subject (ABRSM's snare drum, timpani, tuned
+  percussion and combined percussion grades, and Trinity's Drum Kit &
+  Percussion grades). The systems cover pieces or songs, technique and
+  rudiments, reading, playing by ear, improvising and, at the higher levels,
+  a full recital. A learner may place higher on drum kit than on timpani or
+  tuned percussion, or the reverse; place each subject on its own, as the
+  systems do. Marching percussion (drum line and drum corps) has no graded
+  examination system mapped here; it is placed by the same graded levels and
+  by auditioned ensemble seats, and its skill ladder counts toward this one.
+  Instrument-neutral musicianship, ensemble playing and performing as a whole
+  belong to Music Performance; rungs here line up with the same rungs there,
+  and with Piano and Guitar. Skill ladders that will count toward the early
+  rungs of this ladder once drafted: Drum Kit Basics, Hand Drums and
+  Percussion, and Marching Band. Hand drumming traditions (djembe, conga,
+  tabla and others) are taught by teachers and communities more than by
+  graded exams and are not mapped here. Drum programming and beat making,
+  instrument making and repair, and music teaching as a career belong to
+  their own ladders. Safety: every rung page carries the same safety notes,
+  hearing protection at kit practice and in loud rehearsals (World Health
+  Organization and NIOSH safe listening guidance) and care of sticks, mallets
+  and hands. This reference ladder authors no can-dos, so it has no Safety
+  Gate; a hearing-protection gate is proposed for the Drum Kit Basics
+  skill ladder, where a can-do can require it. Beyond 100 (a note, not a rung): orchestral positions and prizes at
+  international percussion competitions, a touring or session career, an
+  Artist Diploma or doctorate in percussion, and years of teaching.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance]
+entry_prerequisites: []
+external_standard:
+  - name: Trinity College London Rock & Pop Grades and Diplomas (Drums)
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    note: >
+      The spine of this ladder for drum kit. Rock and pop drums, played to
+      backing tracks: Initial, Grades 1 to 8, then the Rock & Pop ATCL, LTCL
+      and FTCL diplomas, which Trinity offers for drums. Trinity places the
+      diplomas on the UK framework (ATCL at Level 4, LTCL at Level 6, FTCL at
+      Level 7) and likens them to first-year undergraduate, final-year
+      undergraduate and master's performance standards. The Rock & Pop pages
+      state no framework level for the grades, so they are placed in step
+      with ABRSM's, as on Guitar, an assumption of First Rungs'. Mapped by
+      level name only; no syllabus content is used. The placements are First
+      Rungs', a proposal until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Initial
+        rung: 10
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 1
+        rung: 20
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 2
+        rung: 20
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 3
+        rung: 30
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 4
+        rung: 40
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 5
+        rung: 40
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 6
+        rung: 50
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 7
+        rung: 50
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 8
+        rung: 60
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Rock & Pop ATCL
+        rung: 70
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 4; likened by Trinity to a first-year undergraduate performance standard
+      - external_level: Rock & Pop LTCL
+        rung: 80
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 6; likened by Trinity to a final-year undergraduate performance standard
+      - external_level: Rock & Pop FTCL
+        rung: 90
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 7; likened by Trinity to a master's performance standard. One performance exam, so First Rungs places it at 90, reaching up to 100
+      - external_level: Rock & Pop FTCL
+        rung: 100
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: top of the Trinity Rock & Pop scale
+  - name: RSL Rockschool Graded Music Exams (Drums)
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/graded-music-exams/
+    note: >
+      Rock and popular drum kit: Debut (which RSL places at Entry Level 3, as
+      on Guitar) and Grades 1 to 8. Grades are placed in step with ABRSM's
+      and Trinity's. RSL's Professional Performance and Teaching Diplomas
+      above Grade 8 are not mapped in this draft, because their levels for
+      drums were not confirmed. Mapped by grade name; proposal until the
+      issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Debut
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+  - name: ABRSM Percussion Grades and Music Performance Diplomas
+    publisher: ABRSM (Associated Board of the Royal Schools of Music)
+    url: https://www.abrsm.org/sites/default/files/2023-10/Percussion%20Practical%20Syllabus_0.pdf
+    note: >
+      The spine of this ladder for classical and orchestral percussion. Four
+      subjects, each with Grades 1 to 8: Snare Drum, Timpani, Tuned
+      Percussion and Percussion (Combined); ABRSM offers no Initial Grade and
+      no drum kit in percussion. ABRSM's percussion syllabus places Grades 1
+      to 3 at RQF Level 1, Grades 4 and 5 at Level 2 and Grades 6 to 8 at
+      Level 3; its LRSM and FRSM specification lists percussion among its
+      subjects (RQF Level 6 and Level 7). The ARSM (RQF Level 4), which those
+      diplomas progress from, is not listed by instrument there or on
+      ABRSM's diplomas page; it is mapped as on Guitar, an unconfirmed
+      assumption of First Rungs', to confirm for percussion before
+      promotion. Placed exactly as on Piano and Guitar.
+      Mapped by grade name; proposal until the issuer or a maintainer
+      confirms.
+    level_mapping:
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+      - external_level: ARSM
+        rung: 70
+        url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+        note: RQF Level 4, the level of the first year of a bachelor's degree; percussion not yet confirmed by subject
+      - external_level: LRSM
+        rung: 80
+        url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+        note: RQF Level 6; ABRSM likens it to the final year of an undergraduate degree
+      - external_level: FRSM
+        rung: 90
+        url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+        note: RQF Level 7 (master's level); a single recital exam with a written or spoken submission, so First Rungs places it at 90, reaching up to 100
+      - external_level: FRSM
+        rung: 100
+        url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+        note: top of the ABRSM scale
+  - name: Trinity College London Drum Kit & Percussion Grades
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/percussion
+    note: >
+      Trinity's classical and jazz graded exams for drum kit, snare drum,
+      timpani, tuned percussion and orchestral percussion: Initial and Grades
+      1 to 8. The page states no framework level for the grades, so they are
+      placed in step with ABRSM's and with Trinity's classical grades on
+      Piano, an assumption of First Rungs'. Trinity's classical performance
+      diplomas (ATCL, LTCL, FTCL) were not confirmed for percussion in this
+      draft, so they are not mapped here; drum kit players reach the
+      diplomas through the Rock & Pop route above. Mapped by level name;
+      proposal until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Initial
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+credential_crosswalk:
+  - credential: Music merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/music/
+    note: About this rung when earned on drums or percussion, the same rung Music Performance and Guitar give the badge on any instrument. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Music in Percussion Performance (NASM-accredited school)
+    issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
+    rung: 80
+    url: https://nasm.arts-accredit.org/
+    note: About this rung for a strong graduate, the same rung Music Performance, Piano and Guitar give the bachelor's in performance. Proposal until a maintainer confirms.
+  - credential: ABRSM FRSM diploma (percussion)
+    issuer: ABRSM
+    rung: 90
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: Calibration, listed at 90 and reaching up to 100, as on Piano and Guitar; Music Performance places the FRSM at 100. One recital exam with a written or spoken submission; the master's degree at rung 100 also asks for percussion ensemble, large ensemble, pedagogy or repertoire study and music research. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Music in Percussion Performance
+    issuer: Accredited universities and conservatories (example, Northwestern University Bienen School of Music)
+    rung: 100
+    url: https://www.music.northwestern.edu/academics/degrees/mm/winds-percussion
+    note: About this rung for a strong graduate (two degree recitals, applied percussion, percussion ensemble, a major band or orchestra every term, percussion pedagogy or repertoire study, music research), the same rung Music Performance gives the master's in performance. Proposal until a maintainer confirms.
+sources:
+  - title: Rock & Pop
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    used_for: the Rock & Pop range (Initial to Grade 8, then diplomas) and its instruments, drums among them (as opened for Guitar)
+  - title: Rock & Pop Grades
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+    used_for: the Rock & Pop graded exams for drums (link for learners)
+  - title: Rock & Pop Diplomas
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+    used_for: confirming drums among the diploma instruments and placing the Rock & Pop ATCL, LTCL and FTCL by Trinity's own framework levels and performance-standard comparisons
+  - title: Drum Kit & Percussion
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/percussion
+    used_for: the Trinity classical and jazz percussion subjects (drum kit, snare drum, timpani, tuned percussion, orchestral percussion) and their range, Initial to Grade 8
+  - title: Graded Music Exams
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/graded-music-exams/
+    used_for: drums among the Rockschool instruments; the graded levels (Debut at Entry Level 3, Grades 1 to 8); the professional diplomas named but not mapped
+  - title: Percussion Practical Grades syllabus from 2020
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/Percussion%20Practical%20Syllabus_0.pdf
+    used_for: the four ABRSM percussion subjects, Grades 1 to 8 with no Initial Grade and no drum kit, and their RQF levels
+  - title: Qualification Specification, Music Performance Diplomas from 2024 (LRSM and FRSM)
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-11/Performance%20LRSM%20and%20FRSM%20Qualification%20Specification%20from%202024%20English.pdf
+    used_for: confirming percussion among the LRSM and FRSM subjects; placing ARSM, LRSM and FRSM (as on Piano)
+  - title: Master of Music, Wind and Percussion Performance
+    publisher: Northwestern University Bienen School of Music
+    url: https://www.music.northwestern.edu/academics/degrees/mm/winds-percussion
+    used_for: defining rung 100 (two degree recitals, applied percussion, percussion ensemble, a major ensemble every term, percussion pedagogy or repertoire study, music research)
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: the youth source near rung 30 (cited, as on Music Performance and Guitar)
+  - title: International Drum Rudiments
+    publisher: Percussive Arts Society
+    url: https://pas.org/resources/rudiments
+    used_for: ways to learn (the forty rudiments, with a PDF to download)
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: the hearing-protection notes on every rung (as on Audio Production)
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: the hearing-protection notes on every rung (as on Audio Production)
+license: CC-BY-4.0

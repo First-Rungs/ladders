@@ -1,0 +1,97 @@
+id: electric-motors
+name: Electric Motors
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  How electric motors and generators work, from magnets, a first battery loop
+  and an electromagnet, through building a simple coil motor and lighting an
+  LED with a generator, to choosing a motor, gearing and battery for a small
+  project and running it forward and backward with a switch.
+why_it_matters: >
+  Motors move nearly everything that moves on its own, from fans and drills to
+  electric cars and robots, and generators make most of the world's
+  electricity. A young person who has built a motor with their own hands
+  understands what is inside every one of them, and can judge whether a motor
+  chosen by a catalogue, a kit or an AI helper will really do the job.
+scope: >
+  Battery-powered, low-voltage motors only: magnets and poles, a complete
+  loop, electromagnets, how a coil motor and its commutator work, motors run
+  as generators, the parts inside a small toy motor, the main kinds of motor
+  (brushed DC, gear motor, hobby servo, stepper, brushless) and what each
+  suits, gearing for speed or turning force, reversing with a switch,
+  measuring a motor's current running free and briefly loaded, and choosing a
+  motor, gearing and battery pack for a small project. Programming a
+  microcontroller to drive a motor belongs to the Microcontroller Projects
+  skill ladder and Electrical Engineering rung 25; soldering, lithium pack
+  charging and power tools to the rung 35 Safety Gate of Electrical
+  Engineering and Robotics; motors that plug into the wall, and the opening of
+  any mains appliance, to Electrical Trade behind its rung 45 gate. No rung
+  of this ladder uses wall power. Basic Circuits builds one electromagnet and
+  one simple motor as part of a circuits ladder; this ladder goes further into
+  how motors and generators work and how to pick and drive them.
+  Counts toward Electrical Engineering rung 10 (Turns electricity into motion
+  and motion into electricity). Field rungs are cumulative, so rungs 1 and 2
+  also cover Electrical Engineering rungs 0 and 5, and rung 3 meets rung 10.
+  Rung 4 goes beyond rung 10 and covers part of Electrical Engineering rung
+  25 (motor current free and under load), without the motor driver,
+  microcontroller and programming that rung also asks for; those belong to
+  Microcontroller Projects.
+rungs:
+  - slug: magnets-and-loops
+    name: Magnets and Loops
+  - slug: electromagnets
+    name: Electromagnets
+  - slug: motors-and-generators
+    name: Simple Motors and Generators
+  - slug: choosing-and-driving-motors
+    name: Choosing and Driving Motors
+counts_toward:
+  - ladder: electrical-engineering
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [basic-circuits]
+  feeds: [electrical-engineering, microcontrollers, robot-building, robotics, rc-cars, solar-power-projects, mechanical-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Electricity merit badge
+    issuer: Scouting America
+    rung: 3
+    url: https://www.scouting.org/merit-badges/electricity/
+    note: Partial overlap only. The badge's electromagnet and its topics on kinds of current and how electricity is generated sit at rungs 2 and 3; its home safety inspection, emergency response, fuses and breakers, room diagram, meter and bill, and career parts belong to Electrical Trade and Electrical Engineering rungs 0 to 30. Finishing this ladder does not earn the badge. A proposal until a maintainer confirms it.
+sources:
+  - title: Electricity merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electricity/
+    used_for: youth-program topics (electromagnet, generation, kinds of current) behind rungs 2 and 3 (cited, never copied)
+  - title: Stripped-Down Motor
+    publisher: Exploratorium Teacher Institute (Science Snacks)
+    url: https://www.exploratorium.edu/snacks/stripped-down-motor
+    used_for: the coil motor build at rung 3 (alkaline C or D cell, ceramic magnets, enamelled wire on paper-clip supports)
+  - title: Faraday's Electromagnetic Lab
+    publisher: PhET Interactive Simulations, University of Colorado Boulder
+    url: https://phet.colorado.edu/en/simulations/faradays-electromagnetic-lab
+    used_for: electromagnets, coils and generators at rungs 2 and 3
+  - title: Magnets
+    publisher: US Consumer Product Safety Commission
+    url: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets
+    used_for: the swallowed-magnet warning on rungs 1 to 3
+  - title: Battery Safety
+    publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+    url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+    used_for: lithium pack handling behind the rung 4 Safety Gate
+  - title: Electrical Engineering field ladder, rungs 0 to 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electrical-engineering/
+    used_for: calibrating rungs 1 to 3 to field rungs 0, 5 and 10, rung 4 to part of field rung 25, and keeping lithium charging with an adult until field rung 35
+  - title: Physics (high school textbook)
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/details/books/physics
+    used_for: magnetic fields of currents, induction, motors and generators (rungs 2 to 4)
+license: CC-BY-4.0
