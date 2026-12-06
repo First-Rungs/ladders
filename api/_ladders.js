@@ -561,6 +561,7 @@ export const LADDER_IDS = new Set([
   'tennis',
   'tennis-strokes',
   'terrain-park',
+  'textile-and-apparel-manufacturing',
   'theater-acting',
   'throwing-and-catching',
   'tide-pooling',
