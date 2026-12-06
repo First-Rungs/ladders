@@ -41,6 +41,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [53-5011.00, 53-5021.00, 17-2121.00, 39-7012.00, 27-2022.00, 53-5022.00]
+workforce_entry:
+  rung: 60
+  roles: ["assistant sailing instructor", "sailing instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is where a sailor starts teaching beginners as a sailing assistant or entry instructor, the usual first paid job in sailing. Working as a licensed captain or an instructor of intermediate sailors is rung 70."
 scope: >
   Sailing small boats and keelboats, from a first lesson to instructor training,
   captain licensing, offshore passage making and elite racing and passage

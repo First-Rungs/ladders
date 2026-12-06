@@ -43,6 +43,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [47-2031.00, 47-1011.00, 11-9021.00, 47-4011.00, 51-7011.00, 47-2081.00]
+workforce_entry:
+  rung: 50
+  roles: ["carpenter's helper", "apprentice carpenter"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner is ready to start work on a real jobsite or a pre-apprenticeship, reading plans and knowing the main hazards. Framing at a working pace as a first- or second-year apprentice is rung 60."
 scope: >
   Residential and light-commercial carpentry: hand and power tools and their
   safety, wood and building materials, reading plans, layout, framing floors,

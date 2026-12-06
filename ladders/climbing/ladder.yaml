@@ -44,6 +44,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [39-9032.00, 33-9092.00, 27-2022.00, 39-7012.00, 49-9081.00, 37-3013.00]
+workforce_entry:
+  rung: 60
+  roles: ["climbing wall instructor", "climbing gym instructor"]
+  basis:
+    method: credential
+    note: "Rung 60 holds the top-rope climbing wall instructor certification, which allows a climber to instruct top-rope climbing on indoor walls, and gym instruction is a common first paid role in the field. Teaching lead climbing or coaching youth climbers is rung 70."
+    sources:
+      - title: "Climbing Wall Instructor"
+        publisher: "American Mountain Guides Association"
+        url: https://amga.com/climbing-wall-instructor/
 scope: >
   Rock climbing in gyms and outdoors: bouldering, top rope, sport and
   traditional (trad) leading, multi-pitch climbing, competition climbing as

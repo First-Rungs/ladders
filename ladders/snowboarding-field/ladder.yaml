@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [33-9092.00, 27-2022.00, 27-2021.00, 39-9031.00, 39-7012.00, 29-9091.00]
+workforce_entry:
+  rung: 50
+  roles: ["snowboard instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where a rider starts to teach first-timers in a ride school, the work of a new snowboard instructor. Teaching through the intermediate zone at about Level II is rung 70."
 scope: >
   Snowboarding at resorts and in the backcountry: all-mountain and freeride
   riding, terrain park and freestyle, teaching and coaching, and avalanche

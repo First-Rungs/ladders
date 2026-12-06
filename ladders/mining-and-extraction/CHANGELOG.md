@@ -1,0 +1,4 @@
+# Changelog
+
+## 1.0.0 — 6 Dec 2026
+- First draft, at master level from the start: fifteen rungs (every multiple of 10, finer rungs 5, 15 and 25 for the many learners in the lower rungs, and 45 before observe-only visits to working sites). Safety Gates at 25 (public tours), 45 (observe-only visits after the operator's hazard training for visitors) and 50 (adults only into site work, through MSHA-compliant new miner training or a rig orientation). 100 is the superintendent level of practice or a master's graduate in mining or petroleum engineering; the base license band (state examiner, shot-firer and assistant foreman certificates, blaster certification) sits at 80. All credential mappings are proposals. Status draft; drafted with AI.
