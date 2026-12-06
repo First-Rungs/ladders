@@ -35,7 +35,7 @@
 1. One ladder for several disciplines. Rungs 50 to 100 are written so that each can-do can be met in any one discipline, with examples from several; a reviewer may prefer separate ladders for respiratory therapy and surgical technology later.
 2. Perfusion has no entry role at 50 and usually starts from a science degree in a graduate program, so it joins the ladder at 60 and its CCP sits at 100.
 3. The health information strand has no patient contact; its CCA sits at 50 beside the clinical entry credentials, though the gate's patient-contact lines do not apply to it.
-4. Physician assistant (29-1071) is in the career list but left to Medicine.
+4. Physician assistant (29-1071) was in the coverage row's career list; it is dropped from this ladder's catalog row and left to Medicine.
 
 ## Sources opened
 - NBRC, Examinations: https://www.nbrc.org/examinations/

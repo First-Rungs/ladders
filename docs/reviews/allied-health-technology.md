@@ -44,7 +44,7 @@ Written by the Independent Review (did not write the draft) on branch `parallel-
 - `docs/dossiers/allied-health-technology.md` and `CHANGELOG.md`: matching notes.
 
 ## Follow-ups (shared files, coordinator)
-- `catalog/catalog.csv` onet_codes: replace 15-1211.00 with 15-1211.01, drop 29-1071.00; regenerate the field-traits line and update `who_masters.basis.careers`.
+- Done by the coordinator before landing: `catalog/catalog.csv` onet_codes now use 15-1211.01 in place of 15-1211.00 and drop 29-1071.00, and `who_masters.basis.careers` matches the regenerated field-traits line. The habits still sit among the field's strongest and most distinctive styles.
 - `catalog/breadth.csv` and `catalog/field-interests.csv` rows for this field; `brand/ICON-MAP.csv` row; `api/_ladders.js` regenerated on landing.
 - When Medical Imaging, Medical Laboratory Science and Medical Assisting are drafted, their scopes should name this boundary back.
 
