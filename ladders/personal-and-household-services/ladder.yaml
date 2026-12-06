@@ -1,0 +1,257 @@
+id: personal-and-household-services
+name: Personal and Household Services
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: personal-and-household-services
+summary: >
+  Caring for other people's clothes, homes and household affairs as a service:
+  from sorting and folding the family laundry and reading care labels, through
+  pressing, stain removal, organizing and housekeeping to a standard, to
+  master-level work running a garment-care business, a housekeeping
+  department or the household of a large private estate.
+why_it_matters: >
+  Every household has clothes to clean, rooms to keep and errands to run, and
+  many pay for help with them: laundries and dry cleaners, housekeepers,
+  professional organizers, house sitters and household managers. Folding
+  machines, robot vacuums and scheduling apps now do some of the routine work,
+  so the people who climb are the ones who can judge quality, care for
+  delicate things, earn a household's trust and lead a team.
+who_masters:
+  summary: >
+    People who master personal and household services tend to ask others to
+    check their work and learn from it, follow through on every promise, notice
+    the small things a customer will notice, work honestly with other people's
+    belongings and work smoothly beside a team. The work is hands-on and
+    orderly, with a part for leading and persuading, and it rewards good
+    relations with the people alongside and an employer that backs its staff.
+    The rungs grow each of these habits through practice.
+  habits:
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: The learner asks the person they help what must be kept at 25, asks an experienced worker to check difficult stain removal at 60, and trains others with written procedures at 70.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner finishes the basket they started at 5, keeps a closet in order for a month at 10, and keeps every promise to customers of a small service at 40.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner reads every care label at 10, writes checklists that say what done looks like at 30, and notes each stain and missing button at intake at 50.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner owns up to a shrunk jumper at 20, keeps a record of every visit to another home at 35, and handles damage claims fairly at 70.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: The learner shares the household's laundry and tidying through a chore chart at 10, works a station in a team at 50, and leads a shift or crew at 70.
+  basis: {method: onet-careers, onet_release: "31.0", careers: [37-2012.00, 51-6011.00, 51-6021.00, 37-1011.00, 39-1022.00]}
+workforce_entry:
+  rung: 50
+  roles: ["laundry or dry-cleaning counter and assembly worker", "housekeeping attendant", "professional organizer's assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner works an assigned station (counter, tagging and assembly, finishing, or a housekeeping round) through a shift to the employer's standard after the employer's training, which is how laundries, dry cleaners, hotels and household staffing employers hire. O*NET places these entry careers in its lowest job zone (little or no training to start). The first year of a Dry Cleaner apprenticeship and skilled spotting and finishing sit at 60."
+scope: >
+  Personal and household services as work done for others: laundry and garment
+  care (sorting, washing, stain removal and spotting, pressing and finishing,
+  dry cleaning and wet cleaning, counter and assembly work, and running a
+  laundry or dry-cleaning business); housekeeping to a standard in private
+  homes, and household management and household staff work up to running the
+  household of a large private residence or estate; professional organizing;
+  and errand, concierge and house-sitting services for households. The bottom
+  rungs use the learner's own home and family laundry, care labels, a closet
+  or shelf, a chore chart, safe stain tests, an iron with an adult and
+  arranged help for a relative or neighbour; the middle rungs follow 4-H
+  family and consumer sciences projects, FCCLA, a small service for known
+  families and a guided visit to a laundry, dry cleaner or housekeeping
+  department; the top rungs follow the Drycleaning and Laundry Institute's
+  certifications, the International Executive Housekeepers Association's
+  designations, the Board of Certification for Professional Organizers' CPO
+  (developed by NAPO, the National Association of Productivity and Organizing
+  Professionals), the registered apprenticeships Dry Cleaner and Manager,
+  Household (Private Residence), and hospitality or family and consumer
+  sciences degrees.
+  Neighbouring ladders, linked and not repeated: running one's own household
+  (chores, cleaning, laundry and home routines) is Family Life and Home
+  Management, which this ladder builds on; sewing and alterations are Sewing
+  Basics and Tailoring and Sewing; caring for children is Babysitting and
+  Early Childhood and Childcare; caring for animals is Pet Sitting and Pet
+  Care; repairs are Home Repairs and the trade ladders; serving customers is
+  Customer Service; starting a business is Entrepreneurship; designing rooms is
+  Room Design and Interior Design (catalogued); hotels, resorts and concierge
+  desks are Hospitality and Food Service Management (catalogued); commercial
+  building cleaning and janitorial work are Building Maintenance, Cleaning and
+  Facility Services (a planned field); hair, skin and nail care are
+  Cosmetology (catalogued); caring for older adults is Gerontology. Escort and
+  dating services, which the coverage data groups here, are out of scope.
+  Safety: household products, the washer and the dryer follow the Family Life
+  rung 15 Safety Gate (bleach never mixed with ammonia or acids; products
+  labelled Danger stay with an adult), reused at rung 15. The iron follows the
+  Sewing Basics Machine Basics gate, reused at rung 20. Rung 25 help for
+  another household happens with an adult present. Rung 35 is a Safety Gate
+  for working inside another household's home; it reuses the Pet Sitting rung
+  4 rules (pending) and the Babysitting rung 3 pattern and adds no new rule.
+  Dry-cleaning machines, solvents and professional spotting chemicals are
+  handled only by trained adults while the learner is a minor; steam presses
+  and industrial ironers only after the employer's training and where youth-
+  labor rules allow (U.S. Department of Labor YouthRules, a pointer only; the
+  ladder states no ages and gives no legal advice).
+  While the learner is a minor, paid housekeeping in private homes (50 and
+  60) happens only with an adult co-worker or supervisor from the employer in
+  the same home, never alone in the home of a customer the family does not
+  know.
+  Placement: the first paid station sits at 50, skilled spotting, finishing
+  and the first apprenticeship year at 60, leading a shift and the DLI CPD at
+  70, and management (laundry and dry-cleaning manager, executive
+  housekeeper, household manager, CPO) at 80; 100 is a highly capable
+  professional who leads a household-services organization or complex estate,
+  sets standards others adopt and teaches the trade.
+  Beyond 100 (a note, not a rung): owning and running a group of garment-care
+  businesses, leading a household staffing or training institution, and
+  writing the industry's standards.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [family-life, sewing-basics, customer-service]
+  feeds: [entrepreneurship, management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Family and Consumer Science project (a completed project year in clothing and textiles or home environment)
+    issuer: 4-H (Oregon State University Extension example)
+    rung: 20
+    url: https://extension.oregonstate.edu/4h/family-consumer-science-projects
+    note: About this rung for a first project year; projects differ by state and year, and later years may reach rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: "merit badge: Family Life"
+    issuer: Scouting America
+    rung: 25
+    url: https://www.scouting.org/merit-badges/family-life/
+    note: About this rung for its household jobs and home project; Family Life and Home Management places it at 30, where its household-meeting topics fit better. Cited as a source only, not opened in this draft. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: FCCLA STAR Event or national program project in a family and consumer sciences or career area
+    issuer: Family, Career and Community Leaders of America
+    rung: 40
+    url: https://fcclainc.org/compete/competitive-events/star-events
+    note: About this rung for a completed project or event entry; membership alone is not a rung. Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: Occupational Safety and Health Administration (Outreach Training Program)
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: About this rung, as on other trade ladders. Awareness training, not a license. Proposal until a maintainer confirms.
+  - credential: Certified Environmental Drycleaner (CED)
+    issuer: Drycleaning and Laundry Institute
+    rung: 60
+    url: https://dlionline.org/membership/knowledge/professional-certifications/
+    note: About this rung for knowledge of environmental rules, waste handling and safe operation for a solvent type. Open to people who own or work in an operating drycleaning or laundry business; DLI suggests several years of industry experience first. Renewed every three years. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, first year (Dry Cleaner, RAPIDS 0649)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung; completion sits near 70. Title from catalog/coverage/apprenticeship-coverage.csv (DOL list); programs vary by state and employer and may be rare. Proposal until a maintainer confirms.
+  - credential: Certified Professional Drycleaner (CPD) or Certified Professional Wetcleaner (CPW)
+    issuer: Drycleaning and Laundry Institute
+    rung: 70
+    url: https://dlionline.org/membership/knowledge/professional-certifications/
+    note: About this rung (business management, customer service, fibres and fabrics, stain removal and the cleaning process). Same eligibility as the CED. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Environmental Services Executive (CESE), IEHA's core designation (formerly Certified Executive Housekeeper, CEH)
+    issuer: International Executive Housekeepers Association
+    rung: 70
+    url: https://www.onetonline.org/link/certinfo/8956-A
+    note: About this rung for supervisors and new managers. O*NET OnLine lists it at IEHA's core level (no degree or long experience required), by exam after an optional course, renewed every three years; IEHA's own site is being rebuilt within ISSA, so the current name is from O*NET. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Environmental Services Executive (RESE; formerly Registered Executive Housekeeper, REH)
+    issuer: International Executive Housekeepers Association
+    rung: 80
+    url: https://www.onetonline.org/link/certinfo/8955-B
+    note: About this rung. O*NET OnLine lists it at an advanced level (an associate degree or higher plus more than two years of experience, or IEHA's core certification), by exam, renewed every three years. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Professional Organizer (CPO)
+    issuer: Board of Certification for Professional Organizers (developed by NAPO)
+    rung: 80
+    url: https://www.napo.net/page/Certification
+    note: About this rung (a high school diploma, 1,000 documented hours of paid organizing work within five years, a multiple-choice exam and a code of ethics). The hours requirement places it with running one's own client work. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Garment Care Professional (CGCP)
+    issuer: Drycleaning and Laundry Institute
+    rung: 80
+    url: https://dlionline.org/membership/knowledge/professional-certifications/
+    note: About this rung; a title given after earning the CED, CPD and CPW. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship completed (Manager, Household (Private Residence), RAPIDS 1061)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung on completion. Title from catalog/coverage/apprenticeship-coverage.csv (DOL list); programs may be rare. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in hospitality management or family and consumer sciences
+    issuer: Accredited universities (UNLV example)
+    rung: 90
+    url: https://www.unlv.edu/hospitality
+    note: About rungs 80 to 90 for knowledge depth on a route other than apprenticeship; rung 90 also asks for directing several sites or an estate. Proposal until a maintainer confirms.
+sources:
+  - title: Professional certifications
+    publisher: Drycleaning and Laundry Institute
+    url: https://dlionline.org/membership/knowledge/professional-certifications/
+    used_for: rungs 60 to 80 (CED, CPD and CPW content, eligibility for people working in the business, suggested experience, three-year renewal, CGCP after all three); no wording reused
+  - title: Registered Environmental Services Executive (Registered Executive Housekeeper)
+    publisher: O*NET OnLine certification finder (U.S. Department of Labor), for the International Executive Housekeepers Association
+    url: https://www.onetonline.org/link/certinfo/8955-B
+    used_for: rung 80 (IEHA's advanced designation, its level, education and experience requirements, exam and renewal)
+  - title: Certified Environmental Services Executive (formerly Certified Executive Housekeeper)
+    publisher: O*NET OnLine certification finder (U.S. Department of Labor), for the International Executive Housekeepers Association
+    url: https://www.onetonline.org/link/certinfo/8956-A
+    used_for: rung 70 (IEHA's core designation, its current name, level, exam and renewal)
+  - title: International Executive Housekeepers Association (now within ISSA)
+    publisher: ISSA
+    url: https://www.issa.com/ieha/
+    used_for: rungs 70 to 100 (the association; ieha.org now leads here while its site is rebuilt)
+  - title: Certification
+    publisher: National Association of Productivity and Organizing Professionals (NAPO), for the Board of Certification for Professional Organizers
+    url: https://www.napo.net/page/Certification
+    used_for: rung 80 (CPO eligibility, paid hours, exam and code of ethics; NAPO developed the CPO and BCPO administers it)
+  - title: Certified Professional Organizer
+    publisher: O*NET OnLine certification finder (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/certinfo/14153-A
+    used_for: rung 80 (renewal every three years; exam on the BCPO body of knowledge)
+  - title: Removing Clothing Stains (Guide C-502)
+    publisher: New Mexico State University, College of Agricultural, Consumer and Environmental Sciences
+    url: https://pubs.nmsu.edu/_c/C502/
+    used_for: rungs 15 and 20 (test on a hidden spot first, never combine removers and especially ammonia and chlorine bleach, ventilate, store removers away from children); no wording reused
+  - title: Family and Consumer Science projects
+    publisher: Oregon State University Extension Service (4-H)
+    url: https://extension.oregonstate.edu/4h/family-consumer-science-projects
+    used_for: rungs 5 to 30 (clothing and textiles and home environment as youth project areas); already cited by Family Life, not reopened
+  - title: Family, Career and Community Leaders of America
+    publisher: FCCLA
+    url: https://fcclainc.org/
+    used_for: rungs 30 and 40 (the career and technical student organization for family and consumer sciences students); already cited by Family Life, not reopened
+  - title: "merit badge: Family Life"
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/family-life/
+    used_for: a youth program touching rung 25, cited as a source only, never as a title here; already cited by Family Life, not reopened
+  - title: Laundry and Dry-Cleaning Workers (51-6011.00), Pressers (51-6021.00), Maids and Housekeeping Cleaners (37-2012.00), First-Line Supervisors of Housekeeping and Janitorial Workers (37-1011.00), First-Line Supervisors of Personal Service Workers (39-1022.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-6011.00
+    used_for: the field's careers, job zones and who_masters (through catalog/field-traits.csv, O*NET 31.0 over five careers; 39-9099.00 has no Work Styles data); not opened
+  - title: Apprenticeship occupations
+    publisher: Apprenticeship.gov (U.S. Department of Labor)
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    used_for: rungs 60 and 80; titles Dry Cleaner (RAPIDS 0649) and Manager, Household (Private Residence) (RAPIDS 1061) from catalog/coverage/apprenticeship-coverage.csv (DOL list); not opened
+  - title: YouthRules
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: youth-labor pointers at rungs 35 to 50, with no legal advice; already cited elsewhere in the standard
+  - title: OSHA Outreach Training Program
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/training/outreach
+    used_for: the rung 50 crosswalk; already cited elsewhere in the standard
+  - title: Family Life and Home Management field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/family-life/
+    used_for: the reused products, washer and dryer gate (rung 15) at rung 15, and the boundary between running one's own household and serving others
+  - title: Pet Sitting skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/pet-sitting/
+    used_for: the reused rules for entering another family's home (rung 4, pending) at rung 35
+  - title: Sewing Basics skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/sewing-basics/
+    used_for: the reused iron gate (Machine Basics) at rung 20
+license: CC-BY-4.0
