@@ -35,10 +35,13 @@ next:
 safety:
 - can_do: polymer-clay-3-hands-1
   why: 'Blades: thin clay blades are sharper than they look and flex. This follows the craft-knife part of the Drawing and Painting rung 25 Safety Gate: a mentor or qualified adult shows safe cutting first and watches several sessions before the learner cuts without an adult beside them. The blade is pressed straight down, fingers on its back edge and clear of the edge, it is never wiped along its edge, and it is stored with a guard or edge-down in a closed box. Until signed off, the learner slices with a plastic clay cutter or a dull knife kept for clay.'
+  tier: gate
 - can_do: polymer-clay-3-hands-3
   why: 'Oven: this follows the heat part of the Culinary Arts rung 15 Safety Gate (an adult in the kitchen until a mentor has seen the learner cook safely several times); that gate names the stovetop, and Culinary Arts rung 30, where oven work enters, says the rung 15 gates still apply and adds oven mitts, not towels. So an adult is in the kitchen until a mentor has watched the learner cure work safely several times, and the learner uses oven mitts, not towels. While the learner is a minor, the adult chooses the oven (a home oven, or a toaster oven kept for craft use whose element is far enough from the clay not to scorch it) and checks it with a thermometer. Bake at the package temperature and time, never higher; preheat fully; middle shelf; a tile, glass, a silicone mat or a pan kept for clay, or a food pan only with baking paper or foil between it and the clay, and never returned to food use without that barrier; never a microwave; windows open or a fan on. If clay burns or smokes, the oven is turned off with the door kept shut, everyone leaves the kitchen, an adult opens the windows, and the oven is cleaned once cool.'
+  tier: gate
 - can_do: polymer-clay-3-heart-1
   why: 'Beads and charms are small parts: they stay in closed containers out of reach of babies, toddlers and younger children, and bead jewelry is never given to or worn by a baby or toddler, as on Jewelry Making rungs 0 and 5 and the Beading ladder.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

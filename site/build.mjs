@@ -255,6 +255,11 @@ const rankedMaint = ranked.filter(isMaint);
 const revKeys = new Set(expertReviewerNames(ladders).map(nameKey));
 const rankedRev = ranked.filter((p) => !isMaint(p) && revKeys.has(nameKey(p.name)));
 const maintainers = domainMaintainers(ladders);
+// community/adopters.yaml: organizations that use or back First Rungs and agreed to be listed (consent: true).
+const ADOPTER_ROLES = ['adopter', 'backer', 'adopter and backer'];
+const adopters = (YAML.parse(fs.readFileSync(path.join(root, 'community', 'adopters.yaml'), 'utf8'))?.adopters || [])
+  .filter((a) => a && a.consent === true && a.name && a.url && ADOPTER_ROLES.includes(a.role))
+  .sort((a, b) => String(a.name).localeCompare(String(b.name)));
 const personOf = (name) => people.find((p) => nameKey(p.name) === nameKey(name));
 const canDoCount = ladders.reduce((n, l) => n + l.rungsData.reduce((m, r) => m + (r.can_dos || []).length, 0), 0);
 
@@ -456,6 +461,15 @@ const MADE_STEPS = [
   ['nominate', 'Expert maintained', 'kept current by named experts', 'Named experts in the field become its maintainers. They keep it current and approve every change under the review rules.'],
 ];
 const homeInst = institutions.slice(0, 6);
+// What adopting First Rungs means: shared by /how-it-works/#programs and /adopt/.
+const ADOPT_WAYS = [
+  ['Adopt', `Use a ladder as published, or adapt it, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: credit First Rungs and link to firstrungs.org. Adopting a ladder does not mean First Rungs has reviewed or endorsed a program.`],
+  ['Cite', 'Every ladder page states its version and the date it was last updated, and gives a ready citation. Cite the version used. Can-do IDs do not change within a major version.'],
+  ['Map your own programs', 'Map classes, badges, certificates or apprenticeship steps to rungs, so that families can see where a program leads (<a href="/contribute/credential/">map a credential to a rung</a>).'],
+  ['Integrate', `The <a href="/developers/">ladder feed</a> publishes every ladder as JSON, with permanent can-do IDs and a version contract: patch for wording, minor for additions, major for re-scaling (<a href="${REPO}/blob/main/docs/FEED.md">feed guide</a>).`],
+  ['Confirm progress', 'The open <a href="/developers/mentor-checks/">Mentor Checks protocol</a> lets an app ask a trusted adult to confirm can-dos and returns a signed record that the family keeps. First Rungs holds nothing that identifies a child.'],
+];
+const adoptWays = () => `<ul class="forprog">${ADOPT_WAYS.map(([head, text]) => `<li><strong>${head}.</strong> ${text}</li>`).join('')}</ul>`;
 // The one accurate line about review, used wherever the site talks about how ladders are checked.
 const REVIEW_LINE = 'Every ladder is reviewed by a separate reviewer before it\'s published.';
 // The three pillars (ruled 4 Dec 2026), equal on the homepage, /how-it-works and /about.
@@ -467,7 +481,7 @@ const PILLARS = [
 const pillarList = (cls = 'pillars') => `<ul class="${cls}">${PILLARS.map(([icon, name, line, href]) => `<li><a href="${href}">${ui(icon, 28)}<span><b>${name}</b><small>${line}</small></span></a></li>`).join('')}</ul>`;
 // How a rung gets checked: the Mentor Checks flow in three steps (homepage strip and /mentor-checks/).
 const CHECK_STEPS = [
-  ['can-dos', 'The parent asks', 'In the family\'s own app, the parent picks the can-dos and sends a link or QR code to a mentor they know.'],
+  ['can-dos', 'The parent asks', 'In <a href="/apps/">a mobile app</a> the family chooses, the parent picks the can-dos and sends a link or QR code to a mentor they know.'],
   ['mentor-check', 'A mentor you trust checks it', 'With the simple mentor app, they use each can-do\'s \u201cHow a mentor checks it\u201d line: watch, ask, tap yes or not yet.'],
   ['evidence', 'The record goes home', 'The signed result is saved to the family\'s record, in whatever app the family uses.'],
 ];
@@ -480,7 +494,7 @@ const AUDIENCES = [
   ['feed', 'Schools and programs', 'One open standard for ladders and Mentor Checks, free to adopt, cite and build on. Records stay with the family.', '/how-it-works/#programs'],
 ];
 
-// Why First Rungs (Jordan, 6 Dec 2026): the aim is to start work already past the first rungs.
+// Why First Rungs (Jordan, 6 Dec 2026): the aim is to begin a career already past the first rungs.
 const WHY_POINTS = [
   ['AI and robots are taking the first rungs.', 'The beginner work that used to teach a trade or a profession is going first.'],
   ['The work left rewards real mastery.', 'Judging, directing and improving what machines do takes deep skill, not a first try.'],
@@ -546,13 +560,29 @@ ${videoBlock('contributor', 'Review a ladder: a short orientation')}
 ${madeLine()}
 ${STAT_LINE}
 ${peopleStrip()}</section>`;
+// Adopters and backers (Jordan, 6 Dec 2026): organizations from community/adopters.yaml as organization cards (orgCard below),
+// then the call to adopt, styled like "Join them".
+const ADOPTER_ROLE_LABEL = { adopter: 'Adopter', backer: 'Backer', 'adopter and backer': 'Adopter and backer' };
+// Organization card (Jordan, 6 Dec 2026): a distinct component from contributor cards. The banner shows the organization's
+// own brand (an image it supplied, site/public/orgs/<file>, 3:1); the name, tagline and link rows are its own words.
+// The frame, type and layout stay First Rungs'. Without a banner, a plain First Rungs band with the initials.
+const urlLabel = (o) => o.url_label || String(o.url).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+const orgCard = (o, { meta = '', extra = '', link = true } = {}) => `<li class="orgcard">${o.banner ? `<img class="orgbanner" src="/orgs/${esc(o.banner)}" alt="${esc(o.banner_alt || '')}" width="600" height="200" loading="lazy" decoding="async">` : `<span class="orgbanner plain" aria-hidden="true">${o.bannerHtml || esc(initials(o.name))}</span>`}<div class="orgbody">${meta ? `<span class="orgmeta">${meta}</span>` : ''}<b class="orgname">${esc(o.name)}</b>${o.tagline ? `<span class="orgtag">${esc(o.tagline)}</span>` : ''}${extra}${link && o.url ? `<a class="orgurl" href="${esc(o.url)}" rel="noopener">${esc(urlLabel(o))}${o.url_label ? '' : vh(`, website of ${esc(o.name)}`)}</a>` : ''}</div></li>`;
+const adopterCard = (a) => orgCard(a, { meta: esc(ADOPTER_ROLE_LABEL[a.role]) + (a.relation ? ` · ${esc(a.relation)}` : '') });
+const adoptCard = `<li class="orgcard join"><span class="orgbanner plain" aria-hidden="true">+</span><div class="orgbody"><b class="orgname">Adopt First Rungs</b><span class="orgtag">Use the ladders in your school, program or app. Free and open, with no permission needed.</span><a class="orgurl" href="/adopt/">How to adopt</a></div></li>`;
+const ADOPTERS_HINT = 'A listing is credit only. Adopters and backers have no say in what the ladders contain, and First Rungs has not reviewed or endorsed their programs.';
+const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" aria-labelledby="adopters-h"><h2 id="adopters-h">Adopters and backers</h2>
+<p class="sub">Schools, programs and apps that use First Rungs, and the organizations that support it.</p>
+<div class="pstrip orgstrip" role="region" aria-label="Adopters and backers" tabindex="0"><ul>${list.map(adopterCard).join('')}${adoptCard}</ul></div>
+<p class="hint">${ADOPTERS_HINT}</p>
+<p><a href="/apps/">See the apps built on First Rungs</a></p></section>`;
 
 write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
 <h1>What was your child born to do?</h1>
 <p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">AI and robotics are taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step. Free to use.</p>
+<p class="lede">AI and robotics are taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
 <p class="hint">Free. About five minutes. No names. <a href="/how-it-works/#zones">Foundations, commit, master</a></p>
@@ -579,6 +609,8 @@ ${familyTiles('/ladders/')}
 ${trustBand()}
 
 ${madeBand()}
+
+${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
@@ -717,7 +749,8 @@ const canDosSection = (r) => {
 ${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${notes.has(c.id) ? noteBadge(notes.get(c.id)) : ''}${c.mentor_check && !sharedCheck ? `<details class="check"><summary>${ui('mentor-check', 20)}How a mentor checks it</summary><p>${inline(c.mentor_check)}</p></details>` : ''}</li>`;
   return cds.length ? `<section class="candos" aria-labelledby="cd-h">${secHead('cd-h', 'can-dos', 'Can-dos', checks.length && !sharedCheck ? `<button type="button" class="showall" data-show-checks hidden aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button>` : '')}
 ${['head', 'hands', 'heart'].filter((f) => cds.some((c) => c.facet === f)).map((f) => `<div class="fblock ${f}"><h3>${ui(`facet-${f}`, 28)}<span>${FACET[f]} <small>${FACET_LONG[f]}</small></span></h3><ul class="cdlist">${cds.filter((c) => c.facet === f).map(card).join('')}</ul></div>`).join('')}
-${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks it</b> ${inline(sharedCheck)}</span></p>` : ''}</section>` : '';
+${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks it</b> ${inline(sharedCheck)}</span></p>` : ''}
+<p class="hint">Record these can-dos in <a href="/apps/">a mobile app</a>. Parents check rungs up to 30 themselves; above 30, you ask a mentor you trust to check them.</p></section>` : '';
 };
 const tellSection = (l, r) => {
   const secs = bodySections(r.body);
@@ -948,7 +981,7 @@ const ZONE_DIAGRAM = `<figure class="diagram zonediagram">${zoneSvg('dg-wide', 7
 
 write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a>', body: `
 <h1>How First Rungs works</h1><p class="lede">${PURPOSE}</p>
-<p>First Rungs has three parts: ladders that describe what mastery takes, Mentor Checks so that someone you trust can confirm each step, and records the family keeps in any app.</p>
+<p>First Rungs has three parts: ladders that describe what mastery takes, Mentor Checks so that someone you trust can confirm each step, and records the family keeps in an app of its choice.</p>
 <p>Terms such as rung, can-do and Safety Gate are defined in the <a href="/glossary/">glossary</a>.</p>
 ${pillarList()}
 <h2 id="for">Who it is for</h2>
@@ -971,15 +1004,12 @@ ${ZONE_DIAGRAM}
 <h2 id="status">Evidence and status</h2><p>A rung can be parent-attested, mentor-attested or credentialed, and adopters show which honestly. Every ladder is labelled <a href="/glossary/#status">Draft, Under review or Expert reviewed</a>, and remains a Draft until named experts review it.</p>
 <h2 id="mentor-checks">Mentor Checks</h2><p>Every can-do comes with a one-line \u201chow a mentor checks it\u201d. With a Mentor Check, a parent asks a coach, teacher, neighbour or relative they trust to use those lines: watch, ask, then say yes or not yet. The parent chooses the mentor; First Rungs never matches mentors with children and never carries messages between them.</p>
 ${checkSteps()}
-<h2 id="records">Portable records</h2><p>A Mentor Check comes back as a signed record that belongs to the family. It lives in the family's own app, can move to any other app that follows the standard, and can be deleted at any time. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
-<h2 id="parents">For parents and caregivers</h2><p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>
+<h2 id="records">Portable records</h2><p>A Mentor Check comes back as a signed record that belongs to the family. It lives in <a href="/apps/">a mobile app</a> the family chooses, can move to any other app that follows the standard, and can be deleted at any time. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
+<h2 id="parents">For parents and caregivers</h2><p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn. Keep your child's record in <a href="/apps/">a mobile app</a>: you confirm the first rungs yourself, up to rung 30, and above that you ask a mentor you trust, through the app, to check each step.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>
 <h2 id="mentors">For mentors and teachers</h2><p>A clear rubric for every step. Your checks matter most on the climb to mastery: watch, ask, then record yes or not yet. There are no feeds and no strangers. A learner who can say "I'm on this rung; help me reach the next" hands you a ready plan, and each can-do's one-line check tells you what to look for. When a family asks you for a <a href="/mentor-checks/">Mentor Check</a>, you open their link in a simple mentor app; nothing to sign up for.</p>
 <h2 id="programs">For schools and programs</h2><p>First Rungs is a free, open standard. A school, college, apprenticeship, club or training program may use any ladder as a shared measuring stick without asking permission.</p>
-<ul class="forprog"><li><strong>Adopt.</strong> Use a ladder as published, or adapt it, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: credit First Rungs and link to firstrungs.org. Adopting a ladder does not mean First Rungs has reviewed or endorsed a program.</li>
-<li><strong>Cite.</strong> Every ladder page states its version and the date it was last updated, and gives a ready citation. Cite the version used. Can-do IDs do not change within a major version.</li>
-<li><strong>Map your own programs.</strong> Map classes, badges, certificates or apprenticeship steps to rungs, so that families can see where a program leads (<a href="/contribute/credential/">map a credential to a rung</a>).</li>
-<li><strong>Integrate.</strong> The <a href="/developers/">ladder feed</a> publishes every ladder as JSON, with permanent can-do IDs and a version contract: patch for wording, minor for additions, major for re-scaling (<a href="${REPO}/blob/main/docs/FEED.md">feed guide</a>).</li>
-<li><strong>Confirm progress.</strong> The open <a href="/developers/mentor-checks/">Mentor Checks protocol</a> lets an app ask a trusted adult to confirm can-dos and returns a signed record that the family keeps. First Rungs holds nothing that identifies a child.</li></ul>
+${adoptWays()}
+<p>To be listed as an adopter, or to back First Rungs, see <a href="/adopt/">Adopt First Rungs</a>.</p>
 <p>Every ladder shows its status. A Draft has been checked by a separate reviewer but not yet by named experts in the field; read it with that in mind. See <a href="/glossary/#status">Draft, Under review and Expert reviewed</a>.</p>
 <h2 id="developers">For developers</h2><p>Every ladder as JSON, with permanent can-do IDs and a clear version contract: <a href="/developers/">the ladder feed</a>. To add Mentor Checks to your product, start with <a href="/developers/mentor-checks/">Adopt Mentor Checks</a>.</p>
 <h2 id="made">How every ladder is made</h2><ol class="steps">${MADE_STEPS.map(([, label, , long]) => `<li><b>${label}.</b> ${long}</li>`).join('')}</ol>
@@ -1022,10 +1052,7 @@ function field(key, f) {
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
   return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ` <span class="hint opt">(${f.recommended ? 'recommended' : 'optional'})</span>`}</label>${hint}${input}`;
 }
-for (const [kind, form] of Object.entries(FORMS)) {
-  write(`contribute/${form.path}`, page({ title: form.title, crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
-<h1>${esc(form.title)}</h1><p class="lede">${esc(form.lede)}</p>
-<form id="cf" data-kind="${esc(kind)}">
+const formHtml = (kind, form) => `<form id="cf" data-kind="${esc(kind)}">
 ${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
 <h2 class="h-sm">About you</h2>
 ${field('name', COMMON.name)}${field('email', COMMON.email)}
@@ -1033,8 +1060,57 @@ ${field('name', COMMON.name)}${field('email', COMMON.email)}
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <p class="hint privacy">${PRIVACY_LINE} ${CREDIT_LINE}</p>
 <p><button class="send" type="submit">Send</button></p><div id="cf-msg" role="status"></div></form>
-<script>${FORM_JS}</script>` }));
+<script>${FORM_JS}</script>`;
+for (const [kind, form] of Object.entries(FORMS)) {
+  if (form.page) continue; // built inside its own page (for example /adopt/)
+  write(`contribute/${form.path}`, page({ title: form.title, crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+<h1>${esc(form.title)}</h1><p class="lede">${esc(form.lede)}</p>
+${formHtml(kind, form)}` }));
 }
+
+// ---------- /adopt/: what adopting First Rungs means, and the form to be listed ----------
+write(FORMS.adopt.page, page({ title: 'Adopt First Rungs', desc: 'Use First Rungs ladders and Mentor Checks in a school, program or app: free, open and without asking permission. How to adopt, and how to be listed.', crumbs: HOME, body: `
+<h1>Adopt First Rungs</h1><p class="lede">Use the ladders and Mentor Checks in your school, program or app. It is free, and you do not need to ask permission.</p>
+<h2 id="what">${ui('feed', 24)}What adopting means</h2><p>An adopter is any school, college, apprenticeship, club, training program, library or app that uses First Rungs as its measuring stick for mastery. Adopt as much or as little as fits.</p>
+${adoptWays()}
+<h2 id="not">${ui('safety-gate', 24)}What it does not mean</h2>
+<ul><li>Adopting does not mean First Rungs has reviewed, approved or endorsed your program, and you may not say that it has. Adopters run their own programs and are responsible for their own activities, staff, safety rules and insurance (<a href="/terms/">terms</a>).</li>
+<li>Records stay with the family. First Rungs holds nothing that identifies a child, and apps that use Mentor Checks keep to the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a> in the Mentor Checks guide.</li>
+<li>Adopters and backers get credit, never a say in what the ladders contain. Changes go through the same <a href="/contribute/">open contribution process</a> as everyone else's.</li></ul>
+<p>Building an app? See <a href="/apps/">apps built on First Rungs</a>, and <a href="/apps/submit/">submit yours for review</a>.</p>
+<h2 id="back">${ui('nominate', 24)}Back First Rungs</h2><p>Organizations can also support the work: in kind, such as expert time for ladder reviews, or as sponsors once First Rungs has its own legal home. Backers are credited and disclosed like any sponsor: credit only, never a say in what the ladders contain (<a href="/governance/">governance</a>).</p>
+${adopters.length ? `<h2 id="listed">Adopters and backers</h2><ul class="orggrid">${adopters.map(adopterCard).join('')}</ul><p class="hint">${ADOPTERS_HINT}</p>` : ''}
+<h2 id="tell-us">${ui('contribute', 24)}${esc(FORMS.adopt.title)}</h2><p>${esc(FORMS.adopt.lede)} Your note becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
+${formHtml('adopt', FORMS.adopt)}` }));
+
+// ---------- /apps/: apps built on First Rungs (Jordan, 6 Dec 2026) ----------
+// The First Rungs app first (docs/FAMILY-APP.md), linked only once site/app.json publishes it; then community/apps.yaml.
+const APP_LIVE = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
+const APP_USES = { feed: ['The ladder feed', '/developers/'], 'learner-record': ['Learner records', `${REPO}/blob/main/docs/LEARNER-RECORD.md`], 'mentor-checks': ['Mentor Checks', '/developers/mentor-checks/'], 'climb-card': ['Climb Cards', '/card/demo/'] };
+const APP_STATUS = { listed: 'Listed', 'under-review': 'Under review' };
+const apps = (YAML.parse(fs.readFileSync(path.join(root, 'community', 'apps.yaml'), 'utf8'))?.apps || [])
+  .filter((a) => a && a.consent === true && a.name && a.maker && a.url && a.data && APP_STATUS[a.status] && (a.uses || []).every((u) => APP_USES[u]))
+  .sort((a, b) => (a.status === b.status ? 0 : a.status === 'listed' ? -1 : 1) || String(a.name).localeCompare(String(b.name)));
+const usesLine = (uses) => uses.map((u) => `<a href="${APP_USES[u][1]}">${APP_USES[u][0]}</a>`).join(' · ');
+const appCard = (a) => orgCard(a, { meta: esc([APP_STATUS[a.status], (a.platforms || []).join(', ')].filter(Boolean).join(' · ')), extra: `${a.maker !== a.name ? `<p>By ${esc(a.maker)}</p>` : ''}${a.relation ? `<p>${esc(a.relation)}</p>` : ''}<p><b>Uses:</b> ${usesLine(a.uses || [])}</p><p><b>Your data:</b> ${esc(a.data)}</p>` });
+const FR_APP_CARD = orgCard({ name: 'First Rungs app', tagline: 'The most private option.', bannerHtml: `${MARK}<span>first rungs</span>`, url: APP_LIVE ? '/app/' : `${REPO}/blob/main/docs/FAMILY-APP.md`, url_label: APP_LIVE ? 'Open the app' : 'Read the app spec (Draft)' }, { meta: `${APP_LIVE ? 'Free' : 'Coming soon'} · Web, works offline`, extra: `<p>Nothing about your family is stored by First Rungs or any other service. It stays on your device unless you choose to share it, and First Rungs runs no account, sync or relay server.</p><p><b>The trade-off:</b> no cloud sync or backup. To back up a child's record or share it with another caregiver, you export a file. Clearing the app's data deletes it.</p><p><b>Uses:</b> ${usesLine(['feed', 'learner-record', 'mentor-checks'])}</p>` });
+write('apps', page({ wide: true, title: 'Apps', desc: 'Apps built on First Rungs: the ladder feed, learner records and Mentor Checks. The First Rungs app keeps everything on your device; other apps are reviewed before they are listed.', crumbs: HOME, body: `
+<h1>Apps built on First Rungs</h1><p class="lede">Any app can use the ladders and the open protocols. These are the apps that do, so your family can choose the one that fits.</p>
+<ul class="orggrid">${FR_APP_CARD}${apps.map(appCard).join('')}</ul>
+<p class="hint">A listing means First Rungs leadership has checked the app against <a href="/apps/submit/#criteria">its review criteria</a>. It is not an endorsement, and each app's maker is responsible for its own privacy duties. Apps that keep learner records use the open format, so a family can move its records between them.</p>
+<p class="hint">Make an app? <a href="/apps/submit/">Submit it for review</a>.</p>` }));
+
+write(FORMS.app.page, page({ title: 'Submit an app', desc: 'For app makers: how First Rungs leadership reviews apps built on the ladder feed, learner records and Mentor Checks, and how to submit one.', crumbs: `${HOME} / <a href="/apps/">Apps</a>`, body: `
+<h1>Submit an app</h1><p class="lede">For app makers. Any app can use the ladders and the open protocols without asking. To be listed on <a href="/apps/">Apps built on First Rungs</a>, submit it for review.</p>
+<h2 id="criteria">${ui('mentor-check', 24)}How apps are reviewed</h2><p>First Rungs leadership reviews every app before it is listed, and again when it changes how it uses the protocols. An app is listed when:</p>
+<ul><li><strong>It follows the protocols.</strong> It reads the <a href="/developers/">ladder feed</a> and keeps can-do IDs and versions intact; Mentor Checks, learner records and Climb Cards follow their specifications.</li>
+<li><strong>It protects children's privacy.</strong> It meets the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a>, keeps no more about a child than the protocols need, and has a plain privacy policy. Its maker is responsible for its duties under children's privacy law, such as COPPA in the United States.</li>
+<li><strong>Parents stay in charge.</strong> No mentor matching and no messaging between mentors and children. Parents and caregivers choose who mentors their child.</li>
+<li><strong>Records can leave.</strong> A family can export its records in the open format and delete them.</li>
+<li><strong>It is honest about status.</strong> It shows each ladder's status (Draft, Under review or Expert reviewed), and never says First Rungs has endorsed it.</li></ul>
+<p><b>Statuses:</b> <em>Under review</em> while leadership checks a submission; <em>Listed</em> once it meets the criteria. An app that stops meeting them is removed.</p>
+<h2 id="submit">${ui('contribute', 24)}${esc(FORMS.app.title)}</h2><p>${esc(FORMS.app.lede)} Your submission becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
+${formHtml('app', FORMS.app)}` }));
 
 const PICK_JS = `(function(){var f=document.getElementById('pick');if(!f)return;f.hidden=false;f.addEventListener('submit',function(e){e.preventDefault();var v=f.elements.ladder.value;if(v)location.href='/ladders/'+v+'/review/';else f.elements.ladder.focus()})})();`;
 write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
@@ -1050,6 +1126,7 @@ ${videoBlock('contributor', 'Review a ladder: a short orientation')}
 <li>${ui('ladder-field', 28)}<span><a href="/contribute/new-ladder/"><b>Propose a new ladder</b></a> A field or skill with no ladder yet.</span></li>
 <li>${ui('credentials', 28)}<span><a href="/contribute/credential/"><b>Map a credential</b></a> Run a program, badge, certificate or license? Map it to a rung.</span></li>
 <li>${ui('feed', 28)}<span><a href="${REPO}"><b>Work in the source</b></a> Developers can work directly in the repository.</span></li>
+<li id="adopt">${ui('ladder-field', 28)}<span><a href="/adopt/"><b>Adopt First Rungs</b></a> Use the ladders in your school, program or app, and tell us so we can list you.</span></li>
 </ul>
 <h2 id="maintain">${ui('nominate', 24)}Become a maintainer</h2><p>Already reviewed a ladder, and practice the field at master's level? Maintainers look after the ladders of one field and keep them accurate and safe. <a href="/contribute/maintain/">How reviewers become maintainers</a>.</p>
 ${creditSection()}
@@ -1097,7 +1174,7 @@ write('mentor-checks', page({ title: 'Mentor Checks', desc: 'Someone you trust c
 <h2>What a Mentor Check is</h2><p>Every can-do has a one-line “how a mentor checks it”. In a Mentor Check, a coach, teacher, neighbour, relative or another parent, chosen by the child's parent, uses that line to watch or ask, then says <strong>yes</strong> or <strong>not yet</strong>. The result is a mentor-attested record that belongs to the family.</p>
 <h2>How a rung gets checked</h2>
 ${checkSteps()}
-<h2 id="records">The record stays with the family</h2><p>The result comes back signed, so anyone can tell it hasn't been changed. It lives in the family's own app, can move to any other app that follows the standard, and can be deleted at any time.</p>
+<h2 id="records">The record stays with the family</h2><p>The result comes back signed, so anyone can tell it hasn't been changed. It lives in <a href="/apps/">a mobile app</a> the family chooses, can move to any other app that follows the standard, and can be deleted at any time.</p>
 <h2>What First Rungs never does</h2>
 <ul><li>Find, list or vet mentors. <strong>Parents choose who mentors their child, and are responsible for that choice.</strong></li>
 <li>Let mentors and children message each other. Everything goes through the parent.</li>
@@ -1584,7 +1661,7 @@ self.addEventListener('fetch', (e) => {
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
     rungNav, rungHead, rungList, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
-    citation, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
+    citation, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
   write('design-system', page({ title: 'Design system', desc: 'First Rungs design system reference.', wide: true,

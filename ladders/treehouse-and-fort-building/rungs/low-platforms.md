@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: treehouse-and-fort-building-4-hands-1
     why: 'The Carpentry rung 15 entry applies, word for word: Drills can grab and spin small pieces and catch loose clothing or hair. A qualified adult stays beside the learner until a mentor has watched them clamp the work, tie back loose things and change bits with the power off, several times. This is the Carpentry rung 15 gate; a sign-off on Carpentry or Construction Management rung 15 counts here. Cuts with a power saw are made by an adult, or by a learner who holds the Carpentry rung 35 sign-off. The Carpentry rung 35 entry applies, word for word: Blade power tools cause amputations and kickback injuries. The learner uses them only with a qualified adult beside them until a mentor has watched safe set-up, stance and cuts several times. Table saws, routers, jointers and planers stay with a qualified adult every time at this rung. Federal youth-labor rules keep minors out of most paid work with power-driven woodworking machines and saws, on or about roofs, in trenches and on most power-driven lifts, with narrow exemptions for registered apprentices and student-learners on some of them (none for lifts); they do not cover home or school projects, where the safety entries here still apply. For a jigsaw the Carpentry rung 35 jigsaw entry also applies, word for word: Jigsaws cut whatever is under the work. The learner checks the space below and clamps the work every time, with an adult present until the mentor signs off.'
+    tier: gate
   - can_do: treehouse-and-fort-building-4-hands-2
     why: 'The Carpentry rung 15 sander entry applies, word for word: Sanders throw dust and can catch fingers. Eye, ear and dust protection go on every time; an adult is in the room until the mentor signs off. Sawdust from pressure-treated wood is not breathed or burned: a dust mask goes on, hands are washed after, and scraps go out with the trash.'
+    tier: gate
   - can_do: treehouse-and-fort-building-4-head-2
     why: The platform stays low enough to step off, below the height at which the US Consumer Product Safety Commission's home playground handbook asks for a guardrail; anything higher waits for rung 5 and its gate. It sits on blocks or posts on firm ground. If posts need holes, an adult calls 811 or the local one-call service and waits until buried lines are marked before anyone digs.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: course

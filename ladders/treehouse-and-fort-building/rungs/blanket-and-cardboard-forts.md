@@ -31,8 +31,10 @@ next:
 safety:
   - can_do: treehouse-and-fort-building-1-hands-1
     why: Forts are roofed with light things only, such as sheets, blankets or cardboard, never with anything heavy laid on top; chairs and tables used as walls must not tip, and nothing climbs on the roof. No cord, string or blind cord hangs at neck height inside a fort, and a box or fort is never closed or taped shut with anyone inside.
+    tier: note
   - can_do: treehouse-and-fort-building-1-hands-2
     why: 'An adult does any cutting with a box cutter, saw or knife; the learner uses scissors made for them, tape and clips. The Carpentry rung 0 entry applies, word for word: Even helping, a learner stays out of the line of a saw blade and a swinging hammer. An adult does all cutting and stays beside them.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

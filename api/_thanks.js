@@ -30,6 +30,8 @@ export const WHAT = {
   nominate: 'nominating an expert',
   'new-ladder': 'proposing a new ladder',
   credential: 'mapping a credential to a ladder',
+  adopt: 'telling us how your organization uses or supports First Rungs',
+  app: 'submitting your app for review',
 };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
