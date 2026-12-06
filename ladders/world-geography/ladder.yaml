@@ -1,0 +1,87 @@
+id: world-geography
+name: World Geography
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: geography
+summary: >
+  Knowing the world's places: continents, oceans, countries and capitals,
+  physical features, climates and biomes, finding any place by latitude and
+  longitude, sketching the world from memory, and checking place facts,
+  including disputed names and borders, in current sources.
+why_it_matters: >
+  A young person who carries a map of the world in their head can follow the
+  news, place a family story or a book in the right part of the world, and
+  meet people from other places with knowledge rather than guesses. Search
+  tools and chatbots answer place questions in a second, but they are
+  sometimes out of date or wrong; knowing the world is what lets the learner
+  notice and check.
+scope: >
+  Place knowledge at a factual level: the world map and its lines, the
+  world's regions, countries and capitals on every inhabited continent,
+  major physical features and how they affect where people live, the
+  controls of climate, climate zones and biomes, finding places by
+  coordinates, a world sketch map from memory, and checking place facts,
+  including names a place's own people use and names and borders that are
+  disputed. Cultures appear only as facts tied to places (the main languages
+  of a country, how a landscape shapes daily life), described with respect
+  and without stereotypes. Making maps of real places, projections and
+  thematic maps belong to Map Making; landscapes, population and migration,
+  GIS and research belong to the Geography field ladder; world politics and
+  government belong to International Relations and Civics and Government;
+  navigation on foot belongs to Map and Compass.
+  The top rung is written to include all six can-dos of Geography rung 15
+  (Knows the world's places, regions and features).
+  Online map quizzes and digital globes follow the online-activity pattern:
+  free tools used without an account where possible; any account made within
+  the site's own rules for young users, with a parent setting privacy, contact and
+  spending controls; no personal details posted.
+rungs:
+  - slug: the-world-map
+    name: The World Map
+  - slug: countries-and-capitals
+    name: Countries and Capitals
+  - slug: features-climates-and-biomes
+    name: Features, Climates and Biomes
+  - slug: knows-the-world
+    name: Knows the World
+counts_toward:
+  - ladder: geography
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [geography]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: National Geography Standards
+    publisher: National Council for Geographic Education
+    url: https://ncge.org/teacher-resources/national-geography-standards/
+    used_for: the order of the rungs (the world in spatial terms, places and regions, physical systems); cited-unopened in this run, opened by the Geography drafter; cited, never copied
+  - title: Education resources search
+    publisher: National Geographic Society Education
+    url: https://education.nationalgeographic.org/search/resources/
+    used_for: learning resources at every rung (maps, interactives and reference entries)
+  - title: International Geography Olympiad (iGeo)
+    publisher: International Geographical Union Olympiad Commission
+    url: https://geoolympiad.org/
+    used_for: where place knowledge leads (national olympiads feed iGeo, which adds a multimedia test and fieldwork); no rung mapped
+  - title: International Geography Olympiad, US selection
+    publisher: International Academic Competitions
+    url: https://www.iacompetitions.com/international-geography-olympiad
+    used_for: the US Geography Championships as a youth program; cited-unopened in this run, opened by the Geography drafter
+  - title: Maps collection
+    publisher: Library of Congress
+    url: https://www.loc.gov/maps/
+    used_for: historic maps that show how names and borders change (rungs 2 and 4)
+  - title: United Nations Group of Experts on Geographical Names
+    publisher: United Nations Statistics Division
+    url: https://unstats.un.org/unsd/ungegn/
+    used_for: standardized geographical names and the names a place's own people use (rungs 2 and 4)
+license: CC-BY-4.0
