@@ -1,0 +1,95 @@
+id: flag-football
+name: Flag Football
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: flag-football
+summary: >
+  Playing flag football in a league: wearing the flag belt and pulling flags
+  without contact, carrying the ball and taking a handoff, running routes and
+  covering receivers, playing two positions with a legal rush, and carrying
+  out an assignment from the team's playbook on every snap.
+why_it_matters: >
+  Flag football is how most young players first learn football, and it
+  teaches the whole game without tackling or blocking. Learning a role in a
+  called play, trusting four teammates and accepting an official's call build
+  habits that carry into any team and any field.
+scope: >
+  Flag play in recreational, school and club flag football leagues, learned
+  with a coach in practice and league games. Rules come from the current
+  rulebook of the learner's league (NFL FLAG, a recreational league's own
+  rules, or the state association's rules for school flag), pointed to and
+  never restated; NFL FLAG position and drill names are labels only. Counts
+  toward Football (flag and tackle) rung 20 for the flag play strand only:
+  rung 1 fully meets american-football-00-hands-2, rung 2 meets 05-hands-2
+  and 05-hands-3, rung 3 meets 10-hands-2 and 10-hands-3, rung 4 meets
+  15-hands-2 and rung 5 meets 20-hands-2. Throwing and catching (the field's
+  hands-1 strand) belongs to the Throwing and Catching skill ladder; the
+  field's other head and heart can-dos are met on the field ladder itself.
+  Competitive flag at full game speed, school and club flag rosters and
+  tackle football belong to the field ladder from rung 25. First Rungs
+  teaches no technique.
+rungs:
+  - slug: first-flags
+    name: First Flags
+  - slug: carrying-the-ball-and-pulling-flags
+    name: Carrying the Ball and Pulling Flags
+  - slug: routes-and-coverage
+    name: Routes and Coverage
+  - slug: two-positions-and-the-rush
+    name: Two Positions and the Rush
+  - slug: plays-and-assignments
+    name: Plays and Assignments
+counts_toward:
+  - ladder: american-football
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - american-football
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: How to Play Flag Football
+    publisher: NFL FLAG
+    url: https://nflflag.com/flag-football-rules/how-to-play-flag-football
+    used_for: the field, the no-contact principle and the no-run zones as things the learner looks up in the league's rules (rungs 1 to 3; pointed to, never restated)
+  - title: Flag Football Rules (with the current NFL FLAG rulebook)
+    publisher: NFL FLAG
+    url: https://www.nflflag.com/flag-football-rules
+    used_for: where the rulebook, penalties and equipment rules are found (rungs 1, 2, 4 and 5)
+  - title: Flag Football Positions
+    publisher: NFL FLAG
+    url: https://www.nflflag.com/flag-football-rules/football-positions
+    used_for: the five positions on offense and defense at rung 4 (labels only)
+  - title: Flag Football Drills
+    publisher: NFL FLAG
+    url: https://www.nflflag.com/football-drills
+    used_for: drill groups for routes, flag pulling and ball carrying at rungs 1 to 3 (labels only)
+  - title: 5 on 5 Flag Football Playbook
+    publisher: NFL FLAG
+    url: https://www.nflflag.com/flag-football-plays/5-on-5-flag-football-playbook
+    used_for: learning a set of plays at rung 5 (labels only)
+  - title: Flag football
+    publisher: USA Football
+    url: https://usafootball.com/flag
+    used_for: flag football as its own game and pathway (scope)
+  - title: Health and Safety
+    publisher: USA Football
+    url: https://usafootball.com/health-safety
+    used_for: collisions, concussion and heat topics behind the parent notes (pointed to, never restated)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: the "when in doubt, sit them out" line at rungs 1 to 4 (cited by live ladders; returned 403 to this run's proxy, unverified)
+  - title: Heat acclimatization
+    publisher: Korey Stringer Institute
+    url: https://koreystringer.institute.uconn.edu/heat-acclimatization/
+    used_for: heat illness prevention at rung 2
+license: CC-BY-4.0
