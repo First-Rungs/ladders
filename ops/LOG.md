@@ -29,6 +29,10 @@
 - Independent Review (docs/reviews/two-cards.md): PASS WITH FIXES (.pcard phone padding lost to rule order; fixed).
 - Web use: none.
 
+## Sun 6 Dec 2026 — Site & Repo: Foundations category first (branch site/foundations)
+- Requested by Jordan. A Foundation ladders category comes first on the homepage tiles and on /ladders (section and jump link): Leadership, Writing, Public Speaking, Reading, Entrepreneurship and Personal Finance, the field ladders every career page draws on. Each also stays in its own category, so it appears twice; the Foundations copy is marked `data-dup` so search and filter counts do not count it twice.
+- Independent Review (docs/reviews/foundations.md): PASS WITH FIXES (renamed "Foundation ladders" to avoid the zone label, lede, app comment, hint wording).
+- Hint reworded at Jordan's request: "These ladders are prerequisites, to some degree, for a successful career in any field."
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
 - Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
 - Independent Review (docs/reviews/one-search-box.md): PASS.
