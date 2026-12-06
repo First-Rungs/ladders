@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: rung 0 and rung 100 titles (branch ladders/rung-titles)
+- **Jordan ruled (6 Dec 2026, 8:46 AM): rename the 31 generic rung titles per the rung-titles proposal, with its recommendations on every open question.** 17 rung 0 pages ("Not started" to "Before the first ___") and 14 rung 100 pages ("Master level" to the field's master-level work, such as "Spanish for translation and interpreting", "Concert stage and teaching studio", "Sets the standards for data systems"); Chess keeps the US Chess Federation's Expert and Master. Titles only: no IDs, can-dos or placements change; a patch version and CHANGELOG line on each of the 18 ladders. ops/PACKET.md gains the title rule so new ladders never use the generic titles. needs review: #765.
+
 ## Sun 6 Dec 2026 — Coordinator: held Safety Gates approved, 8:46 AM (branch coordinator/gates-approved-0846)
 - **Every Safety Gate held since the earlier 6 Dec approvals: approved as written by Jordan, 6 Dec 2026, 8:46 AM, except Open-Water Swimming, option (b).** 32 items (the 25 in ops/FOR-JORDAN.md and seven batch-file-only items: Polymer Clay, Candle Making, Cosmetology and Barbering, Hair Braiding, Car Washing and Detailing, Knowing Your Rights, Physician Assistant and Petroleum Engineering); 32 rows appended to ops/ratified/held-safety-gates-2026-12-06.csv; FOR-JORDAN Safety Gates and the batch files' held sections cleared.
 - Open-Water Swimming 1.1.0: option (b) applied to every open-water gate entry (12): a lifeguard or safety staff on the water for every open-water session, training swims included; watching from the shore or a lifeguard stand alone is not enough.

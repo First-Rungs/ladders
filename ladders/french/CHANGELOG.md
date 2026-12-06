@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first words"; rung 100 "Master level" is now "French for translation and interpreting". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.0 (4 Dec 2026)
 - First draft. The third reference ladder, built to the same structure as Spanish and Mandarin Chinese: it maps five standards side by side onto 0 to 100 and authors no can-dos.
 - DELF and DALF (A1 to C2, with DELF Prim A1.1 to A2 and DELF junior and scolaire A1 to B2), the TCF and TEF (A1 to C2), the CEFR (A1 to C2) and the ACTFL Proficiency Guidelines 2024 (Novice Low to Distinguished), each level named and linked to its publisher, never its descriptor text.
