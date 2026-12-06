@@ -1,6 +1,6 @@
-label,value,highlight,low10,high10,soc,source
-Producers and directors,90360,1,45780,198540,27-2012,BLS OOH Producers and Directors (Pay; May 2025)
-Sound engineering technicians,73130,1,,,27-4014,BLS OOH Broadcast Sound and Video Technicians (Pay; May 2025; percentiles given only for the group: 37130 and 108440)
-Lighting technicians,68060,1,,,27-4015,BLS OOH Broadcast Sound and Video Technicians (Pay; May 2025; percentiles given only for the group)
-Audio and video technicians,58100,1,,,27-4011,BLS OOH Broadcast Sound and Video Technicians (Pay; May 2025; percentiles given only for the group)
-All jobs in the US,50980,0,,,,BLS OOH Media and Communication Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Producers and directors,90360,1,45780,198540,27-2012,27-2012.00;27-2012.03;27-2012.04;27-2012.05,BLS OOH Producers and Directors (Pay; May 2025)
+Sound engineering technicians,73130,1,,,27-4014,27-4014.00,BLS OOH Broadcast Sound and Video Technicians (Pay; May 2025; percentiles given only for the group: 37130 and 108440)
+Lighting technicians,68060,1,,,27-4015,27-4015.00,BLS OOH Broadcast Sound and Video Technicians (Pay; May 2025; percentiles given only for the group)
+Audio and video technicians,58100,1,,,27-4011,27-4011.00,BLS OOH Broadcast Sound and Video Technicians (Pay; May 2025; percentiles given only for the group)
+All jobs in the US,50980,0,,,,,BLS OOH Media and Communication Occupations home (May 2025)
