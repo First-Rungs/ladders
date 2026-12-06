@@ -6,7 +6,7 @@ title: "Dribbling and Ground Passes"
 can_dos:
   - id: soccer-skills-2-head-1
     facet: head
-    text: "Can tell a parent which end the team is shooting at after the break, judge whether all of the ball has crossed a boundary line, and name the program's way of bringing it back on."
+    text: "Can tell a parent which end the team is shooting at after the break, spot when the ball has left the field, and name the program's way of bringing it back on."
     mentor_check: "When the ball next leaves the field, ask the learner how it comes back in and which goal belongs to the other team."
   - id: soccer-skills-2-hands-1
     facet: hands
@@ -22,8 +22,8 @@ can_dos:
     mentor_check: "Follow the learner through one whole 3v3 or 4v4 game and note whether the hands ever touch the ball."
   - id: soccer-skills-2-heart-1
     facet: heart
-    text: "Can empty part of the water bottle at every break, own up about a knock, a bad feeling or overheating instead of playing on, and say well played to the other team at the end."
-    mentor_check: "Ask the coach for a time the learner reported a knock or the heat, and watch the learner after the final whistle."
+    text: "Can drink from the water bottle at every break, speak up about a knock, a bad feeling or overheating instead of playing on, and say well played to the other team at the end."
+    mentor_check: "Get one story from the coach of the learner speaking up about a knock or the heat, then stay for the end-of-game handshakes."
 prerequisites:
   - ladder: soccer-skills
     rung: ball-at-the-feet
@@ -74,7 +74,7 @@ Uses only the stronger foot; loses the ball whenever the pace rises; kicks every
 - `soccer-skills-2-hands-1`: Clap once during each of two trips through the cone line, one led by each foot, and see whether the learner turns away with the ball.
 - `soccer-skills-2-hands-2`: Stand with the pair for a minute of back-and-forth passing and count the returns that settle close.
 - `soccer-skills-2-hands-3`: Follow the learner through one whole 3v3 or 4v4 game and note whether the hands ever touch the ball.
-- `soccer-skills-2-heart-1`: Ask the coach for a time the learner reported a knock or the heat, and watch the learner after the final whistle.
+- `soccer-skills-2-heart-1`: Get one story from the coach of the learner speaking up about a knock or the heat, then stay for the end-of-game handshakes.
 
 ## Safety
 - `soccer-skills-2-heart-1`: Practices and games follow the heat and weather guidance of the governing body or league (U.S. Soccer publishes heat, lightning and cold weather guidelines through Recognize to Recover). The coach sets water breaks, shade and a gradual start to hot-weather training. A player who feels dizzy, sick, confused or very hot tells an adult at once and stops; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling. Play stops for thunder or lightning and starts again only when the league's waiting time has passed.

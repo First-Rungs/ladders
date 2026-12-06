@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `soccer` Soccer (field, authored; Athletics; parent of: soccer-skills, goalkeeping, sports-officiating; **likely Safety Gate:** heading the ball (age limits set by US Soccer)) · PR #438 · review: PASS WITH FIXES
-2. [~] `soccer-skills` Soccer Ball Skills (skill, authored; Athletics; counts toward: soccer (this batch)) · PR #466 · review: pending
+2. [x] `soccer-skills` Soccer Ball Skills (skill, authored; Athletics; counts toward: soccer (this batch)) · PR #466 · review: PASS WITH FIXES
 3. [ ] `goalkeeping` Goalkeeping (skill, authored; Athletics; counts toward: soccer (this batch); **likely Safety Gate:** diving, collisions)
 4. [ ] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating)
 5. [ ] `basketball-shooting` Basketball Shooting (skill, authored; Athletics; counts toward: basketball (this batch))
@@ -43,8 +43,9 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `soccer`: ICON-MAP row `soccer,soccer`; add `soccer-skills`, `goalkeeping` and `sports-officiating` to `feeds` on soccer once they merge; institutions.csv rows for U.S. Soccer, US Youth Soccer, The IFAB, NFHS and CDC (HEADS UP) if missing; confirm the current U.S. Soccer heading guidance, the fifth referee license stage and the current coaching license names.
 - `soccer-skills`: ICON-MAP row `soccer-skills,soccer` (shares the Soccer icon); `feeds` back-link on soccer (already listed above).
+- `soccer`: needs a row in `catalog/field-interests.csv` (the site build warns that soccer has no interest profile and leaves it out of the questionnaire matches).
 
 ## Log
 
 - soccer · PR #438 · PASS WITH FIXES · 13 web fetches (plus 8 searches)
-- soccer-skills · PR #466 · review pending · 6 web fetches (plus 4 searches)
+- soccer-skills · PR #466 · PASS WITH FIXES · 6 web fetches (plus 4 searches)

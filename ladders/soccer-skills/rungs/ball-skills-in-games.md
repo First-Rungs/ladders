@@ -6,24 +6,24 @@ title: "Ball Skills in Games"
 can_dos:
   - id: soccer-skills-5-head-1
     facet: head
-    text: "Can match the ball skills of this ladder to the places a team uses them (passing out from the back, turning and switching play in midfield, beating a defender and finishing up front, handling in goal), and say why a team stretches wide with the ball and tucks in without it."
-    mentor_check: "Give the learner a field diagram and markers and ask for each position's main ball skills and where players go with and without the ball."
+    text: "Can point on a field diagram to where the goalkeeper, defenders, midfielders and forwards play, describe the job of each and the ball skills of this ladder it calls on most, and show how teammates stretch wide and long with the ball and squeeze together without it."
+    mentor_check: "Give the learner a field diagram and markers and ask what each position does, its main ball skills, and where players go with and without the ball."
   - id: soccer-skills-5-hands-1
     facet: hands
-    text: "Can restart play during matches with throw-ins the referee does not give against the learner, goal kicks that reach a teammate and corner kicks into the area."
-    mentor_check: "Over one or two matches, note each restart the learner takes and how it turned out."
+    text: "Can take throw-ins that the referee lets stand, goal kicks that reach a teammate and corner kicks into the area during matches."
+    mentor_check: "Over one or two matches, note each restart the learner takes, whether the referee let each throw-in stand, and where each kick went."
   - id: soccer-skills-5-hands-2
     facet: hands
     text: "Can choose between dribbling, passing and shooting when opponents close in during a game, and carry the choice out with either foot."
     mentor_check: "Watch a game and ask the learner afterward why one choice was made at a moment the mentor saw."
   - id: soccer-skills-5-heart-1
     facet: heart
-    text: "Can plan for a hot match day (a full bottle, drinking at every stoppage, shade at half-time) and stop and tell the coach as soon as dizziness, sickness or overheating starts."
+    text: "Can plan for a hot match day (a full bottle, drinking before, during and after play, shade at every break) and stop and tell the coach as soon as dizziness, sickness or overheating starts."
     mentor_check: "Ask a parent to list what goes in the bag before a hot match and what the learner did at half-time on the last hot day."
   - id: soccer-skills-5-heart-2
     facet: heart
     text: "Can show a newer teammate one ball skill from this ladder and encourage them through their mistakes."
-    mentor_check: "Ask a newer player, with the coach present, what the learner showed them."
+    mentor_check: "With the coach nearby, have a newer player demonstrate the skill the learner taught them."
 prerequisites:
   - ladder: soccer-skills
     rung: juggling-and-control-from-the-air
@@ -44,7 +44,7 @@ ways_to_learn:
     url: https://www.ussoccer.com/us-way/player-development/player/key-qualities
     sponsor: false
   - kind: website
-    title: "U9-U10 coaching guide: both feet, take-ons, short passing and receiving, 7v7 (U.S. Soccer)"
+    title: "Coaching guide for 7v7 play: both feet, take-ons, short passing and receiving (U.S. Soccer)"
     url: https://www.ussoccer.com/us-way/player-development/coaching-guide/u9-u10
     sponsor: false
   - kind: article
@@ -71,14 +71,14 @@ In a 7v7 league game the learner plays on the left of midfield, takes the team's
 The coach's report or several games a parent has watched (parent-attested or mentor-attested).
 
 ## Not yet
-Throw-ins are given to the other team; dribbles into a crowd every time; chases the ball wherever it goes; hides feeling unwell to stay on the field.
+Throw-ins are handed to the other team by the referee; dribbles into a crowd every time; chases the ball wherever it goes; hides feeling unwell to stay on the field.
 
 ## How a mentor checks it
-- `soccer-skills-5-head-1`: Give the learner a field diagram and markers and ask for each position's main ball skills and where players go with and without the ball.
-- `soccer-skills-5-hands-1`: Over one or two matches, note each restart the learner takes and how it turned out.
+- `soccer-skills-5-head-1`: Give the learner a field diagram and markers and ask what each position does, its main ball skills, and where players go with and without the ball.
+- `soccer-skills-5-hands-1`: Over one or two matches, note each restart the learner takes, whether the referee let each throw-in stand, and where each kick went.
 - `soccer-skills-5-hands-2`: Watch a game and ask the learner afterward why one choice was made at a moment the mentor saw.
 - `soccer-skills-5-heart-1`: Ask a parent to list what goes in the bag before a hot match and what the learner did at half-time on the last hot day.
-- `soccer-skills-5-heart-2`: Ask a newer player, with the coach present, what the learner showed them.
+- `soccer-skills-5-heart-2`: With the coach nearby, have a newer player demonstrate the skill the learner taught them.
 
 ## Safety
 - `soccer-skills-5-heart-1`: Practices and games follow the heat and weather guidance of the governing body or league (U.S. Soccer publishes heat, lightning and cold weather guidelines through Recognize to Recover). The coach sets water breaks, shade and a gradual start to hot-weather training. A player who feels dizzy, sick, confused or very hot tells an adult at once and stops; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling. Play stops for thunder or lightning and starts again only when the league's waiting time has passed.

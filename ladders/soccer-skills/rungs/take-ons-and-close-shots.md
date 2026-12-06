@@ -6,8 +6,8 @@ title: "Take-ons, Passes on the Move and Close Shots"
 can_dos:
   - id: soccer-skills-3-head-1
     facet: head
-    text: "Can name the restart for each way the ball leaves play (over a sideline, over the end line off an attacker, over the end line off a defender, after a goal), say who may touch the ball with the hands and where, and show where the league's rules are kept."
-    mentor_check: "Draw a field, move a marker off it in several places and ask the learner for each restart, then ask to see the league's rules."
+    text: "Can explain when the ball is in or out of play and when a goal counts, name the restart for each way the ball leaves play (over a sideline, over the end line off an attacker, over the end line off a defender, after a goal), say who may touch the ball with the hands and where, and show where the league's rules are kept."
+    mentor_check: "Draw a field, move a marker off it and into the goal in several places and ask the learner whether the ball is out or a goal and what the restart is, then ask to see the league's rules."
   - id: soccer-skills-3-hands-1
     facet: hands
     text: "Can attack a lone defender at pace with the ball and get by using a fake, a cut or a burst, as the coach teaches, with the ball still close enough to play."
@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "Count goals and near misses over the learner's turns in a finishing drill."
   - id: soccer-skills-3-heart-1
     facet: heart
-    text: "Can arrive in time for the team's warm-up, keep to the rules when no one is watching, and carry on playing straight after a referee's decision goes against the learner."
+    text: "Can join every part of the team's warm-up, follow the league's rules with no adult prompting, and take a referee's decision against the learner calmly, with no complaint, getting straight back into play."
     mentor_check: "Ask the referee or coach to recall the last decision that went against the learner's team and how the learner behaved in the next minute of play."
 prerequisites:
   - ladder: soccer-skills
@@ -38,7 +38,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: website
-    title: "U9-U10 coaching guide: both feet, take-ons, short passing and receiving, 7v7 (U.S. Soccer)"
+    title: "Coaching guide for 7v7 play: both feet, take-ons, short passing and receiving (U.S. Soccer)"
     url: https://www.ussoccer.com/us-way/player-development/coaching-guide/u9-u10
     sponsor: false
   - kind: video
@@ -59,7 +59,7 @@ ways_to_learn:
 The learner beats a defender with the ball at speed, passes and receives while moving with either foot, and scores from close range, while knowing the restarts and handling rule that a league with a referee plays by.
 
 ## What it looks like
-In a weekend 7v7 game with a referee the learner takes the ball past a defender with a quick change of direction, slips a pass to a running teammate and gets it back in stride. Later the learner finishes low from close in. When the ball goes over the team's own end line off a teammate, the learner says it is a corner for the other team and jogs back without arguing.
+In a weekend 7v7 game with a referee the learner takes the ball past a defender with a quick change of direction, slips a pass to a running teammate and gets it back in stride. Later the learner finishes low from close in. When the ball goes over the team's own end line, the learner names the restart the referee gives and jogs back without arguing.
 
 ## Evidence
 The coach's end-of-season note or several games a parent has watched (parent-attested or mentor-attested).
@@ -68,7 +68,7 @@ The coach's end-of-season note or several games a parent has watched (parent-att
 Stops the ball dead before every pass; passes behind a running teammate; shoots straight at the goalkeeper every time; argues with the referee; mixes up a goal kick and a corner kick.
 
 ## How a mentor checks it
-- `soccer-skills-3-head-1`: Draw a field, move a marker off it in several places and ask the learner for each restart, then ask to see the league's rules.
+- `soccer-skills-3-head-1`: Draw a field, move a marker off it and into the goal in several places and ask the learner whether the ball is out or a goal and what the restart is, then ask to see the league's rules.
 - `soccer-skills-3-hands-1`: Count how often the learner gets by over several turns of a one-against-one drill.
 - `soccer-skills-3-hands-2`: Watch a drill in which both partners keep running while passing, and note whether both feet are used.
 - `soccer-skills-3-hands-3`: Count goals and near misses over the learner's turns in a finishing drill.

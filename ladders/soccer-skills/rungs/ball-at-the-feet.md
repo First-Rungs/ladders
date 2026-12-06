@@ -11,7 +11,7 @@ can_dos:
   - id: soccer-skills-1-head-2
     facet: head
     text: "Can state the rule that goals are for shooting at only, never for climbing or swinging on, and say what could happen if a goal tipped over."
-    mentor_check: "At the field, ask the learner what the goal rule is and what a falling goal could do."
+    mentor_check: "Beside a goal before practice, have the learner explain how players treat it and the harm a toppling frame could cause."
   - id: soccer-skills-1-hands-1
     facet: hands
     text: "Can be on the field ready to play by the start time, with both shin guards tucked under the socks and laces tied, asking an adult only for a final look."
@@ -73,7 +73,7 @@ Takes the ball with the hands; boots it far away and chases it; will not wear sh
 
 ## How a mentor checks it
 - `soccer-skills-1-head-1`: Hand the learner the bag at the door and ask for the list and the reason shin guards always come.
-- `soccer-skills-1-head-2`: At the field, ask the learner what the goal rule is and what a falling goal could do.
+- `soccer-skills-1-head-2`: Beside a goal before practice, have the learner explain how players treat it and the harm a toppling frame could cause.
 - `soccer-skills-1-hands-1`: Check the learner's shin guards and laces at the field before the first whistle.
 - `soccer-skills-1-hands-2`: Call freeze a few times during a crowded ball-each activity and see whether the ball stops.
 - `soccer-skills-1-hands-3`: Roll a few balls to the learner and watch the kicks at a small goal.

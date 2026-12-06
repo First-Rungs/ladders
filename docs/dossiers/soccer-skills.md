@@ -1,6 +1,6 @@
 # Soccer Ball Skills: source dossier (1.0.0)
 
-**Kind and size.** One authored skill ladder (Athletics), five named rungs, counting toward the Soccer field ladder (`soccer`). Skill, because ball skills are a short, self-contained taster that young players practice on their own; authored, because no governing body publishes a graded ball-skills standard to map. U.S. Soccer's game formats, age-group coaching guides, key qualities and video sessions are used as labels and for the order of skills only; no text is copied.
+**Kind and size.** One authored skill ladder (Athletics), five named rungs, counting toward the Soccer field ladder (`soccer`). Skill, because ball skills are a short, self-contained taster that young players practice on their own; authored, because no governing body publishes a graded ball-skills standard to map. U.S. Soccer's game formats, coaching guides, key qualities and video sessions are used as labels and for the order of skills only; no text is copied.
 
 **Rungs.**
 1. Ball at the Feet (`ball-at-the-feet`): gear, the goal rule, small touches in a crowded square, stopping the ball on a call, first kicks at a small goal.
