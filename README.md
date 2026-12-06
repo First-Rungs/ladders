@@ -1,11 +1,11 @@
 # first rungs
 
 **Past the first rungs before the first job.**
-Choose a field. Climb past entry level.
+Experiment and then choose a field. Climb past entry level job-readiness.
 
 ---
 
-AI is taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
+AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
 
 First Rungs is an open standard of capability ladders for children and teens, their parents and caregivers, and their mentors. It has three pillars:
 
