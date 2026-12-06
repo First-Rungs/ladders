@@ -1,0 +1,80 @@
+id: personal-safety
+name: Personal Safety and Crime Prevention
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: personal-safety
+summary: >-
+  Keeping oneself and one's home safe from crime and harm: from knowing trusted adults, checking first and calling for help, to keeping keys and codes private, noticing and reporting clearly, staying safe out and about and online, and surveying a home with an adult and teaching younger children what was learned.
+why_it_matters: >-
+  Most harm to children and teens is prevented by habits, not fear: checking first, telling a trusted adult, keeping private things private and reporting what they saw clearly. These are the first steps toward Security Management and a calm, capable household.
+scope: >-
+  Personal safety and everyday crime prevention for children and teens and their homes: trusted adults and how to find one, checking with a parent before changing plans, the emergency number, keys, codes and answering the door, noticing and describing what happened, the safe response when something feels wrong, outings and check-ins, online scams and pressure, saying no to friends, and a home safety survey with an adult. It teaches responding to situations, not fearing kinds of people, as child-safety educators now advise. It does not teach physical self-defense (Self-Defense Basics, taught by qualified instructors) or confronting anyone, and it never asks a learner to investigate, follow or catch anyone. It does not diagnose, treat or give legal advice; parent notes say where a family goes for professional help. The Crime Prevention merit badge (Scouting America) covers some of the same ground; this ladder is First Rungs' own and copies nothing from it. Neighbouring ladders: Security Management (security as a field), Law Enforcement (policing as a field), Social Media Safety and Cyber Hygiene (online safety in depth), Fire Safety and Emergency Preparedness (fires and disasters), Family Life (running a household).
+rungs:
+- slug: trusted-adults-and-checking-first
+  name: Trusted Adults and Checking First
+- slug: keys-codes-and-the-front-door
+  name: Keys, Codes and the Front Door
+- slug: noticing-and-reporting
+  name: Noticing and Reporting
+- slug: out-and-about-and-online
+  name: Out and About and Online
+- slug: home-safety-survey-and-teaching-others
+  name: Home Safety Survey and Teaching Others
+counts_toward:
+- ladder: security-management
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - security-management
+  - family-life
+  - law-enforcement
+  - social-media-safety
+  - self-defense-basics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Security Management field ladder, rungs 0 to 25
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/security-management/
+  used_for: the counts_toward placement (rungs 0, 5, 10 and 15 met whole; rung 20 needs the kinds of security work, a private officer's limited powers and a career report, which belong to the field, not to personal safety) and the safe-response wording at rung 25, met in part and not claimed
+- title: Family Life field ladder, rungs 0 to 15
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/family-life/
+  used_for: the catalog's parent field; checked and not claimed, because rung 0 needs household jobs, handwashing and thanks that are not personal safety (see the dossier)
+- title: KidSmartz
+  publisher: National Center for Missing & Exploited Children
+  url: https://www.missingkids.org/education/kidsmartz
+  used_for: rungs 1 and 4 (teaching children to recognise and respond to unsafe situations rather than fearing strangers as a type of person; that helpful strangers include store workers, police officers and parents with children; that most abducted children are taken by someone they know); no wording reused
+- title: NetSmartz
+  publisher: National Center for Missing & Exploited Children
+  url: https://www.missingkids.org/netsmartz
+  used_for: rung 4 (online safety education for children and families)
+- title: CyberTipline
+  publisher: National Center for Missing & Exploited Children
+  url: https://www.missingkids.org/gethelpnow/cybertipline
+  used_for: rung 4 parent note (where a parent reports online exploitation of a child)
+- title: Home and Neighborhood Crime Prevention Tips
+  publisher: National Crime Prevention Council
+  url: https://www.ncpc.org/resources/home-neighborhood-safety/
+  used_for: rungs 2 and 5 (locks, lighting, keys and home security)
+- title: Crime Prevention merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/crime-prevention/
+  used_for: topic check only (home security survey, reporting, peer pressure, online crime, teaching family members); never copied
+- title: 'Calling 911: frequently asked questions'
+  publisher: 911.gov (National 911 Program)
+  url: https://www.911.gov/calling-911/frequently-asked-questions/
+  used_for: rungs 1 and 3 (when and how to call); reused from reviewed live ladders; the site refuses curl, so not opened in this draft
+- title: International CPTED Association
+  publisher: International CPTED Association
+  url: https://www.cpted.net/
+  used_for: rung 5 (crime prevention through environmental design, named in plain words)
+license: CC-BY-4.0

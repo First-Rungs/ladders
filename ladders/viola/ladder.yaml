@@ -1,0 +1,217 @@
+id: viola
+name: Viola
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: violin-and-strings
+summary: >
+  Starting the viola: a rented or borrowed viola and bow sized by a teacher
+  and cared for, a balanced hold and a full sound on the open strings down
+  to the low C, the first finger pattern and tunes by ear, reading the alto
+  clef in first position with the first scales and tuning by fifths,
+  bowings, tone and dynamics, and playing the inner part with others in a
+  duet, quartet, group class, recital or beginning school or community
+  string orchestra.
+why_it_matters: >
+  The viola is the voice in the middle of the string section, and a string
+  orchestra or quartet cannot do without it. Its first rungs teach careful
+  listening, reading a clef of its own, steady daily practice and playing a
+  part that fits between others. Tuners and play-along apps can now check a
+  pitch or play a part back, so what counts is a player who hears the
+  harmony around them, shapes and fixes the sound themselves and holds an
+  inner part with a group.
+scope: >
+  The viola as a first instrument, or as a second string instrument after
+  the violin, from the first lesson to about the level of a beginning
+  school string orchestra or an ABRSM, RCM or Trinity Grade or Level 1 to
+  2: renting or borrowing a viola sized by a teacher (violas are named by
+  body length in inches) and trading up as the learner grows; the parts of
+  the viola and bow, how the sound starts, and how the viola differs from
+  the violin; rest and playing position and the bow hold; open strings arco
+  and pizzicato, with the low C string; the first finger pattern on the D
+  and A strings, then the low second finger; tunes by memory and by ear;
+  reading the alto clef in first position, key signatures of C, G and D
+  major and bowing marks; tuning by fifths with the fine tuners; separate
+  bows, slurs, staccato and dynamics shaped by the bow; a made-up answer to
+  a phrase; practice to a plan with honest notes; and playing the inner
+  part with others and for an audience. Treble clef for higher passages,
+  shifting, vibrato, solo repertoire and graded exam preparation belong to
+  Violin and Strings, which this ladder counts toward. Playing in a full
+  string section under a conductor, for any of the bowed instruments, is
+  String Orchestra Playing; this ladder leads into it and overlaps with its
+  first rungs on purpose. Instrument-neutral performance as a whole belongs
+  to Music Performance; Violin and Cello have their own ladders, and Double
+  Bass is drafted in the same batch; fiddle styles, instrument making and
+  repair belong to their own ladders. Leading institutions are cited, never
+  copied: ABRSM, The Royal Conservatory of Music, Trinity College London,
+  the Suzuki Association of the Americas, the American String Teachers
+  Association, the American Viola Society and the National Association for
+  Music Education. Safety, as on Violin, Cello, Violin and Strings and
+  String Orchestra Playing: an instrument sized by a teacher, posture and a
+  relaxed hold that lets the head's weight rest on a heavier instrument,
+  with rests and stopping when playing hurts (Department of Education,
+  Western Australia on viola sizes; Suzuki Association of the Americas on
+  sizing; Eastman School of Music guidance for string players); strings
+  under tension, with the fine tuners only until a teacher has shown the
+  learner the pegs and string changes; performances only at lessons, group
+  classes, recitals and school, youth or community concerts with a
+  responsible adult in charge, played acoustically; recordings kept in the
+  family or shared through a parent-managed account. No can-do needs a
+  qualified adult beyond the learner's own teacher, so there is no Safety
+  Gate.
+rungs:
+  - slug: size-care-and-open-strings
+    name: Size, Care and the Open Strings
+  - slug: first-fingers-and-tunes
+    name: First Fingers and Tunes by Ear
+  - slug: alto-clef-and-first-scales
+    name: The Alto Clef and the First Scales
+  - slug: bowing-tone-and-expression
+    name: Bowing, Tone and Expression
+  - slug: playing-in-the-viola-section
+    name: Playing in the Viola Section
+counts_toward:
+  - ladder: violin-and-strings
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [violin-and-strings, string-orchestra, music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: ABRSM Initial Grade (Viola)
+    issuer: ABRSM
+    rung: 3
+    url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+    note: >
+      Mapped by level name only. Violin and Strings places ABRSM Initial
+      Grade, offered for all four bowed strings, at its rung 10, which this
+      ladder passes by rung 3. The exam also has set pieces and other tests
+      that this ladder does not teach in full, so a pass is read alongside a
+      mentor's check. A proposal until a maintainer confirms.
+  - credential: Trinity College London Initial (Viola)
+    issuer: Trinity College London
+    rung: 3
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/strings
+    note: >
+      Mapped by level name only, as for ABRSM Initial Grade above; Violin and
+      Strings places Trinity Initial at its rung 10 and records viola among
+      Trinity's strings. Read alongside a mentor's check. A proposal until a
+      maintainer confirms.
+  - credential: RCM Preparatory (Viola)
+    issuer: The Royal Conservatory of Music
+    rung: 3
+    url: https://shop.rcmusic.com/products/viola-syllabus-2013-edition
+    note: >
+      Mapped by level name only. The RCM Viola Syllabus, 2013 Edition runs
+      from Preparatory to ARCT (product page); Violin and Strings has not yet
+      mapped it, and places RCM Preparatory at its rung 10 for violin and
+      cello. Read alongside a mentor's check. A proposal until a maintainer
+      confirms.
+  - credential: ABRSM Grade 1 or 2 (Viola)
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+    note: >
+      Mapped by level name only. Violin and Strings places ABRSM Grades 1 and
+      2 at its rung 20, the rung this ladder counts toward. The exams also ask
+      for set scales and arpeggios from memory, sight-reading and aural tests
+      that this ladder does not teach in full, so a pass is read alongside a
+      mentor's check of the top rung. A proposal until a maintainer confirms.
+  - credential: Trinity College London Grade 1 or 2 (Viola)
+    issuer: Trinity College London
+    rung: 5
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/strings
+    note: >
+      Mapped by level name only, as for ABRSM above; Violin and Strings places
+      Trinity Grades 1 and 2 at its rung 20. Read alongside a mentor's check.
+      A proposal until a maintainer confirms.
+  - credential: RCM Level 1 or 2 (Viola)
+    issuer: The Royal Conservatory of Music
+    rung: 5
+    url: https://shop.rcmusic.com/products/viola-syllabus-2013-edition
+    note: >
+      Mapped by level name only, in step with Violin and Strings' placement
+      of RCM Levels 1 and 2 at its rung 20 for violin and cello. Read
+      alongside a mentor's check. A proposal until a maintainer confirms.
+sources:
+  - title: Violin and Strings (reference field ladder), scope and rungs 10 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/violin-and-strings
+    used_for: choosing counts_toward (rung 20, where ABRSM, RCM and Trinity Grades or Levels 1 and 2 sit, short first-position pieces in a few keys with clean string crossings, simple bowings and a steady pulse read from notation, and a seat in a beginning string orchestra named as evidence), viola examined by ABRSM and Trinity from Initial, showing why rung 30 is not met, the safety wording and the icon
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Violin, Cello and String Orchestra Playing (skill ladders) and their reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/violin
+    used_for: the shape, depth and calibration of a bowed-string skill ladder, the string safety wording, and the review fixes to avoid (shared wording, a wrong finger claim, sizing from a violin-only source)
+  - title: Bowed Strings Practical Grades Syllabus from 2024
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+    used_for: viola examined from Initial Grade to Grade 8 (as recorded on Violin and Strings); level names only, no syllabus text used
+  - title: Strings grade exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/strings
+    used_for: viola examined from Initial to Grade 8 (as recorded on Violin and Strings); level names only
+  - title: Viola Syllabus, 2013 Edition (product page)
+    publisher: The Royal Conservatory of Music
+    url: https://shop.rcmusic.com/products/viola-syllabus-2013-edition
+    used_for: the span of the RCM viola syllabus (Preparatory to ARCT); level names only
+  - title: "Strings: violin, viola, cello (instrumental music)"
+    publisher: Department of Education, Western Australia
+    url: https://www.education.wa.edu.au/instrumental-music/strings-violin-viola-cello
+    used_for: violas sized by body length in inches (about 11 to 15 inches on that page), and sizing and care for all three instruments; summarized in First Rungs' own words
+  - title: "One Size Fits All?: Navigating the Physical and Psychological Intricacies of Violin Sizing"
+    publisher: Suzuki Association of the Americas
+    url: https://suzukiassociation.org/journalarticle/one-size-fits-all-navigating-the-physical-and-psychological-intricacies-of-violin-sizing/
+    used_for: the size check on the shoulder with the hand curled round the scroll and the elbow a little bent, the teacher deciding, renting while growing; written for the violin and applied here as the same rule of thumb
+  - title: Suzuki Association of the Americas
+    publisher: Suzuki Association of the Americas
+    url: https://suzukiassociation.org/
+    used_for: viola teachers, group classes and early lessons, listed under rung 1
+  - title: American Viola Society
+    publisher: American Viola Society
+    url: https://www.americanviolasociety.org/
+    used_for: the national society for the viola (teaching and learning pages, tip of the week, health and wellness, competitions, a journal; some resources for members), listed under rungs 2 and 4
+  - title: American String Teachers Association and the ASTA Certificate Advancement Program (ASTACAP)
+    publisher: American String Teachers Association (ASTA)
+    url: https://www.astastrings.org/
+    used_for: the national string teachers association, listed under rung 2 (its former Learn Strings student page no longer loads, checked 6 Dec 2026), and a non-competitive assessment program (rung 5, at https://www.astastrings.org/site/astacap); ASTACAP levels are not mapped
+  - title: 2014 Music Standards, Ensemble Strand
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: calibrating rung 5 against the Novice ensemble performance standards (as on String Orchestra Playing)
+  - title: Link Up
+    publisher: Carnegie Hall, Weill Music Institute
+    url: https://carnegiehall.org/Education/Programs/Link-Up
+    used_for: an orchestra program for elementary classrooms, listed under rung 5 (as on String Orchestra Playing)
+  - title: String Players and Health (Polyphonic archive)
+    publisher: Eastman School of Music, Institute for Music Leadership
+    url: https://iml.esm.rochester.edu/polyphonic-archive/article/string-players-and-health/index.html
+    used_for: the posture, rest and pain notes in the safety entries (as on Violin and Strings)
+  - title: "The Orchestral String Section: An Introduction (film)"
+    publisher: Philharmonia Orchestra
+    url: https://philharmonia.co.uk/the-orchestral-string-section-an-introduction
+    used_for: a film on the string section, listed under rungs 1 and 5 (as on String Orchestra Playing)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on rhythm and on reading clefs, the alto clef included (reused from live ladders)
+  - title: IMSLP Petrucci Music Library
+    publisher: Project Petrucci
+    url: https://imslp.org/
+    used_for: free public-domain scores, viola parts included (reused from live ladders)
+  - title: Fundamentals of Music Theory
+    publisher: University of Edinburgh (Coursera)
+    url: https://www.coursera.org/learn/edinburgh-music-theory
+    used_for: a free-to-enroll course on reading notation (reused from Violin and Strings)
+license: CC-BY-4.0
