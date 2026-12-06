@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Personal Safety and Crime Prevention 1.0.0 (branch parallel-09/personal-safety, PR #731)
+- Draft skill ladder, five rungs, 24 can-dos; counts toward Security Management 15 (catalog's Family Life not met; follow-up filed). Parent notes only, no Safety Gate.
+- needs review: #731 (no separate Independent Review subagent in this run; not merged). Web use: about 6 fetches, curl link checks.
+
 ## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
 - /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
 - Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).

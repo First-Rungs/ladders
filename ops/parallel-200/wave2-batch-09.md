@@ -28,7 +28,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers) — PR #703, review PASS WITH FIXES
 17. [ ] `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership)
 18. [ ] `law-enforcement` Law Enforcement (field, authored; Leadership & service; youth sources: merit badge: Crime Prevention; **likely Safety Gate:** ride-alongs and Explorer posts; no weapons)
-19. [ ] `personal-safety` Personal Safety and Crime Prevention (skill, authored; Leadership & service; counts toward: family-life; youth sources: merit badge: Crime Prevention)
+19. [!] needs review: #731 `personal-safety` Personal Safety and Crime Prevention (skill, authored; Leadership & service; counts toward: family-life; youth sources: merit badge: Crime Prevention) — PR #731, drafted 6 Dec 2026 (resumed run); counts toward Security Management 15 instead (Family Life 0 not met); this run could not start a separate Independent Review subagent, so it is not merged
 20. [ ] `community-volunteering` Community Volunteering (skill, authored; Leadership & service; counts toward: leadership; **likely Safety Gate:** supervision by unfamiliar adults)
 
 ## Held for Jordan
@@ -156,6 +156,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Model United Nations: consider institutions.csv rows for National Model United Nations (https://www.nmun.org/) and Best Delegate (https://bestdelegate.com/, informational source that also sells camps), if not already present; UNA-USA is already cited by live ladders.
 - Model United Nations: overnight conferences settled in review. Rungs 3 and 5 now carry the ratified Civics and Government rung 50 Safety Gate word for word (`tier: gate`), with a sentence that a sign-off there counts and the parent note on consent forms, travel and rooming; no new gate. Mock Trial still uses a parent note for tournament travel; the coordinator may align it to the same Civics 50 gate at consolidation.
 - Model United Nations: the Independent Review opened nmun.org (confirmed: university level, conferences in New York, Washington, Barcelona and Wellington, position paper guidance, chair applications); un.org Main Bodies (client error) and unausa.org (robots refused) still could not be opened, and hmun.org was not retried. The UN facts in rung 1 are standard Charter facts; the link check will cover the URLs.
+- Personal Safety and Crime Prevention: brand/ICON-MAP.csv row `personal-safety,personal-safety` (new icon icons/personal-safety.svg, a person under a green roof).
+- Personal Safety and Crime Prevention: catalog/catalog.csv parent_field is `family-life`, but the ladder counts toward Security Management 15 (Family Life 0 needs household jobs, handwashing and thanks, not personal safety; mapping in docs/dossiers/personal-safety.md). Change parent_field to `security-management` (optionally add `law-enforcement` once that ladder merges), and add `personal-safety` to `feeds` on the live Security Management ladder.
 
 ## Log
 
@@ -190,3 +192,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - know-your-rights: PR #685, PASS WITH FIXES, Fetched: ACLU stop page, LSC legal-help finder, iCivics, National Archives Bill of Rights, FTC Cooling-Off Rule.
 
 - model-un: PR #703, PASS WITH FIXES, Fetched: NMUN, Best Delegate (UN Main Bodies and UNA-USA refused; reused links marked unverified).
+
+- personal-safety: PR #731, needs review (no reviewer subagent in this run), Fetched: KidSmartz, NetSmartz, CyberTipline, NCPC home tips, International CPTED Association, ReportFraud.
