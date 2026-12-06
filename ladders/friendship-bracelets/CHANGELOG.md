@@ -1,0 +1,5 @@
+# Changelog — Friendship Bracelets
+
+## 1.0.0 (5 Dec 2026)
+
+- First version, four named rungs: Floss, Braids and a First Bracelet; Forward and Backward Knots; Chevrons, Charts and a Woven Band; and Braided, Designed and Given. Drafted with AI by parallel drafting thread 05; status draft until a 4-H fiber arts leader or a bracelet and braiding teacher reviews it. Grounded in the New Mexico 4-H Macramé project guide, the Wisconsin 4-H Fiber and Textile Arts project, BraceletBook, Wonderopolis, Web Japan on kumihimo and a Smithsonian American Art Museum craft program. Counts toward Fiber Arts rung 10 as that rung's bracelet part: eight of the twelve can-dos of Fiber Arts rungs 0 to 10 are met, and the lacing card, paper weaving, finger knitting and running stitch can-dos are listed by ID as climbed on the field ladder. A link to Jewelry Making waits until that field ladder is merged. Thread, tape, pins, a blunt needle, a foam disk, cardboard and scissors only; no Safety Gate; dyeing floss follows the Fiber Arts rung 25 gate. Own icon, `icons/friendship-bracelets.svg` (a bracelet band with green chevrons and tied tails).

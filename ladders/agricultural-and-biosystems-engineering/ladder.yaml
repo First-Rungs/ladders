@@ -45,6 +45,16 @@ who_masters:
       work_style: 1.D.3.a
       how_it_grows: The learner stays back from running machines at 0, locks out every machine before reaching in at 35 and checks how an automated farm system could fail at 80.
   basis: {method: onet-careers, onet_release: "31.0", careers: [17-2021.00, 19-4012.01, 11-9041.00, 25-1032.00, 17-2031.00, 19-4012.00]}
+workforce_entry:
+  rung: 70
+  roles: ["entry-level agricultural engineer", "engineer in training"]
+  basis:
+    method: job-data
+    note: "Rung 70 holds the accredited bachelor's degree in agricultural or biological engineering, an internship under an engineer and the Fundamentals of Engineering exam, and a bachelor's degree is what most employers ask of a new agricultural engineer. Designing in one specialty under a licensed engineer in a first post is rung 80."
+    sources:
+      - title: "Agricultural Engineers (17-2021.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-2021.00
 scope: >
   Agricultural and biosystems engineering as a field: farm machinery and
   power (tractors, implements, off-road equipment, automation and robotics on

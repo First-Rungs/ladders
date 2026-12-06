@@ -46,6 +46,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [17-2051.00, 17-3022.00, 17-1022.00, 11-9021.00, 17-2081.00, 47-4011.00]
+workforce_entry:
+  rung: 70
+  roles: ["engineer in training", "junior civil engineer"]
+  basis:
+    method: job-data
+    note: "Rung 70 holds the accredited civil engineering degree and the Fundamentals of Engineering exam, and a bachelor's degree is what most employers ask of a new civil engineer. Designing project elements to code under a licensed engineer in a first post is rung 80."
+    sources:
+      - title: "Civil Engineers (17-2051.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/17-2051.00
 scope: >
   The engineering of the built environment: structures and loads, materials,
   geotechnical engineering (soils and foundations), transportation, water
