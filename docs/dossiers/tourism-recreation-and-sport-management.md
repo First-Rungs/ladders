@@ -4,11 +4,11 @@
 
 **Scope.** Managing recreation, parks, sport and tourism. Event Planning, Hospitality and Food Service Management, Coaching, Outdoor Leadership and Guiding and Arts and Entertainment Management are siblings.
 
-**Top first: rung 100.** Calibrated to an experienced director with a master's degree: research presented to the profession, national programs or policy, standard-setting (accreditation, certification, ethics bodies), mentoring. Rung 90 is a director (strategy, crisis, funding, trade-offs); 80 a manager of a division, venue, tour operation or major event holding the CPRP; 70 a graduate of an accredited degree with an internship (legal duties, scheduling, supervising seasonal staff, evaluation).
+**Top first: rung 100.** Calibrated to a highly capable young professional with a master's degree in the field: a research or evaluation study presented to the profession, a program or plan designed from evidence and run through its first cycle, a review against a published outside standard, and mentoring. Rung 90 is an assistant director or strong master's student (strategy, crisis response, funding, trade-offs); 80 a manager of a division, venue, tour operation or major event; 70 a graduate of an accredited degree with an internship (legal duties, scheduling, supervising seasonal staff, evaluation), where the CPRP can be taken. Directing a department, the CPRE, national bodies and serving on accreditation bodies sit past 100. (Recalibrated at Independent Review: the draft placed an experienced director at 100.)
 
 **The rungs below.** 0 to 30 are play, visits, family trip planning, running games for younger children, scorekeeping and volunteering at community events. 40 is a junior counselor or recreation aide; 50 a senior counselor or student leader running a program day with a weather plan; 60 is college-level budgets, risk plans and community impact.
 
-**Credentials.** The Travel Institute's Certified Travel Associate needs a year selling travel or a high score on its proficiency exam to enrol, then coursework and a proctored exam: rung 70. NRPA's Certified Park and Recreation Professional needs a passed exam and a degree from an accredited program, or a degree or diploma plus one to six years of full-time experience: rung 80, as the experienced-manager level. DECA and Collegiate DECA events and the Sports merit badge are learning routes, not credentials.
+**Credentials.** The Travel Institute's Certified Travel Associate needs a year selling travel or a high score on its proficiency exam to enrol, then coursework and a proctored exam: rung 70. NRPA's Certified Park and Recreation Professional needs a passed exam and a degree from an accredited program, or a degree or diploma plus one to six years of full-time experience: rung 70, because a graduate of a COAPRT-accredited program can sit the exam with no further experience. NRPA's Certified Park and Recreation Executive needs a current CPRP and three to ten years of full-time management experience by degree: past 100. DECA and Collegiate DECA events and the Sports merit badge are learning routes, not credentials.
 
 **Automation check.** Booking, scheduling and promotion tools now do much routine work; the upper rungs ask for judgement: weather and crisis calls, honest impact figures, trade-offs between visitors and residents, and leading staff.
 
@@ -26,3 +26,6 @@
 - Searches confirmed the UN Tourism Global Code of Ethics page, COSMA and the Sports merit badge page. Leave No Trace, the National Park Service park finder, Recreation.gov, DECA and Khan Academy are live in other ladders. The BLS travel agents page and the two books (Open Library search links) were not opened.
 
 Web use: six searches and four pages opened while drafting.
+
+## Independent Review
+See `docs/reviews/tourism-recreation-and-sport-management.md` for what the review opened and changed.

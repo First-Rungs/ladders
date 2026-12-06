@@ -10,9 +10,8 @@ summary: >
   people play and travel: from following the rules of a game and helping plan
   a family outing, to running games and programs for younger children, leading
   program days, budgeting and planning for risk, managing a season, a venue or a
-  major event, and directing a parks department, destination organisation or
-  athletic program at the level of an experienced director with a master's
-  degree.
+  major event, and leading strategy and new programs at the level of a
+  highly capable young professional with a master's degree.
 why_it_matters: >
   Parks, pools, leagues, tours and big games are where most people spend their
   free time and where many towns earn their living. Someone has to plan them,
@@ -31,9 +30,12 @@ scope: >
   restaurants), Coaching (teaching athletes), Outdoor Leadership and Guiding
   (leading groups outdoors) and Arts and Entertainment Management (arts venues
   and performers). This ladder does not repeat their can-dos.
-  Beyond 100 (a note, not a rung): leading a national sport or tourism body,
-  an Olympic or world championship organising committee, or a university
-  department in the field.
+  Beyond 100 (a note, not a rung): directing a parks department, destination
+  organisation or athletic program; holding the Certified Park and Recreation
+  Executive, which asks for years of full-time management experience after
+  the CPRP; leading a national sport or tourism body, an Olympic or world
+  championship organising committee, or a university department; serving on
+  an accreditation or certification body.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -56,15 +58,15 @@ credential_crosswalk:
   url: https://www.thetravelinstitute.com/travel-agent-certification/cta-certified-travel-associate/
 - credential: Certified Park and Recreation Professional
   issuer: National Recreation and Park Association
-  rung: 80
+  rung: 70
   url: https://www.nrpa.org/certification/cprp-and-cpre-eligibility-updates/
 who_masters:
   summary: >
-    People who master this field tend to reach out to people easily, plan
+    People who master this field tend to enjoy reaching out to people, plan
     for what could go wrong and stay steady when it does. They usually like
     organising others and adjusting on the day. The rungs build each of these
-    habits, from running a game for younger children to leading an
-    organisation through a storm.
+    habits, from running a game for younger children to leading the
+    response to a storm.
   habits:
   - habit: Reaching out to people
     work_style: 1.D.2.f
@@ -91,7 +93,7 @@ sources:
 - title: CPRP and CPRE eligibility updates
   publisher: National Recreation and Park Association
   url: https://www.nrpa.org/certification/cprp-and-cpre-eligibility-updates/
-  used_for: degree and experience paths to the CPRP exam (rungs 70 and 80)
+  used_for: degree and experience paths to the CPRP and CPRE exams (rung 70 and beyond 100)
 - title: Certified Travel Associate
   publisher: The Travel Institute
   url: https://www.thetravelinstitute.com/travel-agent-certification/cta-certified-travel-associate/
@@ -107,5 +109,5 @@ sources:
 - title: Commission on Sport Management Accreditation
   publisher: COSMA
   url: https://www.cosmaweb.org/
-  used_for: accredited sport management degrees and accreditation work (rungs 70 and 100)
+  used_for: accredited sport management degrees and outside standards (rungs 70 and 100)
 license: CC-BY-4.0
