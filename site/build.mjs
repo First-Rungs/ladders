@@ -596,7 +596,6 @@ ${VIDEOS.visitor ? `<section class="hsec" aria-labelledby="welcome-h"><h2 id="we
 <p class="sub">What First Rungs is for, and how the site is organized.</p>
 ${videoBlock('visitor', 'Welcome to First Rungs: a short orientation', 'full')}</section>` : ''}
 
-
 <section class="hsec" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
 <ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map(resultItem).join('')}</ul>

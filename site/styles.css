@@ -373,7 +373,7 @@ footer .lockup{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--space-
 .path{display:flex;flex-direction:column;gap:var(--space-1-5);height:100%;padding:var(--card-padding);background:var(--card-bg);border:var(--border-hairline) solid var(--card-border);border-radius:var(--card-radius);color:var(--text);text-decoration:none}
 .path:hover{border-color:var(--accent);color:var(--text)}.path b{font-size:var(--font-size-lg)}.path span{color:var(--text-muted);font-size:var(--font-size-sm)}
 
-/* mastery: see-a-rung track, why now, mastery block, zone diagram, articles */
+/* mastery: why now, mastery block, zone diagram, articles */
 .whynow{list-style:none;padding:0;margin:var(--space-6) 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-10);counter-reset:why}
 .whynow li{display:flex;flex-direction:column;gap:var(--space-1-5);padding:var(--space-3) 0 0;border-top:var(--border-thick) solid var(--accent)}
 .whynow b{font-size:var(--font-size-lg);line-height:var(--font-line-height-snug)}.whynow span{color:var(--text-muted)}
