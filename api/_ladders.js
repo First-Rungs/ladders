@@ -20,6 +20,7 @@ export const LADDER_IDS = new Set([
   'animal-science',
   'animal-training-and-care',
   'animation',
+  'apiculture',
   'app-making',
   'aquarium-keeping',
   'aquatics',

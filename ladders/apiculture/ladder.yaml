@@ -1,0 +1,219 @@
+id: apiculture
+name: Beekeeping and Apiculture
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: beekeeping
+summary: >
+  Keeping honey bees and caring for pollinators as a craft, a trade and a
+  science: from noticing bees and growing flowers for them, through a first
+  hive beside a mentor and a full year with a colony, to honey harvests,
+  colony health, queen rearing and bee breeding, commercial pollination,
+  bee research and the level of a master apiculturist.
+why_it_matters: >
+  Many of the fruits, nuts and vegetables people eat depend on bees, and
+  honey bee colonies now need skilled care to survive mites, viruses,
+  pesticides and lost forage. Beekeepers, bee breeders, apiary inspectors
+  and bee scientists keep pollination working for farms and wild plants,
+  and the field rewards close observation, careful records and steady hands.
+who_masters:
+  summary: >
+    People who master beekeeping and apiculture tend to dig into why a
+    colony behaves as it does, keep going through losses and bad seasons,
+    and follow through on the routine of inspections, counts and records
+    that colony health depends on. The work is strongly hands-on and
+    investigative, with a large share of careful record keeping, and it
+    rewards a sense of achievement, independence and outdoor working
+    conditions. These habits are built on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 5 the learner checks each bee identification against a guide, at rung 25 asks why a mite count above the threshold matters in late summer, and at rung 80 judges what a study does and does not show.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner writes a new plan after a colony is lost, at rung 60 regrafts after a failed batch of queens, and at rung 90 works on problems such as mites and forage loss that have no quick answer.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner keeps the planting and water dish going all season, at rung 30 records every inspection for a full year, and at rung 70 meets each pollination contract on time.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 15 the learner finds eggs and the queen in an observation hive, at rung 25 checks mite-count arithmetic, and at rung 40 reads moisture and checks every label before a jar leaves the honey room.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner tells the club about losses and mistakes, at rung 50 reports disease signs to the inspector, and at rung 60 keeps breeding records with the failures in them.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-9013.00, 45-2093.00, 19-1023.00, 45-2011.00, 19-4012.00, 25-1041.00]
+workforce_entry:
+  rung: 50
+  roles: ["apiary worker", "beekeeper's helper", "honey house worker"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner starts paid or apprenticed apiary work: inspecting, feeding, splitting and recording many colonies under a supervisor after the employer's training. Managing yards through a pollination contract or a migratory season is rung 70."
+scope: >
+  Honey bees and the people who keep them, as a field of work and study:
+  bee biology and behaviour, native bees and pollinator habitat, hives and
+  apiaries, colony management through the year, honey and hive products as
+  food, colony health and integrated pest management, state apiary
+  inspection and pesticide rules (as pointers), queen rearing and bee
+  breeding, commercial pollination and migratory beekeeping, the business
+  of an operation, and apiculture research and teaching.
+  The Beekeeping skill ladder is this field's first step and teaches the
+  first hive in depth: rungs 0 to 30 here point to it (its Bees and Flowers
+  rung beside rung 5, A Pollinator Patch beside 10, Inside the Hive after 15,
+  Hive Inspections after 20 and A Beekeeping Year after 25), and a learner
+  at its top rung meets rung 20 here (the field adds only the apiary layout
+  and a starting list with costs, which club work at rungs 15 and 20 covers).
+  Rungs 25 and 30 add the field's breadth (pests and diseases by sight,
+  charts across several hives, swarming, wintering and costs). Insect Study covers insects in general; Biology,
+  Ecology and Wildlife Biology cover wider biology and native pollinator
+  ecology; Crop Farming and Horticulture and Gardening cover the crops bees
+  pollinate; Livestock and Ranching and Animal Science cover other farm
+  animals; Food Science and the cottage food rules of each state cover food
+  businesses beyond the honey label.
+  Safety: stings are a parent note at rung 0; rung 20 reuses the Beekeeping
+  rung 3 Safety Gate for the open hive, stings and the smoker, and it holds
+  at every open hive after that; adults lift full boxes and supers through
+  rung 40; adults run heated uncapping knives, motorized extractors and every
+  wax melt (40, Culinary Arts rung 15 pattern); mite treatments and other hive
+  products are applied by adults while the learner is a minor, never Danger
+  or Warning products and never oxalic or formic acid treatments by a minor
+  (30, 50, Horticulture and Gardening rung 35 rule); paid work follows the
+  employer's training and youth labour rules, named as pointers with no ages
+  (50, 70); liquid nitrogen for hygienic tests is handled by trained adults
+  (60, Chemistry rung 25); hives are moved by trained adult crews (70). Honey
+  is given away or sold only with a parent involved and under state food
+  rules (40); this ladder gives no medical or legal advice.
+  Beyond 100 (a note, not a rung): a doctorate in entomology or apiculture,
+  leading a national bee research laboratory or a state apiary programme,
+  and setting standards for the field.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [beekeeping, insect-study, biology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H beekeeping project, a year with a colony
+    issuer: Colorado State University Extension, Colorado 4-H (one example of state 4-H beekeeping projects)
+    rung: 30
+    url: https://co4h.colostate.edu/4h-project/4-h-beekeeping-project/
+    note: The project's second unit (a hive kept for a full year, mites and diseases, records, honey extraction) matches about rung 30; the Beekeeping skill ladder places the same project at its own top rung. Projects vary by state and county. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Master Beekeeper Program, Apprentice level
+    issuer: University of Florida, UF/IFAS Honey Bee Research and Extension Laboratory
+    rung: 30
+    url: https://entnemdept.ufl.edu/honey-bee/extension/events-and-activities/online-extension-courses/
+    note: The first of four levels in a training and certification programme that takes at least five years in all; open to beekeepers at every level of experience, and beekeepers with two or more years of practice may test out of it. About rung 30. Proposal until the issuer or a maintainer confirms.
+  - credential: Master Beekeeper Program, Advanced level
+    issuer: University of Florida, UF/IFAS Honey Bee Research and Extension Laboratory
+    rung: 50
+    url: https://entnemdept.ufl.edu/honey-bee/extension/events-and-activities/online-extension-courses/
+    note: The second level, taken after time at the Apprentice level. Level requirements were not on the pages opened (UF's fact sheet ENY155 holds them), so this placement is by its place in the sequence. Proposal until the issuer or a maintainer confirms.
+  - credential: Master Beekeeper Program, Master level
+    issuer: University of Florida, UF/IFAS Honey Bee Research and Extension Laboratory
+    rung: 70
+    url: https://entnemdept.ufl.edu/honey-bee/extension/events-and-activities/online-extension-courses/
+    note: The third level, after several years in the programme. Placed by sequence, as for the Advanced level. Proposal until the issuer or a maintainer confirms.
+  - credential: Master Beekeeper Program, Master Craftsman level
+    issuer: University of Florida, UF/IFAS Honey Bee Research and Extension Laboratory
+    rung: 90
+    url: https://entnemdept.ufl.edu/honey-bee/extension/events-and-activities/online-extension-courses/
+    note: The fourth and top level, reached at the end of the programme's five years or more. Placed at 90 for the service and teaching it builds on; master's-degree depth is still rung 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Master Beekeeping Certificate
+    issuer: Cornell University, Department of Entomology (eCornell)
+    rung: 70
+    url: https://catalog.cornell.edu/ecornell-catalog-courses/master-beekeeping-certificate
+    note: For beekeepers with at least three years of experience; about fifteen months of courses ending in a written exam, a presentation and a field exam at Cornell's Dyce Lab. About rung 70. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Apprenticeship completion, Beekeeper (RAPIDS 0886)
+    issuer: US Department of Labor, Office of Apprenticeship, with the sponsoring employer
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: Beekeeper is on the Department of Labor's list of apprenticeable occupations (from catalog/coverage/apprenticeship-coverage.csv); a current sponsor was not confirmed. Journeyworker level on completion, about rung 70. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in entomology, animal science or agriculture with apiculture study
+    issuer: Accredited universities (example, the University of Florida's undergraduate beekeeping certificate)
+    rung: 70
+    url: https://entnemdept.ufl.edu/academic-programs/undergraduate-online-learning/undergraduate-beekeeping-certificate
+    note: About rung 70 on completion with hands-on apiary work; the undergraduate certificate alone sits nearer rung 60. Proposal until a maintainer confirms.
+  - credential: EAS Master Beekeeper
+    issuer: Eastern Apicultural Society of North America
+    rung: 80
+    url: https://easternapiculture.org/?p=980
+    note: Asks for at least five years of serious beekeeping, EAS membership and a letter of recommendation, and tests written knowledge, laboratory recognition of disease, pests and equipment, a field inspection of an unfamiliar colony and oral communication. About rung 80. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in entomology with an apiculture focus
+    issuer: Accredited universities (example, University of Florida online entomology programme)
+    rung: 100
+    url: https://onlineentomology.ifas.ufl.edu/beekeeping-graduate-program-vs-extension-program-whats-the-difference/
+    note: A label for the depth of knowledge at rung 100 when joined with years of practice; the degree alone does not make a master apiculturist. Proposal until a maintainer confirms.
+sources:
+  - title: Beekeeping (skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/beekeeping
+    used_for: the first step into this field (rungs 0 to 30 point to its rungs), its rung 3 Safety Gate reused at rung 20, and the placement of its top rung at rung 20 here
+  - title: Master Beekeepers Certification Program
+    publisher: Eastern Apicultural Society of North America
+    url: https://easternapiculture.org/?p=980
+    used_for: defining rungs 80 to 100 (five years of serious beekeeping; written, laboratory, field and oral examination)
+  - title: Master Beekeeping Certificate
+    publisher: Cornell University (eCornell)
+    url: https://catalog.cornell.edu/ecornell-catalog-courses/master-beekeeping-certificate
+    used_for: rung 70 (three years of experience, written, presentation and field exams)
+  - title: Honey Bee Research and Extension Laboratory, and online Master Beekeeper Program courses
+    publisher: University of Florida, UF/IFAS
+    url: https://entnemdept.ufl.edu/honey-bee/extension/events-and-activities/online-extension-courses/
+    used_for: the four-level Master Beekeeper Program placed at 30, 50, 70 and 90, Bee College at rung 15, and finding local associations
+  - title: Florida Master Beekeeper Program Requirements (ENY155)
+    publisher: University of Florida, EDIS
+    url: https://journals.flvc.org/edis/article/view/121190
+    used_for: the programme's minimum of five years and that applicants are already beekeepers (rungs 30 to 90)
+  - title: Apiary Inspectors of America
+    publisher: Apiary Inspectors of America
+    url: https://apiaryinspectors.org/
+    used_for: state apiary inspection, diagnostics, new pests and the US Beekeeping Survey (rungs 25, 50, 80 and 90)
+  - title: Hive Management (Varroa Management Guide and Decision Tool)
+    publisher: Honey Bee Health Coalition
+    url: https://honeybeehealthcoalition.org/program/hive-management/
+    used_for: monitoring, thresholds and integrated pest management for varroa (rungs 25 to 70); cited, never copied
+  - title: Beekeeping (Pollinators)
+    publisher: Penn State Extension
+    url: https://extension.psu.edu/insects-pests-and-diseases/pollinators/beekeeping
+    used_for: beginner and intermediate beekeeping topics and varroa control as integrated pest management (rungs 20 to 60)
+  - title: 4-H Beekeeping Project
+    publisher: Colorado State University Extension, Colorado 4-H
+    url: https://co4h.colostate.edu/4h-project/4-h-beekeeping-project/
+    used_for: the youth progression behind rungs 15 to 30 and the crosswalk at rung 30
+  - title: Pollinator Conservation and Community Science
+    publisher: Xerces Society for Invertebrate Conservation
+    url: https://www.xerces.org/pollinator-conservation
+    used_for: native bees, bloom through the season, nesting sites and avoiding pesticides (rungs 5 and 10)
+  - title: USDA-ARS Bee Labs
+    publisher: Bee Health (Extension Foundation)
+    url: https://bee-health.extension.org/?p=21
+    used_for: federal bee research laboratories as next steps for breeding and research (rungs 60, 80 and 100); not opened while drafting
+  - title: Botulism Prevention
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/botulism/prevention/index.html
+    used_for: why honey is never given to babies (rung 40)
+  - title: Labeling cottage food items
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/cottage-food/labeling-cottage-food-items
+    used_for: an example of state cottage food labelling rules, as a pointer only (rung 40)
+  - title: Child labor rules for agricultural work (Fact Sheet #40)
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/40-child-labor-farms
+    used_for: youth labour rules named as pointers at rungs 50 and 70; no ages are stated in the ladder
+  - title: Apprenticeship occupations
+    publisher: US Department of Labor, Apprenticeship.gov
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    used_for: Beekeeper (RAPIDS 0886) as an apprenticeable occupation at rung 70
+  - title: Horticulture and Gardening, Culinary Arts, Chemistry and Insect Study
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/horticulture-and-gardening
+    used_for: the product and label rule (Horticulture and Gardening rung 35), the heat rule (Culinary Arts rung 15) and the lab rule (Chemistry rung 25) reused here, and the scope boundary with Insect Study
+license: CC-BY-4.0
