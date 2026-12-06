@@ -1,0 +1,95 @@
+id: chess-tactics
+name: Chess Tactics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: chess
+summary: >
+  Seeing and calculating short, forcing chess sequences: the tactical motifs
+  beyond a first fork, pin and skewer, the classic checkmate patterns,
+  calculation with candidate moves and the opponent's best replies, finding
+  and annotating tactics in the learner's own games, and solving and
+  composing chess puzzles.
+why_it_matters: >
+  Tactics decide most games between developing players, and calculating a
+  forcing line trains a young person to check every reply before acting.
+  Engines find any tactic at once, so this ladder asks the learner to
+  calculate first, then use an engine to check the line and explain what
+  was missed.
+scope: >
+  Tactics and calculation for a learner who already plays by the full rules
+  and wins material with simple forks, pins and skewers (the Chess Play skill
+  ladder, which counts toward Chess rung 20). It sits beside and above Chess
+  Play and counts toward rung 30 of the Chess field ladder (a reference
+  ladder built on US Chess and FIDE ratings), whose description is regular
+  play at a club or school team while seeing simple tactics in one's own
+  games. Opening repertoires, endgame technique beyond mating patterns,
+  strategy and planning, tournament play, coaching, arbiting and
+  correspondence chess belong to their own ladders. Composed problems are
+  met here only as a first step: solving and composing orthodox directmate
+  puzzles; deeper chess composition, with its own titles and solving
+  championships, belongs to a later ladder. Ratings themselves are measured
+  on the Chess field ladder and they rule: finishing this ladder meets the
+  description of Chess rung 30, but a learner whose US Chess rating is still
+  below Class F sits on the rung that rating sets until it rises. Rung 40
+  (regular rated tournament play) is not claimed. No puzzle or position from
+  any book is reproduced in this ladder.
+rungs:
+  - slug: tactical-motifs
+    name: Tactical Motifs
+  - slug: checkmate-patterns
+    name: Checkmate Patterns
+  - slug: calculation
+    name: Calculation
+  - slug: tactics-in-games
+    name: Tactics in Real Games
+  - slug: puzzles-solved-and-composed
+    name: Puzzles Solved and Composed
+counts_toward:
+  - ladder: chess
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - chess-play
+  feeds:
+    - chess
+entry_prerequisites:
+  - ladder: chess-play
+    rung: first-tactics
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: US Chess Federation home page (navigation to scholastic regulations, national scholastic championships and the Guide to Scholastic Chess)
+    publisher: US Chess Federation
+    url: https://new.uschess.org/
+    used_for: the scholastic pathway (school teams and scholastic events) behind rungs 4 and 5
+  - title: US Chess Education Community
+    publisher: US Chess Federation
+    url: https://new.uschess.org/us-chess-education-community-0
+    used_for: resources for teachers starting chess in schools, where most learners meet a school team (rung 4)
+  - title: US Chess club search and affiliate directory
+    publisher: US Chess Federation
+    url: https://new.uschess.org/club-search-and-affiliate-directory
+    used_for: finding a club or school team for regular play (rung 4)
+  - title: English Chess Federation home page (Juniors, ECF Schools and New to Chess sections)
+    publisher: English Chess Federation
+    url: https://www.englishchess.org.uk/
+    used_for: the junior and schools pathway in England (rungs 4 and 5)
+  - title: World Federation for Chess Composition
+    publisher: World Federation for Chess Composition (WFCC)
+    url: https://www.wfcc.ch/
+    used_for: solving championships and composing tourneys, which set the direction of rung 5
+  - title: FIDE Laws of Chess taking effect from 1 January 2023
+    publisher: FIDE (International Chess Federation)
+    url: https://handbook.fide.com/chapter/E012023
+    used_for: the rule that no electronic device may be used during a game (the engine is used only after games, rung 4); cited, never copied
+  - title: College Chess Information
+    publisher: US Chess Federation
+    url: https://new.uschess.org/college-chess-information
+    used_for: university chess programs a learner can look toward (rung 5 ways to learn)
+license: CC-BY-4.0

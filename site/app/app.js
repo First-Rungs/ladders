@@ -137,7 +137,7 @@ const view = (html) => { app.innerHTML = html; };
 // ---------- welcome ----------
 function welcome() {
   chrome(null);
-  view(`<section class="welcome"><p class="eyebrow">The First Rungs app</p><h1>Past the first rungs before the first job.</h1>
+  view(`<section class="welcome"><p class="eyebrow">The First Rungs app</p><h1>Automation is taking out the first career rungs.</h1>
 <p class="lede">Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.</p>
 <div class="choices">
 <button class="choice" type="button" data-act="start" data-side="parent">${icon('can-dos')}<b>I'm a parent or caregiver</b><span>Follow each child's climb in their field. You check the early rungs; mentors check the rest.</span></button>
