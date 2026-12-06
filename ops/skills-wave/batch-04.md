@@ -9,7 +9,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `snare-drum-and-rudiments` Snare Drum and Rudiments (skill, authored; Arts; counts toward: drums-and-percussion, music-performance) · PR https://github.com/First-Rungs/ladders/pull/680 · review: PASS
 2. [x] `diving` Springboard Diving (skill, authored; Athletics; counts toward: aquatics; **likely Safety Gate:** water depth, boards and head injury) · PR https://github.com/First-Rungs/ladders/pull/684 · review: PASS (board gates held for Jordan)
 3. [x] `water-polo` Water Polo (skill, authored; Athletics; counts toward: aquatics; **likely Safety Gate:** swim test, deep water) · PR https://github.com/First-Rungs/ladders/pull/690 · review: PASS
-4. [ ] `weightlifting` Olympic Weightlifting (skill, authored; Athletics; counts toward: fitness-and-strength; **likely Safety Gate:** loaded barbell lifts)
+4. [x] `weightlifting` Olympic Weightlifting (skill, authored; Athletics; counts toward: fitness-and-strength; **likely Safety Gate:** loaded barbell lifts) · PR https://github.com/First-Rungs/ladders/pull/693 · review: PASS WITH FIXES
 5. [x] `wheelchair-basketball` Wheelchair Basketball (skill, authored; Athletics; counts toward: basketball) · PR https://github.com/First-Rungs/ladders/pull/696 · review: PASS WITH FIXES · one Safety Gate held for Jordan (rung 2 practice falls)
 
 ## Held for Jordan

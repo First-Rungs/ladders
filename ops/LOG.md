@@ -1,5 +1,13 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: career sources README fixed (branch data/career-sources, PR #707)
+- data/README.md now matches the files on the branch: credits the O*NET 31.0 Database (and the 30.2 Database for Work Values), drops the BLS lines for files that are not there and the cut-off "May 20" year, and names the three BLS files still to be added by hand (data/bls/oews-national-may<YYYY>.xlsx, ep-occupation.xlsx, ep-onet-crosswalk.xlsx). The workflow writes the same README. Lands the O*NET, GSS and Census source files on main.
+- needs review: #707 (this run could not start a separate Independent Review subagent; not merged).
+
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Personal Safety and Crime Prevention 1.0.0 (branch parallel-09/personal-safety, PR #731)
+- Draft skill ladder, five rungs, 24 can-dos; counts toward Security Management 15 (catalog's Family Life not met; follow-up filed). Parent notes only, no Safety Gate.
+- needs review: #731 (no separate Independent Review subagent in this run; not merged). Web use: about 6 fetches, curl link checks.
+
 ## Sun 6 Dec 2026 — Opportunity Research: Cosmetology and Barbering article (PR #742)
 - articles/cosmetology.md with pay and growth charts (articles/data/cosmetology/). Sources: the BLS Handbook (barbers, hairstylists and cosmetologists; skincare specialists; manicurists and pedicurists; May 2025 wages, 2025–35 projections), Texas TDLR as one state licensing example, and AI exposure bands from catalog/automation-exposure.csv. This was the only unclaimed field ladder without an article. Independent Review: PASS WITH FIXES (docs/reviews/cosmetology-article.md; an uncited apps claim was removed, the rung 50 entry role and a BLS competition point were reworded, and the all-jobs pay source was clarified). Web use: 4 searches and 6 fetches by the drafter, plus 5 fetches by the reviewer. A blank in the site build to note: cosmetology has no catalog/field-interests.csv row yet, so the questionnaire leaves it out.
 
@@ -37,6 +45,10 @@
 - Rule in brand/DESIGN-RULES.md ("Page tops and headings"); test checks every built page.
 - Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
 - Independent Review (docs/reviews/page-tops.md): PASS WITH FIXES (heading label classes, missing ledes on opportunities pages, rule text, stronger test; fixed)
+
+## Sun 6 Dec 2026 — Site & Repo: Foundations & life skills, one category (branch site/life-skills)
+- Requested by Jordan. The Foundation ladders category becomes "Foundations & life skills", with two subheads. The list now lives in one file, catalog/foundations.csv (id, group, one-line reason), which career pages can read too: the six foundations plus 16 proposed life skills (Fitness and Strength Training, Family Life and Home Management, Cooking Basics, Food and Nutrition, First Aid, CPR and AED, Swimming, Fire Safety, Emergency Preparedness, Home Repairs, Safe Driving, Time Management, Mindfulness and Focus, Cyber Hygiene, Social Media Safety, Citizenship). Each also stays in its own category and is counted once. The list is a proposal for Jordan's ruling.
+- Independent Review: PASS WITH FIXES (category name in house style, Foundations and Life skills subheads, added Emergency Preparedness, Mindfulness and Focus and Cyber Hygiene).
 
 ## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
 
