@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Ship engineers,109530,1,,,53-5031,BLS OOH Water Transportation Workers (Pay; May 2025)
-"Captains, mates and pilots",92460,1,,,53-5021,BLS OOH Water Transportation Workers (Pay; May 2025)
-Sailors and marine oilers,51520,1,,,53-5011,BLS OOH Water Transportation Workers (Pay; May 2025)
-Motorboat operators,47520,1,,,53-5022,BLS OOH Water Transportation Workers (Pay; May 2025)
-All water transportation workers,71860,0,37810,145560,,BLS OOH Water Transportation Workers (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS EP Table 1.2 (2025-35)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Ship engineers,109530,1,,,53-5031,53-5031.00,BLS OOH Water Transportation Workers (Pay; May 2025)
+"Captains, mates and pilots",92460,1,,,53-5021,53-5021.00,BLS OOH Water Transportation Workers (Pay; May 2025)
+Sailors and marine oilers,51520,1,,,53-5011,53-5011.00,BLS OOH Water Transportation Workers (Pay; May 2025)
+Motorboat operators,47520,1,,,53-5022,53-5022.00,BLS OOH Water Transportation Workers (Pay; May 2025)
+All water transportation workers,71860,0,37810,145560,,,BLS OOH Water Transportation Workers (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS EP Table 1.2 (2025-35)
