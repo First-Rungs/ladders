@@ -11,6 +11,7 @@ export const LADDER_IDS = new Set([
   'advertising-and-promotion',
   'aerospace-engineering',
   'ai-literacy',
+  'allied-health-technology',
   'amateur-radio',
   'american-football',
   'american-sign-language',
