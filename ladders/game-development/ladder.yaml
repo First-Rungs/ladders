@@ -34,6 +34,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [15-1255.01, 15-1252.00, 27-1014.00, 15-1253.00, 27-2012.00, 27-4014.00]
+workforce_entry:
+  rung: 50
+  roles: ["junior game developer", "game tester"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Ready for entry game work or study, is where a learner with a portfolio of finished games and a specialty is ready for entry game work under supervision. Working in a production team is rung 60, and shipping a published game in a professional role is rung 70."
 scope: Game design, prototyping and playtesting, game programming in engines, art and audio for games, production and publishing, for board, card and digital games. Competitive play is a skill ladder (Esports) and the first design steps are Game Design Basics, both counting toward rungs here. General programming belongs to Software Development; animation and illustration to their own ladders; storytelling craft to Writing.
 rungs:
 - 0

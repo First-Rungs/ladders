@@ -27,7 +27,7 @@ workforce_entry:
 
 ## How to place it
 
-1. Read the field's rungs from 40 to 80. The entry rung is the lowest rung at which an employer would pay the learner to do the field's core work under supervision. It is not a summer job outside the field and not a volunteer role.
+1. Read the field's rungs from 40 to 80. The entry rung is the lowest rung at which an employer would pay the learner to do the field's core work under supervision. It is not a summer job outside the field and not a volunteer role. When one rung says the learner is ready to be hired (ready for a first job, ready to apply for an apprenticeship, has the foundations an employer expects of a new hire) and the next says they work in the role, choose the "ready" rung.
 2. In trades, it is usually apprenticeship admission or first-year apprentice work. In licensed professions, it is the first paid role open before the license (for example a nursing assistant or a paralegal) unless the field has no paid pre-license role, in which case it is the base license. In knowledge fields, it is the entry role a bachelor's degree or a portfolio opens (a junior developer, an assistant editor). Where a field has no paid entry role open to young people, leave the field unset.
 3. Prefer the rung's own text. When the rungs do not name a role, check a leading source, cite it, and write the note in our own words.
 4. A separate reviewer checks each placement against the rung text and the sources before merge, like any ladder change. It changes no can-dos or rungs, so adding it leaves the version unchanged, as with `who_masters`.
