@@ -1,0 +1,233 @@
+id: pyrotechnics-and-special-effects
+name: Pyrotechnics and Special Effects
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: pyrotechnics-and-special-effects
+summary: >
+  Designing and running fireworks displays and the special effects of
+  theater, concerts and film, pyrotechnic and non-pyrotechnic: from watching
+  a display safely from the audience, through the science of color taught in
+  a classroom, show design in software, fire-free stage effects and the
+  codes that govern displays, to an adult-only Safety Gate, licensed crew
+  work and the master level of a highly capable young effects designer and
+  licensed operator who leads major shows and writes the safety programs
+  others follow.
+why_it_matters: >
+  Festivals, concerts, theater and film depend on effects that thrill an
+  audience without hurting anyone, and most fireworks injuries happen when
+  people without training handle them. Show-design software and AI tools now
+  draft firing scripts and simulations, so the people who climb are the ones
+  who can judge that work, plan a safe site, lead a crew and make the call to
+  hold a show.
+who_masters:
+  summary: >
+    People who master pyrotechnics and special effects tend to think through
+    what could go wrong before anything happens, check every cue, distance
+    and permit line, and look for new ways to make a moment on stage or in
+    the sky. The work is hands-on, governed by codes and licenses, and
+    rewards people who stay calm in front of an audience and stay honest
+    about mistakes. These habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner leaves found fireworks alone at rung 0, keeps hands off fireworks and explosive materials at rung 35, and stops work and calls the operator whenever something seems wrong at rung 50.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner keeps a timed cue list at rung 25, writes an effects plot with every hazard and control at rung 40, and checks a firing script against the site plan and product list at rungs 70 and 90.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: The learner shows a campfire with fabric and light at rung 15, redesigns an effect after a safety refusal at rung 40, and designs a whole effects package at rung 80.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner answers standby and go calls during a performance at rung 30, holds a show for wind at rung 70, and refuses to fire when a performer is out of position at rung 80.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner says no to shortcuts into hands-on work at rung 45, reports and learns from a mistake at rung 90, and shares incident lessons with the field at rung 100.
+  basis:
+    method: authored
+workforce_entry:
+  rung: 50
+  roles: ["display crew member", "special effects crew member"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the first adult-only rung: crew work on licensed displays under the licensed operator in charge, after a display operator course with its live-fire portion. Assisting licensed special effects operators on stage and film sets is rung 60."
+scope: >
+  Fireworks displays (outdoor, barge and multi-site shows), special effects
+  for theater, concerts, events and film, both pyrotechnic (display
+  fireworks, proximate pyrotechnics, flame effects) and non-pyrotechnic
+  (haze, fog and atmospheric smoke, rain, wind, snow, confetti, bubbles,
+  cold-spark and practical effects, effects cues), effects design, safety
+  management, firing systems and show-design software, and the regulations,
+  licenses and permits that govern them (codes and standards are cited by
+  name only, never quoted). Neighbouring ladders: stage lighting, sound,
+  scenery and stage management belong to Technical Theater; filmmaking and
+  digital visual effects to Filmmaking; chemistry as a science to Chemistry;
+  hobby rocketry to Model Rocketry; fire suppression and fire inspection to
+  Firefighting; blasting in mines and quarries to Mining, Quarrying, Oil and
+  Gas Operations. This ladder touches each only as far as an effects designer
+  or operator needs it.
+  Safety: no formulas, compositions, recipes or construction details appear
+  anywhere on this ladder. No rung open to minors (0 to 45) involves
+  handling, making, mixing, storing or setting off fireworks, pyrotechnics or
+  explosive materials, or any home-made fireworks or chemistry. On those
+  rungs the science of combustion and color is taught by a teacher with no
+  oxidizers or flame tests in the learner's hands; show design is done on
+  paper and in software; and stage effects are fire-free, battery or
+  low-voltage and at floor level, while haze, fog, compressed-gas, overhead
+  and powered effects are set and run by qualified adults under the
+  theater's policy, as on Technical Theater. Rung 45 includes only the
+  classroom and written exam of a display operator course. Rung 50 is a
+  Safety Gate, and it and every rung above it are adult-only: the learner
+  has reached adulthood and meets the minimum ages that federal, state and local
+  authorities set, holds the clearances they require, and works only under,
+  or as, a licensed operator with a permit. Federal youth-labor rules bar
+  minors from work in or about plants that make explosives. Consumer
+  fireworks appear only as a bystander's safety topic, following the U.S.
+  Consumer Product Safety Commission and the National Fire Protection
+  Association, which urge families to leave fireworks to professionals.
+  Placement: 0 to 45 explores (watching safely, the science of color,
+  history, show design in software, fire-free school effects, the codes);
+  50 to 80 commits (crew, assistant and trainee work, then the display
+  operator license at 70 and proximate and special effects operator licenses
+  at 80); 90 to 100 is master level (leading large shows, then a master
+  effects designer and operator with university depth in explosives
+  engineering). Licensing differs by state and country: some states license
+  display, proximate and special effects operators separately, some accept
+  a guild certification, and some issue none.
+  Beyond 100 (a note, not a rung): a master's or doctorate in explosives
+  engineering; owning a display or special effects company holding federal
+  explosives licenses; licensed manufacture of display products; and serving
+  on the committees that write the codes.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [technical-theater]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Fire Safety merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/fire-safety/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Theater merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/theater/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Chemistry merit badge
+    issuer: Scouting America
+    rung: 35
+    url: https://www.scouting.org/merit-badges/chemistry/
+    note: About this rung; its experiments follow the Chemistry ladder's lab gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Display Operator Course, classroom and written exam
+    issuer: Pyrotechnics Guild International
+    rung: 45
+    url: https://pgi.org/training/display-operator-course.1/faq
+    note: The classroom and written exam are open to minors; the live-fire portion is for adults and belongs to rung 50. Proposal until the issuer or a maintainer confirms.
+  - credential: Display Operator Course with its live-fire portion
+    issuer: Pyrotechnics Guild International
+    rung: 50
+    url: https://pgi.org/training/display-operator-course.1/faq
+    note: Adult-only. The course is not a state license and does not replace federal ATF licensing. Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: Part of the rung 50 Safety Gate; the card alone does not open the gate. Proposal until a maintainer confirms.
+  - credential: Pyrotechnic Operator, Special Effects Third Class (trainee)
+    issuer: California Office of the State Fire Marshal
+    rung: 60
+    url: https://cdnverify.osfm.fire.ca.gov/media/3372/filming-in-california.pdf
+    note: A trainee license for motion picture and television work under a First or Second Class operator; one state's example. Proposal until the issuer or a maintainer confirms.
+  - credential: Licensed Operator (outdoor display)
+    issuer: Missouri Division of Fire Safety
+    rung: 70
+    url: https://dfs.dps.mo.gov/programs/fireworks/fireworks-approved-training.php
+    note: One state's display operator license; other states' display operator licenses sit here too. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified display operator
+    issuer: Pyrotechnics Guild International
+    rung: 70
+    url: https://pgi.org/training/display-operator-course.1/faq
+    note: Needs the course, crew work on several commercial displays and a supervised display as lead; accepted in some places that issue no state license. Proposal until the issuer or a maintainer confirms.
+  - credential: Licensed Pyrotechnic Operator (proximate)
+    issuer: Missouri Division of Fire Safety
+    rung: 80
+    url: https://dfs.dps.mo.gov/programs/fireworks/fireworks-approved-training.php
+    note: One state's license for pyrotechnics before a proximate audience. Proposal until the issuer or a maintainer confirms.
+  - credential: Pyrotechnic Operator, Special Effects Second Class
+    issuer: California Office of the State Fire Marshal
+    rung: 80
+    url: https://cdnverify.osfm.fire.ca.gov/media/3372/filming-in-california.pdf
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Pyrotechnic Operator, Special Effects First Class
+    issuer: California Office of the State Fire Marshal
+    rung: 100
+    url: https://cdnverify.osfm.fire.ca.gov/media/3372/filming-in-california.pdf
+    note: Covers all fireworks and special effects pyrotechnics a production's permit allows. Proposal until the issuer or a maintainer confirms.
+  - credential: Minor or undergraduate certificate in explosives engineering
+    issuer: Missouri University of Science and Technology
+    rung: 100
+    url: https://catalog.mst.edu/undergraduate/degreeprogramsandcourses/explosivesengineering
+    note: Includes courses in commercial display operations, stage pyrotechnics and special effects, and computer-fired show design that prepare students for Missouri's operator licenses. The master's degree sits past 100. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Explosives Engineering (undergraduate catalog)
+    publisher: Missouri University of Science and Technology
+    url: https://catalog.mst.edu/undergraduate/degreeprogramsandcourses/explosivesengineering
+    used_for: defining rung 100 (minor and certificates, with display, stage pyrotechnics and show design courses) and the 70 to 100 placements
+  - title: Master's degree in explosives engineering
+    publisher: Missouri University of Science and Technology
+    url: https://mee.mst.edu/degrees/masters-degree-in-explosives-engineering/
+    used_for: what sits beyond 100
+  - title: Display Operator Course and its frequently asked questions
+    publisher: Pyrotechnics Guild International
+    url: https://pgi.org/training/display-operator-course.1/faq
+    used_for: classroom and exam open to minors (rung 45), live fire for adults (rung 50), certification after crew and lead displays (rung 70)
+  - title: Filming in California (laws and regulations for special effects)
+    publisher: California Office of the State Fire Marshal
+    url: https://cdnverify.osfm.fire.ca.gov/media/3372/filming-in-california.pdf
+    used_for: special effects operator license classes and film permits (rungs 60, 80 and 100)
+  - title: Fireworks approved training
+    publisher: Missouri Division of Fire Safety
+    url: https://dfs.dps.mo.gov/programs/fireworks/fireworks-approved-training.php
+    used_for: a state's display and proximate operator licenses (rungs 70 and 80)
+  - title: Fireworks
+    publisher: Bureau of Alcohol, Tobacco, Firearms and Explosives
+    url: https://www.atf.gov/explosives/fireworks
+    used_for: consumer and display fireworks and federal licensing (rungs 20, 35, 50 and 90)
+  - title: Pyrotechnics industry, fireworks display
+    publisher: Occupational Safety and Health Administration
+    url: https://osha.gov/pyrotechnics/display
+    used_for: crew hazards, checklists and the search after a show (rungs 50 to 90)
+  - title: NFPA 1123, NFPA 1126 and NFPA 160
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1123-standard-development/1123
+    used_for: the display, proximate-audience and flame effects codes named at rungs 45 to 100; cited by name only, never quoted
+  - title: Fireworks safety education center
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks
+    used_for: bystander safety at rungs 0 to 20
+  - title: Fireworks safety
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/education-and-research/home-fire-safety/fireworks
+    used_for: leaving fireworks to professionals (rungs 0 to 20)
+  - title: The science of fireworks
+    publisher: NOVA, PBS
+    url: https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors
+    used_for: the science of color at rungs 5 and 10, taught without experiments
+  - title: Industry-wide safety bulletins
+    publisher: Contract Services Administration Trust Fund
+    url: https://www.csatf.org/production-safety/safety-bulletins/
+    used_for: film and television effects safety at rungs 60 and 80
+  - title: "What jobs are off limits for young workers"
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes at the rung 50 gate (no ages stated in rung text)
+license: CC-BY-4.0
