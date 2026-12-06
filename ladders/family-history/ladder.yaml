@@ -17,6 +17,35 @@ why_it_matters: >
   and writing skills that transfer to any field, and its work products (a
   recorded interview, a cited record, a proof argument) are real primary
   sources and real scholarship, not practice.
+who_masters:
+  summary: >
+    People who master family history tend to keep asking questions of
+    relatives and records, check every name, date and source, look for new
+    routes when the easy records run out, and let the evidence change what
+    they believe. The work rewards independent, careful investigation and
+    fills the day with interviewing, searching, transcribing, weighing
+    evidence and telling the story to the family. These habits are built on
+    the rungs through practice, not given at the start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks a relative three prepared questions at rung 10, asks a follow-up when an answer opens a door at rung 30, and works a question past the indexes until the record is found at rung 50.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner attaches a source to every fact in a tree, and at rung 50 transcribes a document word for word and abstracts every name, date and place.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 55 the learner tests a documented relationship against DNA, and at rung 70 searches land, probate, tax and court records until the search is broad enough to stand.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 55 the learner weighs a family story against a record without picking a side, and at rung 70 proves a relationship that no single record states.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner names whose telling a story was at rung 10, changes the tree when the evidence goes against it at rung 50, and marks every guess plainly as a guess at rung 80.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3093.00, 25-4011.00, 25-4022.00, 19-1029.03, 25-4012.00, 27-3043.00]
 scope: >
   Six strands run through every rung: oral history, records, evidence, DNA,
   preservation and telling. General history, writing, archival science as a

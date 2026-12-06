@@ -16,6 +16,34 @@ why_it_matters: >
   their worst day. A young person who learns how fire behaves, keeps a
   household and a community safer, and trains with discipline inside a youth
   program builds habits that last a lifetime, in the fire service or out of it.
+who_masters:
+  summary: >
+    People who master firefighting tend to keep their composure, stay steady
+    under pressure, take the lead when a crew needs it, act honestly and follow
+    through on every safety rule. The work is mostly practical and physical,
+    done in close teams, and it rewards achievement and a workplace that stands
+    behind its people. These habits grow from the first home fire drill to the
+    officer's seat, through practice on the rungs.
+  habits:
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 20 the learner chooses to leave and call for help and explains that choice calmly to someone who wants to fight the fire, and at rung 70 drives with restraint, putting safety ahead of speed.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 15 the learner leads a household drill started by the smoke alarm at night, and at rung 50 works calls as a crew member in full protective gear and breathing apparatus.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner helps a newer member learn the drills, and at rung 90 serves as acting officer of a company at a first-alarm fire.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 5 the learner tells an adult about a fire hazard even when it might get someone in trouble, and at rung 90 owns the crew's decisions and runs an honest after-action review.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 35 the learner follows instructions at drills the first time and keeps the program's accountability rules, and at rung 50 keeps personal accountability on every call.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [33-2011.00, 33-2021.00]
 scope: >
   Fire science (the fire triangle and tetrahedron, heat transfer, fire behaviour
   in buildings), home fire safety, smoke alarms and escape planning,

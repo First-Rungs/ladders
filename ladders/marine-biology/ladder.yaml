@@ -17,6 +17,35 @@ why_it_matters: >
   analysis code; the people who design honest studies, judge those results,
   work safely at sea and with animals, and help fisheries, managers and coastal
   communities decide what to do are the ones the field needs.
+who_masters:
+  summary: >
+    People who master marine biology tend to dig into how life in the sea
+    works, try new ways to study it, and learn readily from the people they
+    work beside, from specialists to crew. Days are split between shores, boats
+    and the lab, mostly investigating, and the work rewards achievement and the
+    recognition that sound research earns. These habits are built on the rungs,
+    from a first ocean journal to research that guides ocean decisions, not
+    given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 25 the learner explains what drives ocean currents and why seawater is salty, and at rung 50 reads a short research paper and summarizes its question, methods, main result and limits.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner plans and carries out a first marine investigation, and at rung 50 designs an original study with a written plan approved by a qualified mentor.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: From rung 35 the learner works in the role a permit holder assigns, and at rung 40 checks app or AI identifications against expert keys or specialists and flags doubtful ones.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 15 the learner cares for aquatic animals on a schedule, at rung 40 volunteers reliably for a season, and at rung 70 works as a dependable crew member through a full field season.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 50 the learner reports results honestly, including results that did not support their idea, and credits everyone who helped.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1023.00]
 scope: >
   Marine and coastal life and the ocean conditions that shape it: identifying
   marine organisms and knowing their natural history, tides, currents, seawater

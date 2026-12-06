@@ -1,0 +1,79 @@
+id: snorkeling
+name: Snorkeling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Watching ocean and lake life from the surface with a mask, snorkel and fins, from a first look through a mask in a shallow pool, through clearing gear, finning and buddy signals, to planning calm shore snorkels from a forecast with an adult and studying one reef, kelp bed or rocky coast with a field guide, sending checked records to community science and touching nothing.
+why_it_matters: Snorkeling is the first way most young people see a reef or kelp bed for themselves, and many marine biologists started at the surface. Apps now suggest a fish's name from a photo; the snorkeler who reads the conditions, keeps a buddy close, checks each name against a guide and leaves the reef untouched is the one marine science and coastal parks need.
+scope: 'Surface snorkeling for observation, from shore, in calm, shallow water with a lifeguard or qualified adult watching: mask, snorkel and fins (fitting, defogging, rinsing and storing), breathing through the snorkel and clearing it and the mask at the surface, finning and resting at the surface, entries and exits from a beach or gentle shore, the buddy system and hand signals, flotation (a snorkel vest or life jacket), reading conditions (currents and rip currents, waves and surf, visibility, wind, lightning, cold and sun), planning a snorkel with an adult from a tide table and a marine or surf forecast, identifying reef, kelp, seagrass and rocky-coast life seen from the surface with a regional field guide, field notes and community science, reef-safe behaviour (no touching, standing on or kicking coral, fins under control, mineral sunscreen and covering up, no feeding fish) and agency distances from marine mammals and sea turtles. Breath-hold skin diving below the surface, snorkeling from boats, in surf or currents, and at night are not asked by any rung: they belong to an instructor-led skin diving course or a guided tour that a parent decides on, and boat-based field work to the Marine Biology rung 35 Safety Gate. Swimming owns swimming itself (its Deep-Water Swimmer rung is the entry prerequisite); Swimming and Aquatics owns lifeguarding, rescue and teaching; Scuba and Diving owns diving with air; Tide Pooling owns the rocky shore on foot; the Marine Biology field ladder above it owns survey design, seawater science, collecting and handling within a permitted project, and research. The top rung meets every can-do of Marine Biology rung 20 for a reef, kelp bed or rocky coast seen from the water.'
+rungs:
+- slug: mask-and-snorkel
+  name: Mask and Snorkel
+- slug: fins-and-signals
+  name: Fins and Signals
+- slug: calm-water-snorkeler
+  name: Calm-Water Snorkeler
+- slug: reef-and-kelp-watcher
+  name: Reef and Kelp Watcher
+counts_toward:
+- ladder: marine-biology
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - swimming
+  feeds:
+  - marine-biology
+entry_prerequisites:
+- ladder: swimming
+  rung: deep-water-swimmer
+external_standard: null
+credential_crosswalk:
+- credential: Skin Diver course
+  issuer: PADI
+  rung: 3
+  url: https://padi.com/courses/skin-diver
+  note: Opened by the Independent Review. A course taken through a PADI dive center in snorkel gear, water safety and snorkel clearing that also teaches surface dives on a held breath, which no rung here asks for. It matches the gear and surface skills of rungs 1 to 3 and goes beyond them; it does not cover the field-guide, food-web and community science work of rung 4. A proposal until a maintainer confirms it.
+- credential: Snorkeling BSA award
+  issuer: Scouting America
+  rung: 3
+  url: https://www.scouting.org/awards/awards-central/snorkeling
+  note: Opened by the Independent Review; the award page confirms a Scouting America snorkeling award and refers to the Aquatics Supervision Guide for its requirements, which were not opened and are not restated here. Named for reference only. A proposal until a maintainer confirms it.
+sources:
+- title: Swimming, Snorkeling, and Diving (Dry Tortugas National Park)
+  publisher: National Park Service
+  url: https://www.nps.gov/drto/planyourvisit/swimming-snorkeling-and-diving.htm
+  used_for: never snorkeling alone, strong currents at open-ocean sites as a matter for experienced snorkelers only, a dive flag outside designated areas, stinging and spiny animals, look but do not touch, all coral and reef fish protected (rungs 2 to 4); cited, never copied
+- title: Help Corals Stay Healthy (Dry Tortugas National Park)
+  publisher: National Park Service
+  url: https://www.nps.gov/drto/learn/nature/help-corals-stay-healthy.htm
+  used_for: hands, feet and fins kept off coral, careful kicking, mineral-based reef-safe sunscreen, rinsing gear between sites, reporting coral to a monitoring network (rungs 2 to 4)
+- title: Diving and Snorkeling
+  publisher: National Park Service
+  url: https://www.nps.gov/subjects/oceans/diving.htm
+  used_for: checking each park's own rules before entering the water, fitness and experience for open water, designated snorkel trails and guided snorkel tours (rungs 1, 3 and 4)
+- title: Aquatics
+  publisher: Scouting America
+  url: https://www.scouting.org/outdoor-programs/aquatics/
+  used_for: youth aquatics programs and supervision as a pattern (rung 2); the Snorkeling BSA award is named in the crosswalk only
+- title: Water safety
+  publisher: American Red Cross
+  url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety
+  used_for: the water-safety frame (swim with a buddy, a watcher, life jackets, open-water hazards) on rungs 1 to 3, as on the Swimming ladder; cited-unopened in this draft
+- title: Marine life viewing guidelines
+  publisher: NOAA Fisheries
+  url: https://www.fisheries.noaa.gov/topic/marine-life-viewing-guidelines
+  used_for: distances from seals, dolphins, whales and sea turtles, no touching or feeding (rungs 3 and 4), as on Marine Biology rung 20; cited-unopened in this draft
+- title: Tides and Currents
+  publisher: NOAA Center for Operational Oceanographic Products and Services
+  url: https://tidesandcurrents.noaa.gov/
+  used_for: tide predictions for planning a shore snorkel (rungs 3 and 4), as on Marine Biology rung 20; cited-unopened in this draft
+- title: National Weather Service
+  publisher: NOAA
+  url: https://www.weather.gov/
+  used_for: marine, surf and rip current forecasts and lightning (rungs 3 and 4); cited-unopened in this draft
+license: CC-BY-4.0
