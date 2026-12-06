@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: paper-airplanes-5-heart-1
     why: "Hobby knives cut and some glues give off fumes. An adult shows each tool and stays close until the learner uses it safely, in a ventilated room (Aerospace Engineering rung 10)."
+    tier: gate
   - can_do: paper-airplanes-5-heart-2
     why: "A glider's nose can hurt an eye, so it is hand-launched only, never toward a face. Fields near roads or power lines are not used, and stuck gliders are left for an adult. Nobody climbs near or touches anything caught on a power line; the adult calls the electric utility."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video

@@ -39,14 +39,13 @@ next:
 safety:
   - can_do: strength-training-4-hands-1
     why: "Light loads (bands, a medicine ball, light dumbbells or kettlebells) only with a qualified adult present, such as a PE teacher, a school or team coach, or a certified trainer. No barbell loads and no maximal or near-maximal lifts in this ladder; barbell lifting starts at the Fitness and Strength Training field ladder's rung 35, after a qualified strength coach's technique check. Anyone with a health condition (for example asthma, a heart condition, diabetes or a seizure disorder) or a recent injury asks a health professional which activities fit, and keeps any needed medicine, such as an inhaler, close by."
+    tier: gate
   - can_do: strength-training-4-hands-2
     why: "The supervising adult agrees to every step up in load before it happens. Load goes up in small steps, never because a friend dares it."
-  - can_do: strength-training-4-heart-1
-    why: "Muscle soreness a day or two after training is common; sharp pain, joint pain, dizziness or pain that does not ease is not, and is checked by a health professional before training again."
+    tier: gate
   - can_do: strength-training-4-heart-2
     why: "The learner cues with words and demonstration only and does not move a partner's body or spot a load; the qualified adult stays in charge of the session."
-  - can_do: strength-training-4-head-2
-    why: "Supplements and energy drinks are not tested like medicines and can contain banned or harmful substances; performance-enhancing drugs are banned in sport and can do lasting harm. Questions about food or health go to a doctor or registered dietitian."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

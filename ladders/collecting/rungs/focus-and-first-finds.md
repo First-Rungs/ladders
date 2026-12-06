@@ -29,6 +29,7 @@ next: [{ladder: collecting, rung: care-and-identification}]
 safety:
   - can_do: collecting-1-heart-1
     why: 'Natural objects: an adult checks before the learner keeps any feather, bone, shell, rock or fossil. Feathers, nests and eggs of most wild birds in the United States are protected by law (U.S. Fish and Wildlife Service, Migratory Bird Treaty Act), and collecting in national and state parks is usually forbidden. The learner does not touch dead animals or droppings, and washes hands after handling natural finds. Beaches, cliffs and streams are visited with an adult.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

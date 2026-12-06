@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: cheer-jumps-and-motions-2-hands-2
     why: "First jumps are taught by the coach after the warm-up, on mats, a sprung floor or another surface the coach chooses. The learner lands on both feet with knees bent; landing on straight legs or on hard ground jars the knees and back."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

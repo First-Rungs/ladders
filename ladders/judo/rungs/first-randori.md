@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: judo-5-hands-2
     why: "Safety Gate (the Martial Arts field ladder's rung 25 gate, applied to randori; no separate gate): this is the first rung with randori against a resisting partner. It happens only in a class or club run by a qualified, governing-body-registered judo instructor, on proper judo mats with no gaps, who decides when the learner is ready, matches partners by size, weight, experience and skill, sets how hard each round goes and stops rounds at once. Groundwork randori comes before standing randori. Throws are made with control: the thrower keeps hold of the partner's sleeve, does not dive head first or land on the partner, no one throws a partner who cannot yet breakfall, and throws the youth rules bar for the learner's category (such as dropping, sacrifice or neck-grip throws) are not used. Chokes, strangles and armlocks are not part of this ladder; they are practiced only where the youth rules of USA Judo or the event allow them for the learner's category (in USA Judo youth events, chokes only from the Juvenile category and armlocks only from the Cadet category), and only under that instructor. A mouth guard is worn where the club or event asks for one. Anyone with signs of a concussion stops and does not return until a doctor clears them. A parent or guardian knows when randori begins and can watch. Randori happens only in class or club sessions under that instructor, never at home, at school or with friends."
+    tier: gate
   - can_do: judo-5-hands-1
     why: "The instructor checks judogi, nails and mats before randori; a torn judogi or a gap in the mats is fixed before practice."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

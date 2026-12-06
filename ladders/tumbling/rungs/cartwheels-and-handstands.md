@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: tumbling-2-hands-2
   why: Handstands are first learned against a padded wall or with a qualified coach spotting, on mats; a learner never kicks up near furniture, walls without padding or other people.
+  tier: gate
 - can_do: tumbling-2-hands-3
   why: Backward rolls put load on the neck; they are taught by a qualified coach, on an incline mat, with the coach spotting until the coach says the learner is ready.
+  tier: gate
 - can_do: tumbling-2-hands-4
   why: Bridges load the back and shoulders; the coach decides how far to push and stretches are never forced by a parent, a teammate or the learner.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

@@ -54,6 +54,7 @@ safety:
     before any photo showing a person is posted beyond the family or class, and the
     photo, its caption and its file carry no full names, school or home location
     of the people in it (as on Video Editing rung 5).
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

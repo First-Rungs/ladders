@@ -31,8 +31,10 @@ next:
 safety:
 - can_do: composite-layup-1-hands-1
   why: 'Epoxy can sensitize skin for life after repeated contact, and its vapors irritate. A qualified adult who has read the product Safety Data Sheets is present at every session until they sign the learner off; nitrile gloves and eye protection always, never bare skin, and good ventilation.'
+  tier: gate
 - can_do: composite-layup-1-hands-2
   why: 'A large mixed batch left in a cup can heat up fast enough to smoke, crack the cup or burn skin. Batches stay small, are spread out promptly, and a hot cup is set on a non-flammable surface outdoors or in a clear area to cure, under adult supervision.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

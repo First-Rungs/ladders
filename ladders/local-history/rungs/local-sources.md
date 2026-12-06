@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: local-history-2-heart-1
   why: Never enter empty or derelict buildings, railway land or private property without permission and an adult.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -3,7 +3,7 @@ name: Technical Theater
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: technical-theater
 summary: >
   The work that makes a live show happen behind the actors: lighting, sound,
@@ -47,6 +47,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-1027.00, 27-4015.00, 27-4014.00, 39-5091.00, 39-3092.00, 27-2012.00]
+workforce_entry:
+  rung: 70
+  roles: ["apprentice stagehand", "stagehand"]
+  basis:
+    method: rung-text
+    note: "Rung 70 matches the early years of a stagehand apprenticeship, working professional calls under a department head, which is where paid technical theater work starts. Professional crew and assistant design or stage management work is rung 80."
 scope: >
   Four strands: lighting (instruments, control, design), sound (systems,
   playback, mixing, design), scenery and props (reading drawings, building,

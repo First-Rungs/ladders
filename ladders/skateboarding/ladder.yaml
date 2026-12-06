@@ -44,6 +44,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-2021.00, 27-2022.00, 39-9032.00, 27-1021.00, 27-4031.00, 39-9031.00]
+workforce_entry:
+  rung: 60
+  roles: ["skateboard instructor", "skateboard coach"]
+  basis:
+    method: credential
+    note: "Rung 60 is where the learner holds a recognised coaching certification and can teach beginners safely in a city or skatepark program, which is what a paid instructor post asks for. Helping a coach with beginner sessions is rung 50, and running a whole coaching program is rung 70."
+    sources:
+      - title: "Coaches Certification"
+        publisher: "USA Skateboarding (US Skateboard Education Association)"
+        url: https://usaskateboarding.com/pages/coaches-certification
 scope: >
   Freestyle wheel sports, where the rider climbs on one set of wheels: a
   skateboard, roller or inline skates, or a BMX bike. Rungs 0 to 30 are

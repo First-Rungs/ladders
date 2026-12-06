@@ -3,7 +3,7 @@ name: Marketing
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: marketing
 summary: >
   Understanding customers and bringing the right offering to them honestly:
@@ -18,6 +18,43 @@ why_it_matters: >
   and target audiences in seconds; young people who can judge what customers
   need, test claims against evidence and keep marketing honest and fair are
   needed to direct that work.
+who_masters:
+  summary: >
+    People who master marketing tend to try new ideas, start before every fact
+    is in, and take the lead in bringing a team and a client along. The work is
+    mostly persuading and organizing, with research to check what people really
+    want, and it rewards achievement, independence and steady, varied work.
+    Each habit is practised and checked on the rungs below.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner builds a brand guide and a short campaign for a school store or club, and at rung 60 designs an A/B test to see which of two versions works better.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 20 the learner checks after an event which parts of the plan worked and writes one change, and at rung 60 reads a dashboard and says what might explain a change and what to test next.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 50 the learner plans and runs a campaign with a team and speaks up when the team proposes a misleading tactic, and at rung 90 leads the marketing strategy for a product line and coaches the team to its standards.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 10 the learner asks family members what they would want and records answers they did not expect, and at rung 50 explains why a small or self-selected sample can mislead.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 25 the learner runs an approved survey and accepts a no politely, and at rung 70 presents a full marketing plan to a real client.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-2021.00, 13-1161.00]
+workforce_entry:
+  rung: 70
+  roles: ["marketing coordinator", "marketing assistant"]
+  basis:
+    method: job-data
+    note: "Market research and marketing work usually calls for a four-year degree in business, market research or a related subject, so a first marketing job starts at rung 70, the completed degree with work for real clients. Running campaigns with a budget of one's own as a marketing specialist is rung 80."
+    sources:
+      - title: "Market Research Analysts: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm#tab-4
 scope: >
   Marketing as a field: advertising literacy, customers and needs, the four Ps
   (product, price, place, promotion), segments, targeting and positioning,

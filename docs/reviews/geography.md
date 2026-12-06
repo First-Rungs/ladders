@@ -1,0 +1,52 @@
+# Review: Geography 1.0.0 (field ladder, new draft)
+
+Reviewed by the Independent Review (did not write the draft). Branch `parallel-03/geography`, uncommitted worktree changes.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (216 pass, 0 fail), `npm run check` (435 ladders, all checks pass), `node site/build.mjs` (435 ladders, 3347 rung pages) pass before and after fixes. The check prints a questionnaire notice that `geography` has no row in `catalog/field-interests.csv` (see open items).
+2. **Format.** Fourteen rungs (every multiple of 10 plus 5, 15 and 25), 68 can-dos, 4 to 6 per rung, head, hands and heart on every rung. IDs follow `geography-<rung>-<facet>-<n>`; plain id is right (the skill ladders are `world-geography` and `map-making`). Every can-do starts with "Can" and has a one-line mentor check a mentor can carry out.
+3. **Who masters this field.** `basis: {method: onet-careers, onet_release: "31.0", careers: [19-3092.00]}` matches the `geography` row of `catalog/field-traits.csv` (release 31.0, career 19-3092.00 Geographers) and the O*NET code in `catalog/catalog.csv`. The habits follow docs/WHO-MASTERS.md: they lead with the `distinctive` styles (Innovation +1.48, Intellectual Curiosity +1.31, Tolerance for Ambiguity +1.06, Adaptability +0.5), then add Attention to Detail from `styles`; five habits, each tied to named rungs that hold matching can-dos (checked against 20, 25, 40, 50, 60, 80, 90, 100). The summary is three sentences, uses "tend to", draws on the Investigative-Realistic interests and the Independence and Achievement values, and ends on habits being built. No O*NET definitions copied; no fixed-gift words.
+4. **Rung 15 as the World Geography target.** Clean and achievable. Six can-dos, all observable with a blank map, an atlas and a short conversation: countries and capitals (five per inhabited continent is reachable even for Oceania), two physical features per continent with their effect on settlement, climate controls with zones and biomes, coordinates to the nearest degree, a world sketch map from memory, and checking place facts with care over disputed names and borders. The size suits a merit-badge-sized ladder's top rung. The scope and dossier list all six IDs for the skill ladder's drafter. The disputed-border can-do asks the learner to say that disputes exist, not to take a side; that is the right line.
+5. **Rung 20 as the Map Making target.** Clean and achievable. Five can-dos: map parts, projections (Mercator against equal-area), a measured map of a real area by tape or paces, a thematic map from a small data set, and crediting sources with private places kept off shared maps. Contours stay at 25, and the dossier says a Map Making ladder that adds contours still counts at 20. No overlap of purpose with Map and Compass, which owns route-finding.
+6. **Calibration.** 0 to 30 is fine-grained enough (picture maps, route maps, scale and grids, world knowledge, measured maps, landscapes, regions and an investigation), and 30 matches History 30 and Civics 30 on asking a question and checking sources. 50 to 100 follow Earth Science and Geology and Environmental Science (end of high school, first university year, the major, degree breadth, first graduate year, master). Map and Compass lists Geography under `feeds`; Geography lists it under `builds_on`. `npm run calibration` raises nothing for Geography.
+7. **Credentials.**
+   - AP Human Geography, passing score, at 50: confirmed. College Board calls it an introductory college-level human geography course with seven units and five skills, as the note says. It is one strand of the rung, which the note states. Civics and Government puts a passing AP Government score at 50; History and Environmental Science put a 4 or 5 at 60. A passing score on a one-strand exam at 50 is consistent with that pattern.
+   - Team USA at the International Geography Olympiad at 70: confirmed. International Academic Competitions says the top four in the US Geography Championships Varsity Division national championship form the team, with the fifth and sixth as alternates; geoolympiad.org confirms the olympiad runs under the International Geographical Union. It matches the US Earth Science Team at Earth Science and Geology 70. The draft also said it matched "the international olympiad team" at Astronomy 70, but Astronomy 70 is the national training round from which that team is chosen. Fixed.
+   - GIS Certification Institute: the draft maps the **GISP-E** (not the full GISP) to 80. Confirmed: the GISCI pathway page says the GISP-E is for people with a degree or coursework in geography, GIS or a related field, within six months of graduating, who pass the PreGISP exam (separate from the Core Technical Knowledge Exam). The full GISP needs work experience, contributions, the core exam, a portfolio and the GISCI code of ethics, so leaving it unmapped beside 100 is fair. GISP-E at 80 sits beside the Fundamentals of Geology exam at Earth Science and Geology 80 and the EPI at Environmental Science 80: consistent.
+   - Bachelor's with capstone at 80 and master's with thesis at 100 match the neighbours. The University of Kansas and Wisconsin pages were opened by the drafter and not re-opened here.
+8. **Can-do quality and voice.** Observable and concrete. No ages, percentages or points. No "kid(s)" (the only hit is the NPS URL path). No Patrol Family idiom, hype or company names. `geography-20-heart-1` bundles crediting sources, privacy and permission; they are one habit of care, so it is kept.
+9. **Originality.** Can-dos read as First Rungs' own wording against the AP course page and the NCGE element names the dossier cites. No merit badge text or title used; the catalog's Orienteering badge is rightly left to Map and Compass.
+10. **Automation check.** Sound: recall and measured maps kept at 15 and 20, then checking a chatbot's place summary (30), metadata before use (40), ground truth against automatic maps (50), AI-written code against known results (60), directing tools and saying what was automated (70), reviewing a pipeline (80), and setting tests on pipelines at scale (100).
+11. **Safety.** No new Safety Gate is proposed, and this review **agrees**. No page gives hazardous instructions. Field visits use the Map and Compass pattern (trusted adult or adult-led trip while a minor, public paths, tell an adult); water edges use the Environmental Science and Aquatics pattern (bank or shore, never wading into fast, deep, cold or flood water); mapping accounts use the online-activity pattern; surveys of people are supervised, in public, with consent; and from 70 a university or program field safety plan with no lone working. These are all approved patterns, and nothing on the ladder needs a lab or equipment gate. One safety entry was attached to the wrong can-do (fixed).
+12. **Icon.** `icons/geography.svg`: a globe on a stand with a Rung Green map pin. Ink at 2.25, round caps and joins, no fills or text, one green idea, secondary lines at opacity .45 (allowed range), title "Geography". It reads at 24 px. Nearest existing icon is International Relations (a globe over a green laurel arc); the stand, stem and base and the pin keep them apart. Not yet listed in `brand/ICON-MAP.csv` (outside this review's files).
+13. **Links.** Opened: AP Human Geography (College Board), IAC olympiad page, GISCI pathways, geoolympiad.org, NPS Junior Rangers, Census Statistics in Schools (redirects to the canonical census.gov page). Refused: the Crash Course Geography topic page (client error; this URL is not used on any live ladder), so it was replaced with the Crash Course home page, which is used on live ladders; Census at School on amstat.org also refused the fetch, as in earlier reviews, but it is used on 13 live rungs, so it was kept and is marked unverified. Unverified: National Geographic Education resources and MapMaker, Google Earth, USGS symbols booklet, topographic map FAQ and EarthExplorer, Library of Congress maps, BCcampus Physical Geology, QGIS and its training manual, NASA Earth Observatory, LearnOSM, AAG, and the University of Kansas and Wisconsin pages (opened by the drafter).
+
+## Points checked hardest
+- The `who_masters` basis against the CSV row and method.
+- Whether rungs 15 and 20 are clean, complete targets for the two skill ladders.
+- Olympiad, AP and GISCI placements against the issuers' own pages and the neighbours.
+
+## Findings (ranked)
+1. Crash Course Geography link (seven rungs) did not open; this URL is used nowhere else. Fixed.
+2. The olympiad note claimed a match with an international team at Astronomy 70; Astronomy 70 is the training round. Fixed in ladder.yaml and the dossier, with the team size (top four, two alternates) added.
+3. Rung 20's mapping-account safety entry pointed at `geography-20-heart-1`; the can-do that uses an online tool is `geography-20-hands-2`. Retargeted.
+4. Open: `catalog/field-interests.csv` has no `geography` row, so the questionnaire leaves Geography out of its matches, and `brand/ICON-MAP.csv` does not list the icon. Both are outside this review's files.
+
+## Fixes made
+- `ladders/geography/rungs/000.md`, `010.md`, `015.md`, `025.md`, `030.md`, `050.md`, `060.md`: Crash Course link changed to `https://thecrashcourse.com/`, title says to choose Geography from the series list.
+- `ladders/geography/rungs/020.md`: account safety entry moved from `geography-20-heart-1` to `geography-20-hands-2` (front matter and Safety section).
+- `ladders/geography/ladder.yaml`: olympiad credential note corrected (top four, two alternates; Astronomy 70 named as the training round).
+- `docs/dossiers/geography.md`: same olympiad correction; safety paragraph names `geography-20-hands-2`; Crash Course link note.
+
+## Follow-ups (left to the drafter, coordinator or an expert reviewer)
+1. Add a `geography` row to `catalog/field-interests.csv` and a `geography,geography` row to `brand/ICON-MAP.csv`.
+2. Open the unverified ways_to_learn links in a link-check pass.
+3. Expert review by a working geographer and a geography educator before promotion beyond Draft.
+
+## Web use
+Eight WebFetch calls (College Board AP Human Geography, IAC olympiad, GISCI pathways, geoolympiad.org, NPS Junior Rangers, Census Statistics in Schools, Crash Course geography topic page, amstat Census at School); the last two were refused.
+
+## Ready to merge
+Yes, as a Draft, once the coordinator adds the questionnaire and icon-map rows. No Safety Gate is needed.

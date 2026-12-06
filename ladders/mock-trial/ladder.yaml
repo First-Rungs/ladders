@@ -1,0 +1,83 @@
+id: mock-trial
+name: Mock Trial
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: law
+summary: >
+  Trying a made-up case in a practice courtroom: from knowing who does what
+  in a trial and reading a case packet, to playing a witness, examining
+  witnesses, making and answering objections under a competition's rules of
+  evidence, giving opening and closing statements, and competing as a team
+  and coaching newer members.
+why_it_matters: >
+  Mock trial lets the learner meet the law from the inside. It teaches them
+  to read a set of facts closely, keep to the record, ask sharp
+  questions, argue an assigned side from evidence and respect the other side:
+  the first habits of Law and of Debate and Rhetoric.
+scope: >
+  School, club and competition mock trial for beginners, using a closed case
+  packet written by a program organizer: courtroom roles, criminal and civil
+  cases, the case packet, witness roles, direct and cross-examination,
+  objections and the simplified rules of evidence that competitions use,
+  opening and closing statements, teamwork, courtroom decorum, competing and
+  coaching newer members. The learner studies the competition's own rules
+  and case; this ladder never copies them. Nothing here is legal advice: the
+  rules of evidence are learned for practice, and a family with a real legal
+  problem goes to a lawyer, a legal aid office or the state bar's lawyer
+  referral service. Real courts, legal research and the law as a career
+  belong to the Law field ladder; debate formats belong to Debate and to
+  Debate and Rhetoric; everyday rights belong to Knowing Your Rights.
+rungs:
+  - slug: courtroom-roles-and-the-case-packet
+    name: Courtroom Roles and the Case Packet
+  - slug: witnesses-and-direct-examination
+    name: Witnesses and Direct Examination
+  - slug: objections-and-evidence
+    name: Objections and Evidence
+  - slug: cross-examination-openings-and-closings
+    name: Cross-Examination, Openings and Closings
+  - slug: teamwork-competing-and-coaching
+    name: Teamwork, Competing and Coaching
+counts_toward:
+  - ladder: law
+    rung: 5
+  - ladder: debate-and-rhetoric
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [law, debate-and-rhetoric]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Law field ladder, rungs 0 to 50
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/law/
+    used_for: the counts_toward placement (rungs 0 and 5 met whole; rung 10 needs who makes laws and reading a posted public rule), the no-legal-advice note and where competitive mock trial sits in the field (rung 50)
+  - title: Debate and Rhetoric field ladder, rungs 0 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/debate-and-rhetoric/
+    used_for: the counts_toward placement (rungs 0, 10 and 20 met whole; rung 30 needs a classroom debate and reasoning slips)
+  - title: National High School Mock Trial Championship
+    publisher: National High School Mock Trial Championship, Inc.
+    url: https://www.nationalmocktrial.org/
+    used_for: the national high school championship that invites top teams from state programs each spring, and its state coordinators (rungs 1 and 5); pointed to only
+  - title: American Mock Trial Association
+    publisher: American Mock Trial Association
+    url: https://www.collegemocktrial.org/
+    used_for: college mock trial, with its own case materials and rules, regional tournaments leading through the Opening Round Championship Series to a national championship, sides alternated, attorneys and witnesses scored by judges (rungs 4 and 5); pointed to only
+  - title: Federal Rules of Evidence
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/rules/fre
+    used_for: the real rules that competition evidence rules simplify (relevance, witnesses, opinions, hearsay, exhibits), as background only (rungs 2 to 4); never quoted
+  - title: Teach Democracy (formerly Constitutional Rights Foundation)
+    publisher: Teach Democracy
+    url: https://teachdemocracy.org
+    used_for: the organizer, founded in 1963 as the Constitutional Rights Foundation, of a long-running state mock trial program (its news names a California mock trial) and of civic education materials (rungs 1 and 2); the old Constitutional Rights Foundation site now points here
+license: CC-BY-4.0

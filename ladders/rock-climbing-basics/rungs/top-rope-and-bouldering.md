@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: rock-climbing-basics-2-hands-1
     why: "A staff member, a qualified instructor or a belayer the gym has cleared holds the rope, or the learner uses an auto-belay after the gym's auto-belay orientation. Staff or a trained adult checks the harness and the rope connection before every climb. The learner does not belay anyone yet."
+    tier: gate
   - can_do: rock-climbing-basics-2-hands-2
     why: "Falling and landing on bouldering mats is learned in the gym's bouldering orientation, from low on the wall, with the fall zone clear. A parent or staff member watches."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

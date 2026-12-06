@@ -46,6 +46,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-3023.00, 27-3041.00, 27-3011.00, 27-4021.00, 27-3031.00, 27-2012.00]
+workforce_entry:
+  rung: 80
+  roles: ["reporter", "news assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 80, Works as an entry-level journalist, is the level of a new reporter on a professional staff, reporting across formats at the level of an accredited journalism graduate. Daily reporting under an editor for a college or community outlet is rung 70, and leading investigations and editing others is rung 90."
 scope: >
   Reporting and writing the news across print, web, audio and video: asking
   questions and interviewing, facts and opinions, leads, quotes and

@@ -29,10 +29,9 @@ next:
   - ladder: kitchen-science
     rung: runs-a-fair-test
 safety:
-  - can_do: kitchen-science-1-hands-1
-    why: An adult chooses every material, handles any hot water, knife or appliance, and stays beside the learner. Experiments use food from the kitchen only, never cleaning products or medicines.
   - can_do: kitchen-science-1-heart-1
     why: Only an adult who knows the learner's allergies says what may be tasted. Some experiments are not food once they are done, such as a glass of layered liquids, and are poured away untasted.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video

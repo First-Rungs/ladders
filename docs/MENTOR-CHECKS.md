@@ -127,12 +127,12 @@ A record names the exact ladder `version` and `content_hash` it was made against
 
 ## 8. Safety Gates
 
-Some can-dos carry a **Safety Gate**: in the feed, each rung's `safety` list holds `{ can_do, why }` entries, and a can-do is gated when its ID appears there, unless the entry has `tier: note`, which marks a note for parents rather than a gate. A qualified adult should teach the skill, watch it done and confirm it before the learner tries it alone. See <https://firstrungs.org/safety/>.
+Some can-dos carry a **Safety Gate**: in the feed, each rung's `safety` list holds `{ can_do, why, tier }` entries. `tier` is `gate` or `note`. A can-do is gated when its ID appears there with `tier: gate` or with no `tier` (entries written before tiers were added). An entry with `tier: note` is a **parent note**: apps SHOULD show its `why` with the can-do, and it is not gated, so no affirmation is needed. A qualified adult should teach the skill, watch it done and confirm it before the learner tries it alone. See <https://firstrungs.org/safety/>.
 
 - Before a mentor can mark a gated can-do, the mentor app MUST show the gate's `why` from the feed and ask the mentor to affirm that they meet its qualified-adult condition (for example, a certified lifeguard or climbing instructor).
-- An app MAY ask for one affirmation that covers every standard gate on one version of one ladder. It SHOULD ask again on each check for a high-risk gate: one with `tier: gate` (a rung schema field the Safety Gates audit is adding) or, until content is tagged, one whose `why` opens with "Safety Gate.".
+- An app MAY ask for one affirmation that covers every standard gate on one version of one ladder. It SHOULD ask again on each check for a high-risk gate: one with `tier: gate` or, for an entry with no `tier`, one whose `why` opens with "Safety Gate.".
 - The record then carries `safety_gate: { affirmed: true, statement }`, where `statement` is the affirmation the mentor saw.
-- A parent app MUST reject a result on a gated can-do without an affirmed gate, and tell the parent why. It MUST treat a can-do as gated if it is gated in the ladder version named in the record or in the current feed, so a record pinned to an older version cannot skip a gate added since. The same applies to any app importing a record (section 11).
+- A parent app MUST reject a result on a gated can-do without an affirmed gate, and tell the parent why. It MUST treat a can-do as gated if it is gated (tier `gate` or no tier) in the ladder version named in the record or in the current feed, so a record pinned to an older version cannot skip a gate added since. The same applies to any app importing a record (section 11).
 - A Mentor Check never replaces the gate, the qualified adult, local rules or the adopting program's own safety duties. A `yes` says what one adult saw on one day.
 
 ## 9. Revocation and deletion
@@ -270,7 +270,7 @@ Self-declared for now. Once the validator exists, a conforming app SHOULD pass i
 
 ## 14. What First Rungs will ship later
 
-- **The First Rungs app** (replaces the reference mentor app, decided 5 Dec 2026): one free, open-source app with a parent side and a mentor side, an offline-capable web app first, no account, no ads, no tracking. Native apps may follow. Spec: [FAMILY-APP.md](FAMILY-APP.md); the learner record and parent checks it adds: [LEARNER-RECORD.md](LEARNER-RECORD.md).
+- **The First Rungs app** (replaces the reference mentor app, decided 5 Dec 2026; a minimal reference app, ruled 6 Dec 2026): one free, open-source app with a parent side and a mentor side, an offline-capable web app first, no account, no ads, no tracking. Native apps may follow. Spec: [FAMILY-APP.md](FAMILY-APP.md); the learner record and parent checks it adds: [LEARNER-RECORD.md](LEARNER-RECORD.md).
 - **A validator in `tools/`:** checks requests and records against the schemas, verifies signatures, and checks can-do IDs, gates and versions against the feed.
 - **Test vectors:** more signed examples, including gated can-dos and a major-version migration.
 

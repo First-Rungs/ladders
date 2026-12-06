@@ -35,8 +35,7 @@ next:
 safety:
 - can_do: home-escape-planning-5-hands-1
   why: A parent agrees the time of every drill, especially at night, and stays in charge of it. Drills use the alarm's test button and no real smoke, smoke machine or fire. Escape ladders are set up in practice only by an adult, or used from a ground-floor window.
-- can_do: home-escape-planning-5-heart-1
-  why: Adults carry babies and help people with limited mobility in drills; the learner's agreed job may be to wake someone, call out or open a door, never to lift or carry a person. Special alarms (strobe or bed-shaker alarms) are chosen and fitted by adults.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

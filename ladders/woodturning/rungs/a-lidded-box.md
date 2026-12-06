@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: woodturning-4-hands-2
   why: Glue joints and waste blocks hold a spinning piece. A glued blank is not mounted until the glue is fully set, it is spun by hand first, and the lathe starts slow. The rung 1 Safety Gate applies to all lathe work on this rung.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

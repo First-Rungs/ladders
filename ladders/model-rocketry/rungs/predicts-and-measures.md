@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: model-rocketry-3-hands-1
     why: A swing test is done outdoors, clear of people, with a spent motor casing weighted to match and never with a live motor or igniter fitted.
+    tier: gate
   - can_do: model-rocketry-3-hands-2
     why: Launches follow the National Association of Rocketry Model Rocket Safety Code, with commercial certified motors and an adult in charge. The motor is chosen to fit the launch site, the wind and the maker's list, never pushed beyond it. No homemade rocket motors or propellants are made or used at any rung.
+    tier: gate
 credentials:
   - credential: Space Exploration merit badge
     issuer: Scouting America

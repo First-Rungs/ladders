@@ -33,10 +33,13 @@ next: [{ladder: stage-lighting-and-sound, rung: running-the-show}]
 safety:
   - can_do: stage-lighting-and-sound-4-hands-1
     why: The learner works at the console. Lights are hung, plugged and focused by qualified adults, and the patch to dimmers or power is set up by a qualified person; work above stepladder height and stage power distribution stay under the Technical Theater rung 45 Safety Gate.
+    tier: note
   - can_do: stage-lighting-and-sound-4-hands-2
     why: Running microphones for an audience sits inside the Audio and Music Production rung 35 Safety Gate. Before the learner mixes for an audience, a qualified adult (a music or theater teacher, technical director or venue sound engineer trained on the system) signs that the learner understands feedback, speaker stands, cable runs, mains power and loud sound, and that adult is present and in charge at every performance. The adult sets up and approves the system, its power, the speaker positions and the sound-level limit; the learner works the mixer, never opens, ties into or changes power distribution, and never flies or hangs speakers. Loud sound can damage hearing for good; the learner keeps monitors and headphones at a comfortable level and turns down when the audience is exposed to more than the adult's limit.
+    tier: note
   - can_do: stage-lighting-and-sound-4-heart-1
     why: A performer's body and costume are their own. The learner asks before helping, and a body microphone is placed by the performer or a costume or theater adult, never by a learner alone with a performer. Shared microphones are cleaned between users.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: course

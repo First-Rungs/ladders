@@ -29,8 +29,10 @@ next:
 safety:
   - can_do: soldering-2-hands-1
     why: Molten solder and a hot tip burn on contact, and the board and leads stay hot after the iron lifts away. The board sits in a clamp or helping hands, not in fingers, with glasses on and an adult present until the mentor sign-off at rung 4 (the Robotics rung 35 and Electronics rung 20 pattern).
+    tier: gate
   - can_do: soldering-2-hands-2
     why: Cut lead ends fly fast enough to hurt an eye. Safety glasses stay on while trimming, and the cut end is held or pointed down at the bench.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

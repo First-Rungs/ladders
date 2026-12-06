@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: fly-fishing-1-hands-2
   why: "Fly hooks are small and sharp, and a hook in skin is never removed by the learner or a friend; they stop and tell the adult. The adult handles every hook until the instructor has watched the learner tie on safely."
+  tier: gate
 - can_do: fly-fishing-1-hands-3
   why: "Eye protection and a hat guard against a stray fly. They stay on for every cast."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

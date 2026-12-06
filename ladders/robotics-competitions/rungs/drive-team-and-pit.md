@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: robotics-competitions-4-hands-2
   why: Lithium robot batteries can catch fire if charged wrongly, damaged or shorted; a parent or mentor watches the learner charge and store packs several times before the learner charges alone (Robotics rung 35).
+  tier: gate
 - can_do: robotics-competitions-4-hands-3
   why: Robot arms, gears and drivetrains pinch and crush and can move without warning; a mentor confirms the learner disables robots reliably before they work without one (Robotics rung 35).
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

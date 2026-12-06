@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: cake-decorating-3-hands-1
     why: "Serrated and paring knives cause cuts, and a cake layer gives way under the blade. The knife part of the Baking and Pastry rung 15 Safety Gate applies: the learner practices with a qualified adult beside them until a mentor has seen them cut safely several times."
+    tier: gate
   - can_do: cake-decorating-3-hands-3
     why: "Hot cream and melted chocolate burn. Short microwave bursts are the default; heating cream on the stovetop follows the Culinary Arts rung 15 stove gate, with an adult in the kitchen until it is signed off."
-  - can_do: cake-decorating-3-head-1
-    why: "Cream cheese, whipped cream and custard spoil at room temperature. A cake with any of them goes back in the fridge, and is not left out longer than the food-safety limit for perishable food."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

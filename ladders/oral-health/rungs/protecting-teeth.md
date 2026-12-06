@@ -31,10 +31,9 @@ next:
   - ladder: oral-health
     rung: teaching-oral-health
 safety:
-  - can_do: oral-health-4-hands-2
-    why: "After a dental injury an adult takes charge and gets the person to a dentist or emergency care at once. The learner does not try any treatment; first aid for a knocked-out tooth belongs to a first aid course and to the adult on the phone with the dentist. A blow to the head or jaw may also need a doctor."
   - can_do: oral-health-4-hands-1
     why: "A mouthguard is chosen and fitted with an adult or the dental team; a guard that is worn, cracked or loose is replaced."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

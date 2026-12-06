@@ -29,14 +29,15 @@ next:
 - ladder: horseback-riding
   rung: walk-and-steer
 safety:
-- can_do: horseback-riding-1-head-1
-  why: Safety Gate (Equestrian rung 10). Every ride needs a certified riding helmet that meets ASTM F1163 with the SEI mark, fitted and fastened, and boots with a heel. A bicycle or other sports helmet is not a substitute.
 - can_do: horseback-riding-1-head-2
   why: 'An instructor or experienced adult holds the horse. School horses only: calm, healthy, handled horses chosen by the instructor.'
+  tier: gate
 - can_do: horseback-riding-1-hands-1
   why: Safety Gate (Equestrian rung 10). First rides are lessons with a certified riding instructor (for example a CHA, ARIA, USHJA or BHS credential, or a Pony Club instructor) on a calm school horse the instructor chooses, in a fenced arena, with the horse on a lead line or longe line, at the walk only.
+  tier: gate
 - can_do: horseback-riding-1-hands-2
   why: The instructor holds the lead or longe line throughout, and chooses when balance exercises are safe.
+  tier: gate
 credentials:
 - credential: USPC D-1 certification (horse management and riding)
   issuer: United States Pony Clubs

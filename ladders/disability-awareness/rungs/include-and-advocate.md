@@ -28,11 +28,7 @@ prerequisites:
 - ladder: disability-awareness
   rung: check-accessibility
 next: []
-safety:
-- can_do: disability-awareness-4-hands-1
-  why: An adult runs the session and stays in charge of the group; the learner leads one part.
-- can_do: disability-awareness-4-hands-3
-  why: Physical adaptations are agreed with the participant and the adult in charge, never guessed.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: program

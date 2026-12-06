@@ -1,0 +1,123 @@
+id: postal-and-courier-services
+name: Postal and Courier Services
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: postal-and-courier-services
+summary: >
+  Collecting, sorting and delivering mail and parcels: from knowing how
+  letters arrive and writing an address, to sorting mail into walking order,
+  shipping a tracked parcel, running a neighbourhood delivery round, handling
+  parcels in a mailroom or warehouse, delivering a route as an adult carrier
+  or courier, training others, supervising delivery operations, running an
+  office or hub, and improving a delivery network at the level of a highly
+  capable young professional in logistics or operations.
+why_it_matters: >
+  Medicines, ballots, pay cheques, letters and the parcels of online shopping
+  all travel through postal and courier networks, and many rural places
+  depend on them. Delivery work is physical, public and built on trust.
+  Sorting machines and routing software now do much of the planning, so what
+  counts is reliability, care with other people's things, safe driving and
+  judgement on the route and in running a unit fairly.
+workforce_entry:
+  rung: 50
+  roles: ["package handler", "mail processing clerk"]
+  basis:
+    method: job-data
+    note: "Rung 50 is where the learner can work accurately as a clerk or package handler, scanning and sorting parcels; the Postal Service hires for this work without a formal credential, after a written exam and a short period of training on the job. Delivering a full route as a carrier or courier is rung 60."
+    sources:
+      - title: "Postal Service Workers: How to Become a Postal Service Worker"
+        publisher: "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+        url: https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm#tab-4
+scope: >
+  Postal and courier work: mail and parcels, addresses and postal codes,
+  privacy of mail, maps and routes, sorting, packing and labelling, shipping
+  options and tracking, delivery rounds, restricted and hazardous items,
+  delivery records and complaints, delivery networks, mailroom and warehouse
+  handling, safe lifting, carrier and counter work, special mail and customs,
+  route analysis, training, supervision, safety investigations, running an
+  office or hub, public service duties and network improvement. Siblings:
+  Safe Driving and Bicycle Mechanics (live) and Supply Chain and Logistics
+  (planning goods flows in general; catalogued, not yet live). This ladder
+  does not repeat their can-dos.
+  Beyond 100 (a note, not a rung): running a postal district or a national
+  courier operation, and postal policy work.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - supply-chain-and-logistics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Logistics Associate
+  issuer: Manufacturing Skill Standards Council
+  rung: 50
+  url: https://www.msscusa.org/certified-logistics-associate-cla-key-activities/
+  note: MSSC's foundational logistics certificate; its candidate handbook sets no minimum age, training or experience requirement.
+- credential: Certified Logistics Technician
+  issuer: Manufacturing Skill Standards Council
+  rung: 70
+  url: https://www.msscusa.org/wp-content/uploads/2024/10/CLT-4.0-Candidate-Handbook-v-16-Online.pdf
+  note: Mid-level technical certification, awarded only to candidates who also hold the CLA; aimed at front-line material handling and distribution workers up to first-level supervision.
+who_masters:
+  summary: >
+    People who master this field tend to follow through day after day, get
+    the details of addresses and records right, and keep their composure on
+    hard days. Above all they are trusted with other people's mail and money.
+    The rungs build each habit, from handing family mail over unopened to
+    keeping service fair as a postmaster.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Finishing an agreed delivery job at rung 30, a season's round at 40 and a full route on time at 60 make reliability the core of the work.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Respecting other people's mail at rungs 10 and 20 and being trusted with parcels and cash at 50 and 60 build the trust the job depends on.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Addresses at rung 10, walking-order sorting at 20, scanning every item at 60 and special mail at 70 train accuracy.
+  - habit: Keeping composure
+    work_style: 1.D.4.b
+    how_it_grows: Complaints at rung 40 and dogs, heat and angry customers at 60 ask the learner to stay calm and safe.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 11-9131.00
+    - 43-5021.00
+    - 43-5051.00
+    - 43-5052.00
+    - 43-5053.00
+sources:
+- title: How to apply
+  publisher: United States Postal Service
+  url: https://about.usps.com/careers/how-to-apply/
+  used_for: entry requirements for postal jobs (rung 60)
+- title: Training and distance learning
+  publisher: Universal Postal Union
+  url: https://www.upu.int/en/postal-solutions/capacity-building/development-cooperation/training-distance-learning
+  used_for: TrainPost courses for postal staff (rungs 60 to 100)
+- title: Certified Logistics Associate key activities
+  publisher: Manufacturing Skill Standards Council
+  url: https://www.msscusa.org/certified-logistics-associate-cla-key-activities/
+  used_for: entry-level logistics certification (rung 50)
+- title: CLT 4.0 candidate handbook
+  publisher: Manufacturing Skill Standards Council
+  url: https://www.msscusa.org/wp-content/uploads/2024/10/CLT-4.0-Candidate-Handbook-v-16-Online.pdf
+  used_for: CLA and CLT eligibility and levels (rungs 50 and 70)
+- title: Postal service workers, Occupational Outlook Handbook
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm
+  used_for: entry requirements, exam and training for postal clerks, carriers and sorters (rung 60)
+- title: Addressing your mail
+  publisher: United States Postal Service
+  url: https://pe.usps.com/text/dmm100/addressing-mail.htm
+  used_for: addresses (rungs 10 and 20)
+license: CC-BY-4.0

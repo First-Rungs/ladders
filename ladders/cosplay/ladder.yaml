@@ -1,0 +1,126 @@
+id: cosplay
+name: Cosplay
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cosplay
+summary: >
+  Making and wearing a costume of a character: choosing and researching the
+  character, a reference board, a sketched and budgeted plan, closet cosplay
+  and thrifting, altering garments and simple hand and machine sewing, EVA
+  foam armor and props cut, heat-shaped, sealed and painted under watch, a
+  styled wig and light makeup, and wearing and performing the character at a
+  photoshoot or a convention, safely and with respect for creators, cultures
+  and other people.
+why_it_matters: >
+  Cosplay joins research, design, sewing, building, painting and
+  performance in one project with a deadline and a budget. Ready-made
+  costumes and AI image tools can show a character on request, so the young
+  people who climb are the ones who can judge a reference, plan and build a
+  costume that fits a real body and survives a long day, and treat other
+  people and their creations with respect.
+scope: >
+  Cosplay as a making and performing hobby at home, in a club or class and at
+  events: choosing a character from a book, comic, game, film, history or the
+  learner's own story; reference boards; costume plans on a figure template,
+  swatch pages, build lists and budgets; closet cosplay and thrifting; fiber
+  and care labels; restyling and altering garments by hand; simple machine
+  sewing of the learner's own design and a changed printed pattern; EVA foam
+  armor and props (paper or tape patterns, cutting with a craft knife, heat
+  shaping, gluing, sealing, priming and painting); hot glue; synthetic wigs
+  (wig caps, brushing, trimming); light character makeup; wearing and moving
+  in costume; performing a character; photoshoots; conventions and their prop
+  and conduct rules; credit to creators and photographers; respect for
+  cultural and sacred dress; and the rule that a costume is never an
+  invitation to touch, photograph or comment on a person's body. Out of scope
+  here: power and rotary tools, resin casting, thermoplastics heated above a
+  heat gun's foam settings, electronics and lighting in costumes, and selling
+  costumes or prints. Sewing depth belongs to Sewing Basics and Tailoring and
+  Sewing; fittings on other people to the Fashion Design rung 25 Safety Gate;
+  stage costume to a costume ladder not yet drafted; makeup, hair and skin
+  care beyond a light character look to Cosmetology and Barbering (drafted
+  later in this batch); acting depth to Theater Acting. Nothing here is legal
+  advice: the ladder states First Rungs' own rules on fan costumes and points
+  to the U.S. Copyright Office.
+  Counts toward Fashion Design rung 20 (Sews a simple design on a machine),
+  which the ladder meets whole, together with every can-do of rungs 0, 5, 10
+  and 15 below it (the match is listed by ID in rung 5's Credentials).
+  Fashion Design rung 25 is a Safety Gate (rotary cutters, dyes, steam and
+  fitting another person) and is not claimed; rung 30 asks for a garment from
+  a measured commercial pattern and a revue, which this ladder does not
+  require. The top rung also meets fashion-design-40-head-2 (inspiration,
+  homage and copying; care with traditional and sacred dress), which a
+  mentor may count later.
+  Safety. Machine sewing and pressing follow the Sewing Basics machine and
+  iron gate. Rung 4 is a Safety Gate for foam work: craft knives follow
+  Drawing and Painting rung 25; solvent contact cement and spray primers
+  follow Leathercraft rung 3 and the Drawing and Painting rung 25 rule for
+  solvents and sprays; hot glue guns and heat guns are the new part. Rung 5
+  is a Safety Gate for events: events with strangers follow the Comics and
+  Cartooning rung 25 events rule, posting online its online part, and photos
+  of other people the Fashion Design rung 25 photo rule; heat illness in
+  costume, prop and weapon rules and the touching and photo consent rule are
+  the new part. See ops/parallel-200/wave2-batch-05.md, Held for Jordan.
+rungs:
+  - slug: character-and-closet-cosplay
+    name: A Character and a Closet Cosplay
+  - slug: plan-budget-and-thrift
+    name: Planning, Budgeting and Thrifting
+  - slug: alter-and-sew
+    name: Altering and Sewing a Costume
+  - slug: foam-props-and-wigs
+    name: Foam Armor, Props and Wigs
+  - slug: wear-perform-and-events
+    name: Wearing It, Photoshoots and Conventions
+counts_toward:
+  - ladder: fashion-design
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [fashion-design]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Fashion Design field ladder, rungs 0 to 40 and its rung 25 Safety Gate
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/fashion-design
+    used_for: the counts_toward placement, the can-do by can-do match, and the body-language, fitting and photo rules
+  - title: Costume Design project
+    publisher: University of Illinois Extension, Illinois 4-H
+    url: https://4h.extension.illinois.edu/ways-participate/projects/costume-design
+    used_for: youth calibration (choosing a character, setting and color palette and sketching the costume; modifying existing clothing at the beginner level; color theory, research, sewing and EVA foam at the intermediate level; conventions and costume contests; local cosplay groups and sewing guilds as mentors); cited, never copied
+  - title: Cosplay and Prop Rules
+    publisher: New York Comic Con (ReedPop)
+    url: https://newyorkcomiccon.com/en-us/about/cosplay-and-prop-rules.html
+    used_for: rungs 4 and 5 (props of lightweight foam with rounded points; no metal blades, real or replica firearms parts or hard clubs; a bright tip on realistic blaster props; daily prop check; size limits and a guide for bulky costumes; no flames or smoke; no makeup that changes skin tone to another race; compliment the craft and never the body; respect a refusal to be photographed and do not crowd or interrupt cosplayers)
+  - title: Convention Policies
+    publisher: Comic-Con International (San Diego)
+    url: https://www.comic-con.org/cc/plan-your-visit/convention-policies/
+    used_for: rungs 4 and 5 (props inspected and tagged daily, no functional or sharp-edged props or weapons, projectile replicas made inoperable; cosplay under the code of conduct; harassment reported to security or staff; no public-address pages, so a group sets a time and place to meet)
+  - title: Creating costumes with EVA foam
+    publisher: Kamui Cosplay
+    url: https://www.kamuicosplay.com/2017/10/09/foamcos/
+    used_for: rung 4 (cutting with a sharp blade, foam types and how they react to heat (shrinking or melting), thin contact cement on both surfaces left to dry before joining, priming with spray rubber, brushed latex or a flexible glue mix, then painting; spray rubber is toxic and flammable, so it is sprayed outside or with good ventilation, ideally in a spray booth; heat-bending is mentioned only in a reader reply)
+  - title: Heat gun (Machine Workshop knowledge base)
+    publisher: University of Melbourne, Melbourne School of Design
+    url: https://ms-kb.msd.unimelb.edu.au/machine-workshop/spaces/machine-workshop/equipment/power-tools/heat-gun
+    used_for: rung 4 (a heat gun blows very hot air, its temperature is set to avoid melting the work, and some materials give off noxious fumes when heated, so workshop staff are asked first)
+  - title: Heat and outdoor workers
+    publisher: U.S. Centers for Disease Control and Prevention (NIOSH)
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
+    used_for: rung 5 heat illness in costume (water, shade and rest breaks, getting used to heat, stopping and cooling on feeling faint or weak, medical care for heat illness), reused from merged ladders; the page links to, but does not list, the signs of heat exhaustion and heat stroke, which follow CDC's general heat illness guidance
+  - title: Fair use
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/fair-use/
+    used_for: rung 2 pointer for families on copyright and fan works, reused from merged ladders; the ladder gives no legal advice
+  - title: Leathercraft rung 3, Drawing and Painting rung 25, Comics and Cartooning rung 25 and Sewing Basics Machine Basics
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/leathercraft
+    used_for: the existing gates this ladder ties to (craft knives, solvent contact cement and sprays, events with strangers and online posting, the machine and iron gate)
+license: CC-BY-4.0

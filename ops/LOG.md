@@ -3,12 +3,127 @@
 ## Sun 6 Dec 2026 — Catalog & Taxonomy: unpaid and volunteer callings (branch catalog/unpaid-callings)
 - Jordan asked for a researched list of unpaid callings and volunteer roles (parenting, caregiving, homeschooling, faith, mentoring and more). `catalog/coverage/unpaid-callings.csv` ranks 50: 39 new, 3 broaden an existing ladder (religious-ministry, coaching, firefighting), 8 already catalogued. Built from the CEV, ATUS, ILO/ICATUS and ICNPO classifications; three research subagents; independent review before merge. Nothing drafted; the Ladder Factory queues rows after Jordan picks. Two rulings raised in `UNPAID-CALLINGS.md`.
 
+## Sun 6 Dec 2026 — Brand: icons batch 4 + launch announcement draft
+- Drew 25 icons: conducting (the one ladder in ladders/ without an icon), then catalog priority 2 not covered by an open PR (chinese-characters, avalanche-safety, pitching, fielding, american-football, flag-football, throwing-and-catching, volleyball, tennis-strokes, cross-country-running, sports-officiating, student-government, personal-safety, community-volunteering), then priority 3 (hvac-refrigeration, masonry, concrete-finishing, roofing, drywall-and-plaster, tile-and-stone-setting, glazing, sheet-metal, ironworking, boilermaking). Shared 8 in brand/ICON-MAP.csv (hitting, volleyball-passing-and-setting, volleyball-serving, tennis, leatherwork, composites-fabrication, painting-and-finishing, nonprofit-and-community-service). Sheet brand/sheets/batch-4.png. Icons drawn so far: 372 ladder icons + 18 family icons; 543 / 650 catalog and repo ladders covered with pairings (every ladder in ladders/ has one; priority 2 gaps are all in open PRs). Launch announcement draft added to ops/FOR-JORDAN.md ("To send in your name"), not sent. Independent Review: PASS WITH FIXES (docs/reviews/brand-icons-batch-4.md; boilermaking, community-volunteering and roofing redrawn, one announcement sentence fixed). Note: the Brand task's stored prompt still carries the retired lockup and "say kids"; this run followed brand/VOICE.md. Web use: none.
+
+## Sun 6 Dec 2026 — Coordinator: disclosure and adopter rule, minimal reference app (branch coordinator/disclosure-adopter-rule)
+- Jordan approved the disclosure and adopter rule as drafted: feed-format changes need 30 days' notice, and the founder explains every format decision until two members of the steering group have no tie to any app built on First Rungs. Recorded in docs/FEED.md (new section "Changes to the feed format") and ops/PACKET.md. The page wording for /about, /governance (GOVERNANCE.md) and /apps/ is published separately by the Site & Repo task.
+- Jordan recorded the First Rungs app as a minimal reference app. Recorded in docs/FAMILY-APP.md (sections 1 and 10), docs/MENTOR-CHECKS.md section 14, ops/QUEUE.md (protocol work item 1) and ops/PACKET.md.
+- Steering group: left open; no members named.
+
+## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
+- /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
+- Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).
+- Independent Review (docs/reviews/mentor-guide.md): PASS WITH FIXES (Back link hidden in print; gated rungs at or below 30 now say the gate is affirmed). Web use: none.
+
+## Sun 6 Dec 2026 — Ladder Factory: Aviation Maintenance 1.0.0 (branch ladder/aviation-maintenance)
+- Queue empty of unclaimed items, so the Factory took the next catalog priority-2 ladder not reserved by ops/parallel-200: aviation-maintenance (queue item 66). 14 rungs (finer 25, 35, 75), 67 can-dos; FAA A&P certificate at 75, CAET at 60, CAET-Advanced, A&P apprenticeship and EASA Part-66 B1/B2 at 80, Part-66 C at 90, Inspection Authorization judgment at 100. First job at 50 (helper, apprentice). Existing icon used. field-interests row (RCI) and three careers added.
+- Independent Review (docs/reviews/aviation-maintenance.md): FIX AND RESUBMIT (stale AET credential, ungated rung 70 test-range can-do, missing Safety Gates item), fixed once, then PASS. Nine Safety Gates added to ops/FOR-JORDAN.md for Jordan.
+- Web use: about 20 content fetches and 3 searches across drafting and review, plus scripted status checks on cited links.
+## Sun 6 Dec 2026 — Site & Repo: one page top and heading scale (branch site/page-tops)
+
+- Every page opens with breadcrumb, optional eyebrow, one h1 and one lede. The home title is the single larger h1; skill ladder pages and the app now use the standard h1. `.tagline` and `.fkind` are folded into `.eyebrow`; the 404 page gains a lede.
+- Breadcrumbs only below the top level: removed from /glossary/, /mentor-checks/, /maintainers/ and /card/. Call sites use the one `HOME` constant.
+- Two h2 levels (section, band: `.hsec`, `.band`, `.rungs-sec` share one rule) and one h3. Dropped `h2.h-sm` and the size overrides on rung accordions, dialogs, `.trust`, `.fblock` and the rung demo.
+- Rule in brand/DESIGN-RULES.md ("Page tops and headings"); test checks every built page.
+- Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
+- Independent Review (docs/reviews/page-tops.md): PASS WITH FIXES (heading label classes, missing ledes on opportunities pages, rule text, stronger test; fixed)
+
+## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
+
+- Every running-text block (ledes, steps, notes, founder note, search box and results, quiz panels, videos, charts, dialogs, the climb card) now stops at one measure, `--layout-measure` (680px). The old 560, 640 and 720 widths and the home measure token are gone; diagrams and stat lines use the content column.
+- Rule added to brand/DESIGN-RULES.md ("Text width") and a test that every max-width is a layout width or a grid size.
+- Chart figures keep their own graphic size (`size.chart`, 560px) so chart labels stay near body size.
+- Change 5 of the six look changes from the design audit, approved by Jordan in the project thread.
+- Independent Review (docs/reviews/one-measure.md): PASS WITH FIXES (chart labels would grow; rule text overclaimed; test now also bans literal widths; fixed)
+
+## Sun 6 Dec 2026 — Site & Repo: one button (branch site/one-button)
+- Third approved look change from the design-system audit. `.btn` is the one button (pill, thick border, 44px tall) in two styles (primary, secondary) and two sizes (regular, `.btn.sm`, moved from app.css with `.btn.danger`). Form submit buttons now match the primary button's border and padding; "Show all mentor checks" is the small secondary button. Rule in brand/DESIGN-RULES.md (Buttons), with a test.
+- Independent Review (docs/reviews/one-button.md): PASS (empty lines left in app.css removed).
+## Sun 6 Dec 2026 — Site & Repo: two cards only (branch site/two-cards)
+- Fourth approved look change from the design-system audit. Every card now uses the card tokens (radius 14px, padding 20px, 16px on phones) or the field-card tokens (radius 18px): the homepage rung example (was 18px corners, 32px padding), the founder note (was a borderless wash), paths, people cards, review rungs, family tiles, the app's choices (thick border to hairline) and prompts, the homepage rung track and the Climb Card's ladder tiles. Insets (code, citations, notices, fieldsets) are panels at 12px. Rule in brand/DESIGN-RULES.md (Cards), with a test.
+- Independent Review (docs/reviews/two-cards.md): PASS WITH FIXES (.pcard phone padding lost to rule order; fixed).
+- Web use: none.
+
+## Sun 6 Dec 2026 — Site & Repo: Foundations category first (branch site/foundations)
+- Requested by Jordan. A Foundation ladders category comes first on the homepage tiles and on /ladders (section and jump link): Leadership, Writing, Public Speaking, Reading, Entrepreneurship and Personal Finance, the field ladders every career page draws on. Each also stays in its own category, so it appears twice; the Foundations copy is marked `data-dup` so search and filter counts do not count it twice.
+- Independent Review (docs/reviews/foundations.md): PASS WITH FIXES (renamed "Foundation ladders" to avoid the zone label, lede, app comment, hint wording).
+- Hint reworded at Jordan's request: "These ladders are prerequisites, to some degree, for a successful career in any field."
+## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
+- Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
+- Independent Review (docs/reviews/one-search-box.md): PASS.
+## Sun 6 Dec 2026 — Site & Repo: check 4 accepts a renamed ladder (branch tools/check-renamed-ladders)
+- For the Chain-Reaction Machines rename (PR 610): check 4 read a renamed folder as a deleted ladder. A ladder whose old folder is gone now passes when a current ladder's rescale-map.csv maps every old can-do ID to an ID it has, its major version went up, and vercel.json permanently redirects /ladders/<old>/ to /ladders/<new>/. Anything short of that names what is missing. Tested on fixtures and on PR 610 merged with main (check passes; without the change, 23 problems).
+- Independent Review (docs/reviews/check-renamed-ladders.md): PASS WITH FIXES (prefix match on old IDs; now exact IDs, quote-aware CSV, extra test).
+- Web use: none.
+
+## Sun 6 Dec 2026 — First job markers: 54 more field ladders from O*NET, BLS, professional bodies and rung text
+- Four research drafters placed the first job from published entry requirements (method job-data or credential, sources cited); four separate reviewers opened every source and checked rungs and scope (docs/reviews/first-job-researched.md): PASS WITH FIXES in all four (Cycling to cycling instructor; Wilderness Skills and Geography to unset, their careers belong to other ladders; History back to research; notes reworded where they echoed sources).
+- Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
+- Unset fields with no paid entry role of their own (languages, several instruments and sports, hobby crafts) go to Jordan as one ruling. Web use: about 60 fetches across drafting and review.
+
+## Sun 6 Dec 2026 — Site & Repo: skill ladders A to Z when filtered
+- Jordan found the Skill filter on /ladders/ confusing in its parent-ladder groupings. Choosing Skill ladders now shows one flat list, A to Z, and hides the category links; search works inside it and ?kind=skill still restores it. All and Field are unchanged.
+
+## Sun 6 Dec 2026 — Site & Repo: interest profiles for 32 field ladders (branch site/field-interest-rows)
+- Main's questionnaire test failed: 34 of 168 field ladders had no row in catalog/field-interests.csv. Added rows for the 32 still missing. Careers: the ladder's own catalog O*NET codes, topped up to six by judgment where it listed fewer (basis `authored`), every code checked against O*NET 31.0. Holland codes computed from O*NET 31.0 Career Interest Types (OI scores averaged over the six careers, top three). 64 new careers added to catalog/careers.csv and catalog/career-data.csv.
+## Sun 6 Dec 2026 — Site & Repo: 44px tap targets (branch site/tap-targets)
+- Jordan approved the six look changes from the design-system audit (6 Dec). First: header links, the logo, breadcrumbs, kind chips, rung-track dots, sort buttons, copy buttons, family and home pills and card links now answer to a 44px tap area through an invisible ::before hit area, so nothing moves (screenshot diff on /, /institutions/ and a rung page: no change beyond sub-pixel anti-aliasing). Rule in brand/DESIGN-RULES.md, test in tests/design-system.test.mjs.
+- Independent Review (docs/reviews/tap-targets.md): PASS WITH FIXES (rung-track dot hit areas overlapped at 390px; now 44px tall only, every dot center resolves to its own link at 390 and 1440).
+- Web use: none.
+
+## Sun 6 Dec 2026 — Opportunities backfill: wave 1 (40 articles)
+- Six batches drafted and independently reviewed in parallel: athletics-1 (#564), language-1 (#565), trades-1 (#589), health (#590), technology-1 (#591), business (#592). No article rejected. Main review fixes: subject-specific college teacher forecasts, hedged BLS wording restored, crosswalk rungs aligned to ladder.yaml, exposure bands for broad job groups. Every article carries the approved automation exposure bands (docs/AUTOMATION-EXPOSURE.md). Brief updated with these lessons. Web use: about 60 searches and 330 fetches across drafting and review, throttled by the shared 100-an-hour fetch limit.
+
+## Sun 6 Dec 2026 — First job markers: schema and site (PR #575), 91 field ladders from rung text
+- Ruling 5 of the site messaging plan. PR #575 (merged): optional workforce_entry on field ladders, check 11, "First job" tick on the track, rung list, rung page, share image and glossary; docs/FIRST-JOB.md. Independent review PASS WITH FIXES (a/an rule, tick spacing, doc wording), fixed before merge.
+- 91 more field ladders filled from their own rung text by four drafters, each batch checked by a separate reviewer (docs/reviews/first-job-rung-text.md): PASS WITH FIXES in all four (welding 60 to 50, medicine to 100 as resident physician, digital content creation 50 to 70, earth science moved to research, role and note fixes).
+- Next: the remaining field ladders in researched batches, each with its own reviewer. Fields with no paid entry role (some sports, languages, hobby arts) go to Jordan as one ruling. Web use: none.
+## Sun 6 Dec 2026 — Site & Repo: token check covers every markup file (branch site/token-check-coverage)
+- tools/check-tokens.mjs now scans inline styles in either quote style in site/design-system.mjs, site/questionnaire.mjs and site/app/app.js as well as site/build.mjs (all pass today). brand/DESIGN-RULES.md records the icon-ink rule: source SVGs keep the two brand inks for standalone use and are always inlined through `themeSvg()`. From the design-system audit, item 3 and 4.
+- Independent Review (docs/reviews/token-check-coverage.md): PASS.
+- Web use: none.
+
+## Sun 6 Dec 2026 — Site & Repo: design-system audit, invisible fixes (branch site/ds-invisible-fixes)
+- From the design-system audit (Jordan, 6 Dec): fixed sideways scroll on phones (home 399px, /design-system/ 412px; the `.vh` label was unanchored), added a reduced-motion rule, removed three components' own focus outlines so one ring applies everywhere, renamed the app's `kid`/`kidhead`/`kidcard` classes to `child`/`childhead`/`childcard`. New brand/DESIGN-RULES.md (focus, accessibility, dark mode, motion, print, banner vs notice vs pop-up) renders as a Rules section on /design-system/; a test keeps the CSS to the checkable rules. Six look changes from the audit wait on Jordan.
+- Independent Review (docs/reviews/ds-invisible-fixes.md): PASS WITH FIXES (file-picker scroll with the anchored `.vh`; two wording corrections in DESIGN-RULES.md); all applied.
+- Web use: none.
+
+## Sun 6 Dec 2026 — Site & Repo: one layout standard for every page (branch site/layout-standard)
+- Jordan: header and body widths differed from page to page. New `component.layout` tokens (container 1120px, content 880px, measure 680px, gutter 20px / 18px at sm) and a Layout section on /design-system/ with the rule. Every page, the app included, now puts its header, body and footer in one container; page bodies sit in a left-aligned content column; grid pages (home, Ladders, Institutions, design system) use the whole container. Phone menu pads by the gutter. New test holds every built page to one container.
+- Independent Review (docs/reviews/layout-standard.md): PASS WITH FIXES (unclosed `.col` div; fixed, with a div-balance test).
+- Web use: none.
+
+## Sat 5 Dec 2026 — Ladder Factory: Machining and CNC 1.0.0, PASS WITH FIXES (PR #526)
+- Queue empty of unclaimed ladders, so took the next catalog priority-2 ladder (machining) as queue item 65. Authored field ladder, rungs 0–100 by tens plus Safety Gates at 25 (drill press, band saw, bench grinder beside a qualified instructor) and 35 (manual lathe and mill); 68 can-dos. 40 first CNC run on a proven program; 50 NIMS Level I; 80 completed machinist apprenticeship; 100 master machinist and CNC programmer (GDTP Senior). Senior rungs reframed toward judging CAM, probing, AI-suggested programs and unattended runs. Icon `icons/machining.svg` (existing). field-interests row RCI; three career titles added.
+- Independent Review (docs/reviews/machining.md): PASS WITH FIXES ("hand-cranked drill" at 20; home-use claim corrected in dossier and FOR-JORDAN). Coordinator added the who_masters block (new check 10 on main) from catalog/field-traits.csv after review. Follow-ups: SME CMfgT at 90 is too high (entry-level cert); Tool and Die mapping vs machinist hours; GDTP Technologist listed at 80 but crosswalked at 70; 100 heart-1 mentor check; icon reads as hardware. Safety Gate (rungs 25, 35) added to FOR-JORDAN.
+- Web use: drafting 7 searches + 12 fetches (3 refused), review 2 fetches; plus curl link checks (no dead links; dol.gov, mass.gov, youthrules.gov, skillsusa.org block scripts).
+
+## Sun 6 Dec 2026 — Site & Repo: automation exposure and work styles on career cards (branch site/automation-line)
+- Career cards now show "AI and robots: higher/some/lower exposure" (Jordan's ruling, 6 Dec 2026; wording from the automation exposure thread); "People who do well" was already on main. The Job Zone 1 to 2 note was shortened to fit one line (catalog/career-data.csv rebuilt). The source line is measured first so cards never run into it.
+
+## Sun 6 Dec 2026 — Ruling: contributors are tied to a verified email (branch site/email-verified-contributors)
+- Founder's rulings: credit goes to the person who sends a form, tied to their email by a confirm link, with no accounts; records kept in the private intake repo (not a hosted database). Built switched off behind PEOPLE_ENABLED (docs/PEOPLE.md): confirm and manage links, private store, public export (community/form-contributions.json), credit only for maintainer-accepted contributions, weekly cap, per-address limit, throwaway-address block, copy check, revoke; "How credit works" on /contribute/, /contribute/maintain/, every form and /privacy/.
+
 ## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
 - Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
 
+## Sun 6 Dec 2026 — Site & Repo: rung page icon, current-section menu, Ladders filter
+- Jordan asked that rung pages not look generic. The big rung number now carries the ladder's own icon in a circle on its lower right corner (borrowed icons and the fallback ladder icon follow iconFor). Three-digit numbers get room so the circle never covers a digit. New tokens: rung-head icon-circle, icon-circle-sm, icon-bg, icon-border, num-size-sm-wide.
+- The header menu now marks the current section (Ladders, How it works, Contribute, About): green, bold and underlined, with aria-current="page" on the section page and "true" on its sub-pages, in the desktop bar and the phone menu.
+- /ladders/ gains a filter: All ladders (default), Field ladders, Skill ladders. It combines with search and the category links, and the choice is kept in the address (?kind=field or ?kind=skill, with ?q=). On phones the small ladder icon in the rung-position line is hidden, since the big number now carries the ladder's icon.
+- Independent Review: PASS WITH FIXES (log wording, fresh screenshots), applied.
+
+## Sun 6 Dec 2026 — Site & Repo: rung links lead every ladder page
+- Two prospective contributors scrolled past the rung links on ladder pages. The rung list now comes straight after the ladder heading, each rung a whole-row link card; the 0 to 100 track, mastery block and standards follow it, and "Why it matters" joins the About disclosures.
+- Rung pages open with the rung number, large, beside the title. How to tell, Safety, Credentials and Ways to learn fold into accordions (a link to #safety, #ways and so on opens its section). Ways to learn links open in a new tab and say so.
+- Skill ladder pages gain a Ways to learn accordion, gathered once each from their rungs (the links were always on the rung pages; ladder pages never showed them). New tokens: rung-card, rung-head, accordion. Design system: rung heading, rung list and accordion entries.
+- Independent Review: PASS WITH FIXES (reference-ladder intro wording, a hint when Safety notes sit inside the closed section, case-safe de-duplication, hash reveal on ladder pages), all applied. No web use.
 ## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
 - Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
 - `tools/career-data.mjs` builds `catalog/career-data.csv`. Career cards now show how hard each career is to get into and what the work rewards; pay and outlook follow once the BLS files land.
+## Sun 6 Dec 2026 — Automation exposure extended to every O*NET occupation
+- catalog/automation-exposure.csv now covers all 1,016 O*NET 30.0 occupations (catalog/onet-occupations.csv) plus every listed career: 1,017 codes, 422 higher, 460 some, 66 lower, 69 unrated (49 All Other and 19 military codes no source rates, plus retired code 25-9011.00). Unrated rows are marked `unrated`; pages show "not rated".
 
 ## Sun 6 Dec 2026 — Jordan's ruling: automation exposure bands approved as drafted
 - Method `ae1` and wording approved for the site: card line "AI and robots: higher, some or lower exposure" plus the sentence that exposure is not job loss (docs/AUTOMATION-EXPOSURE.md). Questionnaire cards and opportunities articles may now read catalog/automation-exposure.csv.
@@ -490,3 +605,14 @@
 - Coordinator's recommendations adopted pending Jordan's override: rung reached = highest fully checked rung; cards carry mentor display names, never notes (records travel in a notes-free "card form" signed by the mentor as `card_proof`); 90-day default expiry; parent app or parent-held key may sign.
 - Demo card regenerated from a fixed clock (4 Dec 2026): Bear at Software Development rung 70, Reading rung 40, Skiing complete. Field-ladder rung tracks now space uneven rungs (50/55) with a minimum gap.
 - Independent review of PR #93: PASS WITH FIXES (docs/reviews/climb-card.md). `card_proof` keeps notes off cards and binds each card record to the mentor's signed check (no result, ladder or version swap). Fixes: main's example request and record re-signed from a fixed clock (4 Dec 2026, new `tools/mentor-check-example.mjs`) with a `card_proof`; `expires_at` now required; unlisted records flagged; badges only for verified, unexpired cards; spec counts corrected. Open for Jordan: whether card records must be tied to the family (open question 5); until then the spec says plainly that a card is a copy.
+
+## Sun 6 Dec 2026 — Adopters and backers row (site/adopters-row)
+- Jordan (6 Dec): a new homepage row after "How every ladder is made" for institutional adopters and backers, listing Patrol Family, with an "Adopt First Rungs" call to action styled like "Join them". Ruling recorded in brand/VOICE.md and ops/PACKET.md: Patrol Family may also appear as a plain entry in community/adopters.yaml (First Rungs' style, no logo).
+- Built: community/adopters.yaml (consent-gated, like contributors.yaml); homepage "Adopters and backers" row; new /adopt/ page (what adopting means and does not mean, backing, the listing, and a "Tell us you use or back First Rungs" form that files a public [Adopter] issue, email private); /how-it-works/#programs and /adopt/ share one list; /contribute/ links to /adopt/; /design-system/ shows the new band. Tests: adopters data and voice, adopt form.
+- Jordan (6 Dec, later): an apps directory. Added /apps/ to the same PR: the First Rungs app first (the most private option: everything on the device, no account, sync or relay server; no cloud sync or backup; "Coming soon" until site/app.json publishes it; wording confirmed with the app thread), then community/apps.yaml (consent-gated; Patrol Family listed plainly, no logo), review criteria, Listed / Under review statuses, and a "Submit your app for review" form filing a public [App] issue. Linked from the homepage adopters row and /adopt/.
+- Jordan (6 Dec, later): organization cards are now their own component, distinct from contributor cards: a 3:1 banner in the organization's own brand (site/public/orgs/, plain First Rungs band until one is supplied), then its own name, tagline and link rows; used on the homepage row, /adopt/ and /apps/. Rules in VOICE.md and PACKET.md updated. /apps/ keeps only the list; review criteria and the submission form moved to /apps/submit/ for app makers.
+- Jordan (6 Dec, later): "a mobile app", linked to /apps/, now appears in parent-facing copy: homepage lede, the Mentor Checks steps (homepage strip and /mentor-checks/), /how-it-works/ (lede, records, parents), /mentor-checks/ records, every rung page under its can-dos, and the questionnaire results.
+
+- 6 Dec 2026: Safety Gate tiers drafted (branch safety/gate-tiers): `tier: gate|note` in the rung schema, parent notes rendered inline with no confirm, Ladder Factory guidance in ops/PACKET.md (Safety tiers), every existing gate classified (1728 gate entries including 4 added on hands-on can-dos, 949 note, 682 removed). Held for Jordan's ruling.
+- 6 Dec 2026: Jordan ruled the Safety Gate tiers, option (a): adopt the tiers and the list as proposed (PR #516). Ladders merged since the audit keep untiered entries, which count as gates, until a follow-up sweep tiers them.
+- 6 Dec 2026: Jordan approved every held Safety Gate and ruling as recommended in one decision (274 items: 249 approved, 25 settled by the Safety Gate tiers; 55 of them set new precedent). Record: ops/ratified/held-safety-gates-2026-12-06.csv. FOR-JORDAN Safety Gates cleared; batch files' held sections marked ruled.

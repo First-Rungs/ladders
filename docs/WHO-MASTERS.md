@@ -33,10 +33,10 @@ This uses information from the [O*NET 31.0 Database](https://www.onetcenter.org/
 
 Point to O*NET OnLine for any career's full profile; never copy O*NET's element definitions into ladders.
 
-## On the site (planned)
+## On the site
 
-The ladder page shows the block as "Who masters this field" after the rungs and the 0 to 100 track, beside the mastery block, with a one-line credit to O*NET and a link to this page. The fields-to-explore report prints the top two work styles for each listed career from `catalog/career-traits.csv`.
+Field ladder pages show the block as "Who masters this field" after the 0 to 100 track and the "What mastery looks like" block, with the O*NET credit (or, for an authored block, a note that it is written from the ladder's own rungs) and a link to this page. The adopter feed carries the block with the rest of ladder.yaml. The fields-to-explore report prints the top two work styles for each listed career from `catalog/career-traits.csv`.
 
 ## Status
 
-Draft. Added 6 Dec 2026. Every field ladder gets the block in reviewed backfill pull requests; once the last one merges, `WHO_MASTERS_REQUIRED` in `tools/check.mjs` turns a missing block into an error.
+Draft. Added 6 Dec 2026. Every field ladder carries the block; `WHO_MASTERS_REQUIRED` in `tools/check.mjs` makes a field ladder without it fail check 10.

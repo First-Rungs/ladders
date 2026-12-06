@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: planning-an-event-2-hands-1
   why: Invitations can share a home address and contact details; an adult approves who receives them and they are not posted publicly.
+  tier: note
 - can_do: planning-an-event-2-hands-2
   why: Food allergies can be serious; guests' allergies are checked and an adult oversees food.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

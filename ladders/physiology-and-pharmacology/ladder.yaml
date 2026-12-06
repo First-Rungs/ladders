@@ -1,0 +1,112 @@
+id: physiology-and-pharmacology
+name: Physiology and Pharmacology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: biology
+summary: How the living body works and how medicines and other chemicals act on it, from noticing a heartbeat and staying safe around medicines to measuring the body, designing experiments, reading the research and leading original studies in physiology, pharmacology or toxicology at master level.
+why_it_matters: Every medicine, vaccine and safety limit on a chemical rests on people who study how organs, cells and molecules work together and what happens when a drug or a poison enters the body. AI tools now screen molecules and summarise papers at great speed, so the field rewards people who can design a fair experiment, judge evidence and risk honestly, respect the people and animals in research and explain what the results mean.
+workforce_entry:
+  rung: 70
+  roles: ["research technician", "laboratory technician", "research assistant"]
+  basis:
+    method: job-data
+    note: "Rung 70 is a degree-level grasp of physiology, pharmacology and toxicology with a completed final-year project, which is what entry laboratory technician jobs most often ask for, so a typical first hire starts here. Leading a study as a graduate researcher is rung 80."
+    sources:
+      - title: "Biological Technicians (19-4021.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-4021.00
+scope: 'Physiology (how cells, tissues, organs and systems work and keep the body in balance), pharmacology (how drugs act on the body and how the body handles drugs: receptors, dose and response, absorption to excretion, drug discovery and development) and toxicology (how chemicals cause harm and how safe limits are set), as research sciences. It covers measuring the body, experimental design, lab and data skills, reading and writing research, and the ethics of work with people and animals. It never teaches a dose, a prescription or how to give a medicine. Treating patients belongs to Medicine, Nursing and the other health ladders; dispensing medicines to Pharmacy; the wider life sciences to Biology; chemical lab work in depth to Chemistry.'
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - biology
+  - chemistry
+  feeds:
+  - medicine
+  - pharmacy
+  - veterinary-medicine
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: AP Biology exam, score of 4 or 5
+  issuer: College Board
+  rung: 50
+  url: https://apstudents.collegeboard.org/courses/ap-biology
+  note: First-year college biology, including organ systems and cell signalling; about the start of this rung (the Biology ladder maps it at its rung 60). Proposal until a maintainer confirms. Readiness, not requirement.
+- credential: Diplomate of the American Board of Toxicology (DABT)
+  issuer: American Board of Toxicology
+  rung: 100
+  url: https://www.onetonline.org/link/certinfo/5369-B
+  note: Board certification for toxicologists that needs a degree plus years of toxicology work; rung 100 is about the knowledge it checks, and the certificate itself usually comes after rung 100. Proposal until a maintainer confirms.
+sources:
+- title: Outreach resources and publications (Physiology Understanding Week)
+  publisher: American Physiological Society
+  url: https://www.physiology.org/career/teaching-learning-resources/educator-resources/outreach-resources-and-publications
+  used_for: hands-on physiology for school learners (rungs 0 to 30)
+- title: K-12 Toxicology Resource Collection
+  publisher: Society of Toxicology
+  url: https://www.toxicology.org/education/k12/k12MaterialsActivities/
+  used_for: how chemicals cause harm and how exposure and dose matter, for school learners (rungs 10 to 40)
+- title: Undergraduate pharmacology core curriculum
+  publisher: British Pharmacological Society
+  url: https://www.bps.ac.uk/education-engagement/teaching-pharmacology/undergraduate-curriculum
+  used_for: the knowledge, skills and attitudes a pharmacology graduate holds (rungs 50 to 70; cited, never copied)
+- title: Summer Undergraduate Research Fellowships (SURF)
+  publisher: American Society for Pharmacology and Experimental Therapeutics
+  url: https://aspet.org/awards/surf
+  used_for: the undergraduate research bar (rungs 50 to 60)
+- title: The Drug Development Process
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/patients/learn-about-drug-and-device-approvals/drug-development-process
+  used_for: the steps from discovery through trials to review (rungs 30 to 70)
+- title: The 3Rs
+  publisher: NC3Rs (UK National Centre for the Replacement, Refinement and Reduction of Animals in Research)
+  url: https://nc3rs.org.uk/who-we-are/3rs
+  used_for: the ethics of animal research (rungs 30 to 80)
+- title: O*NET OnLine, Medical Scientists, Except Epidemiologists (19-1042.00)
+  publisher: U.S. Department of Labor, Employment and Training Administration
+  url: https://www.onetonline.org/link/summary/19-1042.00
+  used_for: professional tasks at the top rungs and the who masters block (O*NET 31.0)
+license: CC-BY-4.0
+who_masters:
+  summary: People who master physiology and pharmacology tend to be curious about how the body works, careful with measurements and cautious about risk, because a small error can mislead a study or harm someone. They usually enjoy finding a new way to test an idea and are strict about recording results as they happened. Each habit grows on the rungs below through practice, from timing a pulse to running a study.
+  habits:
+  - habit: Digging deeper
+    work_style: 1.D.1.c
+    how_it_grows: The learner asks why the heart speeds up at rung 10, traces how a medicine moves through the body at rung 30 and reads primary research to explain a result at rungs 60 and 70.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Measurements are repeated and recorded with units at rung 20, lab records are complete enough for another person to follow at rung 50 and every figure is checked against its raw data at rung 80.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: The learner leaves medicines to trusted adults at rungs 0 and 10, writes a risk assessment before lab work at rung 40 and plans ethics approval before any study with people or animals at rung 70.
+  - habit: Trying new ways
+    work_style: 1.D.1.a
+    how_it_grows: The learner designs a fair test of their own at rung 30, plans and runs their own experiments in a research lab at rung 60 and proposes an original question at rungs 90 and 100.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Results are reported as they happened, including the ones that did not fit, from the first pulse chart at rung 10 to the defended study at rung 100.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 19-1042.00
+    - 19-1029.04
+    - 25-1042.00

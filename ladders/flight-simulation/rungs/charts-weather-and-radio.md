@@ -29,8 +29,7 @@ next: [{ladder: flight-simulation, rung: simulated-cross-country}]
 safety:
   - can_do: flight-simulation-4-heart-1
     why: Online networks put learners in voice and text contact with adults they do not know. Each network sets its own sign-up rules, including who may join (at least one major network asks for a real name and admits new members only from the later high school years), so an account is made only by or with a parent, within those rules. A parent sets privacy, contact and spending controls; talk stays on the network's own channels; the learner never meets another user in person.
-  - can_do: flight-simulation-4-hands-1
-    why: Calls are practised with a mentor, a recording or an online network's simulated controllers only; nothing is transmitted on a real aviation frequency.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

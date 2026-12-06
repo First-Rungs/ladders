@@ -48,6 +48,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [47-2152.00, 49-9021.00, 47-4011.00, 11-9021.00, 51-8031.00]
+workforce_entry:
+  rung: 50
+  roles: ["apprentice plumber", "plumber's helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level of a pre-apprenticeship student ready to apply to a plumbing apprenticeship, which is where a first plumbing job begins. Working as a registered apprentice on residential jobs under a journeyperson is rung 60."
 scope: >
   Plumbing in homes and commercial buildings: water supply and drain, waste
   and vent systems, pipe materials and joining, fixtures, water heaters,

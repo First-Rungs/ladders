@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: microscopy-3-heart-1
   why: Pond and stream water can carry germs, and water with a thick green or blue-green scum can hold toxins. An adult chooses the place, the learner collects from a safe edge and never from water near sewage or with a scum, wears gloves, covers cuts and washes hands. Microbes are never cultured at home; samples are returned the same day.
+  tier: gate
 - can_do: microscopy-3-hands-1
   why: Slides and cover slips break. At home an adult picks up broken glass; in a lab it goes in the broken-glass container. This rung uses plain water only, no stains, and onion skin is peeled by hand, not cut with a blade.
+  tier: note
 - can_do: microscopy-3-hands-2
   why: Any app account is set up by a parent within the service's own rules, and saved observations do not show the learner's home location.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool
