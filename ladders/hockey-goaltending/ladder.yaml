@@ -1,0 +1,97 @@
+id: hockey-goaltending
+name: Hockey Goaltending
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: ice-hockey
+summary: >
+  The goaltender's skills in ice hockey: wearing and caring for goaltending
+  gear, the ready stance, moving across the crease, stopping shots, getting
+  back to the feet, controlling rebounds, playing the puck to a teammate and
+  playing a whole game in goal, always in full goaltending gear certified
+  for the position.
+why_it_matters: >
+  Every hockey team needs a goaltender, and the position asks for calm,
+  quick reading of play and the resilience to go on after a goal against.
+  Choosing where to stand and what to do with a rebound is the goaltender's
+  own judgment.
+scope: >
+  Goaltending as a young player learns it in an organized youth program
+  with a coach on the ice: goaltending gear and its care, the stance,
+  shuffles and pushes across the crease, low and raised saves, going down
+  and recovering, rebound control, freezing the puck, stopping the puck
+  behind the net and passing it to a defender, communicating with the
+  defense, and playing periods and then a full game in goal. Skating is
+  learned on the Ice Skating skill ladder and the Ice Hockey field ladder;
+  a skater's stickhandling and shooting belong to Hockey Stickhandling and
+  Shooting; team systems, competitive contact and body checking belong to
+  the Ice Hockey field ladder. First Rungs teaches no technique in detail:
+  each can-do says what the learner can do and leaves how to the coach.
+  Counts toward Ice Hockey rung 30 for the goaltender's route through the
+  puck-skills strand only, as the field ladder's scope allows: rung 1 meets
+  the goaltending equivalent of 10 hands-4 (low shots from close in); rung
+  2 meets the goaltender route of 15 hands-3; rung 3 meets the goaltender
+  route of 25 hands-3; rung 4 meets the goaltender route of 30 hands-3.
+  Skating, rules and conduct at those field rungs are not met by this
+  ladder. USA Hockey's American Development Model, its age-appropriate
+  goaltender rotation and its QuickChange gear are used as labels and for
+  the order of skills only; First Rungs copies none of their text, and
+  playing rules are pointed to, never restated. Every shot at a goaltender
+  is taken in a drill or game the coach runs, with the goaltender in full
+  goaltending gear with a HECC-certified helmet and mask and a throat
+  protector; concussion recognition follows CDC HEADS UP.
+rungs:
+  - slug: first-turns-in-goal
+    name: First Turns in Goal
+  - slug: stance-movement-and-first-saves
+    name: Stance, Movement and First Saves
+  - slug: rebounds-recovery-and-playing-the-puck
+    name: Rebounds, Recovery and Playing the Puck
+  - slug: a-full-game-in-goal
+    name: A Full Game in Goal
+counts_toward:
+  - ladder: ice-hockey
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - ice-skating
+  feeds:
+    - ice-hockey
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: "Why every 8U player should try goalie"
+    publisher: USA Hockey
+    url: https://www.usahockey.com/news_article/show/884519
+    used_for: trying goaltending early without full commitment, QuickChange gear worn over skater gear at the youngest classifications, and goaltenders treated as ordinary team members (rung 1)
+  - title: Goaltender rotation guidance by classification (USA Hockey article with its manager of goaltending development)
+    publisher: USA Hockey
+    url: https://www.usahockey.com/news_article/show/1156979
+    used_for: rotating goaltenders by halves and periods before full games, every coach coaching the goaltenders, and drills that give a goaltender time to set, save and find the rebound (rungs 1 to 4; classification names used as labels only)
+  - title: "4 takeaways for goaltenders at 14U/16U"
+    publisher: USA Hockey American Development Model
+    url: https://www.admkids.com/news_article/show/1345440
+    used_for: reading plays rather than moving by rote, the starter and closer split, and resilience after a goal against (rungs 3 and 4)
+  - title: Idaho Falls ADM symposium focuses on goaltenders
+    publisher: USA Hockey
+    url: https://www.usahockey.com/news_article/show/738013-idaho-falls-adm-symposium-focuses-on-goaltenders
+    used_for: the topic order of goaltending fundamentals (stance and lateral movement, positioning, saves, recovery, post play, traffic) as labels only (rungs 2 to 4)
+  - title: Goalie equipment
+    publisher: Minnesota Hockey
+    url: https://www.minnesotahockey.org/page/show/5399542-goalie-equipment
+    used_for: the pieces of goaltending gear, a HECC-approved mask, a throat protector and neck guard, and a goalie cup (rungs 1 and 4; listed in the learner's own words, never copied)
+  - title: Official rules, with the equipment rules in Section Three
+    publisher: USA Hockey
+    url: https://portal.usahockey.com/forms/cx/usah-rulebook.pdf
+    used_for: where the learner finds the goaltender rules (freezing the puck, the crease, the goaltender's equipment) at rungs 3 and 4 (cited by the live Ice Hockey ladder; pointed to, never restated)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: concussion signs and sitting out after a blow to the head at every rung (cited by the live Ice Hockey ladder; not reopened)
+license: CC-BY-4.0

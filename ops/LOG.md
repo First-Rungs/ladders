@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Skills wave: Hockey Goaltending 1.0.0 draft (branch skills-wave/hockey-goaltending)
+- Four-rung authored skill ladder, counts toward Ice Hockey 30 (goaltender route of the puck-skills strand); 5 Safety Gate entries held for Jordan. Dossier docs/dossiers/hockey-goaltending.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
 ## Sun 6 Dec 2026 — Coordinator: disclosure and adopter rule, minimal reference app (branch coordinator/disclosure-adopter-rule)
 - Jordan approved the disclosure and adopter rule as drafted: feed-format changes need 30 days' notice, and the founder explains every format decision until two members of the steering group have no tie to any app built on First Rungs. Recorded in docs/FEED.md (new section "Changes to the feed format") and ops/PACKET.md. The page wording for /about, /governance (GOVERNANCE.md) and /apps/ is published separately by the Site & Repo task.
 - Jordan recorded the First Rungs app as a minimal reference app. Recorded in docs/FAMILY-APP.md (sections 1 and 10), docs/MENTOR-CHECKS.md section 14, ops/QUEUE.md (protocol work item 1) and ops/PACKET.md.
