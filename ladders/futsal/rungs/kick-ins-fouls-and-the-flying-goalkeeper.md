@@ -30,13 +30,7 @@ prerequisites:
 next:
   - ladder: soccer
     rung: 15
-safety:
-  - can_do: futsal-4-hands-1
-    why: "Kick-ins are taken from where the referee or coach shows, with the ball still on the line. The learner and a parent look up the current kick-in rule, including the time allowed, in the Futsal Laws of the Game or the league's rules; First Rungs does not restate it."
-  - can_do: futsal-4-heart-1
-    why: "Futsal does not allow slide tackles. Defending is taught by the coach in practice: stay on the feet, stay between the attacker and the goal, and play the ball, never the player. A player who collides with a wall, a post, another player or the floor and hits the head stops at once; any sign of a possible concussion means the player leaves play, does not return that day, and comes back only after a doctor or other licensed health professional clears it (CDC HEADS UP and Recognize to Recover: when in doubt, sit them out)."
-  - can_do: futsal-4-hands-2
-    why: "Gyms and indoor courts can be hot and stuffy. The coach sets water breaks and rest, and the program follows its own heat guidance (U.S. Soccer's Recognize to Recover and the Korey Stringer Institute publish guidance on heat and sport). A player who feels dizzy, sick, confused or very hot tells an adult at once and stops; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book
@@ -48,11 +42,11 @@ ways_to_learn:
     url: https://www.ussoccer.com/soccer-forward/resource-hub/10-basic-futsal-rules
     sponsor: false
   - kind: program
-    title: "US Youth Futsal programs, leagues and tournaments"
+    title: "US Youth Futsal programs (academy, Futsal I.D., coach and referee education; more than a hundred local member leagues)"
     url: https://usyouthfutsal.com/programs
     sponsor: false
   - kind: course
-    title: "HEADS UP to Youth Sports, free online concussion training (CDC; for parents and coaches)"
+    title: "HEADS UP to Youth Sports, free online concussion training (CDC; written for coaches)"
     url: https://www.cdc.gov/heads-up/training/youth-sports.html
     sponsor: false
   - kind: website
@@ -82,7 +76,7 @@ Waits too long over every kick-in; dives into tackles whatever the foul count; s
 
 ## Safety
 - `futsal-4-hands-1`: Kick-ins are taken from where the referee or coach shows, with the ball still on the line. The learner and a parent look up the current kick-in rule, including the time allowed, in the Futsal Laws of the Game or the league's rules; First Rungs does not restate it.
-- `futsal-4-heart-1`: Futsal does not allow slide tackles. Defending is taught by the coach in practice: stay on the feet, stay between the attacker and the goal, and play the ball, never the player. A player who collides with a wall, a post, another player or the floor and hits the head stops at once; any sign of a possible concussion means the player leaves play, does not return that day, and comes back only after a doctor or other licensed health professional clears it (CDC HEADS UP and Recognize to Recover: when in doubt, sit them out).
+- `futsal-4-heart-1`: U.S. Soccer's futsal guidance stresses no slide tackling, and the learner follows the league's rule on it. Defending is taught by the coach in practice: stay on the feet, stay between the attacker and the goal, and play the ball, never the player. A player who collides with a wall, a post, another player or the floor and hits the head stops at once; any sign of a possible concussion means the player leaves play, does not return that day, and comes back only after a doctor or other licensed health professional clears it (CDC HEADS UP and Recognize to Recover: when in doubt, sit them out).
 - `futsal-4-hands-2`: Gyms and indoor courts can be hot and stuffy. The coach sets water breaks and rest, and the program follows its own heat guidance (U.S. Soccer's Recognize to Recover and the Korey Stringer Institute publish guidance on heat and sport). A player who feels dizzy, sick, confused or very hot tells an adult at once and stops; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling.
 
 ## Credentials

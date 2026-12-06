@@ -6,24 +6,24 @@ title: "First Futsal Session"
 can_dos:
   - id: futsal-1-head-1
     facet: head
-    text: "Can pack the futsal bag before leaving home (shin guards, flat indoor court shoes, a full water bottle) and tell a parent what shin guards protect and why cleats never go on a court."
-    mentor_check: "At the door, ask the learner for the list and the two reasons."
+    text: "Can name what goes in the futsal bag (shin guards, flat court shoes with non-marking soles, a full water bottle), say why studs and cleats stay off a court floor, and say what shin guards protect."
+    mentor_check: "Before leaving for the gym, ask the learner to unpack the bag, explain each item and say why cleats stay at home."
   - id: futsal-1-head-2
     facet: head
-    text: "Can state the rule that futsal goals are for shooting at only, never for climbing or swinging on, and say what could happen if a goal tipped over."
-    mentor_check: "Beside a futsal goal before practice, ask the learner how players treat it and why."
+    text: "Can explain, standing beside a futsal goal, why no player hangs on the crossbar or climbs the net, and why the adults weight or fix the small goal before any shots begin."
+    mentor_check: "At the gym, ask the learner what the adults did to the goal before practice and why players keep off the frame."
   - id: futsal-1-hands-1
     facet: hands
-    text: "Can be on the court ready by the start time, shin guards under the socks and court shoes tied, asking an adult only for a final look."
-    mentor_check: "Check the learner's shin guards and laces at the court before the session starts."
+    text: "Can change into court shoes and fit shin guards under the socks at the bench before the session starts, with an adult checking only at the end."
+    mentor_check: "At the bench, look at the learner's shoes and shin guards as the warm-up begins."
   - id: futsal-1-hands-2
     facet: hands
-    text: "Can keep a futsal ball close with small touches of both feet and the sole in a coned square, stop it under the sole on the coach's call, and kick it into a small goal."
-    mentor_check: "Call freeze a few times in a ball-each activity, then watch a few kicks at a small goal."
+    text: "Can roll the futsal ball with the sole and tap it between both feet inside a coned area, trap it dead under the sole on the coach's call, and score in a small goal from close in."
+    mentor_check: "Call stop several times during a ball-each activity, then watch a few close-range shots at a small goal."
   - id: futsal-1-heart-1
     facet: heart
-    text: "Can stop and listen when the coach calls, wait in line for a turn and stay with the group until the end of the session."
-    mentor_check: "Watch the learner during the coach's talks and at the shooting line, and see whether the learner is still there at the end."
+    text: "Can turn to the coach and listen at each whistle, take turns in the queue at the small goal, and remain on the court with the group until the session is over."
+    mentor_check: "Watch a whole first session from the bench: the whistles, the line at the goal and the end."
 prerequisites: []
 next:
   - ladder: futsal
@@ -31,10 +31,10 @@ next:
 safety:
   - can_do: futsal-1-hands-1
     why: "Practices and games are run by the program's coaches, with a parent or guardian nearby, on a court the adults have checked: a dry, clean floor, nothing loose near the lines, and benches, walls and bleachers set back from the lines or padded. The learner wears shin guards covered by socks, as futsal's rules require, flat indoor court shoes with non-marking soles (never cleats or studs on a court), and no jewelry; the learner and a parent check the league's rules and the current Futsal Laws of the Game for any other gear. Gear is refitted as the learner grows. This ladder has no heading at all: a ball that drops toward the head is let fall or taken on the chest, and heading belongs to the Soccer field ladder at rung 25, under its Safety Gate."
-  - can_do: futsal-1-head-2
+    tier: note
+  - can_do: futsal-1-hands-2
     why: "Adults anchor or weight every futsal goal before anyone kicks a ball at it. No one climbs on, hangs from or swings on a goal or its net, because a goal that is not anchored can tip over and crush a player. In shooting drills, players wait behind the shooter, never beside, behind or in front of the goal unless they are the goalkeeper in the drill."
-  - can_do: futsal-1-heart-1
-    why: "Gyms and indoor courts can be hot and stuffy. The coach sets water breaks and rest, and the program follows its own heat guidance (U.S. Soccer's Recognize to Recover and the Korey Stringer Institute publish guidance on heat and sport). A player who feels dizzy, sick, confused or very hot tells an adult at once and stops; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website
@@ -64,15 +64,15 @@ A parent sees one or more early sessions (parent-attested).
 Arrives in cleats or without shin guards; boots the ball against the far wall and chases it; picks the ball up; hangs on the goal; leaves the group partway through.
 
 ## How a mentor checks it
-- `futsal-1-head-1`: At the door, ask the learner for the list and the two reasons.
-- `futsal-1-head-2`: Beside a futsal goal before practice, ask the learner how players treat it and why.
-- `futsal-1-hands-1`: Check the learner's shin guards and laces at the court before the session starts.
-- `futsal-1-hands-2`: Call freeze a few times in a ball-each activity, then watch a few kicks at a small goal.
-- `futsal-1-heart-1`: Watch the learner during the coach's talks and at the shooting line, and see whether the learner is still there at the end.
+- `futsal-1-head-1`: Before leaving for the gym, ask the learner to unpack the bag, explain each item and say why cleats stay at home.
+- `futsal-1-head-2`: At the gym, ask the learner what the adults did to the goal before practice and why players keep off the frame.
+- `futsal-1-hands-1`: At the bench, look at the learner's shoes and shin guards as the warm-up begins.
+- `futsal-1-hands-2`: Call stop several times during a ball-each activity, then watch a few close-range shots at a small goal.
+- `futsal-1-heart-1`: Watch a whole first session from the bench: the whistles, the line at the goal and the end.
 
 ## Safety
 - `futsal-1-hands-1`: Practices and games are run by the program's coaches, with a parent or guardian nearby, on a court the adults have checked: a dry, clean floor, nothing loose near the lines, and benches, walls and bleachers set back from the lines or padded. The learner wears shin guards covered by socks, as futsal's rules require, flat indoor court shoes with non-marking soles (never cleats or studs on a court), and no jewelry; the learner and a parent check the league's rules and the current Futsal Laws of the Game for any other gear. Gear is refitted as the learner grows. This ladder has no heading at all: a ball that drops toward the head is let fall or taken on the chest, and heading belongs to the Soccer field ladder at rung 25, under its Safety Gate.
-- `futsal-1-head-2`: Adults anchor or weight every futsal goal before anyone kicks a ball at it. No one climbs on, hangs from or swings on a goal or its net, because a goal that is not anchored can tip over and crush a player. In shooting drills, players wait behind the shooter, never beside, behind or in front of the goal unless they are the goalkeeper in the drill.
+- `futsal-1-hands-2`: Adults anchor or weight every futsal goal before anyone kicks a ball at it. No one climbs on, hangs from or swings on a goal or its net, because a goal that is not anchored can tip over and crush a player. In shooting drills, players wait behind the shooter, never beside, behind or in front of the goal unless they are the goalkeeper in the drill.
 - `futsal-1-heart-1`: Gyms and indoor courts can be hot and stuffy. The coach sets water breaks and rest, and the program follows its own heat guidance (U.S. Soccer's Recognize to Recover and the Korey Stringer Institute publish guidance on heat and sport). A player who feels dizzy, sick, confused or very hot tells an adult at once and stops; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling.
 
 ## Credentials
