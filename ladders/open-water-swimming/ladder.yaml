@@ -1,0 +1,97 @@
+id: open-water-swimming
+name: Open-Water Swimming
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: swimming
+summary: >
+  Open-water swimming as a young swimmer learns it in a club, camp or
+  triathlon program: first swims in guarded lakes, rivers or the sea,
+  sighting and swimming straight, swimming in a group and reading the
+  day's conditions, and a guarded open-water race.
+why_it_matters: >
+  Many swimmers who are strong in a pool have never swum where there is no
+  wall, no lane line and no visible bottom. Open-water swimming teaches a
+  swimmer to judge the water, the weather and their own limits, and it
+  opens open-water races, triathlon and later waterfront lifeguarding.
+scope: >
+  Open-water swimming in guarded water with a coach or qualified adult in
+  charge, after the learner has passed the Swimming ladder's Deep-Water
+  Swimmer rung (the entry prerequisite): first open-water swims, cold-water
+  shock, sighting, buoy turns, wetsuit, cap and tow float, group swimming,
+  rip currents and conditions, beach and in-water starts, and a youth
+  open-water race or triathlon swim leg. Marathon and channel swims,
+  cold-water and ice swimming, night swims, swims outside a guarded area or
+  organised event, coaching and race direction are outside this ladder, as
+  are rescue (Lifesaving, Lifeguarding), pool racing (Swimming), the bike
+  and run (Multisport) and boats (Paddlesports). First Rungs teaches no
+  technique in detail. USA Swimming's open-water guidance and Swim England's
+  open-water hub are used for the order of skills and the safety frame
+  only; First Rungs copies none of their text, and water-temperature
+  limits and race rules are pointed to, never restated. Counts toward
+  Aquatics rung 20, with the entry prerequisite carrying Aquatics rungs 0
+  and 10 and the deep-water swim test, as for Water Polo. Safety: the
+  Swimming and Aquatics water pattern and the Multisport open-water rule
+  (guarded water only, a qualified adult in charge, never alone and never
+  the learner's own plan), USA Swimming's open-water workout safety plan
+  (safety staff on the water, head counts, when in doubt no one swims),
+  and the hypoxic blackout joint statement for any time under water.
+rungs:
+  - slug: first-swims-in-guarded-open-water
+    name: First Swims in Guarded Open Water
+  - slug: sighting-and-swimming-straight
+    name: Sighting and Swimming Straight
+  - slug: group-swims-and-conditions
+    name: Group Swims and Conditions
+  - slug: a-guarded-open-water-race
+    name: A Guarded Open-Water Race
+counts_toward:
+  - ladder: aquatics
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - swimming
+  feeds:
+    - aquatics
+    - triathlon
+    - lifeguarding
+entry_prerequisites:
+  - ladder: swimming
+    rung: deep-water-swimmer
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Safety management for open water workouts
+    publisher: USA Swimming
+    url: https://www.usaswimming.org/docs/default-source/open-water-resources/safety-management-for-open-water-workouts.pdf
+    used_for: knowing the venue (water quality, water temperature limits, wetsuits, boat traffic, conditions, entry and exit points; when in doubt, do not swim), course boundaries and buoy courses, safety staff on paddleboards and kayaks able to reach a swimmer quickly, an emergency signal to swim to shore, and counting swimmers in and out (rungs 1 to 4 and the Safety Gates)
+  - title: Open water (swimmers and parents)
+    publisher: USA Swimming
+    url: https://www.usaswimming.org/swimmers-parents/swimmers/open-water
+    used_for: open water as a USA Swimming discipline with its own meets and rulebook (rung 4; rules pointed to, never restated)
+  - title: Outdoor swimming safety (with RLSS UK and British Triathlon)
+    publisher: Swim England
+    url: https://swimming.org/openwater/outdoor-swimming-safety-avoidable-tragedies
+    used_for: planning the swim and the exit, a bright swim hat and a tow float, entering slowly against cold-water shock, staying parallel to the shore, never swimming alone, beginners starting under lifeguard supervision, and floating on the back to recover the breathing (rungs 1 and 2)
+  - title: Open water swimming hub
+    publisher: Swim England
+    url: https://www.swimming.org/openwater/
+    used_for: getting started in open water at supervised venues, kit and events (ways to learn)
+  - title: Rip current safety
+    publisher: National Weather Service
+    url: https://www.weather.gov/safety/ripcurrent
+    used_for: spotting rip currents and escaping one (rung 3)
+  - title: Joint statement on hypoxic blackout (November 2022)
+    publisher: American Red Cross, USA Swimming and YMCA of the USA
+    url: https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2022%20Hypoxic%20Blackout%20-%20Joint%20Statement%20-%20Red%20Cross%20Y%20USA%20Swimming%2010-31-2022.pdf
+    used_for: no breath-holding games or underwater distance swims, one breath for each time under (Safety Gate; reused from Artistic Swimming, not reopened)
+  - title: Open Water Swimming
+    publisher: Human Kinetics (Steven Munatones)
+    url: https://openlibrary.org/works/OL16175651W
+    used_for: a book on open-water training and racing (ways to learn; catalog record only, not opened)
+license: CC-BY-4.0
