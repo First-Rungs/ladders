@@ -1,0 +1,574 @@
+{
+  "status": "pilot",
+  "note": "Five pilot career pages for review. Targets are computed at build time by site/careers.mjs from onet-importance.csv and element-map.csv; see docs/CAREER-PAGES.md. Experience items are written by First Rungs and link to the institutions that run each program.",
+  "onet_retrieved": "2026-12-06",
+  "careers": [
+    {
+      "onet_soc": "47-2111.00",
+      "slug": "electrician",
+      "title": "Electricians",
+      "name": "Electrician",
+      "role": "an electrician",
+      "primary": "electrical-trade",
+      "job_ready": {
+        "rung": 60,
+        "basis": "Rung 50 is ready to apply for an apprenticeship. At rung 60 the learner has already worked as an apprentice on real jobs under a journeyperson, so an electrical contractor would hire them without doubt. Working alone still needs the license at rung 80."
+      },
+      "overrides": {},
+      "experience": [
+        {
+          "kind": "Project",
+          "title": "Build and test low-voltage circuits",
+          "what": "Build battery and low-voltage circuits from diagrams, measure them with a meter, and keep a logbook of each build. Never work on household mains wiring.",
+          "proves": [
+            {
+              "ladder": "electrical-trade",
+              "rung": 20
+            },
+            {
+              "ladder": "electrical-trade",
+              "rung": 30
+            }
+          ]
+        },
+        {
+          "kind": "Youth certification",
+          "title": "OSHA 10-Hour Construction card",
+          "what": "Complete the 10-hour construction safety course from an OSHA-authorized trainer. Many apprenticeship programs look for it.",
+          "org": {
+            "name": "OSHA Outreach Training Program",
+            "url": "https://www.osha.gov/training/outreach"
+          },
+          "proves": [
+            {
+              "ladder": "occupational-safety",
+              "rung": 25
+            }
+          ]
+        },
+        {
+          "kind": "Competition",
+          "title": "Electrical construction wiring contests",
+          "what": "Join a school chapter and compete in the electrical wiring contests, which are judged by people from the trade.",
+          "org": {
+            "name": "SkillsUSA",
+            "url": "https://www.skillsusa.org"
+          },
+          "proves": [
+            {
+              "ladder": "electrical-trade",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Volunteering",
+          "title": "Build homes with a volunteer crew",
+          "what": "Volunteer on home builds once old enough for the site's age rules, working under the crew leader on framing and finish work.",
+          "org": {
+            "name": "Habitat for Humanity",
+            "url": "https://www.habitat.org"
+          },
+          "proves": [
+            {
+              "ladder": "construction-management",
+              "rung": 15
+            }
+          ]
+        },
+        {
+          "kind": "Pre-apprenticeship",
+          "title": "A pre-apprenticeship or apprenticeship-readiness program",
+          "what": "Find a registered pre-apprenticeship that prepares applicants for the electrical apprenticeship entrance steps: math, tools, safety and site readiness.",
+          "org": {
+            "name": "Apprenticeship.gov (U.S. Department of Labor)",
+            "url": "https://www.apprenticeship.gov"
+          },
+          "proves": [
+            {
+              "ladder": "electrical-trade",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Shadowing",
+          "title": "Visit a training center and shadow an electrician",
+          "what": "Ask a local joint apprenticeship training center for an open day, and ask a licensed electrical contractor whether a parent and child may shadow for a day.",
+          "org": {
+            "name": "electrical training ALLIANCE",
+            "url": "https://www.electricaltrainingalliance.org"
+          },
+          "proves": []
+        }
+      ]
+    },
+    {
+      "onet_soc": "29-1141.00",
+      "slug": "registered-nurse",
+      "title": "Registered Nurses",
+      "name": "Registered Nurse",
+      "role": "a registered nurse",
+      "primary": "nursing",
+      "job_ready": {
+        "rung": 70,
+        "basis": "No one may work as a registered nurse without passing the NCLEX-RN and holding a state license, which is rung 70. Below it, the paid role is nursing assistant (rung 50)."
+      },
+      "overrides": {},
+      "experience": [
+        {
+          "kind": "Youth certification",
+          "title": "First aid and CPR certification",
+          "what": "Earn a first aid, CPR and AED certificate from a recognized provider and keep it current.",
+          "org": {
+            "name": "American Red Cross",
+            "url": "https://www.redcross.org"
+          },
+          "proves": [
+            {
+              "ladder": "nursing",
+              "rung": 30
+            }
+          ]
+        },
+        {
+          "kind": "Youth organization",
+          "title": "Health science chapter and competitive events",
+          "what": "Join a school chapter and compete in health science events, which test knowledge, care skills and speaking.",
+          "org": {
+            "name": "HOSA-Future Health Professionals",
+            "url": "https://hosa.org"
+          },
+          "proves": [
+            {
+              "ladder": "nursing",
+              "rung": 40
+            },
+            {
+              "ladder": "public-speaking",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Volunteering",
+          "title": "Volunteer in a hospital or care home",
+          "what": "Join a junior or teen volunteer program at a hospital or residential care home, serving patients and residents under staff direction, on non-clinical tasks only.",
+          "proves": [
+            {
+              "ladder": "nursing",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Youth certification",
+          "title": "Certified nursing assistant (CNA) training",
+          "what": "Where state rules allow at the learner's age, complete an approved nurse aide program and pass the state competency exam. This is the first paid role in nursing.",
+          "org": {
+            "name": "American Red Cross",
+            "url": "https://www.redcross.org"
+          },
+          "proves": [
+            {
+              "ladder": "nursing",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Competition",
+          "title": "A biology or health research project",
+          "what": "Design and run an approved investigation on a health or biology question and enter it in a regional science fair.",
+          "org": {
+            "name": "Society for Science",
+            "url": "https://www.societyforscience.org"
+          },
+          "proves": [
+            {
+              "ladder": "biology",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Micro-business",
+          "title": "A babysitting or care service",
+          "what": "Offer babysitting or care for neighbors' children, with first aid training, written parent instructions and a simple record of hours and pay.",
+          "proves": [
+            {
+              "ladder": "entrepreneurship",
+              "rung": 10
+            },
+            {
+              "ladder": "entrepreneurship",
+              "rung": 20
+            }
+          ]
+        }
+      ],
+      "entry": {
+        "rung": 70,
+        "roles": [
+          "registered nurse"
+        ]
+      }
+    },
+    {
+      "onet_soc": "15-1252.00",
+      "slug": "software-developer",
+      "title": "Software Developers",
+      "name": "Software Developer",
+      "role": "a software developer",
+      "primary": "software-development",
+      "job_ready": {
+        "rung": 70,
+        "basis": "Rung 60 is where a typical junior hire starts. At rung 70 the learner has already shipped changes to a production system through tests, review and a pipeline, which is the core work of the job."
+      },
+      "overrides": {
+        "knowledge|Computers and Electronics": "computer-science",
+        "skill|Programming": ""
+      },
+      "experience": [
+        {
+          "kind": "Project",
+          "title": "Ship a project that real people use",
+          "what": "Build a small app or site for a club, team or family business, put it in front of its users, and fix what they report.",
+          "proves": [
+            {
+              "ladder": "software-development",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Portfolio",
+          "title": "A first accepted open source contribution",
+          "what": "Pick a beginner-friendly open source project, follow its contributing guide, and get a change reviewed and merged.",
+          "org": {
+            "name": "Open Source Guides (GitHub)",
+            "url": "https://opensource.guide"
+          },
+          "proves": [
+            {
+              "ladder": "software-development",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Competition",
+          "title": "Programming olympiad contests",
+          "what": "Enter the online contests, which climb from Bronze to Platinum divisions as problems get harder.",
+          "org": {
+            "name": "USA Computing Olympiad",
+            "url": "https://usaco.org"
+          },
+          "proves": [
+            {
+              "ladder": "computer-science",
+              "rung": 40
+            },
+            {
+              "ladder": "computer-science",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Competition",
+          "title": "The student app contest run through Congress",
+          "what": "Build and submit an app to the contest for a U.S. congressional district.",
+          "org": {
+            "name": "Congressional App Challenge",
+            "url": "https://www.congressionalappchallenge.us"
+          },
+          "proves": [
+            {
+              "ladder": "software-development",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Youth certification",
+          "title": "AP Computer Science A",
+          "what": "Take the course and exam, which test programming in a text language at an introductory college level.",
+          "org": {
+            "name": "College Board",
+            "url": "https://www.collegeboard.org"
+          },
+          "proves": [
+            {
+              "ladder": "computer-science",
+              "rung": 30
+            },
+            {
+              "ladder": "computer-science",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Youth organization",
+          "title": "A student coding club",
+          "what": "Join or start a club of teenagers who build and ship projects together.",
+          "org": {
+            "name": "Hack Club",
+            "url": "https://hackclub.com"
+          },
+          "proves": [
+            {
+              "ladder": "software-development",
+              "rung": 30
+            },
+            {
+              "ladder": "leadership",
+              "rung": 30
+            }
+          ]
+        },
+        {
+          "kind": "Micro-business",
+          "title": "Small websites for local organizations",
+          "what": "Build and look after simple sites for local groups or businesses, with a written agreement a parent reviews.",
+          "proves": [
+            {
+              "ladder": "entrepreneurship",
+              "rung": 20
+            },
+            {
+              "ladder": "software-development",
+              "rung": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "onet_soc": "13-2011.00",
+      "slug": "accountant-or-auditor",
+      "title": "Accountants and Auditors",
+      "name": "Accountant or Auditor",
+      "role": "an accountant or auditor",
+      "primary": "accounting",
+      "job_ready": {
+        "rung": 70,
+        "basis": "Rung 70 matches the end of a strong accounting bachelor's degree with supervised professional work in an internship, which is what employers hire entry accountants on. The next rung, the CPA Exam at 80, is for advancement, not entry."
+      },
+      "overrides": {
+        "knowledge|Economics and Accounting": ""
+      },
+      "experience": [
+        {
+          "kind": "Volunteering",
+          "title": "Club or team treasurer",
+          "what": "Serve as treasurer for a club, team or youth group: record every dollar in and out, reconcile with the bank each month and report to members, with an adult co-signer on the account.",
+          "proves": [
+            {
+              "ladder": "accounting",
+              "rung": 20
+            },
+            {
+              "ladder": "accounting",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Youth organization",
+          "title": "Business chapter and accounting events",
+          "what": "Join a school chapter and compete in the accounting and finance events.",
+          "org": {
+            "name": "Future Business Leaders of America",
+            "url": "https://www.fbla.org"
+          },
+          "proves": [
+            {
+              "ladder": "accounting",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Youth certification",
+          "title": "QuickBooks Certified User",
+          "what": "Pass the bookkeeping software certification exam offered through school testing centers.",
+          "org": {
+            "name": "Certiport",
+            "url": "https://certiport.pearsonvue.com"
+          },
+          "proves": [
+            {
+              "ladder": "accounting",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Volunteering",
+          "title": "Volunteer tax preparation",
+          "what": "Where a site accepts student volunteers, train and certify to help prepare simple returns for people in the community under a site coordinator.",
+          "org": {
+            "name": "IRS Volunteer Income Tax Assistance",
+            "url": "https://www.irs.gov"
+          },
+          "proves": [
+            {
+              "ladder": "personal-finance",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Micro-business",
+          "title": "Run a small business and keep its books",
+          "what": "Run a small venture through a student company program and keep its full set of books.",
+          "org": {
+            "name": "Junior Achievement",
+            "url": "https://jausa.ja.org"
+          },
+          "proves": [
+            {
+              "ladder": "entrepreneurship",
+              "rung": 30
+            },
+            {
+              "ladder": "accounting",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Competition",
+          "title": "Business and finance case competitions",
+          "what": "Compete in finance and business-operations role plays judged by people from business.",
+          "org": {
+            "name": "DECA",
+            "url": "https://www.deca.org"
+          },
+          "proves": [
+            {
+              "ladder": "public-speaking",
+              "rung": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "onet_soc": "27-1024.00",
+      "slug": "graphic-designer",
+      "title": "Graphic Designers",
+      "name": "Graphic Designer",
+      "role": "a graphic designer",
+      "primary": "graphic-design",
+      "job_ready": {
+        "rung": 70,
+        "basis": "Rung 70 describes working as a junior designer: handing off production-ready files, meeting accessibility standards and working under a senior designer. A learner who has done that work is job ready."
+      },
+      "overrides": {
+        "knowledge|Computers and Electronics": "",
+        "knowledge|Design": ""
+      },
+      "experience": [
+        {
+          "kind": "Volunteering",
+          "title": "Design for a real client who is not family",
+          "what": "Design and print a poster, program or sign for a school event or local nonprofit, working from their brief and revising on their feedback.",
+          "proves": [
+            {
+              "ladder": "graphic-design",
+              "rung": 40
+            }
+          ]
+        },
+        {
+          "kind": "Portfolio",
+          "title": "A small identity and a portfolio",
+          "what": "Design a logo, colors and type for a real group, apply them to three pieces, and present the best work with notes on each brief.",
+          "proves": [
+            {
+              "ladder": "graphic-design",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Competition",
+          "title": "National student art and design awards",
+          "what": "Submit design and art work to the national student awards, judged regionally and then nationally.",
+          "org": {
+            "name": "Scholastic Art & Writing Awards",
+            "url": "https://www.artandwriting.org"
+          },
+          "proves": [
+            {
+              "ladder": "drawing-and-painting",
+              "rung": 50
+            },
+            {
+              "ladder": "graphic-design",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Competition",
+          "title": "Advertising design contests",
+          "what": "Join a school chapter and compete in the advertising design contests, judged by working designers.",
+          "org": {
+            "name": "SkillsUSA",
+            "url": "https://www.skillsusa.org"
+          },
+          "proves": [
+            {
+              "ladder": "graphic-design",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Youth certification",
+          "title": "Adobe Certified Professional",
+          "what": "Pass a design software certification exam offered through school testing centers.",
+          "org": {
+            "name": "Certiport",
+            "url": "https://certiport.pearsonvue.com"
+          },
+          "proves": [
+            {
+              "ladder": "graphic-design",
+              "rung": 30
+            }
+          ]
+        },
+        {
+          "kind": "Micro-business",
+          "title": "Logos and posters for local businesses",
+          "what": "Take paid design jobs from local businesses with a written brief, a quote and a parent-reviewed agreement.",
+          "proves": [
+            {
+              "ladder": "entrepreneurship",
+              "rung": 20
+            },
+            {
+              "ladder": "graphic-design",
+              "rung": 50
+            }
+          ]
+        },
+        {
+          "kind": "Shadowing",
+          "title": "Meet working designers",
+          "what": "Attend a local design association event open to students, and, with a parent or guardian, ask a designer for a studio visit.",
+          "org": {
+            "name": "AIGA, the professional association for design",
+            "url": "https://www.aiga.org"
+          },
+          "proves": []
+        }
+      ]
+    }
+  ]
+}

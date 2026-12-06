@@ -120,7 +120,7 @@ test('every button is the one button', () => {
 // Cards (brand/DESIGN-RULES.md): every card uses the card or field-card radius.
 test('cards use one of the two card radii', () => {
   const sheets = ['styles.css', 'climb-card.css', 'app.css'].map((f) => fs.readFileSync(path.join(ROOT, 'site', f), 'utf8')).join('\n');
-  for (const sel of ['.card', '.rv-rung', '.fam', '.made li', '.path', '.pcard', '.rungdemo', '.founder', '.askcta', '.invitecard', '.choice', '.fcard', '.rd-track', '.lt']) {
+  for (const sel of ['.card', '.rv-rung', '.fam', '.made li', '.path', '.pcard', '.founder', '.askcta', '.invitecard', '.choice', '.fcard', '.lt']) {
     const m = sheets.match(new RegExp(`(?:^|[}\\n])${sel.replace(/[.]/g, '\\.')}\\{([^}]*)\\}`));
     assert.ok(m, `${sel} rule found`);
     assert.match(m[1], /border-radius:var\(--(card|field-card)-radius\)/, `${sel} uses a card radius`);
@@ -134,4 +134,29 @@ test('text widths use the one measure', () => {
   assert.ok(widths.includes('--layout-measure'));
   for (const w of widths) assert.match(w, /^--(layout-(container|content|measure)|size-grid-[a-z]+|size-chart)$/, `${w} is a layout width`);
   assert.doesNotMatch(sheets, /max-width:(?!\s*(?:none|100%|var\(|token\())/, 'no literal max-width');
+});
+
+// Page tops and headings (brand/DESIGN-RULES.md): crumbs below the top level only, one eyebrow, one h1, no heading-size classes.
+test('page tops follow the one pattern', () => {
+  const dist = dir;
+  const pages = [];
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html') pages.push(f); } };
+  walk(dist);
+  assert.ok(pages.length > 20);
+  for (const f of pages) {
+    const rel = path.relative(dist, path.dirname(f));
+    const html = fs.readFileSync(f, 'utf8');
+    if (rel === 'app' || rel === 'design-system') continue;
+    const depth = rel ? rel.split(path.sep).length : 0;
+    assert.equal(/class="crumbs"/.test(html), depth >= 2, `/${rel}/ has a breadcrumb only if it is below the top level`);
+    assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `/${rel}/ has one h1`);
+    assert.doesNotMatch(html, /class="(tagline|fkind|phd|h-sm)"/, `/${rel}/ uses .eyebrow and .subhead, not an older label`);
+    if (!/^(contribute\/guide|governance|conduct|questionnaire\/method|app|design-system)$/.test(rel.split(path.sep).join('/'))) { const top = html.slice(html.indexOf('</h1>')).split(/<h2[\s>]/)[0]; assert.match(top, /<p class="lede"/, `/${rel}/ has a lede between its h1 and its first section`); }
+  }
+  const css = ['styles.css', 'app.css'].map((s) => fs.readFileSync(path.join(ROOT, 'site', s), 'utf8')).join('\n');
+  assert.doesNotMatch(css, /\.(tagline|fkind|phd)\{|h2\.h-sm|body\.app h1\{|\.lhead\.skill h1\{/);
+  // No heading rule sets a size, except the band h2 and the home title.
+  const sized = [...css.matchAll(/(?:^|[}\n])([^{}@]*\bh[1-3]\b[^{}]*)\{[^}]*font-size/g)].map((m) => m[1].trim()).filter((sel) => /\bh[1-3]$/.test(sel));
+  for (const sel of sized) assert.match(sel, /^(h[1-3]|\.hero2 h1|\.hsec>h2,\.band>h2,\.rungs-sec>h2)$/, `${sel} sets no heading size of its own`);
+  for (const js of ['app/app.js', 'public/js/questionnaire.js']) assert.doesNotMatch(fs.readFileSync(path.join(ROOT, 'site', js), 'utf8'), /class="(tagline|fkind|phd|h-sm)"/);
 });
