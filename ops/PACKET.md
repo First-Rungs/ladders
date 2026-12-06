@@ -21,7 +21,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 - **Evidence levels:** parent-attested, mentor-attested, credentialed.
 - **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is named only on /about (Origins, Supporters) and in the README credit line; never in ladders, rung pages or the homepage; ladder credits name "First Rungs".
 - **Licenses:** CC BY 4.0 (ladders), Apache 2.0 (schemas, code).
-- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no data about children anywhere; sponsors get credit, never content control. Ruled 4 Dec 2026: once Patrol Family is a legal entity it may become a sponsor on exactly these terms (credited and disclosed like any sponsor, no special say, uses the public feed and contribution forms like any adopter). Sponsorship goes to First Rungs' own legal home once it has one, not to Jordan personally.
+- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); nothing that identifies a child anywhere (the parent questionnaire's anonymous research answers are the only data about children kept: no names, age band and month only, ruled by Jordan 6 Dec 2026); sponsors get credit, never content control. Ruled 4 Dec 2026: once Patrol Family is a legal entity it may become a sponsor on exactly these terms (credited and disclosed like any sponsor, no special say, uses the public feed and contribution forms like any adopter). Sponsorship goes to First Rungs' own legal home once it has one, not to Jordan personally.
 
 ## Repo file format (ruled by Jordan, 4 Dec 2026)
 The Template leaves "YAML or Markdown with front matter" open. Default until Jordan rules: **one folder per ladder, YAML header plus one Markdown file per rung with YAML front matter.**
@@ -107,6 +107,9 @@ ways_to_learn:                 # 3+ distinct kinds
 6. ways_to_learn has 3+ distinct kinds; every URL is https and resolves (link check, may run nightly rather than per-PR).
 7. Required body headings present: Summary, What it looks like, Evidence, Not yet.
 8. Reference ladders have external_standard and no can_dos.
+
+### Parent questionnaire
+- Every new field ladder adds a row to `catalog/field-interests.csv`: a three-letter Holland code from the interest profiles of the occupations it leads to, and six O*NET-SOC careers, each with its title in `catalog/careers.csv`. See docs/QUESTIONNAIRE.md. A field without a row is left out of the questionnaire's matches.
 
 ## How threads hand off
 - The repo `First-Rungs/ladders` is the single source of truth (pushed 4 Dec 2026). Every thread reads `ops/` first and delivers work as a pull request on a branch; nothing goes straight to main.

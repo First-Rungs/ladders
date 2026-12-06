@@ -2,7 +2,12 @@
 
 Only five kinds of items belong here: rulings; promotion beyond Draft; anything sent in his name; money and accounts; Safety Gates. Each is a concrete question with options and a recommendation. When Jordan answers, move the item to `ops/LOG.md` with the date and his answer.
 
+## Replies to website contributors
+Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) post as written; (b) edit the wording; (c) don't reply.
+
+
 ## Rulings
+
 - **What a reference ladder's rung page holds** (raised 4 Dec 2026 by the Mandarin Chinese draft). You ruled that a reference ladder maps every major standard side by side with no can-dos; the rung page itself was never defined. Options:
   A. No rung pages: the ladder page shows only the side-by-side table of standards.
   B. A light rung page (used in the Mandarin draft): a short summary in our own words, the standards' levels at that rung (linked, built from ladder.yaml), evidence (which tests show it), credentials and ways to learn. No can-dos, no "What it looks like" or "Not yet", since those would end up paraphrasing the standards.
@@ -32,6 +37,8 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 
 ## Money and accounts
+- **Stripe account for the $1 eleven-page report** (branch `site/parent-questionnaire`). Everything else is built; the Pay $1 button stays hidden until this is done, and sharing still unlocks the report. Steps: (1) at https://dashboard.stripe.com/register create an account in First Rungs' name with your personal details (not Patrol Family's), business type "Individual / sole proprietor", statement descriptor `FIRSTRUNGS.ORG`; (2) Developers → API keys → copy the Secret key; (3) Vercel → project `ladders` → Settings → Environment Variables → add `STRIPE_SECRET_KEY` = that key, for Production → Save → Redeploy. Notes: Stripe's fee on $1 is about 33 cents (2.9% + 30¢), so each sale nets about 67 cents; selling a digital report may bring sales tax duties in some states (for legal review).
+- **Research storage** (same branch): responses go to `research/questionnaire/` in the private First-Rungs/intake repo using the existing `GITHUB_TOKEN`. If that token was made with Issues permission only, add Contents: Read and write on First-Rungs/intake (GitHub → Settings → Developer settings → Fine-grained tokens → the token → Repository permissions → Contents → Read and write → Update). Until then research sends fail quietly and nothing else breaks.
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
 - **The First Rungs app, later (nothing to do yet):** publishing the web app at firstrungs.org/app/ needs your go-ahead and a legal review first (COPPA and similar laws, the privacy notice). Store builds need an Apple Developer Program account and a Google Play Console account in First Rungs' name; steps will come when the web app is ready. See docs/FAMILY-APP.md section 11.
 - **Create the mailbox conduct@firstrungs.org** (Code of Conduct reporting address) before announcing the repo.

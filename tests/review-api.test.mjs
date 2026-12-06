@@ -56,3 +56,18 @@ test('says when reviews are not switched on', async () => {
   const r = await call(base, {});
   assert.equal(r.code, 503);
 });
+test('blank can-dos are reported as not reviewed, never as kept', async () => {
+  const r = await call({ ...base, rungs: [{ label: 'Rung 1', title: 'First', canDos: [
+    { id: 'skiing-1-head-1', text: 'Can a', verdict: '', note: '' },
+    { id: 'skiing-1-head-2', text: 'Can b', note: '' },
+    { id: 'skiing-1-hands-1', text: 'Can c', verdict: '', note: 'Needs a pole plant' },
+    { id: 'skiing-1-heart-1', text: 'Can d', verdict: 'keep', note: '' }] }] });
+  assert.equal(r.code, 200);
+  const pub = r.calls[0].body.body;
+  assert.match(pub, /1 kept, 1 to change, 0 to remove, 2 not reviewed \(left blank\)/);
+  assert.match(pub, /CHANGE\*\* `skiing-1-hands-1`/);
+});
+test('summary omits "not reviewed" when every can-do has an answer', async () => {
+  const pub = (await call(base)).calls[0].body.body;
+  assert.ok(!pub.includes('not reviewed'));
+});
