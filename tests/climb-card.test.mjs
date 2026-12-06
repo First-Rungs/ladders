@@ -268,7 +268,7 @@ test('a check made for another nickname is "Not this card\'s": shown, never coun
   for (const id of yesIds) assert.ok(calc.notCounted.some((n) => n.id === id && /^Not this card's/.test(n.why)), `${id} shown as not this card's`);
 
   const svg = FR.climbCardBadge({ summary: rd.summary, records: rd.records, name: 'Reading', size: 'field', calc }, 'https://firstrungs.org/card/#c=x');
-  assert.ok(svg.includes(`Rung ${honest.rung_reached} · Explore`), 'badge shows the rung Bear\'s checks support');
+  assert.ok(svg.includes(`Rung ${honest.rung_reached} · Foundations`), 'badge shows the rung Bear\'s checks support');
   assert.ok(svg.includes(`${honest.can_dos_checked} of ${calc.total} can-dos`), 'badge counts exclude it');
 });
 
@@ -284,5 +284,5 @@ test('re-labelling a record to the card\'s nickname breaks the mentor\'s signatu
 });
 
 test('field ladder rung lines name the zone, as on the site', () => {
-  assert.deepEqual([0, 49, 50, 80, 89, 90, 100].map(FR._climbCard.zoneOf), ['Explore', 'Explore', 'Commit', 'Commit', 'Commit', 'Master', 'Master']);
+  assert.deepEqual([0, 49, 50, 80, 89, 90, 100].map(FR._climbCard.zoneOf), ['Foundations', 'Foundations', 'Commit', 'Commit', 'Commit', 'Master', 'Master']);
 });

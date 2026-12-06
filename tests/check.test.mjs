@@ -6,6 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import YAML from 'yaml';
 import { runChecks, voiceProblems, checkVoiceFiles } from '../tools/check.mjs';
 import { mkTmp } from './tmpdir.mjs';
 
@@ -249,4 +250,36 @@ test('site/build.mjs names Patrol Family only inside the /about page', () => {
   assert.ok(start > 0 && end > start);
   const outside = src.slice(0, start) + src.slice(end);
   assert.equal(/Patrol Family|patrolfamily\.com/i.test(outside), false);
+});
+
+test('adopters and backers: consented entries with their own name, tagline and link, and banners that exist', () => {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const { adopters = [] } = YAML.parse(fs.readFileSync(path.join(root, 'community', 'adopters.yaml'), 'utf8')) || {};
+  for (const a of adopters) {
+    assert.ok(a.name && /^https:\/\//.test(a.url), `${a.name}: name and an https url are required`);
+    assert.ok(['adopter', 'backer', 'adopter and backer'].includes(a.role), `${a.name}: role`);
+    assert.ok(!a.tagline || a.tagline.length <= 90, `${a.name}: tagline is at most 90 characters`);
+    if (a.banner) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.banner)), `${a.name}: banner file exists`);
+  }
+});
+
+test('apps directory: consented entries with known protocol parts, a data line, and banners that exist', () => {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const { apps = [] } = YAML.parse(fs.readFileSync(path.join(root, 'community', 'apps.yaml'), 'utf8')) || {};
+  for (const a of apps) {
+    assert.ok(a.name && a.maker && a.url && a.data, `${a.name}: required fields`);
+    assert.ok(['listed', 'under-review'].includes(a.status), `${a.name}: status`);
+    for (const u of a.uses || []) assert.ok(['feed', 'learner-record', 'mentor-checks', 'climb-card'].includes(u), `${a.name}: uses ${u}`);
+    assert.deepEqual(voiceProblems(a.data), [], `${a.name}: data line is in the First Rungs voice`);
+    if (a.banner) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.banner)), `${a.name}: banner file exists`);
+  }
+});
+
+test('check 9 flags the retired lockup and sampling as the goal (ruled 6 Dec 2026)', () => {
+  for (const bad of ['Climb the first rungs early.', 'Explore every field, master one.', 'Young people explore many fields early.', 'Help your child explore widely.', 'This is the top of the Explore zone.', 'A skill ladder is a short taste of a field.', 'Skill ladders are tasters.']) {
+    assert.ok(voiceProblems(bad).length, `should flag: ${bad}`);
+  }
+  for (const ok of ['Automation is taking out the first career rungs.', 'Prepare your young ones early to go beyond them.', 'Check every taster\'s allergies before sharing.', 'This is the top of the Foundations zone.']) {
+    assert.deepEqual(voiceProblems(ok), [], `should pass: ${ok}`);
+  }
 });

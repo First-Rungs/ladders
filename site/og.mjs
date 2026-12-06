@@ -79,12 +79,14 @@ function svgDoc(inner) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${OG_W}" height="${OG_H}" viewBox="0 0 ${OG_W} ${OG_H}" font-family="${FAMILY}"><rect width="${OG_W}" height="${OG_H}" fill="${C.bg}"/>${inner}${footer()}</svg>`;
 }
 
-// The site image: the ruled lockup (tagline and descriptor together) beside a large ladder.
+// The site image: the ruled share headline and green line beside a large ladder.
 export function siteSvg({ tagline, descriptor, line }) {
   const x = 80; const maxW = 700;
-  const head = fit(tagline, [84, 78, 72], 700, maxW, 2);
-  const headY = 250;
+  const head = fit(tagline, [76, 70, 64], 700, maxW, 3);
+  const headY = head.lines.length > 2 ? 205 : 250;
   const headBottom = headY + Math.round(head.size * 1.08) * (head.lines.length - 1);
+  // The descriptor wraps to two lines; the site line stays in the alt text, not the picture.
+  const desc = fit(descriptor, [38, 34, 32], 700, maxW, 2);
   // A tall ladder on the right: rails, two filled green rungs at the bottom, the rest open.
   const lx = 870; const top = 70; const bot = 560; const rw = 190;
   const rungs = [];
@@ -95,8 +97,7 @@ export function siteSvg({ tagline, descriptor, line }) {
   }
   return svgDoc(`${wordmark(x, 72)}
 <text x="${x}" y="${headY}" font-size="${head.size}" font-weight="700" fill="${C.ink}">${tspans(head.lines, x, head.size, 1.08)}</text>
-<text x="${x}" y="${headBottom + 80}" font-size="44" font-weight="700" fill="${C.green}">${esc(descriptor)}</text>
-<text x="${x}" y="${headBottom + 150}" font-size="28" fill="${C.muted}">${tspans(wrap(line, 28, 400, maxW, 2), x, 28, 1.3)}</text>
+<text x="${x}" y="${headBottom + 72}" font-size="${desc.size}" font-weight="700" fill="${C.green}">${tspans(desc.lines, x, desc.size, 1.2)}</text>
 <text x="${x}" y="566" font-size="30" font-weight="700" fill="${C.ink}">firstrungs.org</text>
 <g fill="none" stroke-linecap="round"><path d="M${lx} ${top}V${bot}M${lx + rw} ${top}V${bot}" stroke="${C.ink}" stroke-width="14"/>${rungs.join('')}</g>`);
 }
@@ -120,12 +121,12 @@ export function ladderSvg(l, { iconSvg, kindLabel, line, tagline, descriptor, ru
     const dots = Array.from({ length: n }, (_, i) => `<circle cx="${textX + 14 + i * 40}" cy="${sy + 14}" r="12" fill="none" stroke="${C.green}" stroke-width="3"/>`).join('');
     scale = `${dots}<text x="${textX + 14 + n * 40}" y="${sy + 24}" font-size="26" fill="${C.muted}">${n} named rungs</text>`;
   } else {
-    // 0–100 bar: Explore 0–50, Commit 50–80, Master 90–100 (80–90 left open, as on the site).
+    // 0–100 bar: Foundations 0–50, Commit 50–80, Master 90–100 (80–90 left open, as on the site).
     const bw = maxW; const px = (v) => textX + Math.round((v / 100) * bw);
     const seg = (a, b, fill, op) => `<rect x="${px(a)}" y="${sy}" width="${px(b) - px(a) - 4}" height="20" rx="10" fill="${fill}" ${op ? `opacity="${op}"` : ''}/>`;
     const lab = (a, t, end) => `<text x="${end ? px(100) - 4 : px(a)}" y="${sy + 56}" font-size="24" fill="${C.muted}"${end ? ' text-anchor="end"' : ''}>${esc(t)}</text>`;
     scale = `${seg(0, 50, C.green, '.35')}${seg(50, 80, C.green, '.7')}${seg(80, 90, C.rule)}${seg(90, 100, C.green)}`
-      + `${lab(0, 'Explore 0–50')}${lab(50, 'Commit 50–80')}${lab(90, 'Master 90–100', true)}`;
+      + `${lab(0, 'Foundations 0–50')}${lab(50, 'Commit 50–80')}${lab(90, 'Master 90–100', true)}`;
     // First job (workforce_entry): a tick through the bar at that rung, labelled above it.
     const fj = l.workforce_entry;
     if (fj && Number.isInteger(fj.rung)) {
@@ -140,7 +141,7 @@ ${tile}
 <text x="${textX}" y="${nameY}" font-size="${name.size}" font-weight="700" fill="${C.ink}">${tspans(name.lines, textX, name.size, 1.08)}</text>
 <text x="${textX}" y="${nameBottom + 56}" font-size="30" fill="${C.muted}">${tspans(sub, textX, 30, 1.3)}</text>
 ${scale}
-<text x="${x}" y="580" font-size="26" fill="${C.ink}"><tspan font-weight="700">${esc(tagline)}</tspan> <tspan fill="${C.green}" font-weight="700">${esc(descriptor)}</tspan></text>
+<text x="${x}" y="580" font-size="26" fill="${C.ink}"><tspan font-weight="700">${esc(tagline)}</tspan></text>
 <text x="${OG_W - 80}" y="580" text-anchor="end" font-size="26" font-weight="700" fill="${C.ink}">firstrungs.org</text>`);
 }
 

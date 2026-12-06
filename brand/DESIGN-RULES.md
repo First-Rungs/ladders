@@ -35,7 +35,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 ## Print
 
-- Rung and ladder pages are meant to be printed and used as checklists.
+- Rung and ladder pages are meant to be printed and used as checklists. Each authored ladder also has a mentor guide (`/ladders/<id>/mentor-guide/`): every can-do with its check, ID and Safety Gate on one page, a tick box beside each, and a Print button that appears only when JavaScript runs.
 - Print hides the header, footer, skip link, theme toggle, copy buttons, the helpline and back and next links, opens every expandable section, and keeps each can-do on one page.
 
 ## Messages: banner, notice or pop-up
@@ -47,3 +47,23 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 ## Fields
 
 - Every text field, search field, text area and select uses the one field style: `--input-*` tokens, a hairline border, `--input-radius`, and at least `--size-touch` tall. A search box is a field plus a primary button beside it (`.sbox`); it has no border, corner or type size of its own.
+
+## Buttons
+
+- One button, `.btn`: a pill with a thick border, at least `--size-touch` tall. Two styles: `.btn.primary` (filled, one per view for the main action) and `.btn.secondary` (outlined). Two sizes: regular and `.btn.sm`. `.btn.danger` marks an action that deletes.
+- Form submit buttons (`button.send`), the search button and "Show all mentor checks" (`.showall`) are the same button: primary, primary, and small secondary.
+
+## Cards
+
+- Two cards only. The **card** (`--card-*`: surface, hairline border, `--card-radius`, `--card-padding`, `--card-padding-mobile` at `sm`) holds anything that stands on its own: rung examples, paths, people, review rungs, the founder note, the app's choices and prompts. The **field card** (`--field-card-*`: field tint, `--field-card-radius`) holds a field ladder and its rung track. A compact tile in a grid (family links, "made by" items) is a card with the mobile padding.
+- Insets inside a page (code, citation lines, form groups, notices, video frames) are panels, not cards: sunken or plain background, hairline border, `--radius-xl`.
+
+## Text width
+
+- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
+
+## Page tops and headings
+
+- Every page opens the same way: the breadcrumb, an optional eyebrow (`.eyebrow`, the one small uppercase label above a title), one `h1`, then one lede (`.lede`) before the first section. Ladder and rung pages may set their status lines (reviewers, "counts toward") between the title and the lede. Pages rendered from a repository document (the contributing guide, governance, the code of conduct, the questionnaire method) open with the document's own text instead of a lede. The home page title is the single larger `h1`, followed by the brand descriptor line before its lede; every other page, ladder pages and the app included, uses the standard `h1`.
+- Breadcrumbs appear on every page below the top level and on no top-level page. In the app, the views below the app's home carry a Home crumb back to it. On the site the trail leaves out Home, because the logo already goes home.
+- Two `h2` levels: the page section `h2`, and the band `h2` that heads a full band of the home page or a ladder's rung list (`.hsec`, `.band`, `.rungs-sec`). One `h3`. Headings take their size from the element. The one heading style class is `.subhead`, the small uppercase label over a short list (people, waiting requests, fields).

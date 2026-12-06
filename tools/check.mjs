@@ -182,6 +182,15 @@ export const VOICE_BANNED = [
   { re: /\bbold agency\b/i, why: 'Patrol Family idiom "bold agency"' },
   { re: /\b(?:powerful|amazing|game-changing|epic|awesome)\b/i, why: 'a hype word' },
   { re: /\bsuper\b/, why: 'a hype word ("super")' },
+  // The purpose (Jordan, 6 Dec 2026): young people start work already past the first rungs of the field they choose.
+  // Never present sampling many fields, or the low rungs, as the goal. See brand/VOICE.md, "The purpose (ruled)".
+  { re: /\bClimb the first rungs early\b/i, why: 'the retired tagline (say "Automation is taking out the first career rungs.")' },
+  { re: /\bExplore every field\b/i, why: 'the retired descriptor (say "Prepare your young ones early to go beyond them.")' },
+  { re: /\b(?:explore|explores|exploring|try|trying|sample|sampling) (?:many|several|lots of|a lot of) fields\b/i, why: 'sampling many fields as the goal (the aim is to climb past the first rungs of one chosen field)' },
+  { re: /\bexplore widely\b/i, why: 'sampling as the goal (say "choose a field early")' },
+  { re: /\bExplore zone\b/, why: 'the retired zone name (rungs 0 to 50 are the Foundations zone)' },
+  { re: /\btaste of (?:a|the|this|that) field\b/i, why: 'a skill ladder as a sample (say "one skill within a field")' },
+  { re: /\bskill ladders? (?:is|are) (?:a )?(?:short )?tasters?\b/i, why: 'a skill ladder as a taster (say it counts toward a rung of a field ladder)' },
 ];
 // Proper names and credential titles that contain a word above. Quote anything else.
 export const VOICE_ALLOW = [
@@ -193,7 +202,8 @@ export const VOICE_ALLOW = [
   /\bWoodshop for Kids\b/g, /\bPublic Speaking for Kids\b/g, /\bSwim Lessons for Kids\b/g, /\bKids sewing projects\b/g,
 ];
 // kind: 'prose' (Markdown, YAML: quoted text passes) or 'code' (JS, JSON: string literals are copy, so quotes don't exempt).
-// Patrol Family is named only in the README credit line and on /about (Origins, Supporters).
+// Patrol Family is named only in the README credit line, on /about (Origins, Supporters), and as a plain
+// entry in community/adopters.yaml (homepage adopters and backers row, /adopt/) and community/apps.yaml (/apps/); ruled 6 Dec 2026.
 // tests/check.test.mjs also checks that site/build.mjs names it only inside the /about page.
 export const VOICE_FILE_ALLOW = {
   'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: Patrol Family\b/g],
@@ -211,7 +221,7 @@ export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
 // Copy outside ladders/ that speaks for First Rungs. brand/VOICE.md is exempt: it lists the words to avoid.
 export const VOICE_FILES = {
   prose: ['README.md', 'CONTRIBUTING.md', 'GOVERNANCE.md', 'CODE_OF_CONDUCT.md', 'docs/*.md', 'docs/dossiers/*.md', 'articles/*.md', 'templates/**', 'ladders/README.md', 'ladders/*/CHANGELOG.md'],
-  code: ['site/build.mjs', 'site/design-system.mjs', 'site/questionnaire.mjs', 'api/_forms.js', 'site/public/js/*.js', 'schema/*.json'],
+  code: ['site/build.mjs', 'site/careers.mjs', 'site/design-system.mjs', 'site/questionnaire.mjs', 'api/_forms.js', 'site/public/js/*.js', 'schema/*.json'],
 };
 function expand(repoRoot, pattern) {
   const parts = pattern.split('/');
@@ -237,7 +247,9 @@ export function checkVoiceFiles(repoRoot = process.cwd(), files = VOICE_FILES) {
   for (const [kind, patterns] of Object.entries(files)) {
     for (const rel of [...new Set(patterns.flatMap((p) => expand(repoRoot, p)))].sort()) {
       const lines = fs.readFileSync(path.join(repoRoot, rel), 'utf8').split('\n');
-      const allow = VOICE_FILE_ALLOW[rel.split(path.sep).join('/')] || [];
+      const key = rel.split(path.sep).join('/');
+      // A changelog records what a ladder said before, so the retired zone name may appear in past entries.
+      const allow = [...(VOICE_FILE_ALLOW[key] || []), ...(/(^|\/)CHANGELOG\.md$/.test(key) ? [/\bExplore zone\b/g] : [])];
       lines.forEach((ln, i) => { for (const w of voiceProblems(ln, { kind, allow })) errs.push({ file: `${rel}:${i + 1}`, check: 9, msg: `contains ${w}` }); });
     }
   }
@@ -411,7 +423,7 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
     if (typeof d.title === 'string') for (const w of wordingProblems(d.title)) add(rf.file, 5, `title contains ${w}`);
     if (typeof d.title === 'string') for (const w of voiceProblems(d.title)) add(rf.file, 9, `title contains ${w}`);
     for (const s of Array.isArray(d.safety) ? d.safety : []) {
-      if (s && s.tier === undefined) UNTIERED.push(`${rf.file}: ${s.can_do}`);
+      if (s && s.tier === undefined) add(rf.file, 5, `safety entry for ${s.can_do} has no tier: add tier gate or note (ops/PACKET.md, Safety tiers)`);
       if (s && typeof s.why === 'string') for (const w of wordingProblems(s.why)) add(rf.file, 5, `safety note for ${s.can_do} contains ${w}`);
       if (s && typeof s.why === 'string') for (const w of voiceProblems(s.why)) add(rf.file, 9, `safety note for ${s.can_do} contains ${w}`);
     }

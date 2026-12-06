@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: go-kart-building-5-hands-1
   why: Safety Gate. A mentor or qualified adult watches the learner run the pre-drive inspection, test the brake and kill switch at walking pace and drive the powered kart on a closed private track or lot several times before signing off. Even after the sign-off, an adult is present and watching at every drive. Powered karts run only on a closed private track or lot with no traffic or bystanders in the way, never on a public road, street, footpath or open parking lot, and with one driver and no passengers. The learner wears a full-face helmet certified to a motorsport standard (karting and children's motorsport standards exist), eye protection, gloves, closed shoes, long sleeves and trousers and hair tied back or under the helmet. The engine's governor stays as the maker set it, and more power waits until brakes and frame are rated for it. More than one kart on the same lot waits for an organised track with its own rules; at an organised karting event the track's and the sanctioning body's rules (class, helmet standard, inspection) apply.
+  tier: gate
 - can_do: go-kart-building-5-hands-3
   why: Starting and test-running follows the Small Engine Repair rung 25 gate, carried word for word at rung 4. Engines run only outdoors, never in a garage, shed or basement even with a door open (CDC carbon monoxide). Hearing protection when the engine runs on the stand.
+  tier: gate
 - can_do: go-kart-building-5-hands-2
   why: Paid work is stricter. In non-farm jobs, federal rules bar hired younger teens from driving motor vehicles and from operating power-driven machinery, and some driving rules apply to every hired minor; working at a commercial kart track or building karts for pay follows those rules, with narrow exemptions for registered apprentices and student-learners, and state rules can be stricter still. This ladder's setting is the family's own kart and a club, class or organised track.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

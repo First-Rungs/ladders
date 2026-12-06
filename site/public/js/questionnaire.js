@@ -6,7 +6,7 @@ import { TYPES, AGE_BANDS, ITEMS, recommend, whyLine, researchRecord } from './q
 
 const KEY = 'fr-questionnaire';
 const SITE = 'https://firstrungs.org';
-const SHARE_TEXT = 'First Rungs: open ladders from 0 to 100 in every field, so parents and caregivers can see what mastery takes. Find your child\'s top ten fields to explore.';
+const SHARE_TEXT = 'AI is taking entry-level jobs. First Rungs shows how young people can be past the first rungs of their chosen field before they start work. Find the field that fits your child.';
 const SHARE_URL = `${SITE}/`;
 const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
@@ -136,9 +136,9 @@ async function showResults(n) {
 <p class="hint">Age ${esc(ageLabel(c.age))}. Saved on this device only.</p>
 <h3>What your child chooses to do</h3>
 <ul class="qbars">${TYPES.map((t) => `<li class="${profile.top.includes(t.key) ? 'top' : ''}"><span>${esc(t.name)}<span class="vh">: ${profile.scores[t.key].toFixed(1)} out of 5${profile.top.includes(t.key) ? ', one of the three strongest' : ''}</span></span><i aria-hidden="true" style="--fill:${Math.round(((profile.scores[t.key] - 1) / 4) * 100)}%"></i></li>`).join('')}</ul>
-<h3>Ten fields worth trying first</h3>
+<h3>Ten fields that fit your child</h3>
 <ol class="qtop">${picks.map((p) => `<li><a href="/ladders/${esc(p.field.id)}/"><b>${esc(p.field.name)}</b></a> <small>${esc(p.field.family)}</small><p>${esc(p.why)}</p></li>`).join('')}</ol>
-<p class="hint">Try the first rungs, 0 to 30, of several of these fields with your child. Keep what lights them up and let the rest go.</p>
+<p class="hint">Read each field's higher rungs with your child and choose the one to climb. The aim is for your child to be past the first rungs of that field by the time they start work. Track the rungs your child reaches in <a href="/apps/">a mobile app</a>.</p>
 <div class="qreport">
 <h3>Your report</h3>
 <p><button type="button" class="btn primary" data-pdf="1">Download the one-page report (PDF)</button></p>
@@ -220,7 +220,7 @@ function renderSaved() {
   const list = Object.entries(state.children).filter(([, c]) => c.age || Object.keys(c.answers).length);
   if (!list.length) { saved.hidden = true; saved.innerHTML = ''; return; }
   saved.hidden = false;
-  saved.innerHTML = `<h2 class="h-sm">Saved on this device</h2><ul>${list.map(([n, c]) => `<li><b>Child ${esc(n)}</b>${c.age ? `, age ${esc(ageLabel(c.age))}` : ''}: ${c.done ? `<button type="button" class="linkbtn" data-open="${esc(n)}">see the top ten</button>` : 'in progress'} · <button type="button" class="linkbtn" data-forget="${esc(n)}">forget this child</button></li>`).join('')}</ul><p class="hint">Only in this browser. Nothing here is sent to First Rungs.</p>`;
+  saved.innerHTML = `<h2>Saved on this device</h2><ul>${list.map(([n, c]) => `<li><b>Child ${esc(n)}</b>${c.age ? `, age ${esc(ageLabel(c.age))}` : ''}: ${c.done ? `<button type="button" class="linkbtn" data-open="${esc(n)}">see the top ten</button>` : 'in progress'} · <button type="button" class="linkbtn" data-forget="${esc(n)}">forget this child</button></li>`).join('')}</ul><p class="hint">Only in this browser. Nothing here is sent to First Rungs.</p>`;
 }
 saved.addEventListener('click', async (e) => {
   const b = e.target.closest('button'); if (!b) return;

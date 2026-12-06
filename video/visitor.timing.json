@@ -1,11 +1,11 @@
 {
  "title": "Welcome to First Rungs: a short orientation",
- "duration": 80.76,
+ "duration": 95.57,
  "scenes": [
   {
    "id": "hook",
    "start": 0.0,
-   "end": 9.594,
+   "end": 12.41,
    "marks": [
     0.6,
     2.614
@@ -13,8 +13,8 @@
   },
   {
    "id": "why",
-   "start": 9.594,
-   "end": 23.058,
+   "start": 12.41,
+   "end": 25.917,
    "marks": [
     0.6,
     4.619,
@@ -23,18 +23,19 @@
   },
   {
    "id": "categories",
-   "start": 23.058,
-   "end": 38.975,
+   "start": 25.917,
+   "end": 49.907,
    "marks": [
     0.6,
-    2.955,
-    12.692
+    6.539,
+    13.567,
+    20.765
    ]
   },
   {
    "id": "ladders",
-   "start": 38.975,
-   "end": 48.847,
+   "start": 49.907,
+   "end": 60.354,
    "marks": [
     0.6,
     5.686
@@ -42,8 +43,8 @@
   },
   {
    "id": "rung",
-   "start": 48.847,
-   "end": 57.971,
+   "start": 60.354,
+   "end": 69.479,
    "marks": [
     0.6,
     4.577
@@ -51,8 +52,8 @@
   },
   {
    "id": "pillars",
-   "start": 57.971,
-   "end": 72.212,
+   "start": 69.479,
+   "end": 83.719,
    "marks": [
     0.6,
     3.617,
@@ -62,8 +63,8 @@
   },
   {
    "id": "cta",
-   "start": 72.212,
-   "end": 80.761,
+   "start": 83.719,
+   "end": 95.575,
    "marks": [
     0.6,
     5.494
@@ -78,88 +79,93 @@
   },
   {
    "start": 2.614,
-   "end": 8.694,
-   "text": "First Rungs is the reference tool that parents and caregivers can use to explore early with our young ones."
+   "end": 11.51,
+   "text": "First Rungs is the reference tool parents and caregivers use to help a young person climb past the first rungs of a field before their first job."
   },
   {
-   "start": 10.194,
-   "end": 13.863,
+   "start": 13.01,
+   "end": 16.679,
    "text": "AI and robots are taking the first rungs of many careers."
   },
   {
-   "start": 14.213,
-   "end": 16.688,
+   "start": 17.029,
+   "end": 19.504,
    "text": "The work that is left rewards real mastery."
   },
   {
-   "start": 17.038,
-   "end": 22.158,
-   "text": "So young people explore many fields early, then commit to one and climb toward mastery."
+   "start": 19.854,
+   "end": 25.017,
+   "text": "So young people should reach their first job already past the first rungs of the field they chose."
   },
   {
-   "start": 23.658,
-   "end": 25.663,
-   "text": "The site is a library of ladders."
+   "start": 26.517,
+   "end": 32.106,
+   "text": "The site is a library of ladders. Each ladder describes what mastery takes in one field."
   },
   {
-   "start": 26.013,
-   "end": 35.4,
-   "text": "Each ladder describes what mastery takes in one field, and the ladders are grouped into categories, from the arts and athletics to technology and the trades."
+   "start": 32.456,
+   "end": 39.133,
+   "text": "The foundation ladders come first, like reading, writing and personal finance. Career pages draw on them."
   },
   {
-   "start": 35.75,
-   "end": 38.075,
+   "start": 39.483,
+   "end": 46.331,
+   "text": "Then the ladders are grouped into categories, from the arts and athletics to education, technology and the trades."
+  },
+  {
+   "start": 46.681,
+   "end": 49.007,
    "text": "Search by name, or browse a category."
   },
   {
-   "start": 39.575,
-   "end": 44.311,
+   "start": 50.507,
+   "end": 55.243,
    "text": "A field ladder runs from 0, knowing nothing, to 100, master level."
   },
   {
-   "start": 44.661,
-   "end": 47.947,
-   "text": "Skill ladders are short tasters that count toward a field."
+   "start": 55.593,
+   "end": 59.454,
+   "text": "Skill ladders are short ladders for one skill that count toward a field."
   },
   {
-   "start": 49.447,
-   "end": 53.073,
+   "start": 60.954,
+   "end": 64.581,
    "text": "Each rung lists a few can-dos, across head, hands and heart."
   },
   {
-   "start": 53.423,
-   "end": 57.071,
+   "start": 64.931,
+   "end": 68.579,
    "text": "A mentor you trust watches each one, and says yes, or not yet."
   },
   {
-   "start": 58.571,
-   "end": 61.238,
+   "start": 70.079,
+   "end": 72.745,
    "text": "So First Rungs has three parts: the ladders,"
   },
   {
-   "start": 61.588,
-   "end": 64.873,
+   "start": 73.095,
+   "end": 76.381,
    "text": "Mentor Checks, where someone you trust confirms each can-do,"
   },
   {
-   "start": 65.223,
-   "end": 68.189,
+   "start": 76.731,
+   "end": 79.696,
    "text": "and portable records that your family keeps, in any app."
   },
   {
-   "start": 68.539,
-   "end": 71.312,
+   "start": 80.046,
+   "end": 82.819,
    "text": "First Rungs never holds data about children."
   },
   {
-   "start": 72.812,
-   "end": 77.356,
+   "start": 84.319,
+   "end": 88.863,
    "text": "Start with a field your child loves. Find a ladder at firstrungs.org."
   },
   {
-   "start": 77.706,
-   "end": 79.861,
-   "text": "Explore every field, master one."
+   "start": 89.213,
+   "end": 94.675,
+   "text": "Automation is taking out the first career rungs. Prepare your young ones early to go beyond them."
   }
  ]
 }
