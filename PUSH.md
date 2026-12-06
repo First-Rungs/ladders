@@ -8,7 +8,7 @@ Do them in order. Each step says exactly where to click.
 1. Open this address in your browser: https://github.com/organizations/First-Rungs/repositories/new
 2. Under **Owner**, make sure it says **First-Rungs**.
 3. In **Repository name**, type: `ladders`
-4. In **Description**, type: `Open capability ladders for youth, from 0 to 100, in every field.`
+4. In **Description**, type: `Open capability ladders, 0 to 100, so young people start work already past the first rungs of the field they choose.`
 5. Choose **Public**.
 6. Leave **Add a README file** unticked.
 7. Leave **Add .gitignore** set to **None**.

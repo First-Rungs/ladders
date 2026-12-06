@@ -1,0 +1,99 @@
+id: water-polo
+name: Water Polo
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: swimming
+summary: >
+  Water polo from a first non-contact Splashball session to club and school
+  matches: the cap and ear guards, the program's deep-water swim test,
+  one-hand ball handling, the eggbeater kick, head-up swimming and
+  dribbling, passing, shooting and a turn in goal, the kinds of foul and
+  contact the league allows, and full matches with good conduct.
+why_it_matters: >
+  Water polo turns strong swimming into a team game played in deep water,
+  where every player must keep themselves up, watch the whole pool and
+  decide in a moment whether to pass, shoot or swim back. Knowing when to
+  get out to rest, and keeping contact within the rules, are judgments the
+  player makes in the water.
+scope: >
+  Water polo as played in introductory programs (USA Water Polo's
+  Splashball), modified youth club games and school teams, in a pool with a
+  lifeguard or a qualified coach on deck, after the learner has passed the
+  Swimming ladder's Deep-Water Swimmer rung (the entry prerequisite) and the
+  program's own swim test. Kit and the cap with ear guards, one-hand ball
+  handling, the eggbeater kick, head-up freestyle, dribbling, dry and wet
+  passes, shooting, a turn in goal, positions, the kinds of foul and their
+  signals, guarding within the rules, the counterattack, checking an
+  unfamiliar pool and playing full matches. Set plays, the man-up and
+  man-down game, specialist goalkeeping, strength training, coaching and
+  refereeing are outside this ladder. Contact is learned only in coach-run
+  practice and games; First Rungs teaches no technique for it. Rules are
+  pointed to, never restated: USA Water Polo's rules for club play and the
+  NFHS water polo rules as each state association adopts them for school
+  play. USA Water Polo's Splashball manual (with its Bronze, Silver and Gold
+  skill tracker), its youth festivals and the NFHS uniform rules are used
+  as labels and for the order of skills only. Counts toward Aquatics rung
+  20, with the entry prerequisite carrying Aquatics rungs 0 and 10 and the
+  deep-water swim test. Safety: the Swimming and Aquatics water pattern for
+  all deep-water play, a fastened cap with ear guards, trimmed nails and no
+  jewelry, a mouthguard where the program requires one or a dentist advises
+  it, contact only as the coach teaches it, and CDC HEADS UP for any blow
+  to the head.
+rungs:
+  - slug: splashball-and-the-swim-test
+    name: Splashball and the Swim Test
+  - slug: eggbeater-and-head-up-swimming
+    name: Eggbeater, Head-Up Swimming and Dribbling
+  - slug: passing-shooting-and-the-goalkeeper
+    name: Passing, Shooting and the Goalkeeper
+  - slug: game-rules-fouls-and-contact
+    name: Game Rules, Fouls and Contact
+  - slug: club-and-school-matches
+    name: Club and School Matches
+counts_toward:
+  - ladder: aquatics
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [swimming]
+  feeds: [aquatics]
+entry_prerequisites:
+  - ladder: swimming
+    rung: deep-water-swimmer
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Splashball Manual and Curriculum (PDF)
+    publisher: USA Water Polo
+    url: https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/usawaterpolo.org/documents/2025/10/28/Splashball_Manual.pdf
+    used_for: Splashball as a non-contact introduction with a swim test at the start, Mini and Junior Water Polo stages, the Bronze, Silver and Gold tracker (eggbeater, swimming, dribbling, juggling, passing, games), the ball kept above the water, and modified 10U and 12U rules as the next step, at rungs 1 to 3 (no text copied)
+  - title: Splashball program page
+    publisher: USA Water Polo
+    url: https://usawaterpolo.org/sports/2018/11/28/programs-splashball-html.aspx
+    used_for: the introductory program, how families find a Splashball program, and the club search and youth festivals named at rung 5
+  - title: NFHS water polo uniform rules, 2024-26 (PDF)
+    publisher: NFHS
+    url: https://assets.nfhs.org/umbraco/media/1020368/2024-26-nfhs-water-polo-uniform-rules.pdf
+    used_for: caps fastened under the chin, ear guards worn at all times, jewelry and goggles off, trimmed nails, and mouthguards allowed, in the cap and contact safety lines (pointed to, not restated as rules for every league)
+  - title: High school water polo rules changes address risk minimization
+    publisher: NFHS
+    url: https://www.nfhs.org/articles/high-school-water-polo-rules-changes-address-risk-minimization-pace-of-play-more-scoring-options/
+    used_for: soft-padded caps allowed under the NFHS rules, at rung 5
+  - title: Water polo rules publications
+    publisher: NFHS
+    url: https://nfhs.org/sports/water-polo/rules
+    used_for: where the learner finds the current school rules at rungs 3 to 5 (not opened; reached from NFHS search results)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line at rungs 4 and 5 (cited by live sport ladders; not reopened)'
+  - title: Lightning safety
+    publisher: National Weather Service
+    url: https://www.weather.gov/safety/lightning
+    used_for: outdoor pools and thunder at rungs 2 and 5 (cited by the live Marching Band ladder; not reopened)
+license: CC-BY-4.0
