@@ -8,7 +8,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { contributorNames, expertContributorNames, loadPeople, peopleProblems, domainMaintainers } from '../tools/contributors.mjs';
+import { contributorNames, expertContributorNames, loadPeople, peopleProblems, domainMaintainers, reviewsFor } from '../tools/contributors.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -114,4 +114,22 @@ test('homepage strip shows each consented contributor; /about puts Who we are ab
   const about = fs.readFileSync(path.join(dir, 'about', 'index.html'), 'utf8');
   assert.ok(about.indexOf('id="who"') > -1 && about.indexOf('id="who"') < about.indexOf('id="founder"'));
   fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('reviewsFor sums can-dos reviewed per ladder, matching names loosely', () => {
+  const ladders = [
+    { id: 'hiking', contributors_and_reviewers: [{ name: 'Sam Example', role: 'expert reviewer', can_dos_reviewed: 23 }] },
+    { id: 'camping', contributors_and_reviewers: [{ name: ' sam  example', role: 'reviewer', can_dos_reviewed: 4 }, { name: 'Other', can_dos_reviewed: 9 }] },
+    { id: 'knots', contributors_and_reviewers: [{ name: 'Sam Example', role: 'author' }] },
+  ];
+  assert.deepEqual(reviewsFor({ name: 'Sam Example' }, ladders), { reviewed: 27, reviewedOn: { hiking: 23, camping: 4 } });
+  assert.deepEqual(reviewsFor({ name: 'Nobody' }, ladders), { reviewed: 0, reviewedOn: {} });
+});
+
+test('a consented person with no summary is valid', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-people-'));
+  fs.mkdirSync(path.join(dir, 'community'));
+  fs.writeFileSync(path.join(dir, 'community/contributors.yaml'), 'contributors:\n  - name: Sam Example\n    headline: Expert reviewer, Hiking\n    consent: true\n');
+  assert.deepEqual(peopleProblems(dir), []);
+  assert.equal(loadPeople(dir)[0].name, 'Sam Example');
 });
