@@ -1,6 +1,7 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
+import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -181,7 +182,7 @@ const catalogFamily = (() => {
   return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); return [v[iId], v[iFam]]; }));
 })();
 // Breadth (catalog/breadth.csv, method in catalog/BREADTH.md): how broadly a field applies to people's lives (life, 0-50)
-// and work (work, 0-50). Field ladders in a category run from most to least broadly applicable; unscored ones go last.
+// and work (work, 0-50). Published in the feed as data; the site lists ladders alphabetically.
 const breadthOf = (() => {
   const f = path.join(root, 'catalog', 'breadth.csv');
   if (!fs.existsSync(f)) return {};
@@ -189,9 +190,6 @@ const breadthOf = (() => {
   const cols = splitCsvRow(head); const iId = cols.indexOf('id'); const iLife = cols.indexOf('life'); const iWork = cols.indexOf('work');
   return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); const life = Number(v[iLife]); const work = Number(v[iWork]); return [v[iId], { life, work, breadth: life + work }]; }));
 })();
-const breadthScore = (l) => (breadthOf[l.id] ? breadthOf[l.id].breadth : -1);
-const byBreadth = (a, b) => breadthScore(b) - breadthScore(a) || ((breadthOf[b.id] || {}).work || 0) - ((breadthOf[a.id] || {}).work || 0) || a.name.localeCompare(b.name);
-for (const l of ladders) if (l.size === 'field' && !breadthOf[l.id]) console.warn(`breadth: no score for field ladder ${l.id} in catalog/breadth.csv; it sorts last in its category`);
 const familySlug = (name) => name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 for (const l of ladders) l.family = l.family || catalogFamily[l.id] || 'More ladders';
 // Field ladders lead; each skill ladder sits under the first live field ladder it counts toward
@@ -202,10 +200,10 @@ const homeParent = (s) => { const c = (s.counts_toward || []).find((x) => liveFi
 const feedersOf = (f) => ladders.filter((s) => s.size === 'skill' && (s.counts_toward || []).some((c) => c.ladder === f.id)).sort(byName);
 const groupedUnder = (f) => ladders.filter((s) => s.size === 'skill' && homeParent(s) === f).sort(byName);
 // Categories are listed alphabetically everywhere (homepage tiles, /ladders and its jump nav);
-// inside each, field ladders run by breadth (byBreadth above).
+// inside each, field ladders run alphabetically (ruled by the maintainer, 6 Dec 2026), then skill ladders.
 const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.localeCompare(b))
   .map((name) => {
-    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byBreadth);
+    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byName);
     const loose = ladders.filter((l) => l.family === name && l.size === 'skill' && !homeParent(l)).sort(byName);
     const grouped = fields.flatMap(groupedUnder);
     return { name, slug: familySlug(name), fields, loose, skillCount: grouped.length + loose.length, ladders: [...fields, ...grouped, ...loose] };
@@ -228,12 +226,13 @@ const institutions = INST.rows;
 // Contributors: people credited by name on any ladder, plus the founder (tools/contributors.mjs).
 // community/contributors.yaml: people who agreed to be shown, with their own summary and link.
 const people = loadPeople(root);
-// Contributions: lines changed per person from git history (tools/contributions.mjs).
-// Consented people only, most to least; the top 10% get a star.
+// Hand-written lines per person from git history (tools/contributions.mjs).
 const contributions = loadContributions(root);
-// Reviews (can_dos_reviewed on a ladder credit) show beside lines changed and break ties.
+// Contributors are the people who submit the forms, credited on each ladder. Rank by
+// can-dos reviewed (can_dos_reviewed on a ladder credit), then by lines changed by hand.
+// AI-drafted commits count for nobody (tools/contributions.mjs).
 const ranked = people.map((p) => ({ ...p, ...contributionsFor(p, contributions.people), ...reviewsFor(p, ladders) }))
-  .sort((a, b) => b.lines - a.lines || b.reviewed - a.reviewed || a.name.localeCompare(b.name));
+  .sort((a, b) => b.reviewed - a.reviewed || b.lines - a.lines || a.name.localeCompare(b.name));
 const topSet = topTenPercent(ranked);
 const contributorCount = contributorNames([...ladders, { maintainers: people.map((p) => p.name) }]).length;
 const maintainers = domainMaintainers(ladders);
@@ -472,7 +471,7 @@ const initials = (name) => String(name).split(/\s+/).filter(Boolean).map((w) => 
 const avatarOf = (p) => (p.photo ? `<img class="avatar" src="/people/${esc(p.photo)}" alt="Photo of ${esc(p.name)}" width="56" height="56" loading="lazy" decoding="async">` : `<span class="avatar" aria-hidden="true">${esc(initials(p.name))}</span>`);
 const STAR = `<span class="pstar" title="Top 10% of contributors">${ui('star', 16)}</span>`;
 const statLine = (lines, reviewed) => {
-  const parts = [lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : ''].filter(Boolean);
+  const parts = [reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : '', lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : ''].filter(Boolean);
   return parts.length ? `<span class="pstat">${parts.join(' · ')}</span>` : '';
 };
 const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
@@ -649,9 +648,9 @@ const ladderContributors = (l) => {
   const credited = new Set(contributorNames([l], { founders: [] }).map(nameKey));
   const list = ranked.map((p) => ({ p, here: p.ladders[l.id] || 0, rev: p.reviewedOn[l.id] || 0 }))
     .filter(({ p, here, rev }) => here > 0 || rev > 0 || credited.has(nameKey(p.name)))
-    .sort((a, b) => b.here - a.here || b.rev - a.rev || a.p.name.localeCompare(b.p.name));
+    .sort((a, b) => b.rev - a.rev || b.here - a.here || a.p.name.localeCompare(b.p.name));
   return list.length ? `<h2 id="contributors">Contributors</h2>
-<p class="hint">Ordered by lines changed in this ladder's files, then by can-dos reviewed. A star marks the top 10% of all contributors. <a href="/contributors/">All contributors</a></p>
+<p class="hint">Ordered by can-dos reviewed in this ladder, then by lines changed by hand in its files. A star marks the top 10% of all contributors. <a href="/contributors/">All contributors</a></p>
 <ul class="pgrid">${list.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : '';
 };
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
@@ -828,7 +827,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <h2>The rungs</h2>${rungHtml}
 <h2>Overall</h2><textarea name="overall" placeholder="Anything else: rungs missing between these, better sources, safety, how the whole ladder reads. (optional)" rows="4"></textarea>
-<p class="hint privacy">${PRIVACY_LINE}</p>
+<p class="hint privacy">${PRIVACY_LINE} ${CREDIT_LINE}</p>
 <p><button class="send" type="submit">Send my review</button></p><div id="rv-msg" role="status"></div></form>
 <script>${REVIEW_JS}</script>` }));
 }
@@ -935,7 +934,7 @@ ${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
 ${field('name', COMMON.name)}${field('email', COMMON.email)}
 <label class="check"><input type="checkbox" name="credit" checked> Credit me by name if I left one</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="hint privacy">${PRIVACY_LINE}</p>
+<p class="hint privacy">${PRIVACY_LINE} ${CREDIT_LINE}</p>
 <p><button class="send" type="submit">Send</button></p><div id="cf-msg" role="status"></div></form>
 <script>${FORM_JS}</script>` }));
 }
@@ -956,6 +955,7 @@ ${videoBlock('contributor', 'Review a ladder: a short orientation')}
 <li>${ui('feed', 28)}<span><a href="${REPO}"><b>Work in the source</b></a> Developers can work directly in the repository.</span></li>
 </ul>
 <h2 id="maintain">${ui('nominate', 24)}Become a maintainer</h2><p>Already reviewed a ladder, and practice the field at master's level? Maintainers look after the ladders of one field and keep them accurate and safe. <a href="/contribute/maintain/">How reviewers become maintainers</a>.</p>
+${creditSection()}
 <h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to that ladder's maintainers once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <script>${PICK_JS}</script>` }));
 
@@ -966,6 +966,7 @@ ${videoBlock('maintainer', 'Become a maintainer: a short orientation')}
 <p>Maintaining a field ladder and its skill ladders can take as little as five minutes a month. It is public, credited work on an open standard, which can show leadership in your field.</p>
 <h2>Who can become one</h2><p>Someone who works, or has worked, at the top of the ladder (rung 80 or above on a field ladder, or the last rung of a skill ladder), shown by a public professional record; who has reviewed a ladder in the field; who accepts the <a href="/conduct/">code of conduct</a> and the open license; who declares any interest that could bias a decision; and who can acknowledge review requests within 14 days and take part in the six-monthly activity check.</p>
 <p>Maintainers are named on their field ladder's page and cannot be anonymous; each agrees to this in writing before being listed. The step-by-step <a href="${REPO}/pull/124">maintainer path</a> is a Draft, open for comment.</p>
+${MAINTAIN_CREDIT}
 <p class="actions"><a class="btn primary" href="/contribute/nominate/">Nominate yourself</a> <a class="btn secondary" href="/governance/">How maintainers are chosen</a></p>` }));
 
 // Docs pages, built from the repo's own files so the site and the repo never drift apart.
@@ -1111,11 +1112,11 @@ ${codeBlock('versions')}
 <p>The protocol version is in every document's <code>protocol</code> field. Version 0.x may change in ways that break; from v1.0, breaking changes ship as a new protocol version alongside the old one. Version 0.2 aims to express records as W3C Verifiable Credentials and Open Badges 3.0. Ladder versions follow the <a href="${REPO}/blob/main/docs/FEED.md#the-version-contract">feed's version contract</a>.</p>
 <p class="helprow"><a href="/contribute/suggest/">${ui('contribute', 20)}Suggest a change</a><a href="${REPO}/issues">${ui('feed', 20)}Open an issue on GitHub</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the full spec</a></p>` }));
 
-// /contributors/: every consented contributor, most to least lines changed, searchable.
+// /contributors/: every consented contributor, by can-dos reviewed then lines, searchable.
 const contribText = (p) => esc([p.name, p.headline, p.summary].filter(Boolean).join(' ').toLowerCase());
-write('contributors', page({ title: 'Contributors', desc: 'The people who build First Rungs, ordered by how much they have changed.', crumbs: '<a href="/">Home</a>', body: `
+write('contributors', page({ title: 'Contributors', desc: 'The people who build First Rungs, ordered by how much they have reviewed and written.', crumbs: '<a href="/">Home</a>', body: `
 <h1>Contributors</h1><p class="lede">First Rungs is built in the open by its contributors.</p>
-<p>They are listed from most to least active, measured by lines changed in the <a href="${REPO}">First Rungs repository</a> and then by can-dos reviewed. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
+<p>They are listed from most to least active, measured by can-dos reviewed and then by lines changed by hand in the <a href="${REPO}">First Rungs repository</a>. Drafts written with AI count for nobody. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
 ${searchBox({ mode: 'all', scope: 'contrib-list', empty: 'contrib-empty', status: 'contrib-status', label: 'Search contributors', action: '/contributors/', placeholder: 'Search by name or role', noun: ['contributor matches', 'contributors match'] })}
 <ul class="pgrid" id="contrib-list">${ranked.map((p) => personCard(p, '', { lines: p.lines, reviewed: p.reviewed, attrs: ` data-item data-text="${contribText(p)}"` })).join('')}</ul>
 <p class="hint" id="contrib-empty" hidden>No contributor matches that. <a href="/contribute/">Become one</a>.</p>
