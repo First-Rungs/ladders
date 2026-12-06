@@ -5,6 +5,9 @@
 - Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
 - Unset fields with no paid entry role of their own (languages, several instruments and sports, hobby crafts) go to Jordan as one ruling. Web use: about 60 fetches across drafting and review.
 
+## Sun 6 Dec 2026 — Opportunities backfill: wave 1 (40 articles)
+- Six batches drafted and independently reviewed in parallel: athletics-1 (#564), language-1 (#565), trades-1 (#589), health (#590), technology-1 (#591), business (#592). No article rejected. Main review fixes: subject-specific college teacher forecasts, hedged BLS wording restored, crosswalk rungs aligned to ladder.yaml, exposure bands for broad job groups. Every article carries the approved automation exposure bands (docs/AUTOMATION-EXPOSURE.md). Brief updated with these lessons. Web use: about 60 searches and 330 fetches across drafting and review, throttled by the shared 100-an-hour fetch limit.
+
 ## Sun 6 Dec 2026 — First job markers: schema and site (PR #575), 91 field ladders from rung text
 - Ruling 5 of the site messaging plan. PR #575 (merged): optional workforce_entry on field ladders, check 11, "First job" tick on the track, rung list, rung page, share image and glossary; docs/FIRST-JOB.md. Independent review PASS WITH FIXES (a/an rule, tick spacing, doc wording), fixed before merge.
 - 91 more field ladders filled from their own rung text by four drafters, each batch checked by a separate reviewer (docs/reviews/first-job-rung-text.md): PASS WITH FIXES in all four (welding 60 to 50, medicine to 100 as resident physician, digital content creation 50 to 70, earth science moved to research, role and note fixes).
