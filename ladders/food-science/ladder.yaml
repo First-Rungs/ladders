@@ -17,6 +17,34 @@ why_it_matters: >
   and AI now suggest formulas and predict how people will like them; the food
   scientists the field needs are the ones who can design a fair test, judge
   what the tools and the tasters say, and keep food safe and honestly labeled.
+who_masters:
+  summary: >
+    People who master food science tend to dig into why food behaves as it
+    does, try new ways to make it, think before acting in the kitchen and the
+    lab, measure with care and report results honestly. The work is
+    investigative and practical, and it rewards achievement and an employer
+    that backs its staff with sound training and practices. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 5 the learner asks why food changes and tests a guess, and at rung 80 reads the research on a food science question critically and finds a real gap in it.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner develops a product through several written versions, changing one thing at a time, and at rung 90 leads a development project to a launch-ready product.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 15 the learner checks every taster's allergies before serving, and at rung 35 reads the hazard sections of a safety data sheet and finds the eyewash and exits before working at the bench.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner measures ingredients with a scale and keeps a test fair, and at rung 40 measures pH, sugar and acidity and repeats each measurement.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 10 the learner writes down what really happened even when the result disappoints, and at rung 70 raises a food safety or labeling problem in writing even when it may delay a product.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1012.00, 19-4013.00, 29-1031.00, 19-2031.00, 19-4031.00, 17-2041.00]
 scope: >
   Food chemistry (water, carbohydrates, proteins, lipids, browning reactions,
   emulsions, texture), food microbiology and fermentation, food processing and

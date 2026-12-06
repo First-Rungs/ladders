@@ -1,0 +1,161 @@
+id: musical-theater
+name: Musical Theater
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: theater-acting
+summary: >
+  Singing, acting and moving as one: telling a story through a song as a
+  character, learning a role, its music and its blocking, singing through
+  simple musical theater dance, auditioning with a sixteen-bar song cut and
+  a short monologue, and playing a part in a school or youth production
+  with a director, a music director and a choreographer.
+why_it_matters: >
+  A musical asks one performer to sing in tune, speak so a room hears, move
+  on the count and stay in character, all at once and with a whole cast.
+  Apps can now play a rehearsal track, generate an accompaniment or tune a
+  recorded voice, so the performers who matter are the ones who make a song
+  mean something to a live audience and who work well with a company.
+scope: >
+  The combination of singing, acting and dance that musical theater asks
+  for, at the level of a class, a school or youth musical, a summer program
+  or a first graded musical theater exam: the story of a musical and the
+  job each song does in it; feelings and wants played through a song; a
+  musical theater warm-up for voice and body; a character's walk and focus
+  while singing; the script and vocal score, stage areas, blocking and
+  music notes in pencil; learning a vocal line from the score and a
+  rehearsal track; basic musical theater dance steps in counts of eight and
+  singing while moving; a group number in character with spacing and a
+  final picture; choosing and marking a sixteen-bar cut and a short
+  monologue and auditioning with them; two contrasting show songs; working
+  with a director, a music director and a choreographer; rehearsal,
+  backstage and ensemble conduct; and playing a role or ensemble part
+  through the performances of a school or youth production. Solo singing
+  technique (posture, pitch matching, reading the staff, sight-singing in
+  depth) belongs to Singing Basics; choir and section singing to Choir
+  Singing; acting a scene or monologue without music, given circumstances
+  and two-person scene work to Acting Basics; dance technique and styles to
+  the Dance field ladder; building, lighting, sound and running a show to
+  Technical Theater and Audio and Music Production. This ladder counts
+  toward the Voice and Singing and Theater Acting field ladders.
+  Safety: vocal care on every rung, written after the National Institute
+  on Deafness and Other Communication Disorders' voice care guidance (water,
+  rest, no singing over noise or while hoarse, a doctor for hoarseness that
+  does not clear), with no forced belting or range and a changing voice
+  treated as normal; dance on a clear, non-slip floor after a teacher-led
+  warm-up, with no lifts, aerials, flips or acrobatic tricks at any rung
+  (the Dance field ladder's rung 30 and 50 terms); stage work under the
+  Theater Acting and Technical Theater terms (an adult responsible for the
+  stage checks edges, stairs, platforms and wings, learners stay off fly
+  rails, catwalks and ladders and do not move scenery without an adult's
+  direction, and any slap, fall or fight is staged only by a qualified fight
+  director); microphones and audience performance under Audio and Music
+  Production rung 35, as on Singing Basics. Rehearsals, auditions and
+  productions happen only in a school, youth or community program with
+  responsible adults in charge. No separate Safety Gate.
+rungs:
+  - slug: telling-a-story-in-song
+    name: Telling a Story in Song
+  - slug: acting-through-song
+    name: Acting Through Song
+  - slug: learning-a-role
+    name: Learning a Role, Its Music and Blocking
+  - slug: moving-while-singing
+    name: Dancing and Moving While Singing
+  - slug: auditions-and-the-show
+    name: Auditions and the Show
+counts_toward:
+  - ladder: voice-singing
+    rung: 20
+  - ladder: theater-acting
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [voice-singing, theater-acting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Trinity College London Musical Theatre, Initial (solo)
+    issuer: Trinity College London
+    rung: 4
+    url: https://www.trinitycollege.com/resource?id=8856
+    note: About the Dancing and Moving While Singing rung. At Initial the candidate sings one song from memory, presents a second song or a movement or dance sequence, and answers set questions in a prepared reflection on the work. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Trinity College London Musical Theatre, Grade 1 (solo)
+    issuer: Trinity College London
+    rung: 5
+    url: https://www.trinitycollege.com/resource?id=8856
+    note: About the Auditions and the Show rung. At Grade 1 the candidate sings one song from memory, presents a monologue or a movement or dance sequence, and gives a prepared reflection; Grade 2 asks for two songs. Trinity also offers pair, group and Musical Theatre in Production exams. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: LAMDA Musical Theatre graded exam, Entry Level or Level 1 (solo or duologue)
+    issuer: London Academy of Music and Dramatic Art (LAMDA)
+    rung: 5
+    url: https://www.lamda.ac.uk/lamda-exams/explore-exams/qualifications/musical-theatre/
+    note: About this rung. Entry Level asks for one song from memory and Level 1 for two contrasting songs, each with questions about the performance; spoken character pieces leading into songs come at higher levels. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: ABRSM Singing for Musical Theatre, Grade 1 (Practical Grades)
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2025-01/SfMT%20Practical%20Grades%20Syllabus%20G1-8%202025%20(20250130).pdf
+    note: About this rung for the singing. The exam has three accompanied songs and one unaccompanied song from memory, sight-singing and aural tests, which ask more singing and listening than this ladder teaches; it does not test acting or dance. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Junior Thespian (middle school)
+    issuer: International Thespian Society, Educational Theatre Association
+    rung: 5
+    url: https://schooltheatre.org/international-thespian-society/
+    note: About this rung for a member inducted for performing in school musicals; induction is by points for theater work in performance or production, set by the society. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: Voice and Singing (reference field ladder), rungs 10 to 30, and the Singing Basics, Guitar Chords and Bass Guitar reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/voice-singing
+    used_for: choosing counts_toward Voice and Singing 20, read by its rung summary through one route, as in those reviews; its scope says ABRSM's Singing for Musical Theatre grades read at the same rungs, grade for grade
+  - title: Theater Acting (field ladder), rungs 0 to 40
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/theater-acting
+    used_for: checking that every can-do of rungs 0, 10, 20 and 30 is met by a can-do here and that rung 40 is not; its stage and stage combat safety terms
+  - title: Acting Basics, Singing Basics and Choir Singing (skill ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/acting-basics
+    used_for: drawing the lines between spoken acting, solo singing, choir singing and musical theater so the ladders do not repeat each other
+  - title: Dance (field ladder) and Folk and Social Dance (skill ladder), safety entries
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/dance
+    used_for: dance safety (warm-up, floor surface, no pressing into stretches, acrobatic tricks and lifts only from a qualified teacher)
+  - title: Technical Theater (field ladder) and Audio and Music Production (field ladder), rung 35
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/technical-theater
+    used_for: the stage safety pattern (adult-checked stage, no fly rails, catwalks or ladders) and the live sound Safety Gate that governs microphones
+  - title: Broadway Junior
+    publisher: Music Theatre International
+    url: https://www.mtishows.com/broadway-junior
+    used_for: the kind of production this ladder's top rung aims at (shortened musicals for young casts, about thirty or sixty minutes, with the ShowKit a school keeps) and the iTheatrics school programs; no text used
+  - title: Singing for Musical Theatre Practical Grades Syllabus, Grades 1 to 8 (2025)
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2025-01/SfMT%20Practical%20Grades%20Syllabus%20G1-8%202025%20(20250130).pdf
+    used_for: the Grade 1 exam's parts (three accompanied songs from Lists A to C, an unaccompanied song, sight-singing with piano support, aural tests) for the rung 5 credential note; no syllabus text used
+  - title: Musical Theatre syllabus specifications for graded exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/resource?id=8856
+    used_for: the Initial and Grade 1 solo exam parts (songs, a monologue or movement sequence, a prepared reflection) and the pair, group and in-production options, for the rung 4 and 5 credential notes; no syllabus text used
+  - title: Musical Theatre graded exams
+    publisher: London Academy of Music and Dramatic Art (LAMDA)
+    url: https://www.lamda.ac.uk/lamda-exams/explore-exams/qualifications/musical-theatre/
+    used_for: the first levels' parts (one song, then two contrasting songs, from memory, with questions on the performance; character pieces leading into songs at higher levels) for the rung 5 credential note
+  - title: International Thespian Society
+    publisher: Educational Theatre Association
+    url: https://schooltheatre.org/international-thespian-society/
+    used_for: Junior Thespian as a school theater honor at about the top rung, placed as on Theater Acting rung 30
+  - title: Taking Care of Your Voice
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://www.nidcd.nih.gov/health/taking-care-your-voice
+    used_for: the vocal care notes (water, rest, not singing when hoarse or tired, not singing over noise, a doctor for hoarseness); the warm-up note is general teaching practice, not from this page
+  - title: Vocal Techniques for the Instrumentalist, chapter 9, Adolescent Singers (open textbook, CC BY-NC 4.0)
+    publisher: New Prairie Press, Kansas State University Libraries
+    url: https://kstatelibraries.pressbooks.pub/vocal-techniques/?p=32
+    used_for: the changing-voice and no-forced-belting notes, as on Singing Basics; summarized in First Rungs' own words
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: the level limit the adult in charge of sound sets for microphones and the sound system, as on Singing Basics
+license: CC-BY-4.0

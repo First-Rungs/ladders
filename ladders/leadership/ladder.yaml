@@ -12,6 +12,34 @@ why_it_matters: >
   Adults who can start things build their own communities, teams and work
   instead of waiting to be invited. People grow close to the ones they take on
   difficult work with, and someone has to start it.
+who_masters:
+  summary: >
+    People who master leadership tend to take the lead, reach out to people they
+    do not yet know, act before being asked, notice what the people around them
+    need and keep their commitments. The work is enterprising and social, full
+    of organizing and persuading others, and it rewards independence and strong
+    relationships. Each of these habits is practised from the first rungs, not
+    given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 20 the learner leads two or three people through a small job and goes first at the worst part, and at rung 55 leads a standing group through a whole season.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 10 the learner introduces themselves to someone they do not know, at rung 20 invites a peer again after a no, and at rung 100 earns the trust of people whose views differ sharply from their own.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 40 the learner brings the adult in charge an idea before being asked, and at rung 80 sees which team needs help before its leader says so.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 40 the learner gives the quiet or newest member a real part, and at rung 55 reads who is carrying too much or drifting and acts before it breaks.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner finishes a job they took on without being chased, and at rung 55 keeps their commitment to the group when something easier comes along.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-1021.00, 11-1011.00, 11-9151.00, 11-9032.00, 11-3121.00, 11-9111.00]
 scope: >
   Leading people in groups, teams, organizations and communities: purpose,
   direction, motivation, developing others, leading change and stewarding people

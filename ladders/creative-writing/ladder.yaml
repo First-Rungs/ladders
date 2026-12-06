@@ -16,6 +16,34 @@ why_it_matters: >
   to tell living writing from text that only sounds right. The same craft
   serves screenwriting, games, advertising, teaching and every field that
   needs a story told well.
+who_masters:
+  summary: >
+    People who master creative writing tend to try new forms and approaches,
+    read widely and closely to learn how other writers solve problems, start
+    and keep writing without waiting to be asked, and hold each draft to a
+    high bar. The work rewards independent, imaginative effort and fills the
+    day with drafting, reading, revising and sending work out. These habits
+    are built on the rungs through practice, not given at the start.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: The learner tries poems in two forms at rung 20, a script and a true story at rung 25, and at rung 40 borrows a technique from a published author to test in their own work.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 40 the learner reads as a writer and names how an effect is made, by rung 60 cites how other writers solve craft problems, and at rung 90 writes a craft essay across several works.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: The learner keeps a notebook of ideas to write from at rung 15 and, by rung 40, keeps a regular practice and finishes pieces without a teacher's deadline.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: From rung 40 the learner revises through several drafts on purpose, and at rung 90 reworks a whole book-length manuscript after outside critique.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner finishes a complete short story at rung 30, keeps sending work out through rejections at rung 70, and completes a full-length draft at rung 80.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-3043.05, 27-3043.00, 27-3041.00, 27-3042.00, 25-1123.00, 27-3031.00]
 scope: >
   Creative writing as an art: fiction, poetry, creative nonfiction (memoir and
   the personal essay) and dramatic writing (scripts), including invention,

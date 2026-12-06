@@ -7,6 +7,34 @@ version: 1.0.0
 icon: planning-a-service-project
 summary: Getting a piece of work with a clear goal done on time, within budget and with the people involved, from following a list of steps and planning one's own week to running group projects and events, leading professional projects and programmes, and advancing the practice at master level.
 why_it_matters: Almost every job, club, team and household runs projects, and most go wrong in the same ways, through unclear goals, missed steps, poor estimates, ignored risks and people left out. AI tools can now draft schedules and status reports in seconds, so the field rewards people who can agree a goal with others, judge what is realistic, spot trouble early and keep a team together until the work is done.
+who_masters:
+  summary: >
+    People who master project management tend to take the lead with a group,
+    act early when a plan starts to slip, plan sensibly when not everything is
+    known, and follow through honestly until the work is done. The work is
+    mostly persuading and organizing people, with days spent planning,
+    coordinating and deciding with others, and it rewards independence and
+    results people can see. These habits are practised rung by rung, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: From rung 15 the learner runs a small group project with an owner and a date for each task, and at rung 60 leads projects with several teams and helps the people on them grow.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 10 the learner notices when they are falling behind and changes the plan early, and at rung 50 keeps a risk and issue register and acts on it.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner estimates with more than one method and explains the uncertainty, and at rung 70 leads a project with many stakeholders and high uncertainty.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 0 the learner keeps going until a small job is finished, and at rung 50 manages a small project from start to close against an agreed baseline.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner keeps accurate records and reports bad news early, and at rung 90 speaks honestly to sponsors and the public about risk, cost and uncertainty.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [13-1082.00, 11-1021.00, 11-9021.00, 11-3021.00, 13-1111.00, 13-1151.00, 15-1299.09]
 scope: 'Planning and running projects of any kind: goals and scope, breaking work into tasks, estimating, scheduling and dependencies, budgets, risks, roles and communication, plan-based and agile approaches, tracking and changing a plan, closing and learning from a project, and leading project teams, programmes and portfolios. Personal time habits are the Time Management skill; events in depth are the Planning an Event skill; service projects are Planning a Service Project; leading people in general belongs to Leadership; building a business to Entrepreneurship; construction projects in depth to Construction Management. Skill ladders that count toward rungs here: Time Management and Planning an Event.'
 rungs:
 - 0

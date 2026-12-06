@@ -1,0 +1,173 @@
+id: marching-band
+name: Marching Band
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: drums-and-percussion
+summary: >
+  Marching and playing a wind, brass or percussion instrument in a school or
+  community marching band, from standing at attention and marking time to
+  the beat, through the roll step, turns and halts, reading and memorising
+  the show music and finding each set on a drill chart, to marching and
+  playing a whole parade route or field show and helping a newer member of
+  the section.
+why_it_matters: >
+  The marching band is where many young people first play in a large
+  ensemble, outdoors and in public, and it asks for music, movement,
+  stamina and teamwork at once. Software can now write a drill and play a
+  part back, so the members who matter are the ones who learn their part and
+  their dots by heart, keep time and spacing with the people around them,
+  look after their own and others' wellbeing in the heat, and lead a section.
+scope: >
+  Marching band as a school, college-preparatory, community or youth band
+  teaches it: marching fundamentals (attention, parade rest, mark time,
+  forward and backward march, the roll step, halts, flanks and to-the-rear
+  turns, slides); playing while marching; memorising music; reading drill
+  charts and moving between sets; sectionals and full-band rehearsals;
+  parades and field shows; uniform and instrument care; and helping lead a
+  section. The learner plays one of two kinds of instrument, and the ladder
+  is written for both routes: a wind or brass instrument (for example
+  flute, clarinet, saxophone, trumpet, mellophone, trombone, baritone or
+  sousaphone), or marching percussion in the drum line (snare, tenor or bass
+  drums, or cymbals). Every drum line member also plays the snare drum
+  rudiments and a snare part on a drum or practice pad, whatever they carry
+  in the line. Can-dos that differ by route say so. The ladder counts toward
+  Wind and Brass Instruments rung 20 only for a learner on the wind and brass
+  route, toward Drums and Percussion rung 20 only for a learner on the
+  percussion route (by that rung's summary, through the snare drum can-dos;
+  a drum line seat alone is not evidence there, since Drums and Percussion
+  places drum line seats at rungs 40 and 50), and toward Music Performance
+  rung 20 on either route. Front ensemble (pit) keyboards and auxiliary
+  percussion, played in place on the sideline rather than marched, are not
+  covered, because rungs 4 and 5 ask the learner to march while playing;
+  that playing belongs to Drums and Percussion. Color guard (flags, rifles,
+  sabres) and drum major conducting are not covered; solo playing, graded
+  exams and harder repertoire belong to Wind and Brass Instruments, Drums and
+  Percussion and Drum Kit Basics; leading a band belongs to Conducting.
+  Leading institutions are cited, never copied: Music for All (Bands of
+  America), Drum Corps International and the National Association for Music
+  Education. Safety: heat is the main hazard of marching band. Outdoor
+  rehearsal in warm weather happens only in a program whose director has a
+  written heat plan, as NFHS and the National Athletic Trainers' Association
+  advise, and the learner drinks water, rests in the shade and speaks up
+  (Safety Gate proposed on rung 1). Lightning stops rehearsal (National
+  Weather Service guidance). Hearing protection near the drum line and the
+  brass (NIDCD, NIOSH and WHO guidance), carriers and heavy instruments
+  fitted by an instructor, parade routes closed to traffic with adults
+  alongside, lit fields and arranged rides for night rehearsals, and own
+  mouthpieces are safety entries on the can-dos they govern.
+rungs:
+  - slug: attention-and-mark-time
+    name: Attention, Mark Time and a First Sound
+  - slug: forward-march
+    name: Forward March, the Roll Step and First Rudiments or Scales
+  - slug: reading-and-memorising
+    name: Reading the Part and Memorising the Music
+  - slug: drill-and-sets
+    name: Drill Charts, Sets and Playing While Marching
+  - slug: parade-and-field-show
+    name: Parades, Field Shows and Leading in the Section
+counts_toward:
+  - ladder: wind-and-brass
+    rung: 20
+  - ladder: drums-and-percussion
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [wind-and-brass, drums-and-percussion, music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Wind and Brass Instruments (reference ladder), scope and rungs 10 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/wind-and-brass
+    used_for: choosing counts_toward for the wind and brass route (rung 20, where Grades 1 and 2 and RCM Levels 1 and 2 sit and a seat in a beginning school or community band is named as evidence), the hygiene, breath and carrying wording, and checking that rung 30 is not met
+  - title: Drums and Percussion (reference ladder), scope and rungs 10 to 50
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/drums-and-percussion
+    used_for: choosing counts_toward for the percussion route (rung 20 by the rung summary; the scope says marching percussion has no graded system mapped and is placed by the graded levels and by ensemble seats; drum line seats are named only at rungs 40 and 50), the hearing and stick wording, and the icon
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole on either route, and that rung 30 is not met
+  - title: String Orchestra Playing and Drum Kit Basics (skill ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/string-orchestra
+    used_for: the shape of an ensemble skill ladder that counts toward a reference field by the rung summary, and the hearing safety wording
+  - title: Soccer (field ladder), rung 15 heat safety entry
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/soccer
+    used_for: the house wording for heat safety (water, shade, speaking up, an adult calls 911 and starts cooling), followed for the rung 1 Safety Gate
+  - title: Music for All programs (Bands of America Championships, Bands of America Summer Camp, Honor Band in the Rose Parade)
+    publisher: Music for All
+    url: https://musicforall.org/programs/
+    used_for: the leading United States program for high school marching bands and its student camp, listed under ways to learn
+  - title: Marching Band (education archive)
+    publisher: Music for All
+    url: https://education.musicforall.org/specialty-arch/band/marching-band/
+    used_for: the range of topics marching programs teach (visual and marching technique, band camp preparation, section leaders, judging), used to check scope; listed under ways to learn
+  - title: About Drum Corps International
+    publisher: Drum Corps International
+    url: https://www.dci.org/about/
+    used_for: the non-profit that sanctions competitive drum corps, its youth focus, SoundSport ensembles and outreach to high school music programs; cited in scope and ways to learn
+  - title: "Drum Corps and the Pursuit of Perfection (Across Indiana)"
+    publisher: WFYI (PBS)
+    url: https://www.pbs.org/video/drum-corps-and-the-pursuit-of-perfection-p5m1qf
+    used_for: a short public television film on drum corps members, listed under ways to learn
+  - title: 2014 Music Standards, Ensemble Strand
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: calibrating rungs 3 to 5 against the Novice and Intermediate ensemble performance standards (as cited on Choir Singing and String Orchestra Playing)
+  - title: Music Standards
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/my-classroom/standards/
+    used_for: the national standards a school band program works to, listed under ways to learn (reused from live ladders)
+  - title: Heat Illness Prevention, Keep the Marching Band Playing
+    publisher: National Federation of State High School Associations (NFHS)
+    url: https://nfhs.org/stories/heat-illness-prevention-keep-the-marching-band-playing
+    used_for: the heat safety notes and the Safety Gate (a gradual build-up before and into the season, a water schedule before, during and after rehearsal, hot asphalt and concrete, heavy uniforms and hats, light clothing with full-uniform rehearsals kept for cooler days, a rehearsed emergency action plan, a lightning policy with a wait after the last thunder, a health check before the season, and the same heat training for music directors as for coaches)
+  - title: "National Athletic Trainers' Association Position Statement: Exertional Heat Illnesses (Casa and others, Journal of Athletic Training, 2015)"
+    publisher: National Athletic Trainers' Association
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4639891
+    used_for: the Safety Gate (acclimatization over seven to fourteen days, activity delayed, shortened or rescheduled by wet bulb globe temperature, free access to fluids at all times, a practised emergency action plan for each site, cold-water immersion for exertional heat stroke, cooled first and transported second, with staff starting cooling where no medical staff are on site)
+  - title: Korey Stringer Institute (University of Connecticut)
+    publisher: University of Connecticut
+    url: https://koreystringer.institute.uconn.edu/
+    used_for: heat safety for active young people, listed under ways to learn (reused from Running and Track and Field)
+  - title: Heat and outdoor workers
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
+    used_for: spotting heat illness and the value of water and cool-down breaks, as background to the heat notes (reused from live ladders)
+  - title: Lightning Safety
+    publisher: National Weather Service
+    url: https://www.weather.gov/safety/lightning
+    used_for: the lightning notes (indoors when thunder is heard, wait after the last thunder) (reused from live ladders)
+  - title: What loud noises can do to your hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: the hearing notes near the drum line and the brass (reused from live ladders)
+  - title: Infection Control and Musical Instruments
+    publisher: Louisiana Department of Health, Office of Public Health, Infectious Disease Epidemiology Section
+    url: https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/ICMusicalInstruments.pdf
+    used_for: the mouthpiece and loan-instrument hygiene note on rung 1 (as cited on Wind and Brass Instruments; not reopened for this draft)
+  - title: Rudiments
+    publisher: Percussive Arts Society
+    url: https://pas.org/resources/rudiments
+    used_for: naming the first rudiments on the percussion route (reused from Drum Kit Basics)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on rhythm and the clefs (reused from live ladders)
+  - title: Fundamentals of Music Theory
+    publisher: University of Edinburgh (Coursera)
+    url: https://www.coursera.org/learn/edinburgh-music-theory
+    used_for: a free-to-enroll course on reading notation (reused from live ladders)
+license: CC-BY-4.0
