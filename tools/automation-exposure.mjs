@@ -50,6 +50,7 @@ export const CUTS = {
 export const BANDS = ['lower', 'some', 'higher'];
 
 export function parseCsv(text) {
+  text = text.replace(/^\uFEFF/, '');
   const rows = [];
   let row = [], field = '', quoted = false;
   for (let i = 0; i < text.length; i++) {
@@ -74,6 +75,10 @@ export function parseCsv(text) {
 
 const six = (code) => code.slice(0, 7);
 
+// Microsoft rates some occupations under a broader SOC 2018 code. Codes ending
+// in 0 cover several detailed occupations; two O*NET codes moved in SOC 2018.
+export const BROAD = { '21-1014': '21-1018', '25-9042': '25-9045' };
+
 // Percentile rank (0-100) of each value among all values: the share scored lower,
 // with ties counted half.
 export function percentiles(map) {
@@ -90,13 +95,15 @@ export function percentiles(map) {
 }
 
 // Look up an 8-digit O*NET-SOC code: exact, then the .00 parent, then the mean
-// of the 6-digit SOC group. Returns [value, how].
-function lookup(byCode, code) {
+// of the 6-digit SOC group, then a broader SOC code. Returns [value, how].
+export function lookup(byCode, code) {
   if (byCode.has(code)) return [byCode.get(code), 'exact'];
   const parent = `${six(code)}.00`;
   if (byCode.has(parent)) return [byCode.get(parent), 'parent'];
   const sib = [...byCode].filter(([k]) => six(k) === six(code)).map(([, v]) => v);
   if (sib.length) return [sib.reduce((a, b) => a + b, 0) / sib.length, 'soc-group'];
+  const broad = BROAD[six(code)] ?? `${code.slice(0, 6)}0`;
+  if (byCode.has(`${broad}.00`)) return [byCode.get(`${broad}.00`), 'broad'];
   return [null, 'missing'];
 }
 
@@ -122,11 +129,26 @@ export function driver(ai, robots, all) {
   return a && r ? 'both' : a ? 'ai' : 'robots';
 }
 
+function scores(rows, codeCol, valCol, name, keyFn = (c) => c) {
+  const out = new Map();
+  for (const r of rows) {
+    const code = (r[codeCol] ?? '').trim();
+    const raw = (r[valCol] ?? '').trim();
+    const v = Number(raw);
+    if (!/^\d\d-\d{4}(\.\d\d)?$/.test(code) || raw === '' || !Number.isFinite(v)) {
+      throw new Error(`${name}: bad row ${JSON.stringify(r)} (expected columns ${codeCol}, ${valCol})`);
+    }
+    out.set(keyFn(code), v);
+  }
+  if (!out.size) throw new Error(`${name}: no rows`);
+  return out;
+}
+
 export function compute(sources, careers) {
-  const elo = new Map(sources.eloundou.map((r) => [r['O*NET-SOC Code'], Number(r.dv_rating_beta)]));
+  const elo = scores(sources.eloundou, 'O*NET-SOC Code', 'dv_rating_beta', 'GPTs are GPTs');
   // Microsoft scores are by 6-digit SOC 2018; key them as XX-XXXX.00.
-  const ms = new Map(sources.microsoft.map((r) => [`${r['SOC Code'].trim()}.00`, Number(r.ai_applicability_score)]));
-  const rob = new Map(sources.robots.map((r) => [r.onetsoc_code, Number(r.robot_exposure_index)]));
+  const ms = scores(sources.microsoft, 'SOC Code', 'ai_applicability_score', 'Working with AI', (c) => `${c}.00`);
+  const rob = scores(sources.robots, 'onetsoc_code', 'robot_exposure_index', 'Robot exposure');
   const eloP = percentiles(elo), msP = percentiles(ms);
 
   return careers.map(({ onet_soc, title }) => {

@@ -16,7 +16,7 @@ onet_soc,title,ai_percentile,robot_index,ai_band,robot_band,overall_band,driver,
 11-9111.00,Medical and Health Services Managers,58,0.00,some,lower,some,ai,
 11-9151.00,Social and Community Service Managers,54,0.00,some,lower,some,ai,
 11-9161.00,Emergency Management Directors,63,0.01,some,lower,some,ai,
-13-1021.00,"Buyers and Purchasing Agents, Farm Products",81,0.18,higher,lower,higher,ai,m:missing
+13-1021.00,"Buyers and Purchasing Agents, Farm Products",75,0.18,higher,lower,higher,ai,m:broad
 13-1082.00,Project Management Specialists,75,0.00,higher,lower,higher,ai,
 13-1111.00,Management Analysts,76,0.00,higher,lower,higher,ai,ai-sources-differ
 13-1151.00,Training and Development Specialists,82,0.00,higher,lower,higher,ai,
@@ -131,7 +131,7 @@ onet_soc,title,ai_percentile,robot_index,ai_band,robot_band,overall_band,driver,
 19-5012.00,Occupational Health and Safety Technicians,44,0.40,some,some,some,both,
 21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",67,0.03,higher,lower,higher,ai,ai-sources-differ
 21-1013.00,Marriage and Family Therapists,48,0.00,some,lower,some,ai,ai-sources-differ
-21-1014.00,Mental Health Counselors,37,0.00,some,lower,some,ai,m:missing
+21-1014.00,Mental Health Counselors,50,0.00,some,lower,some,ai,m:broad
 21-1015.00,Rehabilitation Counselors,63,0.00,some,lower,some,ai,
 21-1021.00,"Child, Family, and School Social Workers",66,0.00,some,lower,some,ai,ai-sources-differ
 21-1091.00,Health Education Specialists,70,0.00,higher,lower,higher,ai,
@@ -166,7 +166,7 @@ onet_soc,title,ai_percentile,robot_index,ai_band,robot_band,overall_band,driver,
 25-9011.00,Audio-Visual and Multimedia Collections Specialists,,,,,,,e:missing m:missing r:missing
 25-9021.00,Farm and Home Management Educators,72,0.08,higher,lower,higher,ai,ai-sources-differ
 25-9031.00,Instructional Coordinators,81,0.00,higher,lower,higher,ai,
-25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",50,0.23,some,lower,some,ai,m:missing
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",55,0.23,some,lower,some,ai,m:broad
 27-1011.00,Art Directors,77,0.00,higher,lower,higher,ai,
 27-1012.00,Craft Artists,53,0.63,some,some,some,both,
 27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",62,0.62,some,some,some,both,
@@ -221,7 +221,7 @@ onet_soc,title,ai_percentile,robot_index,ai_band,robot_band,overall_band,driver,
 29-1221.00,"Pediatricians, General",61,0.00,some,lower,some,ai,
 29-1241.00,"Ophthalmologists, Except Pediatric",44,0.03,some,lower,some,ai,
 29-1292.00,Dental Hygienists,23,0.06,lower,lower,lower,neither,
-29-2011.00,Medical and Clinical Laboratory Technologists,34,0.90,some,some,some,both,m:missing
+29-2011.00,Medical and Clinical Laboratory Technologists,36,0.90,some,some,some,both,m:broad
 29-2042.00,Emergency Medical Technicians,28,0.36,lower,lower,lower,neither,
 29-2043.00,Paramedics,25,0.07,lower,lower,lower,neither,
 29-2051.00,Dietetic Technicians,64,0.06,some,lower,some,ai,ai-sources-differ
@@ -250,8 +250,8 @@ onet_soc,title,ai_percentile,robot_index,ai_band,robot_band,overall_band,driver,
 39-2021.00,Animal Caretakers,60,0.59,some,some,some,both,ai-sources-differ
 39-3092.00,Costume Attendants,36,0.44,some,some,some,both,
 39-5091.00,"Makeup Artists, Theatrical and Performance",47,0.06,some,lower,some,ai,
-39-7011.00,Tour Guides and Escorts,39,0.66,some,some,some,both,m:missing
-39-7012.00,Travel Guides,52,0.79,some,some,some,both,m:missing
+39-7011.00,Tour Guides and Escorts,65,0.66,some,some,some,both,ai-sources-differ m:broad
+39-7012.00,Travel Guides,72,0.79,higher,some,higher,ai,ai-sources-differ m:broad
 39-9011.00,Childcare Workers,41,0.11,some,lower,some,ai,
 39-9031.00,Exercise Trainers and Group Fitness Instructors,22,0.05,lower,lower,lower,neither,ai-sources-differ
 39-9032.00,Recreation Workers,50,0.00,some,lower,some,ai,

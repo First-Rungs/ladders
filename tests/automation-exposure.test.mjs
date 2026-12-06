@@ -32,3 +32,16 @@ test('helpers', () => {
   assert.equal(p.get('a'), 12.5);
   assert.equal(p.get('b'), 50);
 });
+
+test('parsing and code fallbacks', async () => {
+  const { lookup } = await import('../tools/automation-exposure.mjs');
+  const rows = parseCsv('﻿a,b\n"x, y",1\r\nz,"q ""r"""\n');
+  assert.deepEqual(rows, [{ a: 'x, y', b: '1' }, { a: 'z', b: 'q "r"' }]);
+  const m = new Map([['11-1011.00', 1], ['13-1020.00', 2], ['21-1018.00', 3], ['15-1255.00', 4], ['15-1255.01', 6]]);
+  assert.deepEqual(lookup(m, '11-1011.03'), [1, 'parent']);
+  assert.deepEqual(lookup(m, '13-1021.00'), [2, 'broad']);
+  assert.deepEqual(lookup(m, '21-1014.00'), [3, 'broad']);
+  assert.deepEqual(lookup(m, '15-1255.05'), [4, 'parent']);
+  assert.deepEqual(lookup(new Map([['15-1255.01', 6]]), '15-1255.05'), [6, 'soc-group']);
+  assert.deepEqual(lookup(m, '99-9999.00'), [null, 'missing']);
+});
