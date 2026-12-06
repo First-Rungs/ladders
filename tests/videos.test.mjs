@@ -48,7 +48,7 @@ test('videos are placed on the homepage, Contribute and Become a maintainer, and
     for (const v of html.match(/<video[^>]*>/g) || []) assert.match(v, /preload="none"/);
     assert.match(html, /<track kind="captions"/);
     assert.match(html, /Read the transcript/);
-    assert.ok(!/youtube|vimeo|wistia/i.test(html), 'no third-party player');
+    assert.ok(!/<(iframe|script)[^>]*src="[^"]*(youtube|vimeo|wistia)/i.test(html), 'no third-party player');
   }
 });
 
