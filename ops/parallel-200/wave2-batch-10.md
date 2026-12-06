@@ -29,7 +29,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `word-games` Crosswords and Word Games (skill, authored; Language & communication; counts toward: reading) · [#445](https://github.com/First-Rungs/ladders/pull/445), PASS WITH FIXES
 18. [x] `letter-writing` Letter Writing and Pen Pals (skill, authored; Language & communication; counts toward: writing; **likely Safety Gate:** pen pals only through vetted programs) · [#453](https://github.com/First-Rungs/ladders/pull/453), PASS WITH FIXES
 19. [x] `screenwriting` Screenwriting (skill, authored; Language & communication; counts toward: filmmaking, creative-writing) · [#464](https://github.com/First-Rungs/ladders/pull/464), PASS WITH FIXES
-20. [ ] `slam-poetry` Spoken Word Poetry (skill, authored; Language & communication; counts toward: public-speaking; **likely Safety Gate:** open mics at adult venues)
+20. [x] `slam-poetry` Spoken Word Poetry (skill, authored; Language & communication; counts toward: public-speaking; **likely Safety Gate:** open mics at adult venues) · [#474](https://github.com/First-Rungs/ladders/pull/474), PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -39,6 +39,7 @@ Blogging (#327): ruling — does a teacher-run class or school blog count as par
 **English Conversation (#378): online conversation partners (rung 4).** May the learner practise by live call with an online fluent speaker? As written: only through an organised school, class, library or program with a named adult in charge and conduct rules, a parent approving, an adult nearby, no personal details or private messages, never meeting; open language-exchange or matching apps ruled out. Options: (a) approve as written; (b) as (a), plus a paid tutor a parent books, with the parent present; (c) in person only. Recommendation: (a), the Esports rung 4 pattern.
 **Fan Fiction (#416): posting on public fan fiction archives (rung 4).** May a minor post fan fiction on public archives, and read what there? As written: posting is optional and follows the Digital Content Creation rung 20 rules; a parent agrees to the site and each story; read and post only in general and teen ratings with mature, explicit and unrated work filtered out; no sexual content at all; no hurtful stories about real people. Options: (a) approve as written under the Digital Content Creation ruling; (b) general-audience only below the site's minimum sign-up requirement; (c) no public archive posting. Recommendation: (a).
 **Letter Writing and Pen Pals (#453): pen pals (rung 3).** May a learner write to pen pals outside the family, and may they ever meet? As written: only through a school or class exchange or a program with a named adult in charge that a parent approves, never an open pen pal or matching site; letters read both ways by a parent or teacher; school or program address only; no personal details beyond what the program shares; email only through a school or parent-managed account. Options: (a) approve as written, with meetings only as visits both schools or both families arrange, adults present; (b) school or class exchanges only; (c) never meet, exactly as English Conversation. Recommendation: (a).
+Spoken Word Poetry, open mics and slams (rungs 3 and 4): while a minor, only events a parent or teacher agreed to with a responsible adult present; no adults-only venues; a parent or guardian stays throughout at all-ages events where alcohol is served; recordings follow the Digital Content Creation publishing gate. Question: may a minor perform at an all-ages slam where alcohol is served if a parent stays with them? Recommendation: yes, as written (DJing rung 35 pattern).
 
 ## Follow-ups
 
@@ -62,6 +63,7 @@ spelling: back-links on Writing and Reading; ICON-MAP row spelling,writing; batc
 word-games: feeds back-links on Reading and Spelling; ICON-MAP row word-games,reading; batch file asked for counts toward Reading; no Reading rung is fully met, so counts_toward is empty (Reading 10 if the pending partial-claim ruling allows).
 letter-writing: ICON-MAP row letter-writing,writing; Writing feeds back-link.
 ICON-MAP row screenwriting,filmmaking; feeds back-links from Creative Writing and Filmmaking; Filmmaking met only in part, pending the partial-claim ruling.
+ICON-MAP row slam-poetry,poetry; feeds back-links from Public Speaking and Poetry; Public Speaking met only in part, pending the partial-claim ruling.
 
 ## Log
 - digital-content-creation: drafted, Independent Review PASS WITH FIXES (safety at 20, 30, 40 raised to the Broadcasting and Podcasting 35 and Web Development 20 gates; rung 50 safety entries; rung 60 certificate can-do replaced; icon play button centred), merged; one Safety Gate held; new icon.
@@ -83,3 +85,4 @@ Spelling and Spelling Bees merged (#434): skill, 5 rungs, counts toward Writing 
 Crosswords and Word Games merged (#445): skill, 4 rungs, no counts_toward (feeds Reading and Spelling).
 Letter Writing and Pen Pals merged (#453): skill, 4 rungs, counts toward Writing 20.
 Screenwriting merged (#464): counts toward Creative Writing 25; feeds Filmmaking.
+Spoken Word Poetry merged (#474): feeds Public Speaking and Poetry; counts_toward empty.
