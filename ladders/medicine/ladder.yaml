@@ -40,7 +40,7 @@ who_masters:
       how_it_grows: At rung 30 the learner keeps private what they learn about a person's health, and at rung 100 reports an error or near miss through the proper channel and helps fix the system rather than blame a person.
     - habit: Attention to detail
       work_style: 1.D.3.b
-      how_it_grows: At rung 80 the learner checks an AI-generated list of possible diagnoses or a draft note against the patient's story, and at rung 100 brings together history, examination, tests and evidence into a diagnosis and plan.
+      how_it_grows: At rung 80 the learner checks an AI-generated list of possible diagnoses or a draft note against the patient's story and points out what it left out, and at rung 90 writes a note the supervising physician signs with few changes and hands a patient over without losing anything important.
   basis:
     method: onet-careers
     onet_release: "31.0"
