@@ -13,6 +13,7 @@ const SECTIONS = [
   ['principles', 'Principles and brand'],
   ['color', 'Color'],
   ['typography', 'Typography'],
+  ['layout', 'Layout'],
   ['spacing', 'Spacing and sizes'],
   ['radius', 'Radius'],
   ['elevation', 'Elevation and borders'],
@@ -218,6 +219,42 @@ ${wrapTable(['Pair', 'Minimum', 'Light', 'Dark'], contrastRows)}
 <h3>Sizes</h3><p class="hint">Icons, tiles, touch targets and layout sizes. Bars at full size.</p>${wrapTable(['Token', 'Value', 'Scale'], barRows('size.'))}
 <h3>Max widths</h3><p class="hint">Bars at a quarter of full size.</p>${wrapTable(['Token', 'Value', 'Scale (÷4)'], barRows('max-width.', 4))}`;
 
+  // ---------- layout ----------
+  // One standard for every page: the values come from component.layout in brand/tokens.json.
+  const lay = (k) => resolve(tk.component.get(`layout-${k}`), tk, 'light');
+  const layRows = [
+    ['container', 'Header, page body and footer on every page, the app included. Their edges line up on every page.'],
+    ['content', 'The default page body: reading pages, ladder and rung pages, forms, the app. Left-aligned to the container, so every page shares one left edge.'],
+    ['measure', 'The longest line of running text (ledes, notes, prose).'],
+    ['gutter', `Space between the screen edge and the container, wider than <code>${esc(tk.primitive.get('breakpoint.sm'))}</code>.`],
+    ['gutter-mobile', `The gutter at <code>${esc(tk.primitive.get('breakpoint.sm'))}</code> and narrower.`],
+  ];
+  const pct = (k) => ((pxOf(lay(k)) / pxOf(lay('container'))) * 100).toFixed(2);
+  const layout = `
+<p class="ds-src">From <code>brand/tokens.json</code>: <code>component.layout</code>, used by <code>.wrap</code> and <code>.col</code> in <code>site/styles.css</code> and the <code>page()</code> template in <code>site/build.mjs</code>.</p>
+<h3>The rule</h3>
+<ol class="steps">
+<li>Every page uses one container, <code>.wrap</code>, ${esc(lay('container'))} wide, for its header, its body and its footer. No page sets its own header or footer width.</li>
+<li>Page bodies sit in the content column, <code>.col</code>, ${esc(lay('content'))} wide and left-aligned to the container. This is the default.</li>
+<li>Pages built on grids (the homepage, Ladders, Institutions and this page) pass <code>wide: true</code> and use the whole container. A page goes wide only when it lays out cards or columns side by side, never for running text.</li>
+<li>Running text keeps to the measure, ${esc(lay('measure'))}, inside either width.</li>
+<li>Full-bleed is for the header and footer backgrounds and rules only. A section that needs a full-width band puts a <code>.wrap</code> inside it, so its content still lines up.</li>
+<li>The gutter is ${esc(lay('gutter'))}, and ${esc(lay('gutter-mobile'))} at <code>${esc(tk.primitive.get('breakpoint.sm'))}</code> and narrower. Anything that reaches to the screen edge (the phone menu, sticky bars) pads by the same gutter.</li>
+</ol>
+<h3>Widths</h3>${wrapTable(['Token', 'Value', 'Used for'], layRows.map(([k, use]) => `<tr><th scope="row">${tname(`--layout-${k}`)}</th><td><code class="ds-tok">${esc(lay(k))}</code></td><td>${use}</td></tr>`))}
+<figure class="ds-layout" aria-label="The container and the content column">
+<div class="ds-lay-row"><span class="ds-lay-bar" style="width:100%"></span><span>Header, footer and wide pages · container ${esc(lay('container'))}</span></div>
+<div class="ds-lay-row"><span class="ds-lay-bar" style="width:${pct('content')}%"></span><span>Page body · content ${esc(lay('content'))}</span></div>
+<div class="ds-lay-row"><span class="ds-lay-bar" style="width:${pct('measure')}%"></span><span>Running text · measure ${esc(lay('measure'))}</span></div>
+</figure>
+<h3>Breakpoints</h3>
+<p>Three breakpoints change the layout, each for one reason. Breakpoints and their uses in every style sheet are listed under <a href="#breakpoints">Breakpoints and z-index</a>.</p>
+<ul class="zonelist">
+<li><code>${esc(tk.primitive.get('breakpoint.lg'))}</code> (<code>lg</code>) and narrower: grids of three or four columns drop to two, and the homepage art hides.</li>
+<li><code>${esc(tk.primitive.get('breakpoint.md'))}</code> (<code>md</code>) and narrower: the header's links fold into the Menu button.</li>
+<li><code>${esc(tk.primitive.get('breakpoint.sm'))}</code> (<code>sm</code>) and narrower: phone layout, with the narrower gutter, smaller headings and one-column grids.</li>
+</ul>`;
+
   // ---------- radius ----------
   const radius = `
 <p class="ds-src">From <code>brand/tokens.json</code>: <code>radius</code>.</p>
@@ -239,7 +276,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   // ---------- breakpoints and z-index ----------
   const bps = prim('breakpoint.');
   // Which style sheets write each breakpoint into an @media rule (token(breakpoint.x) placeholders).
-  const sheets = ['site/styles.css', 'site/climb-card.css'].map((f) => [f, fs.readFileSync(path.join(root, f), 'utf8')]);
+  const sheets = ['site/styles.css', 'site/climb-card.css', 'site/app.css', 'site/design-system.css'].map((f) => [f, fs.readFileSync(path.join(root, f), 'utf8')]);
   const bpUse = (k) => { const hits = sheets.map(([f, css]) => [f, (css.match(new RegExp(`@media \\((max|min)-width: token\\(${k.replace('.', '\\.')}\\)\\)`, 'g')) || [])]).filter(([, m]) => m.length);
     return hits.length ? hits.map(([f, m]) => `${f}: ${[...new Set(m.map((x) => x.match(/(max|min)-width/)[0]))].join(', ')} (${m.length})`).join('; ') : 'Not used yet'; };
   const maxBp = Math.max(...bps.map(([, v]) => pxOf(v) || 0)) * 1.12;
@@ -346,7 +383,7 @@ ${COMPONENTS.map(([id, title, src, html, note]) => `<section class="ds-comp" id=
 <h3>Defined terms</h3>${md(mdSection(VOICE, 'Defined terms'), 2)}
 <h3>Other rules</h3>${md(mdSection(VOICE, 'Other rules'), 2)}`;
 
-  const BODY = { principles, color, typography, spacing, radius, elevation, motion, breakpoints, icons, components, voice };
+  const BODY = { principles, layout, color, typography, spacing, radius, elevation, motion, breakpoints, icons, components, voice };
   const body = `<div class="ds">
 <nav class="ds-nav" aria-label="Design system sections"><p class="ds-navtitle">Design system</p><ol>${SECTIONS.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></nav>
 <div class="ds-main">
