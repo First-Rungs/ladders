@@ -397,6 +397,7 @@ export const LADDER_IDS = new Set([
   'medicine',
   'memory-techniques',
   'mental-math',
+  'mentoring',
   'metal-production',
   'metalworking-basics',
   'meteorology',
