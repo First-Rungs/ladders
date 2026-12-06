@@ -1,0 +1,102 @@
+id: go-kart-building
+name: Go-Kart Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Building and driving a go-kart safely: from helping an adult and naming the
+  parts, through building a gravity or pedal kart from plans, fitting brakes
+  and steering and making watched runs on a closed course, to mounting a small
+  engine with a guarded chain, a self-closing throttle and a working kill
+  switch, servicing it from the manual, and driving it on a closed private
+  track or lot with an adult present.
+why_it_matters: >
+  A kart a young person built, checked and can stop is a first lesson in how
+  machines carry people: frames, steering, brakes, engines and drives. Doing it
+  with brakes before speed, a check before every run and an adult present
+  takes the first steps toward Small Engine Repair and the vehicle trades.
+scope: >
+  Gravity karts (rolling downhill with no engine) and pedal karts built from
+  plans or a kit, then a small four-stroke engine on a kart with a centrifugal
+  clutch and chain: plans, measuring, hand cutting, drilling and bolting,
+  steering, brakes, pre-run checks, gravity runs, engine mounting, chain
+  alignment and guards, throttle return, kill switches, engine oil, air filter,
+  spark plug, storage, test runs on a stand and driving on a closed private
+  track or lot. Brakes come before speed, and a gravity or pedal kart comes
+  before an engine. Rung 4 needs the Small Engine Repair rung 15 sign-off
+  (Small Engine Basics rung 3 is the same gate) and carries that gate and the
+  rung 25 gate word for word; rung 5 is a Safety Gate for powered driving.
+  Any welding follows the Welding ladder's gates (rungs 25, 35 and 45).
+  Out of scope at every rung: driving on a public road, street, footpath or
+  open parking lot, passengers, towing a kart behind any vehicle, removing or
+  altering an engine governor, racing engines and engine modification,
+  electric karts with large lithium-ion packs, and paid work at a track.
+  Engines never run indoors. Engine theory and repair beyond the kart belong
+  to Small Engine Repair and Small Engine Basics, cars and trucks to
+  Automotive Technology, frame welding to Welding, and karting as a sport to
+  the governing bodies' own programs.
+rungs:
+  - slug: kart-helper
+    name: Kart Helper
+  - slug: gravity-kart-build
+    name: Building a Gravity Kart
+  - slug: brakes-and-gravity-runs
+    name: Brakes and Gravity Runs
+  - slug: engine-chain-and-kill-switch
+    name: Engine, Chain and Kill Switch
+  - slug: closed-track-driving
+    name: Driving on a Closed Track
+counts_toward:
+  - ladder: small-engine-repair
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [small-engine-repair]
+entry_prerequisites:
+  - ladder: small-engine-repair
+    rung: 15
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Small Engine Repair field ladder, rungs 0 to 35, its dossier and its review; Small Engine Basics and its dossier
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/small-engine-repair/
+    used_for: the counts_toward placement (Small Engine Repair 15, met whole with the rung 4 prerequisite) and the rung 15 and rung 25 Safety Gates carried word for word at rungs 4 and 5
+  - title: Automotive Technology field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/automotive-technology/
+    used_for: checking the counts_toward rule; its rung 0 (the parts of a car and dashboard warning lights) is not met by a kart ladder, so no rung is claimed
+  - title: Welding field ladder, rungs 25, 35 and 45
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/welding/
+    used_for: the pointer to the grinding, arc welding and cutting Safety Gates for any frame welding (rungs 2 and 4)
+  - title: International Soap Box Derby, home page and Getting Started
+    publisher: International Soap Box Derby
+    url: https://www.soapboxderby.org/racers/getting-started/
+    used_for: the gravity-kart path for young builders (car kits with written plans, divisions by size, How To Build clinics, organised races with their own rules) at rungs 1 to 3; cited, never copied
+  - title: Snell standards index (karting K series and children's motorsport CMR and CMS standards)
+    publisher: Snell Memorial Foundation
+    url: https://smf.org/stds
+    used_for: the full-face motorsport helmet in the rung 5 Safety Gate (karting and children's motorsport helmet standards exist); no standard is copied or required by number
+  - title: World Karting Association
+    publisher: World Karting Association
+    url: https://www.worldkarting.com/
+    used_for: organised karting as a sanctioned sport with its own rules, track program and helmet rules, which apply at organised events (rung 5)
+  - title: 4-H Small Engines project
+    publisher: University of Illinois Extension 4-H
+    url: https://4h.extension.illinois.edu/ways-participate/projects/small-engines
+    used_for: the youth engine progression and the first-level credential at rung 4; reused from Small Engine Basics
+  - title: Carbon Monoxide (CO) Poisoning Basics
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/carbon-monoxide/about/index.html
+    used_for: the never-indoors rule (rungs 1, 4 and 5); reused from Small Engine Repair
+  - title: Jobs off limits for young workers (YouthRules)
+    publisher: U.S. Department of Labor
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the paid-work note at rung 5; reused from reviewed ladders
+license: CC-BY-4.0
