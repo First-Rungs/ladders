@@ -183,8 +183,11 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       para(p, 'For pay, outlook and the training each career takes, see O*NET OnLine (onetonline.org).', M, y, { size: 8.5, color: C.muted });
     } else {
       // A full card needs about 88 pt (a two-line title about 98). When the sections above run long, show four careers, not six.
-      const rows = (y - 84) / 3 - 8 >= 88 ? 3 : 2;
-      const cardH = Math.max(60, Math.min(rows === 3 ? 104 : 118, (y - 84) / rows - 8));
+      // Card height follows what the cards hold: about 88 pt when every fact is present.
+      const has = (k) => cards.some((c) => (k === 'zone' ? ZONE[c.zone] : k === 'pay' ? c.pay && payLine(c.pay) : k === 'outlook' ? c.outlook && Number.isFinite(c.outlook.pct) : c[k] && c[k].length));
+      const need = 30 + (cards.some((c) => wrap(c.title, bold, 9.5, colW - 16).length > 1) ? 11.4 : 0) + (has('zone') ? 19.5 : 0) + (has('pay') ? 11 : 0) + (has('outlook') ? 10 : 0) + (has('styles') ? 10 : 0) + (has('values') ? 10 : 0);
+      const rows = (y - 84) / 3 - 8 >= Math.min(need, 88) ? 3 : 2;
+      const cardH = Math.max(60, Math.min(need, rows === 3 ? 104 : 118, (y - 84) / rows - 8));
       cards.slice(0, rows * 2).forEach((c, k) => {
         const cx = k % 2 ? xr : M; const cy = y - Math.floor(k / 2) * (cardH + 8) - 4;
         p.drawRectangle({ x: cx, y: cy - cardH, width: colW, height: cardH, color: C.sunken, borderColor: C.border, borderWidth: 0.5 });
@@ -201,7 +204,15 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
         if (c.values && c.values.length && fits()) { text(p, `Rewards: ${c.values.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8 }); ty -= 10; }
       });
       y = y - rows * (cardH + 8) - 6;
-      para(p, 'Pay: lowest tenth to highest tenth of U.S. workers, and the middle (median), from BLS OEWS. Outlook: BLS Employment Projections. How hard to get in: O*NET Job Zone. People who do well: O*NET Work Styles. Rewards: O*NET Work Values.', M, y, { size: 6.5, color: C.muted, lead: 1.25 });
+      const src = [
+        has('pay') && 'Pay: lowest tenth to highest tenth of U.S. workers, and the middle (median), from BLS OEWS.',
+        has('outlook') && 'Outlook: BLS Employment Projections.',
+        has('zone') && 'How hard to get in: O*NET Job Zone.',
+        has('styles') && 'People who do well: O*NET Work Styles.',
+        has('values') && 'Rewards: O*NET Work Values.',
+        !has('pay') && 'Pay and outlook for each career: O*NET OnLine (onetonline.org).',
+      ].filter(Boolean).join(' ');
+      para(p, src, M, y, { size: 6.5, color: C.muted, lead: 1.25 });
     }
     footer(p, `${site}/ladders/${f.id}/`, i + 2, total);
   });

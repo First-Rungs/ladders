@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
+- Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
+- `tools/career-data.mjs` builds `catalog/career-data.csv`. Career cards now show how hard each career is to get into and what the work rewards; pay and outlook follow once the BLS files land.
+
 ## Sun 6 Dec 2026 — Site & Repo: questionnaire share gate and new field pages (branch site/questionnaire-share-gate)
 - Jordan's feedback: no payment for now; the eleven-page report unlocks only after a verified public post, with no copy-link option. `api/checkout.js` removed; Stripe item removed from ops/FOR-JORDAN.md.
 - New `api/share-check.js`: the parent pastes the link to a public post on Bluesky, X, Facebook or Threads; the server looks it up once through the platform's own keyless public service and unlocks only if it links to firstrungs.org. Nothing stored or logged. /privacy and docs/QUESTIONNAIRE.md updated.
