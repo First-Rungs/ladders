@@ -58,11 +58,40 @@ jobs:
           # BLS Employment Projections, all occupational tables, and the O*NET-SOC crosswalk.
           get "https://www.bls.gov/emp/ind-occ-matrix/occupation.xlsx" data/bls/ep-occupation.xlsx || { rm -f data/bls/ep-occupation.xlsx; echo "::warning::EP occupation.xlsx not fetched"; }
           get "https://www.bls.gov/emp/classifications-crosswalks/nem-onet-to-soc-crosswalk.xlsx" data/bls/ep-onet-crosswalk.xlsx || { rm -f data/bls/ep-onet-crosswalk.xlsx; echo "::warning::EP crosswalk not fetched"; }
+          # GSS job satisfaction (SATJOB) by occupation, as counts only (no respondent rows). GSS is a project
+          # of the independent research organization NORC at the University of Chicago. OCC10 uses Census 2010
+          # occupation codes; the Census Bureau's 2018 code list crosswalks them to SOC 2018.
+          mkdir -p data/gss data/census
+          if get "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip" "$tmp/gss.zip"; then
+            unzip -q -o "$tmp/gss.zip" -d "$tmp/gss"
+            pip install -q pandas==2.2.3
+            GSSDTA="$(find "$tmp/gss" -iname '*.dta' | head -1)" python3 - <<'PY'
+          import os, csv, pandas as pd
+          f = os.environ['GSSDTA']
+          cols = ['year', 'satjob', 'occ10', 'wtssps', 'wtssall', 'wtssnrps']
+          have = [c for c in cols if c in pd.read_stata(f, iterator=True).variable_labels()]
+          df = pd.read_stata(f, columns=have, convert_categoricals=False)
+          df = df[(df.year >= 2010) & df.satjob.isin([1, 2, 3, 4]) & df.occ10.notna()]
+          w = next((c for c in ('wtssps', 'wtssall', 'wtssnrps') if c in df.columns), None)
+          df['w'] = df[w].fillna(0) if w else 1.0
+          rows = []
+          for occ, g in df.groupby('occ10'):
+              r = {'occ10': int(occ), 'n': len(g), 'years': f"{int(g.year.min())}-{int(g.year.max())}"}
+              for k, name in [(1, 'very_satisfied'), (2, 'moderately_satisfied'), (3, 'a_little_dissatisfied'), (4, 'very_dissatisfied')]:
+                  r[name] = int((g.satjob == k).sum())
+                  r[name + '_w'] = round(float(g.w[g.satjob == k].sum()), 4)
+              rows.append(r)
+          with open('data/gss/satjob-by-occ10.csv', 'w', newline='') as o:
+              wr = csv.DictWriter(o, fieldnames=list(rows[0])); wr.writeheader(); wr.writerows(rows)
+          open('data/gss/WEIGHT.txt', 'w').write(f'weight column: {w}\n')
+          PY
+          else echo "::warning::GSS download refused"; fi
+          get "https://www2.census.gov/programs-surveys/demo/guidance/industry-occupation/2018-occupation-code-list-and-crosswalk.xlsx" data/census/occ-2018-crosswalk.xlsx || { rm -f data/census/occ-2018-crosswalk.xlsx; echo "::warning::Census crosswalk not fetched"; }
           # Every sheet of the BLS workbooks also as CSV, so scripts need no spreadsheet library.
           pip install -q openpyxl==3.1.5
           python3 - <<'PY'
           import csv, glob, os, re, openpyxl
-          for x in glob.glob('data/bls/*.xlsx'):
+          for x in glob.glob('data/bls/*.xlsx') + glob.glob('data/census/*.xlsx'):
               wb = openpyxl.load_workbook(x, read_only=True, data_only=True)
               base = os.path.splitext(x)[0]
               for ws in wb.worksheets:
@@ -72,27 +101,38 @@ jobs:
                       for row in ws.iter_rows(values_only=True):
                           w.writerow(['' if v is None else v for v in row])
           PY
-          cat > data/README.md <<EOF
-          # Career sources (fetched $today)
-
-          Unchanged public files for the questionnaire's field reports, fetched by
-          .github/workflows/career-sources.yml. Do not edit by hand.
-
-          - data/onet/$rel/: O*NET $rel database, text files. O*NET 30.2 Work Values in data/onet/30.2/
-            (dropped after 30.2; O*NET advises using 30.2's). O*NET is a trademark of USDOL/ETA. Includes
-            information from the O*NET Database by the U.S. Department of Labor, Employment and Training
-            Administration (USDOL/ETA), used under the CC BY 4.0 license. https://www.onetcenter.org/database.html
-          - data/bls/oews-national-may20${oews}.xlsx: BLS Occupational Employment and Wage Statistics, national,
-            May 20${oews}. Public domain. https://www.bls.gov/oes/
-          - data/bls/ep-occupation.xlsx and ep-onet-crosswalk.xlsx: BLS Employment Projections occupational
-            tables and O*NET-SOC crosswalk. Public domain. https://www.bls.gov/emp/
-          - *.csv beside each workbook: each sheet as CSV, converted by the workflow.
-          EOF
+          python3 - "$rel" "$today" <<'PY'
+          import glob, os, sys
+          rel, today = sys.argv[1], sys.argv[2]
+          L = [f"# Career sources (fetched {today})", "",
+               "Public source files for First Rungs' career facts, fetched by .github/workflows/career-sources.yml.",
+               "Do not edit by hand.", "",
+               f"- data/onet/{rel}/: Includes information from the O*NET {rel} Database by the U.S. Department of Labor,",
+               "  Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET is a trademark",
+               "  of USDOL/ETA. https://www.onetcenter.org/database.html . Work Values from O*NET 30.2 in data/onet/30.2/",
+               "  (O*NET dropped Work Values after 30.2 and advises using 30.2's). FILES.txt lists the full release."]
+          for x in sorted(glob.glob('data/bls/oews-national-may*.xlsx')):
+              y = x.rsplit('may', 1)[1][:4]
+              L += [f"- {x}: BLS Occupational Employment and Wage Statistics, national, May {y}. Public domain. https://www.bls.gov/oes/"]
+          if os.path.exists('data/bls/ep-occupation.xlsx'):
+              L += ["- data/bls/ep-occupation.xlsx and ep-onet-crosswalk.xlsx: BLS Employment Projections occupational tables",
+                    "  and O*NET-SOC crosswalk. Public domain. https://www.bls.gov/emp/"]
+          if os.path.exists('data/gss/satjob-by-occ10.csv'):
+              L += ["- data/gss/satjob-by-occ10.csv: counts of answers to the job satisfaction question (SATJOB) by occupation",
+                    "  (OCC10, Census 2010 codes), survey years 2010 on, tabulated from the GSS cumulative file. The General",
+                    "  Social Survey (GSS) is a project of the independent research organization NORC at the University of Chicago.",
+                    "  Davern, Bautista, Freese, Herd and Morgan, General Social Survey 1972-2024, NORC. https://gss.norc.org/"]
+          if os.path.exists('data/census/occ-2018-crosswalk.xlsx'):
+              L += ["- data/census/occ-2018-crosswalk.xlsx: U.S. Census Bureau 2018 occupation code list and crosswalk",
+                    "  (Census 2010 codes to SOC 2018). Public domain. https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html"]
+          L += ["- *.csv beside each workbook: each sheet as CSV, converted by the workflow."]
+          open('data/README.md', 'w').write('\n'.join(L) + '\n')
+          PY
       - name: Commit
         run: |
           git config user.name "First Rungs Coordinator"
           git config user.email "noreply@firstrungs.org"
           git add data
           git diff --cached --quiet && { echo "no change"; exit 0; }
-          git commit -m "Fetch career sources (O*NET, BLS)"
+          git commit -m "Fetch career sources (O*NET, BLS, GSS, Census)"
           git push origin HEAD:data/career-sources
