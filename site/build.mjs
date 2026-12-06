@@ -472,7 +472,7 @@ const initials = (name) => String(name).split(/\s+/).filter(Boolean).map((w) => 
 const avatarOf = (p) => (p.photo ? `<img class="avatar" src="/people/${esc(p.photo)}" alt="Photo of ${esc(p.name)}" width="56" height="56" loading="lazy" decoding="async">` : `<span class="avatar" aria-hidden="true">${esc(initials(p.name))}</span>`);
 const STAR = `<span class="pstar" title="Top 10% of contributors">${ui('star', 16)}</span>`;
 const statLine = (lines, reviewed) => {
-  const parts = [lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : '', reviewed ? `Reviewed ${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'}` : ''].filter(Boolean);
+  const parts = [lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : ''].filter(Boolean);
   return parts.length ? `<span class="pstat">${parts.join(' · ')}</span>` : '';
 };
 const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
@@ -1115,7 +1115,7 @@ ${codeBlock('versions')}
 const contribText = (p) => esc([p.name, p.headline, p.summary].filter(Boolean).join(' ').toLowerCase());
 write('contributors', page({ title: 'Contributors', desc: 'The people who build First Rungs, ordered by how much they have changed.', crumbs: '<a href="/">Home</a>', body: `
 <h1>Contributors</h1><p class="lede">First Rungs is built in the open by its contributors.</p>
-<p>They are listed from most to least active, measured by lines changed in the <a href="${REPO}">First Rungs repository</a>. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
+<p>They are listed from most to least active, measured by lines changed in the <a href="${REPO}">First Rungs repository</a> and then by can-dos reviewed. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
 ${searchBox({ mode: 'all', scope: 'contrib-list', empty: 'contrib-empty', status: 'contrib-status', label: 'Search contributors', action: '/contributors/', placeholder: 'Search by name or role', noun: ['contributor matches', 'contributors match'] })}
 <ul class="pgrid" id="contrib-list">${ranked.map((p) => personCard(p, '', { lines: p.lines, reviewed: p.reviewed, attrs: ` data-item data-text="${contribText(p)}"` })).join('')}</ul>
 <p class="hint" id="contrib-empty" hidden>No contributor matches that. <a href="/contribute/">Become one</a>.</p>
