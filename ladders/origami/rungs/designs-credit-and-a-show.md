@@ -6,7 +6,7 @@ title: Designs, Credit and a Show
 can_dos:
 - id: origami-4-head-1
   facet: head
-  text: Can explain who owns an origami design (traditional models belong to everyone; a published design belongs to its designer, and its diagrams to the designer and diagrammer), and that folding, teaching informally and showing a published model with its designer named is widely welcomed, while copying its diagrams, posting its instructions, selling it or selling a variation needs the designer's permission, saying this is a First Rungs rule of thumb, not legal advice.
+  text: Can explain who owns an origami design (traditional models belong to everyone; a published design belongs to its designer, and its diagrams to the designer and diagrammer), that folding a published model for oneself or teaching it informally is generally accepted, that showing it carries the designer's name and is best asked about first, and that copying its diagrams, posting its instructions, teaching it for pay, selling it or selling a variation needs the designer's permission, saying this is a First Rungs rule of thumb, not legal advice.
   mentor_check: Give the learner three cases (folding a book model for a school show, posting a video teaching it, selling folded copies at a fair) and ask what each needs.
 - id: origami-4-head-2
   facet: head
