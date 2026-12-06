@@ -19,7 +19,7 @@ numbers_as_of: December 2026
 
 ## Jobs where chess is the work
 
-BLS defines self-enrichment teachers as people who teach "for the primary purpose of self-enrichment or recreation," rather than for a job, a degree, "competition, or fitness" ([BLS occupation definition, SOC 25-3021](https://www.bls.gov/oes/2023/may/oes253021.htm)). A chess teacher running a club or a class for fun fits that definition. BLS does not say where it counts a coach who prepares players for tournaments, so this page does not guess.
+BLS defines self-enrichment teachers as people who teach "for the primary purpose of self-enrichment or recreation," rather than for a job, a degree, "competition, or fitness" ([BLS occupation definition, SOC 25-3021](https://www.bls.gov/oes/2023/may/oes253021.htm)). A chess teacher running a club or a class for fun fits that definition. The definition leaves out teaching for competition and names coaches and scouts as a separate job, but BLS does not say where it counts a chess coach who prepares players for tournaments, so this page does not guess.
 
 ![Middle pay, May 2025, for self-enrichment teachers compared with all jobs](data/chess/pay.svg)
 
@@ -55,6 +55,7 @@ BLS expects about 14,600 more self-enrichment teacher jobs by 2035, "as fast as 
 
 - **Engines already play better than people.** The Chess ladder notes that engines now play far better than any person, and that the people who stand out are the ones who can understand, judge and explain positions and teach others (see the [Chess ladder page](/ladders/chess/)).
 - **Exposure is not the same as job loss.** Alongside its 2025–35 forecasts, BLS sorts each job into four levels of exposure (low, moderate, high and very high) to what it calls Super Intelligence, "also known as artificial intelligence or AI." BLS says exposure does not by itself mean jobs will be lost ([BLS AI exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm), updated 30 Nov 2026).
+- **AI and robots, job by job.** First Rungs sorts jobs into three bands of exposure to AI and robots. Some exposure: self-enrichment teachers. Exposure means current AI or robots can already do or speed up much of a job's work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first. The bands draw on research by OpenAI and the University of Pennsylvania (*GPTs are GPTs*), Microsoft Research (*Working with AI*) and Anthropic (robot exposure index); see [how the bands are made](https://github.com/First-Rungs/ladders/blob/main/docs/AUTOMATION-EXPOSURE.md).
 <!-- automation-exposure -->
 
 None of this says what any one young person should do. Forecasts like these change every year, and this page will be updated when BLS publishes new ones.

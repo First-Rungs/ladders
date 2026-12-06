@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-"College teachers of atmospheric, earth, marine and space sciences",103170,1,,,25-1051,BLS OOH Postsecondary Teachers (Pay; May 2025)
-College biology teachers,84620,1,,,25-1042,BLS OOH Postsecondary Teachers (Pay; May 2025)
-Environmental scientists and specialists,82220,1,52520,140010,19-2041,BLS OOH Environmental Scientists and Specialists (Pay; May 2025)
-Zoologists and wildlife biologists,76780,1,49100,126440,19-1023,BLS OOH Zoologists and Wildlife Biologists (Pay; May 2025)
-Biological technicians,57510,1,40330,84940,19-4021,BLS OOH Biological Technicians (Pay; May 2025)
-All jobs in the US,50980,0,,,,"BLS OOH Life, Physical, and Social Science Occupations home (May 2025)"
+label,value,highlight,low10,high10,soc,onet_soc,source
+"College teachers of atmospheric, earth, marine and space sciences",103170,1,,,25-1051,25-1051.00,BLS OOH Postsecondary Teachers (Pay; May 2025)
+College biology teachers,84620,1,,,25-1042,25-1042.00,BLS OOH Postsecondary Teachers (Pay; May 2025)
+Environmental scientists and specialists,82220,1,52520,140010,19-2041,19-2041.00,BLS OOH Environmental Scientists and Specialists (Pay; May 2025)
+Zoologists and wildlife biologists,76780,1,49100,126440,19-1023,19-1023.00,BLS OOH Zoologists and Wildlife Biologists (Pay; May 2025)
+Biological technicians,57510,1,40330,84940,19-4021,19-4021.00,BLS OOH Biological Technicians (Pay; May 2025)
+All jobs in the US,50980,0,,,,,"BLS OOH Life, Physical, and Social Science Occupations home (May 2025)"
