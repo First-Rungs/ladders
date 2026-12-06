@@ -8,6 +8,7 @@ import YAML from 'yaml';
 import matter from 'gray-matter';
 import { FORMS, COMMON } from '../api/_forms.js';
 import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
+import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
@@ -1384,13 +1385,78 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
   fs.writeFileSync(path.join(feedDir, 'index.json'), JSON.stringify({ feed_version: 1, generated_at: new Date().toISOString(), docs: `${REPO}/blob/main/docs/FEED.md`, license: 'Ladders CC BY 4.0 (credit First Rungs and link firstrungs.org)', ladders: index }, null, 2));
 }
 
+// ---------- /app/: the First Rungs app (docs/FAMILY-APP.md) ----------
+// Parent and mentor sides in one offline-capable web app. Everything it knows stays on the device; it loads
+// only its own files and the public feed. No analytics (it does not use page()), noindex, no referrer.
+// site/app.json gates production: until the maintainer's go-ahead, the app is built only locally and into
+// preview deployments (VERCEL_ENV other than production).
+const APP_PUBLISH = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
+if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
+  const { Resvg } = await import('@resvg/resvg-js');
+  const { loadTokens } = await import('../tools/tokens.mjs');
+  const appDir = path.join(out, 'app');
+  fs.mkdirSync(appDir, { recursive: true });
+  const APP_ICONS = ['can-dos', 'evidence', 'mentor-check', 'menu', 'ladder-field', 'chevron-right', 'not-yet', 'safety-gate', 'facet-head', 'facet-hands', 'facet-heart'];
+  const icons = Object.fromEntries(APP_ICONS.map((n) => [n, ui(n, 20)]));
+  const appCss = applyPlaceholders(fs.readFileSync(path.join(here, 'app.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+  const fill = (src, marker, value) => { if (!src.includes(marker)) throw new Error(`app.js: missing ${marker}`); return src.replace(marker, () => value); };
+  let js = fs.readFileSync(path.join(here, 'app', 'app.js'), 'utf8');
+  js = fill(js, '/*@ICONS*/{}', JSON.stringify(icons));
+  js = fill(js, "/*@SITE*/'https://firstrungs.org'", JSON.stringify(SITE_URL));
+  fs.writeFileSync(path.join(appDir, 'app.js'), js);
+  for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(appDir, f));
+  // Home-screen icons: the open-ladder mark on white, drawn from the same SVG as the site's mark.
+  const WHITE = loadTokens().primitive.get('color.white');
+  const markSvg = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><rect width="${size}" height="${size}" fill="${WHITE}"/><g transform="translate(${(size - (size - 2 * pad) * 0.8) / 2} ${pad}) scale(${(size - 2 * pad) / 40})">${MARK_SVG.replace(/<svg[^>]*>/, '').replace('</svg>', '')}</g></svg>`;
+  for (const [n, size, pad] of [['icon-192.png', 192, 36], ['icon-512.png', 512, 96], ['apple-touch-icon.png', 180, 30]]) fs.writeFileSync(path.join(appDir, n), new Resvg(markSvg(size, pad)).render().asPng());
+  fs.writeFileSync(path.join(appDir, 'manifest.webmanifest'), JSON.stringify({
+    name: 'First Rungs', short_name: 'First Rungs', description: 'Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.',
+    id: '/app/', start_url: '/app/', scope: '/app/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
+    icons: [{ src: '/app/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/app/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
+  }, null, 2));
+  // Content Security Policy: only the app's own files and the inline theme scripts (by hash); no other origin.
+  const cspHash = (src) => `'sha256-${crypto.createHash('sha256').update(src).digest('base64')}'`;
+  const CSP = `default-src 'self'; script-src 'self' ${cspHash(THEME_HEAD_JS)} ${cspHash(THEME_JS)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'`;
+  const head = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="${CSP}">
+<title>First Rungs app</title><meta name="description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark">
+<meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website"><meta property="og:title" content="First Rungs app"><meta property="og:description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="First Rungs app"><meta name="twitter:description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">${SOCIAL_MARK}
+<link rel="manifest" href="/app/manifest.webmanifest"><link rel="apple-touch-icon" href="/app/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="First Rungs">
+<script>${THEME_HEAD_JS}</script><link rel="icon" href="${FAVICON}"><style>${CSS}${appCss}</style></head>`;
+  const html = `${head}<body class="app"><a class="skip" href="#app">Skip to content</a>
+<header class="site apphead"><div class="wrap"><a class="brand" href="/app/#/">${MARK}first rungs</a><div class="hright"><div class="sideswitch" id="side" role="group" aria-label="Side" hidden></div>${THEME_TOGGLE}</div></div></header>
+<main><div class="wrap" id="app" tabindex="-1" aria-live="polite"><noscript><p>The First Rungs app needs JavaScript.</p></noscript></div></main>
+<nav class="tabs" id="tabs" aria-label="App" hidden></nav><div class="flash" id="flash" role="status" hidden></div><dialog id="dialog"></dialog>
+<script>${THEME_JS}</script><script type="module" src="/app/app.js"></script></body></html>`;
+  write('app', html); // fills in the share tags; the app page has no analytics mark
+  // Service worker: the app shell is cached on install; the feed is network-first with the cache as fallback,
+  // so ladders a family opened stay usable offline. Feed responses live in their own cache, kept across app updates. Its version changes whenever any app file changes.
+  const shell = ['/app/', '/app/app.js', '/app/protocol.js', '/app/store.js', '/app/manifest.webmanifest', '/app/icon-192.png',
+    ...fs.readdirSync(path.join(here, 'public', 'fonts')).filter((f) => f.endsWith('.woff2')).map((f) => `/fonts/${f}`)];
+  const version = crypto.createHash('sha256').update(html + js + shell.join()).update(fs.readFileSync(path.join(here, 'app', 'protocol.js'))).update(fs.readFileSync(path.join(here, 'app', 'store.js'))).digest('hex').slice(0, 12);
+  fs.writeFileSync(path.join(appDir, 'sw.js'), `// First Rungs app service worker (generated by site/build.mjs). Caches only the app and public ladders. Apache-2.0.
+const V = 'fr-app-${version}', FEED = 'fr-feed', SHELL = ${JSON.stringify(shell)};
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
+self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('fr-app-') && k !== V && k !== FEED).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', (e) => {
+  const u = new URL(e.request.url);
+  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  if (u.pathname.startsWith('/feed/')) { e.respondWith(fetch(e.request).then((r) => { if (r.ok) { const c = r.clone(); caches.open(FEED).then((k) => k.put(e.request, c)); } return r; }).catch(() => caches.match(e.request, { cacheName: FEED }))); return; }
+  if (u.pathname === '/app/' || u.pathname === '/app/index.html') { e.respondWith(caches.match('/app/').then((r) => r || fetch(e.request))); return; }
+  if (u.pathname.startsWith('/app/') || u.pathname.startsWith('/fonts/') || u.pathname.startsWith('/icons/')) e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request).then((n) => { if (n.ok && u.pathname.startsWith('/icons/')) { const c = n.clone(); caches.open(V).then((k) => k.put(e.request, c)); } return n; })));
+});
+`);
+}
+
 // ---------- /design-system/: unlisted reference, built from the repo's own sources (site/design-system.mjs) ----------
 // Nothing on the site links here; noindex, no analytics (write() skips it), and no sitemap lists it.
 {
   const { designSystemBody, DS_JS } = await import('./design-system.mjs');
   const readExample = (f) => JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', f), 'utf8'));
   const HEADER_HTML = page({ body: '' }).match(/<header class="site">[\s\S]*?<\/header>/)[0];
-  const dsCss = applyPlaceholders(fs.readFileSync(path.join(here, 'design-system.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+  const dsCss = applyPlaceholders(fs.readFileSync(path.join(here, 'app.css'), 'utf8') + fs.readFileSync(path.join(here, 'design-system.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
   const { body } = designSystemBody({
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,

@@ -1,0 +1,4 @@
+{
+  "publish": false,
+  "note": "The First Rungs app (site/app/, docs/FAMILY-APP.md). While publish is false, the app is built locally and into preview deployments only, never into production (VERCEL_ENV=production). Set to true only with the maintainer's go-ahead after legal review."
+}

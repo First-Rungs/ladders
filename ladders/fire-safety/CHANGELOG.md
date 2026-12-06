@@ -1,0 +1,4 @@
+# Changelog — Fire Safety
+
+## 1.0.0 — 5 Dec 2026
+- First draft, five named rungs and 27 can-dos: Fire Safety Basics; Smoke Alarms and the Escape Plan; Home Hazard Check; Extinguishers, Public Buildings and Camp; Wildfire Readiness and Teaching Others. Counts toward Family Life and Home Management rung 5 (proposal), with Family Life rung 0 as the entry prerequisite. The learner never fights a fire, lights a fire or takes part in live-fire training; extinguisher practice only on a trainer-run simulator, a water-only trainer or at a demonstration run by a fire department or a qualified fire safety trainer (Safety Gate at rung 4). Smoke alarm batteries are changed with an adult as on Home Repairs rung 1, and the pan-fire response follows Culinary Arts rung 15. Own icon. Status draft; drafted with AI.
