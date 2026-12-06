@@ -7,14 +7,14 @@ can_dos:
   - id: basketball-shooting-4-head-1
     facet: head
     text: "Can name things a teammate might show after a crash to the floor (a headache, dizziness, confusion, blurred sight) and after a long hot practice (cramps, nausea, faintness), say that the teammate's play ends there while an adult is fetched, and put the HEADS UP phrase \"when in doubt, sit them out\" in the learner's own words."
-    mentor_check: "Describe a teammate who falls and seems confused, then one who is cramping on a hot day, and ask what the learner would see and do."
+    mentor_check: "Set two short scenes, a player dazed after hitting the floor and a player cramping late in a hot practice, and have the learner say the warning signs and next step in each."
   - id: basketball-shooting-4-hands-1
     facet: hands
     text: "Can bring the ball toward the hoop at a jog using either hand, cross it over to the other hand partway, and pull up into a shot from a balanced stop that the official would not call a walk."
     mentor_check: "Watch a dribble, stop and shoot drill from each side of the basket."
   - id: basketball-shooting-4-hands-2
     facet: hands
-    text: "Can beat a half-speed defender who is told not to reach, by a burst or a sudden cut while dribbling, keep the ball on the far side from that defender, and score the drive with a layup or a short shot."
+    text: "Can beat a half-speed defender who is told not to reach, by a burst or a sudden cut while dribbling, keep the body between that defender and the ball, and score the drive with a layup or a short shot."
     mentor_check: "Stand in as the half-speed defender for a few drives and see how many end in a score."
   - id: basketball-shooting-4-hands-3
     facet: hands
@@ -50,7 +50,7 @@ ways_to_learn:
     url: https://koreystringer.institute.uconn.edu/heat-acclimatization/
     sponsor: false
   - kind: video
-    title: "Jr. NBA Starter practice plans with drill videos: form shooting, shoot and follow, jump stops and a skills checklist (NBA)"
+    title: "Jr. NBA Starter practice plans: form shooting, shoot and follow and jump stop drills, some with videos, and a skills checklist (NBA)"
     url: https://jr.nba.com/basketball-practice-plans/starter
     sponsor: false
   - kind: website
@@ -72,7 +72,7 @@ A coach's note on the drills and the learner's answers on concussion and heat si
 Travels on most stops before a shot; only goes to one hand; stands still after passing; shrugs off a knock to the head to stay in the game.
 
 ## How a mentor checks it
-- `basketball-shooting-4-head-1`: Describe a teammate who falls and seems confused, then one who is cramping on a hot day, and ask what the learner would see and do.
+- `basketball-shooting-4-head-1`: Set two short scenes, a player dazed after hitting the floor and a player cramping late in a hot practice, and have the learner say the warning signs and next step in each.
 - `basketball-shooting-4-hands-1`: Watch a dribble, stop and shoot drill from each side of the basket.
 - `basketball-shooting-4-hands-2`: Stand in as the half-speed defender for a few drives and see how many end in a score.
 - `basketball-shooting-4-hands-3`: During a give-and-go drill, look for one chest pass and one bounce pass that reach a moving teammate, each followed by a cut and a shot.

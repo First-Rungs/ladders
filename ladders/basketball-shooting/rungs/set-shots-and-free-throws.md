@@ -6,12 +6,12 @@ title: "Set Shots and Free Throws"
 can_dos:
   - id: basketball-shooting-3-head-1
     facet: head
-    text: "Can demonstrate, ball in hand, the walk, the double dribble and the stray step over a line that wipe out a shot, describe what counts as a foul on a shooter, and look up the shooting-foul section in the program's own written rules."
-    mentor_check: "Hand the learner a ball and ask for a walk and a double dribble on the way to the basket, then ask the learner to open the program's rules and find the part on shooting fouls."
+    text: "Can act out with a ball a walk and a double dribble, put out of bounds and a foul on a shooter into the learner's own words, and turn to the section of the program's written rules that covers each."
+    mentor_check: "Hand the learner a ball and ask for a walk and a double dribble, ask what out of bounds and a shooting foul mean, then have the learner open the program's rules and find where each is covered."
   - id: basketball-shooting-3-hands-1
     facet: hands
     text: "Can knock down set shots from short spots the coach tapes around the lane, with one repeatable form from catch to follow-through, in the way the coach shows."
-    mentor_check: "Film or watch five set shots from the taped spots and see whether the motion looks the same each time."
+    mentor_check: "Film five set shots from the taped spots and play them back together: does each one start, release and finish alike?"
   - id: basketball-shooting-3-hands-2
     facet: hands
     text: "Can sink foul shots in a practice round from whichever line the learner's group uses, after a brief pre-shot habit (bounces, a breath, eyes on the rim) that never varies."
@@ -19,7 +19,7 @@ can_dos:
   - id: basketball-shooting-3-heart-1
     facet: heart
     text: "Can keep an honest count of makes and misses in a shooting round, and keep the same routine after a run of misses instead of changing it each shot."
-    mentor_check: "Compare the learner's count with the coach's or a parent's for the same round, and watch the routine after a few misses."
+    mentor_check: "Keep your own tally of one round alongside the learner's, check the two agree, and watch whether the routine holds after misses."
 prerequisites:
   - ladder: basketball-shooting
     rung: close-shots-and-layups
@@ -66,10 +66,10 @@ The learner's shooting record over several practices, checked by a coach or pare
 Changes the shooting motion after every miss; rushes free throws with no routine; rounds the count up; cannot say what traveling is or where the rules are kept.
 
 ## How a mentor checks it
-- `basketball-shooting-3-head-1`: Hand the learner a ball and ask for a walk and a double dribble on the way to the basket, then ask the learner to open the program's rules and find the part on shooting fouls.
-- `basketball-shooting-3-hands-1`: Film or watch five set shots from the taped spots and see whether the motion looks the same each time.
+- `basketball-shooting-3-head-1`: Hand the learner a ball and ask for a walk and a double dribble, ask what out of bounds and a shooting foul mean, then have the learner open the program's rules and find where each is covered.
+- `basketball-shooting-3-hands-1`: Film five set shots from the taped spots and play them back together: does each one start, release and finish alike?
 - `basketball-shooting-3-hands-2`: Have the learner say the pre-shot habit aloud, then count makes over ten foul shots while checking that the habit stays the same.
-- `basketball-shooting-3-heart-1`: Compare the learner's count with the coach's or a parent's for the same round, and watch the routine after a few misses.
+- `basketball-shooting-3-heart-1`: Keep your own tally of one round alongside the learner's, check the two agree, and watch whether the routine holds after misses.
 
 ## Safety
 - `basketball-shooting-3-hands-1`: Shooting happens in drills the coach sets up. Players waiting for a turn stand behind the line the coach marks, out of the path of balls coming off the rim, and nobody walks under the basket to fetch a ball while others are still shooting at it.

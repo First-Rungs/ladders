@@ -6,24 +6,24 @@ title: "Game Shooting and Shot Selection"
 can_dos:
   - id: basketball-shooting-5-head-1
     facet: head
-    text: "Can show with markers on a court diagram how filling the corners and the arc leaves a shooter open, and where the learner goes to be ready to catch and shoot when a teammate holds the ball on a wing or low post."
-    mentor_check: "Give the learner a court diagram and markers, place the ball on the wing and then in the post, and ask where the learner stands each time and why."
+    text: "Can explain why a team spreads out on offense (players bunched together are easy to guard and leave no room to drive), show with markers on a court diagram how filling the corners and the arc leaves a shooter open, and where the learner goes to be ready to catch and shoot when a teammate holds the ball on a wing or low post."
+    mentor_check: "Give the learner a court diagram and markers, place the ball on the wing and then in the post, and ask why the team spreads out and where the learner stands each time."
   - id: basketball-shooting-5-head-2
     facet: head
     text: "Can tell a good shot from a poor one in the learner's own game (open or covered, in range or not, a teammate nearer the basket) and give the reason for one shot taken and one passed up in a recent game."
-    mentor_check: "Pick one shot and one pass-up from a game the mentor saw and ask the learner to name the reason behind each."
+    mentor_check: "Recall one shot the learner took and one the learner passed up in a game you both remember, and have the learner explain each choice."
   - id: basketball-shooting-5-hands-1
     facet: hands
     text: "Can take the shots the coach expects in league games (layups, close shots, free throws and set shots from the learner's own range) and make some of each kind over a few games."
     mentor_check: "Keep a simple chart of the learner's attempts by kind (layup, close, foul shot, set shot) and makes over a few games."
   - id: basketball-shooting-5-hands-2
     facet: hands
-    text: "Can mark one attacker in three-on-three or four-on-four by staying on the hoop side of that player and lifting a hand at the release, never grabbing a jersey, shoving or making contact with the shooter."
-    mentor_check: "Watch the learner defend in a small-sided game and note any fouls called on the learner."
+    text: "Can mark one attacker in three-on-three or four-on-four, keeping to the basket side of that player and raising a hand as the shot leaves, with no grabbing, holding, pushing or other contact with the shooter."
+    mentor_check: "During a small-sided game, follow only the learner on defense and tally fouls whistled against the learner."
   - id: basketball-shooting-5-heart-1
     facet: heart
     text: "Can swing the ball from a contested look to an open teammate still without a basket that game, celebrate that teammate's score from the court or the bench, and go down the handshake line with opponents and officials at the final buzzer."
-    mentor_check: "Ask the coach for one recent pass the learner made instead of shooting, and see whether the learner greets the officials at the final buzzer."
+    mentor_check: "Check with the coach for a recent game in which the learner gave up a shot so a teammate could score, and see the learner join the handshakes at the end."
 prerequisites:
   - ladder: basketball-shooting
     rung: shooting-off-the-dribble-and-pass
@@ -74,11 +74,11 @@ A coach's report or several league games a parent has watched, with a simple sho
 Shoots every time the ball arrives, open or not; stands next to the teammate with the ball; swipes at shooters' arms; leaves before the handshake line.
 
 ## How a mentor checks it
-- `basketball-shooting-5-head-1`: Give the learner a court diagram and markers, place the ball on the wing and then in the post, and ask where the learner stands each time and why.
-- `basketball-shooting-5-head-2`: Pick one shot and one pass-up from a game the mentor saw and ask the learner to name the reason behind each.
+- `basketball-shooting-5-head-1`: Give the learner a court diagram and markers, place the ball on the wing and then in the post, and ask why the team spreads out and where the learner stands each time.
+- `basketball-shooting-5-head-2`: Recall one shot the learner took and one the learner passed up in a game you both remember, and have the learner explain each choice.
 - `basketball-shooting-5-hands-1`: Keep a simple chart of the learner's attempts by kind (layup, close, foul shot, set shot) and makes over a few games.
-- `basketball-shooting-5-hands-2`: Watch the learner defend in a small-sided game and note any fouls called on the learner.
-- `basketball-shooting-5-heart-1`: Ask the coach for one recent pass the learner made instead of shooting, and see whether the learner greets the officials at the final buzzer.
+- `basketball-shooting-5-hands-2`: During a small-sided game, follow only the learner on defense and tally fouls whistled against the learner.
+- `basketball-shooting-5-heart-1`: Check with the coach for a recent game in which the learner gave up a shot so a teammate could score, and see the learner join the handshakes at the end.
 
 ## Safety
 - `basketball-shooting-5-hands-1`: Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor under and around the basket is dry and clear of loose balls before shooting starts. A player who shows any sign of a possible concussion after a blow to the head or body, a fall to the floor or a collision stops playing for the day and tells the coach or a parent at once: when in doubt, sit them out (CDC HEADS UP). The player returns to basketball only after a licensed health professional clears it and through the step-by-step return the program sets.

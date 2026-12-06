@@ -7,19 +7,19 @@ can_dos:
   - id: basketball-shooting-1-head-1
     facet: head
     text: "Can lay out what goes to a first shooting session (court or athletic shoes, clothes that let the arms reach high, a filled water bottle), tie each shoe in a double knot, and tell a parent why sliding about in socks or street shoes on a polished floor leads to falls."
-    mentor_check: "Before leaving home, ask the learner to set out the shoes, clothes and bottle and say why court shoes matter on a gym floor."
+    mentor_check: "On a practice day, let the learner pack the bag unaided, then check the shoes, clothes and bottle and ask what socks would do on a polished floor."
   - id: basketball-shooting-1-head-2
     facet: head
-    text: "Can say what players may and may not do with a hoop (shoot at it only; never hang from the rim or net, swing on the backboard, climb the pole or sit on the base) and why a hoop that comes down could badly hurt someone."
-    mentor_check: "Point up at a hoop and ask what is allowed, what is not, and what a toppling one could do to someone underneath."
+    text: "Can state that a hoop is for shooting only, name four things nobody does to it (hang on the rim or net, swing from the backboard, climb the pole, sit on the base), and explain the injury a toppling hoop could cause."
+    mentor_check: "Standing under a hoop, have the learner name the off-limits parts and explain the danger of one falling."
   - id: basketball-shooting-1-hands-1
     facet: hands
-    text: "Can stand at a shooting spot, bounce the ball a few times in a row with one hand, catch it in both hands and lift it straight into a shot."
-    mentor_check: "At the start of a shooting turn, watch the learner bounce, catch and go up with the ball."
+    text: "Can take the spot the coach marks, bounce the ball several times with one hand without moving the feet, gather it in both hands and push it straight up at the hoop."
+    mentor_check: "On the learner's first turn at the spot, see that the dribble stays low and steady before the ball is gathered and sent up."
   - id: basketball-shooting-1-hands-2
     facet: hands
     text: "Can get the ball, on more than one try, high enough from just in front of a lowered hoop to hit the rim or the glass."
-    mentor_check: "Count the tries that reach the rim or the board during the learner's turns."
+    mentor_check: "Over the learner's turns, keep a tally of shots that touch rim or glass."
   - id: basketball-shooting-1-heart-1
     facet: heart
     text: "Can clamp the ball to the chest and freeze at each whistle, queue behind the shooter until called up, and keep shooting with everyone right through to the closing game."
@@ -38,7 +38,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: video
-    title: "Jr. NBA Starter practice plans with drill videos: form shooting, shoot and follow, jump stops and a skills checklist (NBA)"
+    title: "Jr. NBA Starter practice plans: form shooting, shoot and follow and jump stop drills, some with videos, and a skills checklist (NBA)"
     url: https://jr.nba.com/basketball-practice-plans/starter
     sponsor: false
   - kind: program
@@ -68,10 +68,10 @@ A parent sees one or more first sessions (parent-attested).
 Shoots in socks or with laces flapping; jumps to grab the net between turns; throws the ball at the wall instead of the hoop; runs off with a ball during the coach's talk; leaves the line before a turn.
 
 ## How a mentor checks it
-- `basketball-shooting-1-head-1`: Before leaving home, ask the learner to set out the shoes, clothes and bottle and say why court shoes matter on a gym floor.
-- `basketball-shooting-1-head-2`: Point up at a hoop and ask what is allowed, what is not, and what a toppling one could do to someone underneath.
-- `basketball-shooting-1-hands-1`: At the start of a shooting turn, watch the learner bounce, catch and go up with the ball.
-- `basketball-shooting-1-hands-2`: Count the tries that reach the rim or the board during the learner's turns.
+- `basketball-shooting-1-head-1`: On a practice day, let the learner pack the bag unaided, then check the shoes, clothes and bottle and ask what socks would do on a polished floor.
+- `basketball-shooting-1-head-2`: Standing under a hoop, have the learner name the off-limits parts and explain the danger of one falling.
+- `basketball-shooting-1-hands-1`: On the learner's first turn at the spot, see that the dribble stays low and steady before the ball is gathered and sent up.
+- `basketball-shooting-1-hands-2`: Over the learner's turns, keep a tally of shots that touch rim or glass.
 - `basketball-shooting-1-heart-1`: Blow a whistle twice during the learner's turns and see whether the ball stops dead each time; ask the coach about queueing and the closing game.
 
 ## Safety

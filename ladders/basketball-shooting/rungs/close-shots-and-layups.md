@@ -7,26 +7,26 @@ can_dos:
   - id: basketball-shooting-2-head-1
     facet: head
     text: "Can lead a parent round the court and name the glass and its painted square, the rim, the lane, the blocks, the foul line, the center circle, the baseline and the sidelines, then say which lines a ball must cross to be out."
-    mentor_check: "Let the learner lead the tour, naming each part unprompted, then roll a ball near a line and ask if it is out."
+    mentor_check: "Follow the learner round the court as each marking is named without help, then roll a ball onto a line and ask whether it is in or out."
   - id: basketball-shooting-2-hands-1
     facet: hands
     text: "Can drop in short shots at a lowered hoop from straight on, from the left and from the right, using the painted square on the glass for the angled ones."
     mentor_check: "Watch a round of close shots from three spots and note which go in, including at least one bank shot."
   - id: basketball-shooting-2-hands-2
     facet: hands
-    text: "Can approach on the side of the stronger hand and lay the ball in off that hand, at whatever hoop height the learner's group plays on, in the way the coach shows."
-    mentor_check: "Stand at the baseline during layup lines and see whether the strong-hand finishes go in."
+    text: "Can run in from the strong-hand side and finish a layup off the stronger hand, on the hoop the learner's group uses, with the steps the coach has drilled."
+    mentor_check: "From the baseline during layup lines, tally the strong-hand finishes that drop."
   - id: basketball-shooting-2-hands-3
     facet: hands
-    text: "Can dribble at a walk with one hand from the far baseline to the basket for a close shot, then dribble at a walk with the other hand back to the far baseline, with the ball under control both ways."
-    mentor_check: "Ask the learner to go baseline to basket and back at a walk, and note which hand dribbled each way and whether the ball got loose."
+    text: "Can dribble at a walk with one hand the whole length of the court, from one baseline to the far basket for a close shot, then dribble at a walk with the other hand all the way back to the starting baseline, with the ball under control both ways."
+    mentor_check: "Ask the learner to go from one baseline to the far basket and back at a walk, and note which hand dribbled each way and whether the ball got loose."
   - id: basketball-shooting-2-hands-4
     facet: hands
     text: "Can grab a partner's miss, return it to the partner's hands with a two-handed throw, and take the partner's pass cleanly in both hands with the ball already up by the chest for a shot."
-    mentor_check: "Shoot and rebound with the learner for a few minutes and note whether passes arrive at the chest."
+    mentor_check: "Take turns shooting with the learner; each time the learner rebounds, see if the return pass lands at your chest and the learner's own catch is ready to shoot."
   - id: basketball-shooting-2-heart-1
     facet: heart
-    text: "Can empty some of the water bottle at each break the coach calls, and walk off the court to an adult mid-drill as soon as the learner feels faint, overheated, parched or injured."
+    text: "Can take a few gulps from the bottle whenever the coach calls a break, and leave the court mid-drill for an adult the moment the learner feels faint, overheated, parched or injured."
     mentor_check: "Check the bottle after practice and ask the coach how fast the learner came off the court the last time something felt wrong."
 prerequisites:
   - ladder: basketball-shooting
@@ -46,7 +46,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: video
-    title: "Jr. NBA Starter practice plans with drill videos: form shooting, shoot and follow, jump stops and a skills checklist (NBA)"
+    title: "Jr. NBA Starter practice plans: form shooting, shoot and follow and jump stop drills, some with videos, and a skills checklist (NBA)"
     url: https://jr.nba.com/basketball-practice-plans/starter
     sponsor: false
   - kind: program
@@ -76,11 +76,11 @@ A coach's progress note or several practices a parent has watched (parent-attest
 Shoots only from far out and never uses the backboard; carries the ball to the basket without dribbling; passes that the partner cannot reach; keeps quiet about feeling unwell.
 
 ## How a mentor checks it
-- `basketball-shooting-2-head-1`: Let the learner lead the tour, naming each part unprompted, then roll a ball near a line and ask if it is out.
+- `basketball-shooting-2-head-1`: Follow the learner round the court as each marking is named without help, then roll a ball onto a line and ask whether it is in or out.
 - `basketball-shooting-2-hands-1`: Watch a round of close shots from three spots and note which go in, including at least one bank shot.
-- `basketball-shooting-2-hands-2`: Stand at the baseline during layup lines and see whether the strong-hand finishes go in.
-- `basketball-shooting-2-hands-3`: Ask the learner to go baseline to basket and back at a walk, and note which hand dribbled each way and whether the ball got loose.
-- `basketball-shooting-2-hands-4`: Shoot and rebound with the learner for a few minutes and note whether passes arrive at the chest.
+- `basketball-shooting-2-hands-2`: From the baseline during layup lines, tally the strong-hand finishes that drop.
+- `basketball-shooting-2-hands-3`: Ask the learner to go from one baseline to the far basket and back at a walk, and note which hand dribbled each way and whether the ball got loose.
+- `basketball-shooting-2-hands-4`: Take turns shooting with the learner; each time the learner rebounds, see if the return pass lands at your chest and the learner's own catch is ready to shoot.
 - `basketball-shooting-2-heart-1`: Check the bottle after practice and ask the coach how fast the learner came off the court the last time something felt wrong.
 
 ## Safety
