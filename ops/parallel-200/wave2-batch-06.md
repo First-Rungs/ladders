@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `singing-basics` Singing Basics (skill, authored; Arts; counts toward: voice-singing (this batch)) — merged [#454](https://github.com/First-Rungs/ladders/pull/454), review: PASS WITH FIXES
 11. [ ] `musical-theater` Musical Theater (skill, authored; Arts; counts toward: voice-singing (this batch), theater-acting)
 12. [x] `violin-and-strings` Violin and Strings (field, reference; Arts; parent of: string-orchestra; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music) — merged [#441](https://github.com/First-Rungs/ladders/pull/441), review: PASS WITH FIXES
-13. [ ] `string-orchestra` String Orchestra Playing (skill, authored; Arts; counts toward: violin-and-strings (this batch))
+13. [x] `string-orchestra` String Orchestra Playing (skill, authored; Arts; counts toward: violin-and-strings (this batch)) — merged [#452](https://github.com/First-Rungs/ladders/pull/452), review: PASS WITH FIXES
 14. [ ] `wind-and-brass` Wind and Brass Instruments (field, reference; Arts; parent of: recorder, marching-band; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music)
 15. [ ] `recorder` Recorder (skill, authored; Arts; counts toward: wind-and-brass (this batch))
 16. [ ] `marching-band` Marching Band (skill, authored; Arts; counts toward: wind-and-brass (this batch), drums-and-percussion (this batch); **likely Safety Gate:** heat and long rehearsals)
@@ -74,6 +74,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Drums and Percussion: ABRSM's About Performance Grades page lists an Initial Grade for Drum Kit, so ABRSM may now examine drum kit; that ladder's note and review say it does not. Recheck and map if confirmed.
 - Violin and Strings: ICON-MAP row `violin-and-strings,violin-and-strings`; institutions row for ASTA; confirm ABRSM ARSM for bowed strings, Trinity grade RQF levels, RCM viola and double bass, and ASTACAP levels before promotion.
 - Singing Basics: add `singing-basics` to feeds on Voice and Singing and Music Performance; ICON-MAP row `singing-basics,voice-singing`; optional line in Choir Singing's scope that solo singing belongs to Singing Basics.
+- String Orchestra Playing: add `string-orchestra` to feeds on Violin and Strings and Music Performance; ICON-MAP row `string-orchestra,violin-and-strings`; rung-summary house note gains a fourth case; institutions rows for ASTA and Carnegie Hall (Weill Music Institute).
 
 ## Log
 
@@ -92,4 +93,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Voice and Singing 0.1.0 reference field merged (PR #442). Maps ABRSM Singing, RCM Voice, Trinity Singing, Trinity Rock & Pop Vocals and RSL Vocals by level name, placed as on Guitar and Piano. New icon. No Safety Gate.
 - Violin and Strings 0.1.0 reference field merged (PR #441). Maps ABRSM Bowed Strings, RCM Violin and Cello, Trinity strings by level name, placed as on Guitar and Piano. New icon. No Safety Gate.
 - Singing Basics 1.0.0 merged (PR #454). Counts toward Voice and Singing 20 (one-route) and Music Performance 20 (met whole). No new gate (AP35).
+- String Orchestra Playing 1.0.0 merged (PR #452). Counts toward Violin and Strings 20 (rung summary) and Music Performance 20 (met whole). No Safety Gate; acoustic school concerts with adults in charge.
 
