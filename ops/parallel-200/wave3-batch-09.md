@@ -1,0 +1,32 @@
+# Wave three, batch 09: field ladders from the coverage list
+
+Owner: parallel drafting thread 09, the same thread that owns `batch-09.md` and `wave2-batch-09.md`. Only this thread edits this file. Work top to bottom.
+
+Why these: `catalog/coverage/new-ladders.csv` lists 79 proposed ladders that close the last gaps in degree coverage (`catalog/coverage/DEGREES.md`) and career coverage. Wave three splits them across the ten drafting threads by row: batch 09 takes data rows 9, 19, 29, 39, 49, 59, 69 and 79. The catalog and breadth rows for all eight were added first, in the pull request that added this file. Families follow the current families, so one row differs from the coverage file's older category: Commercial Maritime Operations is filed under Transportation & logistics, beside Rail Operations, instead of Technology. The rows are not trades, home or civic fields; batch 09 takes them by row position, as every wave-three batch does.
+
+8 field ladders. Follow the same loop as `README.md` and `WAVE-2.md`: Draft only, independent review, Safety Gates held for Jordan. Every field ladder carries a `who_masters` block (`docs/WHO-MASTERS.md`) and a `workforce_entry` (`docs/FIRST-JOB.md`), and adds its rows to `catalog/field-interests.csv`, `catalog/field-riasec.csv` (`node tools/field-riasec.mjs`, docs/QUESTIONNAIRE.md) and `catalog/field-traits.csv`. Licensed fields follow the 4 Dec 2026 ruling in `ops/PACKET.md`: 100 is master-level practice and the base license sits around 70 to 80. The 6 Dec 2026 doctoral exception (100 is the graduating doctor) covers Medicine, Veterinary Medicine and Dentistry, and Podiatry by precedent (Coordinator, 6 Dec 2026; see ops/LOG.md).
+
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
+
+## Ladders
+
+1. [ ] `neuroscience` Neuroscience (field, authored; Sciences & math; new-ladders row 9; brain and nervous system from molecules to behavior, between biology, psychology and physiology-and-pharmacology; **likely Safety Gate:** dissection tools, lab chemicals, research with human participants and animals)
+2. [ ] `engineering-science` Engineering Science (field, authored; Technology; new-ladders row 19; general and integrated engineering across the discipline ladders; the FE exam as a pointer, not a license rung; **likely Safety Gate:** workshop and power tools, mains electricity, lab work)
+3. [ ] `podiatry` Podiatry (field, authored; Health & care; new-ladders row 29; licensed doctoral profession (DPM); doctoral exception applied by precedent: 100 is the graduating podiatric physician, school entry at 70, license past 100; Safety Gates reuse the Medicine rungs 40 to 100 gates)
+4. [ ] `process-plant-operations` Process and Plant Operations (field, authored; Trades & making; new-ladders row 39; chemical, power, gas and water process operators; **likely Safety Gate:** plant visits, pressure, heat, hazardous chemicals, youth-labor rules)
+5. [ ] `leather-and-footwear` Leather and Footwear Production (field, authored; Trades & making; new-ladders row 49; production-scale footwear and leather goods, beside the craft ladder leatherwork; **likely Safety Gate:** knives, skiving and stitching machines, tanning chemicals)
+6. [ ] `maritime-operations` Commercial Maritime Operations (field, authored; Transportation & logistics, moved from the coverage row's Technology; new-ladders row 59; deck and engine work on commercial vessels, beside seamanship-and-boating; credentials from the U.S. Coast Guard (Merchant Mariner Credential) and STCW; **likely Safety Gate:** water, vessels underway, deck machinery)
+7. [ ] `logging-and-forestry-operations` Logging and Forest Operations (field, authored; Food & farming; new-ladders row 69; harvesting work beside forestry; **likely Safety Gate:** chainsaws, felling, logging machinery; logging is a hazardous occupation closed to minors under federal youth-labor rules)
+8. [ ] `taxidermy` Taxidermy (field, authored; Trades & making; new-ladders row 79; **likely Safety Gate:** blades, preservation chemicals, wildlife and salvage law (legal risk))
+
+## Held for Jordan
+
+Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format.
+
+- None open. The Podiatry scale question was applied by precedent of the 6 Dec doctoral-fields ruling (option A; Coordinator, 6 Dec 2026; Jordan may overrule); see ops/LOG.md.
+
+## Follow-ups for the consolidation pass
+
+## Log
+
+- 6 Dec 2026: file created from rows 9, 19, 29, 39, 49, 59, 69 and 79 of `catalog/coverage/new-ladders.csv` (resumed job 6b), with the eight catalog and breadth rows.

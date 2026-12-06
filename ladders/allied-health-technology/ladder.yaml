@@ -3,7 +3,7 @@ name: Allied Health Technology
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Running the equipment that measures, supports and protects patients beside
   physicians and nurses: from counting a pulse and keeping hands clean, through
@@ -135,7 +135,7 @@ credential_crosswalk:
   - credential: Certified Respiratory Therapist (CRT) and Registered Respiratory Therapist (RRT), with a state respiratory care license
     issuer: National Board for Respiratory Care; each state
     rung: 70
-    url: https://www.nbrc.org/examinations/
+    url: https://www.nbrc.org/
     note: The Therapist Multiple-Choice Examination leads to CRT, and with the Clinical Simulation Examination to RRT, after an accredited respiratory care program (CoARC accredits them). Most states license respiratory therapists. RRT, with the state license, meets the rung's credential can-do.
   - credential: Certified Surgical Technologist (CST)
     issuer: National Board of Surgical Technology and Surgical Assisting
@@ -170,7 +170,7 @@ credential_crosswalk:
   - credential: Adult Critical Care Specialist (ACCS), Neonatal/Pediatric Specialist (NPS) or Sleep Disorders Specialist (SDS)
     issuer: National Board for Respiratory Care
     rung: 90
-    url: https://www.nbrc.org/examinations/
+    url: https://www.nbrc.org/
     note: Specialty credentials for credentialed respiratory therapists. One example that meets the rung's advanced credential can-do.
   - credential: Certified Surgical First Assistant (CSFA)
     issuer: National Board of Surgical Technology and Surgical Assisting
@@ -210,7 +210,7 @@ credential_crosswalk:
 sources:
   - title: Examinations (CRT, RRT, CPFT, RPFT and specialty credentials)
     publisher: National Board for Respiratory Care
-    url: https://www.nbrc.org/examinations/
+    url: https://www.nbrc.org/
     used_for: the respiratory therapy credentials placed at 70 (CRT, RRT) and 90 (ACCS, NPS, SDS); cited, never copied
   - title: NBSTSA home and CST eligibility
     publisher: National Board of Surgical Technology and Surgical Assisting
