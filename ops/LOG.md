@@ -3,6 +3,9 @@
 ## Sun 6 Dec 2026 — Ruling: contributors are tied to a verified email (branch site/email-verified-contributors)
 - Founder's rulings: credit goes to the person who sends a form, tied to their email by a confirm link, with no accounts; records kept in the private intake repo (not a hosted database). Built switched off behind PEOPLE_ENABLED (docs/PEOPLE.md): confirm and manage links, private store, public export (community/form-contributions.json), credit only for maintainer-accepted contributions, weekly cap, per-address limit, throwaway-address block, copy check, revoke; "How credit works" on /contribute/, /contribute/maintain/, every form and /privacy/.
 
+## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
+- Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
+
 ## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
 - Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
 - `tools/career-data.mjs` builds `catalog/career-data.csv`. Career cards now show how hard each career is to get into and what the work rewards; pay and outlook follow once the BLS files land.
