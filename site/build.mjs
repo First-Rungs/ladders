@@ -33,6 +33,8 @@ const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Automation is taking out the first career rungs.';
 const DESCRIPTOR = 'Prepare your young ones early to go beyond them.';
+// The homepage hero eyebrow (ruled 6 Dec).
+const HERO_EYEBROW = 'Get past the first rungs before the first job';
 // The homepage and share-preview title (ruled 6 Dec).
 const HOME_TITLE = 'First Rungs · Explore fields extra young, then commit to early mastery.';
 // Zones on every 0–100 field track (Jordan, 4 Dec 2026; Explore renamed Foundations, 6 Dec 2026): build the foundations of the chosen field,
@@ -595,7 +597,7 @@ const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" ar
 
 write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
-<p class="eyebrow">${TAGLINE.replace(/\.$/, '')}</p>
+<p class="eyebrow">${HERO_EYEBROW}</p>
 <h1>What was your child born to do?</h1>
 <p class="descriptor">${DESCRIPTOR}</p>
 <p class="lede">AI and robotics are taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>

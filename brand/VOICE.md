@@ -12,6 +12,7 @@ Use them word for word.
 - **Headline (ruled):** What was your child born to do?
 - **Tagline (ruled 6 Dec 2026, revised):** Automation is taking out the first career rungs.
 - **Descriptor (ruled 6 Dec 2026, revised):** Prepare your young ones early to go beyond them.
+- **Homepage hero eyebrow (ruled 6 Dec 2026):** Get past the first rungs before the first job
 - **Homepage title (ruled 6 Dec 2026):** First Rungs · Explore fields extra young, then commit to early mastery.
 - **Purpose line (ruled 6 Dec 2026):** AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
 - **Rallying line:** Find what you were born to do. (About page only; never added to the lockup.)
