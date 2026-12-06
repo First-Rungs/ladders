@@ -189,9 +189,6 @@ const breadthOf = (() => {
   const cols = splitCsvRow(head); const iId = cols.indexOf('id'); const iLife = cols.indexOf('life'); const iWork = cols.indexOf('work');
   return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); const life = Number(v[iLife]); const work = Number(v[iWork]); return [v[iId], { life, work, breadth: life + work }]; }));
 })();
-const breadthScore = (l) => (breadthOf[l.id] ? breadthOf[l.id].breadth : -1);
-const byBreadth = (a, b) => breadthScore(b) - breadthScore(a) || ((breadthOf[b.id] || {}).work || 0) - ((breadthOf[a.id] || {}).work || 0) || a.name.localeCompare(b.name);
-for (const l of ladders) if (l.size === 'field' && !breadthOf[l.id]) console.warn(`breadth: no score for field ladder ${l.id} in catalog/breadth.csv; it sorts last in its category`);
 const familySlug = (name) => name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 for (const l of ladders) l.family = l.family || catalogFamily[l.id] || 'More ladders';
 // Field ladders lead; each skill ladder sits under the first live field ladder it counts toward
@@ -202,10 +199,10 @@ const homeParent = (s) => { const c = (s.counts_toward || []).find((x) => liveFi
 const feedersOf = (f) => ladders.filter((s) => s.size === 'skill' && (s.counts_toward || []).some((c) => c.ladder === f.id)).sort(byName);
 const groupedUnder = (f) => ladders.filter((s) => s.size === 'skill' && homeParent(s) === f).sort(byName);
 // Categories are listed alphabetically everywhere (homepage tiles, /ladders and its jump nav);
-// inside each, field ladders run by breadth (byBreadth above).
+// inside each, field ladders run alphabetically (ruled by the maintainer, 6 Dec 2026), then skill ladders.
 const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.localeCompare(b))
   .map((name) => {
-    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byBreadth);
+    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byName);
     const loose = ladders.filter((l) => l.family === name && l.size === 'skill' && !homeParent(l)).sort(byName);
     const grouped = fields.flatMap(groupedUnder);
     return { name, slug: familySlug(name), fields, loose, skillCount: grouped.length + loose.length, ladders: [...fields, ...grouped, ...loose] };

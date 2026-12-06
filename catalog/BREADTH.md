@@ -1,6 +1,6 @@
-# Breadth: ordering field ladders within a category
+# Breadth: how broadly each field applies
 
-Within each category on firstrungs.org, field ladders run from the most broadly applicable to the least. Leadership leads Leadership & service; Reading leads Language & communication; Mathematics leads Sciences & math. The scores live in `catalog/breadth.csv`, one row per catalogued field ladder, so a new ladder takes its place as soon as it goes live.
+Each field ladder has a breadth score: how broadly it applies to people's lives and work. The scores live in `catalog/breadth.csv`, one row per catalogued field ladder, and are published in the feed as `breadth`. They no longer set the order on the site: the maintainer ruled on 6 Dec 2026 that ladders within a category are listed alphabetically.
 
 ## The score
 
@@ -33,4 +33,4 @@ Ties break on `work`, then on the ladder name.
 
 The scores are Draft, like everything else in the standard. Anyone may propose a change by pull request with a short reason in the description. Keep `life` and `work` whole numbers from 0 to 50.
 
-When a new field ladder enters `catalog/catalog.csv`, add its row to `catalog/breadth.csv` in the same change. A live field ladder without a row still builds: it sorts last in its category and the build prints a warning.
+When a new field ladder enters `catalog/catalog.csv`, add its row to `catalog/breadth.csv` in the same change. A live field ladder without a row still builds; the feed then omits its `breadth`.
