@@ -20,7 +20,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 8. [x] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs) — [#523](https://github.com/First-Rungs/ladders/pull/523), review PASS WITH FIXES
 9. [x] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law) — [#537](https://github.com/First-Rungs/ladders/pull/537), review PASS WITH FIXES
 10. [x] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals) — [#547](https://github.com/First-Rungs/ladders/pull/547), review PASS WITH FIXES
-11. [ ] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals)
+11. [~] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals) — PR pending
 12. [ ] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making)
 13. [ ] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch))
 14. [ ] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch))
