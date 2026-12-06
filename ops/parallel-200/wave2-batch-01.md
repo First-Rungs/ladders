@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `soccer` Soccer (field, authored; Athletics; parent of: soccer-skills, goalkeeping, sports-officiating; **likely Safety Gate:** heading the ball (age limits set by US Soccer))
+1. [~] `soccer` Soccer (field, authored; Athletics; parent of: soccer-skills, goalkeeping, sports-officiating; **likely Safety Gate:** heading the ball (age limits set by US Soccer))
 2. [ ] `soccer-skills` Soccer Ball Skills (skill, authored; Athletics; counts toward: soccer (this batch))
 3. [ ] `goalkeeping` Goalkeeping (skill, authored; Athletics; counts toward: soccer (this batch); **likely Safety Gate:** diving, collisions)
 4. [ ] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating)
@@ -35,9 +35,14 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
+- **Soccer (draft, parallel wave 2 batch 01, PR #NNN): rung 25, heading the ball.** As drafted: no heading at all on rungs 0 to 20. From rung 25, heading only within U.S. Soccer's current heading guidance and the current rules of the league or school association that governs the game (U.S. Soccer members such as US Youth Soccer, or NFHS for high school); the guidance is described only as barring heading for the youngest players and limiting practice heading for the next group, with no ages written and the learner and a parent asked to find the current version. First Rungs teaches no heading technique. A coach with a current U.S. Soccer license or the school's coaching certification introduces heading in practice, keeps practice heading within the limits, decides readiness and signs off; a parent's word is not enough; a parent knows when heading begins and may opt the learner out. Any player with concussion signs leaves play and returns only with a licensed health professional's clearance. Also written in: shin guards and the gear the rules require, anchored goals and no climbing on goals (rung 0); heat, hydration and lightning per U.S. Soccer's Recognize to Recover (5, 15, 30); concussion recognition and "when in doubt, sit them out" per CDC HEADS UP (15, 25); tackles learned in practice, sliding tackles only where the league allows (20); goalkeeper diving only in coach-run practice on soft ground or mats (10, 15); club linesperson and Grassroots refereeing only with a referee or assignor and a responsible adult (30, 35); safeguarding when helping coach (50, 60). Options: (a) approve as written; (b) also name the U.S. Soccer age limits in the scope as labels once an expert confirms the current guidance; (c) move heading up to rung 30 so it sits after a full competitive season. Recommendation: (a); it follows the Climbing belay-check pattern, as in the held Ice Hockey 40 and Martial Arts 25 gates.
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
+- `soccer`: ICON-MAP row `soccer,soccer`; add `soccer-skills`, `goalkeeping` and `sports-officiating` to `feeds` on soccer once they merge; institutions.csv rows for U.S. Soccer, US Youth Soccer, The IFAB, NFHS and CDC (HEADS UP) if missing; confirm the current U.S. Soccer heading guidance, the fifth referee license stage and the current coaching license names.
+
 ## Log
 
+- soccer · PR #NNN · review pending · 13 web fetches (plus 8 searches)
