@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 13. [x] `sculpture` Sculpture (field, authored; Arts; parent of: polymer-clay, origami, paper-crafts, candle-making; youth sources: merit badge: Sculpture; **likely Safety Gate:** carving tools, kilns, welding at higher rungs) — [PR #616](https://github.com/First-Rungs/ladders/pull/616), review: PASS WITH FIXES
 14. [x] `polymer-clay` Polymer Clay (skill, authored; Arts; counts toward: sculpture (this batch); **likely Safety Gate:** oven curing) — [PR #623](https://github.com/First-Rungs/ladders/pull/623), review: PASS WITH FIXES
 15. [x] `origami` Origami (skill, authored; Arts; counts toward: sculpture (this batch)) — [PR #636](https://github.com/First-Rungs/ladders/pull/636), review: PASS WITH FIXES
-16. [~] `paper-crafts` Paper Crafts (skill, authored; Arts; counts toward: sculpture (this batch), heritage-crafts) — PR #658
+16. [x] `paper-crafts` Paper Crafts (skill, authored; Arts; counts toward: sculpture (this batch), heritage-crafts) — [PR #658](https://github.com/First-Rungs/ladders/pull/658), review: PASS WITH FIXES
 17. [ ] `candle-making` Candle Making (skill, authored; Arts; counts toward: sculpture (this batch); **likely Safety Gate:** hot wax and flame)
 18. [ ] `cosmetology` Cosmetology and Barbering (field, authored; Trades & making; parent of: hair-braiding, nail-art; **likely Safety Gate:** chemicals, heat tools, licensed practice)
 19. [ ] `hair-braiding` Hair Braiding (skill, authored; Trades & making; counts toward: cosmetology (this batch))
