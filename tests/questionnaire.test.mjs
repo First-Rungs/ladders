@@ -357,7 +357,7 @@ test('show the why: each line names the answers that led to the field', () => {
     const a = leaning(t);
     for (const p of recommend(withRelated, a).picks) {
       const line = whyLine(p);
-      assert.ok(line.length < 200, line);
+      assert.ok(line.length < 230, line);
       if (p.led.items.length) {
         assert.match(line, /^From the answers "/);
         for (const it of p.led.items) assert.ok(line.includes(ITEMS.find((i) => i.id === it.id).short), line);

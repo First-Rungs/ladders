@@ -103,7 +103,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     // Fit the list and the box above the footer: when every "why" line wraps to two lines
     // (categories ticked), tighten the gap between fields instead of running into the footer.
     const whyLead = 8.5 * 1.35;
-    const whyLines = picks.map((pk) => clip(wrap(`${pk.field.family}. ${pk.why}`, reg, 8.5, INNER - 26), 2).length);
+    const whyLines = picks.map((pk) => clip(wrap(`${pk.field.family}. ${pk.why}`, reg, 8.5, INNER - 26), 3).length);
     const boxLines = [wrap(HOW_TO_USE, reg, 9, INNER - 24).length, full ? 0 : wrap(MORE, reg, 8.5, INNER - 24).length];
     const boxH = 34 + boxLines[0] * 9 * 1.35 + (boxLines[1] ? 2 + boxLines[1] * 8.5 * 1.35 : 0);
     const listH = whyLines.reduce((s, n) => s + 12 + n * whyLead, 0) + 4;
@@ -116,7 +116,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       text(p, pk.field.name, M + 26, y, { size: 12, font: bold });
       right(p, `${site}/ladders/${pk.field.id}/`, W - M, y, { size: 8, color: C.accent });
       y -= 12;
-      y = para(p, `${pk.field.family}. ${pk.why}`, M + 26, y, { size: 8.5, color: C.muted, width: INNER - 26, max: 2 });
+      y = para(p, `${pk.field.family}. ${pk.why}`, M + 26, y, { size: 8.5, color: C.muted, width: INNER - 26, max: 3 });
       y -= gap;
     });
     y -= 4;
@@ -147,7 +147,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     y -= 16;
     y = para(p, f.summary, M, y, { size: 9.5, max: 2 });
     y -= 4;
-    y = para(p, pk.why, M, y, { size: 9, color: C.muted, max: 2 });
+    y = para(p, pk.why, M, y, { size: 9, color: C.muted, max: 3 });
     y -= 14;
 
     // Left column: first rungs. Right column: credentials and where to meet people.

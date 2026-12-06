@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Job 12: questionnaire scoring fixes q2 (branch questionnaire/scoring-fixes)
+- Six fixes approved by Jordan (6 Dec): O*NET 31.0 six-score profile per field (catalog/field-riasec.csv, tools/field-riasec.mjs; 28 fields derived from listed careers, noted), correlation matching, ties by answer hash not alphabet, related-field cap (at most three closely related together), confidence level, parent adjustments, optional teen version (sends nothing), one "why" line naming the answers. Fields that can reach a top ten: 152 of 197 before (20,000 random answer sets), 196 after by random answers and all 197 by answers shaped to each field.
+
 ## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
 - /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
 - Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).

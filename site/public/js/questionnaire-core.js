@@ -106,7 +106,7 @@ export const RELATED_CAREERS = 3;
 export const MAX_RELATED = 2;
 export const TOP_N = 10;
 // A parent adjustment moves one type by this much on the 1 to 5 scale: "seen more" or "seen less".
-export const ADJUST_STEP = 0.5;
+export const ADJUST_STEP = 1;
 
 const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
 const validAnswer = (v) => Number.isInteger(v) && v >= 1 && v <= 5;
@@ -218,11 +218,11 @@ export function recommend(fields, answers, families = [], { n = TOP_N, maxPerFam
 }
 
 // The answers that led to a field: among the types the child is above their own average on and the
-// field's careers also lean to, the answers rated highest (4 or 5, else 3), at most two.
+// field's careers also lean to (the field's strongest first), the answers rated highest (3 or more), at most two.
 export function ledBy(field, answers, prof) {
   const fr = field.riasec; const fm = mean(TYPE_KEYS.map((t) => fr[t]));
   const types = TYPE_KEYS.filter((t) => prof.centered[t] > 0 && fr[t] > fm)
-    .sort((a, b) => prof.centered[b] * (fr[b] - fm) - prof.centered[a] * (fr[a] - fm) || TYPE_KEYS.indexOf(a) - TYPE_KEYS.indexOf(b));
+    .sort((a, b) => fr[b] - fr[a] || TYPE_KEYS.indexOf(a) - TYPE_KEYS.indexOf(b)); // what the field leans to most comes first
   const items = [];
   for (const t of types) {
     const best = ITEMS.filter((i) => i.type === t && validAnswer(answers[i.id]) && answers[i.id] >= 3)
@@ -281,7 +281,7 @@ export function whyLine(pick, form = 'parent') {
   if (pick.flat) parts.push(teen ? 'The answers show no clear leaning yet. Read the higher rungs to see which field draws you.' : 'The answers show no clear leaning yet. Read the higher rungs together to see which field draws your child.');
   else if (led.items.length) {
     const named = led.items.map((it) => `"${ITEM_BY_ID[it.id].short}" (${LEVEL_WORD[it.value]})`);
-    parts.push(`From the answers ${named.join(' and ')}.`);
+    parts.push(`From the answers ${named.join(' and ')}. Its careers lean most to ${typeName(fieldTop(pick.field)[0]).toLowerCase()}.`);
   } else parts.push('A close fit by the overall shape of the answers, worth comparing.');
   if (!pick.flat && led.adjusted.length) parts.push(`A parent marked ${typeName(led.adjusted[0]).toLowerCase()} as seen more.`);
   if (pick.familyPicked) parts.push(teen ? `You already return to ${pick.field.family.toLowerCase()}.` : `Your child already returns to ${pick.field.family.toLowerCase()}.`);
