@@ -8,13 +8,13 @@ The narration is a synthesized voice. None of the videos uses the founder's face
 
 Audience and goal: a new visitor to the homepage; what First Rungs is for and how the site is organized (categories, field and skill ladders, rungs and can-dos, the three parts). It describes the site at the level of ideas, not page layout, so it stays true as pages change. Call to action: find a ladder.
 
-Running time: about 84 seconds.
+Running time: about 92 seconds. The homepage shows it paused on the 0 to 100 field ladder (the poster is 2.2 seconds into the ladders scene).
 
 | Scene | On screen | Narration |
 |---|---|---|
 | hook (12 s) | Welcome title: "What was your child born to do?", then what First Rungs is for. | What was your child born to do? First Rungs is the reference tool parents and caregivers use to help a young person climb past the first rungs of a field before their first job. |
 | why (14 s) | Why it matters now, in two lines, then the descriptor. | AI and robots are taking the first rungs of many careers. The work that is left rewards real mastery. So young people should reach their first job already past the first rungs of the field they chose. |
-| categories (16 s) | The twelve category tiles with their icons, as on the homepage. | The site is a library of ladders. Each ladder describes what mastery takes in one field, and the ladders are grouped into categories, from the arts and athletics to technology and the trades. Search by name, or browse a category. |
+| categories (24 s) | The Foundation ladders tile first, then the sixteen category tiles with their icons, as on the homepage and the Ladders page. | The site is a library of ladders. Each ladder describes what mastery takes in one field. The foundation ladders come first, like reading, writing and personal finance. Career pages draw on them. Then the ladders are grouped into categories, from the arts and athletics to education, technology and the trades. Search by name, or browse a category. |
 | ladders (10 s) | The 0 to 100 track with Foundations, Commit and Master zones filling in; then four Culinary Arts skill ladders as chips. | A field ladder runs from 0, knowing nothing, to 100, master level. Skill ladders are short ladders for one skill that count toward a field. |
 | rung (9 s) | A rung card (Culinary Arts, rung 80) with Head, Hands and Heart can-dos; "Yes" and "Not yet" appear. | Each rung lists a few can-dos, across head, hands and heart. A mentor you trust watches each one, and says yes, or not yet. |
 | pillars (14 s) | The three parts with their icons, and the line that First Rungs holds no data about children. | So First Rungs has three parts: the ladders, Mentor Checks, where someone you trust confirms each can-do, and portable records that your family keeps, in any app. First Rungs never holds data about children. |

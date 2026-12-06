@@ -120,7 +120,7 @@ test('every button is the one button', () => {
 // Cards (brand/DESIGN-RULES.md): every card uses the card or field-card radius.
 test('cards use one of the two card radii', () => {
   const sheets = ['styles.css', 'climb-card.css', 'app.css'].map((f) => fs.readFileSync(path.join(ROOT, 'site', f), 'utf8')).join('\n');
-  for (const sel of ['.card', '.rv-rung', '.fam', '.made li', '.path', '.pcard', '.rungdemo', '.founder', '.askcta', '.invitecard', '.choice', '.fcard', '.rd-track', '.lt']) {
+  for (const sel of ['.card', '.rv-rung', '.fam', '.made li', '.path', '.pcard', '.founder', '.askcta', '.invitecard', '.choice', '.fcard', '.lt']) {
     const m = sheets.match(new RegExp(`(?:^|[}\\n])${sel.replace(/[.]/g, '\\.')}\\{([^}]*)\\}`));
     assert.ok(m, `${sel} rule found`);
     assert.match(m[1], /border-radius:var\(--(card|field-card)-radius\)/, `${sel} uses a card radius`);
