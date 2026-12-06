@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 01 (wave two): Flag Football 1.0.0 draft (branch parallel-01/flag-football, PR #746)
+- Skill ladder, 5 rungs, 19 can-dos, counts toward Football (flag and tackle) 20 for the flag play strand (mapped to the field's real can-dos 00 to 20 hands-2, 05 and 10 hands-3). Parent notes only, no new Safety Gate. needs review: #746 (no reviewer subagent in this run; not merged). Web: about 8 fetches.
+
 ## Sun 6 Dec 2026 — Site & Repo: a career page for every career (branch careers/all-pages)
 - /careers/<slug>/ for every O*NET career a live field ladder prepares for, from the approved pilot template (site/careers.mjs, docs/CAREER-PAGES.md); the five pilot pages keep their hand-written content. Still hidden: noindex, linked from nowhere. Generated pages use the O*NET title, have no job-ready rung, and say "Coming" for experience ideas. Pay and outlook tiles show BLS figures where catalog/career-data.csv has them and "Coming" where not. Gaps list capped at six. Questionnaire report source line names OEWS and Employment Projections with their release years from the data.
 - Includes the career data pass (careers/full-data-pass). Held for Jordan: not merged.
