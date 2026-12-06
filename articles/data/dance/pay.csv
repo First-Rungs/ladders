@@ -1,4 +1,4 @@
-label,value,highlight,low10,high10,soc,source
-"College art, drama and music teachers",78620,1,,,25-1121,BLS OOH Postsecondary Teachers (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Arts and Design Occupations home (May 2025)
-Fitness trainers and instructors,47160,1,28800,83100,39-9031,BLS OOH Fitness Trainers and Instructors (Pay; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+"College art, drama and music teachers",78620,1,,,25-1121,25-1121.00,BLS OOH Postsecondary Teachers (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Arts and Design Occupations home (May 2025)
+Fitness trainers and instructors,47160,1,28800,83100,39-9031,39-9031.00,BLS OOH Fitness Trainers and Instructors (Pay; May 2025)
