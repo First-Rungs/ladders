@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `psychology` Psychology (field, authored; Sciences & math; parent of: memory-techniques, mindfulness; **likely Safety Gate:** no diagnosing; research with people needs consent) — [#401](https://github.com/First-Rungs/ladders/pull/401), review PASS WITH FIXES
 2. [x] `memory-techniques` Memory Techniques (skill, authored; Sciences & math; counts toward: psychology (this batch)) — [#419](https://github.com/First-Rungs/ladders/pull/419), review PASS WITH FIXES
-3. [ ] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress)
+3. [~] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress) — PR pending
 4. [ ] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife)
 5. [ ] `tide-pooling` Tide Pooling (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** tides and waves; leave animals in place)
 6. [ ] `aquarium-keeping` Aquarium Keeping (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** electricity and water)
