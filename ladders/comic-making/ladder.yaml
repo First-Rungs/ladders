@@ -1,0 +1,95 @@
+id: comic-making
+name: Comic Making
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: comics-and-cartooning
+summary: >
+  Making whole comics from idea to reader: a story told in panels, a script and
+  thumbnails, a page laid out in reading order, lettered balloons, pacing and
+  page turns, inks and color, and a finished minicomic or zine that is printed,
+  folded and shared safely.
+why_it_matters: >
+  A finished comic is a small book that one young person can write, draw, print
+  and hand to a reader. Digital and AI tools can now fill colors, set lettering and
+  even produce panels, so the maker who matters plans the story, judges every page
+  against what they meant, says which tools they used, and finishes the work.
+scope: >
+  The whole process of making short comics, by hand or digitally: a story idea,
+  a short script and thumbnails, panels and page layout, reading order (including
+  right-to-left manga pages), speech and thought balloons, captions, sound effects
+  and lettering, pacing and page turns, inking and coloring, finishing a comic of
+  several pages, and printing, folding, trimming and stapling a minicomic or
+  one-sheet zine to share at a club, library or school fair or through a
+  parent-managed account. Drawing in a manga style belongs to Manga Drawing, and
+  designing characters (model sheets, expressions, poses) to Character Design;
+  this ladder is about making the whole comic. Long-form comics, webcomic
+  schedules, editorial cartooning and the comics business belong to the Comics
+  and Cartooning field ladder. Counts toward Comics and Cartooning rung 30 as the
+  comic-making part of that rung: the top rung, with the rungs below it, meets
+  every can-do of field rungs 5, 10, 20, 25 and 30 and the comics-jam can-do of
+  rung 15. The cartoon-character can-dos of field rung 15
+  (comics-and-cartooning-15-head-1, -15-hands-1 and -15-hands-2: simplifying and
+  exaggerating, an expression sheet, action poses) are not met here; they are
+  climbed on the field ladder or on Character Design. The craft-knife, dip-pen,
+  online-publishing and events parts follow the Comics and Cartooning rung 25
+  Safety Gate and raise no new gate.
+rungs:
+  - slug: story-in-panels
+    name: Story in Panels
+  - slug: script-and-thumbnails
+    name: Script and Thumbnails
+  - slug: balloons-and-lettering
+    name: Balloons and Lettering
+  - slug: pacing-inks-and-color
+    name: Pacing, Inks and Color
+  - slug: minicomic-and-sharing
+    name: Minicomic and Sharing
+counts_toward:
+  - ladder: comics-and-cartooning
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [sketching]
+  feeds: [comics-and-cartooning]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Comics and Cartooning field ladder, rungs 5 to 30 and the rung 25 Safety Gate
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/comics-and-cartooning/
+    used_for: the counts_toward placement, the can-do by can-do match, and the safety rules tied to rung 25
+  - title: Making a Minicomic (Mac McCool)
+    publisher: National Association of Comics Art Educators, hosted by The Center for Cartoon Studies
+    url: https://www.cartoonstudies.org/wp-content/uploads/2014/06/MakingAMinicomics.pdf
+    used_for: rung 5 (a folded master, numbering pages so they read in order when folded, copying both sides, saddle-stapling, trimming, checking page order before copying more)
+  - title: How to fold a mini comic book
+    publisher: City of San Diego (public library handout)
+    url: https://www.sandiego.gov/sites/default/files/how_to_fold_a_mini_comic_book_0.pdf
+    used_for: rung 5 (the one-sheet folded zine as the simplest printed comic)
+  - title: 'Folding Your Own: A Minicomics Primer for Librarians'
+    publisher: School Library Journal
+    url: https://slj.com/story/folding-your-own-a-minicomics-primer-for-librarians
+    used_for: rungs 4 and 5 (minicomics workshops in libraries, page order, facing pages and what a page turn reveals)
+  - title: Comic Book Grammar & Tradition
+    publisher: Blambot Comic Fonts & Lettering
+    url: https://blambot.com/pages/comic-book-grammar-tradition
+    used_for: rung 3 (balloon and caption kinds, tails toward the speaker's mouth, bold italic for emphasis, whispers and shouts, joined and staggered balloons); cited, never copied
+  - title: How comics clubs can develop reading and writing for pleasure
+    publisher: BookTrust
+    url: https://www.booktrust.org.uk/resources/find-resources/how-comics-clubs-can-develop-reading-and-writing-for-pleasure/
+    used_for: rungs 1 and 2 (comics clubs, comics jams, a fair as audience and deadline)
+  - title: BFA Comics curriculum
+    publisher: School of Visual Arts
+    url: https://sva.edu/academics/undergraduate/bfa-comics/curriculum
+    used_for: the far edge of the skill (storytelling, inking, lettering, coloring and mini comics as separate crafts), behind rungs 3 to 5
+  - title: Zarya of the Dawn, registration decision
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/docs/zarya-of-the-dawn.pdf
+    used_for: the automation check (human-written text and arrangement protected; prompt-made images not the user's authorship), behind rung 4 heart
+license: CC-BY-4.0
