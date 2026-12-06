@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 01 (wave two): Flag Football 1.0.0 draft (branch parallel-01/flag-football, PR #746)
+- Skill ladder, 5 rungs, 19 can-dos, counts toward Football (flag and tackle) 20 for the flag play strand (mapped to the field's real can-dos 00 to 20 hands-2, 05 and 10 hands-3). Parent notes only, no new Safety Gate. needs review: #746 (no reviewer subagent in this run; not merged). Web: about 8 fetches.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Health Informatics 1.0.0 draft (branch parallel-03/health-informatics)
 - Field ladder, 14 rungs, 52 can-dos, first job at 50 (medical records specialist, medical coder), RHIT/RHIA/CCS at 70, master's practice at 100. One gate held for Jordan (rung 50, real patient records). needs review: no reviewer subagent in this run. Web: about 65 URL checks, 2 page reads.
 
