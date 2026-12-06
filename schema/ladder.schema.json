@@ -183,7 +183,8 @@
         "name": { "type": "string", "minLength": 1 },
         "role": { "type": "string" },
         "github": { "type": "string" },
-        "url": { "$ref": "#/$defs/httpsUrl" }
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "can_dos_reviewed": { "type": "integer", "minimum": 1, "description": "How many can-dos this person reviewed in this ladder, for credit on the site." }
       }
     }
   }
