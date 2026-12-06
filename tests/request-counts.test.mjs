@@ -170,6 +170,20 @@ test('/api/request answers 429 with Retry-After after about 20 presses an hour, 
   assert.equal((await press('plumbing', { store, now: now + 3601e3 })).code, 200, 'an hour later the visitor may press again');
 });
 
+test('/api/request: unknown IDs are refused before the throttle, and a 429 never reaches the store', async () => {
+  process.env.GITHUB_TOKEN = 'test'; _resetVisitors(); _resetRequestVisitors();
+  let adds = 0;
+  const mem = memoryRequestStore();
+  const store = { add: (day, key) => { adds++; return mem.add(day, key); } };
+  const now = Date.parse('2026-12-06T15:00:00Z');
+  for (let i = 0; i < 50; i++) assert.equal((await press('no-such-ladder', { store, now })).code, 400);
+  assert.equal(_requestVisitorKeys().length, 0, 'unknown IDs do no throttle work');
+  for (let i = 0; i < REQUEST_PER_HOUR; i++) await press(i % 2 ? 'welding' : 'nursing', { store, now: now + i });
+  const before = adds;
+  for (let i = 0; i < 10; i++) assert.equal((await press('plumbing', { store, now: now + 1000 + i })).code, 429);
+  assert.equal(adds, before, 'no store call on a 429');
+});
+
 test('/api/request lets the visitor try again when the count could not be written', async () => {
   process.env.GITHUB_TOKEN = 'test'; _resetVisitors(); _resetRequestVisitors();
   let fail = true;
