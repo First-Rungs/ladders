@@ -230,6 +230,7 @@ ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', 
 ${payTile(f, c.onet_soc)}
 ${outlookTile(f)}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
 </ul>
+<p class="actions"><a class="btn secondary" href="/compare/?c=${c.slug}">Compare with other careers</a></p>
 <h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
 <p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
 <ul class="chips cp-loose cp-prep">${[[l, 'Field ladder that prepares you most'], ...c.foundations.map((e) => [byId[e.ladder], `Foundations and Life Skills · aim for ${e.band[0]}–${e.band[1]}`]), ...c.supporting.map((e) => [byId[e.ladder], `Supporting · aim for ${e.band[0]}–${e.band[1]}`])].map(([x, m]) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-field', 14)}${esc(m)}</small></span></a></li>`).join('')}${skillsFor(l).map((x) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-skill', 14)}Skill ladder · counts toward ${esc(l.name)}</small></span></a></li>`).join('')}</ul>
