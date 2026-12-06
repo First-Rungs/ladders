@@ -1,0 +1,91 @@
+id: goalball
+name: Goalball
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fitness-and-strength
+summary: >
+  Goalball as a young player learns it in a club, camp or school program:
+  eyeshades, the tactile court and the ball with bells, blocking and
+  defending as a line of three, throwing along the floor and the fitness
+  the game asks for, and full matches under the referees.
+why_it_matters: >
+  Goalball is a Paralympic team sport made for players who are blind or
+  have low vision, and every player wears eyeshades, so sighted friends
+  and family can play it on equal terms. It builds hearing, orientation,
+  courage, fitness and teamwork, and it opens club, school, camp and
+  Paralympic-pathway play.
+scope: >
+  Goalball in a club, camp or school program with a coach running every
+  session, for any learner, whether blind, with low vision or sighted
+  (all players wear eyeshades): eyeshades and pads, finding a position by
+  the tactile lines, tracking the ball by ear, blocking, defending as a
+  line of three, throwing along the floor, a player's fitness and warm-up,
+  penalties in general terms and full matches. Classification for
+  Paralympic play, international competition, coaching, refereeing and any
+  medical or vision advice are outside this ladder; general conditioning
+  belongs to Fitness and Strength Training. First Rungs teaches no
+  technique in detail. The United States Olympic & Paralympic Committee's
+  goalball overview, the United States Association of Blind Athletes and
+  the Youth Sport Trust's school activity card are used for the order of
+  skills and as labels only; First Rungs copies none of their text, and
+  the rules are pointed to, never restated. Counts toward Fitness and
+  Strength Training rung 10 until a field ladder for Paralympic and
+  adaptive sport exists: across its rungs the ladder covers that rung's
+  parts of fitness, effort check, steady effort, balance and stretching,
+  pain that means stop, and choosing to be active. Safety: goalball is a
+  contact sport, so blocking and throwing at players happen only in
+  coach-run sessions with eyeshades, knee and elbow pads, speed added as
+  the coach decides, and the CDC HEADS UP concussion rule; the parent asks
+  the learner's eye doctor whether a contact sport is safe for the
+  learner's eyes.
+rungs:
+  - slug: eyeshades-the-court-and-the-ball
+    name: Eyeshades, the Court and the Ball
+  - slug: blocking-and-defending
+    name: Blocking and Defending
+  - slug: throwing-and-goalball-fitness
+    name: Throwing and Goalball Fitness
+  - slug: a-goalball-match
+    name: A Goalball Match
+counts_toward:
+  - ladder: fitness-and-strength
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - fitness-and-strength
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Goalball (Paralympic sport overview)
+    publisher: United States Olympic & Paralympic Committee
+    url: https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/bltbad52e3ec8d60540/64483ca9306cbc10df9a876e/Sport_Overview_-_Goalball.pdf
+    used_for: the object of the game, defenders diving to block, three defending positions, the time limit to throw, common penalties and the one-defender penalty throw, the ball with bells, eyeshades that block all vision, elbow and knee pads, the court with tactile lines, silence during play, and getting started through a local club (rungs 1 to 4 and the Safety Gate)
+  - title: Paralympic sport activity cards, Goalball
+    publisher: Youth Sport Trust
+    url: https://www.youthsporttrust.org/media/1emibqmx/paralympic-sport-activity-cards_goalball_v2.pdf
+    used_for: goalball in school physical education, open to every player because all wear eyeshades; the throw touching the floor early so defenders can hear it; beginners without the time limit and with a lighter ball (rungs 1 and 3 and the Safety Gate)
+  - title: U.S. Association of Blind Athletes
+    publisher: United States Association of Blind Athletes (USABA)
+    url: https://www.usaba.org/
+    used_for: the US national governing body for goalball, its clubs, camps and youth teams (ways to learn)
+  - title: Learning about goalball from a Paralympian
+    publisher: American Printing House for the Blind
+    url: https://www.aph.org/blog/learning-about-goalball-from-a-paralympian/
+    used_for: a first look at the sport from a player (ways to learn; not opened in this draft)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: when in doubt, sit them out, and return only after a health professional's clearance (Safety Gate; cited by live sport ladders, not reopened)
+  - title: Goalball
+    publisher: Chros McDougall (library and catalog record)
+    url: https://openlibrary.org/works/OL37861957W
+    used_for: a book on the sport (ways to learn; catalog record only, not opened)
+license: CC-BY-4.0
