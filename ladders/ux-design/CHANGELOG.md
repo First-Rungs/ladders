@@ -3,7 +3,7 @@
 ## 2.0.0 — 6 Dec 2026
 
 - Expert review by Jordan Clive ([issue 563](https://github.com/First-Rungs/ladders/issues/563)): 56 can-dos kept, 1 removed.
-- Removed `ux-design-70-heart-1` (protecting research participants and following a code of conduct): the reviewer found it less essential than the rest of rung 70, and consent and privacy are already covered at rung 20 (`ux-design-20-heart-1`). Removing a can-do ID is a major change.
+- Removed `ux-design-70-heart-1` (protecting research participants and following a code of conduct): the reviewer found it less essential than the rest of rung 70. Consent and privacy stay covered at rung 20 (`ux-design-20-heart-1`); stopping a session when a participant is distressed is no longer named on any rung. The UXPA Code of Professional Conduct link that supported it is removed from rung 70. Removing a can-do ID is a major change.
 - Added `ux-design-70-heart-2` so rung 70 keeps a heart can-do: credits the people behind a shipped design and owns their part when a release goes wrong.
 
 ## 1.0.0 — 5 Dec 2026
