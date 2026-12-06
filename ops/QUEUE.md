@@ -85,7 +85,7 @@ U1. [x] parenting (field, Family & home). Parenting. Catalog row PR https://gith
 U2. [x] family-caregiving (field, Family & home). Family Caregiving. Ladder PR https://github.com/First-Rungs/ladders/pull/767 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/family-caregiving.md; seven new Safety Gates wait on Jordan).
 U3. [x] mentoring (field, Leadership & service). Mentoring. Ladder PR https://github.com/First-Rungs/ladders/pull/768 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/mentoring.md; four new Safety Gates wait on Jordan).
 U4. [x] home-education (field, Family & home). Home Education. Ladder PR https://github.com/First-Rungs/ladders/pull/769 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/home-education.md; two new Safety Gates wait on Jordan).
-U5. [ ] religious-ministry (field, Leadership & service; broaden: religious-ministry). Faith Leadership and Ministry.
+U5. [x] religious-ministry (field, Leadership & service; broaden: religious-ministry). Faith Leadership and Ministry. Ladder PR https://github.com/First-Rungs/ladders/pull/790 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/religious-ministry.md; five new Safety Gates wait on Jordan).
 U6. [ ] family-life (field, Family & home; existing: family-life). Family Life and Home Management.
 U7. [ ] coaching (field, Athletics; broaden: coaching). Coaching.
 U8. [ ] becoming-a-father (skill, Family & home). Fatherhood.
