@@ -47,3 +47,8 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 ## Fields
 
 - Every text field, search field, text area and select uses the one field style: `--input-*` tokens, a hairline border, `--input-radius`, and at least `--size-touch` tall. A search box is a field plus a primary button beside it (`.sbox`); it has no border, corner or type size of its own.
+
+## Cards
+
+- Two cards only. The **card** (`--card-*`: surface, hairline border, `--card-radius`, `--card-padding`, `--card-padding-mobile` at `sm`) holds anything that stands on its own: rung examples, paths, people, review rungs, the founder note, the app's choices and prompts. The **field card** (`--field-card-*`: field tint, `--field-card-radius`) holds a field ladder and its rung track. A compact tile in a grid (family links, "made by" items) is a card with the mobile padding.
+- Insets inside a page (code, citation lines, form groups, notices, video frames) are panels, not cards: sunken or plain background, hairline border, `--radius-xl`.

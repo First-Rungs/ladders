@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: two cards only (branch site/two-cards)
+- Fourth approved look change from the design-system audit. Every card now uses the card tokens (radius 14px, padding 20px, 16px on phones) or the field-card tokens (radius 18px): the homepage rung example (was 18px corners, 32px padding), the founder note (was a borderless wash), paths, people cards, review rungs, family tiles, the app's choices (thick border to hairline) and prompts, the homepage rung track and the Climb Card's ladder tiles. Insets (code, citations, notices, fieldsets) are panels at 12px. Rule in brand/DESIGN-RULES.md (Cards), with a test.
+- Web use: none.
+
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
 - Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
 - Independent Review (docs/reviews/one-search-box.md): PASS.
