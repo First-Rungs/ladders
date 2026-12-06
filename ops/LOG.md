@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Jordan's ruling: automation exposure bands approved as drafted
+- Method `ae1` and wording approved for the site: card line "AI and robots: higher, some or lower exposure" plus the sentence that exposure is not job loss (docs/AUTOMATION-EXPOSURE.md). Questionnaire cards and opportunities articles may now read catalog/automation-exposure.csv.
+
+## Sun 6 Dec 2026 — Degree coverage matrix (CIP 2020, HECoS, ISCED-F)
+- Every CIP 2020 program (2,325), HECoS subject (1,092) and ISCED-F 2013 detailed field (91) mapped to catalog ladders in catalog/coverage/. 2,291 of 2,295 real CIP programs already map to a catalogued ladder; only funeral service has none. Gaps: five ladders to broaden and 38 proposed new ladders in priority order (catalog/coverage/new-ladders.csv, shared with the occupation-coverage work). Independent review: fix-before-use, all fixes applied and HECoS remapped subject by subject. Web: NCES and HESA hosts unreachable; public GitHub copies of the official files used.
+
 ## Sun 6 Dec 2026 — Site & Repo: questionnaire share gate and new field pages (branch site/questionnaire-share-gate)
 - Jordan's feedback: no payment for now; the eleven-page report unlocks only after a verified public post, with no copy-link option. `api/checkout.js` removed; Stripe item removed from ops/FOR-JORDAN.md.
 - New `api/share-check.js`: the parent pastes the link to a public post on Bluesky, X, Facebook or Threads; the server looks it up once through the platform's own keyless public service and unlocks only if it links to firstrungs.org. Nothing stored or logged. /privacy and docs/QUESTIONNAIRE.md updated.
@@ -8,6 +14,9 @@
 
 ## Sun 6 Dec 2026 — Site: thank-you email for contributors
 - Contributors who give an email on the review or contribution forms now get one thank-you message linking their public issue and the maintainer orientation video (thumbnail with a play button, linked to /contribute/maintain/). `api/_thanks.js`, sent through Resend; off until Jordan adds the account and two Vercel settings (ops/FOR-JORDAN.md, Money and accounts). The message carries none of the sender's words, so a form cannot be used to email someone else arbitrary text. Email hints, the review form and /terms now say one thank-you is sent and there is no mailing list.
+## Sun 6 Dec 2026 — Automation exposure bands (Draft, method ae1)
+- Researched published AI and robot exposure measures and their licenses. Chosen: GPTs are GPTs (MIT), Working with AI (CC BY 4.0), Anthropic robot exposure (CC BY). Not used: Frey and Osborne, Felten AIOE, Webb, Autor and Dorn (no reuse license); ILO (ISCO coding); Acemoglu and Restrepo (proprietary data); Brookings (no derivatives).
+- Added docs/AUTOMATION-EXPOSURE.md, tools/automation-exposure.mjs and catalog/automation-exposure.csv (325 careers: 141 higher, 156 some, 27 lower, 1 unrated). Ruling on method and wording queued in FOR-JORDAN; not on the site.
 
 ## Sun 6 Dec 2026 — Ruling: a parent does not mentor their own child above rung 30
 - Jordan chose A: the First Rungs app refuses a request from its own parent side, so every check above rung 30 comes from an adult outside the family (as built). Recorded in docs/FAMILY-APP.md section 3 and docs/LEARNER-RECORD.md open question 4.
