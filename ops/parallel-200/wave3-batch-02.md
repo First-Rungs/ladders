@@ -7,7 +7,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `criminal-justice-and-corrections` Criminal Justice and Corrections (field, authored; Leadership & service; coverage row 2; sits beside law-enforcement, which covers policing only; **likely Safety Gate:** none expected; visits to courts or facilities with an adult) · PR https://github.com/First-Rungs/ladders/pull/554 · review: PASS WITH FIXES
-2. [ ] `allied-health-technology` Allied Health Technology (field, authored; Health & care; coverage row 12; cardiovascular, respiratory, surgical, neurodiagnostic and sleep technology; **likely Safety Gate:** clinical settings, sharps and infection control)
+2. [x] `allied-health-technology` Allied Health Technology (field, authored; Health & care; coverage row 12; cardiovascular, respiratory, surgical, neurodiagnostic and sleep technology; **likely Safety Gate:** clinical settings, sharps and infection control) · PR https://github.com/First-Rungs/ladders/pull/566 · review: PASS WITH FIXES
 3. [ ] `air-transport-operations` Air Transport Operations (field, authored; Trades & making; coverage row 22; air traffic control, airline and airport operations, cabin crew; **likely Safety Gate:** airside and ramp access)
 4. [ ] `security-management` Security Management (field, authored; Leadership & service; coverage row 32; corporate and private security and loss prevention; **likely Safety Gate:** never confront or detain)
 5. [ ] `textile-and-apparel-manufacturing` Textile and Apparel Manufacturing (field, authored; Trades & making; coverage row 42; **likely Safety Gate:** industrial machines and youth-labor rules)
@@ -17,10 +17,16 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Held for Jordan
 
+**Allied Health Technology (draft, field ladder, PR #566): rung 50, first work with patients or used instruments.** The ladder never teaches a clinical procedure. Rungs 0 to 30 happen on the learner's own body, a manikin, a model, or a classmate or family member who agrees, with an adult nearby; a device reading never decides whether someone needs care, and a found needle is never picked up below rung 50. Rung 40 is instructor-led manikin and classmate practice, with chest electrodes on manikins only; shadowing is watching only, under the hospital's rules, with a parent's or guardian's signature, outside the room while X-ray or fluoroscopy is in use. Rung 50: no hands-on work until formal training for an entry role (for example CCT or CRCST, as the issuer allows), a BLS card and the employer's bloodborne pathogens training (29 CFR 1910.1030); then only within that role under a licensed or credentialed supervisor; states and employers set ages. Rungs 40 to 100 name hazardous occupations orders HO 6 and HO 7; HO 7 covers power-driven patient lifts, and a minor never runs one alone. Options: (a) approve as written; (b) only credentialed entry roles open the gate; (c) no patient contact while a minor, rungs 50 and 60 limited to sterile processing and health information. Recommendation: (a), the Nursing, EMS and Medicine rung 50 pattern. (Independent Review: agrees with (a); (b) would shut out the provisional CRCST route its issuer allows, and (c) adds an age rule the ladder otherwise leaves to states and employers. Added the patient-lift line and the manikin-only rule for chest electrodes.)
+
 ## Follow-ups for the consolidation pass
 
 - `criminal-justice-and-corrections`: rows in `catalog/breadth.csv` and `catalog/field-interests.csv`; ICON-MAP row `criminal-justice-and-corrections,criminal-justice-and-corrections`; `feeds: [criminal-justice-and-corrections]` on civics-and-government; check overlap with Law Enforcement, Forensic Science and Law (rungs 15, 30, 60) when drafted; institutions: ACJS, ACA, NOVA, American Jail Association, National Sheriffs' Association.
 
+- `allied-health-technology`: rows in `catalog/breadth.csv` and `catalog/field-interests.csv`; ICON-MAP row `allied-health-technology,allied-health-technology`; Medical Imaging, Medical Laboratory Science and Medical Assisting should name this boundary when drafted; institutions: NBRC, NBSTSA, CCI, BRPT, ABRET, HSPA, ABCP, AHIMA, CoARC. The coverage row's codes 15-1211.00 and 29-1071.00 were corrected in this ladder's catalog row; the coverage file may want the same fix.
+
 ## Log
 
 - `criminal-justice-and-corrections`: PR #554, PASS WITH FIXES, field ladder, 14 rungs, 61 can-dos, no gate
+
+- `allied-health-technology`: PR #566, PASS WITH FIXES, field ladder, 14 rungs, 64 can-dos, gate at 50
