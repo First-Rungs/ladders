@@ -438,6 +438,7 @@ export const LADDER_IDS = new Set([
   'poetry',
   'polymer-clay',
   'portuguese',
+  'postal-and-courier-services',
   'power-line-work',
   'precision-instruments-and-horology',
   'printing-and-bookbinding',
