@@ -6,12 +6,12 @@ title: "Reading the Part and Memorising the Music"
 can_dos:
   - id: marching-band-3-head-1
     facet: head
-    text: "Can name the notes on the staff of their own part (in the treble or bass clef, or on the percussion staff, where each line and space names a drum, cymbal or sticking) and count rhythms with dotted notes and rests."
+    text: "Can name the notes on the staff of their own part (in the treble or bass clef, or on the percussion staff, where each line and space names a drum or cymbal) and count rhythms with dotted notes and rests."
     mentor_check: "Point to notes and rhythms in the learner's part and ask them to name each note or drum and count the rhythm aloud."
   - id: marching-band-3-hands-1
     facet: hands
-    text: "Can play a short part from notation at a steady tempo with only a few slips: on a wind or brass instrument, parts in at least two different keys with the marked tonguing and slurs; on percussion, a part with accents, dynamics and the first rudiments in it."
-    mentor_check: "Give the learner two short parts they have prepared (in two keys, or with accents and rudiments) and listen for a steady tempo, the right notes and the marked articulation."
+    text: "Can play a short part from notation at a steady tempo with only a few slips: on a wind or brass instrument, parts in at least two different keys with the marked tonguing and slurs; on percussion, a snare drum part on a drum or practice pad with accents, dynamics and the first rudiments in it, whatever the learner carries in the drum line."
+    mentor_check: "Give the learner two short parts they have prepared (in two keys, or a snare part with accents and rudiments) and listen for a steady tempo, the right notes and the marked articulation."
   - id: marching-band-3-hands-2
     facet: hands
     text: "Can play one piece from the parade or show music from memory, first standing and then while marking time, without looking at a flip folder or the music."
@@ -57,7 +57,7 @@ ways_to_learn:
 The learner reads their own part and learns it by heart. They name the notes or drums on their staff, play short parts from notation with the marked tonguing or accents, and play a piece of the show from memory, standing and at mark time. Practice now has a plan.
 
 ## What it looks like
-The learner gets the opening tune of the show in a flip folder. A trombone player pencils in the slides they forget, plays the part in its two keys and then learns it four bars at a time, closing the folder after each chunk. A tenor drummer reads which drum each note sits on, practises the paradiddle passage slowly, and adds the accents last. By the next sectional both can play the tune with the folder shut, then again while marking time. In the warm-up they answer the section leader's phrases with short ideas of their own.
+The learner gets the opening tune of the show in a flip folder. A trombone player pencils in the slides they forget, plays the part in its two keys and then learns it four bars at a time, closing the folder after each chunk. A tenor drummer reads which drum each note sits on in the tenor part, then plays the section's snare exercise on a pad, the paradiddle passage slowly at first, adding the accents last. By the next sectional both can play the tune with the folder shut, then again while marking time. In the warm-up they answer the section leader's phrases with short ideas of their own.
 
 ## Evidence
 A section leader or director hears the learner play from the part and then from memory in sectionals (mentor-attested). A recording of the memorised piece played at home may support it (parent-attested).
@@ -67,7 +67,7 @@ Counts on fingers to find a note's name; plays the right notes but ignores the s
 
 ## How a mentor checks it
 - `marching-band-3-head-1`: Point to notes and rhythms in the learner's part and ask them to name each note or drum and count the rhythm aloud.
-- `marching-band-3-hands-1`: Give the learner two short parts they have prepared (in two keys, or with accents and rudiments) and listen for a steady tempo, the right notes and the marked articulation.
+- `marching-band-3-hands-1`: Give the learner two short parts they have prepared (in two keys, or a snare part with accents and rudiments) and listen for a steady tempo, the right notes and the marked articulation.
 - `marching-band-3-hands-2`: Close the music and ask the learner to play the piece from memory standing, then marking time, and listen for the notes and the beat.
 - `marching-band-3-hands-3`: Play two short phrases in a warm-up and listen for answers the learner makes up that keep the beat.
 - `marching-band-3-heart-1`: Ask the learner to describe their last practice and what improved, and check it against what the section leader hears.
