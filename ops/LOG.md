@@ -1,5 +1,15 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: disclosure and adopter rule, minimal reference app (branch coordinator/disclosure-adopter-rule)
+- Jordan approved the disclosure and adopter rule as drafted: feed-format changes need 30 days' notice, and the founder explains every format decision until two members of the steering group have no tie to any app built on First Rungs. Recorded in docs/FEED.md (new section "Changes to the feed format") and ops/PACKET.md. The page wording for /about, /governance (GOVERNANCE.md) and /apps/ is published separately by the Site & Repo task.
+- Jordan recorded the First Rungs app as a minimal reference app. Recorded in docs/FAMILY-APP.md (sections 1 and 10), docs/MENTOR-CHECKS.md section 14, ops/QUEUE.md (protocol work item 1) and ops/PACKET.md.
+- Steering group: left open; no members named.
+
+## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
+- /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
+- Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).
+- Independent Review (docs/reviews/mentor-guide.md): PASS WITH FIXES (Back link hidden in print; gated rungs at or below 30 now say the gate is affirmed). Web use: none.
+
 ## Sun 6 Dec 2026 — Ladder Factory: Aviation Maintenance 1.0.0 (branch ladder/aviation-maintenance)
 - Queue empty of unclaimed items, so the Factory took the next catalog priority-2 ladder not reserved by ops/parallel-200: aviation-maintenance (queue item 66). 14 rungs (finer 25, 35, 75), 67 can-dos; FAA A&P certificate at 75, CAET at 60, CAET-Advanced, A&P apprenticeship and EASA Part-66 B1/B2 at 80, Part-66 C at 90, Inspection Authorization judgment at 100. First job at 50 (helper, apprentice). Existing icon used. field-interests row (RCI) and three careers added.
 - Independent Review (docs/reviews/aviation-maintenance.md): FIX AND RESUBMIT (stale AET credential, ungated rung 70 test-range can-do, missing Safety Gates item), fixed once, then PASS. Nine Safety Gates added to ops/FOR-JORDAN.md for Jordan.
@@ -29,6 +39,10 @@
 - Independent Review (docs/reviews/two-cards.md): PASS WITH FIXES (.pcard phone padding lost to rule order; fixed).
 - Web use: none.
 
+## Sun 6 Dec 2026 — Site & Repo: Foundations category first (branch site/foundations)
+- Requested by Jordan. A Foundation ladders category comes first on the homepage tiles and on /ladders (section and jump link): Leadership, Writing, Public Speaking, Reading, Entrepreneurship and Personal Finance, the field ladders every career page draws on. Each also stays in its own category, so it appears twice; the Foundations copy is marked `data-dup` so search and filter counts do not count it twice.
+- Independent Review (docs/reviews/foundations.md): PASS WITH FIXES (renamed "Foundation ladders" to avoid the zone label, lede, app comment, hint wording).
+- Hint reworded at Jordan's request: "These ladders are prerequisites, to some degree, for a successful career in any field."
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
 - Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
 - Independent Review (docs/reviews/one-search-box.md): PASS.
