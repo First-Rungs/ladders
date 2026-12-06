@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `goalkeeping` Goalkeeping (skill, authored; Athletics; counts toward: soccer (this batch); **likely Safety Gate:** diving, collisions) · PR #486 · review: PASS WITH FIXES
 4. [x] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating) · PR #512 · review: PASS WITH FIXES
 5. [x] `basketball-shooting` Basketball Shooting (skill, authored; Athletics; counts toward: basketball (this batch)) · PR #536 · review: PASS WITH FIXES
-6. [ ] `ball-handling` Dribbling and Ball Handling (skill, authored; Athletics; counts toward: basketball (this batch))
+6. [x] `ball-handling` Dribbling and Ball Handling (skill, authored; Athletics; counts toward: basketball (this batch)) · PR #637 · review: PASS WITH FIXES
 7. [ ] `baseball-and-softball` Baseball and Softball (field, authored; Athletics; parent of: hitting, pitching, fielding, throwing-and-catching; **likely Safety Gate:** pitch counts and rest (Pitch Smart), batting helmets)
 8. [ ] `hitting` Hitting (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** batting helmet, swing zones)
 9. [ ] `pitching` Pitching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** pitch counts and rest days)
@@ -51,6 +51,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `goalkeeping`: ICON-MAP row `goalkeeping,goalkeeping` (own icon: goal frame and glove); `feeds` back-link on soccer (already listed above); `builds_on: soccer-skills` is set within the ladder.
 - `basketball`: ICON-MAP row `basketball,basketball` (own icon: ball with seams); add `basketball-shooting`, `ball-handling` and `sports-officiating` to `feeds` on basketball once they merge; a row in `catalog/field-interests.csv` (the site build warns basketball has no interest profile); institutions.csv rows for USA Basketball, NFHS, FIBA, the Korey Stringer Institute and CDC (HEADS UP) if missing; confirm the USA Basketball Coach License requirements and minimum age (the usab.com pages did not render them); `catalog/field-traits.csv` now has a basketball row (one career, 27-2021.00); `who_masters` stays `authored` and may move to `onet-careers` if a maintainer prefers.
 - `basketball-shooting`: ICON-MAP row `basketball-shooting,basketball` (shares the Basketball icon); `feeds` back-link on basketball (already listed above); counts toward Basketball 15 with no entry prerequisite.
+- `ball-handling`: ICON-MAP row `ball-handling,basketball` (shares the Basketball icon); `feeds` back-link on basketball (already listed above); counts toward Basketball 15 with no entry prerequisite.
 
 ## Log
 
@@ -59,3 +60,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - goalkeeping · PR #486 · PASS WITH FIXES · 4 web fetches (plus 3 searches)
 - basketball · PR #512 · PASS WITH FIXES · 12 web fetches (plus 6 searches and 1 redirect)
 - basketball-shooting · PR #536 · PASS WITH FIXES · 4 web fetches (plus 2 searches)
+- ball-handling · PR #637 · PASS WITH FIXES · 3 web fetches (plus 2 searches; all by the first drafter before a rate-limit cut-off; none in the finishing run); review: 3 web fetches

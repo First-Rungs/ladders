@@ -1,0 +1,179 @@
+id: flute
+name: Flute
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: wind-and-brass
+summary: >
+  Starting the flute: a rented or borrowed flute that suits the player's
+  reach and is put together and cleaned with care, a balanced hold and a
+  clear sound on the head joint and the first notes, tunes by memory and by
+  ear, reading the treble clef staff in the keys a beginning band uses, the
+  second octave by the air, articulation, tone and dynamics, and playing a
+  part with others in a beginning school or community band, flute choir or
+  recital.
+why_it_matters: >
+  The flute is one of the instruments young people most often choose when a
+  school band program begins, and it carries the melody in many band and
+  orchestra pieces. Its first rungs teach breath control, careful listening,
+  steady daily practice and playing in time with others. Tuners and
+  fingering apps can now show a pitch or a fingering, so what counts is a
+  player who shapes the sound and pitch with the air and plays well with a
+  group.
+scope: >
+  The concert flute in C as a first instrument, from the first lesson to
+  about the level of a beginning school band or an ABRSM or Trinity Grade 1
+  to 2: renting or borrowing a flute that suits the learner's reach, with a
+  curved head joint where the teacher advises it for arms that cannot yet reach, and trading as the
+  learner grows; the parts of the flute and how the sound starts; putting it
+  together without bending the keys, alignment and the balanced hold; sound
+  on the head joint and the first notes, tongued; tunes by memory and by ear;
+  reading the treble clef staff and the key signatures of B flat, F and E
+  flat major; the second octave by the air; slurs, legato and staccato,
+  dynamics and pitch shaped by the air; a made-up answer to a phrase;
+  practice to a plan with honest notes; tuning by the head joint; and playing
+  a part with others and for an audience. The piccolo, alto and bass flutes,
+  the third octave, vibrato, solo repertoire and graded exam preparation
+  belong to Wind and Brass Instruments, which this ladder counts toward.
+  Instrument-neutral performance as a whole belongs to Music Performance;
+  the recorder, marching band and other wind and brass instruments have
+  their own ladders (Clarinet and Trumpet are drafted in the same batch);
+  instrument repair belongs to its own ladder. Leading institutions are
+  cited, never copied: ABRSM, Trinity College London, The Royal Conservatory
+  of Music, the National Flute Association, the Suzuki Association of the
+  Americas and the National Association for Music Education. Safety, as on
+  Wind and Brass Instruments, Recorder and Marching Band: one's own flute,
+  cleaning rod and cloth, never shared, with a school or loan flute cleaned
+  and disinfected by an adult before it passes on, and no playing with an
+  active cold sore or a chest or throat infection (Louisiana Department of
+  Health and Cal Poly University Bands hygiene guidance); relaxed posture,
+  breath and rest, stopping if light-headed; neck, shoulder and wrist strain
+  from the sideways hold, with the reach checked by a teacher; hearing
+  protection in loud band rehearsals (NIDCD, NIOSH and World Health
+  Organization safe listening guidance); performances only at lessons,
+  recitals and school, youth or community concerts with a responsible adult
+  in charge, played acoustically; recordings kept in the family or shared
+  through a parent-managed account. No can-do needs a qualified adult beyond
+  the learner's own teacher, so there is no Safety Gate.
+rungs:
+  - slug: fit-care-and-first-sounds
+    name: Fit, Care and the First Sounds
+  - slug: first-notes-and-tunes
+    name: First Notes and Tunes by Ear
+  - slug: reading-and-first-scales
+    name: Reading the Staff and the First Scales
+  - slug: tone-articulation-and-expression
+    name: Tone, Articulation and Expression
+  - slug: playing-in-a-band
+    name: Playing in a Beginning Band or Ensemble
+counts_toward:
+  - ladder: wind-and-brass
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [wind-and-brass, music-performance, marching-band]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Trinity College London Initial (Flute)
+    issuer: Trinity College London
+    rung: 3
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    note: >
+      Mapped by level name only. Wind and Brass Instruments places Trinity
+      Initial at its rung 10, which this ladder passes by rung 3; Trinity
+      examines flute from Initial. ABRSM has no Initial Grade for woodwind.
+      The exam also has set pieces and other tests that this ladder does not
+      teach in full, so a pass is read alongside a mentor's check. A proposal
+      until a maintainer confirms.
+  - credential: ABRSM Grade 1 or 2 (Flute)
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+    note: >
+      Mapped by level name only. Wind and Brass Instruments places ABRSM
+      Grades 1 and 2 at its rung 20, the rung this ladder counts toward. The
+      exams also ask for set scales, sight-reading and aural tests that this
+      ladder does not teach in full, so a pass is read alongside a mentor's
+      check of the top rung. A proposal until a maintainer confirms.
+  - credential: Trinity College London Grade 1 or 2 (Flute)
+    issuer: Trinity College London
+    rung: 5
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    note: >
+      Mapped by level name only, as for ABRSM above; Wind and Brass
+      Instruments places Trinity Grades 1 and 2 at its rung 20. Read alongside
+      a mentor's check. A proposal until a maintainer confirms.
+sources:
+  - title: Wind and Brass Instruments (reference field ladder), scope, rungs 0 to 30, sources and review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/wind-and-brass
+    used_for: choosing counts_toward (rung 20, where ABRSM and Trinity Grades 1 and 2 and RCM Levels 1 and 2 sit; short pieces in a few keys and a modest range, clean tonguing and slurs, a steady pulse and a clear tone, read from notation; a seat in a beginning band named as evidence), showing why rung 30 is not met, the hygiene, breath, hearing and lip notes, and the icon
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Recorder, Marching Band, String Orchestra Playing, Guitar Chords and Drum Kit Basics (skill ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/recorder
+    used_for: the shape, depth and calibration of a first-instrument skill ladder, and the hygiene, hearing and audience-play wording reused from Recorder and Marching Band
+  - title: Practical Music Grades, Woodwind Qualification Specification from 2026
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+    used_for: flute examined at Grades 1 to 8 and no Initial Grade for woodwind (as recorded on Wind and Brass Instruments); level names only, no syllabus text used
+  - title: Woodwind graded exams
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    used_for: flute examined from Initial to Grade 8 (as recorded on Wind and Brass Instruments); level names only
+  - title: Flute Syllabus, 2010 Edition (Teacher Portal download page)
+    publisher: The Royal Conservatory of Music
+    url: https://teacherportal.rcmusic.com/Resources/Syllabus-Flute
+    used_for: confirming that the RCM publishes a flute syllabus; its levels were not opened and are not mapped, as on Wind and Brass Instruments
+  - title: Young Member Resources
+    publisher: National Flute Association
+    url: https://www.nfaonline.org/resources-publications/streaming-resources/young-member-resources
+    used_for: handouts for pre-college flutists on practice, warm-ups, posture, tone, tuning and fingering charts, listed under rungs 1 and 2 (whether membership is needed is not stated on the page)
+  - title: Suzuki Association of the Americas
+    publisher: Suzuki Association of the Americas
+    url: https://suzukiassociation.org/
+    used_for: finding a teacher, including Suzuki flute teachers, listed under rung 1
+  - title: "The Woodwinds: Perform, Understand, Teach (James L. Byo, Routledge, 2016), LSU repository record"
+    publisher: Louisiana State University
+    url: https://repository.lsu.edu/facultybooks/137
+    used_for: a woodwind teaching textbook listed under rung 4 for parents and teachers (not free; library access)
+  - title: 2014 Music Standards, Ensemble Strand
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: calibrating rung 5 against the Novice ensemble performance standards (as on String Orchestra Playing)
+  - title: Music for All
+    publisher: Music for All
+    url: https://musicforall.org/programs/
+    used_for: band programs listed under rung 5 (as on Marching Band)
+  - title: Infection Control and Musical Instruments
+    publisher: Louisiana Department of Health, Office of Public Health
+    url: https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/ICMusicalInstruments.pdf
+    used_for: the hygiene notes (reused from Wind and Brass Instruments and Recorder)
+  - title: Instrument Hygiene (Band Handbook)
+    publisher: Cal Poly University Bands
+    url: https://mband.calpoly.edu/handbook/instrument_hygiene.html
+    used_for: a current check of the hygiene notes (reused from Wind and Brass Instruments and Recorder)
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIDCD)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: the hearing notes on rung 5 (as on Marching Band and Drum Kit Basics)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on rhythm and the treble clef (reused from live ladders)
+  - title: Developing Your Musicianship
+    publisher: Berklee College of Music (Coursera)
+    url: https://www.coursera.org/learn/develop-your-musicianship
+    used_for: a free-to-enroll course on reading and rhythm (reused from live ladders)
+license: CC-BY-4.0
