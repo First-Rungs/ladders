@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Ask the learner to show the hand check with the teacher's help and say why the family rents or borrows."
   - id: clarinet-1-hands-1
     facet: hands
-    text: "Can put the clarinet together without bending the keys, twisting the joints gently with a little cork grease where needed and lifting the upper joint's ring so the bridge key lines up, then wet the reed and fit it and the ligature on the mouthpiece the way the teacher showed."
+    text: "Can put the clarinet together without bending the keys, twisting the joints gently with a little cork grease where needed and pressing the rings on the upper joint so the bridge key lifts clear and then lines up, then wet the reed and fit it and the ligature on the mouthpiece the way the teacher showed."
     mentor_check: "Watch the learner assemble the clarinet and set the reed, and check the bridge key and the reed position."
   - id: clarinet-1-hands-2
     facet: hands
@@ -31,13 +31,15 @@ next:
 safety:
   - can_do: clarinet-1-hands-1
     why: "The right thumb carries the clarinet's weight under the thumb rest, which can strain the thumb and wrist. The learner keeps the wrists straight and the fingers curved, uses a neck strap or a thumb cushion if the teacher advises, takes short breaks, and stops and tells a teacher if the thumb, hands, wrists, neck or back hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    tier: note
   - can_do: clarinet-1-hands-2
     why: "Each player uses their own mouthpiece and reeds and does not share or swap them. The learner cleans and dries the instrument after playing as the teacher shows, and does not play while they have an active cold sore or a cold or other chest or throat infection. A school or loan instrument is cleaned and its mouthpiece disinfected by an adult before it passes to another player (Louisiana Department of Health guidance on infection control and musical instruments, checked against Cal Poly University Bands' instrument hygiene page, as on Wind and Brass Instruments and Recorder). Reeds are stored in a reed guard, never left on the mouthpiece in the case, and a chipped or cracked reed is thrown away; the mouthpiece is washed in lukewarm, not hot, water with mild soap when the teacher advises."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article
-    title: "Clarinet Survival Guide (D'Addario, a reed maker): reeds, mouthpiece care and storage"
-    url: https://www.daddario.com/resources/woodwinds/clarinet-survival-guide/
+    title: "Instrument Maintenance (Florida International University Bands): clarinet assembly, cork grease, the bridge key, swabbing and reeds"
+    url: https://bands.fiu.edu/members/instrument-maintenance.pdf
     sponsor: false
   - kind: website
     title: "Instrument Hygiene (Cal Poly University Bands handbook)"
@@ -53,7 +55,7 @@ ways_to_learn:
 The learner has a clarinet that suits their hands, knows its parts, puts it together without bending the keys, sets the reed and makes a steady sound, first on the mouthpiece and barrel and then on the first notes. This is where a school band class or private clarinet lessons begin.
 
 ## What it looks like
-At home the learner opens the case, greases a dry cork, twists the lower joint onto the bell, then lifts the ring on the upper joint so the bridge key clears and twists it on. They wet the reed, line its tip up with the tip of the mouthpiece and tighten the ligature. On the mouthpiece and barrel they hold a steady sound, then play the first three notes of the method book. At the end they put the reed in its guard, pull the swab through and close the case.
+At home the learner opens the case, greases a dry cork, twists the lower joint onto the bell, then presses the rings on the upper joint so the bridge key lifts clear and twists it on. They wet the reed, line its tip up with the tip of the mouthpiece and tighten the ligature. On the mouthpiece and barrel they hold a steady sound, then play the first three notes of the method book. At the end they put the reed in its guard, pull the swab through and close the case.
 
 ## Evidence
 A teacher or mentor watches the assembly, the reed set-up, the embouchure and the first sounds, and sees the clarinet cleaned and packed away (mentor-attested). A parent or caregiver can confirm the practice habit and the care of the instrument at home (parent-attested).

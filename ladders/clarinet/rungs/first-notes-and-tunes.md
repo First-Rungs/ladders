@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Ask for a tune from memory and listen for a steady beat and breaths in sensible places."
   - id: clarinet-2-hands-3
     facet: hands
-    text: "Can play back on the clarinet a short rhythm or a three-note pattern right after the teacher plays it."
+    text: "Can play back on the clarinet, right after hearing it, a short rhythm on one note or a three-note pattern among the low-register notes they know."
     mentor_check: "Play three short patterns one at a time and listen for each one played back in time."
   - id: clarinet-2-heart-1
     facet: heart
@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: clarinet-2-hands-1
     why: "The right thumb carries the clarinet's weight under the thumb rest, which can strain the thumb and wrist. The learner keeps the wrists straight and the fingers curved, uses a neck strap or a thumb cushion if the teacher advises, takes short breaks, and stops and tells a teacher if the thumb, hands, wrists, neck or back hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool
