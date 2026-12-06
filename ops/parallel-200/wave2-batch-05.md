@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `jewelry-making` Jewelry Making (field, authored; Trades & making; parent of: friendship-bracelets, beading; **likely Safety Gate:** torches and soldering at higher rungs) — [PR #556](https://github.com/First-Rungs/ladders/pull/556), review: PASS WITH FIXES
 11. [x] `friendship-bracelets` Friendship Bracelets (skill, authored; Trades & making; counts toward: jewelry-making (this batch), fiber-arts) — [PR #581](https://github.com/First-Rungs/ladders/pull/581), review: PASS WITH FIXES
 12. [x] `beading` Beading (skill, authored; Trades & making; counts toward: jewelry-making (this batch); **likely Safety Gate:** small parts around young siblings) — [PR #604](https://github.com/First-Rungs/ladders/pull/604), review: PASS WITH FIXES
-13. [~] `sculpture` Sculpture (field, authored; Arts; parent of: polymer-clay, origami, paper-crafts, candle-making; youth sources: merit badge: Sculpture; **likely Safety Gate:** carving tools, kilns, welding at higher rungs) — PR #616
+13. [x] `sculpture` Sculpture (field, authored; Arts; parent of: polymer-clay, origami, paper-crafts, candle-making; youth sources: merit badge: Sculpture; **likely Safety Gate:** carving tools, kilns, welding at higher rungs) — [PR #616](https://github.com/First-Rungs/ladders/pull/616), review: PASS WITH FIXES
 14. [ ] `polymer-clay` Polymer Clay (skill, authored; Arts; counts toward: sculpture (this batch); **likely Safety Gate:** oven curing)
 15. [ ] `origami` Origami (skill, authored; Arts; counts toward: sculpture (this batch))
 16. [ ] `paper-crafts` Paper Crafts (skill, authored; Arts; counts toward: sculpture (this batch), heritage-crafts)
