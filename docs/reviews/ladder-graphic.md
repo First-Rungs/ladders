@@ -21,3 +21,15 @@ Reviewed by the Independent Review (a separate agent that did not write the chan
 
 ## Noted, not changed
 - The marker is a list item, so a screen reader counts one more item than there are rungs. Its text reads well in order; noted in the design-system description.
+
+## Second review, after main was merged in (6 Dec 2026)
+
+Reviewed by a fresh Independent Review agent that did not write the change or the merge.
+
+**Verdict: PASS**
+
+1. **Merge resolution in site/build.mjs.** Correct. The ladder page keeps the branch's `${rungJump(l)}${rungList(l)}` and main's mentor-guide hint (`hasGuide(l)`) as its own line under the list, then the credentials hint. `rungList` and `rungJump` are the branch's versions; main did not touch them. No markers left.
+2. **Build and tests.** `npm test` 244 of 244 pass, `npm run check` all checks pass, `node site/build.mjs` builds 509 ladders and 4028 rung pages. The `checks` run on the branch is green.
+3. **Pages at 375 and 1100 px (Playwright, local build of this branch).** The Vercel preview asks for a Vercel login, so the same branch was built and served locally. /ladders/accounting/: top rung 100 first; jump links "Top: Rung 100", "First job: Rung 70", "Start: Rung 0"; the "First job" link scrolls rung 70 to the top of the screen; the dashed marker "Job ready from about rung 70 up" sits under rung 70; the mentor-guide line shows under the list. /ladders/accounting/70/ and /ladders/3d-modeling/ (skill, 4 down to 1, no jump bar) render. No horizontal overflow and no page errors at either width.
+
+No further fixes.
