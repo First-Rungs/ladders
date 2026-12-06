@@ -141,7 +141,7 @@ G2. [ ] supply-chain-and-logistics (field). Supply Chain and Logistics: 21 caree
 G3. [ ] retail-and-customer-service (field). Retail and Customer Service: 3 careers, about 827,200 openings a year; cashiers and customer service representatives, two of the largest first jobs.
 G4. [ ] office-administration (field). Office Administration: 13 careers, about 629,600 openings a year; receptionists, general office clerks and administrative assistants.
 G5. [ ] ground-transportation-operations (field, new). Ground Transportation Operations: 8 careers, about 507,600 openings a year; truck, bus, delivery and shuttle drivers; live only as a skill ladder, so Catalog & Taxonomy first decides: promote it or add a field parent with a new id.
-G6. [ ] manufacturing-technology (field). Manufacturing Technology: 18 careers, about 232,800 openings a year; team assemblers, production workers and machine operators across the production group.
+G6. [ ] manufacturing-technology (field). Manufacturing Technology: 18 careers, about 233,600 openings a year; team assemblers, production workers and machine operators across the production group.
 G7. [ ] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care.
 G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers, about 126,500 openings a year; operating engineers, industrial truck operators, crane and paving equipment operators.
 G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work.

@@ -843,3 +843,4 @@
 - 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.
 - 6 Dec 2026: Independent review of #773 (Mentor Checks Draft v0.2, org credentials): PASS WITH FIXES (status list proof and three-year cap added to 18.6), docs/reviews/mentor-org-credentials.md. Still held for Jordan; not merged.
 - 6 Dec 2026: Independent review of #770 (Ladders needing contributors): PASS WITH FIXES (skill ladders counted, search and filters by category and need, show 50 more, phone card layout), docs/reviews/needs-contributors.md.
+- 6 Dec 2026: Independent review of #784 (Career gaps): PASS WITH FIXES (12 weak mappings removed, 9 remapped or refitted, Manufacturing Technology openings corrected to 233,600); docs/reviews/career-gaps.md.

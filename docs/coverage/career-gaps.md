@@ -4,13 +4,13 @@ Status: Draft, 6 Dec 2026. Answers the question whether the careers in the "No l
 
 ## Short answer
 
-Yes, but fewer than the page suggested. On 6 Dec 2026, 340 careers sat in "No ladder yet". 139 of them already had a live field ladder that prepares for them; the coverage file had not caught up as ladders went live. This change maps those 139 (list below). One more (Models) names a live ladder that does not clearly prepare for it and stays unmapped. The other 200 careers need a field ladder that is not yet written. They group into 52 candidate field ladders; 47 already have a catalog row, and the first fifteen not yet claimed elsewhere unlock 110 careers and about 5,348,800 openings a year.
+Yes, but fewer than the page suggested. On 6 Dec 2026, 340 careers sat in "No ladder yet". 127 of them already had a live field ladder that prepares for them; the coverage file had not caught up as ladders went live. This change maps those 127 (list below). Thirteen more (Models, and twelve removed in independent review) name a live ladder that does not clearly prepare for them and stay unmapped. The other 200 careers need a field ladder that is not yet written. They group into 52 candidate field ladders; 47 already have a catalog row, and the first fifteen not yet claimed elsewhere unlock 110 careers and about 5,349,600 openings a year.
 
 | | Careers |
 |---|---:|
 | In "No ladder yet" before this change | 340 |
-| Mapping fixes: a live field ladder already prepares for them (mapped here) | 139 |
-| Live ladder named, fit not clear (left for review) | 1 |
+| Mapping fixes: a live field ladder already prepares for them (mapped here) | 127 |
+| Live ladder named, fit not clear (left for review) | 13 |
 | Need a field ladder not yet written | 200 |
 
 ## Method
@@ -29,7 +29,7 @@ Yes, but fewer than the page suggested. On 6 Dec 2026, 340 careers sat in "No la
 | 3 | Retail and Customer Service (`retail-and-customer-service`) | 3 | 827,200 | Sales; Office and administrative support; Transportation and material moving | 41-2000, 43-4000, 53-6000 | Catalog row, not yet written |
 | 4 | Office Administration (`office-administration`) | 13 | 629,600 | Office and administrative support | 43-2000, 43-4000, 43-6000, 43-9000 | Catalog row, not yet written |
 | 5 | Ground Transportation Operations (`ground-transportation-operations`) | 8 | 507,600 | Transportation and material moving | 53-3000 | Catalog row exists as a live skill ladder; a field ladder is new |
-| 6 | Manufacturing Technology (`manufacturing-technology`) | 18 | 232,800 | Management; Production | 11-3000, 51-2000, 51-4000, 51-9000 | Catalog row, not yet written |
+| 6 | Manufacturing Technology (`manufacturing-technology`) | 18 | 233,600 | Management; Production | 11-3000, 51-2000, 51-4000, 51-9000 | Catalog row, not yet written |
 | 7 | Medical Assisting (`medical-assisting`) | 2 | 127,700 | Healthcare support | 31-9000 | Catalog row, not yet written |
 | 8 | Heavy Equipment Operation (`heavy-equipment-operation`) | 10 | 126,500 | Construction and extraction; Transportation and material moving | 47-2000, 47-4000, 47-5000, 53-7000 | Catalog row, not yet written |
 | 9 | Human Resources (`human-resources`) | 9 | 118,000 | Management; Business and financial operations; Office and administrative support | 11-3000, 13-1000, 43-4000 | Catalog row, not yet written |
@@ -48,7 +48,7 @@ Yes, but fewer than the page suggested. On 6 Dec 2026, 340 careers sat in "No la
 | 22 | Industrial Maintenance and Millwright (`industrial-maintenance`) | 1 | 13,600 | Installation, maintenance and repair | 49-9000 | Catalog row, not yet written |
 | 23 | Roofing (`roofing`) | 2 | 12,600 | Construction and extraction | 47-2000, 47-3000 | Catalog row, not yet written |
 | 24 | Speech-Language Pathology (`speech-language-pathology`) | 2 | 12,500 | Healthcare practitioners and technical; Healthcare support | 29-1000, 31-9000 | Catalog row, not yet written |
-| 25 | Funeral Service (`funeral-service`) | 5 | 12,200 | Management; Personal care and service | 11-9000, 39-4000 | Catalog row; reserved in ops/parallel-200/wave3-batch-05.md |
+| 25 | Funeral Service (`funeral-service`) | 5 | 12,200 | Management; Personal care and service | 11-9000, 39-4000 | No catalog row yet; reserved in ops/parallel-200/wave3-batch-05.md |
 | 26 | Water and Wastewater Treatment (`water-and-wastewater-treatment`) | 1 | 10,000 | Production | 51-8000 | New (proposed in coverage/new-ladders.csv; no catalog row) |
 | 27 | Sheet Metal (`sheet-metal`) | 1 | 9,800 | Construction and extraction | 47-2000 | Catalog row, not yet written |
 | 28 | Drywall and Plastering (`drywall-and-plaster`) | 3 | 9,000 | Construction and extraction | 47-2000 | Catalog row, not yet written |
@@ -60,7 +60,7 @@ Yes, but fewer than the page suggested. On 6 Dec 2026, 340 careers sat in "No la
 | 34 | Glazing (`glazing`) | 1 | 3,900 | Construction and extraction | 47-2000 | Catalog row, not yet written |
 | 35 | Tile and Stone Setting (`tile-and-stone-setting`) | 1 | 3,300 | Construction and extraction | 47-2000 | Catalog row, not yet written |
 | 36 | Structural Ironworking (`ironworking`) | 2 | 2,700 | Construction and extraction; Installation, maintenance and repair | 47-2000, 49-9000 | Catalog row, not yet written |
-| 37 | Plastics and Rubber Processing (`plastics-and-rubber-processing`) | 1 | 1,900 | Production | 51-9000 | Catalog row; reserved in ops/parallel-200/wave3-batch-05.md |
+| 37 | Plastics and Rubber Processing (`plastics-and-rubber-processing`) | 1 | 1,900 | Production | 51-9000 | No catalog row yet; reserved in ops/parallel-200/wave3-batch-05.md |
 | 38 | Philosophy and Religious Studies (`philosophy-and-religious-studies`) | 1 | 1,800 | Educational instruction and library | 25-1000 | Catalog row, not yet written |
 | 39 | Court Reporting and Captioning (`court-reporting`) | 1 | 1,800 | Arts, design, entertainment, sports and media | 27-3000 | New (proposed in coverage/new-ladders.csv; no catalog row) |
 | 40 | Composites Fabrication (`composites-fabrication`) | 1 | 1,700 | Production | 51-2000 | Catalog row, not yet written |
@@ -76,7 +76,7 @@ Yes, but fewer than the page suggested. On 6 Dec 2026, 340 careers sat in "No la
 | 50 | Military Service and Leadership (`military-service`) | 18 | 0 | Military specific | 55-1000, 55-2000, 55-3000 | Catalog row, not yet written |
 | 51 | Wind Turbine Technology (`wind-turbine-technology`) | 1 | 0 | Management | 11-9000 | Catalog row, not yet written |
 | 52 | Glassworking (`glassworking`) | 1 | 0 | Production | 51-9000 | Catalog row, not yet written |
-| | **Total** | **200** | **5,631,500** | | | |
+| | **Total** | **200** | **5,632,300** | | | |
 
 Notes on the ranking:
 
@@ -140,7 +140,7 @@ Notes on the ranking:
 - **Wind Turbine Technology**: Wind Energy Operations Managers.
 - **Glassworking**: Glass Blowers, Molders, Benders, and Finishers.
 
-## Mapping fixes made in this change (139)
+## Mapping fixes made in this change (127)
 
 Each moves from "No ladder yet" to the field ladder named, and gets a generated draft career page.
 
@@ -148,36 +148,29 @@ Each moves from "No ladder yet" to the field ladder named, and gets a generated 
 |---|---|---|---|---|
 | 11-2011.00 | Advertising and Promotions Managers | `marketing` | `marketing` | direct |
 | 11-2021.00 | Marketing Managers | `marketing` | `marketing` | direct |
-| 11-3013.00 | Facilities Managers | `management` | `management`, `security-management` | partial |
+| 11-3013.00 | Facilities Managers | `management` | `building-maintenance-and-services`, `management` | direct |
 | 11-3051.01 | Quality Control Systems Managers | `quality-and-inspection` | `quality-and-inspection` | direct |
 | 11-9071.00 | Gambling Managers | `hospitality-management` | `gaming-and-recreation-operations` | direct |
 | 11-9072.00 | Entertainment and Recreation Managers, Except Gambling | `hospitality-management` | `tourism-recreation-and-sport-management` | direct |
 | 11-9111.00 | Medical and Health Services Managers | `public-health` | `health-administration` | direct |
 | 11-9131.00 | Postmasters and Mail Superintendents | `postal-and-courier-services` | `postal-and-courier-services` | direct |
-| 11-9179.00 | Personal Service Managers, All Other | `cosmetology` | `cosmetology` | partial |
-| 11-9179.02 | Spa Managers | `cosmetology` | `cosmetology` | partial |
-| 11-9199.01 | Regulatory Affairs Managers | `law` | `law` | partial |
 | 11-9199.02 | Compliance Managers | `law` | `law` | partial |
 | 11-9199.08 | Loss Prevention Managers | `security-management` | `security-management` | partial |
-| 13-1011.00 | Agents and Business Managers of Artists, Performers, and Athletes | `tourism-recreation-and-sport-management` | `tourism-recreation-and-sport-management` | direct |
+| 13-1011.00 | Agents and Business Managers of Artists, Performers, and Athletes | `tourism-recreation-and-sport-management` | `arts-and-entertainment-management`, `tourism-recreation-and-sport-management` | direct |
 | 13-1041.00 | Compliance Officers | `law` | `law` | partial |
-| 13-1041.04 | Government Property Inspectors and Investigators | `law` | `law` | partial |
-| 13-1041.06 | Coroners | `forensic-science` | `forensic-science` | partial |
-| 13-1041.07 | Regulatory Affairs Specialists | `law` | `law` | partial |
 | 23-1012.00 | Judicial Law Clerks | `law` | `law` | direct |
 | 23-2011.00 | Paralegals and Legal Assistants | `law` | `law` | direct |
 | 23-2099.00 | Legal Support Workers, All Other | `law` | `law` | direct |
 | 25-1064.00 | Geography Teachers, Postsecondary | `geography` | `geography` | direct |
 | 25-1111.00 | Criminal Justice and Law Enforcement Teachers, Postsecondary | `law-enforcement` | `criminal-justice-and-corrections`, `law-enforcement` | direct |
 | 25-1112.00 | Law Teachers, Postsecondary | `law` | `law` | direct |
-| 29-2072.00 | Medical Records Specialists | `allied-health-technology` | `allied-health-technology` | direct |
+| 29-2072.00 | Medical Records Specialists | `allied-health-technology` | `health-informatics`, `health-administration` | direct |
 | 29-2081.00 | Opticians, Dispensing | `optometry-and-vision-care` | `optometry-and-vision-care` | direct |
-| 29-2092.00 | Hearing Aid Specialists | `optometry-and-vision-care` | `optometry-and-vision-care` | direct |
 | 29-2099.01 | Neurodiagnostic Technologists | `allied-health-technology` | `allied-health-technology` | direct |
-| 29-2099.08 | Patient Representatives | `allied-health-technology` | `allied-health-technology` | direct |
-| 29-9021.00 | Health Information Technologists and Medical Registrars | `allied-health-technology` | `allied-health-technology` | direct |
+| 29-2099.08 | Patient Representatives | `allied-health-technology` | `health-administration` | direct |
+| 29-9021.00 | Health Information Technologists and Medical Registrars | `allied-health-technology` | `health-informatics`, `health-administration` | direct |
 | 31-9093.00 | Medical Equipment Preparers | `allied-health-technology` | `allied-health-technology` | direct |
-| 31-9094.00 | Medical Transcriptionists | `allied-health-technology` | `allied-health-technology` | direct |
+| 31-9094.00 | Medical Transcriptionists | `allied-health-technology` | `health-administration`, `health-informatics` | direct |
 | 33-1011.00 | First-Line Supervisors of Correctional Officers | `law-enforcement` | `criminal-justice-and-corrections`, `law-enforcement` | direct |
 | 33-1012.00 | First-Line Supervisors of Police and Detectives | `law-enforcement` | `law-enforcement` | direct |
 | 33-1021.00 | First-Line Supervisors of Firefighting and Prevention Workers | `firefighting` | `firefighting` | direct |
@@ -196,7 +189,6 @@ Each moves from "No ladder yet" to the field ladder named, and gets a generated 
 | 33-9021.00 | Private Detectives and Investigators | `law-enforcement` | `law-enforcement` | direct |
 | 33-9031.00 | Gambling Surveillance Officers and Gambling Investigators | `security-management` | `security-management` | direct |
 | 33-9032.00 | Security Guards | `security-management` | `security-management` | direct |
-| 33-9091.00 | Crossing Guards and Flaggers | `security-management` | `security-management` | partial |
 | 33-9093.00 | Transportation Security Screeners | `security-management` | `security-management` | direct |
 | 33-9099.00 | Protective Service Workers, All Other | `law-enforcement` | `law-enforcement` | direct |
 | 33-9099.02 | Retail Loss Prevention Specialists | `security-management` | `security-management` | direct |
@@ -216,9 +208,7 @@ Each moves from "No ladder yet" to the field ladder named, and gets a generated 
 | 39-3099.00 | Entertainment Attendants and Related Workers, All Other | `gaming-and-recreation-operations` | `gaming-and-recreation-operations` | direct |
 | 39-5011.00 | Barbers | `cosmetology` | `cosmetology` | direct |
 | 39-5012.00 | Hairdressers, Hairstylists, and Cosmetologists | `cosmetology` | `cosmetology` | direct |
-| 39-5092.00 | Manicurists and Pedicurists | `cosmetology` | `cosmetology` | direct |
 | 39-5093.00 | Shampooers | `cosmetology` | `cosmetology` | direct |
-| 39-5094.00 | Skincare Specialists | `cosmetology` | `cosmetology` | direct |
 | 39-9099.00 | Personal Care and Service Workers, All Other | `personal-and-household-services` | `personal-and-household-services` | direct |
 | 41-2012.00 | Gambling Change Persons and Booth Cashiers | `gaming-and-recreation-operations` | `gaming-and-recreation-operations` | direct |
 | 43-3041.00 | Gambling Cage Workers | `gaming-and-recreation-operations` | `gaming-and-recreation-operations` | direct |
@@ -257,7 +247,7 @@ Each moves from "No ladder yet" to the field ladder named, and gets a generated 
 | 51-4192.00 | Layout Workers, Metal and Plastic | `machining` | `machining` | direct |
 | 51-4193.00 | Plating Machine Setters, Operators, and Tenders, Metal and Plastic | `metal-production` | `metal-production` | direct |
 | 51-4194.00 | Tool Grinders, Filers, and Sharpeners | `machining` | `machining` | direct |
-| 51-6011.00 | Laundry and Dry-Cleaning Workers | `building-maintenance-and-services` | `building-maintenance-and-services` | partial |
+| 51-6011.00 | Laundry and Dry-Cleaning Workers | `building-maintenance-and-services` | `personal-and-household-services` | direct |
 | 51-6021.00 | Pressers, Textile, Garment, and Related Materials | `textile-and-apparel-manufacturing` | `textile-and-apparel-manufacturing` | direct |
 | 51-6061.00 | Textile Bleaching and Dyeing Machine Operators and Tenders | `textile-and-apparel-manufacturing` | `textile-and-apparel-manufacturing` | direct |
 | 51-6062.00 | Textile Cutting Machine Setters, Operators, and Tenders | `textile-and-apparel-manufacturing` | `textile-and-apparel-manufacturing` | direct |
@@ -272,23 +262,33 @@ Each moves from "No ladder yet" to the field ladder named, and gets a generated 
 | 51-9082.00 | Medical Appliance Technicians | `dental-and-optical-technology` | `prosthetics-and-orthotics`, `dental-and-optical-technology` | direct |
 | 51-9083.00 | Ophthalmic Laboratory Technicians | `dental-and-optical-technology` | `dental-and-optical-technology` | direct |
 | 51-9111.00 | Packaging and Filling Machine Operators and Tenders | `manufacturing-technology` | `paper-and-packaging` | partial |
-| 51-9195.03 | Stone Cutters and Carvers, Manufacturing | `sculpture` | `sculpture` | partial |
 | 51-9196.00 | Paper Goods Machine Setters, Operators, and Tenders | `paper-and-packaging` | `paper-and-packaging` | direct |
 | 53-1042.01 | Recycling Coordinators | `waste-and-hazardous-materials` | `waste-and-hazardous-materials` | direct |
 | 53-2021.00 | Air Traffic Controllers | `air-transport-operations` | `air-transport-operations` | direct |
 | 53-2022.00 | Airfield Operations Specialists | `air-transport-operations` | `air-transport-operations` | direct |
 | 53-2031.00 | Flight Attendants | `air-transport-operations` | `air-transport-operations` | direct |
 | 53-6032.00 | Aircraft Service Attendants | `air-transport-operations` | `air-transport-operations` | direct |
-| 53-6051.00 | Transportation Inspectors | `quality-and-inspection` | `quality-and-inspection` | direct |
+| 53-6051.00 | Transportation Inspectors | `quality-and-inspection` | `quality-and-inspection` | partial |
 | 53-6051.01 | Aviation Inspectors | `aviation-maintenance` | `aviation-maintenance` | direct |
-| 53-6051.07 | Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation | `quality-and-inspection` | `quality-and-inspection` | direct |
-| 53-7061.00 | Cleaners of Vehicles and Equipment | `building-maintenance-and-services` | `building-maintenance-and-services` | partial |
+| 53-6051.07 | Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation | `quality-and-inspection` | `quality-and-inspection` | partial |
 | 53-7062.04 | Recycling and Reclamation Workers | `waste-and-hazardous-materials` | `waste-and-hazardous-materials` | direct |
 | 53-7081.00 | Refuse and Recyclable Material Collectors | `waste-and-hazardous-materials` | `waste-and-hazardous-materials` | direct |
 
 ## Left for review
 
 - **Models (41-9012.00).** The coverage row names Circus, Variety and Stunt Performance, which is live, but that ladder does not clearly prepare for modeling. It stays in "No ladder yet" until Catalog & Taxonomy picks a path (a fashion, theater or digital content ladder, or none).
+- **Removed in independent review (6 Dec 2026), twelve careers.** The draft mapped these to a live ladder whose upper rungs do not lead to the career. Each row in `soc-coverage.csv` now carries a review note and no ladder; Catalog & Taxonomy should name a candidate for each and rank it with the list above. Yearly openings are BLS figures from `career-data.csv` (specialty codes add none).
+  - Skincare Specialists (39-5094.00, 14,200) and Spa Managers (11-9179.02): Cosmetology names skin care as out of its scope and points to an esthetics ladder not yet drafted.
+  - Manicurists and Pedicurists (39-5092.00, 21,900): Cosmetology leaves nail work to the Nail Art skill ladder; a nail technology field ladder would be needed.
+  - Personal Service Managers, All Other (11-9179.00, 2,000): Cosmetology ends at master stylist, not service management.
+  - Hearing Aid Specialists (29-2092.00, 900): Optometry and Vision Care covers sight only; hearing care needs its own ladder.
+  - Regulatory Affairs Specialists (13-1041.07), Regulatory Affairs Managers (11-9199.01) and Government Property Inspectors and Investigators (13-1041.04): Law leads to practising law, not product regulation or government inspection. Compliance Officers and Compliance Managers stay mapped to Law as partial.
+  - Coroners (13-1041.06): Forensic Science leads to laboratory examination, not medicolegal death investigation.
+  - Crossing Guards and Flaggers (33-9091.00, 17,300): Security Management does not lead to traffic control.
+  - Cleaners of Vehicles and Equipment (53-7061.00, 51,500): Building Maintenance and Services leads to facility management, not vehicle care; the Car Washing and Detailing skill ladder covers part. As its own candidate it would rank 11th on openings, so Catalog & Taxonomy should decide its home before the queue is next reordered.
+  - Stone Cutters and Carvers, Manufacturing (51-9195.03, 5,100): Sculpture leads to an art practice, not production stone fabrication.
+- **Better ladders chosen in review.** Facilities Managers now map first to Building Maintenance and Services, whose master level is a facility manager; medical records, health information and transcription careers map to Health Informatics and Health Administration rather than Allied Health Technology; Patient Representatives to Health Administration; Laundry and Dry-Cleaning Workers to Personal and Household Services, which covers garment care; Agents and Business Managers of Artists, Performers, and Athletes first to Arts and Entertainment Management. Transportation inspectors are `partial` on Quality and Inspection, which centres on product quality.
+- **Openings corrected in review.** Manufacturing Technology counted Cooling and Freezing Equipment Operators and Etchers and Engravers (800 each) once, as if they shared a BLS figure; they are separate occupations with their own wages and outlook, so the figure is 233,600, not 232,800, and the total 5,632,300. The ranking does not change.
 
 ## Not changed
 
