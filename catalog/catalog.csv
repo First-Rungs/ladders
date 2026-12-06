@@ -292,7 +292,7 @@ fpv-flying,FPV Flying,skill,authored,Technology,rc-aviation;drone-operations,,,n
 drone-safety-test,Recreational Drone Safety (TRUST),skill,reference,Technology,rc-aviation;drone-operations,,,n,,FAA TRUST,1,Required for US recreational flyers; one-step reference
 remote-pilot-certificate,Remote Pilot Certificate (Part 107),skill,reference,Technology,drone-operations;rc-aviation;aviation-piloting,,,n,,FAA Part 107,2,
 model-rocketry,Model Rocketry,skill,authored,Technology,aerospace-engineering,,,n,merit badge: Space Exploration,,3,NAR/Tripoli certification levels for high power
-ground-school,Aviation Ground School,skill,authored,Transportation & logistics,aviation-piloting;rc-aviation,,,n,merit badge: Aviation,,2,
+ground-school,Aviation Ground School,skill,authored,Technology,aviation-piloting;rc-aviation,,,n,merit badge: Aviation,,2,
 amateur-radio,Amateur Radio,skill,reference,Technology,electronics;broadcasting-and-podcasting,,,n,"merit badge: Radio; merit badge: Signs, Signals, and Codes",FCC Amateur Radio license classes,3,FCC license classes map rungs
 telescope-observing,Telescope Observing,skill,authored,Sciences & math,astronomy,,,n,merit badge: Astronomy,,3,
 weather-observing,Weather Observing,skill,authored,Sciences & math,meteorology,,,n,merit badge: Weather,,3,
@@ -368,7 +368,7 @@ swimming,Swimming,skill,authored,Athletics,aquatics,,,n,merit badge: Swimming,Am
 lifesaving,Lifesaving,skill,authored,Athletics,aquatics,,,n,merit badge: Lifesaving,,2,Safety Gate
 lifeguarding,Lifeguarding,skill,reference,Athletics,aquatics;emergency-medical-services,,,n,,American Red Cross Lifeguarding,2,Common first job; Safety Gate
 emergency-preparedness,Emergency Preparedness,skill,authored,Public safety & law,emergency-management;family-life,,,n,merit badge: Emergency Preparedness; 4-H: Emergency Preparedness and Personal Safety,,2,
-fire-safety,Fire Safety,skill,authored,Leadership & service,firefighting;family-life,,,n,merit badge: Fire Safety,,3,
+fire-safety,Fire Safety,skill,authored,Public safety & law,firefighting;family-life,,,n,merit badge: Fire Safety,,3,
 search-and-rescue-basics,Search and Rescue Basics,skill,authored,Public safety & law,emergency-management;ski-patrol-and-mountain-rescue,,,n,merit badge: Search and Rescue,,3,Safety Gate
 fingerprinting,Fingerprinting,skill,authored,Sciences & math,forensic-science;law-enforcement,,,n,merit badge: Fingerprinting,,3,
 safe-driving,Safe Driving,skill,authored,Transportation & logistics,occupational-safety,,,n,merit badge: Traffic Safety,,2,
@@ -539,7 +539,7 @@ bridge-building,Model Bridge Building,skill,authored,Technology,civil-engineerin
 engineering-design-process,Engineering Design Process,skill,authored,Technology,mechanical-engineering;civil-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 paper-airplanes,Paper Airplanes,skill,authored,Technology,aviation-piloting;aerospace-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 kite-making-and-flying,Kite Making and Flying,skill,authored,Technology,aerospace-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
-flight-simulation,Flight Simulation,skill,authored,Technology,aviation-piloting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+flight-simulation,Flight Simulation,skill,authored,Transportation & logistics,aviation-piloting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 fire-extinguisher-use,Fire Extinguisher Use,skill,authored,Public safety & law,firefighting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 home-escape-planning,Home Fire Escape Planning,skill,authored,Public safety & law,firefighting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 computer-science,Computer Science,field,authored,Technology,,15-1221.00,11,n,,,2,Added for ops/parallel-200 wave two batch 08
