@@ -44,7 +44,7 @@ ways_to_learn:
     url: https://www.usatf.org/youth
     sponsor: false
   - kind: course
-    title: "HEADS UP to Youth Sports, free online concussion training (CDC; for parents and coaches)"
+    title: "HEADS UP to Youth Sports, free online concussion training (CDC; written for coaches)"
     url: https://www.cdc.gov/heads-up/training/youth-sports.html
     sponsor: false
   - kind: course
