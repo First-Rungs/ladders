@@ -1,0 +1,92 @@
+isced_f,title,ladders,match,live_ladder,new_ladder,note
+2013,Standard Classification of Education: Fields of Education and Training 2013,teaching;leadership,partial,teaching,,"Classification root, not a program; mapped to general education"
+0011,Basic programmes and qualifications,teaching;reading;writing,partial,teaching,,Basic/foundation programmes
+0021,Literacy and numeracy,reading;writing;mathematics,partial,reading,,Foundational literacy and numeracy
+0031,Personal skills,leadership;personal-finance;family-life,partial,leadership,,Personal development programmes
+0111,Education science,teaching,direct,teaching,,
+0112,Training for pre-school teachers,early-childhood-and-childcare;teaching,direct,early-childhood-and-childcare,,
+0113,Teacher training without subject specialisation,teaching,direct,teaching,,
+0114,Teacher training with subject specialisation,teaching,direct,teaching,,
+0188,Inter-disciplinary programmes and qualifications involving education,teaching,partial,teaching,,Not a single field; no field ladder by design
+0211,Audio-visual techniques and media production,filmmaking;broadcasting-and-podcasting;audio-production,direct,filmmaking,,
+0212,"Fashion, interior and industrial design",fashion-design;interior-design;industrial-design,direct,industrial-design,,
+0213,Fine arts,drawing-and-painting;sculpture;illustration,direct,drawing-and-painting,,
+0214,Handicrafts,heritage-crafts;fiber-arts;ceramics,direct,heritage-crafts,,
+0215,Music and performing arts,music-performance;dance;theater-acting,direct,music-performance,,
+0221,Religion and theology,religious-ministry;philosophy-and-religious-studies,direct,,,
+0222,History and archaeology,history;archaeology,direct,history,,
+0223,Philosophy and ethics,philosophy-and-religious-studies,direct,,,
+0231,Language acquisition,linguistics;english-as-an-additional-language,partial,english-as-an-additional-language,world-languages,Foreign-language learning; any language without its own ladder
+0232,Literature and linguistics,literature;linguistics,direct,literature,,
+0288,Inter-disciplinary programmes and qualifications involving arts and humanities,cultural-studies;history;literature,partial,history,,Not a single field; no field ladder by design
+0311,Economics,economics,direct,economics,,
+0312,Political sciences and civics,civics-and-government;public-administration,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
+0313,Psychology,psychology,direct,psychology,,
+0314,Sociology and cultural studies,sociology-and-anthropology;cultural-studies,direct,,,
+0321,Journalism and reporting,journalism,direct,journalism,,
+0322,"Library, information and archival studies",library-science;archives-and-records,direct,archives-and-records,,
+0388,"Inter-disciplinary programmes and qualifications involving social sciences, journalism and info",sociology-and-anthropology;journalism;economics,partial,journalism,,Not a single field; no field ladder by design
+0411,Accounting and taxation,accounting,direct,accounting,,
+0412,"Finance, banking and insurance",finance-and-investing;insurance-and-risk,direct,finance-and-investing,,
+0413,Management and administration,management;public-administration;project-management,direct,project-management,,
+0414,Marketing and advertising,marketing,direct,,,
+0415,Secretarial and office work,office-administration,direct,,,
+0416,Wholesale and retail sales,sales;retail-and-customer-service,direct,sales,,
+0417,Work skills,office-administration;leadership,partial,leadership,,Generic employability skills
+0421,Law,law,direct,,,
+0488,"Inter-disciplinary programmes and qualifications involving business, administration and law",management;law;accounting,partial,accounting,,Not a single field; no field ladder by design
+0511,Biology,biology,direct,biology,,
+0512,Biochemistry,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
+0521,Environmental sciences,environmental-science,direct,environmental-science,,
+0522,Natural environments and wildlife,ecology-and-wildlife-biology;conservation-and-natural-resources,direct,ecology-and-wildlife-biology,,
+0531,Chemistry,chemistry,direct,chemistry,,
+0532,Earth sciences,earth-science-and-geology;meteorology;oceanography,direct,earth-science-and-geology,,
+0533,Physics,physics,direct,physics,,
+0541,Mathematics,mathematics,direct,mathematics,,
+0542,Statistics,statistics,direct,,,
+0588,Inter-disciplinary programmes and qualifications involving mathematics and statistics,mathematics;statistics,partial,mathematics,,Not a single field; no field ladder by design
+0611,Computer use,it-and-networking;coding-basics,partial,it-and-networking,,End-user computing; basic digital skills
+0612,Database and network design and administration,it-and-networking;data-science;cybersecurity,direct,it-and-networking,,
+0613,Software and applications development and analysis,software-development;computer-science;web-development,direct,software-development,,
+0688,Inter-disciplinary programmes and qualifications involving Information and Communication Tech,computer-science;software-development,partial,computer-science,,Not a single field; no field ladder by design
+0711,Chemical engineering and processes,chemical-engineering,direct,,,
+0712,Environmental protection technology,environmental-engineering;environmental-science,direct,environmental-science,,
+0713,Electricity and energy,electrical-trade;energy-systems;electrical-engineering,direct,electrical-trade,,
+0714,Electronics and automation,electronics;mechatronics;robotics,direct,electronics,,
+0715,Mechanics and metal trades,machining;welding;mechanical-engineering,direct,welding,,
+0716,"Motor vehicles, ships and aircraft",automotive-technology;aviation-maintenance;marine-engineering,direct,automotive-technology,,
+0721,Food processing,food-science;butchery;baking-and-pastry,direct,food-science,,
+0722,"Materials (glass, paper, plastic and wood)",glassworking;cabinetmaking-and-furniture;materials-engineering,direct,cabinetmaking-and-furniture,,
+0723,"Textiles (clothes, footwear and leather)",tailoring-and-sewing;leatherwork;fashion-design,direct,tailoring-and-sewing,,
+0724,Mining and extraction,mining-engineering,direct,,,
+0731,Architecture and town planning,architecture;landscape-architecture,partial,architecture,urban-and-regional-planning,Town planning is half the field
+0732,Building and civil engineering,civil-engineering;construction-management;carpentry,direct,civil-engineering,,
+0788,"Inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction",mechanical-engineering;civil-engineering;electrical-engineering,partial,mechanical-engineering,,Not a single field; no field ladder by design
+0811,Crop and livestock production,crop-farming;livestock-and-ranching,direct,crop-farming,,
+0812,Horticulture,horticulture-and-gardening,direct,horticulture-and-gardening,,
+0821,Forestry,forestry,direct,forestry,,
+0831,Fisheries,conservation-and-natural-resources;marine-biology,partial,conservation-and-natural-resources,fisheries-and-aquaculture,Commercial fisheries and aquaculture
+0841,Veterinary,veterinary-medicine,direct,veterinary-medicine,,
+0888,"Inter-disciplinary programmes and qualifications / agriculture, forestry, fisheries and veterina",crop-farming;livestock-and-ranching;forestry,partial,crop-farming,,Not a single field; no field ladder by design
+0911,Dental studies,dentistry,direct,dentistry,,
+0912,Medicine,medicine,direct,medicine,,
+0913,Nursing and midwifery,nursing,partial,nursing,midwifery,Direct-entry midwifery is a separate profession
+0914,Medical diagnostic and treatment technology,medical-imaging;medical-laboratory-science,partial,,allied-health-technology,Diagnostic and treatment technology incl. operating department/perfusion
+0915,Therapy and rehabilitation,physical-therapy-and-rehabilitation;speech-language-pathology,direct,,,
+0916,Pharmacy,pharmacy,direct,,,
+0917,Traditional and complementary medicine and therapy,medicine;physical-therapy-and-rehabilitation,partial,medicine,complementary-and-integrative-health,Complementary and traditional medicine practice
+0921,Care of elderly and of disabled adults,nursing;counseling-and-social-work,partial,nursing,gerontology,Direct care work for elderly and disabled adults
+0922,Child care and youth services,early-childhood-and-childcare,direct,early-childhood-and-childcare,,
+0923,Social work and counselling,counseling-and-social-work,direct,,,
+0988,Inter-disciplinary programmes and qualifications involving health and welfare,nursing;medicine;public-health,partial,nursing,,Not a single field; no field ladder by design
+1011,Domestic services,family-life;culinary-arts,partial,family-life,,
+1012,Hair and beauty services,cosmetology,direct,,,
+1013,"Hotel, restaurants and catering",hospitality-management;culinary-arts,direct,culinary-arts,,
+1014,Sports,coaching;fitness-and-strength,direct,fitness-and-strength,,
+1015,"Travel, tourism and leisure",hospitality-management;event-planning,partial,,tourism-recreation-and-sport-management,Tourism and leisure management
+1021,Community sanitation,public-health;environmental-engineering,partial,,water-and-wastewater-treatment,Community sanitation incl. water and wastewater
+1022,Occupational health and safety,occupational-safety,direct,occupational-safety,,
+1031,Military and defence,military-service,direct,,,
+1032,Protection of persons and property,law-enforcement;firefighting;emergency-management,partial,emergency-management,criminal-justice-and-corrections,Protection of persons and property; security management also relevant
+1041,Transport services,supply-chain-and-logistics;aviation-piloting;seamanship-and-boating,partial,aviation-piloting,air-transport-operations,"Transport operations: air, sea, road, rail"
+1088,Inter-disciplinary programmes and qualifications involving services,hospitality-management;occupational-safety,partial,occupational-safety,,Not a single field; no field ladder by design
