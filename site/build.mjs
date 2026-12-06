@@ -375,8 +375,9 @@ const SEARCH_JS = `
     var input=box.querySelector('input[type=search]'); if(!input) return;
     var mode=box.getAttribute('data-search');
     var form=box;
-    var scope=document.getElementById(box.getAttribute('data-scope'));
-    var items=[].slice.call(scope.querySelectorAll('[data-text]'));
+    var main=document.getElementById(box.getAttribute('data-scope')), scope=main;
+    var items=[].slice.call(main.querySelectorAll('[data-text]')), mainItems=items;
+    var alt=box.getAttribute('data-alt')&&document.getElementById(box.getAttribute('data-alt')), altItems=alt?[].slice.call(alt.querySelectorAll('[data-text]')):[];
     var empty=document.getElementById(box.getAttribute('data-empty'));
     var status=document.getElementById(box.getAttribute('data-status'));
     var params=new URLSearchParams(location.search), q0=params.get('q'); if(q0&&!input.value) input.value=q0;
@@ -386,12 +387,14 @@ const SEARCH_JS = `
     function remember(){if(!kinds.length)return;try{var u=new URL(location.href),q=input.value.trim(),k=kind();if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');if(k!=='all')u.searchParams.set('kind',k);else u.searchParams.delete('kind');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}
     function run(){
       var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n=0, k=kind(), filtering=words.length||k!=='all';
+      if(alt){var flat=k==='skill';scope=flat?alt:main;items=flat?altItems:mainItems;alt.hidden=!flat;main.hidden=flat;[].forEach.call(document.querySelectorAll('[data-hide-flat]'),function(e){e.hidden=flat})}
       function box(el){return el.closest('[data-item]')||el}
       function shown(g){return [].some.call(g.querySelectorAll('[data-text]'),function(e){return !box(e).hidden})}
       items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||el.getAttribute('data-kind')===k);box(el).hidden=!hit;if(hit)n++});
       if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)})}
       else{scope.hidden=!words.length}
       if(empty) empty.hidden=!(filtering&&!n);
+      if(alt&&scope===alt) alt.hidden=!n;
       remember();
       if(status) status.textContent=(k!=='all'&&!words.length)?(n+' '+k+' '+(n===1?'ladder':'ladders')):filtering?(n+' '+(n===1?(form.getAttribute('data-noun1')||'ladder matches'):(form.getAttribute('data-noun2')||'ladders match'))):'';
     }
@@ -403,7 +406,7 @@ const SEARCH_JS = `
 })();`;
 // Kind filter on /ladders/: All (default), Field, Skill. Works with the search words; state kept in ?kind=.
 const KIND_FILTER = `<fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${[['all', 'All ladders'], ['field', 'Field ladders'], ['skill', 'Skill ladders']].map(([v, t], i) => `<label><input type="radio" name="kind" value="${v}"${i ? '' : ' checked'}><span>${v === 'all' ? '' : ui(`ladder-${v}`, 16)}${t}</span></label>`).join('')}</fieldset>`;
-const searchBox = ({ mode, scope, empty, status, label, action, placeholder = 'Try skiing, cooking, robots, writing', noun = ['ladder matches', 'ladders match'], kinds = false }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}" data-empty="${empty}" data-status="${status}" data-noun1="${noun[0]}" data-noun2="${noun[1]}" action="${action}" method="get">
+const searchBox = ({ mode, scope, empty, status, label, action, placeholder = 'Try skiing, cooking, robots, writing', noun = ['ladder matches', 'ladders match'], kinds = false, alt = '' }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}"${alt ? ` data-alt="${alt}"` : ''} data-empty="${empty}" data-status="${status}" data-noun1="${noun[0]}" data-noun2="${noun[1]}" action="${action}" method="get">
 <label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="${placeholder}"><button type="submit">Search</button></div>${kinds ? KIND_FILTER : ''}<p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const familyTiles = (hrefBase, list = families) => `<ul class="famgrid">${list.map((f) => { const counts = [f.fields.length ? `${f.fields.length} field` : '', f.skillCount ? `${f.skillCount} skill` : ''].filter(Boolean).join(' \u00b7 '); const full = [f.fields.length ? plural(f.fields.length, 'field ladder', 'field ladders') : '', f.skillCount ? plural(f.skillCount, 'skill ladder', 'skill ladders') : ''].filter(Boolean).join(' and '); return `<li><a class="fam" href="${hrefBase}#${f.slug}">${familyImg(f, 40)}<span class="ft"><b>${esc(f.name)}</b><span class="fc" aria-hidden="true">${counts}</span>${vh(full)}</span></a></li>`; }).join('')}</ul>`;
@@ -625,11 +628,12 @@ ${adoptersBand()}
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
 <p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued.</p>
 <p class="legend">${kindChip({ size: 'field' })} From knowing nothing, past entry level, to master level: 0 to 100. ${kindChip({ size: 'skill' })} One skill within a field. Counts toward a rung of its field ladder.</p>
-${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true })}
-<nav class="famjump" aria-label="Categories">${families.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
+${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true, alt: 'skill-az' })}
+<nav class="famjump" aria-label="Categories" data-hide-flat>${families.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
 <div id="all-ladders">${families.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : ''].filter(Boolean).join(' · ')}</span></h2>
 ${familyBody(f)}</section>`).join('')}</div>
+<section id="skill-az" class="skill-az" hidden aria-labelledby="h-skill-az"><h2 id="h-skill-az">Skill ladders, A to Z</h2><ul class="chips loose">${ladders.filter((l) => l.size === 'skill').sort(byName).map((l) => `<li data-item>${skillChip(l)}</li>`).join('')}</ul></section>
 <script>${SEARCH_JS}</script>` }));
 
 // ---------- rung-page pieces ----------
