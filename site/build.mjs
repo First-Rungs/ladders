@@ -748,8 +748,8 @@ const REVIEW_JS = `
       warned=sig;var parts=[];
       if(open.length)parts.push(open.length+(open.length===1?' can-do has':' can-dos have')+' no answer. Choose Keep, Change or Remove for each one you have looked at; any left blank are sent as not reviewed.');
       if(noEmail)parts.push('Without an email we cannot thank you or ask a follow-up question. It is never published.');
-      msg.className='notice';msg.textContent=parts.join(' ')+' Press Send my review again to send as it is.';
-      if(open.length){open[0].scrollIntoView({block:'center'});}else{f.elements.email.focus();}
+      msg.className='notice err';msg.textContent=parts.join(' ')+' Press Send my review again to send as it is.';
+      msg.scrollIntoView({block:'center'});
       return;
     }
     var rungs=[].map.call(f.querySelectorAll('.rv-rung'),function(r){
@@ -888,7 +888,7 @@ function field(key, f) {
   else if (f.type === 'ladder') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose a ladder</option>${ladderOpts}</select>`;
   else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
-  return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ' <span class="hint opt">(optional)</span>'}</label>${hint}${input}`;
+  return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ` <span class="hint opt">(${f.recommended ? 'recommended' : 'optional'})</span>`}</label>${hint}${input}`;
 }
 for (const [kind, form] of Object.entries(FORMS)) {
   write(`contribute/${form.path}`, page({ title: form.title, crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
