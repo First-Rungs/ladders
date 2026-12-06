@@ -1,0 +1,95 @@
+id: small-engine-basics
+name: Small Engine Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: small-engine-repair
+summary: >
+  Looking after the small engine on a family mower or a training engine:
+  from helping an adult and naming the parts, through how a two-stroke and a
+  four-stroke engine run, making a machine safe, changing the oil, gapping a
+  spark plug and storing a machine for winter, to a full tune-up, blade and
+  battery work beside an adult, test runs outdoors and checking an engine
+  that will not start for fuel, air, spark and compression.
+why_it_matters: >
+  Almost every family, farm and school grounds crew depends on a small engine
+  that starts when it is needed. A young person who services one safely from
+  the manual, and can test why one will not start instead of guessing or
+  trusting the first video or AI answer, has taken the first steps of Small
+  Engine Repair.
+scope: >
+  Four-stroke and two-stroke gasoline engines on walk-behind mowers and
+  similar outdoor power equipment at home, and donated training engines in a
+  club or class: parts and how an engine runs, the operator's manual, the
+  spark plug wire off first, fuel handling outdoors, oil checks and changes,
+  air filters, spark plugs and their gap, fuel stabiliser, draining and winter
+  storage, a tune-up, mower blades and 12-volt batteries beside an adult,
+  test runs outdoors, and checking a no-start for fuel, air, spark and
+  compression. Rungs 3 and 5 carry the Small Engine Repair rung 15 and rung
+  25 Safety Gates, word for word. Out of scope at every rung: taking a
+  carburetor apart, starter ropes and recoil springs (Small Engine Repair
+  rungs 30 and 40), blade sharpening on a bench grinder and blade work
+  without an adult beside the learner (the Small Engine Repair rung 35 shop
+  gate), chain saws (adult work), opening any lithium-ion battery pack,
+  connecting a generator to a building, mowing (Lawn Care and Landscaping and
+  Grounds), driving riding machines, and repair work for neighbours or
+  customers. Engines never run indoors. Go-karts belong to Go-Kart Building.
+rungs:
+  - slug: engine-helper
+    name: Engine Helper
+  - slug: how-an-engine-runs
+    name: How an Engine Runs
+  - slug: making-it-safe
+    name: Making It Safe
+  - slug: service-and-storage
+    name: Service and Storage
+  - slug: tune-up-and-no-start
+    name: Tune-Up and No-Start
+counts_toward:
+  - ladder: small-engine-repair
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [small-engine-repair]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Small Engine Repair field ladder, rungs 0 to 35, its dossier and its review
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/small-engine-repair/
+    used_for: calibration of every rung, the counts_toward placement (rung 25 met whole with every rung below it) and the Safety Gate wording at rungs 3 and 5
+  - title: Small Engines project
+    publisher: University of Illinois Extension 4-H
+    url: https://4h.extension.illinois.edu/ways-participate/projects/small-engines
+    used_for: the youth progression (three levels from engine parts and maintenance to diagnostic tools and tune-ups), comparing two-stroke and four-stroke engines, and tune-up clinics (rungs 2, 4 and 5); cited, never copied
+  - title: 4-H Small Engines Project
+    publisher: Colorado State University Extension 4-H
+    url: https://co4h.colostate.edu/4h-project/4-h-small-engines-project
+    used_for: four units (Crank It Up, Warm It Up, Tune It Up, Advanced Small Engines), activities dated and initialed by a leader or parent, an e-Record and a display board (rungs 2 and 5); cited, never copied
+  - title: Small Engines Curriculum
+    publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/small-engines-curriculum/
+    used_for: the first-level project credential at rung 4 (engine parts, basic maintenance, oil, spark plugs and safety labels); the guides are sold through the Wisconsin 4-H shop
+  - title: Prepare motorized lawn equipment for winter storage
+    publisher: University of Georgia Cooperative Extension (CAES Field Report)
+    url: https://fieldreport.caes.uga.edu/news/prepare-motorized-lawn-equipment-for-winter-storage/
+    used_for: fuel stabiliser, or emptying the tank into an approved container and cranking the carburetor dry, and checking or changing the oil before storage (rung 4); the page gives no separate plug or filter steps, so those follow the operator's manual
+  - title: "Lawn Mower Safety: Information for Families"
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/at-home/pages/Lawnmower-Safety.aspx
+    used_for: keeping younger children away from running mowers (rung 1), refuelling outdoors when cool (rung 3) and blade adjustments by an adult (rung 5); reused from Small Engine Repair
+  - title: Carbon Monoxide (CO) Poisoning Basics
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/carbon-monoxide/about/index.html
+    used_for: the never-indoors rule (rungs 1 and 5); reused from Small Engine Repair
+  - title: "29 CFR 570.33: occupations that minors 14 and 15 years of age may not be employed in"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: the paid-work note at rung 5; reused from Small Engine Repair, where it was opened
+license: CC-BY-4.0
