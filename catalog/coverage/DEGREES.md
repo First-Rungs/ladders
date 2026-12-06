@@ -20,7 +20,7 @@ CIP was the backbone because it is the most complete list of degree programs any
 - `cip-coverage.csv`: one row per CIP 2020 program. Columns: `cip`, `title`, `soc_2018` (official crosswalk), `ladders` (catalog ids, best first), `match`, `live_ladder` (the first listed ladder that is live today), `new_ladder` (proposed new ladder, if any), `note`.
 - `hecos-coverage.csv`: the same for every UK HECoS subject.
 - `isced-coverage.csv`: the same for every ISCED-F 2013 detailed field.
-- `new-ladders.csv`: the proposed new ladders, in priority order. The occupation-coverage work appends to the same file, so one list serves both.
+- `new-ladders.csv`: the combined list of proposed new ladders from this degree work and the occupation-coverage work (`soc-coverage.csv` and its neighbours), one row per ladder. `source_thread` says which work proposed it; `priority` gives each list's own order.
 
 `match` values:
 - **direct**: the top rungs of a listed ladder cover the core of the program. A graduate of the program would be climbing that ladder.
