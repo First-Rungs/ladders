@@ -20,6 +20,12 @@ why_it_matters: >
   new materials keep changing the work, but each building is different, so
   what counts is careful preparation, testing results, spotting hidden
   hazards and judging moisture and air flow.
+workforce_entry:
+  rung: 50
+  roles: ["flooring installer helper", "insulation installer helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is reliable work on a crew as a pre-apprentice, installing under a skilled worker with the OSHA 10-hour card, which is where a first job in the trade starts. Learning the trade as an apprentice is rung 60."
 scope: >
   Flooring (carpet, resilient, wood, sanding and finishing) and insulation,
   air sealing and weatherization of floors, walls, ceilings and mechanical

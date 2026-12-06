@@ -50,6 +50,44 @@
         }
       }
     },
+    "workforce_entry": {
+      "description": "Field ladders only, optional. The rung where a typical entry-level hire in this field stands, the roles people are first hired into there, and what the placement rests on. Shown as \"First job\" on the 0 to 100 track, on that rung's page and on the ladder's share image. See docs/FIRST-JOB.md.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rung", "roles", "basis"],
+      "properties": {
+        "rung": { "type": "integer", "minimum": 0, "maximum": 100, "description": "One of the ladder's rungs." },
+        "roles": {
+          "type": "array", "minItems": 1, "maxItems": 4, "uniqueItems": true,
+          "description": "Entry-level job titles in plain words, lower case except proper names, for example \"line cook\" or \"apprentice electrician\".",
+          "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+        },
+        "basis": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["method", "note"],
+          "properties": {
+            "method": { "enum": ["rung-text", "credential", "job-data"], "description": "rung-text: the rung's own can-dos or evidence already name the entry role. credential: the entry license, certificate or apprenticeship admission sits at this rung. job-data: entry requirements published by a leading institution or labor-market source." },
+            "note": { "type": "string", "minLength": 1, "description": "One or two sentences, in First Rungs' own words, on why the first job sits at this rung." },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["title", "publisher", "url"],
+                "properties": {
+                  "title": { "type": "string", "minLength": 1 },
+                  "publisher": { "type": "string", "minLength": 1 },
+                  "url": { "$ref": "#/$defs/httpsUrl" }
+                }
+              }
+            }
+          },
+          "if": { "properties": { "method": { "enum": ["credential", "job-data"] } } },
+          "then": { "required": ["sources"], "properties": { "sources": { "minItems": 1 } } }
+        }
+      }
+    },
     "scope": { "type": "string", "minLength": 1 },
     "rungs": { "type": "array", "minItems": 1 },
     "counts_toward": { "type": "array", "items": { "$ref": "#/$defs/rungRef" } },
