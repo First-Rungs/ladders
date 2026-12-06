@@ -1,6 +1,6 @@
-label,value,highlight,low10,high10,soc,source
-All jobs in the US,50980,0,,,,BLS EP Table 1.2 (May 2025)
-Automotive service technicians,50620,1,34660,81790,49-3023,BLS OOH Automotive Service Technicians and Mechanics (Pay; May 2025)
-Small engine mechanics (all),49710,0,35360,74460,49-3050,BLS OOH Small Engine Mechanics (Pay; May 2025)
-Motorcycle mechanics,48580,1,,,49-3052,BLS OOH Small Engine Mechanics (Job Outlook table; May 2025)
-Outdoor power equipment mechanics,47880,1,,,49-3053,BLS OOH Small Engine Mechanics (Job Outlook table; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+All jobs in the US,50980,0,,,,,BLS EP Table 1.2 (May 2025)
+Automotive service technicians,50620,1,34660,81790,49-3023,49-3023.00,BLS OOH Automotive Service Technicians and Mechanics (Pay; May 2025)
+Small engine mechanics (all),49710,0,35360,74460,49-3050,49-3051.00;49-3052.00;49-3053.00,BLS OOH Small Engine Mechanics (Pay; May 2025)
+Motorcycle mechanics,48580,1,,,49-3052,49-3052.00,BLS OOH Small Engine Mechanics (Job Outlook table; May 2025)
+Outdoor power equipment mechanics,47880,1,,,49-3053,49-3053.00,BLS OOH Small Engine Mechanics (Job Outlook table; May 2025)

@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Heavy vehicle and mobile equipment technicians,63850,1,45460,93450,49-3040,BLS OOH Heavy Vehicle and Mobile Equipment Service Technicians (Pay; May 2025)
-Diesel service technicians,61770,1,44530,88740,49-3031,BLS OOH Diesel Service Technicians and Mechanics (Pay; May 2025)
-Automotive body repairers,54890,1,36910,87940,49-3021,BLS OOH Automotive Body and Glass Repairers (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS EP Table 1.2 (May 2025)
-Automotive service technicians,50620,1,34660,81790,49-3023,BLS OOH Automotive Service Technicians and Mechanics (Pay; May 2025)
-Small engine mechanics,49710,1,35360,74460,49-3050,BLS OOH Small Engine Mechanics (Pay; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Heavy vehicle and mobile equipment technicians,63850,1,45460,93450,49-3040,49-3041.00;49-3042.00;49-3043.00,BLS OOH Heavy Vehicle and Mobile Equipment Service Technicians (Pay; May 2025)
+Diesel service technicians,61770,1,44530,88740,49-3031,49-3031.00,BLS OOH Diesel Service Technicians and Mechanics (Pay; May 2025)
+Automotive body repairers,54890,1,36910,87940,49-3021,49-3021.00,BLS OOH Automotive Body and Glass Repairers (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS EP Table 1.2 (May 2025)
+Automotive service technicians,50620,1,34660,81790,49-3023,49-3023.00,BLS OOH Automotive Service Technicians and Mechanics (Pay; May 2025)
+Small engine mechanics,49710,1,35360,74460,49-3050,49-3051.00;49-3052.00;49-3053.00,BLS OOH Small Engine Mechanics (Pay; May 2025)

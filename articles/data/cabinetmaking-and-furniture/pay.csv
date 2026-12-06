@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Carpenters,60580,1,40410,99910,47-2031,BLS OOH Carpenters (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Carpenters (Pay; median for all occupations May 2025)
-Cabinetmakers and bench carpenters,46680,1,,,51-7011,BLS OOH Woodworkers (Job Outlook table; May 2025)
-All woodworkers,45310,0,33280,60240,,BLS OOH Woodworkers (Pay; May 2025)
-Furniture finishers,44540,1,,,51-7021,BLS OOH Woodworkers (Job Outlook table; May 2025)
-"Woodworking machine setters, operators and tenders",43380,1,,,51-7042,BLS OOH Woodworkers (Job Outlook table; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Carpenters,60580,1,40410,99910,47-2031,47-2031.00,BLS OOH Carpenters (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Carpenters (Pay; median for all occupations May 2025)
+Cabinetmakers and bench carpenters,46680,1,,,51-7011,51-7011.00,BLS OOH Woodworkers (Job Outlook table; May 2025)
+All woodworkers,45310,0,33280,60240,,,BLS OOH Woodworkers (Pay; May 2025)
+Furniture finishers,44540,1,,,51-7021,51-7021.00,BLS OOH Woodworkers (Job Outlook table; May 2025)
+"Woodworking machine setters, operators and tenders",43380,1,,,51-7042,51-7042.00,BLS OOH Woodworkers (Job Outlook table; May 2025)
