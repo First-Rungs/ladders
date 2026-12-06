@@ -873,3 +873,4 @@
 - 6 Dec 2026: Founder and Lead Maintainer (about, governance, maintainers, every ladder page; Jordan off UX Design maintainers) and Connectors (ranked list, /contribute/connectors/, homepage section), branch site/lead-maintainer-connectors, builds on #775. PR #785. needs review: #785 (no reviewer subagent in this run); approved by Jordan, ships after review.
 
 - 6 Dec 2026: Index tidy per Jordan (10:32): no draft banners on /careers/ and /compare/, one-line intros on /ladders/ and /careers/, Compare ladders button; PR #783. needs review: #783 (Jordan-directed; ships after review).
+- 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. needs review: #788
