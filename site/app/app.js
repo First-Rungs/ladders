@@ -46,14 +46,20 @@ async function load() {
   [st.settings, st.family, st.mentor, st.children, st.inbox, st.work] = await Promise.all([S.get('settings'), S.get('family'), S.get('mentor'), S.get('children'), S.get('inbox'), S.get('mentorWork')]);
   // Mentor side: requests to check and records to send back are kept only until handed back or expired (FAMILY-APP.md section 5).
   st.work = st.work || { pending: [], handbacks: [] };
-  const live = (req) => Date.parse(req.expires_at) > Date.now();
-  st.work.pending = st.work.pending.filter(live); st.work.handbacks = st.work.handbacks.filter((x) => live(x.request));
+  await pruneWork();
   st.children = st.children || []; st.inbox = st.inbox || [];
 }
 const saveSettings = () => S.set('settings', st.settings);
 const saveChildren = () => S.set('children', st.children);
 const saveInbox = () => S.set('inbox', st.inbox);
 const saveWork = () => S.set('mentorWork', st.work);
+// Drop expired requests and records, from memory and from the device.
+async function pruneWork() {
+  const live = (req) => Date.parse(req.expires_at) > Date.now();
+  const before = st.work.pending.length + st.work.handbacks.length;
+  st.work.pending = st.work.pending.filter(live); st.work.handbacks = st.work.handbacks.filter((x) => live(x.request));
+  if (st.work.pending.length + st.work.handbacks.length !== before) await saveWork();
+}
 const child = (lid) => st.children.find((c) => c.learner.learner_id === lid);
 // A mentor revoked for any child is refused for every child.
 const revokedKeys = () => st.children.flatMap((k) => k.mentors).filter((m) => m.status === 'revoked').map((m) => m.public_key);
@@ -96,7 +102,7 @@ async function render() {
     return hash[1] === 'r' ? incomingRequest(payload) : incomingRecord(payload);
   }
   if (!st.settings) return welcome();
-  if (st.openRungs && !hash.startsWith(`#/child/${st.openRungs.at.split('/')[0]}/ladder/`)) st.openRungs = null;
+  if (st.openRungs && hash !== `#/child/${st.openRungs.at.replace('/', '/ladder/')}`) st.openRungs = null;
   const parts = hash.slice(2).split('/').map(decodeURIComponent);
   const mentorRoute = parts[0] === 'm';
   const side = mentorRoute ? 'mentor' : (parts[0] === 'settings' ? st.settings.side : 'parent');
@@ -182,7 +188,7 @@ async function children() {
     const fields = idx ? (c.exploring || []).map((id) => idx.ladders.find((l) => l.id === id)).filter(Boolean) : [];
     const rows = (await Promise.all(fields.map((e) => fieldSummary(c, e)))).join('');
     return `<section class="kid"><h2 class="kidhead"><a href="#/child/${h(lid)}"><span class="avatar" aria-hidden="true">${h([...c.learner.nickname][0].toUpperCase())}</span>${h(c.learner.nickname)}</a></h2>
-${rows ? `<ul class="stack">${rows}</ul>` : `<p class="hint">No fields yet.</p>`}
+${rows ? `<ul class="stack">${rows}</ul>` : `<p class="hint">${(c.exploring || []).length ? `Exploring ${(c.exploring || []).length} ${(c.exploring || []).length === 1 ? 'field' : 'fields'}. Open once online to see progress.` : 'No fields yet.'}</p>`}
 <p><a class="btn secondary sm" href="#/child/${h(lid)}/explore">Explore a field</a></p></section>`;
   }));
   const needs = [
@@ -474,6 +480,7 @@ async function mentorSetup() {
 <p class="hint">You can check these fields, and the skill ladders that count toward them. Change them at any time; never more than two at once.</p>`);
 }
 async function mentorHome() {
+  await pruneWork();
   const m = st.mentor;
   let idx = null; try { idx = await feedIndex(); } catch {}
   const fields = m.fields.map((id) => {
@@ -500,13 +507,15 @@ ${toCheck ? `<h2 class="subhead">To check</h2><ul class="stack">${toCheck}</ul>`
 }
 async function incomingRequest(payload) {
   let req; try { req = P.unpackRequest(payload); } catch { await ensureSide('mentor'); location.hash = '#/m'; return flash('This link could not be read. Ask the parent to send it again.', 'err'); }
-  await queueRequest(req);
   await ensureSide('mentor');
+  try { await queueRequest(req); } catch (e) { location.hash = '#/m'; return flash(e.message, 'err'); }
+  if (!st.mentor) st.arrived = req.request_id;
   const to = st.mentor ? `#/m/check/${encodeURIComponent(req.request_id)}` : '#/m/setup';
   if (location.hash === to) render(); else location.hash = to;
 }
 async function queueRequest(req) {
-  if (!P.validRequest(req)) throw new Error('That is not a valid check request.');
+  const bad = await P.checkRequest(req);
+  if (bad) throw new Error(bad);
   if (!st.work.pending.some((x) => x.request_id === req.request_id) && !st.work.handbacks.some((x) => x.request.request_id === req.request_id)) { st.work.pending.push(req); await saveWork(); }
 }
 const handBackLink = async (x) => x.request.return.methods.includes('link') && x.request.return.link ? `${x.request.return.link}#k=${await P.packRecord(x.record)}` : null;
@@ -519,12 +528,13 @@ async function ensureSide(side) {
 async function mentorCheck(rid) {
   const req = st.work.pending.find((x) => x.request_id === rid);
   if (!req) return go('#/m');
+  const refuse = async (html) => { st.work.pending = st.work.pending.filter((x) => x !== req); await saveWork(); return view(html); };
   const bad = await P.checkRequest(req);
-  if (bad) return view(`<h1>Check a learner</h1><div class="notice err"><p>${h(bad)}</p></div><p class="acts"><button class="btn secondary" type="button" data-act="drop-request" data-id="${h(req.request_id)}">Remove this request</button><a class="btn secondary" href="#/m">Home</a></p>`);
-  if (st.family && P.sameKey(req.issuer_app.public_key, st.family.jwk)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request comes from your own parent side. Checks above rung 30 for your own children come from another adult you trust.</p></div><p class="acts"><button class="btn secondary" type="button" data-act="drop-request" data-id="${h(req.request_id)}">Remove this request</button><a class="btn secondary" href="#/m">Home</a></p>`);
+  if (bad) return refuse(`<h1>Check a learner</h1><div class="notice err"><p>${h(bad)}</p></div><p><a class="btn secondary" href="#/m">Home</a></p>`);
+  if (st.family && P.sameKey(req.issuer_app.public_key, st.family.jwk)) return refuse(`<h1>Check a learner</h1><div class="notice warn"><p>This request comes from your own parent side. Checks above rung 30 for your own children come from another adult you trust.</p></div><p><a class="btn secondary" href="#/m">Home</a></p>`);
   let L, e; try { [L, e] = await Promise.all([feedLadder(req.ladder.id), entryOf(req.ladder.id)]); } catch { return view(offlineView()); }
   if (!L) return view(`<div class="notice err"><p>This ladder is no longer published.</p></div>`);
-  if (!P.inMentorFields(L, st.mentor.fields)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request is for ${h(L.ladder.name)}, which is not one of your fields. You check only the fields you have mastered. Tell the parent, so they can ask someone else.</p></div><p class="acts"><button class="btn secondary" type="button" data-act="drop-request" data-id="${h(req.request_id)}">Remove this request</button><a class="btn secondary" href="#/m/fields">My fields</a></p>`);
+  if (!P.inMentorFields(L, st.mentor.fields)) return refuse(`<h1>Check a learner</h1><div class="notice warn"><p>This request is for ${h(L.ladder.name)}, which is not one of your fields. You check only the fields you have mastered. Tell the parent, so they can ask someone else.</p></div><p><a class="btn secondary" href="#/m/fields">My fields</a></p>`);
   const changed = e && e.content_hash !== req.ladder.content_hash;
   const major = e && e.version.split('.')[0] !== req.ladder.version.split('.')[0];
   const rows = req.can_do_ids.map((cid) => {
@@ -570,6 +580,7 @@ async function signRecord(form) {
   go(`#/m/done/${encodeURIComponent(record.record_id)}`);
 }
 async function mentorDone(recordId) {
+  await pruneWork();
   const hb = st.work.handbacks.find((x) => x.record.record_id === recordId);
   if (!hb) return go('#/m');
   const methods = hb.request.return.methods;
@@ -598,7 +609,6 @@ document.addEventListener('click', async (ev) => {
     if (act === 'copy') return copy(t.dataset.url);
     if (act === 'save-request') return download(`first-rungs-request-${st.made.request.kid_nickname}.json`, st.made.request);
     if (act === 'save-record') { const x = st.work.handbacks.find((y) => y.record.record_id === t.dataset.id); return x && download(`first-rungs-checks-${x.request.kid_nickname}.json`, x.record); }
-    if (act === 'drop-request') { st.work.pending = st.work.pending.filter((y) => y.request_id !== t.dataset.id); await saveWork(); return go('#/m'); }
     if (act === 'mentor-finish') { st.work.handbacks = st.work.handbacks.filter((y) => y.record.record_id !== t.dataset.id); await saveWork(); return go('#/m'); }
     if (act === 'open-record') { const rec = await pickFile(); if (rec) return receive(rec); return; }
     if (act === 'paste-record') { const s = prompt('Paste the link the mentor sent:'); if (!s) return; const i = s.indexOf('#k='); if (i < 0) return flash('That link does not carry a check record.', 'err'); try { return receive(await P.unpackRecord(s.slice(i + 3).trim())); } catch (e) { return flash(e.message || 'That link could not be read.', 'err'); } }
@@ -657,12 +667,14 @@ document.addEventListener('submit', async (ev) => {
       st.mentor = { ...keys, display_name: f.dn.value.trim().slice(0, 60), fields, affirmed_at: P.now() };
       await S.set('mentor', st.mentor);
       flash('Saved.');
-      return go(st.work.pending.length === 1 ? `#/m/check/${encodeURIComponent(st.work.pending[0].request_id)}` : '#/m');
+      const arrived = st.arrived && st.work.pending.find((x) => x.request_id === st.arrived); st.arrived = null;
+      return go(arrived ? `#/m/check/${encodeURIComponent(arrived.request_id)}` : '#/m');
     }
     if (f.dataset.form === 'paste-request') {
       const s = f.rq.value; const i = s.indexOf('#r=');
       if (i < 0) return flash('That link does not carry a check request.', 'err');
-      let req; try { req = P.unpackRequest(s.slice(i + 3).trim()); await queueRequest(req); } catch { return flash('That link could not be read.', 'err'); }
+      let req; try { req = P.unpackRequest(s.slice(i + 3).trim()); } catch { return flash('That link could not be read.', 'err'); }
+      try { await queueRequest(req); } catch (e) { return flash(e.message, 'err'); }
       return go(`#/m/check/${encodeURIComponent(req.request_id)}`);
     }
     if (f.dataset.form === 'mentor-check') return signRecord(f);
