@@ -27,10 +27,10 @@ scope: >
   delivery records and complaints, delivery networks, mailroom and warehouse
   handling, safe lifting, carrier and counter work, special mail and customs,
   route analysis, training, supervision, safety investigations, running an
-  office or hub, public service duties and network improvement. Siblings
-  with their own ladders: Supply Chain and Logistics (planning goods flows in
-  general), Safe Driving and Bicycle Mechanics. This ladder does not repeat
-  their can-dos.
+  office or hub, public service duties and network improvement. Siblings:
+  Safe Driving and Bicycle Mechanics (live) and Supply Chain and Logistics
+  (planning goods flows in general; catalogued, not yet live). This ladder
+  does not repeat their can-dos.
   Beyond 100 (a note, not a rung): running a postal district or a national
   courier operation, and postal policy work.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
@@ -50,10 +50,12 @@ credential_crosswalk:
   issuer: Manufacturing Skill Standards Council
   rung: 50
   url: https://www.msscusa.org/certified-logistics-associate-cla-key-activities/
+  note: MSSC's foundational logistics certificate; its candidate handbook sets no minimum age, training or experience requirement.
 - credential: Certified Logistics Technician
   issuer: Manufacturing Skill Standards Council
   rung: 70
-  url: https://www.msscusa.org/certified-logistics-technician-clt/textbook/
+  url: https://www.msscusa.org/wp-content/uploads/2024/10/CLT-4.0-Candidate-Handbook-v-16-Online.pdf
+  note: Mid-level technical certification, awarded only to candidates who also hold the CLA; aimed at front-line material handling and distribution workers up to first-level supervision.
 who_masters:
   summary: >
     People who master this field tend to follow through day after day, get
@@ -96,6 +98,14 @@ sources:
   publisher: Manufacturing Skill Standards Council
   url: https://www.msscusa.org/certified-logistics-associate-cla-key-activities/
   used_for: entry-level logistics certification (rung 50)
+- title: CLT 4.0 candidate handbook
+  publisher: Manufacturing Skill Standards Council
+  url: https://www.msscusa.org/wp-content/uploads/2024/10/CLT-4.0-Candidate-Handbook-v-16-Online.pdf
+  used_for: CLA and CLT eligibility and levels (rungs 50 and 70)
+- title: Postal service workers, Occupational Outlook Handbook
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm
+  used_for: entry requirements, exam and training for postal clerks, carriers and sorters (rung 60)
 - title: Addressing your mail
   publisher: United States Postal Service
   url: https://pe.usps.com/text/dmm100/addressing-mail.htm
