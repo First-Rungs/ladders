@@ -374,8 +374,8 @@ A v0.2 check record (`protocol` `first-rungs-mentor-check/0.2`) carries `mentor.
 1. check the credential against the schema;
 2. fetch the issuer document from the issuer `id` over HTTPS, without cookies, and verify the proof with the key named in `proof.verificationMethod`;
 3. check that `credentialSubject.id` is the `did:key` of the record's `mentor.public_key`, and that `mentorDisplayName` equals `mentor.display_name`;
-4. check that the record's `created_at` falls between `validFrom` and `validUntil`;
-5. check the status list, and treat a revoked credential as not applying;
+4. check that the record's `created_at` falls between `validFrom` and `validUntil`, and that `validUntil` is no more than three years after `validFrom` (18.4);
+5. fetch the status list credential named in `credentialStatus` from the issuer's own origin, verify its proof with a key listed in the issuer document, and treat a revoked credential as not applying;
 6. check that the scope covers the record's ladder: `all`, the ladder's ID, or the slug of the ladder's `family` in the feed.
 
 If every check passes, the parent app shows the record as **checked by** the mentor's display name, **approved by** the issuer's name and domain. If any check fails, or the parent app cannot reach the issuer, it MUST NOT drop or reject the record for that reason alone: it shows it as parent-vouched, with the reason ("approval could not be checked", "approval expired", "approval withdrawn by the issuer", "outside the approval's scope"), and the parent decides. A credential never stands in for the parent's confirmation (section 4, step 6) and never satisfies a Safety Gate: a gated can-do still needs the mentor's own affirmation (section 8).
