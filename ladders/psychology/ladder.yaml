@@ -46,6 +46,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-3033.00, 19-3032.00, 19-3034.00, 21-1014.00, 25-1066.00, 19-4061.00]
+workforce_entry:
+  rung: 80
+  roles: ["research assistant", "clinical research assistant"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree in psychology, which entry research assistant jobs most often ask for, so a typical first hire starts here. Work as a student research assistant during the degree is rung 70."
+    sources:
+      - title: "Social Science Research Assistants (19-4061.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-4061.00
 scope: >
   Psychological science. Five strands run through every rung: mind and brain
   (the nervous system, sensation, perception, attention, memory, cognition),
