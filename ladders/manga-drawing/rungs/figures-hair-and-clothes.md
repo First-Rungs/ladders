@@ -71,7 +71,7 @@ Draws a head and then runs out of page for the body; arms end in mittens; hair i
 - `manga-drawing-2-heart-1`: Ask about a figure they struggled with and what they did about it; look for a reworked version, not only an abandoned one.
 
 ## Safety
-None for this rung. Sketching in a public place is done with a parent or another adult the family trusts nearby. The learner draws people from a distance without disturbing them, stops if someone asks, and does not post drawings or photos of people they can be recognized from without that person's agreement.
+None for this rung. Use pencils, pens and markers with the AP seal of the Art and Creative Materials Institute. Sketching in a public place is done with a parent or another adult the family trusts nearby. The learner draws people from a distance without disturbing them, stops if someone asks, and does not post drawings or photos of people they can be recognized from without that person's agreement.
 
 ## Credentials
 None at this rung.

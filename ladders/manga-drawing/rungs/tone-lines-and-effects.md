@@ -73,7 +73,7 @@ Shades with smudges that ignore where the light comes from; tone fills every are
 - `manga-drawing-3-heart-1`: Ask them to show a drawing where a tool added something, explain what they kept or removed and why, and read out the tools they named on the work.
 
 ## Safety
-Use pens and markers with the AP seal of the Art and Creative Materials Institute. Tone made by hand, cut with scissors or added digitally needs no gate. Cutting printed tone sheets with a craft knife is not part of this rung until the learner has met the Drawing and Painting rung 25 Safety Gate (a mentor shows safe cutting on a mat, watches several sessions, and the blade is covered or retracted whenever it is put down). Dip pens and India ink, if used, follow the Comics and Cartooning rung 25 Safety Gate: the nib is capped or racked when put down and the pen and table are cleaned at the end.
+Use pens and markers with the AP seal of the Art and Creative Materials Institute. Tone made by hand, cut with scissors or added digitally needs no gate. Cutting printed tone sheets with a craft knife is not part of this rung until the learner has met the Drawing and Painting rung 25 Safety Gate (a mentor shows safe cutting on a mat, watches several sessions, and the blade is covered or retracted whenever it is put down). Dip pens and India ink, if used, follow the Comics and Cartooning rung 25 Safety Gate: the nib is capped or racked when put down, the ink carries the AP seal and is kept off skin and out of the mouth, and the pen and table are cleaned at the end.
 
 ## Credentials
 None at this rung.

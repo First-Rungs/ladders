@@ -6,11 +6,11 @@ title: A Short Manga Page
 can_dos:
 - id: manga-drawing-4-head-1
   facet: head
-  text: Can show the order in which the panels and balloons of a Japanese manga page are read, right to left and top to bottom, and explain that a speech balloon shows what a character says and a thought balloon what a character thinks.
-  mentor_check: Hand them a manga printed in the Japanese reading order and ask them to point through one page panel by panel and balloon by balloon, then point to a speech balloon and a thought balloon and say what each shows.
+  text: Can show the order in which the panels and balloons of a Japanese manga page are read, right to left and top to bottom, say what happens between two panels that follow each other, and explain that a speech balloon shows what a character says and a thought balloon what a character thinks.
+  mentor_check: Hand them a manga printed in the Japanese reading order and ask them to point through one page panel by panel and balloon by balloon and say what happens between two of the panels, then point to a speech balloon and a thought balloon and say what each shows.
 - id: manga-drawing-4-head-2
   facet: head
-  text: Can explain that manga is a Japanese tradition, name a Japanese manga artist whose work they have read, and explain why fan art of a published character is fine to practise and share with credit to its creator but is not sold or entered as original work.
+  text: Can explain that manga is a Japanese tradition, name a Japanese manga artist whose work they have read, and explain why fan art of a published character, which belongs to its creator, is kept for practice and shared only with credit to that creator, never sold or entered as original work.
   mentor_check: Ask where manga comes from and whose manga they have read, then show a fan drawing and ask how they would label it and whether they could sell it or enter it in a contest for original work.
 - id: manga-drawing-4-hands-1
   facet: hands
@@ -40,7 +40,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: article
-  title: Teaching with manga, part 2, on reading order, visual shorthand and a manga journal activity (The Ohio State University Libraries, Manga blog)
+  title: A Brief Introduction to Manga for Teachers, Part 2, on reading order, visual shorthand and a manga journal activity (The Ohio State University Libraries, Manga blog)
   url: https://library.osu.edu/site/manga/?p=1233
   sponsor: false
 - kind: article
@@ -74,7 +74,7 @@ A finished manga page of four or more panels in right-to-left order with an orig
 Lays the page out right to left but letters the balloons left to right; the character changes from panel to panel; uses a published character in a page shown as their own; cannot say where manga comes from.
 
 ## How a mentor checks it
-- `manga-drawing-4-head-1`: Hand them a manga printed in the Japanese reading order and ask them to point through one page panel by panel and balloon by balloon, then point to a speech balloon and a thought balloon and say what each shows.
+- `manga-drawing-4-head-1`: Hand them a manga printed in the Japanese reading order and ask them to point through one page panel by panel and balloon by balloon and say what happens between two of the panels, then point to a speech balloon and a thought balloon and say what each shows.
 - `manga-drawing-4-head-2`: Ask where manga comes from and whose manga they have read, then show a fan drawing and ask how they would label it and whether they could sell it or enter it in a contest for original work.
 - `manga-drawing-4-hands-1`: Ask them to read the page in order and name the beginning, middle and end, then ask another reader to find the main character in every panel.
 - `manga-drawing-4-hands-2`: Ask another reader to read the balloons aloud in order; check that no words touch the edge, the order is right and each tail points to its speaker.
@@ -82,7 +82,7 @@ Lays the page out right to left but letters the balloons left to right; the char
 - `manga-drawing-4-heart-2`: Ask to see a jam page and which panel was theirs, and ask what they told the other artist about the page.
 
 ## Safety
-None for this rung. Pages are shown at home, in class, in a club or at a library comics jam. Posting manga online or showing it at public events follows the Comics and Cartooning rung 25 Safety Gate (a class, school or parent-managed account, a pen name, no personal details, and an adult present at events); it is not part of this ladder.
+None for this rung. Use pens and markers with the AP seal of the Art and Creative Materials Institute. Pages are shown at home, in class, in a club or at a library comics jam. Posting manga online or showing it at public events follows the Comics and Cartooning rung 25 Safety Gate (a class, school or parent-managed account, a pen name, no personal details, and an adult present at events); it is not part of this ladder.
 
 ## Credentials
 None at this rung. This rung, with the rungs below it, meets every can-do of Comics and Cartooning rungs 0, 5, 10 and 15, so the ladder counts toward Comics and Cartooning rung 15. It also counts toward Drawing and Painting rung 15 as the drawing part of that rung. These painting can-dos are not met here and are climbed on Drawing and Painting or Watercolor: `drawing-and-painting-00-hands-2`, `drawing-and-painting-05-head-1`, `drawing-and-painting-05-hands-1`, `drawing-and-painting-05-heart-1`, `drawing-and-painting-10-hands-2` and `drawing-and-painting-15-hands-2`.
