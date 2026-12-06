@@ -26,7 +26,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `roller-skating` Roller and Inline Skating (skill, authored; Athletics; counts toward: skateboarding (this batch); **likely Safety Gate:** helmet and pads) · PR https://github.com/First-Rungs/ladders/pull/458 · review: PASS WITH FIXES
 15. [ ] `bmx-riding` BMX Riding (skill, authored; Athletics; counts toward: cycling, skateboarding (this batch); **likely Safety Gate:** helmet; jumps only in a park)
 16. [x] `cheerleading` Cheerleading (field, authored; Athletics; parent of: cheer-stunting, cheer-jumps-and-motions; **likely Safety Gate:** stunting and pyramids (USA Cheer and NFHS rules), certified coach) · PR https://github.com/First-Rungs/ladders/pull/439 · review: PASS WITH FIXES
-17. [ ] `cheer-stunting` Cheer Stunting (skill, authored; Athletics; counts toward: cheerleading (this batch); **likely Safety Gate:** spotters, mats, certified coach)
+17. [x] `cheer-stunting` Cheer Stunting (skill, authored; Athletics; counts toward: cheerleading (this batch); **likely Safety Gate:** spotters, mats, certified coach) · PR https://github.com/First-Rungs/ladders/pull/462 · review: PASS WITH FIXES
 18. [ ] `cheer-jumps-and-motions` Cheer Jumps and Motions (skill, authored; Athletics; counts toward: cheerleading (this batch))
 19. [x] `yoga` Yoga (skill, authored; Athletics; counts toward: fitness-and-strength) · PR https://github.com/First-Rungs/ladders/pull/321 · review: PASS WITH FIXES
 20. [x] `jump-rope` Jump Rope (skill, authored; Athletics; counts toward: fitness-and-strength) · PR https://github.com/First-Rungs/ladders/pull/368 · review: PASS WITH FIXES
@@ -91,6 +91,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `roller-skating`: add to `feeds` on skateboarding; ICON-MAP row `roller-skating,skateboarding`; institutions.csv row for the Roller Skating Association International; expert view on the T-stop for quad skaters and RSA Learn to Skate level names; a later ladder could carry park skating on skates past field rung 25.
 
+- `cheer-stunting`: add to `feeds` on cheerleading; ICON-MAP row `cheer-stunting,cheerleading`; no separate gate (rung 5 is covered by the Cheerleading rung 25 gate, carried word for word; if Jordan picks option (b) there, this ladder takes the same line); replace the USASF rules and age-grid links, which have a season in the file name, with stable pages on both ladders.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -126,3 +128,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `self-defense-basics`: PR #457, PASS WITH FIXES, skill, 29 can-dos, counts toward martial-arts 25
 
 - `roller-skating`: PR #458, PASS WITH FIXES, skill, 24 can-dos, counts toward skateboarding 20
+
+- `cheer-stunting`: PR #462, PASS WITH FIXES, skill, 25 can-dos, counts toward cheerleading 30 (stunting strand); covered by the Cheerleading 25 gate
