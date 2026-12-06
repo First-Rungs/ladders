@@ -679,3 +679,7 @@ a.cmp-sub{color:var(--link)}
 .cmp-listbox [aria-disabled=true]{color:var(--text-muted)}
 .cmp-listbox mark{background:none;color:inherit;font-weight:var(--font-weight-bold);text-decoration:underline}
 .cmp-opt-kind{flex:none;font-size:var(--font-size-xs);color:var(--text-muted)}
+/* Field of the week (home page; site/field-of-week.mjs) */
+.fow .eyebrow{margin:0 0 var(--space-2)}.fow>h2{margin-bottom:var(--space-3)}
+.fow-who{color:var(--text)}.fow-asks{max-width:var(--layout-measure);margin:0 0 var(--space-4)}
+.fow-asks li>span{min-width:0;overflow-wrap:anywhere}.fow-asks li>span a{display:inline}.fow-asks li>span>a:first-child{display:block}

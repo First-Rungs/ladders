@@ -30,6 +30,7 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 
 ## Money and accounts
+- **First Rungs YouTube channel (no account yet; nothing to do today).** Options: (a) create it now under First Rungs' own email, not Patrol Family's; (b) wait until the new interest form (/contribute/youtube/) has five offers. Recommendation: (b).
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
 - **Turn on the contributor thank-you email (Resend account; recommended: yes, free plan).** The forms now send one thank-you message, with the maintainer orientation video, to every contributor who gives an email (code in `api/_thanks.js`). It stays off until two settings exist in Vercel. Options: **A (recommended) Resend, free plan** (3,000 emails a month, 100 a day; the forms already cap themselves at 100 a day; Pro is $20 a month if ever needed). B Postmark. C Amazon SES (cheapest at volume, more setup). Steps for A, on your personal accounts, the same ones that hold the First Rungs Vercel and GitHub:
   1. Go to resend.com/signup and sign up with your personal email.

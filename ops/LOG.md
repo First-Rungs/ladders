@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Independent Review: Growth strategy and Field of the week (#779)
+- PASS WITH FIXES (docs/reviews/field-of-the-week.md): inline links in the home section no longer break one per line; YouTube channel worded as not open yet; Connectors list ranked by accepted reviews; newsletter left to Jordan (Kit), FOR-JORDAN entry cut to one line on the YouTube channel. npm test 286/286.
+
+## Sun 6 Dec 2026 — Job 23: Growth strategy and Field of the week (branch site/field-of-the-week)
+- docs/GROWTH.md (crowdsourcing experts field by field); home-page Field of the week from catalog/field-of-week.csv (first pick Writing, top of the needs ranking), tools/field-of-week.mjs, /contribute/connect/ (Connector how-to), YouTube feature form (/contribute/youtube/), tests/field-of-week.test.mjs. Built on site/needs-contributors (#770); merge #770 first. needs review: #779 (no reviewer subagent in this run). Web: none.
+
 ## Sun 6 Dec 2026 — Site & Repo: request buttons and counts (branch site/request-counts)
 - Jordan approved (6 Dec, 10:41 AM): "I want this ladder" on every field ladder page, "I want this career" on every career page, and "Request a ladder" on each "No ladder yet" career on /careers/, with approximate counts ("A few requests", "120+ requests", nothing at 0). A press posts {kind, id} to the new /api/request function (ladder and career ID allowlists, per-visitor rate limit from api/_guard.js, a daily cap), which keeps only day totals in requests/YYYY-MM-DD.json in the private intake repo with the existing GITHUB_TOKEN: no IP, no time of day. It also sends the Plausible event "Request" with props {kind, id}. One request per page per device per day (localStorage), button shows "Requested" (aria-pressed). tools/request-counts.mjs sums the day files at build time into catalog/request-counts.json and skips quietly without a token. Nightly refresh: Vercel Cron calls /api/nightly-rebuild/, which fires a deploy hook at most once in 20 hours; needs DEPLOY_HOOK_URL (steps in ops/FOR-JORDAN.md). Counts helper includes the Field of the week tie-breaker (requests after career appearances); there is no Field of the week or docs/GROWTH.md yet. Full site build could not run here (out of memory); CI builds it. needs review: #780. Web: 1 search, 1 fetch.
 

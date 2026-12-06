@@ -97,7 +97,17 @@ export const experienceSection = (c, l, { esc, expItem }) => (c.experience?.leng
 // The skill ladders a career page lists under its main field ladder (at most eight, by name). Shared with site/needs-contributors.mjs.
 export const skillLaddersFor = (byId, fieldId) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === fieldId)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
 
+// One computation per build: the home page (Field of the week), /contribute/ (needs ranking) and the career pages share it.
+const PROFILES = new WeakMap();
 export function careerProfiles({ root, byId }) {
+  const key = PROFILES.get(byId);
+  if (key && key.root === root) return key.data;
+  const data = careerProfilesOnce({ root, byId });
+  PROFILES.set(byId, { root, data });
+  return data;
+}
+
+function careerProfilesOnce({ root, byId }) {
   const dir = path.join(root, 'catalog', 'career-profiles');
   if (!fs.existsSync(path.join(dir, 'pilot.json'))) return null;
   const pilot = JSON.parse(fs.readFileSync(path.join(dir, 'pilot.json'), 'utf8'));
