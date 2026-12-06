@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.3 (6 Dec 2026)
+- AP Chinese Language and Culture checked against the College Board's course and exam description (ACTFL Intermediate to Pre-Advanced, an intermediate college course): rung 50 stands, now with its basis written in the note and the description added as a source. No rung moved.
+
 ## 0.1.2 (6 Dec 2026)
 - Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first words"; rung 100 "Master level" is now "Mandarin for translation and interpreting". Titles only; no IDs, can-dos or placements change.
 

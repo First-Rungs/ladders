@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — AP language placement audit (Job 18)
+- All six AP language ladders checked against the College Board CEDs (apcentral, opened): AP French and AP Spanish Language moved 50 to 60 (Intermediate to Advanced range); Chinese and Japanese stay at 50 (Intermediate to Pre-Advanced), basis written in; Spanish Literature 70 and Latin 60 unchanged. Patch bumps. No review subagent in this run. needs review: #778. Web: 8 PDFs and 1 fetch.
+
 ## Sun 6 Dec 2026 — Italian 0.1.0 reference field ladder (Job 18)
 - CILS A1–QUATTRO-C2, CELI Impatto–5 (CELI adolescenti), PLIDA A1–C2 (Juniores), CEFR, ACTFL (spine), AP Italian at 60 per the College Board CED range; rung 100 against Bologna's master's in Interpreting; catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #777. Web: about 8 fetches.
 
