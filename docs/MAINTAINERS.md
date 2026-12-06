@@ -45,7 +45,7 @@ A maintainer SHOULD also have experience teaching, mentoring or supervising newc
 4. **Decision.** The field's current maintainers vote; a simple majority adds the nominee. Where the field has no maintainers yet, the steering group decides.
 5. **Invitation.** A person, never an automated process, sends the invitation. It names the ladders, the duties on this page, and exactly what would be published about the maintainer.
 6. **Consent to be listed.** Maintainers are named publicly on the ladder page and cannot be anonymous. Nothing about a maintainer is published until they have given consent in writing (see below).
-7. **Onboarding.** The maintainer is added to the `maintainers` field of each ladder they look after, and, if they use GitHub, to the ladder's maintainer team so that review requests reach them. They receive a short welcome: this page, CONTRIBUTING.md, the voice guide, the Safety Gates on their ladders, and the open issues for their ladders.
+7. **Onboarding.** The maintainer is added to the `maintainers` field of each ladder they look after, and, if they use GitHub, to the ladder's maintainer team so that review requests reach them. They receive a short welcome: this page, CONTRIBUTING.md, the voice guide, the Safety Gates on their ladders, the career page of each field ladder they maintain, and the open issues for their ladders.
 8. **Expert maintained.** A ladder is Expert maintained when its status is Expert reviewed and its `maintainers` field lists at least one active maintainer who has completed steps 1 to 7. A ladder whose maintainers have all become emeritus is no longer Expert maintained.
 
 ## Consent to be listed
@@ -78,6 +78,7 @@ A maintainer of a ladder:
 - MUST acknowledge suggestions, reviews and credential mappings for it within 14 days, even if the decision takes longer;
 - MUST keep its Safety Gates in place, and MUST NOT remove or weaken one without the steering group;
 - MUST check every rung, link and named credential at least once a year, and record the check in the ladder's CHANGELOG.md;
+- for a field ladder, MUST look after its career page (what reaching 100 opens up), and SHOULD ask professionals in the field to review it and contribute, so that the careers it describes stay accurate;
 - MUST confirm or reject each credential shown as a proposal on the ladder, at the latest at the yearly check;
 - MUST keep can-do IDs stable and follow the versioning rules (patch, minor, major);
 - SHOULD check that its rungs line up with neighbouring ladders at the same rung;
