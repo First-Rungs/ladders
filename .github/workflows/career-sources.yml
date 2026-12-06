@@ -1,0 +1,94 @@
+# Fetches the public career data the questionnaire's field reports use, unchanged, onto the
+# data/career-sources branch. Run by hand (Actions → Career sources → Run workflow) or by a push to
+# that branch. Sources: O*NET database (CC BY 4.0, National Center for O*NET Development, USDOL/ETA)
+# and BLS OEWS and Employment Projections (public domain). A maintainer then builds
+# catalog/career-data.csv from these files with tools/career-data.mjs and opens a pull request.
+name: Career sources
+on:
+  workflow_dispatch:
+  push:
+    branches: [data/career-sources]
+    paths: [.github/workflows/career-sources.yml]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: data/career-sources
+      - name: Fetch
+        env:
+          UA: "First Rungs open data fetch (https://github.com/First-Rungs/ladders; noreply@firstrungs.org)"
+        run: |
+          set -eu
+          get() { curl -fsSL --retry 3 -A "$UA" -o "$2" "$1"; }
+          today=$(date -u +%Y-%m-%d)
+          tmp=$(mktemp -d)
+          # O*NET: the newest release with a tab-delimited text download, plus 30.2 for Work Values.
+          onet=""
+          for v in 32_0 31_3 31_2 31_1 31_0 30_3; do
+            if get "https://www.onetcenter.org/dl_files/database/db_${v}_text.zip" "$tmp/onet.zip"; then onet=$v; break; fi
+          done
+          [ -n "$onet" ] || { echo "no O*NET text release found"; exit 1; }
+          rel=${onet/_/.}
+          mkdir -p "data/onet/$rel" data/onet/30.2 data/bls
+          unzip -q -o "$tmp/onet.zip" -d "$tmp/onet"
+          for f in "Occupation Data" "Work Styles" "Job Zones" "Job Zone Reference" "Interests" "Career Interest Types" "Work Values" "Education, Training, and Experience" "Education, Training, and Experience Categories"; do
+            src=$(find "$tmp/onet" -name "$f.txt" | head -1)
+            [ -n "$src" ] && cp "$src" "data/onet/$rel/"
+          done
+          get "https://www.onetcenter.org/dl_files/database/db_30_2_text.zip" "$tmp/onet302.zip"
+          unzip -q -o "$tmp/onet302.zip" -d "$tmp/onet302"
+          cp "$(find "$tmp/onet302" -name 'Work Values.txt' | head -1)" data/onet/30.2/
+          # BLS OEWS national, newest May release available.
+          oews=""
+          for y in 26 25 24; do
+            if get "https://www.bls.gov/oes/special-requests/oesm${y}nat.zip" "$tmp/oews.zip"; then oews=$y; break; fi
+          done
+          [ -n "$oews" ] || { echo "no OEWS national file found"; exit 1; }
+          unzip -q -o "$tmp/oews.zip" -d "$tmp/oews"
+          cp "$(find "$tmp/oews" -name 'national_M20*_dl.xlsx' | head -1)" "data/bls/oews-national-may20${oews}.xlsx"
+          # BLS Employment Projections, all occupational tables, and the O*NET-SOC crosswalk.
+          get "https://www.bls.gov/emp/ind-occ-matrix/occupation.xlsx" data/bls/ep-occupation.xlsx
+          get "https://www.bls.gov/emp/classifications-crosswalks/nem-onet-to-soc-crosswalk.xlsx" data/bls/ep-onet-crosswalk.xlsx
+          # Every sheet of the BLS workbooks also as CSV, so scripts need no spreadsheet library.
+          pip install -q openpyxl==3.1.5
+          python3 - <<'PY'
+          import csv, glob, os, re, openpyxl
+          for x in glob.glob('data/bls/*.xlsx'):
+              wb = openpyxl.load_workbook(x, read_only=True, data_only=True)
+              base = os.path.splitext(x)[0]
+              for ws in wb.worksheets:
+                  name = re.sub(r'[^A-Za-z0-9.]+', '-', ws.title).strip('-')
+                  with open(f'{base}--{name}.csv', 'w', newline='') as f:
+                      w = csv.writer(f)
+                      for row in ws.iter_rows(values_only=True):
+                          w.writerow(['' if v is None else v for v in row])
+          PY
+          cat > data/README.md <<EOF
+          # Career sources (fetched $today)
+
+          Unchanged public files for the questionnaire's field reports, fetched by
+          .github/workflows/career-sources.yml. Do not edit by hand.
+
+          - data/onet/$rel/: O*NET $rel database, text files. O*NET 30.2 Work Values in data/onet/30.2/
+            (dropped after 30.2; O*NET advises using 30.2's). O*NET is a trademark of USDOL/ETA. Includes
+            information from the O*NET Database by the U.S. Department of Labor, Employment and Training
+            Administration (USDOL/ETA), used under the CC BY 4.0 license. https://www.onetcenter.org/database.html
+          - data/bls/oews-national-may20${oews}.xlsx: BLS Occupational Employment and Wage Statistics, national,
+            May 20${oews}. Public domain. https://www.bls.gov/oes/
+          - data/bls/ep-occupation.xlsx and ep-onet-crosswalk.xlsx: BLS Employment Projections occupational
+            tables and O*NET-SOC crosswalk. Public domain. https://www.bls.gov/emp/
+          - *.csv beside each workbook: each sheet as CSV, converted by the workflow.
+          EOF
+      - name: Commit
+        run: |
+          git config user.name "First Rungs Coordinator"
+          git config user.email "noreply@firstrungs.org"
+          git add data
+          git diff --cached --quiet && { echo "no change"; exit 0; }
+          git commit -m "Fetch career sources (O*NET, BLS)"
+          git push origin HEAD:data/career-sources
