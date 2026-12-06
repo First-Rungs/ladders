@@ -22,7 +22,7 @@ can_dos:
   mentor_check: Look at the carving from the side to count its levels, and ask the learner how they kept the carving clear of the wick and the burn area.
 - id: candle-making-4-hands-2
   facet: hands
-  text: Can make a label for each candle that names the wax, the scent and the maker or a pen name and carries the fire-safety cautions in the manner of the industry's voluntary labeling standard (burn within sight, away from things that catch fire, out of reach of children and pets), and show a labelled group of four or more candles made by different methods.
+  text: Can make a label for each candle that names the wax, the scent and the maker or a pen name and carries the fire-safety cautions in the manner of the industry's voluntary labeling standard (burn within sight, away from things that catch fire, out of reach of children), adding pets as the National Candle Association's safety tips do, and show a labelled group of four or more candles made by different methods.
   mentor_check: Read every label in the group, check each carries the cautions, and ask the learner which method made each candle.
 - id: candle-making-4-heart-1
   facet: heart

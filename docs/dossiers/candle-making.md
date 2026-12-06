@@ -31,5 +31,6 @@
 - Purdue University Extension, Tipton County 4-H, Arts and crafts candle making: https://extension.purdue.edu/county/tipton/_docs/arts-and-crafts-candle-making-4.pdf
 - CBS News Pittsburgh (KDKA), Experts warn against using water to douse candle fires: https://www.cbsnews.com/amp/pittsburgh/news/using-water-to-douse-candle-fires-warning
 - Michigan State University Extension, Candle making (opened; the site returned a bot-check page, so it is not cited): https://www.canr.msu.edu/uploads/234/90364/Candle.pdf
-- NFPA, Candles (opened; only the page description loaded, so it is not cited): https://www.nfpa.org/education-and-research/home-fire-safety/candles
+- NFPA, Candles (opened; only the page description loaded, so it is cited only for "a cause of home fires and home fire deaths"): https://www.nfpa.org/education-and-research/home-fire-safety/candles
+- Mayo Clinic, First aid: burns (added in review): https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649
 - Reused from merged live ladders (previously checked): First Rungs Sculpture, Culinary Arts, Chemistry, Fiber Arts, Drawing and Painting, Jewelry Making, Comics and Cartooning, Fire Safety, Fire Building and Using AI Tools ladders; Smarthistory, https://smarthistory.org/.

@@ -33,7 +33,7 @@ safety:
   why: 'At this rung an adult lights, watches and puts out every candle, as on Fire Safety rung 1 and Fire Building rung 1: the learner never holds matches or a lighter, and a match or lighter they find goes to an adult. Rolled beeswax needs no heat; if a sheet is stiff, an adult warms it with a hair dryer or the learner does so with the adult beside them.'
   tier: gate
 - can_do: candle-making-1-head-2
-  why: 'Candles are a common cause of home fires. A burning candle is never left alone; it stands in a sturdy holder on a stable, heat-resistant surface, at least 12 inches from anything that can catch fire and 3 inches from other candles; it is kept out of reach of children and pets; and it is put out with a snuffer or a gentle breath, never with water, which makes hot wax splatter (National Candle Association).'
+  why: 'Candles cause home fires and home fire deaths every year (NFPA). A burning candle is never left alone; it stands in a sturdy holder on a stable, heat-resistant surface, at least 12 inches from anything that can catch fire and 3 inches from other candles; it is kept out of reach of children and pets; and it is put out with a snuffer or a gentle breath, never with water, which makes hot wax splatter (National Candle Association).'
   tier: note
 credentials: []
 ways_to_learn:

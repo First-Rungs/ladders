@@ -16,7 +16,8 @@ why_it_matters: >
   A candle is a small sculpture that is also a working flame. Making one
   teaches patient hands, careful measuring and real respect for heat and
   fire, and candles have lit homes and ceremonies in many cultures for
-  thousands of years. Candles are a leading cause of home fires, so a maker
+  thousands of years. Candles cause home fires and home fire deaths every
+  year (NFPA), so a maker
   who knows how wax, wick and flame behave, and who can judge a design or a
   label, including one from an image generator, for whether it would burn
   safely, protects their own home and anyone they give a candle to.
@@ -122,6 +123,14 @@ sources:
     publisher: CBS News Pittsburgh (KDKA), quoting Allegheny County Emergency Services
     url: https://www.cbsnews.com/amp/pittsburgh/news/using-water-to-douse-candle-fires-warning
     used_for: the wax fire rule on rungs 2 and 3 (melted wax is the fuel and water spreads it, so a wax fire is treated like a grease fire, put out by taking away its air with a lid, never with water, and a container with melted wax is never moved)
+  - title: Candles
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/education-and-research/home-fire-safety/candles
+    used_for: why_it_matters and rung 1 (candles are a cause of home fires and home fire deaths; only the page summary loaded, so no figure is used)
+  - title: 'First aid: burns'
+    publisher: Mayo Clinic
+    url: https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649
+    used_for: the hot-wax burn rule on rung 3 (cool, not cold, running water for about ten minutes; medical help for a deep burn, one larger than about three inches across, or one on the face, hands, feet or a major joint)
   - title: Culinary Arts rung 15, Chemistry rung 25, Drawing and Painting rung 25 and Jewelry Making rung 50 Safety Gates
     publisher: First Rungs
     url: https://github.com/First-Rungs/ladders/tree/main/ladders/culinary-arts
