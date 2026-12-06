@@ -26,13 +26,17 @@ const SITE_URL = 'https://firstrungs.org';
 // The one-line description of First Rungs (also the GitHub repo description): the homepage and the site share image.
 const SITE_LINE = 'Open capability ladders from 0 to 100, so young people start work already past the first rungs of the field they choose.';
 // The purpose line (Jordan, 6 Dec 2026): used word for word wherever copy says why First Rungs exists.
-const PURPOSE = 'AI is taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.';
+const PURPOSE = 'AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.';
 // Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
 writeLadderIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
-const TAGLINE = 'Past the first rungs before the first job.';
-const DESCRIPTOR = 'Choose a field. Climb past entry level.';
+const TAGLINE = 'Automation is taking out the first career rungs.';
+const DESCRIPTOR = 'Prepare your young ones early to go beyond them.';
+// The homepage hero eyebrow (ruled 6 Dec).
+const HERO_EYEBROW = 'Get past the first rungs before the first job';
+// The homepage and share-preview title (ruled 6 Dec).
+const HOME_TITLE = 'First Rungs · Explore fields extra young, then commit to early mastery.';
 // Zones on every 0–100 field track (Jordan, 4 Dec 2026; Explore renamed Foundations, 6 Dec 2026): build the foundations of the chosen field,
 // commit to it, climb to master level. The key 'explore' stays as the CSS and token name.
 const ZONES = [['explore', 'Foundations', 0, 50], ['commit', 'Commit', 50, 80], ['master', 'Master', 90, 100]];
@@ -162,6 +166,10 @@ const iconImg = (l, size = 48) => svgIcon(`${iconFor(l)}.svg`, size);
 // One UI icon from icons/ui/ (theme-aware), always beside its words.
 const ui = (name, size = 20) => svgIcon(`ui/${name}.svg`, size, `ui ${name}`);
 const vh = (s) => `<span class="vh">${s}</span>`;
+// Definition tooltip: a term people may want defined, with its definition on hover, keyboard focus or tap.
+// CSS-only (.term in styles.css); the definition stays in the page for screen readers via aria-describedby.
+let termN = 0;
+const term = (label, def) => { const id = `term-${++termN}`; return `<span class="term"><button type="button" class="term-btn" aria-describedby="${id}">${esc(label)}${ui('summary', 14)}</button><span class="term-tip" role="tooltip" id="${id}">${esc(def)}</span></span>`; };
 // Field / skill / reference chips: icon + word, linked to where the words are explained.
 const kindChip = (l, { link = true, short = false } = {}) => {
   const skill = l.size === 'skill';
@@ -222,6 +230,11 @@ const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.loc
     return { name, slug: familySlug(name), fields, loose, skillCount: grouped.length + loose.length, ladders: [...fields, ...grouped, ...loose] };
   })
   .filter((f) => f.ladders.length);
+// Foundations (Jordan, 6 Dec 2026): the field ladders every career page draws on, shown as a category first on the homepage
+// and on /ladders. Each also stays in its own category, so it appears twice; the copy carries data-dup and is not counted twice.
+const FOUNDATION_IDS = ['leadership', 'writing', 'public-speaking', 'reading', 'entrepreneurship', 'personal-finance'];
+const foundations = (() => { const fields = FOUNDATION_IDS.map(liveField).filter(Boolean); return { name: 'Foundation ladders', slug: 'foundations', fields, loose: [], skillCount: 0, ladders: fields, foundation: true }; })();
+const shownFamilies = foundations.fields.length ? [foundations, ...families] : families;
 const familyIcon = (f) => fs.existsSync(path.join(iconDir, `family-${f.slug}.svg`)) ? `family-${f.slug}` : 'ladder';
 const familyImg = (f, size) => svgIcon(`${familyIcon(f)}.svg`, size);
 // One plain line from a ladder's summary: the part before ", from …" or ": …".
@@ -272,6 +285,7 @@ const CSS = `${tokensCss()}\n${applyPlaceholders(fs.readFileSync(path.join(here,
 // Theme: set before first paint from the saved choice, else the system setting.
 const THEME_HEAD_JS = `(function(){var t;try{t=localStorage.getItem('fr-theme')}catch(e){}if(t!=='light'&&t!=='dark'){try{t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}}document.documentElement.setAttribute('data-theme',t)})();`;
 const THEME_JS = `
+(function(){var T=document.querySelectorAll('.term');if(!T.length)return;[].forEach.call(T,function(t){var b=t.querySelector('.term-btn');b.addEventListener('click',function(){t.classList.remove('shut');t.classList.toggle('open')});t.addEventListener('mouseleave',function(){t.classList.remove('shut')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')[].forEach.call(T,function(t){t.classList.remove('open');t.classList.add('shut')})});document.addEventListener('click',function(e){[].forEach.call(T,function(t){if(!t.contains(e.target))t.classList.remove('open')})});[].forEach.call(T,function(t){t.addEventListener('focusin',function(){t.classList.remove('shut')})})})();
 (function(){
   var d=document.documentElement, btns=document.querySelectorAll('[data-theme-toggle]');
   function saved(){try{return localStorage.getItem('fr-theme')}catch(e){return null}}
@@ -289,12 +303,12 @@ const HOME = '<a href="/">Home</a>';
 const shareText = (s) => { const t = String(s).replace(/\s+/g, ' ').trim(); return t.length <= 200 ? t : `${t.slice(0, 197).replace(/\s+\S*$/, '').replace(/[,;:.]+$/, '')}…`; };
 function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE.replace(/\.$/, '')}`)}</title>
+<title>${esc(title ? `${title} · First Rungs` : HOME_TITLE.replace(/\.$/, ''))}</title>
 <meta name="description" content="${esc(desc || SITE_LINE)}">
 <meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website">
-<meta property="og:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}">
+<meta property="og:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}">
 <meta property="og:description" content="${esc(shareText(desc || SITE_LINE))}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
@@ -350,7 +364,7 @@ const fieldCard = (f) => {
 <span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span></a>`;
 };
 const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
-const familyBody = (f) => `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
+const familyBody = (f) => f.foundation ? `<p class="hint">These ladders are prerequisites, to some degree, for a successful career in any field. Each one also appears in its own category.</p><ul class="fgroups">${f.fields.map((x) => `<li class="fgroup" data-fgroup data-dup>${fieldCard(x)}</li>`).join('')}</ul>` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
 // First job (workforce_entry, docs/FIRST-JOB.md): the rung where a typical entry-level hire in the field stands.
 const firstJob = (l) => (l.size === 'field' && l.workforce_entry && l.rungsData.some((r) => r.rung === l.workforce_entry.rung) ? l.workforce_entry : null);
 const isFirstJob = (l, n) => Number.isInteger(n) && firstJob(l)?.rung === n;
@@ -375,8 +389,9 @@ const SEARCH_JS = `
     var input=box.querySelector('input[type=search]'); if(!input) return;
     var mode=box.getAttribute('data-search');
     var form=box;
-    var scope=document.getElementById(box.getAttribute('data-scope'));
-    var items=[].slice.call(scope.querySelectorAll('[data-text]'));
+    var main=document.getElementById(box.getAttribute('data-scope')), scope=main;
+    var items=[].slice.call(main.querySelectorAll('[data-text]')), mainItems=items;
+    var alt=box.getAttribute('data-alt')&&document.getElementById(box.getAttribute('data-alt')), altItems=alt?[].slice.call(alt.querySelectorAll('[data-text]')):[];
     var empty=document.getElementById(box.getAttribute('data-empty'));
     var status=document.getElementById(box.getAttribute('data-status'));
     var params=new URLSearchParams(location.search), q0=params.get('q'); if(q0&&!input.value) input.value=q0;
@@ -386,12 +401,14 @@ const SEARCH_JS = `
     function remember(){if(!kinds.length)return;try{var u=new URL(location.href),q=input.value.trim(),k=kind();if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');if(k!=='all')u.searchParams.set('kind',k);else u.searchParams.delete('kind');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}
     function run(){
       var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n=0, k=kind(), filtering=words.length||k!=='all';
+      if(alt){var flat=k==='skill';scope=flat?alt:main;items=flat?altItems:mainItems;alt.hidden=!flat;main.hidden=flat;[].forEach.call(document.querySelectorAll('[data-hide-flat]'),function(e){e.hidden=flat})}
       function box(el){return el.closest('[data-item]')||el}
       function shown(g){return [].some.call(g.querySelectorAll('[data-text]'),function(e){return !box(e).hidden})}
-      items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||el.getAttribute('data-kind')===k);box(el).hidden=!hit;if(hit)n++});
+      items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||el.getAttribute('data-kind')===k);box(el).hidden=!hit;if(hit&&!el.closest('[data-dup]'))n++});
       if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)})}
       else{scope.hidden=!words.length}
       if(empty) empty.hidden=!(filtering&&!n);
+      if(alt&&scope===alt) alt.hidden=!n;
       remember();
       if(status) status.textContent=(k!=='all'&&!words.length)?(n+' '+k+' '+(n===1?'ladder':'ladders')):filtering?(n+' '+(n===1?(form.getAttribute('data-noun1')||'ladder matches'):(form.getAttribute('data-noun2')||'ladders match'))):'';
     }
@@ -403,7 +420,7 @@ const SEARCH_JS = `
 })();`;
 // Kind filter on /ladders/: All (default), Field, Skill. Works with the search words; state kept in ?kind=.
 const KIND_FILTER = `<fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${[['all', 'All ladders'], ['field', 'Field ladders'], ['skill', 'Skill ladders']].map(([v, t], i) => `<label><input type="radio" name="kind" value="${v}"${i ? '' : ' checked'}><span>${v === 'all' ? '' : ui(`ladder-${v}`, 16)}${t}</span></label>`).join('')}</fieldset>`;
-const searchBox = ({ mode, scope, empty, status, label, action, placeholder = 'Try skiing, cooking, robots, writing', noun = ['ladder matches', 'ladders match'], kinds = false }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}" data-empty="${empty}" data-status="${status}" data-noun1="${noun[0]}" data-noun2="${noun[1]}" action="${action}" method="get">
+const searchBox = ({ mode, scope, empty, status, label, action, placeholder = 'Try skiing, cooking, robots, writing', noun = ['ladder matches', 'ladders match'], kinds = false, alt = '' }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}"${alt ? ` data-alt="${alt}"` : ''} data-empty="${empty}" data-status="${status}" data-noun1="${noun[0]}" data-noun2="${noun[1]}" action="${action}" method="get">
 <label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="${placeholder}"><button type="submit">Search</button></div>${kinds ? KIND_FILTER : ''}<p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const familyTiles = (hrefBase, list = families) => `<ul class="famgrid">${list.map((f) => { const counts = [f.fields.length ? `${f.fields.length} field` : '', f.skillCount ? `${f.skillCount} skill` : ''].filter(Boolean).join(' \u00b7 '); const full = [f.fields.length ? plural(f.fields.length, 'field ladder', 'field ladders') : '', f.skillCount ? plural(f.skillCount, 'skill ladder', 'skill ladders') : ''].filter(Boolean).join(' and '); return `<li><a class="fam" href="${hrefBase}#${f.slug}">${familyImg(f, 40)}<span class="ft"><b>${esc(f.name)}</b><span class="fc" aria-hidden="true">${counts}</span>${vh(full)}</span></a></li>`; }).join('')}</ul>`;
@@ -420,7 +437,7 @@ fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(ogDir, { recursive: true });
   const crypto = await import('node:crypto');
   const save = (key, file, png, alt) => { fs.writeFileSync(file, png); ogImages.set(key, { alt, v: crypto.createHash('sha256').update(png).digest('hex').slice(0, 10) }); };
-  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })), `First Rungs. ${TAGLINE} ${SITE_LINE}`);
+  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })), `First Rungs. ${TAGLINE} ${DESCRIPTOR}`);
   for (const l of ladders) {
     const kind = `${l.kind === 'reference' ? 'reference ' : ''}${l.size === 'skill' ? 'skill' : 'field'} ladder`;
     const kindLabel = `${kind.charAt(0).toUpperCase()}${kind.slice(1)}${l.size === 'skill' ? '' : ' · 0 to 100'}`;
@@ -430,17 +447,9 @@ fs.rmSync(out, { recursive: true, force: true });
   }
 }
 
-// "See a rung": one real rung, rendered from its file.
-// A high rung on a field ladder, on its full 0–100 track, so the first thing a visitor sees is the climb toward mastery.
+// A real field ladder and a high rung on it, used as examples in the design system.
 const demoLadder = byId['culinary-arts'] || ladders.find((l) => l.size === 'field');
 const demoRung = demoLadder.rungsData.find((r) => r.rung === 80) || demoLadder.rungsData[demoLadder.rungsData.length - 2];
-const demoChecks = [...new Set((demoRung.can_dos || []).map((c) => c.mentor_check).filter(Boolean))];
-const seeARung = `<div class="rungdemo">
-<div class="rd-head"><span class="tile">${iconImg(demoLadder, 40)}</span><div><p class="eyebrow">${esc(demoLadder.name)} · ${demoLadder.size === 'skill' ? `rung ${demoRung.order} of ${demoLadder.rungsData.length}` : `rung ${demoRung.rung} of 100 · ${zoneOf(demoRung.rung)}`}</p><h3>${esc(demoRung.title)}</h3><p>${esc(summaryOf(demoRung))}</p></div></div>
-${demoLadder.size === 'field' ? `<div class="rd-track">${rungTrack(demoLadder, demoRung.rung)}</div>` : ''}
-<div class="facets">${['head', 'hands', 'heart'].map((f) => { const cds = (demoRung.can_dos || []).filter((c) => c.facet === f); const more = cds.length - 1; return `<div class="facet-col"><h4>${ui(`facet-${f}`, 24)}<span><b>${FACET[f]}</b> ${FACET_LONG[f]}</span></h4>${cds.length ? `<p>${inline(cds[0].text)}</p>` : ''}${more > 0 ? `<a class="fmore" href="/ladders/${demoLadder.id}/${demoRung.key}/#${esc(cds[1].id)}">+${more} more<span class="vh"> ${FACET[f].toLowerCase()} can-dos</span></a>` : ''}</div>`; }).join('')}</div>
-<details class="check"><summary>${ui('mentor-check', 20)}How a mentor checks it</summary>${demoChecks.length === 1 ? `<p>${inline(demoChecks[0])}</p>` : `<ul>${(demoRung.can_dos || []).filter((c) => c.mentor_check).map((c) => `<li>${inline(c.mentor_check)}</li>`).join('')}</ul>`}<p class="hint">Yes or not yet. No points, no grades.</p></details>
-<p class="more"><a href="/ladders/${demoLadder.id}/${demoRung.key}/">See the whole rung</a></p></div>`;
 
 const FOUNDER_OPENING = `I'm a dad of four, an Eagle Scout, a former Lead Designer at the Linux Foundation, and an entrepreneur. I started First Rungs because the first rungs of many careers are disappearing, and children can't wait until their twenties to start climbing toward mastery. We parents need to know what mastery takes in the things our children love, and willing mentors need a clear rubric to work from.`;
 const FOUNDER_NOTE = `<p>${FOUNDER_OPENING}</p>
@@ -494,11 +503,11 @@ const AUDIENCES = [
   ['feed', 'Schools and programs', 'One open standard for ladders and Mentor Checks, free to adopt, cite and build on. Records stay with the family.', '/how-it-works/#programs'],
 ];
 
-// Why First Rungs (Jordan, 6 Dec 2026): the aim is to start work already past the first rungs.
+// Why First Rungs (Jordan, 6 Dec 2026): the aim is to begin a career already past the first rungs.
 const WHY_POINTS = [
   ['AI and robots are taking the first rungs.', 'The beginner work that used to teach a trade or a profession is going first.'],
   ['The work left rewards real mastery.', 'Judging, directing and improving what machines do takes deep skill, not a first try.'],
-  ['The aim is to start work already past the first rungs.', 'A young person who chooses a field early and climbs it with mentors the family trusts can start work past entry level.'],
+  ['The aim is to begin a career already past the first rungs.', 'A young person who chooses a field early and climbs it with mentors the family trusts can start work past entry level.'],
 ];
 
 const FOUNDER_QUOTE = 'The first rungs of many careers are disappearing, and children can\'t wait until their twenties to start climbing toward mastery.';
@@ -507,7 +516,7 @@ const madeLine = () => `<ol class="madeline">${MADE_STEPS.map(([icon, label]) =>
 // Homepage pieces, shared with /design-system/.
 const resultItem = (l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`;
 const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a class="people" href="/reviewers/" aria-label="${n(reviewerCount)} expert ${reviewerCount === 1 ? 'reviewer' : 'reviewers'}: see who reviews the ladders">${ui('nominate', 20)}<span><b>${n(reviewerCount)}</b> expert ${reviewerCount === 1 ? 'reviewer' : 'reviewers'}</span></a><a href="/how-it-works/#made">How we make them</a></p>`;
-const FOUNDER_FIGURE = `<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></figcaption></figure>`;
+const FOUNDER_FIGURE = `<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption><img class="avatar fq-photo" src="/people/jordan-clive.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></span></figcaption></figure>`;
 const trustBand = () => `<section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
 <p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
 <ul class="inst">${homeInst.map((i) => `<li><a href="${esc(i.url)}">${esc(i.name)}</a></li>`).join('')}<li class="instmore"><a href="/institutions/">and ${n(institutions.length - homeInst.length)} more</a></li></ul>
@@ -542,9 +551,9 @@ const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
   return `<li class="rv"${attrs}>${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(p.name)}</b>${top ? `<span class="rvstar" title="Most active 10%">${ui('star', 16)}<span class="vh">Most active 10%</span></span>` : ''}${meta ? `<span class="rvmeta">${meta}</span>` : ''}${p.linkedin ? ` <a href="${esc(p.linkedin)}" rel="noopener">LinkedIn${vh(` profile of ${esc(p.name)}`)}</a>` : ''}</span></li>`;
 };
 const joinReviewer = `<li class="rv join"><span class="avatar" aria-hidden="true">+</span><span><b><a href="/contribute/nominate/">Become an expert reviewer</a></b><span class="rvmeta">Know a field well? Review a ladder rung by rung and be credited by name.</span></span></li>`;
-const peopleStrip = () => `<h3 class="phd">Ladder Maintainers</h3>
+const peopleStrip = () => `<h3 class="subhead">Ladder Maintainers</h3>
 <div class="pstrip" role="region" aria-label="Ladder Maintainers" tabindex="0"><ul>${rankedMaint.map((p) => personCard(p)).join('')}</ul></div>
-<h3 class="phd">Expert reviewers</h3>
+<h3 class="subhead">Expert reviewers</h3>
 <ul class="rvlist">${rankedRev.map((p) => reviewerItem(p, { reviewed: p.reviewed, lines: p.lines })).join('')}${joinReviewer}</ul>
 <p><a href="/reviewers/">See all Ladder Maintainers and expert reviewers</a></p>`;
 // Orientation videos: video/<name>.json is the script, tools/video/render.py renders it into site/public/video/
@@ -588,13 +597,13 @@ const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" ar
 
 write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
-<p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
+<p class="eyebrow">${HERO_EYEBROW}</p>
 <h1>What was your child born to do?</h1>
 <p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">AI is taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
+<p class="lede">AI and robotics are taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
-<p class="hint">Free. About five minutes. No names. <a href="/how-it-works/#zones">Foundations, commit, master</a></p>
+<p class="hint">Free. About five minutes. No names.</p>
 </div><div class="hero-art" aria-hidden="true">${HERO_ICONS.map((id) => `<span class="tile">${iconImg(byId[id], 32)}</span>`).join('')}</div></section>
 
 <section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why First Rungs</h2>
@@ -604,15 +613,11 @@ ${VIDEOS.visitor ? `<section class="hsec" aria-labelledby="welcome-h"><h2 id="we
 <p class="sub">What First Rungs is for, and how the site is organized.</p>
 ${videoBlock('visitor', 'Welcome to First Rungs: a short orientation', 'full')}</section>` : ''}
 
-<section class="hsec" aria-labelledby="see-rung"><h2 id="see-rung">See a rung</h2>
-<p class="sub">Rung ${demoRung.rung} of ${esc(demoLadder.name)}, on the climb toward master level. Each can-do is something a mentor can watch and say yes or not yet.</p>
-${seeARung}</section>
-
 <section class="hsec" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
 <ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map(resultItem).join('')}</ul>
 <p class="hint" id="home-empty" hidden>No ladder matches that yet. <a href="/ladders/">See every ladder</a> or <a href="/contribute/new-ladder/">propose a new one</a>.</p>
-${familyTiles('/ladders/')}
+${familyTiles('/ladders/', shownFamilies)}
 <p><a href="/ladders/">See all ${ladders.length} ladders</a></p></section>
 
 ${trustBand()}
@@ -623,13 +628,14 @@ ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
-<p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued.</p>
+<p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued. The foundation ladders come first and also appear in their own categories.</p>
 <p class="legend">${kindChip({ size: 'field' })} From knowing nothing, past entry level, to master level: 0 to 100. ${kindChip({ size: 'skill' })} One skill within a field. Counts toward a rung of its field ladder.</p>
-${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true })}
-<nav class="famjump" aria-label="Categories">${families.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
+${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true, alt: 'skill-az' })}
+<nav class="famjump" aria-label="Categories" data-hide-flat>${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
-<div id="all-ladders">${families.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : ''].filter(Boolean).join(' · ')}</span></h2>
+<div id="all-ladders">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : ''].filter(Boolean).join(' · ')}</span></h2>
 ${familyBody(f)}</section>`).join('')}</div>
+<section id="skill-az" class="skill-az" hidden aria-labelledby="h-skill-az"><h2 id="h-skill-az">Skill ladders, A to Z</h2><ul class="chips loose">${ladders.filter((l) => l.size === 'skill').sort(byName).map((l) => `<li data-item>${skillChip(l)}</li>`).join('')}</ul></section>
 <script>${SEARCH_JS}</script>` }));
 
 // ---------- rung-page pieces ----------
@@ -638,6 +644,8 @@ const isGate = (s) => (s.tier || 'gate') === 'gate';
 const gatesOf = (r) => (r.safety || []).filter(isGate);
 const notesOf = (r) => (r.safety || []).filter((s) => !isGate(s));
 const isGated = (r) => gatesOf(r).length > 0;
+// Authored ladders with can-dos get a printable mentor guide at /ladders/<id>/mentor-guide/.
+const hasGuide = (l) => l.kind !== 'reference' && l.rungsData.some((r) => (r.can_dos || []).length);
 const rungPos = (l, r) => l.size === 'skill' ? `Rung ${r.order}` : `Rung ${r.rung}`;
 // A prerequisite or next entry ({ladder, rung}) as a link with words.
 const rungRef = (ref, here) => {
@@ -748,7 +756,7 @@ ${l.size === 'field' ? rungTrack(l, r.rung) : stepTrack(l, r)}
 <div class="pn">${prev ? pnLink(prev, 'prev') : '<span></span>'}${next ? pnLink(next, 'next') : '<span></span>'}</div>
 ${buildsOn.length ? `<p class="rel">${ui('prerequisites', 20)}<span><b>Builds on</b> ${buildsOn.join(' · ')}</span></p>` : ''}${leadsTo.length ? `<p class="rel">${ui('next', 20)}<span><b>Leads to</b> ${leadsTo.join(' · ')}</span></p>` : ''}</nav>`;
 };
-const canDosSection = (r) => {
+const canDosSection = (r, l) => {
   const cds = r.can_dos || [];
   const gates = new Map(gatesOf(r).map((s) => [s.can_do, s.why]));
   const notes = new Map(notesOf(r).map((s) => [s.can_do, s.why]));
@@ -759,7 +767,7 @@ ${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${notes.has(c.id) ? noteBadg
   return cds.length ? `<section class="candos" aria-labelledby="cd-h">${secHead('cd-h', 'can-dos', 'Can-dos', checks.length && !sharedCheck ? `<button type="button" class="showall" data-show-checks hidden aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button>` : '')}
 ${['head', 'hands', 'heart'].filter((f) => cds.some((c) => c.facet === f)).map((f) => `<div class="fblock ${f}"><h3>${ui(`facet-${f}`, 28)}<span>${FACET[f]} <small>${FACET_LONG[f]}</small></span></h3><ul class="cdlist">${cds.filter((c) => c.facet === f).map(card).join('')}</ul></div>`).join('')}
 ${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks it</b> ${inline(sharedCheck)}</span></p>` : ''}
-<p class="hint">Record these can-dos in <a href="/apps/">a mobile app</a>. Parents check rungs up to 30 themselves; above 30, you ask a mentor you trust to check them.</p></section>` : '';
+<p class="hint">Record these can-dos in <a href="/apps/">a mobile app</a>. Parents check rungs up to 30 themselves; above 30, you ask a mentor you trust to check them.${l && hasGuide(l) ? ` <a href="/ladders/${l.id}/mentor-guide/#${esc(cds[0].id)}">Mentor guide for the whole ladder</a>` : ''}</p></section>` : '';
 };
 const tellSection = (l, r) => {
   const secs = bodySections(r.body);
@@ -784,8 +792,8 @@ const ladderPeople = (l) => {
   if (!ms.length && !rs.length) return '';
   return `<h2 id="reviewers">Ladder Maintainers and expert reviewers</h2>
 <p class="hint">Ordered by can-dos reviewed in this ladder, then by lines changed by hand in its files. <a href="/reviewers/">All Ladder Maintainers and expert reviewers</a></p>
-${ms.length ? `<h3 class="phd">Ladder Maintainers</h3><ul class="pgrid">${ms.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : ''}
-${rs.length ? `<h3 class="phd">Expert reviewers</h3><ul class="rvlist">${rs.map(({ p, here, rev }) => reviewerItem(p, { lines: here, reviewed: rev })).join('')}</ul>` : ''}`;
+${ms.length ? `<h3 class="subhead">Ladder Maintainers</h3><ul class="pgrid">${ms.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : ''}
+${rs.length ? `<h3 class="subhead">Expert reviewers</h3><ul class="rvlist">${rs.map(({ p, here, rev }) => reviewerItem(p, { lines: here, reviewed: rev })).join('')}</ul>` : ''}`;
 };
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
 for (const l of ladders) {
@@ -807,6 +815,7 @@ ${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts
 <p class="rungs-intro">${l.size === 'skill' ? `${rs.length} named rungs, in order.` : `${rs.length} rungs from 0 to 100.`} Open a rung to see ${l.kind === 'reference' ? `the standards placed there${ladderWays(l).length ? ' and ways to learn' : ''}` : (ladderWays(l).length ? 'its can-dos, how a mentor checks each one and ways to learn' : 'its can-dos and how a mentor checks each one')}.</p>
 ${gatedRungs.length ? `<p class="safety-line">${ui('safety', 20)}<span>Rungs marked ${ui('safety-gate', 16)}${vh('with the Safety Gate icon')} have a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a></span></p>` : ''}
 ${rungList(l)}
+${hasGuide(l) ? `<p class="hint">${ui('mentor-check', 16)}Mentors: <a href="/ladders/${l.id}/mentor-guide/">the mentor guide</a> puts every can-do and its check on one printable page.</p>` : ''}
 ${hasCreds ? `<p class="hint">${ui('credentials', 16)}Credentials named on the rungs are proposals until the issuer or a Ladder Maintainer confirms them.</p>` : ''}</section>
 ${l.size === 'field' ? rungTrack(l) : ''}${masteryBlock(l)}${whoMastersBlock(l)}${refNote}${standardsTable(l)}
 ${l.article && l.size === 'skill' ? `<p><a href="/ladders/${l.id}/opportunities/"><strong>What finishing this ladder opens up</strong></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</p>` : ''}
@@ -835,8 +844,8 @@ ${ladderPeople(l)}
     });
     const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]).replace(/<table>/g, '<div class="tablewrap"><table>').replace(/<\/table>/g, '</table></div>');
     const title = l.article.data.title || `What ${l.name} opens up`;
-    write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `<a href="/">Home</a> / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
-${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>. <a href="${REPO}/blob/main/articles/${l.id}.md">Source and data</a>.</div>` : ''}<h1>${esc(title)}</h1><div class="article">${html}</div>
+    write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
+${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>. <a href="${REPO}/blob/main/articles/${l.id}.md">Source and data</a>.</div>` : ''}<h1>${esc(title)}</h1><p class="lede">Jobs, pay, growth and how AI is changing the first rungs: what the ${esc(l.name)} ladder opens up.</p><div class="article">${html}</div>
 <p class="hint"><a href="/ladders/${l.id}/">Back to the ${esc(l.name)} ladder</a> · <a href="${REPO}/tree/main/articles/data/${l.id}">Chart data (CSV)</a></p>` }));
   }
 
@@ -857,7 +866,7 @@ ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</stron
     const nav = rungNav(l, r, prev, next);
 
     // Can-dos, grouped Head / Hands / Heart.
-    const canDos = canDosSection(r);
+    const canDos = canDosSection(r, l);
 
     // Reference rungs: standards and credentials in one table, the caveat once.
     const refTable = isRef && (stds.length || (r.credentials || []).length) ? `<section aria-labelledby="std-h">${secHead('std-h', 'credentials', 'Standards and credentials at this rung')}
@@ -898,6 +907,45 @@ ${refTable}${canDos}${tell}${extra}${safety}${credentials}${ways}
 <p class="vh" id="copy-status" role="status" aria-live="polite"></p>
 <script>${RUNG_JS}</script>` }));
   });
+}
+
+// ---------- mentor guides: /ladders/<id>/mentor-guide/ (authored ladders with can-dos) ----------
+// The whole ladder as one printable checklist: every can-do, its one-line mentor check, its ID and any Safety Gate,
+// generated from the rung files. Nothing is recorded here; families record checks in an app of their choosing.
+// The parent ceiling (docs/LEARNER-RECORD.md section 3): field rungs up to 30; a skill ladder whose counts_toward rungs are all 30 or lower (or none).
+const skillParentOk = (l) => (l.counts_toward || []).every((c) => Number(c.rung) <= 30);
+const parentCanCheck = (l, r) => (l.size === 'skill' ? skillParentOk(l) : r.rung <= 30);
+const PRINT_JS = `(function(){var b=document.querySelector('[data-print]');if(b){b.hidden=false;b.addEventListener('click',function(){window.print()})}})();`;
+const guideRung = (l, r) => {
+  const cds = r.can_dos || [];
+  const gates = new Map(gatesOf(r).map((s) => [s.can_do, s.why]));
+  const notes = new Map(notesOf(r).map((s) => [s.can_do, s.why]));
+  const checks = [...new Set(cds.map((c) => c.mentor_check).filter(Boolean))];
+  const shared = checks.length === 1 && cds.length > 1 && cds.every((c) => c.mentor_check === checks[0]) ? checks[0] : null;
+  const label = l.size === 'skill' ? `Rung ${r.order}` : `Rung ${r.rung}`;
+  const item = (c) => `<li class="mg-item" id="${esc(c.id)}"><span class="mg-box" aria-hidden="true"></span><div class="mg-body"><p class="mg-cd"><span class="facet ${c.facet}">${ui(`facet-${c.facet}`, 20)}${FACET[c.facet]}</span> ${inline(c.text)}</p>
+${c.mentor_check && !shared ? `<p class="mg-check">${ui('mentor-check', 20)}<span><b>Check:</b> ${inline(c.mentor_check)}</span></p>` : ''}${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${notes.has(c.id) ? noteBadge(notes.get(c.id)) : ''}<p class="mg-id"><code>${esc(c.id)}</code></p></div></li>`;
+  return `<section class="mg-rung" aria-labelledby="mg-${esc(r.key)}"><h2 id="mg-${esc(r.key)}"><a href="/ladders/${l.id}/${r.key}/">${label}: ${esc(r.title)}</a>${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}</h2>
+<p class="hint">${parentCanCheck(l, r) ? (isGated(r) ? 'A parent can check this rung, affirming its Safety Gate first.' : 'A parent can check this rung.') : 'A mentor the parent trusts checks this rung.'}</p><ul class="mg-list">${cds.map(item).join('')}</ul>
+${shared ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks every can-do at this rung</b> ${inline(shared)}</span></p>` : ''}</section>`;
+};
+for (const l of ladders.filter(hasGuide)) {
+  const rs = l.rungsData.filter((r) => (r.can_dos || []).length);
+  const total = rs.reduce((s, r) => s + r.can_dos.length, 0);
+  const gated = rs.filter(isGated).length;
+  write(`ladders/${l.id}/mentor-guide`, page({ title: `${l.name} mentor guide`, desc: `Every can-do on the ${l.name} ladder with the one-line check a mentor uses to say yes or not yet. Printable.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
+${draftBanner(l)}<p class="eyebrow">Mentor guide</p><h1>${esc(l.name)}</h1>
+<p class="lede">Every can-do on this ladder, with the one-line check a mentor uses to watch or ask, then say yes or not yet. Print it, or keep it open while you check.</p>
+<p class="hint">Version ${esc(l.version)} · ${plural(rs.length, 'rung', 'rungs')} · ${plural(total, 'can-do', 'can-dos')}${gated ? ` · ${plural(gated, 'rung has', 'rungs have')} a Safety Gate` : ''}</p>
+<p class="helprow mg-tools"><button type="button" class="btn secondary" data-print hidden>Print this guide</button><a href="/ladders/${l.id}/">Back to the ladder</a></p>
+<h2 id="how">How to use it</h2>
+<ul class="mg-how"><li>The parent chooses who checks. ${l.size === 'field' ? 'Parents check rungs up to 30 themselves; above 30, the parent asks a mentor they trust.' : (skillParentOk(l) ? 'A parent can check every rung of this skill ladder, or ask a mentor they trust.' : 'This skill ladder counts toward a field rung above 30, so a mentor the parent trusts checks it.')} <a href="/mentor-checks/">About Mentor Checks</a></li>
+<li>For each can-do, do what the check line says: watch, ask or look at the work. Then say <strong>yes</strong> or <strong>not yet</strong>. Not yet is normal; it says what to practise next.</li>
+${gated ? `<li>A <a href="/safety/">Safety Gate</a> is a can-do a qualified adult confirms first. Whoever checks it, parent or mentor, affirms that condition is met.</li>` : ''}<li>Each can-do ID (for example <code>${esc(rs[0].can_dos[0].id)}</code>) names it exactly. Record checks in <a href="/apps/">an app</a> the family chooses; this page keeps nothing.</li></ul>
+${rs.map((r) => guideRung(l, r)).join('\n')}
+<p class="hint">${esc(citation(l))}</p>
+<p class="helpline">${ui('contribute', 20)}<span>A check that doesn't work in practice? <a href="/contribute/suggest/?ladder=${l.id}">Suggest a change</a> · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
+<script>${PRINT_JS}</script>` }));
 }
 
 // One privacy line on every form, instead of three.
@@ -988,7 +1036,7 @@ ${tick(0, 'start')}${tick(50)}${tick(80)}${W > 500 ? tick(90) : ''}${tick(100, '
 const ZONE_DIAGRAM = `<figure class="diagram zonediagram">${zoneSvg('dg-wide', 760, 24, 736, 'dz-g-w')}${zoneSvg('dg-narrow', 360, 14, 346, 'dz-g-n')}
 <figcaption>${ZONE_DIAGRAM_LABEL} The green line is one young person's climb in the field they chose.</figcaption></figure>`;
 
-write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a>', body: `
+write('how-it-works', page({ title: 'How it works', crumbs: HOME, body: `
 <h1>How First Rungs works</h1><p class="lede">${PURPOSE}</p>
 <p>First Rungs has three parts: ladders that describe what mastery takes, Mentor Checks so that someone you trust can confirm each step, and records the family keeps in an app of its choice.</p>
 <p>Terms such as rung, can-do and Safety Gate are defined in the <a href="/glossary/">glossary</a>.</p>
@@ -1063,7 +1111,7 @@ function field(key, f) {
 }
 const formHtml = (kind, form) => `<form id="cf" data-kind="${esc(kind)}">
 ${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
-<h2 class="h-sm">About you</h2>
+<h2>About you</h2>
 ${field('name', COMMON.name)}${field('email', COMMON.email)}
 <label class="check"><input type="checkbox" name="credit" checked> Credit me by name if I left one</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -1079,7 +1127,7 @@ ${formHtml(kind, form)}` }));
 
 // Get the word out: the founder's public profile (community/contributors.yaml) and a plain share row (no third-party script).
 const FOUNDER_LINKEDIN = (people.find((p) => p.name === 'Jordan Clive') || {}).linkedin || 'https://www.linkedin.com/in/jordanclive/';
-const SHARE_TEXT = 'First Rungs: open capability ladders from 0 to 100 in every field, checked by mentors parents trust. Past the first rungs before the first job.';
+const SHARE_TEXT = 'First Rungs: open capability ladders from 0 to 100 in every field, checked by mentors parents trust. Automation is taking out the first career rungs.';
 const SHARE_JS = `(function(){var st=document.querySelector('[data-share-status]'),c=document.querySelector('[data-share-copy]'),n=document.querySelector('[data-share-native]'),u=${JSON.stringify(SITE_URL)},t=${JSON.stringify(SHARE_TEXT)};
 if(c)c.addEventListener('click',function(){var done=function(){st.textContent='Link copied.'},fail=function(){st.textContent='Copy this link: '+u};try{navigator.clipboard.writeText(u).then(done,fail)}catch(e){fail()}});
 if(n&&navigator.share){n.hidden=false;n.addEventListener('click',function(){navigator.share({title:'First Rungs',text:t,url:u}).catch(function(){})})}})();`;
@@ -1174,11 +1222,11 @@ const docPage = (rel, file, title, crumbs) => {
   const raw = fs.readFileSync(path.join(root, file), 'utf8').replace(/^# .*\n/, '');
   write(rel, page({ title, crumbs, body: `<h1>${esc(title)}</h1>${md(docLinks(raw))}<p class="hint mt-l">This page is built from <a href="${REPO}/blob/main/${file}">${file}</a> in the First Rungs repository.</p>` }));
 };
-docPage('contribute/guide', 'CONTRIBUTING.md', 'Contributing guide', '<a href="/">Home</a> / <a href="/contribute/">Contribute</a>');
-docPage('conduct', 'CODE_OF_CONDUCT.md', 'Code of conduct', '<a href="/">Home</a>');
-docPage('governance', 'GOVERNANCE.md', 'Governance', '<a href="/">Home</a>');
+docPage('contribute/guide', 'CONTRIBUTING.md', 'Contributing guide', `${HOME} / <a href="/contribute/">Contribute</a>`);
+docPage('conduct', 'CODE_OF_CONDUCT.md', 'Code of conduct', HOME);
+docPage('governance', 'GOVERNANCE.md', 'Governance', HOME);
 
-write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', body: `
+write('developers', page({ title: 'Developers', crumbs: HOME, body: `
 <h1>Developers</h1><p class="lede">Every ladder is plain files in an open repository, licensed for reuse. Mentor Checks are an open protocol on top.</p>
 <p>Each ladder is a folder with a <code>ladder.yaml</code> header and one Markdown page per rung, checked against open JSON Schemas on every change. Ladders are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. Can-do IDs are permanent within a major version, so apps and programs can rely on them.</p>
 <h2>Keep your app in sync</h2><p>Every published ladder is available as JSON at <a href="/feed/v1/index.json">/feed/v1/index.json</a>, rebuilt whenever a ladder changes. Poll it daily, compare each ladder's <code>content_hash</code>, and follow the version contract: patch is wording, minor adds can-dos or rungs, major re-scales and ships a map from old can-do IDs to new ones so you can move earned credit. <a href="${REPO}/blob/main/docs/FEED.md">Read the feed guide</a>.</p>
@@ -1187,7 +1235,7 @@ write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', 
 <p>Climb Cards show a child's mentor-checked rungs anywhere, with one script tag. <a href="/card/demo/">Demo and widget</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display">Spec</a>.</p>
 <p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
 
-write('mentor-checks', page({ title: 'Mentor Checks', desc: 'Someone you trust confirms each step: how a mentor a parent chooses checks a child\'s can-dos, with the signed result kept by the family.', crumbs: '<a href="/">Home</a> / <a href="/how-it-works/">How it works</a>', body: `
+write('mentor-checks', page({ title: 'Mentor Checks', desc: 'Someone you trust confirms each step: how a mentor a parent chooses checks a child\'s can-dos, with the signed result kept by the family.', crumbs: HOME, body: `
 <h1>Mentor Checks</h1><p class="lede">Someone you trust confirms each step, and the family keeps the record. Checked rungs give a young person a record of real skill when they start work.</p>
 <p>The parent is the first mentor and checks the early rungs. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>
 <p class="notice ok"><strong>Protocol Draft v0.1.</strong> The core choices are decided; the details are open for comment. <a href="/contribute/suggest/">Suggest a change</a>.</p>
@@ -1259,7 +1307,7 @@ const CONFORM = [
   'Lets the parent revoke mentors, cancel requests, export records as JSON and delete them.',
   'Meets every item in the child safety and privacy list above.',
 ];
-write('developers/mentor-checks', page({ title: 'Adopt Mentor Checks in your product', desc: 'An engineer\'s guide to adding First Rungs Mentor Checks to an app: architecture, quickstart code, verification, child safety rules and conformance.', crumbs: '<a href="/">Home</a> / <a href="/developers/">Developers</a>', body: `
+write('developers/mentor-checks', page({ title: 'Adopt Mentor Checks in your product', desc: 'An engineer\'s guide to adding First Rungs Mentor Checks to an app: architecture, quickstart code, verification, child safety rules and conformance.', crumbs: `${HOME} / <a href="/developers/">Developers</a>`, body: `
 <h1>Adopt Mentor Checks in your product</h1>
 <p class="lede">Let a parent ask someone they trust to confirm a child's can-dos, and get back a signed record the family keeps. No First Rungs account, server or fee.</p>
 <p class="notice ok"><strong>Protocol Draft v0.1</strong> (<code>first-rungs-mentor-check/0.1</code>). The core choices are decided; details may still change before v1.0. Read the <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">full spec</a>.</p>
@@ -1310,7 +1358,7 @@ ${codeBlock('versions')}
 // /reviewers/: every consented maintainer and expert reviewer, by can-dos reviewed then lines, searchable.
 // /contributors/ redirects here (vercel.json).
 const personText = (p) => esc([p.name, p.headline, p.summary].filter(Boolean).join(' ').toLowerCase());
-write('reviewers', page({ title: 'Ladder Maintainers and expert reviewers', desc: 'The Ladder Maintainers and expert reviewers who keep First Rungs accurate and safe.', crumbs: '<a href="/">Home</a>', body: `
+write('reviewers', page({ title: 'Ladder Maintainers and expert reviewers', desc: 'The Ladder Maintainers and expert reviewers who keep First Rungs accurate and safe.', crumbs: HOME, body: `
 <h1>Ladder Maintainers and expert reviewers</h1><p class="lede">Every ladder is checked by experts in its field before it leaves draft.</p>
 <p>Ladder Maintainers look after a field's ladders and approve each change. Expert reviewers check a ladder rung by rung. Each group is listed from most to least active, measured by can-dos reviewed and then by lines changed by hand in the <a href="${REPO}">First Rungs repository</a>. Drafts written with AI count for nobody. A star marks the most active 10%. Only people who agreed to be listed appear here. <a href="/contribute/nominate/">Become an expert reviewer</a></p>
 ${searchBox({ mode: 'all', scope: 'people-list', empty: 'people-empty', status: 'people-status', label: 'Search Ladder Maintainers and reviewers', action: '/reviewers/', placeholder: 'Search by name or field', noun: ['person matches', 'people match'] })}
@@ -1323,12 +1371,12 @@ ${rankedMaint.length ? `<ul class="pgrid">${rankedMaint.map((p) => personCard(p,
 <p class="hint" id="people-empty" hidden>Nobody matches that. <a href="/contribute/nominate/">Become an expert reviewer</a>.</p>
 <script>${SEARCH_JS}</script>` }));
 
-write('maintainers', page({ title: 'Ladder Maintainers', crumbs: '<a href="/">Home</a> / <a href="/governance/">Governance</a>', body: `
+write('maintainers', page({ title: 'Ladder Maintainers', crumbs: HOME, body: `
 <h1>Ladder Maintainers</h1><p class="lede">Each field has two or three Ladder Maintainers, who are peers. Being a Ladder Maintainer is a status kept by staying active.</p>
 <table><tr><th>Ladder</th><th>Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>
 <p>Emeritus Ladder Maintainers are thanked here by name once there are any. Read <a href="/governance/">how Ladder Maintainers are chosen</a>, or <a href="/contribute/maintain/">become a Ladder Maintainer</a>.</p>` }));
 
-write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
+write('about', page({ title: 'About', crumbs: HOME, body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
 <h2 id="why">Why First Rungs</h2><p>For generations, people learned a trade or a profession in entry-level work: the first rungs of a career. AI and robots now do much of that work, and employers hire fewer beginners to learn on the job. First Rungs exists so that young people do not depend on those rungs. Each ladder shows what a field takes, from knowing nothing to master level, and most field ladders show <a href="/glossary/#first-job">where a first job starts</a>. A young person chooses a field, climbs it with mentors the family trusts, and starts work already past the first rungs.</p>
 <p>AI and robots are taking the first rungs of more careers every year, and climbing higher as they grow more capable. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for children and teens, their parents and caregivers, and their mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
@@ -1407,7 +1455,7 @@ let instRowHtml, instThead;
   };
   instRowHtml = rowHtml;
   instThead = `<thead><tr><th scope="col" data-key="rank" data-num="1" aria-sort="ascending">#</th><th scope="col" data-key="name">Institution</th><th scope="col" data-key="credentials" data-num="1">Credentials pointed to</th><th scope="col" data-key="ladders" data-num="1">Ladders</th><th scope="col" data-key="founded" data-num="1">Founded</th><th scope="col" data-key="hq">Headquarters</th><th scope="col" data-key="type">Type</th></tr></thead>`;
-  write('institutions', page({ title: 'Institutions our ladders point to', desc: `The ${institutions.length} institutions that issue the credentials First Rungs ladders point to, ranked by how many credentials we point to.`, crumbs: '<a href="/">Home</a>', wide: true, body: `
+  write('institutions', page({ title: 'Institutions our ladders point to', desc: `The ${institutions.length} institutions that issue the credentials First Rungs ladders point to, ranked by how many credentials we point to.`, crumbs: HOME, wide: true, body: `
 <h1>Institutions our ladders point to</h1>
 <p class="lede">Leading institutions already set the bar in their fields. Our ladders point to ${n(totalCreds)} credentials from ${n(institutions.length)} of them: badges, certificates, exams and awards a young person can earn on the way past entry level in their field.</p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
@@ -1443,7 +1491,7 @@ const GLOSSARY = [
   ['status', 'Draft, Under review, Expert reviewed', 'The status of a ladder. <strong>Draft</strong>: written and checked by a separate reviewer, but not yet reviewed by named experts in the field; everything written with AI begins as a Draft. <strong>Under review</strong>: named experts in the field are reviewing it. <strong>Expert reviewed</strong>: named experts have reviewed it rung by rung, and the Draft label is removed.'],
   ['version', 'Version', 'Every ladder has a semantic version (for example 1.0.1). A <strong>patch</strong> changes wording without changing meaning; a <strong>minor</strong> version adds can-dos or rungs; a <strong>major</strong> version re-scales the ladder and publishes a map from old can-do IDs to new ones. Can-do IDs do not change within a major version.'],
 ];
-write('glossary', page({ title: 'Glossary', desc: 'The defined terms of the First Rungs standard: rung, can-do, field ladder, skill ladder, Mentor Check, Safety Gate, Climb Card and more.', crumbs: '<a href="/">Home</a> / <a href="/how-it-works/">How it works</a>', body: `
+write('glossary', page({ title: 'Glossary', desc: 'The defined terms of the First Rungs standard: rung, can-do, field ladder, skill ladder, Mentor Check, Safety Gate, Climb Card and more.', crumbs: HOME, body: `
 <h1>Glossary</h1><p class="lede">The terms of the First Rungs standard, as they are used on this site, in the ladders and in the specifications.</p>
 <nav class="glossjump" aria-label="Terms">${GLOSSARY.map(([id, term]) => `<a href="#${id}">${term}</a>`).join('')}</nav>
 <dl class="gloss">${GLOSSARY.map(([id, term, def]) => `<div id="${id}"><dt>${term}</dt><dd>${def}</dd></div>`).join('')}</dl>
@@ -1451,7 +1499,7 @@ write('glossary', page({ title: 'Glossary', desc: 'The defined terms of the Firs
 
 // ---------- safety and terms ----------
 const gated = ladders.map((l) => ({ l, rungs: l.rungsData.filter(isGated) })).filter((x) => x.rungs.length).sort((a, b) => a.l.name.localeCompare(b.l.name) || (a.l.size === 'skill' ? -1 : 1));
-write('safety', page({ title: 'Safety', desc: 'What Safety Gates are, and who is responsible for safety when a child climbs a ladder.', crumbs: '<a href="/">Home</a>', body: `
+write('safety', page({ title: 'Safety', desc: 'What Safety Gates are, and who is responsible for safety when a child climbs a ladder.', crumbs: HOME, body: `
 <h1>Safety</h1><p class="lede">First Rungs describes what someone can do. It never runs activities, and it never replaces a qualified adult.</p>
 <h2>What a Safety Gate is</h2><p>Some can-dos carry real risk: belaying a climber, using a chef's knife or a table saw, swimming in open water, giving CPR. On those can-dos we mark a <strong>Safety Gate</strong>. It means a parent, a certified instructor or another qualified adult should teach the skill, watch it done, and confirm it before the learner tries it alone. Each gate says why it is there.</p>
 <p>Gates are kept for real physical or serious risk: water, fire and heat, blades and power tools, heights, vehicles and traffic, animals, chemicals, mains electricity, contact sport, meeting people outside the family, and patient care. Smaller things a parent should know, such as setting up a device or app, keeping details and location private, posting online or keeping the volume down, are shown as a <strong>parent note</strong> on the can-do instead. A parent note is not a gate and needs no confirmation.</p>
@@ -1467,7 +1515,7 @@ write('safety', page({ title: 'Safety', desc: 'What Safety Gates are, and who is
 ${gated.length ? `<p>${gated.length} ladders have at least one gate. Each gate is shown on the can-do it governs.</p><div class="gatelist">${gated.map(({ l, rungs }) => `<details class="about"><summary>${ui('safety-gate', 20)}<span>${esc(l.name)} <span class="count">${l.size === 'skill' ? 'skill' : 'field'} · ${plural(rungs.reduce((m, r) => m + gatesOf(r).length, 0), 'gate', 'gates')} on ${plural(rungs.length, 'rung', 'rungs')}</span></span></summary><ul>${rungs.map((r) => `<li><a href="/ladders/${l.id}/${r.key}/#${esc(gatesOf(r)[0].can_do)}">${esc(rungPos(l, r))}: ${esc(r.title)}</a></li>`).join('')}</ul><p class="hint"><a href="/ladders/${l.id}/">The ${esc(l.name)} ladder</a></p></details>`).join('')}</div>` : '<p>No ladder has a Safety Gate yet.</p>'}
 <h2>Something unsafe on a rung?</h2><p>Tell us right away: <a href="/contribute/suggest/">suggest a change</a> and say it is about safety. Safety fixes go first. Read the <a href="/terms/">terms of use</a> too.</p>` }));
 
-write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, not instruction. Plain-words terms of use.', crumbs: '<a href="/">Home</a>', body: `
+write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, not instruction. Plain-words terms of use.', crumbs: HOME, body: `
 <div class="banner"><strong>Draft — pending legal review.</strong> These terms are written in plain words and have not yet been reviewed by a lawyer. They may change.</div>
 <h1>Terms of use</h1><p class="lede">The short version: First Rungs is free information. Use it with care and good judgment, and keep children safe.</p>
 <h2>Information, not instruction</h2><p>The ladders, rungs, can-dos and links on this site describe what people can do in a field. They are not lessons, training, medical, legal, financial or safety advice, and they do not teach anyone how to do anything safely. Reaching a rung is not a license, certificate or qualification.</p>
@@ -1509,7 +1557,7 @@ buildQuestionnaire({ page, write, esc, md, ladders, plainLine, summaryOf, root, 
   js = fill(js, '/*@UI_ICONS*/{}', JSON.stringify(uiIcons));
   js = fill(js, /\/\*@BADGE_COLORS\*\/\{[^}]*\}/.exec(js)?.[0] || '/*@BADGE_COLORS*/', JSON.stringify(badge));
   const cardHead = '\n<meta name="robots" content="noindex, nofollow">\n<meta name="referrer" content="no-referrer">';
-  const cardCrumbs = '<a href="/">Home</a> / <a href="/mentor-checks/">Mentor Checks</a>';
+  const cardCrumbs = HOME;
   const example = JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', 'climb-card.example.json'), 'utf8'));
   const demoFragment = `c=${zlib.deflateRawSync(Buffer.from(JSON.stringify(example)), { level: 9 }).toString('base64url')}`;
   const mismatched = JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', 'climb-card.mismatched.example.json'), 'utf8'));
@@ -1551,7 +1599,7 @@ ${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-ca
   fs.writeFileSync(jsFile, js);
 }
 // No analytics on the 404 page: a mistyped /card/ link would land here.
-fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: `<h1>That page isn't here.</h1><p>${PURPOSE}</p><p><a href="/">Back to First Rungs</a></p>` }).replace(SOCIAL_MARK, '').replace('summary_large_image', 'summary').replace(ANALYTICS_MARK, ''));
+fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: `<h1>That page isn't here.</h1><p class="lede">${PURPOSE}</p><p><a href="/">Back to First Rungs</a></p>` }).replace(SOCIAL_MARK, '').replace('summary_large_image', 'summary').replace(ANALYTICS_MARK, ''));
 // ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
 // Adopters poll index.json, compare version + content_hash, and fetch changed ladders.
 // Contract (docs/FEED.md): can-do IDs never change within a major version; a major
@@ -1621,7 +1669,7 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   let js = fs.readFileSync(path.join(here, 'app', 'app.js'), 'utf8');
   js = fill(js, '/*@ICONS*/{}', JSON.stringify(icons));
   js = fill(js, "/*@SITE*/'https://firstrungs.org'", JSON.stringify(SITE_URL));
-  // Categories as on the homepage: the same tiles, icons and order of ladders within each (familyTiles, families).
+  // Categories as on the homepage: the same tiles, icons and order of ladders within each (familyTiles, families). The app leaves out the Foundation ladders tile: its six ladders are already in their own categories there.
   js = fill(js, '/*@FAMILIES*/[]', JSON.stringify(families.map((f) => ({ name: f.name, slug: f.slug, icon: familyImg(f, 40), ids: f.ladders.map((l) => l.id) }))));
   fs.writeFileSync(path.join(appDir, 'app.js'), js);
   for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(appDir, f));
@@ -1681,12 +1729,18 @@ self.addEventListener('fetch', (e) => {
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
     rungNav, rungHead, rungList, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
-    citation, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
+    citation, term, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
   write('design-system', page({ title: 'Design system', desc: 'First Rungs design system reference.', wide: true,
     head: '\n<meta name="robots" content="noindex, nofollow">', css: dsCss,
     body: `${body}\n<script src="/js/climb-card.js"></script><script>${SEARCH_JS}</script><script>${RUNG_JS}</script><script>${DS_JS}</script>` }));
+}
+
+// ---------- /careers/: pilot career pages (site/careers.mjs, docs/CAREER-PAGES.md); noindex, linked from nowhere else ----------
+{
+  const { careerPages } = await import('./careers.mjs');
+  careerPages({ root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
 }
 
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);

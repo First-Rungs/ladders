@@ -1,0 +1,99 @@
+id: bouldering
+name: Bouldering
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: climbing
+summary: >
+  Climbing short problems over mats without a rope: a first gym session,
+  falling and climbing down safely, reading problems and climbing with the
+  feet, spotting and moving pads where the gym allows it, and a first day on
+  outdoor boulders with a qualified adult.
+why_it_matters: >
+  Bouldering is the easiest way into climbing: no harness, no partner on a
+  rope, and a problem can be tried again and again. Judging when to come
+  down, how to fall and whether a landing is safe is the climber's own
+  judgment on every attempt.
+scope: >
+  Bouldering in a climbing gym, and a first outdoor bouldering day with a
+  qualified adult on site. Gym first: every rung below the last happens in a
+  gym or program wall with proper bouldering matting, after the gym's own
+  bouldering orientation, and the gym's rules come first. One roped climb
+  with staff in charge appears at rung 1 only because the Climbing field
+  ladder's rung 0 asks for it; all other roped climbing, tying in, belaying
+  and outdoor roped climbing belong to the Rock Climbing Basics skill ladder
+  and the Climbing field ladder. Finger-board and campus-board training,
+  highball problems, competition training and leading others outdoors are
+  outside this ladder. First Rungs teaches no technique in detail: can-dos
+  say what the learner can do and who shows them, as in the Climbing
+  ladder. Counts toward Climbing rung 0: together the rungs fully meet
+  every can-do of Climbing rung 0, and also meet the bouldering can-dos of
+  Climbing rungs 10 and 20 (boulder problems start to finish, grades,
+  footwork) and the crag-hazard and stewardship can-dos of rung 30, but not
+  the harness, rope, calls and tie-in can-dos of rungs 10 and 20. The
+  Climbing Wall Association's bouldering orientation topics, USA Climbing's
+  youth competition structure and the Access Fund's Climber's Pact are used
+  as labels and for the order of skills only; First Rungs copies none of
+  their text. Pain is reported to a parent and judged by a doctor; no rung
+  gives weight, diet or body advice.
+rungs:
+  - slug: first-bouldering-session
+    name: First Bouldering Session
+  - slug: falling-and-climbing-down
+    name: Falling and Climbing Down
+  - slug: reading-problems-and-footwork
+    name: Reading Problems and Footwork
+  - slug: spotting-pads-and-gym-etiquette
+    name: Spotting, Pads and Gym Etiquette
+  - slug: first-outdoor-boulders
+    name: First Outdoor Boulders with a Qualified Adult
+counts_toward:
+  - ladder: climbing
+    rung: 0
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - climbing
+    - rock-climbing-basics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Better bouldering instruction from certified staff (CWI Level 1)
+    publisher: Climbing Wall Association
+    url: https://www.cwapro.org/blog/better-bouldering-instruction-from-a-certified-staff--cwi-level-1
+    used_for: the topics of a bouldering orientation (inherent risks, what flooring can and cannot do, facility rules, exiting a problem, falling) and the point that most falling injuries happen on the way off the wall, at rungs 1 to 3
+  - title: Perspectives on spotting
+    publisher: Climbing Wall Association
+    url: https://www.cwapro.org/blog/perspectives-on-spotting
+    used_for: spotting only where the gym teaches and allows it (low, steep problems), guiding rather than catching, and falling technique first, at rung 4
+  - title: Youth competition regions and divisions
+    publisher: USA Climbing
+    url: https://usaclimbing.org/compete/regions/
+    used_for: the youth competition pathway named as an optional next step at rung 4
+  - title: How to Get Started Bouldering
+    publisher: REI Co-op
+    url: https://www.rei.com/learn/expert-advice/bouldering.html
+    used_for: pads, spotting the head and shoulders and outdoor bouldering ethics (cited by the live Rock Climbing Basics ladder; not reopened)
+  - title: Indoor (Gym) Climbing Basics
+    publisher: REI Co-op
+    url: https://www.rei.com/learn/expert-advice/indoor-climbing.html
+    used_for: a first gym visit and staff-run roped climbing at rung 1 (cited by the live Rock Climbing Basics ladder; not reopened)
+  - title: Gym to Crag, Learning to Climb Outdoors
+    publisher: REI Co-op
+    url: https://www.rei.com/learn/expert-advice/learning-climb-outdoors
+    used_for: a certified guide or instructor for first outdoor days, at rung 5 (cited by the live Rock Climbing Basics ladder; not reopened)
+  - title: The Climber's Pact
+    publisher: Access Fund
+    url: https://www.accessfund.org/get-involved/the-climbers-pact
+    used_for: outdoor stewardship at rung 5 (cited by the live Climbing ladder; not reopened)
+  - title: Single Pitch Instructor program
+    publisher: AMGA
+    url: https://amga.com/single-pitch-instructor/
+    used_for: certified instructors who run outdoor climbing days, at rung 5 (cited by the live Climbing ladder; not reopened)
+license: CC-BY-4.0
