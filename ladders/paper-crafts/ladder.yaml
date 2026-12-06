@@ -1,0 +1,127 @@
+id: paper-crafts
+name: Paper Crafts
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: paper-crafts
+summary: >
+  Cutting, gluing and building with paper: scissor skills, paper weaving and
+  collage, scoring and pop-up cards, paper forms that stand, papier-mâché,
+  quilling, a first sewn booklet, sculpture from found paper objects, the
+  world's paper-cutting traditions credited to the people they come from, a
+  folded paper cut of the learner's own design, a paper relief and a small
+  labelled show.
+why_it_matters: >
+  Paper is one of the cheapest and most forgiving sculpture materials, and
+  many cultures have paper crafts of their own, from Chinese window cuts to
+  Mexican festival banners. Cutting, scoring and joining paper
+  teaches careful hands, planning before cutting and seeing a flat sheet as
+  a form. Machines and image generators can now produce cut patterns and
+  card designs in seconds, some of which would fall apart once cut; the
+  maker who can judge a pattern, fix it and credit the tradition it comes
+  from keeps the craft honest.
+scope: >
+  Paper and card crafts at home, in a club, a class, a library or a 4-H
+  project: scissor cutting, paper weaving, torn- and cut-paper collage,
+  scoring and folding card, pop-up cards with V-folds and box folds, card
+  making, paper tubes, boxes and free-standing forms, papier-mâché with
+  flour or school paste, quilling (paper filigree), a first pamphlet-stitched
+  booklet as bookbinding basics, sculpture from found paper objects, layered
+  paper relief, and paper-cutting traditions: Chinese paper-cut (jianzhi,
+  on UNESCO's Representative List of the Intangible Cultural Heritage of
+  Humanity), Polish wycinanki, Mexican papel picado and German and Swiss
+  Scherenschnitte (carried to Pennsylvania by German and Swiss settlers).
+  Kirigami, cut-and-folded paper, is named as a related craft, not as one
+  people's tradition: its Japanese-derived name was coined in the United
+  States in 1962. Each tradition is credited to the people who carry it; the ladder teaches learners to work in the manner of
+  a tradition and label it so, never to present a traditional or living
+  maker's pattern as their own. Paper folding from one uncut sheet belongs
+  to Origami; paper aircraft to Paper Airplanes; bookbinding as a trade and
+  book conservation are beyond this ladder; papermaking from pulp is named
+  only as a pointer.
+  Finishing counts toward Sculpture rung 15 (Looks at sculpture and makes a
+  relief) and Heritage Crafts rung 5 (Weaves, laces and twists a first
+  piece), each as that rung's paper part, the "part of a rung" reading used
+  across batch 05 since Knitting and Crochet
+  (docs/reviews/knitting-and-crochet.md), which is still an open question
+  for the Coordinator, as the Origami and Polymer Clay ladders also say.
+  Sculpture met: sculpture-00-head-1, -00-hands-2, -05-head-1, -05-hands-1,
+  -05-hands-2, -05-heart-1, -10-head-1, -10-hands-3, -15-head-1, -15-head-2
+  and -15-heart-1 (eleven of seventeen). Not taught here, and climbed on the
+  field ladder: sculpture-00-hands-1 (dough and clay shapes), -00-heart-1
+  (dough and clay kept on the mat), -10-hands-1 (a modeled clay figure),
+  -10-hands-2 (soap carving), -10-heart-1 (clay covered so it does not dry
+  out) and -15-hands-1 (a clay relief tile; the paper relief is its paper
+  counterpart but is not claimed for it). The Sculpture rung 25 Safety Gate
+  is neither taught nor claimed. Heritage Crafts met:
+  heritage-crafts-00-head-1, -00-heart-1, -05-head-1, -05-hands-1 and
+  -05-heart-1 (five of seven). Not taught here: heritage-crafts-00-hands-1
+  (sorting reed, willow, wood, wool and leather) and -05-hands-2 (lacing a
+  pre-punched leather or card shape; the pamphlet stitch is a cousin but is
+  not claimed for it). If partial rungs are ruled out, no rung of either
+  field is met whole and both claims are removed.
+rungs:
+  - slug: cut-weave-and-collage
+    name: Cut, Weave and Collage
+  - slug: score-pop-up-and-stand
+    name: Score, Pop Up and Stand
+  - slug: papier-mache-quilling-and-a-first-book
+    name: Papier-Mâché, Quilling and a First Book
+  - slug: paper-cutting-traditions-relief-and-a-show
+    name: Paper Cutting Traditions, Relief and a Show
+counts_toward:
+  - ladder: sculpture
+    rung: 15
+  - ladder: heritage-crafts
+    rung: 5
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - sculpture
+    - heritage-crafts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Sculpture field ladder, rungs 0 to 25, and Heritage Crafts field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/sculpture
+    used_for: the counts_toward placements, the can-do by can-do match on rungs 1 to 4, and the Sculpture rung 25 and Heritage Crafts rung 25 Safety Gates this ladder stops below
+  - title: Chinese paper-cut
+    publisher: UNESCO, Intangible Cultural Heritage
+    url: https://ich.unesco.org/en/RL/chinese-paper-cut-00219
+    used_for: rung 4 head-1 (a folk art across China and its ethnic groups, inscribed on the Representative List in 2009, cut or engraved with a chisel, used on windows, beds and ceilings, at weddings, birthdays and ceremonies and in prayers, passed from mother to daughter from childhood)
+  - title: 'Papel picado: Mexico’s festive paper art'
+    publisher: Horniman Museum and Gardens
+    url: https://www.horniman.ac.uk/story/papel-picado-mexicos-festive-paper-art/
+    used_for: rung 4 head-1 and its safety note (cut tissue banners for Día de Muertos and other festivals; roots in Otomí bark-paper cutting in San Pablito, Puebla; artisans in San Salvador Huixcolotla cut stacks of tissue with chisels and hammers)
+  - title: 'Crafts around the world series: Polish wycinanki, traditional cut paper'
+    publisher: Michigan State University Extension, 4-H Global and Cultural Education
+    url: https://www.canr.msu.edu/resources/crafts-around-the-world-series-polish-wycinanki-traditional-cut-paper
+    used_for: rung 4 (wycinanki as layered cut-paper designs that decorated rural Polish homes, some cut with sheep shears; scissors and construction paper for youth, a hobby knife and mat only for advanced crafters; pointers to Scherenschnitte, kirigami and papel picado)
+  - title: A walk-through of pop-up and movable book history
+    publisher: Smithsonian Libraries
+    url: https://library.si.edu/digital-library/exhibition/paper-engineering/walk-through-pop-upmovable-book-history
+    used_for: rung 2 (pop-up and movable books as a long tradition of paper engineering, in printed examples from 1476 to 2008, with named paper engineers)
+  - title: Paint, paste, play dough, puppets and paper maché
+    publisher: University of Alaska Fairbanks Cooperative Extension Service
+    url: https://uaf.edu/ces/publications/database/community-economic-development/paint-paste-paper.php
+    used_for: rung 3 hands-1 (newspaper strips in thin flour paste layered over a balloon, bag or frame, each layer dried before the next, card tubes added for legs; the page's papier-mâché paste is uncooked flour stirred into cold water, and its separate cooked flour paste is made over heat, so the ladder has an adult make any cooked paste)
+  - title: The art of paper filigree
+    publisher: Missouri Folk Arts Program, University of Missouri
+    url: https://mofolkarts.missouri.edu/2017/08/18/the-art-of-paper-filigree-by-lisa-palmer-ste-genevieve
+    used_for: rung 3 hands-2 (quilling as cutting and curling narrow strips and setting them on edge, its history from fifteenth-century French nuns to eighteenth- and nineteenth-century household decoration)
+  - title: How to make a simple pamphlet stitch book
+    publisher: Fairfax County Public Library
+    url: https://www.fairfaxcounty.gov/library/branch-out/how-to-make-simple-pamphlet-stitch-book
+    used_for: rung 3 hands-3 (a few sheets folded on a cover, three holes through the fold, a three-hole stitch tied off over the long stitch on the spine)
+  - title: Drawing and Painting rung 25, Comics and Cartooning rung 25 and Jewelry Making rung 50
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/drawing-and-painting
+    used_for: the craft-knife, paper-trimmer, solvent and spray links (Drawing and Painting 25), the online and events links for posting and showing work (Comics and Cartooning 25) and the selling note (Jewelry Making 50)
+license: CC-BY-4.0
