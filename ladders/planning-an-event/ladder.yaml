@@ -1,0 +1,57 @@
+id: planning-an-event
+name: Planning an Event
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: planning-a-service-project
+summary: Planning and running gatherings that work for the people who come, from helping with a family party to planning a small gathering, running an event with a team and planning a whole event with a written plan, a budget and a list of risks.
+why_it_matters: Birthday parties, club nights, bake sales, tournaments and school dances all need someone to plan them. Planning an event teaches a learner to set a goal, think ahead, share out work, look after guests' safety and comfort, handle money honestly and learn from what went wrong, skills every project needs.
+scope: 'Planning and running events at home, school or in a club with an adult: purpose and guests, invitations, checklists and timelines, roles and run sheets, food with allergies in mind, budgets, risks and reviews. Projects in general belong to Project Management; service projects to Planning a Service Project; cooking in depth to the cooking ladders; personal schedules to Time Management.'
+rungs:
+- slug: party-helper
+  name: Party Helper
+- slug: small-gathering
+  name: Small Gathering
+- slug: event-team
+  name: Event Team
+- slug: event-plan
+  name: Event Plan
+counts_toward:
+- ladder: project-management
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - time-management
+  feeds:
+  - project-management
+  - planning-a-service-project
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Risk Management for 4-H Youth Development Work
+  publisher: UF/IFAS Extension, University of Florida
+  url: https://edis.ifas.ufl.edu/publication/4H299
+  used_for: listing what could go wrong at a youth event, judging likelihood and harm, deciding what to do and reviewing afterwards (rungs 3 and 4)
+- title: PMIEF educational materials (Project Management Skills for Life and more)
+  publisher: PMI Educational Foundation
+  url: https://www.pmi.org/pmi-educational-foundation/library
+  used_for: free planning, task and teamwork learning for young people (rungs 2 to 4)
+- title: 'Food Allergies: What You Need to Know'
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
+  used_for: the major food allergens, how serious a reaction can be and why allergens are avoided, behind asking guests about allergies before the day (rungs 1 to 4, Safety)
+- title: Serving Safe Buffets
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/buy-store-serve-safe-food/serving-safe-buffets
+  used_for: keeping party food safe, hot and cold, and not leaving it out too long (rungs 2 to 4, Safety)
+- title: Project Management field ladder, rung 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/project-management/
+  used_for: calibration; Event Plan meets every can-do of the field's rung 20
+license: CC-BY-4.0
