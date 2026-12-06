@@ -35,6 +35,7 @@ next:
 safety:
 - can_do: tumbling-1-hands-1
   why: Rolls are learned in a class led by a qualified coach, on proper mats, with the coach spotting until the coach says the learner is ready; never on beds, sofas or hard ground at home.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

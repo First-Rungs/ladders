@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: bike-repair-4-hands-1
   why: Fingers caught between chain and chainring are badly hurt. The learner turns the cranks by hand on a stand with fingers away from the teeth. An adult checks every brake, wheel, seatpost and torque job the learner does before anyone rides the bike, at every rung of this skill. Test rides are in a car-free lot, in a fitted helmet; riding on roads follows the Cycling rung 35 Safety Gate.
+  tier: note
 - can_do: bike-repair-4-hands-3
   why: Too much torque cracks carbon parts and too little lets them slip. The learner uses the maker's value, and an adult checks every torque job before anyone rides.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

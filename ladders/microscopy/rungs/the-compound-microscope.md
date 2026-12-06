@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: microscopy-2-heart-1
   why: Glass slides and cover slips break into sharp pieces. At home an adult picks up broken glass; in a school or club lab it goes in the broken-glass container. A microscope with a mirror is never aimed at the sun.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

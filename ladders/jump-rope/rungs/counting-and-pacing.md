@@ -30,9 +30,7 @@ prerequisites:
 next:
   - ladder: jump-rope
     rung: tricks-and-long-rope
-safety:
-  - can_do: jump-rope-2-hands-1
-    why: "Jumping is high impact for the shins and feet. Time on the rope grows a little at a time over weeks, on a forgiving surface in laced athletic shoes, with water nearby and rests in shade on hot days. Soreness in one spot on the shin that lasts or grows is a reason to stop and tell an adult, who arranges a visit to the learner's doctor if it does not ease."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

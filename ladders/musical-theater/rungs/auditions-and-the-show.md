@@ -39,10 +39,10 @@ next:
 safety:
   - can_do: musical-theater-5-hands-1
     why: "While a minor, the learner auditions only for a school, youth or community program a parent or guardian knows about, with that adult's agreement, and with the program's adults in charge. Nobody pays to audition for an unknown casting agent, and no personal details, photos or videos go to one. Any self-tape or online audition is sent by a parent or guardian through a parent-managed account. A program's audition room has a second adult or an open door."
+    tier: note
   - can_do: musical-theater-5-hands-3
     why: "While a minor, the learner performs only in a production run by a school, youth or community program with responsible adults in charge of rehearsals, backstage and changing areas, never at an adult venue or an event where alcohol is served. The adult responsible for the stage checks platforms, stairs, trapdoors and wings, keeps the cast off fly rails, catwalks and ladders, and runs any haze, strobe or other effects; scenery moves only when an adult directs it, and any slap, fall or fight is staged by a qualified fight director (Theater Acting and Technical Theater terms). Microphones, including body microphones, are set up by the adult in charge of sound or someone signed off at Audio and Music Production rung 35, who sets the level limit (WHO safe listening venue standard); the learner sings at a comfortable volume, does not change settings, and runs sound only after their own rung 35 sign-off. Body microphones: the learner clips the pack belt on and threads the cable under their own costume themselves; the adult in charge of sound, or a crew member that adult assigns, helps only with the microphone's position and tape at the cheek, hairline or collar, in an open area of the dressing room or wings with a second adult in sight, never alone behind a closed door, and stops at once if the learner or a parent asks. Recordings are shared only by a parent or guardian through a parent-managed account. Any paid or professional production while a minor needs a parent's or guardian's agreement and follows local child-performer and youth-employment rules."
-  - can_do: musical-theater-5-hands-2
-    why: "Vocal care continues: a longer run or a wider range is built over weeks, high or loud notes and belting are never forced, and the learner stops and tells the teacher when singing hurts."
+    tier: note
 credentials:
   - credential: "Trinity College London Musical Theatre, Grade 1 (solo)"
     issuer: "Trinity College London"

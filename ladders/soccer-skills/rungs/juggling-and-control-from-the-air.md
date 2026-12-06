@@ -31,14 +31,15 @@ next:
   - ladder: soccer-skills
     rung: ball-skills-in-games
 safety:
-  - can_do: soccer-skills-4-head-1
-    why: "Any player who shows signs of a possible concussion after a ball, a fall or a collision strikes the head leaves play at once and does not return that day: when in doubt, sit them out, as CDC HEADS UP and U.S. Soccer's Recognize to Recover both teach. A parent or caregiver takes the learner to a doctor. Return to soccer happens only after a doctor or other licensed health professional clears it and the program's return-to-play steps are followed."
   - can_do: soccer-skills-4-hands-1
     why: "This ladder has no heading at all. The ball is played with the feet, thighs and chest only, and a ball that drops toward the head is let fall or taken on the chest. Heading belongs to the Soccer field ladder at rung 25, where a licensed coach introduces it only within U.S. Soccer's current heading guidance and the league's rules."
+    tier: gate
   - can_do: soccer-skills-4-hands-3
     why: "Shooting happens in drills the coach sets up, at a goal that adults have anchored. Players wait behind the shooter, never beside the goal, behind it or in front of it unless they are the goalkeeper in the drill, and the next shot waits until the coach calls it. This ladder has no heading at all. The ball is played with the feet, thighs and chest only, and a ball that drops toward the head is let fall or taken on the chest. Heading belongs to the Soccer field ladder at rung 25, where a licensed coach introduces it only within U.S. Soccer's current heading guidance and the league's rules."
+    tier: gate
   - can_do: soccer-skills-4-heart-1
     why: "Home practice happens only in a spot a parent agrees to: a yard, park or wall area away from the street, windows, cars and other people, with a parent or another adult at home. The learner never chases a ball into the street; an adult fetches it. Home practice is never required to complete a rung."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

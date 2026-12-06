@@ -39,8 +39,10 @@ next:
 safety:
   - can_do: engineering-design-process-5-hands-1
     why: Building uses hand tools with an adult nearby, as on Mechanical Engineering rung 20. Power tools, hot tools, soldering and lithium battery charging wait for the rung 35 Safety Gate on Mechanical Engineering. Site visits for a local problem stay off roads and private land without permission, with a bright vest near traffic and an adult present, as on Civil Engineering rung 25; any change to a real path, crossing or drain is for the owner or the local authority to make, not the learner.
+    tier: gate
   - can_do: engineering-design-process-5-hands-2
     why: A recorded talk or project page is shared only through a parent-managed or school account, within the platform's own sign-up rules, with no personal details.
+    tier: note
 credentials:
   - credential: Engineering merit badge
     issuer: Scouting America

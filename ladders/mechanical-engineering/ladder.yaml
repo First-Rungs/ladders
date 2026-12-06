@@ -43,6 +43,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [17-2141.00, 17-3027.00, 17-2011.00, 17-2199.08, 17-2112.00, 17-3013.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior mechanical engineer", "design engineer", "engineer in training"]
+  basis:
+    method: job-data
+    note: "Rung 70 is the depth of an accredited bachelor's degree in mechanical engineering, the degree that entry engineering jobs most often ask for, so a typical first hire starts here. Leading a subsystem through to a verified product is rung 80."
+    sources:
+      - title: "Mechanical Engineers (17-2141.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-2141.00
 scope: >
   The engineering of machines and mechanical systems: simple machines and
   mechanisms, statics and dynamics, mechanics of materials, machine design,

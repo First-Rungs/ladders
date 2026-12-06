@@ -37,12 +37,10 @@ next:
 safety:
   - can_do: wilderness-survival-3-hands-1
     why: Shelter practice is by day, in mild weather, at a campsite, park or backyard with an adult nearby. Pick a spot clear of dead trees and hanging branches, low ground where water collects, and anything that could fall.
-  - can_do: wilderness-survival-3-hands-2
-    why: Never aim a mirror at aircraft, vehicles or people's eyes in practice; aim at a target the adult chooses. Bright layouts are taken down after practice so they are not mistaken for a real call for help.
+    tier: gate
   - can_do: wilderness-survival-3-hands-3
     why: Untreated water can carry germs that cause serious illness, and no learner drinks untreated water as practice. Follow the treatment product's instructions; treatment does not remove chemicals or toxic algae, so skip murky or scummy water (see the CDC guide).
-  - can_do: wilderness-survival-3-head-2
-    why: A phone, satellite messenger or beacon is a way to call for help, not a reason to take more risk. The adult leading the trip decides what the group carries and whether a call for help is made.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

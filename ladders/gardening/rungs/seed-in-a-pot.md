@@ -31,8 +31,7 @@ next:
 safety:
 - can_do: gardening-1-hands-1
   why: An adult picks the seeds and the potting mix. Treated seeds (often brightly coloured) and mixes or bags with added fertilizer or other chemicals stay in adult hands. Learners wash their hands after handling soil.
-- can_do: gardening-1-heart-1
-  why: Learners never taste a leaf, berry, seed or mushroom an adult has not named as safe; some garden and house plants are poisonous.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

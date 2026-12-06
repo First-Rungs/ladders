@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: local-history-3-hands-2
   why: A walking tour route keeps to public paths and safe crossings; while a minor, a parent or leader knows when it runs and who attends.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

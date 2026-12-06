@@ -35,12 +35,12 @@ next:
 - ladder: ceramics
   rung: 40
 safety:
-- can_do: wheel-throwing-4-head-1
-  why: 'Glazes: only ready-made glazes the adult has chosen and labelled lead-free, with labels read together; food-safe glazes only where food or drink touches. No lead compounds at any rung, and no raw glaze materials are weighed or mixed on this ladder (that is Ceramics and Pottery rung 40, with a qualified adult present).'
 - can_do: wheel-throwing-4-hands-2
   why: 'Kilns: while the learner is a minor, a qualified adult loads, fires and unloads every kiln and decides when it may be opened. The learner never opens or touches a hot kiln and stays out of the kiln room while it fires. Glaze is applied in a wet area, spills are wet-wiped, dry glaze is never scraped or sanded off a foot (it is sponged), and hands are washed before eating.'
+  tier: note
 - can_do: wheel-throwing-4-heart-2
   why: When a minor teaches a younger beginner, an adult is in the room and the host studio's youth-protection rules apply. Giving or selling the set while a minor happens with a parent or guardian's agreement, without posting the learner's full name, school or address online.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

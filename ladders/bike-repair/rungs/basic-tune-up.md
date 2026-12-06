@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: bike-repair-5-hands-3
   why: 'Every bike the learner tunes is checked by a mentor or qualified adult before anyone rides it, and any test ride is in a car-free lot, in a fitted helmet. Riding on roads follows the Cycling rung 35 Safety Gate. This skill covers home, family and practice bikes only: tuning bikes that other people bring in is Bicycle Mechanics rung 35, behind its own Safety Gate. E-bikes are worked on only with the battery removed by an adult; batteries and motors are never opened, charged or tested as part of this skill.'
+  tier: gate
 - can_do: bike-repair-5-hands-1
   why: Cable ends and cut housing are sharp. The learner uses cable cutters with fingers clear and caps every cable end.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

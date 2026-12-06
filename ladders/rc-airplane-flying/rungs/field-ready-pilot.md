@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: rc-airplane-flying-5-hands-2
   why: 'First flights of new or repaired airplanes carry the most risk of a failure in the air. A qualified adult pilot approves the airplane and the range check before the flight, and stays at the pilot station.'
+  tier: gate
 credentials:
 - credential: Sportsman class, RC Aerobatics (readiness to enter)
   issuer: Academy of Model Aeronautics and the National Society of Radio Controlled Aerobatics

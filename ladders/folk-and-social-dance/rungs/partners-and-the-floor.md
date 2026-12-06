@@ -30,11 +30,7 @@ can_dos:
     mentor_check: "Ask a regular partner and the teacher whether the learner adjusts when asked and speaks up when hurt."
 prerequisites: [{ladder: folk-and-social-dance, rung: figures-and-the-caller}]
 next: [{ladder: folk-and-social-dance, rung: traditions-and-roots}]
-safety:
-  - can_do: folk-and-social-dance-3-hands-1
-    why: "Turns, spins and dips are danced only as a teacher has taught them and only when the partner has agreed. Lifts, aerials, drops and flips are never part of this ladder; they need a qualified teacher with spotters (Dance field ladder, rung 50)."
-  - can_do: folk-and-social-dance-3-hands-3
-    why: "Shared floors need room: a couple that cannot see clearly behind them does not travel backwards fast, and no one turns across the line of dance."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

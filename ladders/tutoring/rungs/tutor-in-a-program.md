@@ -33,8 +33,7 @@ next:
 safety:
 - can_do: tutoring-3-hands-1
   why: Tutoring happens only inside an organized program, after its youth protection training, in sight of program staff; online tutoring only on the program's own platform.
-- can_do: tutoring-3-heart-2
-  why: Worries about a tutee's safety go to the staff member in charge the same day; the learner never investigates.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

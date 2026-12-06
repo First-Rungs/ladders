@@ -24,9 +24,7 @@ prerequisites: []
 next:
   - ladder: chain-reaction-machines
     rung: ramps-and-fair-tests
-safety:
-  - can_do: chain-reaction-machines-1-hands-2
-    why: Marbles, small balls and small parts are kept away from younger children, who can choke on them.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

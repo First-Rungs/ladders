@@ -37,7 +37,11 @@
         "required": ["can_do", "why"],
         "properties": {
           "can_do": { "type": "string", "minLength": 1 },
-          "why": { "type": "string", "minLength": 1 }
+          "why": { "type": "string", "minLength": 1 },
+          "tier": {
+            "description": "gate: a true Safety Gate (real physical or serious risk); a qualified adult teaches it, watches it done and confirms it, and a Mentor Check needs an affirmed gate. note: a parent note (device setup, accounts, online privacy, posting, volume); shown with the can-do, never gated or affirmed. A missing tier is read as gate.",
+            "enum": ["gate", "note"]
+          }
         }
       }
     },

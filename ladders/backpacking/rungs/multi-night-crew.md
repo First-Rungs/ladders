@@ -39,10 +39,10 @@ next:
 safety:
   - can_do: backpacking-4-hands-1
     why: 'Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). The adult checks the forecast, the plan and the gear before the group leaves. Trips away from roads also carry a written emergency plan and a way to call for help that works where the group is going. Backpacking with no qualified adult on the trip is not part of this ladder; it belongs to the Safety Gate at Wilderness Skills rung 60.'
+    tier: gate
   - can_do: backpacking-4-hands-3
     why: Practise shelters close to camp and in mild weather. Cold and wet together can bring on hypothermia quickly.
-  - can_do: backpacking-4-head-1
-    why: 'Permits, group size limits, food storage and fire rules differ from place to place; the adult leader confirms them with the land manager before the trip.'
+    tier: gate
 credentials:
   - credential: Backpacking merit badge
     issuer: Scouting America

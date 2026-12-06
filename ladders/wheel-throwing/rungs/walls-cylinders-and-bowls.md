@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: wheel-throwing-2-hands-1
   why: Wheel use follows rung 1 (the wheel part of the Ceramics and Pottery rung 25 Safety Gate). The wheel is stopped before reaching in to clear a fallen pot or slurry, and the learner stops and rests if the back, wrists or hands hurt.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

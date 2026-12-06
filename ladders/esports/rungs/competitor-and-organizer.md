@@ -31,8 +31,10 @@ next: []
 safety:
 - can_do: esports-4-hands-1
   why: League play puts the learner in contact with players and staff they do not know; it happens only through a school or club league with a coach, under its code of conduct, on the league's own channels, following the Software Development rung 50 pattern.
+  tier: note
 - can_do: esports-4-hands-2
   why: Running a tournament with players from outside the family is done with a club, school or known adult in charge; any entry fees or prizes are handled by that adult.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

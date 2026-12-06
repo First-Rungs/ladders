@@ -26,9 +26,7 @@ prerequisites:
 next:
 - ladder: planning-an-event
   rung: event-plan
-safety:
-- can_do: planning-an-event-3-hands-2
-  why: Events in shared or public places need an adult who is responsible for the place, the guests and the exits.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

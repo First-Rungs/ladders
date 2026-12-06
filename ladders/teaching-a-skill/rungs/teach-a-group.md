@@ -24,9 +24,7 @@ prerequisites:
 - ladder: teaching-a-skill
   rung: plan-a-lesson
 next: []
-safety:
-- can_do: teaching-a-skill-4-hands-1
-  why: An adult runs the session and stays in charge of the group; the learner leads one part.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: program

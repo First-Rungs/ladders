@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: hockey-skills-2-hands-3
   why: Pucks are hard and travel fast. On the ice, shooting happens only in drills the coach sets up, with other players behind the shooter or well to the side, at an empty net or a goaltender in full goaltending gear. Raised shots come only after low shots are on target.
+  tier: gate
 - can_do: hockey-skills-2-heart-1
   why: The shooting rules are never shoot at a person, never shoot when anyone is near the net or between the shooter and the net, and never shoot toward a street, windows, cars or pets. A friend or sibling never plays goaltender at home without full goaltending gear.
+  tier: gate
 - can_do: hockey-skills-2-heart-2
   why: Home shooting with a puck happens only on a shooting pad in a yard or a driveway set back from the street, never in the street, at a net with a backstop behind it, with eye protection (a helmet with a cage, or safety glasses), with a parent agreeing to the spot and an adult at home. Pucks ricochet off posts and hard ground; a ball is used where the space is tight, and a family with no safe spot keeps pucks at the rink. Home shooting is never required to complete this rung.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

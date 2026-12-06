@@ -34,9 +34,7 @@ prerequisites:
 next:
   - ladder: mechanical-engineering
     rung: 20
-safety:
-  - can_do: brick-building-5-hands-2
-    why: Balls and small parts are kept away from younger children, who can choke on them. A motor, if used, runs from the set's own battery box with ordinary batteries; loose lithium battery packs wait for the Robotics and Mechanical Engineering rung 35 Safety Gate.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

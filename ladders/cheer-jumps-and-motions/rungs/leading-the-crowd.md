@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: cheer-jumps-and-motions-4-heart-2
     why: "Concussions in cheer happen most often in stunts and tumbling, but a fall or a collision on a crowded sideline can cause one too. The learner, the coach and a parent learn the warning signs; the coach removes anyone with signs from practice or the game, and the learner returns only when a health professional clears it."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

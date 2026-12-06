@@ -24,11 +24,7 @@ prerequisites: []
 next:
 - ladder: emergency-preparedness
   rung: kits-and-supplies
-safety:
-- can_do: emergency-preparedness-1-hands-1
-  why: Drills are practice only, with no real smoke or flame, and an adult runs them. Testing smoke alarms and handling anything that burns stay with an adult.
-- can_do: emergency-preparedness-1-hands-2
-  why: Practice calls are role-plays without dialling; emergency numbers are called only for real emergencies.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

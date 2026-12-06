@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: chain-reaction-machines-5-hands-1
     why: Marbles, balloons and small parts are kept away from younger children, who can choke on them. No step uses a flame, a launcher aimed at anyone, a chemical reaction, a mains-powered device or a loose lithium battery.
+    tier: note
   - can_do: chain-reaction-machines-5-heart-2
     why: A filmed run, for example for an online contest, is shared only through a parent-managed account within the platform's own sign-up rules, with no personal details shown.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

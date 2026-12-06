@@ -29,6 +29,7 @@ next: [{ladder: hip-hop-dance, rung: freestyle-cyphers-and-battles}]
 safety:
   - can_do: hip-hop-dance-3-hands-1
     why: "Floor work puts weight on the hands: warm up the wrists and shoulders first, keep fingers spread and pointing forward, and dance on a clean, smooth, non-slip dance floor or wood, never on concrete, gravel or a wet surface. Breaking power moves (for example windmills and flares), headspins, freezes, flips and drops are not part of this ladder: they are learned only from a qualified breaking teacher, step by step, on a suitable floor with the mats, padding or spotting the teacher sets, as the Dance field ladder places acrobatic tricks (rung 30)."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article
