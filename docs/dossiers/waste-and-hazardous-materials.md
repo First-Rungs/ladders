@@ -1,0 +1,64 @@
+# Waste, Recycling and Hazardous Materials: source dossier (1.0.0 draft)
+
+**Scope.** Waste and materials work end to end: reduce and reuse, solid waste collection, transfer and disposal, recycling and materials recovery, composting and organics, household, universal and hazardous waste, hazardous materials transport, remediation, asbestos and lead abatement, septic and sewer servicing as waste work, and managing waste programs. Catalog row from `catalog/coverage/new-ladders.csv` (wave three, batch 02), family Trades & making, O*NET careers 37-2021.00, 37-3012.00, 47-4041.00, 47-4071.00, 53-1042.00, 53-7062.00, 53-7081.00, no CIP.
+
+**Boundaries (checked against live ladders).**
+- Environmental Science (live field): measuring air, water and soil, pollution science, climate, risk research. Its rung 70 to 80 safety entries already leave hazardous waste site work to trained adults; this ladder owns that work and the rules for the waste itself.
+- Sustainability Practices (live skill): household water, energy, food and materials habits, including sorting by local rules and composting. It overlaps rungs 5 to 15 here. It already counts toward Conservation and Natural Resources 10; no counts_toward to this ladder is proposed in this draft (a maintainer may add one at rung 10 or 15 later).
+- Composting (live skill): home and school composting in depth; counts toward Landscaping and Horticulture 10. Could also count toward rung 15 here (follow-up).
+- Occupational Safety (live field): safety as a profession. This ladder names the hazards of its own sites and relies on Occupational Safety for the profession.
+- Environmental Engineering: in the catalog, not live. It would own landfill, treatment and remediation design as engineering.
+- Water and Wastewater Treatment: catalogued; owns treatment plants. Septic and sewer servicing (47-4071) sits here as waste handling only.
+- Pest control (37-2021) and vegetation pesticide handling (37-3012) are in the catalog row's careers and so in the who_masters averages, but the trade of applying pesticides is not taught here; this ladder covers only leftover and waste pesticides (a universal waste). Horticulture and Gardening's rung 35 gate already covers pesticide labels. Open question below.
+
+**How 100 was defined.** Not a licensed trade with a single master license, so 100 follows the packet's "master practitioner at a highly capable early-career level, master's-degree depth" rule. 100 = plans and defends an integrated waste plan for a community or large organization, runs a hazardous materials program across EPA (RCRA, universal waste), DOT (hazmat transport) and OSHA (HAZWOPER) rules, leads a cleanup or abatement project to closure with the required qualified sign-offs, trains supervisors, and communicates risk honestly. Anchored on the IHMM Certified Hazardous Materials Manager (page opened: a bachelor's degree and at least four years of relevant experience, then an exam on laws and regulations, scientific principles and management practice). The knowledge is rung 100; the experience rule means most holders earn it just past 100, so it is crosswalked at 100 with that note and named in Beyond 100. SWANA's Manager of Landfill Operations (several years of solid waste experience including supervisory years; page opened) sits beyond 100.
+
+**Where credentials, programs and degrees sit (labels only).**
+- Youth programs, 0 to 30: Scouting America Sustainability merit badge at 15 (its belongings and waste work); Eco-Schools USA, 4-H environmental projects and school composting (Cornell Waste Management Institute) across 10 to 30; Envirothon at 40 to 50 as a ways-to-learn pointer only.
+- 45: OSHA 10-Hour General Industry, part of the work-site gate.
+- 60: HAZWOPER initial training (29 CFR 1910.120: at least 40 hours off site plus three days supervised field experience for general site workers, 24 hours plus one day for occasional workers, eight-hour refresher each year; opened) and DOT hazmat employee training (49 CFR 172.704: general awareness, function-specific, safety, security awareness; within 90 days and at least every three years; opened).
+- 70: asbestos abatement worker accreditation under EPA's Model Accreditation Plan (worker courses about 32 to 40 hours; EPA or EPA-approved state; opened). Septic and sewer servicing and collection driving under state rules and licenses (named, not mapped).
+- 80: SWANA certifications (Managing Recycling Systems, Managing MSW Collection Systems, Managing Composting Programs, Household Hazardous Waste and VSQG Collection Operations, Transfer Station Management, Zero Waste Principles and Practices, Managing Integrated Solid Waste Management Systems; each asks for a diploma and a year in the industry or a related degree; opened); HAZWOPER supervisor's eight additional hours; asbestos contractor and supervisor accreditation; a bachelor's degree in environmental science or management.
+- 100: master's-degree depth in environmental or waste management; CHMM just past.
+- Apprenticeship: the catalog row says `n`. No RAPIDS title was confirmed in this draft; left unchanged.
+
+**Calibration.** Against Plumbing (gates at 25, 35, 45 with a licensed-trade and job-site gate at 45), Occupational Safety (finer rungs 5, 15, 25, 45 and an observe-only site gate at 45) and Environmental Science (finer rungs 5, 15, 25, Sustainability merit badge at 10, hazardous sites left to trained adults). This ladder matches the 45 work-site gate of both trade neighbours and puts a strong high school or pre-professional learner at 50, as they do. The Sustainability merit badge sits at 15 here rather than Environmental Science's 10 because this ladder reads only its waste and belongings work, which matches the measuring, composting and local-rules work of 10 to 15.
+
+**Rung outline.**
+- 0 to 15 (home): bins, what not to touch, sorting by the local guide, a one-week tally, signal words on labels, compost or worm bin, taped intact batteries with an adult beside the learner.
+- 20: the community's waste path, landfill design, checking an AI recyclability answer against the local guide, an escorted or video facility tour, planning a school audit.
+- 25 (Safety Gate): sorting screened school waste in an audit.
+- 30: a term-long reduction project with before and after audits.
+- 40: RCRA solid versus hazardous waste, universal waste, safety data sheets, pictograms and placards, a non-handling volunteer role at a collection event.
+- 45 (Safety Gate): work site, youth employment rules, OSHA 10.
+- 50: how collection, recycling plants and compost sites work; a characterization study; judging route software and recycling claims.
+- 60 (Safety Gate): HAZWOPER and hazmat training, first supervised job.
+- 70 to 100: technician, crew lead and site compliance, program manager, master.
+
+**Safety design.** At no rung does the learner handle hazardous, medical or unknown waste, sharps, damaged batteries, asbestos or lead while a minor or before the training each requires; every rung page carries that line. Facility tours only with the operator's escort (20). Rung 25 gate: the adult in charge opens and screens every bag, the learner never reaches into a closed bag, works on an open table with gloves and glasses, and an adult is present at every audit; a qualified adult watches several sessions before sign-off (Culinary Arts 15 and Biology 35 pattern). Rung 40: non-handling role only at collection events. Rung 45 gate: DOL hazardous occupations orders, including HO 12 (Fact Sheet #57, opened: minors may not operate or unload power-driven balers and compactors; older teens may only load certain scrap paper balers and paper box compactors under five conditions), plus driving, forklifts and hoisting; while a minor, site work is observation, simulation or a supervised training program (Occupational Safety 45 and Plumbing 45 pattern). Rung 60 gate: no hazardous waste work until HAZWOPER initial training is complete; respirators only after medical clearance, fit test and training; the ladder names training and does not teach it (Emergency Medical Services 50 pattern). Rung 70: asbestos and lead work only with state accreditation; septic tanks, manholes and sewers are confined spaces entered only by trained, named workers. Rung 15 battery can-do: only whole, cool, dry household batteries, with an adult beside the learner (EPA lithium-ion guidance, opened).
+
+**Automation check.** Automated side-loading trucks, route optimization software, optical sorters, AI vision and sorting robots now do much of the lifting and sorting. The ladder asks the learner to judge them: 20 checks an AI recyclability answer against the local guide; 50 judges route software against drivers' reports and explains where robots sit in a plant; 90 evaluates sorting robots, AI vision and chemical recycling against independent data rather than vendor claims.
+
+**Who masters this field.** From the field-traits line for this id (O*NET 31.0; Work Values 30.2): styles led by Dependability, Cautiousness and Attention to Detail, then Integrity, Perseverance, Stress Tolerance; the distinctive column lists only Cautiousness (+0.17), so it leads. Interests strongly Realistic then Conventional; values led by Support and Relationships. Habits chosen: Thinking before acting (1.D.3.a), Following through (1.D.3.c), Attention to detail (1.D.3.b), Honesty in the work (1.D.3.d), Steady under pressure (1.D.4.a). Basis onet-careers with the seven catalog careers.
+
+**Open questions.**
+1. The catalog careers include pest control (37-2021) and vegetation pesticide handling (37-3012), which pull the averages toward pesticide work the ladder does not teach. Recycling and Reclamation Workers (51-9199.01) and Recycling Coordinators (53-1042.01) are the closer O*NET matches; a maintainer may wish to swap the two pest codes for 51-9199.01 in the catalog row.
+2. Whether Sustainability Practices or Composting should add `counts_toward` this ladder (about rung 10 to 15).
+3. Whether rung 25 should be split so an escorted facility tour and a school audit have separate gates (now the tour sits at 20 under the operator's escort rule).
+
+## Sources opened
+- OSHA, 1910.120 Hazardous waste operations and emergency response: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.120
+- OSHA, HAZWOPER standards: https://www.osha.gov/emergency-preparedness/hazardous-waste-operations/standards
+- U.S. DOL Wage and Hour Division, Fact Sheet #57 (HO 12, balers and compactors): https://www.dol.gov/agencies/whd/fact-sheets/57-child-labor-balers-compactors
+- US EPA, Universal Waste: https://www.epa.gov/hw/universal-waste
+- US EPA, Household Hazardous Waste: https://www.epa.gov/hw/household-hazardous-waste-hhw
+- US EPA, Used Lithium-Ion Batteries: https://www.epa.gov/recycle/used-lithium-ion-batteries
+- US EPA, Asbestos Training: https://www.epa.gov/asbestos/asbestos-training
+- PHMSA, Hazardous Materials Training Requirements: https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-requirements
+- SWANA, Become Certified (online testing): https://swana.org/training-certification/swana-certifications/online-testing
+- IHMM, Certified Hazardous Materials Manager: https://ihmm.org/chmm/
+
+## Cited from live ladders, not reopened
+https://www.epa.gov/recycle, https://www.epa.gov/recycle/composting-home, https://www.epa.gov/recycle/electronics-donation-and-recycling, https://www.epa.gov/lead/protect-your-family-exposures-lead, https://www.epa.gov/risk, https://www.osha.gov/hazardous-waste, https://www.osha.gov/hazcom/pictograms, https://www.osha.gov/training/outreach, https://www.osha.gov/youngworkers, https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits, https://www.dol.gov/agencies/whd/youthrules, https://www.cdc.gov/niosh/talkingsafety/, https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html, https://www.scouting.org/merit-badges/sustainability/, https://4-h.org/programs/, https://www.nwf.org/Eco-Schools-USA, https://compost.css.cornell.edu/schools.html, https://compost.css.cornell.edu/ResearchIdeas.html, https://content.ces.ncsu.edu/worms-can-recycle-your-garbage, https://www.sare.org/resources/building-soils-for-better-crops/, https://openstax.org/details/books/chemistry-2e, https://openstax.org/details/books/introductory-statistics-2e, https://www.khanacademy.org/math/statistics-probability, https://www.youtube.com/@CrashCourseKids, https://www.youtube.com/@UCANR, https://www.usda.gov/foodwaste, https://envirothon.org/, https://www.apprenticeship.gov/apprenticeship-job-finder, https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en, https://qgis.org/, https://www.onetcenter.org/database.html
+
+No source text is copied; merit badge and program names are labels only.
