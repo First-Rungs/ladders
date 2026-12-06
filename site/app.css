@@ -124,3 +124,16 @@ dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--sp
 .askcta p{margin:0 0 var(--space-3)}
 .askcta p:last-child{margin:0}
 .askcta .btn svg{width:var(--size-icon-sm);height:var(--size-icon-sm)}
+/* Invite a mentor (parent) and Share with a family (mentor) */
+.invitecard{margin:var(--space-4) 0;padding:var(--space-4);border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);background:var(--accent-soft)}
+.invitecard p{margin:0 0 var(--space-3)}
+.invitecard p:last-child{margin:0}
+.invitecard b{display:block;font-size:var(--font-size-lg);margin-bottom:var(--space-1)}
+.invitecard .btn svg{width:var(--size-icon-sm);height:var(--size-icon-sm)}
+.invrow{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4)}
+.invrow>span{flex:1 1 0;min-width:0}
+.invrow b{display:block;font-size:var(--font-size-lg)}
+.invrow small{display:block;color:var(--text-muted);font-size:var(--font-size-xs)}
+.invrow .tile{margin:0;flex:0 0 var(--size-tile-sm);width:var(--size-tile-sm);height:var(--size-tile-sm)}
+.invrow .tile img{width:var(--size-icon-lg);height:var(--size-icon-lg)}
+.invrow .btn{flex:1 0 100%;justify-content:center}

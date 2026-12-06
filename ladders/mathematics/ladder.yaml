@@ -43,6 +43,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [15-2021.00, 15-2041.00, 15-2011.00, 15-2031.00, 25-1022.00, 15-2051.00]
+workforce_entry:
+  rung: 80
+  roles: ["actuarial analyst"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the depth of a graduating mathematics major, and entry actuarial analyst jobs usually ask for a bachelor's degree, so a typical first hire in mathematics starts here. Graduate-depth work and teaching problem sessions are rung 90."
+    sources:
+      - title: "Actuaries (15-2011.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/15-2011.00
 scope: >
   Six strands run through the ladder: number and operations, algebra and
   functions, geometry and measurement, data and probability, proof and

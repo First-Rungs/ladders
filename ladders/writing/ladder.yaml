@@ -44,6 +44,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-3043.00, 27-3041.00, 27-3042.00, 27-3023.00, 27-3031.00, 23-1011.00]
+workforce_entry:
+  rung: 80
+  roles: ["content writer", "editorial assistant", "copywriter"]
+  basis:
+    method: job-data
+    note: "Rung 80 is writing and editing to a professional standard with a published portfolio in two forms, about what a bachelor's degree and portfolio bring to a first writing or editorial job. Work accepted by outside editors is rung 70, and shaping long work and editing whole manuscripts is rung 90."
+    sources:
+      - title: "27-3043.00 - Writers and Authors"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/27-3043.00
 scope: >
   Writing as a craft across forms: early writing, narrative, explanation,
   argument, research writing, reporting, writing at work, creative writing,
