@@ -275,6 +275,7 @@ export const LADDER_IDS = new Set([
   'industrial-design',
   'industrial-engineering',
   'industrial-maintenance',
+  'information-systems',
   'insect-study',
   'instrument-making-and-repair',
   'insurance-and-risk',
