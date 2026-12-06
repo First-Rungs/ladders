@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-1029.04, 19-4021.00, 19-1042.00, 19-1022.00, 19-1029.03, 25-1042.00]
+workforce_entry:
+  rung: 70
+  roles: ["research technician", "biological field technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner works as a reliable member of a research lab or field crew, following protocols exactly and keeping a notebook others can repeat from, the work of a typical first hire in biology. Carrying an independent project at the breadth of a biology graduate is rung 80."
 scope: >
   General biology across scales: cells and molecules, genes and inheritance,
   organisms and their bodies, ecology and evolution, and the practice of

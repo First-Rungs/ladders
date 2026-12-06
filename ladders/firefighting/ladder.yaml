@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [33-2011.00, 33-2021.00]
+workforce_entry:
+  rung: 60
+  roles: ["firefighter", "probationary firefighter"]
+  basis:
+    method: rung-text
+    note: "Rung 60 holds Firefighter II and an EMT license, the base qualifications most career departments ask for, so a first paid firefighter job starts here. Rung 50, Firefighter I, is often a volunteer crew member, and driver/operator is rung 70."
 scope: >
   Fire science (the fire triangle and tetrahedron, heat transfer, fire behaviour
   in buildings), home fire safety, smoke alarms and escape planning,

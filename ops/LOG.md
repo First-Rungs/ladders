@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — First job markers: schema and site (PR #575), 91 field ladders from rung text
+- Ruling 5 of the site messaging plan. PR #575 (merged): optional workforce_entry on field ladders, check 11, "First job" tick on the track, rung list, rung page, share image and glossary; docs/FIRST-JOB.md. Independent review PASS WITH FIXES (a/an rule, tick spacing, doc wording), fixed before merge.
+- 91 more field ladders filled from their own rung text by four drafters, each batch checked by a separate reviewer (docs/reviews/first-job-rung-text.md): PASS WITH FIXES in all four (welding 60 to 50, medicine to 100 as resident physician, digital content creation 50 to 70, earth science moved to research, role and note fixes).
+- Next: the remaining field ladders in researched batches, each with its own reviewer. Fields with no paid entry role (some sports, languages, hobby arts) go to Jordan as one ruling. Web use: none.
+
 ## Sun 6 Dec 2026 — Site & Repo: design-system audit, invisible fixes (branch site/ds-invisible-fixes)
 - From the design-system audit (Jordan, 6 Dec): fixed sideways scroll on phones (home 399px, /design-system/ 412px; the `.vh` label was unanchored), added a reduced-motion rule, removed three components' own focus outlines so one ring applies everywhere, renamed the app's `kid`/`kidhead`/`kidcard` classes to `child`/`childhead`/`childcard`. New brand/DESIGN-RULES.md (focus, accessibility, dark mode, motion, print, banner vs notice vs pop-up) renders as a Rules section on /design-system/; a test keeps the CSS to the checkable rules. Six look changes from the audit wait on Jordan.
 - Independent Review (docs/reviews/ds-invisible-fixes.md): PASS WITH FIXES (file-picker scroll with the anchored `.vh`; two wording corrections in DESIGN-RULES.md); all applied.

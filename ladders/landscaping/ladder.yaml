@@ -46,6 +46,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [37-3011.00, 37-3013.00]
+workforce_entry:
+  rung: 50
+  roles: ["landscape laborer", "grounds maintenance worker"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Ready for a first crew job, is where the learner knows the region's plants, prunes properly and knows a crew's hazards, which is what a landscaping or grounds crew expects of a new hire. A full season on a crew or a first-year registered apprenticeship is rung 60."
 scope: >
   Landscape maintenance and installation as a trade: hand tools, mowers and
   handheld power equipment and their safety, plant and weed identification,

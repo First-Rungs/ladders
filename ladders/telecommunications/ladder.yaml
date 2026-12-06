@@ -47,6 +47,12 @@ who_masters:
       how_it_grows: The learner redoes a cable that failed the tester at rung 20, records failed devices as found at rung 70, and treats a life-safety sign-off as a public trust at rung 100.
   basis:
     method: authored
+workforce_entry:
+  rung: 50
+  roles: ["cabling installer helper", "low-voltage installer helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level of a pre-apprentice or helper working on real installations under a technician. Working as a registered apprentice in copper, fiber and life-safety systems is rung 60."
 scope: >
   Communications and low-voltage systems in and between buildings: structured
   copper cabling, fiber optics (premises and outside plant), coaxial and
