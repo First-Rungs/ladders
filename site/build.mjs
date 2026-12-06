@@ -1411,11 +1411,9 @@ ${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ 
 <h2 id="founder">A note from the founder</h2>
 <div class="founder">${FOUNDER_NOTE}${FOUNDER_SIG}</div>
 
-<h2 id="origins">Origins</h2>
-<p>First Rungs began as capability ladders Jordan developed at Patrol Family, his family company, and was opened up in December 2026 as a free, neutral standard anyone can use or build on.</p>
 <h2 id="supporters">Supporters</h2>
-<p><a href="https://patrolfamily.com">Patrol Family</a>: founding supporter (in kind: the founding work and hosting costs).</p>
-<p>Supporters get credit, never a say in what the ladders contain. Patrol Family uses the same public feed and suggestion forms as every adopter.</p>
+<p>Patrol Family: founding supporter.</p>
+<p>Supporters get credit, never a say in what the ladders contain.</p>
 <p><a href="/governance/">Governance</a> · <a href="/maintainers/">Maintainers</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></p>` }));
 
 // ---------- /institutions/: every institution that issues a credential our ladders point to ----------
