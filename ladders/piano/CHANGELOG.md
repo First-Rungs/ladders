@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first pieces"; rung 100 "Master level" is now "Concert stage and teaching studio". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.0 (4 Dec 2026)
 - First draft. A reference ladder built to the same structure as Mandarin Chinese and Spanish: it maps four graded music systems side by side onto 0 to 100 and authors no can-dos.
 - The Royal Conservatory Certificate Program (Preparatory A and B, Levels 1 to 10, ARCT, LRCM), ABRSM (Initial Grade, Grades 1 to 8, ARSM, LRSM, FRSM), Trinity College London (Initial, Grades 1 to 8, ATCL, LTCL, FTCL) and AMEB (Preliminary, Grades 1 to 8, Certificate of Performance, AMusA, LMusA, FMusA), each level named and linked to its publisher, never its syllabus text.

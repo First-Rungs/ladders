@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first notes"; rung 100 "Master level" is now "Recitals, orchestra and teaching". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.0 (6 Dec 2026)
 - First draft. A reference ladder built to the same structure as Piano, Guitar and Drums and Percussion: it maps three graded bowed strings systems side by side onto 0 to 100 and authors no can-dos.
 - ABRSM Bowed Strings for violin, viola, cello and double bass (Initial Grade, Grades 1 to 8, then ARSM, LRSM and FRSM), The Royal Conservatory Certificate Program for violin and cello (Preparatory, Levels 1 to 10, Associate Diploma ARCT) and Trinity College London strings grades (Initial, Grades 1 to 8), each level named and linked to its publisher, never its syllabus text.

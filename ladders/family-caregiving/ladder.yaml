@@ -1,0 +1,179 @@
+id: family-caregiving
+name: Family Caregiving
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: family-caregiving
+summary: >
+  Caring well for a relative who is aging, ill or disabled: from noticing who
+  needs help and being good company, through safe hands-on daily care and
+  sharing the main care of a relative, to supporting other caregivers, leading
+  evidence-based caregiver programs, and training the people who lead them.
+why_it_matters: >
+  Tens of millions of people care for a relative without pay, many of them
+  young, and the quality of that care shapes the health and dignity of the
+  person cared for and of the caregiver. The skills that keep both safe can be
+  learned early, and a community needs people who can teach them to others.
+who_masters:
+  summary: >
+    People who master family caregiving tend to notice what others need, stay
+    hopeful through long and hard stretches, say plainly what is happening,
+    work well with the rest of the care team and keep their commitments. The
+    work is social above all and rewards close relationships. Each habit is
+    practised on the rungs, from fetching a blanket for a grandparent to
+    training other caregiver class leaders, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 0 the learner notices what an older relative finds harder, at rung 40 asks how the person prefers to be helped, and at rung 70 listens to a strained caregiver without judging.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 50 the learner notices their own stress and uses a respite plan, and at rung 60 responds calmly to the changing behavior of a relative with dementia.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 30 the learner tells the main caregiver what went wrong on a shift, and at rung 60 helps a family talk openly about a relative's wishes.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 50 the learner passes the care team's instructions accurately to the family, and at rung 90 coaches newer class leaders.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner keeps visiting or calling on a schedule, and at rung 40 keeps the medicine chart up to date every day.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [31-1122.00, 31-1121.00, 31-1131.00, 21-1093.00, 21-1094.00, 21-1022.00]
+workforce_entry:
+  rung: 50
+  roles: ["personal care aide", "companion caregiver"]
+  basis:
+    method: rung-text
+    note: "Caring for one's own relative is unpaid, but the same work is paid when done for another family. Rung 50 (sharing the main care of an adult who needs daily help, safe moving, medicine reminders, coordinating with the care team) is where a learner is first ready to be hired, with the employer's own training and supervision, as a personal care aide or companion. Paid home health aide work also needs the training and competency evaluation that federal and state rules require (mapped at rung 60). Supporting other caregivers through a program starts at rung 70."
+scope: >
+  Caring for a relative or close friend who is aging, ill or disabled, at home
+  and alongside care settings, and from rung 70 helping other family
+  caregivers: communication and companionship, home safety and fall
+  prevention, emergencies, help with daily living, safe moving and medicine
+  routines as clinicians teach them, coordinating care, dementia, serious
+  illness and the end of life, finding community services, caregiver
+  wellbeing, and, at the top, leading and training others in evidence-based
+  caregiver programs. Written for every family form and every culture of care.
+  The ladder gives no medical, nursing or legal advice and never teaches a
+  clinical procedure: the person's doctor and nurses, therapists, the
+  National Institute on Aging, the Alzheimer's Association, the Family
+  Caregiver Alliance and the programs named on each rung do. No evidence asks
+  for private details about the person cared for, and nothing recorded
+  identifies anyone.
+  Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): family
+  caregiving is climbed mostly as an adult, so 100 is a master practitioner who
+  trains others in the calling, at any stage of life: a master trainer of an
+  evidence-based caregiver program who designs and evaluates caregiver support
+  for a community, with master's-level depth in gerontology, social work or a
+  related field. The lower rungs cover what a young person can do now (helping
+  a grandparent, being good company, first aid, short supervised shifts), and
+  no rung is tied to an age. Many young people are already caregivers; rungs
+  40 to 60 can be reached in the learner's own family with the gates shown.
+  Neighbours: first aid and CPR are the First Aid skill ladder; nursing and
+  nurse aide work as a career are Nursing; counseling and social work as a
+  profession are Counseling and Social Work; caring for children is Parenting
+  and Babysitting; volunteering in care homes and hospitals is Community
+  Volunteering.
+  Beyond 100 (a note, not a rung): a doctorate in gerontology or social work,
+  developing caregiver programs and testing them in trials, leading a state or
+  national caregiver support system, and shaping caregiving policy.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, community-volunteering]
+  feeds: [nursing, counseling-and-social-work, parenting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Adult First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-first-aid-cpr-aed/LP-00005000.html
+    note: Must be current. Required at this rung and kept current above it.
+  - credential: Completion of Powerful Tools for Caregivers (six weekly classes) as a participant
+    issuer: Powerful Tools for Caregivers (Iowa State University)
+    rung: 50
+    url: https://www.powerfultoolsforcaregivers.org/
+    note: About this rung for the course can-do; Savvy Caregiver or another evidence-based caregiver program also meets it. Proposal until a maintainer confirms.
+  - credential: Home health aide training and competency evaluation
+    issuer: State-approved programs (federal minimum in 42 CFR 484.80)
+    rung: 60
+    url: https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.80
+    note: Needed for paid home health aide work, not for family care. Requirements vary by state. Proposal until a maintainer confirms.
+  - credential: Powerful Tools for Caregivers certified class leader
+    issuer: Powerful Tools for Caregivers (Iowa State University)
+    rung: 80
+    url: https://www.powerfultoolsforcaregivers.org/class-leaders/
+    note: About this rung (leader training, then two six-week series within 15 months of training). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Powerful Tools for Caregivers master trainer
+    issuer: Powerful Tools for Caregivers (Iowa State University)
+    rung: 100
+    url: https://www.powerfultoolsforcaregivers.org/class-leaders/
+    note: About this rung for training others (several series led, a sponsor organization, master trainer training, then leading class leader trainings); rung 100 also asks for master's-depth knowledge. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in gerontology or social work (CSWE-accredited) with a focus on aging
+    issuer: Accredited universities
+    rung: 100
+    url: https://www.cswe.org/accreditation/
+    note: About this rung for knowledge depth, together with experience training others. Proposal until a maintainer confirms.
+sources:
+  - title: Powerful Tools for Caregivers program overview (LTSS webinar, September 2025)
+    publisher: Centers for Medicare & Medicaid Services
+    url: https://www.cms.gov/files/document/ltss-webinar-september-2025-powerful-tools-caregivers-program-overview.pdf
+    used_for: defining rungs 80 and 100 (six weekly classes, two certified class leaders, class leader training and its follow-up series, master trainer requirements)
+  - title: Powerful Tools for Caregivers class leaders
+    publisher: Iowa State University
+    url: https://www.powerfultoolsforcaregivers.org/class-leaders/
+    used_for: rungs 80 and 100
+  - title: Caregiving in the US
+    publisher: National Alliance for Caregiving and AARP
+    url: https://www.caregiving.org/research/caregiving-in-the-us/
+    used_for: why it matters; rung 70 (caregiver strain and what helps)
+  - title: Young caregivers
+    publisher: American Psychological Association
+    url: https://www.apa.org/pi/about/publications/caregivers/practice-settings/intervention/young-caregivers
+    used_for: rungs 0 to 30 (young people as caregivers)
+  - title: Caregiver resources
+    publisher: Family Caregiver Alliance
+    url: https://www.caregiver.org/caregiver-resources/
+    used_for: rungs 40 to 70 (caregiver health, dementia behaviors, family roles)
+  - title: Best Practice Caregiving
+    publisher: Benjamin Rose Institute on Aging and Family Caregiver Alliance
+    url: https://bpc.caregiver.org/
+    used_for: rungs 80 to 100 (evidence-based dementia caregiving programs)
+  - title: Evidence-based programs
+    publisher: National Council on Aging
+    url: https://www.ncoa.org/evidence-based-programs
+    used_for: rungs 80 and 90 (programs approved for Older Americans Act Title III-D funding)
+  - title: Caregiving and Alzheimer's caregiving
+    publisher: National Institute on Aging
+    url: https://www.nia.nih.gov/health/caregiving
+    used_for: rungs 0 to 60
+  - title: Caregiving, stages and behaviors
+    publisher: Alzheimer's Association
+    url: https://www.alz.org/help-support/caregiving/stages-behaviors
+    used_for: rung 60
+  - title: Home Alone Alliance
+    publisher: AARP Public Policy Institute
+    url: https://www.aarp.org/pri/initiatives/home-alone-alliance/
+    used_for: rungs 30 to 60 (family caregivers doing medical and nursing tasks; how-to videos)
+  - title: National Family Caregiver Support Program and the Eldercare Locator
+    publisher: U.S. Administration for Community Living
+    url: https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program
+    used_for: rungs 50 to 70 (respite and community services)
+  - title: 42 CFR 484.80, Home health aide services
+    publisher: U.S. Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-484/subpart-B/section-484.80
+    used_for: rung 60 credential and the first job note (training and competency evaluation for paid home health aides; not opened in this run because the site refuses automated requests, so no can-do rests on its wording)
+  - title: Programs
+    publisher: Rosalynn Carter Institute for Caregivers
+    url: https://www.rosalynncarter.org/programs/
+    used_for: rungs 70 to 90
+license: CC-BY-4.0
