@@ -17,6 +17,34 @@ why_it_matters: >
   and respect for every patient. Machines now draft notes and suggest
   diagnoses; young people who can judge that work and stay with the patient
   are the physicians the world needs.
+who_masters:
+  summary: >
+    People who master medicine tend to notice what each patient needs, dig
+    into the cause behind a symptom, and hold themselves to strict honesty in
+    their work. The work joins investigation with close care of people, and it
+    rewards achievement and the trust to make independent judgements. These
+    habits are built on the rungs, from showing a doctor where it hurts to
+    readiness for residency, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 20 the learner stays calm and kind with a sick or hurt family member, and at rung 90 speaks with patients and families of every background with respect, using a qualified interpreter when needed.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 40 the learner explains why physicians trust evidence from fair tests, and at rung 90 builds a ranked list of possible diagnoses and finds the best evidence for a question about one of their patients.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 50 the learner explains in plain words what they are about to do before any care, and at rung 100 leads a hard conversation, such as sharing difficult news, with honesty and compassion.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner keeps private what they learn about a person's health, and at rung 100 reports an error or near miss through the proper channel and helps fix the system rather than blame a person.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 80 the learner checks an AI-generated list of possible diagnoses or a draft note against the patient's story, and at rung 100 brings together history, examination, tests and evidence into a diagnosis and plan.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-1215.00, 29-1216.00, 29-1221.00, 29-1241.00, 19-1042.00, 29-1071.00]
 scope: >
   The knowledge, skills and character of a physician in training: the body in
   health and disease, clinical reasoning, evidence, communication, patient

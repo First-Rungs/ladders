@@ -19,6 +19,34 @@ why_it_matters: >
   analysis, the astronomers who matter are the ones who ask the right
   question, design the test that exposes an error and judge whether a result
   can be trusted.
+who_masters:
+  summary: >
+    People who master astronomy tend to dig into why the sky behaves as it
+    does, try new ways to test an idea, and keep working when the answer is
+    not yet clear. The work is mostly investigation, with long stretches of
+    careful observing, coding and data analysis, and it rewards hard results
+    earned by sound method. Each of these habits is built on the rungs, from a
+    first drawing of the Moon to an original thesis, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 30 the learner checks claims about space against NASA or another reliable source, and by rung 90 reads journal articles critically and says where they could be wrong.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner carries out an original investigation with real data, and at rung 100 designs new tests, such as injecting and recovering known signals, that expose errors in pipelines and AI tools.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 70 the learner works on research questions with no known answer, estimating what an observation can show before the data arrive, and at rung 100 says what is known, what is open and what their own work adds.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner keeps an observing log with date, time, place, sky conditions and instrument, and at rung 60 takes calibration frames and uses them to reduce the data.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner keeps what they saw apart from what came from other sources, and from rung 50 reports data that did not fit and credits every source, tool and person who helped.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2011.00, 19-2012.00, 17-2011.00, 19-2021.00, 25-1054.00, 19-2099.01]
 scope: >
   Four strands run through every rung: the sky (finding and observing objects
   with the eye, charts, binoculars and telescopes), the universe (the solar

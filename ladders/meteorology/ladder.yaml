@@ -17,6 +17,34 @@ why_it_matters: >
   machine-learning weather models and AI tools take over routine forecasting,
   the meteorologists who matter are the ones who know the physics, judge when
   a model is wrong, and explain risk clearly to the people who must act.
+who_masters:
+  summary: >
+    People who master meteorology tend to dig into what drives the weather,
+    state a forecast together with its uncertainty, and observe and record
+    with steady care. The work is investigative, built on instruments, maps,
+    models and code, and it rewards achievement and the independence of making
+    one's own forecast. These habits are built on the rungs, from a first
+    weather chart to defending original atmospheric research, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner explains how uneven heating by the Sun, air pressure and the water cycle drive wind, clouds and precipitation, and at rung 30 checks a weather or climate claim against the National Weather Service, NOAA or NASA.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner carries out an original investigation with real weather or climate data, and at rung 100 designs the verification that shows where models and AI tools go wrong.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner explains a forecast and its uncertainty honestly and says what would change it, and at rung 70 writes a forecast discussion that sets out the reasoning and the uncertainty.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 35 the learner stops observing and shelters at once when thunder is heard or a warning is issued, and at rung 40 scores each day's forecast against what happened before making the next.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 10 the learner reads a shaded thermometer and a rain gauge and records the readings, and at rung 30 compares a month of their own observations with a nearby official station and explains the differences.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2021.00, 19-2041.00, 19-2043.00, 15-2041.00, 53-2021.00, 19-2099.01]
 scope: >
   Five strands run through every rung: observing (instruments, clouds, logs
   and community science), understanding (the physics and dynamics of the
