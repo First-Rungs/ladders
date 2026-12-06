@@ -3,6 +3,9 @@
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Special Education 1.0.0 draft (branch parallel-03/special-education)
 - Field ladder, 14 rungs, 58 can-dos, licensed-fields scale (initial license 70, master's practice 100), first job at 50. New Safety Gates held for Jordan (25 to 60). needs review: this run had no reviewer subagent, so the PR is open and unmerged. Web: about 85 URL checks, 4 page reads.
 
+## Sun 6 Dec 2026 — Skills wave: Artistic Swimming 1.0.0 draft (branch skills-wave/artistic-swimming)
+- Four-rung authored skill ladder, counts toward Aquatics 20 with the Deep-Water Swimmer prerequisite; deep-water and breath-holding gates held for Jordan. Dossier docs/dossiers/artistic-swimming.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
 ## Sun 6 Dec 2026 — Coordinator: founding supporter in exactly four places (PR #115 reworked, branch coordinator/separation-cleanup)
 - Jordan's rulings of 5 and 6 Dec 2026: the founding supporter is named only in the README credit line, on /about ("<name>: founding supporter."), in the homepage adopters and backers row as an organization card (community/adopters.yaml, also on /adopt/) and on /apps/ as a featured app (community/apps.yaml). /about loses the Origins paragraph and the in-kind note. Guardrails (brand/VOICE.md, ops/PACKET.md, ops/THREADS.md, tools/check.mjs) describe the rule without the name; review notes say "borrowed brand words".
 - New test: the name (read from the README credit line) appears in exactly those four files, and in each only in the ruled place; ops/ and docs/reviews/ (internal records) are not scanned.
