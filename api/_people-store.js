@@ -1,4 +1,4 @@
-// Where email-verified contributor records are kept (api/_people.js): one JSON
+// Where email-verified reviewer records are kept (api/_people.js): one JSON
 // file, people/store.json, in the private intake repo (INTAKE_REPO, default
 // First-Rungs/intake), read and written through GitHub's contents API. Only
 // maintainers can open that repo. Chosen by the founder over a hosted database
@@ -46,7 +46,7 @@ export function githubStore({ repo = process.env.INTAKE_REPO || 'First-Rungs/int
       for (let attempt = 0; attempt < 4; attempt++) {
         const { state, sha } = await load();
         if (fn(state) === false) return state;
-        const body = { message: 'Update contributor records', content: Buffer.from(`${JSON.stringify(state, null, 1)}\n`).toString('base64'), ...(sha ? { sha } : {}) };
+        const body = { message: 'Update reviewer records', content: Buffer.from(`${JSON.stringify(state, null, 1)}\n`).toString('base64'), ...(sha ? { sha } : {}) };
         const r = await fetch(url, { method: 'PUT', headers: headers(), body: JSON.stringify(body), signal: AbortSignal.timeout(8000) });
         if (r.ok) return state;
         if (r.status !== 409 && r.status !== 422) throw new Error(`store write ${r.status}`);

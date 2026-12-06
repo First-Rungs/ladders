@@ -2,7 +2,7 @@
 
 Copy for the Site & Repo thread to place on the homepage, /about, /how-it-works and /contribute. Written by the Brand thread, 5 Dec 2026, to `brand/VOICE.md`. Status: draft, for use; wording can change by pull request. Nothing here is sent in anyone's name.
 
-The four pages already carry their main copy in `site/build.mjs`. This file supplies what they lack: page descriptions for search and link previews (all four currently fall back to the descriptor), a launch notice, a short "what First Rungs is not" block, and a first-time contributor intro. Placeholders in braces (`{ladders}`, `{can_dos}`) are the live counts the build already computes; never hard-code a number.
+The four pages already carry their main copy in `site/build.mjs`. This file supplies what they lack: page descriptions for search and link previews (all four currently fall back to the descriptor), a launch notice, a short "what First Rungs is not" block, and a first-time reviewer intro. Placeholders in braces (`{ladders}`, `{can_dos}`) are the live counts the build already computes; never hard-code a number.
 
 ## Fixed lines (from VOICE.md, word for word)
 
@@ -20,7 +20,7 @@ For `<meta name="description">` and `og:description` (`desc` in `page()`). Each 
 | Home | Open ladders, from 0 to master level at 100, so young people start work already past the first rungs of their field. Free to use. |
 | /how-it-works | How First Rungs works: field ladders from 0 to 100, short skill ladders, can-dos a mentor can check, and records the family keeps. |
 | /about | First Rungs is an open standard of capability ladders for young people, so they start work past the first rungs of their field. Why it exists and who runs it. |
-| /contribute | Review a ladder, suggest a change, nominate an expert or map a credential. No account needed, and every contributor is credited by name. |
+| /contribute | Review a ladder, suggest a change, nominate an expert or map a credential. No account needed, and every reviewer is credited by name. |
 
 ## Homepage
 
@@ -48,7 +48,7 @@ For `<meta name="description">` and `og:description` (`desc` in `page()`). Each 
 
 ## /contribute
 
-**First-time contributor intro** (under the lede):
+**First-time reviewer intro** (under the lede):
 
 > You do not need to know the whole field. If you can say "this can-do is right", "this one is missing" or "this link is broken", that is a useful contribution. Experts who review a ladder rung by rung help most: their reviews are how a ladder leaves Draft.
 
