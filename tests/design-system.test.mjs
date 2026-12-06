@@ -61,6 +61,11 @@ test('every page puts its header, body and footer in the same container', () => 
       || (/<footer>/.test(h) && !/<footer><div class="wrap">/.test(h)) || /class="wrap [^"]+"/.test(h);
   });
   assert.deepEqual(bad.slice(0, 10), []);
+  const unbalanced = pages.filter((f) => {
+    const m = fs.readFileSync(path.join(dir, f), 'utf8').match(/<main[^>]*>([\s\S]*?)<\/main>/);
+    return m && (m[1].match(/<div[\s>]/g) || []).length !== (m[1].match(/<\/div>/g) || []).length;
+  });
+  assert.deepEqual(unbalanced.slice(0, 10), [], 'every <div> inside <main> is closed');
   const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
   assert.match(css, /\.wrap\{max-width:var\(--layout-container\)/);
   assert.match(css, /\.col\{max-width:var\(--layout-content\)\}/);

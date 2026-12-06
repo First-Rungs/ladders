@@ -2,6 +2,7 @@
 
 ## Sun 6 Dec 2026 — Site & Repo: one layout standard for every page (branch site/layout-standard)
 - Jordan: header and body widths differed from page to page. New `component.layout` tokens (container 1120px, content 880px, measure 680px, gutter 20px / 18px at sm) and a Layout section on /design-system/ with the rule. Every page, the app included, now puts its header, body and footer in one container; page bodies sit in a left-aligned content column; grid pages (home, Ladders, Institutions, design system) use the whole container. Phone menu pads by the gutter. New test holds every built page to one container.
+- Independent Review (docs/reviews/layout-standard.md): PASS WITH FIXES (unclosed `.col` div; fixed, with a div-balance test).
 - Web use: none.
 
 ## Sat 5 Dec 2026 — Ladder Factory: Machining and CNC 1.0.0, PASS WITH FIXES (PR #526)
