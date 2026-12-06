@@ -162,6 +162,10 @@ const iconImg = (l, size = 48) => svgIcon(`${iconFor(l)}.svg`, size);
 // One UI icon from icons/ui/ (theme-aware), always beside its words.
 const ui = (name, size = 20) => svgIcon(`ui/${name}.svg`, size, `ui ${name}`);
 const vh = (s) => `<span class="vh">${s}</span>`;
+// Definition tooltip: a term people may want defined, with its definition on hover, keyboard focus or tap.
+// CSS-only (.term in styles.css); the definition stays in the page for screen readers via aria-describedby.
+let termN = 0;
+const term = (label, def) => { const id = `term-${++termN}`; return `<span class="term"><button type="button" class="term-btn" aria-describedby="${id}">${esc(label)}${ui('summary', 14)}</button><span class="term-tip" role="tooltip" id="${id}">${esc(def)}</span></span>`; };
 // Field / skill / reference chips: icon + word, linked to where the words are explained.
 const kindChip = (l, { link = true, short = false } = {}) => {
   const skill = l.size === 'skill';
@@ -277,6 +281,7 @@ const CSS = `${tokensCss()}\n${applyPlaceholders(fs.readFileSync(path.join(here,
 // Theme: set before first paint from the saved choice, else the system setting.
 const THEME_HEAD_JS = `(function(){var t;try{t=localStorage.getItem('fr-theme')}catch(e){}if(t!=='light'&&t!=='dark'){try{t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}}document.documentElement.setAttribute('data-theme',t)})();`;
 const THEME_JS = `
+(function(){var T=document.querySelectorAll('.term');if(!T.length)return;[].forEach.call(T,function(t){var b=t.querySelector('.term-btn');b.addEventListener('click',function(){t.classList.remove('shut');t.classList.toggle('open')});t.addEventListener('mouseleave',function(){t.classList.remove('shut')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')[].forEach.call(T,function(t){t.classList.remove('open');t.classList.add('shut')})});document.addEventListener('click',function(e){[].forEach.call(T,function(t){if(!t.contains(e.target))t.classList.remove('open')})});[].forEach.call(T,function(t){t.addEventListener('focusin',function(){t.classList.remove('shut')})})})();
 (function(){
   var d=document.documentElement, btns=document.querySelectorAll('[data-theme-toggle]');
   function saved(){try{return localStorage.getItem('fr-theme')}catch(e){return null}}
@@ -1691,12 +1696,18 @@ self.addEventListener('fetch', (e) => {
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
     rungNav, rungHead, rungList, rungJump, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
-    citation, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
+    citation, term, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
   write('design-system', page({ title: 'Design system', desc: 'First Rungs design system reference.', wide: true,
     head: '\n<meta name="robots" content="noindex, nofollow">', css: dsCss,
     body: `${body}\n<script src="/js/climb-card.js"></script><script>${SEARCH_JS}</script><script>${RUNG_JS}</script><script>${DS_JS}</script>` }));
+}
+
+// ---------- /careers/: pilot career pages (site/careers.mjs, docs/CAREER-PAGES.md); noindex, linked from nowhere else ----------
+{
+  const { careerPages } = await import('./careers.mjs');
+  careerPages({ root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
 }
 
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);
