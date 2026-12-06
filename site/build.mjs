@@ -1,18 +1,19 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
-// Apache-2.0. No accounts, no data about children. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
+// Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import matter from 'gray-matter';
 import { FORMS, COMMON } from '../api/_forms.js';
-import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
+import { tokensCss, applyPlaceholders, themeSvg, semantic } from '../tools/tokens.mjs';
+import { buildQuestionnaire } from './questionnaire.mjs';
 import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
-import { contributorNames, expertContributorNames, loadPeople, domainMaintainers, nameKey } from '../tools/contributors.mjs';
+import { contributorNames, expertContributorNames, loadPeople, domainMaintainers, nameKey, reviewsFor } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -230,8 +231,9 @@ const people = loadPeople(root);
 // Contributions: lines changed per person from git history (tools/contributions.mjs).
 // Consented people only, most to least; the top 10% get a star.
 const contributions = loadContributions(root);
-const ranked = people.map((p) => ({ ...p, ...contributionsFor(p, contributions.people) }))
-  .sort((a, b) => b.lines - a.lines || a.name.localeCompare(b.name));
+// Reviews (can_dos_reviewed on a ladder credit) show beside lines changed and break ties.
+const ranked = people.map((p) => ({ ...p, ...contributionsFor(p, contributions.people), ...reviewsFor(p, ladders) }))
+  .sort((a, b) => b.lines - a.lines || b.reviewed - a.reviewed || a.name.localeCompare(b.name));
 const topSet = topTenPercent(ranked);
 const contributorCount = contributorNames([...ladders, { maintainers: people.map((p) => p.name) }]).length;
 const maintainers = domainMaintainers(ladders);
@@ -281,7 +283,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
 <main id="main"><div class="wrap${wide ? ' wide' : ''}">${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}</div></main>
-<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/contributors/">Contributors</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
+<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/contributors/">Contributors</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
 <script>${THEME_JS}</script>
 </body></html>`;
 }
@@ -469,9 +471,13 @@ ${FOUNDER_FIGURE}</section>`;
 const initials = (name) => String(name).split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
 const avatarOf = (p) => (p.photo ? `<img class="avatar" src="/people/${esc(p.photo)}" alt="Photo of ${esc(p.name)}" width="56" height="56" loading="lazy" decoding="async">` : `<span class="avatar" aria-hidden="true">${esc(initials(p.name))}</span>`);
 const STAR = `<span class="pstar" title="Top 10% of contributors">${ui('star', 16)}</span>`;
-const personCard = (p, extra = '', { lines, attrs = '' } = {}) => {
+const statLine = (lines, reviewed) => {
+  const parts = [lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : ''].filter(Boolean);
+  return parts.length ? `<span class="pstat">${parts.join(' · ')}</span>` : '';
+};
+const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
-  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><b class="pname">${esc(p.name)}</b>${top ? `<span class="vh">Top 10% of contributors</span>` : ''}${lines ? `<span class="pstat">${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed</span>` : ''}${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><b class="pname">${esc(p.name)}</b>${top ? `<span class="vh">Top 10% of contributors</span>` : ''}${statLine(lines, reviewed)}${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
 };
 const joinCard = `<li class="pcard join"><span class="avatar" aria-hidden="true">+</span><b class="pname">Join them</b><p>Know a field well? Review a ladder rung by rung and be credited by name.</p><a class="plink" href="/contribute/nominate/">Help review a ladder</a></li>`;
 const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contributors" tabindex="0"><ul>${ranked.map((p) => personCard(p)).join('')}${joinCard}</ul></div>
@@ -479,16 +485,16 @@ const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contrib
 // Orientation videos: video/<name>.json is the script, tools/video/render.py renders it into site/public/video/
 // (mp4, captions, poster) and writes video/<name>.timing.json, which gives the transcript and length here.
 // preload="none": nothing downloads until someone presses play. No third-party player or script.
-const VIDEOS = Object.fromEntries(['contributor', 'maintainer'].map((v) => {
+const VIDEOS = Object.fromEntries(['visitor', 'contributor', 'maintainer'].map((v) => {
   const t = path.join(root, 'video', `${v}.timing.json`);
   return [v, fs.existsSync(t) && fs.existsSync(path.join(here, 'public', 'video', `${v}.mp4`)) ? JSON.parse(fs.readFileSync(t, 'utf8')) : null];
 }));
 const mmss = (sec) => `${Math.floor(sec / 60)}:${String(Math.round(sec % 60)).padStart(2, '0')}`;
 const transcript = (t) => t.scenes.map((sc) => `<p>${t.cues.filter((c) => c.start >= sc.start && c.start < sc.end).map((c) => esc(c.text)).join(' ')}</p>`).join('');
-const videoBlock = (v, label) => {
+const videoBlock = (v, label, size = '') => {
   const t = VIDEOS[v];
   if (!t) return '';
-  return `<figure class="vid"><video controls preload="none" playsinline poster="/video/${v}.jpg" width="1280" height="720" aria-label="${esc(label)}"><source src="/video/${v}.mp4" type="video/mp4"><track kind="captions" src="/video/${v}.vtt" srclang="en" label="English" default><a href="/video/${v}.mp4">Download the video</a></video>
+  return `<figure class="vid${size ? ` ${size}` : ''}"><video controls preload="none" playsinline poster="/video/${v}.jpg" width="1280" height="720" aria-label="${esc(label)}"><source src="/video/${v}.mp4" type="video/mp4"><track kind="captions" src="/video/${v}.vtt" srclang="en" label="English" default><a href="/video/${v}.mp4">Download the video</a></video>
 <figcaption><span><b>${esc(label)}</b> · ${mmss(t.duration)} · Synthesized narration, with captions</span><details><summary>Read the transcript</summary>${transcript(t)}</details></figcaption></figure>`;
 };
 // How every ladder is made: its own homepage section, at the same level as the trust band.
@@ -506,12 +512,16 @@ write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
 <p class="descriptor">${DESCRIPTOR}</p>
 <p class="lede">Open ladders describe what mastery takes in every field, and mentors you trust confirm each step. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
-<p class="actions"><a class="btn primary" href="#browse">Find a ladder</a> <a class="btn secondary" href="/how-it-works/#explore-commit-master">Explore, commit, master</a></p>
+<p class="actions"><a class="btn primary" href="/questionnaire/">Find your child's top ten fields</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
+<p class="hint">Free. About five minutes. No names. <a href="/how-it-works/#explore-commit-master">Explore, commit, master</a></p>
 </div><div class="hero-art" aria-hidden="true">${HERO_ICONS.map((id) => `<span class="tile">${iconImg(byId[id], 32)}</span>`).join('')}</div></section>
 
 <section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why mastery, why now</h2>
 <ol class="whynow">${WHY_POINTS.map(([head, text]) => `<li><b>${head}</b><span>${text}</span></li>`).join('')}</ol>
 </section>
+${VIDEOS.visitor ? `<section class="hsec" aria-labelledby="welcome-h"><h2 id="welcome-h">New here? Start with this</h2>
+<p class="sub">What First Rungs is for, and how the site is organized.</p>
+${videoBlock('visitor', 'Welcome to First Rungs: a short orientation', 'full')}</section>` : ''}
 
 <section class="hsec" aria-labelledby="see-rung"><h2 id="see-rung">See a rung</h2>
 <p class="sub">Rung ${demoRung.rung} of ${esc(demoLadder.name)}, on the climb toward master level. Each can-do is something a mentor can watch and say yes or not yet.</p>
@@ -650,12 +660,12 @@ const tellSection = (l, r) => {
 // Contributors on one ladder: consented people with line changes in its files or credited on it, most to least.
 const ladderContributors = (l) => {
   const credited = new Set(contributorNames([l], { founders: [] }).map(nameKey));
-  const list = ranked.map((p) => ({ p, here: p.ladders[l.id] || 0 }))
-    .filter(({ p, here }) => here > 0 || credited.has(nameKey(p.name)))
-    .sort((a, b) => b.here - a.here || a.p.name.localeCompare(b.p.name));
+  const list = ranked.map((p) => ({ p, here: p.ladders[l.id] || 0, rev: p.reviewedOn[l.id] || 0 }))
+    .filter(({ p, here, rev }) => here > 0 || rev > 0 || credited.has(nameKey(p.name)))
+    .sort((a, b) => b.here - a.here || b.rev - a.rev || a.p.name.localeCompare(b.p.name));
   return list.length ? `<h2 id="contributors">Contributors</h2>
-<p class="hint">Ordered by lines changed in this ladder's files. A star marks the top 10% of all contributors. <a href="/contributors/">All contributors</a></p>
-<ul class="pgrid">${list.map(({ p, here }) => personCard(p, '', { lines: here })).join('')}</ul>` : '';
+<p class="hint">Ordered by lines changed in this ladder's files, then by can-dos reviewed. A star marks the top 10% of all contributors. <a href="/contributors/">All contributors</a></p>
+<ul class="pgrid">${list.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : '';
 };
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
 for (const l of ladders) {
@@ -889,7 +899,7 @@ ${checkSteps()}
 <li><strong>Cite.</strong> Every ladder page states its version and the date it was last updated, and gives a ready citation. Cite the version used. Can-do IDs do not change within a major version.</li>
 <li><strong>Map your own programs.</strong> Map classes, badges, certificates or apprenticeship steps to rungs, so that families can see where a program leads (<a href="/contribute/credential/">map a credential to a rung</a>).</li>
 <li><strong>Integrate.</strong> The <a href="/developers/">ladder feed</a> publishes every ladder as JSON, with permanent can-do IDs and a version contract: patch for wording, minor for additions, major for re-scaling (<a href="${REPO}/blob/main/docs/FEED.md">feed guide</a>).</li>
-<li><strong>Confirm progress.</strong> The open <a href="/developers/mentor-checks/">Mentor Checks protocol</a> lets an app ask a trusted adult to confirm can-dos and returns a signed record that the family keeps. First Rungs holds no data about children.</li></ul>
+<li><strong>Confirm progress.</strong> The open <a href="/developers/mentor-checks/">Mentor Checks protocol</a> lets an app ask a trusted adult to confirm can-dos and returns a signed record that the family keeps. First Rungs holds nothing that identifies a child.</li></ul>
 <p>Every ladder shows its status. A Draft has been checked by a separate reviewer but not yet by named experts in the field; read it with that in mind. See <a href="/glossary/#status">Draft, Under review and Expert reviewed</a>.</p>
 <h2 id="developers">For developers</h2><p>Every ladder as JSON, with permanent can-do IDs and a clear version contract: <a href="/developers/">the ladder feed</a>. To add Mentor Checks to your product, start with <a href="/developers/mentor-checks/">Adopt Mentor Checks</a>.</p>
 <h2 id="made">How every ladder is made</h2><ol class="steps">${MADE_STEPS.map(([, label, , long]) => `<li><b>${label}.</b> ${long}</li>`).join('')}</ol>
@@ -993,7 +1003,7 @@ write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', 
 <h1>Developers</h1><p class="lede">Every ladder is plain files in an open repository, licensed for reuse. Mentor Checks are an open protocol on top.</p>
 <p>Each ladder is a folder with a <code>ladder.yaml</code> header and one Markdown page per rung, checked against open JSON Schemas on every change. Ladders are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. Can-do IDs are permanent within a major version, so apps and programs can rely on them.</p>
 <h2>Keep your app in sync</h2><p>Every published ladder is available as JSON at <a href="/feed/v1/index.json">/feed/v1/index.json</a>, rebuilt whenever a ladder changes. Poll it daily, compare each ladder's <code>content_hash</code>, and follow the version contract: patch is wording, minor adds can-dos or rungs, major re-scales and ships a map from old can-do IDs to new ones so you can move earned credit. <a href="${REPO}/blob/main/docs/FEED.md">Read the feed guide</a>.</p>
-<h2>Mentor Checks</h2><p>An open protocol lets any app ask a trusted adult to check can-dos and get back a signed record the family keeps. First Rungs holds no data about children and runs no server in between.</p>
+<h2>Mentor Checks</h2><p>An open protocol lets any app ask a trusted adult to check can-dos and get back a signed record the family keeps. First Rungs holds nothing that identifies a child and runs no server in between.</p>
 <p class="helprow"><a href="/developers/mentor-checks/">${ui('next', 20)}Adopt Mentor Checks in your product</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the spec (Draft v0.1)</a><a href="/mentor-checks/">${ui('mentor-check', 20)}How it works for families</a></p>
 <p>Climb Cards show a child's mentor-checked rungs anywhere, with one script tag. <a href="/card/demo/">Demo and widget</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display">Spec</a>.</p>
 <p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
@@ -1121,9 +1131,9 @@ ${codeBlock('versions')}
 const contribText = (p) => esc([p.name, p.headline, p.summary].filter(Boolean).join(' ').toLowerCase());
 write('contributors', page({ title: 'Contributors', desc: 'The people who build First Rungs, ordered by how much they have changed.', crumbs: '<a href="/">Home</a>', body: `
 <h1>Contributors</h1><p class="lede">First Rungs is built in the open by its contributors.</p>
-<p>They are listed from most to least active, measured by lines changed in the <a href="${REPO}">First Rungs repository</a>. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
+<p>They are listed from most to least active, measured by lines changed in the <a href="${REPO}">First Rungs repository</a> and then by can-dos reviewed. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
 ${searchBox({ mode: 'all', scope: 'contrib-list', empty: 'contrib-empty', status: 'contrib-status', label: 'Search contributors', action: '/contributors/', placeholder: 'Search by name or role', noun: ['contributor matches', 'contributors match'] })}
-<ul class="pgrid" id="contrib-list">${ranked.map((p) => personCard(p, '', { lines: p.lines, attrs: ` data-item data-text="${contribText(p)}"` })).join('')}</ul>
+<ul class="pgrid" id="contrib-list">${ranked.map((p) => personCard(p, '', { lines: p.lines, reviewed: p.reviewed, attrs: ` data-item data-text="${contribText(p)}"` })).join('')}</ul>
 <p class="hint" id="contrib-empty" hidden>No contributor matches that. <a href="/contribute/">Become one</a>.</p>
 <script>${SEARCH_JS}</script>` }));
 
@@ -1135,8 +1145,8 @@ write('maintainers', page({ title: 'Maintainers', crumbs: '<a href="/">Home</a> 
 write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
 <p>AI and robots are taking the first rungs of more careers every year, and climbing higher as they grow more capable. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for children and teens, their parents and caregivers, and their mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
-<p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds no data about children: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
-<p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts and no data about children are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
+<p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds nothing that identifies a child: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
+<p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts, and nothing that identifies a child, are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
 <h2 id="who">Who we are</h2>
 <p>First Rungs is built in the open by its contributors and run by the people who maintain its ladders. Each field is to have two or three domain maintainers: experts in the field who keep its ladders accurate and safe and approve every change. <a href="/governance/">How maintainers are chosen</a></p>
 <h3 id="domain-maintainers">Domain maintainers</h3>
@@ -1276,14 +1286,16 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 <h2>Adopters run their own programs</h2><p>Schools, clubs, companies, apps and anyone else who uses a ladder are responsible for their own programs, activities, staff, safety rules, insurance and claims. Using a ladder does not mean First Rungs has reviewed, approved or endorsed you, and you may not say that it has.</p>
 <h2>Links to others</h2><p>We point to institutions, books, videos, courses and tools that we don't control. Their content and terms are their own. Naming an institution is not an endorsement by it, or of it.</p>
 <h2>Using the ladders</h2><p>Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may copy, adapt and share them if you credit First Rungs and link to firstrungs.org. Code and schemas are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p>
-<h2>No accounts, no data about children</h2><p>No account is needed to use this site, and it holds no data about children. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>
+<h2>No accounts, nothing that identifies a child</h2><p>No account is needed to use this site, and it holds nothing that identifies a child. If you choose to share parent questionnaire answers for research, they are kept without names; see <a href="/privacy/#questionnaire">Privacy</a>. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers. If you give an email, the site may send you one thank-you message through its email service, Resend, and adds you to no mailing list.</p>
 <h2 id="privacy">Privacy and analytics</h2><p>To see which pages people find useful, First Rungs counts visits with <a href="https://plausible.io/data-policy">Plausible Analytics</a>. Plausible uses no cookies and collects no personal data: it doesn't identify you, follow you to other sites, or store your IP address. We see only totals, such as how many people opened a page and which site sent them.</p>
 <ul><li><strong>Climb Card pages are never tracked.</strong> Pages under /card/ load no analytics and no other outside script, so a child's card link is never recorded.</li>
-<li><strong>The site holds no data about children.</strong> Mentor Checks and Climb Cards stay with the family and their apps, never with First Rungs.</li></ul>` }));
+<li><strong>The site holds nothing that identifies a child.</strong> Mentor Checks and Climb Cards stay with the family and their apps, never with First Rungs. Parent questionnaire answers stay in your browser unless you choose to share them for research, without names (<a href="/privacy/#questionnaire">Privacy</a>).</li></ul>` }));
 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
 fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
+// Parent questionnaire, its method page and the privacy notice (site/questionnaire.mjs, docs/QUESTIONNAIRE.md).
+buildQuestionnaire({ page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic });
 // ---------- Climb Cards: /card/ viewer and /card/demo/ (docs/MENTOR-CHECKS.md section 12) ----------
 // The viewer runs only in the browser: noindex, no referrer, no third-party code, and the card in the
 // link fragment never reaches a server. site/public/js/climb-card.js gets its styles, icons and badge
@@ -1412,13 +1424,15 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   const { loadTokens } = await import('../tools/tokens.mjs');
   const appDir = path.join(out, 'app');
   fs.mkdirSync(appDir, { recursive: true });
-  const APP_ICONS = ['can-dos', 'evidence', 'mentor-check', 'menu', 'ladder-field', 'chevron-right', 'not-yet', 'safety-gate', 'facet-head', 'facet-hands', 'facet-heart'];
+  const APP_ICONS = ['can-dos', 'evidence', 'mentor-check', 'menu', 'ladder-field', 'chevron-right', 'not-yet', 'safety-gate', 'safety', 'facet-head', 'facet-hands', 'facet-heart'];
   const icons = Object.fromEntries(APP_ICONS.map((n) => [n, ui(n, 20)]));
   const appCss = applyPlaceholders(fs.readFileSync(path.join(here, 'app.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
   const fill = (src, marker, value) => { if (!src.includes(marker)) throw new Error(`app.js: missing ${marker}`); return src.replace(marker, () => value); };
   let js = fs.readFileSync(path.join(here, 'app', 'app.js'), 'utf8');
   js = fill(js, '/*@ICONS*/{}', JSON.stringify(icons));
   js = fill(js, "/*@SITE*/'https://firstrungs.org'", JSON.stringify(SITE_URL));
+  // Categories as on the homepage: the same tiles, icons and order of ladders within each (familyTiles, families).
+  js = fill(js, '/*@FAMILIES*/[]', JSON.stringify(families.map((f) => ({ name: f.name, slug: f.slug, icon: familyImg(f, 40), ids: f.ladders.map((l) => l.id) }))));
   fs.writeFileSync(path.join(appDir, 'app.js'), js);
   for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(appDir, f));
   // Home-screen icons: the open-ladder mark on white, drawn from the same SVG as the site's mark.

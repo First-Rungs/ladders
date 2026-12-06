@@ -48,6 +48,10 @@ maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
+  - name: Samantha Clive
+    role: expert reviewer
+    can_dos_reviewed: 23
+    url: https://github.com/First-Rungs/ladders/issues/418
 related_ladders:
   builds_on: []
   feeds: [wilderness-skills, map-and-compass, outdoor-leadership-and-guiding, camping, backpacking]

@@ -1,0 +1,388 @@
+id: voice-singing
+name: Voice and Singing
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: voice-singing
+summary: >
+  Singing as a solo voice, from a first simple song sung in tune to the
+  singing a top graduate of a master's degree in voice brings to the recital
+  hall, the opera or musical theater stage, the studio and the teaching room.
+  The levels are set by the leading graded music examination systems,
+  classical and popular; First Rungs only places them on one 0 to 100 scale,
+  side by side.
+why_it_matters: >
+  The voice is the one instrument every person carries, and singing is often
+  the first music a young person makes. Machines can now generate a sung
+  melody or tune a recorded voice note by note, so the singers who matter
+  most are the ones who tell a story to a live audience, sing and listen with
+  other musicians, look after a voice that has to last a career, and teach.
+who_masters:
+  summary: >
+    People who master singing tend to perform with trust in what practice has
+    built, make style and phrasing choices of their own, and sing closely with
+    pianists, bands and other singers. The work is shared with accompanists,
+    bands, casts and students, and it rewards good relations with them, a sense
+    of accomplishment and the recognition that comes with leading roles. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 50 the learner sings with a voice that carries over a piano or band without strain, and at rung 60 sings an audition program across periods, styles and languages.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner makes first choices of style and phrasing of their own, and at rung 40 sings songs in several languages or styles.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 80 the learner sings with a pianist, band or ensemble and takes first roles in opera or musical theater, and at rung 100 adds ensemble work and teaching others.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner works at steady pitch and supported breath, and at rung 40 at control of breath, vowels and dynamics across a wider range.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: Graded exams from rung 10 give the learner practice singing before an examiner, and at rung 100 the learner gives a memorized recital in several languages.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2042.00]
+scope: >
+  Solo singing as the graded systems examine it, in two traditions side by
+  side: classical voice (The Royal Conservatory Certificate Program, ABRSM
+  Singing and Trinity College London Singing, all of which also admit
+  musical theater and popular songs on some lists) and rock and pop vocals
+  (Trinity College London Rock & Pop and RSL Rockschool). The systems cover
+  songs, vocal technique, sight-singing or reading, aural skills and, at the
+  higher levels, theory, languages and a full recital. A learner may place
+  higher on a classical syllabus than a popular one, or the reverse, and
+  higher in theory than in singing; place each on its own, as the systems
+  do. ABRSM's Singing for Musical Theatre grades and the musical theater
+  grades of other boards read at the same rungs, grade for grade, but are
+  not mapped separately in this draft. Instrument-neutral musicianship,
+  ensemble performing and performing as a whole belong to Music Performance;
+  rungs here line up with the same rungs there, and with Piano, Guitar and
+  Drums and Percussion. Skill ladders that count toward this ladder: Choir
+  Singing (live), and Singing Basics and Musical Theater once drafted.
+  Acting belongs to Theater Acting and music teaching as a career to
+  Teaching; leading a choir (choral conducting), voice science, speech
+  therapy and medical care of the voice are not mapped here. Safety: every rung page
+  carries the same safety notes, written after the National Institute on
+  Deafness and Other Communication Disorders' voice care guidance and an open
+  voice pedagogy textbook's guidance on changing voices: rest and water, no forcing of range
+  or volume, care while the voice changes, and stopping and telling a
+  teacher when the voice is hoarse or singing hurts. This reference ladder
+  authors no can-dos, so it has no Safety Gate. Beyond 100 (a note, not a
+  rung): young artist programs and prizes at international voice
+  competitions, a career in opera, concert, musical theater or session
+  singing, an Artist Diploma or doctorate in voice, and years of teaching.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance]
+entry_prerequisites: []
+external_standard:
+  - name: The Royal Conservatory Certificate Program (Voice)
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      The classical spine of this ladder, common in Canada and the United
+      States. The voice syllabus runs from Preparatory through Levels 1 to 10
+      to the Associate Diploma (ARCT) in Voice, which has a Performer and a
+      Teacher option; only the Performer option is mapped. Popular and
+      musical theater songs form an optional list at every level. Theory
+      exams join the practical from Level 5 for the full certificate. This
+      draft found no Licentiate (LRCM) in voice, so the RCM scale stops at
+      the ARCT here. Mapped by level name only; no syllabus content is used.
+      Levels are placed two to a rung, exactly as on Piano, Guitar and Music
+      Performance. The placements are First Rungs', a proposal until the
+      issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Preparatory
+        rung: 10
+      - external_level: Level 1
+        rung: 20
+      - external_level: Level 2
+        rung: 20
+      - external_level: Level 3
+        rung: 30
+      - external_level: Level 4
+        rung: 30
+      - external_level: Level 5
+        rung: 40
+      - external_level: Level 6
+        rung: 40
+      - external_level: Level 7
+        rung: 50
+      - external_level: Level 8
+        rung: 50
+      - external_level: Level 9
+        rung: 60
+      - external_level: Level 10
+        rung: 60
+        note: reads closest to this rung; about the standard of a bachelor's degree entrance audition
+      - external_level: Associate Diploma (ARCT) in Voice, Performer
+        rung: 70
+        note: >
+          The highest voice level this draft confirmed; placed with the piano
+          and guitar ARCT. Proposal until the issuer or a maintainer confirms.
+  - name: ABRSM Singing Grades and Music Performance Diplomas
+    publisher: ABRSM (Associated Board of the Royal Schools of Music)
+    url: https://www.abrsm.org/sites/default/files/2023-10/Singing%20Practical%20Grades%20Qualification%20Specification_0.pdf
+    note: >
+      The classical spine of this ladder in the United Kingdom and many other
+      countries. Singing has Grades 1 to 8, in practical and performance
+      forms; ABRSM offers no Initial Grade for singing (its Initial Grade is for piano, bowed strings and drum kit only). The singing documents
+      opened for this draft state no framework level, so the grades are
+      placed by the levels ABRSM gives its graded exams in general and in
+      step with Piano and Guitar. ABRSM's LRSM and FRSM specification lists
+      singing among its subjects (RQF Level 6 and Level 7). The ARSM (RQF
+      Level 4), which those diplomas progress from, is not listed by subject
+      there; it is mapped as on Guitar and Drums and Percussion, an
+      unconfirmed assumption of First Rungs', to confirm for singing before
+      promotion. Mapped by grade name; proposal until the issuer or a
+      maintainer confirms.
+    level_mapping:
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+      - external_level: ARSM
+        rung: 70
+        url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+        note: RQF Level 4, the level of the first year of a bachelor's degree; singing not yet confirmed by subject
+      - external_level: LRSM
+        rung: 80
+        url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+        note: RQF Level 6; ABRSM likens it to the final year of an undergraduate degree
+      - external_level: FRSM
+        rung: 90
+        url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+        note: RQF Level 7 (master's level); a single recital exam with a written or spoken submission, so First Rungs places it at 90, reaching up to 100
+      - external_level: FRSM
+        rung: 100
+        url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+        note: top of the ABRSM scale
+  - name: Trinity College London Singing Grades
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/singing/new-singing-syllabus
+    note: >
+      Trinity's graded exams for singing, with classical, musical theater,
+      folk and contemporary songs among the choices: Initial and Grades 1 to 8.
+      The page states no framework level for the grades, so they are placed
+      in step with ABRSM's and with Trinity's classical grades on Piano, an
+      assumption of First Rungs'. Trinity's classical performance diplomas
+      (ATCL, LTCL, FTCL) were not confirmed for voice in this draft, so they
+      are not mapped here; rock and pop singers reach the diplomas through
+      the Rock & Pop route below. Mapped by level name; proposal until the
+      issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Initial
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+  - name: Trinity College London Rock & Pop Grades and Diplomas (Vocals)
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    note: >
+      The popular spine of this ladder. Rock and pop vocals, sung to backing
+      tracks: Initial, Grades 1 to 8, then the Rock & Pop ATCL, LTCL and FTCL
+      diplomas, which Trinity offers for vocals. Trinity places the diplomas
+      on the UK framework (ATCL at Level 4, LTCL at Level 6, FTCL at Level 7)
+      and likens them to first-year undergraduate, final-year undergraduate
+      and master's performance standards. The Rock & Pop pages state no
+      framework level for the grades, so they are placed in step with
+      ABRSM's, as on Guitar, an assumption of First Rungs'. Mapped by level
+      name only; no syllabus content is used. The placements are First
+      Rungs', a proposal until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Initial
+        rung: 10
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 1
+        rung: 20
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 2
+        rung: 20
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 3
+        rung: 30
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 4
+        rung: 40
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 5
+        rung: 40
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 6
+        rung: 50
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 7
+        rung: 50
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Grade 8
+        rung: 60
+        url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+      - external_level: Rock & Pop ATCL
+        rung: 70
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 4; likened by Trinity to a first-year undergraduate performance standard
+      - external_level: Rock & Pop LTCL
+        rung: 80
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 6; likened by Trinity to a final-year undergraduate performance standard
+      - external_level: Rock & Pop FTCL
+        rung: 90
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: framework Level 7; likened by Trinity to a master's performance standard. One performance exam, so First Rungs places it at 90, reaching up to 100
+      - external_level: Rock & Pop FTCL
+        rung: 100
+        url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+        note: top of the Trinity Rock & Pop scale
+  - name: RSL Rockschool Graded Music Exams (Vocals)
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/graded-music-exams/
+    note: >
+      Rock and popular vocals, with gospel vocals listed as well: Debut
+      (which RSL places at Entry Level 3, as on Guitar) and Grades 1 to 8.
+      Grades are placed in step with ABRSM's and Trinity's. RSL's
+      Professional Performance and Teaching Diplomas above Grade 8 are not
+      mapped in this draft, because their levels for vocals were not
+      confirmed. Mapped by grade name; proposal until the issuer or a
+      maintainer confirms.
+    level_mapping:
+      - external_level: Debut
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+credential_crosswalk:
+  - credential: Music merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/music/
+    note: About this rung when the performing is done by singing, the same rung Music Performance, Guitar and Drums and Percussion give the badge. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Music in Voice Performance (NASM-accredited school)
+    issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
+    rung: 80
+    url: https://nasm.arts-accredit.org/
+    note: About this rung for a strong graduate, the same rung Music Performance, Piano, Guitar and Drums and Percussion give the bachelor's in performance. Proposal until a maintainer confirms.
+  - credential: ABRSM FRSM diploma (singing)
+    issuer: ABRSM
+    rung: 90
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: Calibration, listed at 90 and reaching up to 100, as on Piano, Guitar and Drums and Percussion; Music Performance places the FRSM at 100. One recital exam with a written or spoken submission; the master's degree at rung 100 also asks for diction in several languages, opera or ensemble work, vocal pedagogy and music research. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Music in Voice
+    issuer: Accredited universities and conservatories (example, Northwestern University Bienen School of Music)
+    rung: 100
+    url: https://www.music.northwestern.edu/academics/degrees/mm/voice
+    note: About this rung for a strong graduate (applied voice, a memorized master's recital in several languages, graduate diction, opera workshop, a major ensemble, vocal pedagogy, music research), the same rung Music Performance gives the master's in performance. Proposal until a maintainer confirms.
+sources:
+  - title: Voice Syllabus, 2025 Edition
+    publisher: The Royal Conservatory of Music
+    url: https://rcmusic-kentico-cdn.s3.amazonaws.com/rcm/media/main/documents/examinations/syllabi/rcm-voice-syllabus-2025-edition.pdf
+    used_for: the span of the RCM voice levels (Preparatory, Levels 1 to 10, the Associate Diploma (ARCT) in Voice with Performer and Teacher options), the optional popular list and theory from Level 5; level names only
+  - title: Examinations
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    used_for: the RCM Certificate Program's home page (link for learners)
+  - title: Singing Practical Grades Qualification Specification
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/Singing%20Practical%20Grades%20Qualification%20Specification_0.pdf
+    used_for: ABRSM Singing Grades 1 to 8; grade names only
+  - title: About Performance Grades
+    publisher: ABRSM
+    url: https://www.abrsm.org/en-gb/performance-grades/about-performance-grades
+    used_for: confirming that ABRSM's Initial Grade is offered for piano, bowed strings and drum kit only, so not for singing
+  - title: Music Performance Grades, Singing syllabus
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-09/12-performance-grades-qual-spec-singing-230303.pdf
+    used_for: confirming the singing Performance Grades also run Grades 1 to 8
+  - title: Qualification Specification, Music Performance Grades
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/00-performance-grades-qual-spec-generic-parts-230728.pdf
+    used_for: the RQF levels of ABRSM's Grades 1 to 8 in general (as cited on Piano and Guitar)
+  - title: Qualification Specification, Music Performance Diplomas from 2024 (LRSM and FRSM)
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-11/Performance%20LRSM%20and%20FRSM%20Qualification%20Specification%20from%202024%20English.pdf
+    used_for: confirming singing among the LRSM and FRSM subjects (RQF Level 6 and Level 7), and that Singing for Musical Theatre is not a diploma subject; placing ARSM, LRSM and FRSM (as on Piano)
+  - title: New Singing syllabus
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/singing/new-singing-syllabus
+    used_for: the Trinity Singing range, Initial to Grade 8, with classical, musical theater, folk and contemporary songs among the choices; no framework level or diploma named
+  - title: Rock & Pop
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    used_for: the Rock & Pop range (Initial to Grade 8, then diplomas) and its instruments, vocals among them (as opened for Guitar)
+  - title: Rock & Pop Grades
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop/grades
+    used_for: the Rock & Pop graded exams for vocals (link for learners)
+  - title: Rock & Pop Diplomas
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/rock-and-pop/diplomas
+    used_for: confirming vocals among the diploma subjects and placing the Rock & Pop ATCL, LTCL and FTCL by Trinity's own framework levels and performance-standard comparisons
+  - title: Graded Music Exams
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/graded-music-exams/
+    used_for: vocals and gospel vocals among the Rockschool subjects; the graded levels (Debut at Entry Level 3, Grades 1 to 8); the professional diplomas named but not mapped
+  - title: Master of Music in Voice and Opera, degree requirements
+    publisher: Northwestern University Bienen School of Music
+    url: https://www.music.northwestern.edu/academics/degrees/mm/voice
+    used_for: defining rung 100 (applied voice, a memorized master's recital in at least three languages, graduate diction, opera workshop, a major ensemble, vocal pedagogy, music research)
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: the youth source near rung 30 (cited, as on Music Performance and Guitar); its first requirement lets the Scout sing or play, so singing counts; no requirement text reused
+  - title: Taking Care of Your Voice
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://www.nidcd.nih.gov/health/taking-care-your-voice
+    used_for: the vocal health notes on every rung (water, vocal rest, not singing over noise or while hoarse, seeing a doctor about lasting hoarseness); reopened in review. The warm-up note is general teaching practice, not from this page
+  - title: Vocal Techniques for the Instrumentalist, chapter 9, Adolescent Singers (Amy Rosine, edited by Sandra Mosteller; open textbook, CC BY-NC 4.0)
+    publisher: New Prairie Press, Kansas State University Libraries
+    url: https://kstatelibraries.pressbooks.pub/vocal-techniques/?p=32
+    used_for: the changing-voice notes on every rung (voice change in all young singers is normal; comfortable range, moderate volume, no forcing, breaks); summarized in First Rungs' own words
+license: CC-BY-4.0

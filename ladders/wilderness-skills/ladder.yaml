@@ -14,6 +14,34 @@ why_it_matters: >
   Wild places teach self-reliance, judgment and care for other people and the
   land, and no machine can carry a pack, read a sky or turn a tired group around
   for you. People who can lead safely outdoors are trusted with others' lives.
+who_masters:
+  summary: >
+    People who master wilderness skills tend to lead a group through rough
+    country, stay calm when lost or caught by a storm, and pull their weight
+    in camp without being asked. The work is outdoors and practical, with
+    long days spent caring for and teaching others, and it rewards
+    independence and close ties within a group. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 50 the learner leads a crew of peers through a multi-day trip with an adult along, and at rung 80 leads beginners as the lead on a multi-day trip in steep, rough country.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 40 the learner knows to stay calm, stay put and get sheltered if lost overnight, and at rung 60 turns back from a goal they badly want and accepts it without blame.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: From rung 10 the learner adds or sheds a layer before getting cold or soaked, and from rung 30 speaks up before the group leaves trash, cuts a switchback or crowds wildlife.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 20 the learner does a fair share of camp chores, and at rung 40 carries a share of the crew's load and checks on a struggling crewmate on a hard day.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner leaves a trip plan with a trusted adult and checks in on return, and at rung 90 plans a week-long trip with a home contact and an emergency plan.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1031.03, 39-7012.00, 33-9092.00, 33-3031.00, 45-4011.00, 19-1032.00]
 scope: >
   Trip planning, navigation, campcraft (shelter, sleep, food and water),
   weather, Leave No Trace, group travel, staying found and surviving an

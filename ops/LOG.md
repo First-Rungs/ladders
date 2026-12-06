@@ -6,6 +6,42 @@
 - Skill ladder pages gain a Ways to learn accordion, gathered once each from their rungs (the links were always on the rung pages; ladder pages never showed them). New tokens: rung-card, rung-head, accordion. Design system: rung heading, rung list and accordion entries.
 - Independent Review: PASS WITH FIXES (reference-ladder intro wording, a hint when Safety notes sit inside the closed section, case-safe de-duplication, hash reveal on ladder pages), all applied. No web use.
 
+## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
+- Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
+
+## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
+- Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
+- `tools/career-data.mjs` builds `catalog/career-data.csv`. Career cards now show how hard each career is to get into and what the work rewards; pay and outlook follow once the BLS files land.
+
+## Sun 6 Dec 2026 — Jordan's ruling: automation exposure bands approved as drafted
+- Method `ae1` and wording approved for the site: card line "AI and robots: higher, some or lower exposure" plus the sentence that exposure is not job loss (docs/AUTOMATION-EXPOSURE.md). Questionnaire cards and opportunities articles may now read catalog/automation-exposure.csv.
+
+## Sun 6 Dec 2026 — Degree coverage matrix (CIP 2020, HECoS, ISCED-F)
+- Every CIP 2020 program (2,325), HECoS subject (1,092) and ISCED-F 2013 detailed field (91) mapped to catalog ladders in catalog/coverage/. 2,291 of 2,295 real CIP programs already map to a catalogued ladder; only funeral service has none. Gaps: five ladders to broaden and 38 proposed new ladders in priority order (catalog/coverage/new-ladders.csv, shared with the occupation-coverage work). Independent review: fix-before-use, all fixes applied and HECoS remapped subject by subject. Web: NCES and HESA hosts unreachable; public GitHub copies of the official files used.
+
+## Sun 6 Dec 2026 — Site & Repo: questionnaire share gate and new field pages (branch site/questionnaire-share-gate)
+- Jordan's feedback: no payment for now; the eleven-page report unlocks only after a verified public post, with no copy-link option. `api/checkout.js` removed; Stripe item removed from ops/FOR-JORDAN.md.
+- New `api/share-check.js`: the parent pastes the link to a public post on Bluesky, X, Facebook or Threads; the server looks it up once through the platform's own keyless public service and unlocks only if it links to firstrungs.org. Nothing stored or logged. /privacy and docs/QUESTIONNAIRE.md updated.
+- The shared link is now the home page. Facebook had cached a 404 for /questionnaire/ from before it went live, which showed as "Not found · First Rungs".
+- Field pages redesigned: rung number and title only, easiest credentials to aim for, where to meet people, no O*NET codes. Career cards (how hard to get in with a note, pay range, outlook, people who do well, rewards) appear once catalog/career-data.csv exists; how to fetch it waits on Jordan.
+
+## Sun 6 Dec 2026 — Site: thank-you email for contributors
+- Contributors who give an email on the review or contribution forms now get one thank-you message linking their public issue and the maintainer orientation video (thumbnail with a play button, linked to /contribute/maintain/). `api/_thanks.js`, sent through Resend; off until Jordan adds the account and two Vercel settings (ops/FOR-JORDAN.md, Money and accounts). The message carries none of the sender's words, so a form cannot be used to email someone else arbitrary text. Email hints, the review form and /terms now say one thank-you is sent and there is no mailing list.
+## Sun 6 Dec 2026 — Automation exposure bands (Draft, method ae1)
+- Researched published AI and robot exposure measures and their licenses. Chosen: GPTs are GPTs (MIT), Working with AI (CC BY 4.0), Anthropic robot exposure (CC BY). Not used: Frey and Osborne, Felten AIOE, Webb, Autor and Dorn (no reuse license); ILO (ISCO coding); Acemoglu and Restrepo (proprietary data); Brookings (no derivatives).
+- Added docs/AUTOMATION-EXPOSURE.md, tools/automation-exposure.mjs and catalog/automation-exposure.csv (325 careers: 141 higher, 156 some, 27 lower, 1 unrated). Ruling on method and wording queued in FOR-JORDAN; not on the site.
+
+## Sun 6 Dec 2026 — Ruling: a parent does not mentor their own child above rung 30
+- Jordan chose A: the First Rungs app refuses a request from its own parent side, so every check above rung 30 comes from an adult outside the family (as built). Recorded in docs/FAMILY-APP.md section 3 and docs/LEARNER-RECORD.md open question 4.
+
+## Sun 6 Dec 2026 — Coordinator: reply to the Hiking review posted (#418)
+- Jordan approved the drafted reply (option a). Posted on #418 and labelled `triaged`; item removed from ops/FOR-JORDAN.md.
+
+## Sun 6 Dec 2026 — Jordan's ruling: parent questionnaire approved (PR #410)
+- Questionnaire approved as the home page's primary action, with research sharing ticked by default (option B; parents can untick it). Trust line changed everywhere to "First Rungs holds nothing that identifies a child". The page and /privacy say plainly that the box starts ticked.
+## Sat 5 Dec 2026 — Site & Repo: parent questionnaire and field reports (branch site/parent-questionnaire, not merged)
+- /questionnaire/: 24 questions on Holland's six interest types (RIASEC, First Rungs' own wording) plus the categories a child returns to; ten field ladders to explore, at most three per category; free one-page PDF report; eleven-page PDF (one field-summary page per field: summary, why it fits, Explore/Commit/Master track, first rungs to try, six O*NET careers) unlocked by $1 (Stripe Checkout, `api/checkout.js`, off until STRIPE_SECRET_KEY is set) or by sharing (honest, on trust). Reports made in the browser with pdf-lib (MIT, self-hosted). Child numbers and answers stay in localStorage; opt-in anonymous research records via `api/research.js` (strict schema, month only). New /questionnaire/method/ (docs/QUESTIONNAIRE.md) and /privacy/ (draft, pending legal review). Home page primary action now points to the questionnaire. Field profiles: `catalog/field-interests.csv` and `catalog/careers.csv` (Draft, to verify against the O*NET database, which is not reachable from these sessions). Waiting on Jordan: home page approval and trust-line ruling, Stripe account (ops/FOR-JORDAN.md).
+
 ## Sun 6 Dec 2026 — App thread: the First Rungs app, first working build (previews only)
 - site/app/: an offline-capable web app with a parent side (children by nickname, every ladder from the feed, parent checks up to rung 30, Safety Gate affirmation, ask a mentor by link or file, inbox with verification and key-change warnings, mentors and revocation, export, import and merge of learner records, delete) and a mentor side (display name, one or two fields, open a request, check with each can-do's mentor-check line, sign, hand back by link or file; refuses other fields and the app's own family). site/app/protocol.js holds the protocol code; tests/app-protocol.test.mjs and tests/app-build.test.mjs.
 - Built from the site's tokens, fonts, icons and styles; site/app.css adds the side switch, check rows, child card, hand-off panel and tab bar, all shown on /design-system/. No analytics, noindex, no referrer.

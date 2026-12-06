@@ -1,0 +1,73 @@
+{
+  "title": "Welcome to First Rungs: a short orientation",
+  "voice": "af_heart",
+  "page": "visitor.html",
+  "poster": "categories",
+  "pronounce": {
+    "can-dos": "can-do's"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        "What was your child born to do?",
+        "First Rungs is the reference tool that parents and caregivers can use to explore early with our young ones."
+      ]
+    },
+    {
+      "id": "why",
+      "lines": [
+        "AI and robots are taking the first rungs of many careers.",
+        "The work that is left rewards real mastery.",
+        "So young people explore many fields early, then commit to one and climb toward mastery."
+      ]
+    },
+    {
+      "id": "categories",
+      "lines": [
+        "The site is a library of ladders.",
+        "Each ladder describes what mastery takes in one field, and the ladders are grouped into categories, from the arts and athletics to technology and the trades.",
+        "Search by name, or browse a category."
+      ]
+    },
+    {
+      "id": "ladders",
+      "lines": [
+        {
+          "text": "A field ladder runs from 0, knowing nothing, to 100, master level.",
+          "say": "A field ladder runs from zero, knowing nothing, to one hundred, master level."
+        },
+        "Skill ladders are short tasters that count toward a field."
+      ]
+    },
+    {
+      "id": "rung",
+      "lines": [
+        "Each rung lists a few can-dos, across head, hands and heart.",
+        "A mentor you trust watches each one, and says yes, or not yet."
+      ]
+    },
+    {
+      "id": "pillars",
+      "lines": [
+        "So First Rungs has three parts: the ladders,",
+        "Mentor Checks, where someone you trust confirms each can-do,",
+        "and portable records that your family keeps, in any app.",
+        "First Rungs never holds data about children."
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        {
+          "text": "Start with a field your child loves. Find a ladder at firstrungs.org.",
+          "say": "Start with a field your child loves. Find a ladder at first rungs dot org."
+        },
+        {
+          "text": "Explore every field, master one.",
+          "say": "Explore every field. Master one."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+id: character-design
+name: Character Design
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: character-design
+summary: >
+  Designing original characters that read at a glance and stay the same from
+  drawing to drawing: shape language and silhouette, simplification,
+  proportions and style, an expression sheet, gesture and action poses, a
+  turnaround, costume and color palette, a personality the design shows, and a
+  model sheet made to a brief for a game, comic or animation, revised after
+  feedback.
+why_it_matters: >
+  Characters carry comics, games, animation and picture books, and a clear
+  design lets many artists draw one character the same way. AI generators can
+  now produce character images from a prompt, so the designer who matters
+  decides who the character is, judges every image against the brief, draws
+  the design themselves and credits any tool they use.
+scope: >
+  Designing characters by hand or digitally: building a character from simple
+  shapes and testing it as a solid silhouette, simplifying and exaggerating,
+  proportions measured in head lengths and the style they set, an expression
+  sheet, gesture drawing from life and action poses, a turnaround in front,
+  three-quarter, side and back views, costume and a limited color palette, a
+  short character profile whose traits the design shows, keeping a character
+  consistent across drawings, a model sheet, a small cast, and designing to a
+  brief for a game, comic or animation, with feedback and revision. Making whole
+  comics (scripts, panels, balloons, lettering, pacing, minicomics) belongs to
+  Comic Making; drawing in the manga style belongs to Manga Drawing; animating a
+  character belongs to the Animation field ladder; sculpting or 3D modeling a
+  character belongs to Sculpture and to Game Development; long-form comics and
+  the comics business belong to the Comics and Cartooning field ladder; concept
+  art and commissioned illustration in general belong to Illustration. Counts
+  toward Comics and Cartooning rung 15 as the character-design part of that
+  rung, using the "part of a rung" reading from docs/reviews/knitting-and-crochet.md.
+  The top rung, with the rungs below it, meets comics-and-cartooning-15-head-1,
+  -15-hands-1 and -15-hands-2 (simplifying and exaggerating, an expression
+  sheet, action poses), -10-hands-1 (one character recognizable across four
+  panels) and -00-hands-1 (a happy face and a sad face). Not met here: the
+  comics jam (comics-and-cartooning-15-heart-1) and the story, reading-order,
+  balloon and lettering can-dos of field rungs 0 to 10
+  (comics-and-cartooning-00-head-1, -00-hands-2, -00-heart-1, -05-head-1,
+  -05-hands-1, -05-hands-2, -05-heart-1, -10-head-1, -10-hands-2 and
+  -10-heart-1); they are climbed on Comic Making or the field ladder. Posting
+  designs online and showing them at public events follow the Comics and
+  Cartooning rung 25 Safety Gate; this ladder raises no new gate.
+rungs:
+  - slug: shapes-and-silhouettes
+    name: Shapes and Silhouettes
+  - slug: expressions-and-poses
+    name: Expressions and Poses
+  - slug: turnaround-costume-and-color
+    name: Turnaround, Costume and Color
+  - slug: model-sheet-to-a-brief
+    name: A Model Sheet to a Brief
+counts_toward:
+  - ladder: comics-and-cartooning
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [sketching]
+  feeds: [comics-and-cartooning]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Comics and Cartooning field ladder, rungs 0 to 30 and its rung 25 Safety Gate
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/comics-and-cartooning/
+    used_for: the counts_toward placement, the can-do by can-do match, and the safety rules tied to the rung 25 gate
+  - title: Silhouette, a character drawing tips-and-techniques sheet
+    publisher: The Walt Disney Family Museum
+    url: https://www.waltdisney.org/sites/default/files/2020-05/T%26T_Silhouette-final2.pdf
+    used_for: rung 1 (filling a design in solid black to test that it reads, distinct shapes for hair, body and clothing) and rung 2 (proportions setting style, pose carrying feeling, three-quarter view); cited, never copied
+  - title: DIG1111 Digital Character Design, course competencies
+    publisher: Miami Dade College
+    url: https://www.mdc.edu/asa/documents/competencies/pdf/DIG1111%20Digital%20Character%20Design.pdf
+    used_for: calibrating the top rung against a first college course for animation and game art majors (gesture from life, figures built from simple shapes, a range of character types, moods and personalities, model sheets)
+  - title: Animation BFA, Storyboarding and Character Design concentration
+    publisher: DePaul University
+    url: https://catalog.depaul.edu/programs/animation-bfa/animation-bfa-storyboarding-character-design-concentration/animation-bfa-storyboarding-character-design-concentration.pdf
+    used_for: placing character design in a college sequence (figure study and drawing foundations first, character design in the third year), so the skill ladder keeps to first steps and the depth sits on the field ladders
+  - title: Copyright and Artificial Intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: the automation check on rung 4 (images made from prompts alone are not the user's own authorship); stated as context, not legal advice
+  - title: 'Pixar in a Box: The Art of Storytelling'
+    publisher: Khan Academy and Pixar
+    url: https://www.khanacademy.org/computing/pixar/storytelling
+    used_for: rung 3 (a character's wants and flaws shaping the design and story)
+license: CC-BY-4.0

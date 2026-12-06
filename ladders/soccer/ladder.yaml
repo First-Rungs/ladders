@@ -1,0 +1,182 @@
+id: soccer
+name: Soccer
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: soccer
+summary: >
+  Playing, coaching and refereeing soccer: from a first session with shin
+  guards on and the ball at the feet, through small-sided games, positions,
+  the Laws and team tactics, heading only where the governing body allows
+  it, to playing a key role in a top professional league or on a senior
+  national team and helping develop the next generation.
+why_it_matters: >
+  Soccer is one of the most played team sports among young people, and it
+  teaches them to read a game, play for a team and keep each other safe.
+  Reading a game in the moment, refereeing it fairly and coaching young
+  players stay human work that no machine does for them.
+who_masters:
+  summary: >
+    People who master soccer tend to stay positive when the team is behind,
+    set a high bar for their own play, stay steady under pressure and keep
+    their composure toward referees and opponents. The game is physical and
+    played as a team, and it rewards achievement, recognition and close
+    relationships with teammates. These habits are built on the rungs, not
+    given.
+  habits:
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 20 the learner keeps playing hard when the team is behind, and at rung 35 settles a teammate who is losing control in a heated game.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: From rung 40 the learner reviews video with a coach and names what to improve, and each rung after it asks for a higher standard of play, up to a first-choice place at rung 100.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 40 the learner carries out the team's tactics under pressure, and at rung 90 manages a game from the field, deciding when to slow or speed up play.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 10 the learner accepts the referee's call without arguing, and at rung 20 accepts a foul or a caution without dissent and helps a fallen opponent up.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00]
+scope: >
+  Soccer as played in recreational, competitive club, school, college,
+  professional and national-team soccer, with the coaching and refereeing
+  paths beside it. Rungs 0 to 30 carry most of the detail, because most
+  learners climb there; their can-dos fall into four strands (ball skills,
+  rules and game sense, team play, conduct and care). The ball-skills strand
+  (dribbling, passing, receiving, shooting) is written so that a ball skills
+  skill ladder can fully meet it at rungs 10 to 30. Goalkeeping is a
+  position within this ladder; where a can-do names a field player's skill,
+  a goalkeeper meets it with the goalkeeping equivalent the coach sets. The
+  player pathway is used as labels only: recreational small-sided play
+  (4v4, 7v7, 9v9) around rungs 5 to 20; competitive club, travel and 11v11
+  play at 25 to 35; high school soccer under NFHS rules, US Youth Soccer
+  competitions, the Olympic Development Program and elite youth leagues at
+  35 to 50; college soccer (NCAA, NAIA, NJCAA) and pre-professional
+  academies at 60 to 70; professional soccer at 80 to 90; a key role in a
+  top league or the senior national team at 100. The Laws of the Game (The
+  IFAB) and NFHS rules are pointed to, never copied or restated as fact; the
+  learner finds the current edition. Heading the ball is the Safety Gate at
+  rung 25: there is no heading on rungs 0 to 20, and from 25 heading happens
+  only within U.S. Soccer's current heading guidance and the league's rules,
+  introduced and signed off by a licensed coach. Shin guards and the other
+  gear the rules require, anchored goals, concussion recognition ("when in
+  doubt, sit them out", CDC HEADS UP and U.S. Soccer's Recognize to Recover)
+  and heat and lightning guidance run from the lowest rungs. U.S. Soccer's
+  coaching license pathway is placed as a proposal: a
+  grassroots course at 50, then the license levels from 60 to 90 and the top
+  license past 100; the license names in the crosswalk (D, C, B, A-Youth or
+  A-Senior, Pro) are proposals taken from an older state-association page and
+  were not confirmed on ussoccer.com. Refereeing sits beside the playing path and is
+  optional, so no player is blocked by it: helping at younger players' games
+  (for example as a club linesperson) at 30, the Grassroots referee license
+  at 35 as one optional way to help younger players, Regional referee
+  around 60 to 70, National referee around 80, and FIFA referee past 100.
+  Futsal, beach soccer and indoor soccer may share these rungs where a coach
+  confirms the fit; general fitness belongs to Fitness and Strength, and
+  coaching as a career across sports to a Coaching ladder. Rung 100 is a
+  highly capable professional or national-team player at the start of a
+  working life. Beyond 100 (a note, not a rung): World Cup and Olympic
+  play, long top-league careers, professional or national-team head coaching
+  (the top coaching license), and refereeing at the FIFA level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "Grassroots Referee license"
+    issuer: "U.S. Soccer (through the state referee program)"
+    rung: 35
+    url: https://www.ussoccer.com/stories/2019/06/five-things-to-know-about-the-new-referee-pathway
+    note: "Optional: one of the ways to meet the rung 35 can-do on helping younger players, beside the playing path. The entry license of U.S. Soccer's referee pathway (Grassroots, Regional, National and FIFA referee were named on the page opened, which merged the older numbered grades into these licenses). Minimum age and which games a Grassroots referee may work are set by U.S. Soccer and the state referee program. Regional (about 60 to 70), National (about 80) and FIFA (past 100) are placed in the scope. A proposal until the issuer or a maintainer confirms it."
+  - credential: "First Aid (online or classroom)"
+    issuer: "American Red Cross"
+    rung: 40
+    url: https://www.redcross.org/take-a-class/first-aid/first-aid-training/first-aid-online
+    note: "About this rung, beside the first aid and emergency action plan can-do. Other recognized first aid providers count equally. A proposal until a maintainer confirms it."
+  - credential: "Grassroots coaching course (4v4, 7v7, 9v9 or 11v11)"
+    issuer: "U.S. Soccer"
+    rung: 50
+    url: https://www.ussoccer.com/coaching
+    note: "About this rung, where the learner first helps coach younger players beside an adult. The U.S. Soccer coaching page opened lists grassroots courses by game format. Minimum age and course requirements are set by U.S. Soccer. A proposal until the issuer or a maintainer confirms it."
+  - credential: "HEADS UP to Youth Sports online concussion training (certificate of completion)"
+    issuer: "CDC"
+    rung: 50
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    note: "Concussion training for youth sports coaches; many leagues ask coaches to complete it or an equal course. A proposal until a maintainer confirms it."
+  - credential: "National D License (proposed name, U.S. Soccer coaching license pathway)"
+    issuer: "U.S. Soccer"
+    rung: 60
+    url: https://www.ussoccer.com/coaching
+    note: "The first license after the grassroots courses in U.S. Soccer's coaching pathway, for coaching a team through a season. The license names and the order D, C, B, A-Youth and A-Senior, Pro were taken from an older state association overview and were not shown on the ussoccer.com coaching page the review opened (it lists only the 4v4, 7v7, 9v9 and 11v11 grassroots courses), so they are proposed names; prerequisites and minimum ages are set by U.S. Soccer. A proposal until the issuer or a maintainer confirms it."
+  - credential: "National C License (proposed name, U.S. Soccer coaching license pathway)"
+    issuer: "U.S. Soccer"
+    rung: 70
+    url: https://www.ussoccer.com/coaching
+    note: "Core coaching for competitive youth soccer. A proposal until the issuer or a maintainer confirms it."
+  - credential: "National B License (proposed name, U.S. Soccer coaching license pathway)"
+    issuer: "U.S. Soccer"
+    rung: 80
+    url: https://www.ussoccer.com/coaching
+    note: "Coaching 11v11 teams in high-level youth and senior settings. A proposal until the issuer or a maintainer confirms it."
+  - credential: "National A-Youth or A-Senior License (proposed name, U.S. Soccer coaching license pathway)"
+    issuer: "U.S. Soccer"
+    rung: 90
+    url: https://www.ussoccer.com/coaching
+    note: "A-Youth for elite youth teams developing potential professionals; A-Senior for professional or potential professional senior players. The Pro License (invitation only, for professional head coaches) is placed past 100 in the scope. A proposal until the issuer or a maintainer confirms it."
+sources:
+  - title: Coaching (coaching pathway and grassroots courses by game format)
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/coaching
+    used_for: the coaching strand and crosswalk at 50 to 90 (grassroots courses by format, the Learning Center)
+  - title: U.S. Soccer coaching license pathway overview
+    publisher: Eastern Pennsylvania Youth Soccer
+    url: https://epysa.org/us-soccer-coaching-pathway-overview
+    used_for: the order of the licenses (D, C, B, A-Youth, A-Senior, Pro) and their purposes, at 60 to 90 and past 100; an older page, so the order is used, not details
+  - title: Five things to know about the new referee pathway
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/stories/2019/06/five-things-to-know-about-the-new-referee-pathway
+    used_for: the refereeing strand (Grassroots at 35, Regional, National and FIFA referee placed in the scope)
+  - title: The Concussion Initiative and reducing heading
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/soccer-forward/resource-hub/the-concussion-initiative-and-reducing-heading
+    used_for: the rung 25 heading gate (where the learner and a parent find U.S. Soccer's current heading and concussion guidance)
+  - title: Concussion initiatives (recognize, remove, evaluate, rest)
+    publisher: U.S. Soccer Learning Center
+    url: https://learning.ussoccer.com/articles/hip/article/concussion-initiatives
+    used_for: concussion signs and removal from play at 15 and 25 (cited, never copied)
+  - title: Recognize to Recover (head and brain; environmental conditions)
+    publisher: U.S. Soccer
+    url: https://www.recognizetorecover.org
+    used_for: concussion return-to-play at 15 and 25; heat, lightning and cold weather guidance at 5, 15 and 30
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line at 15 and 25, and the coaching help at 50'
+  - title: Laws of the Game
+    publisher: The IFAB
+    url: https://theifab.com/laws
+    used_for: rules knowledge at 10 to 35 and the required gear at 0 (pointed to, never copied)
+  - title: Soccer rules (rules books and rules changes)
+    publisher: NFHS
+    url: https://nfhs.org/sports/soccer/rules
+    used_for: high school soccer at 20 to 40 and the heading gate (which rules govern the game)
+  - title: Programs
+    publisher: US Youth Soccer
+    url: https://www.usyouthsoccer.org/programs
+    used_for: the youth pathway labels (National Championships, Presidents Cup, Olympic Development Program, TOPSoccer, futsal) at 0 to 50
+  - title: Pathways strategy
+    publisher: U.S. Soccer
+    url: https://www.ussoccer.com/pathways-strategy
+    used_for: the recreational, competitive and pre-professional stages used as labels in the scope
+license: CC-BY-4.0

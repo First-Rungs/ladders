@@ -30,7 +30,7 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 - **Parent side** holds the learner records, the family app key (signs requests, parent checks and cards), and the mentors the family trusts.
 - **Mentor side** holds the mentor's display name, their one or two fields, and their own mentor key. It holds no learner records and keeps nothing after a hand-off (MENTOR-CHECKS.md section 4).
 - **Switching.** A switch at the top of every screen shows which side is open ("Parent" or "Mentor") and changes it in one tap. The two sides never share data: the mentor side cannot see the family's children, and the parent side cannot see other families' requests.
-- **A parent as mentor for their own child (to rule).** In Draft v0.1 the app refuses to answer, on its own mentor side, a request issued by its own parent side, so checks above rung 30 always come from another adult. Recommended, because "beyond 30 they need to find a mentor" reads as someone outside the family.
+- **A parent as mentor for their own child (ruled by the maintainer, 6 Dec 2026: no).** The app refuses to answer, on its own mentor side, a request issued by its own parent side, so checks above rung 30 always come from another adult.
 - **More than one caregiver.** Each caregiver can run the app on their own device. A parent shares a child by exporting the learner record and the other caregiver imports it; later exports merge (LEARNER-RECORD.md section 6). Live sync between caregivers is not in v0.1.
 - **Lock (optional).** The parent side can be locked with the device's own screen lock (passkey or biometric prompt where the platform offers one), so a child using the device cannot change checks.
 
@@ -41,7 +41,7 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 1. **Children.** One card per child: nickname, the fields the child is exploring, and the highest rung in each. "Add a child" asks only for a nickname, with a reminder to leave out real names. Each child gets a random `learner_id`.
 2. **Child.** The fields this child is exploring, each with its rung track (Explore 0–50, Commit 50–80, Master 90–100) and the next can-dos. "Explore a field" opens the catalog, in the site's twelve categories.
 3. **Ladder for a child.** The rungs of one ladder, from the public feed. For each can-do: its text, its facet (Head, Hands, Heart), and how it is checked:
-   - **Within the parent ceiling** (rung 30; LEARNER-RECORD.md section 3): a check button, "Yes, I've seen this" or "Not yet". A gated can-do shows its Safety Gate first and asks the parent to affirm it (LEARNER-RECORD.md section 3).
+   - **Within the parent ceiling** (rung 30; LEARNER-RECORD.md section 3): a check button, "Yes, I've seen this" or "Not yet". A gated can-do shows its Safety Gate inline, and its button reads "Yes, I saw it done safely": one tap records the check and affirms the gate (LEARNER-RECORD.md section 3). The first gated check on a ladder asks once, inline, what that tap means; later gated checks on that ladder take one tap. A high-risk gate (`tier: gate`, or a `why` that opens "Safety Gate.") asks for confirmation on every check, in a dialog. A safety entry with `tier: note` is a note for parents, shown inline, and is not a gate.
    - **Above it:** a note, "A mentor checks this rung", and a button "Ask a mentor".
 4. **Ask a mentor.** The parent picks can-dos on one ladder (above or below 30), and the app makes a Mentor Check request (MENTOR-CHECKS.md section 4) and shows it as a link and a QR code to share with an adult they already know, through any channel they already use. It explains what makes a good mentor for that field: someone who has mastered it, such as a teacher, coach or professional the family knows, and points to the ladder's credentials and to the institutions listed on its ladder page. It never suggests a person.
 5. **Inbox.** Records that came back, waiting for the parent to confirm (MENTOR-CHECKS.md section 4, step 6). Each shows the mentor's display name, a key-change warning when it applies, every result and note, and "Accept" or "Reject". Records come in by scanning the mentor's QR code, opening a file, or pasting a link.
@@ -63,7 +63,7 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 
 1. **My fields.** Set up once: a display name ("how families will see you", such as "Coach Dana") and one or two field ladders in which the mentor has earned mastery. The app asks the mentor to affirm: "I have mastered this field and can judge each can-do on its ladder." The mentor can change fields later; never more than two at a time.
 2. **Open a request.** Scan a parent's QR code or open their link. The app verifies the request (MENTOR-CHECKS.md section 4) and refuses it, with a plain reason, when its ladder is not one of the mentor's fields or a skill ladder that counts toward one.
-3. **Check.** The can-dos in the request, each with its mentor-check line and any Safety Gate (affirmed before the can-do can be marked). "Yes" or "Not yet", and an optional short note, with the reminder to leave out the child's name, school and any place.
+3. **Check.** The can-dos in the request, each with its mentor-check line and any Safety Gate. One tick at the top affirms the standard gates on the page; each high-risk gate has its own tick. A gated can-do cannot be marked yes until its gate is affirmed. "Yes" or "Not yet", and an optional short note, with the reminder to leave out the child's name, school and any place.
 4. **Hand back.** The signed record as a QR code for a parent in the room, or as a link to send back the way the request came, or a file. Once the parent has it, or the request expires, the app deletes it.
 
 ### Rules
@@ -121,7 +121,7 @@ Until step 8, the app is built only into preview deployments, never the live sit
 
 ## 11. For the maintainer
 
-- **To rule:** whether a parent may mentor their own child above rung 30 (recommended: no, section 3); the app's name (recommended: "First Rungs", the app at firstrungs.org/app/).
+- **To rule:** the app's name (recommended: "First Rungs", the app at firstrungs.org/app/).
 - **Go-ahead to publish** the web app on firstrungs.org.
 - **Legal review** before publishing: COPPA and similar laws, the privacy notice, the host's request logs and their retention, app store privacy labels.
 - **Accounts, when wanted:** developer accounts with the app stores, in First Rungs' name.

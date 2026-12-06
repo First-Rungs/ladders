@@ -12,6 +12,32 @@ why_it_matters: >
   A self-supporting adult learns most new things by reading, and a reader who
   can weigh what an author is doing is hard to fool. Reading widely also opens
   other places, centuries and minds.
+who_masters:
+  summary: >
+    People who master reading tend to ask questions of every book, try kinds
+    of books they have not read before, keep going when a book is slow or
+    hard, and check what they claim against the words on the page. The work
+    rewards achievement and independent thought, and fills the day with
+    reading, thinking about what was read and talking or writing about it.
+    These habits are built on the rungs through practice, not given at the
+    start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks what a new word means at rung 10, reads nonfiction to answer a question of their own at rung 40, and finds and weighs scholarly articles on a work at rung 70.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner finishes books of three different kinds, at rung 50 adds a classic and a book from another country or century, and at rung 70 compares what two critical approaches bring out in one work.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: From rung 30 the learner keeps going when a book gets slow, at rung 60 finishes a demanding book nobody assigned, and at rung 70 stays with an older book whose language feels foreign.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner backs a claim with quotations at rung 50, close-reads a passage at rung 55, and checks a study-guide or AI summary against the text at rung 70.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-4022.00, 27-3041.00, 27-3043.00, 25-2021.00, 27-3042.00, 23-1011.00]
 scope: >
   Reading and literature: learning to read, reading for understanding, reading
   widely, and the study of literature (close reading, literary history,
