@@ -10,8 +10,8 @@ can_dos:
     mentor_check: "Hand them a folded plane and ask them to name each part and say what keeps it in the air."
   - id: paper-airplanes-1-head-2
     facet: head
-    text: "Can tell an airplane, a glider, a helicopter, a rocket and a satellite apart in pictures and say one way each stays up or moves."
-    mentor_check: "Show five pictures and ask them to name each one and how it flies."
+    text: "Can tell an airplane, a glider, a helicopter, a rocket and a satellite apart in pictures and say one thing each is used for and one way each stays up or moves."
+    mentor_check: "Show five pictures and ask them to name each one, what it is used for and how it flies."
   - id: paper-airplanes-1-hands-1
     facet: hands
     text: "Can fold a dart and a wide-winged glider by following a picture or written pattern, with sharp creases and left and right wings that match."
@@ -32,7 +32,7 @@ safety:
   - can_do: paper-airplanes-1-hands-2
     why: "A paper plane's point can hurt an eye. Planes are thrown only across open space where no one can be hit, with an adult close by for young learners."
   - can_do: paper-airplanes-1-heart-1
-    why: "No launching near roads or parking areas. A plane that lands in a road, on a roof, in a tree or near a power line is left there or fetched by an adult; the learner never runs after it."
+    why: "No launching near roads or parking areas. A plane that lands in a road, on a roof or in a tree is left there or fetched by an adult; the learner never runs after it. A plane on or near a power line is never touched or fetched; an adult calls the electric utility if it needs removing."
 credentials: []
 ways_to_learn:
   - kind: website
@@ -67,14 +67,14 @@ Skips steps in the pattern; leaves soft creases and lopsided wings; throws hard 
 
 ## How a mentor checks it
 - `paper-airplanes-1-head-1`: Hand them a folded plane and ask them to name each part and say what keeps it in the air.
-- `paper-airplanes-1-head-2`: Show five pictures and ask them to name each one and how it flies.
+- `paper-airplanes-1-head-2`: Show five pictures and ask them to name each one, what it is used for and how it flies.
 - `paper-airplanes-1-hands-1`: Give them a pattern and a sheet of paper, then check the creases and compare the two wings.
 - `paper-airplanes-1-hands-2`: Watch two or three throws.
 - `paper-airplanes-1-heart-1`: Ask where it is safe to throw and what to do if a plane lands in the road, then watch a play session.
 
 ## Safety
 - `paper-airplanes-1-hands-2`: A paper plane's point can hurt an eye. Planes are thrown only across open space where no one can be hit, with an adult close by for young learners.
-- `paper-airplanes-1-heart-1`: No launching near roads or parking areas. A plane that lands in a road, on a roof, in a tree or near a power line is left there or fetched by an adult; the learner never runs after it.
+- `paper-airplanes-1-heart-1`: No launching near roads or parking areas. A plane that lands in a road, on a roof or in a tree is left there or fetched by an adult; the learner never runs after it. A plane on or near a power line is never touched or fetched; an adult calls the electric utility if it needs removing.
 
 ## Credentials
 None mapped to this rung.

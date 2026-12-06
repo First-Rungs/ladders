@@ -44,7 +44,7 @@ ways_to_learn:
     url: https://www.sciencebuddies.org/science-fair-projects/engineering-design-process/engineering-design-notebook
     sponsor: false
   - kind: website
-    title: "Design Squad, engineering challenges and videos (PBS KIDS and GBH)"
+    title: "Design Squad videos (PBS KIDS and GBH)"
     url: https://pbskids.org/designsquad/
     sponsor: false
   - kind: program

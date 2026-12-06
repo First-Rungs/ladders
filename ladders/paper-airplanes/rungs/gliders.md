@@ -6,7 +6,7 @@ title: Gliders
 can_dos:
   - id: paper-airplanes-5-head-1
     facet: head
-    text: "Can explain how a glider with no thrust turns height into distance, and why a light, stiff balsa or foam glider glides farther and flatter than a paper plane."
+    text: "Can explain how a glider with no thrust turns height into distance, and why a balsa or foam glider, with its stiff, true wing that keeps its shape, glides farther and flatter than a paper plane."
     mentor_check: "Ask them to compare a good and a poor glide and say what makes the difference."
   - id: paper-airplanes-5-hands-1
     facet: hands
@@ -34,7 +34,7 @@ safety:
   - can_do: paper-airplanes-5-heart-1
     why: "Hobby knives cut and some glues give off fumes. An adult shows each tool and stays close until the learner uses it safely, in a ventilated room (Aerospace Engineering rung 10)."
   - can_do: paper-airplanes-5-heart-2
-    why: "A glider's nose can hurt an eye, so it is hand-launched only, never toward a face. Fields near roads or power lines are not used, and stuck gliders are left for an adult, who never climbs near power lines."
+    why: "A glider's nose can hurt an eye, so it is hand-launched only, never toward a face. Fields near roads or power lines are not used, and stuck gliders are left for an adult. Nobody climbs near or touches anything caught on a power line; the adult calls the electric utility."
 credentials: []
 ways_to_learn:
   - kind: video
@@ -76,7 +76,7 @@ Cuts toward the hand; makes big changes between throws; cannot say why a glider 
 
 ## Safety
 - `paper-airplanes-5-heart-1`: Hobby knives cut and some glues give off fumes. An adult shows each tool and stays close until the learner uses it safely, in a ventilated room (Aerospace Engineering rung 10).
-- `paper-airplanes-5-heart-2`: A glider's nose can hurt an eye, so it is hand-launched only, never toward a face. Fields near roads or power lines are not used, and stuck gliders are left for an adult, who never climbs near power lines.
+- `paper-airplanes-5-heart-2`: A glider's nose can hurt an eye, so it is hand-launched only, never toward a face. Fields near roads or power lines are not used, and stuck gliders are left for an adult. Nobody climbs near or touches anything caught on a power line; the adult calls the electric utility.
 
 ## Credentials
 None mapped to this rung.
