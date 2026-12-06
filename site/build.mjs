@@ -271,6 +271,7 @@ const CSS = `${tokensCss()}\n${applyPlaceholders(fs.readFileSync(path.join(here,
 // Theme: set before first paint from the saved choice, else the system setting.
 const THEME_HEAD_JS = `(function(){var t;try{t=localStorage.getItem('fr-theme')}catch(e){}if(t!=='light'&&t!=='dark'){try{t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}}document.documentElement.setAttribute('data-theme',t)})();`;
 const THEME_JS = `
+(function(){var T=document.querySelectorAll('.term');if(!T.length)return;[].forEach.call(T,function(t){var b=t.querySelector('.term-btn');b.addEventListener('click',function(){t.classList.remove('shut');t.classList.toggle('open')});t.addEventListener('mouseleave',function(){t.classList.remove('shut')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')[].forEach.call(T,function(t){t.classList.remove('open');t.classList.add('shut')})});document.addEventListener('click',function(e){[].forEach.call(T,function(t){if(!t.contains(e.target))t.classList.remove('open')})});[].forEach.call(T,function(t){t.addEventListener('focusin',function(){t.classList.remove('shut')})})})();
 (function(){
   var d=document.documentElement, btns=document.querySelectorAll('[data-theme-toggle]');
   function saved(){try{return localStorage.getItem('fr-theme')}catch(e){return null}}

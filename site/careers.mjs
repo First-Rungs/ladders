@@ -65,7 +65,7 @@ export function careerPages(ctx) {
   const rungAt = (l, n) => l.rungsData.find((r) => r.rung === n) || [...l.rungsData].reverse().find((r) => r.rung < n);
   const rungLink = (l, n) => { const r = l.rungsData.find((x) => x.rung === n); return r ? `<a href="/ladders/${l.id}/${r.key}/">rung ${n}</a>` : `rung ${n}`; };
   const css = `
-.cp-band{position:relative;display:block;height:var(--rung-track-height-sm);border-radius:var(--radius-pill);background:var(--surface-sunken);margin:var(--space-2) 0 var(--space-1)}
+.cp-band{position:relative;display:block;height:var(--rung-track-height-sm);border-radius:var(--radius-pill);background:var(--track-rail);margin:var(--space-2) 0 var(--space-1)}
 .cp-band b{position:absolute;top:0;bottom:0;left:var(--lo);width:var(--w);border-radius:var(--radius-pill);background:var(--rung-track-fill)}
 .cp-band i{position:absolute;top:0;bottom:0;left:var(--at);width:var(--border-thick);background:var(--text-muted)}
 .cp-scale{position:relative;display:block;height:calc(var(--font-size-xs) * var(--font-line-height-snug));font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--text)}
@@ -97,7 +97,7 @@ export function careerPages(ctx) {
   const skillsFor = (f) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === f.id)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
   // Vertical ladder of the main field ladder, master level at the top; markers for first job, entry and job ready.
   const vLadder = (l, fj, entry, jr) => {
-    const marks = (n) => [fj && fj.rung === n ? 'First job' : '', entry && entry.rung === n ? `Entry as ${c0(entry.roles[0])}` : '', jr && jr.rung === n ? 'Definitely job ready' : ''].filter(Boolean);
+    const marks = (n) => [fj && fj.rung === n ? 'First job' : '', entry && entry.rung === n ? `Entry as ${entry.roles[0]}` : '', jr && jr.rung === n ? 'Definitely job ready' : ''].filter(Boolean);
     return `<ol class="vlad" aria-label="${esc(l.name)} rungs, from master level down to 0">${[...l.rungsData].sort((a, b) => b.rung - a.rung).map((r) => { const m = marks(r.rung); return `<li${m.length ? ' class="vmark"' : ''}><a href="/ladders/${l.id}/${r.key}/"><span class="vn">${r.rung}</span><span class="vt">${esc(r.title)}${m.map((x) => `<span class="vpill">${esc(x)}</span>`).join('')}</span></a>${jr && jr.rung === r.rung ? `<p class="vnote">${esc(jr.basis)}</p>` : ''}</li>`; }).join('')}</ol>`;
   };
   const c0 = (s) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -117,7 +117,6 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
   const expItem = (x) => `<li><span class="cp-kind">${esc(x.kind)}</span><div class="cp-row"><b>${esc(x.title)}</b></div><p class="cp-what">${esc(x.what)}${x.org ? ` <a href="${esc(x.org.url)}">${esc(x.org.name)}</a>.` : ''}</p><p class="cp-basis">Shows: ${x.proves.length ? proves(x.proves) : 'exposure to the work, not a rung'}</p></li>`;
   const AUTO_RISK = { higher: 'Higher', some: 'Some', lower: 'Lower', unrated: 'Not rated' };
   const AUTO_DEF = 'How much of a job\'s work current AI or robots can already do or speed up, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first.';
-  const AUTO = { higher: 'higher exposure', some: 'some exposure', lower: 'lower exposure', unrated: 'not rated' };
   const ONET_CREDIT = (soc) => `Importance ratings from <a href="https://www.onetonline.org/link/details/${esc(soc)}">O*NET OnLine</a> (O*NET 31.0), retrieved ${esc(data.onet_retrieved)}, by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs mapped the ratings to its ladders and set the bands; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.`;
 
   for (const c of data.careers) {
@@ -175,7 +174,7 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
   const waiting = [];
   for (const r of cov) { const f = fieldOf(r); if (f) (umbrellas[f] ||= []).push(r); else waiting.push(r); }
   const famNames = [...new Set(Object.keys(umbrellas).map((id) => byId[id].family))].sort((a, b) => a.localeCompare(b));
-  const BANDNAME = { higher: 'Higher AI exposure', some: 'Some AI exposure', lower: 'Lower AI exposure' };
+  const BANDNAME = { higher: 'Higher automation risk', some: 'Some automation risk', lower: 'Lower automation risk' };
   const careerText = (r, f) => esc(`${r.title} ${f ? f.name : ''} ${f ? f.family : ''}`.toLowerCase().replace(/\s+/g, ' '));
   const tagsOf = (r) => [auto[r.onet_soc]?.overall_band || '', pilotBy[r.onet_soc] ? 'page' : ''].filter(Boolean).join(' ');
   const careerChip = (r, f) => {
@@ -194,7 +193,7 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
   const group = (id) => { const f = byId[id]; const rows = umbrellas[id].sort((a, b) => a.title.localeCompare(b.title)); return `<li class="fgroup" data-fgroup>${umbrellaCard(f, rows)}<ul class="chips" aria-label="Careers in ${esc(f.name)}">${rows.map((r) => `<li data-item>${careerChip(r, f)}</li>`).join('')}</ul></li>`; };
   const fams = famNames.map((name) => ({ name, slug: familySlug(name), ids: Object.keys(umbrellas).filter((id) => byId[id].family === name).sort((a, b) => byId[a].name.localeCompare(byId[b].name)) }));
   const totalCareers = cov.length;
-  const FILTERS = [['all', 'All careers'], ['page', 'Career pages'], ['lower', 'Lower AI exposure'], ['some', 'Some AI exposure'], ['higher', 'Higher AI exposure']];
+  const FILTERS = [['all', 'All careers'], ['page', 'Career pages'], ['lower', 'Lower automation risk'], ['some', 'Some automation risk'], ['higher', 'Higher automation risk']];
   const CAREER_JS = `(function(){var f=document.querySelector('[data-career-search]');if(!f)return;var q=f.querySelector('input[type=search]'),rs=[].slice.call(f.querySelectorAll('input[name=ckind]')),scope=document.getElementById('all-careers'),items=[].slice.call(scope.querySelectorAll('.chip[data-text]')),st=document.getElementById('c-status'),em=document.getElementById('c-empty');f.querySelector('fieldset').hidden=false;var P=new URLSearchParams(location.search);if(P.get('q'))q.value=P.get('q');rs.forEach(function(r){if(r.value===P.get('kind'))r.checked=true});
 function k(){var c=rs.filter(function(r){return r.checked})[0];return c?c.value:'all'}
 function run(){var w=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean),kk=k(),n=0;items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' '),tags=' '+el.getAttribute('data-tags')+' ',hit=w.every(function(x){return t.indexOf(' '+x.replace(/[^a-z0-9]+/g,''))>-1})&&(kk==='all'||tags.indexOf(' '+kk+' ')>-1);el.closest('[data-item]').hidden=!hit;if(hit)n++});
