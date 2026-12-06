@@ -73,8 +73,8 @@ scope: >
   professional at the start of a working life: a featured artist in a major
   circus company or a trusted performer on a film stunt team, who creates
   new work and keeps the people around them safe. Beyond 100 (a note, not a
-  rung): stunt coordinator, which SAG-AFTRA ties to hundreds of supervised
-  stunt days; artistic director, head coach or founder of a circus school;
+  rung): stunt coordinator, which SAG-AFTRA ties to several hundred verified
+  stunt days on union-covered productions; artistic director, head coach or founder of a circus school;
   and certified rigger, a separate profession.
 rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
 maintainers: []
@@ -91,7 +91,7 @@ credential_crosswalk:
     issuer: École nationale de cirque (National Circus School, Montreal)
     rung: 50
     url: https://ecolenationaledecirque.ca/en/preparatory-program/
-    note: About rungs 40 to 50; extracurricular training that prepares learners for professional circus school auditions. A program, not a credential. Proposal until a maintainer confirms.
+    note: About rungs 40 to 50; extracurricular training, taught in French, that prepares learners for professional circus school auditions. A program, not a credential. Proposal until a maintainer confirms.
   - credential: Diploma of College Studies (DEC) in Circus Arts
     issuer: École nationale de cirque (National Circus School, Montreal)
     rung: 80
@@ -106,7 +106,7 @@ credential_crosswalk:
     issuer: SAG-AFTRA
     rung: 100
     url: https://sagaftra.org/contracts-industry-resources/stunt-safety/stunt-coordinator-eligibility-process
-    note: Sits past 100. Eligibility rests on hundreds of documented stunt days under recognised coordinators, which takes years after rung 100. Proposal until a maintainer confirms.
+    note: Sits past 100. Eligibility rests on several hundred stunt days as a stunt performer or coordinator on union-covered productions, verified by the union (SAG-AFTRA puts the usual time at about five years), which comes after rung 100. Proposal until a maintainer confirms.
   - credential: CPR classes
     issuer: American Red Cross
     rung: 60
