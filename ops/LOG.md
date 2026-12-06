@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: rung 0 and rung 100 titles (branch ladders/rung-titles)
+- **Jordan ruled (6 Dec 2026, 8:46 AM): rename the 31 generic rung titles per the rung-titles proposal, with its recommendations on every open question.** 17 rung 0 pages ("Not started" to "Before the first ___") and 14 rung 100 pages ("Master level" to the field's master-level work, such as "Spanish for translation and interpreting", "Concert stage and teaching studio", "Sets the standards for data systems"); Chess keeps the US Chess Federation's Expert and Master. Titles only: no IDs, can-dos or placements change; a patch version and CHANGELOG line on each of the 18 ladders. ops/PACKET.md gains the title rule so new ladders never use the generic titles.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Building Maintenance, Cleaning and Facility Services 1.0.0 draft (branch parallel-03/building-maintenance-and-services)
 - Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md): youth-labor wording at 40 and 50 matched to 29 CFR 570; rung 100 recalibrated to a complex site; SMA link fixed. Merged as Draft, gates at 25 to 60 held for Jordan.
 - Field ladder, 14 rungs, 51 can-dos, first job at 40 (custodian, housekeeping attendant), maintenance technician at 50, facility manager at 80, master's-level facility management at 100, IFMA CFM at or beyond 100. New Safety Gates at 25, 30, 40, 50 and 60 held for Jordan. needs review: #760 (no reviewer subagent in this run). Web: about 10 pages read (2 searches, 2 fetches), about 45 URL checks.
