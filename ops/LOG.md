@@ -765,3 +765,7 @@
 
 - 6 Dec 2026: Career pages name the BLS group behind group figures (17 pages now, 20 careers) and say BLS publishes no yearly median for the six dash occupations; Allied Health Technology 1.0.1 (dead NBRC link replaced with nbrc.org, 7 places); docs/VIDEOS.md category count sixteen to seventeen. PR #756. needs review: #756 (no reviewer subagent in this run).
 - 6 Dec 2026: Opportunities articles wave5-0 drafted (Conducting, Wind and Brass Instruments, Fashion Design, Sculpture, Circus Variety and Stunt Performance, Basketball, Arts and Entertainment Management, Gaming Amusement and Recreation Operations), PR #753. needs review: #753 (no reviewer subagent in this run).
+- 6 Dec 2026: Skills wave catalog rows for batch 06 (branch catalog/skills-wave-batch-06): open-water-swimming, para-swimming and goalball, the next three Tier 2 sports in GAPS.md order, plus ops/skills-wave/batch-06.md; api/_ladders.js regenerated. Web use: none. needs review: #749 (no reviewer subagent in this run).
+- 6 Dec 2026: Open-Water Swimming drafted (skills wave batch 06, job 2b), PR #754. needs review: #754 (no reviewer subagent in this run). Safety Gates held for Jordan.
+- 6 Dec 2026: Para Swimming drafted (skills wave batch 06, job 2b), PR #755. needs review: #755 (no reviewer subagent in this run). Safety Gates held for Jordan.
+- 6 Dec 2026: Goalball drafted (skills wave batch 06, job 2b), PR #757. needs review: #757 (no reviewer subagent in this run). New Safety Gate held for Jordan.
