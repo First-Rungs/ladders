@@ -1,0 +1,90 @@
+id: sprinting-and-relays
+name: Sprinting and Relays
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: running-and-athletics
+summary: >
+  Running fast over short distances and running as a relay team: running
+  games, starts on a signal, staying in lane, sprinting with relaxed form,
+  passing the baton at speed inside the exchange zone, and racing a sprint
+  and a relay leg at a fun or club meet.
+why_it_matters: >
+  Sprinting is the first event most young people try and the base of the
+  jumps, hurdles and most field and court sports. A relay asks four runners
+  to trust each other at full speed, and judging the moment to go is the
+  runner's own.
+scope: >
+  Short sprints and relays as a beginner learns them in a recreational or
+  club program: running games, standing and crouched starts on the coach's
+  commands, lanes, relaxed sprinting form as the coach teaches it, relay
+  handoffs inside the exchange zone, meet-day routine and conduct. Hurdles,
+  starting-block technique beyond what the coach sets up, longer sprints
+  raced as a specialist, and race strategy belong to the Running and Track
+  and Field field ladder at rung 20 and above, as do distance running,
+  running on roads without an adult (the rung 25 Safety Gate) and the
+  throwing implements (the rung 20 Safety Gate). Jumps and throws appear
+  only as the beginner stations every multi-event program mixes in, so the
+  ladder meets the field ladder's early rungs. Counts toward Running and
+  Track and Field rung 15: together the four rungs fully meet every can-do
+  of rungs 0, 5, 10 and 15, with no entry prerequisite, so a beginner can
+  start here. USA Track & Field's RunJumpThrow and youth programs, World
+  Athletics "Kids' Athletics" and the NFHS track and field rules are used as
+  labels and for the order of skills only; First Rungs copies none of their
+  text, and the rules themselves are pointed to, never restated. No rung
+  gives times, diets or body targets. Heat follows the Korey Stringer
+  Institute's guidance and concussion recognition follows CDC HEADS UP.
+rungs:
+  - slug: running-games
+    name: Running Games
+  - slug: starts-lanes-and-first-relays
+    name: Starts, Lanes and First Relays
+  - slug: sprint-form-and-baton-passing
+    name: Sprint Form and Baton Passing
+  - slug: sprints-and-relays-at-a-meet
+    name: Sprints and Relays at a Meet
+counts_toward:
+  - ladder: running-and-athletics
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - running-and-athletics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Sprinting, running and relay (teaching athletics film and activity cards)
+    publisher: World Athletics
+    url: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay
+    used_for: running for speed and as a team as a beginner's progression, and the three program levels used for the order of rungs 1 to 3
+  - title: USATF RunJumpThrow, about the program
+    publisher: USA Track & Field
+    url: https://usatf.org/runjumpthrow-new/home/about-us
+    used_for: the introductory running, jumping and throwing program behind rungs 1 and 2
+  - title: Youth programs
+    publisher: USA Track & Field
+    url: https://www.usatf.org/youth
+    used_for: local clubs, Junior Olympic and youth championships as the place rung 4 is met
+  - title: Track and field and cross country rules changes
+    publisher: NFHS
+    url: https://www.nfhs.org/resources/sports/track-and-field-cross-country-rules-changes
+    used_for: the exchange zone and the same-baton rule as the reason rungs 3 and 4 point to the rule book (pointed to, never restated)
+  - title: All about USATF Junior Olympic track and field and cross country competitions
+    publisher: USATF Pacific Association
+    url: https://www.pausatf.org/all-about-usatf-junior-olympic-track-field-and-cross-country-competitions/
+    used_for: the club meet pathway at rung 4 (cited by the live Running and Track and Field ladder; not reopened)
+  - title: Korey Stringer Institute
+    publisher: University of Connecticut
+    url: https://koreystringer.institute.uconn.edu/
+    used_for: heat safety lines at rungs 1, 2 and 4 (cited by the live Running and Track and Field ladder; not reopened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line in the sprint safety notes (cited by the live Soccer Ball Skills ladder; not reopened)'
+license: CC-BY-4.0
