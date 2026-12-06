@@ -131,6 +131,7 @@ export const LADDER_IDS = new Set([
   'cpr',
   'creative-arts-therapy',
   'creative-writing',
+  'criminal-justice-and-corrections',
   'crop-farming',
   'cross-country-running',
   'cross-country-skiing',
