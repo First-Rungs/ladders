@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Student Government 1.0.0 (branch parallel-09/student-government, PR #714)
+- Draft skill ladder, five rungs, 27 can-dos; counts toward Civics and Government 15 and Leadership 30. Parent notes only, no Safety Gate.
+- needs review: #714 (this run could not start a separate Independent Review subagent; not merged). Web use: 3 searches, 5 fetches, curl link checks.
+
 ## Sun 6 Dec 2026 — Parallel drafting 05: wave three batch file and three field ladders (needs review)
 - Created ops/parallel-200/wave3-batch-05.md (PR #706) from coverage rows 5, 15, 25, 35, 45, 55, 65 and 75.
 - Drafted Physician Assistant (PR #722), Education Administration (PR #729) and Petroleum Engineering (PR #735), each 1.0.0 draft with dossier, icon, catalog rows and first job. needs review: #706, #722, #729, #735 (no Agent tool in this run, so no Independent Review subagent; nothing merged).
