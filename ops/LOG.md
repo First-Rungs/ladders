@@ -651,6 +651,8 @@
 - 6 Dec 2026: Jordan ruled the Safety Gate tiers, option (a): adopt the tiers and the list as proposed (PR #516). Ladders merged since the audit keep untiered entries, which count as gates, until a follow-up sweep tiers them.
 - 6 Dec 2026: Independent review of PR #625 (User Experience Design 2.0.0): PASS (docs/reviews/ux-design-2-0-0.md). Major bump, IDs, CHANGELOG, "Not yet" line and head, hands and heart on every rung confirmed.
 - 6 Dec 2026: Jordan approved every held Safety Gate and ruling as recommended in one decision (274 items: 249 approved, 25 settled by the Safety Gate tiers; 55 of them set new precedent). Record: ops/ratified/held-safety-gates-2026-12-06.csv. FOR-JORDAN Safety Gates cleared; batch files' held sections marked ruled.
+- 6 Dec 2026: Fielding and Catching drafted (parallel wave 2 batch 01, job 3 resume), PR #739. needs review: #739 (no reviewer subagent in this run). New Safety Gates held for Jordan.
+- 6 Dec 2026: Independent Review of Fielding and Catching, PR #739: PASS WITH FIXES (brand Fielding icon used); lands after Baseball and Softball (#701), gates held for Jordan.
 - 6 Dec 2026: Pitching drafted (parallel wave 2 batch 01, job 3 resume), PR #738. needs review: #738 (no reviewer subagent in this run). New Safety Gates held for Jordan.
 - 6 Dec 2026: Independent Review of Pitching, PR #738: PASS WITH FIXES (Pitch Smart wording checked against the guidelines page; brand Pitching icon used); lands after Baseball and Softball (#701), gates held for Jordan.
 - 6 Dec 2026: Hitting drafted (parallel wave 2 batch 01, job 3 resume), PR #737. needs review: #737 (no reviewer subagent in this run). New Safety Gates held for Jordan.
