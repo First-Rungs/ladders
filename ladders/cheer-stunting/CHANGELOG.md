@@ -1,0 +1,7 @@
+# Changelog — Cheer Stunting
+
+## 1.0.0
+
+- First version, five named rungs: Roles, Grips and Counts; Thigh Stand and First Dismounts; Prep-Level Stunts; Transitions and Cradles; Extended Stunts and a Routine. Drafted with AI by First Rungs; status draft until a cheer coach with current safety certification reviews it.
+- Counts toward Cheerleading rung 30 through the stunting strand and the shared can-dos at rungs 10, 15, 20, 25 and 30 (see the dossier).
+- Every rung carries the Cheerleading ladder's rung 0 safety pattern (coached setting, mats, spotters, nothing at home or from a video). The last rung carries the Cheerleading rung 25 Safety Gate word for word: extended stunts only under a safety-certified coach who signs off. Basket tosses, flips in stunts and inversions are outside this ladder.
