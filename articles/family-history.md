@@ -44,7 +44,7 @@ In numbers the changes are small: about 100 more historian jobs, 300 more archiv
 
 ## How people get there
 
-- **A master's degree is typical for all three.** BLS lists a master's degree as the typical entry education for historians. It says historians typically need a master's degree or Ph.D., and that a bachelor's degree in history may qualify someone for entry-level jobs at museums, historical associations or small organizations ([BLS Handbook, Historians](https://www.bls.gov/ooh/life-physical-and-social-science/historians.htm)).
+- **A master's degree is typical for all three.** BLS lists a master's degree as the typical entry education for historians. It says historians typically need at least a master's degree, and that a bachelor's degree in history may qualify someone for entry-level jobs at museums, historical associations or small organizations ([BLS Handbook, Historians](https://www.bls.gov/ooh/life-physical-and-social-science/historians.htm)).
 - **Archivists** typically need a master's degree in history, library science, archival studies, political science or public administration ([BLS Handbook, Archivists, Curators, and Museum Workers](https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm)).
 - **Librarians** typically need a master's degree in library science ([BLS Handbook, Librarians](https://www.bls.gov/ooh/education-training-and-library/librarians.htm)).
 
@@ -60,6 +60,7 @@ BLS now writes the effects of AI into its ten-year forecasts. For these three jo
 
 - **What BLS says.** The Handbook pages for historians, archivists and librarians do not mention AI. BLS describes archivists building systems to keep and preserve electronic records, and says the growing use of electronic records may create jobs for archivists ([BLS Handbook, Archivists, Curators, and Museum Workers](https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm)).
 - **Exposure is not the same as job loss.** Alongside its 2025–35 forecasts, BLS sorts each job into four levels of exposure (low, moderate, high and very high) to what it calls Super Intelligence, "also known as artificial intelligence or AI." BLS says exposure does not by itself mean jobs will be lost ([BLS AI exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm), updated 30 Nov 2026).
+- **AI and robots, job by job.** First Rungs sorts jobs into three bands of exposure to AI and robots. Higher exposure: historians; librarians and library media specialists; archivists. Exposure means current AI or robots can already do or speed up much of a job's work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first. The bands draw on research by OpenAI and the University of Pennsylvania (*GPTs are GPTs*), Microsoft Research (*Working with AI*) and Anthropic (robot exposure index); see [how the bands are made](https://github.com/First-Rungs/ladders/blob/main/docs/AUTOMATION-EXPOSURE.md).
 <!-- automation-exposure -->
 
 None of this says what any one young person should do. Forecasts like these change every year, and this page will be updated when BLS publishes new ones.
@@ -73,3 +74,7 @@ All accessed 6 December 2026.
 - U.S. Bureau of Labor Statistics. [Super Intelligence (SI) exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm). Employment Projections program, page last updated 30 November 2026.
 - Board for Certification of Genealogists. [Certification](https://bcgcertification.org/).
 - International Commission for the Accreditation of Professional Genealogists. [Accreditation overview](https://icapgen.org/accreditation-overview/).
+- Boston University Center for Professional Education. [Genealogy programs](https://cpe.bu.edu/genealogy/).
+- Brigham Young University. [Family History - Genealogy BA](https://catalog.byu.edu/programs/34456).
+- University of Strathclyde. [MSc Genealogical, Palaeographic and Heraldic Studies](https://www.strath.ac.uk/courses/postgraduatetaught/genealogicalpalaeographicheraldicstudies/).
+- Columbia University. [MA in Oral History](https://oralhistory.columbia.edu/why-ohma).

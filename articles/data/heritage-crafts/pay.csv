@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Curators,63420,1,,,25-4012,"BLS OOH Archivists, Curators, and Museum Workers (Pay; May 2025; pay range and openings given only for the group: 37030 / 101400; 4300 a year)"
-Jewelers and precious stone and metal workers,52540,1,35580,87540,51-9071,BLS OOH Jewelers and Precious Stone and Metal Workers (Pay; May 2025)
-Museum technicians and conservators,51440,1,,,25-4013,"BLS OOH Archivists, Curators, and Museum Workers (Pay; May 2025; pay range and openings given only for the group: 37030 / 101400; 4300 a year)"
-Cabinetmakers and bench carpenters,46680,1,,,51-7011,BLS OOH Woodworkers (Pay; May 2025; pay range and openings given only for all woodworkers: 33280 / 60240; 18100 a year; change derived from 81800 to 79400)
-Craft artists,46080,1,,,27-1012,BLS OOH Craft and Fine Artists (Pay; May 2025; pay range and openings given only for craft and fine artists: 31490 / 131810; 4300 a year)
-All jobs in the US,50980,0,,,,BLS OOH Media and Communication Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Curators,63420,1,,,25-4012,25-4012.00,"BLS OOH Archivists, Curators, and Museum Workers (Pay; May 2025; pay range and openings given only for the group: 37030 / 101400; 4300 a year)"
+Jewelers and precious stone and metal workers,52540,1,35580,87540,51-9071,51-9071.00,BLS OOH Jewelers and Precious Stone and Metal Workers (Pay; May 2025)
+Museum technicians and conservators,51440,1,,,25-4013,25-4013.00,"BLS OOH Archivists, Curators, and Museum Workers (Pay; May 2025; pay range and openings given only for the group: 37030 / 101400; 4300 a year)"
+Cabinetmakers and bench carpenters,46680,1,,,51-7011,51-7011.00,BLS OOH Woodworkers (Pay; May 2025; pay range and openings given only for all woodworkers: 33280 / 60240; 18100 a year; detail table: 81800 to 79400, -3%)
+Craft artists,46080,1,,,27-1012,27-1012.00,BLS OOH Craft and Fine Artists (Pay; May 2025; pay range and openings given only for craft and fine artists: 31490 / 131810; 4300 a year)
+All jobs in the US,50980,0,,,,,BLS OOH Media and Communication Occupations home (May 2025)
