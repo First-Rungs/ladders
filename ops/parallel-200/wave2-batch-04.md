@@ -21,7 +21,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `cooking-basics` Cooking Basics (skill, authored; Food & farming; counts toward: culinary-arts; youth sources: 4-H: Foods and Nutrition; **likely Safety Gate:** knives and heat (Culinary Arts 15 pattern)) · merged: [PR #411](https://github.com/First-Rungs/ladders/pull/411), review: PASS WITH FIXES
 10. [x] `kitchen-science` Kitchen Science (skill, authored; Food & farming; counts toward: food-science (this batch); **likely Safety Gate:** heat and chemicals) · merged: [PR #417](https://github.com/First-Rungs/ladders/pull/417), review: PASS WITH FIXES
 11. [x] `cake-decorating` Cake Decorating (skill, authored; Food & farming; counts toward: baking-and-pastry) · merged: [PR #427](https://github.com/First-Rungs/ladders/pull/427), review: PASS WITH FIXES
-12. [ ] `cookie-baking` Cookie Baking (skill, authored; Food & farming; counts toward: baking-and-pastry; **likely Safety Gate:** oven)
+12. [x] `cookie-baking` Cookie Baking (skill, authored; Food & farming; counts toward: baking-and-pastry; **likely Safety Gate:** oven) · merged: [PR #440](https://github.com/First-Rungs/ladders/pull/440), review: PASS WITH FIXES
 13. [ ] `economics` Economics (field, authored; Business & money; parent of: money-basics, stock-market-basics)
 14. [ ] `money-basics` Money Basics (skill, authored; Business & money; counts toward: personal-finance, economics (this batch))
 15. [ ] `stock-market-basics` Stock Market Basics (skill, authored; Business & money; counts toward: economics (this batch), personal-finance; **likely Safety Gate:** no real trading accounts for minors without a parent)
@@ -101,6 +101,12 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - cake-decorating: add `cake-decorating` to `related_ladders.feeds` on `ladders/baking-and-pastry/ladder.yaml`.
 - cake-decorating: ICON-MAP row `cake-decorating,cake-decorating` (own icon: piping bag with a green rosette).
 - cake-decorating: Baking and Pastry scope note could name Cake Decorating as counting toward rung 20 (as it does for Bread Baking).
+- cookie-baking: add `cookie-baking` to `related_ladders.feeds` on `ladders/baking-and-pastry/ladder.yaml`.
+- cookie-baking: ICON-MAP row `cookie-baking,cookie-baking` (own icon: a cookie with a bite out of it and green chips).
+- cookie-baking: Baking and Pastry scope note could name Cookie Baking as counting toward rung 20 (as it does for Bread Baking).
+- cookie-baking: institutions.csv rows, if missing, for Purdue University Extension (Indiana 4-H), Nebraska Extension and University of Minnesota Extension (cited as sources; no credentials).
+- cookie-baking (Independent Review): Bread Baking's scope sends cookies to Baking and Pastry and Cooking Basics' scope does not name Cookie Baking; both could point to Cookie Baking in a minor version.
+- cookie-baking (Independent Review): Held for Jordan stays empty; Independent Review agrees no new Safety Gate is needed (oven, mixer and knife follow the pending Baking and Pastry rung 15 gate, met on rung 2; stovetop follows Culinary Arts rung 15).
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
@@ -114,3 +120,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - cooking-basics: PR #411, review PASS WITH FIXES, 14 web fetches (draft and review).
 - kitchen-science: PR #417, review PASS WITH FIXES, 18 web fetches (draft and review).
 - cake-decorating: PR #427, review PASS WITH FIXES, 18 web fetches (draft and review).
+- cookie-baking: PR #440, review PASS WITH FIXES, 20 web fetches (draft and review).
