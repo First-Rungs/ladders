@@ -142,6 +142,7 @@ export const LADDER_IDS = new Set([
   'cycling',
   'dance',
   'data-science',
+  'databases-and-data-engineering',
   'debate-and-rhetoric',
   'debate-basics',
   'dentistry',

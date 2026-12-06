@@ -1,0 +1,185 @@
+id: databases-and-data-engineering
+name: Databases and Data Engineering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: databases-and-data-engineering
+summary: >
+  Designing, building and running the systems that store data and move it to
+  where it is needed: from sorting a collection and keeping a tidy table, to
+  writing and checking SQL, designing linked databases, building pipelines,
+  running databases others depend on, designing distributed data platforms,
+  and, at master level, building and measuring data systems and setting the
+  architecture and standards for an organization's critical data, as a top
+  graduate of a master's program with a data systems focus does.
+why_it_matters: >
+  Every bank, hospital, school, shop and app keeps its records in databases
+  and moves them through pipelines, and a wrong join or a lost back-up can
+  harm many people at once. AI tools now write routine SQL, schemas and
+  pipeline code in seconds, so the field rewards young people who can say
+  exactly what the data work must do, test whether it does it, and judge
+  designs that will hold up for years.
+who_masters:
+  summary: >
+    People who master databases and data engineering tend to check every
+    detail, think through what could go wrong before they change a live
+    system, and finish what others depend on. They usually want to know how a
+    system works inside and are honest about the state of the data. The work
+    is investigative and orderly, and the rungs build each of these habits,
+    from a tidy table to a critical architecture.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: Entering data one way at rung 10, cleaning a table with a note of every change at 15 and testing queries against known answers at 30 build the habit of getting data exactly right.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: Constraints at rung 30, transactions at 50, tested restores at 70 and migrations with a way back at 80 ask the learner to plan for failure before touching data.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: A load that can be repeated at rung 30, a pipeline that records its failures at 50 and owning problems in a running system at 70 build the habit of finishing what others rely on.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Reading query plans at rung 40, building part of a database engine at 60 and tracing failures across systems at 90 ask the learner to look inside the system rather than treat it as a black box.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: Recording what was actually seen at rung 10, saying when a query looks wrong at 20 and refusing a request that breaks privacy rules at 90 build the habit of telling the truth about the data.
+  basis:
+    method: authored
+scope: >
+  Databases and data engineering as a field: organizing and modelling data;
+  tables, keys and relational design; SQL from first queries to advanced
+  queries; database design, normalization, indexing and query plans;
+  transactions and recovery; how database engines work inside; database
+  administration (back-ups, access, monitoring, tuning, migrations); data
+  pipelines and ETL, orchestration and scheduling; data warehouses and
+  dimensional models; document, key-value, column and graph stores;
+  distributed data systems, partitioning and replication; batch and stream
+  processing; data quality, lineage and governance as engineers practise
+  them; database security and privacy in the systems themselves. Courses such
+  as Carnegie Mellon's 15-445/645, Berkeley's CS 186 and Stanford's CS 245,
+  and data engineer and database administrator certifications from
+  Microsoft, Oracle, Amazon Web Services and Google mark the upper rungs.
+  Neighbouring ladders: statistics, analysis, machine learning and the
+  questions asked of data are Data Science and Analytics; how people,
+  processes and technology fit together in an organization, with databases
+  at the level an information systems degree asks, is Information Systems;
+  general programming and shipping software are Software Development; the
+  science of computation is Computer Science; attack and defence as a
+  profession is Cybersecurity; servers, devices and networks are IT Support
+  and Networking. This ladder asks only what a data engineer or database
+  professional needs of each and does not repeat their can-dos.
+  Safety and privacy: the field carries no special physical risk. Through
+  rung 30 the learner works only with their own, made-up or published public
+  data sets, and any online database, sheet or course account sits on an
+  account a parent, teacher or adviser manages within the platform's own
+  rules (the approved pattern for online activity in Esports and Game
+  Development). From rung 40 the learner handles an organization's records
+  only under its own privacy and security rules and the access a supervisor
+  grants. The ladder gives no legal advice.
+  Beyond 100 (a note, not a rung): chief data officer or head of data
+  platforms for a large organization; principal or distinguished engineer on
+  a database product; doctoral research and teaching in database systems;
+  many years of leading data architecture across an enterprise.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - computer-science
+    - software-development
+  feeds:
+    - data-science
+    - artificial-intelligence
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: CompTIA Tech+
+    issuer: CompTIA
+    rung: 30
+    url: https://www.comptia.org/en-us/certifications/tech/
+    note: Entry certification with no experience required that covers data and database basics among other technology topics. Supports the head can-dos to about this rung. Proposal until a maintainer confirms.
+  - credential: Oracle Database SQL Certified Associate (exam 1Z0-071)
+    issuer: Oracle
+    rung: 50
+    url: https://www.oracle.com/jp/education/certification/certification-exam-list/db-sql-1z0-071-exam/
+    note: A multiple-choice exam on relational concepts and SQL (joins, subqueries, set operators, changing data, constraints, views, access). Shows the SQL of this rung, not the pipeline or design work. The link is Oracle's Japanese exam listing; an English page should replace it. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in computer science or information systems with database coursework
+    issuer: Accredited universities (examples, Carnegie Mellon University 15-445/645, University of California, Berkeley CS 186)
+    rung: 70
+    url: https://15445.courses.cs.cmu.edu/fall2025/
+    note: About this rung with an undergraduate database systems course and an internship in data work. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: "Microsoft Certified: Fabric Data Engineer Associate (exam DP-700)"
+    issuer: Microsoft
+    rung: 70
+    url: https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/
+    note: Intermediate; ingesting and transforming data, managing and monitoring an analytics solution. No set years of experience. Proposal until a maintainer confirms.
+  - credential: "Microsoft Certified: Azure Database Administrator Associate (exam DP-300)"
+    issuer: Microsoft
+    rung: 70
+    url: https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/
+    note: Intermediate; security, monitoring and tuning, automation, high availability and disaster recovery for SQL Server and Azure SQL. Proposal until a maintainer confirms.
+  - credential: AWS Certified Data Engineer, Associate
+    issuer: Amazon Web Services
+    rung: 80
+    url: https://aws.amazon.com/en/certification/certified-data-engineer-associate
+    note: Recommends two to three years of data engineering or data architecture experience, so most people earn it near this rung. Proposal until a maintainer confirms.
+  - credential: Professional Data Engineer
+    issuer: Google Cloud
+    rung: 90
+    url: https://cloud.google.com/certification/data-engineer
+    note: Professional level; recommends three or more years of industry experience, one of them on Google Cloud. Proposal until a maintainer confirms.
+  - credential: Master's degree with a data systems focus (example, Carnegie Mellon University Master of Computational Data Science, Systems concentration)
+    issuer: Accredited universities (example, Carnegie Mellon University, Language Technologies Institute)
+    rung: 100
+    url: https://lti.cs.cmu.edu/academics/masters-programs/mcds.html
+    note: About this rung for a top graduate, with systems courses (advanced databases, distributed and storage systems), an internship and a team capstone. Proposal until a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: 15-445/645 Database Systems
+    publisher: Carnegie Mellon University
+    url: https://15445.courses.cs.cmu.edu/fall2025/
+    used_for: the inside of a database engine (storage, indexes, query processing, transactions, recovery, distributed systems) for rungs 60 and 70
+  - title: COMPSCI 186, Introduction to Database Systems
+    publisher: University of California, Berkeley, EECS
+    url: https://www2.eecs.berkeley.edu/Courses/COMPSCI186/index.html
+    used_for: an upper-division database course with a project that builds part of a database system (rung 60), as a second calibration point beside CMU
+  - title: Master of Computational Data Science
+    publisher: Carnegie Mellon University, Language Technologies Institute
+    url: https://lti.cs.cmu.edu/academics/masters-programs/mcds.html
+    used_for: defining rung 100 (Systems concentration with advanced databases, storage and distributed systems; internship; team capstone)
+  - title: AWS Certified Data Engineer, Associate
+    publisher: Amazon Web Services
+    url: https://aws.amazon.com/en/certification/certified-data-engineer-associate
+    used_for: the experience and scope of an associate data engineer (ingestion, transformation, orchestration, data models, life cycles, data quality) for rung 80
+  - title: Professional Data Engineer
+    publisher: Google Cloud
+    url: https://cloud.google.com/certification/data-engineer
+    used_for: the professional bar (designing processing systems, storing data, preparing it for analysis, automating workloads) for rung 90
+  - title: "Microsoft Certified: Fabric Data Engineer Associate"
+    publisher: Microsoft Learn
+    url: https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/
+    used_for: entry data engineering skills (rung 70)
+  - title: "Microsoft Certified: Azure Database Administrator Associate"
+    publisher: Microsoft Learn
+    url: https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/
+    used_for: entry database administration skills (back-ups, security, monitoring, tuning, availability) for rung 70
+  - title: Oracle Database SQL exam 1Z0-071
+    publisher: Oracle
+    url: https://www.oracle.com/jp/education/certification/certification-exam-list/db-sql-1z0-071-exam/
+    used_for: the scope of an associate SQL exam (rung 50)
+  - title: Database Architects (15-1243.00)
+    publisher: O*NET OnLine, U.S. Department of Labor
+    url: https://www.onetonline.org/link/summary/15-1243.00
+    used_for: the tasks of database architecture work and its usual preparation (rungs 80 and 90); Job Zone Four
+  - title: Intro to SQL, Querying and managing data
+    publisher: Khan Academy
+    url: https://www.khanacademy.org/computing/computer-programming/sql
+    used_for: a free first SQL course for rungs 20 and 25
+  - title: CS50's Introduction to Databases with SQL
+    publisher: Harvard University
+    url: https://cs50.harvard.edu/sql/
+    used_for: a free course on modelling, normalization, joins, views and indexes for rungs 25 to 40
+license: CC-BY-4.0
