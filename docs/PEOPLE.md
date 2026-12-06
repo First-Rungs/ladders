@@ -4,7 +4,7 @@ Status: **Draft, built and switched off.** The code is in the repository and doe
 
 ## The rulings
 
-- Reviewers are the people who send the forms (reviews, suggested changes, nominations, new ladders, credential mappings), not the GitHub account that files or merges them.
+- Credit goes to the people who send the forms (reviews, suggested changes, nominations, new ladders, credential mappings), not the GitHub account that files or merges them.
 - Contributions are tied to the sender's email address, confirmed by a link. There are no accounts and no passwords.
 - The records are kept in the private intake repository, not a hosted database.
 
@@ -36,7 +36,7 @@ An account adds nothing a reviewer needs. The confirm link proves the same thing
 - A contribution counts when it is confirmed by email **and** accepted by a maintainer.
 - At most 10 contributions count per person per week.
 - Once switched on, ladder pages will rank people by accepted contributions to that ladder, and the homepage and `/reviewers/` across the site. Ties go to more units (can-dos reviewed), then name. `rank()` in `api/_people.js` implements this.
-- Lines changed in git by a merge account, and text drafted with AI tools, are credited to no person. (The ranking code itself belongs to the reviewer-count work; it reads `community/form-contributions.json` once the switch is on, and ladder.yaml credits until then.)
+- Lines changed in git by a merge account, and text drafted with AI tools, are credited to no person. (The ranking code itself belongs to the work on showing maintainers and expert reviewers; it reads `community/form-contributions.json` once the switch is on, and ladder.yaml credits until then.)
 
 ## Maintainers
 

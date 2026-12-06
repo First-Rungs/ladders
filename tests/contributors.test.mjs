@@ -55,7 +55,7 @@ test('the homepage counts expert reviewers from the ladder files', () => {
   assert.match(home, /Expert maintained/);
   for (const id of fs.readdirSync(ldir).filter((x) => fs.existsSync(path.join(ldir, x, 'ladder.yaml')))) {
     const l = YAML.parse(fs.readFileSync(path.join(ldir, id, 'ladder.yaml'), 'utf8'));
-    const k = expertReviewerNames([l], { founders: [] }).length;
+    const k = expertReviewerNames([l]).length;
     const page = fs.readFileSync(path.join(dir, 'ladders', id, 'index.html'), 'utf8');
     assert.match(page, new RegExp(`<p class="xcount">.*<b>${k}</b> expert reviewers?`), id);
   }
@@ -113,11 +113,13 @@ test('homepage shows maintainers in the card strip and expert reviewers in light
     }
   }
   const rows = home.match(/<ul class="rvlist">[\s\S]*?<\/ul>/)[0];
+  const all = fs.readdirSync(path.join(ROOT, 'ladders')).filter((id) => fs.existsSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'))).map((id) => YAML.parse(fs.readFileSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'), 'utf8')));
+  const revs = new Set(expertReviewerNames(all).map((x) => x.toLowerCase()));
   const maint = new Set(maintainerNames(fs.readdirSync(path.join(ROOT, 'ladders')).filter((id) => fs.existsSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'))).map((id) => YAML.parse(fs.readFileSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'), 'utf8')))).map((x) => x.toLowerCase()));
   for (const p of loadPeople(ROOT)) {
     const nm = p.name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     if (maint.has(p.name.toLowerCase())) assert.ok(strip.includes(`<b class="pname">${nm}</b>`), `${p.name} in the maintainers strip`);
-    else assert.ok(rows.includes(`<b>${nm}</b>`) && !strip.includes(nm), `${p.name} in the reviewer rows`);
+    else if (revs.has(p.name.toLowerCase())) assert.ok(rows.includes(`<b>${nm}</b>`) && !strip.includes(nm), `${p.name} in the reviewer rows`);
   }
   assert.ok(home.indexOf('class="statline"') < home.indexOf('class="pstrip"'), 'stat sits above the strip');
   const about = fs.readFileSync(path.join(dir, 'about', 'index.html'), 'utf8');

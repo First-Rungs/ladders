@@ -48,7 +48,7 @@ export function buildThanks(kind, issueUrl, confirmUrl = '') {
   const confirm = CONFIRM.test(String(confirmUrl || '')) ? confirmUrl : '';
   const confirmText = confirm ? `
 Count it toward your name
-So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. Reviewers must be 18 or older.
+So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. You must be 18 or older to be credited.
 ${confirm}
 ` : '';
 
@@ -83,7 +83,7 @@ ${p('Hello,')}
 ${p(`Thank you for ${esc(what)}. It is now with the First Rungs team, who review every contribution in the open.${url ? ` You can ${a(url, 'follow it on GitHub')} (no account is needed to read it).` : ''}`)}
 ${p('Every rung is checked by people who know the field. Your time helps young people see what mastery takes.')}
 ${confirm ? `<h2 style="font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif;margin:32px 0 8px;font-size:20px;line-height:1.3;color:${COLORS.ink}">Count it toward your name</h2>
-${p('So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. Reviewers must be 18 or older.')}
+${p('So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. You must be 18 or older to be credited.')}
 ${p(a(confirm, 'Confirm that I sent it'))}` : ''}
 <h2 style="font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif;margin:32px 0 8px;font-size:20px;line-height:1.3;color:${COLORS.ink}">Become a maintainer</h2>
 ${p("If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new reviewers. This two-minute video explains the role and the path.")}

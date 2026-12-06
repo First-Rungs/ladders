@@ -23,7 +23,7 @@ export function creditItems(on = peopleOn()) {
       ? 'Reviewers are ranked by accepted contributions on each ladder page, and across the site on the <a href="/reviewers/">reviewers page</a>. Ties go to more can-dos reviewed.'
       : 'Reviewers are listed on the ladders they helped with, and across the site on the <a href="/reviewers/">reviewers page</a>.',
     'Experience, credentials and qualifications you describe are self-reported. Maintainers may ask about them before relying on them.',
-    'Reviewers must be 18 or older.',
+    'Anyone sending a form must be 18 or older.',
     'Maintainers are named on their ladders. They review and merge changes on GitHub; merging someone else\'s change is not credited as contributing it.',
     'Text drafted with AI tools is credited to First Rungs, not to any person.',
   ];
@@ -33,7 +33,7 @@ export const creditSection = (on = peopleOn()) => `<h2 id="credit">How credit wo
 <ul class="credit">${creditItems(on).map((t) => `<li>${t}</li>`).join('')}</ul>`;
 
 // One line under every form's privacy note.
-export const CREDIT_LINE = 'Reviewers must be 18 or older. <a href="/contribute/#credit">How credit works</a>.';
+export const CREDIT_LINE = 'Anyone sending a form must be 18 or older. <a href="/contribute/#credit">How credit works</a>.';
 
 export const privacyForms = (on = peopleOn()) => `<h2 id="forms">Forms</h2><p>If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers. If you give an email, the site may send you a thank-you message through its email service, Resend, and adds you to no mailing list.${on ? ' That message carries a link to confirm the contribution is yours. To count your contributions, First Rungs keeps your email address, the name you gave, whether you agreed to be credited, and which contributions you sent, in a private repository only maintainers can open. To check for copied text it also keeps a short fingerprint of what you wrote, which cannot be turned back into your words. A contribution you do not confirm within 60 days is removed from these records. Once you have confirmed, you can change how you are credited, or delete these details, at any time from <a href="/api/manage/">your reviewer link</a>.' : ''} Forms are for adults, 18 or older.</p>`;
 
