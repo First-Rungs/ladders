@@ -1,0 +1,60 @@
+id: modeling
+name: Modeling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fashion-design
+summary: Showing clothes and ideas with the body and face, from standing tall and walking with confidence to walking in a school or community fashion show, working with a photographer on a planned shoot and understanding how the modeling business works, its rights, its risks and how to stay safe.
+why_it_matters: Designers, photographers and brands need people who can show how a garment moves and what a picture should feel like. Modeling also builds poise, teamwork with a crew, care for one's own health and a clear head about scams and pressure, which help in any job that faces the public.
+scope: Posture, walking and posing; runway work in school, community and charity shows; working with photographers, stylists and designers on planned shoots; a portfolio a parent manages; the modeling business, its contracts, rights and scams; health and body image. Designing and making clothes is Fashion Design; taking photographs is Photography; acting on stage or screen belongs to the theater and film ladders. This ladder never asks a learner to change their body to fit an industry standard, never asks for swimwear, underwear or revealing outfits or poses, and stops short of professional paid work while the learner is a minor.
+rungs:
+- slug: walk-and-pose
+  name: Walk and pose
+- slug: show-the-clothes
+  name: Show the clothes
+- slug: plan-a-shoot
+  name: Plan a shoot
+- slug: know-the-business
+  name: Know the business
+counts_toward:
+- ladder: fashion-design
+  rung: 5
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - fashion-design
+  - photography
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Fashion Design field ladder, rungs 0 to 25 and its rung 25 fitting rules
+  publisher: First Rungs
+  url: https://github.com/First-Rungs/ladders/tree/main/ladders/fashion-design
+  used_for: the counts_toward placement (rung 5) and the fitting, changing and photo rules rungs 2 and 3 tie to
+- title: Modeling scams
+  publisher: U.S. Federal Trade Commission
+  url: https://consumer.ftc.gov/articles/modeling-scams
+  used_for: the warning signs of modeling and talent scams (rungs 3 and 4)
+- title: Child models
+  publisher: Model Alliance
+  url: https://www.modelalliance.org/child-models
+  used_for: the rights and protections of young models (rung 4; cited, never copied)
+- title: Child Model Frequently Asked Questions
+  publisher: New York State Department of Labor
+  url: https://dol.ny.gov/child-model-frequently-asked-questions
+  used_for: an example of state rules for child models, such as permits, hours and trust accounts (rung 4)
+- title: Child entertainment laws by state
+  publisher: U.S. Department of Labor, Wage and Hour Division
+  url: https://www.dol.gov/agencies/whd/state/child-labor/entertainment
+  used_for: where to find each state's rules for young performers and models (rung 4)
+- title: Body image and self-esteem
+  publisher: KidsHealth (Nemours)
+  url: https://kidshealth.org/en/teens/body-image.html
+  used_for: a healthy view of one's own body (rungs 1 to 4)
+license: CC-BY-4.0

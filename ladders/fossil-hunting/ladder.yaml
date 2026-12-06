@@ -1,0 +1,94 @@
+id: fossil-hunting
+name: Fossil Hunting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: paleontology
+summary: >
+  Finding, identifying and recording fossils, from looking closely at a fossil
+  and telling body fossils from trace fossils, to knowing where fossils are
+  found and where collecting is allowed, naming common fossils to their major
+  group with a guide or key, and keeping a numbered, catalogued collection
+  gathered lawfully and safely from the surface.
+why_it_matters: >
+  A fossil found by the learner's own hand turns deep time from a story into
+  evidence. Fossil hunting teaches close looking, checking features before
+  naming, honest records of place and layer, and respect for the laws that keep
+  important fossils in public hands. Apps now suggest a fossil's name from a
+  photo; the learner who can check that guess against the specimen's features
+  and record where it came from is the one paleontology still needs.
+scope: >
+  Surface fossil hunting for a young collector: what a fossil is, body and
+  trace fossils, how fossils form and are preserved, why they are found in
+  sedimentary rock, finding lawful sites through state geological surveys,
+  museums and clubs, picking up loose pieces from the surface, field notes,
+  identifying common fossils to their major group with field guides and
+  online keys, naming the likely period from a known rock unit, labelling and
+  cataloguing a collection, checking an identification app, and collecting law
+  and field safety. It is the natural first step of the Paleontology field
+  ladder, and its top rung meets every can-do of that ladder's rung 20. Rock
+  layers and the time scale, correlating layers, digs, fossil preparation and
+  research belong to the field ladder (rungs 25 and up). It does not count
+  toward Earth Science and Geology: its rung 20 is about minerals, the rock
+  cycle and local rocks, which this skill does not teach, and its rung 10 also
+  asks for weathering, erosion and a mineral scratch test. This skill covers
+  Earth Science and Geology 10 head-2 (layers and the fossils in them), hands-2
+  (finding and sketching layers or a fossil) and heart-1 (labelling and
+  collecting only where allowed); Rock and Mineral Identification is the skill
+  that counts toward that ladder. The learner collects from the surface only:
+  a rock hammer or chisel is used only with a qualified adult beside them, and
+  hammer work without that adult waits for Paleontology rung 35. No rung has
+  the learner enter an abandoned mine, tunnel or shaft, climb or stand beneath
+  a cliff or quarry face, collect in a national park, keep a fossil of an
+  animal with a backbone found on US federal land, or use acids, solvents or
+  power tools to clean fossils.
+rungs:
+- slug: first-fossils
+  name: First Fossils
+- slug: where-fossils-are-found
+  name: Where Fossils Are Found
+- slug: naming-fossils
+  name: Naming Fossils with a Guide
+- slug: a-catalogued-collection
+  name: A Catalogued Fossil Collection
+counts_toward:
+- ladder: paleontology
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - paleontology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Observing Fossils, a classroom activity
+  publisher: The Paleontological Society
+  url: https://www.paleosoc.org/assets/docs/Observing-Fossils-Activity.pdf
+  used_for: looking at a fossil from all sides, drawing two views, showing its size and writing a description (rung 1)
+- title: Digital Atlas of Ancient Life
+  publisher: Paleontological Research Institution
+  url: https://www.digitalatlasofancientlife.org/
+  used_for: regional fossil field guides, a free identification app, an open textbook and 3D models behind the identification can-dos (rungs 3 and 4)
+- title: Finding fossils (fossil collecting rules and ethics)
+  publisher: Cincinnati Museum Center
+  url: https://www.cincymuseum.org/finding-fossils
+  used_for: landowner permission, care for the site, traffic at road cuts, collecting with a buddy, notes and bags for each find (rungs 2 and 4)
+- title: Laws, regulations and policies (Fossils and Paleontology)
+  publisher: US National Park Service
+  url: https://www.nps.gov/subjects/fossils/fossil-protection.htm
+  used_for: the Paleontological Resources Preservation Act, no collecting in national parks, and vertebrate fossils on federal land (rungs 2 and 4); reused from the live Paleontology ladder, not reopened
+- title: Can I Keep This? A guide to collecting on public lands
+  publisher: Bureau of Land Management
+  url: https://www.blm.gov/sites/default/files/docs/2021-10/Can%20I%20Keep%20This%202021%20-%20508%20Final%20Version.pdf
+  used_for: reasonable amounts of common invertebrate and plant fossils where allowed, vertebrate fossils by permit only (rungs 2 and 4); reused from live ladders, not reopened
+- title: Paleontology field ladder, rungs 10 to 35
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/paleontology/
+  used_for: the rung 20 can-dos restated on rung 4, and the safety wording of rungs 20 and 35
+license: CC-BY-4.0
