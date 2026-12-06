@@ -40,7 +40,7 @@ function visitorKey(req) {
 }
 
 // Returns 0 when this visitor may send now, else the seconds to wait. Records the send when allowed.
-export function visitorWait(req, now = Date.now(), scope = '') {
+export function visitorWait(req, now = Date.now(), scope = '', limits = PER_VISITOR) {
   if (seen.size > 5000) for (const [k, t] of seen) if (!t.length || now - t[t.length - 1] > DAY) seen.delete(k);
   // Still too many (e.g. someone cycling addresses): forget the earliest-seen visitors.
   // The site-wide cap below still bounds what reaches GitHub.
@@ -48,7 +48,7 @@ export function visitorWait(req, now = Date.now(), scope = '') {
   const key = scope + visitorKey(req);
   const times = (seen.get(key) || []).filter((t) => now - t < DAY);
   let wait = 0;
-  for (const { windowMs, max } of PER_VISITOR) {
+  for (const { windowMs, max } of limits) {
     const inWindow = times.filter((t) => now - t < windowMs);
     if (inWindow.length >= max) wait = Math.max(wait, Math.ceil((inWindow[0] + windowMs - now) / 1000));
   }

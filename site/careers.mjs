@@ -152,7 +152,7 @@ export function careerProfiles({ root, byId }) {
 }
 
 export function careerPages(ctx) {
-  const { root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct } = ctx;
+  const { root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct, requestButton = () => '', REQUEST_JS = '' } = ctx;
   const n = (x) => x.toLocaleString('en-US');
   const data = careerProfiles(ctx);
   if (!data) return 0;
@@ -268,6 +268,7 @@ ${payTile(f, c.onet_soc)}
 ${outlookTile(f, c.onet_soc)}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
 </ul>
 <p class="actions"><a class="btn secondary" href="/compare/?kind=careers&amp;c=${c.slug}">Compare with other careers</a></p>
+${REQUEST_JS ? `<div class="reqrow">${requestButton('career', c.onet_soc, { label: 'I want this career' })}<p class="hint">A request tells First Rungs which careers people want built out first. Requests are anonymous and counted only as totals.</p></div>` : ''}
 <h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
 <p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
 <ul class="chips cp-loose cp-prep">${[[l, 'Field ladder that prepares you most'], ...c.foundations.map((e) => [byId[e.ladder], `Foundations and Life Skills · aim for ${e.band[0]}–${e.band[1]}`]), ...c.supporting.map((e) => [byId[e.ladder], `Supporting · aim for ${e.band[0]}–${e.band[1]}`])].map(([x, m]) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-field', 14)}${esc(m)}</small></span></a></li>`).join('')}${skillsFor(l).map((x) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-skill', 14)}Skill ladder · counts toward ${esc(l.name)}</small></span></a></li>`).join('')}</ul>
@@ -284,7 +285,7 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
 ${experienceSection(c, l, { esc, expItem })}
 <h2 id="method">How the targets are set</h2>
 <p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
-<p class="cp-basis">${ONET_CREDIT(c.onet_soc)}${BLS_CREDIT(f)} Automation bands: First Rungs' method (ae1) from published research.</p>`;
+<p class="cp-basis">${ONET_CREDIT(c.onet_soc)}${BLS_CREDIT(f)} Automation bands: First Rungs' method (ae1) from published research.</p>${REQUEST_JS ? `\n<script>${REQUEST_JS}</script>` : ''}`;
     write(`careers/${c.slug}`, page({ title: `${c.name} (${c.generated ? 'draft' : 'pilot'})`, desc: c.role ? `The First Rungs ladders that best prepare a young person to work as ${c.role}, and ways to build experience before the first job.` : `${c.name}: the First Rungs ladders that best prepare a young person for this career, and how far up each to climb.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', css: css + CAREER_CSS_ALL, body }));
   }
 
@@ -342,8 +343,8 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 <div id="all-careers">${fams.map((f) => { const count = f.ids.reduce((m, id) => m + umbrellas[id].length, 0); return `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg({ slug: f.slug }, 36)}${esc(f.name)} <span class="count">${f.ids.length} ${f.ids.length === 1 ? 'field' : 'fields'} · ${count} ${count === 1 ? 'career' : 'careers'}</span></h2>
 <ul class="fgroups">${f.ids.map(group).join('')}</ul></section>`; }).join('')}
 <section class="family" id="waiting" data-group aria-labelledby="h-waiting"><h2 id="h-waiting">No field ladder prepares for these yet <span class="count">${waiting.length} careers</span></h2>
-<p class="cp-what">No live field ladder prepares for these careers yet. They link to O*NET OnLine until one does.</p>
-<ul class="chips cp-loose">${waiting.sort((a, b) => a.title.localeCompare(b.title)).map((r) => `<li data-item>${careerChip(r, null)}</li>`).join('')}</ul></section></div>
+<p class="cp-what">No live field ladder prepares for these careers yet. They link to O*NET OnLine until one does.${REQUEST_JS ? ' Request a ladder for any of them; requests are anonymous and counted only as totals.' : ''}</p>
+<ul class="chips cp-loose">${waiting.sort((a, b) => a.title.localeCompare(b.title)).map((r) => `<li data-item${REQUEST_JS ? ' class="reqitem"' : ''}>${careerChip(r, null)}${requestButton('career', r.onet_soc, { label: 'Request a ladder', name: r.title, small: true })}</li>`).join('')}</ul></section></div>
 <h2 id="method">How career pages set their targets</h2>
 <ol>
 <li><b>Ratings.</b> O*NET rates how important each of its skills and knowledge areas is to each career, 0 to 100. Career pages use the O*NET 31.0 Database ratings, shown 0 to 100 as on O*NET OnLine.</li>
@@ -353,7 +354,7 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 <li><b>Limits.</b> Importance says how much an element matters, not how much of it a new hire has. The bands are a guide that the full data pass and expert review will refine.</li>
 </ol>
 <p class="cp-basis">Career list and ratings from the <a href="https://www.onetcenter.org/database.html">O*NET&reg; Database</a> by USDOL/ETA, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs grouped the careers under its ladders; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.</p>
-<script>${CAREER_JS}</script>`;
+<script>${CAREER_JS}</script>${REQUEST_JS ? `<script>${REQUEST_JS}</script>` : ''}`;
   write('careers', page({ wide: true, title: 'Careers (preview)', desc: 'Careers grouped under the First Rungs field ladder each one climbs, each with a draft career page.', crumbs: '<a href="/">Home</a>', css: css + CAREER_CSS + '\n.cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr))}', body: idx }));
   return data.careers.length;
 }
