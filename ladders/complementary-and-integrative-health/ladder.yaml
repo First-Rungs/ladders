@@ -1,0 +1,190 @@
+id: complementary-and-integrative-health
+name: Complementary and Integrative Health
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: complementary-and-integrative-health
+summary: >
+  Understanding and, as a licensed professional, practising complementary
+  health approaches such as massage and bodywork and acupuncture inside
+  coordinated, evidence-based care: from noticing how the body feels and
+  keeping simple self-care habits, to reading the evidence and telling
+  supported practices from unproven ones, training hands-on only in accredited
+  programs, and, at master level, practising under a full license with a
+  master's degree, coordinating care with physicians and teaching others to
+  judge the evidence honestly.
+why_it_matters: >
+  Many people use massage, acupuncture, yoga, meditation, herbs and supplements,
+  often without telling their doctors, and the claims made for them range from
+  reasonably supported to unfounded or unsafe. The field needs young people who
+  can read evidence, work safely within a license, refer to physicians when
+  something is serious and never let an unproven practice replace proven care.
+  AI tools now write wellness copy and session plans in seconds, so judging
+  those claims against the evidence is part of the work.
+who_masters:
+  summary: >
+    People who master complementary and integrative health tend to be honest
+    about what the evidence shows, careful before they touch or advise anyone,
+    and attentive to what each client needs. They usually work closely with
+    physicians and other clinicians and keep asking how a claim was tested.
+    The rungs build each habit through practice, from a self-care chart to
+    licensed practice in an integrative team.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner tells a testimonial from a fair test at rung 20, writes what the evidence does and does not show at rung 25, explains the evidence plainly to clients at rung 70 and reports results that did not work at rung 90.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner checks with a parent before trying an herbal product at rung 10, learns the warning signs that need a doctor at rung 30, screens for contraindications and red flags at rung 60 and refers a client to a physician before any session at rung 70.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner accepts a no to touch at rung 5, invites peers to sit out of a practice at rung 30, stops a session the moment a client withdraws consent at rung 60 and raises a client's worrying sign with their physician at rung 80.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: The learner asks a practitioner how they decide to refer at rung 30, works under licensed staff at rung 50, treats clients inside an integrative team at rung 80 and manages complex clients with physicians at rung 100.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks how people know a claim is true at rung 15, reads a systematic review summary at rung 40 and appraises trials and their sham controls at rung 90.
+  basis:
+    method: authored
+scope: >
+  Complementary and integrative health as NCCIH defines it: non-mainstream
+  approaches used with conventional care (complementary) or coordinated with it
+  (integrative), as distinct from approaches used instead of it (alternative),
+  which this ladder never encourages. It covers the licensed professions of
+  massage therapy and bodywork, acupuncture and East Asian medicine, and
+  naturopathic medicine; mind and body practices such as mindfulness, yoga and
+  tai chi as self-care and as subjects of research; natural products (herbs and
+  supplements) only as subjects of evidence and safety, never of advice; how
+  to read evidence (NCCIH, Cochrane reviews, randomized trials, placebo and
+  sham controls); consent, boundaries and scope of practice; and the
+  accreditation, exams and licensing of each profession (COMTA-accredited or
+  state-approved massage programs and the MBLEx; ACAHM-accredited acupuncture
+  programs and NCCAOM certification; CNME-accredited naturopathic programs and
+  NPLEX). Licensing differs by state, and the learner checks their own state's
+  rules. This ladder says what a learner can do and points to the programs and
+  boards that teach and check it; it never teaches a technique, a herb, a
+  supplement or a dose, and it never presents an unproven therapy as
+  effective. Neighbouring ladders: Chiropractic and Osteopathy holds spinal
+  manipulation and those two professions; Medicine, Nursing and Physical and
+  Occupational Therapy hold conventional clinical care; Nutrition holds diet
+  and dietetics; Mindfulness, Yoga and Fitness and Strength hold those
+  practices as skills; Psychology holds mental health. This ladder asks only
+  what an integrative practitioner needs of each.
+  Safety: rungs 0 to 50 are self-care for the learner's own body, evidence
+  literacy and learning about the professions; no rung below 60 has the
+  learner practise massage or bodywork techniques, needling, cupping,
+  manipulation or any other hands-on therapy on another person, and no rung
+  ever has the learner give or advise on a medicine, herb or supplement unless
+  a full license covers it. Hands-on technique on other people starts at rung
+  60, only as an adult student in an accredited or state-approved program under
+  faculty (Safety Gate), and independent practice only under a state license.
+  Beyond 100 (a note, not a rung): the Doctor of Naturopathic Medicine from a
+  CNME-accredited four-year program with NPLEX and a license where states
+  license naturopathic doctors; doctoral degrees in acupuncture; fellowships in
+  integrative medicine for physicians, nurse practitioners and other licensed
+  clinicians; and research careers in complementary and integrative health.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - first-aid
+    - mindfulness
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Taught and judged by the course instructor on manikins. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Massage and Bodywork Licensing Examination (MBLEx) and a state massage therapy license
+    issuer: Federation of State Massage Therapy Boards and state massage therapy boards
+    rung: 70
+    url: https://fsmtb.org/mblex-faqs/
+    note: The MBLEx is open to students and graduates of a state-approved massage program and leads to a license from the state board; most states regulate massage therapy. The field's base license, at the low end of the licensed-field band. Proposal until a maintainer confirms.
+  - credential: NCCAOM examination modules (Foundations of Oriental Medicine, Acupuncture with Point Location, Biomedicine)
+    issuer: National Certification Commission for Acupuncture and Oriental Medicine
+    rung: 80
+    url: https://onetonline.org/link/certinfo/0338-A
+    note: Usually taken near the end of an ACAHM-accredited acupuncture program. Proposal until a maintainer confirms.
+  - credential: Admission to a CNME-accredited Doctor of Naturopathic Medicine program
+    issuer: Council on Naturopathic Medical Education (accredited programs)
+    rung: 80
+    url: https://cnme.org/accredited-programs/
+    note: A four-year doctoral program, usually after a bachelor's degree; online programs are not accredited and do not lead to licensure. NPLEX and the license sit past 100. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Diplomate in Acupuncture (Dipl.Ac.) and a state acupuncture license
+    issuer: National Certification Commission for Acupuncture and Oriental Medicine and state boards
+    rung: 100
+    url: https://onetonline.org/link/certinfo/0338-A
+    note: Most states that regulate acupuncture require NCCAOM certification, and many require graduation from an ACAHM-accredited program. Proposal until a maintainer confirms.
+  - credential: Master's degree in acupuncture from an ACAHM-accredited program
+    issuer: Accredited schools (Accreditation Commission for Acupuncture and Herbal Medicine)
+    rung: 100
+    url: https://www.acahm.org/faqs
+    note: About this rung with the national certification and a state license. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Fellowship in Integrative Medicine
+    issuer: Andrew Weil Center for Integrative Medicine, University of Arizona
+    rung: 100
+    url: https://awcim.arizona.edu/education/fellowship/
+    note: Past 100. A two-year fellowship open to licensed physicians, advanced practice nurses, pharmacists, physician assistants and some other licensed clinicians. Listed so families can see where the path continues. Proposal until a maintainer confirms.
+sources:
+  - title: "Complementary, alternative, or integrative health: what's in a name?"
+    publisher: National Center for Complementary and Integrative Health (NCCIH), NIH
+    url: https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name
+    used_for: the definitions of complementary, alternative and integrative health and the grouping of approaches by nutritional, psychological and physical input (scope, rungs 15 and 20)
+  - title: Are you considering a complementary health approach?
+    publisher: NCCIH, NIH
+    url: https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach
+    used_for: the evidence and safety habits the ladder teaches (check the evidence, tell all providers, natural is not the same as safe, never replace or delay conventional care) at rungs 10 to 30 and 70 to 100
+  - title: Know the Science
+    publisher: NCCIH, NIH
+    url: https://www.nccih.nih.gov/health/know-science
+    used_for: evidence literacy for learners (reading health research, interactions, natural products) at rungs 20 and 25
+  - title: "Massage therapy: what you need to know"
+    publisher: NCCIH, NIH
+    url: https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know
+    used_for: the limited, mostly short-term evidence for massage, its rare serious risks, never delaying care, and state licensing (rungs 40, 60 and 70)
+  - title: "Acupuncture: effectiveness and safety"
+    publisher: NCCIH, NIH
+    url: https://www.nccih.nih.gov/health/acupuncture-effectiveness-and-safety
+    used_for: where evidence suggests benefit, where acupuncture does no better than sham, nonspecific effects, sterile single-use needles and state licensing (rungs 25, 60, 70 and 90)
+  - title: Cochrane Complementary Medicine
+    publisher: Cochrane
+    url: https://cam.cochrane.org/
+    used_for: systematic reviews of complementary and integrative health as the evidence standard learners read at rung 40 and appraise at rung 90
+  - title: Frequently asked questions
+    publisher: Accreditation Commission for Acupuncture and Herbal Medicine (ACAHM, formerly ACAOM)
+    url: https://www.acahm.org/faqs
+    used_for: accreditation of master's and doctoral acupuncture programs and the role of NCCAOM certification in state licensure (rungs 50, 80 and 100)
+  - title: Diplomate in Acupuncture (certification record)
+    publisher: CareerOneStop certification finder on O*NET OnLine, U.S. Department of Labor
+    url: https://onetonline.org/link/certinfo/0338-A
+    used_for: the NCCAOM Diplomate in Acupuncture, its exam and renewal (rungs 80 and 100)
+  - title: MBLEx frequently asked questions
+    publisher: Federation of State Massage Therapy Boards
+    url: https://fsmtb.org/mblex-faqs/
+    used_for: eligibility for the MBLEx (enrolment in or graduation from a state-approved program) and its role in state licensure (rung 70)
+  - title: Commission on Massage Therapy Accreditation (accreditor profile)
+    publisher: Council for Higher Education Accreditation
+    url: https://www.chea.org/commission-massage-therapy-accreditation
+    used_for: COMTA as the U.S. Department of Education-recognized accreditor of massage therapy programs (rungs 50 and 60)
+  - title: Accredited naturopathic schools
+    publisher: Council on Naturopathic Medical Education
+    url: https://cnme.org/accredited-programs/
+    used_for: the four-year ND programs, NPLEX, eligibility for licensure only where states regulate naturopathic doctors, and online programs not qualifying (rungs 50 and 80, beyond 100)
+  - title: The Andrew Weil Center for Integrative Medicine Fellowship
+    publisher: University of Arizona
+    url: https://awcim.arizona.edu/education/fellowship/
+    used_for: integrative medicine fellowships as a path beyond 100 for licensed clinicians
+  - title: Master of Acupuncture
+    publisher: Bastyr University
+    url: https://bastyr.edu/academics/acupuncture-east-asian-medicine/master-acupuncture
+    used_for: the shape of a master's in acupuncture (about three years, science prerequisites, CPR before clinic, several hundred supervised clinic hours, preparation for NCCAOM and licensure) when defining rungs 80 to 100; the page said it was not accepting applications when opened
+license: CC-BY-4.0
