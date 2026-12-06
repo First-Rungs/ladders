@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-College English and literature teachers,78760,1,,,25-1123,BLS OOH Postsecondary Teachers (Pay; May 2025)
-Editors,77920,1,41250,153700,27-3041,BLS OOH Editors (Pay; May 2025)
-Writers and authors,76910,1,44310,139870,27-3043,BLS OOH Writers and Authors (Pay; May 2025)
-High school teachers,72040,1,48780,107600,25-2031,BLS OOH High School Teachers (Pay; May 2025)
-Librarians and library media specialists,68270,1,43660,103990,25-4022,BLS OOH Librarians and Library Media Specialists (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Media and Communication Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+College English and literature teachers,78760,1,,,25-1123,25-1123.00,BLS OOH Postsecondary Teachers (Pay; May 2025)
+Editors,77920,1,41250,153700,27-3041,27-3041.00,BLS OOH Editors (Pay; May 2025)
+Writers and authors,76910,1,44310,139870,27-3043,27-3043.00,BLS OOH Writers and Authors (Pay; May 2025)
+High school teachers,72040,1,48780,107600,25-2031,25-2031.00,BLS OOH High School Teachers (Pay; May 2025)
+Librarians and library media specialists,68270,1,43660,103990,25-4022,25-4022.00,BLS OOH Librarians and Library Media Specialists (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Media and Communication Occupations home (May 2025)
