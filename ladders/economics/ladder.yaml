@@ -49,8 +49,8 @@ scope: >
   custodian who decides each trade). No rung asks for a family's or a child's
   own financial figures to be shared; surveys use anonymous answers.
   Beyond 100 (a note, not a rung): the Certified Business Economist credential
-  from NABE, which adds years of applied work; a doctorate in economics and an
-  independent research record; and leading the economics work of a central
+  from NABE, which adds two years of applied work, an exam and required
+  courses; a doctorate in economics and an independent research record; and leading the economics work of a central
   bank, ministry, international organization or large firm.
 rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
 maintainers: []
@@ -92,12 +92,12 @@ credential_crosswalk:
     issuer: Federal Reserve System
     rung: 50
     url: https://www.federalreserve.gov/aboutthefed/educational-tools/national-high-school-fed-challenge.htm
-    note: A team economics research paper on the year's theme; signals the rung 50 team analysis can-do. Proposal until the issuer or a maintainer confirms.
+    note: Teams in grades 9 to 12 write an economics research paper on the year's theme, judged by the Federal Reserve Bank of New York; no prior economics course is required. A strong paper signals the rung 50 team analysis can-do; the rung's questioning part is checked by a teacher or mentor. Proposal until the issuer or a maintainer confirms.
   - credential: College Fed Challenge (team monetary policy presentation)
     issuer: Federal Reserve System
     rung: 70
     url: https://www.federalreserve.gov/aboutthefed/educational-tools/college-fed-challenge-overview.htm
-    note: About rungs 60 to 70 for college teams that analyse the economy and defend a policy recommendation under judges' questions. Proposal until the issuer or a maintainer confirms.
+    note: About rungs 60 to 70. Undergraduate teams present current conditions, a forecast, risks and a monetary policy recommendation, then answer judges' questions. Proposal until the issuer or a maintainer confirms.
   - credential: Bachelor's degree in economics
     issuer: Accredited universities
     rung: 70
@@ -116,7 +116,7 @@ sources:
   - title: CBE Candidate Information
     publisher: National Association for Business Economics (NABE)
     url: https://www.nabe.com/nabe/NABE/CBE/CBE_Candidate_Information.aspx
-    used_for: the Beyond 100 note (the professional credential needs two years of applied work and membership)
+    used_for: the Beyond 100 note (the professional credential needs two years of applied work, NABE membership, an exam and required courses)
   - title: AP Microeconomics, course page
     publisher: College Board
     url: https://apcentral.collegeboard.org/courses/ap-microeconomics
@@ -148,7 +148,7 @@ sources:
   - title: American Business merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/american-business
-    used_for: "rung 40 placement only (free enterprise, how interest rates, taxes and spending affect business); cited as merit badge: American Business, and its title is not used as a rung"
+    used_for: rung 40 placement only (free enterprise, how interest rates, taxes and spending affect business); no wording reused
   - title: Principles of Economics 3e
     publisher: OpenStax, Rice University
     url: https://openstax.org/details/books/principles-economics-3e

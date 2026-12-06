@@ -53,3 +53,6 @@ The Council for Economic Education's site (opened: K to 12 standards, National E
 - MIT OpenCourseWare: https://ocw.mit.edu/
 - Open Library economics subject: https://openlibrary.org/subjects/economics
 - Reused from live ladders: Econ Lowdown, Federal Reserve Education, JA BizTown
+
+## Checked at Independent Review
+Opened: College Fed Challenge overview, AEA students page, EconEdLink, Crash Course economics topic, Khan Academy economics (page loads; content not readable), Open Library economics subject (adult titles in view, so link titles now say a parent or librarian picks first readers), BLS CPI. Still unopened: FRED, MIT OpenCourseWare. The High School Fed Challenge is a written paper judged by the Federal Reserve Bank of New York, with no presentation, so the rung 50 example now has the teacher, not a judge, ask the questions.
