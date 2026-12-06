@@ -28,7 +28,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers) — PR #703, review PASS WITH FIXES
 17. [x] `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership) — PR #714, review PASS
 18. [x] `law-enforcement` Law Enforcement (field, authored; Leadership & service; youth sources: merit badge: Crime Prevention; **likely Safety Gate:** ride-alongs and Explorer posts; no weapons) — PR #723, review PASS WITH FIXES; seven Safety Gates (rungs 30, 35, 40, 50, 60) and the weapons ruling held for Jordan (merged as Draft)
-19. [ ] `personal-safety` Personal Safety and Crime Prevention (skill, authored; Leadership & service; counts toward: family-life; youth sources: merit badge: Crime Prevention)
+19. [x] `personal-safety` Personal Safety and Crime Prevention (skill, authored; Leadership & service; counts toward: family-life; youth sources: merit badge: Crime Prevention) — PR #731, review PASS; counts toward Security Management 15 instead (Family Life 0 not met; catalog parent_field follow-up filed)
 20. [ ] `community-volunteering` Community Volunteering (skill, authored; Leadership & service; counts toward: leadership; **likely Safety Gate:** supervision by unfamiliar adults)
 
 ## Held for Jordan
@@ -163,6 +163,9 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Law Enforcement: check 9 (tools/check.mjs) flags the policing word for a uniformed officer on regular rounds, which BLS and O*NET use in job titles; the ladder works around it ("uniformed police officer", "beat"). Ruling or tools change: allow the policing term as the ski term is allowed.
 - Law Enforcement: institutions.csv candidates IADLEST, Exploring (Learning for Life), National Crime Prevention Council, Police Executive Research Forum, ASU Center for Problem-Oriented Policing.
 
+- Personal Safety and Crime Prevention: brand/ICON-MAP.csv row `personal-safety,personal-safety` (new icon icons/personal-safety.svg, a person under a green roof).
+- Personal Safety and Crime Prevention: catalog/catalog.csv parent_field is `family-life`, but the ladder counts toward Security Management 15 (Family Life 0 needs household jobs, handwashing and thanks, not personal safety; mapping in docs/dossiers/personal-safety.md). Change parent_field to `security-management` (optionally add `law-enforcement` once that ladder merges), and add `personal-safety` to `feeds` on the live Security Management ladder.
+
 - Student Government: brand/ICON-MAP.csv row `student-government,student-government` (new icon icons/student-government.svg, a ballot box with a green ballot and check).
 - Student Government: add `student-government` to `related_ladders.feeds` on the live Civics and Government and Leadership ladders (counts toward Civics and Government 15 and Leadership 30; mapping in docs/dossiers/student-government.md).
 - Student Government: institutions.csv candidates National Association of Student Councils (now under the National Principals Association), The American Legion (Boys State), American Legion Auxiliary (Girls State), YMCA Youth and Government.
@@ -202,5 +205,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - model-un: PR #703, PASS WITH FIXES, Fetched: NMUN, Best Delegate (UN Main Bodies and UNA-USA refused; reused links marked unverified).
 
 - law-enforcement: PR #723, PASS WITH FIXES (Independent Review; IADLEST link fixed), Fetched: BLS OOH police, Crime Prevention merit badge, Exploring law enforcement, IADLEST model standards, NIJ de-escalation, FBI training, NCPC, POP Center, PERF ICAT, COPS task force report.
+
+- personal-safety: PR #731, PASS (Independent Review), Fetched: KidSmartz, NetSmartz, CyberTipline, NCPC home tips, International CPTED Association, ReportFraud.
 
 - student-government: PR #714, PASS (Independent Review), Fetched: NASC about page, Boys State, YMCA Youth and Government, Robert's Rules; link checks by curl.
