@@ -38,7 +38,7 @@ numbers_as_of: December 2026
 
 *Projected percent change in jobs, 2025 to 2035. Data: [growth.csv](https://github.com/First-Rungs/ladders/blob/main/articles/data/prosthetics-and-orthotics/growth.csv). Sources: BLS Occupational Outlook Handbook pages linked in the table above; all jobs from the [BLS news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm).*
 
-Orthotist and prosthetist jobs are expected to grow much faster than all jobs, but the profession is small: about 1,200 new jobs over ten years ([BLS Handbook, Orthotists and Prosthetists](https://www.bls.gov/ooh/healthcare/orthotists-and-prosthetists.htm)). Medical appliance technician jobs are expected to grow a little more slowly than all jobs.
+Orthotist and prosthetist jobs are expected to grow much faster than all jobs, but the profession is small: about 1,200 new jobs over ten years ([BLS Handbook, Orthotists and Prosthetists](https://www.bls.gov/ooh/healthcare/orthotists-and-prosthetists.htm)). Medical appliance technician jobs are expected to grow 3%, close to the rate for all jobs.
 
 ## How people get there
 

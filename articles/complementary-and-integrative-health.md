@@ -42,7 +42,7 @@ BLS expects massage therapist jobs to grow more than four times as fast as all j
 
 ## How people get there
 
-- **Massage therapists train in a program and are usually licensed.** BLS lists a postsecondary nondegree award as the typical entry education. It says most states require a license or registration, usually after an approved program and an exam, and that other common requirements include a background check, liability insurance and CPR certification ([BLS Handbook, Massage Therapists](https://www.bls.gov/ooh/healthcare/massage-therapists.htm)). The [Federation of State Massage Therapy Boards](https://fsmtb.org/mblex-faqs/) runs the MBLEx licensing exam.
+- **Massage therapists train in a program and are usually licensed.** BLS lists a postsecondary nondegree award as the typical entry education. It says most states require a license or registration, usually after an approved program and an exam, and that other requirements may include a background check, liability insurance and CPR certification ([BLS Handbook, Massage Therapists](https://www.bls.gov/ooh/healthcare/massage-therapists.htm)). The [Federation of State Massage Therapy Boards](https://fsmtb.org/mblex-faqs/) runs the MBLEx licensing exam.
 - **Acupuncturists** study in master's or doctoral programs accredited by the [Accreditation Commission for Acupuncture and Herbal Medicine](https://www.acahm.org/faqs) and take national certification exams from the National Certification Board for Acupuncture and Herbal Medicine (formerly NCCAOM); state licensing rules differ.
 - **Naturopathic doctors** study in four-year programs accredited by the [Council on Naturopathic Medical Education](https://cnme.org/accredited-programs/). Not every state licenses them.
 

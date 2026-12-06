@@ -49,7 +49,7 @@ Optometrist jobs are expected to grow much faster than all jobs. BLS notes that 
 
 ## Degrees and credentials
 
-- **Assistant and optician certifications.** [IJCAHPO](https://www.jcahpo.org/certification/certifications/certified-ophthalmic-assistant/) certifies ophthalmic assistants, and [ABO-NCLE](https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Basic-Certification.aspx) certifies opticians and contact lens technicians.
+- **Assistant and optician certifications.** [IJCAHPO](https://www.jcahpo.org/certification/certifications/certified-ophthalmic-assistant/) certifies ophthalmic assistants, and [ABO-NCLE](https://www.abo-ncle.org/) certifies opticians and contact lens technicians.
 - **Board certification for optometrists** is optional, BLS says ([BLS Handbook, Optometrists](https://www.bls.gov/ooh/healthcare/optometrists.htm)); the American Board of Optometry awards it (see [O*NET's certification listing](https://www.onetonline.org/link/certinfo/9147-B)).
 - **The ladder's own crosswalk.** The Optometry and Vision Care ladder maps Certified Ophthalmic Assistant (IJCAHPO) and ABO Basic Certification to about rung 50; NBEO Part I, Applied Basic Science, to about rung 60; NBEO Parts II and III with a state optometry license to rung 80; and Diplomate of the American Board of Optometry to rung 100. These mappings are proposals until the issuers confirm them. See the [Optometry and Vision Care ladder page](/ladders/optometry-and-vision-care/).
 

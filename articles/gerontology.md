@@ -52,7 +52,7 @@ All five jobs are expected to grow faster than all jobs. BLS expects about 155,1
 ## Degrees and credentials
 
 - **Gerontology programs.** The Gerontological Society of America's [AGHE Program of Merit](https://www.geron.org/Resources/Program-of-Merit) recognizes some associate, bachelor's and master's programs in gerontology.
-- **Long-term care administration.** [NAB](https://www.nabweb.org/) sets the national exam for nursing home administrators and offers the [Health Services Executive qualification](https://nabweb.org/hse-faq).
+- **Long-term care administration.** [NAB](https://www.nabweb.org/) sets the national exam for nursing home administrators and offers the [Health Services Executive qualification](https://www.nabweb.org/seeking-licensure/hse).
 - **The ladder's own crosswalk.** The Gerontology ladder maps becoming a Dementia Friend (Dementia Friends USA) to about rung 30; an associate degree in gerontology to about rung 60; a bachelor's degree in gerontology, or a minor or certificate with a related degree, to about rung 70; a nursing home administrator license to about rung 80; the Health Services Executive qualification to about rung 90; and a master's degree in gerontology, or a related master's with a gerontology specialization, to rung 100. These mappings are proposals until the issuers confirm them. See the [Gerontology ladder page](/ladders/gerontology/).
 
 ## How AI and robots are changing the first rungs
