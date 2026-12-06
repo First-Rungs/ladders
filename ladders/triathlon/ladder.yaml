@@ -49,12 +49,12 @@ credential_crosswalk:
   issuer: Scouting America
   rung: 4
   url: https://www.scouting.org/merit-badges/multisport/
-  note: Opened in drafting. Its requirement topics are hazards and safety afloat, bike and road safety, first aid for race and training injuries, the three sports and their order, a four-week training plan, transition set-up and a timed event in one chosen format. Rungs 1 to 4 here cover the safety, events, plan, transition and race topics; first aid treatment, a physical exam and healthy-eating work are done only with the counselor and are not can-dos here. A proposal until Scouting America or a maintainer confirms it.
+  note: Scouting America sets and publishes the requirements; see its page for the current list, which this ladder does not restate. Rung 4 and the rungs below it cover the race, training and transition topics. The badge's health, first aid and other counselor-led work is done only with a merit badge counselor and is not a can-do here. A proposal until Scouting America or a maintainer confirms it.
 sources:
 - title: Multisport merit badge
   publisher: Scouting America
   url: https://www.scouting.org/merit-badges/multisport/
-  used_for: the topics of the four rungs (safety, the three sports, formats, four-week plan, transitions, a timed event); topics cited, never copied
+  used_for: the broad topics the rungs touch (safety, the three sports, event formats, a training plan, transitions, an event); topics cited, never copied
 - title: Youth multisport
   publisher: USA Triathlon
   url: https://www.usatriathlon.org/multisport/youth
@@ -63,12 +63,8 @@ sources:
   publisher: USA Triathlon
   url: https://www.usatriathlon.org/get-racing/youth-splash-and-dash-series
   used_for: the entry-level swim-and-run format with an emphasis on taking part (rung 2)
-- title: USA Triathlon supplemental youth rules (copy hosted by a race organizer)
+- title: Multisport Rules
   publisher: USA Triathlon
-  url: https://static1.squarespace.com/static/52432ddbe4b0f27af432bbe3/t/5cdf1ca2f25f670001bebad6/1558125733552/2019+Youth+Rules.pdf
-  used_for: helmet fastened before mounting and kept on until fully dismounted, spacing behind other riders, passing on the left, swim rules (no flotation or fins, no pulling on lane ropes, assigned caps, obey lifeguards and officials), and the youth bike requirements (rung 4); the 2019 copy is older than the issuer's current rules, so the current rules need checking with a race director
-- title: Triathlon rules
-  publisher: Sports Foundation
-  url: https://sportsfoundation.org/triathlon-rules/
-  used_for: helmet on and buckled whenever on the bike, no-draft zone in age-group racing, walking the bike through transition and the mount and dismount lines, no headphones (rungs 2 and 4)
+  url: https://www.usatriathlon.org/multisport/rules
+  used_for: the governing body's current competition rules and its summary of common violations, to which rungs 2 and 4 point for race rules (for example, the helmet fastened whenever the athlete has the bike, from rack to rack); the rungs do not restate the rulebook
 license: CC-BY-4.0

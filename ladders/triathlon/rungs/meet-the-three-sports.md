@@ -10,7 +10,7 @@ can_dos:
   mentor_check: 'Ask: "When does the helmet go on, and when does it come off?" Then ask what happens to a helmet after a crash.'
 - id: triathlon-1-head-2
   facet: head
-  text: Can name what goes with each sport (cap and goggles, helmet and bike, running shoes), say why a warm-up, a drink of water and shoes that fit come before a run, and show how the bike stops and check tires, brakes and chain before a ride, telling an adult if something is wrong.
+  text: Can name what goes with each sport (cap and goggles, helmet and bike, running shoes), say what comes before a run (a warm-up, some water, shoes that fit) and why, and show how the bike stops and check tires, brakes and chain before a ride, telling an adult if something is wrong.
   mentor_check: Lay out a pile of gear with one wrong item and ask the learner to sort it by sport and spot the problem, then watch a bike check.
 - id: triathlon-1-hands-1
   facet: hands
@@ -18,7 +18,7 @@ can_dos:
   mentor_check: A lifeguard or swim coach watches the swim and notes that it is continuous and in the lane.
 - id: triathlon-1-hands-2
   facet: hands
-  text: Can buckle a helmet that sits level and low while an adult checks it, then start a ride without a push, ride a straight line around a cone and stop on a chosen spot, in a car-free area.
+  text: Can fasten a helmet so it sits level and low and have an adult check the fit, then push off unaided, hold a straight course, steer round a cone and come to a halt at a marked spot, all in a car-free area with an adult in charge.
   mentor_check: Watch a start, a cone and a stop on a painted spot in a parking lot or park loop.
 - id: triathlon-1-hands-3
   facet: hands
@@ -36,7 +36,7 @@ safety:
 - can_do: triathlon-1-hands-1
   why: The pool swim happens in a lane set by a lifeguard or coach, who watches the whole time; the learner never swims alone. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
 - can_do: triathlon-1-hands-2
-  why: Bike practice is on a closed, car-free area with an adult in charge, helmet buckled before the learner touches the bike. Riding on roads open to cars waits for the Cycling ladder's rung 35 traffic can-dos.
+  why: Bike practice is on a closed, car-free area with an adult in charge, helmet buckled before the learner touches the bike. Riding on roads open to cars is not part of this ladder; it waits for the Cycling ladder's rung 35 traffic can-dos, and even then only with a helmet and a qualified adult.
 credentials: []
 ways_to_learn:
 - kind: website

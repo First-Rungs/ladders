@@ -22,7 +22,7 @@ can_dos:
   mentor_check: Watch two practices of the change and note the order of each step.
 - id: triathlon-3-hands-3
   facet: hands
-  text: Can swim, ride or run a practice session twice as long as in their first week, at an easy pace, without stopping early.
+  text: Can swim, ride or run a longer practice session than in their first week, at the length and easy pace the coach's plan sets, without stopping early.
   mentor_check: Compare the log from week one to week four and ask a coach who watched.
 - id: triathlon-3-heart-1
   facet: heart
@@ -36,7 +36,7 @@ next:
   rung: 4
 safety:
 - can_do: triathlon-3-hands-1
-  why: Swim sessions happen only with a lifeguard or qualified adult watching; open water only in guarded water with a buddy. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
+  why: Swim sessions happen only with a lifeguard or qualified adult watching, never alone. Open-water practice happens only in a guarded area with a lifeguard on duty and a qualified adult in charge, with a buddy, and never as the learner's own plan. Rides are on closed, car-free paths with the helmet fastened and an adult in charge. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
 - can_do: triathlon-3-head-2
   why: On hot or humid days an adult decides about shade, water and rest; the learner reports feeling unwell at once and does not train through dizziness.
 credentials: []
@@ -88,7 +88,7 @@ A coach, parent or qualified adult in charge checks each item; water items are c
 
 ## Safety
 
-Training swims have a lifeguard or qualified adult watching and a buddy, never alone. Bike training is on closed, car-free paths until the Cycling ladder's rung 35 traffic can-dos. The heat plan is set by an adult. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
+Training swims have a lifeguard or qualified adult watching and a buddy, never alone; open water only in a guarded area with a lifeguard on duty and a qualified adult in charge. Bike training is on closed, car-free paths with the helmet fastened and an adult in charge; roads open to traffic are not part of this ladder and wait for the Cycling ladder's rung 35 traffic can-dos. The heat plan is set by an adult. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
 
 ## Credentials
 

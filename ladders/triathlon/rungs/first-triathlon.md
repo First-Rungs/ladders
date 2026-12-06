@@ -6,12 +6,12 @@ title: Race a First Triathlon
 can_dos:
 - id: triathlon-4-head-1
   facet: head
-  text: Can walk the swim course before the start, name who is guarding it, how deep it is, how cold it feels and where to leave the water, and tell the race director if the learner does not feel ready.
-  mentor_check: Walk the swim course with the learner and ask what they check and what would make them stay out.
+  text: Can look over the swim course with the adult in charge before the start, name who is guarding it, how deep it is, the water temperature the race posts and where to leave the water, and tell the race director if the learner does not feel ready.
+  mentor_check: Look over the swim course with the learner and ask what they check and what would make them stay out.
 - id: triathlon-4-head-2
   facet: head
-  text: 'Can explain the youth race rules for the full event: the helmet stays buckled from the rack to the rack, riders keep the spacing the race sets and pass on the left, the swim allows no flotation or fins and the cap is the race''s own, and no headphones.'
-  mentor_check: Ask the learner to brief a younger friend; check that each rule is named and the helmet rule is first.
+  text: Can find the governing body's current rules for the race and the race's own briefing, and explain in their own words what they say about the helmet, spacing and passing on the bike, swim equipment and caps, and music devices.
+  mentor_check: Ask the learner where the rules are published and to brief a younger friend from them; check against the race's own briefing and that the helmet rule comes first.
 - id: triathlon-4-hands-1
   facet: hands
   text: Can finish a youth triathlon (swim, bike, run) on a course with lifeguards and officials, with both transitions done by the rules.
@@ -52,9 +52,9 @@ ways_to_learn:
   title: Splash and Dash Youth Series (USA Triathlon)
   url: https://www.usatriathlon.org/get-racing/youth-splash-and-dash-series
   sponsor: false
-- kind: article
-  title: 'Triathlon rules: swim, bike, run and transitions (Sports Foundation)'
-  url: https://sportsfoundation.org/triathlon-rules/
+- kind: website
+  title: Multisport Rules (USA Triathlon)
+  url: https://www.usatriathlon.org/multisport/rules
   sponsor: false
 - kind: article
   title: Multisport merit badge (Scouting America)
@@ -72,11 +72,11 @@ The learner races a first youth triathlon on a guarded swim and a closed course,
 
 ## What it looks like
 
-On race morning the learner checks the bike, lays out gear, and warms up. The learner reads the water with the lifeguard, swims with the cap on, walks the bike to the mount line with the helmet buckled, rides the closed loop with room for others and runs to the finish. Afterward the learner thanks the volunteers and a relay teammate.
+On race morning the learner checks the bike, lays out gear, and warms up. The learner looks over the swim course with the lifeguard, swims with the cap on, walks the bike to the mount line with the helmet buckled, rides the closed loop with room for others and runs to the finish. Afterward the learner thanks the volunteers and a relay teammate.
 
 ## Evidence
 
-A results sheet for a youth triathlon or a signed note from the race director or coach (mentor-attested). The Multisport merit badge is the credential most learners will hold.
+A results sheet for a youth triathlon or a signed note from the race director or coach (mentor-attested). Learners in Scouting America may also hold the Multisport merit badge.
 
 ## Not yet
 
@@ -86,8 +86,8 @@ The learner skips the venue check, lets the helmet come off before the bike is r
 
 A coach, parent or qualified adult in charge checks each item; water items are checked by a lifeguard or certified swim instructor, and race items by the event's officials or results.
 
-- `triathlon-4-head-1`: Walk the swim course with the learner and ask what they check and what would make them stay out.
-- `triathlon-4-head-2`: Ask the learner to brief a younger friend; check that each rule is named and the helmet rule is first.
+- `triathlon-4-head-1`: Look over the swim course with the learner and ask what they check and what would make them stay out.
+- `triathlon-4-head-2`: Ask the learner where the rules are published and to brief a younger friend from them; check against the race's own briefing and that the helmet rule comes first.
 - `triathlon-4-hands-1`: Check the results sheet or the race director's note and the transition rules the learner names.
 - `triathlon-4-hands-2`: Watch the routine on race morning and ask what each step is for.
 - `triathlon-4-hands-3`: Watch a hand-off at a relay and check that it was inside the zone.
@@ -95,8 +95,8 @@ A coach, parent or qualified adult in charge checks each item; water items are c
 
 ## Safety
 
-Open-water swims only in a guarded race or program with a qualified adult, a visible cap and a wetsuit as the race allows; never alone. Bike legs on closed or traffic-controlled courses; roads open to traffic wait for the Cycling ladder's rung 35. Helmet on the whole ride. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in. Ready for: the Cycling ladder's rung 20 and the Running and Track and Field ladder's rung 10 events.
+Open-water swims only in a guarded race or program with lifeguards on duty and a qualified adult in charge, a visible cap and a wetsuit as the race allows; never alone and never as the learner's own decision. Bike legs on closed or traffic-controlled courses; roads open to traffic wait for the Cycling ladder's rung 35. Helmet fastened the whole ride, with officials or a qualified adult in charge of the course. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in. Ready for: the Cycling ladder's rung 20 and the Running and Track and Field ladder's rung 10 events.
 
 ## Credentials
 
-The Multisport merit badge (Scouting America) is the usual credential after a counselor reviews the plan, the transitions and the event. First aid, a physical exam and healthy-eating work stay with the counselor.
+The Multisport merit badge (Scouting America) matches this rung; Scouting America sets its current requirements on its own page, and a merit badge counselor decides when they are met. The badge's health and first aid work is done with the counselor and is not part of this ladder.
