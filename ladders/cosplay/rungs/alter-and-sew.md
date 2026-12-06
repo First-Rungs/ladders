@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Compare the sketch with the altered garment and ask what changed along the way.
 - id: cosplay-3-hands-2
   facet: hands
-  text: Can thread a needle, sew running stitch and backstitch, and sew on a button or snap, using pins, needles and scissors safely.
+  text: Can thread a needle, sew running stitch and backstitch, and sew on a button (and a snap where the costume needs one), using pins, needles and scissors safely.
   mentor_check: Watch them sew a trim and a button on and put the tools away.
 - id: cosplay-3-hands-3
   facet: hands
@@ -26,7 +26,7 @@ can_dos:
   mentor_check: Compare the sketch, the changed pattern piece and the sewn piece.
 - id: cosplay-3-heart-1
   facet: heart
-  text: Can keep going when an alteration or seam goes wrong, unpick it and try again, judge the finished piece against the sketch and name one change for next time, and keep to the pin and machine and iron rules they were signed off on.
+  text: Can keep going when an alteration or seam goes wrong, unpick it and try again, judge the finished piece against the sketch and name one change for next time, put every pin and needle away before leaving the table, and keep to the machine and iron rules they were signed off on.
   mentor_check: Ask about one mistake and how they fixed it, check the table at the end, and confirm with the adult who signed off the machine and iron gate that they keep its rules.
 prerequisites:
 - ladder: cosplay
