@@ -1,0 +1,122 @@
+id: hair-braiding
+name: Hair Braiding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: hair-braiding
+summary: >
+  Braiding one's own hair and a practice head with care for the scalp:
+  three-strand, French, Dutch and fishtail braids, clean parts and even
+  sections, cornrows and two-strand twists, box braids and the basics of
+  caring for locs, with braids kept loose enough to protect the hairline,
+  a family member's hair braided with agreement, and the African, Caribbean
+  and other diasporic and global traditions behind each style credited with
+  respect.
+why_it_matters: >
+  Braiding is one of the oldest ways people care for hair, and it is passed
+  from hand to hand across generations. Apps now show a braided style on a
+  photo in seconds, so the braider who matters is the one who can part and
+  section a real head of hair, judge whether a style will pull too hard,
+  finish it neatly and say where it comes from.
+scope: >
+  Braiding and twisting at home, in a club or in a class, on the learner's own
+  hair, a practice head (a mannequin head or doll with long hair) and, with
+  agreement, a family member's hair: detangling and wash day before braiding;
+  parting with a rattail comb; three-strand, French, Dutch and fishtail braids;
+  cornrows, flat twists and two-strand twists; box braids on a practice head,
+  with or without added braiding fiber; the basics of caring for locs (washing
+  and drying, gentle root care, not starting or cutting them on others);
+  tension and scalp health, using the American Academy of Dermatology's
+  guidance on hairstyles that pull and traction alopecia; reading product
+  labels; and the traditions behind each style, especially those of Africa and
+  the African diaspora in the Americas and the Caribbean, named and credited
+  with accuracy. Every kind of hair is taught as equal and no hair is called
+  good or bad. Combs, brushes, covered hair ties and clips only, as
+  Cosmetology and Barbering rungs 0 to 15 allow, plus braiding fiber and
+  leave-in products an adult has chosen, with the label read together.
+  Braiding a friend or anyone outside the family follows the consent and touch
+  parts of the Cosmetology and Barbering rung 25 Safety Gate, which ties to the
+  Fashion Design rung 25 fitting rule and the Cosplay rung 5 consent rule.
+  Sealing braid ends in hot water and any heat tool follow the heat part of
+  the same gate; lice follow the CDC guidance that gate uses. Braiding for pay
+  is not part of this ladder: natural hair braiding licensing varies by US
+  state (the Institute for Justice reports that most states exempt it), the
+  learner checks their own state board, and nothing here is legal advice;
+  selling while a minor follows the Jewelry Making rung 50 selling note and
+  Entrepreneurship. Cutting, heat styling, chemical services, starting locs on
+  other people, sewn-in or glued extensions and wigs belong to Cosmetology and
+  Barbering. Finishing counts toward Cosmetology and Barbering rung 15 (Knows
+  hair and products and styles a family member), met whole: every can-do of
+  field rungs 0, 5, 10 and 15 is met and listed by ID on the last rung, so no
+  "part of a rung" reading is needed. Rung 20 is not claimed, and the rung 25
+  Safety Gate is neither taught nor claimed.
+rungs:
+  - slug: hair-care-tools-and-a-first-braid
+    name: Hair Care, Tools and a First Braid
+  - slug: parts-and-french-and-dutch-braids
+    name: Parts, Tension and French and Dutch Braids
+  - slug: fishtails-cornrows-and-twists
+    name: Fishtails, Cornrows and Twists
+  - slug: box-braids-locs-care-and-family-braiding
+    name: Box Braids, Locs Care and Braiding for Family
+counts_toward:
+  - ladder: cosmetology
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - cosmetology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Cosmetology and Barbering field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/cosmetology
+    used_for: the counts_toward placement, the can-do by can-do match on the last rung, the tools allowed below rung 25, and the rung 25 Safety Gate this ladder points to for heat, other people's hair and lice
+  - title: Hairstyles that pull can lead to hair loss
+    publisher: American Academy of Dermatology
+    url: https://www.aad.org/public/diseases/hair-loss/causes/hairstyles
+    used_for: tension and traction alopecia on rungs 2 to 4 (tight cornrows, braids, locs, ponytails and extensions can pull hair out; pain means a style is too tight; stinging, crusts, tenting of the scalp and broken hairs at the hairline are warning signs; loosen braids at the hairline, wear braids for six to eight weeks at most, choose thicker, shorter and looser styles and thicker, shorter locs; see a board-certified dermatologist early, because the loss can become permanent)
+  - title: Black hair, tips for everyday care
+    publisher: American Academy of Dermatology
+    url: https://www.aad.org/public/everyday-care/hair-scalp-care/hair/care-african-american
+    used_for: wash day and care on rungs 2 to 4 (conditioner at every wash with the ends coated; a style that hurts is stopped and redone, since pain means damage; any change in texture or thinning is seen by a board-certified dermatologist)
+  - title: Teaching your child healthy hair care habits
+    publisher: American Academy of Dermatology
+    url: https://www.aad.org/public/everyday-care/hair-scalp-care/hair/hair-care-habits
+    used_for: rungs 1 and 2 (loose braids and ponytails with covered bands, styles without heat or chemicals, gentle combing of damp hair with a wide-tooth comb, conditioner for dry or curly hair)
+  - title: It's more than "just" hair, revitalization of Black identity
+    publisher: Smithsonian Center for Folklife and Cultural Heritage
+    url: https://folklife.si.edu/magazine/black-hair-identity
+    used_for: the traditions on rungs 3 and 4 (braids that signaled age, marital status, wealth, religion and standing among Wolof, Mende and Yoruba people; braids and locs in the natural hair movement; doing hair as care passed between generations; hair discrimination and the CROWN Act)
+  - title: Strands of inspiration
+    publisher: National Museum of African American History and Culture, Smithsonian
+    url: https://nmaahc.si.edu/explore/stories/strands-of-inspiration
+    used_for: rungs 1, 3 and 4 (braiding as a shared practice across generations; cornrows and Bantu knots as long-standing styles; Fulani braids from the Fula people of the Sahel; natural hair)
+  - title: Braiding (economic liberty issue page)
+    publisher: Institute for Justice
+    url: https://ij.org/issues/economic-liberty/braiding/
+    used_for: the note on rung 4 that natural hair braiding licensing varies by state, with most states (the page counts 38) exempting braiders from licensure; cited for the count only, not as legal advice, and the learner checks their own state board
+  - title: About head lice
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/lice/about/head-lice.html
+    used_for: every rung (combs, brushes, hair ties and towels are not shared; lice found on a head mean stopping kindly and telling an adult)
+  - title: Hair love in children's lit
+    publisher: University of Illinois Urbana-Champaign, Social Sciences, Health, and Education Library
+    url: https://publish.illinois.edu/childrenslit/2025/10/01/hair-love-in-childrens-lit/
+    used_for: ways to learn on rung 1 (picture books that celebrate many kinds of hair)
+  - title: Milady Standard Cosmetology (Catherine M. Frangie, ed.)
+    publisher: Open Library record
+    url: https://openlibrary.org/isbn/1439059306
+    used_for: ways to learn on rungs 3 and 4 (hair structure, porosity, braiding and twisting)
+  - title: Clean hands, when and how to wash your hands
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/clean-hands/prevention/index.html
+    used_for: rung 1 (hands washed with soap before and after doing hair)
+license: CC-BY-4.0
