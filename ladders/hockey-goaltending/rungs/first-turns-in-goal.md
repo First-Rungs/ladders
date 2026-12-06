@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Before a session, point to each piece in the goaltender's bag and ask what it protects."
   - id: hockey-goaltending-1-hands-1
     facet: hands
-    text: "Can put on the program's quick-change or full goaltending gear over the skater gear with a helper, and tell the helper when a strap is loose or a piece does not fit."
+    text: "Can put on the program's quick-change goaltending gear over the skater gear, or full goaltending gear, with a helper, and tell the helper when a strap is loose or a piece does not fit."
     mentor_check: "Watch the learner gear up at the bench and ask whether anything feels loose before the learner steps on the ice."
   - id: hockey-goaltending-1-hands-2
     facet: hands
@@ -30,10 +30,10 @@ next:
     rung: stance-movement-and-first-saves
 safety:
   - can_do: hockey-goaltending-1-hands-1
-    why: "Every session on the ice is run by the program's coaches, with a parent or guardian in the building. A goaltender wears goaltending gear certified for the position every time shots are taken: a goaltender helmet and mask certified by the Hockey Equipment Certification Council (HECC), a throat protector, a chest and arm protector, leg pads, glove, blocker and a cup or pelvic protector, fitted by the coach or the program. The parent checks the program's own gear list and the current USA Hockey equipment rules, and refits gear as the learner grows."
+    why: "Every session on the ice is run by the program's coaches, with a parent or guardian in the building. A goaltender wears goaltending gear every time shots are taken: a helmet and full facemask certified by the Hockey Equipment Certification Council (HECC) (a goaltender helmet and mask, or, with the program's quick-change gear, the learner's own certified hockey helmet and full cage as the program allows), a throat protector, a chest and arm protector, leg pads, glove, blocker and a cup or pelvic protector, fitted by the coach or the program. The parent checks the program's own gear list and the current USA Hockey equipment rules, and refits gear as the learner grows."
     tier: note
   - can_do: hockey-goaltending-1-hands-2
-    why: "Safety Gate: a puck can hurt a goaltender who is not ready or not fully protected. Shots at a goaltender are taken only in drills or games the program's coach runs, with the goaltender in the full goaltending gear the coach has checked, and only once the goaltender is set and facing the shooter. Other players wait behind the shooter. No one shoots at a goaltender outside coach-run sessions, at home, or at a goaltender wearing only skater gear."
+    why: "Safety Gate: a puck can hurt a goaltender who is not ready or not fully protected. Shots at a goaltender are taken only in drills or games the program's coach runs, with the goaltender in full goaltending gear, or the program's quick-change gear over full skater gear, that the coach has checked, and only once the goaltender is set and facing the shooter. Other players wait behind the shooter. No one shoots at a goaltender outside coach-run sessions, at home, or at a goaltender wearing only skater gear."
     tier: gate
   - can_do: hockey-goaltending-1-heart-1
     why: "A goaltender who takes a puck or a fall to the head and has a headache, dizziness, confusion, blurred vision or feels not right leaves the ice, tells an adult and does not go back that day; return to play follows a licensed health professional's clearance (CDC HEADS UP)."
@@ -78,8 +78,8 @@ Steps into the crease without the mask or throat protector; turns away or ducks 
 - `hockey-goaltending-1-heart-1`: Watch a practice or game where the coach rotates goaltenders and see how the learner starts and ends the turn.
 
 ## Safety
-- `hockey-goaltending-1-hands-1`: Every session on the ice is run by the program's coaches, with a parent or guardian in the building. A goaltender wears goaltending gear certified for the position every time shots are taken: a goaltender helmet and mask certified by the Hockey Equipment Certification Council (HECC), a throat protector, a chest and arm protector, leg pads, glove, blocker and a cup or pelvic protector, fitted by the coach or the program. The parent checks the program's own gear list and the current USA Hockey equipment rules, and refits gear as the learner grows.
-- `hockey-goaltending-1-hands-2`: Safety Gate: a puck can hurt a goaltender who is not ready or not fully protected. Shots at a goaltender are taken only in drills or games the program's coach runs, with the goaltender in the full goaltending gear the coach has checked, and only once the goaltender is set and facing the shooter. Other players wait behind the shooter. No one shoots at a goaltender outside coach-run sessions, at home, or at a goaltender wearing only skater gear.
+- `hockey-goaltending-1-hands-1`: Every session on the ice is run by the program's coaches, with a parent or guardian in the building. A goaltender wears goaltending gear every time shots are taken: a helmet and full facemask certified by the Hockey Equipment Certification Council (HECC) (a goaltender helmet and mask, or, with the program's quick-change gear, the learner's own certified hockey helmet and full cage as the program allows), a throat protector, a chest and arm protector, leg pads, glove, blocker and a cup or pelvic protector, fitted by the coach or the program. The parent checks the program's own gear list and the current USA Hockey equipment rules, and refits gear as the learner grows.
+- `hockey-goaltending-1-hands-2`: Safety Gate: a puck can hurt a goaltender who is not ready or not fully protected. Shots at a goaltender are taken only in drills or games the program's coach runs, with the goaltender in full goaltending gear, or the program's quick-change gear over full skater gear, that the coach has checked, and only once the goaltender is set and facing the shooter. Other players wait behind the shooter. No one shoots at a goaltender outside coach-run sessions, at home, or at a goaltender wearing only skater gear.
 - `hockey-goaltending-1-heart-1`: A goaltender who takes a puck or a fall to the head and has a headache, dizziness, confusion, blurred vision or feels not right leaves the ice, tells an adult and does not go back that day; return to play follows a licensed health professional's clearance (CDC HEADS UP).
 
 ## Credentials
