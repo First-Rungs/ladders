@@ -68,10 +68,6 @@
             {
               "ladder": "construction-management",
               "rung": 15
-            },
-            {
-              "ladder": "leadership",
-              "rung": 20
             }
           ]
         },
@@ -98,12 +94,7 @@
             "name": "electrical training ALLIANCE",
             "url": "https://www.electricaltrainingalliance.org"
           },
-          "proves": [
-            {
-              "ladder": "electrical-trade",
-              "rung": 40
-            }
-          ]
+          "proves": []
         }
       ]
     },
@@ -118,7 +109,7 @@
         {
           "kind": "Youth certification",
           "title": "First aid and CPR certification",
-          "what": "Earn a first aid, CPR and AED certificate from a recognised provider and keep it current.",
+          "what": "Earn a first aid, CPR and AED certificate from a recognized provider and keep it current.",
           "org": {
             "name": "American Red Cross",
             "url": "https://www.redcross.org"
@@ -152,7 +143,7 @@
         {
           "kind": "Volunteering",
           "title": "Volunteer in a hospital or care home",
-          "what": "Join a junior or teen volunteer program at a hospital or residential care home, serving patients and residents under staff direction.",
+          "what": "Join a junior or teen volunteer program at a hospital or residential care home, serving patients and residents under staff direction, on non-clinical tasks only.",
           "proves": [
             {
               "ladder": "nursing",
@@ -193,7 +184,7 @@
         {
           "kind": "Micro-business",
           "title": "A babysitting or care service",
-          "what": "Offer babysitting or care for neighbours' children, with first aid training, written parent instructions and a simple record of hours and pay.",
+          "what": "Offer babysitting or care for neighbors' children, with first aid training, written parent instructions and a simple record of hours and pay.",
           "proves": [
             {
               "ladder": "entrepreneurship",
@@ -205,7 +196,13 @@
             }
           ]
         }
-      ]
+      ],
+      "entry": {
+        "rung": 70,
+        "roles": [
+          "registered nurse"
+        ]
+      }
     },
     {
       "onet_soc": "15-1252.00",
@@ -240,7 +237,7 @@
           "proves": [
             {
               "ladder": "software-development",
-              "rung": 50
+              "rung": 40
             }
           ]
         },
@@ -339,12 +336,14 @@
       "title": "Accountants and Auditors",
       "role": "an accountant or auditor",
       "primary": "accounting",
-      "overrides": {},
+      "overrides": {
+        "knowledge|Economics and Accounting": ""
+      },
       "experience": [
         {
           "kind": "Volunteering",
           "title": "Club or team treasurer",
-          "what": "Serve as treasurer for a club, team or youth group: record every dollar in and out, reconcile with the bank each month and report to members.",
+          "what": "Serve as treasurer for a club, team or youth group: record every dollar in and out, reconcile with the bank each month and report to members, with an adult co-signer on the account.",
           "proves": [
             {
               "ladder": "accounting",
@@ -396,10 +395,6 @@
           },
           "proves": [
             {
-              "ladder": "accounting",
-              "rung": 50
-            },
-            {
               "ladder": "personal-finance",
               "rung": 50
             }
@@ -433,10 +428,6 @@
             "url": "https://www.deca.org"
           },
           "proves": [
-            {
-              "ladder": "entrepreneurship",
-              "rung": 50
-            },
             {
               "ladder": "public-speaking",
               "rung": 50
@@ -523,7 +514,7 @@
           "proves": [
             {
               "ladder": "graphic-design",
-              "rung": 40
+              "rung": 30
             }
           ]
         },
@@ -545,17 +536,12 @@
         {
           "kind": "Shadowing",
           "title": "Meet working designers",
-          "what": "Attend a local design association event open to students, and ask a designer for a studio visit.",
+          "what": "Attend a local design association event open to students, and, with a parent or guardian, ask a designer for a studio visit.",
           "org": {
             "name": "AIGA, the professional association for design",
             "url": "https://www.aiga.org"
           },
-          "proves": [
-            {
-              "ladder": "graphic-design",
-              "rung": 60
-            }
-          ]
+          "proves": []
         }
       ]
     }

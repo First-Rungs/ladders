@@ -7,7 +7,7 @@ import path from 'node:path';
 import { parseCsv } from './questionnaire.mjs';
 
 // O*NET OnLine importance (0–100) of the highest-rated element mapped to a ladder → a 10-rung band.
-export const BANDS = [[85, 60, 70], [70, 50, 60], [60, 40, 50], [50, 30, 40], [40, 20, 30], [0, 10, 20]];
+export const BANDS = [[70, 50, 60], [60, 40, 50], [50, 30, 40], [40, 20, 30], [0, 10, 20]];
 export const bandFor = (imp) => { const b = BANDS.find(([min]) => imp >= min); return [b[1], b[2]]; };
 export const FOUNDATIONS = ['Leadership', 'Communication', 'Reading', 'Entrepreneurship', 'Money'];
 const SUPPORT_MIN = 50; // supporting ladders need an element rated 50 or more
@@ -79,7 +79,7 @@ export function careerPages(ctx) {
 .cp-facts b{display:block;font-size:var(--font-size-xs);color:var(--text-muted);font-weight:var(--font-weight-regular)}
 .cp-kind{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}`;
   const DOMAIN = { skill: 'skill', knowledge: 'knowledge' };
-  const basisText = (e) => !e.basis.length ? 'O*NET rates no related element at 50 or more for this career, so this ladder gets the lowest band.' : `O*NET importance: ${e.basis.map((r) => `${esc(r.element)} (${DOMAIN[r.domain]}) ${r.importance}`).join(', ')}`;
+  const basisText = (e) => !e.basis.length ? 'O*NET gives no rating for a related element for this career, so this ladder gets the lowest band.' : `O*NET importance: ${e.basis.map((r) => `${esc(r.element)} (${DOMAIN[r.domain]}) ${r.importance}`).join(', ')}`;
   const bandBar = (lo, hi, label) => `<span class="cp-band" role="img" aria-label="${esc(label)}" style="--lo:${pct(lo)};--w:${pct(hi - lo)}"><b></b></span><span class="cp-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></span>`;
   const targetItem = (e, { group = false } = {}) => {
     const l = byId[e.ladder];
@@ -91,7 +91,7 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
 <p class="cp-basis">${basisText(e)}</p></li>`;
   };
   const proves = (p) => p.map((x) => { const l = byId[x.ladder]; return l ? `<a href="/ladders/${l.id}/${l.rungsData.find((r) => r.rung === x.rung)?.key ?? ''}">${esc(l.name)} ${x.rung}</a>` : ''; }).filter(Boolean).join(', ');
-  const expItem = (x) => `<li><span class="cp-kind">${esc(x.kind)}</span><div class="cp-row"><b>${esc(x.title)}</b></div><p class="cp-what">${esc(x.what)}${x.org ? ` <a href="${esc(x.org.url)}">${esc(x.org.name)}</a>.` : ''}</p><p class="cp-basis">Shows: ${proves(x.proves)}</p></li>`;
+  const expItem = (x) => `<li><span class="cp-kind">${esc(x.kind)}</span><div class="cp-row"><b>${esc(x.title)}</b></div><p class="cp-what">${esc(x.what)}${x.org ? ` <a href="${esc(x.org.url)}">${esc(x.org.name)}</a>.` : ''}</p><p class="cp-basis">Shows: ${x.proves.length ? proves(x.proves) : 'exposure to the work, not a rung'}</p></li>`;
   const AUTO = { higher: 'higher exposure', some: 'some exposure', lower: 'lower exposure', unrated: 'not rated' };
   const ONET_CREDIT = (soc) => `Importance ratings from <a href="https://www.onetonline.org/link/details/${esc(soc)}">O*NET OnLine</a> (O*NET 31.0), retrieved ${esc(data.onet_retrieved)}, by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs mapped the ratings to its ladders and set the bands; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.`;
 
@@ -100,20 +100,24 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
     const fj = firstJob(l);
     const f = facts[c.onet_soc] || {}, t = traits[c.onet_soc] || {}, a = auto[c.onet_soc] || {};
     const fjRung = fj ? l.rungsData.find((r) => r.rung === fj.rung) : null;
+    const entry = c.entry || null; // the career's own entry point when it sits above the field's first job
+    const entryRung = entry ? l.rungsData.find((r) => r.rung === entry.rung) : null;
+    const roleText = (roles, r) => { const t = orList(roles.map(withArticle)); return r && roles.length === 1 && r.title.toLowerCase().includes(roles[0].toLowerCase()) ? '' : `, as ${t}`; };
     const body = `<p class="eyebrow">Career · pilot</p>
 <h1>${esc(c.title)}</h1>
 <div class="banner">${ui('status-draft', 20)}<p><strong>Pilot for review.</strong> One of five trial career pages. The targets are a guide, not a hiring rule; employers set their own requirements, and any minimum age set by law or an employer always applies.</p></div>
 <p class="lede">Where a young person should stand on First Rungs ladders to start work as ${esc(c.role)}, and how to build that experience before an employer will pay for it.</p>
 <ul class="cp-facts">
 <li><b>Main field ladder</b><a href="/ladders/${l.id}/">${esc(l.name)}</a></li>
-${fj ? `<li><b>First job</b>${rungLink(l, fj.rung)}: ${esc(fjRung?.title || '')}, as ${esc(orList(fj.roles.map(withArticle)))}</li>` : ''}
+${fj ? `<li><b>First job in the field</b>${rungLink(l, fj.rung)}: ${esc(fjRung?.title || '')}${esc(roleText(fj.roles, fjRung))}</li>` : ''}
+${entry ? `<li><b>Entry as ${esc(c.role.replace(/^an? /, ''))}</b>${rungLink(l, entry.rung)}: ${esc(entryRung?.title || '')}</li>` : ''}
 ${f.zone_note ? `<li><b>Typical preparation (O*NET job zone ${esc(f.job_zone)})</b>${esc(f.zone_note)}</li>` : ''}
 ${a.overall_band ? `<li><b>AI and robots</b>${esc(AUTO[a.overall_band] || a.overall_band)} · <a href="/glossary/">what this means</a></li>` : ''}
 ${t.styles ? `<li><b>Work habits O*NET rates highest</b>${esc(t.styles.split(';').join(', '))}</li>` : ''}
 ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', '))}</li>` : ''}
 </ul>
 <h2 id="main-ladder">1. The main field ladder</h2>
-<p>${esc(l.name)} is the ladder this career climbs. ${fj ? `A typical entry-level hire starts at about rung ${fj.rung}. First Rungs' aim is for a young person to be past it by the time they look for work.` : ''}</p>
+<p>${esc(l.name)} is the ladder this career climbs. ${fj ? `A typical entry-level hire in the field starts at about rung ${fj.rung}.${entry ? ` Work as ${esc(c.role)} starts at rung ${entry.rung}.` : ''} First Rungs' aim is for a young person to be past the first job by the time they look for work.` : ''}</p>
 ${rungTrack(l)}
 ${l.who_masters?.summary ? `<p class="cp-what"><b>Who masters it.</b> ${esc(String(l.who_masters.summary).trim())} <a href="/ladders/${l.id}/#who-masters">More</a></p>` : ''}
 <h2 id="foundations">2. Foundation ladders</h2>
@@ -127,7 +131,7 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
 <p>Ways to earn real experience before anyone hires you, and the rungs each one shows. Programs are run by the organizations named; check their age rules and requirements.</p>
 <ul class="cp-list">${c.experience.map(expItem).join('')}</ul>
 <h2 id="method">How the targets are set</h2>
-<p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 85 and above sets 60–70; 70–84 sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
+<p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
 <p class="cp-basis">${ONET_CREDIT(c.onet_soc)} Automation bands: First Rungs' method (ae1) from published research.</p>`;
     write(`careers/${c.slug}`, page({ title: `${c.title} (pilot)`, desc: `Target rungs on First Rungs ladders for ${c.title.toLowerCase()}, and ways to build experience before the first job.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers (pilot)</a>', head: NOINDEX, css, body }));
   }
@@ -139,8 +143,8 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
 <h2 id="method">Method</h2>
 <ol>
 <li><b>Ratings.</b> O*NET rates how important each of its skills and knowledge areas is to each career, 0 to 100. The pilot uses O*NET 31.0 ratings as shown on O*NET OnLine.</li>
-<li><b>Mapping.</b> First Rungs maps each rated element to the ladder that builds it, for example Speaking to Public Speaking, Reading Comprehension and English Language to Reading, Coordination and Management of Personnel Resources to Leadership, Persuasion and Management of Financial Resources to Entrepreneurship. The full table is in the repository (catalog/career-profiles/element-map.csv). Elements the career's main ladder already covers are not repeated.</li>
-<li><b>Bands.</b> A ladder's band comes from the highest-rated element mapped to it: 85 and above sets rungs 60–70; 70–84 sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Every band is 10 rungs wide.</li>
+<li><b>Mapping.</b> First Rungs maps each rated element to the ladder that builds it, for example Speaking to Public Speaking, Reading Comprehension to Reading, Writing and English Language to Writing, Coordination and Management of Personnel Resources to Leadership, Persuasion and Management of Financial Resources to Entrepreneurship. The full table is in the repository (catalog/career-profiles/element-map.csv). Elements the career's main ladder already covers are not repeated.</li>
+<li><b>Bands.</b> A ladder's band comes from the highest-rated element mapped to it: 70 and above sets rungs 50–60, the commit line, which is the ceiling; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Every band is 10 rungs wide.</li>
 <li><b>What appears.</b> The five foundations (Leadership; Communication, as Public Speaking and Writing; Reading; Entrepreneurship; Money, as Personal Finance) always appear. Up to six supporting ladders appear when rated 50 or more. Elements rated 60 or more with no ladder yet are listed as gaps.</li>
 <li><b>Limits.</b> Importance says how much an element matters, not how much of it a new hire has. The bands are a guide that the full data pass and expert review will refine.</li>
 </ol>`;

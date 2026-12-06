@@ -15,7 +15,7 @@ Status: Pilot (five careers), for Jordan's review. Not linked from the site; pag
 |---|---|
 | `catalog/career-profiles/onet-importance.csv` | `onet_soc,domain,element,importance`: O*NET 31.0 importance (0–100, as O*NET OnLine shows it) for skills and knowledge areas. Pilot rows were read from O*NET OnLine on 6 Dec 2026; the full pass loads them from the O*NET database files (Skills.txt, Knowledge.txt, scale IM, converted to 0–100 as O*NET OnLine does). |
 | `catalog/career-profiles/element-map.csv` | `domain,element,ladder,foundation`: which First Rungs ladder builds each O*NET element. One element may feed more than one ladder. |
-| `catalog/career-profiles/pilot.json` | Per career: O*NET-SOC code, slug, title, role, primary ladder, per-career mapping overrides (`"domain|element": "<ladder>"`, or `""` when the main ladder already covers it), and the experience items. |
+| `catalog/career-profiles/pilot.json` | Per career: O*NET-SOC code, slug, title, role, primary ladder, optional `entry` (`rung`, `roles`) when the career starts above the field's first job (Registered Nurses: rung 70, above the CNA first job at 50), per-career mapping overrides (`"domain|element": "<ladder>"`, or `""` when the main ladder already covers it), and the experience items. |
 | `site/careers.mjs` | Computes the bands at build time and writes `/careers/` and `/careers/<slug>/`. |
 
 ## How a band is set
@@ -24,14 +24,14 @@ For each ladder, take the highest importance among the elements mapped to it for
 
 | O*NET importance | Target band |
 |---|---|
-| 85 or more | 60–70 |
-| 70–84 | 50–60 |
+| 70 or more | 50–60 (ceiling) |
 | 60–69 | 40–50 |
 | 50–59 | 30–40 |
 | 40–49 | 20–30 |
 | below 40, or not rated | 10–20 |
 
 - Every band is 10 rungs wide, so the target is decisive.
+- No target goes above 50–60, the commit line. Higher rungs on another field's ladder describe university study or professional work in that field, which a career does not ask of a newcomer.
 - The scale is anchored so that an element O*NET rates "very important" (70 or more) puts the learner at the field's commit line (rung 50–60), the level the ladders treat as ready for entry-level work in a field.
 - Supporting ladders appear only when an element is rated 50 or more; at most six, highest first.
 - The five foundations always appear. When no mapped element is rated for the career, the foundation gets 10–20 and the page says why.
@@ -45,7 +45,7 @@ For each ladder, take the highest importance among the elements mapped to it for
 
 ## Experience items
 
-Written in First Rungs' own words. Each names the institution that runs the program and links to its home page, never copying its text. Each item lists the ladder rungs it shows. Items that involve hazards (mains electricity, clinical work) say what the learner must not do or defer to the institution's own age and safety rules.
+Written in First Rungs' own words. Each names the institution that runs the program and links to its home page, never copying its text. Each item lists the ladder rungs it shows. Visits and shadowing show exposure to the work and claim no rung. Items that involve hazards (mains electricity, clinical work) say what the learner must not do or defer to the institution's own age and safety rules.
 
 ## Scaling
 
