@@ -10,8 +10,8 @@ summary: >
   where it is needed: from sorting a collection and keeping a tidy table, to
   writing and checking SQL, designing linked databases, building pipelines,
   running databases others depend on, designing distributed data platforms,
-  and, at master level, building and measuring data systems and setting the
-  architecture and standards for an organization's critical data, as a top
+  and, at master level, building and measuring data systems, designing the
+  architecture of a critical system and setting a team's standards, as a top
   graduate of a master's program with a data systems focus does.
 why_it_matters: >
   Every bank, hospital, school, shop and app keeps its records in databases
@@ -63,7 +63,9 @@ scope: >
   Neighbouring ladders: statistics, analysis, machine learning and the
   questions asked of data are Data Science and Analytics; how people,
   processes and technology fit together in an organization, with databases
-  at the level an information systems degree asks, is Information Systems;
+  at the level an information systems degree asks, is Information Systems
+  (its rungs 25 and 60 ask for a small linked database and joined queries,
+  which this ladder reaches at its own rungs 25 and 30 before going deeper);
   general programming and shipping software are Software Development; the
   science of computation is Computer Science; attack and defence as a
   profession is Cybersecurity; servers, devices and networks are IT Support
@@ -91,6 +93,7 @@ related_ladders:
   builds_on:
     - computer-science
     - software-development
+    - information-systems
   feeds:
     - data-science
     - artificial-intelligence
@@ -105,8 +108,8 @@ credential_crosswalk:
   - credential: Oracle Database SQL Certified Associate (exam 1Z0-071)
     issuer: Oracle
     rung: 50
-    url: https://www.oracle.com/jp/education/certification/certification-exam-list/db-sql-1z0-071-exam/
-    note: A multiple-choice exam on relational concepts and SQL (joins, subqueries, set operators, changing data, constraints, views, access). Shows the SQL of this rung, not the pipeline or design work. The link is Oracle's Japanese exam listing; an English page should replace it. Proposal until a maintainer confirms.
+    url: https://mylearn.oracle.com/ou/exam/oracle-database-sql-1z0-071/105037/110647/170369
+    note: A multiple-choice exam on relational concepts and SQL (joins, subqueries, set operators, changing data, constraints, views, access). Shows the SQL of this rung, not the pipeline or design work. Oracle also offers a newer Oracle AI Database SQL Associate exam (1Z0-171) at the same level. Proposal until a maintainer confirms.
   - credential: Bachelor's degree in computer science or information systems with database coursework
     issuer: Accredited universities (examples, Carnegie Mellon University 15-445/645, University of California, Berkeley CS 186)
     rung: 70
@@ -121,7 +124,7 @@ credential_crosswalk:
     issuer: Microsoft
     rung: 70
     url: https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/
-    note: Intermediate; security, monitoring and tuning, automation, high availability and disaster recovery for SQL Server and Azure SQL. Proposal until a maintainer confirms.
+    note: Intermediate; security, monitoring and tuning, automation, high availability and disaster recovery for SQL Server and Azure SQL. Microsoft writes it for people already working as database administrators, so most earn it in a first DBA role at or just past this rung. Proposal until a maintainer confirms.
   - credential: AWS Certified Data Engineer, Associate
     issuer: Amazon Web Services
     rung: 80
@@ -168,7 +171,7 @@ sources:
     used_for: entry database administration skills (back-ups, security, monitoring, tuning, availability) for rung 70
   - title: Oracle Database SQL exam 1Z0-071
     publisher: Oracle
-    url: https://www.oracle.com/jp/education/certification/certification-exam-list/db-sql-1z0-071-exam/
+    url: https://mylearn.oracle.com/ou/exam/oracle-database-sql-1z0-071/105037/110647/170369
     used_for: the scope of an associate SQL exam (rung 50)
   - title: Database Architects (15-1243.00)
     publisher: O*NET OnLine, U.S. Department of Labor
