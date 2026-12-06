@@ -30,6 +30,7 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 
 ## Money and accounts
+- **First Rungs YouTube channel (no account yet; nothing to do today).** Options: (a) create it now under First Rungs' own email, not Patrol Family's; (b) wait until the new interest form (/contribute/youtube/) has five offers. Recommendation: (b).
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
 - **Turn on the contributor thank-you email (Resend account; recommended: yes, free plan).** The forms now send one thank-you message, with the maintainer orientation video, to every contributor who gives an email (code in `api/_thanks.js`). It stays off until two settings exist in Vercel. Options: **A (recommended) Resend, free plan** (3,000 emails a month, 100 a day; the forms already cap themselves at 100 a day; Pro is $20 a month if ever needed). B Postmark. C Amazon SES (cheapest at volume, more setup). Steps for A, on your personal accounts, the same ones that hold the First Rungs Vercel and GitHub:
   1. Go to resend.com/signup and sign up with your personal email.
@@ -40,6 +41,10 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   6. Deployments → the ⋯ menu on the newest Production deployment → Redeploy.
   Replies go nowhere until `THANKS_REPLY_TO` is set. conduct@firstrungs.org now exists (done 6 Dec 2026), so add `THANKS_REPLY_TO` with that address, or another firstrungs.org mailbox you prefer, the same way.
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).
+- **Nightly refresh of request counts (one Vercel setting; PR site/request-counts).** You approved "I want this" buttons on 6 Dec, 10:41 AM. Requests are counted for free in the private intake repo with the existing `GITHUB_TOKEN` and also sent to Plausible as the event "Request" with properties kind and id (goal and properties already created). Nothing else is needed for counting. Counts on pages refresh whenever the site rebuilds (every merge). For a nightly refresh too, a Vercel Cron job is ready and needs a deploy hook. Options: (a) add the hook (about two minutes); (b) skip it: counts refresh only on merges. Recommendation: (a). Steps:
+  1. vercel.com → project **ladders** → **Settings** → **Git** → **Deploy Hooks** → Name `nightly`, Branch `main` → **Create Hook** → copy the URL it shows.
+  2. Same **Settings** → **Environment Variables** → Key `DEPLOY_HOOK_URL`, Value = the URL, switch **Sensitive** on, Environment **Production** only → **Save**.
+  3. **Deployments** → the ⋯ menu on the newest Production deployment → **Redeploy**.
 
 ## Safety Gates
 - None open. Every held Safety Gate and ruling raised before the 6 Dec approval (274 items: this list and the batch files' "Held for Jordan" sections) was approved as recommended by Jordan on 6 Dec 2026; record in `ops/ratified/held-safety-gates-2026-12-06.csv`. Skiing/Snowboarding gates were ratified earlier with the ladders.
