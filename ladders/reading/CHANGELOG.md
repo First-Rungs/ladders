@@ -2,7 +2,7 @@
 
 ## 1.2.0 (6 Dec 2026)
 - Scope trimmed, as ruled on 6 Dec 2026 (Reading and Literature, option A): Reading covers reading for meaning, reading widely and the first steps of literary study; advanced literary study belongs to Literature, the fuller ladder.
-- Rungs 70, 80, 90 and 100 each name Literature, in a "Shared ground" section, as the fuller ladder for advanced literary study. Literature added to `feeds`.
+- Rungs 70, 80, 90 and 100 each name Literature, in a "Shared ground" section linked to the matching Literature rung, as the fuller ladder for advanced literary study. Literature added to `feeds`.
 - Every rung, can-do ID, can-do wording and credential placement is unchanged.
 
 ## 1.1.2 (4 Dec 2026)
