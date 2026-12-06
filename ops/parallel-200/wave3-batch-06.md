@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `information-systems` Information Systems (field; Technology)
+1. [x] `information-systems` Information Systems (field; Technology) — merged [#531](https://github.com/First-Rungs/ladders/pull/531), review: PASS WITH FIXES
 2. [ ] `complementary-and-integrative-health` Complementary and Integrative Health (field; Health & care; **likely Safety Gate:** hands-on practice, evidence framing)
 3. [x] `fisheries-and-aquaculture` Fisheries and Aquaculture (field; Food & farming; **likely Safety Gate:** water, boats and gear) — merged [#533](https://github.com/First-Rungs/ladders/pull/533), review: PASS WITH FIXES
 4. [ ] `fermentation-and-brewing` Fermentation and Brewing (field; Food & farming; **likely Safety Gate:** alcohol, adult-age rungs)
@@ -22,7 +22,9 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Follow-ups
 
 - Fisheries and Aquaculture: rows in catalog/field-interests.csv, breadth.csv and field-traits.csv, then rebuild who_masters; catalog/careers.csv has no row for 45-1011.00; ICON-MAP row; back-links on Fishing and Angling, Marine Biology, Conservation and Natural Resources, Animal Science and Aquatics; align AFS credential rungs with Fishing and Angling; institutions rows for AFS and its Fish Health Section; align Marine Biology 15's reagent-kit note with the water-test-kit ruling.
+- Information Systems: rows in catalog/field-interests.csv and catalog/breadth.csv; regenerate field-traits/career-traits and consider rebuilding who_masters with basis onet-careers (a local run gave Innovation, Intellectual Curiosity, Tolerance for Ambiguity, Adaptability, Initiative as distinctive); ICON-MAP row; institutions rows for IIBA, PeopleCert, ABET if missing.
 
 ## Log
 
 - Fisheries and Aquaculture 1.0.0 field merged (PR #533). Rungs 0 to 35 finely stepped, AFS Associate at 70, Auburn MS at 100; who_masters authored; catalog row added. New Safety Gate proposed: rung 35 hatchery, farm and survey crew work.
+- Information Systems 1.0.0 field merged (PR #531). Rungs 0 to 100 with finer 5/15/25; bachelor's 70 (ABET, IS2020), CMU MISM at 100; who_masters authored; catalog row added. No Safety Gate.
