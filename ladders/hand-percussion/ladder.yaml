@@ -1,0 +1,123 @@
+id: hand-percussion
+name: Hand Drums and Percussion
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: hand-percussion
+summary: >
+  Playing hand drums and small percussion: the djembe, the conga, the cajón
+  and the bongos, played with the bare hands in the three basic strokes of
+  bass, tone and slap; the shaker, the claves and the tambourine; common
+  rhythms learned with credit to the peoples and traditions they come from;
+  reading a short line of percussion notation; and, at the top, holding a
+  part in a drum circle or percussion ensemble, with call and response, a
+  break and a clean start and stop.
+why_it_matters: >
+  Hand drums are among the oldest and most widely played instruments, and a
+  drum circle lets a whole room make music together in minutes. Apps can now
+  generate a perfect rhythm loop, so the players who matter are the ones who
+  listen to the people around them, answer a call, keep a part steady inside
+  a group, and carry a tradition with respect for those who made it.
+scope: >
+  Hand drums played with the bare hands (djembe, conga, cajón and bongos)
+  and small hand-held percussion (shaker, claves and tambourine): the parts
+  of each instrument and how its sound starts; posture and relaxed hands;
+  the bass, tone and slap strokes and alternating hands; reading and
+  clapping simple rhythms, then a short line of percussion notation with
+  dotted notes and rests; son clave in both directions and one basic
+  accompaniment part on a hand drum, learned from a teacher, recording or
+  community and credited to the tradition it comes from (the djembe to the
+  Mande peoples of West Africa, the conga, bongos and clave to Afro-Cuban
+  music, the cajón to Afro-Peruvian music); listening to recordings by
+  musicians of those traditions; playing in a drum circle or percussion
+  ensemble, with the leader's signals, call and response, interlocking parts,
+  a short break and clean starts and stops; and care of the hands, the
+  hearing and the instruments. This ladder does not teach any one tradition
+  in depth; a learner who wants to go further studies with a teacher from or
+  trained in that tradition. Drum kit, snare drum, timpani and tuned
+  percussion belong to Drum Kit Basics and the Drums and Percussion field
+  ladder, which this ladder counts toward; tabla, frame drum and other
+  traditions with their own long training belong to their teachers and are
+  not taught here; drum circle facilitation as a trade is beyond it. Apps
+  that generate rhythm loops appear only as tools the learner directs and
+  judges. Safety: care of the hands on every rung (rings and watches off,
+  warm-up, relaxed strokes, short sessions, rest and an adult's check for
+  pain, bruising or swelling), hearing protection in loud groups (World
+  Health Organization, NIOSH and NIDCD guidance), retuning of rope or lug
+  drums by a teacher or adult, and audience play at school, family or
+  community events with an adult in charge. No Safety Gate.
+rungs:
+  - slug: the-drum-and-first-sounds
+    name: The Drum, the Hands and First Sounds
+  - slug: bass-tone-and-slap
+    name: Bass, Tone and Slap
+  - slug: small-percussion-and-rhythms
+    name: Small Percussion and Rhythms from Their Traditions
+  - slug: drum-circle-and-ensemble
+    name: Drum Circle, Call and Response and Ensemble
+counts_toward:
+  - ladder: drums-and-percussion
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [drums-and-percussion, music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Drums and Percussion (reference field ladder), scope and rungs 0 to 30, and its review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/drums-and-percussion
+    used_for: choosing counts_toward (rung 20); the scope names Hand Drums and Percussion among the skill ladders that count toward its early rungs and says hand drumming traditions have no graded system mapped there, so the rung is placed by its summary, as Bass Guitar is placed on Guitar; the hearing and hand-care wording
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: "Braiding Rhythms: The Role of Bell Patterns in West African and Afro-Caribbean Music (lesson plan)"
+    publisher: Smithsonian Folkways Recordings
+    url: https://folkways.si.edu/braiding-rhythms-the-role-of-bell-patterns-in-west-african-and-afro-caribbean-music/tools-for-teaching/smithsonian
+    used_for: rung 3 (rumba clave, cascara and bell patterns, credited to Yoruba, Ga and Afro-Cuban traditions, and how these rhythms crossed to the Caribbean); topics only, never copied
+  - title: Musical Rhythms to Learn, Love, and Share
+    publisher: Smithsonian Folkways Recordings (Patricia Shehan Campbell, University of Washington)
+    url: https://folkways.si.edu/musical-rhythms-to-learn-love-and-share/music/article/smithsonian
+    used_for: rungs 3 and 4 (percussion traditions of Africa and the African diaspora taught through listening, call and response in a Wolof drumming and singing session, and learning from culture bearers)
+  - title: Free Resources for the Classroom (lesson plans)
+    publisher: Smithsonian Folkways Recordings
+    url: https://folkways.si.edu/lesson-plans
+    used_for: ways to learn (free lesson plans built on recordings by musicians of the traditions; reused from live ladders)
+  - title: Village Music Circles
+    publisher: Village Music Circles (founded by Arthur Hull)
+    url: https://villagemusiccircles.com/
+    used_for: rung 4 (community drum circles led by a facilitator, and facilitator training beyond this ladder); a program a learner may join, never quoted
+  - title: Afro-Cuban Drums (online course)
+    publisher: Berklee Online
+    url: https://online.berklee.edu/courses/afro-cuban-drums
+    used_for: ways to learn on rung 4, as a paid next step (clave, cascara, tumbao and other Afro-Cuban patterns, taught for drum set and percussion)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on note values, rests and rhythm reading (reused from live ladders)
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: a youth program a learner may use while climbing (cited as Scouting America's; not a title of this ladder)
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: hearing protection in loud groups, as on Bass Guitar and Electric Guitar
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: hearing notes, as on Drums and Percussion and Audio and Music Production
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: rung 4 (limited levels and hearing protection where live music is played; the adult in charge sets the limit)
+license: CC-BY-4.0
