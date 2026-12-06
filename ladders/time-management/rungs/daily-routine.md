@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Ask them to tell the routine.
 - id: time-management-1-hands-1
   facet: hands
-  text: Can follow a picture schedule for a routine with fewer reminders over time.
+  text: Can follow a picture schedule through a routine, checking the next picture instead of being told each step.
   mentor_check: Watch a routine with the picture schedule.
 - id: time-management-1-hands-2
   facet: hands
@@ -36,8 +36,8 @@ ways_to_learn:
   url: https://challengingbehavior.org/docs/backpack/BackpackConnection_routines_morning.pdf
   sponsor: false
 - kind: website
-  title: PMIEF educational materials (PMI Educational Foundation)
-  url: https://www.pmi.org/pmi-educational-foundation/library
+  title: Daniel Tiger's Neighborhood bedtime and bath time games, played with a parent (PBS KIDS)
+  url: https://pbskids.org/daniel
   sponsor: false
 ---
 
@@ -60,4 +60,4 @@ Needs every step told; ignores the timer; cannot stop an activity without upset.
 - `time-management-1-heart-1`: Ask how the change went.
 
 ## Safety
-None for this rung beyond everyday care.
+None for this rung beyond everyday care. Online games for this rung are played with a parent and need no account.

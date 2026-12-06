@@ -64,4 +64,4 @@ Plans once and never checks; crams the night before; says yes to everything.
 - `time-management-4-heart-1`: Ask about a time they said no or renegotiated.
 
 ## Safety
-None for this rung beyond everyday care. Screen limits are agreed with a parent. A learner who feels overwhelmed or cannot sleep talks to a parent, teacher or doctor.
+None for this rung beyond everyday care. Calendar and planning apps follow the approved online pattern, with accounts within each platform's sign-up rules, a parent setting privacy and sharing controls and no personal details shared. Screen limits, including screen-free time before bed, are agreed with a parent. A learner who feels overwhelmed or cannot sleep talks to a parent, teacher or doctor.

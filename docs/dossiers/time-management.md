@@ -16,4 +16,5 @@
 
 ## Sources opened
 - Drafting: HealthyChildren.org time management article, Personal Management merit badge (requirement 8). NCPMI visual supports opened in the Project Management review.
-- Not opened: NCPMI Backpack Connection PDF, Family Media Plan, Simon & Schuster book page, Trello, Google Calendar, PMIEF library (opened for Project Management).
+- Independent Review: NCPMI visual supports page, NCPMI Backpack Connection morning PDF, Family Media Plan page and PBS KIDS Daniel Tiger page opened. The PMIEF library was replaced on Daily Routine by the PBS KIDS Daniel Tiger bedtime and bath time games, which suit the youngest learners.
+- Not opened: Simon & Schuster book page, Trello, Google Calendar.

@@ -62,4 +62,4 @@ Has no idea how long things take; makes no list; rushes every morning.
 - `time-management-2-heart-1`: Ask how the day balanced.
 
 ## Safety
-None for this rung beyond everyday care. Any app is chosen and set up with a parent, within the app's sign-up rules, with no personal details shared.
+None for this rung beyond everyday care. Any app follows the approved online pattern: it is chosen and set up with a parent, within the app's sign-up rules, with a parent setting privacy and sharing controls and no personal details shared.
