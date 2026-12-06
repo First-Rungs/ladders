@@ -84,3 +84,17 @@ export async function refreshRequestCounts({ root = ROOT, env = process.env, fet
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await refreshRequestCounts();
+
+// The request buttons' script, inlined by site/build.mjs. A press marks the button "Requested" at once and
+// keeps it for the day (localStorage). If /api/request answers 429 (the per-visitor throttle in
+// api/_request-throttle.js, or the site-wide daily cap), the button is released and reads "Please try
+// again later", so the press is not lost silently and nothing is retried automatically.
+export const REQUEST_JS = `(function(){var d=new Date(),day=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+function key(b){return 'fr-req:'+b.getAttribute('data-req-kind')+':'+b.getAttribute('data-req-id')}
+function label(b,t){var s=b.querySelector('[data-req-label]');if(s)s.textContent=t}
+function done(b){b.setAttribute('aria-pressed','true');label(b,'Requested')}
+function later(b){b.setAttribute('aria-pressed','false');label(b,'Please try again later');try{localStorage.removeItem(key(b))}catch(e){}}
+[].forEach.call(document.querySelectorAll('.reqbtn'),function(b){var v=null;try{v=localStorage.getItem(key(b))}catch(e){}if(v===day)done(b);
+b.addEventListener('click',function(){if(b.getAttribute('aria-pressed')==='true')return;done(b);try{localStorage.setItem(key(b),day)}catch(e){}
+try{fetch('/api/request/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:b.getAttribute('data-req-kind'),id:b.getAttribute('data-req-id')}),keepalive:true}).then(function(r){if(r&&r.status===429)later(b)}).catch(function(){})}catch(e){}
+try{if(typeof window.plausible==='function')window.plausible('Request',{props:{kind:b.getAttribute('data-req-kind'),id:b.getAttribute('data-req-id')}})}catch(e){}})})})();`;

@@ -20,7 +20,7 @@ import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
-import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests } from '../tools/request-counts.mjs';
+import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
@@ -106,6 +106,7 @@ const ANALYTICS_MARK = '<!--@ANALYTICS-->';
 // A press posts {kind, id} to /api/request, which keeps only each page's daily total in the private intake repo,
 // and also sends the Plausible custom event "Request" with props {kind, id} when the snippet is present.
 // Nothing ties a request to a person. One request per page per device per day (localStorage, in try/catch).
+// The button script is REQUEST_JS in tools/request-counts.mjs; on a 429 it lets the visitor try again later.
 // Totals come from tools/request-counts.mjs (catalog/request-counts.json) and show as approximate counts.
 await refreshRequestCounts({ root });
 const REQUESTS = loadRequestCounts(root);
@@ -113,13 +114,6 @@ const requestButton = (kind, id, { label, name, small = false }) => {
   const count = formatRequests(requestsFor(REQUESTS, kind, id));
   return `<span class="req${small ? ' sm' : ''}"><button type="button" class="reqbtn" data-req-kind="${kind}" data-req-id="${esc(id)}" aria-pressed="false">${ui('contribute', small ? 16 : 20)}<span data-req-label>${esc(label)}</span>${name ? vh(` for ${esc(name)}`) : ''}</button>${count ? `<span class="reqn">${count}</span>` : ''}</span>`;
 };
-const REQUEST_JS = `(function(){var d=new Date(),day=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
-function key(b){return 'fr-req:'+b.getAttribute('data-req-kind')+':'+b.getAttribute('data-req-id')}
-function done(b){b.setAttribute('aria-pressed','true');var s=b.querySelector('[data-req-label]');if(s)s.textContent='Requested'}
-[].forEach.call(document.querySelectorAll('.reqbtn'),function(b){var v=null;try{v=localStorage.getItem(key(b))}catch(e){}if(v===day)done(b);
-b.addEventListener('click',function(){if(b.getAttribute('aria-pressed')==='true')return;done(b);try{localStorage.setItem(key(b),day)}catch(e){}
-try{fetch('/api/request/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:b.getAttribute('data-req-kind'),id:b.getAttribute('data-req-id')}),keepalive:true}).catch(function(){})}catch(e){}
-try{if(typeof window.plausible==='function')window.plausible('Request',{props:{kind:b.getAttribute('data-req-kind'),id:b.getAttribute('data-req-id')}})}catch(e){}})})})();`;
 // Social sharing (Open Graph, Twitter cards): page() leaves this mark; write() fills in the page's own URL and share image.
 const SOCIAL_MARK = '<!--@SOCIAL-->';
 const ogImages = new Map(); // ladder id or 'default' → { alt, v }, filled when the images are drawn (v: content hash, so platforms refetch changed images)

@@ -880,3 +880,6 @@
 
 - 6 Dec 2026: Index tidy per Jordan (10:32): no draft banners on /careers/ and /compare/, one-line intros on /ladders/ and /careers/, Compare ladders button; PR #783. needs review: #783 (Jordan-directed; ships after review).
 - 6 Dec 2026: Jordan ruled 1A: draft the interview video sign-up for children and teens pending legal review, not publish it. /videos/join/ and the per-page sign-up are no longer built (404 in production) until VIDEO_SIGNUP_OPEN=1 is set after a Utah lawyer's review; the release, on-set checklist and docs/VIDEOS.md stay in the repo as drafts. Branch videos/hold-signup, PR #789; independently reviewed (docs/reviews/hold-video-signup.md).
+
+- 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
+- 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
