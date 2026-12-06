@@ -276,13 +276,13 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <link rel="icon" href="${FAVICON}">
 <style>${CSS}${css}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site"><div class="wrap${wide ? ' wide' : ''}"><a class="brand" href="/">${MARK}first rungs</a>
+<header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
 ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
-<main id="main"><div class="wrap${wide ? ' wide' : ''}">${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}</div></main>
-<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/contributors/">Contributors</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
+<main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
+<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/contributors/">Contributors</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
 <script>${THEME_JS}</script>
 </body></html>`;
 }
@@ -1458,7 +1458,7 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
 <script>${THEME_HEAD_JS}</script><link rel="icon" href="${FAVICON}"><style>${CSS}${appCss}</style></head>`;
   const html = `${head}<body class="app"><a class="skip" href="#app">Skip to content</a>
 <header class="site apphead"><div class="wrap"><a class="brand" href="/app/#/">${MARK}first rungs</a><div class="hright"><div class="sideswitch" id="side" role="group" aria-label="Side" hidden></div>${THEME_TOGGLE}</div></div></header>
-<main><div class="wrap" id="app" tabindex="-1" aria-live="polite"><noscript><p>The First Rungs app needs JavaScript.</p></noscript></div></main>
+<main><div class="wrap"><div class="col" id="app" tabindex="-1" aria-live="polite"><noscript><p>The First Rungs app needs JavaScript.</p></noscript></div></div></main>
 <nav class="tabs" id="tabs" aria-label="App" hidden></nav><div class="flash" id="flash" role="status" hidden></div><dialog id="dialog"></dialog>
 <script>${THEME_JS}</script><script type="module" src="/app/app.js"></script></body></html>`;
   write('app', html); // fills in the share tags; the app page has no analytics mark
