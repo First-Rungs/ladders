@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Automation exposure bands (Draft, method ae1)
+- Researched published AI and robot exposure measures and their licenses. Chosen: GPTs are GPTs (MIT), Working with AI (CC BY 4.0), Anthropic robot exposure (CC BY). Not used: Frey and Osborne, Felten AIOE, Webb, Autor and Dorn (no reuse license); ILO (ISCO coding); Acemoglu and Restrepo (proprietary data); Brookings (no derivatives).
+- Added docs/AUTOMATION-EXPOSURE.md, tools/automation-exposure.mjs and catalog/automation-exposure.csv (325 careers: 140 higher, 157 some, 27 lower, 1 unrated). Ruling on method and wording queued in FOR-JORDAN; not on the site.
+
 ## Sun 6 Dec 2026 — Ruling: a parent does not mentor their own child above rung 30
 - Jordan chose A: the First Rungs app refuses a request from its own parent side, so every check above rung 30 comes from an adult outside the family (as built). Recorded in docs/FAMILY-APP.md section 3 and docs/LEARNER-RECORD.md open question 4.
 
