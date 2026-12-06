@@ -26,7 +26,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `money-basics` Money Basics (skill, authored; Business & money; counts toward: personal-finance, economics (this batch)) · merged: [PR #456](https://github.com/First-Rungs/ladders/pull/456), review: PASS WITH FIXES
 15. [x] `stock-market-basics` Stock Market Basics (skill, authored; Business & money; counts toward: economics (this batch), personal-finance; **likely Safety Gate:** no real trading accounts for minors without a parent) · merged: [PR #465](https://github.com/First-Rungs/ladders/pull/465), review: PASS WITH FIXES
 16. [x] `marketing` Marketing (field, authored; Business & money; parent of: advertising-and-promotion) · merged: [PR #475](https://github.com/First-Rungs/ladders/pull/475), review: PASS WITH FIXES
-17. [ ] `advertising-and-promotion` Advertising and Promotion (skill, authored; Business & money; counts toward: marketing (this batch))
+17. [x] `advertising-and-promotion` Advertising and Promotion (skill, authored; Business & money; counts toward: marketing (this batch)) · merged: [PR #490](https://github.com/First-Rungs/ladders/pull/490), review: PASS WITH FIXES
 18. [ ] `management` Management (field, authored; Business & money; parent of: customer-service)
 19. [ ] `customer-service` Customer Service (skill, authored; Business & money; counts toward: management (this batch))
 20. [ ] `pet-sitting` Pet Sitting (skill, authored; Business & money; counts toward: entrepreneurship; **likely Safety Gate:** working in other homes; parent agreement)
@@ -125,6 +125,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - marketing: `catalog/field-interests.csv` has no row for marketing (the build reports it left out of questionnaire matches); suggested Holland code ECA with O*NET careers such as 11-2021.00 Marketing Managers and 13-1161.00 Market Research Analysts and Marketing Specialists (both already in catalog.csv).
 - marketing: institutions.csv rows if missing: American Marketing Association (PCM certifications at 80 and 90); DECA (already a credential issuer on Sales and Entrepreneurship); BBB National Programs (CARU, cited source); Insights Association (cited source).
 - marketing: the rung 25 gate applies the Psychology 25 gate (live; ruling held in wave2-batch-03); if Jordan rules Psychology 25 differently, Marketing 25 should follow.
+- None for advertising-and-promotion (PR #490). Independent Review agrees: no new gate. Results are counts of things only (no surveys, nothing about people or other children), so the Marketing 25 survey gate is not triggered; posting reuses Digital Content Creation 20 (already held), posters need the permission of whoever runs the space (Marketing 15), recordings need consent (Online Video Making), selling follows Sales 10 and Entrepreneurship 10.
+- advertising-and-promotion: ICON-MAP row `advertising-and-promotion,advertising-and-promotion` (own icon: a megaphone with green sound arcs; distinct from Marketing's target rings).
+- advertising-and-promotion: consider adding it to the related ladders of `logo-and-poster-design`, `online-video-making` and `selling`, whose work it links to.
+- advertising-and-promotion: institutions.csv rows if missing: News Literacy Project and Common Sense Media (pointed to as ways to learn), BBB National Programs (CARU), as already noted for Marketing.
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
@@ -143,3 +147,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - money-basics: PR #456, review PASS WITH FIXES, 17 web fetches (draft and review).
 - stock-market-basics: PR #465, review PASS WITH FIXES, 16 web fetches (draft and review).
 - marketing: PR #475, review PASS WITH FIXES, 24 web fetches (draft and review).
+- advertising-and-promotion: PR #490, review PASS WITH FIXES, 14 web fetches (draft and review).

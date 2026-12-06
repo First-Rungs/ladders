@@ -16,6 +16,34 @@ why_it_matters: >
   fall and get up, take turns and look after a shared public space. Riders
   who reach a high level also coach, judge and help design the parks their
   communities build, work that stays human.
+who_masters:
+  summary: >
+    People who master skateboarding and wheel sports tend to try new ways to
+    ride a feature, trust skill they have built one step at a time, stick with
+    a trick through many falls, reach out to other riders and, in time, take
+    the lead. The sport is physical and creative, and it rewards a welcoming
+    community of riders and the freedom to set one's own goals. These habits
+    are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner lands tricks in more than one stance or direction, and at rung 80 plans a run that gets the most from a course's difficulty, variety and execution.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 25 the learner drops in only on features the coach has cleared and says honestly when one feels too big, and at rung 40 repeats a run of linked tricks on request.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 5 the learner gets up after a fall and tries again calmly, and at rung 50 reviews the footage after a bad fall or a poor contest and picks one thing to fix.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 20 the learner encourages a newer rider and shares the park with riders on other wheels, and at rung 30 helps a newcomer and keeps the park welcoming.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 50 the learner helps a coach run a beginner session, and at rung 70 runs a coaching program for riders at several levels.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00, 27-2022.00, 39-9032.00, 27-1021.00, 27-4031.00, 39-9031.00]
 scope: >
   Freestyle wheel sports, where the rider climbs on one set of wheels: a
   skateboard, roller or inline skates, or a BMX bike. Rungs 0 to 30 are

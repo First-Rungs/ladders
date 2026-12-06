@@ -17,6 +17,34 @@ why_it_matters: >
   under pressure) carries into every other field. AI can now generate
   recordings and accompaniments, so the musicians who matter are the ones who
   perform live, judge and direct those tools, and teach the next musicians.
+who_masters:
+  summary: >
+    People who master music performance tend to try new musical ideas, keep
+    going through a slip and learn from it, make music closely with others and
+    dig into the pieces they play. The work fills rehearsal rooms, concert halls
+    and lessons, and it rewards the sense of a program played well and good
+    relations with the people who make music together. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 20 the learner makes up a musical answer to a phrase, at rung 40 improvises over a chord pattern, and at rung 50 arranges a tune for a small group.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 30 the learner keeps going after a slip in performance, and at rung 70 takes a public critique in a master class, tries the change on the spot and keeps working on it.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 30 the learner follows a leader's cues and blends with the group, and at rung 70 rehearses chamber music without a conductor, sharing cues and musical decisions.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 60 the learner analyzes the harmony and form of a piece to shape the performance, and at rung 90 researches performance practice to make and explain interpretive choices.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner practises with a plan of warm-up, hard spot and piece, and at rung 40 learns a new piece alone with slow practice, small chunks and a metronome.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2042.00, 27-2041.00, 25-1121.00, 29-1129.02, 27-4014.00, 49-9063.00]
 scope: >
   Performing music on any instrument or with the voice, in any tradition,
   across five strands: technique, musicianship (reading and ear), repertoire

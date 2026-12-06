@@ -6,6 +6,33 @@ status: draft
 version: 1.0.0
 summary: Designing the everyday products people use, from noticing why a handle has its shape and sketching an improvement to researching users, prototyping, designing for manufacture and leading original products at master level.
 why_it_matters: Every object in a home, school, hospital or workshop was designed by someone deciding how it looks, works and is made. AI tools now generate sketches and renderings in seconds, so the field rewards people who understand users, materials and manufacturing and can judge which idea is worth making.
+who_masters:
+  summary: >
+    People who master industrial design tend to sketch many ideas, ask users
+    what they need and test until a design works, and check drawings and parts
+    with care before anything is made. The work joins hands-on making with
+    problem solving, and it rewards achievement and the independence to shape a
+    product. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 5 the learner sketches several ideas to improve a product, and at rung 15 chooses among concepts with reasons tied to a user's needs.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 15 the learner interviews or watches a user to find their needs, and at rung 60 runs user research with several methods and turns the findings into design requirements.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 10 the learner changes an idea because of what a rough model showed, and at rung 20 changes the design when a prototype fails rather than defend it.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 25 the learner makes a dimensioned drawing someone else could build a part from, and at rung 60 sets part drawings and tolerances for production.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner leaves shared machines ready for others, and at rung 70 sees a product through tooling, samples and production as the designer of record.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1021.00, 17-2141.00, 17-3013.00, 27-1022.00, 15-1255.00, 27-1025.00]
 scope: 'Product and industrial design: observing users, sketching and drawing, models and prototypes, CAD, materials and manufacturing, ergonomics, colour, materials and finish, sustainability, design research and professional practice. Engineering analysis belongs to mechanical and other engineering ladders; making with machines to Digital Fabrication; graphic and interface design to Graphic Design and UX Design. 3D Modeling, 3D Printing and Inventing are skill ladders that count toward rungs here.'
 rungs:
 - 0

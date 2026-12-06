@@ -11,7 +11,7 @@
   "scripts": {
     "check": "node tools/check.mjs",
     "linkcheck": "node tools/linkcheck.mjs",
-    "test": "node --test tests/check.test.mjs tests/calibration.test.mjs tests/review-api.test.mjs tests/submit-api.test.mjs tests/api-guard.test.mjs tests/tokens.test.mjs tests/mentor-check.test.mjs tests/learner-record.test.mjs tests/app-protocol.test.mjs tests/app-build.test.mjs tests/mentor-check-quickstart.test.mjs tests/climb-card.test.mjs tests/institutions.test.mjs tests/design-system.test.mjs tests/contributors.test.mjs tests/social.test.mjs tests/breadth.test.mjs tests/thanks.test.mjs tests/videos.test.mjs tests/contributions.test.mjs tests/questionnaire.test.mjs tests/who-masters.test.mjs",
+    "test": "node --test tests/check.test.mjs tests/calibration.test.mjs tests/review-api.test.mjs tests/submit-api.test.mjs tests/api-guard.test.mjs tests/tokens.test.mjs tests/mentor-check.test.mjs tests/learner-record.test.mjs tests/app-protocol.test.mjs tests/app-build.test.mjs tests/mentor-check-quickstart.test.mjs tests/climb-card.test.mjs tests/institutions.test.mjs tests/design-system.test.mjs tests/contributors.test.mjs tests/social.test.mjs tests/breadth.test.mjs tests/thanks.test.mjs tests/videos.test.mjs tests/contributions.test.mjs tests/questionnaire.test.mjs tests/who-masters.test.mjs tests/automation-exposure.test.mjs",
     "build:site": "node site/build.mjs",
     "calibration": "node tools/calibration.mjs",
     "check:tokens": "node tools/check-tokens.mjs"
