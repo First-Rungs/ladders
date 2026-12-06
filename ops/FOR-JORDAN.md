@@ -5,7 +5,6 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 ## Replies to website contributors
 Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) post as written; (b) edit the wording; (c) don't reply.
 
-- **Hiking review by Samantha Clive (#418, https://github.com/First-Rungs/ladders/issues/418).** She asked for an age prerequisite. Draft reply: "Thank you, Samantha, for reviewing Hiking and for the years of leading groups behind it. You raised an important question. First Rungs deliberately sets no ages on its ladders: a rung describes what the learner can do, and young people reach it at very different ages. Readiness is left to the adults around the learner, every hike on this ladder has an adult along, and any minimum age a program, park or law sets always applies. We have now written this down where reviewers will see it: https://firstrungs.org/glossary/#rungs-not-ages. If there is a point on the ladder where you would want a stronger readiness check, for example before a learner leads peers on the last rung, please tell us which can-do and we will look at it." Recommendation: (a), once the "Rungs, not ages" note is live.
 
 ## Rulings
 
@@ -27,11 +26,6 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   C. Treat the credentialed veterinary technician as the field's licensed practice: 100 = a technician with a bachelor's and specialist-level depth (Veterinary Technician Specialist preparation), with the DVM past 100. Keeps a license inside 70 to 80, but makes the ladder a veterinary nursing ladder and leaves out the veterinarian the field is named for.
   Recommendation: A, ruled together with the matching Medicine ruling ("Where 100 sits for Medicine", queue item 57). It is the furthest point a highly capable learner reaches on the usual route, the DVM is a professional doctorate deeper than the master's that anchors Nursing 100, the CBVE framework, COE Standard 11, WOAH and RCVS day-one competences define this exact point concretely, and the license follows at graduation rather than years later. Nursing 70 (RN with a bachelor's), Medicine 70 (medical school entry) and Veterinary Medicine 70 (technician credential or DVM entry) then sit at the same point in a learner's schooling, and Veterinary Medicine and Medicine both put the graduating doctor at 100. Draft for queue item 58; see docs/dossiers/veterinary-medicine.md.
 
-- **The First Rungs app: may a parent mentor their own child above rung 30?** (raised 5 Dec 2026 by the app spec, docs/FAMILY-APP.md section 3). A parent can turn on the mentor side in the same app. Options:
-  A. No: the app refuses to answer, on its mentor side, a request its own parent side issued, so every check above 30 comes from an adult outside the family (used in the draft).
-  B. Yes, labelled: allowed, and the check is shown as "Mentor-checked by a family member".
-  C. Yes, unlabelled: a parent with mastery in the field counts like any mentor.
-  Recommendation: A. "Beyond 30 they need to find a mentor" reads as someone outside the family, and it keeps the upper rungs worth something to a coach or program that sees the Climb Card.
 - **The First Rungs app: its name** (raised 5 Dec 2026). Options: A. "First Rungs", at firstrungs.org/app/ (used in the draft); B. a separate app name. Recommendation: A, one name for the standard and its free app.
 
 ## Promotion beyond Draft
