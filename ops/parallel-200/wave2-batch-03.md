@@ -24,7 +24,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making) — [#572](https://github.com/First-Rungs/ladders/pull/572), review PASS WITH FIXES
 13. [x] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#586](https://github.com/First-Rungs/ladders/pull/586), review PASS WITH FIXES
 14. [ ] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch))
-15. [~] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics) — PR pending
+15. [x] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics) — [#614](https://github.com/First-Rungs/ladders/pull/614), review PASS WITH FIXES
 16. [ ] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics)
 17. [ ] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics)
 18. [ ] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics)
@@ -77,6 +77,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - world-geography: the CIA World Factbook was sunset (CIA notice); check every live ladder that cites it or National Geographic MapMaker: geography ; consider a UNGEGN institutions row; expert note on 'seven continents' teaching conventions.
 
+- speedcubing: ICON-MAP row `speedcubing,speedcubing`; consider adding `speedcubing` to mathematics `feeds`. Ruling (same as the partial-mapping ruling held in wave one): speedcubing counts toward no Mathematics rung under the strict rule.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -104,3 +106,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `geography`: [#572](https://github.com/First-Rungs/ladders/pull/572), geography drafted in two passes (usage-limit cut-off; 18 web calls total) and independently reviewed (8); who_masters from O*NET 19-3092.00; no new gate
 
 - `world-geography`: [#586](https://github.com/First-Rungs/ladders/pull/586), world-geography drafted (6 web calls) and independently reviewed (6); counts toward Geography 15; no gate
+
+- `speedcubing`: [#614](https://github.com/First-Rungs/ladders/pull/614), speedcubing drafted (7 web calls, one over cap) and independently reviewed (6); counts_toward [] under the strict rule, partial overlap named in scope; no gate
