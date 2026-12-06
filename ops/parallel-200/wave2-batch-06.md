@@ -18,7 +18,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `drums-and-percussion` Drums and Percussion (field, reference; Arts; parent of: drum-kit-basics, hand-percussion, marching-band; reference: map Trinity Rock & Pop; Rockschool graded exams side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; **likely Safety Gate:** hearing protection) — merged [#406](https://github.com/First-Rungs/ladders/pull/406), review: PASS WITH FIXES
 7. [x] `drum-kit-basics` Drum Kit Basics (skill, authored; Arts; counts toward: drums-and-percussion (this batch); **likely Safety Gate:** hearing protection) — merged [#422](https://github.com/First-Rungs/ladders/pull/422), review: PASS WITH FIXES
 8. [x] `hand-percussion` Hand Drums and Percussion (skill, authored; Arts; counts toward: drums-and-percussion (this batch)) — merged [#421](https://github.com/First-Rungs/ladders/pull/421), review: PASS WITH FIXES
-9. [ ] `voice-singing` Voice and Singing (field, reference; Arts; parent of: singing-basics, musical-theater; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music)
+9. [x] `voice-singing` Voice and Singing (field, reference; Arts; parent of: singing-basics, musical-theater; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music) — merged [#442](https://github.com/First-Rungs/ladders/pull/442), review: PASS WITH FIXES
 10. [ ] `singing-basics` Singing Basics (skill, authored; Arts; counts toward: voice-singing (this batch))
 11. [ ] `musical-theater` Musical Theater (skill, authored; Arts; counts toward: voice-singing (this batch), theater-acting)
 12. [ ] `violin-and-strings` Violin and Strings (field, reference; Arts; parent of: string-orchestra; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music)
@@ -69,6 +69,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Drums and Percussion: ICON-MAP row `drums-and-percussion,drums-and-percussion`; `feeds` back-link on Music Performance; institutions.csv rows for Percussive Arts Society and RSL Awards if missing; confirm ABRSM ARSM for percussion and Trinity grade RQF levels before promotion; hearing-protection Safety Gate proposed for Drum Kit Basics.
 - Drum Kit Basics: add `drum-kit-basics` to feeds on Drums and Percussion and Music Performance; ICON-MAP row `drum-kit-basics,drums-and-percussion`; the one-route house note covers this as its plain case; confirm PAS rudiment names from its PDF before promotion. Note: the AP35 pattern lives in the batch files, not yet in ops/FOR-JORDAN.md.
 - Hand Drums and Percussion: add `hand-percussion` to feeds on Drums and Percussion and Music Performance; ICON-MAP row `hand-percussion,hand-percussion`; optional institutions rows for The Met and Grinnell College.
+- Voice and Singing: Choir Singing could add `{ladder: voice-singing, rung: 20}` to counts_toward; ICON-MAP row `voice-singing,voice-singing`; catalog row standards now also Trinity Singing, Trinity Rock & Pop Vocals and RSL Vocals; confirm ABRSM ARSM in singing and Trinity grade RQF levels before promotion.
+- Drums and Percussion: ABRSM's About Performance Grades page lists an Initial Grade for Drum Kit, so ABRSM may now examine drum kit; that ladder's note and review say it does not. Recheck and map if confirmed.
 
 ## Log
 
@@ -84,4 +86,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Drums and Percussion 0.1.0 reference field merged (PR #406). Maps Trinity Rock & Pop Drums, ABRSM Percussion, RSL Drums and Trinity Drum Kit & Percussion by level name, placed as on Guitar and Piano. New icon. No Safety Gate on this ladder.
 - Drum Kit Basics 1.0.0 merged (PR #422). Counts toward Drums and Percussion 20 (one-route, Trinity Rock & Pop / RSL) and Music Performance 20 (met whole). New Safety Gate proposed: rung 1 hearing protection.
 - Hand Drums and Percussion 1.0.0 merged (PR #421). Counts toward Drums and Percussion 20 (rung-summary placement, as Bass Guitar) and Music Performance 20 (met whole). New icon. No new gate (AP35).
+- Voice and Singing 0.1.0 reference field merged (PR #442). Maps ABRSM Singing, RCM Voice, Trinity Singing, Trinity Rock & Pop Vocals and RSL Vocals by level name, placed as on Guitar and Piano. New icon. No Safety Gate.
 
