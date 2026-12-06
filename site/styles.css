@@ -20,6 +20,7 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .hright{display:flex;align-items:center;gap:var(--space-2)}
 nav.top{display:flex;align-items:center}
 nav.top a{color:var(--text);text-decoration:none;margin-left:var(--header-nav-gap);font-size:var(--header-nav-size)}nav.top a:hover{color:var(--link)}
+nav.top a[aria-current]{color:var(--link);font-weight:var(--font-weight-bold);text-decoration:underline;text-decoration-thickness:var(--border-thick);text-underline-offset:var(--space-2)}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:var(--theme-toggle-size);height:var(--theme-toggle-size);margin-left:var(--space-3);padding:0;border:var(--border-hairline) solid var(--theme-toggle-border);border-radius:var(--radius-pill);background:transparent;color:var(--text);cursor:pointer;transition:border-color var(--motion-duration-fast) var(--motion-easing-standard)}
 .theme-toggle:hover{border-color:var(--theme-toggle-hover-border)}
 .theme-toggle svg{width:var(--theme-toggle-icon);height:var(--theme-toggle-icon)}
@@ -33,7 +34,7 @@ html:not([data-theme]) .theme-toggle{display:none}
 .bars::before,.bars::after{content:"";position:absolute;left:0}.bars::before{top:calc(var(--size-bars-gap) * -1)}.bars::after{top:var(--size-bars-gap)}
 .mnav[open] .bars{background:transparent}.mnav[open] .bars::before{top:0;transform:rotate(45deg)}.mnav[open] .bars::after{top:0;transform:rotate(-45deg)}
 .mnav nav{position:absolute;left:0;right:0;top:var(--header-height);background:var(--header-menu-bg);border-bottom:var(--border-hairline) solid var(--border);box-shadow:var(--header-menu-shadow);padding:var(--space-2) var(--space-5) var(--space-4);z-index:var(--z-menu)}
-.mnav nav a{display:block;padding:var(--space-3-5) 0;border-bottom:var(--border-hairline) solid var(--border);color:var(--text);text-decoration:none;font-size:var(--header-menu-link-size);font-weight:var(--font-weight-bold)}.mnav nav a:last-child{border-bottom:0}
+.mnav nav a{display:block;padding:var(--space-3-5) 0;border-bottom:var(--border-hairline) solid var(--border);color:var(--text);text-decoration:none;font-size:var(--header-menu-link-size);font-weight:var(--font-weight-bold)}.mnav nav a:last-child{border-bottom:0}.mnav nav a[aria-current]{color:var(--link);text-decoration:underline;text-decoration-thickness:var(--border-thick);text-underline-offset:var(--space-1-5)}
 
 /* type */
 main{padding:var(--space-10) 0 var(--space-16)}

@@ -105,7 +105,17 @@ function socialTags(rel) {
 const isCardPath = (rel) => rel === 'card' || rel.startsWith('card/');
 // /design-system/ is Jordan's own unlisted reference page: no analytics there either.
 const isDesignSystemPath = (rel) => rel === 'design-system' || rel.startsWith('design-system/');
+// The header menu marks where the reader is: aria-current="page" on the section's own page, "true" on its sub-pages.
+const NAV_SECTIONS = ['ladders', 'how-it-works', 'contribute', 'about'];
+const markNav = (rel, html) => {
+  const sec = NAV_SECTIONS.find((x) => rel === x || rel.startsWith(`${x}/`));
+  const end = html.indexOf('</header>');
+  if (!sec || end < 0) return html;
+  const cur = rel === sec ? 'page' : 'true';
+  return html.slice(0, end).split(`<a href="/${sec}/">`).join(`<a href="/${sec}/" aria-current="${cur}">`) + html.slice(end);
+};
 function write(rel, html) {
+  html = markNav(rel, html);
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
