@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (6 Dec 2026)
+- Links: dead USA Weightlifting coaching link replaced with its coach development page (https://www.usaweightlifting.org/usaw-coach-development), as on Olympic Weightlifting. No change in meaning.
+
 ## 1.0.0
 - First draft at master level: 100 = a strong graduate of a master's program in exercise science, kinesiology or strength and conditioning who designs, leads and evaluates training for any athlete, holds the CSCS or ACSM-EP, and develops other coaches.
 - Fifteen rungs (0 to 100 by tens, plus finer rungs 5, 15, 25 and 35), 84 can-dos. Rungs 0 to 30 are rich and concrete, because most learners climb there.

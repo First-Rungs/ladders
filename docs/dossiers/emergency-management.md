@@ -19,7 +19,7 @@
 **Not used / caveats.** NFPA 1600 has been consolidated into NFPA 1660 (first edition 2024, which also took in NFPA 1616 and NFPA 1620), confirmed by the Independent Review; the ladder now cites NFPA 1660. FEMA's HSEEP page and Ready.gov's CERT page returned client errors, so HSEEP and CERT are named, not linked. IS-800.D, IS-230.E, IS-2200 and IS-235.C course pages were not opened one by one; their codes are listed as linked courses on the opened IS-200.C and IS-120.C overview pages and use the same URL pattern. The EMI higher education page now describes EMI becoming the National Disaster and Emergency Management University; its college list was not shown. Book, video and NIST AI RMF links at 70 to 100 are reused from live ladders (Leadership, cyber ladders) without reopening.
 
 ## Sources opened
-- IAEM certification intro: https://www.iaem.org/certification/intro
+- IAEM certification (Get Certified page; the former certification intro page returned 404 on 6 Dec 2026): https://www.iaem.org/get-certified/
 - FEMA Youth Preparedness Council: https://www.fema.gov/emergency-managers/individuals-communities/youth-preparedness-council
 - Ready.gov pages for children and families: https://www.ready.gov/kids
 - Scouting America Search and Rescue merit badge: https://www.scouting.org/merit-badges/search-and-rescue

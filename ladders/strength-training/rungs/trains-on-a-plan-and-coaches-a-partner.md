@@ -58,7 +58,7 @@ ways_to_learn:
     sponsor: false
   - kind: course
     title: "Coaching education, Level 1 and Level 2 courses (USA Weightlifting), to see what a qualified coach learns before teaching barbell lifts"
-    url: https://www.usaweightlifting.org/coaching-education
+    url: https://www.usaweightlifting.org/usaw-coach-development
     sponsor: false
   - kind: website
     title: "Physical activity guidelines for school-aged children and adolescents (CDC)"
