@@ -22,7 +22,7 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 2. **SkillsUSA cited from a school chapter page, under an old contest name (fixed).** Now cited from SkillsUSA's national contest descriptions as "Video Production (formerly Television Video Production)" in the crosswalk, on rung 50, in the sources and in the dossier.
 3. **CSATF source 404 (fixed).** Replaced as above. The rung 70, 80 and 100 ways-to-learn links to csatf.org's home page still resolve.
 4. **Releases for minors (fixed).** At rung 50, heart-2 now says a parent or guardian signs for a minor. Most people filmed at that rung are kids. This is a new draft, so the ID is unchanged.
-5. **Scouting word in an example (fixed).** Rung 40's "A patrol of four … for their troop" is now "Four friends … for their club", to keep wording well clear of Patrol Family.
+5. **Scouting word in an example (fixed).** Rung 40's "A patrol of four … for their troop" is now "Four friends … for their club", to keep wording well clear of borrowed brand words.
 6. **Overstated festival rule (fixed).** The sources and dossier said AAHSFF "can ask to see" releases. Its rules require licensed material and no breach of privacy or publicity rights. The wording now says that.
 7. **Not blocking.** Rung 90 has one head can-do out of six (like Reading 90), and rung 100's "Real firearms never go on set" is stricter than current industry practice. It is the right line for a kids' standard. Flag both for expert reviewers.
 

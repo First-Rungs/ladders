@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (6 Dec 2026)
+- Scope note: records the ruling of 6 Dec 2026 on where 100 sits in Medicine, Veterinary Medicine and Dentistry (100 is the graduating doctor, school entry at 70, the full license past 100). No change to rungs or can-dos.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale. 100 is a graduating veterinarian: a DVM or equivalent from an AVMA Council on Education-accredited program, finished or in its final term, a passing NAVLE score, and the day-one competencies of the AAVMC Competency-Based Veterinary Education (CBVE) framework and its Entrustable Professional Activities. Placement is a proposal pending Jordan's ruling (ops/FOR-JORDAN.md, "Where 100 sits for Veterinary Medicine").
 - Eleven rungs (0 to 100 by tens), 54 can-dos. Rung titles: 0 Notices animals and is gentle with them; 10 Helps care for a family pet; 20 Cares for a pet safely and kindly; 30 Learns how animals' bodies work and what veterinarians do; 40 Volunteers with animals and watches veterinary work; 50 Trained veterinary assistant under a veterinarian (Safety Gate); 60 Pre-veterinary student with real veterinary experience; 70 Credentialed veterinary technician or entering veterinary school; 80 Veterinary student in the preclinical sciences; 90 Veterinary student on clinical rotations; 100 Day-one veterinarian (master level).

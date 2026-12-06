@@ -6,7 +6,7 @@
 
 **What 100 means.** Not a licensed field. 100 is master's-level practice: a master's in health informatics or health information management (CAHIIM accredits programs at associate, bachelor's and master's level), with organization-wide leadership of information flow, measured results and AI governance. RHIT, RHIA and CCS at 70 (registry credentials after accredited programs); CHDA and CHPS at 80 (education plus experience); master's study and project leadership at 90. Advanced informatics certification, which needs years of practice, sits past 100.
 
-**Where credentials and programs sit (labels only).** HOSA Health Informatics and Medical Terminology events: 30. Dual-enrollment medical terminology and coding courses: 40. AHIMA CCA, AAPC CPC: 50, the first-job marker (medical records specialist, medical coder). CAHIIM-accredited programs and practicum: 60. RHIT, RHIA, CCS: 70. CHDA, CHPS: 80.
+**Where credentials and programs sit (labels only).** HOSA Health Informatics and Medical Terminology events: 30. Dual-enrollment medical terminology and coding courses: 40. AHIMA CCA, AAPC CPC: 50, the first-job marker (medical records specialist, medical coder). CAHIIM-accredited programs and practicum, and the associate-level RHIT: 60 (as on Health Administration). RHIA, CCS: 70. CHDA, CHPS: 80.
 
 **The bottom.** Rungs 0 to 30 use only the learner's own logs, invented people and public data: why care keeps records, labeled tables, sample forms, spreadsheets and error checking, what a record holds and who may see it, ICD look-ups in the WHO browser, a public-health trend with rates, a small SQL database. Health information about the family stays the family's, and a parent decides what is written down.
 

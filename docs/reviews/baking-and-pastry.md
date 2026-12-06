@@ -6,7 +6,7 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 
 ## Checks
 1. **Build and tests.** `npm ci`, `npm test` (0 failures), `node tools/check.mjs` (46 ladders, all pass), `node site/build.mjs` (46 ladders, 459 rung pages) and `npm run calibration` all pass, before and after fixes. Calibration's three drift items are all outdoor ladders (climbing, guiding, wilderness); nothing on this ladder drifts.
-2. **Format.** Twelve rungs (every multiple of 10 plus 15), 63 can-dos, 5 or 6 per rung, head, hands and heart on every rung. IDs follow `baking-and-pastry-<rung>-<facet>-<n>`. Every can-do starts with "Can" and has a mentor check. No ages, percentages, points, "children" or Patrol Family words. No kid data. Version 1.0.0, correct for a first release. Founding maintainer credit matches the other ladders.
+2. **Format.** Twelve rungs (every multiple of 10 plus 15), 63 can-dos, 5 or 6 per rung, head, hands and heart on every rung. IDs follow `baking-and-pastry-<rung>-<facet>-<n>`. Every can-do starts with "Can" and has a mentor check. No ages, percentages, points, "children" or borrowed brand words. No kid data. Version 1.0.0, correct for a first release. Founding maintainer credit matches the other ladders.
 3. **Sources (read with curl; the web search budget was used up).**
    - ACF pastry levels, in order CFPC, CPC, CWPC, CEPC, CMPC: confirmed on ACF's level menu.
    - CFPC: no experience; diploma or continuing-education hours plus nutrition and food-safety courses. Confirmed.

@@ -22,7 +22,7 @@
 //                     every mapped rung is listed, rung pages (optional) have a Summary
 //                     and no can-dos
 //   9 voice           the formal First Rungs voice (brand/VOICE.md): no "kid"/"kids",
-//                     no Patrol Family idiom (missions, patrol, troop, expedition,
+//                     no borrowed idiom (missions, patrol, troop, expedition,
 //                     adventure, quest, bold agency) and no hype words (powerful,
 //                     amazing, game-changing, epic, awesome, super), in ladders and,
 //                     from the command line, in site copy, docs, schemas and templates.
@@ -173,13 +173,13 @@ export function fixedTraitProblems(text) {
 // parent pages say "your child", "children and teens", "parents and caregivers".
 export const VOICE_BANNED = [
   { re: /\bkid(?:s|'s|s'|dos?)?\b|\bkiddos?\b/i, why: '"kid"/"kids" (say "the learner", "your child", "children" or "young people")' },
-  { re: /\bmissions?\b/i, why: 'Patrol Family idiom "mission"' },
-  { re: /\bpatrol(?:s|led|ling|ler|lers)?\b/i, why: 'Patrol Family idiom "patrol"' },
-  { re: /\btroops?\b/i, why: 'Patrol Family idiom "troop"' },
-  { re: /\bexpeditions?\b/i, why: 'Patrol Family idiom "expedition"' },
-  { re: /\badventures?\b/i, why: 'Patrol Family idiom "adventure"' },
-  { re: /\bquests?\b/i, why: 'Patrol Family idiom "quest"' },
-  { re: /\bbold agency\b/i, why: 'Patrol Family idiom "bold agency"' },
+  { re: /\bmissions?\b/i, why: 'borrowed idiom "mission"' },
+  { re: /\bpatrol(?:s|led|ling|ler|lers)?\b/i, why: 'borrowed idiom "patrol"' },
+  { re: /\btroops?\b/i, why: 'borrowed idiom "troop"' },
+  { re: /\bexpeditions?\b/i, why: 'borrowed idiom "expedition"' },
+  { re: /\badventures?\b/i, why: 'borrowed idiom "adventure"' },
+  { re: /\bquests?\b/i, why: 'borrowed idiom "quest"' },
+  { re: /\bbold agency\b/i, why: 'borrowed idiom "bold agency"' },
   { re: /\b(?:powerful|amazing|game-changing|epic|awesome)\b/i, why: 'a hype word' },
   { re: /\bsuper\b/, why: 'a hype word ("super")' },
   // The purpose (Jordan, 6 Dec 2026): young people start work already past the first rungs of the field they choose.
@@ -202,12 +202,12 @@ export const VOICE_ALLOW = [
   /\bWoodshop for Kids\b/g, /\bPublic Speaking for Kids\b/g, /\bSwim Lessons for Kids\b/g, /\bKids sewing projects\b/g,
 ];
 // kind: 'prose' (Markdown, YAML: quoted text passes) or 'code' (JS, JSON: string literals are copy, so quotes don't exempt).
-// Patrol Family is named only in the README credit line, on /about (Origins, Supporters), and as a plain
-// entry in community/adopters.yaml (homepage adopters and backers row, /adopt/) and community/apps.yaml (/apps/); ruled 6 Dec 2026.
+// The founding supporter is named only in the README credit line, on /about (Supporters), and as an entry in
+// community/adopters.yaml (homepage adopters and backers row, /adopt/) and community/apps.yaml (/apps/); ruled 5 and 6 Dec 2026.
 // tests/check.test.mjs also checks that site/build.mjs names it only inside the /about page.
 export const VOICE_FILE_ALLOW = {
-  'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: Patrol Family\b/g],
-  'site/build.mjs': [/\bPatrol Family\b/g, /patrolfamily\.com/g],
+  'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: [^(.]+/g],
+  'site/build.mjs': [/^<p>[^<:]+: founding supporter\.<\/p>/g],
 };
 export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
   let t = String(text ?? '')

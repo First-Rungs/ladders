@@ -24,7 +24,7 @@ Approve with two fixes made and two items for a ruling. The feed is sound for an
 ## For a ruling (not changed here)
 
 1. **A split can-do loses credit.** In leadership, `leadership-90-heart-1` was split into `leadership-55-heart-2` and `leadership-55-heart-3`, but the map has one row, to `-heart-2`. An app moving credit row by row will never credit `-heart-3`. Either add a second row for `-heart-3` (if the old credit should carry to both) or state in the map that it should not. No row in any map uses `retired` yet, so that rule in FEED.md is still untested.
-2. **Patrol Family and Jordan appear in the public feed.** Every `ladder.yaml` lists "Patrol Family" as founding maintainer under `contributors_and_reviewers`. The leadership and family-history changelogs name "Jordan" as the one who rules on placement. These are already public on the site and in the repository, so the feed adds nothing new. But the project keeps First Rungs separate from Patrol Family in its words, so a ruling on the credit line is needed.
+2. **The founding supporter and Jordan appear in the public feed.** Every `ladder.yaml` lists the supporter as founding maintainer under `contributors_and_reviewers`. The leadership and family-history changelogs name "Jordan" as the one who rules on placement. These are already public on the site and in the repository, so the feed adds nothing new. But the project keeps First Rungs separate from its supporter in its words, so a ruling on the credit line is needed.
 
 ## What an app developer must know
 

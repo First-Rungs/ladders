@@ -1,0 +1,94 @@
+id: pitching
+name: Pitching
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: pitching
+summary: >
+  Pitching in baseball and fast-pitch softball: warming the arm up and
+  throwing to a target, pitching to a catcher in practice with the delivery
+  the coach teaches, pitching a first inning under a counted limit, and
+  pitching in league games with two pitches, from the set position, with a
+  season pitch log.
+why_it_matters: >
+  The pitcher starts every play, and many young players want the ball. Arm
+  injuries from too much pitching are common and largely preventable, so
+  learning to pitch is also learning to count, rest and speak up about
+  pain. Tracking tools measure speed and spin; deciding when to stop stays
+  the work of the player, the parent and the coach.
+scope: >
+  Pitching in recreational, school and club baseball and fast-pitch softball,
+  learned with a qualified coach. Baseball pitches overhand and fast-pitch
+  softball underhand with a windmill delivery; every can-do is written so
+  that it applies to either, and the delivery, distances and pitching rules
+  come from the coach and the league's current rulebook (the league's own,
+  Little League, USA Softball or the NFHS rules). Workload follows MLB and
+  USA Baseball's Pitch Smart guidelines for baseball and the league's rules
+  and the coach's plan for softball; First Rungs restates no limit. Counts
+  toward Baseball and Softball rung 20 for the pitching strand only: rung 2
+  fully meets 10 hands-4, rung 3 meets 15 hands-4 and rung 4 meets 20
+  hands-4; rung 1 is the throwing and arm-care groundwork beneath them.
+  Throwing and catching, hitting, fielding and the field's other head and
+  heart can-dos are met on the field ladder or its other skill ladders.
+  Off-speed pitches beyond a change of speed, pitch design, velocity
+  training and pitching against competitive club and school hitters belong
+  to the field ladder from rung 25. First Rungs teaches no delivery and no
+  grip; drill names from Little League University are labels only.
+rungs:
+  - slug: arm-care-and-target-throwing
+    name: Arm Care and Target Throwing
+  - slug: pitching-in-practice
+    name: Pitching in Practice
+  - slug: a-counted-first-inning
+    name: A Counted First Inning
+  - slug: pitching-in-games
+    name: Pitching in Games
+counts_toward:
+  - ladder: baseball-and-softball
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - baseball-and-softball
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Pitch Smart
+    publisher: MLB and USA Baseball
+    url: https://www.mlb.com/pitch-smart
+    used_for: the workload gate at rungs 1 to 4 (pointed to, never restated)
+  - title: Guidelines for youth and adolescent pitchers (pitch counts and required rest by player group)
+    publisher: MLB and USA Baseball
+    url: https://www.mlb.com/pitch-smart/pitching-guidelines
+    used_for: that leagues set workload limits, that pitch counts are the measure used, and that the parent and player keep to the guidelines across every team in a year (rungs 3 and 4; no number restated)
+  - title: Little League Rule 8.00, the pitcher
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/little-league-rule-8-00-the-pitcher/
+    used_for: where the pitcher's rules are found at rungs 2 and 4 (pointed to, never restated)
+  - title: Softball pitching drills, target drill and double arm circle
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/softball-pitching-drills-target-drill/
+    used_for: target work and the windmill delivery as coach-taught skills at rungs 1 and 2 (labels only; the double arm circle page is https://www.littleleague.org/university/articles/softball-pitching-drills-double-arm-circle/)
+  - title: Catcher Drill Progression (content provided by USA Baseball)
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/catcher-drill-progression/
+    used_for: the catcher partner and full catcher's gear at rungs 2 to 4
+  - title: Safety Code for Little League (Little League Rulebook, Appendix B)
+    publisher: Little League
+    url: https://www.littleleague.org/playing-rules/appendices/appendix-b/
+    used_for: catcher's gear and adult-run practice (pointed to, never restated)
+  - title: Baseball rules publications and Softball rules publications
+    publisher: NFHS
+    url: https://nfhs.org/sports/baseball/rules
+    used_for: where school-ball pitching rules are found (the softball page is https://nfhs.org/sports/softball/rules)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: a batted ball to a pitcher's head at rungs 3 and 4
+license: CC-BY-4.0

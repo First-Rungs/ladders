@@ -22,7 +22,7 @@ workforce_entry:
   roles: ["medical records specialist", "medical coder"]
   basis:
     method: rung-text
-    note: "Rung 50 is the first paid work with real health records, holding an entry credential such as a coding certificate, which is how a typical first hire enters the field. The registry credentials (RHIT, RHIA) sit at rung 70."
+    note: "Rung 50 is the first paid work with real health records, holding an entry credential such as a coding certificate, which is how a typical first hire enters the field. The associate-level RHIT sits at rung 60; the RHIA and CCS sit at rung 70."
 scope: >
   Health information management (the health record across its life: capture,
   coding and classification, data quality, release of information, retention
@@ -42,7 +42,8 @@ scope: >
   analytics and machine learning belong to Data Science; protecting systems from
   attack belongs to Cybersecurity; physicians' clinical informatics
   subspecialty sits with Medicine, past this ladder's top. Master level: the
-  registry credential (RHIT or RHIA) or Certified Coding Specialist at 70, an
+  associate-level RHIT at 60 (as on Health Administration), the bachelor's-level
+  RHIA or the Certified Coding Specialist at 70, an
   experienced professional with a specialty credential at 80, master's study
   and project leadership at 90, and 100 is master's-level practice in health
   informatics or health information management with organization-wide
@@ -100,9 +101,9 @@ credential_crosswalk:
     note: Physician-office and outpatient coding credential; new holders without work experience may carry an apprentice designation until they have it. One route through the rung 50 credential can-do.
   - credential: Registered Health Information Technician (RHIT)
     issuer: AHIMA
-    rung: 70
+    rung: 60
     url: https://www.ahima.org/certification-careers/certifications-overview/rhit/
-    note: After an associate program accredited by CAHIIM.
+    note: After an associate program accredited by CAHIIM. Associate-level, so it sits at 60 here, the same rung Health Administration gives it; signals the audit and data quality can-dos at 60.
   - credential: Registered Health Information Administrator (RHIA)
     issuer: AHIMA
     rung: 70
