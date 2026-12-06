@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — German 0.1.0 reference field ladder (Job 18)
+- Goethe-Zertifikat A1–C2 (Fit in Deutsch), DSD I/II, TestDaF TDN 3–5, CEFR, ACTFL (spine), AP German at 60 per the College Board CED range (Intermediate to Advanced); catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #776. Web: about 12 fetches/searches.
+
 ## Sun 6 Dec 2026 — Independent Review: Home Education 1.0.0 (#769)
 - PASS WITH FIXES (docs/reviews/home-education.md): removed the two nonprofit state-law trackers so the ladder links only the U.S. Department of Education state index and the state's own text; rung 40 gate recorded as the ratified Teaching and Tutoring gate. Merged as Draft; two new gates held for Jordan.
 
