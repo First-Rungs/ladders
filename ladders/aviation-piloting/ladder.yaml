@@ -1,0 +1,311 @@
+id: aviation-piloting
+name: Aviation (Piloting)
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+summary: >
+  Flying real aircraft as a pilot, from a first introductory flight beside a
+  volunteer pilot to the airline transport pilot who carries passengers as a
+  trusted crew member. The certificates, ratings and test standards are set by
+  the Federal Aviation Administration (FAA); First Rungs only places them on
+  one 0 to 100 scale, side by side, and the certificate names are the FAA's
+  own.
+why_it_matters: >
+  Piloting joins physics, weather, navigation, rules and hand skill with a
+  discipline few other fields ask of young people: plan before acting, check
+  every time, and decide honestly when not to go. Automation now flies much
+  of every flight, so the pilots who matter most are the ones who understand
+  the aircraft and its systems well enough to manage the automation, notice
+  when it is wrong, and take over by hand.
+scope: >
+  Piloting of crewed aircraft as the FAA certificates it in the United States
+  under 14 CFR part 61: the student pilot certificate, the sport, recreational
+  and private pilot certificates, the instrument rating, the commercial pilot
+  certificate, the flight instructor certificate and the airline transport
+  pilot (ATP) certificate, mapped beside the FAA's Airman Certification
+  Standards (ACS) and Practical Test Standards (PTS) that the practical tests
+  follow. Airplanes are the spine; gliders have their own column because the
+  FAA lets glider and balloon training start younger and without a medical
+  certificate. Rungs 5 to 15 are youth aviation programs, cited as low anchors
+  and never as First Rungs' own titles: an EAA Young Eagles flight, cadet
+  orientation flights with CAP (the US Air Force Auxiliary) and the Scouting America Aviation merit
+  badge. Finer rungs 5, 15 and 25 split the early steps, and rung 25, the
+  first solo, has a rung of its own because it is the field's first real
+  safety step. Helicopter, powered-lift, balloon, gyroplane, weight-shift and
+  powered parachute ratings have their own FAA standards and are not mapped
+  in this draft. The knowledge side is also its own skill ladder, Aviation
+  Ground School; flying models belongs to RC Aviation, drones flown for work
+  to Remote Pilot Certificate and Drone Operations, designing aircraft to
+  Aerospace Engineering, and repairing them to Aviation Maintenance. Planned
+  skill ladders for the early rungs: Paper Airplanes and Flight Simulation.
+  First Rungs teaches no flying. Every flight on this ladder is with, or
+  endorsed by, an FAA-certificated flight instructor, within the FAA's minimum
+  ages and medical rules. Beyond 100 (a note, not a rung): captain at an
+  airline, check airman, designated pilot examiner and test pilot.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [ground-school, rc-aviation, meteorology]
+  feeds: [aerospace-engineering, remote-pilot-certificate]
+entry_prerequisites: []
+external_standard:
+  - name: FAA pilot certificates and ratings (14 CFR part 61)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/pilots/become/student_cert
+    note: >
+      The spine of this ladder. The FAA issues each certificate after its own
+      eligibility rules, aeronautical knowledge test, logged flight experience
+      and practical test (checkride). Minimum ages as the rules state them
+      (opened in the eCFR): student pilot, 16, or 14 for a glider or balloon
+      (61.83); sport pilot, 17, or 16 for a glider or balloon (61.305);
+      recreational pilot, 17 (61.96); private pilot, 17, or 16 for a glider or
+      balloon (61.103); commercial pilot, 18 (61.123); flight instructor, 18
+      (61.183); ATP, 23, or 21 under the restricted route of 61.160 (61.153).
+      Medical certificates follow 61.23. Every placement is First Rungs', a
+      proposal until a maintainer or an aviation expert confirms.
+    level_mapping:
+      - external_level: Student pilot certificate (glider or balloon)
+        rung: 20
+        url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-C/section-61.83
+        note: the youngest FAA pilot certificate; no medical certificate is needed for glider or balloon privileges
+      - external_level: Student pilot certificate (airplane and other powered aircraft)
+        rung: 20
+        url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-C/section-61.83
+        note: applied for in IACRA with a flight instructor; needed before solo, not before dual lessons
+      - external_level: First solo, on a flight instructor's solo endorsement
+        rung: 25
+        note: an instructor's endorsement under part 61, not a certificate; a powered solo also needs the medical certificate 61.23 requires
+      - external_level: Sport pilot certificate
+        rung: 30
+        url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-J/section-61.305
+        note: light-sport aircraft, daytime, limited passengers; placed below private because its privileges are narrower
+      - external_level: Recreational pilot certificate
+        rung: 30
+        url: https://www.law.cornell.edu/cfr/text/14/61.96
+        note: rarely sought today; placed beside sport pilot by its narrower privileges
+      - external_level: Private pilot certificate
+        rung: 40
+        url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.103
+        note: the certificate most recreational pilots hold; reachable within high school
+      - external_level: Instrument rating
+        rung: 50
+        url: https://www.faa.gov/training_testing/testing/acs
+        note: added to a private or higher certificate; flight by instruments in cloud
+      - external_level: Commercial pilot certificate
+        rung: 60
+        url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-F/section-61.123
+        note: the certificate that allows flying for compensation or hire
+      - external_level: Flight instructor certificate (CFI)
+        rung: 70
+        url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-H/section-61.183
+        note: the first paid flying work many pilots hold; placed where First Rungs puts a field's base working license
+      - external_level: Flight instructor instrument rating (CFII), with a multiengine class rating
+        rung: 80
+      - external_level: Airline transport pilot certificate, restricted privileges (61.160)
+        rung: 90
+        url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-G/section-61.153
+        note: reached on reduced flight time through an FAA-approved aviation degree; serves as first officer, not captain, at an airline
+      - external_level: Airline transport pilot certificate
+        rung: 100
+        url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-G/section-61.153
+        note: with a type rating for a transport-category aircraft; the highest FAA pilot certificate
+  - name: FAA Airman Certification Standards and Practical Test Standards (airplane)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/training_testing/testing/acs
+    note: >
+      The FAA's own standards for the knowledge test and the practical test of
+      each certificate and rating. Current airplane documents, as listed on
+      the FAA's ACS and PTS pages, are named with their FAA numbers. Mapped by document name only; no task, standard or
+      tolerance text is used. The sport and recreational tests still follow
+      Practical Test Standards. The ATP ACS serves both the restricted and the
+      full ATP; it is mapped once, at 90, and the full certificate at 100
+      adds the FAA's older minimum and more flight time, not a different test.
+    level_mapping:
+      - external_level: Sport Pilot and Flight Instructors with a Sport Pilot Rating PTS, airplane, gyroplane and glider (FAA-S-8081-29B)
+        rung: 30
+        url: https://www.faa.gov/training_testing/testing/acs/sport_airplane_pts_29.pdf
+      - external_level: Recreational Pilot PTS, airplane and rotorcraft (FAA-S-8081-3B)
+        rung: 30
+        url: https://www.faa.gov/training_testing/testing/acs/recreational_airplane_helicopter_pts_3.pdf
+      - external_level: Private Pilot for Airplane Category ACS (FAA-S-ACS-6C)
+        rung: 40
+        url: https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf
+      - external_level: Instrument Rating – Airplane ACS (FAA-S-ACS-8C)
+        rung: 50
+        url: https://www.faa.gov/training_testing/testing/acs/instrument_rating_airplane_acs_8.pdf
+      - external_level: Commercial Pilot for Airplane Category ACS (FAA-S-ACS-7B)
+        rung: 60
+        url: https://www.faa.gov/training_testing/testing/acs/commercial_airplane_acs_7.pdf
+      - external_level: Flight Instructor for Airplane Category ACS (FAA-S-ACS-25)
+        rung: 70
+        url: https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf
+      - external_level: Flight Instructor Instrument PTS, airplane and helicopter (FAA-S-8081-9E)
+        rung: 80
+        url: https://www.faa.gov/training_testing/testing/acs/cfi_instrument_pts_9.pdf
+      - external_level: Airline Transport Pilot and Type Rating for Airplane Category ACS (FAA-S-ACS-11A)
+        rung: 90
+        url: https://www.faa.gov/training_testing/testing/acs/atp_airplane_acs_11.pdf
+        note: the same test for the restricted and the full ATP
+  - name: FAA glider standards (Practical Test Standards)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/training_testing/testing/test_standards
+    note: >
+      Gliders are the youngest lawful route into piloting: the FAA allows a
+      glider student pilot certificate at 14 and a private glider certificate
+      at 16, and no medical certificate is needed for glider privileges (61.23).
+      The glider PTS are mapped beside the airplane standards at the same
+      stage. Balloons share the same minimums and are not mapped here.
+    level_mapping:
+      - external_level: Private Pilot PTS for Glider Category (FAA-S-8081-22A)
+        rung: 40
+        url: https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
+      - external_level: Commercial Pilot PTS for Glider Category (FAA-S-8081-23B)
+        rung: 60
+        url: https://www.faa.gov/training_testing/testing/acs/commercial_glider_pts_23.pdf
+      - external_level: Flight Instructor PTS for Glider Category (FAA-S-8081-8C)
+        rung: 70
+        url: https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+  - name: Youth aviation programs (low anchors)
+    publisher: EAA, CAP (the US Air Force Auxiliary) and Scouting America
+    url: https://www.eaa.org/eaa/youth/free-ye-flights
+    note: >
+      Programs that bring young people to aircraft before any FAA certificate.
+      Cited as low anchors; their names are their publishers' own and never
+      First Rungs' rung titles. EAA Young Eagles offers a free introductory
+      flight with a volunteer EAA member pilot for youth 8 to 17. CAP, the
+      US Air Force Auxiliary, takes cadets from 12 through 18
+      and offers free orientation flights with screened volunteer pilots, and
+      its Cadet Wings program supports cadets training toward the private
+      pilot certificate. The Scouting America Aviation merit badge covers
+      flight basics, a model or drone, and flight operations options that
+      include a simulator flight or a discovery flight with a parent's
+      permission. Every placement is First Rungs'.
+    level_mapping:
+      - external_level: EAA Young Eagles flight
+        rung: 5
+        url: https://www.eaa.org/eaa/youth/free-ye-flights
+      - external_level: CAP cadet orientation flights
+        rung: 10
+        url: https://www.gocivilairpatrol.com/programs/cadets/parents/cadet-orientation-flights/
+      - external_level: Scouting America Aviation merit badge
+        rung: 15
+        url: https://www.scouting.org/merit-badges/aviation
+        note: RC Aviation and Aerospace Engineering place this badge at their rung 30, where it marks model flying and design; here it marks knowledge before any flight training
+      - external_level: CAP Cadet Wings, completed with a private pilot certificate
+        rung: 40
+        url: https://www.gocivilairpatrol.com/programs/cadets/cadetinvest/cadet-wings/
+credential_crosswalk:
+  - credential: FAA third-class medical certificate
+    issuer: Federal Aviation Administration (through an Aviation Medical Examiner)
+    rung: 25
+    url: https://www.faa.gov/pilots/become/student_cert
+    note: Needed for student, recreational and private pilot privileges in powered aircraft (61.23), so in practice before a first powered solo. Not needed for gliders or balloons; sport pilots may use a U.S. driver's license under the conditions in 61.23. A requirement, not a skill level.
+  - credential: Private Pilot Airplane airman knowledge test, passed
+    issuer: Federal Aviation Administration
+    rung: 30
+    url: https://www.faa.gov/training_testing/testing/acs
+    note: The top of the Aviation Ground School skill ladder. Taken at an approved testing center after an instructor's endorsement or a home-study course. Proposal until a maintainer confirms.
+  - credential: Remote Pilot Certificate with small UAS rating (Part 107)
+    issuer: Federal Aviation Administration
+    rung: 20
+    url: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
+    note: Listed for reference; drones flown for work belong to Remote Pilot Certificate and Drone Operations. Its knowledge test shares airspace, weather and chart topics with early pilot study. Proposal until a maintainer confirms.
+  - credential: FAA second-class medical certificate
+    issuer: Federal Aviation Administration (through an Aviation Medical Examiner)
+    rung: 60
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.23
+    note: Needed to use commercial pilot privileges in aircraft other than gliders and balloons (61.23). A requirement, not a skill level.
+  - credential: Bachelor's degree in an FAA-approved aviation major (restricted ATP eligibility)
+    issuer: Accredited universities with FAA-approved aviation degrees
+    rung: 90
+    url: https://erau.edu/academics/colleges/daytona-beach-college-of-aviation/flight/r-atp-information
+    note: One university's page is linked as an example of how an approved degree lowers the flight time needed for a restricted ATP. Not an endorsement. Proposal until a maintainer confirms.
+  - credential: ATP Certification Training Program (ATP CTP)
+    issuer: FAA-authorized training providers
+    rung: 90
+    url: https://erau.edu/academics/colleges/daytona-beach-college-of-aviation/flight/r-atp-information
+    note: Required before the ATP knowledge test; ground and simulator training. Proposal until a maintainer confirms.
+  - credential: FAA first-class medical certificate
+    issuer: Federal Aviation Administration (through an Aviation Medical Examiner)
+    rung: 100
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.23
+    note: Needed to act as pilot in command under ATP privileges (61.23). A requirement, not a skill level.
+sources:
+  - title: Airman Certification Standards (index)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/training_testing/testing/acs
+    used_for: the current ACS document names and FAA numbers (private, instrument, commercial, flight instructor, ATP; airplane)
+  - title: Practical Test Standards (index)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/training_testing/testing/test_standards
+    used_for: the sport, recreational, glider and flight instructor instrument PTS names and FAA numbers
+  - title: Become a Pilot, student pilot's certificate requirements
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/pilots/become/student_cert
+    used_for: student pilot eligibility and how to apply (IACRA, flight instructor, examiner or FSDO); medical certificates from Aviation Medical Examiners
+  - title: 14 CFR 61.83, eligibility requirements for student pilots
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-C/section-61.83
+    used_for: student pilot minimums (powered aircraft; glider or balloon)
+  - title: 14 CFR 61.305, sport pilot eligibility
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-J/section-61.305
+    used_for: sport pilot minimums
+  - title: 14 CFR 61.96, recreational pilot eligibility
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/14/61.96
+    used_for: recreational pilot minimum
+  - title: 14 CFR 61.103, private pilot eligibility
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.103
+    used_for: private pilot minimums (powered aircraft; glider or balloon)
+  - title: 14 CFR 61.123, commercial pilot eligibility
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-F/section-61.123
+    used_for: commercial pilot minimum
+  - title: 14 CFR 61.183, flight instructor eligibility
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-H/section-61.183
+    used_for: flight instructor minimum and the commercial or ATP certificate and instrument rating it requires
+  - title: 14 CFR 61.153, airline transport pilot eligibility
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-G/section-61.153
+    used_for: ATP minimums, full and restricted (61.160); rungs 90 and 100
+  - title: 14 CFR 61.23, medical certificates
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.23
+    used_for: which medical class each certificate needs, and the glider, balloon and sport pilot exceptions (credential crosswalk and safety notes)
+  - title: R-ATP information
+    publisher: Embry-Riddle Aeronautical University
+    url: https://erau.edu/academics/colleges/daytona-beach-college-of-aviation/flight/r-atp-information
+    used_for: the restricted ATP route (approved degree, reduced flight time, ATP CTP, first officer privileges); rung 90
+  - title: Young Eagles free introductory flights
+    publisher: Experimental Aircraft Association (EAA)
+    url: https://www.eaa.org/eaa/youth/free-ye-flights
+    used_for: the Young Eagles flight as the low anchor at rung 5
+  - title: Cadet orientation flights
+    publisher: CAP, the US Air Force Auxiliary
+    url: https://www.gocivilairpatrol.com/programs/cadets/parents/cadet-orientation-flights/
+    used_for: free cadet orientation flights with screened volunteer pilots; rung 10
+  - title: Cadet Wings
+    publisher: CAP, the US Air Force Auxiliary
+    url: https://www.gocivilairpatrol.com/programs/cadets/cadetinvest/cadet-wings/
+    used_for: CAP's merit-based support toward the private pilot certificate; rung 40
+  - title: Cadet programs
+    publisher: CAP, the US Air Force Auxiliary
+    url: https://www.gocivilairpatrol.com/programs/cadets
+    used_for: the cadet program's membership range and its flying activities
+  - title: Aviation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/aviation
+    used_for: the badge's areas of study as the low anchor at rung 15
+  - title: Aviation handbooks and manuals (index)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation
+    used_for: the FAA handbooks named in ways to learn (Pilot's Handbook of Aeronautical Knowledge, Airplane Flying, Instrument Flying, Glider Flying, Aviation Instructor's)
+license: CC-BY-4.0
