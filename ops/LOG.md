@@ -879,5 +879,4 @@
 - 6 Dec 2026: Founder and Lead Maintainer (about, governance, maintainers, every ladder page; Jordan off UX Design maintainers) and Connectors (ranked list, /contribute/connectors/, homepage section), branch site/lead-maintainer-connectors, builds on #775. PR #785. needs review: #785 (no reviewer subagent in this run); approved by Jordan, ships after review.
 
 - 6 Dec 2026: Index tidy per Jordan (10:32): no draft banners on /careers/ and /compare/, one-line intros on /ladders/ and /careers/, Compare ladders button; PR #783. needs review: #783 (Jordan-directed; ships after review).
-- 6 Dec: Jordan ruled 1A, draft the kids' video sign-up pending legal review; pages held from production until VIDEO_SIGNUP_OPEN after legal review.
-- 6 Dec 2026: Interview video sign-up held from production until VIDEO_SIGNUP_OPEN (ruling 1A), branch videos/hold-signup. needs review: #789
+- 6 Dec 2026: Jordan ruled 1A: draft the interview video sign-up for children and teens pending legal review, not publish it. /videos/join/ and the per-page sign-up are no longer built (404 in production) until VIDEO_SIGNUP_OPEN=1 is set after a Utah lawyer's review; the release, on-set checklist and docs/VIDEOS.md stay in the repo as drafts. Branch videos/hold-signup, PR #789; independently reviewed (docs/reviews/hold-video-signup.md).
