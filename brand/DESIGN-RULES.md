@@ -52,3 +52,12 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 - One button, `.btn`: a pill with a thick border, at least `--size-touch` tall. Two styles: `.btn.primary` (filled, one per view for the main action) and `.btn.secondary` (outlined). Two sizes: regular and `.btn.sm`. `.btn.danger` marks an action that deletes.
 - Form submit buttons (`button.send`), the search button and "Show all mentor checks" (`.showall`) are the same button: primary, primary, and small secondary.
+
+## Cards
+
+- Two cards only. The **card** (`--card-*`: surface, hairline border, `--card-radius`, `--card-padding`, `--card-padding-mobile` at `sm`) holds anything that stands on its own: rung examples, paths, people, review rungs, the founder note, the app's choices and prompts. The **field card** (`--field-card-*`: field tint, `--field-card-radius`) holds a field ladder and its rung track. A compact tile in a grid (family links, "made by" items) is a card with the mobile padding.
+- Insets inside a page (code, citation lines, form groups, notices, video frames) are panels, not cards: sunken or plain background, hairline border, `--radius-xl`.
+
+## Text width
+
+- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
