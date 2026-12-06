@@ -7,6 +7,7 @@ import * as S from './store.js';
 
 const ICONS = /*@ICONS*/{};
 const SITE = /*@SITE*/'https://firstrungs.org';
+const FAMILIES = /*@FAMILIES*/[];
 const app = document.getElementById('app');
 const nav = document.getElementById('tabs');
 const sideSwitch = document.getElementById('side');
@@ -55,12 +56,16 @@ async function family() { if (!st.family) { st.family = await P.newKeys(); await
 
 // ---------- feed (same origin, cached by the service worker for offline use) ----------
 let indexP; const ladderP = new Map();
-const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('feed'); return r.json(); }).catch((e) => { indexP = null; throw e; }));
-const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('feed'); return r.json(); }).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
+// Same-origin requests only, so sending this site's own cookies is safe; a protected preview needs them.
+let feedProblem = null;
+const feedJson = (r) => { if (!r.ok) { feedProblem = r.status; throw new Error('feed'); } feedProblem = null; return r.json(); };
+const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'same-origin' }).then(feedJson, (e) => { feedProblem = null; throw e; }).catch((e) => { indexP = null; throw e; }));
+const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'same-origin' }).then(feedJson, (e) => { feedProblem = null; throw e; }).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
 const entryOf = async (id) => (await feedIndex()).ladders.find((l) => l.id === id);
 const iconSrc = (e) => { try { return new URL(e.icon_url).pathname; } catch { return '/icons/ladder.svg'; } };
 const tile = (e) => `<span class="tile"><img src="${h(iconSrc(e))}" alt="" width="28" height="28"></span>`;
-const offline = '<div class="notice err"><p>The ladders could not be loaded. Connect to the internet once, and the app keeps the ladders you open for offline use.</p></div>';
+const OFFLINE = '<div class="notice err"><p>The ladders could not be loaded. Connect to the internet once, and the app keeps the ladders you open for offline use.</p></div>';
+const offlineView = () => feedProblem ? `<div class="notice err"><p>The ladders could not be loaded: the server answered ${h(feedProblem)}. Reload the page; if it keeps happening, the site may be down for a moment.</p></div>` : OFFLINE;
 
 // ---------- chrome: side switch and tabs ----------
 function chrome(side) {
@@ -106,7 +111,7 @@ async function render() {
     if (parts[0] === 'mentors') return mentors();
     if (parts[0] === 'add') return addChild();
     if (parts[0] === 'child' && child(parts[1])) {
-      if (parts[2] === 'explore') return explore(parts[1]);
+      if (parts[2] === 'explore') return explore(parts[1], parts[3]);
       if (parts[2] === 'ladder') return ladderView(parts[1], parts[3]);
       if (parts[2] === 'ask') return askDone(parts[1]);
       return childView(parts[1]);
@@ -163,28 +168,40 @@ async function childView(lid) {
       return `<li><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${h(meta)}</small></span>${icon('chevron-right')}</a></li>`;
     }));
     list = items.join('');
-  } catch { list = offline; }
+  } catch { list = offlineView(); }
   const open = c.requests.filter((e) => e.status === 'open').length;
   view(`<p class="crumbs"><a href="#/">Children</a></p><h1>${h(c.learner.nickname)}</h1>
 ${(c.exploring || []).length ? `<h2 class="subhead">Fields being explored</h2><ul class="stack">${list}</ul>` : `<p class="lede">Explore every field, master one. Start with a few fields ${h(c.learner.nickname)} loves.</p>`}
 <p><a class="btn primary" href="#/child/${h(lid)}/explore">Explore a field</a></p>
 ${open ? `<p class="hint">${open} mentor ${open === 1 ? 'request is' : 'requests are'} waiting for an answer.</p>` : ''}`);
 }
-async function explore(lid) {
-  let idx; try { idx = await feedIndex(); } catch { return view(offline); }
+// Explore: category tiles first, as on the homepage; then one category's ladders in the site's order.
+// Search covers every ladder from either step.
+const ladderRow = (lid, e, c) => `<li data-item data-text="${h((e.name + ' ' + (e.family || '')).toLowerCase())}"><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(e.id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${e.size === 'field' ? 'Field ladder, 0 to 100' : 'Skill ladder'}${e.kind === 'reference' ? ' · maps outside standards' : ''}${(c.exploring || []).includes(e.id) ? ' · exploring' : ''}</small></span>${icon('chevron-right')}</a></li>`;
+async function explore(lid, slug) {
+  let idx; try { idx = await feedIndex(); } catch { return view(offlineView()); }
   const c = child(lid);
-  const fams = {};
-  for (const l of idx.ladders) (fams[l.family || 'Other'] = fams[l.family || 'Other'] || []).push(l);
-  const order = Object.keys(fams).sort();
+  const byId = new Map(idx.ladders.map((l) => [l.id, l]));
+  const fams = FAMILIES.map((f) => ({ ...f, list: f.ids.map((id) => byId.get(id)).filter(Boolean) })).filter((f) => f.list.length);
+  // Ladders the build did not place (newer in the feed than this app) go under their family, after the rest.
+  for (const l of idx.ladders) if (!fams.some((f) => f.ids.includes(l.id))) { const name = l.family || 'Other'; let f = fams.find((x) => x.name === name); if (!f) fams.push(f = { name, slug: name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), icon: '', ids: [], list: [] }); f.list.push(l); }
+  const fam = slug && fams.find((f) => f.slug === slug);
+  const all = `<div class="searchall" data-group hidden><ul class="stack">${idx.ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((e) => ladderRow(lid, e, c)).join('')}</ul></div>`;
+  const search = `<label class="vh" for="q">Search every ladder</label><input id="q" class="search" type="search" placeholder="Search every ladder" data-search-all autocomplete="off">`;
+  if (fam) {
+    const fields = fam.list.filter((e) => e.size === 'field'), skills = fam.list.filter((e) => e.size !== 'field');
+    return view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a> / <a href="#/child/${h(lid)}/explore">Explore</a></p><h1>${h(fam.name)}</h1>${search}
+<div data-browse>${fields.length ? `<h2 class="subhead">Field ladders</h2><ul class="stack">${fields.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}${skills.length ? `<h2 class="subhead">Skill ladders</h2><ul class="stack">${skills.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}</div>${all}`);
+  }
+  const tiles = `<ul class="famgrid">${fams.map((f) => { const nf = f.list.filter((e) => e.size === 'field').length, ns = f.list.length - nf; return `<li><a class="fam" href="#/child/${h(lid)}/explore/${h(f.slug)}">${f.icon}<span class="ft"><b>${h(f.name)}</b><span class="fc" aria-hidden="true">${[nf ? `${nf} field` : '', ns ? `${ns} skill` : ''].filter(Boolean).join(' · ')}</span><span class="vh">${[nf ? `${nf} field ${nf === 1 ? 'ladder' : 'ladders'}` : '', ns ? `${ns} skill ${ns === 1 ? 'ladder' : 'ladders'}` : ''].filter(Boolean).join(' and ')}</span></span></a></li>`; }).join('')}</ul>`;
   view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p><h1>Explore a field</h1>
-<label class="vh" for="q">Search the ladders</label><input id="q" class="search" type="search" placeholder="Search the ladders" data-filter autocomplete="off">
-${order.map((f) => `<section class="famgrp" data-group><h2 class="subhead">${h(f)}</h2><ul class="stack">${fams[f].sort((a, b) => (a.size === b.size ? a.name.localeCompare(b.name) : a.size === 'field' ? -1 : 1)).map((e) => `<li data-item data-text="${h((e.name + ' ' + f).toLowerCase())}"><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(e.id)}" data-act="explore-add" data-id="${h(e.id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${e.size === 'field' ? 'Field ladder, 0 to 100' : 'Skill ladder'}${e.kind === 'reference' ? ' · maps outside standards' : ''}${(c.exploring || []).includes(e.id) ? ' · exploring' : ''}</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul></section>`).join('')}`);
+<p class="lede">Choose a category, or search every ladder.</p>${search}<div data-browse>${tiles}</div>${all}`);
 }
 
 // ---------- parent: a ladder for one child ----------
 async function ladderView(lid, id) {
   const c = child(lid);
-  let L, e; try { [L, e] = await Promise.all([feedLadder(id), entryOf(id)]); } catch { return view(offline); }
+  let L, e; try { [L, e] = await Promise.all([feedLadder(id), entryOf(id)]); } catch { return view(offlineView()); }
   if (!(c.exploring || []).includes(id)) { c.exploring = [...(c.exploring || []), id]; await saveChildren(); }
   const back = `<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p>`;
   const head = `<div class="lhead">${tile(e)}<div><h1>${h(L.ladder.name)}</h1><p class="hint">${L.ladder.size === 'field' ? 'Field ladder' : 'Skill ladder'} · ${h(L.ladder.status === 'draft' ? 'Draft' : L.ladder.status)} · <a href="${h(e.page_url)}">Ladder page</a></p></div></div>`;
@@ -381,7 +398,7 @@ async function importFile() {
 
 // ---------- mentor side ----------
 async function mentorSetup() {
-  let idx; try { idx = await feedIndex(); } catch { return view(offline); }
+  let idx; try { idx = await feedIndex(); } catch { return view(offlineView()); }
   const m = st.mentor || { display_name: '', fields: [] };
   const fields = idx.ladders.filter((l) => l.size === 'field' && l.kind !== 'reference').sort((a, b) => a.name.localeCompare(b.name));
   view(`<h1>${st.mentor ? 'My fields' : 'Set up the mentor side'}</h1>
@@ -419,7 +436,7 @@ async function mentorCheck() {
   const bad = await P.checkRequest(req);
   if (bad) return view(`<h1>Check a learner</h1><div class="notice err"><p>${h(bad)}</p></div><p><a class="btn secondary" href="#/m">Back</a></p>`);
   if (st.family && P.sameKey(req.issuer_app.public_key, st.family.jwk)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request comes from your own parent side. Checks above rung 30 for your own children come from another adult you trust.</p></div><p><a class="btn secondary" href="#/m">Back</a></p>`);
-  let L, e; try { [L, e] = await Promise.all([feedLadder(req.ladder.id), entryOf(req.ladder.id)]); } catch { return view(offline); }
+  let L, e; try { [L, e] = await Promise.all([feedLadder(req.ladder.id), entryOf(req.ladder.id)]); } catch { return view(offlineView()); }
   if (!L) return view(`<div class="notice err"><p>This ladder is no longer published.</p></div>`);
   if (!P.inMentorFields(L, st.mentor.fields)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request is for ${h(L.ladder.name)}, which is not one of your fields. You check only the fields you have mastered. Tell the parent, so they can ask someone else.</p></div><p><a class="btn secondary" href="#/m/fields">My fields</a></p>`);
   const changed = e && e.content_hash !== req.ladder.content_hash;
@@ -500,7 +517,6 @@ document.addEventListener('click', async (ev) => {
     if (act === 'import') return importFile();
     if (act === 'delete-child') { const c = child(t.dataset.lid); if (!confirm(`Delete ${c.learner.nickname} and every check on this device? Save a file first if you want to keep it.`)) return; st.children = st.children.filter((k) => k !== c); await saveChildren(); return render(); }
     if (act === 'wipe') { if (!confirm('Delete everything in the First Rungs app on this device? This cannot be undone.')) return; await S.wipe(); Object.assign(st, { settings: null, family: null, mentor: null, children: [], inbox: [] }); return go('#/'); }
-    if (act === 'explore-add') return; // the link navigates; the ladder view adds the field
   } catch (e) { console.error(e); flash(e.message || 'Something went wrong.', 'err'); }
 });
 document.addEventListener('change', async (ev) => {
@@ -520,7 +536,14 @@ document.addEventListener('change', async (ev) => {
   }
 });
 document.addEventListener('input', (ev) => {
-  const t = ev.target; if (!t.matches('[data-filter]')) return;
+  const t = ev.target;
+  if (t.matches('[data-search-all]')) {
+    const q = t.value.trim().toLowerCase(), browse = app.querySelector('[data-browse]'), all = app.querySelector('.searchall');
+    browse.hidden = !!q; all.hidden = !q;
+    for (const el of all.querySelectorAll('[data-item]')) el.hidden = !!q && !el.dataset.text.includes(q);
+    return;
+  }
+  if (!t.matches('[data-filter]')) return;
   const q = t.value.trim().toLowerCase();
   for (const el of app.querySelectorAll('[data-item]')) el.hidden = !!q && !el.dataset.text.includes(q);
   for (const g of app.querySelectorAll('[data-group]')) g.hidden = ![...g.querySelectorAll('[data-item]')].some((x) => !x.hidden);

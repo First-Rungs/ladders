@@ -17,6 +17,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 - **Every rung has its own page:** number and title · summary (2–3 sentences) · 3–6 can-dos, head, hands and heart each present, each yes/no observable, each with a stable ID · evidence · what it looks like · not-yet signs · prerequisites and next · how a mentor checks it (one line per can-do) · safety (can-dos needing a qualified adult, and why) · credentials matching the rung · ways to learn (3+ kinds: book, video, course, program, tool; checked links; sponsors labelled).
 - **Writing rules:** every can-do starts with "Can"; concrete verbs; no points, percentages or ages in rung text; formal, plain words a young reader can follow and a master would accept; the standard calls the person climbing "the learner"; "child"/"children" are allowed and "kid"/"kids" are not (ruled 4 Dec 2026, brand/VOICE.md).
 - **Authoring order:** scope the field → research the top first (define 100 concretely from master's program outcomes, professional competency frameworks, licensing/apprenticeship standards, top instructor certifications; youth programs for the bottom) → anchor 100, 50, 0 → then 20 and 80 → then the rest → finer rungs where a leap is too big or a safety step needs its own gate → quality checks (originality vs sources; calibration vs neighbouring fields; automation check: any can-do AI or robots now do routinely is reframed toward directing, judging or improving that work).
+- **Who masters this field (field ladders, added 6 Dec 2026).** Every field ladder carries `who_masters`: a two-to-three-sentence summary and three to five habits that people who master the field tend to share, each with one sentence on how the learner grows it on this ladder's rungs. Start from the field's row in `catalog/field-traits.csv` (O*NET Work Styles, Interests and Work Values averaged over the field's careers) and the plain names in `catalog/work-styles.csv`; write in First Rungs' own words and never copy O*NET's definitions. Habits are grown by practice, never fixed gifts: no "gifted", "natural talent", "born leader" (check 10). Where the field has no honest O*NET match, write it from the field's sources with `basis: {method: authored}`. Method and credit: `docs/WHO-MASTERS.md`.
 - **Status:** draft → under review → expert-reviewed. Everything an AI writes is `draft`.
 - **Evidence levels:** parent-attested, mentor-attested, credentialed.
 - **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is named only on /about (Origins, Supporters) and in the README credit line; never in ladders, rung pages or the homepage; ladder credits name "First Rungs".
@@ -49,6 +50,10 @@ status: draft                  # draft | under-review | expert-reviewed
 version: 1.0.0                 # semver
 summary: >                     # 1–2 sentences: what mastery means
 why_it_matters: >              # 1–2 sentences
+who_masters:                   # field ladders only (docs/WHO-MASTERS.md)
+  summary: >                   # 2–3 sentences: what people who master it tend to be like
+  habits:                      # 3–5: [{habit, work_style?, how_it_grows}], strongest first
+  basis: {method: onet-careers, onet_release: "30.3", careers: [...]}   # or {method: authored}
 scope: >                       # boundaries; what belongs to neighbouring ladders
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]   # field: numbers; skill: list of {slug, name}
 counts_toward: []              # skill only: [{ladder: culinary-arts, rung: 20}]

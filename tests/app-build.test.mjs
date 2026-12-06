@@ -23,7 +23,7 @@ test('the app is built into previews, with its service worker and manifest', () 
   for (const f of ['index.html', 'app.js', 'protocol.js', 'store.js', 'sw.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']) assert.ok(fs.existsSync(path.join(appDir, f)), f);
   const sw = fs.readFileSync(path.join(appDir, 'sw.js'), 'utf8');
   assert.match(sw, /fr-app-[0-9a-f]{12}/);
-  assert.doesNotMatch(fs.readFileSync(path.join(appDir, 'app.js'), 'utf8'), /\/\*@(ICONS|SITE)\*\//, 'placeholders filled');
+  assert.doesNotMatch(fs.readFileSync(path.join(appDir, 'app.js'), 'utf8'), /\/\*@(ICONS|SITE|FAMILIES)\*\//, 'placeholders filled');
 });
 
 test('the app page is noindex, no-referrer, and loads no analytics or outside code', () => {
@@ -56,4 +56,10 @@ test('no other page links to the app until it is published', { skip: publish }, 
   const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) { if (p !== appDir) walk(p); } else if (/\.(html|xml|json)$/.test(e.name) && /(?:href|src)=["'](?:https?:\/\/firstrungs\.org)?\/app\//.test(fs.readFileSync(p, 'utf8'))) offenders.push(path.relative(preview, p)); } };
   walk(preview);
   assert.deepEqual(offenders, []);
+});
+
+test('the app sends same-origin cookies with feed requests, so it works behind a protected preview', () => {
+  const js = fs.readFileSync(path.join(appDir, 'app.js'), 'utf8');
+  assert.doesNotMatch(js, /credentials:\s*'omit'/);
+  assert.match(js, /fetch\('\/feed\/v1\/index\.json', \{ credentials: 'same-origin' \}\)/);
 });

@@ -1,4 +1,4 @@
-// Parent questionnaire: scoring, field profiles, research and payment endpoints, PDF reports.
+// Parent questionnaire: scoring, field profiles, research and share-check endpoints, PDF reports.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -11,7 +11,7 @@ import {
 import { parseCsv, loadFieldInterests } from '../site/questionnaire.mjs';
 import { makeReport } from '../site/public/js/report-pdf.js';
 import research, { month } from '../api/research.js';
-import checkout from '../api/checkout.js';
+import shareCheck, { parsePost, checkPost, MESSAGES as SHARE_MESSAGES } from '../api/share-check.js';
 import { _resetVisitors } from '../api/_guard.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -119,32 +119,57 @@ test('research endpoint stores one anonymous file under the month, nothing more'
   assert.equal((await run(research, { method: 'GET' })).code, 405);
 });
 
-test('checkout: off without a key; $1 session; paid check validates the id', async () => {
-  delete process.env.STRIPE_SECRET_KEY;
-  assert.deepEqual((await run(checkout, { method: 'GET' })).j, { enabled: false });
-  assert.equal((await run(checkout, { method: 'POST' })).code, 503);
-  process.env.STRIPE_SECRET_KEY = 'sk_test_x';
+test('share check: pasted links route to the right platform; others refused', () => {
+  assert.deepEqual(parsePost('https://bsky.app/profile/someone.bsky.social/post/3kabc123'), { platform: 'bluesky', actor: 'someone.bsky.social', rkey: '3kabc123' });
+  assert.equal(parsePost('https://x.com/someone/status/1234567890123').platform, 'x');
+  assert.equal(parsePost('https://twitter.com/someone/status/1234567890123').url, 'https://twitter.com/someone/status/1234567890123');
+  assert.equal(parsePost('https://www.facebook.com/someone/posts/pfbid02abc').platform, 'facebook');
+  assert.equal(parsePost('https://www.threads.com/@someone/post/C1a2B3c4D5').url, 'https://www.threads.com/@someone/post/C1a2B3c4D5');
+  for (const bad of ['', 'not a url', 'http://x.com/a/status/1234567890', 'https://linkedin.com/posts/abc', 'https://x.com/someone', 'https://firstrungs.org/', 'https://evil.example/bsky.app/profile/a/post/b']) assert.equal(parsePost(bad), null, bad);
+});
+
+test('share check: unlocks only when the public post links to firstrungs.org', async () => {
+  const reply = (body, status = 200) => ({ ok: status < 400, status, json: async () => body, headers: { get: () => null } });
+  const urls = [];
+  const withFetch = (fn) => { globalThis.fetch = async (url, opts) => { urls.push(String(url)); return fn(String(url), opts); }; };
+  withFetch((u) => (u.includes('resolveHandle') ? reply({ did: 'did:plc:abc' }) : reply({ posts: [{ record: { text: 'Try this: firstrungs.org' } }] })));
+  assert.deepEqual(await checkPost(parsePost('https://bsky.app/profile/someone.bsky.social/post/3kabc123')), { ok: true, reason: 'nolink' });
+  assert.match(urls.at(-1), /at%3A%2F%2Fdid%3Aplc%3Aabc%2Fapp\.bsky\.feed\.post%2F3kabc123/);
+  withFetch(() => reply({ posts: [{ record: { text: 'Nothing here' } }] }));
+  assert.equal((await checkPost(parsePost('https://bsky.app/profile/did:plc:abc/post/3kabc123'))).ok, false);
+  withFetch(() => reply({ posts: [] }));
+  assert.equal((await checkPost(parsePost('https://bsky.app/profile/did:plc:abc/post/3kabc123'))).reason, 'missing');
+  withFetch((u, o) => (u.startsWith('https://t.co/') ? { ok: false, status: 301, headers: { get: () => 'https://firstrungs.org/' } } : reply({ html: '<blockquote><p lang="en">See <a href="https://t.co/AbC123xyz">link</a></p>&mdash; Someone</blockquote>' })));
+  assert.equal((await checkPost(parsePost('https://x.com/someone/status/1234567890123'))).ok, true);
+  for (const html of ['<blockquote><p>Our weekend</p>&mdash; firstrungs.org fan</blockquote>', '<blockquote><p>Try notfirstrungs.org</p></blockquote>', '<blockquote><p>Try firstrungs.org.evil.example</p></blockquote>']) {
+    withFetch(() => reply({ html }));
+    assert.equal((await checkPost(parsePost('https://x.com/someone/status/1234567890123'))).ok, false, html);
+  }
+  withFetch(() => reply({ html: '<blockquote><p>Worth a look: <a href="#">firstrungs.org</a>.</p></blockquote>' }));
+  assert.equal((await checkPost(parsePost('https://x.com/someone/status/1234567890123'))).ok, true);
+  withFetch(() => reply({ posts: [{ record: { text: 'Look', facets: [{ features: [{ uri: 'https://firstrungs.org/' }] }] }, embed: {} }] }));
+  assert.equal((await checkPost(parsePost('https://bsky.app/profile/did:plc:abc/post/3kabc123'))).ok, true);
+  withFetch(() => reply({ posts: [{ record: { text: 'Quoting a friend' }, embed: { record: { value: { text: 'firstrungs.org' } } } }] }));
+  assert.equal((await checkPost(parsePost('https://bsky.app/profile/did:plc:abc/post/3kabc123'))).ok, false);
+  withFetch(() => reply({ html: '<div>Worth a look: firstrungs.org</div>' }));
+  assert.equal((await checkPost(parsePost('https://www.facebook.com/someone/posts/pfbid02abc'))).ok, true);
+  assert.match(urls.at(-1), /^https:\/\/graph\.facebook\.com\/oembed_post\?omitscript=true&/);
+  assert.equal((await checkPost(parsePost('https://www.threads.net/@someone/post/C1a2B3c4D5'))).ok, true);
+  assert.match(urls.at(-1), /^https:\/\/graph\.threads\.net\/v1\.0\/oembed\?/);
   _resetVisitors();
-  const calls = [];
-  globalThis.fetch = async (url, opts) => { calls.push({ url, opts }); return { ok: true, json: async () => (opts.method === 'POST' ? { url: 'https://checkout.stripe.com/c/pay/cs_test_abc' } : { payment_status: 'paid' }) }; };
-  assert.equal((await run(checkout, { method: 'GET' })).j.enabled, true);
-  const made = await run(checkout, { method: 'POST', body: '{}' });
-  assert.equal(made.j.url, 'https://checkout.stripe.com/c/pay/cs_test_abc');
-  const form = new URLSearchParams(calls[0].opts.body);
-  assert.equal(form.get('line_items[0][price_data][unit_amount]'), '100');
-  assert.equal(form.get('line_items[0][price_data][currency]'), 'usd');
-  assert.equal(form.get('success_url'), 'https://firstrungs.org/questionnaire/?paid={CHECKOUT_SESSION_ID}');
-  assert.equal((await run(checkout, { method: 'GET', query: { session_id: '../../v1/charges' } })).code, 400);
-  assert.equal((await run(checkout, { method: 'GET', query: { session_id: 'cs_test_a1B2c3D4e5F6' } })).j.paid, true);
-  assert.match(calls.at(-1).url, /\/v1\/checkout\/sessions\/cs_test_a1B2c3D4e5F6$/);
-  delete process.env.STRIPE_SECRET_KEY;
+  withFetch(() => reply({}, 403));
+  const gone = await run(shareCheck, { method: 'POST', body: JSON.stringify({ url: 'https://www.facebook.com/someone/posts/pfbid02abc' }) });
+  assert.equal(gone.j.ok, false);
+  assert.equal(gone.j.error, SHARE_MESSAGES.missing);
+  assert.equal((await run(shareCheck, { method: 'POST', body: JSON.stringify({ url: 'https://linkedin.com/posts/abc' }) })).code, 400);
+  assert.equal((await run(shareCheck, { method: 'GET' })).code, 405);
 });
 
 test('reports: one page free, eleven pages unlocked', async () => {
   const PDFLib = require('pdf-lib');
   const fontkit = require('@pdf-lib/fontkit');
   const font = (w) => fs.readFileSync(path.join(root, 'site', 'public', 'fonts', `atkinson-hyperlegible-next-latin-${w}-normal.ttf`));
-  const sample = { summary: 'A field.', status: 'draft', rungs: [0, 10, 20, 30, 50, 100], first: [{ rung: 0, title: 'Starts', summary: 'The first rung.' }], careers: [{ code: '15-1252.00', title: 'Software Developers' }], article: false };
+  const sample = { summary: 'A field.', status: 'draft', rungs: [0, 10, 20, 30, 50, 100], first: [{ rung: 0, title: 'Starts' }], credentials: [{ name: 'A starter badge', issuer: 'A club', rung: 20 }], meet: [{ title: 'A local club (ages 8 and up)', rung: 20 }], careers: [{ title: 'Software Developers' }, { title: 'Web Developers', zone: 4, zoneNote: 'Most need a degree.', pay: { p10: 50000, median: 90000, p90: 150000, year: '2024', hourly: false }, outlook: { pct: 8, period: '2024-34', openings: 1000 }, values: ['Achievement', 'Independence'], styles: ['Attention to Detail', 'Persistence', 'Analytical Thinking'] }], article: false };
   const rec = recommend(fields.map((f) => ({ ...f, ...sample })), leaning('R'));
   for (const p of rec.picks) p.why = whyLine(p);
   const colors = { text: '#14181F', muted: '#5B6370', accent: '#0B7A53', border: '#E4E7EB', sunken: '#F5F7F9', explore: '#E4E7EB', commit: '#B9DCCB', master: '#86C9A8' };
