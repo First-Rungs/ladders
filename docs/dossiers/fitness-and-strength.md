@@ -24,7 +24,7 @@
 - American Academy of Pediatrics (HealthyChildren.org), Guidance on Resistance Training for Children: https://www.healthychildren.org/English/news/Pages/Guidance-on-Resistance-Training-for-Children.aspx
 - NSCA, CSCS exam prerequisites: https://www.nsca.com/certification/cscs/cscs-exam-prerequisites/
 - ACSM, Certified Exercise Physiologist: https://acsm.org/certification/get-certified/exercise-physiologist/
-- USA Weightlifting, Coaching education: https://www.usaweightlifting.org/coaching-education
+- USA Weightlifting, Coaching education: https://www.usaweightlifting.org/usaw-coach-development
 - American Council on Exercise, Personal Trainer: https://www.acefitness.org/certifications/personal-trainer/
 - O*NET OnLine, 39-9031.00: https://www.onetonline.org/link/summary/39-9031.00
 - Already cited in the repo and reused: American Red Cross first aid, CPR and AED courses; 4-H.

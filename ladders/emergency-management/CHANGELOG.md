@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (6 Dec 2026)
+- Links: dead IAEM certification link replaced with IAEM's Get Certified page (https://www.iaem.org/get-certified/), as in the Emergency Management opportunities article. No change in meaning.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft. Fifteen rungs: 0, 5, 10, 15, 20, 25, 30, 35, 40, then every ten to 100; 66 can-dos.
 - Rungs 0 to 30 are stepped finely for household readiness, alerts, ICS basics and community preparedness training; they never involve a real response.

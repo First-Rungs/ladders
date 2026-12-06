@@ -7,7 +7,7 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 ## Checks
 1. **Build and tests.** `npm ci`, `npm test` (33 pass, 0 fail, including the 4 new check-8/check-7 tests), `node tools/check.mjs` (all pass, 6 ladders) and `node site/build.mjs` (6 ladders, 57 rung pages) pass before and after the fixes.
 2. **Field and skill ladders not broken.** Built `origin/main` and this branch side by side: every page of Leadership, Reading, Family History, Skiing and Snowboarding differs only by blank lines. Their feed files are byte-identical before and after the fixes. Schema: `external_standard` accepts null, one object (old form) or a non-empty list; the reference `if/then` now requires it non-null; check 8 still rejects `external_standard` on authored ladders.
-3. **Format.** No can-dos on any rung (check 8). Every rung page has a Summary and Evidence. No ages, percentages, points or "children" in rung text; "kids" used. No Patrol Family words. No kid data. No physical risk, so no safety section is needed. Semver 0.1.0 is right for a first draft.
+3. **Format.** No can-dos on any rung (check 8). Every rung page has a Summary and Evidence. No ages, percentages, points or "children" in rung text; "kids" used. No borrowed brand words. No kid data. No physical risk, so no safety section is needed. Semver 0.1.0 is right for a first draft.
 4. **Nothing copied.** Only level names and links appear. The rung summaries are short and in our own words; none reproduces HSK, CEFR or ACTFL descriptor text.
 5. **Feed.** `feed/v1/ladders/mandarin-chinese.json` builds; `index.json` shows `can_do_count: 0`. Rungs had no `can_dos` key at all, which would break an adopter that reads `rung.can_dos` (fixed, below).
 

@@ -3,7 +3,7 @@ name: Cello
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: violin-and-strings
 summary: >
   Starting the cello: a rented or borrowed cello and bow sized to fit and
@@ -160,9 +160,9 @@ sources:
     publisher: The Royal Conservatory of Music
     url: https://shop.rcmusic.com/products/cello-syllabus-2013-edition
     used_for: the span of the RCM cello syllabus (Preparatory to ARCT), as recorded on Violin and Strings; level names only
-  - title: "One Size Fits All? Navigating the Physical and Psychological Aspects of Instrument Sizing"
+  - title: "One Size Fits All?: Navigating the Physical and Psychological Intricacies of Violin Sizing"
     publisher: Suzuki Association of the Americas
-    url: https://suzukiassociation.org/news/one-size-fits-all-navigating-physical-psychological
+    url: https://suzukiassociation.org/journalarticle/one-size-fits-all-navigating-the-physical-and-psychological-intricacies-of-violin-sizing/
     used_for: the sizing notes (the teacher decides the size; renting while the learner grows; a size a little small is safer than one too large); written about the violin, applied to the cello in First Rungs' own words
   - title: "Strings: violin, viola, cello (instrumental music)"
     publisher: Department of Education, Western Australia (School of Instrumental Music)
@@ -172,10 +172,10 @@ sources:
     publisher: Suzuki Association of the Americas
     url: https://suzukiassociation.org/
     used_for: teachers, group classes and early lessons on cello, listed under rung 1 (as on Violin and Strings)
-  - title: Learn Strings and the ASTA Certificate Advancement Program (ASTACAP)
+  - title: American String Teachers Association and the ASTA Certificate Advancement Program (ASTACAP)
     publisher: American String Teachers Association (ASTA)
-    url: https://www.astastrings.org/site/learn-strings
-    used_for: student resources and string camps (rung 2) and a non-competitive assessment program (rung 5, at https://www.astastrings.org/site/astacap); ASTACAP levels are not mapped, as on Violin and Strings
+    url: https://www.astastrings.org/
+    used_for: the national string teachers association, listed under rung 2 (its former Learn Strings student page no longer loads, checked 6 Dec 2026), and a non-competitive assessment program (rung 5, at https://www.astastrings.org/site/astacap); ASTACAP levels are not mapped, as on Violin and Strings
   - title: 2014 Music Standards, Ensemble Strand
     publisher: National Association for Music Education (NAfME)
     url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf

@@ -42,8 +42,8 @@ ways_to_learn:
     url: https://philharmonia.co.uk/the-orchestral-string-section-an-introduction
     sponsor: false
   - kind: website
-    title: "Learn Strings (American String Teachers Association), with a directory of string camps"
-    url: https://www.astastrings.org/site/learn-strings
+    title: "American String Teachers Association (ASTA): string teaching and learning resources"
+    url: https://www.astastrings.org/
     sponsor: false
   - kind: article
     title: "2014 Music Standards, Ensemble Strand (National Association for Music Education)"

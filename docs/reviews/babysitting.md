@@ -6,7 +6,7 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 
 ## Checks
 1. **Build and tests.** `npm ci`, `npm test` (0 fail), `node tools/check.mjs` (all pass), `node site/build.mjs` all pass, before and after fixes and after merging main.
-2. **Format.** Four named rungs (Sibling Helper, Parent's Helper, Certified Babysitter, Trusted Sitter), 22 can-dos (5, 5, 6, 6), head, hands and heart on every rung. IDs use the rung order number (`babysitting-1-head-1`). Every can-do starts with "Can", is yes/no observable and has a mentor check. No ages, percentages, points or Patrol Family words; "child" appears only inside course and module names (Advanced Child Care Training, Heartsaver child and infant modules). No kid data. Version 1.0.0 correct. Icon `icons/babysitting.svg` exists.
+2. **Format.** Four named rungs (Sibling Helper, Parent's Helper, Certified Babysitter, Trusted Sitter), 22 can-dos (5, 5, 6, 6), head, hands and heart on every rung. IDs use the rung order number (`babysitting-1-head-1`). Every can-do starts with "Can", is yes/no observable and has a mentor check. No ages, percentages, points or borrowed brand words; "child" appears only inside course and module names (Advanced Child Care Training, Heartsaver child and infant modules). No kid data. Version 1.0.0 correct. Icon `icons/babysitting.svg` exists.
 3. **Links.** Every URL returns 200 to a browser request except the AHA Heartsaver page (403 to scripts; reused from the First Aid ladder, which was reviewed).
 4. **Sources spot-checked.**
    - Red Cross Babysitting Basics: about four hours, six modules, certificate valid two years, covers infant and kid care, emergencies, activities, behavior and starting a business: confirmed.
