@@ -566,6 +566,5 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .term{position:relative;display:inline-block}
 .term-btn{display:inline-flex;align-items:center;gap:var(--space-1);padding:0;border:0;background:none;font:inherit;color:inherit;cursor:help;text-decoration:underline dotted;text-underline-offset:var(--space-0-5)}
 .term-btn svg{color:var(--text-muted)}
-.term-btn:focus-visible{outline:var(--border-focus) solid var(--focus-ring);outline-offset:var(--border-thick);border-radius:var(--radius-xs)}
 .term-tip{position:absolute;left:0;top:calc(100% + var(--space-1-5));z-index:var(--z-menu);width:max-content;max-width:var(--size-grid-chip);padding:var(--space-2-5) var(--space-3);background:var(--surface-raised);color:var(--text);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--radius-lg);box-shadow:var(--shadow-menu);font-size:var(--font-size-xs);font-weight:var(--font-weight-regular);line-height:var(--font-line-height-snug);visibility:hidden;opacity:0;transition:opacity var(--motion-duration-fast) var(--motion-easing-standard)}
 .term:hover .term-tip,.term:focus-within .term-tip{visibility:visible;opacity:1}
