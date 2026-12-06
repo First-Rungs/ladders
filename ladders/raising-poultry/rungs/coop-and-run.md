@@ -35,12 +35,9 @@ next:
   - ladder: raising-poultry
     rung: daily-flock-care
 safety:
-  - can_do: raising-poultry-3-hands-1
-    why: "Hand tools only, with gloves for wire and cut ends, and an adult present. Power tools, ladders and roof work stay with an adult. A predator seen in daylight, a sick-looking wild animal or one that does not run away is left alone and told to an adult, because some can carry rabies."
   - can_do: raising-poultry-3-hands-2
     why: "Hens are caught only calmly and with an adult nearby. Roosters and any bird that flies at people are handled by adults. Hands are washed after every handling, and birds never come into the house."
-  - can_do: raising-poultry-3-head-1
-    why: "Whether a flock may be kept at all, how many birds and whether a rooster is allowed are set by local zoning and ordinances; the adult checks them before birds come home."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

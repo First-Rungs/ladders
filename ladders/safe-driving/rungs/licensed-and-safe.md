@@ -39,10 +39,10 @@ next:
 safety:
   - can_do: safe-driving-5-hands-1
     why: "Licensed driving happens only within the license the learner holds and every condition of its graduated driver licensing stage (night hours, passenger limits, phone rules, supervision), plus the family's agreement where it is stricter. The ladder never replaces the state's licensing or a driver education course. Federal youth-labor rules bar most minors from driving on public roads as part of a job outside farm work, with one narrow exception for limited, occasional daytime driving; driving for pay or for an employer is outside this ladder."
+    tier: gate
   - can_do: safe-driving-5-hands-2
     why: "Breakdown practice is done in a quiet lot with an adult. On a real road the learner stays in the car with the belt on, or behind a barrier well away from traffic, as the situation allows; they never stand in a traffic lane or change a tire beside fast traffic, and call for roadside help instead."
-  - can_do: safe-driving-5-head-2
-    why: "Care for anyone hurt follows First Aid and the emergency dispatcher's instructions. The learner does not move an injured person unless there is immediate danger, such as fire."
+    tier: gate
 credentials:
   - credential: "Intermediate or provisional driver's license under the state's graduated driver licensing"
     issuer: The learner's state motor vehicle agency

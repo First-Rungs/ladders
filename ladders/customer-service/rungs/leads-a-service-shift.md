@@ -29,8 +29,7 @@ next: [{ladder: management, rung: 25}]
 safety:
   - can_do: customer-service-5-hands-2
     why: 'Serving the public follows Entrepreneurship rung 10: a parent, teacher or trusted adult is in charge and within sight, the learner never goes anywhere with a customer, and an adult checks food safety and any permit rules first. Money is counted with an adult present and the adult keeps the cash box. Conflicts and aggressive customers go to the adult at once. Paid work follows the U.S. Department of Labor''s YouthRules and state rules on hours and tasks.'
-  - can_do: customer-service-5-head-2
-    why: 'Any AI tool is one a parent or the adult in charge has approved, used within its own sign-up rules, and no customer''s or helper''s personal details are typed into it.'
+    tier: note
 credentials:
   - credential: NRF Foundation RISE Up Customer Service and Sales credential (readiness only)
     issuer: NRF Foundation

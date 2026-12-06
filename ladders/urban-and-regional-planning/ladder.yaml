@@ -43,6 +43,16 @@ who_masters:
       work_style: 1.D.3.b
       how_it_grows: The learner marks each problem on a walk audit at 10, cites every source on a staff map at 50 and checks automated code reviews against the code at 80.
   basis: {method: onet-careers, onet_release: "31.0", careers: [19-3051.00, 19-3099.01, 53-6041.00]}
+workforce_entry:
+  rung: 70
+  roles: ["planning technician", "planning assistant"]
+  basis:
+    method: job-data
+    note: "Rung 70 is the work of a strong graduate of an accredited bachelor's program in planning, which can lead to a first job as a planning technician, though many planner posts ask for a master's degree. Working as an assistant planner who reviews applications and drafts plans is rung 80."
+    sources:
+      - title: "19-3051.00 - Urban and Regional Planners"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-3051.00
 scope: >
   Urban and regional planning as a field: land use and zoning, comprehensive
   (general) plans and their tools (zoning ordinances, subdivision rules,

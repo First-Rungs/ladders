@@ -56,6 +56,7 @@ safety:
     or guardian approves before any video showing a person is posted beyond the
     family or class, and the video, its title and its captions carry no full names,
     school or home location of the people in it.
+  tier: note
 credentials:
 - credential: DaVinci Resolve training online exam (The Beginner's Guide or The
     Editor's Guide)

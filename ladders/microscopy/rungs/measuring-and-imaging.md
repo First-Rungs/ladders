@@ -35,6 +35,7 @@ next:
 safety:
 - can_do: microscopy-5-hands-2
   why: Stained or lab specimens stay behind the lab Safety Gate (Lab Safety and Technique rung 5) and in the lab, with a qualified science teacher in the room. Phones used at the bench stay out of stains and are wiped down after use. Images of people, or of samples from the learner's own body, are not shared publicly.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

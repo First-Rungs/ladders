@@ -35,10 +35,13 @@ next:
 safety:
   - can_do: stage-lighting-and-sound-5-hands-1
     why: The pre-show check is done from the booth and the floor; a light that is out, a loose cable or a hot plug is reported to the adult in charge, never fixed overhead or at a power panel (Technical Theater rung 45 Safety Gate). If the sound board carries live microphones for an audience, the learner has the Audio and Music Production rung 35 sign-off and the signing adult is present and in charge. Haze, fog, strobes and pyrotechnics are run only by qualified adults.
+    tier: note
   - can_do: stage-lighting-and-sound-5-hands-2
     why: Scene changes are rehearsed under work light before they are done in low light. An adult checks that wagons have working brakes and paths are clear. The learner does not work the fly rail (Technical Theater rung 55 Safety Gate).
+    tier: note
   - can_do: stage-lighting-and-sound-5-hands-3
     why: Strike is fast and crowded, which raises the risk of injury. The learner strikes only gear at floor level and in the booth; lights and speakers overhead are taken down by qualified adults under the Technical Theater rung 45 Safety Gate, and stage power is disconnected only by a qualified person. Lights are struck only when unplugged and cool, and heavy items are lifted by two people. The learner keeps clear of the stage below any work overhead.
+    tier: note
 credentials:
   - credential: Junior Thespian (middle school; induction is earned through the society's points system, which counts production work)
     issuer: International Thespian Society, Educational Theatre Association

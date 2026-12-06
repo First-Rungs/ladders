@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: plumbing-basics-5-hands-1
   why: "Repairs stay at the fixture, the trap and the supply line from the fixture's shut-off valve. Pipe inside walls, the main shut-off, water heaters, gas lines and gas appliances are not touched. A dishwasher or garbage disposal is unplugged, or its circuit is switched off by an adult, before the learner works under the sink. Danger-labelled drain cleaners stay with an adult; if one has been poured, the trap is not opened and an adult is told."
+  tier: gate
 - can_do: plumbing-basics-5-hands-2
   why: "The rig is never connected to a home's drinking-water pipes. It is filled from a hose with a vacuum breaker, and cutting and joining follow the gate in Cut and Join on a Practice Board."
+  tier: note
 credentials:
 - credential: "Plumbing merit badge"
   issuer: "Scouting America"

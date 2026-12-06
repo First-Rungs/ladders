@@ -1,9 +1,11 @@
 # first rungs
 
-**Climb the first rungs early.**
-Explore every field, master one.
+**Past the first rungs before the first job.**
+Choose a field. Climb past entry level.
 
 ---
+
+AI is taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
 
 First Rungs is an open standard of capability ladders for children and teens, their parents and caregivers, and their mentors. It has three pillars:
 
@@ -13,16 +15,16 @@ First Rungs is an open standard of capability ladders for children and teens, th
 
 Each ladder shows what a person can do at every step of a field, from **0** (knows nothing) to **100** (master level: what a highly capable 24-year-old professional can do, with master's-degree depth in a knowledge field or master-craftsperson skill in a trade). Learners can keep climbing past 100.
 
-Every field ladder's track has three zones: rungs 0–50 are for **exploring** many fields to find the one worth leaning into, 50–80 is where the learner **commits** to one, and 90–100 is **master** level. Skill ladders are short tasters that count toward a field's path to mastery.
+Every field ladder's track has three zones: rungs 0–50 build the **foundations** of the chosen field, 50–80 is where the learner **commits** to it and climbs past entry level, and 90–100 is **master** level. Skill ladders are short ladders for one skill that count toward a rung of a field ladder.
 
-AI and robots are taking the first rungs of more careers every year. The work that is left rewards real mastery. First Rungs helps young people explore early, find what they were born to do and climb toward master level sooner. Any school, college, apprenticeship or training program can use the ladders as a shared measuring stick.
+AI and robots are taking the first rungs of more careers every year. The work that is left rewards real mastery. A young person who chooses a field early and climbs it with mentors the family trusts can start work already past entry level. Any school, college, apprenticeship or training program can use the ladders as a shared measuring stick.
 
 Read the ladders at **[firstrungs.org](https://firstrungs.org)**.
 
 ## The two choices every ladder makes
 
 1. **Kind: authored or reference.**
-   - *Authored* ladders are written by First Rungs contributors, rung by rung.
+   - *Authored* ladders are written by First Rungs and checked by expert reviewers, rung by rung.
    - *Reference* ladders point to a leading institution's own standard and map its levels onto 0 to 100. We never rewrite or copy that standard, and we add no can-dos of our own.
 2. **Size: field or skill.**
    - A *field ladder* covers a working life: always 0 to 100, with a rung at least every 10 and finer rungs where a step is too big.
@@ -54,7 +56,7 @@ There are two doors, and both lead to the same place:
 - **On the website:** use the forms at [firstrungs.org/contribute](https://firstrungs.org/contribute). No account needed.
 - **On GitHub:** open an issue using one of the forms, or send a pull request.
 
-You can suggest a change to a rung, propose a new ladder, map a credential to a rung, nominate an expert, or review a whole ladder. See [CONTRIBUTING.md](CONTRIBUTING.md) for how changes are reviewed, and [GOVERNANCE.md](GOVERNANCE.md) for how maintainers are chosen.
+You can suggest a change to a rung, propose a new ladder, map a credential to a rung, nominate an expert, or review a whole ladder. See [CONTRIBUTING.md](CONTRIBUTING.md) for how changes are reviewed, and [GOVERNANCE.md](GOVERNANCE.md) for how Ladder Maintainers are chosen.
 
 To run the checks yourself (Node 20 or newer):
 

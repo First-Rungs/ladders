@@ -28,9 +28,7 @@ prerequisites: []
 next:
 - ladder: knots-and-lashings
   rung: ends-coils-care
-safety:
-- can_do: knots-and-lashings-1-hands-2
-  why: 'Practice on cord or rope at ground height or at a low ridgeline only, with an adult in charge, and never anywhere that a person could be hurt by a line snapping back. No knot on this ladder is ever trusted to hold a person: climbing, rescue, belaying and any work at height belong to the Climbing ladder with a certified instructor.'
+safety: []
 credentials: []
 ways_to_learn:
 - kind: tool

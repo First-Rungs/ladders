@@ -31,8 +31,10 @@ next: []
 safety:
 - can_do: pixel-art-5-hands-1
   why: Online game jams and game communities put the learner in contact with adults they do not know; jams are joined through a school, club or organized site with known adults, or online with a parent's agreement, and talk with other jammers stays on public channels, with no private messages or off-platform chats.
+  tier: note
 - can_do: pixel-art-5-hands-2
   why: Releasing means a public page and comments from strangers; it goes through a parent-managed account under the site's own sign-up rules, with a parent's approval, no personal details, and any sales or donations through a parent.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

@@ -43,6 +43,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [17-2199.08, 17-3024.01, 17-3024.00, 17-2141.00, 17-2071.00, 15-1252.00]
+workforce_entry:
+  rung: 70
+  roles: ["robotics engineer", "automation engineer"]
+  basis:
+    method: job-data
+    note: "Rung 70 is the level of a strong graduate of an accredited robotics engineering degree, which entry robotics engineering jobs most often ask for, so a typical first hire starts here. Leading a subsystem on an autonomous vehicle team is rung 80."
+    sources:
+      - title: "Robotics Engineers (17-2199.08)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-2199.08
 scope: >
   Four strands run through every rung: mechanical design (mechanisms, gearing,
   CAD and fabrication, manipulation), electrical (circuits, wiring, batteries,

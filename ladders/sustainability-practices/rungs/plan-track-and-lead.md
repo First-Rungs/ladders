@@ -31,10 +31,9 @@ next:
   - ladder: conservation-and-natural-resources
     rung: 15
 safety:
-  - can_do: sustainability-practices-5-hands-1
-    why: Any change in the plan that involves wiring, plumbing, ladders, roofs, chemicals or hazardous waste is carried out by an adult or a qualified tradesperson, not the learner.
   - can_do: sustainability-practices-5-head-2
     why: A parent sets up any online calculator or meter account. The learner does not share the home address, bills or account details with a website or app.
+    tier: note
 credentials:
   - credential: Sustainability merit badge
     issuer: Scouting America

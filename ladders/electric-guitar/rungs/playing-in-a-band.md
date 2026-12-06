@@ -39,10 +39,13 @@ next:
 safety:
   - can_do: electric-guitar-5-hands-2
     why: "Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance). In band rehearsal the learner wears earplugs made for music (or foam earplugs fitted as the packet shows) from the first song to the last, and the band keeps stage volume to the level the adult in charge sets."
+    tier: note
   - can_do: electric-guitar-5-hands-3
     why: "Mains-powered gear can shock or start a fire. An adult checks cords, plugs and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and never chains power strips together. An amplifier holds dangerous voltages inside, even when unplugged, so the learner never opens one or takes the back off; repairs go to a qualified technician. Amplifiers can be heavy. The learner lifts a heavy amp with a second person or moves it on a cart or by its wheels, bending the knees and keeping the back straight, and tapes down or routes cables where no one will trip."
+    tier: gate
   - can_do: electric-guitar-5-heart-1
     why: "While a minor, the learner plays for an audience only at a school, family or youth event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. That adult, or someone signed off at Audio and Music Production rung 35, sets the sound system's power, speaker and cable positions and the event's level limit (WHO safe listening venue standard); the learner plugs only into the amp or input that person gives them, plugs into the mains only where that person approves, and sets up or runs the sound system itself only after their own rung 35 sign-off on that ladder. The learner wears earplugs made for music (or foam earplugs fitted as the packet shows) on stage and near the speakers, and the band keeps stage volume within the limit the adult set. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules."
+    tier: note
 credentials:
   - credential: "Trinity Rock & Pop Guitar Grade 1 or 2"
     issuer: "Trinity College London"

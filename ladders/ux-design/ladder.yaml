@@ -74,6 +74,10 @@ maintainers:
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
+  - name: Jordan Clive
+    role: expert reviewer
+    can_dos_reviewed: 57
+    url: https://github.com/First-Rungs/ladders/issues/563
 related_ladders:
   builds_on: [graphic-design, writing]
   feeds: [web-development, artificial-intelligence]

@@ -45,6 +45,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [17-2071.00, 17-2072.00, 17-2061.00, 17-3023.00, 17-2141.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior electrical engineer", "engineer in training"]
+  basis:
+    method: job-data
+    note: "An entry-level electrical engineer usually needs a bachelor's degree in electrical engineering, and no license is required to start, so a first engineering job opens at rung 70, where the accredited degree and the Fundamentals of Engineering exam sit. Design work approved by a senior engineer in that first job is rung 80."
+    sources:
+      - title: "Electrical and Electronics Engineers: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm#tab-4
 scope: >
   The engineering degree path in electrical systems: electricity and
   magnetism, circuit analysis, energy and power, motors and generators,

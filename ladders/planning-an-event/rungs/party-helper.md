@@ -24,9 +24,7 @@ prerequisites: []
 next:
 - ladder: planning-an-event
   rung: small-gathering
-safety:
-- can_do: planning-an-event-1-hands-2
-  why: Setting up can mean lit candles, hot food, sharp tools and heavy tables or chairs; an adult handles these and moves heavy furniture with the learner.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

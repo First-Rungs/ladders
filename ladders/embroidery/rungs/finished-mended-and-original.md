@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: embroidery-4-hands-1
   why: 'Pressing finished work with a hot iron: the learner presses only after the Sewing Basics Machine Basics Safety Gate has confirmed safe iron use (iron stood on its heel, cord out of the way, unplugged by the plug, never left face down), or an adult presses it. Framing with glass, a craft knife or a mat cutter is done by an adult or a framer.'
+  tier: gate
 credentials:
 - credential: 4-H Needle Arts or Cross Stitch exhibit, judged at a county or state fair
   issuer: 4-H (Cooperative Extension; example, University of Minnesota Extension)

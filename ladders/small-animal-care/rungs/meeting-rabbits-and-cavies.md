@@ -31,10 +31,13 @@ next:
 safety:
   - can_do: small-animal-care-1-hands-1
     why: "Only calm animals the owner chooses, with an adult beside the learner, close to a table top or the floor. The learner does not lift a rabbit or cavy at this rung; a fall can break a rabbit's back. Rabbits kick hard with their back feet and scratch with their nails, so long sleeves help."
+    tier: note
   - can_do: small-animal-care-1-hands-2
     why: "Rabbits and cavies can carry germs such as Salmonella while looking healthy, and ringworm, a skin fungus, passes from animals to people by touch, as the CDC explains. Hands are washed after every visit, the youngest learners are supervised at the sink, and nobody eats or drinks in animal areas."
+    tier: note
   - can_do: small-animal-care-1-heart-1
     why: "A bite or scratch that breaks the skin is washed with soap and water at once and told to an adult, who decides whether it needs a doctor, as the CDC advises for small mammals."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

@@ -30,9 +30,7 @@ prerequisites:
 next:
   - ladder: hand-percussion
     rung: small-percussion-and-rhythms
-safety:
-  - can_do: hand-percussion-2-hands-1
-    why: "The slap and the open tone strike near the hard rim and can bruise the fingers or palm if played tense, too hard or on the wrong part of the hand. The learner learns each stroke slowly with a teacher, keeps the hand relaxed and lets the sound come from the bounce rather than force, and stops and tells an adult about pain, bruising, swelling or numbness; an adult checks the hand before more playing."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

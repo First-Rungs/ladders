@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: landscape-design-basics-2-hands-1
     why: The learner measures inside the yard and stays off the street; an adult takes any measurement near traffic. No ladders or roofs for measuring.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

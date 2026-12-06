@@ -27,6 +27,7 @@ next: []
 safety:
 - can_do: computer-building-4-hands-1
   why: Assembly is done unplugged with static discharged; the power supply is installed whole and never opened; a mentor or qualified adult is nearby for a first build.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

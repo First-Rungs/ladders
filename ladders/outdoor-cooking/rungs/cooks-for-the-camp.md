@@ -37,12 +37,12 @@ next:
 - ladder: wilderness-skills
   rung: 20
 safety:
-- can_do: outdoor-cooking-5-head-2
-  why: A serious allergy is confirmed with the camper or the camper's own adult before the trip, safe portions and tools are kept apart, and the adult in charge knows where the camper's medicine is.
 - can_do: outdoor-cooking-5-hands-1
   why: Every group camp at this rung has a qualified adult along who answers for the group, as at Wilderness Skills rung 20. The stove gate at Stove Cook and the fire and coal rules at Coals and Grill still apply, and the local fire rules of the day decide what may be lit.
+  tier: gate
 - can_do: outdoor-cooking-5-hands-2
   why: Food left out draws bears and other animals into camp. Use the food lockers, bear boxes or storage method the site requires.
+  tier: note
 credentials:
 - credential: Camping merit badge (camp menu and cooking requirements only)
   issuer: Scouting America

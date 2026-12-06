@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: game-modding-2-hands-1
   why: Downloading and running files from the internet can install malware; a parent approves each source and each new mod.
+  tier: note
 - can_do: game-modding-2-heart-1
   why: Mods that ask to disable security software or run unknown programs are a common malware trick.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

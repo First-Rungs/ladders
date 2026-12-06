@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: whitewater-1-hands-1
   why: 'Fitting happens on land with an adult checking the jacket and helmet; the learner never goes near moving water at this rung without an instructor and never goes alone. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in, and nobody enters moving, flooded or cold water to help.'
+  tier: gate
 - can_do: whitewater-1-hands-2
   why: 'Throw bags, whistles and kits are named and carried; throwing practice belongs to a certified river safety course.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

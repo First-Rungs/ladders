@@ -30,9 +30,7 @@ prerequisites:
 next:
 - ladder: lab-safety-and-technique
   rung: hazards-and-labels
-safety:
-- can_do: lab-safety-and-technique-2-hands-1
-  why: Measuring practice uses water and food-grade solids such as salt or sugar, with an adult close by. Glass breaks; the learner steps back and an adult clears broken glass.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: book

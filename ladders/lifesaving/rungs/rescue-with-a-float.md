@@ -33,12 +33,16 @@ next:
 safety:
 - can_do: lifesaving-3-hands-1
   why: 'In-water rescues are learned, practised and judged only in a certified lifesaving course (Scouting America Lifesaving merit badge, Lifesaving Society Bronze Medallion, American Red Cross Lifeguarding or equivalent), in a guarded pool with the instructor present. This ladder names the rescue; it never teaches it. Until certified as a lifeguard, the learner helps in a real emergency only by calling, reaching, throwing and rowing.'
+  tier: gate
 - can_do: lifesaving-3-hands-2
   why: 'Escapes are practised only with a willing partner, a stop signal and a certified instructor in the water or on the deck beside them. Rough practice can injure both swimmers.'
+  tier: gate
 - can_do: lifesaving-3-hands-3
   why: 'Surface dives and deep recoveries are practised only with a lifeguard watching. No breath-holding games and no hyperventilating before going under: blackout underwater can happen without warning.'
+  tier: gate
 - can_do: lifesaving-3-heart-1
   why: 'The stop signal protects the practice victim; drills end when anyone gives it.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

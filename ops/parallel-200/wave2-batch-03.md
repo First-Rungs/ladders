@@ -23,15 +23,17 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 11. [x] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals) — [#555](https://github.com/First-Rungs/ladders/pull/555), review PASS WITH FIXES
 12. [x] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making) — [#572](https://github.com/First-Rungs/ladders/pull/572), review PASS WITH FIXES
 13. [x] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#586](https://github.com/First-Rungs/ladders/pull/586), review PASS WITH FIXES
-14. [ ] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch))
-15. [ ] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics)
-16. [ ] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics)
-17. [ ] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics)
+14. [x] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#603](https://github.com/First-Rungs/ladders/pull/603), review PASS WITH FIXES
+15. [x] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics) — [#614](https://github.com/First-Rungs/ladders/pull/614), review PASS WITH FIXES
+16. [x] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics) — [#628](https://github.com/First-Rungs/ladders/pull/628), review PASS WITH FIXES
+17. [x] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics) — [#654](https://github.com/First-Rungs/ladders/pull/654), review PASS WITH FIXES
 18. [ ] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics)
 19. [ ] `chess-tactics` Chess Tactics (skill, authored; Sciences & math; counts toward: chess)
 20. [ ] `science-fair-projects` Science Fair Projects (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; **likely Safety Gate:** chemicals, animals and people in projects follow fair rules)
 
 ## Held for Jordan
+
+Ruled by Jordan 6 Dec 2026: every held Safety Gate and ruling below is approved as recommended (items the Safety Gate tiers already settle are closed). Record: `ops/ratified/held-safety-gates-2026-12-06.csv`.
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
@@ -77,6 +79,13 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - world-geography: the CIA World Factbook was sunset (CIA notice); check every live ladder that cites it or National Geographic MapMaker: geography ; consider a UNGEGN institutions row; expert note on 'seven continents' teaching conventions.
 
+- map-making: ICON-MAP row `map-making,geography`; replace the National Geographic MapMaker link on geography rung 20 (now redirects); Map and Compass scope could name Map Making.
+- speedcubing: ICON-MAP row `speedcubing,speedcubing`; consider adding `speedcubing` to mathematics `feeds`. Ruling (same as the partial-mapping ruling held in wave one): speedcubing counts toward no Mathematics rung under the strict rule.
+
+- logic-puzzles: ICON-MAP row `logic-puzzles,logic-puzzles`; optional mathematics `feeds` back-link; expert to check the rung-2 NRICH problem's difficulty.
+
+- board-game-strategy: ICON-MAP row `board-game-strategy,board-game-strategy`; feeds back-links on mathematics and game-design-basics; consider an American Go Association institutions row; rung 3 heart-1 bundles three things (possible split).
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -104,3 +113,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `geography`: [#572](https://github.com/First-Rungs/ladders/pull/572), geography drafted in two passes (usage-limit cut-off; 18 web calls total) and independently reviewed (8); who_masters from O*NET 19-3092.00; no new gate
 
 - `world-geography`: [#586](https://github.com/First-Rungs/ladders/pull/586), world-geography drafted (6 web calls) and independently reviewed (6); counts toward Geography 15; no gate
+
+- `map-making`: [#603](https://github.com/First-Rungs/ladders/pull/603), map-making drafted (6 web calls) and independently reviewed (6); counts toward Geography 20; no gate
+- `speedcubing`: [#614](https://github.com/First-Rungs/ladders/pull/614), speedcubing drafted (7 web calls, one over cap) and independently reviewed (6); counts_toward [] under the strict rule, partial overlap named in scope; no gate
+
+- `logic-puzzles`: [#628](https://github.com/First-Rungs/ladders/pull/628), logic-puzzles drafted (6 web calls) and independently reviewed (6); counts_toward [] under the strict rule, partial overlap named in scope; no gate
+
+- `board-game-strategy`: [#654](https://github.com/First-Rungs/ladders/pull/654), board-game-strategy drafted (6 web calls) and independently reviewed (5); counts_toward [] under the strict rule, partial overlap named in scope; no gate

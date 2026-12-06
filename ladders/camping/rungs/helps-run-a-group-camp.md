@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: camping-4-hands-2
   why: The adult leader stays in charge of the campout and answers for the group. The learner helps run camp under that adult; they are never left in sole charge of younger children, and any role looking after younger campers follows the program's staff rules and youth protection policy (see Outdoor Leadership and Guiding).
-- can_do: camping-4-head-1
-  why: Stoves and any campfire in an existing fire ring are lit, run and put out by an adult, and only where local fire rules allow them that day. This ladder never asks the learner to build or light a fire or run a stove; those skills, with their own safety rules, are on the Fire Building and Outdoor Cooking skill ladders.
+  tier: gate
 - can_do: camping-4-hands-3
   why: Rigging tarps in high wind and around trees can injure people. Rig at standing height, keep clear of dead limbs, and leave anything above head height to an adult. In thunder, follow the rung 3 plan and leave tarps for a hard-roofed building or closed vehicle.
+  tier: gate
 credentials:
 - credential: Camping merit badge (working toward)
   issuer: Scouting America

@@ -24,9 +24,7 @@ prerequisites: []
 next:
   - ladder: cooking-basics
     rung: follows-a-recipe
-safety:
-  - can_do: cooking-basics-1-hands-2
-    why: "No heat and no sharp knives at this rung. An adult does any job that needs the stove, the oven, a blender or a sharp knife, and the learner works at a steady surface they can reach without climbing."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

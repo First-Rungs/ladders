@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: bridge-building-5-hands-2
     why: "Wet plaster warms as it sets and dry plaster dust irritates the eyes and lungs; wet cement and concrete burn skin and eyes. The learner wears gloves and safety glasses, mixes outdoors or in a well-ventilated space without breathing the dust, never sets a hand or any body part in plaster, and an adult is present. Cut wire mesh has sharp ends: an adult cuts it and bends the ends in, and the learner handles it in gloves."
+    tier: gate
   - can_do: bridge-building-5-hands-3
     why: "Craft knives, hot glue and falling loads follow the rung 4 notes: an adult beside the learner for cuts and hot glue until the Civil Engineering rung 35 Safety Gate, loads low over a box, feet clear and eye protection on."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: tool

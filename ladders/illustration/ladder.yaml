@@ -43,6 +43,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-1013.00, 27-1024.00, 27-1014.00, 27-1011.00, 15-1255.01, 27-1022.00]
+workforce_entry:
+  rung: 70
+  roles: ["freelance illustrator"]
+  basis:
+    method: job-data
+    note: "Illustrators are hired on the strength of a portfolio rather than a set credential, and many work freelance, so a first paid illustration job starts at rung 70, where the learner delivers work to an art director's brief and completes a first commission on written terms."
+    sources:
+      - title: "Craft and Fine Artists: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/arts-and-design/craft-and-fine-artists.htm#tab-4
 scope: >
   Drawing and image-making that communicates, traditional and digital: editorial,
   picture books and other books for children, comics and sequential art, concept art,

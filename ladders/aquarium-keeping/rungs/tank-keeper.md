@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: aquarium-keeping-4-hands-1
   why: "Only a thermometer and dip test strips (no liquid reagents) are used at home while a minor, and only with an adult present, following the Environmental Science rule. Liquid reagent kits, if the family has one, are stored and used by an adult. The learner never tastes test strips, water conditioners or treatments, and washes hands afterwards."
+  tier: note
 - can_do: aquarium-keeping-4-hands-2
   why: "An adult sets up and plugs in the heater, filter, air pump and light, on an outlet protected by a ground-fault circuit interrupter (GFCI) that the adult checks, with a drip loop in every cord so water cannot run down to the plug. Everything is unplugged before hands go in the tank, plugs are handled only with dry hands, and the learner never opens, wires or repairs aquarium equipment. Fish and tank water can carry germs that make people sick, including Salmonella and the skin infection called fish tank granuloma. Hands are washed with soap and water after any tank work, gloves are worn when cleaning the tank or when the learner has a cut or scratch, and tank water is emptied into a toilet, bathtub or laundry sink that is cleaned afterwards, never into the kitchen sink or a storm drain. A cut that turns red, swollen or painful after tank work is shown to a doctor, who is told about the fish. Salt mixing for a marine or brackish tank and large water changes are done with an adult. Venomous or stinging animals (such as lionfish, some urchins and many anemones and corals with strong stings) are not kept. The learner never adds medicine, salt treatments or other chemicals to a tank on their own: an adult decides, with advice from an aquatic veterinarian or an experienced keeper, and follows the label."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

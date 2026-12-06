@@ -33,6 +33,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Held for Jordan
 
+Ruled by Jordan 6 Dec 2026: every held Safety Gate and ruling below is approved as recommended (items the Safety Gate tiers already settle are closed). Record: `ops/ratified/held-safety-gates-2026-12-06.csv`.
+
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 - **Architecture (draft field ladder, PR #386): construction site tours at rung 30.** Mentor programs and the Architecture merit badge offer visits to buildings under construction. As written, a learner who is a minor joins a tour only when a program or a parent arranges it with the contractor's permission and escort, wears the required protective equipment (hard hat, safety glasses, high-visibility vest, closed-toe boots) and does no work on site; site visits at rungs 60 and 70 follow the contractor's site orientation and safety rules. No approved pattern covers construction sites; the nearest is Technical Theater (supervised work areas with protective equipment). Options: (a) approve as written; (b) no tours of active sites while a minor, finished buildings only; (c) tours only after the learner holds OSHA 10 (as on the OSHA 10 ladder). Recommendation: (a); escorted, no-work tours with protective equipment are how mentor programs already run them, and (b) would cut learners off from a common and valuable part of these programs. (Independent Review, PR #386: recommends (a).)
 

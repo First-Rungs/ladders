@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: landscape-design-basics-4-head-2
     why: A parent or caregiver knows and agrees to every client and address, takes part in agreeing any price, and knows when the learner is due home. The learner does not go inside a client's house or car, and money is handled as the parent agrees.
+    tier: note
 credentials:
   - credential: Landscape Architecture merit badge
     issuer: Scouting America

@@ -123,8 +123,8 @@ export function buildQuestionnaire(ctx) {
   const stepHead = (n, title, sub) => `<p class="qstep">Step ${n} of ${total}</p><h2>${title}</h2>${sub ? `<p class="hint">${sub}</p>` : ''}`;
   const childOpts = Array.from({ length: 9 }, (_, i) => `<option value="${i + 1}">Child ${i + 1}</option>`).join('');
   const body = `
-<h1>Find your child's top ten fields</h1>
-<p class="lede">Answer 24 short questions about what your child chooses to do. You get ten fields worth exploring first and a free one-page report. About five minutes. No names.</p>
+<h1>Find the field that fits your child</h1>
+<p class="lede">Answer 24 short questions about what your child chooses to do. You get ten fields that fit, to choose the one your child will climb, and a free one-page report. About five minutes. No names.</p>
 <noscript><div class="banner"><p>The questionnaire runs in your browser and needs JavaScript. You can still <a href="/ladders/">browse every ladder</a>.</p></div></noscript>
 <form class="qz" id="qz" novalidate hidden>
 <section class="qpane" data-step="0">${stepHead(1, 'Which child is this for?', 'Use a number, not a name. The number is only for you and stays on this device, so you can come back to each child\'s list.')}
@@ -139,14 +139,14 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 <h3>Help research on children's interests (optional)</h3>
 <label class="check"><input type="checkbox" name="research" id="q-research" checked> Share these answers, without the child's number, for research on how children's interests relate to fields. This box starts ticked; untick it to keep the answers on this device. <a href="/privacy/#questionnaire">What is kept</a></label>
 </section>
-<p class="qnav"><button type="button" class="btn secondary" data-back hidden>Back</button><button type="button" class="btn primary" data-next>Next</button><button type="submit" class="btn primary" data-finish hidden>See the top ten</button></p>
+<p class="qnav"><button type="button" class="btn secondary" data-back hidden>Back</button><button type="button" class="btn primary" data-next>Next</button><button type="submit" class="btn primary" data-finish hidden>See the ten fields</button></p>
 <p class="qerr" role="alert" aria-live="assertive"></p>
 </form>
 <section class="qresults" id="qresults" hidden aria-live="polite"></section>
 <div class="qsaved" id="qsaved" hidden></div>
-<p class="hint mt-l">A starting point for exploring, not a test. <a href="/questionnaire/method/">How the matching works and its sources</a> · <a href="/privacy/#questionnaire">Privacy</a></p>
+<p class="hint mt-l">A starting point for choosing a field, not a test. <a href="/questionnaire/method/">How the matching works and its sources</a> · <a href="/privacy/#questionnaire">Privacy</a></p>
 <script type="module" src="/js/questionnaire.js"></script>`;
-  write('questionnaire', page({ title: 'Find your child\'s top ten fields', desc: 'Answer 24 short questions about what your child chooses to do and get ten fields worth exploring first, with a free one-page report. No names.', crumbs: '<a href="/">Home</a>', body }));
+  write('questionnaire', page({ title: 'Find the field that fits your child', desc: 'Answer 24 short questions about what your child chooses to do and get ten fields that fit, to choose the one your child will climb past entry level. Free one-page report. No names.', crumbs: '<a href="/">Home</a>', body }));
 
   // ---------- /questionnaire/method/ ----------
   const doc = fs.readFileSync(path.join(root, 'docs', 'QUESTIONNAIRE.md'), 'utf8').replace(/^# .*\n/, '')
@@ -164,9 +164,9 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 <ul><li><strong>No names, no birth dates.</strong> The questionnaire asks for an age band and answers about what a child chooses to do. It never asks for a name, school, place or anything else that identifies a child, and has no box to type one.</li>
 <li><strong>Your child numbers stay on your device.</strong> "Child 1" and "Child 2" and their answers are saved in your browser's storage so you can come back. They are never sent to First Rungs. "Forget this child" on the questionnaire page removes them.</li>
 <li><strong>Reports are made on your device.</strong> The one-page and eleven-page reports are made in your browser. Nothing is uploaded to make them.</li>
-<li><strong>Research is your choice.</strong> The "Share these answers" box starts ticked; untick it and nothing is sent. When it is ticked, your browser sends the answers to First Rungs: the questionnaire version, the age band, each answer and the areas you ticked. The record holds no child number, no free text and no device or browser details. It is stored with the month it arrived, not the day or time, and without your IP address. The private repository that holds it keeps its own history of when each file was added, which only maintainers can see. Once sent, a response cannot be withdrawn, because nothing in it links it to you. With the box unticked, your answers never leave your device.</li>
+<li><strong>Research is your choice.</strong> The "Share these answers" box starts ticked; untick it and nothing is sent. When it is ticked, your browser sends the answers to First Rungs: the questionnaire version, the age band, each answer and the areas you ticked. The record holds no child number, no free text and no device or browser details. It is stored with the month it arrived, not the day or time, and without your IP address. The private repository that holds it keeps its own history of when each file was added, which only Ladder Maintainers can see. Once sent, a response cannot be withdrawn, because nothing in it links it to you. With the box unticked, your answers never leave your device.</li>
 <li><strong>What research is for.</strong> To learn how children's interests relate to fields, and to improve the questions and the matching. We publish only totals and patterns, never single responses.</li>
-<li><strong>Where it is kept.</strong> In a private repository that only First Rungs maintainers can open. We keep research responses for as long as they are useful for this research and delete them when they are not.</li></ul>
+<li><strong>Where it is kept.</strong> In a private repository that only Ladder Maintainers can open. We keep research responses for as long as they are useful for this research and delete them when they are not.</li></ul>
 <h2 id="sharing">Sharing First Rungs for the eleven-page report</h2><p>The share buttons open each site's own share page with a link to firstrungs.org. To unlock the eleven-page report you paste the link to your public post. First Rungs' server looks that post up once through the site's own public service (Bluesky's public API, X's embed service, or Meta's embed service for Facebook and Threads) and checks that it links to firstrungs.org. For X, it also follows each shortened t.co link in the post one step to see where it points. The site sees a request from First Rungs' server about that post, not your device. First Rungs does not store or log the link, your account name or the post, and the check is never linked to your questionnaire answers. To limit how often one visitor can ask, the server keeps a salted hash of your network address in memory for up to a day; it is never written down. Only the fact that the report is unlocked is kept, in your browser on that device.</p>
 ${privacyForms()}
 <h2>Questions</h2><p>Open an issue on <a href="https://github.com/First-Rungs/ladders/issues">GitHub</a> or use the <a href="/contribute/">contribution forms</a>.</p>` }));

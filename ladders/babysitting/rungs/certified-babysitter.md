@@ -39,10 +39,13 @@ next:
 safety:
 - can_do: babysitting-3-hands-1
   why: 'Alone only with children past babyhood, only as many as the sitter can keep in sight or hearing, and only with a parent reachable the whole time and a backup adult nearby. A bath only if the parent agreed it beforehand, with the sitter within arm''s reach the whole time, as the American Academy of Pediatrics advises; no pools, hot tubs or trips near open water at this rung (those wait for Trusted Sitter, and then only with a lifeguard or another qualified adult there). Medicine only if the parent left written instructions.'
+  tier: gate
 - can_do: babysitting-3-hands-2
   why: Choking rescue and first aid are learned and judged in the babysitting or first aid course, never from this page, and practised only on manikins. In a real emergency the sitter calls emergency services, then the parent.
+  tier: gate
 - can_do: babysitting-3-hands-3
   why: The sitter's own parent knows every job's address, family and times before it starts, and the sitter has a safe ride home arranged.
+  tier: gate
 credentials:
 - credential: Babysitting Basics (online) certificate of completion
   issuer: American Red Cross

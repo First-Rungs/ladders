@@ -37,8 +37,7 @@ next:
 safety:
   - can_do: judo-2-hands-1
     why: "Breakfalls are taught by the instructor on judo mats, from low heights first. Standing and rolling falls come only when the instructor sees the low falls done well. A fall that hurts the head, neck or shoulder ends practice for the day and is told to a parent."
-  - can_do: judo-2-heart-1
-    why: "Practicing falls or throws off the mat is how beginners get hurt; the instructor and parent both repeat this rule."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: video

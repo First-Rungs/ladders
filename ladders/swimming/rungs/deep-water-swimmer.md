@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: swimming-3-hands-1
   why: 'The deep-water test is given by a lifeguard or certified instructor, with that person watching from the side and ready to help. Passing it does not mean swimming without supervision.'
+  tier: gate
 - can_do: swimming-3-hands-3
   why: 'Treading and floating practice in deep water happens with a lifeguard or qualified adult present. Cold water drains strength fast; learners practise survival skills in warm, guarded water first.'
-- can_do: swimming-3-head-1
-  why: 'Rip-current escape is learned on land and in a pool, never by swimming into a real current. Open-water swims need a lifeguard or qualified adult present and a buddy.'
+  tier: gate
 credentials:
 - credential: Learn-to-Swim Level 4
   issuer: American Red Cross

@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: cheer-stunting-4-hands-1
     why: "Cradles and pop-downs are learned from low stunts first, on mats, with the coach watching and the back spot in place. Stunts at games happen only on a surface the rules allow, with the coach present and the team's spotters in place; a coach who sees a wet field, a hard floor without mats or a crowded sideline calls stunts off."
-  - can_do: cheer-stunting-4-heart-2
-    why: "Concussions in cheer happen most often in stunts and tumbling. The learner, the coach and a parent learn the warning signs; the coach removes anyone with signs from practice, and the learner returns only when a health professional clears it."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: course

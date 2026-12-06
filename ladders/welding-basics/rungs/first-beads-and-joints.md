@@ -37,12 +37,16 @@ next:
 safety:
   - can_do: welding-basics-5-hands-1
     why: "The welding machine stays off and unplugged while the learner handles cables and clamps, and the learner does not open cylinder valves or set regulators. The instructor turns on power and gas."
+    tier: gate
   - can_do: welding-basics-5-hands-2
     why: "Fires from sparks can smoulder for a long time before they show. The learner keeps a fire watch after the last weld for as long as the shop's rules say, with an extinguisher at hand."
+    tier: gate
   - can_do: welding-basics-5-hands-3
     why: "Safety Gate (the same gate as Welding rung 35): welding brings arc light, burns, fire, fumes and electric shock together. The learner welds only in a school or training shop with a qualified welding instructor (a welding teacher, an AWS Certified Welding Educator, or a qualified welder who teaches in the program) beside them, until that instructor has watched safe dress-out, set-up, welding and shut-down several times and signs off; after sign-off the instructor is still in the shop for every session. Only clean mild steel at this rung: no galvanized, painted, coated or stainless metal, no containers that have held anything, and no welding near flammables. Fume extraction or good ventilation every time. While the learner is a minor, there is no welding or cutting at home: all welding and cutting happen in a school or training shop with a qualified welding instructor there. Oxy-fuel and plasma cutting are not part of this ladder. Federal youth-labor rules do not list welding by name, but they keep younger teens out of most manufacturing, processing and power-driven machinery work, and keep all minors off power-driven metal-forming, punching and shearing machines and power saws, including band saws and abrasive cutting discs, with narrow exemptions for registered apprentices and student-learners on some of them. Construction sites, confined spaces and work at height add their own limits. State rules vary and are often stricter. The Department of Labor's YouthRules pages list the federal rules. Those rules govern jobs, not school shop classes; in class the safety entries here still apply."
+    tier: gate
   - can_do: welding-basics-5-hands-4
     why: "The rung's Safety Gate applies to every weld: a qualified welding instructor beside the learner in a school or training shop until sign-off, then in the shop every session; clean mild steel only; no welding at home while the learner is a minor."
+    tier: gate
 credentials:
   - credential: "Welding merit badge"
     issuer: "Scouting America"

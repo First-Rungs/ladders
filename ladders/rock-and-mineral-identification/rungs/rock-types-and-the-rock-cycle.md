@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: rock-and-mineral-identification-3-heart-1
   why: Field visits are made with a parent, caregiver or other trusted adult, or on a school, club or museum trip with adults in charge, while the learner is a minor. Cliffs, quarry faces and steep slopes are seen from a safe distance, never climbed or stood beneath; abandoned mines and tunnels are never entered at any rung. Road cuts are visited only where a vehicle can pull fully off the road, with an adult, standing well back from traffic and from the foot of the cut.
+  tier: gate
 - can_do: rock-and-mineral-identification-3-hands-1
   why: The learner picks up loose pieces only; a rock hammer or chisel is used only with a qualified adult beside them and safety glasses on everyone nearby.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

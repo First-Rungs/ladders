@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: fire-safety-4-hands-1
   why: 'Safety Gate. The learner never discharges an extinguisher at a live fire and never fights a real fire. PASS practice happens only on a trainer-run simulator (digital or laser), a water-only training extinguisher, or at a demonstration run by a fire department or a qualified fire safety trainer, with that person in charge. No live-fire training, no lighting fires and no burn pans at any rung of this ladder. Dry-chemical and carbon dioxide extinguishers are not discharged for practice: the powder irritates eyes and lungs and the cold gas can freeze skin. Youth programs that include live demonstrations (the Fire Safety merit badge asks for a match, a candle, a campfire and an extinguisher demonstration) run them under the rules and qualified adult of that program; they are not part of this ladder, and campfires follow the Fire Building gates.'
-- can_do: fire-safety-4-head-2
-  why: In a real fire the learner gets out, warns others, stays out and calls the emergency number. Deciding whether to use an extinguisher on a small fire is an adult's call, made only with a clear way out.
+  tier: gate
 - can_do: fire-safety-4-hands-3
   why: Campfires are lit and tended only under the Fire Building skill ladder and its gates; camp stoves and fuel only under the adult leader, following Outdoor Cooking and Culinary Arts. Nothing with a flame or a fuel-burning heater goes inside a tent, because of fire and carbon monoxide.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

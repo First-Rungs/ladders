@@ -37,10 +37,7 @@ next:
 safety:
   - can_do: leave-no-trace-4-hands-2
     why: Stewardship work uses hand tools and heavy lifting. It is led by the land manager or a trained crew leader, with gloves, eye protection and closed shoes, a briefing on each tool, and an adult who answers for the group.
-  - can_do: leave-no-trace-4-heart-1
-    why: The learner never confronts an angry or unsafe person, or approaches wildlife to move it or a visitor. They step back, tell their adult leader, and report to a ranger or the land manager.
-  - can_do: leave-no-trace-4-head-1
-    why: This rung covers how to recreate with low impact, not how to drive an off-highway vehicle or operate a boat. Operating either needs the operator's own safety course and the rules for that place, with a qualified adult.
+    tier: gate
 credentials:
   - credential: Outdoor Ethics Action Award (Scouts BSA)
     issuer: Scouting America

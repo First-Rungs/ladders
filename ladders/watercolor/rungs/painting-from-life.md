@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: watercolor-4-hands-1
   why: Painting away from home. While a minor, the learner paints outdoors only where a parent or caregiver knows and agrees, with an adult nearby in unfamiliar or busy places and near water. They take sun protection and drinking water, keep paint water separate from drinking water, sit where they do not block a path, and do not post paintings that show their own location or identifiable people online without a parent's agreement.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

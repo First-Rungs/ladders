@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: cookie-baking-3-hands-1
     why: "Melting butter or chocolate on a stovetop is stove work and follows the Culinary Arts rung 15 stove gate; until the learner has met it, they melt in short microwave bursts, stirring between, and use dry mitts on a hot bowl."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article
