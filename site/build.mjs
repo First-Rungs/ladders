@@ -360,7 +360,7 @@ const SEARCH_JS = `
     var status=document.getElementById(box.getAttribute('data-status'));
     var params=new URLSearchParams(location.search), q0=params.get('q'); if(q0&&!input.value) input.value=q0;
     var kinds=[].slice.call(box.querySelectorAll('input[name=kind]')), k0=params.get('kind');
-    kinds.forEach(function(r){if(r.value===k0)r.checked=true});
+    kinds.forEach(function(r){if(r.value===k0)r.checked=true});if(kinds.length)kinds[0].closest('fieldset').hidden=false;
     function kind(){var c=kinds.filter(function(r){return r.checked})[0];return c?c.value:'all'}
     function remember(){if(!kinds.length)return;try{var u=new URL(location.href),q=input.value.trim(),k=kind();if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');if(k!=='all')u.searchParams.set('kind',k);else u.searchParams.delete('kind');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}
     function run(){
@@ -381,7 +381,7 @@ const SEARCH_JS = `
   });
 })();`;
 // Kind filter on /ladders/: All (default), Field, Skill. Works with the search words; state kept in ?kind=.
-const KIND_FILTER = `<fieldset class="kindfilter"><legend class="vh">Show</legend>${[['all', 'All ladders'], ['field', 'Field ladders'], ['skill', 'Skill ladders']].map(([v, t], i) => `<label><input type="radio" name="kind" value="${v}"${i ? '' : ' checked'}><span>${v === 'all' ? '' : ui(`ladder-${v}`, 16)}${t}</span></label>`).join('')}</fieldset>`;
+const KIND_FILTER = `<fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${[['all', 'All ladders'], ['field', 'Field ladders'], ['skill', 'Skill ladders']].map(([v, t], i) => `<label><input type="radio" name="kind" value="${v}"${i ? '' : ' checked'}><span>${v === 'all' ? '' : ui(`ladder-${v}`, 16)}${t}</span></label>`).join('')}</fieldset>`;
 const searchBox = ({ mode, scope, empty, status, label, action, placeholder = 'Try skiing, cooking, robots, writing', noun = ['ladder matches', 'ladders match'], kinds = false }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}" data-empty="${empty}" data-status="${status}" data-noun1="${noun[0]}" data-noun2="${noun[1]}" action="${action}" method="get">
 <label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="${placeholder}"><button type="submit">Search</button></div>${kinds ? KIND_FILTER : ''}<p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
