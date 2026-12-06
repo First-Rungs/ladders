@@ -6,7 +6,7 @@ title: "Ball Control and Stationary Dribbling"
 can_dos:
   - id: ball-handling-1-head-1
     facet: head
-    text: "Can get ready for a dribbling session without help (court or athletic shoes in a double knot, clothes to move in, a full water bottle, a ball of the size the group uses that bounces back up when dropped), and tell a parent why socks, street shoes or trailing laces make a dribbler slip on a gym floor."
+    text: "Can set out, without being reminded, what a dribbling session needs (a ball of the group's size that bounces back up when dropped, a full water bottle, clothes to move in, court or athletic shoes in a double knot), and tell a parent how socks, street shoes or loose laces cause a dribbler to skid on a gym floor."
     mentor_check: "Before warm-ups, let the learner lay out shoes, water and ball on the bench, drop the ball once to show it rebounds well, and tell you why a dribbler in socks or loose laces would skid."
   - id: ball-handling-1-head-2
     facet: head
@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "While the learner bounces on one spot, mix calls of 'low', 'high' and 'switch' for about a minute and note any bounce that escapes before the closing two-hand trap."
   - id: ball-handling-1-hands-3
     facet: hands
-    text: "Can finish each spell of stand-still bouncing by catching the ball with both hands, turning to face a lowered goal a step away and sending it up so that, over a station, several tries touch iron or glass."
+    text: "Can finish each spell of stand-still bouncing by catching the ball with both hands, turning to face a lowered goal a step away and sending it up so that, over a station, several tries touch the rim or the backboard."
     mentor_check: "At the stand-still station's closing tosses toward the lowered goal, keep a simple count of contacts with rim or board against total attempts."
   - id: ball-handling-1-heart-1
     facet: heart
@@ -42,7 +42,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: video
-    title: "Jr. NBA Rookie practice plan: tap, wrap and dribble-tag drills, some with videos, and a skills checklist for dribbling (NBA)"
+    title: "Jr. NBA Rookie practice plan: tap, wrap and knee-tag drills, a skills checklist for dribbling, and videos for some of the plan's other drills (NBA)"
     url: https://jr.nba.com/basketball-practice-plans/rookie
     sponsor: false
   - kind: program

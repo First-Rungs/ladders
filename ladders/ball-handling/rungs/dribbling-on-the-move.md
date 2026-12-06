@@ -6,8 +6,8 @@ title: "Dribbling on the Move with Either Hand"
 can_dos:
   - id: ball-handling-2-head-1
     facet: head
-    text: "Can lead a parent round the court and name the baseline, sidelines, half-court line, center circle, free-throw line, basket and backboard, then show which lines a dribbler must not step on or cross with the ball."
-    mentor_check: "Tour the gym floor side by side; as you reach each painted line or circle, the learner calls out its name and whether a dribbler's foot on it gives the ball away."
+    text: "Can name, while dribbling slowly past each one, the court's baseline, sidelines, half-court line, center circle and free-throw line, point up to the basket and backboard, and tell a parent which painted lines the program's rules count as out of bounds."
+    mentor_check: "Cover the gym floor beside the dribbling learner; at every painted marking, ask its name and whether the program's rules count it as out of bounds."
   - id: ball-handling-2-hands-1
     facet: hands
     text: "Can cover the court from baseline to baseline at a walk, bouncing the ball only with the stronger hand, and make the return trip bouncing only with the weaker hand, without the ball getting away or being picked up."
@@ -22,8 +22,8 @@ can_dos:
     mentor_check: "Set up a relay in which the learner dribbles, stops and two-hands the ball to a partner who sends it back, and mark any fumbled return or wayward throw."
   - id: ball-handling-2-heart-1
     facet: heart
-    text: "Can drink whenever the coach stops play, unprompted, and if dizziness, overheating, strong thirst or an injury comes on, quit the drill straight away to tell an adult rather than playing on to the next whistle."
-    mentor_check: "Over several practices, check with the coach that the learner's bottle comes out at every pause and that the learner has stepped out of a drill unasked to say something felt wrong."
+    text: "Can take a drink at each stoppage unprompted, and step out of a drill at once to tell an adult about dizziness, overheating, strong thirst or an injury instead of playing on to the next whistle."
+    mentor_check: "Over a few practices, find out from the coach if water breaks find the learner drinking unprompted, and if the learner has ever stopped mid-drill to report dizziness, heat or an injury."
 prerequisites:
   - ladder: ball-handling
     rung: ball-control-and-stationary-dribbling
@@ -40,7 +40,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: video
-    title: "Jr. NBA Rookie practice plan: tap, wrap and dribble-tag drills, some with videos, and a skills checklist for dribbling (NBA)"
+    title: "Jr. NBA Rookie practice plan: tap, wrap and knee-tag drills, a skills checklist for dribbling, and videos for some of the plan's other drills (NBA)"
     url: https://jr.nba.com/basketball-practice-plans/rookie
     sponsor: false
   - kind: program
@@ -70,11 +70,11 @@ A coach's progress note or several sessions a parent has watched (parent-atteste
 Picks the ball up and runs with it; uses only the stronger hand; dribbles out over the sideline without noticing; throws passes nobody can catch; hides feeling unwell.
 
 ## How a mentor checks it
-- `ball-handling-2-head-1`: Tour the gym floor side by side; as you reach each painted line or circle, the learner calls out its name and whether a dribbler's foot on it gives the ball away.
+- `ball-handling-2-head-1`: Cover the gym floor beside the dribbling learner; at every painted marking, ask its name and whether the program's rules count it as out of bounds.
 - `ball-handling-2-hands-1`: Stand at the opposite baseline for the stronger-hand trip and the weaker-hand return, noting any bounce that escapes or any moment the ball is held while walking.
 - `ball-handling-2-hands-2`: In the coach's drive-and-score game at the lowered goal, look for the learner scoring after a dribble from the left of the lane and after one from the right, and for one bank shot among them.
 - `ball-handling-2-hands-3`: Set up a relay in which the learner dribbles, stops and two-hands the ball to a partner who sends it back, and mark any fumbled return or wayward throw.
-- `ball-handling-2-heart-1`: Over several practices, check with the coach that the learner's bottle comes out at every pause and that the learner has stepped out of a drill unasked to say something felt wrong.
+- `ball-handling-2-heart-1`: Over a few practices, find out from the coach if water breaks find the learner drinking unprompted, and if the learner has ever stopped mid-drill to report dizziness, heat or an injury.
 
 ## Safety
 - `ball-handling-2-head-1`: Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor is dry and clear of bags and loose balls before dribbling starts, and each dribbler keeps to the lane or space the coach marks so players do not run into one another.

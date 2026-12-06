@@ -7,19 +7,19 @@ can_dos:
   - id: ball-handling-3-head-1
     facet: head
     text: "Can act out with a ball the three calls that most often end a dribble (a walk, a double dribble, a carry); tell a parent, in plain words, when a dribbler has stepped out and when a reach-in or a bump is whistled as a foul; and open the league's written rules for the learner's group to where those calls appear."
-    mentor_check: "Hand over a ball and ask for a walk, a double dribble and a carry acted out one by one, then a spoken account of a dribbler stepping out and of a reach-in, and finally the matching pages in the league's rule sheet."
+    mentor_check: "Ask for a demonstration with a ball of a walk, a double dribble and a carry; next, a description of stepping out and of a reach-in; last, those calls located in the league's written rules."
   - id: ball-handling-3-hands-1
     facet: hands
-    text: "Can dribble at a jog through a line of cones the coach sets, swap the ball to the other hand at each cone with the hand change the coach teaches, and finish with a stop the coach does not call a walk."
+    text: "Can weave a jogging dribble along the coach's row of cones, the ball crossing to the other hand at each one in the way the coach teaches, then pull up at the end with a stop that is not called a walk."
     mentor_check: "Lay out a cone line and follow two zigzag runs, ticking off a hand swap at every cone and a final stop that would not be whistled as a walk."
   - id: ball-handling-3-hands-2
     facet: hands
     text: "Can shift gears on the coach's call while bouncing with either hand (crawl, burst, crawl), and give ground with a few backward retreat dribbles, the ball never getting loose."
-    mentor_check: "Shout 'slow', 'go' and 'back' in random order for each hand and see whether the ball stays under the learner's control throughout."
+    mentor_check: "Calling 'slow', 'go' and 'back' in any order, first for the right hand and then the left, watch whether the ball ever gets loose."
   - id: ball-handling-3-hands-3
     facet: hands
     text: "Can attack the basket from the wing on a live dribble, keeping the bounce going right up to the gather, and finish off the glass with the stronger hand at the rim height the program sets, in the footwork pattern the coach drills."
-    mentor_check: "Position yourself on the low block while the learner drives in from the wing several times, and record how many stronger-hand finishes off the glass fall through."
+    mentor_check: "From near the block, tally makes as the learner drives from the wing again and again, each drive ending in a stronger-hand finish off the backboard."
   - id: ball-handling-3-heart-1
     facet: heart
     text: "Can keep using the weaker hand in drills and small games even when it is slower and loses the ball more often, and name one thing the weaker hand now does that it could not do before."
@@ -42,7 +42,7 @@ ways_to_learn:
     url: https://jr.nba.com/basketball-practice-plans/starter/page/2/
     sponsor: false
   - kind: video
-    title: "Jr. NBA Rookie practice plan: tap, wrap and dribble-tag drills, some with videos, and a skills checklist for dribbling (NBA)"
+    title: "Jr. NBA Rookie practice plan: tap, wrap and knee-tag drills, a skills checklist for dribbling, and videos for some of the plan's other drills (NBA)"
     url: https://jr.nba.com/basketball-practice-plans/rookie
     sponsor: false
   - kind: website
@@ -68,10 +68,10 @@ Several games a parent or coach has watched, or the program's skills checklist (
 Travels at every stop; dribbles at one speed only; never switches hands; picks up the dribble and starts again; avoids the weaker hand in games.
 
 ## How a mentor checks it
-- `ball-handling-3-head-1`: Hand over a ball and ask for a walk, a double dribble and a carry acted out one by one, then a spoken account of a dribbler stepping out and of a reach-in, and finally the matching pages in the league's rule sheet.
+- `ball-handling-3-head-1`: Ask for a demonstration with a ball of a walk, a double dribble and a carry; next, a description of stepping out and of a reach-in; last, those calls located in the league's written rules.
 - `ball-handling-3-hands-1`: Lay out a cone line and follow two zigzag runs, ticking off a hand swap at every cone and a final stop that would not be whistled as a walk.
-- `ball-handling-3-hands-2`: Shout 'slow', 'go' and 'back' in random order for each hand and see whether the ball stays under the learner's control throughout.
-- `ball-handling-3-hands-3`: Position yourself on the low block while the learner drives in from the wing several times, and record how many stronger-hand finishes off the glass fall through.
+- `ball-handling-3-hands-2`: Calling 'slow', 'go' and 'back' in any order, first for the right hand and then the left, watch whether the ball ever gets loose.
+- `ball-handling-3-hands-3`: From near the block, tally makes as the learner drives from the wing again and again, each drive ending in a stronger-hand finish off the backboard.
 - `ball-handling-3-heart-1`: In a three-on-three scrimmage, watch for the learner choosing the off hand when a defender leaves space on that side; after the scrimmage, ask what the off hand manages now that it could not manage before.
 
 ## Safety

@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Over three or more league games, note every possession the learner loses between the inbound and the shot; afterwards set your notes beside the learner's tally and discuss any differences."
   - id: ball-handling-5-hands-2
     facet: hands
-    text: "Can end a drive by jump-stopping and hitting a short set shot near the basket, and, when fouled on the way in, step to the group's free-throw line and go through one unchanging pre-shot routine on every attempt, in the way the coach teaches."
+    text: "Can finish a drive with a two-foot jump stop and a short set shot that drops near the basket, and at the group's foul line, the free throws a driver earns, go through one fixed pre-shot routine before every attempt and make some of them, in the way the coach teaches."
     mentor_check: "At practice, see a run of drives finished with a two-foot stop and a short set shot, then ten foul-line attempts, and ask the learner to name the routine's steps before the last attempt."
   - id: ball-handling-5-heart-1
     facet: heart

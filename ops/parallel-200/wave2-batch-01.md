@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `goalkeeping` Goalkeeping (skill, authored; Athletics; counts toward: soccer (this batch); **likely Safety Gate:** diving, collisions) · PR #486 · review: PASS WITH FIXES
 4. [x] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating) · PR #512 · review: PASS WITH FIXES
 5. [x] `basketball-shooting` Basketball Shooting (skill, authored; Athletics; counts toward: basketball (this batch)) · PR #536 · review: PASS WITH FIXES
-6. [~] `ball-handling` Dribbling and Ball Handling (skill, authored; Athletics; counts toward: basketball (this batch)) · PR #637 · review: pending
+6. [x] `ball-handling` Dribbling and Ball Handling (skill, authored; Athletics; counts toward: basketball (this batch)) · PR #637 · review: PASS WITH FIXES
 7. [ ] `baseball-and-softball` Baseball and Softball (field, authored; Athletics; parent of: hitting, pitching, fielding, throwing-and-catching; **likely Safety Gate:** pitch counts and rest (Pitch Smart), batting helmets)
 8. [ ] `hitting` Hitting (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** batting helmet, swing zones)
 9. [ ] `pitching` Pitching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** pitch counts and rest days)
@@ -58,4 +58,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - goalkeeping · PR #486 · PASS WITH FIXES · 4 web fetches (plus 3 searches)
 - basketball · PR #512 · PASS WITH FIXES · 12 web fetches (plus 6 searches and 1 redirect)
 - basketball-shooting · PR #536 · PASS WITH FIXES · 4 web fetches (plus 2 searches)
-- ball-handling · PR #637 · review pending · 3 web fetches (plus 2 searches; all by the first drafter before a rate-limit cut-off; none in the finishing run)
+- ball-handling · PR #637 · PASS WITH FIXES · 3 web fetches (plus 2 searches; all by the first drafter before a rate-limit cut-off; none in the finishing run); review: 3 web fetches
