@@ -1,0 +1,90 @@
+id: fielding
+name: Fielding and Catching
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fielding
+summary: >
+  Fielding batted balls in baseball and fast-pitch softball: getting into
+  the path of a rolled ball, fielding a coach-hit grounder and making the
+  throw, tracking and catching fly balls and pop-ups, and playing at least
+  two positions in games while backing up the right base.
+why_it_matters: >
+  Every player spends half the game in the field, and good fielding wins
+  games quietly. Reading a ball off the bat, knowing where the play goes
+  before it arrives and calling off a teammate build attention and trust
+  that no tracking system supplies on the field.
+scope: >
+  Fielding grounders, fly balls, pop-ups and line drives, positioning and
+  backing up, in recreational, school and club baseball and fast-pitch
+  softball, learned with a coach in practice and league games. Each can-do
+  applies to either sport; field sizes, positions and rules come from the
+  league's current rulebook (the league's own, Little League, USA Softball
+  or the NFHS rules). Counts toward Baseball and Softball rung 20 for the
+  fielding strand only: rung 1 fully meets 5 hands-3, rung 2 meets 10
+  hands-3, rung 3 meets 15 hands-3 and rung 4 meets 20 hands-3. Throwing
+  technique and catching thrown balls belong to the Throwing and Catching
+  skill ladder and the field's throwing strand; pitching, hitting and the
+  field's other head and heart can-dos are met on the field ladder or its
+  other skill ladders. Catcher's receiving and blocking as a specialty,
+  double plays at speed and diving catches belong to the field ladder from
+  rung 25. First Rungs teaches no fielding technique; drill names from Little
+  League University (content provided by USA Baseball) are labels only.
+rungs:
+  - slug: ready-position-and-rolled-balls
+    name: Ready Position and Rolled Balls
+  - slug: grounders-and-the-throw
+    name: Grounders and the Throw
+  - slug: fly-balls-and-pop-ups
+    name: Fly Balls and Pop-Ups
+  - slug: two-positions-and-backing-up
+    name: Two Positions and Backing Up
+counts_toward:
+  - ladder: baseball-and-softball
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - baseball-and-softball
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Infield Drill Progression (content provided by USA Baseball)
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/infield-drill-progression/
+    used_for: footwork before hands as the order of grounder work at rungs 1 and 2 (labels only; no text copied)
+  - title: Field ground ball hat drill
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/field-ground-ball-hat-drill/
+    used_for: a first grounder drill at rung 1 (labels only)
+  - title: Tee ball fun fielding drills, and Tee Ball Drills Week 4, Fielding (video)
+    publisher: Little League
+    url: https://www.littleleague.org/university/articles/tee-ball-fun-fielding-drills/
+    used_for: first fielding games at rung 1 (the video is https://www.littleleague.org/videos/tee-ball-drills-week-4-fielding/)
+  - title: Catcher Drill Progression (content provided by USA Baseball)
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/catcher-drill-progression/
+    used_for: catcher as one of the positions at rung 4, in full gear
+  - title: Safety Code for Little League (Little League Rulebook, Appendix B)
+    publisher: Little League
+    url: https://www.littleleague.org/playing-rules/appendices/appendix-b/
+    used_for: catcher's equipment and coach-run practice (pointed to, never restated)
+  - title: Baseball rules publications and Softball rules publications
+    publisher: NFHS
+    url: https://nfhs.org/sports/baseball/rules
+    used_for: where the rules on obstruction and plays at a base are found (the softball page is https://nfhs.org/sports/softball/rules)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: balls to the head and collisions at rungs 2 to 4
+  - title: Heat acclimatization
+    publisher: Korey Stringer Institute
+    url: https://koreystringer.institute.uconn.edu/heat-acclimatization/
+    used_for: heat and hydration at rung 1
+license: CC-BY-4.0
