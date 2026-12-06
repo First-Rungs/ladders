@@ -44,28 +44,27 @@ scope: >
   restyling and sewing rungs whose making can-dos are not met here (the
   reading in docs/reviews/fashion-sketching.md); a mentor signing those rungs
   later may count the met can-dos.
-  Counts toward Fiber Arts rung 25 as that rung's dyeing part, using the
-  "part of a rung" reading from docs/reviews/knitting-and-crochet.md: Fiber
-  Arts rungs 5 to 20 are technique rungs (weaving, stitching, knitting and
-  crochet, felting) with no dyeing can-dos, and every dyeing and fiber
-  knowledge can-do from rung 0 to rung 25 is met. Met: -25-head-1,
-  -25-head-2, -25-hands-3, -25-heart-1, -15-head-1, -10-heart-1 and
-  -00-head-1. Not met here: -25-hands-1 (rotary cutter), -25-hands-2
-  (needle felting), and the technique can-dos and their habits -00-hands-1,
-  -00-hands-2, -00-heart-1, -05-head-1, -05-hands-1, -05-hands-2,
-  -05-heart-1, -10-head-1, -10-hands-1, -10-hands-2, -15-hands-1,
-  -15-hands-2, -15-heart-1, -20-head-1, -20-head-2, -20-hands-1,
-  -20-hands-2, -20-hands-3 and -20-heart-1, which are climbed on the field
-  ladder or its skill ladders. The top rung also meets Fiber Arts
-  -30-head-2, -30-hands-2 and -30-heart-1, which a mentor signing rung 30
-  later may count.
-  This ladder raises no new Safety Gate. Dyeing at room temperature follows
-  the Fashion Design rung 25 Safety Gate (dye or tie-dye a garment), which
-  ties to Fiber Arts rung 25; dyeing with hot water or on a stove, mordants,
-  and any hot wax follow the Fiber Arts rung 25 Safety Gate; photos of
-  people wearing the set follow the photo rule of the Fashion Design rung 25
-  gate, and posting online the online part of the Comics and Cartooning
-  rung 25 gate.
+  Does not count toward a Fiber Arts rung (lowered at independent review
+  from Fiber Arts 25; docs/reviews/tie-dye.md). The ladder meets the dyeing
+  part of Fiber Arts rung 25 (-25-head-1, -25-head-2, -25-hands-3 and
+  -25-heart-1), with -10-heart-1 and -00-head-1, but no other can-do of
+  Fiber Arts rungs 0 to 20 (weaving, stitching, knitting and crochet,
+  felting), and rung 25 is a Safety Gate whose rotary cutter and needle
+  felting can-dos (-25-hands-1, -25-hands-2) are not taught here. A claim
+  there would skip five rungs and could be read as clearing the gate. No
+  lower Fiber Arts rung is met whole. The top rung also meets -30-head-2,
+  -30-hands-2 and -30-heart-1. A mentor signing Fiber Arts rungs on the
+  field ladder may count all of these.
+  Safety. Dyeing at room temperature follows the Fashion Design rung 25
+  Safety Gate (dye or tie-dye a garment), which ties to Fiber Arts rung 25;
+  dyeing with hot water or on a stove, mordants, and any hot wax follow the
+  Fiber Arts rung 25 Safety Gate; photos of people wearing the set follow
+  the photo rule of the Fashion Design rung 25 gate, and posting online the
+  online part of the Comics and Cartooning rung 25 gate. Those gate texts
+  do not yet name fiber-reactive dye powder, soda ash or eye protection, and
+  the Fiber Arts gate lists fiber-reactive dyes and soda ash as a rung 50
+  entry, so the powder and soda ash rules of rungs 2 and 3 are held for a
+  ruling under "Held for Jordan" in ops/parallel-200/wave2-batch-05.md.
 rungs:
   - slug: fibers-and-folds
     name: Fibers, Prewashing and Folds
@@ -78,8 +77,6 @@ rungs:
 counts_toward:
   - ladder: fashion-design
     rung: 10
-  - ladder: fiber-arts
-    rung: 25
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
@@ -98,15 +95,15 @@ sources:
   - title: Tie-Dye Instructions
     publisher: Dharma Trading Co.
     url: https://www.dharmatrading.com/blogs/t/tie-dye-instructions
-    used_for: rungs 1 and 2 (natural fibers and blends, hot prewash without softener, folding damp fabric and binding tightly, the soda ash soak and why it lets the dye bond at room temperature, dissolving dye with urea, squeeze-bottle application into the folds, batching damp and warm, cold then warm rinsing and a hot wash) and the gloves and dust mask for powders; cited, never copied
+    used_for: rungs 1 and 2 (natural fibers and blends, hot prewash without softener, folding damp fabric and binding tightly, the soda ash soak and why it lets the dye bond at room temperature, dissolving dye with urea, squeeze-bottle application into the folds, batching damp and warm, cold then warm rinsing and a hot wash) and the dust mask and rubber gloves when handling soda ash and mixing dye; cited, never copied
   - title: Procion fiber reactive dyes, general information
     publisher: Dharma Trading Co.
     url: https://dharmatrading.com/info/procion_general_info.html
-    used_for: which fibers the dyes work on and that they do not dye synthetics; avoiding breathing dye powder because repeated exposure can cause allergy; disposal of used dye water, neutralizing alkaline soda ash water with a little vinegar, and checking pH before a septic system
+    used_for: which fibers the dyes work on and that they do not dye synthetics; avoiding breathing dye powder because repeated exposure can cause allergy; disposal of used dye water down the drain, neutralizing alkaline soda ash water with a little vinegar, and checking pH with test paper where a septic system could be upset
   - title: Procion MX Dye (Fuchsia), Safety Data Sheet
     publisher: Jacquard Products (Rupert, Gibbon and Spider), hosted by Jerry's Artarama
     url: https://www.jerrysartarama.com/media/pdfs/jacquard/procion-mx-dye-fuchsia-sds.pdf
-    used_for: the safety notes on rungs 2 and 3 (eye and skin irritation, avoiding dust, goggles, nitrile gloves, a NIOSH-approved dust respirator, ventilation, no eating or drinking while handling, keeping spills out of drains and waterways, harm to aquatic life, disposal by local rules)
+    used_for: the safety notes on rungs 2 and 3 (eye and mild skin irritation, rinsing eyes for fifteen minutes, not breathing dust, goggles with side shields, nitrile or PVC gloves, a NIOSH-approved dust respirator, local ventilation, no eating or drinking while handling, possible skin and breathing sensitization from reactive dyes, keeping product and spills out of drains and waterways, harm to aquatic life, disposal by local rules)
   - title: How to Make the Boldest, Brightest Tie-Dye
     publisher: Science Buddies
     url: https://www.sciencebuddies.org/science-fair-projects/project_ideas/Chem_p019.shtml
@@ -114,7 +111,7 @@ sources:
   - title: How Clothes Get Their Color (4-H Clothing and Textiles project)
     publisher: University of Tennessee Extension, Tennessee 4-H
     url: https://4h.tennessee.edu/wp-content/uploads/sites/47/2020/04/How-clothes-get-their-color.pdf
-    used_for: youth calibration for rungs 1 to 3 (absorbent fibers take dye, natural and synthetic dyes, tie-dye as a resist method with roots in India, Japan, Africa, Peru and China, an adult mixing soda ash, following the manufacturer's instructions, washing new pieces alone)
+    used_for: youth calibration for rungs 1 to 3 (absorbent fibers take dye, natural and synthetic dyes, tie-dye as a resist method practiced in India, Japan and Africa, with early examples from Peru and China, an adult helping add salt to the dye, rubber gloves, following the manufacturer's instructions, washing new pieces alone or with like colors)
   - title: Textile length, tie- and stitch-resist dyed (shibori), Japan, about 1900
     publisher: RISD Museum
     url: https://risdmuseum.org/art-design/collection/textile-length-21411
