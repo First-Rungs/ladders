@@ -1,0 +1,100 @@
+id: cheer-stunting
+name: Cheer Stunting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cheerleading
+summary: >
+  Partner stunting in a coached cheer program, from learning the stunt-group
+  roles, grips and counts to performing a two-foot extended stunt and the
+  stunt group's part of a full routine under a safety-certified coach.
+why_it_matters: >
+  A stunt group works only when every member trusts the others, speaks up
+  and keeps the rules. Stunting teaches a young person to carry real
+  responsibility for a teammate's safety, to build a hard skill in careful
+  steps and to accept a coach's judgment about readiness.
+scope: >
+  Cheer stunting as a team skill: the roles (bases, flyer, back spot and
+  front spot), grips and load-ins, the thigh stand and shoulder sit,
+  prep-level stunts, step-down, pop-down and cradle dismounts, counting and
+  calling, and then two-foot extended stunts and a routine section under a
+  coach with current cheer safety certification. Belongs to the
+  Cheerleading field ladder and meets its stunting strand from rung 10 to
+  rung 30. First Rungs never teaches stunts; every stunt is learned from and
+  checked by a coach trained in cheer safety, on mats or another surface the
+  rules allow, with spotters, and only at the levels the governing rules
+  allow. Rule and level names (the NFHS spirit rules written with USA Cheer
+  for school teams, and the U.S. All Star Federation (USASF) levels for all
+  star teams) are labels used as examples only. Pyramids beyond a braced
+  prep-level pyramid, basket tosses, flips in stunts and inversions are
+  outside this ladder; they belong to the Cheerleading ladder's rung 40 and
+  above. Tumbling belongs to the Tumbling skill ladder; jumps, motions and
+  crowd leading to Cheer Jumps and Motions.
+rungs:
+  - slug: roles-grips-and-counts
+    name: Roles, Grips and Counts
+  - slug: thigh-stand-and-first-dismounts
+    name: Thigh Stand and First Dismounts
+  - slug: prep-level-stunts
+    name: Prep-Level Stunts
+  - slug: transitions-and-cradles
+    name: Transitions and Cradles
+  - slug: extended-stunts-and-a-routine
+    name: Extended Stunts and a Routine
+counts_toward:
+  - ladder: cheerleading
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - cheerleading
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: High school cheer (programs, rules and safety)
+    publisher: USA Cheer
+    url: https://usacheer.org/high-school-cheer
+    used_for: the school setting and the shared NFHS and USA Cheer rule book at rungs 4 and 5 (already cited by the Cheerleading ladder)
+  - title: Safety training
+    publisher: USA Cheer
+    url: https://usacheer.org/safety/safety-training
+    used_for: coach safety training named in the rung 5 Safety Gate; concussion resources (already cited by the Cheerleading ladder)
+  - title: School cheer rules courses (NFHS spirit rules)
+    publisher: USA Cheer
+    url: https://usacheer.org/safety/high-school-nfhs-rules
+    used_for: the school rule book as the deciding text for which stunts are allowed (already cited by the Cheerleading ladder)
+  - title: Cheer and Dance Safety Certification
+    publisher: National Federation of State High School Associations (NFHS) with USA Cheer
+    url: https://nfhslearn.com/courses/cheer-and-dance-safety-certification
+    used_for: the coach certification named in the rung 5 Safety Gate (already cited by the Cheerleading ladder)
+  - title: Spirit coaches responsibilities
+    publisher: National Federation of State High School Associations (NFHS)
+    url: https://nfhs.org/resources/sports/spirit-coaches-responsibilities
+    used_for: coach approval of every new skill, mastering each step of a progression first, spotters guarding the flyer's head, neck and shoulders and never acting as the main support, bringing a shaky stunt down rather than forcing it, warm-up before stunting (rungs 1 to 5)
+  - title: Cheer rules (all star)
+    publisher: U.S. All Star Federation
+    url: https://www.usasf.net/files/USASF_Cheer_Rules_25-26.pdf
+    used_for: plain-language meaning of base, spotter, flyer, prep level, extended stunt and cradle (rungs 1 to 5); spotters from prep level at Level 1 and two-leg extended stunts first allowed at Level 2 (labels at rung 5); surfaces where stunts are never done (cited, never copied)
+  - title: Cheer age grid (tiers, levels and divisions)
+    publisher: U.S. All Star Federation
+    url: https://www.usasf.net/files/USASF_Cheer_Age_Grid_25-26.pdf
+    used_for: all star tier and level labels at rung 5 (already cited by the Cheerleading ladder)
+  - title: Cheerleading safety tips can help reduce injuries
+    publisher: Children's Hospital Colorado
+    url: https://childrenscolorado.org/conditions-and-advice/sports-articles/sports-safety/cheerleading-safety-tips-can-help-reduce-injuries/
+    used_for: trained spotters rather than spotters who are only present, no stunts on wet grass or turf, mats for new skills, basics before harder stunts (safety notes)
+  - title: Safety protections for cheerleaders
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://healthychildren.org/English/news/Pages/safety-protections-for-cheerleaders-AAP-updates-policy-recommendations.aspx
+    used_for: certified coaches, spotters, surfaces and concussion awareness (safety notes on every rung; already cited by the Cheerleading ladder)
+  - title: Cheerleading safety handout
+    publisher: National Athletic Trainers' Association
+    url: https://www.nata.org/sites/default/files/cheerleading-safety-handout.pdf
+    used_for: spotters, surfaces, ground-first progressions and access to medical care (already cited by the Cheerleading ladder)
+license: CC-BY-4.0
