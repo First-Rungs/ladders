@@ -36,6 +36,9 @@ jobs:
           rel=${onet/_/.}
           mkdir -p "data/onet/$rel" data/onet/30.2 data/bls
           unzip -q -o "$tmp/onet.zip" -d "$tmp/onet"
+          mkdir -p "data/onet/$rel"
+          (cd "$tmp/onet" && find . -type f | sort) > "data/onet/$rel/FILES.txt"
+          find "$tmp/onet" -iname '*skill*.txt' -exec cp {} "data/onet/$rel/" \;
           for f in "Occupation Data" "Skills" "Knowledge" "Work Styles" "Job Zones" "Job Zone Reference" "Interests" "Career Interest Types" "Work Values" "Education, Training, and Experience" "Education, Training, and Experience Categories"; do
             src=$(find "$tmp/onet" -name "$f.txt" | head -1)
             [ -n "$src" ] && cp "$src" "data/onet/$rel/"
