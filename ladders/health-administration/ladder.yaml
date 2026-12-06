@@ -1,0 +1,186 @@
+id: health-administration
+name: Health Administration
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: health-administration
+summary: >
+  Running the parts of health care that are not the care itself: from keeping
+  a family's appointments and a first-aid kit in order, to working the front
+  desk or records office of a clinic, managing health information, a cancer
+  registry, a medical practice or a hospital department, and, at master
+  level, planning, funding and improving a health service the way a top
+  graduate of an accredited master's program in health administration does.
+why_it_matters: >
+  Every clinic, hospital and care home depends on people who schedule visits,
+  keep records accurate and private, pay the bills and make services safer and
+  easier to use. AI tools now book appointments, suggest codes and draft
+  reports; young people who can check that work, protect patients' information
+  and judge what a service needs are needed to direct it.
+who_masters:
+  summary: >
+    People who master health administration tend to be honest about records
+    and results, work well with clinicians and staff, and follow through on
+    the many small tasks that keep a service running. They usually check
+    details closely and are ready to take the lead when a process needs to
+    change. The rungs build each of these habits through practice, from a
+    family's first-aid kit to running a department.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner keeps family health matters private at 0, uses only invented patient data at 25, reports a coding error that would overcharge at 60 and reports a privacy incident without delay at 80.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: The learner shares a club's first-aid kit log with the adult leader at 20, takes direction from staff as a volunteer at 40 and leads a team of clinicians and staff through a change at 90.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner keeps a family calendar current at 10, keeps a stock log for a season at 20 and closes every item on a records audit at 80.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner checks expiry dates at 5, confirms identity and appointment details at a front desk at 50 and audits coded records against the guidelines at 60.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner proposes a change to a clinic visit from their own map at 15, runs an internship improvement project at 70 and designs and evaluates a service change at 100.
+  basis: {method: onet-careers, onet_release: "31.0", careers: [11-9111.00, 29-9021.00, 29-2072.00, 43-6013.00, 13-1041.00, 43-1011.00]}
+scope: >
+  Health administration as a field: how health services are organized,
+  scheduled, staffed, paid for and improved; the medical office and front desk
+  (patient access, scheduling, check-in); health information management
+  (medical records, release of information, data quality, clinical coding and
+  its audit, health data and informatics); cancer and other disease registries
+  (abstracting cases to registry standards); the revenue cycle and health care
+  finance; quality improvement and patient safety programs; privacy and
+  compliance programs; practice, department and hospital management; health
+  policy as it reaches a service; HOSA events (Healthcare Administration,
+  Health Informatics, Medical Law and Ethics, Medical Terminology); associate,
+  bachelor's and master's degrees in health administration, health information
+  management and cancer registry management; and the credentials of AHIMA
+  (RHIT, RHIA), NCRA (ODS), MGMA (CMPE) and ACHE (FACHE, past 100).
+  Neighbouring ladders: hands-on care of patients belongs to Nursing,
+  Medicine, Emergency Medical Services and the other clinical ladders, and this
+  ladder never teaches a clinical task; management in general (delegation,
+  supervision, operations in any organization) is Management, which this
+  ladder builds on and does not repeat; records and archives in general are
+  Archives and Records; bystander first aid is the First Aid skill ladder;
+  keeping the books is Accounting. Public Health (the health of whole
+  populations) and Medical Assisting (clinical and office work in a clinic)
+  are catalogued fields this ladder points toward.
+  Privacy: the learner never handles real patient records or anyone else's
+  health information on rungs 0 to 40. At home, health matters are the
+  family's own, and a parent decides what is written down and where it is
+  kept. Practice files at 25 and 30 use only invented people. Volunteers at
+  40 see only what their role allows and repeat nothing. Rung 50 is the first
+  access to real patient information, and only as a trained, supervised
+  employee or student (see its Safety Gate). HIPAA and state privacy laws are
+  named only as pointers to the U.S. Department of Health and Human Services
+  and to the employer's privacy officer; the ladder gives no legal advice.
+  Hospitals, clinics and blood services set their own minimum ages and
+  screening for volunteers and workers; the ladder states none.
+  Master level: rung 100 is a highly capable graduate of an accredited
+  master's program in health administration (or a health management MPH or
+  MBA) who has completed an administrative residency or fellowship. Beyond
+  100 (a note, not a rung): the FACHE (a master's degree, five years of
+  health care management and a current management post), MGMA fellowship,
+  running a hospital or health system, and doctoral research and teaching in
+  health services.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [management, archives-and-records, first-aid]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: HOSA Healthcare Administration, Health Informatics or Medical Law and Ethics event (competed)
+    issuer: HOSA-Future Health Professionals
+    rung: 40
+    url: https://hosa.org/guidelines
+    note: High school and collegiate events; a competed event signals the head can-dos at 40, not the volunteer role on the rung page. Middle school members have Foundations of Medical Terminology and Foundations of Medical Reading (rung 25). Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Health Information Technician (RHIT)
+    issuer: AHIMA
+    rung: 60
+    url: https://www.ahima.org/certification-careers/certification-exams/rhit/
+    note: Open to those who complete the associate-level requirements of a CAHIIM-accredited health information management program (early testing is possible). Signals the records and coding can-dos at 60. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Health Information Administrator (RHIA)
+    issuer: AHIMA
+    rung: 70
+    url: https://www.ahima.org/certification-careers/certification-exams/rhia/
+    note: Open to those who complete the bachelor's or master's requirements of a CAHIIM-accredited health information management program, or an approved post-baccalaureate certificate. Signals the health information part of rung 70. Proposal until the issuer or a maintainer confirms.
+  - credential: Oncology Data Specialist (ODS)
+    issuer: National Cancer Registrars Association
+    rung: 70
+    url: https://www.ncra-usa.org/eligibilitychart
+    note: Eligibility through an NCRA-accredited associate degree or certificate in cancer registry management with its practicum, or through about a year of full-time registry work; check the issuer's current routes. Signals the registry can-do at 70. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in health administration or health information management
+    issuer: Accredited universities
+    rung: 70
+    url: https://www.aupha.org/
+    note: Knowledge depth for rung 70, as bachelor's degrees sit at 70 on Management and Marketing; the rung also needs the internship on its page. AUPHA certifies undergraduate health administration programs. Proposal until a maintainer confirms.
+  - credential: Certified Medical Practice Executive (CMPE)
+    issuer: MGMA (American College of Medical Practice Executives)
+    rung: 80
+    url: https://www.mgma.com/certification/board-certification-requirements
+    note: Board certification needs MGMA membership, two exams, continuing education and, on the usual path, a bachelor's degree with two years of health care experience; students may start on a pathway. Signals a working practice manager at 80. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in health administration (MHA, or a health management MPH or MBA)
+    issuer: Accredited universities (CAHME accredits master's programs)
+    rung: 100
+    url: https://cahme.org/
+    note: Rung 100 also needs the administrative residency or fellowship and the demonstrated work on its page. The FACHE (ACHE) needs a master's degree, five years of health care management and a current management post, so it sits past 100. Proposal until a maintainer confirms.
+sources:
+  - title: Commission on Accreditation of Healthcare Management Education
+    publisher: CAHME
+    url: https://cahme.org/
+    used_for: defining rung 100 (accredited master's programs with competency-based criteria); no wording reused
+  - title: FACHE requirements
+    publisher: American College of Healthcare Executives
+    url: https://www.ache.org/FACHE-Credential/FACHE-Requirements
+    used_for: placing the FACHE past 100 (master's degree, five years of health care management, current post, exam)
+  - title: ACMPE board certification requirements
+    publisher: MGMA
+    url: https://www.mgma.com/certification/board-certification-requirements
+    used_for: placing the CMPE at 80 and the medical practice management topics of rungs 50 to 90
+  - title: RHIT and RHIA certification exams
+    publisher: AHIMA
+    url: https://www.ahima.org/certification-careers/certification-exams/rhit/
+    used_for: placing the RHIT at 60 and the RHIA at 70 (CAHIIM-accredited programs); records, coding and data quality topics of rungs 50 to 80
+  - title: ODS eligibility chart
+    publisher: National Cancer Registrars Association
+    url: https://www.ncra-usa.org/eligibilitychart
+    used_for: placing the ODS credential at 70 and the registry can-dos at 60 and 70
+  - title: Competitive event guidelines
+    publisher: HOSA-Future Health Professionals
+    url: https://hosa.org/guidelines
+    used_for: rungs 25 to 50 (Foundations of Medical Terminology, Healthcare Administration, Health Informatics, Medical Law and Ethics)
+  - title: HIPAA for individuals
+    publisher: U.S. Department of Health and Human Services
+    url: https://www.hhs.gov/hipaa/for-individuals/index.html
+    used_for: privacy pointers at rungs 25 to 80; no legal advice given
+  - title: Association of University Programs in Health Administration
+    publisher: AUPHA
+    url: https://www.aupha.org/
+    used_for: undergraduate program certification as a pointer at rung 70 (not opened while drafting)
+  - title: Medical and Health Services Managers
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/11-9111.00
+    used_for: the main catalog career and calibration of rungs 70 to 100
+  - title: Teen volunteers
+    publisher: Nationwide Children's Hospital
+    url: https://www.nationwidechildrens.org/giving/ways-to-give/volunteering/teen-volunteers
+    used_for: one example of a hospital's own teen volunteer program and rules at rung 40 (reused from Nursing)
+  - title: Management field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/management/
+    used_for: calibration of rungs 20 to 90 and credential placement; general management left to that ladder
+  - title: Nursing field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/nursing/
+    used_for: the non-clinical volunteering pattern at rung 40 and the boundary with clinical care
+  - title: "merit badge: Medicine"
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/medicine/
+    used_for: a youth program that touches health careers, cited as a source only (not opened while drafting)
+license: CC-BY-4.0
