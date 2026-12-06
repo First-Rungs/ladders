@@ -1,0 +1,55 @@
+id: letter-writing
+name: Letter Writing and Pen Pals
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: writing
+summary: Writing letters to real people, from thank-you notes and addressed envelopes, to friendly letters about real events and how to do things, to pen pal exchanges through schools and approved programs, to formal letters, emails and letters of feeling.
+why_it_matters: A letter is writing with a real reader who may write back. Letters teach a learner to plan, tell things in order, answer questions and choose words for a person, and pen pals open a window on other places and lives.
+scope: 'Letters, cards and emails to real people: parts of a letter, thank-you notes, addressing and posting, friendly letters, letters that teach, replies, pen pals through schools and approved programs, learning about other places, formal letters and emails, and letters of sympathy, apology and encouragement. Other kinds of writing belong to Writing; persuasive essays to Essay Writing; public speaking to Public Speaking. Finishing this ladder counts toward Writing rung 20.'
+rungs:
+- slug: notes-and-cards
+  name: Notes and Cards
+- slug: friendly-letters
+  name: Friendly Letters
+- slug: pen-pals
+  name: Pen Pals
+- slug: letters-that-matter
+  name: Letters That Matter
+counts_toward:
+- ladder: writing
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - writing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Addressing your mail
+  publisher: United States Postal Service
+  url: https://pe.usps.com/text/dmm100/addressing-mail.htm
+  used_for: addressing envelopes (rung 1)
+- title: Curriculum guides
+  publisher: Smithsonian National Postal Museum
+  url: https://postalmuseum.si.edu/curriculum-guides
+  used_for: letters and mail in school learning (rungs 1 to 3)
+- title: E-pals Around the World
+  publisher: ReadWriteThink
+  url: https://readwritethink.org/classroom-resources/lesson-plans/pals-around-world
+  used_for: teacher-run class exchanges (rung 3)
+- title: A pen pal project for elementary school
+  publisher: Edutopia
+  url: https://www.edutopia.org/article/pen-pal-project-elementary-school/
+  used_for: running a pen pal project in school (rung 3)
+- title: Basic business letters
+  publisher: Purdue Online Writing Lab
+  url: https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/basic_business_letters/index.html
+  used_for: formal letters (rung 4)
+license: CC-BY-4.0
