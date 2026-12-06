@@ -40,7 +40,14 @@ Every ladder follows semantic versioning. Can-do IDs MUST NOT change within a ma
 
 ## Stability
 
-The `v1` path will not change shape in a way that breaks a reader. New fields MAY be added; a reader SHOULD read the fields it needs and MUST ignore fields it does not recognise. A breaking change would ship as `/feed/v2/` alongside `v1`.
+The `v1` path will not change shape in a way that breaks a reader. New fields MAY be added, after notice (see below); a reader SHOULD read the fields it needs and MUST ignore fields it does not recognise. A breaking change would ship as `/feed/v2/` alongside `v1`.
+
+## Changes to the feed format
+
+The feed's format is its endpoints, the fields it carries and what each field means. Ladder content changes (new ladders, new versions, withdrawn ladders) are not format changes; they follow the version contract above.
+
+- **30 days' notice.** First Rungs MUST announce every change to the feed format at least 30 days before it reaches the live feed, whether the change adds a field or ships a new path. The notice is a public issue in this repository whose title starts "Feed format:"; it says what changes and the date it takes effect.
+- **Reasons in public.** Until at least two members of the steering group have no tie to any app built on First Rungs, the founder explains every feed-format decision in that issue. This is part of First Rungs' disclosure and adopter rule; see [GOVERNANCE.md](../GOVERNANCE.md).
 
 ## Mentor Checks
 
