@@ -10,8 +10,8 @@ can_dos:
     mentor_check: Ask the learner what the offense must do on the next down from a given spot on the field.
   - id: flag-football-3-hands-1
     facet: hands
-    text: Can run a short route the coach draws (for example a slant or an out) and be at the right spot when the ball arrives.
-    mentor_check: Watch a route drill and a few passing plays in games.
+    text: Can run a short route the coach draws (for example a slant or an out) be at the right spot when the ball arrives, and catch it at the end of the route.
+    mentor_check: Watch a route drill and a few passing plays in games, including catches at the end of the route.
   - id: flag-football-3-hands-2
     facet: hands
     text: Can stay with a receiver or cover a zone the coach assigns without contact, and pull the flag after the catch.
@@ -64,7 +64,7 @@ Runs the route to the wrong side; drifts out of the zone to watch the ball; bump
 
 ## How a mentor checks it
 - `flag-football-3-head-1`: Ask the learner what the offense must do on the next down from a given spot on the field.
-- `flag-football-3-hands-1`: Watch a route drill and a few passing plays in games.
+- `flag-football-3-hands-1`: Watch a route drill and a few passing plays in games, including catches at the end of the route.
 - `flag-football-3-hands-2`: Watch the learner on defense through a full game.
 - `flag-football-3-heart-1`: Ask the coach how the learner treats teammates and opponents.
 

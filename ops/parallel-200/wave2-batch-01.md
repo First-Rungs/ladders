@@ -21,7 +21,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `pitching` Pitching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** pitch counts and rest days) · PR #738 · review: PASS WITH FIXES
 10. [x] `fielding` Fielding and Catching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch)) · PR #739 · review: PASS WITH FIXES
 11. [x] `american-football` Football (flag and tackle) (field, authored; Athletics; parent of: flag-football, throwing-and-catching; **likely Safety Gate:** tackle contact, concussion protocol, heat) · PR #740 · review: PASS WITH FIXES
-12. [!] `flag-football` Flag Football (skill, authored; Athletics; counts toward: american-football (this batch)) · PR #746 · needs review: #746 (no reviewer subagent in this run; not merged)
+12. [x] `flag-football` Flag Football (skill, authored; Athletics; counts toward: american-football (this batch)) · PR #746 · review: PASS WITH FIXES
 13. [ ] `throwing-and-catching` Throwing and Catching (skill, authored; Athletics; counts toward: american-football (this batch), baseball-and-softball (this batch))
 14. [ ] `volleyball` Volleyball (field, authored; Athletics; parent of: volleyball-passing-and-setting, volleyball-serving, sports-officiating)
 15. [ ] `volleyball-passing-and-setting` Volleyball Passing and Setting (skill, authored; Athletics; counts toward: volleyball (this batch))
@@ -78,4 +78,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - hitting · PR #737 · PASS WITH FIXES · web use shared across the four ladders of this run: about 30 fetches and 3 searches in all
 - baseball-and-softball · PR #701 · PASS WITH FIXES · 12 web fetches (10 opened, 2 failed; plus 6 searches)
 - american-football · PR #740 · PASS WITH FIXES · web use shared across the four ladders of this run: about 30 fetches and 3 searches in all
-- flag-football · PR #746 · needs review: #746 · about 8 web fetches
+- flag-football · PR #746 · PASS WITH FIXES · about 8 web fetches
