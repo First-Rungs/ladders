@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: check 4 accepts a renamed ladder (branch tools/check-renamed-ladders)
+- For the Chain-Reaction Machines rename (PR 610): check 4 read a renamed folder as a deleted ladder. A ladder whose old folder is gone now passes when a current ladder's rescale-map.csv maps every old can-do ID to an ID it has, its major version went up, and vercel.json permanently redirects /ladders/<old>/ to /ladders/<new>/. Anything short of that names what is missing. Tested on fixtures and on PR 610 merged with main (check passes; without the change, 23 problems).
+- Web use: none.
+
 ## Sun 6 Dec 2026 — First job markers: 54 more field ladders from O*NET, BLS, professional bodies and rung text
 - Four research drafters placed the first job from published entry requirements (method job-data or credential, sources cited); four separate reviewers opened every source and checked rungs and scope (docs/reviews/first-job-researched.md): PASS WITH FIXES in all four (Cycling to cycling instructor; Wilderness Skills and Geography to unset, their careers belong to other ladders; History back to research; notes reworded where they echoed sources).
 - Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
