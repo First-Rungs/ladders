@@ -288,6 +288,15 @@ details.about ul{margin:var(--space-2) 0;padding-left:var(--space-5)}details.abo
 .showall{display:inline-flex;align-items:center;gap:var(--space-1-5);font:inherit;font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);color:var(--button-secondary-text);background:var(--button-secondary-bg);border:var(--border-thick) solid var(--button-border);border-radius:var(--button-radius);padding:var(--space-2) var(--space-3-5);min-height:var(--size-touch);cursor:pointer}
 .showall svg{color:var(--link)}.showall:hover{background:var(--button-secondary-bg-hover)}.showall[aria-pressed="true"]{background:var(--accent-soft)}
 .fblock{margin:var(--space-5) 0 0}
+/* Request buttons ("I want this ladder", "Request a ladder"): the small secondary button, pressed once a day per device. */
+.reqrow{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-4);margin:var(--space-2) 0 var(--space-6)}
+.reqrow .hint{margin:0;flex:1 1 var(--size-grid-chip)}
+.req{display:inline-flex;flex-wrap:wrap;align-items:center;gap:var(--space-1-5) var(--space-3)}
+.reqbtn{display:inline-flex;align-items:center;gap:var(--space-1-5);font:inherit;font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);color:var(--button-secondary-text);background:var(--button-secondary-bg);border:var(--border-thick) solid var(--button-border);border-radius:var(--button-radius);padding:var(--space-2) var(--space-3-5);min-height:var(--size-touch);cursor:pointer}
+.reqbtn svg{color:var(--link)}.reqbtn:hover{background:var(--button-secondary-bg-hover)}.reqbtn[aria-pressed="true"]{background:var(--accent-soft);cursor:default}
+.reqn{font-size:var(--font-size-sm);color:var(--text-muted)}
+.reqitem{display:flex;flex-direction:column;gap:var(--space-1)}.reqitem .chip{height:auto;flex:1}
+.req.sm .reqbtn{font-size:var(--font-size-xs);padding:var(--space-1) var(--space-2-5)}
 .fblock h3{display:flex;align-items:center;gap:var(--space-2-5);margin:0 0 var(--space-2)}
 .fblock h3 small{font-weight:var(--font-weight-regular);color:var(--text-muted);font-size:var(--font-size-sm);margin-left:var(--space-1)}
 .cdlist{list-style:none;padding:0;margin:0}
@@ -671,3 +680,7 @@ a.cmp-sub{color:var(--link)}
 .cmp-listbox [aria-disabled=true]{color:var(--text-muted)}
 .cmp-listbox mark{background:none;color:inherit;font-weight:var(--font-weight-bold);text-decoration:underline}
 .cmp-opt-kind{flex:none;font-size:var(--font-size-xs);color:var(--text-muted)}
+/* Field of the week (home page; site/field-of-week.mjs) */
+.fow .eyebrow{margin:0 0 var(--space-2)}.fow>h2{margin-bottom:var(--space-3)}
+.fow-who{color:var(--text)}.fow-asks{max-width:var(--layout-measure);margin:0 0 var(--space-4)}
+.fow-asks li>span{min-width:0;overflow-wrap:anywhere}.fow-asks li>span a{display:inline}.fow-asks li>span>a:first-child{display:block}

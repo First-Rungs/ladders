@@ -182,5 +182,11 @@
       "destination": "/reviewers/",
       "permanent": true
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/nightly-rebuild/",
+      "schedule": "23 9 * * *"
+    }
   ]
 }

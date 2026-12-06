@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { EP_AGGREGATE } from '../site/careers.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = path.resolve(process.argv[2] || path.join(root, 'data'));
@@ -134,6 +135,8 @@ if (fs.existsSync(epWeb)) {
 }
 // EP publishes some occupations only as a group whose code ends in 0 (29-2010 covers 29-2011 and 29-2012).
 const epGroup = (soc) => soc.slice(0, 6) + '0';
+// Others only as an aggregate with its own code (21-1018 covers 21-1011 and 21-1014): EP_AGGREGATE in site/careers.mjs.
+// Outlook only; pay keeps its own join.
 
 // Satisfaction: GSS (General Social Survey, NORC at the University of Chicago), "On the whole, how satisfied
 // are you with the work you do?", survey years 2010 on, weighted. GSS occupations (Census 2010 codes) map to
@@ -227,7 +230,7 @@ for (const c of [...codes].sort()) {
   const row = { onet_soc: c, job_zone: z || '', zone_note: z ? ZONE_NOTE[z] : '', values: v };
   const p = pay[soc7(c)] || (!oewsFile ? pay[epGroup(soc7(c))] : null);
   if (p) Object.assign(row, { wage_p10: p.p10 ?? '', wage_median: p.median, wage_p90: p.p90 ?? '', wage_year: payYear, wage_hourly: p.hourly ? 'y' : '', wage_topcoded: p.topcoded ? 'y' : '' });
-  const o = outlook[soc7(c)] || outlook[epGroup(soc7(c))];
+  const o = outlook[soc7(c)] || outlook[epGroup(soc7(c))] || outlook[EP_AGGREGATE[soc7(c)]?.[0]];
   if (o) Object.assign(row, { outlook_pct: o.pct, outlook_period: outlookPeriod, openings: o.openings });
   const st = sat[c];
   if (st && st.band) Object.assign(row, { satisfaction_band: st.band, satisfaction_scope: st.scope, satisfaction_pct: st.pct, satisfaction_n: st.n, satisfaction_years: satYears });

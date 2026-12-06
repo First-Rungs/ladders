@@ -2,6 +2,8 @@
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
+import { readFow, currentFow, fowSection } from './field-of-week.mjs';
+import { careerProfiles } from './careers.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,10 +15,11 @@ import { tokensCss, applyPlaceholders, themeSvg, semantic } from '../tools/token
 import { buildQuestionnaire } from './questionnaire.mjs';
 import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
-import { writeLadderIds } from '../tools/ladder-ids.mjs';
+import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
+import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests } from '../tools/request-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
@@ -30,6 +33,7 @@ const SITE_LINE = 'Open capability ladders from 0 to 100, so young people start 
 const PURPOSE = 'AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.';
 // Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
 writeLadderIds(root);
+writeCareerIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Automation is taking out the first career rungs.';
@@ -97,6 +101,24 @@ const PLAUSIBLE_SNIPPET = ANALYTICS ? `
   plausible.init()
 </script>` : '';
 const ANALYTICS_MARK = '<!--@ANALYTICS-->';
+// ---------- request buttons: "I want this" on field ladder pages, career pages and careers with no ladder yet ----------
+// A press posts {kind, id} to /api/request, which keeps only each page's daily total in the private intake repo,
+// and also sends the Plausible custom event "Request" with props {kind, id} when the snippet is present.
+// Nothing ties a request to a person. One request per page per device per day (localStorage, in try/catch).
+// Totals come from tools/request-counts.mjs (catalog/request-counts.json) and show as approximate counts.
+await refreshRequestCounts({ root });
+const REQUESTS = loadRequestCounts(root);
+const requestButton = (kind, id, { label, name, small = false }) => {
+  const count = formatRequests(requestsFor(REQUESTS, kind, id));
+  return `<span class="req${small ? ' sm' : ''}"><button type="button" class="reqbtn" data-req-kind="${kind}" data-req-id="${esc(id)}" aria-pressed="false">${ui('contribute', small ? 16 : 20)}<span data-req-label>${esc(label)}</span>${name ? vh(` for ${esc(name)}`) : ''}</button>${count ? `<span class="reqn">${count}</span>` : ''}</span>`;
+};
+const REQUEST_JS = `(function(){var d=new Date(),day=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+function key(b){return 'fr-req:'+b.getAttribute('data-req-kind')+':'+b.getAttribute('data-req-id')}
+function done(b){b.setAttribute('aria-pressed','true');var s=b.querySelector('[data-req-label]');if(s)s.textContent='Requested'}
+[].forEach.call(document.querySelectorAll('.reqbtn'),function(b){var v=null;try{v=localStorage.getItem(key(b))}catch(e){}if(v===day)done(b);
+b.addEventListener('click',function(){if(b.getAttribute('aria-pressed')==='true')return;done(b);try{localStorage.setItem(key(b),day)}catch(e){}
+try{fetch('/api/request/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:b.getAttribute('data-req-kind'),id:b.getAttribute('data-req-id')}),keepalive:true}).catch(function(){})}catch(e){}
+try{if(typeof window.plausible==='function')window.plausible('Request',{props:{kind:b.getAttribute('data-req-kind'),id:b.getAttribute('data-req-id')}})}catch(e){}})})})();`;
 // Social sharing (Open Graph, Twitter cards): page() leaves this mark; write() fills in the page's own URL and share image.
 const SOCIAL_MARK = '<!--@SOCIAL-->';
 const ogImages = new Map(); // ladder id or 'default' → { alt, v }, filled when the images are drawn (v: content hash, so platforms refetch changed images)
@@ -583,15 +605,17 @@ const maintList = (p) => {
   const ls = maintOf.get(nameKey(p.name)) || [];
   return ls.length ? `<span class="pmaint"><b>Maintainer of:</b> ${ls.map((l) => `<a href="/ladders/${l.id}/">${esc(l.name)}</a>`).join(', ')}</span>` : '';
 };
+// "Referred by <name>": loadPeople keeps referred_by only when both people consented to be named.
+const referredBy = (p) => (p.referred_by ? `<span class="pstat pref">Referred by ${esc(p.referred_by)}</span>` : '');
 const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
   const founder = founderKeys.has(nameKey(p.name));
-  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><span class="pnamerow"><b class="pname">${esc(p.name)}</b>${founder ? ' <span class="pfounder">(Founder)</span>' : ''}</span>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${p.headline && !founder ? `<span class="phead">${esc(p.headline)}</span>` : ''}${maintList(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><span class="pnamerow"><b class="pname">${esc(p.name)}</b>${founder ? ' <span class="pfounder">(Founder)</span>' : ''}</span>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${p.headline && !founder ? `<span class="phead">${esc(p.headline)}</span>` : ''}${referredBy(p)}${maintList(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
 };
 // Expert reviewers: a lighter row than a maintainer's card: name, headline and can-dos reviewed.
 const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
-  const meta = [p.headline ? esc(p.headline) : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : '', lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : ''].filter(Boolean).map((x) => `<span>${x}</span>`).join(' · ');
+  const meta = [p.headline ? esc(p.headline) : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : '', lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : '', p.referred_by ? `Referred by ${esc(p.referred_by)}` : ''].filter(Boolean).map((x) => `<span>${x}</span>`).join(' · ');
   return `<li class="rv"${attrs}>${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(p.name)}</b>${top ? `<span class="rvstar" title="Most active 10%">${ui('star', 16)}<span class="vh">Most active 10%</span></span>` : ''}${meta ? `<span class="rvmeta">${meta}</span>` : ''}${p.linkedin ? ` <a href="${esc(p.linkedin)}" rel="noopener">LinkedIn${vh(` profile of ${esc(p.name)}`)}</a>` : ''}</span></li>`;
 };
 const joinReviewer = `<li class="rv join"><span class="avatar" aria-hidden="true">+</span><span><b><a href="/contribute/nominate/">Become an expert reviewer</a></b><span class="rvmeta">Know a field well? Review a ladder rung by rung and be credited by name.</span></span></li>`;
@@ -639,6 +663,19 @@ const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" ar
 <p class="hint">${ADOPTERS_HINT}</p>
 <p><a href="/apps/">See the apps built on First Rungs</a></p></section>`;
 
+// Ladders needing contributors (site/needs-contributors.mjs), used by the Field of the week and /contribute/.
+const NEEDS = ladderNeeds({ root, ladders, byId });
+// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv, docs/GROWTH.md): the row whose week has started.
+const fowBand = (() => {
+  const f = path.join(root, 'catalog', 'field-of-week.csv');
+  if (!fs.existsSync(f)) return '';
+  const entry = currentFow(readFow(fs.readFileSync(f, 'utf8')), new Date().toISOString().slice(0, 10));
+  const ladder = entry && byId[entry.ladder_id];
+  if (!ladder) return '';
+  const careers = ((careerProfiles({ root, byId }) || {}).careers || []).filter((c) => c.primary === ladder.id).map((c) => ({ slug: c.slug, name: c.name }));
+  return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui });
+})();
+
 write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
 <p class="eyebrow">${HERO_EYEBROW}</p>
@@ -668,11 +705,14 @@ ${trustBand()}
 
 ${madeBand()}
 
+${fowBand}
+
 ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
-<p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued. Foundations and life skills come first, and each also appears in its own category.</p>
+<p class="lede">What each field and skill takes, from knowing nothing to master level.</p>
+<p class="actions"><a class="btn" href="/compare/?kind=ladders">Compare ladders side by side</a></p>
 <p class="legend">${kindChip({ size: 'field' })} From knowing nothing, past entry level, to master level: 0 to 100. ${kindChip({ size: 'skill' })} One skill within a field. Counts toward a rung of its field ladder.</p>
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true, alt: 'skill-az' })}
 <nav class="famjump" aria-label="Categories" data-hide-flat>${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
@@ -876,6 +916,7 @@ ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><s
 <p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'reviewer' : 'reviewers'}${l.status === 'draft' ? '' : ` · <a href="/ladders/${l.id}/review/">Review this ladder</a>`}</span></p>
 ${expertCta(l)}${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
 <p class="hint lver">Version ${esc(l.version)}${updated ? ` · Last updated ${esc(updated)}` : ''} · <a href="#cite">Cite this ladder</a></p>
+${l.size === 'field' ? `<div class="reqrow">${requestButton('ladder', l.id, { label: 'I want this ladder' })}<p class="hint">A request tells First Rungs which fields people want most. Requests are anonymous and counted only as totals.</p></div>` : ''}
 <section class="rungs-sec" aria-labelledby="rungs-h"><h2 id="rungs-h">The rungs</h2>
 <p class="rungs-intro">${l.size === 'skill' ? `${rs.length} named rungs, the top rung first.` : `${rs.length} rungs, from 100, master level, down to 0.`} Open a rung to see ${l.kind === 'reference' ? `the standards placed there${ladderWays(l).length ? ' and ways to learn' : ''}` : (ladderWays(l).length ? 'its can-dos, how a mentor checks each one and ways to learn' : 'its can-dos and how a mentor checks each one')}.</p>
 ${gatedRungs.length ? `<p class="safety-line">${ui('safety', 20)}<span>Rungs marked ${ui('safety-gate', 16)}${vh('with the Safety Gate icon')} have a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a></span></p>` : ''}
@@ -897,7 +938,7 @@ ${sources.length ? `<details class="about"><summary>Sources consulted <span clas
 <p class="hint">Cite the version you used. Can-do IDs do not change within a major version; see <a href="/glossary/#version">versions</a> and <a href="/how-it-works/#programs">For schools and programs</a>.</p>
 <h2>Help improve it</h2><p class="helprow"><a href="/ladders/${l.id}/review/">${ui('contribute', 20)}Review this ladder</a><a href="/contribute/suggest/?ladder=${l.id}">${ui('contribute', 20)}Suggest a change</a><a href="/contribute/nominate/?ladder=${l.id}">${ui('nominate', 20)}Nominate an expert</a></p>
 ${ladderPeople(l)}
-<script>${RUNG_JS}</script>` }));
+<script>${RUNG_JS}</script>${l.size === 'field' ? `<script>${REQUEST_JS}</script>` : ''}` }));
 
   if (l.article) {
     // articles/<id>.md → /ladders/<id>/opportunities/. Chart lines `![alt](data/<id>/<chart>.svg)` are inlined as SVG.
@@ -1045,7 +1086,7 @@ const REVIEW_JS = `
       return {label:r.dataset.label,title:r.dataset.title,pitch:fd.get('pitch-'+k)||'',missing:fd.get('missing-'+k)||'',
         canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'',note:fd.get('n-'+id)||''}})};
     });
-    var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',
+    var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',referredBy:fd.get('referredBy')||'',
       credit:!!fd.get('credit'),overall:fd.get('overall')||'',website:fd.get('website')||'',elapsedSeconds:Math.round((Date.now()-t0)/1000),rungs:rungs};
     btn.disabled=true;msg.className='notice';msg.textContent='Sending…';
     fetch('/api/review/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
@@ -1076,6 +1117,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
 <label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
 <label class="f" for="rv-email">Your email <span class="hint opt">(recommended)</span></label><p class="hint">Never published. Only so we can thank you and ask a follow-up question.</p><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
+<label class="f" for="rv-ref">Who referred you? <span class="hint opt">(optional)</span></label><p class="hint">The name of the person who asked you to review. Kept private with your contact details; shown beside your credit only if both of you agree to be named.</p><input id="rv-ref" type="text" name="referredBy" maxlength="120" autocomplete="off">
 <label class="check"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <h2>The rungs</h2>${rungHtml}
@@ -1305,7 +1347,6 @@ ${formClosed(VP) ? '<p><button class="send" type="button" disabled>Not open yet<
 ${formHtml('video-join', VJ)}` }));
 }
 // Ladders needing contributors (site/needs-contributors.mjs): ranked by career pages that list them; top ten on /contribute/.
-const NEEDS = ladderNeeds({ root, ladders, byId });
 const NEEDS_PATH = '/contribute/ladders-needing-contributors/';
 const needsHow = 'A ladder is listed when it is not yet Expert reviewed, has no named Ladder Maintainer, or both. Ladders are ranked by how many career pages list them, as the main field ladder, a Foundations or Life Skills ladder, a supporting ladder, or a skill ladder that counts toward the main field ladder. Ties are ordered by category, then by name.';
 write('contribute/ladders-needing-contributors', page({ title: 'Ladders needing contributors', desc: 'Every First Rungs ladder that needs an expert review or a Ladder Maintainer, ranked by how many career pages list it.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
@@ -1340,12 +1381,33 @@ ${needsTable(NEEDS.slice(0, 10), { esc, ui, caption: 'Top ten ladders needing co
 <h2 id="spread">Get the word out</h2>
 <ul class="waysto">
 <li id="host">${ui('kind-audio', 28)}<span><a href="${FOUNDER_LINKEDIN}" rel="noopener"><b>Host or write about First Rungs</b></a> Run a podcast, a YouTube channel or a publication? Host Jordan Clive, the founder, or write about First Rungs. The link opens his LinkedIn profile.</span></li>
+<li id="connect">${ui('nominate', 28)}<span><a href="/contribute/connect/"><b>Bring in an expert (Connectors)</b></a> Ask practitioners you know to review a ladder in their field. When a review you brought in is accepted, you are credited as its Connector.</span></li>
+<li id="youtube">${ui('kind-video', 28)}<span><a href="/contribute/youtube/"><b>Offer to appear on the First Rungs YouTube channel</b></a> Practice a field at a high level? Offer to explain on camera what reaching master level takes. The channel is not open yet.</span></li>
 <li id="share">${ui('external-link', 28)}<span><b class="wtitle">Share First Rungs</b> Tell the parents, mentors and experts you know.<span class="sharerow"><button type="button" class="btn secondary" data-share-copy>Copy the link</button><a class="btn secondary" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SITE_URL)}" rel="noopener">Share on LinkedIn</a><a class="btn secondary" href="mailto:?subject=${encodeURIComponent('First Rungs')}&amp;body=${encodeURIComponent(`${SHARE_TEXT} ${SITE_URL}`)}">Email it</a><button type="button" class="btn secondary" data-share-native hidden>More ways to share</button></span><span class="hint" role="status" data-share-status></span></span></li>
 </ul>
 <h2 id="maintain">${ui('nominate', 24)}Become a Ladder Maintainer</h2><p>Already reviewed a ladder, and practice the field at master's level? Ladder Maintainers look after the ladders of one field and keep them accurate and safe. <a href="/contribute/maintain/">How reviewers become Ladder Maintainers</a>.</p>
 ${creditSection()}
 <h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to the Ladder Maintainers of that ladder once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <script>${PICK_JS}${SHARE_JS}</script>` }));
+
+// Connectors (docs/GROWTH.md): people who bring practitioners in to review; credited when the review is accepted.
+write('contribute/connect', page({ title: 'Bring in an expert', desc: 'How Connectors ask practitioners they know to review a First Rungs ladder, and how Connectors are credited.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+<h1>Bring in an expert</h1><p class="lede">A Connector asks practitioners they know to review a ladder in their field, and is credited by name when the review is accepted.</p>
+<h2>How to do it</h2>
+<ol class="steps">
+<li><b>Choose a ladder.</b> Pick a field where you know people who practice it well. The <a href="/#field-of-the-week">Field of the week</a> and the <a href="/contribute/ladders-needing-contributors/">ladders needing contributors</a> are good places to start.</li>
+<li><b>Send its review link.</b> Every ladder has one: firstrungs.org/ladders/<i>ladder</i>/review/. Add a short note in your own words on why their view matters. A review takes about ten minutes to an hour, needs no account, and can be as small as one suggested change.</li>
+<li><b>Ask them to name you.</b> In the review's last box, "Overall", they write "Introduced by" and your name. That is how First Rungs knows who to credit.</li>
+<li><b>Or nominate them.</b> If they would rather be invited by a Ladder Maintainer, <a href="/contribute/nominate/">nominate them</a> with their agreement.</li>
+</ol>
+<h2>How Connectors are credited</h2><p>When a review you brought in is accepted, First Rungs credits you by name as its Connector, alongside the reviewer. A review is accepted when the First Rungs team, or the ladder's Ladder Maintainers, work it into the ladder.</p>
+<h2>Ask well</h2>
+<ul>
+<li>Ask adults who practice, teach or examine the field. Write to them as you would about any professional favor.</li>
+<li>Ask each person once. If they say no, or do not answer, leave it there.</li>
+<li>Never promise anything on behalf of First Rungs, and never share anything about a child.</li>
+</ul>
+<p>Read the <a href="/contribute/guide/">contributing guide</a> and the <a href="/conduct/">code of conduct</a>.</p>` }));
 
 write('contribute/maintain', page({ title: 'Become a Ladder Maintainer', desc: 'How an expert reviewer becomes one of a field\'s Ladder Maintainers.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
 <h1>Become a Ladder Maintainer</h1><p class="lede">You have reviewed a ladder. If you practice the field at master's level, you can help look after it.</p>
@@ -1913,7 +1975,7 @@ self.addEventListener('fetch', (e) => {
 // ---------- /careers/: career pages (site/careers.mjs, docs/CAREER-PAGES.md); public since 6 Dec 2026, in the main navigation ----------
 {
   const { careerPages } = await import('./careers.mjs');
-  careerPages({ videoAsk, root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
+  careerPages({ videoAsk, root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct, requestButton, REQUEST_JS });
 }
 
 // ---------- /compare/: field ladders and careers side by side (site/compare.mjs, site/public/js/compare.js) ----------
