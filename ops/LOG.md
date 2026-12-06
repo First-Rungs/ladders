@@ -4,6 +4,9 @@
 - Draft skill ladder, four rungs, 17 can-dos; counts toward Leadership 20. Safety Gates at rungs 2 and 3 (adults outside the family at an organization) held for Jordan.
 - needs review: #736 (no separate Independent Review subagent in this run; not merged). Web use: about 8 fetches, curl link checks.
 
+## Sun 6 Dec 2026 — Skills wave: Rhythmic Gymnastics 1.0.0 draft (branch skills-wave/rhythmic-gymnastics)
+- Four-rung authored skill ladder, counts toward Gymnastics 5 (the reference ladder maps no rhythmic levels yet); no Safety Gate (notes only). Dossier docs/dossiers/rhythmic-gymnastics.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
 ## Sun 6 Dec 2026 — Site & Repo: Conducting icon (branch site/conducting-icon)
 - The Conducting field ladder gets its own drawn icon (a conductor with a raised baton) in place of the generic ladder icon, in the icon style guide's stroke and accent colors.
 - Icons batch 4 (#718) then merged a different Conducting drawing (a baton and a note). This branch keeps the conductor figure, so the PR is a choice between the two drawings for Jordan.
