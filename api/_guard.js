@@ -31,7 +31,8 @@ export function ipPrefix(ip) {
   return groups.slice(0, 4).map((g) => (parseInt(g, 16) || 0).toString(16)).join(':') + '::/64';
 }
 
-function visitorKey(req) {
+// Salted hash of the visitor's address (IPv6: its /64). Exported for api/_request-throttle.js.
+export function visitorKey(req) {
   const h = (req && req.headers) || {};
   const get = (k) => (typeof h.get === 'function' ? h.get(k) : h[k]);
   // On Vercel, x-real-ip and the first x-forwarded-for entry are set by the edge to the client address.
