@@ -4,6 +4,13 @@
 - Draft skill ladder, four rungs, 17 can-dos; counts toward Leadership 20. Safety Gates at rungs 2 and 3 (adults outside the family at an organization) held for Jordan.
 - needs review: #736 (no separate Independent Review subagent in this run; not merged). Web use: about 8 fetches, curl link checks.
 
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Personal Safety and Crime Prevention 1.0.0 (branch parallel-09/personal-safety, PR #731)
+- Draft skill ladder, five rungs, 24 can-dos; counts toward Security Management 15 (catalog's Family Life not met; follow-up filed). Parent notes only, no Safety Gate.
+- needs review: #731 (no separate Independent Review subagent in this run; not merged). Web use: about 6 fetches, curl link checks.
+
+## Sun 6 Dec 2026 — Opportunity Research: Cosmetology and Barbering article (PR #742)
+- articles/cosmetology.md with pay and growth charts (articles/data/cosmetology/). Sources: the BLS Handbook (barbers, hairstylists and cosmetologists; skincare specialists; manicurists and pedicurists; May 2025 wages, 2025–35 projections), Texas TDLR as one state licensing example, and AI exposure bands from catalog/automation-exposure.csv. This was the only unclaimed field ladder without an article. Independent Review: PASS WITH FIXES (docs/reviews/cosmetology-article.md; an uncited apps claim was removed, the rung 50 entry role and a BLS competition point were reworded, and the all-jobs pay source was clarified). Web use: 4 searches and 6 fetches by the drafter, plus 5 fetches by the reviewer. A blank in the site build to note: cosmetology has no catalog/field-interests.csv row yet, so the questionnaire leaves it out.
+
 ## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Student Government 1.0.0 (branch parallel-09/student-government, PR #714)
 - Draft skill ladder, five rungs, 27 can-dos; counts toward Civics and Government 15 and Leadership 30. Parent notes only, no Safety Gate.
 - needs review: #714 (this run could not start a separate Independent Review subagent; not merged). Web use: 3 searches, 5 fetches, curl link checks.
@@ -627,5 +634,6 @@
 - 6 Dec 2026: Jordan ruled the Safety Gate tiers, option (a): adopt the tiers and the list as proposed (PR #516). Ladders merged since the audit keep untiered entries, which count as gates, until a follow-up sweep tiers them.
 - 6 Dec 2026: Independent review of PR #625 (User Experience Design 2.0.0): PASS (docs/reviews/ux-design-2-0-0.md). Major bump, IDs, CHANGELOG, "Not yet" line and head, hands and heart on every rung confirmed.
 - 6 Dec 2026: Jordan approved every held Safety Gate and ruling as recommended in one decision (274 items: 249 approved, 25 settled by the Safety Gate tiers; 55 of them set new precedent). Record: ops/ratified/held-safety-gates-2026-12-06.csv. FOR-JORDAN Safety Gates cleared; batch files' held sections marked ruled.
+- 6 Dec 2026: Messaging follow-up (branch site/messaging-followup, approved by Jordan 6 Dec 3:49 AM; Independent Review PASS WITH FIXES, docs/reviews/messaging-followup.md): nine ladder summaries no longer call a skill ladder a "taster" or "first taste" (patch 1.0.1 each: Citizenship, Finance and Investing, Home Repairs, Machine Learning, Magic Tricks, Oral Health, Robot Building, Rock Climbing Basics, Welding Basics); two catalog notes and the PUSH.md repo description updated. Articles already carried current messaging. Video lines are in #695.
 - 6 Dec 2026: Football (flag and tackle) drafted (parallel wave 2 batch 01, job 3 resume), PR #740. needs review: #740 (no reviewer subagent in this run). New Safety Gates held for Jordan.
 - 6 Dec 2026: Independent Review of Football (flag and tackle), PR #740: PASS WITH FIXES (icon redraw reverted to the brand thread's icon); merged as Draft with its Safety Gates held for Jordan.
