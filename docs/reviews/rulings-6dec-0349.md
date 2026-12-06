@@ -20,3 +20,6 @@ Reviewed 6 Dec 2026 by an Independent Review run (did not write the change). Pul
 
 ## Build
 `npm test` and `node tools/check.mjs` pass on the branch (check: all checks passed).
+
+## Merge note
+Merging main brought a FOR-JORDAN conflict in Safety Gates: main still carried "None open" and the full Aviation Maintenance question (both answered at 3:49 AM) beside two new open gates (Nail Art #705, Wheelchair Basketball #696). Resolved by hand: the answered lines dropped, the two new gates kept. Checked for duplicates after the merge: none.
