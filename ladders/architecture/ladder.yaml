@@ -6,6 +6,34 @@ status: draft
 version: 1.0.0
 summary: Designing buildings and places for people, from noticing how rooms and streets feel and drawing a floor plan to models, design studios, building systems and codes, licensure and leading original work at master level.
 why_it_matters: Architecture shapes where people live, learn, work and gather, and how much energy and money buildings use for decades. AI and software now generate options and drawings quickly, so the field rewards people who can understand a place and its people, judge designs against needs, safety and codes, and take responsibility for what gets built.
+who_masters:
+  summary: >
+    People who master architecture tend to test many ideas for a place before
+    settling on one, check drawings and measurements with care, and stand behind
+    what they sign. The work joins hands-on drawing and model making with
+    problem solving and orderly documents, and it rewards independence and
+    seeing a design through to a finished building. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 25 the learner develops a concept through several sketch and model studies before choosing one, and by rung 100 produces original work that peers see as advancing the field.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 70 the learner runs a project phase and coordinates consultants and the client, and at rung 90 leads a team through the design and delivery of a significant building.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 15 the learner checks measurements twice and owns a mistake when the plan does not match the room, and at rung 30 draws plans, sections and elevations to scale.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 60 the learner puts the public's health, safety and welfare ahead of a client's preference, and at rung 80 stamps only drawings they have checked and stands behind them.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner manages studio workload and deadlines without giving up health or honesty, and at rung 70 answers contractors' site questions accurately.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-1011.00, 17-3011.00, 17-1012.00, 27-1025.00, 11-9021.00, 17-2051.00]
 scope: 'Architectural design of buildings and places: observing and analysing spaces, drawing and modelling, design studio process, site and climate, structure, materials, building systems and sustainability, accessibility and codes, history and theory, professional practice, licensure and leading projects. Drafting standards belong to CAD and Drafting; building structures to Civil Engineering; construction to Construction Management; interiors in depth to Interior Design. Skill ladders that count toward rungs here: Floor Plan Drawing, Architectural Models and Room Design.'
 rungs:
 - 0

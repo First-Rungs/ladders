@@ -1,0 +1,108 @@
+id: landscape-design-basics
+name: Landscape Design Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: landscaping
+summary: >
+  Designing one small planting bed for a real client and building it: from
+  reading a site's sun, shade, slope, drainage and existing plants, to a
+  measured base plan drawn to scale, to choosing the right plant for each
+  place, to a planting plan, a cost estimate and a presentation to a family
+  member or neighbour, to planting the bed by hand with the client.
+why_it_matters: >
+  Every yard, schoolyard and park was shaped by someone who looked hard at
+  the site before planting. A young person who can read a site, draw it to
+  scale, choose plants that will thrive there and listen to a client has
+  taken the first steps toward landscaping and landscape architecture, and
+  can judge what a plant app or an AI design tool gets right or wrong.
+scope: >
+  Small residential landscape design with hand tools: site observation (sun
+  and shade through the day, slope, drainage, soil, wind, views, existing
+  plants), measuring and drawing a base plan to scale with a north arrow,
+  plant selection (right plant, right place; hardiness zones; mature size;
+  natives and invasives), design principles (unity, balance, focal point,
+  scale, repetition), a planting plan for one bed, a plant list and cost
+  estimate, presenting to a client who is a family member or neighbour, and
+  building the bed by hand. Digital tools (sun-path apps, aerial map
+  measuring, plant identification apps, drawing programs and AI design
+  tools) are used and judged against the learner's own observations and
+  measurements. Rungs 1 to 4 are open to any learner. Rung 5, building the
+  bed, also needs Landscaping and Grounds rung 10 (the top rung of Lawn Care
+  or Composting meets it), so that the top rung honestly counts toward
+  Landscaping and Grounds 20. Out of scope at every rung: power tools of any
+  kind (tillers, sod cutters, powered augers, saws, trimmers, mowers), which
+  adults run or which wait for the field ladder's gates; trees, walls,
+  steps, patios, irrigation and lighting installation; mixing, loading or
+  applying any fertilizer, pesticide or herbicide; grading and drainage
+  work beyond noting it. An adult places the 811 call-before-you-dig
+  request and checks the marks before any digging. Licensed site design,
+  grading, stormwater and construction documents belong to Landscape
+  Architecture (a field ladder in the catalog, not yet written); room and
+  building design to Room Design, Floor Plan Drawing and Architecture.
+rungs:
+  - slug: reading-a-site
+    name: Reading a Site
+  - slug: base-plan-to-scale
+    name: A Base Plan to Scale
+  - slug: right-plant-right-place
+    name: Right Plant, Right Place
+  - slug: planting-plan-and-client
+    name: A Planting Plan, a Price and a Client
+  - slug: building-the-bed
+    name: Building the Bed
+counts_toward:
+  - ladder: landscaping
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [lawn-care, composting]
+  feeds: [landscaping]
+entry_prerequisites:
+  - ladder: landscaping
+    rung: 10
+external_standard: null
+credential_crosswalk:
+  - credential: Landscape Architecture merit badge
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/merit-badges/landscape-architecture/
+    note: About the Planting Plan, a Price and a Client rung. The badge asks for a visit to a finished landscape project, local trees, shrubs and a ground cover and how each would be used, a measured drawing of a public, school or worship building's entry with drainage marked and a redesign of it, and career research; this ladder adds a planting plan, a cost estimate and a client, and does not ask for the site visits or career research. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Landscaping and Grounds field ladder, rungs 0 to 40, and the Lawn Care and Composting reviews
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/landscaping/
+    used_for: calibration of every rung, the counts_toward placement (Landscaping 20 met whole with rungs 0 to 10 through the entry prerequisite) and the safety wording on pruning, lifting, 811 and paid work
+  - title: "Extension Gardener Handbook, chapter 19: Landscape Design"
+    publisher: NC State Extension
+    url: https://content.ces.ncsu.edu/extension-gardener-handbook/19-landscape-design
+    used_for: site analysis items (sun and shade, wind, views, soil, water, existing plants and invasives), a scaled base plan with a north arrow and a common scale, design principles (unity, balance, scale, rhythm, accent and focal points, repetition, simplicity), plants chosen by mature size and kept in groups, not overplanting, and 811 before digging (rungs 1 to 5); cited, never copied
+  - title: Landscape Architecture merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/landscape-architecture/
+    used_for: youth-program calibration of rungs 2 to 4 and the credential crosswalk; the badge's title is not used as this ladder's own and its requirements are not reworded
+  - title: 811, the national call-before-you-dig service
+    publisher: Common Ground Alliance (811beforeyoudig.com)
+    url: https://811beforeyoudig.com/
+    used_for: a free request a few business days before digging, waiting for the utilities to mark, and digging carefully around marks (rungs 1 and 5)
+  - title: American Society of Landscape Architects
+    publisher: American Society of Landscape Architects (ASLA)
+    url: https://www.asla.org/
+    used_for: the profession above this skill, its education and licensing path (rung 4 and scope)
+  - title: Native Plants Database
+    publisher: National Audubon Society
+    url: https://www.audubon.org/native-plants
+    used_for: finding bird-friendly native plants by ZIP code (rung 3)
+  - title: USDA Plant Hardiness Zone Map
+    publisher: USDA Agricultural Research Service
+    url: https://planthardiness.ars.usda.gov/
+    used_for: hardiness zones (rung 3); reused from Landscaping and Grounds rung 40
+  - title: "29 CFR 570.33: occupations that minors 14 and 15 years of age may not be employed in"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: youth-labor note on power-driven equipment in paid non-farm work (rung 5); reused from Landscaping and Grounds, where the review opened it
+license: CC-BY-4.0

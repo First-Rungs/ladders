@@ -6,8 +6,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { careerTraits, fieldTraits, rankStyles, run, parseCsv, newestRelease, onetFiles } from '../tools/who-masters.mjs';
-import { runChecks, fixedTraitProblems } from '../tools/check.mjs';
+import { careerTraits, fieldTraits, rankStyles, run, parseCsv, newestRelease, onetFiles, styleBaseline, distinctiveStyles } from '../tools/who-masters.mjs';
+import { runChecks, fixedTraitProblems, missingWhoMastersMessage } from '../tools/check.mjs';
+import { mkTmp } from './tmpdir.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ONET = path.join(HERE, 'fixtures', 'onet', '30.3');
@@ -35,7 +36,7 @@ test('field traits: averaged over careers with data, careers without data left o
 });
 
 test('run() writes field-traits.csv and career-traits.csv with a release column', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-wm-'));
+  const dir = mkTmp('firstrungs-wm-');
   fs.mkdirSync(path.join(dir, 'catalog'));
   fs.writeFileSync(path.join(dir, 'catalog', 'catalog.csv'), 'id,name,size,onet_codes\nalpha,Alpha,field,11-1111.00;22-2222.00\nlonely,Lonely,field,\nbit,Bit,skill,11-1111.00\n');
   run({ onetDir: ONET, root_: dir });
@@ -50,8 +51,38 @@ test('run() writes field-traits.csv and career-traits.csv with a release column'
   assert.equal(careers.find((r) => r.onet_soc === '22-2222.00').styles.split(';')[0], 'Innovation');
 });
 
+test('distinctive: field mean minus the all-occupation mean, positive lifts only, each occupation counted once', () => {
+  const careers = careerTraits(ONET);
+  // Gamma (33-3333.00) has no Work Styles data and is not part of the baseline; Alpha and Beta count once each.
+  assert.deepEqual(styleBaseline(careers), { 'Attention to Detail': 2, Perseverance: 2, Innovation: 1.5 });
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-wm-'));
+  fs.mkdirSync(path.join(dir, 'catalog'));
+  fs.writeFileSync(path.join(dir, 'catalog', 'catalog.csv'), 'id,name,size,onet_codes\n'
+    + 'alpha,Alpha,field,11-1111.00;33-3333.00\nbeta,Beta,field,22-2222.00\nboth,Both,field,11-1111.00;22-2222.00\nlonely,Lonely,field,\n');
+  const { fieldRows } = run({ onetDir: ONET, root_: dir });
+  const csv = parseCsv(fs.readFileSync(path.join(dir, 'catalog', 'field-traits.csv'), 'utf8'));
+  const by = Object.fromEntries(csv.map((r) => [r.id, r]));
+  assert.deepEqual(Object.keys(csv[0]), ['id', 'onet_release', 'values_release', 'careers', 'styles', 'distinctive', 'interests', 'values', 'note']);
+  // Alpha: Attention 2.5 - 2.0 = +0.5; Perseverance 2.0 - 2.0 = 0 and Innovation 1.0 - 1.5 = -0.5 are left out. Gamma adds nothing.
+  assert.equal(by.alpha.distinctive, '1.D.3.b Attention to Detail:+0.5');
+  assert.equal(by.beta.distinctive, '1.D.1.a Innovation:+0.5');
+  // A field made of every occupation sits exactly on the baseline: no style stands out.
+  assert.equal(by.both.distinctive, '');
+  assert.equal(by.lonely.distinctive, '');
+  assert.equal(fieldRows.length, 4);
+});
+
+test('distinctive: lift from the unrounded mean, rounded once; at most five, largest first, then by name', () => {
+  const s = (name, mean) => ({ name, id: name.toLowerCase(), v: Math.round(mean * 100) / 100, mean });
+  // 1.6667 - 0.8338 = 0.8329 -> +0.83 (the rounded mean, 1.67, would give 0.84). 0.004 rounds to 0 and is left out.
+  assert.deepEqual(distinctiveStyles([s('A', 1.6667), s('B', 1.004)], { A: 0.8338, B: 1 }).map((x) => [x.name, x.lift]), [['A', 0.83]]);
+  const many = ['G', 'F', 'E', 'D', 'C', 'B', 'A'].map((n) => s(n, 2));
+  const base = { A: 1, B: 1, C: 1.5, D: 1.5, E: 1.8, F: 1.9, G: 3 };
+  assert.deepEqual(distinctiveStyles(many, base).map((x) => `${x.name}:+${x.lift}`), ['A:+1', 'B:+1', 'C:+0.5', 'D:+0.5', 'E:+0.2']);
+});
+
 test('O*NET releases: numeric order, 30.3 file names, Work Values read from the older release', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-onet-'));
+  const dir = mkTmp('firstrungs-onet-');
   for (const r of ['30.2', '30.3', '30.10', 'notes']) fs.mkdirSync(path.join(dir, r));
   assert.equal(path.basename(newestRelease(dir)), '30.10');
   assert.equal(newestRelease(path.join(dir, 'missing')), null);
@@ -79,7 +110,7 @@ test('check 10 flags fixed-gift wording and passes habit wording', () => {
 });
 
 test('check 10 fires on a who_masters block with fixed-gift wording, and on a skill ladder', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-'));
+  const dir = mkTmp('firstrungs-');
   fs.cpSync(path.join(HERE, 'fixtures', 'valid'), path.join(dir, 'ladders'), { recursive: true });
   const f = path.join(dir, 'ladders', 'example-field', 'ladder.yaml');
   const h = YAML.parse(fs.readFileSync(f, 'utf8'));
@@ -95,7 +126,7 @@ test('check 10 fires on a who_masters block with fixed-gift wording, and on a sk
 });
 
 test('schema rejects a who_masters block with too few habits', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-'));
+  const dir = mkTmp('firstrungs-');
   fs.cpSync(path.join(HERE, 'fixtures', 'valid'), path.join(dir, 'ladders'), { recursive: true });
   const f = path.join(dir, 'ladders', 'example-field', 'ladder.yaml');
   const h = YAML.parse(fs.readFileSync(f, 'utf8'));
@@ -110,4 +141,25 @@ test('catalog/work-styles.csv names all 21 O*NET work styles once', () => {
   assert.equal(rows.length, 21);
   assert.equal(new Set(rows.map((r) => r.element_id)).size, 21);
   for (const r of rows) assert.ok(r.habit && r.grows_by && /^1\.D\.\d\.[a-z]$/.test(r.element_id), r.element_id);
+});
+
+test('check 10 fires when a field ladder has no who_masters block', () => {
+  const dir = mkTmp('firstrungs-');
+  fs.cpSync(path.join(HERE, 'fixtures', 'valid'), path.join(dir, 'ladders'), { recursive: true });
+  const f = path.join(dir, 'ladders', 'example-field', 'ladder.yaml');
+  const h = YAML.parse(fs.readFileSync(f, 'utf8'));
+  delete h.who_masters;
+  fs.writeFileSync(f, YAML.stringify(h));
+  const { errors } = runChecks(path.join(dir, 'ladders'));
+  const e = errors.find((x) => x.check === 10 && /needs who_masters/.test(x.msg));
+  assert.ok(e, 'check 10 error for the missing block');
+  assert.match(e.msg, /catalog\/field-traits\.csv/);
+  assert.match(e.msg, /templates\/field-ladder\/ladder\.yaml/);
+  assert.match(e.msg, /method: authored/, 'example-field has no careers row, so the message points to authored');
+});
+
+test('check 10 message for a missing block names the field\'s careers when the catalog has them', () => {
+  const msg = missingWhoMastersMessage('wind-and-brass', true);
+  assert.match(msg, /templates\/reference-ladder\/ladder\.yaml/);
+  assert.match(msg, /onet_release: "31\.0", careers: \[27-2042\.00\]/);
 });

@@ -12,11 +12,12 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import matter from 'gray-matter';
 import { institutionTable, loadInstitutions, matcher, CSV_COLUMNS, parseCsv } from '../tools/institutions.mjs';
+import { mkTmp } from './tmpdir.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const T = institutionTable(ROOT);
 const build = (env) => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-site-'));
+  const dir = mkTmp('fr-site-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, ...env, FR_SITE_OUT: dir }, stdio: 'pipe' });
   return dir;
 };
