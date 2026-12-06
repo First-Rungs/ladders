@@ -16,7 +16,7 @@ Reviewer: Independent Review thread (did not write the change). Date: 4 Dec 2026
 - **Rung reached.** `computeLadder` counts a can-do only on a valid `yes` from a record that verifies, on the current major version, with any Safety Gate affirmed. A rung is reached when every can-do on it is checked. The highest such rung wins: feed rungs are sorted by `order` (skill) or rung number (field), as checked against the built feed. A later `not yet` never undoes a `yes`. The generator's summaries match the viewer's numbers (test). With the gates removed, Skiing drops to `steeper-and-variable` and the unreached rungs stay visible.
 - **Schema.** Every object is `additionalProperties: false` (the walk test). Records are the record schema plus a `not` for notes and `card_proof`. The nickname is the only name. The issuer `name` is bounded but free text; the spec says it must never be a person's full name.
 - **Screens** (`site-shots-8/`, light and dark, 380 and 1280 px): the demo, empty, expired and tampered states are clear. The Not verified banner uses `role="alert"`, every tile carries a status chip in words, the track is `aria-hidden` and its meaning is given in text, and the badge has `role="img"`, `<title>` and `aria-label`. Contrast holds in both themes. Badges stay light on purpose, so they read on any page.
-- **Voice:** "kids" throughout, no Patrol Family words, plain language on the pages.
+- **Voice:** "kids" throughout, no borrowed brand words, plain language on the pages.
 
 ## Fixes made in this review
 
