@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: questionnaire share gate and new field pages (branch site/questionnaire-share-gate)
+- Jordan's feedback: no payment for now; the eleven-page report unlocks only after a verified public post, with no copy-link option. `api/checkout.js` removed; Stripe item removed from ops/FOR-JORDAN.md.
+- New `api/share-check.js`: the parent pastes the link to a public post on Bluesky, X, Facebook or Threads; the server looks it up once through the platform's own keyless public service and unlocks only if it links to firstrungs.org. Nothing stored or logged. /privacy and docs/QUESTIONNAIRE.md updated.
+- The shared link is now the home page. Facebook had cached a 404 for /questionnaire/ from before it went live, which showed as "Not found · First Rungs".
+- Field pages redesigned: rung number and title only, easiest credentials to aim for, where to meet people, no O*NET codes. Career cards (how hard to get in with a note, pay range, outlook, people who do well, rewards) appear once catalog/career-data.csv exists; how to fetch it waits on Jordan.
+
 ## Sun 6 Dec 2026 — Site: thank-you email for contributors
 - Contributors who give an email on the review or contribution forms now get one thank-you message linking their public issue and the maintainer orientation video (thumbnail with a play button, linked to /contribute/maintain/). `api/_thanks.js`, sent through Resend; off until Jordan adds the account and two Vercel settings (ops/FOR-JORDAN.md, Money and accounts). The message carries none of the sender's words, so a form cannot be used to email someone else arbitrary text. Email hints, the review form and /terms now say one thank-you is sent and there is no mailing list.
 

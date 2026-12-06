@@ -57,3 +57,9 @@ test('no other page links to the app until it is published', { skip: publish }, 
   walk(preview);
   assert.deepEqual(offenders, []);
 });
+
+test('the app sends same-origin cookies with feed requests, so it works behind a protected preview', () => {
+  const js = fs.readFileSync(path.join(appDir, 'app.js'), 'utf8');
+  assert.doesNotMatch(js, /credentials:\s*'omit'/);
+  assert.match(js, /fetch\('\/feed\/v1\/index\.json', \{ credentials: 'same-origin' \}\)/);
+});
