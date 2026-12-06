@@ -1,0 +1,195 @@
+id: food-science
+name: Food Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: food-science
+summary: >
+  The science and technology of food: what food is made of and how it changes,
+  the microbes that make, spoil or endanger it, how it is processed, packaged
+  and kept safe, how people taste it, and how new foods are developed, from a
+  first kitchen experiment to original research and product development at the
+  depth of a thesis master's in food science.
+why_it_matters: >
+  Almost every food people buy has passed through the hands of a food
+  scientist, who made it safe, kept it fresh and made it taste right. Software
+  and AI now suggest formulas and predict how people will like them; the food
+  scientists the field needs are the ones who can design a fair test, judge
+  what the tools and the tasters say, and keep food safe and honestly labeled.
+who_masters:
+  summary: >
+    People who master food science tend to dig into why food behaves as it
+    does, try new ways to make it, think before acting in the kitchen and the
+    lab, measure with care and report results honestly. The work is
+    investigative and practical, and it rewards achievement and an employer
+    that backs its staff with sound training and practices. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 5 the learner asks why food changes and tests a guess, and at rung 80 reads the research on a food science question critically and finds a real gap in it.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner develops a product through several written versions, changing one thing at a time, and at rung 90 leads a development project to a launch-ready product.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 15 the learner checks every taster's allergies before serving, and at rung 35 reads the hazard sections of a safety data sheet and finds the eyewash and exits before working at the bench.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner measures ingredients with a scale and keeps a test fair, and at rung 40 measures pH, sugar and acidity and repeats each measurement.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 10 the learner writes down what really happened even when the result disappoints, and at rung 70 raises a food safety or labeling problem in writing even when it may delay a product.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1012.00, 19-4013.00, 29-1031.00, 19-2031.00, 19-4031.00, 17-2041.00]
+scope: >
+  Food chemistry (water, carbohydrates, proteins, lipids, browning reactions,
+  emulsions, texture), food microbiology and fermentation, food processing and
+  engineering, packaging, sensory evaluation, food safety systems (HACCP and the
+  FDA preventive controls rule), quality assurance, product development, food
+  regulation and labeling, and research methods. Neighbouring ladders: Culinary
+  Arts and Baking and Pastry (cooking and baking craft; this ladder asks why
+  food behaves as it does and how it is made safely at scale), Nutrition (what
+  food does in the body and eating well; this ladder sets no diet or body
+  goals), Chemistry and Biology (general science, with their own lab gates),
+  Food Safety and Handling (the reference ladder for retail food handler and
+  manager certificates under the FDA Food Code) and Food Preservation (home
+  canning, drying and fermenting from tested recipes, with its own canner
+  gates). Rungs 0 to 30 are fine-grained (0, 5, 10, 15, 20, 25, 30) because
+  most learners start with kitchen experiments; the Kitchen Science skill
+  ladder is expected to count toward about rungs 15 to 25. Rung 15 applies the
+  Culinary Arts and Baking and Pastry rung 15 gates (stove, oven, knives) to
+  heated kitchen experiments, with the house allergen rule. Rung 35 applies the
+  Chemistry rung 25 and Biology rung 35 lab gates before the learner works at
+  a food science lab bench without an adult beside them, adding one rule:
+  nothing is tasted at a lab bench. No lab chemicals are used at home and
+  no microbes are cultured at home at any rung while a minor; home ferments
+  follow tested recipes. Zones: explore 0 to 40, commit 50 to 80, master 90
+  and 100. Beyond 100 (a note, not a rung): doctoral research, leading a
+  research group or a company's research and development, and setting food
+  safety policy.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [chemistry, biology, culinary-arts]
+  feeds: [nutrition, food-preservation, baking-and-pastry]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Food and Nutrition or food science project
+    issuer: State 4-H programs through land-grant university Extension (example, Wisconsin 4-H)
+    rung: 30
+    url: https://4h.extension.wisc.edu/projects/family-home-health/food-and-nutrition-project/
+    note: About rungs 10 to 30, depending on the level and whether the project includes a tested product and a taste test. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ServSafe Food Handler
+    issuer: National Restaurant Association
+    rung: 40
+    url: https://www.servsafe.com/ServSafe-Food-Handler
+    note: About this rung for food-safety knowledge only, matching the Culinary Arts placement and the Food Safety and Handling reference ladder. Proposal until a maintainer confirms.
+  - credential: FFA Food Science and Technology Career Development Event (state level)
+    issuer: National FFA Organization and state FFA associations
+    rung: 50
+    url: https://www.ffa.org/?p=172643
+    note: About this rung for a strong team member (objective test, food safety audit, sensory triangle tests and aroma identification, industry math and a team product development exercise). Placings at national level reach toward rung 60. Proposal until the issuer or a maintainer confirms.
+  - credential: Certificate of completion, accredited basic HACCP course
+    issuer: Course providers accredited by the International HACCP Alliance
+    rung: 60
+    url: https://haccpalliance.org/faq/
+    note: About rungs 50 to 60. The Alliance accredits courses and lead instructors, not people; the certificate shows course completion, not competence. Applying HACCP to a real product is what rung 60 asks. Proposal until a maintainer confirms.
+  - credential: Preventive Controls for Human Food training (Preventive Controls Qualified Individual)
+    issuer: Food Safety Preventive Controls Alliance (FSPCA), the standardized curriculum recognized by FDA
+    rung: 70
+    url: https://www.fspca.net/pc-human-food-preventive-controls-qualified-individual
+    note: About rungs 60 to 70. Under the FDA preventive controls rule a person qualifies through standardized training or equivalent job experience; no certificate is legally required, and FDA judges the food safety plan itself (Penn State Extension). Proposal until a maintainer confirms.
+  - credential: Bachelor's degree from an IFT-approved food science program
+    issuer: Universities approved by the Institute of Food Technologists' Higher Education Review Board
+    rung: 70
+    url: https://www.ift.org/community/students/undergraduate-programs
+    note: About this rung on graduation for a strong student with a capstone and an internship. Chemistry places its approved bachelor's at 80 because its 60 and 70 cover first-year and major-level college work; here rung 60 is already upper-level food science coursework, so graduation sits at 70. Proposal until a maintainer confirms.
+  - credential: Certified Culinary Scientist (CCS)
+    issuer: Research Chefs Association Certification Commission
+    rung: 90
+    url: https://culinology.memberclicks.net/certified-culinary-scientist
+    note: About rungs 90 to 100 by scope (a food science degree, food service or culinary experience, years of full-time research and development work and an exam). Usually earned a few years after a bachelor's, so it often comes at or past the top of this scale; listed so working product developers can place themselves. IFT's Certified Food Scientist, once the field's main credential, has been sunset (IFT's CFS page) and is no longer listed. Proposal until the issuer or a maintainer confirms.
+  - credential: Thesis M.S. in food science
+    issuer: Universities with graduate food science programs (example, Oregon State University)
+    rung: 100
+    url: https://foodsci.oregonstate.edu/foodsci/graduate-program-learning-outcomes-ms
+    note: About this rung for a strong graduate; rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Graduate program learning outcomes, M.S. in Food Science and Technology
+    publisher: Oregon State University
+    url: https://foodsci.oregonstate.edu/foodsci/graduate-program-learning-outcomes-ms
+    used_for: defining rung 100 (original research defended in a thesis, experimental design and project management, analytical reasoning about ingredients and food systems, integrity, teaching)
+  - title: IFT undergraduate program approval (Higher Education Review Board)
+    publisher: Institute of Food Technologists
+    url: https://www.ift.org/community/educators/ift-undergraduate-program-approval
+    used_for: rungs 60 and 70 (an IFT-approved bachelor's as the reference degree; the core areas of food chemistry, microbiology, engineering and processing, sensory science, safety and regulation are First Rungs' own summary)
+  - title: IFT-approved undergraduate programs
+    publisher: Institute of Food Technologists
+    url: https://www.ift.org/community/students/undergraduate-programs
+    used_for: placing the approved bachelor's degree at rung 70
+  - title: Become a Certified Culinary Scientist
+    publisher: Research Chefs Association
+    url: https://culinology.memberclicks.net/certified-culinary-scientist
+    used_for: the rung 90 crosswalk (education, culinary and research and development experience routes)
+  - title: Certified Food Scientist (CFS) program page
+    publisher: Institute of Food Technologists
+    url: https://www.ift.org/certification/cfs
+    used_for: confirming the CFS program has been sunset, so it is not crosswalked
+  - title: FSMA Final Rule for Preventive Controls for Human Food
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-preventive-controls-human-food
+    used_for: rungs 70 and 90 (food safety plans, preventive controls, validation and verification)
+  - title: What is a Preventive Controls Qualified Individual?
+    publisher: Penn State Extension
+    url: https://extension.psu.edu/what-is-a-preventive-controls-qualified-individual
+    used_for: the PCQI crosswalk note (qualification by standardized training or experience; what a PCQI prepares and oversees)
+  - title: Preventive Controls for Human Food, PCQI course
+    publisher: Food Safety Preventive Controls Alliance
+    url: https://www.fspca.net/pc-human-food-preventive-controls-qualified-individual
+    used_for: placing the preventive controls training at rung 70
+  - title: Frequently asked questions
+    publisher: International HACCP Alliance
+    url: https://haccpalliance.org/faq/
+    used_for: placing an accredited HACCP course at rung 60 (accreditation of courses and lead instructors; certificates of completion)
+  - title: CDE Q&A, all about Food Science
+    publisher: National FFA Organization
+    url: https://www.ffa.org/?p=172643
+    used_for: rung 50 (the Food Science and Technology CDE's test, food safety audit, sensory, math and product development parts)
+  - title: Food Scientists and Technologists (19-1012.00) and Food Science Technicians (19-4013.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-1012.00
+    used_for: rungs 60 to 100 (analysis, quality, product development and research tasks); not opened while drafting
+  - title: 4-H Food and Nutrition project
+    publisher: Wisconsin 4-H, University of Wisconsin–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/projects/family-home-health/food-and-nutrition-project/
+    used_for: rungs 0 to 30 (youth food projects, from kitchen basics to the science behind them)
+  - title: Guidelines for Chemical Laboratory Safety in Secondary Schools, and safety guidance for middle and high school chemistry
+    publisher: American Chemical Society
+    url: https://www.acs.org/education/policies/middle-and-high-school-chemistry/safety.html
+    used_for: rung 35, which applies the Chemistry rung 25 lab gate
+  - title: Biosafety in Microbiological and Biomedical Laboratories
+    publisher: Centers for Disease Control and Prevention and National Institutes of Health
+    url: https://www.cdc.gov/labs/bmbl/index.html
+    used_for: rung 35, which applies the Biology rung 35 gate (biosafety level 1 for student microbiology)
+  - title: Fermenting
+    publisher: National Center for Home Food Preservation, University of Georgia
+    url: https://nchfp.uga.edu/how/ferment
+    used_for: rung 25 (kitchen ferments from tested recipes only)
+  - title: Food allergies, what you need to know
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
+    used_for: rung 15 allergens and the allergen safety lines at 30 and 50
+  - title: Fact Sheet #58, child labor rules for cooking and baking
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
+    used_for: the rung 60 safety note on power-driven food processing machines (as on Culinary Arts)
+license: CC-BY-4.0

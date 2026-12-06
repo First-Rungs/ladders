@@ -1,0 +1,114 @@
+id: kitchen-science
+name: Kitchen Science
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: kitchen-science
+summary: >
+  Using the kitchen as a first science lab: from watching food change and
+  making a guess, through fair tests that change one thing at a time, to
+  heated experiments with browning, emulsions, gels, crystals and yeast, and a
+  full kitchen investigation with repeated trials, a graph and an honest
+  conclusion.
+why_it_matters: >
+  The kitchen is where most young people first see chemistry and biology at
+  work, with materials that are already in the cupboard. A young person who
+  can plan a fair test, measure carefully, graph the results and say honestly
+  what they show has the habits that every science, including Food Science,
+  is built on, and can judge the claims that websites and AI tools make about
+  food.
+scope: >
+  The scientific method in the kitchen with food-grade materials only:
+  observing and predicting, fair tests with one variable, measuring and
+  recording, dissolving, density, acids and bases with a red cabbage
+  indicator, enzymatic browning, emulsions, gels, crystals of sugar and salt,
+  yeast and the gas it makes, caramelization and the Maillard reaction,
+  graphing results and a science-fair-style kitchen investigation. Counts
+  toward Food Science rung 20. Home ferments (yogurt, sauerkraut), food
+  product development and sensory panels belong to Food Science rungs 25 and
+  30; lab chemicals, lab benches and culturing microbes belong to Food
+  Science rung 35, Chemistry rung 25 and Biology rung 35, and never happen at
+  home on this ladder; cooking technique belongs to Cooking Basics and
+  Culinary Arts; canning belongs to Food Preservation. Heated experiments
+  follow the Culinary Arts rung 15 (stove) and Baking and Pastry rung 15
+  (oven) gates; an adult handles cooked sugar syrup, as on Baking and Pastry
+  rung 70. Cleaning products are never used, tested or mixed. Taste tests
+  ask every taster about allergies first, and a taste test entered in a
+  science fair follows the fair's human participants rules.
+rungs:
+  - slug: observes-and-predicts
+    name: Observes and Predicts
+  - slug: runs-a-fair-test
+    name: Runs a Fair Test
+  - slug: heat-yeast-and-change
+    name: Heat, Yeast and Change
+  - slug: kitchen-investigation
+    name: Plans a Kitchen Investigation
+counts_toward:
+  - ladder: food-science
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [food-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Food Science rungs 0 to 35 and its review
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/food-science/
+    used_for: calibrating the counts_toward rung (fair tests at 10, heat and allergens at 15, browning, emulsions and acidity at 20, ferments at 25, product tests at 30, the lab gate at 35)
+  - title: Cooking and Food Science project ideas
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/science-fair-projects/science-projects/cooking-food-science
+    used_for: the range of kitchen investigations (enzymatic browning, sugar crystals, freezing point, color and taste) at rungs 2 to 4 (cited, never copied)
+  - title: Cabbage pH indicator activity
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/stem-activities/cabbage-pH-indicator
+    used_for: the red cabbage indicator at rung 2; its bleach step is deliberately left out, because this ladder uses food-grade materials only
+  - title: Steps of the scientific method, and What are variables?
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method
+    used_for: question, hypothesis, independent, dependent and controlled variables, and repeated trials (rungs 2 and 4)
+  - title: "The Accidental Scientist: Science of Cooking, Science of Eggs kitchen lab"
+    publisher: Exploratorium
+    url: https://annex.exploratorium.edu/cooking/eggs/kitchenlab.html
+    used_for: emulsions, egg-protein gels and foams, and the vinegar-and-eggshell experiment at rungs 2 and 3
+  - title: Human Participants (ISEF International Rules)
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/human-participants/
+    used_for: rung 4 taste tests (a study in which the student works with other people needs review and approval before it starts, assent from minor participants and written permission from a parent; the self-only exemption covers testing that poses no health or safety hazard). The page does not mention taste tests by name
+  - title: ISEF International Rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/
+    used_for: rung 4 science fair rules in general (hazardous chemicals and activities, adult sponsor); not opened while drafting
+  - title: Guidelines for Chemical Laboratory Safety in Secondary Schools, and safety guidance for middle and high school chemistry
+    publisher: American Chemical Society
+    url: https://www.acs.org/education/policies/middle-and-high-school-chemistry/safety.html
+    used_for: the safety habits on every rung (eye protection when asked, nothing tasted unless the adult says it is food, clean up and wash hands); lab chemicals wait for Chemistry rung 25
+  - title: 4 Steps to Food Safety
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+    used_for: clean, separate, cook and chill for any experiment that is eaten (rungs 1 to 4)
+  - title: "Food Allergies: What You Need to Know"
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
+    used_for: the major allergens and the allergy check before anyone tastes (rungs 3 and 4)
+  - title: Say No to Raw Dough
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/food-safety/foods/no-raw-dough.html
+    used_for: raw flour and raw egg not eaten in yeast and dough experiments (rung 3); not opened while drafting, checked on Food Science
+  - title: 4-H STEM programs
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/stem/
+    used_for: youth science projects through county Extension offices (ways to learn)
+  - title: 4-H Food and Nutrition project
+    publisher: Wisconsin 4-H, University of Wisconsin–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/projects/family-home-health/food-and-nutrition-project/
+    used_for: youth food projects that include the science behind food (rungs 1 to 4)
+license: CC-BY-4.0

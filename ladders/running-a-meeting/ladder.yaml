@@ -1,0 +1,101 @@
+id: running-a-meeting
+name: Running a Meeting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: running-a-meeting
+summary: >
+  Taking part in and running a short, fair meeting: knowing its purpose,
+  writing an agenda, keeping time, taking minutes, chairing, handling motions
+  and votes with basic parliamentary procedure, drawing in quieter voices,
+  running a hybrid or online meeting safely, and following up on action items
+  and on how the meeting went.
+why_it_matters: >
+  Clubs, teams, councils and workplaces make their decisions in meetings. A
+  young person who can run one that starts on time, hears everyone, decides
+  fairly and ends with every task owned is useful to any group they join.
+scope: >
+  Meetings of a youth group, club, class council, team or committee, from
+  taking part as a member to chairing a short meeting and following it up.
+  Basic parliamentary procedure (main motions, seconds, simple amendments,
+  debate, voting, quorum) is taught as a practical tool; full parliamentary
+  law, bylaws writing and serving as a parliamentarian go beyond this skill.
+  Robert's Rules of Order Newly Revised is cited as the most widely used
+  authority in the United States; groups that use another authority or
+  consensus methods use their own rules at the same rungs. Strictly neutral:
+  mentors judge fairness, clarity and conduct, never which side the learner
+  or the group takes. Leading a group over a season belongs to the Leadership
+  field ladder; public meetings of government belong to Civics and
+  Government; formal speeches belong to Public Speaking; formal argument
+  belongs to Debate and Rhetoric.
+rungs:
+  - slug: taking-part
+    name: Taking Part in a Meeting
+  - slug: agenda-time-and-minutes
+    name: Agenda, Time and Minutes
+  - slug: chairing-a-short-meeting
+    name: Chairing a Short Meeting
+  - slug: motions-and-votes
+    name: Motions and Votes
+  - slug: hybrid-meetings-and-follow-through
+    name: Hybrid Meetings and Follow-Through
+counts_toward:
+  - ladder: leadership
+    rung: 30
+  - ladder: civics-and-government
+    rung: 0
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [leadership, civics-and-government, public-speaking, debate-and-rhetoric, planning-a-service-project]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Conduct of Chapter Meetings Leadership Development Event (Chapter Conducting in Texas)
+    issuer: National FFA Organization and state FFA associations
+    rung: 4
+    url: https://texasffa.org/lde-chapter-conducting
+    note: A team holds a mock chapter meeting using parliamentary procedure and answers questions on it; about rung 4, Motions and Votes. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Parliamentary procedure competitive events (FCCLA, FBLA and other career and technical student organizations, supported by the National Association of Parliamentarians)
+    issuer: FCCLA, FBLA and partner youth organizations
+    rung: 4
+    url: https://www.parliamentarians.org/youth-programs
+    note: Team events in conducting a meeting by parliamentary procedure; about rung 4, with the chairing at rung 3. Event names and rules vary by organization and year. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Robert's Rules of Order Newly Revised (12th edition) and its official website
+    publisher: Robert's Rules Association
+    url: https://robertsrules.com/
+    used_for: rung 4 (motions, seconds, debate, voting, quorum, the chair's neutrality) and rung 2 (minutes record what was done, not what was said); cited, never copied
+  - title: Robert's Rules of Order Newly Revised In Brief, 3rd edition
+    publisher: Robert's Rules Association
+    url: https://robertsrules.com/books/newly-revised-3rd-in-brief-edition/
+    used_for: the entry-level reading for rungs 3 and 4; cited, never copied
+  - title: Youth Programs
+    publisher: National Association of Parliamentarians
+    url: https://www.parliamentarians.org/youth-programs
+    used_for: youth parliamentary procedure events run with FCCLA, FBLA, BPA, HOSA and SkillsUSA (rung 4 crosswalk)
+  - title: Parliamentary Procedure Guide (Mass 4-H)
+    publisher: UMass Extension 4-H Youth Development, University of Massachusetts Amherst
+    url: https://www.umass.edu/agriculture-food-environment/mass4h/volunteers/parliamentary-procedure-guide
+    used_for: 4-H club officer roles and order of business (rungs 1 to 4), standing in for 4-H Leadership Development; cited, never copied
+  - title: 4-H programs, including Civic Engagement
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/
+    used_for: youth leadership and civic engagement programs where club meetings are run by youth officers (rungs 1 to 3)
+  - title: Chapter Conducting Leadership Development Event
+    publisher: Texas FFA Association
+    url: https://texasffa.org/lde-chapter-conducting
+    used_for: a youth event built around a mock meeting run by parliamentary procedure (rung 4 crosswalk)
+  - title: Leadership field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/leadership/
+    used_for: calibration against rungs 0 to 40; counts_toward rung 30
+  - title: Civics and Government field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/civics-and-government/
+    used_for: calibration against rungs 0 to 15; counts_toward rung 0; neutrality wording
+license: CC-BY-4.0

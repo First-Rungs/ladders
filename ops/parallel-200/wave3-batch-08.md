@@ -1,0 +1,30 @@
+# Wave three, batch 08: New ladders from degree and career coverage
+
+Owner: parallel drafting thread 08, the same thread that owns `batch-08.md` and `wave2-batch-08.md`. Only this thread edits this file. Work top to bottom.
+
+Why these: `catalog/coverage/new-ladders.csv` lists 79 proposed ladders that close the last gaps in degree coverage (`catalog/coverage/DEGREES.md`) and career coverage. Wave three splits them across the ten drafting threads by row: batch 08 takes data rows 8, 18, 28, 38, 48, 58, 68 and 78. The catalog rows for all eight were added first, in the pull request that added this file.
+
+7 field ladders and 1 skill ladder. Follow the same loop as `README.md` and `WAVE-2.md`: Draft only, independent review, Safety Gates held for Jordan. Every field ladder carries a `who_masters` block (`docs/WHO-MASTERS.md`).
+
+Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[!]` held (review failed twice, or PR left unmerged; reason on the line). Add the PR link and review verdict to the line when you tick it.
+
+## Ladders
+
+1. [ ] `physiology-and-pharmacology` Physiology and Pharmacology (field, authored; Sciences & math; new-ladders row 8; **likely Safety Gate:** lab work with animals and chemicals)
+2. [ ] `optometry-and-vision-care` Optometry and Vision Care (field, authored; Health & care; new-ladders row 18)
+3. [ ] `chiropractic-and-osteopathy` Chiropractic and Osteopathy (field, authored; Health & care; new-ladders row 28; hands-on practice on other people)
+4. [ ] `modeling` Modeling (skill, authored; Arts; counts toward: fashion-design; new-ladders row 38; **likely Safety Gate:** agencies, contracts and photo shoots with minors)
+5. [ ] `gaming-and-recreation-operations` Gaming, Amusement and Recreation Operations (field, authored; Business & money; new-ladders row 48; **likely Safety Gate:** gambling content and minors)
+6. [ ] `precision-instruments-and-horology` Precision Instruments, Watches and Clocks (field, authored; Trades & making; new-ladders row 58)
+7. [ ] `sign-making` Sign Making and Graphics Installation (field, authored; Trades & making; new-ladders row 68; **likely Safety Gate:** ladders and working at height)
+8. [ ] `hunting-and-game-management` Hunting and Game Management (field, authored; Outdoors; new-ladders row 78; **likely Safety Gate:** firearms and hunting, Shooting Sports pattern)
+
+## Held for Jordan
+
+Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once wave three finishes.
+
+## Follow-ups
+
+Shared-file changes this batch needs (back-links on live ladders, ICON-MAP rows, catalog wording, trait tables). The coordinator applies them in the consolidation pass.
+
+## Log

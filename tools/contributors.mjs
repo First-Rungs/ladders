@@ -83,15 +83,16 @@ export function peopleProblems(root) {
     seen.add(k);
     if (typeof p.headline !== 'string' || !p.headline.trim()) out.push(`${at}: headline is required`);
     else if (p.headline.length > 80) out.push(`${at}: headline is over 80 characters`);
-    if (typeof p.summary !== 'string' || !p.summary.trim()) out.push(`${at}: summary is required`);
-    else if (p.summary.length > 200) out.push(`${at}: summary is over 200 characters`);
+    if (p.summary !== undefined && (typeof p.summary !== 'string' || !p.summary.trim())) out.push(`${at}: summary, when given, must be text`);
+    else if (p.summary && p.summary.length > 200) out.push(`${at}: summary is over 200 characters`);
     if (p.linkedin !== undefined && !LINKEDIN.test(String(p.linkedin))) out.push(`${at}: linkedin must be https://www.linkedin.com/in/<id>/`);
     if (typeof p.consent !== 'boolean') out.push(`${at}: consent must be true or false`);
+    if (p.github !== undefined && !/^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/.test(String(p.github))) out.push(`${at}: github must be a GitHub login`);
     if (p.photo !== undefined) {
       if (!PHOTO.test(String(p.photo))) out.push(`${at}: photo must be a file name like jane-doe.webp`);
       else if (!fs.existsSync(path.join(root, 'site', 'public', 'people', p.photo))) out.push(`${at}: photo site/public/people/${p.photo} is missing`);
     }
-    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'photo', 'consent'].includes(x));
+    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'photo', 'github', 'consent'].includes(x));
     if (extra.length) out.push(`${at}: unknown field(s) ${extra.join(', ')}`);
   }
   return out;
@@ -112,3 +113,16 @@ export function domainMaintainers(ladders) {
   return [...byKey.values()];
 }
 export const nameKey = key;
+
+// Reviews credited on ladders: can_dos_reviewed on a person's contributors_and_reviewers entry.
+export function reviewsFor(person, ladders) {
+  const k = key(person.name); const byLadder = {}; let total = 0;
+  for (const l of ladders) {
+    for (const c of l.contributors_and_reviewers || []) {
+      if (c && typeof c === 'object' && key(c.name) === k && Number.isInteger(c.can_dos_reviewed) && c.can_dos_reviewed > 0) {
+        byLadder[l.id] = (byLadder[l.id] || 0) + c.can_dos_reviewed; total += c.can_dos_reviewed;
+      }
+    }
+  }
+  return { reviewed: total, reviewedOn: byLadder };
+}

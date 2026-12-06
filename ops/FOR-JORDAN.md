@@ -2,7 +2,12 @@
 
 Only five kinds of items belong here: rulings; promotion beyond Draft; anything sent in his name; money and accounts; Safety Gates. Each is a concrete question with options and a recommendation. When Jordan answers, move the item to `ops/LOG.md` with the date and his answer.
 
+## Replies to website contributors
+Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) post as written; (b) edit the wording; (c) don't reply.
+
+
 ## Rulings
+
 - **What a reference ladder's rung page holds** (raised 4 Dec 2026 by the Mandarin Chinese draft). You ruled that a reference ladder maps every major standard side by side with no can-dos; the rung page itself was never defined. Options:
   A. No rung pages: the ladder page shows only the side-by-side table of standards.
   B. A light rung page (used in the Mandarin draft): a short summary in our own words, the standards' levels at that rung (linked, built from ladder.yaml), evidence (which tests show it), credentials and ways to learn. No can-dos, no "What it looks like" or "Not yet", since those would end up paraphrasing the standards.
@@ -21,12 +26,24 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
   C. Treat the credentialed veterinary technician as the field's licensed practice: 100 = a technician with a bachelor's and specialist-level depth (Veterinary Technician Specialist preparation), with the DVM past 100. Keeps a license inside 70 to 80, but makes the ladder a veterinary nursing ladder and leaves out the veterinarian the field is named for.
   Recommendation: A, ruled together with the matching Medicine ruling ("Where 100 sits for Medicine", queue item 57). It is the furthest point a highly capable learner reaches on the usual route, the DVM is a professional doctorate deeper than the master's that anchors Nursing 100, the CBVE framework, COE Standard 11, WOAH and RCVS day-one competences define this exact point concretely, and the license follows at graduation rather than years later. Nursing 70 (RN with a bachelor's), Medicine 70 (medical school entry) and Veterinary Medicine 70 (technician credential or DVM entry) then sit at the same point in a learner's schooling, and Veterinary Medicine and Medicine both put the graduating doctor at 100. Draft for queue item 58; see docs/dossiers/veterinary-medicine.md.
 
+- **The First Rungs app: its name** (raised 5 Dec 2026). Options: A. "First Rungs", at firstrungs.org/app/ (used in the draft); B. a separate app name. Recommendation: A, one name for the standard and its free app.
+
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 
 ## Money and accounts
+- **Research storage** (same branch): responses go to `research/questionnaire/` in the private First-Rungs/intake repo using the existing `GITHUB_TOKEN`. If that token was made with Issues permission only, add Contents: Read and write on First-Rungs/intake (GitHub → Settings → Developer settings → Fine-grained tokens → the token → Repository permissions → Contents → Read and write → Update). Until then research sends fail quietly and nothing else breaks.
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
+- **The First Rungs app, later (nothing to do yet):** publishing the web app at firstrungs.org/app/ needs your go-ahead and a legal review first (COPPA and similar laws, the privacy notice). Store builds need an Apple Developer Program account and a Google Play Console account in First Rungs' name; steps will come when the web app is ready. See docs/FAMILY-APP.md section 11.
 - **Create the mailbox conduct@firstrungs.org** (Code of Conduct reporting address) before announcing the repo.
+- **Turn on the contributor thank-you email (Resend account; recommended: yes, free plan).** The forms now send one thank-you message, with the maintainer orientation video, to every contributor who gives an email (code in `api/_thanks.js`). It stays off until two settings exist in Vercel. Options: **A (recommended) Resend, free plan** (3,000 emails a month, 100 a day; the forms already cap themselves at 100 a day; Pro is $20 a month if ever needed). B Postmark. C Amazon SES (cheapest at volume, more setup). Steps for A, on your personal accounts, the same ones that hold the First Rungs Vercel and GitHub:
+  1. Go to resend.com/signup and sign up with your personal email.
+  2. In Resend: Domains → Add Domain → type `firstrungs.org` → Add. Resend shows three or four DNS records.
+  3. In a second tab: namecheap.com → Domain List → Manage next to firstrungs.org → Advanced DNS → Add New Record, once for each record Resend shows (same Type, Host and Value; leave TTL Automatic) → the green tick to save each. Back in Resend, press Verify DNS Records; it can take a few minutes.
+  4. In Resend: API Keys → Create API Key → name `firstrungs-forms`, permission Sending access, domain firstrungs.org → Add → copy the key (shown once).
+  5. vercel.com → project `ladders` → Settings → Environment Variables. Add `RESEND_API_KEY` = the key you copied (tick Sensitive), Environment Production. Add `THANKS_FROM` = `First Rungs <thanks@firstrungs.org>`, Environment Production. Save.
+  6. Deployments → the ⋯ menu on the newest Production deployment → Redeploy.
+  Replies go nowhere until a firstrungs.org mailbox exists; once conduct@ or another mailbox is set up, add `THANKS_REPLY_TO` with that address the same way.
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).
 
 ## Safety Gates

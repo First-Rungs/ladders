@@ -2,7 +2,7 @@
 
 **Status: Draft v0.1.** The core choices are decided (ruled 4 Dec 2026, see [Decided](#15-decided)); the details are open for comment until v1.0. Suggest changes by pull request or at <https://firstrungs.org/contribute/suggest/>. A plain-language summary for parents and mentors is at <https://firstrungs.org/mentor-checks/>; an engineer's adoption guide with tested code is at <https://firstrungs.org/developers/mentor-checks/>.
 
-Mentor Checks are one of First Rungs' three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). First Rungs holds no data about children.
+Mentor Checks are one of First Rungs' three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). First Rungs holds nothing that identifies a child.
 
 ## Conventions
 
@@ -16,7 +16,7 @@ Mentor Checks give the evidence level `mentor-attested` (see the evidence levels
 
 ## 2. Principles
 
-1. **First Rungs holds no data about children.** First Rungs runs no service that receives, stores or forwards requests or records. Everything travels between the parent's app and the mentor's app.
+1. **First Rungs holds nothing that identifies a child.** First Rungs runs no service that receives, stores or forwards requests or records. Everything travels between the parent's app and the mentor's app.
 2. **The parent is in charge.** The parent holds the account, chooses the mentor, consents to every check, and can revoke a mentor at any time.
 3. **Everything goes through the parent.** No mentor discovery, no social features, no messaging between mentor and child.
 4. **Minimal data.** A request carries a nickname the parent chooses for that request, never a full name, birthdate, photo, school or location.
@@ -31,8 +31,8 @@ Mentor Checks give the evidence level `mentor-attested` (see the evidence levels
 |---|---|---|
 | **Parent app** (issuer and holder) | Any app a parent uses, built by an adopter | Creates and signs check requests; receives, verifies and stores check records; lets the parent revoke mentors and delete records. |
 | **Mentor** (attester) | A trusted adult the parent chooses: coach, teacher, neighbour, relative, or another parent | Checks the can-dos and signs the record with a key held on their own device. |
-| **Mentor app** | First Rungs' free reference mentor app (later), or any conforming app, including a parent app acting in mentor mode | Opens requests, shows can-dos and mentor-check lines from the public feed, collects yes / not yet, signs and returns the record. |
-| **First Rungs** | This project | Publishes ladders and the [feed](FEED.md), this spec, the JSON schemas, and (later) the reference mentor app and a validator. Holds no data about children and runs no relay. |
+| **Mentor app** | The First Rungs app (later, [FAMILY-APP.md](FAMILY-APP.md)), or any conforming app, including a parent app acting in mentor mode | Opens requests, shows can-dos and mentor-check lines from the public feed, collects yes / not yet, signs and returns the record. |
+| **First Rungs** | This project | Publishes ladders and the [feed](FEED.md), this spec, the JSON schemas, and (later) the First Rungs app and a validator. Holds nothing that identifies a child and runs no relay. |
 
 A parent in one app can also be a mentor for another family's child. In that role they are a mentor like any other: they get only what that family's request contains, and their own family's data is never part of it.
 
@@ -42,7 +42,7 @@ A parent in one app can also be a mentor for another family's child. In that rol
 2. **Parent shares.** The parent sends the request to the mentor themselves, by link or QR code, through whatever channel they already use with that adult. The protocol has no delivery service. A link MUST carry the whole request in its fragment (`#r=` followed by the base64url of the request's UTF-8 JSON), and a QR code carries that same link. Browsers never send the fragment to a web server, so it does not reach server logs or the link previews that chat apps fetch, and the mentor app can open it with no signal. A page that reads the fragment MUST NOT load third-party scripts (analytics often record the full address, fragment included) and SHOULD clear the fragment from the address bar once read. (Hosting the request at a short URL on the parent app's server is not part of v0.1.)
 3. **Mentor opens it.** The mentor's app verifies the request's signature and expiry (the signature shows the request was not changed after signing; it does not prove which app or parent sent it, because the key travels in the request. The mentor trusts it because it came from a parent they know), then fetches each can-do's text, facet and mentor-check line, and any Safety Gate on its rung, from the public feed by ladder ID. It SHOULD warn if the feed's `content_hash` differs from the request's, and MUST show the wording of the version in the request when it has it cached.
 4. **The mentor checks.** For each can-do, the mentor marks **yes** or **not yet**, with an optional short note (280 characters at most). For a gated can-do, the mentor MUST affirm the gate first (section 8). The mentor app SHOULD remind the mentor that notes go to the parent, and ask them to leave out the child's name, school and any place.
-5. **Mentor's app returns a signed check record.** It POSTs the record (as JSON) to the request's `return.url` when online, or shows it as a QR code (or saves a file) holding the record's JSON for the parent's app to scan or import when offline. One QR code holds under 3 KB, so a record with many notes may not fit; the mentor app then offers a file or waits for a signal.
+5. **Mentor's app returns a signed check record.** It POSTs the record (as JSON) to the request's `return.url` when online, or shows it as a QR code (or saves a file) holding the record's JSON for the parent's app to scan or import when offline. When the request offers `link`, the mentor app can also give the record back as a link the mentor sends to the parent through the channel the request came by: the request's `return.link` followed by `#k=` and the record's JSON (UTF-8) compressed with raw DEFLATE and encoded as base64url without padding, as a Climb Card link is (section 12). As with requests, the fragment never reaches a server. The page at `return.link` MUST NOT load third-party scripts and SHOULD clear the fragment once read, as in step 2, and MUST refuse payloads over the Climb Card limits (section 12). The mentor app SHOULD tell the mentor that the link carries their notes through the chat or mail service they send it by. One QR code holds under 3 KB, so a record with many notes may not fit; the mentor app then offers a file or waits for a signal.
 6. **Parent confirms and stores.** The parent's app verifies the record (section 6), shows it to the parent, and stores it only after the parent confirms. The child sees the result through the parent's app.
 
 A mentor app MUST NOT keep requests or records after handing a record back, except an unsent record waiting for the parent to scan it, which it MUST delete once delivered or after the request expires.
@@ -68,7 +68,7 @@ The examples are really signed with throwaway keys by `tools/mentor-check-exampl
 | `can_do_ids` | 1 to 30 can-do IDs, all on that ladder |
 | `kid_nickname` | 1 to 24 characters, chosen by the parent for this request |
 | `created_at`, `expires_at` | Requests are open 14 days by default (`expires_at` 14 days after `created_at`). The parent can extend a request to at most 30 days after its creation: the parent app re-signs it with the same `request_id` and `created_at` and a later `expires_at`, and the parent shares the new link. Only one record per `request_id` is accepted, whichever version it answers. |
-| `return` | `methods` (`https`, `qr`, `file`) and, when `https` is offered, a single-use `url` with no query string or fragment, and nothing about the child in its path |
+| `return` | `methods` (`https`, `qr`, `file`, `link`); when `https` is offered, a single-use `url` with no query string or fragment, and nothing about the child in its path; when `link` is offered, `link`: the parent app's page that opens returned records, with no query string or fragment (added 5 Dec 2026 for the First Rungs app, [FAMILY-APP.md](FAMILY-APP.md)) |
 | `proof` | `alg` (`Ed25519`), `created`, `signature` |
 
 ### Check record
@@ -92,7 +92,7 @@ A record MAY cover fewer can-dos than requested (the mentor only saw some). It M
 - **Keys.** Each mentor app generates an Ed25519 key pair on the device the first time it is used. The private key MUST NOT leave the device. Each parent app holds its own signing key. Keys are shown as JWKs (`kty: OKP`, `crv: Ed25519`).
 - **Format (decided for v0.1).** A simple Ed25519 signature over canonical JSON, as below. Alignment with W3C Verifiable Credentials and Open Badges 3.0 is the plan for v0.2 (see the end of this section).
 - **What is signed.** The signature covers the canonical JSON of the whole document without its `proof` member, encoded as UTF-8: object keys sorted by UTF-16 code units, no whitespace, strings escaped as ECMAScript's `JSON.stringify` does. These documents hold no numbers, so this is the same output as RFC 8785, the JSON Canonicalization Scheme (<https://www.rfc-editor.org/rfc/rfc8785>), and a JCS library can be used. (Candidate for v0.2: name RFC 8785 as the rule.)
-- **The card form of a record (decided).** Notes are for the parent and never go on a Climb Card (section 12). A record's *card form* is the record without `proof`, without `card_proof`, and with the `note` member removed from every result. When any result has a note, the mentor app SHOULD sign the card form first and put that signature in `card_proof`, then sign the whole record, `card_proof` included, as `proof` by the rule above (a record with notes and no `card_proof` stays valid, but cannot go on a Climb Card). The reference mentor app always does. When no result has a note, the card form is the record itself and `proof` already covers it, so `card_proof` is left out. A parent app SHOULD check `card_proof` when it receives a record, so a card made later never fails.
+- **The card form of a record (decided).** Notes are for the parent and never go on a Climb Card (section 12). A record's *card form* is the record without `proof`, without `card_proof`, and with the `note` member removed from every result. When any result has a note, the mentor app SHOULD sign the card form first and put that signature in `card_proof`, then sign the whole record, `card_proof` included, as `proof` by the rule above (a record with notes and no `card_proof` stays valid, but cannot go on a Climb Card). The First Rungs app always does. When no result has a note, the card form is the record itself and `proof` already covers it, so `card_proof` is left out. A parent app SHOULD check `card_proof` when it receives a record, so a card made later never fails.
 - **Verifying a record.** The parent app MUST check that: the signature verifies with `mentor.public_key`; `request_hash` matches a request it issued and has not yet answered, and `request_id` matches that request; `issuer_app_id`, `ladder` and `kid_nickname` match that request; every `can_do_id` was requested; `created_at` falls between the request's `created_at` and `expires_at`, and the parent app itself received the record before `expires_at` (the mentor's clock is not trusted on its own); every gated can-do carries an affirmed `safety_gate` (section 8). A record that fails any check is shown to the parent with the reason, never dropped silently and never stored as valid.
 - **Knowing the mentor.** The protocol does not vouch for anyone. The parent knows who they sent the request to. A parent app SHOULD remember a mentor's public key after the first record and show a clear warning if a later record from "the same" mentor arrives with a different key. A request does not name its mentor, so anyone who gets the link can answer it; the parent sees the mentor's display name before confirming, and SHOULD be able to reject a record and send a fresh request. A parent app MAY show a short fingerprint of the mentor's key that the parent and mentor can compare in person.
 - **Lost or changed keys.** A mentor who loses or replaces their device gets a new key. Records they already signed still verify, because each carries its own public key; the parent app shows the key-change warning on the next record, and the parent confirms with the mentor in person or by a channel they already trust. A parent app that loses its signing key makes a new one for new requests; open requests can still be answered, because records are matched by `request_hash`, not by the app's key. A parent app that loses its stored requests cannot verify records for them, and sends new requests. If a mentor's key may have been stolen, the parent treats it as revoked (section 9) and decides which past records from it to keep.
@@ -123,21 +123,22 @@ A record names the exact ladder `version` and `content_hash` it was made against
 - **Patch and minor versions:** records stay valid as they are. Can-do IDs do not change within a major version.
 - **Major versions:** the parent app migrates credit with the feed's `rescale_map`: a `yes` on `old_id` counts for each `new_id` it maps to (an `old_id` that was split appears on more than one row); a `new_id` of `retired` keeps the record on file but stops showing it. Move credit by ID only; `wording` is a note for people. `not yet` results are not migrated. The original signed record is never edited; the app stores its migration alongside it. The feed carries only the latest map, so a parent app SHOULD keep each `rescale_map` it sees, to chain them for a record more than one major version behind.
 - **Requests in flight:** a mentor app SHOULD still accept a request whose ladder has since had a patch or minor release, and SHOULD tell the mentor to ask the parent for a new request when a major release has replaced it.
-- **The protocol itself** is versioned in `protocol`. v0.x may change incompatibly; from v1.0, breaking changes ship as a new protocol version alongside the old one.
+- **The protocol itself** is versioned in `protocol`. v0.x may change incompatibly (for example, requests offering `link`, added 5 Dec 2026, fail the earlier request schema, and mentor apps SHOULD update); from v1.0, breaking changes ship as a new protocol version alongside the old one.
 
 ## 8. Safety Gates
 
-Some can-dos carry a **Safety Gate**: in the feed, each rung's `safety` list holds `{ can_do, why }` entries, and a can-do is gated when its ID appears there. A qualified adult should teach the skill, watch it done and confirm it before the learner tries it alone. See <https://firstrungs.org/safety/>.
+Some can-dos carry a **Safety Gate**: in the feed, each rung's `safety` list holds `{ can_do, why }` entries, and a can-do is gated when its ID appears there, unless the entry has `tier: note`, which marks a note for parents rather than a gate. A qualified adult should teach the skill, watch it done and confirm it before the learner tries it alone. See <https://firstrungs.org/safety/>.
 
 - Before a mentor can mark a gated can-do, the mentor app MUST show the gate's `why` from the feed and ask the mentor to affirm that they meet its qualified-adult condition (for example, a certified lifeguard or climbing instructor).
+- An app MAY ask for one affirmation that covers every standard gate on one version of one ladder. It SHOULD ask again on each check for a high-risk gate: one with `tier: gate` (a rung schema field the Safety Gates audit is adding) or, until content is tagged, one whose `why` opens with "Safety Gate.".
 - The record then carries `safety_gate: { affirmed: true, statement }`, where `statement` is the affirmation the mentor saw.
 - A parent app MUST reject a result on a gated can-do without an affirmed gate, and tell the parent why. It MUST treat a can-do as gated if it is gated in the ladder version named in the record or in the current feed, so a record pinned to an older version cannot skip a gate added since. The same applies to any app importing a record (section 11).
 - A Mentor Check never replaces the gate, the qualified adult, local rules or the adopting program's own safety duties. A `yes` says what one adult saw on one day.
 
 ## 9. Revocation and deletion
 
-- **Revoking a mentor.** The parent can revoke a mentor at any time. The parent app MUST then reject any further records signed with that mentor's key, and MUST invalidate that mentor's open requests (their return URLs stop accepting). Because a mentor is known only by a key and a name, revoking also means the parent app stops offering that mentor for new requests; a record from a new key always shows the new-mentor warning. The parent chooses whether past records from that mentor stay or go.
-- **Withdrawing a request.** The parent can cancel an unanswered request; its return URL stops accepting.
+- **Revoking a mentor.** The parent can revoke a mentor at any time. The parent app MUST then reject any further records signed with that mentor's key, and MUST invalidate that mentor's open requests (their return URLs stop accepting, and the parent app refuses any record that answers them, by whatever method it arrives). Because a mentor is known only by a key and a name, revoking also means the parent app stops offering that mentor for new requests; a record from a new key always shows the new-mentor warning. The parent chooses whether past records from that mentor stay or go.
+- **Withdrawing a request.** The parent can cancel an unanswered request; its return URL stops accepting, and the parent app refuses any record that answers it, by whatever method it arrives.
 - **Deleting records.** The family can delete any record at any time, and the parent app MUST delete it fully, including copies on its servers, within 30 days.
 - **Mentors.** The mentor app holds nothing to delete after hand-off. A mentor can delete their key; records already signed stay valid.
 - There is no central revocation list, because there is no central service.
@@ -262,14 +263,14 @@ Recommended by the coordinator and adopted on 4 Dec 2026, pending the maintainer
 | Level | Who | Must |
 |---|---|---|
 | **Reader** | Any app | Read, verify and display records (sections 5–8), including Safety Gate checks; never alter a signed record. |
-| **Parent app** | Adopter apps | Reader, plus issue requests, receive records by at least `https` and one offline method, and meet sections 8–11. |
+| **Parent app** | Adopter apps | Reader, plus issue requests, receive records by at least one offline method (`qr` or `file`) and SHOULD offer `https` or `link` for mentors who are not in the room, and meet sections 8–11. (Until 5 Dec 2026 this required `https`; relaxed so a parent app with no server, such as the First Rungs app, can conform.) |
 | **Mentor app** | Reference app, or a parent app in mentor mode | Open requests, read the feed, enforce Safety Gate affirmation, sign and return records by every method the request offers that the device supports, and meet section 10. |
 
 Self-declared for now. Once the validator exists, a conforming app SHOULD pass it.
 
 ## 14. What First Rungs will ship later
 
-- **A reference mentor app:** an offline-capable web app first (decided), free, open source, deliberately simple, no account, no ads, no tracking; works offline after it has the ladder cached. Native apps may follow.
+- **The First Rungs app** (replaces the reference mentor app, decided 5 Dec 2026): one free, open-source app with a parent side and a mentor side, an offline-capable web app first, no account, no ads, no tracking. Native apps may follow. Spec: [FAMILY-APP.md](FAMILY-APP.md); the learner record and parent checks it adds: [LEARNER-RECORD.md](LEARNER-RECORD.md).
 - **A validator in `tools/`:** checks requests and records against the schemas, verifies signatures, and checks can-do IDs, gates and versions against the feed.
 - **Test vectors:** more signed examples, including gated can-dos and a major-version migration.
 
@@ -280,7 +281,7 @@ Ruled by the maintainer on 4 Dec 2026, and reflected in the sections above:
 1. **Signing format:** a simple Ed25519 JSON signature in v0.1 (section 6). W3C Verifiable Credentials 2.0 and Open Badges 3.0 alignment comes in v0.2.
 2. **Request hand-off:** the whole request is carried in the link fragment, so it works offline and never touches a server (section 4). No hosted short URLs in v0.1.
 3. **Expiry:** requests are open 14 days by default, extendable to 30 days at most (section 5).
-4. **Reference mentor app:** an offline-capable web app first (section 14).
+4. **Reference mentor app:** an offline-capable web app first (section 14). (5 Dec 2026: now the First Rungs app, with parent and mentor sides, section 14.)
 5. **Climb Card records bound to the nickname (now):** a check counts on a card only when the nickname in its signed record matches the card's; mismatched checks show as **Not this card's** (section 12).
 6. **Checks bound to the family app's key (v0.2, soon):** each check will be tied to the requesting family app's key, so only that family can put it on a card (section 17).
 

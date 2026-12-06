@@ -1,6 +1,6 @@
 # The First Rungs ladder feed
 
-First Rungs is open ladders for every field, checked by mentors you trust. It has three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). This feed serves the first and underpins the other two: Mentor Check requests and records name can-dos by the IDs published here. First Rungs holds no data about children.
+First Rungs is open ladders for every field, checked by mentors you trust. It has three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). This feed serves the first and underpins the other two: Mentor Check requests and records name can-dos by the IDs published here. First Rungs holds nothing that identifies a child.
 
 Apps, programs and other adopters can keep their copy of First Rungs ladders in sync automatically. The feed is static JSON, rebuilt every time a change merges, and free to use under the ladders' license (CC BY 4.0: credit First Rungs and link firstrungs.org).
 
@@ -12,7 +12,7 @@ The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY in this document are to
 
 | URL | What it holds |
 |---|---|
-| `https://firstrungs.org/feed/v1/index.json` | Every published ladder: `id`, `name`, `size`, `kind`, `status`, `version`, `can_do_count`, `icon_url`, `page_url`, `json_url`, `content_hash` |
+| `https://firstrungs.org/feed/v1/index.json` | Every published ladder: `id`, `name`, `size`, `kind`, `status`, `version`, `family` (category; skill ladders with no category show "More ladders"), `breadth` (field ladders, 0–100: how broadly the field applies to people; see `catalog/BREADTH.md`), `can_do_count`, `icon_url`, `page_url`, `json_url`, `content_hash` |
 | `https://firstrungs.org/feed/v1/ladders/<id>.json` | One whole ladder: `ladder` (the header from `ladder.yaml`), `rungs` (every rung's front matter: can-dos with IDs, facets, text and mentor checks; prerequisites, next, safety, credentials, ways to learn; plus `sections`: summary, what it looks like, evidence, not yet), `icon_url`, `page_url`, `rescale_map`, `changelog` |
 
 Responses allow cross-origin requests and MAY be cached for five minutes.

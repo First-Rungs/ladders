@@ -1,0 +1,247 @@
+id: firefighting
+name: Firefighting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Protecting people and property from fire and other emergencies, from knowing
+  how to get out and get help, through fire science, home fire safety,
+  extinguishers and community risk reduction, through a youth fire service
+  program, to certified Firefighter I and II with an EMT license, driving and
+  teaching, and at the top a master firefighter ready to be a company officer,
+  with a degree in fire science or fire protection engineering behind them.
+why_it_matters: >
+  Most of the fire service's work is preventing fires and helping people on
+  their worst day. A young person who learns how fire behaves, keeps a
+  household and a community safer, and trains with discipline inside a youth
+  program builds habits that last a lifetime, in the fire service or out of it.
+who_masters:
+  summary: >
+    People who master firefighting tend to keep their composure, stay steady
+    under pressure, take the lead when a crew needs it, act honestly and follow
+    through on every safety rule. The work is mostly practical and physical,
+    done in close teams, and it rewards achievement and a workplace that stands
+    behind its people. These habits grow from the first home fire drill to the
+    officer's seat, through practice on the rungs.
+  habits:
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 20 the learner chooses to leave and call for help and explains that choice calmly to someone who wants to fight the fire, and at rung 70 drives with restraint, putting safety ahead of speed.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 15 the learner leads a household drill started by the smoke alarm at night, and at rung 50 works calls as a crew member in full protective gear and breathing apparatus.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner helps a newer member learn the drills, and at rung 90 serves as acting officer of a company at a first-alarm fire.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 5 the learner tells an adult about a fire hazard even when it might get someone in trouble, and at rung 90 owns the crew's decisions and runs an honest after-action review.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 35 the learner follows instructions at drills the first time and keeps the program's accountability rules, and at rung 50 keeps personal accountability on every call.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [33-2011.00, 33-2021.00]
+scope: >
+  Fire science (the fire triangle and tetrahedron, heat transfer, fire behaviour
+  in buildings), home fire safety, smoke alarms and escape planning,
+  extinguishers and when to leave instead, fire safety in public buildings,
+  community risk reduction and public education, youth fire service programs
+  (Fire and EMS Exploring, junior firefighter and cadet programs), and the
+  career and volunteer fire service: Firefighter I and II and driver/operator
+  (NFPA 1010, which consolidated NFPA 1001, 1002, 1003 and 1005), hazardous
+  materials awareness and operations (NFPA 470, which took in NFPA 472 and
+  1072), EMT, Fire Instructor and Fire Officer (NFPA 1020), technical rescue at
+  operations level, and fire science and fire protection engineering degrees.
+  Rungs 0 to 30 are learned at home, at school and at events run by a fire
+  department or the Red Cross; no can-do there lights a fire or fights one, and
+  extinguisher practice uses only training extinguishers and simulators with a
+  qualified trainer in charge. Rung 35 is a Safety Gate: youth fire service
+  work happens only as a registered member of a recognized program, under its
+  qualified instructors, within the department's procedures, state law and
+  federal child labor rules where they apply (29 CFR 570, whose hazardous
+  occupations orders bar the employment of minors in forest firefighting and
+  in most driving on public roads); live
+  fire, breathing apparatus in a hazardous atmosphere, apparatus driving and
+  entry into burning buildings come only with adult certification in
+  certified training and as a member of a department. Household fire safety in
+  depth belongs to the Fire Safety, Home Fire Escape Planning and Fire
+  Extinguisher Use skill ladders; campfires to Fire Building; patient care to
+  First Aid and Emergency Medical Services; disaster management to Emergency
+  Management; wildland fire as a career to a later ladder. Master level: 100
+  is a highly capable firefighter ready to be a company officer (Firefighter
+  II, EMT, hazmat operations, driver/operator, Fire Instructor I and Fire
+  Officer I, with a bachelor's degree in fire science, fire administration or
+  fire protection engineering). Firefighter II with EMT, the base most
+  departments hire to, sits at 60, and a working driver/operator at 70.
+  Beyond 100 (a note, not a rung): chief officer roles, executive fire officer
+  programs, a master's in fire protection engineering with a professional
+  engineer license, and fire research.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [fire-safety, first-aid]
+  feeds: [home-escape-planning, fire-extinguisher-use, emergency-medical-services, emergency-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Fire Safety merit badge
+    issuer: Scouting America
+    rung: 25
+    url: https://www.scouting.org/merit-badges/fire-safety/
+    note: About this rung. The badge's own requirements include lighting and putting out small fires under its counselor; those parts run under the program's own rules and are outside this ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Or the American Heart Association Heartsaver card (same place as Emergency Management and Emergency Medical Services 30).
+  - credential: IS-100.C, Introduction to the Incident Command System
+    issuer: FEMA Emergency Management Institute
+    rung: 30
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+    note: Calibration, Emergency Management places it at 25 as that field's first credential; here it comes with community risk reduction at 30. Emergency Medical Services places it at 65 as one small part of a licensed role.
+  - credential: Emergency Preparedness merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/emergency-preparedness
+    note: About this rung (same place as Emergency Management and Emergency Medical Services). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Fire and EMS Exploring post or junior firefighter program membership
+    issuer: Learning for Life (Exploring); local fire departments (junior and cadet programs)
+    rung: 35
+    url: https://www.exploring.org/fire-ems/
+    note: Membership, not certification. Required at this rung (or a school fire science program). Programs set their own grade and age range and follow state law.
+  - credential: IS-700.B, An Introduction to the National Incident Management System
+    issuer: FEMA Emergency Management Institute
+    rung: 40
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
+    note: Calibration, Emergency Management places it at 30 as a community preparedness credential and Emergency Medical Services at 65; here it marks a trusted youth member preparing for Firefighter I.
+  - credential: Firefighter I certification (NFPA 1010)
+    issuer: State fire training agencies (nationally accredited certification programs)
+    rung: 50
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1010-standard-development/1010
+    note: NFPA 1010 consolidated NFPA 1001 (Firefighter), 1002 (Driver/Operator), 1003 (Airport) and 1005 (Marine). Earned through an accredited academy, including live-fire training under certified instructors. States set minimum ages. Required at this rung.
+  - credential: Hazardous materials awareness and operations (NFPA 470)
+    issuer: State fire training agencies and departments
+    rung: 50
+    url: https://www.fireengineering.com/fire-prevention-protection/nfpa-470-the-new-old-hazmat-standards/
+    note: NFPA 470 took in NFPA 472, 473 and 1072; the link is a trade article explaining the change. Usually taught within the Firefighter I academy. Required at this rung.
+  - credential: Firefighter II certification (NFPA 1010)
+    issuer: State fire training agencies (nationally accredited certification programs)
+    rung: 60
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1010-standard-development/1010
+    note: Required at this rung.
+  - credential: Emergency Medical Technician (EMT) certification and state EMT license
+    issuer: National Registry of Emergency Medical Technicians; each state EMS office
+    rung: 60
+    url: https://www.nremt.org/EMT/Certification
+    note: Same rung as Emergency Medical Services 60. Many departments require it to hire. Required at this rung.
+  - credential: Firefighter Type 2 (FFT2), wildland
+    issuer: National Wildfire Coordinating Group
+    rung: 60
+    url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
+    note: Optional for departments with wildland response. Federal hazardous occupations orders bar the employment of minors in forest firefighting.
+  - credential: Driver/Operator, Pumper (NFPA 1010)
+    issuer: State fire training agencies (nationally accredited certification programs)
+    rung: 70
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1010-standard-development/1010
+    note: After the department's emergency vehicle driver training; some states also ask for a commercial license or firefighter endorsement. Required at this rung.
+  - credential: Fire Instructor I (NFPA 1020)
+    issuer: State fire training agencies (nationally accredited certification programs)
+    rung: 80
+    url: https://webstore.ansi.org/standards/nfpa/nfpa10202025
+    note: NFPA 1020 holds the Fire and Emergency Services Instructor, Fire Officer and EMS Officer professional qualifications; it consolidated NFPA 1041 (instructor) and NFPA 1021 (fire officer). Required at this rung.
+  - credential: Associate degree in fire science or fire technology
+    issuer: Colleges
+    rung: 80
+    note: Or equivalent progress toward a bachelor's. Required at this rung.
+  - credential: Fire Officer I (NFPA 1020)
+    issuer: State fire training agencies (nationally accredited certification programs)
+    rung: 100
+    url: https://webstore.ansi.org/standards/nfpa/nfpa10202025
+    note: Training at 90 (acting officer), certification at 100. Required at this rung.
+  - credential: Bachelor's degree in fire science, fire administration or fire protection engineering
+    issuer: Colleges and universities
+    rung: 100
+    url: https://www.bls.gov/ooh/protective-service/firefighters.htm
+    note: The BLS notes that promotion beyond battalion chief often requires a bachelor's degree, preferably in fire science, public administration or a related field. Required at this rung.
+  - credential: Fire Protection Engineering, M.S. or M.Eng.
+    issuer: University of Maryland (one example)
+    rung: 100
+    url: https://academiccatalog.umd.edu/graduate/programs/fire-protection-engineering-enfp/
+    note: The engineering route to master's depth; meets the degree can-do at 100 for a learner who also holds the fire service certifications. Often at or after 100. Not required.
+sources:
+  - title: NFPA 1010 standard development page
+    publisher: National Fire Protection Association (NFPA)
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1010-standard-development/1010
+    used_for: current naming of the firefighter and driver/operator professional qualifications (rungs 50 to 70); cited, never copied
+  - title: 'NFPA 1010: Leading the charge toward standardized, all-hazards firefighter training'
+    publisher: International Association of Fire Chiefs
+    url: https://www.iafc.org/topics-and-tools/resources/resource/nfpa-1010-leading-the-charge-toward-standardized-all-hazards-firefighter-training
+    used_for: NFPA 1010 consolidating NFPA 1001, 1002, 1003 and 1005
+  - title: NFPA 1020-2025 listing
+    publisher: ANSI Webstore
+    url: https://webstore.ansi.org/standards/nfpa/nfpa10202025
+    used_for: the title of NFPA 1020 (instructor, fire officer and EMS officer professional qualifications) at rungs 80 to 100
+  - title: 'NFPA 470: The new old hazardous materials response standards'
+    publisher: Fire Engineering
+    url: https://www.fireengineering.com/fire-prevention-protection/nfpa-470-the-new-old-hazmat-standards/
+    used_for: NFPA 470 containing NFPA 472, 473 and 1072; awareness, operations and technician levels (rungs 50 and 70)
+  - title: Firefighters, Occupational Outlook Handbook
+    publisher: US Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/protective-service/firefighters.htm
+    used_for: hiring requirements (academy, EMT, written and physical tests), advancement from engineer to chief, and the bachelor's degree for senior promotion (rungs 40 to 100)
+  - title: Fire Protection Engineering (M.S. and M.Eng.)
+    publisher: University of Maryland
+    url: https://academiccatalog.umd.edu/graduate/programs/fire-protection-engineering-enfp/
+    used_for: the engineering route to master's depth at and beyond 100
+  - title: Child labor provisions for nonagricultural occupations, Fact Sheet 43
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: the Safety Gate at 35 (hazardous occupations orders on forest firefighting and driving; limits on younger teens)
+  - title: 29 CFR Part 570, Subpart C (occupations for minors 14 and 15)
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C
+    used_for: the Safety Gate at 35 (the list of permitted occupations does not include firefighting)
+  - title: Guidance for junior firefighter safety and health
+    publisher: US Fire Administration (from NIOSH fatality investigations)
+    url: https://www.usfa.fema.gov/blog/guidance-for-junior-firefighter-safety-and-health/
+    used_for: the Safety Gate at 35 and 40 (follow child labor laws in procedures; proper protective equipment)
+  - title: National Junior Firefighter Program, resources for departments
+    publisher: National Volunteer Fire Council
+    url: https://www.nvfc.org/national-junior-firefighter-program-resources-for-departments/
+    used_for: junior firefighter programs, parental consent and state child labor rules (rungs 35 and 40)
+  - title: Fire and EMS Career Exploring
+    publisher: Learning for Life
+    url: https://www.exploring.org/fire-ems/
+    used_for: youth program from middle school up, classroom and hands-on training at stations and training centers (rungs 35 and 40)
+  - title: Fire Safety merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/fire-safety/
+    used_for: youth finishing level near rung 25; cited, never copied
+  - title: Escape planning and Smoke alarms
+    publisher: National Fire Protection Association (NFPA)
+    url: https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning
+    used_for: rungs 10 and 15 (pages reused from reviewed live ladders)
+  - title: Home fires
+    publisher: US Fire Administration (FEMA)
+    url: https://www.usfa.fema.gov/prevention/home-fires/
+    used_for: home fire prevention at rungs 5 to 25
+  - title: Home fire preparedness
+    publisher: American Red Cross
+    url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire.html
+    used_for: alarms, short escape time and practising the plan (rungs 10 and 15)
+  - title: Sparky.org
+    publisher: National Fire Protection Association (NFPA)
+    url: https://www.sparky.org/
+    used_for: youth fire safety education at rungs 0 to 25
+  - title: Fire Safety, Emergency Management and Emergency Medical Services ladders
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/emergency-management/
+    used_for: calibration (fine rungs 0 to 30, the no-live-fire extinguisher gate, the youth-program gate pattern, EMT at 60, shared credential placements)
+license: CC-BY-4.0

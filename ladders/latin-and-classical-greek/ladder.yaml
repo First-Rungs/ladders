@@ -1,0 +1,112 @@
+id: latin-and-classical-greek
+name: Latin and Classical Greek
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: latin-and-classical-greek
+summary: >
+  Reading the languages of ancient Rome and Greece: from noticing Latin mottos
+  and Greek letters, through simple sentences, adapted stories and the whole
+  grammar, to authentic authors read with a commentary, set texts analysed and
+  essays written, to reading at sight, composing, researching and teaching, at
+  the level of a highly capable early-career classicist or master teacher.
+why_it_matters: >
+  Latin and Greek carry two thousand years of literature, history, philosophy,
+  science and law, and give English much of its vocabulary. Reading them
+  closely trains attention to grammar, evidence and meaning. Machines can now
+  produce rough translations, so the people who matter are those who can read
+  the original, judge a translation and explain what a text really says.
+who_masters:
+  summary: >
+    People who master Latin and Classical Greek tend to ask why a form or a
+    word works as it does, stay with a hard passage when its meaning is not
+    yet clear, check every ending before settling on a reading, and keep a
+    steady reading habit over years. The work rewards independent study and
+    achievement and fills the day with reading, translating, looking things
+    up and explaining texts to others. These habits are built on the rungs
+    through practice, not given at the start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks what an old word means at rung 0, looks up names in a classical dictionary at rung 30, and writes a research paper from the original language and scholarship at rung 80.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 25 the learner keeps going through a hard passage using context, at rung 60 reads unseen passages at sight with a few notes, and at rung 80 reads moderately difficult passages at sight in both languages.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner translates a passage showing how each form fits, and at rung 40 checks a machine or published translation against the original for misread forms.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner practises a word list a few times a week at rung 10, keeps a weekly reading habit of set lines at rung 50, and reads widely across authors with a lexicon at rung 70.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-1124.00, 19-3093.00, 19-3091.00, 25-4012.00, 27-3091.00, 23-1011.00]
+scope: >
+  Reading, understanding, translating and, at the higher rungs, composing and
+  teaching classical Latin and Ancient Greek (Attic and Homeric), with the
+  history, culture and literature needed to read them well. A learner can
+  climb in Latin, in Greek or in both; from rung 25 the can-dos name either
+  language, and from rung 80 both languages are expected, one at a lower level
+  if needed. Myths as stories belong to the Greek and Roman Mythology skill
+  ladder; English words from Latin and Greek roots to the Latin and Greek Word
+  Roots skill ladder; Modern Greek and Church or medieval Latin as living or
+  later languages to their own ladders; archaeology to Archaeology.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [reading, history]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: National Latin Exam, Introduction to Latin
+    issuer: American Classical League and National Junior Classical League
+    rung: 20
+    url: https://www.nle.org/Exams/What-is-the-National-Latin-Exam
+    note: About this rung for a strong result. Beginning sits at about 30, Intermediate at about 40, Advanced Prose or Poetry at about 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Greek Exam, Introduction
+    issuer: American Classical League and National Junior Classical League
+    rung: 30
+    url: https://aclclassics.org/Exams/National-Greek-Exam
+    note: About this rung for a strong result. Beginning sits at about 40, Intermediate at about 50, the Homeric exams at about 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Latin exam
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-latin
+    note: About this rung for a strong score (set passages of Vergil's Aeneid and Pliny the Younger's letters, sight reading, translation and analysis). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: What is the National Latin Exam
+    publisher: American Classical League and National Junior Classical League
+    url: https://www.nle.org/Exams/What-is-the-National-Latin-Exam
+    used_for: the eight National Latin Exam levels (rungs 20 to 50)
+  - title: National Greek Exam
+    publisher: American Classical League
+    url: https://aclclassics.org/Exams/National-Greek-Exam
+    used_for: the Attic and Homeric National Greek Exam levels (rungs 30 to 60)
+  - title: AP Latin
+    publisher: College Board
+    url: https://apstudents.collegeboard.org/courses/ap-latin
+    used_for: set authors (Vergil and Pliny the Younger), sight reading and analysis (rung 60)
+  - title: The New Standards for Learning Classical Languages
+    publisher: Society for Classical Studies
+    url: https://classicalstudies.org/annual-meeting/2017-education-committee-panel-and-abstracts
+    used_for: reading as the central goal, with culture, connections and communities (all rungs)
+  - title: Cambridge Latin Course
+    publisher: Cambridge School Classics Project
+    url: https://www.clc.cambridgescp.com/
+    used_for: adapted stories set in Roman life (rungs 10 to 30)
+  - title: Dickinson College Commentaries
+    publisher: Dickinson College
+    url: https://dcc.dickinson.edu/
+    used_for: reading authentic texts with notes (rungs 40 to 80)
+  - title: Society for Classical Studies
+    publisher: Society for Classical Studies
+    url: https://classicalstudies.org/
+    used_for: graduate study, research and careers in classics (rungs 70 to 100)
+license: CC-BY-4.0

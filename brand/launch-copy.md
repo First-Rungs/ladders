@@ -43,7 +43,7 @@ For `<meta name="description">` and `og:description` (`desc` in `page()`). Each 
 
 **What First Rungs is not** (after the pillars paragraph, before the founder's note):
 
-> First Rungs is a standard, not a program. It does not award badges, points or streaks. It does not rank young people, label them gifted or behind, or say what anyone should become. It does not match mentors with children or carry messages between them. It holds no data about children. It does not certify anyone: credentials come from the institutions that issue them, and First Rungs points to those institutions without claiming their endorsement.
+> First Rungs is a standard, not a program. It does not award badges, points or streaks. It does not rank young people, label them gifted or behind, or say what anyone should become. It does not match mentors with children or carry messages between them. It holds nothing that identifies a child. It does not certify anyone: credentials come from the institutions that issue them, and First Rungs points to those institutions without claiming their endorsement.
 
 ## /contribute
 
@@ -51,7 +51,7 @@ For `<meta name="description">` and `og:description` (`desc` in `page()`). Each 
 
 > You do not need to know the whole field. If you can say "this can-do is right", "this one is missing" or "this link is broken", that is a useful contribution. Experts who review a ladder rung by rung help most: their reviews are how a ladder leaves Draft.
 
-**Note under every form** (adults only, no data about children):
+**Note under every form** (adults only, nothing that identifies a child):
 
 > Please write as an adult. Do not include a child's name, age, school or photo.
 
@@ -68,4 +68,4 @@ For the repository description, link previews and anyone sharing the site. Plain
 - Names people as VOICE.md rules: "your child", "young people", "children" (ruled 4 Dec 2026).
 - No founding supporter or other project is named here. Supporters are credited only on /about (Origins, Supporters) and in the README credit line.
 - No hype words, no exclamation marks, no claim of endorsement or certification.
-- Every statement matches the site as of 5 Dec 2026: Draft labels, no data about children, CC BY 4.0, parent-chosen mentors.
+- Every statement matches the site as of 5 Dec 2026: Draft labels, nothing that identifies a child, CC BY 4.0, parent-chosen mentors.

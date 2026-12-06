@@ -17,11 +17,12 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 - **Every rung has its own page:** number and title · summary (2–3 sentences) · 3–6 can-dos, head, hands and heart each present, each yes/no observable, each with a stable ID · evidence · what it looks like · not-yet signs · prerequisites and next · how a mentor checks it (one line per can-do) · safety (can-dos needing a qualified adult, and why) · credentials matching the rung · ways to learn (3+ kinds: book, video, course, program, tool; checked links; sponsors labelled).
 - **Writing rules:** every can-do starts with "Can"; concrete verbs; no points, percentages or ages in rung text; formal, plain words a young reader can follow and a master would accept; the standard calls the person climbing "the learner"; "child"/"children" are allowed and "kid"/"kids" are not (ruled 4 Dec 2026, brand/VOICE.md).
 - **Authoring order:** scope the field → research the top first (define 100 concretely from master's program outcomes, professional competency frameworks, licensing/apprenticeship standards, top instructor certifications; youth programs for the bottom) → anchor 100, 50, 0 → then 20 and 80 → then the rest → finer rungs where a leap is too big or a safety step needs its own gate → quality checks (originality vs sources; calibration vs neighbouring fields; automation check: any can-do AI or robots now do routinely is reframed toward directing, judging or improving that work).
+- **Who masters this field (field ladders, added 6 Dec 2026).** Every field ladder carries `who_masters`: a two-to-three-sentence summary and three to five habits that people who master the field tend to share, each with one sentence on how the learner grows it on this ladder's rungs. Start from the field's row in `catalog/field-traits.csv` (O*NET Work Styles, Interests and Work Values averaged over the field's careers) and the plain names in `catalog/work-styles.csv`; write in First Rungs' own words and never copy O*NET's definitions. Habits are grown by practice, never fixed gifts: no "gifted", "natural talent", "born leader" (check 10). Where the field has no honest O*NET match, write it from the field's sources with `basis: {method: authored}`. Method and credit: `docs/WHO-MASTERS.md`.
 - **Status:** draft → under review → expert-reviewed. Everything an AI writes is `draft`.
 - **Evidence levels:** parent-attested, mentor-attested, credentialed.
 - **Missions are not part of the standard.** No Patrol Family words, missions, band names or routines anywhere in First Rungs. Patrol Family is named only on /about (Origins, Supporters) and in the README credit line; never in ladders, rung pages or the homepage; ladder credits name "First Rungs".
 - **Licenses:** CC BY 4.0 (ladders), Apache 2.0 (schemas, code).
-- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); no data about children anywhere; sponsors get credit, never content control. Ruled 4 Dec 2026: once Patrol Family is a legal entity it may become a sponsor on exactly these terms (credited and disclosed like any sponsor, no special say, uses the public feed and contribution forms like any adopter). Sponsorship goes to First Rungs' own legal home once it has one, not to Jordan personally.
+- **Guardrails:** point to leading institutions and cite them, never copy or closely reword their text (merit badge pamphlets are Scouting America's copyright); nothing that identifies a child anywhere (the parent questionnaire's anonymous research answers are the only data about children kept: no names, age band and month only, ruled by Jordan 6 Dec 2026); sponsors get credit, never content control. Ruled 4 Dec 2026: once Patrol Family is a legal entity it may become a sponsor on exactly these terms (credited and disclosed like any sponsor, no special say, uses the public feed and contribution forms like any adopter). Sponsorship goes to First Rungs' own legal home once it has one, not to Jordan personally.
 
 ## Repo file format (ruled by Jordan, 4 Dec 2026)
 The Template leaves "YAML or Markdown with front matter" open. Default until Jordan rules: **one folder per ladder, YAML header plus one Markdown file per rung with YAML front matter.**
@@ -49,6 +50,10 @@ status: draft                  # draft | under-review | expert-reviewed
 version: 1.0.0                 # semver
 summary: >                     # 1–2 sentences: what mastery means
 why_it_matters: >              # 1–2 sentences
+who_masters:                   # field ladders only (docs/WHO-MASTERS.md)
+  summary: >                   # 2–3 sentences: what people who master it tend to be like
+  habits:                      # 3–5: [{habit, work_style?, how_it_grows}], strongest first
+  basis: {method: onet-careers, onet_release: "30.3", careers: [...]}   # or {method: authored}
 scope: >                       # boundaries; what belongs to neighbouring ladders
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]   # field: numbers; skill: list of {slug, name}
 counts_toward: []              # skill only: [{ladder: culinary-arts, rung: 20}]
@@ -108,6 +113,9 @@ ways_to_learn:                 # 3+ distinct kinds
 7. Required body headings present: Summary, What it looks like, Evidence, Not yet.
 8. Reference ladders have external_standard and no can_dos.
 
+### Parent questionnaire
+- Every new field ladder adds a row to `catalog/field-interests.csv`: a three-letter Holland code from the interest profiles of the occupations it leads to, and six O*NET-SOC careers, each with its title in `catalog/careers.csv`. See docs/QUESTIONNAIRE.md. A field without a row is left out of the questionnaire's matches.
+
 ## How threads hand off
 - The repo `First-Rungs/ladders` is the single source of truth (pushed 4 Dec 2026). Every thread reads `ops/` first and delivers work as a pull request on a branch; nothing goes straight to main.
 - Scheduled runs cannot read the claude.ai Project. Everything a run needs lives in this repo: `ops/PACKET.md` (this file), `ops/QUEUE.md`, `ops/FOR-JORDAN.md`, `ops/LOG.md`, `ops/old-scale/`, `ops/ratified/`, `catalog/`.
@@ -122,3 +130,4 @@ ways_to_learn:                 # 3+ distinct kinds
 - File format ruled as above (4 Dec). Eleven field families (Health & care, Food & farming added); twelve since the Athletics ruling below. Reference ladders map every major standard side by side (`external_standard` is a list).
 - **Twelve field families (ruled by Jordan, 4 Dec 2026):** Athletics is split from Outdoors & movement. It holds sports and athletic performance (alpine skiing, snowboarding, cross-country skiing, aquatics and swimming, climbing, cycling, running, fitness and strength, martial arts, gymnastics, skating, team sports, tennis, golf, coaching, and their skill ladders). The rest is renamed **Outdoors** (wilderness skills, map and compass, outdoor leadership and guiding, backcountry travel, water craft, fishing, shooting sports, horses, land and animals). Dance stays in Arts. The CSV column is still `family`.
 - **Mastery framing (Jordan, 4 Dec 2026):** First Rungs is about the first rungs of the job market, which AI and robots are taking; the world now demands mastery. On every field ladder, 0–50 is for **exploring** many fields, 50–80 is where the learner **commits** to one, and 90–100 is **master** level. Skill ladders are tasters that count toward a field's path to mastery. New descriptor: "Explore every field, master one."
+- **Field ladders run by breadth within each category (Jordan, 5 Dec 2026):** most broadly applicable to people first (Leadership leads Leadership & service). Scores live in `catalog/breadth.csv` (`life` + `work`, each 0–50); method in `catalog/BREADTH.md`. A change that adds a field ladder to `catalog/catalog.csv` adds its breadth row too.

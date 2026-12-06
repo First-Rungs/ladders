@@ -1,0 +1,211 @@
+id: civil-engineering
+name: Civil Engineering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Planning, designing, building and caring for the structures and systems a
+  community depends on, from noticing where rain goes and load-testing a
+  model bridge, through surveying a site and planning a future city with a
+  team, to master-level design of bridges, foundations, roads and water
+  systems proven by analysis and held to public safety.
+why_it_matters: >
+  Every road, bridge, water main, sewer, dam and building foundation was
+  planned by civil engineers, and much of it must be renewed and made ready
+  for floods, heat and earthquakes. Software and AI now run many of the
+  calculations, so the engineers who climb are the ones who understand loads,
+  ground and water well enough to set the problem, judge the answer and keep
+  the public safe.
+who_masters:
+  summary: >
+    People who master civil engineering tend to take the lead on shared
+    projects, think through risks before acting, and report what they find
+    honestly, because the public relies on their work. The work mixes hands-on
+    building and investigation with exact, orderly records, and it rewards
+    independent work under steady, well-supported conditions. These habits are
+    practised on the rungs, from the first model bridge on; they are not
+    given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 40 the learner helps a team plan a future city and present it to engineers, and at rung 100 leads a small team that defends its designs with evidence."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 20 the learner learns from real failures that checks protect people, and at rung 80 checks software and AI output with hand estimates and raises concerns early, in writing."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "From rung 5 the learner records test results honestly, surprises included, and at rung 90 explains risk plainly to the public."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 25 the learner measures a small site and draws it to scale, and at rung 50 solves simple structures by hand to check a program's answer."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 10 the learner explains how shapes carry loads and proves it with a test, and at rung 15 load-tests a model bridge to failure to see what gave way."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2051.00, 17-3022.00, 17-1022.00, 11-9021.00, 17-2081.00, 47-4011.00]
+scope: >
+  The engineering of the built environment: structures and loads, materials,
+  geotechnical engineering (soils and foundations), transportation, water
+  resources and environmental systems, construction engineering and
+  management, surveying and mapping as civil engineers use them, and design
+  for sustainability, risk and resilience. The bottom rungs use blocks, paper
+  and craft-stick structures, materials tests, maps, soil maps and simple
+  site surveys; the middle rungs use Future City, the ACE Mentor Program and
+  university competitions such as the AISC Student Steel Bridge Competition;
+  the top rungs follow accredited civil engineering degrees and a master's
+  in civil engineering. Surveying as a licensed profession belongs to
+  Surveying; machines to Mechanical Engineering; building form and use to
+  Architecture; running construction work to Construction Management;
+  pollution control and treatment in depth to Environmental Engineering; the
+  physics itself to Physics.
+  Skill ladders that count toward this field once drafted: Model Bridge
+  Building (about rungs 15 to 20) and Engineering Design Process (about
+  rung 30). Finer rungs 5, 15, 25 and 35 split the early steps, where most
+  learners are.
+  Safety Gate: rung 35 for power tools and hot tools (the Mechanical
+  Engineering and Robotics rung 35 pattern) and for construction-site
+  visits, which happen only as organized visits with the site's protective
+  equipment and a qualified person in charge. Other notes: storm drains and
+  fast water (0), loads over feet and eye protection (15), wet cement (20),
+  traffic when surveying (25), university labs (60) and site inspection (80).
+  Placement: civil engineering is licensed for work that affects the public.
+  The ABET-accredited bachelor's degree and the Fundamentals of Engineering
+  exam, Civil, sit at 70; 100 is a highly capable master's graduate in civil
+  engineering.
+  Beyond 100 (a note, not a rung): the Professional Engineer license (NCEES
+  offers Civil PE exams in construction, geotechnical, structural,
+  transportation, and water resources and environmental, taken after about
+  four years of qualifying experience), the Structural Engineer license,
+  doctoral research that sets a specialty's direction, engineer of record
+  for major public works, and writing the codes and standards others design
+  to.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, mathematics, bridge-building, engineering-design-process, map-and-compass, cad-and-drafting, earth-science-and-geology]
+  feeds: [surveying, environmental-engineering, construction-management, architecture]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Surveying merit badge
+    issuer: Scouting America
+    rung: 25
+    url: https://www.scouting.org/merit-badges/surveying/
+    note: About rungs 20 to 25 (maps, measuring and plotting a small site, careers in surveying). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Engineering merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/engineering/
+    note: About this rung, as in Mechanical Engineering (engineering fundamentals, design with planning, testing and iteration, achievements and careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Future City Competition, competing team member
+    issuer: Future City (a National Engineers Week program)
+    rung: 40
+    url: https://futurecity.org/
+    note: About this rung (a team designs a future city, writes about it and builds a scale model; middle school and high school divisions). Proposal until a maintainer confirms.
+  - credential: ACE Mentor Program, team member who completes a program year
+    issuer: ACE Mentor Program of America
+    rung: 50
+    url: https://www.acementor.org/
+    note: About rungs 40 to 50 (high school teams develop a design project with working architects, engineers and builders). Proposal until a maintainer confirms.
+  - credential: Student Steel Bridge Competition, team member
+    issuer: American Institute of Steel Construction
+    rung: 60
+    url: https://www.aisc.org/education/university-programs/student-steel-bridge-competition/
+    note: About this rung; a team lead or captain sits nearer 70. Proposal until a maintainer confirms.
+  - credential: Student Steel Bridge Competition, team lead or captain
+    issuer: American Institute of Steel Construction
+    rung: 70
+    url: https://www.aisc.org/education/university-programs/student-steel-bridge-competition/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in civil engineering (ABET-accredited)
+    issuer: Accredited universities (accreditation by ABET)
+    rung: 70
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    note: About this rung (ABET student outcomes and the civil program criteria, which ask for design in two or more civil contexts, four or more specialty areas, experiments in two or more contexts, sustainability, risk and resilience, and project management, economics, licensure and safety). Proposal until a maintainer confirms.
+  - credential: Fundamentals of Engineering (FE) exam, Civil
+    issuer: NCEES
+    rung: 70
+    url: https://ncees.org/exams/fe-exam/
+    note: About this rung; the first step toward the Professional Engineer license, which sits beyond 100. Proposal until a maintainer confirms.
+  - credential: Master's degree in civil engineering (for example, M.S. in Civil Engineering)
+    issuer: Accredited universities (example, Georgia Institute of Technology)
+    rung: 100
+    url: https://catalog.gatech.edu/programs/civil-engineering-ms/
+    note: About rungs 90 to 100 for knowledge depth (a specialization, thesis or non-thesis); rung 100 also asks for leading a design with evidence. Proposal until a maintainer confirms.
+sources:
+  - title: Pre-College Outreach (with resources for children and teens, Everyday Engineering, Civil Engineering Club and ASCE Bridge Designer)
+    publisher: American Society of Civil Engineers
+    url: https://www.asce.org/career-growth/pre-college-outreach
+    used_for: rungs 0 to 40 (civil engineering activities for children and teens, school clubs, a free truss bridge design program with a truck load test and cost)
+  - title: 4-H STEM programs (engineering and technology)
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/stem/
+    used_for: rungs 0 to 30 (hands-on engineering projects)
+  - title: TeachEngineering
+    publisher: University of Colorado Boulder and partner institutions
+    url: https://www.teachengineering.org/
+    used_for: rungs 5 to 30 (structures, bridges, materials and the design process in K-12 lessons)
+  - title: Surveying merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/surveying/
+    used_for: placing rungs 20 to 25; cited, not copied
+  - title: Engineering merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/engineering/
+    used_for: placing rung 30; cited, not copied
+  - title: Topographic Map Symbols
+    publisher: US Geological Survey
+    url: https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf
+    used_for: rung 25 (contour lines, scale and symbols)
+  - title: Web Soil Survey
+    publisher: USDA Natural Resources Conservation Service
+    url: https://websoilsurvey.nrcs.usda.gov/
+    used_for: rung 25 (soil maps for a learner's own area)
+  - title: Future City Competition (middle school and high school)
+    publisher: Future City, a National Engineers Week program (DiscoverE)
+    url: https://futurecity.org/
+    used_for: rung 40 (team design of a future city, research on one infrastructure problem, scale model, presentation)
+  - title: ACE Mentor Program
+    publisher: ACE Mentor Program of America
+    url: https://www.acementor.org/
+    used_for: rungs 40 to 50 (high school teams mentored by working architects, engineers and builders)
+  - title: Student Steel Bridge Competition
+    publisher: American Institute of Steel Construction
+    url: https://www.aisc.org/education/university-programs/student-steel-bridge-competition/
+    used_for: rungs 60 and 70 (university teams design, fabricate and assemble a scale steel bridge)
+  - title: Criteria for Accrediting Engineering Programs, 2025-2026
+    publisher: ABET
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    used_for: rung 70 (civil program criteria; summarized by topic, not reworded)
+  - title: FE exam, and Fundamentals of Engineering (FE) Civil CBT Exam Specifications
+    publisher: NCEES
+    url: https://ncees.org/exams/fe-exam/
+    used_for: rung 70 crosswalk (the current FE Civil specification has fourteen knowledge areas, from mathematics and statistics through surveying, water resources and environmental, structural, geotechnical, transportation and construction engineering; specification at https://ncees.org/wp-content/uploads/2022/09/FE-Civil-CBT-specs-1.pdf)
+  - title: PE exam
+    publisher: NCEES
+    url: https://ncees.org/exams/pe-exam/
+    used_for: the Beyond 100 note (five Civil PE exams, taken after about four years of experience)
+  - title: Civil Engineers, 17-2051.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/17-2051.00
+    used_for: rungs 50 to 100 (compliance, soils and materials testing, directing and inspecting site work, loads, grades and water flow, survey and geologic data, layout, cost estimates)
+  - title: Master of Science in Civil Engineering
+    publisher: Georgia Institute of Technology
+    url: https://catalog.gatech.edu/programs/civil-engineering-ms/
+    used_for: defining rungs 90 and 100 (six specializations, thirty credit hours, thesis or non-thesis)
+  - title: OSHA Outreach Training Program
+    publisher: US Department of Labor, Occupational Safety and Health Administration
+    url: https://www.osha.gov/training/outreach
+    used_for: the rung 35 Safety Gate and site safety at 80
+  - title: Child labor, what jobs are off limits
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the rung 35 Safety Gate (work on construction sites waits for the law)
+license: CC-BY-4.0

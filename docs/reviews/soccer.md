@@ -1,0 +1,46 @@
+# Review: Soccer 1.0.0 (field ladder, new draft)
+
+Independent Review (did not write the draft). Pull request #438, branch `parallel-01/soccer`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test`, `npm run check` and `node site/build.mjs` pass before and after the fixes, and again after merging the newest main. `git diff --name-only origin/main...HEAD` touches only `ladders/soccer/`, `docs/dossiers/soccer.md`, `docs/reviews/soccer.md`, `icons/soccer.svg` and `ops/parallel-200/wave2-batch-01.md`.
+2. **Format.** Fifteen rungs (0, 5, 10, 15, 20, 25, 30, 35, 40, then by tens to 100), with the finer rungs where the steps at 0 to 35 would otherwise be too large. 71 can-dos, four to six per rung, head, hands and heart on every rung. IDs follow `soccer-<rung>-<facet>-<n>`; every can-do starts with "Can", is yes/no observable and has a mentor check. Prerequisites and next chain correctly. Every risky rung has a safety line. ways_to_learn uses five kinds (article, book, course, program, website). Body headings present.
+3. **Sources.** Opened with WebFetch in this review:
+   - U.S. Soccer, The Concussion Initiative and reducing heading: loads; it states **no** heading limits, ages or practice counts (finding 1).
+   - U.S. Soccer, Coaching: loads; shows only the grassroots courses (4v4, 7v7, 9v9, 11v11); **no** license names (finding 3).
+   - The IFAB, Laws of the Game: loads; Law 4 lists "4.2 Compulsory equipment" but the text naming shin guards was not served (finding 2).
+   - NFHS soccer rules: loads (rules books and rule changes); does not mention shin guards (finding 2).
+   - U.S. Soccer, Five things to know about the new referee pathway: names Grassroots, Regional, National and FIFA referee and says there are five licenses without naming the fifth. Matches the scope and crosswalk.
+   - U.S. Soccer Learning Center, Concussion initiatives: recognition, immediate removal, "when in doubt, the athlete should sit out", return only after medical clearance; no heading content. Supports rungs 15 and 25.
+   - Recognize to Recover, environmental page: heat, lightning and cold guidance. Supports rungs 5, 15 and 30.
+   - CDC HEADS UP to Youth Sports training: loads with the training link. Supports 15, 25 and the 50 crosswalk.
+   - US Youth Soccer, Programs: National Championships, Presidents Cup, ODP, National 1 League, TOPSoccer, Referees, futsal and others. Matches the program labels.
+   - Not reopened (reused unchanged from live, reviewed ladders): American Red Cross first aid, CDC physical activity guidelines, HealthyChildren.org resistance training, U.S. Center for SafeSport locker-room guide.
+   - Unverified in this review: Recognize to Recover home and head-and-brain pages, U.S. Soccer Pathways strategy, the Eastern Pennsylvania Youth Soccer coaching pathway overview (drafter opened them; the dossier says what each holds).
+4. **Originality.** Rung text is First Rungs' own. U.S. Soccer, US Youth Soccer, The IFAB, NFHS and CDC appear as names and labels; no Law, rule, course descriptor or concussion text is copied. difflib on the rung files against running-and-athletics, ice-hockey, fitness-and-strength and martial-arts: every rung below 0.36 except rung 100 against Ice Hockey 100, which was 0.80 (finding 5; now 0.46). Whole-ladder can-do text against running-and-athletics: 0.06.
+5. **Calibration.** 100 is a first-choice top-league or senior national-team player at the start of a working life, per wave-two note 4; World Cup and Olympic play, head coaching and FIFA refereeing sit past 100. College at 60 to 70 and professional at 80 to 90 match Ice Hockey's placements. Grassroots coaching course at 50 matches the Commit-zone start used by Ice Hockey and Running and Athletics. No counts_toward (field).
+6. **Safety.** Sports pattern followed: required gear (pointed to the rules, finding 2), CDC HEADS UP concussion recognition at 15 and 25, heat, hydration and lightning at 5, 15 and 30, goals anchored, qualified coach for tackling and heading, no technique for heading or tackling (can-dos name outcomes only: "a legal tackle, as the coach teaches"; heading "as a qualified coach teaches and signs off"). Safeguarding at 35, 50 and 60. The heading Safety Gate is under "Held for Jordan" in the FOR-JORDAN format with options and a recommendation, names the belay-check pattern, and now matches rung 25; the Independent Review agreement note is added.
+7. **Voice.** "The learner" throughout; no kids, ages, percentages, points, mission words or hype; no dates in new text.
+8. **Automation check and icon.** Video, tracking and analytics are judged at 40, 80 and 100, not operated; reading the game, refereeing and judging heading readiness stay human work. Icon `icons/soccer.svg`: a ball with a green centre pentagon, house stroke and palette; rendered at 64 and 24 px with `tools/icon-sheet.mjs` and still reads as a ball at 24 px.
+
+## Points checked hardest
+- **Heading Safety Gate (rung 25).** The draft said U.S. Soccer's guidance "bars heading for the youngest players and limits how much heading the next group does in practice". The U.S. Soccer pages opened state no such limits, so the sentence restated limits nobody verified. Now: First Rungs restates none of the limits; the learner and a parent follow U.S. Soccer's current heading guidance and the league's rules in their current versions. The can-do and "What it looks like" no longer mention "the practice limits the guidance sets". No heading on 0 to 20 stays; licensed coach introduces, decides readiness and signs off; parent may opt out; concussion removal and clearance stay.
+- **Shin guards (rung 0).** "The Laws of the Game and NFHS high school rules both list shin guards as required equipment" was not confirmed on the pages opened. Now the line points the learner and a parent to Law 4 of the current Laws, the NFHS rules and the league's rules, without stating the rule. "No jewelry" became "no jewelry unless the league's rules allow it", for the same reason.
+- **Coaching license names and order.** Only the grassroots courses were confirmed on ussoccer.com; the D, C, B, A-Youth, A-Senior and Pro names and order came from an older state-association page. Can-do text at 60, 70 and 90 now reads "to the standard of the first full / next / advanced licenses in U.S. Soccer's coaching license pathway"; credential names are marked "(proposed name, U.S. Soccer coaching license pathway)"; the scope and crosswalk notes say the names are proposals not confirmed on ussoccer.com.
+- **Officiating as required at 30 and 35.** Rung 35 required every player to referee ("referee ... or serve as an assistant referee"), and 30 required running the line. Following Ice Hockey 50 (helping a coach or officiating as alternatives), 35 hands-2 now asks the learner to help younger players in a role the adult in charge assigns (a drill station beside a certified coach, or, for a learner who chooses it, Grassroots refereeing); 30 hands-3 allows club linesperson or another sideline role. The Grassroots license stays in the credentials and crosswalk as optional. Safety and evidence lines updated; IDs kept.
+- **Rungs 0 to 30.** Broad and welcoming: first session and gear (0), small-sided games and speaking up when hurt or hot (5), basic Laws and a referee's call (10), positions, concussion and heat signs (15), full games with offside and tackling in practice (20), the heading gate and 11v11 (25), a full competitive season and helping at younger games (30). All observable; no ages; no technique for heading or tackling. One rule restated as fact at 10 ("the goalkeeper as the only player who handles the ball") was reworded to "who may handle the ball and where".
+
+## Findings, ranked
+1. **Heading limits stated without verification (rung 25, gate).** Fixed: limits removed; points to the current guidance and league rules. Batch-file gate text updated to match.
+2. **Shin guards stated as a rule of both rulebooks (rung 0).** Fixed: points to Law 4, NFHS and league rules. Underlying rule unverified on the pages opened.
+3. **Coaching license names and order from an older third-party page (60 to 90, scope, crosswalk).** Fixed: softened to "U.S. Soccer's coaching license pathway", names marked as proposals. Unverified.
+4. **Officiating required at 30 and 35, blocking a player.** Fixed: optional route beside a coaching-helper route, as Ice Hockey does; safeguarding line added for helpers who are minors.
+5. **Rung 100 a near-copy of Ice Hockey 100 (difflib 0.80).** Fixed: can-dos, mentor checks, summary, example and "Not yet" rewritten in soccer terms (now 0.46); IDs kept.
+6. **Rung 60 safety said the learner "helps coach only beside" an adult coach while the can-do is head coach.** Fixed: an adult learner coaches after the club's screening and safeguarding training; a minor helps only beside a screened adult head coach.
+7. **Rule restated at rung 10 (goalkeeper handling).** Fixed: reworded.
+8. **The fifth referee license and which games each license may work.** Not blocking; unverified, left in the dossier's open questions.
+9. **D License at 60 for a college player is generous.** Not blocking; the dossier flags it and the crosswalk says "about this rung".
+
+Soccer is ready to merge with these fixes; the heading gate waits on Jordan as written in the batch file.

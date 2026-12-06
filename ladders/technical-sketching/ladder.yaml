@@ -1,0 +1,56 @@
+id: technical-sketching
+name: Technical Sketching
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cad-and-drafting
+summary: Sketching by hand to think and explain how things are shaped and built, from steady freehand lines and boxes to perspective and isometric sketches, lined-up views and annotated concept sketches that answer a design brief.
+why_it_matters: A quick, clear sketch is how engineers, designers, architects and makers think through an idea and explain it to others before anything is modelled or built. It needs only paper and pencil, and AI image tools do not replace the thinking it captures.
+scope: 'Freehand technical and design sketching: line control, proportion, boxes and cylinders, one- and two-point perspective, isometric sketches, orthographic views, shading for form, exploded and annotated sketches, and concept sketches for a design brief. Instrument and CAD drawing belong to CAD and Drafting; art drawing to Drawing and Illustration; product design to Industrial Design.'
+rungs:
+- slug: steady-lines
+  name: Steady Lines
+- slug: sketching-in-3d
+  name: Sketching in 3D
+- slug: views-and-proportions
+  name: Views and Proportions
+- slug: concept-sketches
+  name: Concept Sketches
+counts_toward:
+- ladder: cad-and-drafting
+  rung: 10
+- ladder: industrial-design
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - cad-and-drafting
+  - industrial-design
+  - floor-plan-drawing
+  - 3d-modeling
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Sketching, The Basics
+  publisher: Koos Eissen and Roselien Steur (BIS Publishers)
+  url: https://issuu.com/bis_publishers/docs/sketching_the_basics
+  used_for: the order of product sketching from lines and ellipses to perspective, shading and explanatory sketches (rungs 1, 2 and 4)
+- title: Blueprint Reading (open textbook)
+  publisher: Wisconsin Technical College System (WisTech Open)
+  url: https://www.wistechopen.org/textbook/blueprint-reading
+  used_for: views and how they line up (rung 3)
+- title: Inventing merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/inventing
+  used_for: sketching ideas for a real need as a youth bar (rung 4; cited, never copied)
+- title: CAD and Drafting rung 10 and Industrial Design rung 15
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/cad-and-drafting/
+  used_for: calibration; Views and Proportions meets CAD and Drafting rung 10 and the top rung meets Industrial Design rung 15
+license: CC-BY-4.0

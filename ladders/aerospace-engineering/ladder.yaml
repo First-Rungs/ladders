@@ -15,6 +15,34 @@ why_it_matters: >
   calculations, so the engineers who climb are the ones who understand the
   physics well enough to set the problem, judge the answer and keep people
   safe.
+who_masters:
+  summary: >
+    People who master aerospace engineering tend to dig into why a vehicle
+    flies as it does, try new designs, and think through risks before they
+    act. The work is hands-on and investigative, building, testing and
+    analysing real hardware with careful records, and it rewards seeing a
+    design proven in flight. Each of these habits is built on the rungs
+    through practice, not given at the start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "From rung 20 the learner predicts a flight, measures it and explains the gap with physics, and at rung 25 explains lift and stalls and plots real flight data from an altimeter or simulator."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 30 the learner designs an original vehicle to requirements of their own, and from rung 50 takes new design choices through engineering design reviews."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "Rung 15 asks the learner to launch only under the safety code with an adult in charge, and the Safety Gate at rung 35 asks them to stop work when something goes wrong in the shop."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "From rung 5 the learner changes one thing at a time and records each result, and at rung 60 checks the answers of analysis tools by an independent method."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 30 the learner documents a project from requirements to test, and at rung 80 carries a subsystem all the way from requirements to verified hardware."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2011.00, 17-3021.00, 49-3011.00, 53-2011.00, 17-2141.00, 19-2012.00]
 scope: >
   The engineering of aircraft and spacecraft: aerodynamics, propulsion,
   structures and materials, flight mechanics and control, orbital mechanics,
