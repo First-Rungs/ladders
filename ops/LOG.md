@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: career pages public (branch site/careers-public)
+- Jordan said yes (6 Dec, 8:46 AM): /careers/ and all 676 career pages lose noindex, the build now writes /sitemap.xml (every page without noindex, careers included; the site had none) and robots.txt pointing to it, and "Careers" sits after "Ladders" in the main navigation on desktop and in the phone menu, blue when current. Page content unchanged; "Coming" tiles left as they are. Checked at 375 and 1100 px with Playwright: no sideways scroll. needs review: #763 (no reviewer subagent in this run; not merged). Web: none.
+
 ## Sun 6 Dec 2026 — Coordinator: rung 0 and rung 100 titles (branch ladders/rung-titles)
 - **Jordan ruled (6 Dec 2026, 8:46 AM): rename the 31 generic rung titles per the rung-titles proposal, with its recommendations on every open question.** 17 rung 0 pages ("Not started" to "Before the first ___") and 14 rung 100 pages ("Master level" to the field's master-level work, such as "Spanish for translation and interpreting", "Concert stage and teaching studio", "Sets the standards for data systems"); Chess keeps the US Chess Federation's Expert and Master. Titles only: no IDs, can-dos or placements change; a patch version and CHANGELOG line on each of the 18 ladders. ops/PACKET.md gains the title rule so new ladders never use the generic titles. needs review: #765.
 
