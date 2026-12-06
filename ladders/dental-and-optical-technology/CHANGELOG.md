@@ -1,0 +1,5 @@
+# Changelog — Dental, Optical and Prosthetic Technology
+
+## 1.0.0
+
+- First version, a field ladder with rungs 0 to 100 and finer rungs 15, 25 and 35. Drafted with AI by parallel drafting thread 07 (wave three batch 07, from catalog/coverage/new-ladders.csv); status draft until a Certified Dental Technician and a licensed optician review it. Scope: dental laboratory technology and ophthalmic laboratory technology and opticianry; medical prosthetics stay with Prosthetics and Orthotics, patient care in the mouth with Dentistry, and eye examinations with Optometry and Vision Care. Credential crosswalk: Dentistry merit badge (20), NBC Recognized Graduate (60), CDT, ABO and NCLE Basic and state optician license (70), ABO and NCLE Advanced (80), further CDT specialties (90). Who masters this field from O*NET 31.0 work styles averaged over dental and ophthalmic laboratory technicians. Safety Gates on school lab work (25), lab tools, heat and chemicals (35) and work with patients (50 onward), held for Jordan.
