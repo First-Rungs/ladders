@@ -14,7 +14,7 @@ can_dos:
     mentor_check: "Watch several long jumps from the learner's approach and note the take-off foot, zone and landing."
   - id: jumping-events-3-hands-2
     facet: hands
-    text: "Can show the hop, step and jump rhythm on grass, landing on the right foot each time as the coach teaches, then do it from a short approach into the pit from the take-off mark the coach sets."
+    text: "Can show the hop, step and jump rhythm on grass as the coach teaches it (landing the hop on the take-off foot and the step on the other foot, then jumping to land on both), then do it from a short approach into the pit from the take-off mark the coach sets."
     mentor_check: "Watch the rhythm on grass and two or three short-approach triple jumps."
   - id: jumping-events-3-hands-3
     facet: hands
@@ -33,13 +33,13 @@ next:
 safety:
   - can_do: jumping-events-3-hands-1
     why: "Running jumps land only in a sand pit the coach has checked: sand dug over, soft and level, and free of stones, glass and other objects, with rakes laid prongs down away from the pit and never left in it. The learner starts a run-up only on the coach's call, when the pit is clear, and every jump goes in one direction. A wet, slippery or broken runway is not used. Jumpers wait their turn off the runway and away from the pit."
+    tier: note
   - can_do: jumping-events-3-hands-2
-    why: "Triple jump is learned only through the coach's progression: hop, step and jump rhythms on grass or another soft surface first, then short approaches from a take-off mark close enough that the learner lands well inside the sand. The mark moves back only when the coach says so. The repeated landings load the legs heavily, so the coach limits the number of jumps in a session, and pain in the shins, knees or heels is reported, not jumped through."
-  - can_do: jumping-events-3-hands-3
-    why: "Helpers rake the pit or move a crossbar only when an official or the coach assigns the job, and stay off the runway while anyone is jumping."
+    why: "Safety Gate: the repeated landings of the triple jump load young legs heavily, so it is learned only through the coach's progression, with the coach watching and confirming each step: hop, step and jump rhythms on grass or another soft surface first, then short approaches from a take-off mark close enough that the learner lands well inside the sand. The mark moves back only when the coach says so. The coach limits the number of jumps in a session, and pain in the shins, knees or heels is reported, not jumped through."
+    tier: gate
 credentials: []
 ways_to_learn:
-  - kind: video
+  - kind: website
     title: "Hop, step, jump relay activity card, World Athletics \"Kids' Athletics\""
     url: https://worldathletics.org/kids-athletics/teaching-athletics/hop-step-jump
     sponsor: false
@@ -78,7 +78,7 @@ Changes stride at the board every time; lands the triple jump on the wrong foot 
 
 ## Safety
 - `jumping-events-3-hands-1`: Running jumps land only in a sand pit the coach has checked: sand dug over, soft and level, and free of stones, glass and other objects, with rakes laid prongs down away from the pit and never left in it. The learner starts a run-up only on the coach's call, when the pit is clear, and every jump goes in one direction. A wet, slippery or broken runway is not used. Jumpers wait their turn off the runway and away from the pit.
-- `jumping-events-3-hands-2`: Triple jump is learned only through the coach's progression: hop, step and jump rhythms on grass or another soft surface first, then short approaches from a take-off mark close enough that the learner lands well inside the sand. The mark moves back only when the coach says so. The repeated landings load the legs heavily, so the coach limits the number of jumps in a session, and pain in the shins, knees or heels is reported, not jumped through.
+- `jumping-events-3-hands-2`: Safety Gate: the repeated landings of the triple jump load young legs heavily, so it is learned only through the coach's progression, with the coach watching and confirming each step: hop, step and jump rhythms on grass or another soft surface first, then short approaches from a take-off mark close enough that the learner lands well inside the sand. The mark moves back only when the coach says so. The coach limits the number of jumps in a session, and pain in the shins, knees or heels is reported, not jumped through.
 - `jumping-events-3-hands-3`: Helpers rake the pit or move a crossbar only when an official or the coach assigns the job, and stay off the runway while anyone is jumping.
 
 ## Credentials

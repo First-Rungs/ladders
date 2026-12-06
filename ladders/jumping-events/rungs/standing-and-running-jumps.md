@@ -14,11 +14,11 @@ can_dos:
     mentor_check: "Ask the learner to talk through a short race and a long jump turn as the program runs them."
   - id: jumping-events-2-hands-1
     facet: hands
-    text: "Can run an easy continuous run with the group at a pace where talking is still possible, as part of the warm-up the coach sets."
+    text: "Can jog the coach's easy warm-up laps with the jumps group at a chatting pace, without racing ahead or stopping."
     mentor_check: "Watch the warm-up run and note whether the learner keeps an easy, steady pace."
   - id: jumping-events-2-hands-2
     facet: hands
-    text: "Can do a standing long jump, a short-approach running jump into a sand pit or soft landing area, and a throw of a foam ball or light implement at the stations the coach sets up."
+    text: "Can do a standing long jump onto the mat, a short-approach running jump into the sand pit, and a turn at the foam-ball or light-implement throwing station on the program's station day."
     mentor_check: "On a station day, watch one turn at each station."
   - id: jumping-events-2-heart-1
     facet: heart
@@ -32,11 +32,8 @@ next:
     rung: long-and-triple-jump
 safety:
   - can_do: jumping-events-2-hands-2
-    why: "Jumps use a soft landing area the coach has checked. Only foam balls and light training implements are thrown, one thrower at a time, with every other person behind the thrower. Metal shot, discus, javelin and hammer wait for the Safety Gate at Running and Track and Field rung 20."
-  - can_do: jumping-events-2-heart-1
-    why: "Running jumps land only in a sand pit the coach has checked: sand dug over, soft and level, and free of stones, glass and other objects, with rakes laid prongs down away from the pit and never left in it. The learner starts a run-up only on the coach's call, when the pit is clear, and every jump goes in one direction. A wet, slippery or broken runway is not used. Jumpers wait their turn off the runway and away from the pit."
-  - can_do: jumping-events-2-hands-1
-    why: "Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when the session stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+    why: "Running jumps land only in a sand pit the coach has checked (dug over, level, free of stones and glass, rakes laid prongs down away from it), and each run-up starts on the coach's call when the pit is clear. Only foam balls and light training implements are thrown, one thrower at a time, with every other person behind the thrower; metal shot, discus, javelin and hammer wait for the Safety Gate at Running and Track and Field rung 20."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program
@@ -77,7 +74,7 @@ Starts the run-up while someone is still in the pit; walks back through the sand
 - `jumping-events-2-heart-1`: Ask the coach whether the learner waits, starts on the call and follows signals.
 
 ## Safety
-- `jumping-events-2-hands-2`: Jumps use a soft landing area the coach has checked. Only foam balls and light training implements are thrown, one thrower at a time, with every other person behind the thrower. Metal shot, discus, javelin and hammer wait for the Safety Gate at Running and Track and Field rung 20.
+- `jumping-events-2-hands-2`: Running jumps land only in a sand pit the coach has checked (dug over, level, free of stones and glass, rakes laid prongs down away from it), and each run-up starts on the coach's call when the pit is clear. Only foam balls and light training implements are thrown, one thrower at a time, with every other person behind the thrower; metal shot, discus, javelin and hammer wait for the Safety Gate at Running and Track and Field rung 20.
 - `jumping-events-2-heart-1`: Running jumps land only in a sand pit the coach has checked: sand dug over, soft and level, and free of stones, glass and other objects, with rakes laid prongs down away from the pit and never left in it. The learner starts a run-up only on the coach's call, when the pit is clear, and every jump goes in one direction. A wet, slippery or broken runway is not used. Jumpers wait their turn off the runway and away from the pit.
 - `jumping-events-2-hands-1`: Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when the session stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling.
 

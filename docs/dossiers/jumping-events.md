@@ -35,6 +35,8 @@
 2. The race rules and relay game in rungs 1 and 2 are there for the field mapping; every multi-event beginner program teaches them.
 3. Whether a back-first landing belongs in a taster at all (see the gate below).
 
+**Independent Review.** Kept counts_toward 10 after weighing a lower claim (docs/reviews/jumping-events.md). Rung 1's relay game is now the World Athletics hop, step and jump relay, so the field rung 5 relay can-do is met by a jumping game; the cross-event can-dos were reworded in jumping terms; triple jump foot order made exact; safety entries tiered under the 6 Dec 2026 ruling.
+
 ## Sources opened
 - World Athletics, "Kids' Athletics", Scissor high jump: https://worldathletics.org/kids-athletics/teaching-athletics/scissor-high-jump (scissors over a rising barrier toward a mat, landing on the feet; no safety text on the page)
 - World Athletics, "Kids' Athletics", Hop, step, jump: https://worldathletics.org/kids-athletics/teaching-athletics/hop-step-jump (a relay game of hops, steps and jumps; no safety text)
