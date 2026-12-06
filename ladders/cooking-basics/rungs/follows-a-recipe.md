@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: cooking-basics-2-hands-2
     why: "A can opener leaves a sharp lid edge. The learner lifts the lid with the opener or a fork, never with fingers, and drops it in the recycling. Still no heat and no sharp knives at this rung."
+    tier: note
   - can_do: cooking-basics-2-heart-1
     why: "When the person has a serious food allergy, an adult checks every ingredient label with the learner before the food is served."
+    tier: note
 credentials:
   - credential: 4-H Cooking 101
     issuer: Wisconsin 4-H (UW–Madison Extension)

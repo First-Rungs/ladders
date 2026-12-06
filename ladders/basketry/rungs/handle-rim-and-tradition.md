@@ -39,8 +39,10 @@ next:
 safety:
   - can_do: basketry-4-hands-1
     why: "A handle that needs notching or carving is bought ready-made or notched by an adult; the learner uses a knife or awl for it only after the Heritage Crafts rung 25 Safety Gate. Hot glue is not part of the craft here."
+    tier: note
   - can_do: basketry-4-heart-1
     why: "Giving or selling baskets while a minor happens with a parent or guardian's agreement, through a fair, group or shop the family knows, without posting the learner's full name, school or address online. Under the Indian Arts and Crafts Act, offering a basket in a way that falsely suggests it is Indian-made, or made by a member of a named tribe, is against federal law."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

@@ -31,8 +31,10 @@ next: []
 safety:
 - can_do: app-making-4-hands-1
   why: App store developer accounts are held by adults (Apple asks that the account holder be a legal adult in their region), and releasing brings contact with members of the public; while a minor, release goes through a parent-managed account, the parent approves each release, its listing and any money settings, and reviews and messages from users are read with a parent.
+  tier: note
 - can_do: app-making-4-heart-1
   why: Collecting data from users, especially children, carries legal duties; the app does not knowingly collect personal information from children covered by children's privacy law (such as the U.S. COPPA rule) unless the adult responsible has made sure the law's parental-consent rules are met, and a parent reviews what any release collects.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

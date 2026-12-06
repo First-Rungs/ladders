@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: marching-band-4-hands-1
     why: "Full-band field rehearsals are long and often in the heat, so the rung 1 heat plan applies (Safety Gate proposed). The learner watches for other players crossing their path and stops rather than collides. Night rehearsals happen only on a lit field with an adult in charge, and the learner goes home with a ride a parent or caregiver has arranged, never walking alone in the dark."
+    tier: note
   - can_do: marching-band-4-hands-2
     why: "Marching drums, sousaphones and other heavy instruments are carried in a carrier or harness that an instructor has fitted and adjusted; the learner sets the instrument down only as the instructor shows, lifts with bent knees, and stops and tells the instructor if the back, shoulders or hips hurt. Drum line members and players in front of them wear earplugs, as the director requires (NIDCD and NIOSH guidance)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

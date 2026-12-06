@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: songwriting-5-hands-1
     why: A parent or guardian decides whether and where a performance or recording of a minor is posted online, and what name goes with it.
+    tier: note
   - can_do: songwriting-5-hands-2
     why: Co-writing with adults takes place in a supervised setting such as a school, club, camp or program, with a parent informed; a parent or guardian signs any agreement about a minor's song.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

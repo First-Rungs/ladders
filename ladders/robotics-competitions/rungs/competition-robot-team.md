@@ -33,8 +33,10 @@ next: []
 safety:
 - can_do: robotics-competitions-5-hands-2
   why: An arm or lift being tuned under power can swing, overshoot or drop; tuning is done with hands clear, a teammate ready to disable the robot and a mentor in the room (Robotics rung 35).
+  tier: gate
 - can_do: robotics-competitions-5-hands-3
   why: Full-size competition robots are heavy, fast and run on large batteries; autonomous tests happen in a cleared area with everyone behind a line, a driver ready to disable the robot and a mentor present (Robotics rung 50).
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

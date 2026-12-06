@@ -35,10 +35,10 @@ next:
 safety:
 - can_do: emergency-preparedness-5-hands-1
   why: A teacher, club leader or other responsible adult is in charge of any group project. No project uses real fire, fuel or generators, and the learner does not demonstrate utility shutoffs.
+  tier: note
 - can_do: emergency-preparedness-5-hands-2
   why: Teaching younger children happens with a responsible adult present, under the school's or program's own rules for working with children.
-- can_do: emergency-preparedness-5-heart-1
-  why: This ladder trains no role in a real response. Volunteer response roles, such as Teen CERT, come later on the Emergency Management ladder with trained instructors.
+  tier: note
 credentials:
 - credential: Emergency Preparedness merit badge (readiness, not a requirement)
   issuer: Scouting America

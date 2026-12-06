@@ -34,13 +34,7 @@ prerequisites:
 next:
   - ladder: forestry
     rung: 20
-safety:
-  - can_do: tree-identification-4-hands-1
-    why: "Tree walks happen with an adult or on a known route agreed with a parent; poison ivy, poison oak and the local stinging plants are known by sight and not touched. Leaves are taken from low branches only; the learner does not climb to reach them, and checks for ticks afterward."
-  - can_do: tree-identification-4-head-2
-    why: "The learner reports invasive plants and pests; removing them is done only at an organized event with an adult in charge and gloves, and the learner does not mix or apply any herbicide or pesticide. Reporting accounts are set up by a parent, and reports do not show the learner's home location."
-  - can_do: tree-identification-4-heart-1
-    why: "Collecting plants is against the rules in many parks and reserves and against the law for some protected plants. The learner photographs instead where collecting is not allowed, and takes nothing from private land without the owner's permission."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

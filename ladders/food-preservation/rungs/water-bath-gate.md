@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: food-preservation-3-hands-1
   why: Jars, jam and brine are near boiling and can scald or crack. A qualified adult is in the kitchen until a mentor has watched the learner fill and close jars safely on several occasions.
+  tier: gate
 - can_do: food-preservation-3-hands-2
   why: A full canner holds a large pot of boiling water that can scald badly if tipped or splashed. A qualified adult is in the kitchen for every batch until a mentor has watched the learner load, process and lift jars safely several times; the adult lifts the canner on and off the stove.
+  tier: gate
 - can_do: food-preservation-3-hands-3
   why: First aid here covers small burns only. A large, deep or blistering burn, or any burn to the face, goes to an adult and medical care at once.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

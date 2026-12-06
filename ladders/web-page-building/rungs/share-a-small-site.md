@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: web-page-building-4-heart-2
   why: "Publishing puts the learner's work in public, where anyone can read it and contact details can be misused. While the learner is a minor, a parent or guardian and a mentor approve each page before it goes public, the site carries no full names, school, home location or photos of faces, comments and contact forms stay off or go to an adult's address, and the site is hosted on a service the parent has agreed to."
+  tier: note
 credentials:
 - credential: Digital Technology merit badge
   issuer: Scouting America

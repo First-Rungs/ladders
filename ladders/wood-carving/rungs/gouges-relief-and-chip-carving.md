@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: wood-carving-3-hands-1
   why: Gouges and the V-tool follow the rule of the rung 2 Safety Gate and need their own watched practice first. A mentor or qualified adult shows the hand and mallet grips and watches several sessions before the learner uses gouges without an adult beside them. The work is always clamped or held on a bench hook, never in the hand; both hands are on the tool, or one on the tool and one on the mallet, so neither hand is in front of the edge; cuts go away from the body; tools rest with their edges away from the bench edge and are put back in a tool roll; and a first-aid kit is within reach. Gouges are pushed by hand at first, and a mallet is added once the mentor has watched hand cuts.
+  tier: gate
 - can_do: wood-carving-3-hands-2
   why: The chip knife follows the rung 2 Safety Gate. The board is clamped or held flat by the free hand well behind the knife, the knife is held low and steady, and it is put down with the edge away from the hand.
+  tier: gate
 - can_do: wood-carving-3-hands-3
   why: Honing on a stone is done with an adult beside the learner until a mentor has watched it several times; stropping is done away from the body. Bench grinders and powered sharpeners are used only by an adult. No power carving tools (rotary tools, angle-grinder discs or chainsaws) are used on this ladder.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: course

@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: mindfulness-3-hands-2
   why: 'Sleep and routine here are everyday habits. Sleep trouble that lasts, or tiredness that gets in the way of school, goes to the child''s pediatrician or family doctor. Wellbeing rule: no rung diagnoses, treats or gives clinical advice, and the learner never diagnoses or treats themselves or anyone else. A parent or caregiver who is worried about a child''s mood, worry, stress, attention, behaviour or safety goes to the child''s pediatrician or family doctor, the school counselor or a licensed mental health professional. In the US, anyone can call or text 988 (the 988 Suicide and Crisis Lifeline), including about someone else; call 911 if someone is in immediate danger.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

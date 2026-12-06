@@ -29,8 +29,10 @@ next:
 safety:
   - can_do: cheer-stunting-2-hands-1
     why: "First stunts are set up and watched by the coach, on mats, with a spotter for the flyer and the grips and dismounts the coach teaches. No stunt is practised outside coached practice."
+    tier: gate
   - can_do: cheer-stunting-2-hands-2
     why: "Dismounts are learned from the lowest stunts first, on mats, with the coach watching. Bases never let go before the flyer is on the floor."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

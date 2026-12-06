@@ -33,12 +33,9 @@ next:
   - ladder: landscape-design-basics
     rung: base-plan-to-scale
 safety:
-  - can_do: landscape-design-basics-1-head-2
-    why: An adult places the 811 request and checks the marks before any digging, and the learner never digs near marked lines. The soil test on this rung uses a handful from the surface only.
   - can_do: landscape-design-basics-1-hands-3
     why: Poison ivy or the local poisonous plant, thorny plants, stinging insects and ticks are noted from a distance, never touched; gloves and closed shoes go on, berries and leaves stay uneaten, and the learner checks for ticks afterwards.
-  - can_do: landscape-design-basics-1-heart-1
-    why: A parent or caregiver knows and agrees to every yard and address the learner visits. Photos show plants and ground, not people, house numbers or street names, and are shared online only through a parent-managed account.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

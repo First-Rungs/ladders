@@ -43,7 +43,7 @@ body:
     id: credit_name
     attributes:
       label: Your name for credit (optional)
-      description: Leave blank to stay anonymous. We list contributors by name in the ladder.
+      description: Leave blank to stay anonymous. We list reviewers by name in the ladder.
   - type: input
     id: credit_email
     attributes:

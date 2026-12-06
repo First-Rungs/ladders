@@ -33,8 +33,10 @@ next: [{ladder: animation, rung: 15}, {ladder: filmmaking, rung: 30}]
 safety:
   - can_do: stop-motion-animation-5-hands-1
     why: Dialogue recorded from other people is used only with their permission; recordings of a minor are not posted online without a parent.
+    tier: note
   - can_do: stop-motion-animation-5-heart-1
     why: If the short is shared online, a parent sets up and controls the account, the learner shares no full name, school or location, and comments are off or watched by the parent.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

@@ -39,10 +39,13 @@ next:
 safety:
   - can_do: electric-motors-4-hands-2
     why: A loaded or stalled motor draws heavy current and heats quickly. Load it briefly and gently through a wheel, drum or pulley, never by gripping the bare shaft, with the motor clamped or its wheels off the ground, on an alkaline or nickel-metal hydride pack; a lithium pack only if an adult runs the test.
+    tier: gate
   - can_do: electric-motors-4-hands-3
     why: Projects run on alkaline or nickel-metal hydride packs. Lithium packs are charged, stored and connected by an adult, on a fire-safe surface and never left charging alone, until the learner passes the Safety Gate at Electrical Engineering or Robotics rung 35. Propellers and fan blades turn only behind a guard or with everyone clear, and an adult is present for the first runs. No motor that plugs into the wall is used.
+    tier: gate
   - can_do: electric-motors-4-heart-1
     why: Gears, wheels and propellers can start without warning and pinch or cut. The battery is disconnected before any adjustment.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

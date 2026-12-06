@@ -35,10 +35,13 @@ next: []
 safety:
 - can_do: triathlon-4-hands-1
   why: The swim leg is in a pool or in water guarded by lifeguards; the learner races only in an event with a qualified adult in the group, a visible cap and, where the race offers it, a wetsuit as the race allows. Open-water swimming is never done alone and never outside a guarded race or program. The bike leg is on a closed or traffic-controlled course with the helmet buckled the whole time. Roads open to traffic wait for the Cycling ladder's rung 35. In a real emergency in or near water the learner helps only by calling, reaching and throwing; until certified as a lifeguard or rescuer, the learner never goes in.
+  tier: gate
 - can_do: triathlon-4-head-1
   why: The learner never decides alone to swim in open water; the lifeguards, race director and parent decide, and a hot, cold, windy or rough day can cancel the swim.
+  tier: gate
 - can_do: triathlon-4-heart-1
   why: Race-week buddy swims happen in a pool or guarded water with a lifeguard watching; a buddy never replaces the lifeguard.
+  tier: gate
 credentials:
 - credential: Multisport merit badge
   issuer: Scouting America

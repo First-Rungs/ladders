@@ -30,11 +30,7 @@ prerequisites:
 next:
 - ladder: weather-observing
   rung: a-weather-station-and-the-weather-map
-safety:
-- can_do: weather-observing-3-hands-1
-  why: While a minor, the learner reads instruments outdoors only with an adult's agreement and never while thunder can be heard or a warning is in effect for their location. Instruments are never mounted on a roof, a ladder or a tall mast by the learner; an adult places any mast well away from power lines. Lightning can strike well away from the storm, and no place outdoors is safe while thunder can be heard. The learner goes indoors to a building with plumbing and wiring, or a hard-topped car, as soon as thunder is heard, and waits until no thunder has been heard for a full half hour before going back out.
-- can_do: weather-observing-3-heart-1
-  why: Moving water a few inches deep can knock a person over, and a little more can float a car; flooded roads may hide washed-out ground. The learner never walks, rides or plays in flood water or near a fast stream after rain, and never asks to be driven through a flooded road. Heat illness can become an emergency quickly. On hot days the learner drinks water, rests in shade, checks on others and tells an adult at once about dizziness, confusion or someone who stops sweating; anyone with those signs needs urgent help.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: article

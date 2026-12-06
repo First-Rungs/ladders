@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: basic-circuits-3-hands-1
     why: Meters are used only on batteries and low-voltage kits. Measuring a wall outlet or anything plugged in, or measuring on the wrong setting, can make a meter fail and cause a shock or an arc; that waits for the mains voltage Safety Gate at Electrical Trade and Electronics rung 45.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: course

@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: search-and-rescue-basics-3-hands-1
   why: Search techniques are practised only in training exercises run by qualified adults, in a known area with set boundaries, never on a real search unless the learner is a trained member of an organized team.
+  tier: gate
 - can_do: search-and-rescue-basics-3-hands-2
   why: Sweeps and hasty searches in practice stay inside the exercise area with a buddy and a radio or whistle, under a qualified adult leader.
-- can_do: search-and-rescue-basics-3-head-2
-  why: Collapsed-structure search is knowledge only on this ladder. CERT teaches light search and rescue only in training led by its own instructors; learners never enter damaged buildings.
+  tier: gate
 credentials:
 - credential: Search and Rescue merit badge
   issuer: Scouting America

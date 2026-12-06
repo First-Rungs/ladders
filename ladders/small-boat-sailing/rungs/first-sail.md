@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: small-boat-sailing-2-hands-1
   why: Life jacket fastened and worn the whole time afloat; the learner never sails alone or unwatched; a qualified instructor or adult in charge. First time afloat only with an instructor in the boat, on calm, shallow, warm water with a rescue boat or instructor within reach. Capsize practice is not part of this rung. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  tier: gate
 - can_do: small-boat-sailing-2-hands-2
   why: Tiller and sheet are held only with the instructor aboard and in charge, inside the marked sailing area.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

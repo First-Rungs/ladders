@@ -35,8 +35,7 @@ next:
 safety:
   - can_do: hand-percussion-1-hands-1
     why: "Hand drums are played with the bare hands, and hard or tense strokes can bruise the palms and fingers or strain the wrists. The learner warms up the hands, strikes with a relaxed hand that bounces off the head, plays for short sessions at first, and stops and tells an adult about pain, bruising, swelling or numbness; an adult checks the hand before more playing. Rings and watches come off because they can injure the hand and damage the head."
-  - can_do: hand-percussion-1-heart-1
-    why: "Rope-tuned djembes and lug-tuned congas and bongos hold strong tension. A teacher or adult retunes or tightens them; the learner does not pull ropes or turn lugs alone, and keeps fingers clear of the rim and lugs when carrying a drum."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

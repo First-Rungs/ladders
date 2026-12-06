@@ -30,13 +30,7 @@ prerequisites:
 next:
   - ladder: yoga
     rung: a-practice-of-ones-own
-safety:
-  - can_do: yoga-2-hands-2
-    why: "New poses and sequences are learned from a yoga teacher, a PE teacher or a parent or caregiver who knows them, with that adult watching, before the learner practises them alone. Lowering to the floor with the knees down protects the shoulders while strength builds. A learner with a health condition (for example asthma, a heart condition, a joint, hip, knee or back problem, a balance problem, or an eye condition such as glaucoma) or a recent injury, and a parent or caregiver, ask the learner's doctor which poses fit, and tell the yoga teacher before class. Yoga is not a treatment and is never a reason to wait before seeing a doctor."
-  - can_do: yoga-2-head-1
-    why: "The learner slows down or rests when breathing turns to short gasps or they feel dizzy or overheated, and drinks water. Heated yoga rooms are out of scope for this ladder because of the risk of overheating and losing too much fluid."
-  - can_do: yoga-2-hands-3
-    why: "A teacher or adult cues in words and demonstration, and a learner does not push or pull anyone into a pose. A stretch should feel like gentle pulling, never sharp. Sharp pain, pain in a joint, numbness or pins and needles, dizziness, or pain that does not ease with rest means stop and tell an adult; if it comes back, a parent or caregiver takes the learner to their doctor, who may refer them to a physical therapist."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

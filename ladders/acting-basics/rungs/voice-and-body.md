@@ -30,9 +30,7 @@ can_dos:
     mentor_check: Watch a group warm-up and see whether they commit to each exercise.
 prerequisites: []
 next: [{ladder: acting-basics, rung: stage-and-script}]
-safety:
-  - can_do: acting-basics-1-hands-3
-    why: "Character movement stays to walking, standing and gestures: no falls, lifts or play fighting. The adult leading the session clears the space of trip hazards first."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

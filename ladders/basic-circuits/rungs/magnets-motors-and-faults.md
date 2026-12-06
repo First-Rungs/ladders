@@ -39,10 +39,10 @@ next:
 safety:
   - can_do: basic-circuits-4-hands-1
     why: An electromagnet or a simple motor is close to a short across the battery, so the wire and cell heat up fast. Use one alkaline D or AA cell, connect for a few seconds at a time, and never use lithium, rechargeable high-current or car batteries.
+    tier: note
   - can_do: basic-circuits-4-hands-2
     why: Same heat risk as the electromagnet, and strong magnets pinch fingers. Magnets and coin cells are both kept away from younger children, who can be badly hurt by swallowing them.
-  - can_do: basic-circuits-4-heart-2
-    why: An adult is present when the learner helps a younger child, and the newer learner uses AA packs only; coin cells stay out of the session.
+    tier: note
 credentials:
   - credential: Electricity merit badge (partial overlap; the badge has further requirements)
     issuer: Scouting America
