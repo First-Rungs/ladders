@@ -32,10 +32,10 @@ who_masters:
       how_it_grows: At rung 20 the learner runs a short consultation that asks what a person wants, at rung 50 greets and settles clients on a salon floor, and from rung 70 builds a book of clients who come back.
     - habit: Following through
       work_style: 1.D.3.c
-      how_it_grows: The learner cleans and puts away every tool after each session from rung 10, keeps an infection-control log at rung 30, and keeps appointment times and service records from rung 50.
+      how_it_grows: The learner cleans and puts away every tool after each session from rung 10, keeps an infection-control log at rung 30, keeps appointment times at rung 50, and keeps client records of formulas, tests and reactions from rung 70.
     - habit: Working well with others
       work_style: 1.D.2.d
-      how_it_grows: At rung 40 the learner shares a station and a mannequin with classmates, at rung 50 assists stylists and barbers on a busy floor, and at rung 80 trains assistants.
+      how_it_grows: At rung 50 the learner assists stylists and barbers on a busy floor and tells them at once when something goes wrong, at rung 80 trains assistants and newer stylists or barbers, and at rung 90 leads a team on a busy floor.
     - habit: Attention to detail
       work_style: 1.D.3.b
       how_it_grows: The learner keeps braid sections even at rung 15, checks a guide and balance on a mannequin cut at rung 30, and times color, strand tests and patch tests exactly from rung 60.
@@ -192,8 +192,8 @@ sources:
     publisher: Open Library record
     url: https://openlibrary.org/isbn/1439059306
     used_for: ways to learn from rung 20 (a standard school textbook)
-  - title: Fashion Design, Cosplay, Culinary Arts, Sewing Basics, Chemistry, Drawing and Painting and Heritage Crafts (ladders)
+  - title: Fashion Design, Cosplay, Culinary Arts, Sewing Basics, Chemistry, Fiber Arts, Drawing and Painting and Heritage Crafts (ladders)
     publisher: First Rungs
     url: https://github.com/First-Rungs/ladders/tree/main/ladders/fashion-design
-    used_for: the gates and rules that rung 25 ties to (the Fashion Design 25 fitting rule, the Cosplay rung 5 consent rule, the Sewing Basics iron gate and Culinary Arts 15 heat pattern, the Chemistry 25 pattern, and the Drawing and Painting 25 and Heritage Crafts 25 blade rules)
+    used_for: the gates and rules that rung 25 ties to (the Fashion Design 25 fitting rule, the Cosplay rung 5 consent rule, the Sewing Basics iron gate and Culinary Arts 15 heat pattern, the Chemistry 25 pattern as Fiber Arts 25 applies it to dyes, and the Drawing and Painting 25 and Heritage Crafts 25 blade rules)
 license: CC-BY-4.0
