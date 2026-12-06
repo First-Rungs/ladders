@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Job 12: questionnaire scoring fixes q2 (branch questionnaire/scoring-fixes)
+- Six fixes approved by Jordan (6 Dec): O*NET 31.0 six-score profile per field (catalog/field-riasec.csv, tools/field-riasec.mjs; 28 fields derived from listed careers, noted), correlation matching, ties by answer hash not alphabet, related-field cap (at most three closely related together), confidence level, parent adjustments, optional teen version (sends nothing), one "why" line naming the answers. Fields that can reach a top ten (199 fields): 154 before over 20,000 random answer sets, 198 after, and all 199 with answers shaped to each field.
+- needs review: #743. This run had no Agent tool, so no separate Independent Review subagent could run; not merged. Review brief: scoring logic, O*NET data sourcing, privacy (no new requests, teen version and adjustments never sent), phone at 375 px.
+
 ## Sun 6 Dec 2026 — Skills wave: Hurdles 1.0.0 draft (branch skills-wave/hurdles)
 - Four-rung authored skill ladder, counts toward Running and Track and Field 10; no Safety Gate (notes only). Dossier docs/dossiers/hurdles.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
 
