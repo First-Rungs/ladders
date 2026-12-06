@@ -117,6 +117,24 @@ if (epFile) {
     if (pct !== null) outlook[code] = { pct: Math.round(pct * 10) / 10, openings: op !== null ? Math.round(op * 1000) : '' };
   }
 }
+// Without the EP workbook: the BLS web table "Occupational projections, 2025-35, and worker characteristics, 2025",
+// line items transcribed to data/bls/ep-occupational-projections-2025-35.csv (change percent, openings in thousands,
+// median annual wage 2025 from OEWS May 2025). Pay from it is the median only; the tenths need the OEWS workbook.
+const epWeb = path.join(blsDir, 'ep-occupational-projections-2025-35.csv');
+if (fs.existsSync(epWeb)) {
+  const [head, ...rows] = csvRows(fs.readFileSync(epWeb, 'utf8')).filter((r) => r.length > 1);
+  const at = (r, k) => clean(r[head.indexOf(k)] ?? '');
+  for (const r of rows) {
+    const code = at(r, 'soc_code');
+    if (!/^\d\d-\d{4}$/.test(code)) continue;
+    const pct = at(r, 'employment_change_pct_2025_35'); const op = at(r, 'annual_openings_2025_35_thousands'); const wage = at(r, 'median_annual_wage_2025');
+    if (!epFile && /^-?\d+(\.\d+)?$/.test(pct)) { outlook[code] = { pct: Number(pct), openings: /^\d+(\.\d+)?$/.test(op) ? Math.round(Number(op) * 1000) : '' }; outlookPeriod = '2025-35'; }
+    if (!oewsFile && /^\d+$/.test(wage)) { pay[code] = { p10: null, median: Number(wage), p90: null, hourly: false, topcoded: false }; payYear = '2025'; }
+  }
+}
+// EP publishes some occupations only as a group whose code ends in 0 (29-2010 covers 29-2011 and 29-2012).
+const epGroup = (soc) => soc.slice(0, 6) + '0';
+
 // Satisfaction: GSS (General Social Survey, NORC at the University of Chicago), "On the whole, how satisfied
 // are you with the work you do?", survey years 2010 on, weighted. GSS occupations (Census 2010 codes) map to
 // SOC 2018 through the Census Bureau crosswalk. Method and thresholds: docs/CAREER-SATISFACTION.md.
@@ -207,9 +225,9 @@ for (const c of [...codes].sort()) {
   const z = zoneOf(c); if (!z) noZone++;
   const v = topValues(c); if (!v) noValues++;
   const row = { onet_soc: c, job_zone: z || '', zone_note: z ? ZONE_NOTE[z] : '', values: v };
-  const p = pay[soc7(c)];
+  const p = pay[soc7(c)] || (!oewsFile ? pay[epGroup(soc7(c))] : null);
   if (p) Object.assign(row, { wage_p10: p.p10 ?? '', wage_median: p.median, wage_p90: p.p90 ?? '', wage_year: payYear, wage_hourly: p.hourly ? 'y' : '', wage_topcoded: p.topcoded ? 'y' : '' });
-  const o = outlook[soc7(c)];
+  const o = outlook[soc7(c)] || outlook[epGroup(soc7(c))];
   if (o) Object.assign(row, { outlook_pct: o.pct, outlook_period: outlookPeriod, openings: o.openings });
   const st = sat[c];
   if (st && st.band) Object.assign(row, { satisfaction_band: st.band, satisfaction_scope: st.scope, satisfaction_pct: st.pct, satisfaction_n: st.n, satisfaction_years: satYears });
@@ -217,7 +235,7 @@ for (const c of [...codes].sort()) {
 }
 fs.writeFileSync(path.join(root, 'catalog', 'career-data.csv'), `${out.join('\n')}\n`);
 const count = (o) => [...codes].filter((c) => o(c)).length;
-console.log(`career-data.csv: ${codes.size} careers; Job Zones O*NET ${jz.release} (${noZone} without), Work Values O*NET ${wv.release} (${noValues} without); pay ${oewsFile ? `OEWS May ${payYear}` : 'not on branch'} (${count((c) => pay[soc7(c)])} with); outlook ${epFile ? outlookPeriod : 'not on branch'} (${count((c) => outlook[soc7(c)])} with); satisfaction ${fs.existsSync(gssFile) ? `GSS ${satYears}, all workers ${Math.round((sat._overall || 0) * 100)}% very satisfied` : 'not on branch'} (${count((c) => sat[c] && sat[c].band)} with a band).`);
+console.log(`career-data.csv: ${codes.size} careers; Job Zones O*NET ${jz.release} (${noZone} without), Work Values O*NET ${wv.release} (${noValues} without); pay ${oewsFile ? `OEWS May ${payYear}` : payYear ? `median only, OEWS May ${payYear} via the EP 2025-35 table` : 'not on branch'} (${count((c) => pay[soc7(c)])} with); outlook ${outlookPeriod || 'not on branch'} (${count((c) => outlook[soc7(c)])} with); satisfaction ${fs.existsSync(gssFile) ? `GSS ${satYears}, all workers ${Math.round((sat._overall || 0) * 100)}% very satisfied` : 'not on branch'} (${count((c) => sat[c] && sat[c].band)} with a band).`);
 
 // O*NET importance of every Skill and Knowledge element, 0-100 as O*NET OnLine shows it: (IM - 1) / 4 x 100.
 const imp = [['onet_soc', 'domain', 'element', 'importance'].join(',')];
