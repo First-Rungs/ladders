@@ -39,4 +39,4 @@ The ladder page shows the block as "Who masters this field" after the rungs and 
 
 ## Status
 
-Draft. Added 6 Dec 2026. Every field ladder gets the block in reviewed backfill pull requests; once the last one merges, `WHO_MASTERS_REQUIRED` in `tools/check.mjs` turns a missing block into an error.
+Draft. Added 6 Dec 2026. Every field ladder carries the block; `WHO_MASTERS_REQUIRED` in `tools/check.mjs` makes a field ladder without it fail check 10.
