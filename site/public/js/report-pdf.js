@@ -193,9 +193,11 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       // When the sections above run long, show four careers, not six.
       const has = (k, list = cards) => list.some((c) => (k === 'zone' ? ZONE[c.zone] : k === 'pay' ? c.pay && payLine(c.pay) : k === 'outlook' ? c.outlook && Number.isFinite(c.outlook.pct) : c[k] && c[k].length));
       const need = 30 + (cards.some((c) => wrap(c.title, bold, 9.5, colW - 16).length > 1) ? 11.4 : 0) + (has('zone') ? 19.5 : 0) + (has('pay') ? 11 : 0) + (has('outlook') ? 10 : 0) + (has('automation') ? 10 : 0) + (has('styles') ? 10 : 0) + (has('values') ? 10 : 0);
+      // Release years from the data itself (catalog/career-data.csv: wage_year, outlook_period); left out while blank.
+      const releaseOf = (list, get, fmt) => { const v = [...new Set(list.map(get).filter(Boolean).map(String))]; return v.length === 1 ? fmt(v[0]) : ''; };
       const srcFor = (shown) => [
-        has('pay', shown) && 'Pay: lowest tenth to highest tenth of U.S. workers, and the middle (median), from BLS OEWS.',
-        has('outlook', shown) && 'Outlook: BLS Employment Projections.',
+        has('pay', shown) && `Pay: ${shown.some((c) => c.pay && Number.isFinite(c.pay.p10) && Number.isFinite(c.pay.p90)) ? 'lowest tenth to highest tenth of U.S. workers, and the middle (median)' : 'the middle (median) annual pay of U.S. workers'}, from BLS Occupational Employment and Wage Statistics (OEWS)${releaseOf(shown, (c) => c.pay && c.pay.year, (y) => `, May ${y}`)}.`,
+        has('outlook', shown) && `Outlook: BLS Employment Projections${releaseOf(shown, (c) => c.outlook && c.outlook.period, (x) => ` ${x.replace('-', '–')}`)}.`,
         has('automation', shown) && 'Exposure means current AI or robots can already do or speed up much of a job\'s work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first. Automation exposure: First Rungs bands from OpenAI and UPenn (GPTs are GPTs), Microsoft Research (Working with AI) and Anthropic (robot exposure index); method at docs/AUTOMATION-EXPOSURE.md.',
         has('zone', shown) && 'How hard to get in: O*NET Job Zone.',
         has('styles', shown) && 'People who do well: O*NET Work Styles.',
