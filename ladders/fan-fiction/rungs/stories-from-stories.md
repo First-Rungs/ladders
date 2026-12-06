@@ -11,7 +11,7 @@ can_dos:
 - id: fan-fiction-1-hands-1
   facet: hands
   text: Can write a short missing scene or "what if" story that keeps the characters sounding like themselves, with some dialogue, details of the place and an ending that solves or changes the problem.
-  mentor_check: Read the story and ask a fan of the original whether the characters ring true.
+  mentor_check: Read the story and ask which line shows a character sounding like themselves in the original.
 - id: fan-fiction-1-hands-2
   facet: hands
   text: Can read their story aloud to family or a group and listen to others read theirs.

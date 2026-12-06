@@ -6,8 +6,8 @@ title: Making It Your Own
 can_dos:
 - id: fan-fiction-2-head-1
   facet: head
-  text: Can explain ways fan writers transform a source, such as telling it from another character's view, an alternate universe, a crossover or an original character, and why fan fiction is not sold.
-  mentor_check: Ask them to explain two ways and the reason it is not sold.
+  text: Can explain ways fan writers transform a source, such as telling it from another character's view, an alternate universe, a crossover or an original character, and why fan writers share their stories without charge.
+  mentor_check: Ask them to explain two ways and why fan stories are shared without charge.
 - id: fan-fiction-2-hands-1
   facet: hands
   text: Can write a story from a minor character's point of view, with dialogue punctuated correctly, a new paragraph for each speaker and scenes with detail.
