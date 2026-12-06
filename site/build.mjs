@@ -10,6 +10,7 @@ import { FORMS, COMMON } from '../api/_forms.js';
 import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
+import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { contributorNames, expertContributorNames, loadPeople, domainMaintainers, nameKey } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 
@@ -18,6 +19,9 @@ const root = path.resolve(here, '..');
 // FR_SITE_OUT lets tests build into a temporary folder.
 const out = process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : path.join(here, 'dist');
 const REPO = 'https://github.com/First-Rungs/ladders';
+const SITE_URL = 'https://firstrungs.org';
+// The one-line description of First Rungs (also the GitHub repo description): the homepage and the site share image.
+const SITE_LINE = 'Open capability ladders from 0 to 100 in every field, checked by mentors families trust.';
 // Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
 writeLadderIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
@@ -81,13 +85,27 @@ const PLAUSIBLE_SNIPPET = ANALYTICS ? `
   plausible.init()
 </script>` : '';
 const ANALYTICS_MARK = '<!--@ANALYTICS-->';
+// Social sharing (Open Graph, Twitter cards): page() leaves this mark; write() fills in the page's own URL and share image.
+const SOCIAL_MARK = '<!--@SOCIAL-->';
+const ogImages = new Map(); // ladder id or 'default' → { alt, v }, filled when the images are drawn (v: content hash, so platforms refetch changed images)
+function socialTags(rel) {
+  const url = `${SITE_URL}/${rel ? `${rel}/` : ''}`;
+  const m = rel.match(/^ladders\/([^/]+)/);
+  const id = m && ogImages.has(m[1]) ? m[1] : null;
+  const o = ogImages.get(id || 'default');
+  const img = `${SITE_URL}/og/${id ? `ladders/${id}` : 'default'}.png?v=${o.v}`;
+  const alt = esc(o.alt);
+  return `\n<link rel="canonical" href="${url}"><meta property="og:url" content="${url}">
+<meta property="og:image" content="${img}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="${OG_W}"><meta property="og:image:height" content="${OG_H}"><meta property="og:image:alt" content="${alt}">
+<meta name="twitter:image" content="${img}"><meta name="twitter:image:alt" content="${alt}">`;
+}
 const isCardPath = (rel) => rel === 'card' || rel.startsWith('card/');
 // /design-system/ is Jordan's own unlisted reference page: no analytics there either.
 const isDesignSystemPath = (rel) => rel === 'design-system' || rel.startsWith('design-system/');
 function write(rel, html) {
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -160,6 +178,18 @@ const catalogFamily = (() => {
   const cols = splitCsvRow(head); const iId = cols.indexOf('id'); const iFam = cols.indexOf('family');
   return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); return [v[iId], v[iFam]]; }));
 })();
+// Breadth (catalog/breadth.csv, method in catalog/BREADTH.md): how broadly a field applies to people's lives (life, 0-50)
+// and work (work, 0-50). Field ladders in a category run from most to least broadly applicable; unscored ones go last.
+const breadthOf = (() => {
+  const f = path.join(root, 'catalog', 'breadth.csv');
+  if (!fs.existsSync(f)) return {};
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = splitCsvRow(head); const iId = cols.indexOf('id'); const iLife = cols.indexOf('life'); const iWork = cols.indexOf('work');
+  return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); const life = Number(v[iLife]); const work = Number(v[iWork]); return [v[iId], { life, work, breadth: life + work }]; }));
+})();
+const breadthScore = (l) => (breadthOf[l.id] ? breadthOf[l.id].breadth : -1);
+const byBreadth = (a, b) => breadthScore(b) - breadthScore(a) || ((breadthOf[b.id] || {}).work || 0) - ((breadthOf[a.id] || {}).work || 0) || a.name.localeCompare(b.name);
+for (const l of ladders) if (l.size === 'field' && !breadthOf[l.id]) console.warn(`breadth: no score for field ladder ${l.id} in catalog/breadth.csv; it sorts last in its category`);
 const familySlug = (name) => name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 for (const l of ladders) l.family = l.family || catalogFamily[l.id] || 'More ladders';
 // Field ladders lead; each skill ladder sits under the first live field ladder it counts toward
@@ -169,10 +199,11 @@ const liveField = (id) => (byId[id] && byId[id].size === 'field' ? byId[id] : nu
 const homeParent = (s) => { const c = (s.counts_toward || []).find((x) => liveField(x.ladder)); return c ? byId[c.ladder] : null; };
 const feedersOf = (f) => ladders.filter((s) => s.size === 'skill' && (s.counts_toward || []).some((c) => c.ladder === f.id)).sort(byName);
 const groupedUnder = (f) => ladders.filter((s) => s.size === 'skill' && homeParent(s) === f).sort(byName);
-// Categories are listed alphabetically everywhere (homepage tiles, /ladders and its jump nav).
+// Categories are listed alphabetically everywhere (homepage tiles, /ladders and its jump nav);
+// inside each, field ladders run by breadth (byBreadth above).
 const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.localeCompare(b))
   .map((name) => {
-    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byName);
+    const fields = ladders.filter((l) => l.family === name && l.size === 'field').sort(byBreadth);
     const loose = ladders.filter((l) => l.family === name && l.size === 'skill' && !homeParent(l)).sort(byName);
     const grouped = fields.flatMap(groupedUnder);
     return { name, slug: familySlug(name), fields, loose, skillCount: grouped.length + loose.length, ladders: [...fields, ...grouped, ...loose] };
@@ -228,14 +259,16 @@ const SUN = `<svg viewBox="0 0 24 24" fill="none" stroke="#14181F" stroke-width=
 const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" data-theme-toggle>${uiIcon('moon', MOON)}${uiIcon('sun', SUN)}</button>`;
 // Breadcrumbs drop "Home /": the logo already goes home.
 const HOME = '<a href="/">Home</a>';
+// Share previews show about two lines: cut long descriptions at a word, near 200 characters.
+const shareText = (s) => { const t = String(s).replace(/\s+/g, ' ').trim(); return t.length <= 200 ? t : `${t.slice(0, 197).replace(/\s+\S*$/, '').replace(/[,;:.]+$/, '')}…`; };
 function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title ? `${title} · First Rungs` : 'First Rungs · Climb the first rungs early')}</title>
 <meta name="description" content="${esc(desc || DESCRIPTOR)}">
 <meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}">
-<meta property="og:description" content="${esc(desc || DESCRIPTOR)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:description" content="${esc(shareText(desc || DESCRIPTOR))}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}"><meta name="twitter:description" content="${esc(shareText(desc || DESCRIPTOR))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
@@ -340,6 +373,22 @@ const articleList = ladders.filter((l) => l.article).sort(byName);
 const articleItem = (l) => `<li>${iconImg(l, 28)}<span><a href="/ladders/${l.id}/opportunities/"><b>${esc(l.article.data.title || `What ${l.name} opens up`)}</b></a><small>Jobs, pay, growth and how AI is changing the first rungs${l.article.data.status === 'draft' ? ' · Draft' : ''}${l.article.data.numbers_as_of ? ` · numbers as of ${esc(l.article.data.numbers_as_of)}` : ''}</small></span></li>`;
 fs.rmSync(out, { recursive: true, force: true });
 
+// Share images (site/og.mjs): one for the site, one per ladder, drawn fresh on every build.
+{
+  const ogDir = path.join(out, 'og', 'ladders');
+  fs.mkdirSync(ogDir, { recursive: true });
+  const crypto = await import('node:crypto');
+  const save = (key, file, png, alt) => { fs.writeFileSync(file, png); ogImages.set(key, { alt, v: crypto.createHash('sha256').update(png).digest('hex').slice(0, 10) }); };
+  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })), `First Rungs. ${TAGLINE} ${DESCRIPTOR}`);
+  for (const l of ladders) {
+    const kind = `${l.kind === 'reference' ? 'reference ' : ''}${l.size === 'skill' ? 'skill' : 'field'} ladder`;
+    const kindLabel = `${kind.charAt(0).toUpperCase()}${kind.slice(1)}${l.size === 'skill' ? '' : ' · 0 to 100'}`;
+    const iconSvg = fs.readFileSync(path.join(iconDir, `${iconFor(l)}.svg`), 'utf8');
+    save(l.id, path.join(ogDir, `${l.id}.png`), renderPng(ladderSvg(l, { iconSvg, kindLabel, line: plainLine(l), tagline: TAGLINE, descriptor: DESCRIPTOR, rungCount: l.rungsData.length })),
+      `${l.name}: a First Rungs ${kind}${l.status === 'draft' ? ' (Draft)' : ''}. ${TAGLINE} ${DESCRIPTOR}`);
+  }
+}
+
 // "See a rung": one real rung, rendered from its file.
 // A high rung on a field ladder, on its full 0–100 track, so the first thing a visitor sees is the climb toward mastery.
 const demoLadder = byId['culinary-arts'] || ladders.find((l) => l.size === 'field');
@@ -433,7 +482,7 @@ ${madeLine()}
 ${STAT_LINE}
 ${peopleStrip()}</section>`;
 
-write('', page({ wide: true, body: `
+write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
 <h1>What was your child born to do?</h1>
@@ -923,7 +972,7 @@ const dgBox = (x, y, w, h, title, lines, cls = 'dg-box') => `<rect class="${cls}
 const dgMarker = (id) => `<defs><marker id="${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>`;
 const PARENT_LINES = ['Your product, on the family\'s device', 'Makes and signs the request', 'Verifies and keeps the record'];
 const MENTOR_LINES = ['First Rungs\' free web app, or yours', 'Shows each can-do and its check', 'Signs yes or not yet'];
-const DIAGRAM_LABEL = 'The parent\'s app sends a signed check request to the mentor app by link or QR code. The mentor app sends a signed record back by return URL, QR code or file. Both apps read the public ladder feed. There is no First Rungs server in between.';
+const DIAGRAM_LABEL = 'The parent\'s app sends a signed check request to the mentor app by link or QR code. The mentor app sends a signed record back by return URL, link, QR code or file. Both apps read the public ladder feed. There is no First Rungs server in between.';
 const DIAGRAM = `<figure class="diagram">
 <svg class="dg-wide" viewBox="0 0 760 340" role="img" aria-label="${DIAGRAM_LABEL}">${dgMarker('dg-a-w')}
 ${dgBox(230, 8, 300, 70, 'Public ladder feed', ['firstrungs.org/feed/v1 · static JSON'], 'dg-feed')}
@@ -931,7 +980,7 @@ ${dgBox(8, 150, 250, 140, 'Parent\'s app', PARENT_LINES)}${dgBox(502, 150, 250, 
 <path class="dg-read" d="M300 78L150 150" marker-end="url(#dg-a-w)"/><path class="dg-read" d="M460 78L610 150" marker-end="url(#dg-a-w)"/>
 <text class="dg-s" x="196" y="112" text-anchor="end">reads</text><text class="dg-s" x="564" y="112">reads</text>
 <path class="dg-flow" d="M262 196H498" marker-end="url(#dg-a-w)"/><text class="dg-l" x="380" y="186" text-anchor="middle">Check request</text><text class="dg-s" x="380" y="216" text-anchor="middle">link or QR code</text>
-<path class="dg-flow" d="M498 256H262" marker-end="url(#dg-a-w)"/><text class="dg-l" x="380" y="246" text-anchor="middle">Signed record</text><text class="dg-s" x="380" y="276" text-anchor="middle">return URL, QR or file</text>
+<path class="dg-flow" d="M498 256H262" marker-end="url(#dg-a-w)"/><text class="dg-l" x="380" y="246" text-anchor="middle">Signed record</text><text class="dg-s" x="380" y="276" text-anchor="middle">return URL, link, QR or file</text>
 <text class="dg-note" x="380" y="326" text-anchor="middle">No First Rungs server in between</text></svg>
 <svg class="dg-narrow" viewBox="0 0 360 580" role="img" aria-label="${DIAGRAM_LABEL}">${dgMarker('dg-a-n')}
 ${dgBox(30, 8, 300, 70, 'Public ladder feed', ['firstrungs.org/feed/v1 · static JSON'], 'dg-feed')}
@@ -939,7 +988,7 @@ ${dgBox(8, 118, 344, 132, 'Parent\'s app', PARENT_LINES)}${dgBox(8, 390, 344, 13
 <path class="dg-read" d="M180 78V114" marker-end="url(#dg-a-n)"/><path class="dg-read" d="M330 43H356V456H354" marker-end="url(#dg-a-n)"/>
 <path class="dg-flow" d="M60 254V386" marker-end="url(#dg-a-n)"/><path class="dg-flow" d="M300 386V254" marker-end="url(#dg-a-n)"/>
 <text class="dg-l" x="80" y="296">Check request</text><text class="dg-s" x="80" y="316">link or QR code</text>
-<text class="dg-l" x="280" y="336" text-anchor="end">Signed record</text><text class="dg-s" x="280" y="356" text-anchor="end">return URL, QR or file</text>
+<text class="dg-l" x="280" y="336" text-anchor="end">Signed record</text><text class="dg-s" x="280" y="356" text-anchor="end">return URL, link, QR or file</text>
 <text class="dg-note" x="180" y="562" text-anchor="middle">No First Rungs server in between</text></svg>
 <figcaption>${DIAGRAM_LABEL}</figcaption></figure>`;
 const MUSTS = [
@@ -955,7 +1004,7 @@ const CONFORM = [
   'Makes requests that pass schema/mentor-check-request.schema.json, signed with Ed25519 over canonical JSON.',
   'Carries the whole request in the link fragment (#r=), and shows the same link as a QR code.',
   'Opens requests for 14 days by default; never more than 30 days from creation.',
-  'Receives records by HTTPS at a single-use return URL and by at least one offline method (QR code or file).',
+  'Receives records by at least one offline method (QR code or file), and offers HTTPS at a single-use return URL or a return link for mentors who are not in the room.',
   'Checks every record: schema, signature, request_hash, request_id, ladder, can-dos asked for, time window, Safety Gates, revoked mentors.',
   'Shows a failed record to the parent with the reason; never drops it silently, never stores it as valid.',
   'Warns when a known mentor signs with a new key.',
@@ -1242,7 +1291,7 @@ ${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-ca
   fs.writeFileSync(jsFile, js);
 }
 // No analytics on the 404 page: a mistyped /card/ link would land here.
-fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(ANALYTICS_MARK, ''));
+fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(SOCIAL_MARK, '').replace('summary_large_image', 'summary').replace(ANALYTICS_MARK, ''));
 // ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
 // Adopters poll index.json, compare version + content_hash, and fetch changed ladders.
 // Contract (docs/FEED.md): can-do IDs never change within a major version; a major
@@ -1285,6 +1334,7 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
     fs.writeFileSync(path.join(feedDir, 'ladders', `${l.id}.json`), json);
     index.push({
       id: l.id, name: l.name, size: l.size, kind: l.kind, status: l.status, version: l.version,
+      family: l.family, ...(breadthOf[l.id] ? { breadth: breadthOf[l.id].breadth } : {}),
       can_do_count: rungsData.reduce((n, r) => n + (r.can_dos || []).length, 0),
       icon_url: doc.icon_url, page_url: doc.page_url,
       json_url: `${SITE}/feed/v1/ladders/${l.id}.json`, content_hash,

@@ -1,0 +1,89 @@
+id: parkour
+name: Parkour
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: parkour
+summary: >
+  Ground-level parkour learned in a coached gym, from a first safe landing
+  and roll to a short line of quadrupedal movement, precision jumps, low
+  vaults and a wall run-up, linked with control and judged for safety
+  before every move.
+why_it_matters: >
+  Parkour teaches a young person to move through a space with strength,
+  balance and control, to land and fall safely, and to judge risk honestly
+  before acting. Those habits carry into gymnastics, climbing, team sports
+  and everyday life, and no machine can practise them for the learner.
+scope: >
+  Ground-level parkour in a coached parkour or gymnastics gym, or in a
+  coached class: landings, the parkour roll, quadrupedal movement,
+  balance on low rails and beams, hanging and swinging on a low bar,
+  precision jumps between marks and low blocks, vaults over low obstacles,
+  a wall run-up to a padded gym wall, and short linked lines. Flips, spins
+  and other aerial skills belong to tricking and to the Gymnastics field
+  ladder, and are outside this ladder; so are drops from height, jumps
+  between walls or roofs, and any move at height. Outdoor practice is a
+  later and limited step: only at ground level, with a parent or coach
+  present, on public ground where the place's rules allow it or with the
+  owner's permission, away from
+  traffic and water. Rooftops, ledges, scaffolding and closed or private
+  property are never part of this ladder. Running for fitness belongs to
+  Fitness and Strength Training; floor tumbling to Tumbling; climbing on
+  walls and ropes to Climbing.
+rungs:
+  - slug: landing-and-rolling
+    name: Landing and Rolling
+  - slug: moving-on-all-fours-and-balancing
+    name: Moving on All Fours and Balancing
+  - slug: precision-jumps-and-vaults
+    name: Precision Jumps and Vaults
+  - slug: wall-run-ups-and-a-short-line
+    name: Wall Run-Ups and a Short Line
+counts_toward:
+  - ladder: gymnastics
+    rung: 5
+  - ladder: fitness-and-strength
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - gymnastics
+    - fitness-and-strength
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Parkour (news and results archive)
+    publisher: USA Gymnastics
+    url: https://usagym.org/category/parkour/
+    used_for: parkour as one of USA Gymnastics' disciplines and its international freestyle competition pathway; named as a label only, on the top rung's next steps
+  - title: USA Parkour (home page)
+    publisher: USA Parkour
+    url: https://www.usaparkour.org/
+    used_for: a US body that insures parkour gyms and events and lists certified instructors; named as one place a parent can ask about a gym's instructors (label only)
+  - title: Parkour Earth (home page)
+    publisher: Parkour Earth
+    url: https://parkour.earth/
+    used_for: the international federation for parkour, freerunning and art du deplacement, named as the sport's own international body (label only)
+  - title: ADAPT Qualifications (news tag page)
+    publisher: Parkour Generations
+    url: https://parkourgenerations.com/tag/adapt/
+    used_for: ADAPT as a global parkour coach certification, named as one coach credential a parent can ask about (label only)
+  - title: Become a parkour coach
+    publisher: Parkour UK
+    url: https://parkour.uk/coaches/become-a-coach
+    used_for: coach qualifications at assistant-coach and coach levels whose syllabus covers health and safety and safe spotting; supports asking for a qualified coach (label only)
+  - title: Physical activity guidelines for school-aged children and adolescents
+    publisher: Centers for Disease Control and Prevention (CDC)
+    url: https://www.cdc.gov/physical-activity-education/guidelines/
+    used_for: daily activity with muscle- and bone-strengthening activities such as jumping; already cited by Fitness and Strength Training and Jump Rope
+  - title: USA Gymnastics (YouTube channel)
+    publisher: USA Gymnastics
+    url: https://www.youtube.com/@usagymnastics
+    used_for: a video source for watching the sport, including parkour competition; not a how-to for practising alone (already cited by Tumbling and Trampoline)
+license: CC-BY-4.0

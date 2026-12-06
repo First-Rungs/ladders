@@ -21,10 +21,10 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 13. [x] `safe-driving` Safe Driving (skill, authored; Leadership & service; counts toward: occupational-safety (this batch); youth sources: merit badge: Traffic Safety; **likely Safety Gate:** licensing and graduated driver rules) — PR #325, review PASS WITH FIXES
 14. [x] `osha-10` Workplace Safety Card (OSHA 10) (skill, reference; Leadership & service; counts toward: occupational-safety (this batch); reference: map the standard side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Safety; **likely Safety Gate:** reference; OSHA Outreach card) — PR #334, review PASS WITH FIXES
 15. [x] `welding` Welding (field, authored; Trades & making; parent of: welding-basics; youth sources: merit badge: Welding; **likely Safety Gate:** hot work, fumes, UV (federal youth hazardous-occupation rules)) — PR #352, review PASS WITH FIXES
-16. [ ] `welding-basics` Welding Basics (skill, authored; Trades & making; counts toward: welding (this batch); youth sources: merit badge: Welding; **likely Safety Gate:** hot work, fumes, UV)
-17. [ ] `civics-and-government` Civics and Government (field, authored; Leadership & service; parent of: citizenship, running-a-meeting; youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; 4-H: Service; **wording:** the catalog cites "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only)
-18. [ ] `citizenship` Citizenship (skill, authored; Leadership & service; counts toward: civics-and-government (this batch); youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; **wording:** catalog source lists "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only)
-19. [ ] `running-a-meeting` Running a Meeting (skill, authored; Leadership & service; counts toward: leadership, civics-and-government (this batch); youth sources: 4-H: Leadership Development)
+16. [x] `welding-basics` Welding Basics (skill, authored; Trades & making; counts toward: welding (this batch); youth sources: merit badge: Welding; **likely Safety Gate:** hot work, fumes, UV) — PR #364, review PASS WITH FIXES
+17. [x] `civics-and-government` Civics and Government (field, authored; Leadership & service; parent of: citizenship, running-a-meeting; youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; 4-H: Service; **wording:** the catalog cites "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only) — PR #379, review PASS WITH FIXES
+18. [x] `citizenship` Citizenship (skill, authored; Leadership & service; counts toward: civics-and-government (this batch); youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; **wording:** catalog source lists "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only) — PR #398, review PASS WITH FIXES
+19. [x] `running-a-meeting` Running a Meeting (skill, authored; Leadership & service; counts toward: leadership, civics-and-government (this batch); youth sources: 4-H: Leadership Development) — PR #415, review PASS WITH FIXES
 20. [ ] `fire-safety` Fire Safety (skill, authored; Leadership & service; counts toward: family-life (this batch); youth sources: merit badge: Fire Safety; **likely Safety Gate:** no live-fire training)
 
 ## Held for Jordan
@@ -62,6 +62,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Welding (draft, field ladder, PR #352): metal-prep power tools (25), first arc welding (35), oxy-fuel and plasma cutting (45).** Rungs 0 to 30 involve no heat: watching from behind a screen with an adult (5), cold metalwork, hazards, drawings, station set-up with the power off. Rung 25: angle grinder, drill press and band saw only with a qualified adult beside the learner until a mentor has watched several times and signs off; cut-off wheels and abrasive chop saws with a qualified adult beside the learner every time until rung 40. Rung 35: first arc welding only in a school or training shop with a qualified welding instructor beside the learner (a welding teacher, an AWS Certified Welding Educator or a qualified welder who teaches in the program), who watches dress-out, set-up, welding and shut-down several times before signing off and is then in the shop every session; clean mild steel only (no galvanized, coated, painted or stainless metal, no containers), fume extraction or good ventilation, a fire watch. Rung 45: oxy-fuel and plasma cutting under the same instructor rule, cylinders chained upright, a fire watch. While the learner is a minor there is no welding or cutting at home, with no exception; all of it happens in a school or training shop with an instructor there. Later entries: stainless, manganese and galvanized fumes only from rung 60 with extraction or respiratory protection under the employer's program; confined spaces, purge gases and heights under site permits (60 to 80); crews with young workers follow youth-labor rules (90). Federal youth-labor notes on 25 to 80. Options: (a) approve as written; (b) also keep oxy-fuel cutting with the instructor beside the learner every time until rung 50; (c) merge 35 and 45 into one hot-work gate. Recommendation: (a); (b) is a reasonable stricter choice for adopters. Independent Review agrees. Pattern: Carpentry 15/35, Plumbing 35, Automotive Technology 35.
 
+- **Welding Basics (draft, skill ladder, PR #364): metal-prep power tools at rung 4 and first arc welding at rung 5.** The same gates as Welding 25 and 35 (grinder, drill press and band saw with a qualified adult beside the learner until signed off; first welds only in a school or training shop with a qualified welding instructor beside the learner until signed off and then in the shop every session; clean mild steel only; no welding or cutting at home while a minor, no exception). Oxy-fuel and plasma cutting, cut-off wheels and abrasive chop saws are out of scope. Options: (a) approve as written, ruled with Welding 25 and 35; (b) keep the grinder with a qualified adult beside the learner every time on this taster; (c) no-heat only, counting toward Welding 20. Recommendation: (a). Independent Review agrees. Pattern: via Welding 25 and 35 (Carpentry 15/35, Plumbing 35).
+
 ## Follow-ups for the consolidation pass
 
 Changes this batch needed in shared files but must not make: `feeds` back-links on parent ladders outside this batch, brand/ICON-MAP.csv rows, catalog name fixes, institutions.csv rows.
@@ -96,6 +98,14 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - Welding: ICON-MAP row `welding,welding` if missing. Welding Basics (next) to be linked in `feeds` in a later version if wanted. institutions.csv if missing: American Welding Society, NCCER, United Association, Ironworkers, Boilermakers. Minor-version note: rung 50 hands-1's "two processes" comes from SENSE, not NCCER Level 1 (stick only).
 
+- Welding Basics: ICON-MAP row `welding-basics,welding`. Welding could list welding-basics in `feeds`. A later version could split rung 5, which carries all of Welding 30 and 35.
+
+- Civics and Government: ICON-MAP row `civics-and-government,civics-and-government`. Catalog: remove "merit badge: Citizenship in Society" from the civics-and-government and citizenship rows. Junior State of America closed (31 Aug 2024); not cited. Leadership, Debate and Rhetoric, Journalism and History could add back-links. institutions.csv candidates: NASPAA, Center for Civic Education, iCivics, CIRCLE (Tufts), The Congressional Award, Close Up Foundation.
+
+- Citizenship: ICON-MAP row `citizenship,civics-and-government`. Catalog: remove "merit badge: Citizenship in Society" from the citizenship row. Planning a Service Project, Running a Meeting and Debate and Rhetoric could add back-links. institutions.csv candidates: Annenberg Public Policy Center, U.S. National Archives, UN DESA.
+
+- Running a Meeting: ICON-MAP row `running-a-meeting,running-a-meeting` if missing. Leadership could add running-a-meeting to `feeds`. institutions.csv if wanted: National Association of Parliamentarians, Robert's Rules Association. Link the national FFA Conduct of Chapter Meetings page in a later version once it loads.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -129,3 +139,11 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - osha-10: PR #334, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.
 
 - welding: PR #352, PASS WITH FIXES, 17 drafting fetches, about 7 review fetches.
+
+- welding-basics: PR #364, PASS WITH FIXES, 4 drafting fetches, 5 review fetches.
+
+- civics-and-government: PR #379, PASS WITH FIXES, 24 drafting fetches, about 6 review fetches.
+
+- citizenship: PR #398, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.
+
+- running-a-meeting: PR #415, PASS WITH FIXES, 10 drafting fetches, 5 review fetches.
