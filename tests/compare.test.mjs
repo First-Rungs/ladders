@@ -128,3 +128,12 @@ test('career names in the search are single, singular job titles, with no O*NET 
   const lower = names.map((n) => n.toLowerCase());
   assert.equal(new Set(lower).size, lower.length, 'no two careers share a name');
 });
+
+test('the careers index and every career page open the same compare page, ready for careers', () => {
+  const src = fs.readFileSync(path.join(ROOT, 'site', 'careers.mjs'), 'utf8');
+  assert.match(src, /<a class="btn" href="\/compare\/\?kind=careers">Compare careers side by side<\/a>/, '/careers/ links to /compare/ for careers');
+  assert.match(src, /href="\/compare\/\?kind=careers&amp;c=\$\{c\.slug\}"/, 'each career page pre-fills its career');
+  const js = fs.readFileSync(path.join(ROOT, 'site', 'public', 'js', 'compare.js'), 'utf8');
+  assert.match(js, /get\('kind'\) === 'careers'/, 'the compare page reads kind=careers');
+  assert.ok(!fs.existsSync(path.join(ROOT, 'site', 'compare-careers.mjs')), 'one compare page');
+});

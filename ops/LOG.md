@@ -1,5 +1,22 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026, 9:35 AM — Rulings recorded by the Coordinator
+- First Rungs app: Jordan answered "Yes" (9:25 AM) to the recommendation of a web reference app only, with no App Store or Google Play builds. Its job is to show the protocols (Ladders, Mentor Checks, the Climb Card) working end to end in a browser. Publishing it at /app/ still waits for the legal review, which is parked.
+- First job marker on unpaid-calling ladders: decided by the Coordinator under the existing rule in ops/PACKET.md (place `workforce_entry` where the field's own paid, supervised work begins): option A. Each calling sets the marker where its own paid support work starts (Parenting 70); leave it unset only where no such paid role exists, and say why. Easy to undo; Jordan may overrule.
+- Mentorships: Jordan chose (9:35 AM) to facilitate mentorships through organization-issued mentor credentials in Mentor Checks (v0.2 draft) and "Find a mentor program" pages, without First Rungs running sign-ups, matching or background checks. Drafts for his look.
+
+## Sun 6 Dec 2026 — Site & Repo: career pages public (branch site/careers-public)
+- Jordan said yes (6 Dec, 8:46 AM): /careers/ and all 676 career pages lose noindex, the build now writes /sitemap.xml (every page without noindex, careers included; the site had none) and robots.txt pointing to it, and "Careers" sits after "Ladders" in the main navigation on desktop and in the phone menu, blue when current. Page content unchanged; "Coming" tiles left as they are. Checked at 375 and 1100 px with Playwright: no sideways scroll. needs review: #763 (no reviewer subagent in this run; not merged). Web: none.
+
+## Sun 6 Dec 2026 — Coordinator: rung 0 and rung 100 titles (branch ladders/rung-titles)
+- **Jordan ruled (6 Dec 2026, 8:46 AM): rename the 31 generic rung titles per the rung-titles proposal, with its recommendations on every open question.** 17 rung 0 pages ("Not started" to "Before the first ___") and 14 rung 100 pages ("Master level" to the field's master-level work, such as "Spanish for translation and interpreting", "Concert stage and teaching studio", "Sets the standards for data systems"); Chess keeps the US Chess Federation's Expert and Master. Titles only: no IDs, can-dos or placements change; a patch version and CHANGELOG line on each of the 18 ladders. ops/PACKET.md gains the title rule so new ladders never use the generic titles. needs review: #765.
+
+## Sun 6 Dec 2026 — Coordinator: held Safety Gates approved, 8:46 AM (branch coordinator/gates-approved-0846)
+- **Every Safety Gate held since the earlier 6 Dec approvals: approved as written by Jordan, 6 Dec 2026, 8:46 AM, except Open-Water Swimming, option (b).** 32 items (the 25 in ops/FOR-JORDAN.md and seven batch-file-only items: Polymer Clay, Candle Making, Cosmetology and Barbering, Hair Braiding, Car Washing and Detailing, Knowing Your Rights, Physician Assistant and Petroleum Engineering); 32 rows appended to ops/ratified/held-safety-gates-2026-12-06.csv; FOR-JORDAN Safety Gates and the batch files' held sections cleared.
+- Open-Water Swimming 1.1.0: option (b) applied to every open-water gate entry (12): a lifeguard or safety staff on the water for every open-water session, training swims included; watching from the shore or a lifeguard stand alone is not enough.
+- Follow-ups the approvals carry, not applied here: Polymer Clay's "and ovens" wording on the Culinary Arts 15 heat gate and Hair Braiding's rewording of the Cosmetology and Barbering 25 gate (each item's option (a) asks for it in the consolidation pass).
+- Jordan agreed (6 Dec 2026, 8:46 AM) with the Coordinator's four decisions: the Podiatry doctoral exception; the rounded review time on the expert prompt; the conductor figure as the Conducting icon; bachelor's placement decided field by field. needs review: #764.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Building Maintenance, Cleaning and Facility Services 1.0.0 draft (branch parallel-03/building-maintenance-and-services)
 - Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md): youth-labor wording at 40 and 50 matched to 29 CFR 570; rung 100 recalibrated to a complex site; SMA link fixed. Merged as Draft, gates at 25 to 60 held for Jordan.
 - Field ladder, 14 rungs, 51 can-dos, first job at 40 (custodian, housekeeping attendant), maintenance technician at 50, facility manager at 80, master's-level facility management at 100, IFMA CFM at or beyond 100. New Safety Gates at 25, 30, 40, 50 and 60 held for Jordan. needs review: #760 (no reviewer subagent in this run). Web: about 10 pages read (2 searches, 2 fetches), about 45 URL checks.
@@ -793,3 +810,4 @@
 - 6 Dec 2026: Goalball drafted (skills wave batch 06, job 2b), PR #757. needs review: #757 (no reviewer subagent in this run). New Safety Gate held for Jordan.
 - 6 Dec 2026: Opportunities articles wave5-2 drafted (Chiropractic and Osteopathy, Complementary and Integrative Health, Creative Arts Therapy, Gerontology, Midwifery, Optometry and Vision Care, Prosthetics and Orthotics, Criminal Justice and Corrections), PR #758. needs review: #758 (no reviewer subagent in this run).
 - 6 Dec 2026: Compare page (/compare/, fields and careers side by side), PR #766. needs review: #766 (new page, held for Jordan).
+- 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.
