@@ -3,6 +3,9 @@
 ## Sun 6 Dec 2026 — Ruling: a parent does not mentor their own child above rung 30
 - Jordan chose A: the First Rungs app refuses a request from its own parent side, so every check above rung 30 comes from an adult outside the family (as built). Recorded in docs/FAMILY-APP.md section 3 and docs/LEARNER-RECORD.md open question 4.
 
+## Sun 6 Dec 2026 — Coordinator: reply to the Hiking review posted (#418)
+- Jordan approved the drafted reply (option a). Posted on #418 and labelled `triaged`; item removed from ops/FOR-JORDAN.md.
+
 ## Sun 6 Dec 2026 — Jordan's ruling: parent questionnaire approved (PR #410)
 - Questionnaire approved as the home page's primary action, with research sharing ticked by default (option B; parents can untick it). Trust line changed everywhere to "First Rungs holds nothing that identifies a child". The page and /privacy say plainly that the box starts ticked.
 ## Sat 5 Dec 2026 — Site & Repo: parent questionnaire and field reports (branch site/parent-questionnaire, not merged)
