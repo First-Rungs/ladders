@@ -1,11 +1,11 @@
 # first rungs
 
 **Past the first rungs before the first job.**
-Choose a field. Climb past entry level.
+Experiment and then choose a field. Climb past entry level job-readiness.
 
 ---
 
-AI is taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
+AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
 
 First Rungs is an open standard of capability ladders for children and teens, their parents and caregivers, and their mentors. It has three pillars:
 
@@ -56,7 +56,7 @@ There are two doors, and both lead to the same place:
 - **On the website:** use the forms at [firstrungs.org/contribute](https://firstrungs.org/contribute). No account needed.
 - **On GitHub:** open an issue using one of the forms, or send a pull request.
 
-You can suggest a change to a rung, propose a new ladder, map a credential to a rung, nominate an expert, or review a whole ladder. See [CONTRIBUTING.md](CONTRIBUTING.md) for how changes are reviewed, and [GOVERNANCE.md](GOVERNANCE.md) for how maintainers are chosen.
+You can suggest a change to a rung, propose a new ladder, map a credential to a rung, nominate an expert, or review a whole ladder. See [CONTRIBUTING.md](CONTRIBUTING.md) for how changes are reviewed, and [GOVERNANCE.md](GOVERNANCE.md) for how Ladder Maintainers are chosen.
 
 To run the checks yourself (Node 20 or newer):
 

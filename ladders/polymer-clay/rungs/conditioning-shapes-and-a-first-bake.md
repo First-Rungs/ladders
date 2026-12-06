@@ -29,10 +29,9 @@ next:
 - ladder: polymer-clay
   rung: joined-figures-and-mixed-colors
 safety:
-- can_do: polymer-clay-1-head-2
-  why: 'Curing: an adult runs the oven and bakes every piece on this rung. The clay is baked at the temperature and time on its package, checked with a separate oven thermometer, never higher, with the room aired. Polymer clay is never baked in a microwave. If clay burns it can give off a small amount of an irritating gas: the adult turns the oven off, everyone leaves the kitchen, the windows are opened, and the oven is cleaned once it is cool. Pieces are never made to hold food or drink.'
 - can_do: polymer-clay-1-heart-1
   why: 'Clay, tools and work surfaces are kept for clay only and never returned to food use; hands are washed after every session. Clay and finishes for younger learners carry the AP seal of the Art and Creative Materials Institute; a CL-sealed product is never given to a child in grade 6 or below, and an adult decides on it for older learners. Small charms and loose bits of clay are kept out of reach of babies and toddlers, the small-parts rule of Jewelry Making rungs 0 and 5.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

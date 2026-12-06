@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: tie-dye-2-hands-1
   why: 'Dyeing at room temperature follows the Fashion Design rung 25 Safety Gate (dye or tie-dye a garment), which ties to Fiber Arts rung 25: while the learner is a minor, only with an adult''s agreement and with dyes and soda ash the adult has chosen; gloves (nitrile or rubber), eye protection such as goggles, an apron and old clothes; outdoors or in a room with good airflow; no eating or drinking at the dye table; cups, spoons, buckets, bottles and measures used for dye or soda ash are labelled and never used for food again; dyes and soda ash stored labelled and out of reach of younger children and pets. Soda ash is caustic and dye splashes irritate eyes: a splash in the eye is rinsed with plenty of clean water at once, for about fifteen minutes as the safety data sheet says, and an adult is told. Follow the manufacturer''s instructions and safety data sheet for each product.'
+  tier: gate
 - can_do: tie-dye-2-hands-2
   why: 'Dyeing at room temperature follows the Fashion Design rung 25 Safety Gate (dye or tie-dye a garment), which ties to Fiber Arts rung 25: while the learner is a minor, only with an adult''s agreement and with dyes and soda ash the adult has chosen; gloves (nitrile or rubber), eye protection such as goggles, an apron and old clothes; outdoors or in a room with good airflow; no eating or drinking at the dye table; cups, spoons, buckets, bottles and measures used for dye or soda ash are labelled and never used for food again; dyes and soda ash stored labelled and out of reach of younger children and pets. Soda ash is caustic and dye splashes irritate eyes: a splash in the eye is rinsed with plenty of clean water at once, for about fifteen minutes as the safety data sheet says, and an adult is told. Follow the manufacturer''s instructions and safety data sheet for each product.'
+  tier: gate
 - can_do: tie-dye-2-heart-1
   why: Used dye water and soda ash water go down a household sink or toilet that drains to a sewer, with plenty of water, as the dye supplier's instructions allow and where local rules permit; never into a storm drain, a garden, a stream or a pond, because the dye harms water life. Where the home has a septic system, an adult checks with pH paper and neutralizes strong soda ash water with a little white vinegar first. Leftover powder and empty containers follow the safety data sheet and local rules.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: polymer-clay-2-hands-1
   why: 'Curing stays with an adult on this rung, under the rules of rung 1. The learner may set pieces on the tile and cover thin parts with a paper tent, and an adult puts the tray in the oven, takes it out with oven mitts and lets it cool before anyone handles it.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

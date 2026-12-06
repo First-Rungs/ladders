@@ -37,14 +37,15 @@ next:
   - ladder: landscaping
     rung: 25
 safety:
-  - can_do: landscape-design-basics-5-head-1
-    why: An adult places the 811 request, waits for the marks and checks them before any digging. The learner never digs near marked lines; if a mark crosses the bed, the bed moves or an adult decides what happens. Ground-level hand digging only.
   - can_do: landscape-design-basics-5-hands-1
     why: Pruners and loppers cut fingers as easily as stems. Gloves go on, the free hand stays clear of the blades, and an adult watches the first sessions. Branches above the learner's head and anything needing a saw or a ladder are left for an adult.
+    tier: gate
   - can_do: landscape-design-basics-5-hands-2
     why: Loads are kept small enough to lift with a straight back, heavy bags are moved by two people or a wheelbarrow, and water, shade, a hat and sunscreen are on hand. Hand tools only; tillers, sod cutters, powered augers, saws, trimmers and mowers are run by adults or wait for the Landscaping and Grounds gates. The learner never applies fertilizer or any other product.
+    tier: note
   - can_do: landscape-design-basics-5-heart-1
     why: A parent or caregiver knows and agrees to the client, the address and the price, and knows when the learner is due home. Paid work is stricter than yard work at home. In non-farm jobs, federal rules bar hired younger teens from running any power-driven mower, trimmer, edger or cutter, and bar every hired minor from operating, helping on, setting up or cleaning chain saws and wood chippers, with narrow exemptions for registered apprentices and student-learners. Farm and nursery work follows separate farm rules. State rules can be stricter still.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -28,13 +28,7 @@ prerequisites: []
 next:
   - ladder: basketball-shooting
     rung: close-shots-and-layups
-safety:
-  - can_do: basketball-shooting-1-head-1
-    why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor under and around the basket is dry and clear of loose balls before shooting starts."
-  - can_do: basketball-shooting-1-head-2
-    why: "Adults put up every hoop following the maker's instructions: a portable hoop's base is weighted or anchored as the maker says, and a wall or pole hoop is mounted by an adult who checks it. Hoops can fall, as the CPSC recall notice linked below shows for wall-mounted goals. No one hangs on a rim, net or backboard, climbs the pole or sits on the base; that rule is First Rungs' own precaution, not a line from the notice."
-  - can_do: basketball-shooting-1-hands-2
-    why: "Shooting happens in drills the coach sets up. Players waiting for a turn stand behind the line the coach marks, out of the path of balls coming off the rim, and nobody walks under the basket to fetch a ball while others are still shooting at it."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

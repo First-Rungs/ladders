@@ -39,14 +39,13 @@ next:
 safety:
   - can_do: treehouse-and-fort-building-5-hands-1
     why: Safety Gate. Before any work in a tree, the owner of the tree and land has agreed, an adult has checked local rules, an ISA Certified Arborist or other qualified tree professional has checked the tree, and no power line runs through or near it. An adult designs the treehouse or approves the plan, keeps the floor low, no higher than an adult standing on the ground can reach, and does or leads every step at height, including fixing beams to the tree, laying the floor and fitting the guardrails or barriers. The learner builds parts on the ground and goes onto the raised floor only once guardrails or barriers, as the CPSC home playground handbook describes for that height, are on every open side, with an adult present, and the ground cover is down. No one is ever alone at height while building, and no one goes up to play without an adult knowing and nearby.
+    tier: gate
   - can_do: treehouse-and-fort-building-5-hands-1
     why: 'Ladders and power tools follow their own gates. The Carpentry rung 40 ladder entry applies, word for word: Ladder falls cause serious injuries, even from low heights. An adult watches ladder set-up and climbing until a mentor signs off; roofs and scaffolds wait for later rungs. Federal youth-labor rules keep minors out of most paid work with power-driven woodworking machines and saws, on or about roofs, in trenches and on most power-driven lifts, with narrow exemptions for registered apprentices and student-learners on some of them (none for lifts); they do not cover home or school projects, where the safety entries here still apply. The Construction Management rung 25 entry says the same, word for word: Ladder falls cause serious injuries, even from low heights. An adult watches ladder set-up and climbing until a mentor signs off; roofs and scaffolds wait for later rungs. This is the Carpentry rung 40 ladder entry, word for word; painting a room or building a fort does not change it. Drill/drivers and sanders follow the Carpentry rung 15 entries, and power saws and jigsaws the Carpentry rung 35 entries, quoted word for word on rung 4.'
-  - can_do: treehouse-and-fort-building-5-head-1
-    why: The learner never climbs the tree with ropes or a harness, prunes it or runs a chainsaw; tree work is adult work for a trained tree professional, as on the Landscaping ladder. A tree touching or near power lines is never used; the adult calls the utility instead.
+    tier: gate
   - can_do: treehouse-and-fort-building-5-hands-2
     why: Repairs at height follow the gate above, with an adult present. Rope swings, zip lines and slides fixed to a treehouse are out of scope; any rope that remains is fixed at both ends and replaced when frayed. Bike helmets come off before anyone plays on a raised structure, as the CPSC home playground handbook advises.
-  - can_do: treehouse-and-fort-building-5-heart-1
-    why: Permission and local rules are checked by the adult in charge. This rung gives no legal advice; for permits or property questions the adult asks the local building or planning office, or the landlord, park or homeowners' association.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article
