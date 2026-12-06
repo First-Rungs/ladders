@@ -1,0 +1,57 @@
+id: board-game-strategy
+name: Board Game Strategy
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Playing strategy board games well and knowing why a move is good, from learning and teaching rules, through weighing dice and card decisions by chance and expected value, and planning while reading an opponent, to analyzing a game with a written decision and a small game tree.
+why_it_matters: A strategy game is a small, fair world where every choice has a consequence that can be checked afterwards. Playing one thoughtfully trains the habits of counting chances, planning ahead, reading other people and owning a decision, which carry into mathematics, computing and any work that weighs risk.
+scope: 'Strategy board games played for fun, in clubs and in school leagues: traditional abstract games such as Go, draughts (checkers), mancala games and other games of perfect information, traditional games with dice such as backgammon, and modern hobby strategy games described by kind (resource and engine-building games, area-control games, card-drafting and deck-building games, cooperative games), never by brand. No commercial game brand is a subject of this ladder or any rung. Chess has its own ladders (Chess Play and the Chess field ladder), and chess tactics, openings and rated chess play belong there. Designing and playtesting a new game belongs to Game Design Basics; video games and team competitive play to Esports; logic puzzles with one solution to Logic Puzzles; word games to Crosswords and Word Games. The ladder never involves gambling or playing for money or other stakes. Counts toward no Mathematics rung: the top rung does not cover the arithmetic, fractions, measurement, geometry, functions or data can-dos of any whole Mathematics rung. It shares the heart can-do of Mathematics 0 (keeping at a game after a wrong try), meets the explain-and-listen can-do of Mathematics 20, the compound-probability can-do (listing outcomes, a tree or a simulation) and the find-where-the-reasoning-broke can-do of Mathematics 40, the check-a-small-case-by-listing part of a Mathematics 50 counting can-do, and the use-a-simulation-to-judge-whether-a-difference-could-be-chance part of a Mathematics 50 data can-do, and adds expected value as a basis for choices, backward induction on a game tree, and winning and losing positions in simple take-away games.'
+rungs:
+- slug: learning-and-teaching-rules
+  name: Learning and Teaching the Rules
+- slug: chance-and-expected-value
+  name: Chance and Expected Value
+- slug: planning-and-reading-opponents
+  name: Planning and Reading Opponents
+- slug: analyzing-a-game
+  name: Analyzing a Game
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - mathematics
+  - game-design-basics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: American Go Association
+  publisher: American Go Association
+  url: https://usgo.org
+  used_for: learning go from short rules tutorials, finding a local chapter, rated play and tournaments (rungs 1 and 3; cited, never copied)
+- title: The Mathematics in Toys and Games (ES.268)
+  publisher: MIT OpenCourseWare
+  url: https://ocw.mit.edu/courses/es-268-the-mathematics-in-toys-and-games-spring-2010/
+  used_for: game theory, probability and elementary programming as the mathematics behind games, paired with game play (rung 4)
+- title: Seeing Theory, Basic Probability
+  publisher: Brown University (archived site)
+  url: https://seeing-theory.brown.edu/basic-probability/index.html
+  used_for: chance events, expectation and variance with interactive dice and cards (rung 2)
+- title: 'Developing Logical Thinking: The Place of Strategy Games'
+  publisher: NRICH, University of Cambridge
+  url: https://nrich.maths.org/articles/developing-logical-thinking-place-strategy-games
+  used_for: strategy games as a route into reasoning (rungs 1 and 3; cited-unopened, found by search)
+- title: 'Lecture 6: Search: Games, Minimax, and Alpha-Beta (6.034 Artificial Intelligence)'
+  publisher: MIT OpenCourseWare
+  url: https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-6-search-games-minimax-and-alpha-beta/
+  used_for: game trees and minimax as the method behind rung 4 head-1 (cited-unopened, found by search)
+- title: Statistics and probability
+  publisher: Khan Academy
+  url: https://www.khanacademy.org/math/statistics-probability
+  used_for: probability and expected value practice (rung 2; reused from live ladders, not reopened)
+license: CC-BY-4.0
