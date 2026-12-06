@@ -32,7 +32,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `flight-simulation` Flight Simulation (skill, authored; Technology; counts toward: aviation-piloting (this batch)) — merged: [#448](https://github.com/First-Rungs/ladders/pull/448), review PASS WITH FIXES
 18. [x] `firefighting` Firefighting (field, authored; Leadership & service; parent of: fire-extinguisher-use, home-escape-planning; youth sources: merit badge: Fire Safety; **likely Safety Gate:** Safety Gate field: live fire, SCBA, apparatus; youth programs only) — merged: [#463](https://github.com/First-Rungs/ladders/pull/463), review PASS WITH FIXES
 19. [x] `fire-extinguisher-use` Fire Extinguisher Use (skill, authored; Leadership & service; counts toward: firefighting (this batch); **likely Safety Gate:** training extinguishers and simulators only) — merged: [#472](https://github.com/First-Rungs/ladders/pull/472), review PASS WITH FIXES
-20. [ ] `home-escape-planning` Home Fire Escape Planning (skill, authored; Leadership & service; counts toward: firefighting (this batch))
+20. [x] `home-escape-planning` Home Fire Escape Planning (skill, authored; Leadership & service; counts toward: firefighting (this batch)) — merged: [#482](https://github.com/First-Rungs/ladders/pull/482), review PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -101,6 +101,9 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - institutions.csv: Learning for Life (Exploring) and NVFC.
 - ICON-MAP row: `fire-extinguisher-use,fire-extinguisher-use`.
 - Add `fire-extinguisher-use` to `feeds` on firefighting and fire-safety.
+- ICON-MAP row: `home-escape-planning,home-escape-planning`.
+- Add `home-escape-planning` to `feeds` on firefighting and fire-safety.
+- institutions.csv: Fire Safety Research Institute (UL Research Institutes, Close Before You Doze), if missing.
 
 ## Log
 - mechanical-engineering: drafted (15 rungs, 0 to 100 with 5, 15, 25, 35), Independent Review PASS WITH FIXES (rung 35 band saw contradiction, RECF title, FE discipline confirmed), merged as #300.
@@ -123,3 +126,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - flight-simulation: drafted (5 rungs, counts toward no field; ruling held for Jordan), Independent Review PASS WITH FIXES (61.4/61.51 wording: simulator time is training time, never flight time; radio wording; offline path for the online-network can-do), merged as #448.
 - firefighting: drafted (15 rungs, 0 to 100 with 5, 15, 25, 35; NFPA 1010, 470, 1020 named), Independent Review PASS WITH FIXES (child-labor wording limited to employment, rung 35 gate states its own limits, NFPA 1020 note), merged as #463.
 - fire-extinguisher-use: drafted (4 rungs, counts toward firefighting 25 with firefighting 15 as a prerequisite), Independent Review PASS WITH FIXES (no live-fire prop wording, CO2 units have no gauge, household fire-class examples), merged as #472.
+- home-escape-planning: drafted (5 rungs, counts toward firefighting 15, covering firefighting 0 to 15 inside the ladder), Independent Review PASS WITH FIXES (smoke alarm placement, candles for field rung 0, no step stool), merged as #482. Upper-floor escape ladders are a standing rule (never climbed from an upper floor in practice), not a gate.

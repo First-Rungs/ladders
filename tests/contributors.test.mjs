@@ -9,6 +9,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { contributorNames, expertContributorNames, loadPeople, peopleProblems, domainMaintainers, reviewsFor } from '../tools/contributors.mjs';
+import { mkTmp } from './tmpdir.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -43,7 +44,7 @@ test('the homepage shows the contributor count from the ladder files', () => {
     .map((id) => YAML.parse(fs.readFileSync(path.join(ldir, id, 'ladder.yaml'), 'utf8')));
   const count = contributorNames(ladders).length;
   assert.ok(count >= 1);
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-contrib-'));
+  const dir = mkTmp('fr-contrib-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
   const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   const word = count === 1 ? 'contributor' : 'contributors';
@@ -61,7 +62,7 @@ test('the homepage shows the contributor count from the ladder files', () => {
 
 test('community/contributors.yaml is well formed, and only consented people load', () => {
   assert.deepEqual(peopleProblems(ROOT), []);
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-people-'));
+  const tmp = mkTmp('fr-people-');
   fs.mkdirSync(path.join(tmp, 'community'));
   fs.writeFileSync(path.join(tmp, 'community', 'contributors.yaml'), YAML.stringify({ contributors: [
     { name: 'Ada Example', headline: 'Chef', summary: 'Cooks.', linkedin: 'https://www.linkedin.com/in/ada-example/', consent: true },
@@ -99,7 +100,7 @@ test('domain maintainers are grouped by person with the ladders they maintain', 
 });
 
 test('homepage strip shows each consented contributor; /about puts Who we are above the founder note', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-people-site-'));
+  const dir = mkTmp('fr-people-site-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
   const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   const strip = home.match(/<div class="pstrip"[\s\S]*?<\/div>/)[0];
@@ -127,7 +128,7 @@ test('reviewsFor sums can-dos reviewed per ladder, matching names loosely', () =
 });
 
 test('a consented person with no summary is valid', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-people-'));
+  const dir = mkTmp('fr-people-');
   fs.mkdirSync(path.join(dir, 'community'));
   fs.writeFileSync(path.join(dir, 'community/contributors.yaml'), 'contributors:\n  - name: Sam Example\n    headline: Expert reviewer, Hiking\n    consent: true\n');
   assert.deepEqual(peopleProblems(dir), []);
