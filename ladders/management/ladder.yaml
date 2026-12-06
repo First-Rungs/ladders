@@ -1,0 +1,214 @@
+id: management
+name: Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: management
+summary: >
+  Getting work done well through other people and with limited time and money:
+  from doing a share of the shared work and splitting jobs fairly, to running
+  a shift, delegating and following up, managing volunteers and an ongoing
+  operation, supervising and managing teams at work, and, at master level,
+  running a part of an organization and developing other managers the way a
+  top graduate of a master's program in management does.
+why_it_matters: >
+  Every school, club, shop, nonprofit and company needs people who can share
+  out work, keep it on track, treat people fairly and spend money with care.
+  AI tools now draft schedules, reports and job posts in seconds; young people
+  who can judge that work, develop the people doing it and stay accountable for
+  the result are needed to direct it.
+who_masters:
+  summary: >
+    People who master management tend to keep their promises, take charge of
+    getting work organized and stay steady when plans go wrong. They pay close
+    attention to the people they manage and adjust when conditions change. The
+    rungs build each of these habits through practice, from a job chart at home
+    to running a business unit.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner finishes and reports their own jobs at 0, follows up on every delegated action at 25, and answers for a unit's goals and budget at 80.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner plans who does what at 10, keeps a small team on track at 15 and manages volunteers and then an ongoing operation at 40 and 50.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner spots an overloaded teammate at 15, gives useful feedback at 30 and develops team members and other managers at 80 and 100.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner handles an unhappy customer at 20, settles a team conflict at 30 and explains hard decisions to the people affected at 90.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: The learner swaps the rota when a helper drops out at 20, tests a change to how the work is done at 50 and leads change across several units at 90.
+  basis: {method: authored}
+scope: >
+  Management as a field: organizing and dividing work, plans and timelines for
+  work that repeats, checklists and handovers, delegation and follow-up,
+  feedback and everyday conflict at work, rotas, staff schedules and simple
+  budgets, managing volunteers, running an ongoing operation (school store,
+  school-based enterprise, student company), measuring and improving how work
+  is done, supervision, organizational behavior, fair hiring and performance
+  management with human resources, managing managers, organization design,
+  strategy carried into unit goals, leading change, management ethics, FBLA and
+  DECA management events, high school business courses, college degrees in
+  business administration and management, professional credentials (PMI's
+  CAPM and PMP for the project part, SHRM-CP and SHRM-SCP for the human
+  resources part, the American Management Association's AMA-CPM), and the
+  automation check (AI drafts schedules, reports and job posts; the manager
+  sets the checks, judges the result and stays accountable).
+  Neighbouring ladders: leading people in general (purpose, motivation,
+  developing leaders) is Leadership; one-time projects with a goal and an end
+  date are Project Management, with Time Management and Planning an Event as
+  skills; chairing meetings is the Running a Meeting skill; service projects
+  are Planning a Service Project; starting and running one's own venture is
+  Entrepreneurship; selling is Sales; promotion is Marketing; keeping the
+  books is Accounting; how markets work is Economics. This ladder asks how
+  ongoing work and the people doing it are organized, checked and improved,
+  and links to those ladders rather than repeating them. Human resources,
+  hospitality management, supply chain and retail are separate catalog fields
+  this ladder points toward.
+  The Customer Service skill ladder is expected to count toward rungs 15 to
+  20, most likely 20 (running a shift at a stand or school store, with serving
+  customers and handling a complaint as part of it).
+  Safety and privacy: management carries no special physical risk. Selling at
+  a stand follows Entrepreneurship rung 10 (an adult within sight, money
+  counted with an adult). Members' and volunteers' personal details follow the
+  Running a Meeting skill ladder and the school's or organization's own rules
+  (the adviser keeps contact lists, nothing about other students posted or put
+  into an unapproved tool); online sign-ups follow Digital Content Creation
+  rung 20. Bullying, harassment and safety concerns go to the adult in charge
+  at once. Paid work and supervising workers who are minors point to the
+  federal and state youth-labor rules (U.S. Department of Labor YouthRules)
+  and to the employer's own policies; the ladder gives no legal advice. No
+  rung sets a sales or profit target, and no rung asks the learner to hire,
+  discipline or dismiss anyone before rung 60, and then only with a manager
+  and human resources.
+  Beyond 100 (a note, not a rung): serving as an executive (chief executive,
+  chief operating officer) of a large organization, board service, doctoral
+  research and teaching in management, and many years of developing managers.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [leadership, entrepreneurship, sales, project-management]
+  feeds: [customer-service]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: DECA Principles of Business Management and Administration event (competed)
+    issuer: DECA
+    rung: 40
+    url: https://www.deca.org/compete
+    note: Principles events are for individual first-year DECA members; a competed event signals the head can-dos of a first high school business course at 40. Proposal until the issuer or a maintainer confirms.
+  - credential: FBLA Introduction to Business Concepts event (competed)
+    issuer: Future Business Leaders of America
+    rung: 40
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: An objective test for ninth and tenth graders; signals the basic business knowledge at 40, not the volunteer management on the rung page. Proposal until the issuer or a maintainer confirms.
+  - credential: JA Company Program (officer role, completed)
+    issuer: Junior Achievement USA
+    rung: 40
+    url: https://jausa.ja.org/programs/ja-company-program
+    note: Students run a company with officer roles under volunteer advisers; an officer role signals the organizing and budget can-dos at 40, as Entrepreneurship places the program at 40. Proposal until a maintainer confirms.
+  - credential: Certified Associate in Project Management (CAPM)
+    issuer: Project Management Institute
+    rung: 40
+    url: https://www.pmi.org/capm
+    note: Signals the project part of the work only; placed at 40 to match Project Management rung 40. Proposal until a maintainer confirms.
+  - credential: DECA Human Resources Management Series or Business Services Operations Research event (competed)
+    issuer: DECA
+    rung: 50
+    url: https://www.deca.org/compete
+    note: Business Management and Administration cluster events (a role-play series event; a research and strategic-plan event for individuals or teams). A strong competed result signals the head and hands can-dos at 50; managing a real operation is checked on the rung page. Proposal until the issuer or a maintainer confirms.
+  - credential: FBLA Business Management or Human Resource Management event (competed)
+    issuer: Future Business Leaders of America
+    rung: 50
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: Business Management is a role-play event (individual or team); Human Resource Management is an objective test. Signals knowledge at 50. Proposal until the issuer or a maintainer confirms.
+  - credential: Project Management Professional (PMP)
+    issuer: Project Management Institute
+    rung: 60
+    url: https://www.pmi.org/certifications/project-management-pmp
+    note: Signals the project part of the work only; placed at 60 to match Project Management rung 60. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in business administration or management
+    issuer: Accredited universities
+    rung: 70
+    url: https://openstax.org/details/books/principles-management
+    note: Knowledge depth for rung 70, as bachelor's degrees sit at 70 on Marketing, Economics and Civics and Government; the rung also needs the internship or project work on its page. The link is a free introductory textbook that follows the usual first management course. Proposal until a maintainer confirms.
+  - credential: SHRM Certified Professional (SHRM-CP)
+    issuer: SHRM
+    rung: 70
+    url: https://www.shrm.org/credentials/certification/eligibility-criteria
+    note: No degree or human resources experience is required to apply, and SHRM names students among those it is for; signals the human resources part of the knowledge at 70. Proposal until the issuer or a maintainer confirms.
+  - credential: AMA Certified Professional in Management (AMA-CPM)
+    issuer: American Management Association
+    rung: 80
+    url: https://www.amanet.org/cpm
+    note: For working managers; the exam covers professional effectiveness, relationship management (including delegation, coaching and conflict), business acumen and analytical skills. Signals the head can-dos at 80; managing a real team is checked on the rung page. Check the issuer's eligibility rules. Proposal until the issuer or a maintainer confirms.
+  - credential: SHRM Senior Certified Professional (SHRM-SCP)
+    issuer: SHRM
+    rung: 90
+    url: https://www.shrm.org/credentials/certification/eligibility-criteria
+    note: Requires about three years of strategic-level human resources work (or holding the SHRM-CP for three years); signals the human resources part of senior management at 90. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in management or an MBA
+    issuer: Accredited universities
+    rung: 100
+    url: https://www.bgsu.edu/business/about/learning-outcomes-and-goals/master-of-business-administration--mba--program.html
+    note: One worked example of master's program outcomes (business knowledge across functions, problem solving and decisions, communication and teamwork, ethics, leadership); rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: MBA program learning outcomes
+    publisher: Bowling Green State University
+    url: https://www.bgsu.edu/business/about/learning-outcomes-and-goals/master-of-business-administration--mba--program.html
+    used_for: one worked example, not the standard, used to define rung 100 (business knowledge across functions, problem solving and decisions, communication and teamwork, ethics, leadership); no wording reused
+  - title: AMA Certified Professional in Management
+    publisher: American Management Association
+    url: https://www.amanet.org/cpm
+    used_for: rung 80 placement and the topics of rungs 25 to 80 (delegation, coaching, conflict, business acumen); no wording reused
+  - title: SHRM-CP and SHRM-SCP eligibility criteria
+    publisher: SHRM
+    url: https://www.shrm.org/credentials/certification/eligibility-criteria
+    used_for: rung 70 and 90 placement of the SHRM credentials
+  - title: DECA high school competitive events
+    publisher: DECA
+    url: https://www.deca.org/compete
+    used_for: rungs 40 and 50 (Principles of Business Management and Administration for first-year members; Human Resources Management and Business Services Operations Research)
+  - title: FBLA high school competitive events
+    publisher: Future Business Leaders of America
+    url: https://www.fbla.org/high-school/competitive-events/
+    used_for: rungs 25 to 50 (Introduction to Business Concepts, Business Management, Human Resource Management and related events)
+  - title: JA Company Program
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-company-program
+    used_for: rungs 20 and 40 (student-run company with officer roles as a way to learn; reused from live ladders)
+  - title: CAPM and PMP certifications
+    publisher: Project Management Institute
+    url: https://www.pmi.org/capm
+    used_for: rungs 40 and 60, matched to Project Management's placements
+  - title: PMI Educational Foundation library
+    publisher: PMI Educational Foundation
+    url: https://www.pmi.org/pmi-educational-foundation/library
+    used_for: rungs 0 to 30 (free resources on planning and teamwork for young people as a way to learn; reused from Project Management)
+  - title: YouthRules
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: pointers at rungs 50, 60 and 80 on young workers' jobs and hours; no legal advice given
+  - title: Principles of Management
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/details/books/principles-management
+    used_for: rungs 40 to 100 (free introductory textbook as a way to learn; the four functions of management, organizational behavior, human resources and strategy)
+  - title: General and Operations Managers
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/11-1021.00
+    used_for: the catalog career for this field (11-1021.00) and calibration of rungs 60 to 90
+  - title: Running a Meeting skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/running-a-meeting/
+    used_for: rung 25 (chairing left to that skill) and the personal-details rule for members
+  - title: Project Management field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/project-management/
+    used_for: calibration of rungs 5 to 40 and credential placements; kept apart from one-time projects
+license: CC-BY-4.0

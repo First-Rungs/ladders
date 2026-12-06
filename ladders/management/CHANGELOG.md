@@ -1,0 +1,8 @@
+# Changelog — Management
+
+## 1.0.0
+
+- First draft of the Management field ladder: fourteen rungs (0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100), 59 can-dos, with finer rungs 5, 15 and 25 for the early climb. 0 to 30 run from doing a share of shared work and a fair job chart, through planning who does what for repeating work, keeping a small team on track and running a shift at a stand or school store, to delegating through a club meeting and giving feedback and handling conflict. 40 is managing volunteers for a school event (a first high school business course, DECA and FBLA principles events, a JA Company officer role); 50 is managing an ongoing operation (DECA and FBLA management events); 60 supervises people at work; 70 a bachelor's degree with SHRM-CP for human resources; 80 a working manager (AMA-CPM); 90 manages managers and leads change (SHRM-SCP); 100 a top graduate of a master's program in management (one worked example, Bowling Green State University).
+- Kept distinct from Leadership, Project Management, Entrepreneurship, Sales, Marketing, Accounting and Economics, and from the Running a Meeting and Planning an Event skills; links to them. The Customer Service skill ladder is expected to count toward rungs 15 to 20, most likely 20.
+- No new Safety Gate: selling reuses Entrepreneurship 10; members' details reuse Running a Meeting; online sign-ups reuse Digital Content Creation 20; paid work and supervising minors point to YouthRules and the employer's policies.
+- Draws its own icon (an organization chart with a green top box). Drafted with AI; status draft until a management educator and an experienced manager review it.
