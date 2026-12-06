@@ -69,9 +69,10 @@ scope: >
   is a Safety Gate for observe-only visits to working sites through a program
   the operator agrees to, after the operator's hazard training for visitors;
   rung 50 is a Safety Gate into the work itself. Federal youth-labor rules bar
-  minors from coal mining and nearly all other mining and from explosives
-  plants, and this ladder keeps all work at an active mine, quarry, well site
-  or processing plant for adults, through MSHA-compliant training or the
+  minors from coal mining and most other mining and from plants that make or
+  store explosives (oil and gas production falls outside the mining order),
+  and this ladder keeps all work at an active mine, quarry, well site or
+  processing plant for adults, through MSHA-compliant training or the
   drilling contractor's orientation, under the operator's supervision. No rung
   teaches blasting, well control or energy control procedures; they belong to
   certified and authorized workers under their employer's program. At no rung
@@ -110,7 +111,7 @@ credential_crosswalk:
     issuer: Mine operator and MSHA-approved instructor (Mine Safety and Health Administration rules)
     rung: 50
     url: https://www.msha.gov/training-education
-    note: Part 48 asks at least 40 hours for underground new miners and 24 hours for surface new miners; Part 46 covers aggregates such as sand, gravel, stone, lime and cement. Part of the rung 50 Safety Gate, for adults. Proposal until a maintainer confirms.
+    note: Part 48 asks at least 40 hours for underground new miners and 24 hours for surface new miners; Part 46 covers shell dredging, sand, gravel, surface stone, surface clay, colloidal phosphate and surface limestone mines. Part of the rung 50 Safety Gate, for adults. Proposal until a maintainer confirms.
   - credential: RigPass safety orientation
     issuer: International Association of Drilling Contractors (accredited providers)
     rung: 50
@@ -130,12 +131,12 @@ credential_crosswalk:
     issuer: Office of Surface Mining Reclamation and Enforcement (surface coal mines) and state agencies
     rung: 80
     url: https://www.osmre.gov/resources/blasting
-    note: OSMRE runs the national blaster certification program for coal mines; other blasting is licensed by states. Proposal until a maintainer confirms.
+    note: OSMRE oversees the national program to certify blasters at surface coal mines, carried out by states with approved programs; other blasting is licensed by states. Proposal until a maintainer confirms.
   - credential: IADC WellSharp well control training
     issuer: International Association of Drilling Contractors (accredited providers)
     rung: 80
     url: https://iadc.org/accreditation/wellsharp
-    note: About this rung for a driller; supervisor-level courses sit near 90. The page is linked from IADC's RigPass page and was not opened, so the course levels are not confirmed. Proposal until the issuer or a maintainer confirms.
+    note: About this rung for a driller; supervisor-level courses sit near 90. The WellSharp page was not opened by the drafter or the review, so the course levels are unverified. Proposal until the issuer or a maintainer confirms.
   - credential: Mine foreman certificate (underground or surface)
     issuer: State mine safety agencies (example, West Virginia Office of Miners' Health, Safety and Training)
     rung: 90
@@ -186,7 +187,7 @@ sources:
   - title: Blasting
     publisher: Office of Surface Mining Reclamation and Enforcement
     url: https://www.osmre.gov/resources/blasting
-    used_for: rung 80 (national blaster certification for coal mines; flyrock, ground vibration, airblast and fumes)
+    used_for: rung 80 (the national program to certify blasters at surface coal mines; flyrock, ground vibration, airblast and fumes)
   - title: Mining Engineering
     publisher: Colorado School of Mines
     url: https://mining.mines.edu/
