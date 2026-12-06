@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Health Informatics 1.0.0 draft (branch parallel-03/health-informatics)
+- Field ladder, 14 rungs, 52 can-dos, first job at 50 (medical records specialist, medical coder), RHIT/RHIA/CCS at 70, master's practice at 100. One gate held for Jordan (rung 50, real patient records). needs review: no reviewer subagent in this run. Web: about 65 URL checks, 2 page reads.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Special Education 1.0.0 draft (branch parallel-03/special-education)
 - Field ladder, 14 rungs, 58 can-dos, licensed-fields scale (initial license 70, master's practice 100), first job at 50. New Safety Gates held for Jordan (25 to 60). needs review: this run had no reviewer subagent, so the PR is open and unmerged. Web: about 85 URL checks, 4 page reads.
 
