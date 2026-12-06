@@ -83,7 +83,7 @@ scope: >
   has reached adulthood and meets the minimum ages that federal, state and local
   authorities set, holds the clearances they require, and works only under,
   or as, a licensed operator with a permit. Federal youth-labor rules bar
-  minors from work in or about plants that make explosives. Consumer
+  minors from work where explosives are made or stored. Consumer
   fireworks appear only as a bystander's safety topic, following the U.S.
   Consumer Product Safety Commission and the National Fire Protection
   Association, which urge families to leave fireworks to professionals.
@@ -96,8 +96,11 @@ scope: >
   engineering). Licensing differs by state and country: some states license
   display, proximate and special effects operators separately, some accept
   a guild certification, and some issue none.
-  Beyond 100 (a note, not a rung): a master's or doctorate in explosives
-  engineering; owning a display or special effects company holding federal
+  Beyond 100 (a note, not a rung): the highest special effects operator
+  licenses that need years of active work in the class below (such as
+  California's Special Effects First Class, which follows Second Class,
+  which follows the Third Class trainee license); a master's or doctorate in
+  explosives engineering; owning a display or special effects company holding federal
   explosives licenses; licensed manufacture of display products; and serving
   on the committees that write the codes.
 rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
@@ -167,11 +170,6 @@ credential_crosswalk:
     rung: 80
     url: https://cdnverify.osfm.fire.ca.gov/media/3372/filming-in-california.pdf
     note: About this rung. Proposal until the issuer or a maintainer confirms.
-  - credential: Pyrotechnic Operator, Special Effects First Class
-    issuer: California Office of the State Fire Marshal
-    rung: 100
-    url: https://cdnverify.osfm.fire.ca.gov/media/3372/filming-in-california.pdf
-    note: Covers all fireworks and special effects pyrotechnics a production's permit allows. Proposal until the issuer or a maintainer confirms.
   - credential: Minor or undergraduate certificate in explosives engineering
     issuer: Missouri University of Science and Technology
     rung: 100
@@ -193,7 +191,7 @@ sources:
   - title: Filming in California (laws and regulations for special effects)
     publisher: California Office of the State Fire Marshal
     url: https://cdnverify.osfm.fire.ca.gov/media/3372/filming-in-california.pdf
-    used_for: special effects operator license classes and film permits (rungs 60, 80 and 100)
+    used_for: special effects operator license classes and film permits (rungs 60 and 80)
   - title: Fireworks approved training
     publisher: Missouri Division of Fire Safety
     url: https://dfs.dps.mo.gov/programs/fireworks/fireworks-approved-training.php
@@ -218,10 +216,14 @@ sources:
     publisher: National Fire Protection Association
     url: https://www.nfpa.org/education-and-research/home-fire-safety/fireworks
     used_for: leaving fireworks to professionals (rungs 0 to 20)
-  - title: The science of fireworks
-    publisher: NOVA, PBS
-    url: https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors
-    used_for: the science of color at rungs 5 and 10, taught without experiments
+  - title: Blackbody Spectrum simulation
+    publisher: PhET Interactive Simulations, University of Colorado Boulder
+    url: https://phet.colorado.edu/en/simulations/blackbody-spectrum
+    used_for: hot things glow (rung 10), taught without experiments
+  - title: "Pyrotechnic Operator: Special Effects licenses (California Code of Regulations, Title 19, section 984)"
+    publisher: California Office of the State Fire Marshal (via Justia Regulations)
+    url: https://regulations.justia.com/states/california/title-19/division-1/chapter-6/article-5/section-984
+    used_for: the years of active work between Third, Second and First Class (rungs 60 and 80; First Class past 100)
   - title: Industry-wide safety bulletins
     publisher: Contract Services Administration Trust Fund
     url: https://www.csatf.org/production-safety/safety-bulletins/
