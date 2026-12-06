@@ -1,0 +1,190 @@
+id: paper-and-packaging
+name: Paper, Pulp and Packaging Production
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: paper-and-packaging
+summary: >
+  Turning wood and recovered fibre into pulp, paper and board, and paper,
+  board and other materials into cartons, boxes, tissue and packages at
+  production scale: from making a sheet of recycled paper by hand and folding
+  a box from a net, to testing paper and designing protective packages, to
+  running converting and packaging lines, specifying materials and leading
+  mill or packaging development at the level of a recognised master
+  practitioner.
+why_it_matters: >
+  Nearly everything people buy, ship, eat or store arrives in paper, board or
+  a package someone designed and a line produced. Paper machines, box plants
+  and packaging lines are now heavily automated, so the people who climb are
+  the ones who can set those systems up, judge what they make, cut waste and
+  keep the work safe.
+who_masters:
+  summary: >
+    People who master paper and packaging production tend to think before
+    they act around fast rolls, cutters and chemicals, check work closely
+    against a specification, and finish what the shift or the project
+    promised. The work is strongly hands-on and orderly, and it rewards a
+    supportive workplace, some independence and good relationships with the
+    crew. These habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 10 the learner leaves the blender to an adult, at rung 25 stays on the walkway on a mill or box-plant tour, and at rung 40 uses lab cutters and testers only after an instructor's sign-off.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 15 the learner runs a fair strength test and records every result, at rung 30 draws cut and crease lines that fold true, and at rung 50 checks caliper, basis weight and moisture against a specification.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner finishes a protective package by a set test day, and at rung 60 completes a changeover on time and hands the line over cleanly to the next shift.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 20 the learner redesigns a package that failed the drop, and at rung 80 runs trials that cut material, energy or waste and proves the gain with data.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 60 the learner clears a jam only under lockout even when the line is behind, and at rung 90 stops a run when quality or safety calls for it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-9196.00, 51-9012.00, 51-9111.00, 51-5112.00, 17-2041.00, 27-1021.00]
+workforce_entry:
+  rung: 50
+  roles: ["paper machine helper", "converting machine operator trainee", "packaging line operator"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner starts paid or apprenticed plant work: running one station of a converting or packaging line under supervision after the employer's training, or starting a paper science or packaging degree. Setting up a whole line and leading changeovers is rung 60."
+scope: >
+  How fibre becomes paper and board, and how paper, board and other packaging
+  materials become finished products and packages at production scale:
+  wood and recovered fibre, pulping, bleaching and chemical recovery in
+  outline, the paper machine, tissue and board making; converting (cutting,
+  rewinding, corrugating, printing on packaging, die cutting, folding and
+  gluing); packaging design and engineering, materials, testing and
+  distribution; packaging machinery and lines; quality, safety, recycling
+  and life-cycle thinking. This ladder is about production systems.
+  Paper crafts, origami, bookbinding and printmaking as arts belong to their
+  own ladders (Paper Crafts, Origami and the printing and bookbinding rows,
+  where drafted); visual design of labels and brands to Graphic Design;
+  product form and use to Industrial and Product Design; chemistry as a
+  science to Chemistry and, where drafted, Chemical Engineering; household
+  recycling and wider environmental practice to Sustainability Practices and
+  Environmental Science; general plant engineering to Manufacturing
+  Technology and Industrial Engineering, where drafted; trees and timber to
+  Forestry. Hand papermaking, box folding and egg-drop packages at rungs 10
+  to 20 are here to show how industrial processes work, not as crafts in
+  their own right.
+  Safety: an adult runs the blender at rung 10; craft knives follow the
+  Industrial Design rung 20 rule at rung 20; mill and box-plant tours are
+  observation only (rung 25); rung 40 is the Safety Gate for school and
+  college lab cutters, heat sealers and testers, with pulping and bleaching
+  chemicals adult-only; paid plant work at rung 50 and above follows the
+  employer's training and federal youth employment rules, which bar minors
+  from paper-products machines, balers and compactors outside narrow
+  apprentice and student-learner exemptions (Hazardous Occupations Order 12,
+  named as a pointer; the ladder states no ages).
+  Beyond 100 (a note, not a rung): a doctorate in paper science or packaging,
+  managing a whole mill or packaging plant, fellowship in TAPPI or the
+  Institute of Packaging Professionals, and leading a standards committee.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [engineering-design-process, industrial-design, chemistry, sustainability-practices]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Pulp and Paper merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/pulp-and-paper/
+    note: About rungs 25 to 30 (how paper is made from wood and recovered fibre, making paper by hand, testing paper, recycling and careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-hour General Industry card
+    issuer: US Department of Labor, OSHA Outreach Training Program
+    rung: 60
+    url: https://www.osha.gov/training/outreach
+    note: A workplace safety awareness card often asked of interns and new hires in mills and plants; about rung 60. Proposal until a maintainer confirms.
+  - credential: Introduction to Pulp and Paper Professional Certificate
+    issuer: TAPPI
+    rung: 60
+    url: https://imisrise.tappi.org/TAPPI/Products/ELT/ELT-IPP.aspx
+    note: About rung 60, as part of TAPPI's "get started" training path for new mill staff. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Apprenticeship completion (for example Machine Set-Up Operator, Paper, or Fourdrinier-Machine Operator)
+    issuer: US Department of Labor, Office of Apprenticeship, with the sponsoring employer
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: Journeyworker level on completion; about rung 70. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in paper engineering or paper science (example, SUNY ESF B.S. Paper Engineering, ABET-accredited)
+    issuer: Accredited universities
+    rung: 70
+    url: https://www.esf.edu/catalog/2026-2027/paper-engineering.php
+    note: About this rung on completion with internships or co-op work. Western Michigan University and Miami University also offer paper programmes. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in packaging (examples, Michigan State University School of Packaging, Clemson University, Rochester Institute of Technology)
+    issuer: Accredited universities
+    rung: 70
+    url: https://www.canr.msu.edu/packaging/
+    note: About this rung on completion with internships or co-op work. Proposal until a maintainer confirms.
+  - credential: Certified Professional in Training (CPIT)
+    issuer: Institute of Packaging Professionals (IoPP)
+    rung: 70
+    url: https://www.iopp.org/cpp/
+    note: The IoPP's early-career credential, listed beside the CPP; about rung 70. Eligibility not confirmed at drafting. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Packaging Professional (CPP)
+    issuer: Institute of Packaging Professionals (IoPP)
+    rung: 90
+    url: https://www.iopp.org/cpp/
+    note: Recognises knowledge and experience across the packaging value chain (materials, design, manufacturing, distribution, sustainability and business); needs years of practice, so about rung 90. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in packaging or paper science (examples, Michigan State University School of Packaging; paper science and engineering programmes)
+    issuer: Accredited universities
+    rung: 100
+    url: https://www.canr.msu.edu/packaging/
+    note: About this rung on completion with industry experience, as a label for depth of knowledge; the degree alone does not make a master practitioner. Proposal until a maintainer confirms.
+sources:
+  - title: School of Packaging
+    publisher: Michigan State University
+    url: https://www.canr.msu.edu/packaging/
+    used_for: defining rungs 70 to 100 (packaging degrees, life-cycle assessment, recycling and end-of-life, testing and new product development)
+  - title: B.S. Paper Engineering (academic catalog)
+    publisher: SUNY College of Environmental Science and Forestry
+    url: https://www.esf.edu/catalog/2026-2027/paper-engineering.php
+    used_for: rung 70 (a chemical-engineering-based paper degree accredited by ABET) and the depth expected at 100
+  - title: Pulp and Papermaking Training Path
+    publisher: TAPPI
+    url: https://www.tappi.org/education/tappi-academy/Pulp-and-Papermaking-Training-Path/
+    used_for: rungs 50 to 90 (what new mill staff learn first, then paper machine operations, recovery, testing, converting troubleshooting, and standards work)
+  - title: Certified Packaging Professional (CPP)
+    publisher: Institute of Packaging Professionals (IoPP)
+    url: https://www.iopp.org/cpp/
+    used_for: rungs 70 and 90 (the CPIT and CPP, and the breadth of packaging knowledge they cover)
+  - title: "29 CFR 570.63: balers, compactors and paper-products machines (Hazardous Occupations Order 12)"
+    publisher: US Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.63
+    used_for: the youth employment pointers at rungs 25, 40, 50 and 60 (machines covered, the baler loading exemption, the apprentice and student-learner exemption); no ages are stated in the ladder
+  - title: What jobs are off-limits for young workers
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the youth employment rules named at rungs 40 and 50
+  - title: Pulp and Paper merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/pulp-and-paper/
+    used_for: rungs 10 to 30 (the topics a youth on-ramp covers, placed at rung 30 in the crosswalk); labels only, no text copied
+  - title: Manufacturing Day
+    publisher: NIST Manufacturing Extension Partnership
+    url: https://www.nist.gov/mep/manufacturing-day
+    used_for: rung 25 (organized plant visits for students)
+  - title: Recycling basics
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/recycle
+    used_for: rungs 5 and 30 (recycling symbols and what happens to paper and packaging after use)
+  - title: Paper Engineering (B.S. in Engineering)
+    publisher: Western Michigan University
+    url: https://wmich.edu/academics/undergraduate/paper-engineering
+    used_for: rung 70 (a second paper engineering programme named in the crosswalk note)
+  - title: Industrial and Product Design, Engineering Design Process, Chemistry and Sustainability Practices
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/industrial-design
+    used_for: scope boundaries and the craft-knife rule reused at rung 20 (Industrial Design rung 20)
+license: CC-BY-4.0
