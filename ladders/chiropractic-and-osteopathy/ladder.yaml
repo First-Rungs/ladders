@@ -7,7 +7,7 @@ version: 1.0.0
 icon: medicine
 summary: Caring for the spine, joints and muscles as licensed chiropractors and osteopaths do, from moving well and protecting one's back to the anatomy of the body in motion, judging the evidence for manual care, supervised clinical training and the licensed, evidence-based practice of a Doctor of Chiropractic or a registered osteopath.
 why_it_matters: Back and neck pain are among the most common reasons people miss school or work, and most of it is helped by sound advice, movement and good judgement about when something is serious. Claims about manual therapy range from well supported to unfounded, so the field rewards people who examine carefully, spot warning signs, follow the evidence honestly, ask before they touch and explain clearly. AI tools can now read scans and draft exercise plans, which makes judging and explaining their output part of the work.
-scope: 'The licensed professions of chiropractic (Doctor of Chiropractic in the United States and many other countries) and osteopathy as practised in the United Kingdom and elsewhere outside the United States: the anatomy and function of the spine, joints, muscles and nerves; posture, movement and load; common musculoskeletal problems; the examination and history, warning signs and referral; the evidence for and against manual therapies; exercise and advice; ethics, consent and honest claims; and the education, exams and registration for each profession. This ladder says what a learner can do and points to the programs that teach it; it never teaches a manipulation, a manual technique, a drug or a dose. Hands-on care of people happens only inside an accredited program or a licensed practice. US osteopathic physicians (DO) are on the Medicine ladder; physiotherapy is Physical and Occupational Therapy; massage is its own ladder.'
+scope: 'The licensed professions of chiropractic (Doctor of Chiropractic in the United States and many other countries) and osteopathy as practised in the United Kingdom and elsewhere outside the United States: the anatomy and function of the spine, joints, muscles and nerves; posture, movement and load; common musculoskeletal problems; the examination and history, warning signs and referral; the evidence for and against manual therapies; exercise and advice; ethics, consent and honest claims; and the education, exams and registration for each profession. This ladder says what a learner can do and points to the programs that teach it; it never teaches a manipulation, a manual technique, a drug or a dose. Hands-on care of people happens only inside an accredited program or a licensed practice. US osteopathic physicians (DO) are on the Medicine ladder; physiotherapy is Physical and Occupational Therapy; massage and other bodywork belong to Complementary and Integrative Health.'
 rungs:
 - 0
 - 10
@@ -28,8 +28,7 @@ related_ladders:
   builds_on:
   - biology
   - first-aid
-  feeds:
-  - medicine
+  feeds: []
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
@@ -52,7 +51,7 @@ sources:
 - title: Student information
   publisher: Council on Chiropractic Education
   url: https://www.cce-usa.org/studentinfo.html
-  used_for: accredited Doctor of Chiropractic programs and what they cover (rungs 50 to 80)
+  used_for: accreditation of Doctor of Chiropractic programs and the directory of accredited programs (rungs 50 to 80)
 - title: Links to NBCE exams
   publisher: National Board of Chiropractic Examiners
   url: https://nbce.org/links-to-nbce-exams
@@ -79,10 +78,10 @@ who_masters:
   habits:
   - habit: Noticing what others need
     work_style: 1.D.2.c
-    how_it_grows: The learner speaks up for themselves when something hurts at rung 0, asks before touching anyone at rung 20 and listens to a patient's story and worries in supervised clinics at rung 70.
+    how_it_grows: The learner asks before touching anyone and accepts a no at rung 20, learns how a health professional explains and asks before any examination at rung 30 and explains findings and options to a patient in plain words before any care at rung 70.
   - habit: Working well with others
     work_style: 1.D.2.d
-    how_it_grows: The learner meets people across the health team at rung 30 and refers patients and shares care with doctors, physiotherapists and others at rungs 70 and 80.
+    how_it_grows: The learner interviews people across the health team at rung 30, works in a clinic team under a licensed practitioner at rung 50, refers patients to a doctor or other professional at rung 80 and manages complex cases with doctors and physiotherapists at rung 90.
   - habit: Thinking before acting
     work_style: 1.D.3.a
     how_it_grows: The learner stops and tells an adult about pain at rung 10, learns the warning signs that need a doctor at rung 30 and screens for red flags before any treatment at rung 70.
@@ -91,7 +90,7 @@ who_masters:
     how_it_grows: The learner weighs what the evidence does and does not support at rung 40 and makes only honest claims to patients and in advertising at rung 80.
   - habit: Attention to detail
     work_style: 1.D.3.b
-    how_it_grows: The learner identifies bones and joints exactly at rung 20 and keeps complete, exact examination records at rungs 60 to 80.
+    how_it_grows: The learner labels each part of a spinal segment model correctly at rung 40, records examination findings exactly at rung 60 and keeps complete, exact patient records at rung 80.
   basis:
     method: onet-careers
     onet_release: '31.0'
