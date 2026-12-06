@@ -1,0 +1,242 @@
+id: wood-products-manufacturing
+name: Wood Products Manufacturing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: wood-products-manufacturing
+summary: >
+  Making wood products at industrial scale: from noticing what is made of
+  wood and how a board comes from a tree, through hand tools, two Safety
+  Gates for shop machines and the plant floor, production batches, machine
+  set-up, lumber grading, CNC programming and finishing lines, to the master
+  level of a highly capable young process engineer or wood scientist who
+  designs a mill or production line and develops and certifies wood
+  products.
+why_it_matters: >
+  Homes, furniture, flooring, packaging and a growing share of large
+  buildings are made from wood that sawmills, panel plants and millwork and
+  cabinet lines turn out every day, and wood is a renewable material when
+  forests are managed well. Scanners, optimizers and CNC machines now do
+  much of the grading and cutting, so the people who climb are the ones who
+  can set them up, judge what they decide and improve the whole line
+  safely.
+who_masters:
+  summary: >
+    People who master wood products manufacturing tend to check parts and
+    boards against the standard every time, think about blades, dust and
+    moving loads before they act, and keep a line running steadily shift
+    after shift. The work is hands-on and orderly, and it rewards those who
+    keep looking for less waste and who come to lead a crew. These habits
+    are built on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner marks matching parts from one pattern at rung 15, checks the first part of a batch at rung 40, charts a dimension through a shift at rung 60 and grades lumber to the rules at rung 70.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner stays back from running saws at rung 0, names each machine hazard and its control at rung 35, and locks out a machine before changing tooling at rung 60.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner cleans the bench after every session at rung 10, arrives ready for every shift at rung 50, and runs a department's daily plan at rung 90.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: The learner shortens the slowest step of a hand batch at rung 30, leads a changeover or yield improvement at rung 80, and develops a product to its standard at rung 100.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner trains new operators to standard work at rung 80, owns the safety of a whole shift at rung 90, and mentors others to the same standard at rung 100.
+  basis:
+    method: authored
+scope: >
+  Industrial wood products: sawmilling and lumber drying, hardwood and
+  softwood lumber grading, veneer, plywood and engineered wood panels and
+  beams (OSB, particleboard, MDF, glulam, LVL, cross-laminated timber),
+  millwork, flooring, pallet and furniture and cabinet production lines, CNC
+  wood machining and nesting, finishing lines, quality control and product
+  certification, lean production and leading a plant department. Neighbouring
+  ladders: hand and hobby woodworking (Woodworking Basics, Woodturning, Wood
+  Carving); one-off fine furniture and cabinet shops (Cabinetmaking and
+  Furniture); framing and site carpentry (Carpentry); growing and harvesting
+  trees (Forestry); metal machining (Machining and CNC); quality assurance
+  across industries (Quality Assurance, Inspection and Testing). This ladder
+  touches each only as far as a production worker, technician or engineer in
+  wood products needs it.
+  Safety: rungs 0 to 30 use hand tools, a drill/driver and sander under the
+  Carpentry rung 15 gate, design and simulation software, and guided plant
+  tours on visitor walkways. Rung 35 is a Safety Gate for the band saw,
+  drill press, miter saw and first CNC router runs in a school or training
+  shop, and rung 45 a Safety Gate for the table saw, jointer, planer and
+  router table and for any plant floor, following the approved Robotics 35,
+  Machining 25/35 and Cabinetmaking and Furniture 35/45 patterns. While the
+  learner is a minor, a woodworking machine is used at home only with a
+  qualified adult present who knows that machine. Federal youth-labor rules
+  bar minors from sawmill work (except a few listed tasks outside the mill
+  building), from power-driven woodworking machines in paid work except as
+  a registered apprentice or student-learner, and from forklifts with no
+  exemption; they are noted on every rung where that work appears, without
+  ages. Spray finishing, sawmill and kiln work, forklifts and plant
+  maintenance sit at adult rungs after the employer's training.
+  Placement: 0 to 50 explores (home and school projects, 4-H and Scouting
+  America's Woodwork merit badge, school shops, SkillsUSA and the Woodwork
+  Career Alliance's first credentials); 50 to 80 commits (operator,
+  apprentice and skilled technician, NHLA Inspector Training School, a
+  bachelor's degree in wood science or wood products at 70); 90 to 100 is
+  master level (department leader, then a process engineer or wood
+  scientist at the depth of a master's degree).
+  Beyond 100 (a note, not a rung): a doctorate in wood science, running a
+  mill or plant, leading a company's product certification and research, and
+  writing the standards and grading rules the industry uses.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [woodworking-basics, cabinetmaking-and-furniture, forestry]
+  feeds: [quality-and-inspection]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Woodworking, Measuring Up (Level 1)
+    issuer: 4-H (Colorado State University Extension curriculum)
+    rung: 10
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Woodwork merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/woodwork/
+    note: About this rung, as on Cabinetmaking and Furniture. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: WCA Sawblade Certificate
+    issuer: Woodwork Career Alliance of North America
+    rung: 45
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: For high school students; a written basic skills test and a first set of observed machine operations. Supporting evidence for the rung 45 gate, which it does not open alone. Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 45
+    url: https://www.osha.gov/training/outreach
+    note: Supporting evidence for the rung 45 gate; the card alone does not open it. Proposal until a maintainer confirms.
+  - credential: WCA Green Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 50
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About six months of school or work and observed machine operations before an accredited evaluator. Same placement as Cabinetmaking and Furniture. Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Cabinetmaking contest (taking part at state or national level)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Fresh Wood student competition (finalist)
+    issuer: AWFS Fair
+    rung: 50
+    url: https://awfsfair.org/fresh-wood
+    note: For students in a woodworking or design program; categories include digital fabrication. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: WCA Blue Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 60
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About a year of school or work. Proposal until the issuer or a maintainer confirms.
+  - credential: NHLA Inspector Training School, completed
+    issuer: National Hardwood Lumber Association
+    rung: 70
+    url: https://nhla.com/education/nhla-inspector-training-school
+    note: Full-time training in hardwood lumber grading at the National Hardwood Academy. Proposal until the issuer or a maintainer confirms.
+  - credential: WCA Red Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 70
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About two years, with a skill demonstration. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor of Science in wood science or wood products, such as Wood Innovation for Sustainability
+    issuer: Oregon State University (one example; Virginia Tech's Sustainable Biomaterials is another)
+    rung: 70
+    url: https://catalog.oregonstate.edu/college-departments/forestry/wood-science-engineering/wood-innovation-sustainability-bs-hbs/
+    note: Wood anatomy and properties, wood products manufacturing and business, design and a field school, with six months of industry work. About this rung. Proposal until a maintainer confirms.
+  - credential: WCA Gold Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 80
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About three years, with a skill demonstration. Proposal until the issuer or a maintainer confirms.
+  - credential: SME Lean certification or Certified Manufacturing Technologist
+    issuer: SME
+    rung: 80
+    url: https://www.sme.org/training/technical-certification/
+    note: About this rung for lean and production improvement. Proposal until the issuer or a maintainer confirms.
+  - credential: WCA Diamond Credential
+    issuer: Woodwork Career Alliance of North America
+    rung: 90
+    url: https://woodworkcareer.org/credentialing-summary/
+    note: About four years, with a master project. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Science in Wood Science
+    issuer: Oregon State University (one example)
+    rung: 100
+    url: https://www.forestry.oregonstate.edu/academics/wood-science/grad-learning-outcomes
+    note: Original research or a creative project defended before a committee, and a qualifying exam. Proposal until a maintainer confirms.
+  - credential: MS or Master of Forestry in Sustainable Biomaterials
+    issuer: Virginia Tech (one example)
+    rung: 100
+    url: https://sbio.vt.edu/students/graduate.html
+    note: Thesis MS or coursework Master of Forestry; areas include wood composites, timber engineering, lumber drying and processing, and lean manufacturing. Proposal until a maintainer confirms.
+sources:
+  - title: Woodworking Machine Setters, Operators, and Tenders, Except Sawing 51-7042.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/51-7042.00
+    used_for: operator and set-up tasks at rungs 50 to 70
+  - title: Woodworkers, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/production/woodworkers.htm
+    used_for: the range of production woodworking jobs (rungs 30 to 80)
+  - title: Credentialing summary (Passport, skill standards, Sawblade Certificate, Green to Diamond)
+    publisher: Woodwork Career Alliance of North America
+    url: https://woodworkcareer.org/credentialing-summary/
+    used_for: observed machine skill standards and credential placements at rungs 45 to 90; cited, not copied
+  - title: NHLA Inspector Training School
+    publisher: National Hardwood Lumber Association
+    url: https://nhla.com/education/nhla-inspector-training-school
+    used_for: lumber grading at rungs 50 to 70
+  - title: Product certification
+    publisher: APA, The Engineered Wood Association
+    url: https://www.apawood.org/what-we-do/product-certification/
+    used_for: how engineered wood plants are qualified, audited and marked (rungs 70 and 100)
+  - title: Fresh Wood student competition
+    publisher: AWFS Fair
+    url: https://awfsfair.org/fresh-wood
+    used_for: student competition at rung 50
+  - title: Wood Innovation for Sustainability, BS
+    publisher: Oregon State University
+    url: https://catalog.oregonstate.edu/college-departments/forestry/wood-science-engineering/wood-innovation-sustainability-bs-hbs/
+    used_for: bachelor's placement at rung 70
+  - title: Wood Science MS, graduate learning outcomes
+    publisher: Oregon State University
+    url: https://www.forestry.oregonstate.edu/academics/wood-science/grad-learning-outcomes
+    used_for: defining rung 100
+  - title: Sustainable Biomaterials graduate programs
+    publisher: Virginia Tech
+    url: https://sbio.vt.edu/students/graduate.html
+    used_for: defining rung 100 (wood composites, timber engineering, drying and processing, lean manufacturing)
+  - title: About SWST
+    publisher: Society of Wood Science and Technology
+    url: https://www.swst.org/wp/?p=169
+    used_for: the professional society for wood science and its program accreditation (rung 100)
+  - title: "Wood Handbook: Wood as an Engineering Material (FPL-GTR-282)"
+    publisher: USDA Forest Service, Forest Products Laboratory
+    url: https://research.fs.usda.gov/treesearch/62200
+    used_for: wood properties, drying and products at rungs 20 to 100
+  - title: Woodworking eTool
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/etools/woodworking
+    used_for: machine hazards and controls at rungs 35 to 60
+  - title: 29 CFR 570.54, logging and sawmilling occupations (Hazardous Occupations Order 4)
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.54
+    used_for: sawmill limits for minors at rungs 45 and above (no ages stated in rung text)
+  - title: 29 CFR 570.55, power-driven woodworking machines (Hazardous Occupations Order 5)
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.55
+    used_for: woodworking machine limits and the apprentice and student-learner exemption at rungs 35 to 60
+  - title: What jobs are off-limits for youth
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: forklift and hoist limits and limits for the youngest workers at rungs 45 and 50
+license: CC-BY-4.0
