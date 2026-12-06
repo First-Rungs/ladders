@@ -3,7 +3,7 @@ name: Robot Building
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: robotics
 summary: >
   Building small robots that sense and act on their own, from a first kit
@@ -12,10 +12,9 @@ summary: >
   robotics competition.
 why_it_matters: >
   A small robot puts mechanics, electronics and code in one object a young
-  person can hold, test and improve. It is a short, concrete way to find out
-  whether robotics, electronics or programming is worth committing to.
+  person can hold, test and improve. It is a short, concrete first step in robotics, and it counts toward the Robotics and Electronics field ladders.
 scope: >
-  Building, wiring and programming small robots as a taster: kit robots
+  Building, wiring and programming small robots, as a step toward the Robotics field ladder: kit robots
   (such as LEGO Education SPIKE, VEX GO or VEX IQ, or micro:bit robot kits),
   sensors and simple programs, a robot built from parts around a
   microcontroller board (such as an Arduino or Raspberry Pi Pico) with a
