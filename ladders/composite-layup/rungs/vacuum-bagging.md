@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: composite-layup-3-hands-1
   why: 'A vacuum pump and a bigger wet layup add electrical and resin hazards. A qualified adult checks the pump setup, and the epoxy rules from the first rung still apply.'
+  tier: gate
 - can_do: composite-layup-3-hands-2
   why: 'Carbon fiber dust and splinters irritate skin and lungs, and the dust conducts electricity, so it can short electronics and wiring. Cutting and sanding happen with dust capture or wet methods and a particulate respirator, under adult supervision until signed off.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

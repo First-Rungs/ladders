@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: model-rocketry-4-hands-1
     why: Coin and button batteries for payload electronics are kept away from young children. Launches follow the National Association of Rocketry Model Rocket Safety Code with an adult in charge.
+    tier: gate
   - can_do: model-rocketry-4-hands-3
     why: Staged and cluster flights are less forgiving. A mentor experienced with them checks the build and the igniters, the launch uses a controller and pad suited to the flight, and an adult stays in charge. Only commercial certified motors are used, exactly as the maker specifies; motors are never altered. No homemade rocket motors or propellants are made or used at any rung.
+    tier: gate
   - can_do: model-rocketry-4-heart-1
     why: At a club launch the range safety officer is in charge. The learner takes only the tasks assigned and never approaches a pad that is armed.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: tool

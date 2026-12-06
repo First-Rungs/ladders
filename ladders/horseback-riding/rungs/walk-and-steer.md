@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: horseback-riding-2-hands-1
   why: The instructor watches. The learner picks up a hoof only from a calm horse that is held or tied, keeps their head and feet clear and sets the hoof down rather than dropping it.
+  tier: gate
 - can_do: horseback-riding-2-hands-2
   why: The instructor checks the girth and stirrups before the learner rides off. Mounting happens in an open area away from fences and other horses.
+  tier: gate
 - can_do: horseback-riding-2-hands-3
   why: Riding without a lead happens only in lessons with a certified instructor, in an enclosed arena, at the walk, on a school horse (Equestrian rung 15).
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

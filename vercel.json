@@ -133,6 +133,16 @@
       "source": "/video/contributor.vtt",
       "destination": "/video/reviewer.vtt",
       "permanent": true
+    },
+    {
+      "source": "/contributors",
+      "destination": "/reviewers/",
+      "permanent": true
+    },
+    {
+      "source": "/contributors/",
+      "destination": "/reviewers/",
+      "permanent": true
     }
   ]
 }

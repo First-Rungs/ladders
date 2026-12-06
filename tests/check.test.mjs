@@ -150,6 +150,51 @@ test('check 4 allows changed IDs when the major version goes up', () => {
   assert.deepEqual(errors, []);
 });
 
+// A renamed ladder (folder and IDs move together) passes check 4 with a rescale map, a major bump and a redirect.
+function renameLadder(dir, { map = true, bump = true, redirect = true, drop = null } = {}) {
+  const lad = path.join(dir, 'ladders');
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replaceAll('example-field', 'example-renamed')); } };
+  walk(lad);
+  fs.renameSync(path.join(lad, 'example-field'), path.join(lad, 'example-renamed'));
+  const lp = path.join(lad, 'example-renamed/ladder.yaml');
+  if (bump) fs.writeFileSync(lp, fs.readFileSync(lp, 'utf8').replace('version: 1.0.0', 'version: 2.0.0'));
+  const ids = [];
+  for (const f of fs.readdirSync(path.join(lad, 'example-renamed/rungs'))) for (const m of fs.readFileSync(path.join(lad, 'example-renamed/rungs', f), 'utf8').matchAll(/example-renamed-[\w-]+/g)) ids.push(m[0]);
+  if (map) fs.writeFileSync(path.join(lad, 'example-renamed/rescale-map.csv'), ['old_id,new_id,wording', ...[...new Set(ids)].filter((x) => x !== drop).map((x) => `${x.replace('example-renamed', 'example-field')},${x},unchanged (ladder id renamed)`)].join('\n') + '\n');
+  if (redirect) fs.writeFileSync(path.join(dir, 'vercel.json'), JSON.stringify({ redirects: [{ source: '/ladders/example-field/:path*', destination: '/ladders/example-renamed/:path*', permanent: true }] }));
+}
+
+test('check 4 allows a renamed ladder with a full rescale map, a major bump and a redirect', () => {
+  const dir = gitRepoWithValid();
+  renameLadder(dir);
+  const { errors } = runChecks('ladders', { baseRef: 'HEAD', cwd: dir });
+  assert.deepEqual(errors.filter((e) => e.check === 4), [], errors.map((e) => e.msg).join('\n'));
+});
+
+test('check 4 fires on a renamed ladder without its redirect, its major bump or a full map', () => {
+  for (const [opts, re] of [[{ redirect: false }, /needs a permanent redirect/], [{ bump: false }, /major version must go up/], [{ drop: 'example-renamed-50-head-1' }, /does not map example-field-50-head-1/]]) {
+    const dir = gitRepoWithValid();
+    renameLadder(dir, opts);
+    const { errors } = runChecks('ladders', { baseRef: 'HEAD', cwd: dir });
+    assert.ok(errors.some((e) => e.check === 4 && re.test(e.msg)), `${JSON.stringify(opts)}: ${errors.map((e) => e.msg).join('\n')}`);
+  }
+});
+
+test('check 4: a rescale map in a ladder whose id starts with the deleted id does not count as a rename', () => {
+  const dir = gitRepoWithValid();
+  fs.writeFileSync(path.join(dir, 'ladders/example-skill/rescale-map.csv'), 'old_id,new_id,wording\nexample-skill-old-1,example-skill-1,"moved, then renamed"\n');
+  fs.rmSync(path.join(dir, 'ladders/example-field'), { recursive: true });
+  const { errors } = runChecks('ladders', { baseRef: 'HEAD', cwd: dir });
+  assert.ok(errors.some((e) => e.check === 4 && /ladder removed/.test(e.msg)), errors.map((e) => e.msg).join('\n'));
+});
+
+test('check 4 still fires when a ladder is deleted with no rename', () => {
+  const dir = gitRepoWithValid();
+  fs.rmSync(path.join(dir, 'ladders/example-skill'), { recursive: true });
+  const { errors } = runChecks('ladders', { baseRef: 'HEAD', cwd: dir });
+  assert.ok(errors.some((e) => e.check === 4 && /ladder removed/.test(e.msg)), errors.map((e) => e.msg).join('\n'));
+});
+
 // ---------- check 9: the formal First Rungs voice (brand/VOICE.md, ruled 4 Dec 2026) ----------
 test('check 5 no longer bans "child"/"children" (the valid fixture uses "children")', () => {
   const { errors } = runChecks(path.join(FIX, 'valid'));
@@ -204,4 +249,13 @@ test('site/build.mjs names Patrol Family only inside the /about page', () => {
   assert.ok(start > 0 && end > start);
   const outside = src.slice(0, start) + src.slice(end);
   assert.equal(/Patrol Family|patrolfamily\.com/i.test(outside), false);
+});
+
+test('check 9 flags the retired lockup and sampling as the goal (ruled 6 Dec 2026)', () => {
+  for (const bad of ['Climb the first rungs early.', 'Explore every field, master one.', 'Young people explore many fields early.', 'Help your child explore widely.', 'This is the top of the Explore zone.', 'A skill ladder is a short taste of a field.', 'Skill ladders are tasters.']) {
+    assert.ok(voiceProblems(bad).length, `should flag: ${bad}`);
+  }
+  for (const ok of ['Past the first rungs before the first job.', 'Choose a field. Climb past entry level.', 'Check every taster\'s allergies before sharing.', 'This is the top of the Foundations zone.']) {
+    assert.deepEqual(voiceProblems(ok), [], `should pass: ${ok}`);
+  }
 });

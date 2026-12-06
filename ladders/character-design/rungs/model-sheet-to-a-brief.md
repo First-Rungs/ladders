@@ -39,6 +39,7 @@ next:
 safety:
 - can_do: character-design-4-heart-2
   why: AI image generators are used only within each service's own sign-up rules, through a tool the school provides or a parent approves and sets up, with no real person's face, voice or name put in without permission, as on Using AI Tools (Make and Credit); posting work online follows the Comics and Cartooning rung 25 Safety Gate, with a parent-managed or school account where the learner is below the minimum, a parent setting privacy, contact and spending controls, and no personal details in prompts, files or profiles. The learner can meet this can-do by judging an image someone else generated, with no account of their own.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

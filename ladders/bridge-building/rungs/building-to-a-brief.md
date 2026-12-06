@@ -29,8 +29,10 @@ next:
 safety:
   - can_do: bridge-building-4-hands-1
     why: "Craft knives cut and hot glue burns. An adult does the knife cuts or stays beside the learner, and a low-temperature glue gun is used on its stand with an adult present, until the Civil Engineering rung 35 Safety Gate. White wood glue and a craft-stick cutter on a mat avoid both."
+    tier: gate
   - can_do: bridge-building-4-heart-1
     why: "Bridges can snap and drop the load. The load hangs low over a box or a soft surface, never over feet, weights stay small enough to catch in the box, and everyone near a bridge that may snap wears eye protection."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

@@ -33,6 +33,7 @@ next: [{ladder: acting-basics, rung: monologue-and-audience}]
 safety:
   - can_do: acting-basics-3-hands-1
     why: "Two-person scenes are rehearsed with an adult director present. Contact stays simple and agreed in advance (a handshake, a hand on a shoulder); any slap, push, fall, lift or fight is left out of the scene, because it needs a qualified fight director."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: block-coding-2-heart-1
   why: Remixing usually means using an online community; account set-up, privacy and contact settings are the parent's or caregiver's choice.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

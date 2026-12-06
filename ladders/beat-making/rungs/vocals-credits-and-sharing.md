@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: beat-making-5-hands-1
   why: Mains-powered gear can shock or start a fire. If an audio interface, speakers or other mains-powered gear is used, an adult checks cords, plugs and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and never chains power strips together. Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance). Recordings of people can be shared further than anyone meant, and laws on recording people differ by place. While the learner is a minor, a parent or guardian approves before any recording of a person is posted or sent beyond the family or class, and recordings carry no full names, school or home location.
+  tier: note
 - can_do: beat-making-5-heart-2
   why: Publishing a track is the parent's or caregiver's choice. Accounts are made within each platform's own sign-up rules, a parent sets privacy, contact and spending controls, and while the learner is younger than the platform allows the track is posted only through a parent-managed account. No personal details are posted. Collaboration with adults takes place in a supervised setting such as a school, club, camp or program, or online on public channels with a parent's agreement, and a parent or guardian signs any agreement about a minor's music, including any split of income.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

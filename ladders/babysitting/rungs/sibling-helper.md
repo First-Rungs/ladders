@@ -28,11 +28,7 @@ prerequisites: []
 next:
 - ladder: babysitting
   rung: parents-helper
-safety:
-- can_do: babysitting-1-hands-1
-  why: A parent is in the home and close enough to hear. A Sibling Helper is never left in charge of a younger child with no adult in the house.
-- can_do: babysitting-1-hands-2
-  why: Bath time stays with the parent. The American Academy of Pediatrics advises that a young sibling never supervises a bath; a helper may fetch things but never runs a bath or leaves the parent's side during one.
+safety: []
 credentials:
 - credential: Safe@Home (supports this rung)
   issuer: Safe Sitter

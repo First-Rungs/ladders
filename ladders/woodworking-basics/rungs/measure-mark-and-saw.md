@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: woodworking-basics-1-hands-1
   why: Hand saws cut fingers. The board is always clamped or held in a vise, the free hand stays behind the saw, and an adult is within reach until the learner clamps every time without being reminded.
+  tier: gate
 - can_do: woodworking-basics-1-hands-2
   why: Safety glasses go on before any sawing, drilling or hammering, because chips and bent nails fly. An adult is within reach for all of this rung.
+  tier: gate
 credentials:
 - credential: 4-H Woodworking, Measuring Up (Level 1)
   issuer: 4-H (Colorado State University Extension example)

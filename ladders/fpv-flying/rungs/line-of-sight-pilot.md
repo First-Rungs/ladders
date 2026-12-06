@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: fpv-flying-2-hands-2
   why: 'Outdoor flights need a passed TRUST and a site where recreational flying is allowed. A qualified adult is present for the first real flights, because FPV drones are fast and their propellers cut. Small ducted drones (whoops) indoors, away from people and faces, are the usual first step.'
+  tier: gate
 - can_do: fpv-flying-2-hands-3
   why: 'Lithium drone batteries can catch fire if charged wrongly, damaged or shorted. A parent or mentor watches the learner charge and store packs several times, with a fire-safe bag or box ready, before the learner charges alone, the same sign-off as Drone Operations 35 (the Robotics 35 pattern).'
+  tier: gate
 credentials:
 - credential: TRUST completion certificate
   issuer: Federal Aviation Administration (through FAA-approved test administrators)

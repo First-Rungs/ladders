@@ -28,9 +28,7 @@ prerequisites: []
 next:
 - ladder: lab-safety-and-technique
   rung: measuring-and-recording
-safety:
-- can_do: lab-safety-and-technique-1-hands-2
-  why: Activities at this rung use only household or food-grade materials an adult has chosen, with an adult close by. Nothing is tasted, cleaners and medicines are never used as experiment materials, and adults do any heating, cutting and clean-up of broken glass.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

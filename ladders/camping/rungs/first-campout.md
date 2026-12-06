@@ -37,10 +37,7 @@ next:
 safety:
 - can_do: camping-2-hands-2
   why: Food left out draws animals, from raccoons to bears, into camp. Follow each campground's rule (food locker, closed vehicle, or hanging food where that is allowed); bear country has stricter rules, and the adult checks them before the trip.
-- can_do: camping-2-head-1
-  why: Only an adult lights or tends a fire or camp stove at this rung, in an existing fire ring or on a stove, and only where local fire rules allow it that day. The learner keeps well back from the fire ring and the stove, and never plays with fire. Building and putting out fires is the Fire Building skill ladder.
-- can_do: camping-2-hands-1
-  why: Campgrounds near lakes and rivers need a water rule. No swimming or wading without a lifeguard or a qualified adult watching, as the Swimming skill ladder sets out.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: fashion-sketching-4-heart-2
   why: AI image tools are used only within each service's own sign-up rules, through a tool the school provides or a parent approves and sets up, with no real person's face, body, voice or name put in without permission, as on Using AI Tools (Make and Credit). The learner can meet this can-do by judging an image someone else generated, with no account of their own.
+  tier: note
 - can_do: fashion-sketching-4-hands-2
   why: Boards are cut and mounted with scissors and glue; craft knives follow the Drawing and Painting rung 25 Safety Gate. Posting boards online follows the online part of the Comics and Cartooning rung 25 Safety Gate, and photos of a real person on a board follow the photo rule of the Fashion Design rung 25 Safety Gate (the person's agreement, and a parent's when the person is a minor).
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: fpv-flying-4-hands-1
   why: 'Bench work happens only with the battery unplugged, and motor tests only with the propellers off, until a mentor signs off, because a motor that starts unexpectedly throws a propeller. Motor swaps that need soldering follow the Soldering ladder and its adult supervision (the Robotics 35 pattern).'
+  tier: gate
 - can_do: fpv-flying-4-hands-2
   why: 'Changing settings can arm the motors or change what the switches do. Propellers stay off while the drone is connected to the computer or powered on the bench, and a mentor checks the arming and failsafe setup before the next flight.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

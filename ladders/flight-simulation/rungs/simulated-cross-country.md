@@ -26,11 +26,7 @@ can_dos:
     mentor_check: Give a forecast just below the learner's written limits and see whether the learner cancels; then ask what a real cross-country would need.
 prerequisites: [{ladder: flight-simulation, rung: charts-weather-and-radio}]
 next: [{ladder: ground-school, rung: charts-airspace-and-weather}, {ladder: aviation-piloting, rung: 15}]
-safety:
-  - can_do: flight-simulation-5-heart-1
-    why: A home simulator flight is practice only. Under 14 CFR 61.4 and 61.51, only training from an authorized instructor in a device the FAA has qualified or approved can be logged, and then as training time, toward a certificate; real flying is always with an FAA-certificated flight instructor or a program's screened volunteer pilot, with a parent's or guardian's permission.
-  - can_do: flight-simulation-5-hands-1
-    why: When flown on an online network, the account and contact rules on the rung before apply unchanged.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

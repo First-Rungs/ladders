@@ -31,8 +31,10 @@ next: []
 safety:
 - can_do: architectural-models-4-hands-1
   why: The simple model is cut with a hobby knife and may use hot glue, with the habits signed off at Cutting and Joining.
+  tier: gate
 - can_do: architectural-models-4-hands-2
   why: Presentation models use hobby knives, razor saws and glues. A razor saw is used with the work clamped or held in a mitre box and hands behind the blade, with an adult present until signed off (Model Building pattern). A laser cutter or 3D printer is used only under the Digital Fabrication rung 30 rule (the space's own induction, a supervisor who has watched the learner run it several times and who is present every time while the learner is a minor; a laser cutter is never left running and never cuts PVC or vinyl).
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

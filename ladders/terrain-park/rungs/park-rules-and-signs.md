@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: terrain-park-1-hands-2
   why: At this rung the learner rides only rollers and the snow around the features, never a jump, box or rail; the first feature of each kind comes at rung 2, in a coached lesson or resort park program (the Safety Gate). A helmet is worn on every park lap, and the learner is never in the park alone.
+  tier: gate
 - can_do: terrain-park-1-hands-1
   why: A helmet lowers the risk of a head injury but does not prevent every injury, least of all at speed; it is never a reason to ride faster or try more. Rental shops at most ski areas fit helmets.
+  tier: note
 credentials:
 - credential: Snow Sports merit badge (terrain park safety requirement only)
   issuer: Scouting America

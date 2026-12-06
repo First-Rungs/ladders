@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: horseback-riding-5-hands-1
   why: The guide leads the ride and decides whether it goes ahead in the weather and footing of the day. Someone at the barn knows the route and return time.
+  tier: gate
 - can_do: horseback-riding-5-hands-2
   why: Safety Gate (trail riding, follows the Equestrian rung 10 pattern). Trail rides at this rung are guided rides led by a certified riding instructor or certified trail guide (for example a CHA trail guide certification; an entry-level guide works under the program's certified instructor trail guide or riding director), with a second staff member or qualified adult (an experienced adult rider the guide approves) at the back of the group, on school horses that know the route, on a known trail, at the walk only, after the learner has met the earlier rungs in the arena. The learner never rides on a trail alone or out ahead of the guide. Faster gaits on the trail wait for Equestrian rung 40, with a qualified adult present.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

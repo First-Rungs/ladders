@@ -31,8 +31,7 @@ next:
 safety:
 - can_do: railroading-1-hands-1
   why: Trains move at any time and need a long distance to stop; the learner first crosses with an adult and only at a marked crossing.
-- can_do: railroading-1-heart-1
-  why: Tracks, bridges, tunnels and yards are private property and deadly; walking, playing or taking photos on them is trespassing.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

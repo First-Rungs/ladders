@@ -28,9 +28,7 @@ prerequisites: []
 next:
 - ladder: smoothie-making
   rung: on-my-own
-safety:
-- can_do: smoothie-making-1-hands-2
-  why: An adult runs the blender, plugs and unplugs it, and handles the jar and blade at this rung; the blade is sharp even when the motor is off.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: video

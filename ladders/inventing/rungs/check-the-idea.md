@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: inventing-3-hands-1
   why: Online product and patent searches are done with a parent or caregiver, and offers from invention-promotion or patent services, which often ask for money, go to a parent; the learner never pays or shares personal details.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: video

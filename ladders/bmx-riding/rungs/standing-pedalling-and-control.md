@@ -35,12 +35,12 @@ next:
   - ladder: bmx-riding
     rung: pump-track-and-berms
 safety:
-  - can_do: bmx-riding-2-head-1
-    why: Never in the street or near traffic, never after dark, never holding onto a vehicle, and never on ramps built in a street, driveway or yard, on every rung of this ladder while the learner is a minor. The learner stops and walks the bike across each driveway and crossing. This matches the Cycling field ladder (riding in traffic waits for its rung 35 Safety Gate) and the Skateboarding and Wheel Sports field ladder.
   - can_do: bmx-riding-2-hands-1
     why: Car-free places only, with an adult nearby, a helmet and full gear on.
+    tier: note
   - can_do: bmx-riding-2-hands-3
     why: Fall practice is on grass or a mat, slowly, in full pads and helmet, never on concrete.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

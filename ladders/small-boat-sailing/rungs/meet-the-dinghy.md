@@ -35,6 +35,7 @@ next:
 safety:
 - can_do: small-boat-sailing-1-hands-1
   why: Ropework and rigging happen ashore or at a dock with an adult in charge; a life jacket is worn at any dock beside deep water, and the learner never steps into a boat unsupervised. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

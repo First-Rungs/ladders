@@ -39,6 +39,7 @@ next:
 safety:
 - can_do: sketching-4-hands-1
   why: Sketching away from home. While a minor, the learner sketches in public places only where a parent or caregiver knows and agrees, with an adult nearby in unfamiliar or busy places. They sit where they do not block a path or a doorway, ask before drawing a person up close, and do not post sketches of identifiable people or their own location online without a parent's agreement. In museums they follow the museum's sketching rules, which usually allow graphite pencil only and ask sketchers to keep well back from the art.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: fishing-2-hands-1
   why: A first catch happens only with an adult within reach, in a fastened life jacket on a dock or near deep water, and never alone. The adult handles hooks and bait.
+  tier: gate
 - can_do: fishing-2-hands-2
   why: Some fish have spines or teeth. The adult shows how to handle each kind and handles any fish the learner should not touch.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website
