@@ -64,10 +64,10 @@ scope: >
   first hive in depth: rungs 0 to 30 here point to it (its Bees and Flowers
   rung beside rung 5, A Pollinator Patch beside 10, Inside the Hive after 15,
   Hive Inspections after 20 and A Beekeeping Year after 25), and a learner
-  at its top rung meets rung 20 here (the field adds only the apiary layout
-  and a starting list with costs, which club work at rungs 15 and 20 covers).
+  at its top rung fully meets rung 20 here (siting a hive and a starting
+  list with costs come at rung 30).
   Rungs 25 and 30 add the field's breadth (pests and diseases by sight,
-  charts across several hives, swarming, wintering and costs). Insect Study covers insects in general; Biology,
+  charts across several hives, siting a hive, swarming, wintering and costs). Insect Study covers insects in general; Biology,
   Ecology and Wildlife Biology cover wider biology and native pollinator
   ecology; Crop Farming and Horticulture and Gardening cover the crops bees
   pollinate; Livestock and Ranching and Animal Science cover other farm
@@ -115,17 +115,17 @@ credential_crosswalk:
     issuer: University of Florida, UF/IFAS Honey Bee Research and Extension Laboratory
     rung: 50
     url: https://entnemdept.ufl.edu/honey-bee/extension/events-and-activities/online-extension-courses/
-    note: The second level, taken after time at the Apprentice level. Level requirements were not on the pages opened (UF's fact sheet ENY155 holds them), so this placement is by its place in the sequence. Proposal until the issuer or a maintainer confirms.
+    note: The second level asks for a year at Apprentice, at least two years of beekeeping, online training modules, written and practical exams and public service credits (UF fact sheet ENY155). About rung 50. Proposal until the issuer or a maintainer confirms.
   - credential: Master Beekeeper Program, Master level
     issuer: University of Florida, UF/IFAS Honey Bee Research and Extension Laboratory
     rung: 70
     url: https://entnemdept.ufl.edu/honey-bee/extension/events-and-activities/online-extension-courses/
-    note: The third level, after several years in the programme. Placed by sequence, as for the Advanced level. Proposal until the issuer or a maintainer confirms.
+    note: The third level asks for a year each at Apprentice and Advanced, at least three years of beekeeping, a written exam, a declared major with major and core credits, and more public service (UF fact sheet ENY155). About rung 70, beside Cornell's certificate. Proposal until the issuer or a maintainer confirms.
   - credential: Master Beekeeper Program, Master Craftsman level
     issuer: University of Florida, UF/IFAS Honey Bee Research and Extension Laboratory
     rung: 90
     url: https://entnemdept.ufl.edu/honey-bee/extension/events-and-activities/online-extension-courses/
-    note: The fourth and top level, reached at the end of the programme's five years or more. Placed at 90 for the service and teaching it builds on; master's-degree depth is still rung 100. Proposal until the issuer or a maintainer confirms.
+    note: The fourth and top level asks for at least two years at Master and five of beekeeping, an oral exam before a review board, more public service and credits, and a research project or county Extension programme with an advisor (UF fact sheet ENY155). Placed at 90 for the programme leadership and service it asks for; master's-degree depth is still rung 100. Proposal until the issuer or a maintainer confirms.
   - credential: Master Beekeeping Certificate
     issuer: Cornell University, Department of Entomology (eCornell)
     rung: 70
@@ -170,8 +170,8 @@ sources:
     used_for: the four-level Master Beekeeper Program placed at 30, 50, 70 and 90, Bee College at rung 15, and finding local associations
   - title: Florida Master Beekeeper Program Requirements (ENY155)
     publisher: University of Florida, EDIS
-    url: https://journals.flvc.org/edis/article/view/121190
-    used_for: the programme's minimum of five years and that applicants are already beekeepers (rungs 30 to 90)
+    url: https://edis.ifas.ufl.edu/in847
+    used_for: the requirements of each programme level, placed at rungs 30, 50, 70 and 90
   - title: Apiary Inspectors of America
     publisher: Apiary Inspectors of America
     url: https://apiaryinspectors.org/
