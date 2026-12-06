@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `prosthetics-and-orthotics` Prosthetics and Orthotics (field; Health & care) · [#532](https://github.com/First-Rungs/ladders/pull/532), PASS WITH FIXES
 4. [x] `quality-and-inspection` Quality Assurance, Inspection and Testing (field; Trades & making) · [#541](https://github.com/First-Rungs/ladders/pull/541), PASS WITH FIXES
 5. [x] `flooring-and-insulation` Flooring, Insulation and Building Envelope (field; Trades & making) · [#550](https://github.com/First-Rungs/ladders/pull/550), PASS WITH FIXES
-6. [ ] `postal-and-courier-services` Postal and Courier Services (field; Leadership & service)
+6. [~] `postal-and-courier-services` Postal and Courier Services (field; Leadership & service)
 7. [ ] `emergency-communications` Emergency Communications and Dispatch (field; Leadership & service)
 
 ## Held for Jordan
