@@ -1,0 +1,244 @@
+id: violin-and-strings
+name: Violin and Strings
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: violin-and-strings
+summary: >
+  Playing a bowed string instrument (violin, viola, cello or double bass),
+  from a first bowed open string to the playing a top graduate of a master's
+  degree in string performance brings to the stage, the orchestra and the
+  teaching room. The levels are set by the leading graded music examination
+  systems; First Rungs only places them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  The bowed strings are the core of the orchestra and of chamber music, and
+  they carry folk, fiddle and popular music too. Machines can now play back
+  any part in tune, so the string players who matter most are the ones who
+  shape a sound with the bow, play in tune and in time with a section and an
+  ensemble, lead from a chair, and teach.
+scope: >
+  Violin, viola, cello and double bass playing as the graded systems examine
+  it: ABRSM's bowed strings grades and diplomas (the spine of this ladder),
+  The Royal Conservatory Certificate Program for violin and cello, and Trinity
+  College London's strings grades. The systems cover pieces, technique
+  (scales and bowing), sight-reading, aural work and, at the higher levels, a
+  full recital, with theory joining the practical exams in the RCM program. A
+  learner may place higher on one instrument than another, or higher in
+  theory than in playing; place each on its own, as the systems do.
+  Instrument-neutral musicianship, ensemble playing and performing as a whole
+  belong to Music Performance; rungs here line up with the same rungs there,
+  and with Piano, Guitar and Drums and Percussion. The String Orchestra
+  Playing skill ladder counts toward the early rungs of this ladder once
+  drafted. The ASTA Certificate Advancement Program (ASTACAP) of the American
+  String Teachers Association is a further assessment many US students take;
+  its levels were not confirmed in this draft and are not mapped. Scottish
+  traditional fiddle (examined by Trinity), early bowed instruments such as
+  viols, the harp and guitar, instrument making and repair, and music
+  teaching as a career belong to their own ladders. Safety: every rung page
+  carries the same notes on posture and a relaxed hold, rest for sore
+  fingers, strings under tension, and stopping to tell a teacher about pain.
+  This reference ladder authors no can-dos, so it has no Safety Gate. Beyond
+  100 (a note, not a rung): orchestral positions, prizes at international
+  string competitions, a solo or chamber career, an Artist Diploma or
+  doctorate in string performance, and years of teaching.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [music-performance, music-reading]
+entry_prerequisites: []
+external_standard:
+  - name: ABRSM Music Performance Grades and Diplomas (Bowed Strings)
+    publisher: ABRSM (Associated Board of the Royal Schools of Music)
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: >
+      The spine of this ladder. ABRSM's current Bowed Strings practical syllabus
+      examines violin, viola, cello and double
+      bass at nine grades each: Initial Grade, which ABRSM places at Entry
+      Level 3 of the UK's Regulated Qualifications Framework, and Grades 1 to 8
+      (Grades 1 to 3 at Level 1, 4 and 5 at Level 2, 6 to 8 at Level 3). Above
+      them come the ARSM (Level 4), LRSM (Level 6, likened by ABRSM to the
+      final year of an undergraduate degree) and FRSM (Level 7, likened to a
+      master's degree) performance diplomas; the LRSM and FRSM specification
+      lists violin, viola, cello and double bass among its subjects. The ARSM
+      is not listed by instrument there, so it is mapped at 70 as on Guitar
+      and Drums and Percussion, an assumption to confirm before promotion.
+      Placed exactly as on Piano and Guitar. Mapped by level name only; no
+      syllabus content is used. The placements are First Rungs', a proposal
+      until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Initial Grade
+        rung: 10
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+        note: RQF Entry Level 3; offered for all four bowed strings
+      - external_level: Grade 1
+        rung: 20
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+      - external_level: Grade 2
+        rung: 20
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+      - external_level: Grade 3
+        rung: 30
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+      - external_level: Grade 4
+        rung: 40
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+      - external_level: Grade 5
+        rung: 40
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+      - external_level: Grade 6
+        rung: 50
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+      - external_level: Grade 7
+        rung: 50
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+      - external_level: Grade 8
+        rung: 60
+        url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+      - external_level: ARSM
+        rung: 70
+        note: RQF Level 4, the level of the first year of a bachelor's degree; not confirmed by instrument (assumption)
+      - external_level: LRSM
+        rung: 80
+        note: RQF Level 6; ABRSM likens it to the final year of an undergraduate degree
+      - external_level: FRSM
+        rung: 90
+        note: RQF Level 7 (master's level); a single recital exam with a written or spoken submission, so First Rungs places it at 90, reaching up to 100
+      - external_level: FRSM
+        rung: 100
+        note: top of the ABRSM scale
+  - name: The Royal Conservatory Certificate Program (Violin and Cello)
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      Common in Canada and the United States. The current Violin Syllabus and Cello Syllabus each run from Preparatory
+      to the Associate Diploma (ARCT); as for other instruments, the levels
+      between are Levels 1 to 10, theory exams join the practical from Level
+      5, and harmony and history from Level 9, for the full certificate. RCM
+      syllabi for viola and double bass were not confirmed in this draft and
+      are not mapped. Levels are placed two to a rung, exactly as on Piano,
+      Guitar and Music Performance. Mapped by level name only; no syllabus
+      content is used. The placements are First Rungs', a proposal until the
+      issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Preparatory
+        rung: 10
+      - external_level: Level 1
+        rung: 20
+      - external_level: Level 2
+        rung: 20
+      - external_level: Level 3
+        rung: 30
+      - external_level: Level 4
+        rung: 30
+      - external_level: Level 5
+        rung: 40
+      - external_level: Level 6
+        rung: 40
+      - external_level: Level 7
+        rung: 50
+      - external_level: Level 8
+        rung: 50
+      - external_level: Level 9
+        rung: 60
+      - external_level: Level 10
+        rung: 60
+        note: reads closest to this rung; about the standard of a bachelor's degree entrance audition
+      - external_level: Associate Diploma (ARCT)
+        rung: 70
+        note: the top of the violin and cello syllabi as listed by the RCM; placed with the piano and guitar ARCT
+  - name: Trinity College London Classical & Jazz Grades (Strings)
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/strings
+    note: >
+      Trinity examines violin, viola, cello and double bass from Initial to
+      Grade 8. Its strings page states no framework level for the grades, so
+      they are placed in step with ABRSM's, as on Piano, Guitar and Drums and
+      Percussion, an assumption of First Rungs'. Trinity's performance
+      diplomas (ATCL, LTCL, FTCL) were not confirmed for bowed strings in
+      this draft and are not mapped; Piano maps them for piano. Mapped by
+      level name only; no syllabus content is used. The placements are First
+      Rungs', a proposal until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Initial
+        rung: 10
+      - external_level: Grade 1
+        rung: 20
+      - external_level: Grade 2
+        rung: 20
+      - external_level: Grade 3
+        rung: 30
+      - external_level: Grade 4
+        rung: 40
+      - external_level: Grade 5
+        rung: 40
+      - external_level: Grade 6
+        rung: 50
+      - external_level: Grade 7
+        rung: 50
+      - external_level: Grade 8
+        rung: 60
+credential_crosswalk:
+  - credential: Music merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/music/
+    note: About this rung when earned on a bowed string instrument, the same rung Music Performance gives the badge on any instrument. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Music in String Performance (NASM-accredited school)
+    issuer: Accredited colleges and conservatories (NASM sets the accreditation standards)
+    rung: 80
+    url: https://nasm.arts-accredit.org/
+    note: About this rung for a strong graduate, the same rung Music Performance, Piano and Guitar give the bachelor's in performance. Proposal until a maintainer confirms.
+  - credential: ABRSM FRSM diploma (violin, viola, cello or double bass)
+    issuer: ABRSM
+    rung: 90
+    url: https://www.abrsm.org/en-gb/other-assessments/diplomas/music-performance
+    note: Calibration, listed at 90 and reaching up to 100, as on Piano and Guitar; Music Performance places the FRSM at 100. One recital exam with a written or spoken submission; the master's degree at rung 100 also asks for orchestral repertoire, chamber music, pedagogy and ensemble work. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Music in String Performance
+    issuer: Accredited universities and conservatories (example, Northwestern University Bienen School of Music)
+    rung: 100
+    url: https://www.music.northwestern.edu/academics/degrees/mm/strings
+    note: About this rung for a strong graduate (degree recitals, a major ensemble every term, chamber music, orchestral repertoire, string pedagogy, music research), the same rung Music Performance gives the master's in performance. Proposal until a maintainer confirms.
+sources:
+  - title: Bowed Strings Practical Grades Syllabus from 2024
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+    used_for: the instruments (violin, viola, cello, double bass), the nine grades for each (Initial Grade and Grades 1 to 8) and their RQF levels
+  - title: Qualification Specification, Music Performance Diplomas from 2024 (LRSM and FRSM)
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-11/Performance%20LRSM%20and%20FRSM%20Qualification%20Specification%20from%202024%20English.pdf
+    used_for: confirming violin, viola, cello and double bass as LRSM and FRSM subjects, and placing ARSM, LRSM and FRSM by RQF level
+  - title: Violin Syllabus, 2021 Edition (product page)
+    publisher: The Royal Conservatory of Music
+    url: https://shop.rcmusic.com/products/violin-syllabus-2021
+    used_for: the span of the RCM violin syllabus (Preparatory to ARCT)
+  - title: Cello Syllabus, 2013 Edition (product page)
+    publisher: The Royal Conservatory of Music
+    url: https://shop.rcmusic.com/products/cello-syllabus-2013-edition
+    used_for: the span of the RCM cello syllabus (Preparatory to ARCT)
+  - title: RCM USA Guide to Examinations
+    publisher: The Royal Conservatory of Music
+    url: https://files.rcmusic.com/sites/default/files/RCM_USA_Guide-to-Examinations_Online.pdf
+    used_for: the RCM level structure for instruments other than piano (Preparatory, Levels 1 to 10, ARCT) and the theory, harmony and history exams that join the practical (as cited on Guitar)
+  - title: Strings grade exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/strings
+    used_for: the Trinity strings range (Initial to Grade 8) and its bowed instruments (violin, viola, cello, double bass)
+  - title: American String Teachers Association
+    publisher: American String Teachers Association
+    url: https://www.astastrings.org/
+    used_for: naming the ASTA Certificate Advancement Program as an unmapped assessment, and as a resource for string teachers and students
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: the youth source near rung 30 (cited, as on Music Performance)
+  - title: Master of Music, String Performance (violin, viola, cello, double bass), degree requirements
+    publisher: Northwestern University Bienen School of Music
+    url: https://www.music.northwestern.edu/academics/degrees/mm/strings
+    used_for: defining rung 100 (applied study, two degree recitals for violin, cello and double bass, a major ensemble every term, chamber music, orchestral repertoire, string pedagogy, music research)
+license: CC-BY-4.0
