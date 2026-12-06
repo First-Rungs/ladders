@@ -1,0 +1,133 @@
+id: home-education
+name: Home Education
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: home-education
+summary: >
+  Educating children at home well, in any approach: from curiosity and
+  learning on one's own, through helping a younger child learn and assisting
+  in a co-op class, planning and running a full year of home education and
+  teaching through the teenage years, to teaching and leading for other
+  families, advising them, and training the people who lead home education
+  communities.
+why_it_matters: >
+  Millions of children are educated at home, and the quality of that
+  education rests on the people who plan and teach it. Planning, teaching and
+  judging learning well can be learned early, often by teaching younger
+  siblings, and a community needs people who can teach it to other families.
+who_masters:
+  summary: >
+    People who master home education tend to keep their commitments day after
+    day, notice what each child needs, work well with other families and
+    teachers, stay hopeful through slow stretches and keep themselves steady
+    when a lesson goes wrong. The work is social above all, with a strong
+    creative and organizing side. Each habit is practised on the rungs, from
+    keeping a learning log to training co-op leaders, not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner starts their learning tasks without reminders, and at rung 50 runs a full year of home learning and keeps its records.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 20 the learner stays patient with a stuck younger child, and at rung 60 recognizes when a child may need a professional evaluation.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 0 the learner keeps at a puzzle before asking for the answer, and at rung 90 tells families what is not working without judging them.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 40 the learner assists a lead teacher in a co-op, and at rung 80 keeps a community welcoming to families of different approaches.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-2021.00, 25-2031.00, 25-3041.00, 25-9031.00, 25-2022.00, 25-9042.00]
+workforce_entry:
+  rung: 70
+  roles: ["co-op or hybrid program instructor", "tutor"]
+  basis:
+    method: rung-text
+    note: "Educating one's own children at home is unpaid, but the field has paid work of its own: teaching classes for other home-educating families in co-ops, hybrid programs and enrichment centers, and tutoring. Rung 70 (designing and teaching a full course for children of several families as lead teacher) is where a first paid job in that work starts. Leading a whole community is rung 80."
+scope: >
+  Educating children at home, alone or with other families: how people learn,
+  planning and teaching lessons, units and full years across subjects,
+  choosing among approaches, records and assessment, meeting the learner's own
+  state's requirements, teaching through the high school years and toward
+  college and work, recognizing when a child needs a professional evaluation,
+  and, from rung 70, teaching other families' children, leading co-ops and
+  learning communities, advising families and training their leaders. A
+  self-directed teen who plans their own learning climbs the same rungs.
+  Neutral across religious and secular families and across approaches
+  (structured or classical, literature-based, interest-led, online or mixed);
+  the ladder never says whether a family should home educate.
+  State rules vary. Home education law differs from state to state and country
+  to country, and changes. First Rungs never summarizes or interprets it: rung
+  50 links to the U.S. Department of Education's state-by-state index of each
+  state's own requirements, and the learner reads the state's own guidance and
+  statutes. No can-do gives legal advice.
+  Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): home
+  education is climbed mostly as an adult, so 100 is a master practitioner who
+  trains others in the calling, at any stage of life: someone who trains
+  home-educating parents and co-op leaders, with master's-level depth in
+  curriculum, instruction and the science of learning and a record of
+  education that worked across many learners. The lower rungs cover what a
+  young person can do now (learning on their own, teaching a younger sibling,
+  assisting in a co-op class), and no rung is tied to an age.
+  Neighbours: teaching in schools is Teaching and Tutoring; tutoring one
+  subject is the Tutoring skill ladder; early learning is Early Childhood and
+  Childcare; raising children is Parenting.
+  Beyond 100 (a note, not a rung): a doctorate in education, research on home
+  education, leading a statewide or national home education organization, and
+  shaping education policy.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [tutoring, parenting]
+  feeds: [teaching, early-childhood-and-childcare]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: AP exam scores in subjects taught or studied at home
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/
+    note: Outside evidence of high school level work for the learner's students. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Master's degree in education (curriculum and instruction, learning sciences or a related field)
+    issuer: Accredited universities
+    rung: 100
+    url: https://education.jhu.edu/edpolicy/policy-research-initiatives/homeschool-hub/
+    note: About this rung for knowledge depth, together with experience training others. Any state rule on parent qualifications is the state's own; check its guidance. Proposal until a maintainer confirms.
+sources:
+  - title: State regulation of private and home schools (state by state)
+    publisher: U.S. Department of Education
+    url: https://www.ed.gov/birth-grade-12-education/education-choice/state-regulation-of-private-and-home-schools
+    used_for: rung 50 (where each state's own requirements are found; summary only, not opened in full because the site refuses automated requests; no can-do rests on its wording)
+  - title: Homeschool laws by state
+    publisher: Home School Legal Defense Association
+    url: https://hslda.org/legal
+    used_for: rung 50 (a nonprofit tracker of state law, linked beside another from a different viewpoint)
+  - title: State-by-state homeschool policy
+    publisher: Coalition for Responsible Home Education
+    url: https://responsiblehomeschooling.org/state-by-state/
+    used_for: rung 50 (a nonprofit tracker of state law from a different viewpoint)
+  - title: Research facts on homeschooling
+    publisher: National Home Education Research Institute
+    url: https://www.nheri.org/research-facts-on-homeschooling/
+    used_for: why it matters; rung 90 (research on outcomes)
+  - title: Homeschool Hub
+    publisher: Johns Hopkins University School of Education
+    url: https://education.jhu.edu/edpolicy/policy-research-initiatives/homeschool-hub/
+    used_for: rungs 60, 90 and 100 (research and policy on home education; the site refuses automated requests and was not opened in this run)
+  - title: Homeschooling fast facts
+    publisher: National Center for Education Statistics
+    url: https://nces.ed.gov/fastfacts/display.asp?id=91
+    used_for: why it matters; rung 90
+  - title: Make It Stick
+    publisher: Belknap Press (Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel)
+    url: https://openlibrary.org/works/OL17879515W
+    used_for: rungs 30 and 100 (how people learn and remember)
+license: CC-BY-4.0
