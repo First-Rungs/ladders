@@ -856,5 +856,5 @@
 - 6 Dec 2026: Independent review of #773 (Mentor Checks Draft v0.2, org credentials): PASS WITH FIXES (status list proof and three-year cap added to 18.6), docs/reviews/mentor-org-credentials.md. Still held for Jordan; not merged.
 - 6 Dec 2026: Independent review of #770 (Ladders needing contributors): PASS WITH FIXES (skill ladders counted, search and filters by category and need, show 50 more, phone card layout), docs/reviews/needs-contributors.md.
 - 6 Dec 2026: Independent review of #784 (Career gaps): PASS WITH FIXES (12 weak mappings removed, 9 remapped or refitted, Manufacturing Technology openings corrected to 233,600); docs/reviews/career-gaps.md.
-
 - 6 Dec 2026: Career pages: experience section hidden when empty (671 pages); job outlook joined from BLS aggregates for 13 careers, "BLS does not publish a job outlook" for Legislators and Air Crew Officers, "Coming" kept for 45-1011 (row missing from the transcribed BLS table). Branch site/careers-placeholders. needs review: #782 (no reviewer subagent in this run).
+- 6 Dec 2026: Index tidy per Jordan (10:32): no draft banners on /careers/ and /compare/, one-line intros on /ladders/ and /careers/, Compare ladders button; PR #783. needs review: #783 (Jordan-directed; ships after review).
