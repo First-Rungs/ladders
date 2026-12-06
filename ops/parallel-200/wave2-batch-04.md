@@ -23,7 +23,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 11. [x] `cake-decorating` Cake Decorating (skill, authored; Food & farming; counts toward: baking-and-pastry) · merged: [PR #427](https://github.com/First-Rungs/ladders/pull/427), review: PASS WITH FIXES
 12. [x] `cookie-baking` Cookie Baking (skill, authored; Food & farming; counts toward: baking-and-pastry; **likely Safety Gate:** oven) · merged: [PR #440](https://github.com/First-Rungs/ladders/pull/440), review: PASS WITH FIXES
 13. [x] `economics` Economics (field, authored; Business & money; parent of: money-basics, stock-market-basics) · merged: [PR #447](https://github.com/First-Rungs/ladders/pull/447), review: PASS WITH FIXES
-14. [ ] `money-basics` Money Basics (skill, authored; Business & money; counts toward: personal-finance, economics (this batch))
+14. [x] `money-basics` Money Basics (skill, authored; Business & money; counts toward: personal-finance, economics (this batch)) · merged: [PR #456](https://github.com/First-Rungs/ladders/pull/456), review: PASS WITH FIXES
 15. [ ] `stock-market-basics` Stock Market Basics (skill, authored; Business & money; counts toward: economics (this batch), personal-finance; **likely Safety Gate:** no real trading accounts for minors without a parent)
 16. [ ] `marketing` Marketing (field, authored; Business & money; parent of: advertising-and-promotion)
 17. [ ] `advertising-and-promotion` Advertising and Promotion (skill, authored; Business & money; counts toward: marketing (this batch))
@@ -112,6 +112,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - economics: no Safety Gate. Real money is kept out by reuse of Finance and Investing rungs 20 (simulation only) and 40 (custodial account, adult custodian decides); Stock Market Basics should cite the same entries rather than a new gate.
 - economics: institutions.csv rows if missing: Council for Economic Education (National Economics Challenge), Federal Reserve System (High School and College Fed Challenge), National Association for Business Economics (CBE, Beyond 100 note only).
 - economics review (PR #447): Independent Review opened the College Fed Challenge, AEA, EconEdLink, Crash Course, Khan Academy, Open Library and BLS CPI links; FRED and MIT OCW remain unverified. Independent Review agrees: no Safety Gate and nothing held for Jordan.
+- money-basics: add `money-basics` to `related_ladders.builds_on` (or the skill list in `scope`) on `ladders/personal-finance/ladder.yaml` (Economics, now on main, already names Money Basics in its scope and `feeds`).
+- money-basics: ICON-MAP row `money-basics,personal-finance` (shares Personal Finance's piggy bank icon).
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
@@ -127,3 +129,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - cake-decorating: PR #427, review PASS WITH FIXES, 18 web fetches (draft and review).
 - cookie-baking: PR #440, review PASS WITH FIXES, 20 web fetches (draft and review).
 - economics: PR #447, review PASS WITH FIXES, 26 web fetches (draft and review).
+- money-basics: PR #456, review PASS WITH FIXES, 17 web fetches (draft and review).

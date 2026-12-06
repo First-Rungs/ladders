@@ -2,9 +2,11 @@
 // so experts never need a GitHub account.
 // Public issue (First-Rungs/ladders): the review itself, credited by name if the reviewer agreed.
 // Private issue (INTAKE_REPO, maintainers only): contact details, linked to the public issue.
-// Env: GITHUB_TOKEN (fine-grained, Issues read/write on both repos), INTAKE_REPO (default First-Rungs/intake).
+// Env: GITHUB_TOKEN (fine-grained, Issues read/write on both repos), INTAKE_REPO (default First-Rungs/intake);
+// the thank-you email's settings are in api/_thanks.js.
 // Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist).
 // Apache-2.0.
+import { sendThanks } from './_thanks.js';
 import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
 
 const PUBLIC_REPO = 'First-Rungs/ladders';
@@ -120,6 +122,7 @@ export default async function handler(req, res) {
         });
       } catch (e) { console.error('intake failed', e.message); }
     }
+    if (email) await sendThanks({ email, kind: 'review', issueUrl: issue.html_url, issueNumber: issue.number });
     return res.status(200).json({ ok: true, url: issue.html_url });
   } catch (e) {
     console.error(e.message);
