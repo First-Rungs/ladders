@@ -15,6 +15,34 @@ why_it_matters: >
   friends, and it opens real first jobs: ski school, coaching and ski patrol.
   Reading snow, weather and people, and teaching others to love the mountain,
   stays human work.
+who_masters:
+  summary: >
+    People who master alpine skiing tend to notice what others on the hill
+    need, take the lead for less able skiers and newer instructors, keep their
+    composure when a slope is beyond them, stick with hard snow and work as
+    one with partners. The work is active and outdoors and much of it is
+    teaching, and it rewards close relationships with students and colleagues.
+    These habits are built on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 30 the learner waits for the slowest skier at junctions, and at rung 70 makes each student, including the most scared and the slowest, feel safe and keen to come back.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner leads a less able skier down a run at their pace, and at rung 90 runs a training clinic for newer instructors or coaches.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 35 the learner turns back or takes the easier way when a run is beyond them, even when friends go on, and at rung 60 says no to a slope when the plan or conditions do not fit.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps trying after falling, and at rung 35 works on bumps, ice, crud and slush until each is skied in control.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 60 the learner agrees decision points with the party before a tour, and at rung 80 gives honest, kind feedback to fellow instructors and coaches and takes it back.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [33-9092.00, 27-2022.00, 27-2021.00, 39-9031.00, 39-7012.00, 29-9091.00]
 scope: >
   Downhill (alpine) skiing at ski areas and, from rung 60, in avalanche terrain
   with trained partners: technique and terrain, teaching, coaching, ski patrol

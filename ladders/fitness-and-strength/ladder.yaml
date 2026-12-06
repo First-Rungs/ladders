@@ -18,6 +18,34 @@ why_it_matters: >
   honest effort) carry into every field. Watching a person move, judging what
   they are ready for and keeping them safe stays human work, whatever an app
   or a watch reports.
+who_masters:
+  summary: >
+    People who master fitness and strength training tend to notice what others
+    need, speak plainly about effort and progress, work well with training
+    partners, keep to good form and follow a plan through. The work is active
+    and centred on helping people, and it rewards close relationships with
+    clients and athletes and the achievement of seeing them grow stronger.
+    These habits are built on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 30 the learner adjusts a session so a family member or friend can join in safely, and at rung 60 keeps a client going through a setback with goals the client chose.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 20 the learner records in a training log what was really done and how it felt, and at rung 60 tells a client plainly when to see a doctor or physical therapist instead.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 15 the learner gives a partner one clear cue and takes one without arguing, and at rung 35 spots a partner on the bench press and squat as the coach teaches.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 15 the learner holds the form points of each basic movement, and at rung 35 passes a coach's technique check before lifting a loaded barbell.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner picks the plan up again after a missed day, and at rung 30 follows a plan of their own for several weeks and shows the progress.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-9031.00, 29-9091.00, 29-1128.00, 29-1123.00, 27-2022.00, 31-2021.00]
 scope: >
   General fitness and strength and conditioning: active play, warm-ups and
   cool-downs, the movement patterns, endurance, flexibility, bodyweight and

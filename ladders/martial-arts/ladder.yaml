@@ -16,6 +16,34 @@ why_it_matters: >
   rules, and how to train hard without hurting anyone. Judging when a student
   is ready, keeping live practice safe and coaching an athlete through a
   career stay human work.
+who_masters:
+  summary: >
+    People who master the martial arts tend to keep their composure under
+    contact and pressure, take the lead for newer students, stick with long
+    years of training, stay steady in competition and hold to fair play. The
+    work is physical and taught face to face, and it rewards close
+    relationships with teachers and students and the achievement of each new
+    rank. These habits are built on the rungs, not given.
+  habits:
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 25 the learner keeps control when a round gets hard, with no extra force after a point or a stop, and at rung 30 walks away from a challenge outside class.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner runs a segment of a beginners' class, and at rung 90 mentors assistant instructors so the program stays safe and kind without the head instructor in the room.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: From rung 10 the learner passes rank tests one after another, and at rung 60 keeps training steady through injuries, losses and school demands.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 30 the learner competes or demonstrates in front of others, and at rung 60 competes at a national-level event in their art and division.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner wins, loses or is corrected with respect, and at rung 80 follows anti-doping rules and models fair play on and off the mat.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00, 27-2022.00, 39-9031.00, 33-3051.00, 33-9032.00, 29-9091.00]
 scope: >
   Striking arts (karate, taekwondo), grappling arts and sports (judo,
   wrestling) and self-defense, with competition, rank, coaching and
