@@ -1,0 +1,138 @@
+id: candle-making
+name: Candle Making
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: candle-making
+summary: >
+  Making candles by hand and burning them safely: rolling beeswax sheets
+  around a wick, knowing the candle fire safety rules, a first poured
+  container candle with an adult at the stove, melting wax safely in a
+  double boiler with a thermometer, molded pillars and dipped tapers with
+  color and scent, carving a relief into a candle, labelling candles with
+  their fire-safety warnings and showing a small group of work.
+why_it_matters: >
+  A candle is a small sculpture that is also a working flame. Making one
+  teaches patient hands, careful measuring and real respect for heat and
+  fire, and candles have lit homes and ceremonies in many cultures for
+  thousands of years. Candles cause home fires and home fire deaths every
+  year (NFPA), so a maker
+  who knows how wax, wick and flame behave, and who can judge a design or a
+  label, including one from an image generator, for whether it would burn
+  safely, protects their own home and anyone they give a candle to.
+scope: >
+  Candle making at home, in a club, a class or a 4-H visual arts or crafts
+  project: rolled and cut beeswax sheet candles; the candle fire safety
+  rules; waxes (beeswax, paraffin, soy and other plant waxes) and wicks;
+  melting in a double boiler with a thermometer; container candles, molded
+  pillars and dipped tapers; candle dyes and fragrance oils used at the
+  amounts their makers give; test burns; carving a relief into a pillar
+  candle with clay loop tools; how candles were made and used before
+  electric light; labelling candles in the manner of the industry's
+  voluntary cautionary labeling standard; and showing a labelled group of
+  work. Gel candles, wax melts in electric warmers, hand-poured soap and
+  rendering tallow are not taught. The chemistry of combustion is named only
+  as a pointer to Chemistry, and the stovetop to Culinary Arts, whose rung
+  15 heat gate the melting rules build on; no Chemistry or Culinary Arts rung
+  is claimed, because neither field's early rungs are about wax. Glass
+  belongs to Glassworking, lost-wax casting to Jewelry Making rung 50 and
+  Sculpture's later rungs, and campfires to Fire Building. Supplier and
+  maker names appear only as examples on their own safety and how-to pages
+  and imply no endorsement. Nothing here is legal advice; anyone selling
+  candles checks the rules where they live.
+  Finishing counts toward Sculpture rung 15 (Looks at sculpture and makes a
+  relief) as that rung's candle part, the "part of a rung" reading used
+  across batch 05 since Knitting and Crochet
+  (docs/reviews/knitting-and-crochet.md), which is still an open question
+  for the Coordinator, as the Origami, Polymer Clay and Paper Crafts ladders
+  also say. Met: sculpture-00-head-1, -05-head-1, -05-hands-2, -05-heart-1,
+  -10-head-1, -15-head-1, -15-head-2 and -15-heart-1 (eight of seventeen).
+  Not taught here, and climbed on the field ladder: sculpture-00-hands-1
+  (dough and clay shapes), -00-hands-2 (a stacked tower), -00-heart-1
+  (dough and clay kept on the mat), -05-hands-1 (a cardboard and tape form),
+  -10-hands-1 (a modeled clay figure), -10-hands-2 (soap carving; the
+  carved candle is its wax cousin but is not claimed for it), -10-hands-3
+  (a found-object assemblage), -10-heart-1 (clay covered so it does not dry
+  out) and -15-hands-1 (a clay relief tile; the carved candle relief is not
+  claimed for it). The Sculpture rung 25 Safety Gate (carving tools,
+  plaster, stone and studio dust) is neither taught nor claimed, so no rung
+  above 15 is claimed. If partial rungs are ruled out, no Sculpture rung is
+  met whole and the claim is removed.
+rungs:
+  - slug: rolled-beeswax-and-candle-safety
+    name: Rolled Beeswax and Candle Safety
+  - slug: a-first-poured-candle-with-an-adult
+    name: A First Poured Candle with an Adult
+  - slug: safe-melting-molds-and-dipping
+    name: Safe Melting, Molds and Dipping
+  - slug: carved-candles-labels-and-a-show
+    name: Carved Candles, Labels and a Show
+counts_toward:
+  - ladder: sculpture
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - sculpture
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Sculpture field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/sculpture
+    used_for: the counts_toward placement, the can-do by can-do match on rung 4 and in the scope, and the rung 25 Safety Gate this ladder stops below
+  - title: Candle safety tips
+    publisher: National Candle Association
+    url: https://candles.org/candle-safety/
+    used_for: the burning rules on every rung (never leave a lit candle, out of reach of children and pets, candles at least 12 inches from anything that can catch fire and 3 inches from each other, a sturdy holder on a stable heat-resistant surface, the wick trimmed to a quarter inch before each burn, burning stopped when half an inch of wax remains, a snuffer or a gentle breath to put it out, never water because hot wax splatters)
+  - title: Understanding candle safety standards
+    publisher: National Candle Association
+    url: https://candles.org/understanding-safety-standards/
+    used_for: 'rung 4 (the ASTM candle standards, F2058 cautionary labeling, F2179 glass containers, F2417 fire safety and F2601 accessories, and the label''s three cautions: burn within sight, away from things that catch fire, out of reach of children)'
+  - title: Candles, business guidance
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Candles
+    used_for: rung 4 (the ASTM candle standards described as voluntary industry consensus standards; the mandatory limit on lead in metal-cored wicks; cautionary labeling where a candle holds a hazardous substance), cited as background for the learner's labels, not as legal advice
+  - title: How to melt wax using a double boiler
+    publisher: CandleScience (a candle supply company, cited for its own safety guidance; not a sponsor)
+    url: https://support.candlescience.com/en_us/how-to-melt-wax-using-a-double-boiler-r1JeMXG0Zx.md
+    used_for: rungs 2 and 3 (a pitcher or small pan set in a larger pan of water over medium-low heat, water topped up carefully, a thermometer on the wax, never leaving the double boiler, fragrance stirred in off the heat at the temperature the wax supplier gives, a fire extinguisher in easy reach, and pans used for wax never returned to food because waxes, fragrances and dyes are not food-safe)
+  - title: Candle making (Research Starters)
+    publisher: EBSCO
+    url: https://ebsco.com/research-starters/visual-arts/candle-making
+    used_for: rungs 3 and 4 (cast, dipped and rolled methods with primed wicks; never leaving hot wax, most waxes needing far less heat than the stated upper limit, never letting wax boil over, a pot lid and an extinguisher kept near, children supervised at all times; the history of tallow, beeswax and bayberry candles, stearin, braided wicks and paraffin from 1850)
+  - title: 'Thriving Hives: processing and using beeswax, candles and cosmetics'
+    publisher: Utah State University Extension
+    url: https://extension.usu.edu/beekeeping/research/processing-and-using-beeswax
+    used_for: rungs 2 and 3 (melting beeswax slowly over low heat in a double boiler, dedicated equipment and a dedicated place because wax is hard to clean off, color and scent added after melting without overdoing them, curing molded candles a full day, no refrigerator because fast cooling cracks wax, and wick sizing by width, color and scent with the maker's chart and test burns)
+  - title: Cookie cutter candles (Exploring 4-H Visual Arts, Heritage Arts spark activity)
+    publisher: University of Illinois Extension, Illinois 4-H
+    url: https://4h.extension.illinois.edu/media/1662
+    used_for: rung 1 (beeswax sheets cut with cookie cutters and layered around a wick, warmed with a hair dryer when stiff, about half an inch of wick left showing, and the finished candle set on a non-flammable surface before burning; candle making as an old craft that once gave light)
+  - title: Arts and crafts, candle making (4-H project)
+    publisher: Purdue University Extension, Tipton County 4-H
+    url: https://extension.purdue.edu/county/tipton/_docs/arts-and-crafts-candle-making-4.pdf
+    used_for: the youth project shape (a hand-formed or container candle first, then molded candles, then a candlestick, carved candle or theme candle; the member does most of the work; any AI use with parent permission and documented) and evidence through a 4-H exhibit
+  - title: Experts warn against using water to douse candle fires
+    publisher: CBS News Pittsburgh (KDKA), quoting Allegheny County Emergency Services
+    url: https://www.cbsnews.com/amp/pittsburgh/news/using-water-to-douse-candle-fires-warning
+    used_for: the wax fire rule on rungs 2 and 3 (melted wax is the fuel and water spreads it, so a wax fire is treated like a grease fire, put out by taking away its air with a lid, never with water, and a container with melted wax is never moved)
+  - title: Candles
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/education-and-research/home-fire-safety/candles
+    used_for: why_it_matters and rung 1 (candles are a cause of home fires and home fire deaths; only the page summary loaded, so no figure is used)
+  - title: 'First aid: burns'
+    publisher: Mayo Clinic
+    url: https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649
+    used_for: the hot-wax burn rule on rung 3 (cool, not cold, running water for about ten minutes; medical help for a deep burn, one larger than about three inches across, or one on the face, hands, feet or a major joint)
+  - title: Culinary Arts rung 15, Chemistry rung 25, Drawing and Painting rung 25 and Jewelry Making rung 50 Safety Gates
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/culinary-arts
+    used_for: the gate links on rungs 3 and 4 (the Culinary Arts rung 15 heat gate for the stovetop and a pan fire, lid on, heat off, never water; the Chemistry rung 25 pattern for labels, safety data sheets and adult-chosen products; the Drawing and Painting rung 25 craft-knife rule; the Jewelry Making rung 50 selling note)
+license: CC-BY-4.0

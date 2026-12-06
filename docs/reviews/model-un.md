@@ -1,0 +1,44 @@
+# Review: Model United Nations 1.0.0 (skill ladder, new draft)
+
+Reviewed by the Independent Review (did not write the draft). Branch `parallel-09/model-un`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (241 pass, 0 fail), `npm run check` (all 507 ladders pass), `node site/build.mjs` (507 ladders built), after fixes. `api/_ladders.js` unchanged. Only `ladders/model-un/`, `docs/dossiers/model-un.md`, `icons/model-un.svg` and this review are touched (all untracked; nothing committed).
+2. **Format.** Five named rungs, 29 can-dos (5 or 6 per rung), head, hands and heart on every rung. IDs follow `model-un-<n>-<facet>-<n>`. Every can-do starts with "Can" and has a Mentor Check; the "How a mentor checks it" lists match the front matter. Prerequisite and next chains are unbroken; the top rung's `next` is Civics and Government 10 and Debate and Rhetoric 40. `counts_toward` names field ladders only, as WAVE-2 requires.
+3. **Sources (3 WebFetch fetches; curl is refused by the proxy).**
+   - National Model United Nations: university level; conferences in New York, Washington, Barcelona and Wellington; position paper guidance and committee materials; chair applications for New York and Washington. Every claim in `used_for` and ways to learn confirmed. The page's own statement of a formal association with a UN department is not repeated as a claim of ours. Confirmed.
+   - UN Main Bodies page: client error again. **Unverified**; rung 1 now states standard Charter facts only (six organs; one vote per member in the General Assembly, whose resolutions are recommendations; fifteen Security Council members, five permanent with a veto, decisions members must carry out). These are correct; the Trusteeship Council is correctly listed as a main organ (its operations are suspended, which a learner may add).
+   - UNA-USA Model UN page: robots refused. **Unverified**; the link is reused from the reviewed Civics and Government and International Relations ladders.
+   - **Unverified by this review:** hmun.org, Best Delegate, Robert's Rules In Brief, CFR Education, SDGs, Open to Debate, USIP Academy, Wi-Phi, NSDA.
+4. **Originality.** Procedure is described in First Rungs' own words (roll call, setting the agenda, speakers list, moderated and unmoderated caucus, preambulatory and operative clauses, sponsors and signatories, amendments, placard votes). No conference's rules of procedure, guide or sample resolution is copied. The general MUN description is accurate; the scope rightly says each conference publishes its own rules.
+5. **Calibration.** Breadth on the lower rungs (WAVE-2 note 3): three to five rungs, top rung at Debate and Rhetoric 30 and below International Relations 60 (chairing), which sits higher in that field because it adds crisis committees and the field's later rungs. Sound.
+6. **Safety.** See points checked hardest.
+7. **Voice.** "The learner" throughout; no kid/kids, no ages, percentages or points, no hype, no Patrol Family words, no data about children, no dated plans. "A young person" in why_it_matters is fine.
+8. **Automation check.** Sound: rung 4 checks an AI-drafted clause or speech against the country's real record and cuts invented facts; speaking, negotiating and chairing stay human.
+9. **Wave-two notes 1 to 8.** Note 3 met. Note 7: no brand is a subject; organizers appear only as ways to learn. Notes 4, 5, 6 and 8 do not apply.
+
+## Points checked hardest
+- **counts_toward: Civics and Government 5 (kept).** Strict rule (docs/reviews/lawn-care.md): every can-do of rungs 0 to N. Rung 0: a rule and who made it (2-head-1, organizers make and publish the rules), a show-of-hands choice and going along with it (2-hands-2, placard vote), waiting to speak (2-heart-1). Rung 5: three people who work for the public (1-head-2: Secretary-General, ambassador, peacekeeper), why a rule exists for fairness (2-head-2), helping make a rule and explaining it to someone absent (2-hands-2, motion on speaking time explained to a late delegate), kindness to someone whose choice lost a vote (4-heart-2). All met. Rung 10 fails (local, state and national leaders' titles; a tax-funded public place; caring for a shared public space), so 5 is the honest placement.
+- **counts_toward: Debate and Rhetoric 30 (kept, after one fix).** Tested can-do by can-do. 0: fact vs opinion (1-hands-1), want plus "because" (1-hands-2), answering disagreement in words without walking off (4-heart-1). 10: why someone might choose the opposite (1-head-3), two reasons and an example (3-hands-1), one point each side before choosing (4-hands-2), "I see why..." then own view kindly (4-heart-1). 20: reason vs evidence and a non-supporting reason (2-head-3), claim, ordered reasons, evidence each, conclusion (2-hands-1), changing one's answer out loud when shown a fact and saying what changed one's mind (5-heart-1, reversing a ruling when shown the rules; accepted, since the rule text is the checkable fact and the can-do asks for what changed their mind). 30: reasoning slips (3-head-1), shared ground and the one real disagreement (3-head-2), set turns and times with an answer to one point (3-hands-1), argue the unheld side and name its best point (3-heart-1). `30-hands-2` asks for notes used **to answer** the other side; 3-hands-2 said "to answer a point **or** to find likely partners", so it could be met without answering. Fixed (finding 2). Rung 40 fails (written case for each side, flowing, claim-warrant-impact, source checking), so 30 is the honest top.
+- **Overnight conferences (changed: note to the Civics 50 gate).** Civics and Government 50 gates "in-person civic programs and conferences, including overnight ones" with `tier: gate`, ratified 6 Dec 2026 ("passes split; stricter kept"), and its can-do names Model UN. This ladder sends learners to the same conferences under a parent note, so a learner could reach conferences here without the gate the field sets for the same activity. For consistency the gate text is now carried word for word on 3-hands-1 (first conference speech) and 5-hands-1 (chairing), with `tier: gate`, a sentence that a Civics 50 sign-off counts, and the original parent note on consent forms, travel, rooming and overnight supervision. Compared by script against civics-and-government/rungs/050.md: identical. Not a new gate, so no new held item. Mock Trial 5 still uses a note; raised for the coordinator in the follow-up.
+- **Neutrality and affiliation.** The scope states no affiliation with the United Nations or any organizer and that the learner represents the assigned country, not their own view. Examples (ocean plastic, clean water, refugee protection, disaster early warning, attacks on hospital networks) take no side; rung 1 separates checkable facts from stated positions; rung 5's background guide must present every main view fairly. Organizers are described in our own words; Best Delegate's paid offerings are disclosed.
+- **Accuracy of procedure.** Roll call ("present and voting"), agenda, speakers list, moderated and unmoderated caucus, closing debate, voting by placard, sponsors and signatories, preambulatory and operative clauses, chairs ruling motions in or out of order, secretary-general and committee directors: all standard and described generically.
+
+## Findings, ranked
+1. **Overnight conferences under a note while the parent field gates them (fixed).** Civics 50 gate carried word for word on rungs 3 and 5.
+2. **Debate 30 `30-hands-2` not met whole (fixed).** 3-hands-2 now uses notes both to answer a point and to find partners; Mentor Check matches notes to an answer.
+3. **Rung 1 thin on how the General Assembly and Security Council work (fixed).** 1-head-1 adds one vote per member and recommendations (GA), fifteen members, five permanent with a veto and binding decisions (SC); Mentor Check asks how voting differs. Rungs 4 and 5 vote and run a practice Security Council, so the learner needs it.
+4. **Unverified sources (open, minor).** UN Main Bodies and UNA-USA refused the fetch tool again; the link check will cover them.
+
+## Fixes made
+- `ladders/model-un/rungs/the-un-and-an-assigned-country.md`: 1-head-1 and its Mentor Check.
+- `ladders/model-un/rungs/speeches-negotiating-and-caucusing.md`: 3-hands-2 and its Mentor Check; 3-hands-1 safety entry now the Civics 50 gate (`tier: gate`).
+- `ladders/model-un/rungs/chairing-and-leading-a-conference.md`: 5-hands-1 safety entry now the Civics 50 gate (`tier: gate`).
+- `ladders/model-un/ladder.yaml`: Civics source and UN Main Bodies `used_for`.
+- `ladders/model-un/CHANGELOG.md`, `docs/dossiers/model-un.md`: safety paragraph, 30-hands-2 mapping.
+- `/home/user/frtools/w2/fol16.md`: consistency question settled; source note updated. `held16.md` unchanged (empty): the gate is the existing ratified Civics 50 gate, not a new one.
+
+## Ready to merge
+Yes, as a Draft.

@@ -1,0 +1,96 @@
+id: math-competitions
+name: Math Competitions
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: mathematics
+summary: >
+  Solving contest mathematics with a team, a club and alone: from a first timed problem
+  set, through the problem-solving strategies contests reward (working backwards, splitting
+  into cases, looking for something that never changes, careful counting) and writing a
+  solution another person can check, to proof-style olympiad problems and giving back by
+  writing original problems and coaching a younger team.
+why_it_matters: >
+  A contest problem cannot be solved by following a recipe, so the learner practises
+  meeting something new, trying ideas, and proving that an answer is right. Those are the
+  habits that let a mathematician, engineer or programmer check work that a machine has done.
+scope: >
+  Problem-solving contests in mathematics for learners in school, in teams and alone:
+  short-answer and multiple-choice timed contests of the kind run by the MAA American
+  Mathematics Competitions, MATHCOUNTS, Math Kangaroo and the UK Mathematics Trust
+  challenges; team and relay rounds; math circles; the strategies such contests reward;
+  writing complete solutions; proof-style olympiad problems of the kind set by national
+  olympiads and the International Mathematical Olympiad; and writing original problems and
+  coaching a younger team. No contest problem is reproduced on any page, and no rung asks
+  for a score, a ranking, a medal or a qualification; contests are places to practise,
+  not the measure. Fast mental calculation belongs to Mental Math, pure deduction puzzles
+  to Logic Puzzles, and the school curriculum (fractions, algebra, functions, statistics,
+  calculus) to the Mathematics field ladder. Counts toward no Mathematics rung: every
+  Mathematics rung includes curriculum can-dos (unit rates and scale drawings at 30,
+  functions and line fitting at 40, function families and modelling at 50, calculus and
+  statistics at 60) that a contest ladder does not teach as such. The top rung does meet,
+  in full, Mathematics 30 heart-1 (staying with a contest-style problem), Mathematics 50
+  head-2 (a geometry proof about triangles or circles), Mathematics 60 hands-3 (proof by
+  induction for a sum or a divisibility fact), Mathematics 60 heart-1 (working a hard
+  problem across several sittings with notes of what failed) and Mathematics 70 heart-1
+  (crediting sources and saying which steps are unproved), and the lower rungs meet
+  Mathematics 20 heart-1 (explaining and listening), Mathematics 40 heart-1 (saying where
+  the reasoning broke) and Mathematics 50 hands-3 (counting arrangements and choices and
+  checking a small case by listing), with part of Mathematics 70 head-2.
+rungs:
+  - slug: first-contest
+    name: First Team Contest
+  - slug: strategies
+    name: Problem-Solving Strategies
+  - slug: clear-solutions
+    name: Writing Clear Solutions
+  - slug: olympiad-and-giving-back
+    name: Olympiad Proofs and Giving Back
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - mental-math
+  feeds:
+    - mathematics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: About the International Mathematical Olympiad (general information)
+    publisher: International Mathematical Olympiad
+    url: https://www.imo-official.org/general.aspx
+    used_for: the top of the contest pathway, pre-university teams, problems that require complete proofs and justifications marked for correctness, completeness and clarity, with partial progress credited (rungs 3 and 4; cited, never copied)
+  - title: UK Mathematics Trust
+    publisher: UK Mathematics Trust
+    url: https://www.ukmt.org.uk/
+    used_for: a national ladder of challenges by school stage, follow-on olympiads, team challenges and an olympiad mentoring scheme (rungs 1 to 4; cited, never copied)
+  - title: Alcumus
+    publisher: Art of Problem Solving
+    url: https://artofproblemsolving.com/alcumus
+    used_for: free adaptive practice across prealgebra, algebra, counting and probability, number theory and geometry, which needs an account (rungs 2 and 3; account note)
+  - title: Art of Problem Solving
+    publisher: Art of Problem Solving
+    url: https://artofproblemsolving.com/
+    used_for: a large online community of problem solvers and courses (rungs 2 to 4; online note)
+  - title: American Mathematics Competitions
+    publisher: Mathematical Association of America
+    url: https://maa.org/student-programs/amc/
+    used_for: the US school contest pathway from AMC 8 upward (rungs 1 to 4; reused from the Mathematics ladder, not reopened)
+  - title: MATHCOUNTS Competition Series
+    publisher: MATHCOUNTS Foundation
+    url: https://www.mathcounts.org/programs/mathcounts-competition-series
+    used_for: middle-school team and individual contests with written individual rounds, a team round and a head-to-head Countdown round (rungs 1 and 2; reused, not reopened)
+  - title: MathCircles.org
+    publisher: National Association of Math Circles
+    url: https://mathcircles.org/
+    used_for: finding a math circle (rungs 1 to 4; reused, not reopened)
+  - title: Book of Proof (Richard Hammack)
+    publisher: Richard Hammack, Virginia Commonwealth University
+    url: https://richardhammack.github.io/BookOfProof/
+    used_for: proof by cases, contradiction and induction (rungs 3 and 4; reused, not reopened)
+license: CC-BY-4.0
