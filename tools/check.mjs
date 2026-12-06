@@ -425,7 +425,7 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
     if (typeof d.title === 'string') for (const w of wordingProblems(d.title)) add(rf.file, 5, `title contains ${w}`);
     if (typeof d.title === 'string') for (const w of voiceProblems(d.title)) add(rf.file, 9, `title contains ${w}`);
     for (const s of Array.isArray(d.safety) ? d.safety : []) {
-      if (s && s.tier === undefined) UNTIERED.push(`${rf.file}: ${s.can_do}`);
+      if (s && s.tier === undefined) add(rf.file, 5, `safety entry for ${s.can_do} has no tier: add tier gate or note (ops/PACKET.md, Safety tiers)`);
       if (s && typeof s.why === 'string') for (const w of wordingProblems(s.why)) add(rf.file, 5, `safety note for ${s.can_do} contains ${w}`);
       if (s && typeof s.why === 'string') for (const w of voiceProblems(s.why)) add(rf.file, 9, `safety note for ${s.can_do} contains ${w}`);
     }
