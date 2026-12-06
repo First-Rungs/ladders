@@ -14,6 +14,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Held for Jordan
 
+Ruled by Jordan 6 Dec 2026 (3:49 AM Mountain): all three gates below approved as written, option (a) on each. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`.
+
 **Long, Triple and High Jump (draft, PR #630): high jump landings and triple jump progressions.** A learner high jumps only onto a landing system built for the event, scissors and feet-first first, a back-first landing only after the coach clears it, never alone; triple jump only through the coach's progression. Options: (a) approve as written, the coach's clearance as the gate (the Running and Track and Field rung 40 pole vault pattern); (b) scissors only in this skill ladder, back-first landings left to the field ladder from rung 20; (c) as (a), plus a coaching certificate (USATF Level 1 or the NFHS course) for whoever clears a minor. Recommendation: (a). (Independent Review: agrees with (a); (b) is the cautious fallback.)
 
 **Shot Put and Discus (draft, PR #635): beginner-weight shot and discus at rung 4, and rubber or training shot at rung 3.** The field's rung 20 throwing gate applies (coach in charge, marked sector, one thrower at a time, retrieve on the clear call), plus discus only from a cage the coach has checked, a turn only once the coach clears it, and metal implements never thrown at home. Javelin and hammer are left out. Options: (a) approve as written, ruled with the field's rung 20 gate; (b) rubber and training implements only in this skill ladder; (c) as (a), plus a coaching certificate for the coach in charge. Recommendation: (a). (Independent Review: agrees; (b) would leave a shot put ladder without a shot.)
