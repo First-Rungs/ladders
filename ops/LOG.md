@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
+- Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
+
 ## Sun 6 Dec 2026 — Site & Repo: questionnaire share gate and new field pages (branch site/questionnaire-share-gate)
 - Jordan's feedback: no payment for now; the eleven-page report unlocks only after a verified public post, with no copy-link option. `api/checkout.js` removed; Stripe item removed from ops/FOR-JORDAN.md.
 - New `api/share-check.js`: the parent pastes the link to a public post on Bluesky, X, Facebook or Threads; the server looks it up once through the platform's own keyless public service and unlocks only if it links to firstrungs.org. Nothing stored or logged. /privacy and docs/QUESTIONNAIRE.md updated.
