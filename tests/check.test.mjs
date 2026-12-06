@@ -313,7 +313,7 @@ test('check 9 flags the retired lockup and sampling as the goal (ruled 6 Dec 202
   for (const bad of ['Climb the first rungs early.', 'Explore every field, master one.', 'Young people explore many fields early.', 'Help your child explore widely.', 'This is the top of the Explore zone.', 'A skill ladder is a short taste of a field.', 'Skill ladders are tasters.']) {
     assert.ok(voiceProblems(bad).length, `should flag: ${bad}`);
   }
-  for (const ok of ['Automation is taking out the first career rungs.', 'Prepare your young ones early to go beyond them.', 'Check every taster\'s allergies before sharing.', 'This is the top of the Foundations zone.']) {
+  for (const ok of ['Automation is taking out the first career rungs.', 'Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.', 'Check every taster\'s allergies before sharing.', 'This is the top of the Foundations zone.']) {
     assert.deepEqual(voiceProblems(ok), [], `should pass: ${ok}`);
   }
 });

@@ -6,6 +6,9 @@
 ## Sun 6 Dec 2026 — Job 26: interview videos with children and teens, Draft (PR #781, held for Jordan)
 - Draft — pending legal review, not merged: /videos/join/ sign-up for parents (unlisted, noindex, no analytics), a per-page sign-up on field ladder and career pages behind site/video-signup.json (off in production, shown in previews), both filing only to the private intake repo and closed until VIDEO_SIGNUP_OPEN=1; newsletter hook api/_kit.js (no-op until KIT_API_KEY and KIT_FORM_ID); docs/video/parent-release-draft.md and docs/video/on-set-safety.md; docs/VIDEOS.md plan; FOR-JORDAN Parked legal review line. Preview: https://ladders-git-videos-kids-signup-jordan-clives-projects.vercel.app/videos/join/. Web: none.
 
+## Sun 6 Dec 2026 — Coordinator: new descriptor everywhere, 10:45 AM ruling (branch brand/descriptor-6dec)
+- "Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery." replaces the earlier 6 Dec descriptor in the lockup, footer, share image (three lines at 34px), README, VOICE, launch copy, thank-you email, check whitelist, PACKET and video sources; one DESCRIPTOR constant for hero and lockup. Visitor and reviewer videos re-rendered. PR #787. Independent Review: PASS (docs/reviews/descriptor-6dec.md).
+
 ## Sun 6 Dec 2026 — Coordinator: held Safety Gates approved, 10:45 AM (branch coordinator/gates-1045)
 - **The 13 Safety Gates held on Family Caregiving (7, PR #767), Mentoring (4, PR #768) and Home Education (2, PR #769): approved as written by Jordan, 6 Dec 2026, 10:45 AM.** 13 rows appended to ops/ratified/held-safety-gates-2026-12-06.csv; the three items moved out of ops/FOR-JORDAN.md Safety Gates; the three dossiers' "held" lines now point to the record.
 - PR #786. Independent Review: PASS (docs/reviews/gates-1045.md).

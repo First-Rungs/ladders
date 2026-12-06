@@ -38,8 +38,8 @@ writeCareerIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Automation is taking out the first career rungs.';
-const DESCRIPTOR = 'Prepare your young ones early to go beyond them.';
-const HERO_DESCRIPTOR = 'Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.';
+// One line for the lockup, footer, share images and the homepage hero (ruled 6 Dec 2026, 10:45 AM).
+const DESCRIPTOR = 'Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.';
 // The homepage hero eyebrow (ruled 6 Dec).
 const HERO_EYEBROW = 'Get past the first rungs before the first job';
 // The homepage and share-preview title (ruled 6 Dec).
@@ -692,7 +692,7 @@ write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
 <p class="eyebrow">${HERO_EYEBROW}</p>
 <h1>What was your child born to do?</h1>
-<p class="descriptor">${HERO_DESCRIPTOR}</p>
+<p class="descriptor">${DESCRIPTOR}</p>
 <p class="lede">AI and robotics are taking over entry-level work. Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>

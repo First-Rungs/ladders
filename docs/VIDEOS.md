@@ -32,7 +32,7 @@ Before launch: a Utah lawyer reviews the release, the checklist and both sign-up
 
 Audience and goal: a new visitor to the homepage; what First Rungs is for and how the site is organized (categories, field and skill ladders, rungs and can-dos, the three parts). It describes the site at the level of ideas, not page layout, so it stays true as pages change. Call to action: find a ladder.
 
-Running time: about 96 seconds. The homepage shows it paused on the 0 to 100 field ladder (the poster is 2.2 seconds into the ladders scene).
+Running time: about 101 seconds. The homepage shows it paused on the 0 to 100 field ladder (the poster is 2.2 seconds into the ladders scene).
 
 | Scene | On screen | Narration |
 |---|---|---|
@@ -42,7 +42,7 @@ Running time: about 96 seconds. The homepage shows it paused on the 0 to 100 fie
 | ladders (10 s) | The 0 to 100 track with Foundations, Commit and Master zones filling in; then four Culinary Arts skill ladders as chips. | A field ladder runs from 0, knowing nothing, to 100, master level. Skill ladders are short ladders for one skill that count toward a field. |
 | rung (9 s) | A rung card (Culinary Arts, rung 80) with Head, Hands and Heart can-dos; "Yes" and "Not yet" appear. | Each rung lists a few can-dos, across head, hands and heart. A mentor you trust watches each one, and says yes, or not yet. |
 | pillars (14 s) | The three parts with their icons, and the line that First Rungs holds no data about children. | So First Rungs has three parts: the ladders, Mentor Checks, where someone you trust confirms each can-do, and portable records that your family keeps, in any app. First Rungs never holds data about children. |
-| cta (12 s) | Call to action: "Find a field your child loves", a Find a ladder button and firstrungs.org. | Start with a field your child loves. Find a ladder at firstrungs.org. Automation is taking out the first career rungs. Prepare your young ones early to go beyond them. |
+| cta (17 s) | Call to action: "Find a field your child loves", a Find a ladder button and firstrungs.org. | Start with a field your child loves. Find a ladder at firstrungs.org. Automation is taking out the first career rungs. Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery. |
 
 ## Reviewer orientation: review a ladder
 
