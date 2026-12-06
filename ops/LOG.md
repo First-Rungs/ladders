@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 01 (wave two): Volleyball 1.0.0 draft (branch parallel-01/volleyball, PR #750)
+- Field ladder, indoor and beach, 15 rungs, 59 can-dos; 100 a core role on a top professional or senior national team (FIVB World Championship or the Olympic Games). workforce_entry unset (sports field). Safety Gates held for Jordan (floor defense at 25; helper, strength and coaching gates at 30, 35, 50 and 60 reuse the Basketball gates). needs review: #750 (no reviewer subagent in this run; not merged). Web: about 12 fetches and 20 link checks.
+
 ## Sun 6 Dec 2026 — Parallel 01 (wave two): Throwing and Catching 1.0.0 draft (branch parallel-01/throwing-and-catching, PR #748)
 - Skill ladder, 5 rungs, 19 can-dos, counts toward Baseball and Softball 20 and Football (flag and tackle) 20 for the throwing and catching strand (mapped to each field's real 00 to 20 hands-1 can-dos). Safety Gates held for Jordan (playing catch, rungs 2 to 5; hard throwing, rungs 4 and 5; both reuse approved text). needs review: #748 (no reviewer subagent in this run; not merged). Web: about 7 fetches and 1 search.
 
