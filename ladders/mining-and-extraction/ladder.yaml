@@ -1,0 +1,202 @@
+id: mining-and-extraction
+name: Mining, Quarrying, Oil and Gas Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Getting minerals, stone, oil and gas out of the ground safely: from noticing
+  what comes from a mine or a well and modelling how deposits are found, through
+  public tours, the rules that keep miners alive and an adults-only gate into
+  the work, to skilled operation, certified examining and blasting, and, at
+  master level, leading a mine, quarry or oil and gas field with the depth of a
+  mine superintendent or a master's graduate in mining or petroleum engineering.
+why_it_matters: >
+  Every phone, road, house and power line starts at a mine, a quarry or a well,
+  and the people who work there face some of the most serious hazards of any
+  job. Autonomous haul trucks, remote drills and monitoring systems now do more
+  of the routine work, so the people who climb are the ones who can judge those
+  systems, keep crews safe and lead operations that neighbours can trust.
+who_masters:
+  summary: >
+    People who master mining and oil and gas work tend to check for danger
+    before they act, stay steady when conditions turn bad, keep at hard and
+    heavy work, follow through on every check, and notice small signs that
+    something is wrong. The work is hands-on and practical, run by plans and
+    procedures, and it rewards an employer that backs its crews with training
+    and fair treatment, and good relationships on the crew. Each habit is
+    practised on the rungs, from a classroom model to running a crew.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 0 the learner keeps back from pits and old mine openings, at rung 25 says no to exploring an abandoned mine, and at rung 80 keeps an area closed or a shot unfired when it is not right.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 50 the learner traces an escape route on a mine map, at rung 60 refuses unsafe work in front of the crew, and at rung 90 leads a crew through an emergency drill or a real response.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 15 the learner compares core logs with a model that did not match the guess, and at rung 70 works a machine or crew position until it meets the site's standard without correction.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner arrives on time and fit for work, and at rung 80 makes sure every hazard found on an examination is fixed or the area stays closed.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 5 the learner labels every specimen with its place and date, at rung 50 records a pre-operation inspection, and at rung 60 spots a missing guard on a workplace examination.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-5011.00, 47-5012.00, 47-5013.00, 47-5023.00, 47-5032.00, 47-5041.00, 47-5043.00, 47-5044.00, 47-5051.00, 47-5071.00, 47-5081.00]
+scope: >
+  Operations work in mines, quarries, mineral processing plants and oil and gas
+  fields: what is mined or drilled and why, how deposits form and are found
+  (as far as an operator needs it), mining and drilling methods, the life of a
+  mine and a well, safety law and training (the Mine Safety and Health
+  Administration for mines, OSHA for most oil and gas work), workplace
+  examinations, machine and crew positions, blasting, well control at crew
+  level, emergency response, crew leadership and running an operation. It
+  covers the extraction occupations (derrick, rotary drill and service unit
+  operators, earth drillers, explosives workers and blasters, continuous
+  mining machine operators, roof bolters, underground loading machine
+  operators, rock splitters, roustabouts and helpers) and the foremen and
+  superintendents who lead them. Neighbours: Earth Science and Geology owns
+  geology itself; Mining Engineering and Petroleum Engineering own design and
+  engineering; Heavy Equipment Operation owns earthmoving outside mines;
+  Occupational Safety owns safety as a profession; Welding, Electrical Trade
+  and Diesel and Heavy Equipment Mechanics own those crafts at a mine.
+  Safety runs through every rung. Rungs 0 to 40 stay with rocks and minerals,
+  maps, models, simulations, classroom work and public tours. Rung 25 is a
+  Safety Gate for public tours of show mines, museums and open days; rung 45
+  is a Safety Gate for observe-only visits to working sites through a program
+  the operator agrees to, after the operator's hazard training for visitors;
+  rung 50 is a Safety Gate into the work itself. Federal youth-labor rules bar
+  minors from coal mining and nearly all other mining and from explosives
+  plants, and this ladder keeps all work at an active mine, quarry, well site
+  or processing plant for adults, through MSHA-compliant training or the
+  drilling contractor's orientation, under the operator's supervision. No rung
+  teaches blasting, well control or energy control procedures; they belong to
+  certified and authorized workers under their employer's program. At no rung
+  does the learner enter an abandoned mine, adit, shaft, quarry pit or old
+  well site.
+  Placement (maintainer ruling, 4 Dec 2026): in licensed fields 100 is master
+  level and the base license sits around 70 to 80. Here rung 50 is an adult
+  ready to be hired with new miner training or a rig orientation, 60 is the
+  first year on a crew, 70 the experienced operator, 80 the state or federal
+  certification to examine, blast or run a drilling floor (the base license),
+  90 the section, pit or rig crew leader with a mine foreman certificate, and
+  100 the superintendent level of practice or a master's degree in mining or
+  petroleum engineering.
+  Beyond 100 (a note, not a rung): general manager of a large mine or a
+  company's operations, licensure as a Professional Engineer in mining and
+  mineral processing or petroleum engineering, a doctorate, and leading mine
+  rescue or a regulator's inspection program.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [earth-science-and-geology, occupational-safety]
+  feeds: [mining-engineering, petroleum-engineering, heavy-equipment-operation]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Mining in Society merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/mining-in-society/
+    note: About this rung (minerals in everyday products, where minerals occur, a mining career, hazards and protective gear, reclamation, a mine visit or virtual tour). Its earlier requirements match rungs 10 to 25; any visit to an active mine follows rung 45. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MSHA new miner training (Part 46 or Part 48) completion record
+    issuer: Mine operator and MSHA-approved instructor (Mine Safety and Health Administration rules)
+    rung: 50
+    url: https://www.msha.gov/training-education
+    note: Part 48 asks at least 40 hours for underground new miners and 24 hours for surface new miners; Part 46 covers aggregates such as sand, gravel, stone, lime and cement. Part of the rung 50 Safety Gate, for adults. Proposal until a maintainer confirms.
+  - credential: RigPass safety orientation
+    issuer: International Association of Drilling Contractors (accredited providers)
+    rung: 50
+    url: https://www.iadc.org/rigpass/
+    note: Orientation for new rig workers onshore and offshore. Part of the rung 50 Safety Gate, for adults. Proposal until the issuer or a maintainer confirms.
+  - credential: Experienced miner status
+    issuer: Mine Safety and Health Administration rules (30 CFR Part 48)
+    rung: 70
+    url: https://www.ecfr.gov/current/title-30/chapter-I/subchapter-H/part-48
+    note: New miner training plus at least twelve months of mining experience underground or at the surface. Proposal until a maintainer confirms.
+  - credential: State miner, shot-firer, mine examiner (fire boss) and assistant mine foreman certificates
+    issuer: State mine safety agencies (example, West Virginia Office of Miners' Health, Safety and Training)
+    rung: 80
+    url: https://minesafety.wv.gov/permitted-operations-permit-status-and-certifications-issued/miner-applications/
+    note: The base license band of this ladder. Titles, experience and exams differ by state; a basic miner certificate sits near 70. Proposal until a maintainer confirms.
+  - credential: Blaster certification
+    issuer: Office of Surface Mining Reclamation and Enforcement (surface coal mines) and state agencies
+    rung: 80
+    url: https://www.osmre.gov/resources/blasting
+    note: OSMRE runs the national blaster certification program for coal mines; other blasting is licensed by states. Proposal until a maintainer confirms.
+  - credential: IADC WellSharp well control training
+    issuer: International Association of Drilling Contractors (accredited providers)
+    rung: 80
+    url: https://iadc.org/accreditation/wellsharp
+    note: About this rung for a driller; supervisor-level courses sit near 90. The page is linked from IADC's RigPass page and was not opened, so the course levels are not confirmed. Proposal until the issuer or a maintainer confirms.
+  - credential: Mine foreman certificate (underground or surface)
+    issuer: State mine safety agencies (example, West Virginia Office of Miners' Health, Safety and Training)
+    rung: 90
+    url: https://minesafety.wv.gov/permitted-operations-permit-status-and-certifications-issued/miner-applications/
+    note: About this rung for a section or pit foreman; a full foreman or superintendent level of practice with a record of running operations sits at 100. Proposal until a maintainer confirms.
+  - credential: Master's degree in mining engineering or petroleum engineering
+    issuer: Universities (example, Colorado School of Mines)
+    rung: 100
+    url: https://mining.mines.edu/
+    note: About this rung for a strong graduate who also understands operations at crew level. Proposal until a maintainer confirms.
+sources:
+  - title: Mining in Society merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/mining-in-society/
+    used_for: rungs 10 to 30 (minerals in products, where minerals occur, careers, hazards and gear, reclamation, mine visits and virtual tours); no wording reused
+  - title: Minerals Education Coalition
+    publisher: Society for Mining, Metallurgy and Exploration Foundation
+    url: https://mineralseducationcoalition.org/
+    used_for: rungs 0 to 30 (K-12 lessons and activities, mineral statistics)
+  - title: Training and education
+    publisher: Mine Safety and Health Administration
+    url: https://www.msha.gov/training-education
+    used_for: rungs 40 to 60 (Part 46 and Part 48 coverage, approved instructors and competent persons, training plans)
+  - title: 30 CFR Part 48, Training and retraining of miners
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-30/chapter-I/subchapter-H/part-48
+    used_for: rungs 45 to 80 (new miner training hours and content, hazard training for visitors, escort underground, task training, experienced miner, annual refresher)
+  - title: 29 CFR 570.60, Occupations in connection with mining, other than coal (Order 9)
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.60
+    used_for: youth-labor notes at rungs 40, 45 and 50 (covered mining and the narrow surface exemptions; petroleum and natural gas production not covered by this order)
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes (coal mining, explosives, power-driven hoisting; reused from reviewed live ladders)
+  - title: Oil and gas extraction
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/oil-and-gas-extraction
+    used_for: rungs 20, 40 and 60 to 90 (leading hazards of oil and gas work)
+  - title: RigPass
+    publisher: International Association of Drilling Contractors
+    url: https://www.iadc.org/rigpass/
+    used_for: rung 50 (orientation for new rig workers) and the WellSharp note at rung 80
+  - title: Miner certification applications
+    publisher: West Virginia Office of Miners' Health, Safety and Training
+    url: https://minesafety.wv.gov/permitted-operations-permit-status-and-certifications-issued/miner-applications/
+    used_for: rungs 70 to 100 (shot-firer, underground and surface mine foreman and assistant foreman certificates as an example of state certification)
+  - title: Blasting
+    publisher: Office of Surface Mining Reclamation and Enforcement
+    url: https://www.osmre.gov/resources/blasting
+    used_for: rung 80 (national blaster certification for coal mines; flyrock, ground vibration, airblast and fumes)
+  - title: Mining Engineering
+    publisher: Colorado School of Mines
+    url: https://mining.mines.edu/
+    used_for: rung 100 (graduate study in mining engineering, one example)
+  - title: Roustabouts, Oil and Gas (47-5071.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-5071.00
+    used_for: scope and rungs 50 to 70 (named from the catalog; page not opened)
+  - title: About Hierarchy of Controls
+    publisher: NIOSH (Centers for Disease Control and Prevention)
+    url: https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html
+    used_for: the order of controls at rungs 40 and 60 (reused from reviewed live ladders)
+license: CC-BY-4.0
