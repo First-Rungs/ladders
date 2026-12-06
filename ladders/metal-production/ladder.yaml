@@ -76,7 +76,8 @@ scope: >
   chemistry to Chemistry; the science and design of materials to Materials
   Engineering (catalogued).
   Safety: rungs 0 to 20 involve no molten metal and no powered tools; an adult
-  does all heating of soap or chocolate (the Culinary Arts rung 15 pattern).
+  does all heating of soap or chocolate (stricter than the Culinary Arts rung
+  15 stovetop rule).
   At rung 25 a qualified adult melts and pours lead-free pewter while the
   learner builds the mould and finishes the casting, the Jewelry Making rung
   50 casting rule. Rung 35 is a Safety Gate: shop power tools reuse the
@@ -84,7 +85,8 @@ scope: >
   torch rule, and the learner's own first pour of molten metal is a new rule
   held for the maintainer's ruling. Plating solutions follow the Chemistry
   rung 25 gate; cyanide, chromic acid and strong acids are never handled by a
-  minor. Power presses, press brakes, power shears and forging hammers are
+  minor. Power presses, press brakes, power shears, power and drop hammers and
+  power-driven rolls are
   operated by a minor only within the apprentice and student-learner
   exemptions of the federal Hazardous Occupations Orders (U.S. Department of
   Labor), named as pointers only; the ladder states no ages. No molten metal,
@@ -208,7 +210,7 @@ sources:
   - title: "29 CFR 570.59, power-driven metal forming, punching and shearing machines"
     publisher: Electronic Code of Federal Regulations
     url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.59
-    used_for: which machines the youth-labor rule covers (presses, press brakes, shears, forging hammers) at rungs 35 and 60; already cited by Machining, not reopened
+    used_for: which machines the youth-labor rule covers (presses, press brakes, shears, power and drop hammers, rolling machines) at rungs 35 and 60; already cited by Machining, not reopened
   - title: Crystalline silica
     publisher: Occupational Safety and Health Administration
     url: https://www.osha.gov/silica-crystalline
