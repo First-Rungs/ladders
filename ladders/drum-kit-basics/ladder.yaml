@@ -1,0 +1,147 @@
+id: drum-kit-basics
+name: Drum Kit Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: drums-and-percussion
+summary: >
+  Playing the drum kit from the first stroke: the parts of the kit and how to
+  set it up, matched grip and a rebounding stroke, counting and the first
+  rudiments, the basic rock beat with fills, reading drum notation, keeping
+  time with a click and a backing track, caring for the kit, and, at the top,
+  rehearsing and playing songs with other players, with hearing protection
+  at every acoustic practice.
+why_it_matters: >
+  The drummer keeps time for everyone else in a band, and a steady beat is
+  the first thing an audience feels. Machines can now program a flawless drum
+  track, so the drummers who matter are the ones who listen and lock in with
+  other players live, judge a groove by ear and shape how a song feels.
+scope: >
+  The acoustic or electronic drum kit, played with sticks: the parts of the
+  kit (bass drum and pedal, snare, toms, hi-hat, ride and crash cymbals,
+  throne); setting it up within easy reach; matched grip and the full,
+  down, tap and up strokes on a practice pad and the snare; counting quarter,
+  eighth and sixteenth notes and rests; first rudiments from the Percussive
+  Arts Society's list (single and double stroke rolls, the single
+  paradiddle, the flam); the basic rock beat with hands and feet together,
+  first fills and the crash back into the beat; reading drum notation from a
+  drum key; playing back and answering short grooves and fills by ear;
+  practising with a metronome or click and playing songs to a backing track;
+  tuning heads evenly, cymbal felts and sleeves, setting up and packing down;
+  and rehearsing and playing songs with other players. Hand drums (djembe,
+  conga, cajon and others) belong to Hand Drums and Percussion; drum line and
+  drum corps to Marching Band; programming drums in software to Beat Making;
+  timpani, tuned percussion and orchestral snare repertoire, more rudiments,
+  styles beyond rock and pop, improvising and graded exam preparation to the
+  Drums and Percussion field ladder, which this ladder counts toward, and to
+  Music Performance. Running a sound system for an audience belongs to Audio
+  and Music Production (its rung 35 live sound Safety Gate). Apps that
+  transcribe or generate drum parts appear only as tools the learner directs
+  and judges. Safety: loud sound at an acoustic kit can damage hearing for
+  good, so hearing protection is a can-do on the first rung, shown and
+  checked by a teacher or mentor before the learner practises on an acoustic
+  kit without an adult present, and worn at every acoustic practice and
+  rehearsal (World Health Organization, NIOSH and NIDCD guidance); an adult
+  sets the headphone volume limit on an electronic kit or click for a younger
+  learner. Sticks are checked and cracked ones replaced; wrist or forearm
+  pain means stopping and telling a teacher. Heavy cases are carried with
+  help, and an adult checks mains-powered gear (an electronic kit or monitor
+  amp) as on Audio and Music Production rung 25. While a minor, the learner
+  plays for an audience only at a school, family or youth event with a
+  responsible adult in charge, who, or someone signed off at Audio and Music
+  Production rung 35, sets the sound system and its level limit; any paid
+  booking while a minor needs a parent's or guardian's agreement. A Safety
+  Gate on hearing protection is proposed (rung 1).
+rungs:
+  - slug: kit-and-sticks
+    name: The Kit, the Sticks and Hearing Protection
+  - slug: strokes-and-rudiments
+    name: Strokes, Counting and First Rudiments
+  - slug: rock-beat-and-fills
+    name: The Basic Rock Beat and First Fills
+  - slug: reading-drum-notation
+    name: Reading Drum Notation
+  - slug: playing-with-a-band
+    name: Playing with a Click and a Band
+counts_toward:
+  - ladder: drums-and-percussion
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [drums-and-percussion, music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Drums and Percussion (reference field ladder), scope, rungs 0 to 30 and its review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/drums-and-percussion
+    used_for: choosing counts_toward (rung 20, where Grades 1 and 2 of Trinity Rock & Pop, Trinity Drum Kit & Percussion, ABRSM Percussion and RSL sit; its summary asks for grooves held in time with simple fills, first rudiments and short pieces read from notation), showing why rung 30 is not met, and the hearing and stick safety notes
+  - title: Guitar Chords and Strumming and Bass Guitar (skill ladders) and their reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/bass-guitar
+    used_for: the one-route reading (a skill may count toward a reference rung through one of its mapped parallel routes when the rung's summary is met), the band rung's shape and the safety wording
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Rock & Pop Drums, Grade 1 (syllabus overview)
+    publisher: Trinity College London
+    url: https://sogtrinityrock.trinitycollege.co.uk/instruments/drums/grade1
+    used_for: calibrating the top rung against Drums and Percussion rung 20 through the rock and pop drum kit route (songs to backing tracks, a session-skills choice of playback of grooves and fills or improvising, and the grade's named skills including semiquavers and counting); level names and skill headings only, never copied
+  - title: Rock & Pop
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    used_for: the Rock & Pop range and its instruments, drums among them (as cited on Drums and Percussion)
+  - title: Drums (graded exams, Premiere and Debut to Grade 8)
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/learn-drums/
+    used_for: RSL Debut and Grade 1 Drums (pieces, technical exercises of single and double strokes, sixteenth notes and paradiddles, a fill, a snare sight-reading or improvisation test, fill playback and groove recall, questions on notation and the kit), listed as a credential about the top rung; exam headings only, never copied
+  - title: International Drum Rudiments
+    publisher: Percussive Arts Society
+    url: https://pas.org/resources/rudiments
+    used_for: rung 2 (the forty standard rudiments; single and double stroke rolls, the single paradiddle and the flam are taught here), reused from Drums and Percussion
+  - title: 'Stick Control: Snare Drum Book (George Lawrence Stone)'
+    publisher: Stone Percussion Books, sold by Alfred Music
+    url: https://www.alfred.com/stick-control/p/00-32749/
+    used_for: a long-standing snare drum workbook of sticking exercises for hand control and the weaker hand; listed under ways to learn on rungs 2 and 3
+  - title: Drumeo
+    publisher: Musora Media
+    url: https://www.drumeo.com/
+    used_for: an online drum lesson site with free beginner lessons and a rudiments guide, and paid courses and membership; listed and labeled as partly paid
+  - title: Music Will
+    publisher: Music Will
+    url: https://musicwill.org/
+    used_for: a nonprofit Modern Band music program in public schools; the school route to playing drums in a band (reused from Bass Guitar)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on note values, rests and rhythm reading (reused from live ladders)
+  - title: Musicians face higher risk of hearing loss (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://noisyplanet.nidcd.nih.gov/have-you-heard/musicians-face-higher-risk-of-hearing-loss
+    used_for: hearing protection on every rung (loud music damages hearing over time and can cause tinnitus; musicians' earplugs lower the level while keeping the music clear; rest breaks in practice)
+  - title: Understand noise exposure
+    publisher: National Institute for Occupational Safety and Health (CDC)
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: safe listening notes, as on Audio and Music Production, Drums and Percussion and Bass Guitar
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: rung 5 (limited levels and hearing protection where live music is played; the adult in charge sets the level limit)
+  - title: Audio and Music Production (field ladder), rungs 25 and 35
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: the mains-powered gear wording (rung 25) and the rung 35 live sound Safety Gate that governs any sound system the learner plays through
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: a youth program a learner may use while climbing (cited as Scouting America's; not a title of this ladder)
+license: CC-BY-4.0
