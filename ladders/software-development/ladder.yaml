@@ -42,6 +42,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [15-1252.00, 15-1251.00, 15-1253.00, 15-1254.00, 15-1211.00, 15-1221.00]
+workforce_entry:
+  rung: 60
+  roles: ["junior software developer", "apprentice software developer"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the level of readiness for a first software job or apprenticeship. Shipping changes to a production system as a professional developer is rung 70."
 scope: >
   Designing, writing, testing, shipping, operating and maintaining software,
   alone, on teams and in open source, with security, privacy and ethics built
