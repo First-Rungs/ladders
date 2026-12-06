@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 13. [x] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#586](https://github.com/First-Rungs/ladders/pull/586), review PASS WITH FIXES
 14. [x] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#603](https://github.com/First-Rungs/ladders/pull/603), review PASS WITH FIXES
 15. [x] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics) — [#614](https://github.com/First-Rungs/ladders/pull/614), review PASS WITH FIXES
-16. [ ] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics)
+16. [~] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics) — PR pending
 17. [ ] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics)
 18. [ ] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics)
 19. [ ] `chess-tactics` Chess Tactics (skill, authored; Sciences & math; counts toward: chess)
