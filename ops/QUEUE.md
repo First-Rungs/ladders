@@ -71,7 +71,7 @@
 62. [~] data-science (field). Claimed by ops/parallel-200 batch 08. Parent of statistics-basics; icon exists.
 63. [~] welding (field). Claimed by ops/parallel-200 batch 09. AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
 64. [~] teaching (field). Claimed by ops/parallel-200 batch 08. Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
-65. [x] machining (field, "Machining and CNC"; catalog priority 2, taken by the Ladder Factory when the queue ran out, 5 Dec). PR pending (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/machining.md; Safety Gates at 25 and 35 wait on Jordan).
+65. [x] machining (field, "Machining and CNC"; catalog priority 2, taken by the Ladder Factory when the queue ran out, 5 Dec). PR https://github.com/First-Rungs/ladders/pull/526 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/machining.md; Safety Gates at 25 and 35 wait on Jordan).
 
 Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec); items 45–64 from the third pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
 
