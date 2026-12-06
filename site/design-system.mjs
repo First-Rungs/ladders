@@ -366,6 +366,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-trust', 'Trust band', 'trustBand()', h.trustBand());
   comp('c-made', 'Made band', 'madeBand()', h.madeBand());
   comp('c-people', 'Ladder Maintainers and expert reviewers', 'peopleStrip()', h.peopleStrip());
+  comp('c-adopters', 'Adopters and backers band', 'adoptersBand()', h.adoptersBand([{ name: 'Example Academy', role: 'adopter', tagline: 'Hands-on learning since 1950.', url: 'https://example.org' }]), 'Organization cards: the banner carries the organization\'s own brand; name, tagline and link rows are its own words; the frame stays First Rungs\'. Shown with a placeholder organization (no banner, so the plain band). Then the dashed call to adopt.');
   comp('c-stats', 'Stats strip', 'STAT_LINE', h.STAT_LINE);
   comp('c-steps', 'Step strips', 'madeLine() · checkSteps()', `${h.madeLine()}${h.checkSteps()}`);
   {
