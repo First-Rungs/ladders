@@ -21,7 +21,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `pitching` Pitching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** pitch counts and rest days) · PR #738 · review: PASS WITH FIXES
 10. [x] `fielding` Fielding and Catching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch)) · PR #739 · review: PASS WITH FIXES
 11. [x] `american-football` Football (flag and tackle) (field, authored; Athletics; parent of: flag-football, throwing-and-catching; **likely Safety Gate:** tackle contact, concussion protocol, heat) · PR #740 · review: PASS WITH FIXES
-12. [ ] `flag-football` Flag Football (skill, authored; Athletics; counts toward: american-football (this batch))
+12. [x] `flag-football` Flag Football (skill, authored; Athletics; counts toward: american-football (this batch)) · PR #746 · review: PASS WITH FIXES
 13. [ ] `throwing-and-catching` Throwing and Catching (skill, authored; Athletics; counts toward: american-football (this batch), baseball-and-softball (this batch))
 14. [ ] `volleyball` Volleyball (field, authored; Athletics; parent of: volleyball-passing-and-setting, volleyball-serving, sports-officiating)
 15. [ ] `volleyball-passing-and-setting` Volleyball Passing and Setting (skill, authored; Athletics; counts toward: volleyball (this batch))
@@ -63,6 +63,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `hitting`: ICON-MAP row `hitting,baseball-and-softball` (shares the Baseball and Softball icon); `feeds` back-link on baseball-and-softball (already listed above); counts toward Baseball and Softball 20 for the hitting strand only, mapped to the can-dos as drafted in PR #701; recheck the mapping if #701 changes in review, and merge after #701.
 - `baseball-and-softball`: ICON-MAP row `baseball-and-softball,baseball-and-softball` (own icon: bat and ball); add `hitting`, `pitching`, `fielding` and `throwing-and-catching` to `feeds` on baseball-and-softball once they merge; a row in `catalog/field-interests.csv` (the site build warns baseball-and-softball has no interest profile); institutions.csv rows for USA Baseball, USA Softball, Little League, MLB (Pitch Smart), NFHS, WBSC and CDC (HEADS UP) if missing; confirm that USA Baseball's Baseball Coaches Certification (A, B, C levels, from an announcement article) is current, and whether USA Softball publishes softball pitching workload guidance; `who_masters` uses `onet-careers` with the single career 27-2021.00 (as Soccer does) and may move to `authored` if a maintainer prefers.
 - `american-football`: ICON-MAP row `american-football,american-football` already on main, with the brand thread's icon (kept; the draft's redraw was reverted in review); add `flag-football` and `throwing-and-catching` to `feeds` once they merge; a row in `catalog/field-interests.csv` (the site build will warn american-football has no interest profile; RSE and the six careers used by soccer and basketball fit); institutions.csv rows for USA Football, NFL (NFL FLAG), NFHS, IFAF, the Korey Stringer Institute and CDC (HEADS UP) if missing; confirm USA Football's Youth Coach Course and Flag Officials Course requirements and minimum ages (the pages rendered only navigation text); `workforce_entry` left unset on purpose (sport field, docs/FIRST-JOB.md).
+- `flag-football`: ICON-MAP row already on main; `feeds` back-link on american-football (already listed above); counts toward Football 20 for the flag play strand only.
 
 ## Log
 
@@ -77,3 +78,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - hitting · PR #737 · PASS WITH FIXES · web use shared across the four ladders of this run: about 30 fetches and 3 searches in all
 - baseball-and-softball · PR #701 · PASS WITH FIXES · 12 web fetches (10 opened, 2 failed; plus 6 searches)
 - american-football · PR #740 · PASS WITH FIXES · web use shared across the four ladders of this run: about 30 fetches and 3 searches in all
+- flag-football · PR #746 · PASS WITH FIXES · about 8 web fetches
