@@ -1,0 +1,213 @@
+id: small-engine-repair
+name: Small Engine Repair
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: small-engine-repair
+summary: >
+  Keeping the small engines that mow, trim, blow snow, make power and drive
+  boats and motorcycles safe and running, as a trade: from handing an adult
+  the right tool and checking the oil, through making a machine safe,
+  servicing mowers and finding why an engine will not start behind Safety
+  Gates, to shop work, certified specialty repair and journey-level
+  diagnosis, to running a repair business or an equipment fleet at master
+  level.
+why_it_matters: >
+  Families, grounds crews, farms, marinas and emergency crews depend on small
+  engines that start when needed, and repair shops need technicians they can
+  trust with blades, fuel and electronics. Diagnostic software, AI
+  troubleshooting and battery-electric equipment are changing the work, so
+  the technicians who climb are the ones who can test, judge those
+  suggestions, do careful hands-on work and teach it.
+who_masters:
+  summary: >
+    People who master small engine repair tend to check every step against
+    the manual, make a machine safe before they touch it, and keep testing a
+    stubborn engine until the evidence explains it. The work is hands-on and
+    practical, with a steady share of orderly checking and record-keeping,
+    and it rewards an employer that backs its technicians and room to work
+    on one's own. These habits are built on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner logs every service, at rung 20 gaps a spark plug to the manual's value, at rung 25 tightens a blade bolt to the manual's torque, and at rung 40 sets valve clearance with a feeler gauge and torques bolts in order.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 15 the learner makes every machine safe before work and refuses to start until it is, at rung 25 blocks the blade and runs engines only outdoors, and at rung 35 asks the instructor when unsure.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner finishes a full service and its log, at rung 50 returns every machine with each guard and fastener checked, and at rung 60 is ready for every shift and says early when a job will be late.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner keeps testing a no-start one change at a time, at rung 40 works a rebuild through several sessions, and at rung 80 tracks down intermittent faults from test results.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 50 the learner writes what was really found on each work order and refuses to bypass an interlock, and at rung 70 tells a customer when a machine is not worth repairing.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-3053.00]
+scope: >
+  The small engine technician's trade: outdoor power equipment (mowers,
+  string trimmers, blowers, edgers, snow blowers, tillers, generators, ride-on
+  mowers and garden tractors, chain saws as adult work), two-stroke and
+  four-stroke gasoline engines, fuel, ignition, starting and charging
+  systems, safety interlocks, belt and hydrostatic drives, compact diesel
+  engines and hydraulics, battery-electric equipment, customer service and
+  work orders, leading a service department and running a repair business or
+  an equipment fleet (O*NET 49-3053.00). Marine engines and motorcycles and
+  other powersports appear as specialties from rung 70, because they share
+  the trade's foundations (O*NET 49-3051 and 49-3052; BLS groups all three as
+  small engine mechanics). Cars and light trucks belong to Automotive
+  Technology, bicycles to Bicycle Mechanics, farm tractors and machinery to
+  Farm Mechanics, mowing and trimming as yard work to Landscaping and
+  Grounds, welding and fabrication to Welding, and workplace safety programs
+  to Occupational Safety. The skill ladders Small Engine Basics and Go-Kart
+  Building count toward the lower rungs once drafted.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. Three finer rungs are Safety Gates: 15 (making a machine safe,
+  tipping a mower and refuelling outdoors), 25 (blades, 12-volt batteries and
+  starting and test-running engines outdoors; blade work stays with an adult
+  beside the learner, as Lawn Care keeps it adult work, until the shop gate)
+  and 35 (school or training
+  shop machines and other people's equipment, with the federal youth-labor
+  rules for paid work). On every rung the spark plug wire comes off before
+  work, fuel is handled outdoors with the engine cool and no flame near,
+  engines never run indoors, and recoil springs stay in their housings until
+  the shop rung. Chain saw service is adult work on every rung. Lithium-ion
+  battery packs are never opened, and generators connect to a building only
+  through a transfer switch a licensed electrician installs.
+  Placement: there is no state license for small engine technicians, so the
+  top is anchored on Equipment & Engine Training Council (EETC)
+  certification, apprenticeship and maker training, matched to Automotive
+  Technology and the other trade ladders: rung 50 is ready for a first shop
+  job (EETC Principles of Small Engine Technology), 70 is a certified
+  technician with a specialty, 80 is journey level (EETC Master Certified
+  Technician or a completed apprenticeship), 90 leads a shop's service work
+  and 100 runs a service business or fleet at master level.
+  Beyond 100 (a note, not a rung): owning several dealerships, a maker's
+  field service engineer, technical college instructor, and engine design
+  (Mechanical Engineering).
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [occupational-safety]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Small Engines project, first level
+    issuer: Land-grant university Extension 4-H (example, Wisconsin 4-H, University of Wisconsin-Madison Division of Extension)
+    rung: 20
+    url: https://4h.extension.wisc.edu/4h-resources/small-engines-curriculum/
+    note: About this rung for engine parts, routine maintenance and fuel safety, as Farm Mechanics places the first level beside its small engine care rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Small Engines project, early levels
+    issuer: Land-grant university Extension 4-H (examples, Illinois and Colorado 4-H)
+    rung: 30
+    url: https://4h.extension.illinois.edu/ways-participate/projects/small-engines
+    note: About this rung for troubleshooting and tune-up work; project levels differ by state, so the club leader's record decides. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Principles of Small Engine Technology (PSET)
+    issuer: Equipment & Engine Training Council (EETC)
+    rung: 50
+    url: https://www.onetonline.org/link/certinfo/12789-A
+    note: About this rung. O*NET describes it as an entry-level certification learners can earn while still in secondary school, by written or oral exam. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA power equipment contest (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a high school or college competitor; the contest page was not opened, so its stations are not described here. Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 10-hour Outreach card (General Industry)
+    issuer: U.S. Department of Labor, OSHA
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety awareness before a first shop job, as Carpentry and Landscaping and Grounds place it. OSHA calls outreach training voluntary and not a certification. Proposal until a maintainer confirms.
+  - credential: Registered apprenticeship, small engine mechanic (first year)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung. O*NET lists Small Engine Mechanic, Gas-Engine Repairer, Power-Saw Mechanic and Engine Repairer, Service among example apprenticeship titles; programs vary by state. Proposal until a maintainer confirms.
+  - credential: EETC technician certification in one area (Four Stroke, Two Stroke, Electrical Systems, Driveline/Hydraulics, Mechanical Systems or Compact Diesel)
+    issuer: Equipment & Engine Training Council (EETC)
+    rung: 60
+    url: https://cteresource-prod.azurewebsites.net/resources/credentials/group/eetc-technician-certification-tests
+    note: About this rung for the area certified; passing any one exam earns a technician certification. Experience rules were not on the page opened. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: EETC Certified Engine Technician
+    issuer: Equipment & Engine Training Council (EETC)
+    rung: 70
+    url: https://credly.com/org/eetc/badge/certified-master-technician
+    note: About this rung, the field's nearest thing to a base license (there is no state license). The badge page names it as one of the two badges that together make a Certified Master Technician; its own requirements were not opened. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Manufacturer dealer technician certification (outdoor power equipment, marine engine or motorcycle maker)
+    issuer: The equipment or engine maker
+    rung: 70
+    url: https://www.bls.gov/ooh/installation-maintenance-and-repair/small-engine-mechanics.htm
+    note: About this rung for the maker's own models. BLS says many motorboat and motorcycle makers certify mechanics on their models and that maker courses are often required before warranty work. Named only as a kind of credential; no maker is the subject of this ladder. Proposal until a maintainer confirms.
+  - credential: EETC Master Certified Technician
+    issuer: Equipment & Engine Training Council (EETC)
+    rung: 80
+    url: https://cteresource-prod.azurewebsites.net/resources/credentials/group/eetc-technician-certification-tests
+    note: Journey level, matched to the completed apprenticeship and to ASE Master Automobile Technician on Automotive Technology. The CTE Resource Center page says it takes passing all six exams, each still current; EETC's badge page describes it as holding both the Certified Engine and Certified Systems Technician badges and lists the same six exam areas as its criteria, so the two descriptions agree; which exams make up each badge, and any experience rule, were not found. EETC uses "Master" for this journey-level status; the ladder's own master level is rung 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Completed registered apprenticeship, small engine mechanic
+    issuer: U.S. Department of Labor or a state apprenticeship agency
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung, as on Carpentry, Electrical Trade and Automotive Technology. Proposal until a maintainer confirms.
+  - credential: OSHA 30-hour Outreach card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 90
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety knowledge, as Carpentry and Landscaping and Grounds place it; OSHA aims the 30-hour course at workers with some safety responsibility. Proposal until a maintainer confirms.
+sources:
+  - title: Outdoor Power Equipment and Other Small Engine Mechanics (49-3053.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-3053.00
+    used_for: rungs 20 to 80 (core tasks, Job Zone, example apprenticeship titles)
+  - title: Certifications for Outdoor Power Equipment and Other Small Engine Mechanics
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/localcert/49-3053.00
+    used_for: which EETC certifications exist (rungs 50 to 80); the chain saw sawyer certifications listed there are left to Forestry
+  - title: Principles of Small Engine Technology (PSET)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/certinfo/12789-A
+    used_for: placing PSET at rung 50 (entry level, earnable in secondary school)
+  - title: EETC Technician Certification Tests
+    publisher: CTE Resource Center (Virginia)
+    url: https://cteresource-prod.azurewebsites.net/resources/credentials/group/eetc-technician-certification-tests
+    used_for: the six EETC exams (rung 60) and Master Certified Technician (rung 80)
+  - title: Certified Master Technician badge
+    publisher: Equipment & Engine Training Council (on Credly)
+    url: https://credly.com/org/eetc/badge/certified-master-technician
+    used_for: the Certified Engine Technician and Certified Systems Technician badges (rungs 70 and 80)
+  - title: Small Engine Mechanics, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/installation-maintenance-and-repair/small-engine-mechanics.htm
+    used_for: the three specialties (outdoor power equipment, motorboat, motorcycle), training length, maker certification and the motorcycle license (rungs 50 to 80)
+  - title: Carbon Monoxide (CO) Poisoning Basics
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/carbon-monoxide/about/index.html
+    used_for: the never-indoors rule on every rung (small engines and generators, garages even with the door open)
+  - title: "29 CFR 570.33: occupations that minors 14 and 15 years of age may not be employed in"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: youth-labor notes at rungs 35 to 60 (maintenance or repair of machines and equipment, power-driven mowers and cutters, motor vehicles)
+  - title: "29 CFR 570.65: occupations involved in the operation of power-driven circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.65
+    used_for: chain saws and abrasive cut-off saws barred to hired minors (rungs 35 to 60); reused from Landscaping and Grounds
+  - title: "Lawn Mower Safety: Information for Families"
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/at-home/pages/Lawnmower-Safety.aspx
+    used_for: rungs 0 to 25 (younger children away from running mowers, refuelling outdoors, blade adjustments by an adult, which rung 25 keeps by having an adult beside the learner for blade work until rung 35); reused from Landscaping and Grounds
+  - title: Small Engines Curriculum
+    publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/small-engines-curriculum/
+    used_for: the youth progression on rungs 5 to 30; reused from Farm Mechanics, no wording reused
+  - title: Carbon monoxide dangers for boaters
+    publisher: U.S. Coast Guard Boating Safety
+    url: https://uscgboating.org/recreational-boaters/carbon-monoxide-dangers.php
+    used_for: the marine specialty note at rung 70; reused from a live ladder
+license: CC-BY-4.0
