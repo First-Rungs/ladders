@@ -33,6 +33,7 @@ const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Automation is taking out the first career rungs.';
 const DESCRIPTOR = 'Prepare your young ones early to go beyond them.';
+const HERO_DESCRIPTOR = 'Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.';
 // The homepage hero eyebrow (ruled 6 Dec).
 const HERO_EYEBROW = 'Get past the first rungs before the first job';
 // The homepage and share-preview title (ruled 6 Dec).
@@ -113,7 +114,7 @@ const isCardPath = (rel) => rel === 'card' || rel.startsWith('card/');
 // /design-system/ is Jordan's own unlisted reference page: no analytics there either.
 const isDesignSystemPath = (rel) => rel === 'design-system' || rel.startsWith('design-system/');
 // The header menu marks where the reader is: aria-current="page" on the section's own page, "true" on its sub-pages.
-const NAV_SECTIONS = ['ladders', 'how-it-works', 'contribute', 'about'];
+const NAV_SECTIONS = ['ladders', 'careers', 'how-it-works', 'contribute', 'about'];
 const markNav = (rel, html) => {
   const sec = NAV_SECTIONS.find((x) => rel === x || rel.startsWith(`${x}/`));
   const end = html.indexOf('</header>');
@@ -328,10 +329,10 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <style>${CSS}${css}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
-<div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
+<div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
 ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
-<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
+<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
 <footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
 <script>${THEME_JS}</script>
@@ -621,8 +622,8 @@ write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
 <p class="eyebrow">${HERO_EYEBROW}</p>
 <h1>What was your child born to do?</h1>
-<p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">AI and robotics are taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
+<p class="descriptor">${HERO_DESCRIPTOR}</p>
+<p class="lede">AI and robotics are taking over entry-level work. Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
 <p class="hint">Free. About five minutes. No names.</p>
@@ -881,7 +882,7 @@ ${ladderPeople(l)}
     const title = l.article.data.title || `What ${l.name} opens up`;
     write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>.</div>` : ''}<h1>${esc(title)}</h1><p class="lede">Jobs, pay, growth and how AI is changing the first rungs: what the ${esc(l.name)} ladder opens up.</p><div class="article">${html}</div>
-<p class="hint"><a href="/ladders/${l.id}/">Back to the ${esc(l.name)} ladder</a> · <a href="${REPO}/tree/main/articles/data/${l.id}">Chart data (CSV)</a></p>` }));
+${l.size === 'field' ? `<p class="actions"><a class="btn secondary" href="/compare/?l=${l.id}">Compare ${esc(l.name)} with other fields</a></p>\n` : ''}<p class="hint"><a href="/ladders/${l.id}/">Back to the ${esc(l.name)} ladder</a> · <a href="${REPO}/tree/main/articles/data/${l.id}">Chart data (CSV)</a></p>` }));
   }
 
   rs.forEach((r, i) => {
@@ -1774,10 +1775,27 @@ self.addEventListener('fetch', (e) => {
     body: `${body}\n<script src="/js/climb-card.js"></script><script>${SEARCH_JS}</script><script>${RUNG_JS}</script><script>${DS_JS}</script>` }));
 }
 
-// ---------- /careers/: pilot career pages (site/careers.mjs, docs/CAREER-PAGES.md); noindex, linked from nowhere else ----------
+// ---------- /careers/: career pages (site/careers.mjs, docs/CAREER-PAGES.md); public since 6 Dec 2026, in the main navigation ----------
 {
   const { careerPages } = await import('./careers.mjs');
   careerPages({ root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
+}
+
+// ---------- /compare/: field ladders and careers side by side (site/compare.mjs, site/public/js/compare.js) ----------
+{
+  const { careerProfiles } = await import('./careers.mjs');
+  const { comparePage } = await import('./compare.mjs');
+  comparePage({ root, byId, careers: careerProfiles({ root, byId })?.careers || [], page, write, out });
+}
+
+// ---------- /sitemap.xml: every built page that search engines may index (no noindex), careers included ----------
+{
+  const urls = [];
+  const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html' && !/<meta name="robots" content="[^"]*noindex/.test(fs.readFileSync(f, 'utf8'))) urls.push(`${SITE_URL}/${path.relative(out, path.dirname(f)).split(path.sep).join('/')}${path.dirname(f) === out ? '' : '/'}`); } };
+  walk(out);
+  urls.sort();
+  fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
+  if (!fs.existsSync(path.join(out, 'robots.txt'))) fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 }
 
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);

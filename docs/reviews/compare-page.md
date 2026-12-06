@@ -1,0 +1,27 @@
+# Review: Compare page (PR #766, branch site/compare)
+
+Independent review, 6 Dec 2026. Verdict: **PASS WITH FIXES**.
+
+Jordan asked for this page (6 Dec 2026, 8:46 AM): two to four field ladders or careers side by side, options in columns, variables in rows. After seeing the preview (9:27 and 9:29 AM) he asked for a type-ahead search in place of the dropdown, cleaner career names, and a way in from the Careers section. Those changes are in this review's fix commits.
+
+## Fixes made
+
+- **On-the-job training row removed, not wired in.** The brief said data/bls/ep-occupational-projections-2025-35.csv carries BLS's typical entry education and on-the-job training columns. It does not: its columns are `soc_code`, `employment_change_pct_2025_35`, `annual_openings_2025_35_thousands` and `median_annual_wage_2025`. The `education`, `experience` and `training` columns in catalog/career-data.csv are blank in all 1,016 rows, and data/onet/ has no Education, Training and Experience file. bls.gov refused the download from this session (403). Wiring the row in would mean making up data, so the row is removed like "Time to 100". To add it later: transcribe the two BLS columns ("Typical education needed for entry", "Typical on-the-job training needed to attain competency") into the EP CSV by SOC code, then show them in the table with a test that traces each value back to the CSV.
+- **Time to 100 row removed** (no data anywhere in the repo).
+- "Typical entry education" renamed **"Typical preparation"**. The row shows the O*NET job zone, not BLS's entry-education category, and the source note already calls it typical preparation.
+- **Search (Jordan, 9:27 AM).** The `<datalist>` is gone. There is now a plain search field with an ARIA combobox: nothing shows until you type. From the first character, a listbox appears below the field. About eight rows show at once and the rest scroll. Prefix matches come first, then matches at the start of a later word, then matches anywhere. A career also matches on O*NET's full title, ranked after those. The matched text is bold and underlined. Each row is labelled "Field ladder" or "Career", and ones already in the table say so. The input has `role=combobox`, `aria-expanded`, `aria-controls` and `aria-activedescendant`, and the options have `role=option` and `aria-selected`. Up and Down move through the list, Enter adds, and Escape closes the list (or clears the field). The status region announces the number of matches. Picking a result clears the field.
+- **Career names (Jordan, 9:27 AM).** The search uses one singular job title per career (`shortCareerName` in site/compare.mjs), for example "Administrative Law Judges, Adjudicators, and Hearing Officers" becomes "Administrative Law Judge" and "Art, Drama, and Music Teachers, Postsecondary" becomes "Art, Drama, or Music Teacher, Postsecondary". O*NET catch-all rows ("..., All Other") are dropped, which leaves 623 careers. If two careers would end up with the same name, both keep their full names. The career pages keep their own names and URLs.
+- **Careers entry (Jordan, 9:29 AM).** After #763 merged, main was merged in. /careers/ now has a primary "Compare careers side by side" button that opens `/compare/?kind=careers`. On that page the label reads "Add a career or a field ladder" and careers rank ahead of field ladders. Each career page's Compare button opens `/compare/?kind=careers&c=<slug>` with that career already added. It is the same page and the same table.
+- Design-rule test failures in the PR fixed: `.cmpwrap` drew its own focus ring (the global ring now applies), row labels used `max-width` with a non-layout token, and /compare/ (a top-level page) had a breadcrumb.
+- Tests added: no row may ignore its column (so no row can be always empty), the "BLS publishes no yearly median" flag traces to a blank in the BLS CSV, the career-name rules, and the careers entry links.
+
+## Checked
+
+- Every number traces to repo data: `tests/compare.test.mjs` has 11 of 11 passing. Pay, outlook, openings and job zone come from catalog/career-data.csv, bands from catalog/automation-exposure.csv, titles from O*NET, and ladder facts from each ladder's own files. The script contains no numbers of its own.
+- Best-value highlighting appears only on objective rows: median yearly pay (hourly-only figures are excluded) and openings a year. It needs at least two values to compare.
+- Shareable URL: `?l=` and `?c=` update as the table changes and restore on load, and `kind=careers` is kept. The "Copy link" button works.
+- Compare buttons: field-ladder opportunities pages (`/compare/?l=<id>`) and every career page.
+- Tokens only (`tools/check-tokens.mjs` passes). Light and dark at 375 and 1100 px (Playwright on a local build): at 375 px the document is 375 wide with no page overflow. The table scrolls inside `.cmpwrap` (`role=region`, `tabindex=0`, labelled), and the row headers stick. Headers use `scope=col`, `scope=row` and `scope=rowgroup`, plus a caption.
+- Voice: `node tools/check.mjs` passes, compare.mjs is in its voice files, and no page text uses "kid".
+- No new third-party requests: the page fetches only /compare/data.json. Plausible, the site-wide analytics, was the only outside request seen, and it predates this PR.
+- Local `npm test`: compare, tokens, check, app-build, social and first-job pass. The other jobs' builds running at the same time on this machine used up its memory and killed the design-system test's build (SIGKILL). CI `checks` is the gate of record.
