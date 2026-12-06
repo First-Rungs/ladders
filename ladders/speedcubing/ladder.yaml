@@ -1,0 +1,58 @@
+id: speedcubing
+name: Speedcubing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Solving a 3x3 puzzle cube and then solving it fast, from a first solve with a beginner layer-by-layer method, through move notation and algorithms, to a faster method in stages, timed practice with a log of averages, and competing under the World Cube Association's rules.
+why_it_matters: A twisty puzzle turns patient, careful practice into something a young person can see and measure. It trains spatial reasoning and memory for move sequences, shows that a hard problem breaks into stages, and leads to a friendly international competition scene run by volunteers.
+scope: 'Solving the 3x3 puzzle cube: a beginner layer-by-layer method, standard move notation, learning and executing algorithms, a faster stage-based method (cross, first two layers together, last layer in steps), timed practice with scrambles and a practice log, and competing under the World Cube Association (WCA) Regulations, including judging and scrambling at a competition. Other puzzles (2x2, 4x4, one-handed, blindfolded and the rest of the WCA events), puzzle hardware and modding, and the group theory of the cube beyond a first look belong elsewhere; lubricants and solvent work are left out. No brand of puzzle is a subject of this ladder. Counts toward no Mathematics rung: the top rung does not cover a whole rung of whole-number arithmetic, fractions, measurement or geometry. It touches parts of Mathematics 20 (following a multi-step plan and explaining a method to another learner) and Mathematics 10 (making a graph from collected data and answering questions about it), and shares the heart can-do of Mathematics 0 (keeping at a puzzle after a wrong try), and adds spatial reasoning, sequences written in notation, inverses and repeating sequences (a first look at permutations and groups), and the mean and the trimmed average of solve times.'
+rungs:
+- slug: first-solve
+  name: First Solve
+- slug: notation-and-algorithms
+  name: Notation and Algorithms
+- slug: faster-method
+  name: A Faster Method
+- slug: timing-and-practice
+  name: Timing and Practice
+- slug: competing
+  name: Competing under Official Rules
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - mathematics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: WCA Regulations
+  publisher: World Cube Association
+  url: https://www.worldcubeassociation.org/regulations
+  used_for: official scrambles, the average of five (best and worst removed), the +2 and DNF rules for an unfinished puzzle, approved timers, the Delegate's role, guardian consent for competitors under 18, and which competitor details are public (rungs 3 to 5; cited, never copied)
+- title: Competitions
+  publisher: World Cube Association
+  url: https://www.worldcubeassociation.org/competitions
+  used_for: finding official competitions, including newcomer competitions (rung 5; cited-unopened, an individual newcomer competition page was opened instead)
+- title: WCA Organizer Handbook
+  publisher: World Cube Association
+  url: https://documents.worldcubeassociation.org/edudoc/organizer-handbook/organizer-handbook.pdf
+  used_for: how volunteers run a competition (rung 5; cited-unopened)
+- title: Notes on permutation groups and the 3x3 puzzle cube (Tom Davis)
+  publisher: University of Utah Math Circle
+  url: https://www2.math.utah.edu/mathcircle/notes/rubik-davis.pdf
+  used_for: face-turn notation, inverses, double turns, the order of a repeated sequence, commutators and conjugates (rungs 1 to 3)
+- title: 'Math 302: Permutation Puzzles, lecture notes (Jamie Mulholland)'
+  publisher: Simon Fraser University, Department of Mathematics
+  url: https://www.sfu.ca/~jtmulhol/permutationpuzzles/lectures.html
+  used_for: a step-by-step solution strategy, commutators and conjugates, and where the cube's group theory goes after this ladder (rungs 1 to 3, scope)
+- title: Statistics and probability
+  publisher: Khan Academy
+  url: https://www.khanacademy.org/math/statistics-probability
+  used_for: mean, median and spread of a data set for the practice log (rung 4)
+license: CC-BY-4.0
