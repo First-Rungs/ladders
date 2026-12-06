@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Special Education 1.0.0 draft (branch parallel-03/special-education)
+- Field ladder, 14 rungs, 58 can-dos, licensed-fields scale (initial license 70, master's practice 100), first job at 50. New Safety Gates held for Jordan (25 to 60). needs review: this run had no reviewer subagent, so the PR is open and unmerged. Web: about 85 URL checks, 4 page reads.
+
 ## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
 - /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
 - Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).
