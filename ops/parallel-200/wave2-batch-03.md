@@ -18,7 +18,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `aquarium-keeping` Aquarium Keeping (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** electricity and water) — [#483](https://github.com/First-Rungs/ladders/pull/483), review PASS WITH FIXES
 7. [x] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest) — [#497](https://github.com/First-Rungs/ladders/pull/497), review PASS WITH FIXES
 8. [x] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs) — [#523](https://github.com/First-Rungs/ladders/pull/523), review PASS WITH FIXES
-9. [ ] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law)
+9. [x] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law) — [#537](https://github.com/First-Rungs/ladders/pull/537), review PASS WITH FIXES
 10. [ ] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals)
 11. [ ] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals)
 12. [ ] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making)
@@ -65,6 +65,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - paleontology: add `paleontology` to `feeds` in earth-science-and-geology and biology; ICON-MAP row `paleontology,paleontology`; add a catalog/field-interests.csv row; rebuild who_masters from catalog/field-traits.csv when it lands; consider a credential at rungs 50–70 (science fair award, as on Ecology); confirm Science Olympiad Fossils is on the current event list.
 
+- fossil-hunting: add `fossil-hunting` to paleontology `feeds`; ICON-MAP row `fossil-hunting,paleontology`.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -82,3 +84,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `snorkeling`: [#497](https://github.com/First-Rungs/ladders/pull/497), PASS WITH FIXES; counts toward marine-biology 20 (aquatics not fully met, dropped); entry prerequisite swimming deep-water-swimmer; no new Safety Gate; 12 web calls
 
 - `paleontology`: [#523](https://github.com/First-Rungs/ladders/pull/523), paleontology drafted (12 web calls) and independently reviewed (8); Safety Gate at 35 held
+
+- `fossil-hunting`: [#537](https://github.com/First-Rungs/ladders/pull/537), fossil-hunting drafted (5 web calls) and independently reviewed (6); counts toward Paleontology 20; no new gate (stays under Paleontology 35)

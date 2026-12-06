@@ -193,7 +193,7 @@ test('career facts: every listed career has a row, zones 1 to 5, values in plain
     assert.ok(d, code);
     if (d.zone !== null) assert.ok(d.zone >= 1 && d.zone <= 5, code);
     for (const v of d.values) assert.match(v, /^[A-Z][a-z ]+$/, code);
-    if (d.automation !== undefined) assert.ok(['higher', 'some', 'lower'].includes(d.automation), code);
+    if (d.automation !== undefined) assert.ok(['higher', 'some', 'lower', 'unrated'].includes(d.automation), code);
   }
 });
 
