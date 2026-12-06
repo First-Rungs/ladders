@@ -118,6 +118,21 @@
       "source": "/nominate/",
       "destination": "/contribute/nominate/",
       "permanent": false
+    },
+    {
+      "source": "/ladders/rube-goldberg-machines/:path*",
+      "destination": "/ladders/chain-reaction-machines/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/feed/v1/ladders/rube-goldberg-machines.json",
+      "destination": "/feed/v1/ladders/chain-reaction-machines.json",
+      "permanent": true
+    },
+    {
+      "source": "/icons/rube-goldberg-machines.svg",
+      "destination": "/icons/chain-reaction-machines.svg",
+      "permanent": true
     }
   ]
 }

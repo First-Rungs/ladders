@@ -1,43 +1,43 @@
 ---
-ladder: rube-goldberg-machines
+ladder: chain-reaction-machines
 slug: machine-that-does-a-job
 order: 5
 title: A Machine That Does a Job
 can_dos:
-  - id: rube-goldberg-machines-5-head-1
+  - id: chain-reaction-machines-5-head-1
     facet: head
     text: Can trace the energy through their machine step by step and say where it is stored, such as a raised marble or a stretched band, and where it is lost, such as to friction and noise.
     mentor_check: Ask them to walk through their machine, naming the energy at each step.
-  - id: rube-goldberg-machines-5-head-2
+  - id: chain-reaction-machines-5-head-2
     facet: head
     text: Can draw a labelled plan of a machine before building it, showing each step, what triggers it and the simple machine or mechanism it uses.
     mentor_check: Compare their plan with the finished machine and ask what changed and why.
-  - id: rube-goldberg-machines-5-hands-1
+  - id: chain-reaction-machines-5-hands-1
     facet: hands
     text: Can build a chain-reaction machine of four or more steps that each trigger the next and finish a set job, such as ringing a bell or dropping a coin into a jar, and reset it so it runs again.
     mentor_check: Watch two runs in a row, with the reset between them.
-  - id: rube-goldberg-machines-5-hands-2
+  - id: chain-reaction-machines-5-hands-2
     facet: hands
     text: Can keep a run log over several runs that records which step failed each time, and use it to pick the step to improve first.
     mentor_check: Read the log and ask which step they fixed first and why.
-  - id: rube-goldberg-machines-5-heart-1
+  - id: chain-reaction-machines-5-heart-1
     facet: heart
     text: Can find the one step that fails, fix that step and test again, instead of starting over.
     mentor_check: Watch them handle a failed run.
-  - id: rube-goldberg-machines-5-heart-2
+  - id: chain-reaction-machines-5-heart-2
     facet: heart
     text: Can build the machine with a partner or team, agree who builds which steps, and name each person's part when showing it to others.
     mentor_check: Watch the team show the machine and listen for how they credit each other.
 prerequisites:
-  - ladder: rube-goldberg-machines
+  - ladder: chain-reaction-machines
     rung: gears-and-cranks-as-steps
 next:
   - ladder: mechanical-engineering
     rung: 20
 safety:
-  - can_do: rube-goldberg-machines-5-hands-1
+  - can_do: chain-reaction-machines-5-hands-1
     why: Marbles, balloons and small parts are kept away from younger children, who can choke on them. No step uses a flame, a launcher aimed at anyone, a chemical reaction, a mains-powered device or a loose lithium battery.
-  - can_do: rube-goldberg-machines-5-heart-2
+  - can_do: chain-reaction-machines-5-heart-2
     why: A filmed run, for example for an online contest, is shared only through a parent-managed account within the platform's own sign-up rules, with no personal details shown.
 credentials: []
 ways_to_learn:
@@ -68,16 +68,16 @@ A parent or mentor watches two runs with a reset between them, reads the plan an
 The machine works once but cannot be reset; the plan was drawn after the build; rebuilds everything when one step fails; cannot say where the energy goes.
 
 ## How a mentor checks it
-- `rube-goldberg-machines-5-head-1`: Ask them to walk through their machine, naming the energy at each step.
-- `rube-goldberg-machines-5-head-2`: Compare their plan with the finished machine and ask what changed and why.
-- `rube-goldberg-machines-5-hands-1`: Watch two runs in a row, with the reset between them.
-- `rube-goldberg-machines-5-hands-2`: Read the log and ask which step they fixed first and why.
-- `rube-goldberg-machines-5-heart-1`: Watch them handle a failed run.
-- `rube-goldberg-machines-5-heart-2`: Watch the team show the machine and listen for how they credit each other.
+- `chain-reaction-machines-5-head-1`: Ask them to walk through their machine, naming the energy at each step.
+- `chain-reaction-machines-5-head-2`: Compare their plan with the finished machine and ask what changed and why.
+- `chain-reaction-machines-5-hands-1`: Watch two runs in a row, with the reset between them.
+- `chain-reaction-machines-5-hands-2`: Read the log and ask which step they fixed first and why.
+- `chain-reaction-machines-5-heart-1`: Watch them handle a failed run.
+- `chain-reaction-machines-5-heart-2`: Watch the team show the machine and listen for how they credit each other.
 
 ## Safety
-- `rube-goldberg-machines-5-hands-1`: Marbles, balloons and small parts are kept away from younger children, who can choke on them. No step uses a flame, a launcher aimed at anyone, a chemical reaction, a mains-powered device or a loose lithium battery.
-- `rube-goldberg-machines-5-heart-2`: A filmed run, for example for an online contest, is shared only through a parent-managed account within the platform's own sign-up rules, with no personal details shown.
+- `chain-reaction-machines-5-hands-1`: Marbles, balloons and small parts are kept away from younger children, who can choke on them. No step uses a flame, a launcher aimed at anyone, a chemical reaction, a mains-powered device or a loose lithium battery.
+- `chain-reaction-machines-5-heart-2`: A filmed run, for example for an online contest, is shared only through a parent-managed account within the platform's own sign-up rules, with no personal details shown.
 
 No Safety Gate on this rung.
 
