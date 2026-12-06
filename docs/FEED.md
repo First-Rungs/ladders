@@ -1,6 +1,6 @@
 # The First Rungs ladder feed
 
-First Rungs is open ladders for every field, checked by mentors you trust. It has three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). This feed serves the first and underpins the other two: Mentor Check requests and records name can-dos by the IDs published here. First Rungs holds no data about children.
+First Rungs is open ladders for every field, checked by mentors you trust. It has three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). This feed serves the first and underpins the other two: Mentor Check requests and records name can-dos by the IDs published here. First Rungs holds nothing that identifies a child.
 
 Apps, programs and other adopters can keep their copy of First Rungs ladders in sync automatically. The feed is static JSON, rebuilt every time a change merges, and free to use under the ladders' license (CC BY 4.0: credit First Rungs and link firstrungs.org).
 
