@@ -124,6 +124,7 @@ export const LADDER_IDS = new Set([
   'computer-hardware-engineering',
   'computer-science',
   'concrete-finishing',
+  'conducting',
   'conservation-and-natural-resources',
   'construction-management',
   'cookie-baking',
