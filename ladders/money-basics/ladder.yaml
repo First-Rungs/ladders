@@ -1,0 +1,94 @@
+id: money-basics
+name: Money Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: personal-finance
+summary: >
+  The first things to know about money: naming coins and bills, counting them
+  and making change, earning a little, saving toward a goal, telling needs from
+  wants, planning money with a simple spend, save and give split, knowing what
+  a bank does and what interest is, and giving to a cause.
+why_it_matters: >
+  Money comes into every part of daily life, and the habits a young person
+  forms with small amounts are the ones they carry into larger choices later.
+  A learner who can count, wait, plan and give with a little money is ready to
+  learn budgeting, banking and saving in earnest.
+scope: >
+  Coins and bills and what each is worth, why people use money instead of
+  swapping, counting money and making change, keeping a deal in a pretend shop
+  or class market, how people earn by working, needs and wants, comparing
+  prices, saving toward a goal, a spend, save and give split kept with a simple
+  written record, what a bank or credit union does and what interest is at a
+  basic level, giving, and keeping personal details private. Monthly budgets
+  and uneven income belong to the Budgeting skill ladder; bank statements,
+  compound interest and savings accounts compared on fees belong to Saving and
+  Investing and to the Personal Finance field ladder, which this ladder leads
+  into. Money Basics also covers the money, work and prices can-dos of the
+  Economics field ladder at its rung 10. Real money is handled only with a
+  parent or caregiver; shops and market games use play money or tokens unless a
+  parent is there. The learner never opens an account alone: a parent or
+  guardian opens and oversees any account in the learner's name. The ladder
+  never sets a dollar amount and never recommends a bank, app or product.
+rungs:
+  - slug: knows-coins-and-bills
+    name: Knows Coins and Bills
+  - slug: counts-and-makes-change
+    name: Counts and Makes Change
+  - slug: earns-saves-and-chooses
+    name: Earns, Saves and Chooses
+  - slug: plans-banks-and-gives
+    name: Plans, Banks and Gives
+counts_toward:
+  - ladder: personal-finance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [personal-finance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Consumer Education and Money Management project
+    issuer: 4-H (Cooperative Extension; University of Minnesota Extension, one example)
+    rung: 4
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    note: About the fourth rung (needs and wants, goals, tracking money in and out). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Money Smart for Young People, pre-K to grade 2
+    publisher: FDIC
+    url: https://www.fdic.gov/consumer-resource-center/grades-pre-k-2
+    used_for: rungs 1 to 3 (what money is for, coins and bills, earning, needs and wants, goals, saving and spending, a bank as a safe place to save)
+  - title: Money Smart for Young People, grades 3 to 5
+    publisher: FDIC
+    url: https://www.fdic.gov/consumer-resource-center/grades-3-5
+    used_for: grade-band calibration of rungs 3 and 4
+  - title: Money as You Grow
+    publisher: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/
+    used_for: the developmental order of the rungs (young children, then school-age children); safety notes on parents guiding money choices
+  - title: Money as You Grow, young children
+    publisher: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/young-children/
+    used_for: rungs 1 to 3 (earning, saving, planning and shopping as the first money topics; persistence as an early habit behind the saving can-dos)
+  - title: Building blocks of financial capability
+    publisher: Consumer Financial Protection Bureau
+    url: https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/learn/
+    used_for: placing habits and self-control (waiting, keeping a deal, giving back money) before knowledge and decision-making
+  - title: EconEdLink
+    publisher: Council for Economic Education
+    url: https://www.econedlink.org/
+    used_for: ways to learn (free K-12 lessons and parent guides on money and economics) and the barter, earning and market-game can-dos
+  - title: National Standards for Personal Financial Education (2021)
+    publisher: Council for Economic Education and Jump$tart Coalition
+    url: https://jumpstart.org/education/national-standards/
+    used_for: calibration of rungs 3 and 4 against the grade 4 benchmarks (earning, spending, saving, giving)
+  - title: 4-H Consumer Education and Money Management project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-consumer-education-and-money-management-project
+    used_for: rung 4 (a youth project with goals, needs and wants, and records of money in and out)
+license: CC-BY-4.0
