@@ -10,11 +10,14 @@
 
 **Automation check.** Population models and AI can draft estimates and plans. Rung 80 asks the learner to check a model against field counts; rung 100 asks them to govern those tools.
 
-**Safety.** No firearms at 0 and 10, and families store firearms locked and unloaded. Firearms only under a certified instructor at 20. Safety Gate at 30: hunts only after hunter education or under an apprentice license, after a mentor signs off on range handling, with a licensed adult mentor within reach while a minor. Tree stands only with a full-body harness after a course, and knives for field dressing with a mentor (40). Hunting without an adult only where state law allows (50). The ladder names no ages and teaches no shooting technique.
+**Safety.** No firearms at 0 and 10, and families store firearms locked and unloaded. Firearms only under a certified instructor at 20. Safety Gate at 30: hunts only after hunter education or under an apprentice license, after a mentor signs off on range handling, with a licensed adult mentor within reach while a minor. Tree stands only with a full-body harness after a course, and knives for field dressing with a mentor (40). Hunting without an adult only where state law allows (50). Guiding armed clients only under the state's guide license (70). The ladder names no ages and teaches no shooting technique. No approved First Rungs firearms pattern exists yet (Shooting Sports is not live), so the rung 30 gate waits on its own ruling.
 
 **Who masters.** basis authored (no O*NET occupation). Habits drawn from the rungs: Thinking before acting, Honesty in the work, Sticking with hard problems, Adjusting to change and Taking the lead.
+
+**First job.** Rung 60 (assistant hunting guide, check station worker), from the rung's own text.
 
 **Icon.** Shares the Conservation and Natural Resources icon.
 
 ## Sources opened
 - Drafting: web searches for IHEA-USA course finder and standards, state hunter education requirements (Texas Parks and Wildlife), the Junior Duck Stamp program, The Wildlife Society certification and tree stand safety courses.
+- Independent Review opened: IHEA-USA course finder, IHEA-USA hunter education standards (mass.gov copy), HUNTERcourse.com treestand course, Texas Parks and Wildlife state requirements table, and the American Academy of Pediatrics HealthyChildren.org page on preventing firearm injuries.

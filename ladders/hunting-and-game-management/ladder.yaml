@@ -7,6 +7,12 @@ version: 1.0.0
 icon: conservation-and-natural-resources
 summary: Hunting safely, legally and ethically and caring for the wildlife that makes it possible, from watching animals and learning firearm safety rules, through hunter education and hunts beside a licensed mentor, to teaching hunter education, guiding, working as a wildlife technician or conservation officer, and managing game populations at master's depth.
 why_it_matters: Hunting puts food on tables, and in North America license and equipment fees pay for much of the wildlife conservation that state agencies carry out. It is also a field where mistakes can cost lives, so it rests on safety training, law and ethics taught by state wildlife agencies and certified volunteer instructors. Careers grow from it in wildlife management, law enforcement, guiding and education. Data tools and AI can now model populations and draft plans, so the field rewards people who read real animals and land, follow the law and judge what the data leaves out.
+workforce_entry:
+  rung: 60
+  roles: ["assistant hunting guide", "check station worker"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the first rung that names paid work in the field: assisting a guide, aiding a wildlife technician or working a check station under a supervisor. Guiding clients under a license or working as a wildlife technician is rung 70."
 scope: 'Hunting for food and conservation in North America and similar systems: wildlife identification and signs, firearm and bow safety rules, hunter education, laws, licenses, seasons and tags, ethics and fair chase, landowner permission, scouting, shot placement and recovery, field dressing and game meat care, tree stand and cold weather safety, mentoring and teaching new hunters, guiding, wildlife law enforcement and the science of game management. Shooting technique belongs to Shooting Sports, Archery, Rifle Shooting and Shotgun Shooting and is taught only by certified instructors; the wider science is Ecology and Wildlife Biology and Conservation and Natural Resources; fishing is Fishing and Angling; first aid and survival are their own ladders. Hunting laws and youth rules differ by state and province; this ladder names no ages and points to the agency that sets each rule. Beyond 100 (a note, not a rung): directing a state wildlife agency, setting national hunter education standards and research careers in wildlife management.'
 rungs:
 - 0
@@ -25,8 +31,8 @@ contributors_and_reviewers:
 - name: First Rungs
   role: founding maintainer (drafted with AI)
 related_ladders:
-  builds_on: []
-  feeds: []
+  builds_on: [wilderness-skills]
+  feeds: [conservation-and-natural-resources, outdoor-leadership-and-guiding]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
