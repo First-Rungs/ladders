@@ -83,12 +83,12 @@ credential_crosswalk:
     issuer: LCM Examinations, University of West London
     rung: 60
     url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
-    note: Mapped by diploma name and stated level only (first-year undergraduate level; the candidate brings a live ensemble of at least eight). About rungs 60 to 65. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: Mapped by diploma name and stated level only (the syllabus calls it consistent with a Level 4, first-year, undergraduate module; the candidate brings a live ensemble of at least eight). About rungs 60 to 65. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: LCM ALCM in Conducting
     issuer: LCM Examinations, University of West London
     rung: 70
     url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
-    note: Mapped by diploma name and stated level only (second-year undergraduate level). About this rung. Proposal until the issuer or a maintainer confirms.
+    note: Mapped by diploma name and stated level only (consistent with a Level 5, second-year, undergraduate module). About this rung. Proposal until the issuer or a maintainer confirms.
   - credential: Bachelor of Music Education with a state teaching license
     issuer: Accredited colleges (example, University of Kansas); licenses from state education agencies
     rung: 70
@@ -98,16 +98,16 @@ credential_crosswalk:
     issuer: LCM Examinations, University of West London
     rung: 80
     url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
-    note: Mapped by diploma name and stated level only (final-year undergraduate level, with a score discussion). About this rung. Proposal until the issuer or a maintainer confirms.
+    note: Mapped by diploma name and stated level only (consistent with a Level 6, final-year, undergraduate module; an ensemble of at least twelve and a score discussion). About this rung. Proposal until the issuer or a maintainer confirms.
   - credential: ACDA Student Conducting Masterclass, undergraduate selection
     issuer: American Choral Directors Association
     rung: 80
-    url: https://acda.org/about-us/awards-competitions/student-conducting-competition-application-guidelines
-    note: Selection from video for full-time college students who are ACDA student members; an undergraduate selected reads about rungs 75 to 80. Proposal until a maintainer confirms.
+    url: https://acda.org/wp-content/uploads/2026/05/ACDA-2027-Student-Conducting-Masterclass-Application-Information.pdf
+    note: Up to four undergraduate and four graduate conductors are chosen from video for the masterclass at the ACDA National Conference (2027 call; degree students, full or part time, who are ACDA members). An undergraduate selected reads about rungs 75 to 80. Proposal until a maintainer confirms.
   - credential: ACDA Student Conducting Masterclass, graduate selection
     issuer: American Choral Directors Association
     rung: 90
-    url: https://acda.org/about-us/awards-competitions/student-conducting-competition-application-guidelines
+    url: https://acda.org/wp-content/uploads/2026/05/ACDA-2027-Student-Conducting-Masterclass-Application-Information.pdf
     note: About this rung. Proposal until a maintainer confirms.
   - credential: Master of Music in Conducting (choral, orchestral or wind)
     issuer: Accredited universities and conservatories (examples, UMKC Conservatory and Rice University)
@@ -118,7 +118,7 @@ credential_crosswalk:
     issuer: LCM Examinations, University of West London
     rung: 100
     url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
-    note: Mapped by diploma name and stated level only (master's level; a live ensemble of at least twenty and a wide range of styles). About this rung. Proposal until the issuer or a maintainer confirms.
+    note: Mapped by diploma name and stated level only (equivalent to a master's-level module; a live ensemble of at least twenty and a wide range of styles). About this rung. Proposal until the issuer or a maintainer confirms.
 sources:
   - title: Master of Music, Conducting (choral, orchestral and wind areas)
     publisher: University of Missouri-Kansas City Conservatory
@@ -136,10 +136,10 @@ sources:
     publisher: LCM Examinations, University of West London
     url: https://lcme.uwl.ac.uk/media/bdohtm0r/conducting_diplomas_syllabus_2016_update.pdf
     used_for: placing DipLCM, ALCM, LLCM and FLCM by name and stated level (rungs 60, 70, 80 and 100); no syllabus wording reused
-  - title: Student Conducting Masterclass application guidelines
+  - title: 2027 Student Conducting Masterclass application information
     publisher: American Choral Directors Association
-    url: https://acda.org/about-us/awards-competitions/student-conducting-competition-application-guidelines
-    used_for: placing undergraduate and graduate selection (rungs 80 and 90)
+    url: https://acda.org/wp-content/uploads/2026/05/ACDA-2027-Student-Conducting-Masterclass-Application-Information.pdf
+    used_for: placing undergraduate and graduate selection (rungs 80 and 90; up to four of each, chosen from video)
   - title: Bruno Walter National Conductor Preview
     publisher: League of American Orchestras
     url: https://americanorchestras.org/brunowalter

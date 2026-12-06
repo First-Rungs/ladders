@@ -7,4 +7,5 @@
 - Safety entries: youth protection when leading groups that include younger children (15, 25, 30, 40, 50, 60), hearing (30), recording consent and online rehearsals (60), student teaching under a licensed teacher with background check and mandated reporting (70), adult directors leading minors only after background checks and training (80, 100).
 - Automation check: judging AI practice tracks, score marking and arranging tools (80); setting an ensemble's AI and recording rules and saying what live rehearsal gives (100).
 - Catalog row, questionnaire row (ASE) and field-traits row added; who_masters from O*NET 31.0 (Music Directors and Composers, Musicians and Singers, postsecondary and school teachers, Producers and Directors).
+- Independent Review fixes: youth protection at rung 50 moved to the concert can-do; the student-leader wording clarified (director in the building, room open to view) at 25 to 60; parent consent at rung 80 limited to young members; ACDA source moved to the 2027 call; LCM levels stated as the syllabus states them (module level); US spelling. See `docs/reviews/conducting.md`.
 - Status: draft.
