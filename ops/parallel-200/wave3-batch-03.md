@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [!] `special-education` Special Education (field, authored; Education; new-ladders row 3; licensed field: the initial special education teaching license near 70; **likely Safety Gate:** working with children with disabilities, including physical assistance, under a licensed teacher) · PR https://github.com/First-Rungs/ladders/pull/717 · needs review: #717 (no reviewer subagent in this run)
+1. [x] `special-education` Special Education (field, authored; Education; new-ladders row 3; licensed field: the initial special education teaching license near 70; **likely Safety Gate:** working with children with disabilities, including physical assistance, under a licensed teacher) · PR https://github.com/First-Rungs/ladders/pull/717 · Independent Review PASS (docs/reviews/special-education.md); merged as Draft, gates 25 to 60 held for Jordan
 2. [ ] `health-informatics` Health Informatics (field, authored; Technology; new-ladders row 13; health information management, medical coding and clinical informatics; sits beside health-administration; **likely Safety Gate:** none expected; patient privacy rules as notes)
 3. [ ] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals)
 4. [ ] `intelligence-and-national-security` Intelligence and National Security (field, authored; Public safety & law; new-ladders row 33; analysis from open sources only below adult rungs; **likely Safety Gate:** none expected; legal limits on collecting information about people)
@@ -31,4 +31,4 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 ## Log
 
-- `special-education`: PR #717, needs review, field ladder, 14 rungs, 58 can-dos, gates at 25, 30, 40, 50 and 60
+- `special-education`: PR #717, Independent Review PASS, merged as Draft, field ladder, 14 rungs, 58 can-dos, gates at 25, 30, 40, 50 and 60

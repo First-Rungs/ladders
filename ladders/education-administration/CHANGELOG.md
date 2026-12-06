@@ -1,0 +1,5 @@
+# Changelog — Education Administration
+
+## 1.0.0
+
+- First version, a field ladder with rungs 0 to 100 and finer rungs at 5, 15 and 25. Drafted with AI by parallel drafting thread 05 (wave three, data row 15 of catalog/coverage/new-ladders.csv, line 2 of ops/parallel-200/wave3-batch-05.md); status draft until a school or college administrator or a leadership-program faculty member reviews it. Rung 100 is a graduate of a master's program in educational leadership (with its internship, at the depth of the NELP standards) or in higher education and student affairs; the principal or administrator license sits past 100 where states require years of teaching first. Credential crosswalk: initial teaching license (70), School Leaders Licensure Assessment (100), master's degree (100). Who masters this field written from catalog/field-traits.csv. Safety: parent notes for school events and tutoring inside organized programs (Teaching rungs 20 to 40), and Safety Gates at 50 and 90 for first access to student records and first work with students on the learner's own, reusing the Teaching rung 50 and Health Administration rung 50 patterns.
