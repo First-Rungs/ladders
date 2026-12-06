@@ -36,3 +36,7 @@ Independent Review (did not write the draft). Pull request #701, branch `paralle
 9. **Bunting against live pitching (20 hands-2).** Not blocking: covered by the body's safety line pointing back to the 15 live-pitching gate and the coach teaching bunting in coach-run practice; no new gate added under the tier rule against restating a gate.
 
 Baseball and Softball is ready to merge with these fixes; its two Safety Gates wait on Jordan as written in the batch file.
+
+## Second independent check (6 Dec 2026)
+
+A second Independent Review run (a separate session) checked the branch after these fixes and agrees with PASS WITH FIXES. Its own checks: links by curl (all 200 except CDC HEADS UP, 403 to automated requests and live on many ladders); the Little League safety code spot-checked again; `workforce_entry` left unset as docs/FIRST-JOB.md allows for sports with no paid entry role of their own (as Basketball and Soccer). Neither held gate is in `ops/ratified/held-safety-gates-2026-12-06.csv`, so both are also listed under Safety Gates in `ops/FOR-JORDAN.md`; the ladder merges as a Draft meanwhile, per `ops/parallel-200/README.md`.
