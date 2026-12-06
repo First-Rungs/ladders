@@ -67,7 +67,10 @@ scope: >
   degree); rung 100 is master's-level midwifery, a graduate degree from an
   ACME-accredited program with AMCB certification as a certified
   nurse-midwife or certified midwife, or an equivalent master's-level
-  qualification. The nurse-midwife route passes through the Nursing
+  qualification. On the United States CNM and CM routes the first
+  midwifery credential is AMCB certification at the end of the graduate
+  program: a newly certified midwife meets rung 70's credential can-do and
+  climbs 80 and 90 through practice before the rest of 100. The nurse-midwife route passes through the Nursing
   ladder's registered nurse license (Nursing 70), which places advanced
   practice beyond its own 100. Obstetrics as a medical specialty belongs to
   Medicine; general nursing to Nursing; bystander first aid to First Aid;
@@ -135,7 +138,11 @@ sources:
   - title: Core Competencies for Basic Midwifery Practice
     publisher: American College of Nurse-Midwives
     url: https://midwife.org/Core-Competencies-for-Basic-Midwifery-Practice
-    used_for: what a new graduate of an ACME-accredited program does (rungs 70 and 100), including primary and gynecologic care; cited, never copied
+    used_for: what a new graduate of an ACME-accredited program does (rungs 70 and 100), including primary care and the childbearing family; the current revision is March 2020, while the page at this address still shows the 2007-08 text, so only points common to both are used; cited, never copied
+  - title: Competencies for Master's Education in Midwifery (revised 2022)
+    publisher: American College of Nurse-Midwives
+    url: https://midwife.org/wp-content/uploads/2024/10/Competencies-for-Masters-Education-in-Midwifery.pdf
+    used_for: the master's-level evidence, policy, quality, equity and leadership work at rungs 90 and 100; cited, never copied
   - title: Certification examination
     publisher: American Midwifery Certification Board
     url: https://amcbmidwife.org/amcb-certification
@@ -143,7 +150,7 @@ sources:
   - title: Certification
     publisher: North American Registry of Midwives
     url: https://narm.org/certification/
-    used_for: CPM routes (MEAC graduate, Portfolio Evaluation Process, other credentials) and exams anchoring rung 70; the stages of supervised birth attendance at rung 65
+    used_for: CPM routes (MEAC graduate, Portfolio Evaluation Process, state license, CNM or CM, UK registration) and the written and skills exams anchoring rung 70; no birth counts are used
   - title: Standards of proficiency for midwives
     publisher: Nursing and Midwifery Council
     url: https://nmc.org.uk/standards/standards-for-midwives/standards-of-proficiency-for-midwives/

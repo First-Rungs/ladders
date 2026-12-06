@@ -7,3 +7,4 @@
 - Safety Gate at rung 65: no learner attends or assists a birth before an accredited or approved midwifery program's supervised clinical placement, with a qualified preceptor present and the client's consent (the Nursing 65 pattern).
 - Base license at 70 (CPM with a state license, or NMC registration); master's-level midwifery at 100 (ACME-accredited graduate degree with AMCB certification as CNM or CM, or equivalent).
 - Who masters this field from catalog/field-traits.csv (O*NET 31.0: nurse midwives and nursing instructors).
+- Independent Review: rung 70 now names the CNM and CM credential and says how the United States nurse-midwife route meets 70 and 100; NARM no longer cited for birth-attendance stages; ACNM Core Competencies note (current revision March 2020) and ACNM Competencies for Master's Education in Midwifery added as a source for 90 and 100.
