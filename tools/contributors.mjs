@@ -67,11 +67,16 @@ export function loadPeople(root) {
   const f = path.join(root, 'community', 'contributors.yaml');
   if (!fs.existsSync(f)) return [];
   const list = (YAML.parse(fs.readFileSync(f, 'utf8')) || {}).contributors || [];
+  const shown = list.filter((p) => p && p.consent === true && typeof p.name === 'string' && p.name.trim());
+  // "Referred by" shows only where both people consented to be named: the referrer
+  // must be another (or the same) consented entry in this file.
+  const consented = new Map(shown.map((p) => [key(p.name), String(p.name).replace(/\s+/g, ' ').trim()]));
   // A link that is not a LinkedIn profile URL is dropped, never rendered.
-  return list.filter((p) => p && p.consent === true && typeof p.name === 'string' && p.name.trim())
+  return shown
     .map((p) => {
-      const { linkedin, photo, ...rest } = p;
+      const { linkedin, photo, referred_by: referredBy, ...rest } = p;
       const out = { ...rest };
+      if (typeof referredBy === 'string' && consented.has(key(referredBy))) out.referred_by = consented.get(key(referredBy));
       if (LINKEDIN.test(String(linkedin ?? ''))) out.linkedin = linkedin;
       // A photo shows only if its name is safe and the file is in site/public/people/.
       if (PHOTO.test(String(photo ?? '')) && fs.existsSync(path.join(root, 'site', 'public', 'people', photo))) out.photo = photo;
@@ -84,7 +89,9 @@ export function peopleProblems(root) {
   if (!fs.existsSync(f)) return [];
   const out = [];
   const seen = new Set();
-  for (const [i, p] of ((YAML.parse(fs.readFileSync(f, 'utf8')) || {}).contributors || []).entries()) {
+  const all = (YAML.parse(fs.readFileSync(f, 'utf8')) || {}).contributors || [];
+  const consented = new Set(all.filter((p) => p && p.consent === true && typeof p.name === 'string').map((p) => key(p.name)));
+  for (const [i, p] of all.entries()) {
     const at = `contributors[${i}]${p?.name ? ` (${p.name})` : ''}`;
     if (!p || typeof p.name !== 'string' || !p.name.trim()) { out.push(`${at}: name is required`); continue; }
     const k = key(p.name);
@@ -101,7 +108,14 @@ export function peopleProblems(root) {
       if (!PHOTO.test(String(p.photo))) out.push(`${at}: photo must be a file name like jane-doe.webp`);
       else if (!fs.existsSync(path.join(root, 'site', 'public', 'people', p.photo))) out.push(`${at}: photo site/public/people/${p.photo} is missing`);
     }
-    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'photo', 'github', 'consent'].includes(x));
+    // referred_by: optional display name of the person who referred them. This file is
+    // public, so the referrer must also be listed here with consent: true.
+    if (p.referred_by !== undefined) {
+      if (typeof p.referred_by !== 'string' || !p.referred_by.trim()) out.push(`${at}: referred_by, when given, must be a name`);
+      else if (p.referred_by.length > 120) out.push(`${at}: referred_by is over 120 characters`);
+      else if (!consented.has(key(p.referred_by))) out.push(`${at}: referred_by must name a person listed here with consent: true`);
+    }
+    const extra = Object.keys(p).filter((x) => !['name', 'headline', 'summary', 'linkedin', 'photo', 'github', 'referred_by', 'consent'].includes(x));
     if (extra.length) out.push(`${at}: unknown field(s) ${extra.join(', ')}`);
   }
   return out;

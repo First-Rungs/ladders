@@ -13,6 +13,9 @@
 #             card shows their initials
 #   github    (optional) their GitHub login, so commits made under another name
 #             still count toward their contributions on /reviewers/
+#   referred_by (optional) display name of the person who referred them. Shown as
+#             "Referred by <name>" only when that person is also listed here with
+#             consent: true; the checker refuses any other name, since this file is public
 #   consent   (required) true only once they have agreed to this entry; anything
 #             else keeps them off the site
 #
@@ -27,9 +30,11 @@ contributors:
     linkedin: https://www.linkedin.com/in/jordanclive/
     photo: jordan-clive.webp
     github: jordancclive
+    referred_by: Jordan Clive
     consent: true
   # Agreed to be credited by name through the review form (issue 418). Name and
   # role only: no summary, link or photo until she supplies and approves them.
   - name: Samantha Clive
     headline: Expert reviewer, Hiking
+    referred_by: Jordan Clive
     consent: true
