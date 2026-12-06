@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: held Safety Gates approved, 8:46 AM (branch coordinator/gates-approved-0846)
+- **Every Safety Gate held since the earlier 6 Dec approvals: approved as written by Jordan, 6 Dec 2026, 8:46 AM, except Open-Water Swimming, option (b).** 32 items (the 25 in ops/FOR-JORDAN.md and seven batch-file-only items: Polymer Clay, Candle Making, Cosmetology and Barbering, Hair Braiding, Car Washing and Detailing, Knowing Your Rights, Physician Assistant and Petroleum Engineering); 32 rows appended to ops/ratified/held-safety-gates-2026-12-06.csv; FOR-JORDAN Safety Gates and the batch files' held sections cleared.
+- Open-Water Swimming 1.1.0: option (b) applied to every open-water gate entry (12): a lifeguard or safety staff on the water for every open-water session, training swims included; watching from the shore or a lifeguard stand alone is not enough.
+- Follow-ups the approvals carry, not applied here: Polymer Clay's "and ovens" wording on the Culinary Arts 15 heat gate and Hair Braiding's rewording of the Cosmetology and Barbering 25 gate (each item's option (a) asks for it in the consolidation pass).
+- Jordan agreed (6 Dec 2026, 8:46 AM) with the Coordinator's four decisions: the Podiatry doctoral exception; the rounded review time on the expert prompt; the conductor figure as the Conducting icon; bachelor's placement decided field by field.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Building Maintenance, Cleaning and Facility Services 1.0.0 draft (branch parallel-03/building-maintenance-and-services)
 - Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md): youth-labor wording at 40 and 50 matched to 29 CFR 570; rung 100 recalibrated to a complex site; SMA link fixed. Merged as Draft, gates at 25 to 60 held for Jordan.
 - Field ladder, 14 rungs, 51 can-dos, first job at 40 (custodian, housekeeping attendant), maintenance technician at 50, facility manager at 80, master's-level facility management at 100, IFMA CFM at or beyond 100. New Safety Gates at 25, 30, 40, 50 and 60 held for Jordan. needs review: #760 (no reviewer subagent in this run). Web: about 10 pages read (2 searches, 2 fetches), about 45 URL checks.
