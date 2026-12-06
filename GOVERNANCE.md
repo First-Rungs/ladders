@@ -6,7 +6,7 @@ First Rungs is run in the open by the people who maintain its ladders.
 
 - Each field has **2 to 3 Ladder Maintainers** who are peers: no one Ladder Maintainer outranks another.
 - New Ladder Maintainers are **added by vote** of that field's current Ladder Maintainers (a simple majority), after a nomination through the "Nominate an expert" form or a Ladder Maintainer's suggestion. Where a field has no Ladder Maintainers yet, the steering group adds the first ones.
-- Ladder Maintainers review and merge changes under the rules in [CONTRIBUTING.md](CONTRIBUTING.md), keep their ladders accurate and safe, and welcome new reviewers. Ladder Maintainers of a field ladder also look after its career page (what reaching 100 opens up), and ask professionals in their field to review it and contribute, so the page stays accurate.
+- Ladder Maintainers review and merge changes under the rules in [CONTRIBUTING.md](CONTRIBUTING.md), keep their ladders accurate and safe, and welcome new reviewers. Ladder Maintainers of a field ladder also look after its career page, *What reaching 100 opens up* (`articles/<ladder-id>.md`), and ask professionals in their field to review it and suggest fixes, so it stays accurate.
 - The full list is in [firstrungs.org/maintainers](https://firstrungs.org/maintainers) and in each ladder's `maintainers` field.
 
 ## Activity check
