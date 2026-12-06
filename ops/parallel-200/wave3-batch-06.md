@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [ ] `fermentation-and-brewing` Fermentation and Brewing (field; Food & farming; **likely Safety Gate:** alcohol, adult-age rungs)
 5. [x] `telecommunications` Telecommunications and Low-Voltage Systems (field; Trades & making; **likely Safety Gate:** ladders, heights, power) — merged [#549](https://github.com/First-Rungs/ladders/pull/549), review: PASS WITH FIXES
 6. [ ] `wood-products-manufacturing` Wood Products Manufacturing (field; Trades & making; **likely Safety Gate:** machinery)
-7. [ ] `databases-and-data-engineering` Databases and Data Engineering (field; Technology)
+7. [x] `databases-and-data-engineering` Databases and Data Engineering (field; Technology) — merged [#548](https://github.com/First-Rungs/ladders/pull/548), review: PASS WITH FIXES
 8. [ ] `pyrotechnics-and-special-effects` Pyrotechnics and Special Effects (field; Trades & making; **likely Safety Gate:** explosives, licensed adults only)
 
 ## Held for Jordan
@@ -25,9 +25,11 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 - Fisheries and Aquaculture: rows in catalog/field-interests.csv, breadth.csv and field-traits.csv, then rebuild who_masters; catalog/careers.csv has no row for 45-1011.00; ICON-MAP row; back-links on Fishing and Angling, Marine Biology, Conservation and Natural Resources, Animal Science and Aquatics; align AFS credential rungs with Fishing and Angling; institutions rows for AFS and its Fish Health Section; align Marine Biology 15's reagent-kit note with the water-test-kit ruling.
 - Information Systems: rows in catalog/field-interests.csv and catalog/breadth.csv; regenerate field-traits/career-traits and consider rebuilding who_masters with basis onet-careers (a local run gave Innovation, Intellectual Curiosity, Tolerance for Ambiguity, Adaptability, Initiative as distinctive); ICON-MAP row; institutions rows for IIBA, PeopleCert, ABET if missing.
 - Telecommunications and Low-Voltage Systems: consider CIP `47.0103;47.0110` on the catalog row (49-2098 links to 47.0110); rows in field-interests, breadth and field-traits, then rebuild who_masters; ICON-MAP row; institutions rows for BICSI, FOA, NICET, AVIXA, ETA International, Electronic Security Association; feeds back-links on Electrical Trade and IT Support and Networking.
+- Databases and Data Engineering: rows in field-interests, breadth and field-traits, then rebuild who_masters; catalog/careers.csv has no row for 15-1243.01; ICON-MAP row; Information Systems should list it under feeds; align Google professional exam placements (Data Engineer 90 here vs ML Engineer 80 on Artificial Intelligence); institutions rows for Oracle, Microsoft Learn, AWS, Google Cloud.
 
 ## Log
 
 - Fisheries and Aquaculture 1.0.0 field merged (PR #533). Rungs 0 to 35 finely stepped, AFS Associate at 70, Auburn MS at 100; who_masters authored; catalog row added. New Safety Gate proposed: rung 35 hatchery, farm and survey crew work.
 - Information Systems 1.0.0 field merged (PR #531). Rungs 0 to 100 with finer 5/15/25; bachelor's 70 (ABET, IS2020), CMU MISM at 100; who_masters authored; catalog row added. No Safety Gate.
 - Telecommunications and Low-Voltage Systems 1.0.0 field merged (PR #549). Battery-only to 30, lab gate 35, job-site gate 45, apprenticeship 60 to 80, RCDD depth at 100; who_masters authored; catalog row added. New Safety Gates proposed: rungs 35 and 45.
+- Databases and Data Engineering 1.0.0 field merged (PR #548). Rungs 0 to 30 finely stepped, engine internals at 60 (CMU 15-445 depth), CMU MCDS Systems at 100; who_masters authored; catalog row added. No Safety Gate.
