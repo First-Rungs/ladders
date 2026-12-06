@@ -1,5 +1,22 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Student Government 1.0.0 (branch parallel-09/student-government, PR #714)
+- Draft skill ladder, five rungs, 27 can-dos; counts toward Civics and Government 15 and Leadership 30. Parent notes only, no Safety Gate.
+- needs review: #714 (this run could not start a separate Independent Review subagent; not merged). Web use: 3 searches, 5 fetches, curl link checks.
+
+## Sun 6 Dec 2026 — Parallel drafting 05: wave three batch file and three field ladders (needs review)
+- Created ops/parallel-200/wave3-batch-05.md (PR #706) from coverage rows 5, 15, 25, 35, 45, 55, 65 and 75.
+- Drafted Physician Assistant (PR #722), Education Administration (PR #729) and Petroleum Engineering (PR #735), each 1.0.0 draft with dossier, icon, catalog rows and first job. needs review: #706, #722, #729, #735 (no Agent tool in this run, so no Independent Review subagent; nothing merged).
+- One Safety Gate for Jordan (Education Administration rung 50, student records); the other two ladders reuse approved gates. Web use: three searches, about seven pages read, about 150 link status checks.
+
+## Sun 6 Dec 2026 — Brand: icons batch 4 + launch announcement draft
+- Drew 25 icons: conducting (the one ladder in ladders/ without an icon), then catalog priority 2 not covered by an open PR (chinese-characters, avalanche-safety, pitching, fielding, american-football, flag-football, throwing-and-catching, volleyball, tennis-strokes, cross-country-running, sports-officiating, student-government, personal-safety, community-volunteering), then priority 3 (hvac-refrigeration, masonry, concrete-finishing, roofing, drywall-and-plaster, tile-and-stone-setting, glazing, sheet-metal, ironworking, boilermaking). Shared 8 in brand/ICON-MAP.csv (hitting, volleyball-passing-and-setting, volleyball-serving, tennis, leatherwork, composites-fabrication, painting-and-finishing, nonprofit-and-community-service). Sheet brand/sheets/batch-4.png. Icons drawn so far: 372 ladder icons + 18 family icons; 543 / 650 catalog and repo ladders covered with pairings (every ladder in ladders/ has one; priority 2 gaps are all in open PRs). Launch announcement draft added to ops/FOR-JORDAN.md ("To send in your name"), not sent. Independent Review: PASS WITH FIXES (docs/reviews/brand-icons-batch-4.md; boilermaking, community-volunteering and roofing redrawn, one announcement sentence fixed). Note: the Brand task's stored prompt still carries the retired lockup and "say kids"; this run followed brand/VOICE.md. Web use: none.
+
+## Sun 6 Dec 2026 — Coordinator: disclosure and adopter rule, minimal reference app (branch coordinator/disclosure-adopter-rule)
+- Jordan approved the disclosure and adopter rule as drafted: feed-format changes need 30 days' notice, and the founder explains every format decision until two members of the steering group have no tie to any app built on First Rungs. Recorded in docs/FEED.md (new section "Changes to the feed format") and ops/PACKET.md. The page wording for /about, /governance (GOVERNANCE.md) and /apps/ is published separately by the Site & Repo task.
+- Jordan recorded the First Rungs app as a minimal reference app. Recorded in docs/FAMILY-APP.md (sections 1 and 10), docs/MENTOR-CHECKS.md section 14, ops/QUEUE.md (protocol work item 1) and ops/PACKET.md.
+- Steering group: left open; no members named.
+
 ## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
 - /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
 - Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).
@@ -604,4 +621,7 @@
 
 - 6 Dec 2026: Safety Gate tiers drafted (branch safety/gate-tiers): `tier: gate|note` in the rung schema, parent notes rendered inline with no confirm, Ladder Factory guidance in ops/PACKET.md (Safety tiers), every existing gate classified (1728 gate entries including 4 added on hands-on can-dos, 949 note, 682 removed). Held for Jordan's ruling.
 - 6 Dec 2026: Jordan ruled the Safety Gate tiers, option (a): adopt the tiers and the list as proposed (PR #516). Ladders merged since the audit keep untiered entries, which count as gates, until a follow-up sweep tiers them.
+- 6 Dec 2026: Independent review of PR #625 (User Experience Design 2.0.0): PASS (docs/reviews/ux-design-2-0-0.md). Major bump, IDs, CHANGELOG, "Not yet" line and head, hands and heart on every rung confirmed.
 - 6 Dec 2026: Jordan approved every held Safety Gate and ruling as recommended in one decision (274 items: 249 approved, 25 settled by the Safety Gate tiers; 55 of them set new precedent). Record: ops/ratified/held-safety-gates-2026-12-06.csv. FOR-JORDAN Safety Gates cleared; batch files' held sections marked ruled.
+- 6 Dec 2026: Football (flag and tackle) drafted (parallel wave 2 batch 01, job 3 resume), PR #740. needs review: #740 (no reviewer subagent in this run). New Safety Gates held for Jordan.
+- 6 Dec 2026: Independent Review of Football (flag and tackle), PR #740: PASS WITH FIXES (icon redraw reverted to the brand thread's icon); merged as Draft with its Safety Gates held for Jordan.
