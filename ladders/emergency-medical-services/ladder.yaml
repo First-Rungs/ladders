@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [29-2042.00, 29-2043.00, 33-2011.00, 29-1141.00, 29-1071.00, 29-1215.00]
+workforce_entry:
+  rung: 60
+  roles: ["emergency medical technician"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the EMT certification and state license, the base qualification for paid ambulance work under protocols and a medical director. Rung 50, emergency medical responder, is often a volunteer role, and the paramedic license is rung 70."
 scope: >
   Emergency care outside the hospital as EMS clinicians give it: scene safety,
   protection from bloodborne and airborne germs, patient assessment, emergency
