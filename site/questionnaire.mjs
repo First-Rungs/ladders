@@ -16,6 +16,24 @@ export const parseCsv = (text) => {
   return rows.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])));
 };
 
+// Per-career facts for the field pages (catalog/career-data.csv, built by tools/career-data.mjs from
+// BLS and O*NET files; every number carries its source and year). Empty until that file exists.
+export function loadCareerData(root) {
+  const f = path.join(root, 'catalog', 'career-data.csv');
+  const t = path.join(root, 'catalog', 'career-traits.csv');
+  // Work Styles per career (tools/who-masters.mjs, O*NET Work Styles, CC BY 4.0), most important first.
+  const traits = fs.existsSync(t) ? Object.fromEntries(parseCsv(fs.readFileSync(t, 'utf8')).map((r) => [r.onet_soc, r.styles ? r.styles.split(';').map((x) => x.trim()).filter(Boolean) : []])) : {};
+  const num = (v) => (v === '' || v === undefined ? null : Number(v));
+  const data = !fs.existsSync(f) ? {} : Object.fromEntries(parseCsv(fs.readFileSync(f, 'utf8')).map((r) => [r.onet_soc, {
+    zone: num(r.job_zone), zoneNote: r.zone_note, education: r.education, experience: r.experience, training: r.training,
+    pay: r.wage_median ? { p10: num(r.wage_p10), median: num(r.wage_median), p90: num(r.wage_p90), year: r.wage_year, hourly: r.wage_hourly === 'y' } : null,
+    outlook: r.outlook_pct !== '' && r.outlook_pct !== undefined ? { pct: num(r.outlook_pct), period: r.outlook_period, openings: num(r.openings) } : null,
+    values: r.values ? r.values.split(';') : [],
+  }]));
+  for (const [code, styles] of Object.entries(traits)) data[code] = { ...(data[code] || {}), styles };
+  return data;
+}
+
 export function loadFieldInterests(root) {
   const careers = Object.fromEntries(parseCsv(fs.readFileSync(path.join(root, 'catalog', 'careers.csv'), 'utf8')).map((r) => [r.onet_soc, r.title]));
   const rows = parseCsv(fs.readFileSync(path.join(root, 'catalog', 'field-interests.csv'), 'utf8'));
@@ -34,6 +52,7 @@ export const STEP_COUNT = 2 + steps().length; // child, item steps, last step
 export function buildQuestionnaire(ctx) {
   const { page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic } = ctx;
   const { careers, rows } = loadFieldInterests(root);
+  const careerData = loadCareerData(root);
   const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
   const missing = ladders.filter((l) => l.size === 'field' && !rows.some((r) => r.id === l.id)).map((l) => l.id);
   if (missing.length) console.warn(`questionnaire: no interest profile in catalog/field-interests.csv for ${missing.join(', ')} (left out of the matches)`);
@@ -42,13 +61,34 @@ export function buildQuestionnaire(ctx) {
   const fields = rows.filter((r) => byId[r.id] && byId[r.id].size === 'field').map((r) => {
     const l = byId[r.id];
     const rungs = (l.rungsData.length ? l.rungsData.map((x) => x.rung) : (l.rungs || [])).filter((n) => typeof n === 'number');
-    const first = l.rungsData.filter((x) => typeof x.rung === 'number' && x.rung <= 30).slice(0, 4)
-      .map((x) => ({ rung: x.rung, title: String(x.title || ''), summary: summaryOf(x) }));
+    // First rungs: number and title only (Jordan, 6 Dec 2026).
+    const first = l.rungsData.filter((x) => typeof x.rung === 'number' && x.rung <= 30).slice(0, 6)
+      .map((x) => ({ rung: x.rung, title: String(x.title || '') }));
+    // The easiest credentials worth going for: from the lowest rungs up, at most three, never above rung 50.
+    const credentials = []; const seenCred = new Set();
+    const credRows = [
+      ...l.rungsData.filter((x) => typeof x.rung === 'number' && x.rung <= 50).flatMap((x) => (x.credentials || []).map((cr) => ({ ...cr, rung: x.rung }))),
+      ...(l.credential_crosswalk || []).filter((cr) => typeof cr.rung === 'number' && cr.rung <= 50),
+    ].sort((a, b) => a.rung - b.rung);
+    for (const cr of credRows) {
+      const name = String(cr.credential || '').trim(); const key = name.toLowerCase();
+      if (!name || seenCred.has(key) || credentials.length >= 3) continue;
+      seenCred.add(key); credentials.push({ name, issuer: String(cr.issuer || ''), rung: cr.rung });
+    }
+    // Where to meet people in the field: programs, clubs and competitions the ladder already points to.
+    const meet = []; const seenMeet = new Set();
+    for (const x of l.rungsData.filter((y) => typeof y.rung === 'number' && y.rung <= 60)) {
+      for (const w of x.ways_to_learn || []) {
+        const t = String(w.title || '').trim(); const k = t.toLowerCase();
+        if (w.kind !== 'program' || !t || seenMeet.has(k) || meet.length >= 4) continue;
+        seenMeet.add(k); meet.push({ title: t, rung: x.rung });
+      }
+    }
     return {
       id: l.id, name: l.name, family: l.family, status: l.status, kind: l.kind, holland: r.holland,
       line: plainLine(l), summary: String(l.summary || '').trim().replace(/\s+/g, ' '),
-      rungs, first, article: Boolean(l.article),
-      careers: r.careers.split(';').filter(Boolean).map((c) => ({ code: c, title: careers[c] || c })),
+      rungs, first, credentials, meet, article: Boolean(l.article),
+      careers: r.careers.split(';').filter(Boolean).map((code) => ({ title: careers[code] || code, ...(careerData[code] || {}) })),
     };
   }).sort((a, b) => a.name.localeCompare(b.name));
   const c = (name) => semantic(name, 'light');
@@ -123,9 +163,8 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 <li><strong>Research is your choice.</strong> The "Share these answers" box starts ticked; untick it and nothing is sent. When it is ticked, your browser sends the answers to First Rungs: the questionnaire version, the age band, each answer and the areas you ticked. The record holds no child number, no free text and no device or browser details. It is stored with the month it arrived, not the day or time, and without your IP address. The private repository that holds it keeps its own history of when each file was added, which only maintainers can see. Once sent, a response cannot be withdrawn, because nothing in it links it to you. With the box unticked, your answers never leave your device.</li>
 <li><strong>What research is for.</strong> To learn how children's interests relate to fields, and to improve the questions and the matching. We publish only totals and patterns, never single responses.</li>
 <li><strong>Where it is kept.</strong> In a private repository that only First Rungs maintainers can open. We keep research responses for as long as they are useful for this research and delete them when they are not.</li></ul>
-<h2 id="payments">Paying $1 for the eleven-page report</h2><p>Payment is handled by Stripe on its own page. Stripe asks for your email and card details and keeps them under <a href="https://stripe.com/privacy">its privacy policy</a>. First Rungs sees that a payment was made, not your card. Your payment is never linked to your questionnaire answers.</p>
-<h2 id="sharing">Sharing First Rungs for the eleven-page report</h2><p>The share buttons open each site's own share page with a link to firstrungs.org. First Rungs cannot see what you post, or whether you posted. The report is given on trust.</p>
-<h2>Forms</h2><p>If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>
+<h2 id="sharing">Sharing First Rungs for the eleven-page report</h2><p>The share buttons open each site's own share page with a link to firstrungs.org. To unlock the eleven-page report you paste the link to your public post. First Rungs' server looks that post up once through the site's own public service (Bluesky's public API, X's embed service, or Meta's embed service for Facebook and Threads) and checks that it links to firstrungs.org. For X, it also follows each shortened t.co link in the post one step to see where it points. The site sees a request from First Rungs' server about that post, not your device. First Rungs does not store or log the link, your account name or the post, and the check is never linked to your questionnaire answers. To limit how often one visitor can ask, the server keeps a salted hash of your network address in memory for up to a day; it is never written down. Only the fact that the report is unlocked is kept, in your browser on that device.</p>
+<h2>Forms</h2><p>If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers. If you give an email, the site may send you one thank-you message through its email service, Resend, and adds you to no mailing list.</p>
 <h2>Questions</h2><p>Open an issue on <a href="https://github.com/First-Rungs/ladders/issues">GitHub</a> or use the <a href="/contribute/">contribution forms</a>.</p>` }));
 
   return { fields: fields.length, missing };

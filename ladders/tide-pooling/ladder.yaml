@@ -1,0 +1,66 @@
+id: tide-pooling
+name: Tide Pooling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Exploring rocky shores at low tide and the life left in their pools, from finding a first sea star with an adult to planning visits from a tide table, mapping a shore's zones, identifying its organisms with a regional field guide, explaining how they survive waves and drying, and sending checked records to community science projects while leaving every rock and animal as found.
+why_it_matters: A rocky shore at low tide puts a whole marine habitat within reach of a careful learner on foot, so it is where many marine biologists start. Apps now suggest a name for a sea star or snail from a photo; the tide pooler who plans around the tide, checks that suggestion against a guide, keeps honest records and leaves the shore unharmed is the one marine science and coastal parks need.
+scope: 'Exploring the rocky intertidal zone on foot at low tide: tides and tide tables (high and low, minus tides, spring and neap tides), planning a visit with an adult from a tide table and a surf or marine forecast, the splash, high, middle and low intertidal zones, common organisms (sea anemones, sea stars, urchins, crabs, snails, limpets, chitons, barnacles, mussels, small fish and seaweeds) identified with a regional field guide, adaptations to waves and drying, the shore food web, field notes, community science (iNaturalist, sea star searches, and student shore monitoring such as LiMPETS in California, which works alongside long-term rocky shore surveys), tide pool etiquette (step on bare rock, touch gently with one wet finger or not at all, never pull an animal off a rock, turn every rock back as found, take nothing living) and the rules of marine protected areas, parks and sanctuaries. Everything happens from shore with an adult present: no rung asks the learner to enter the water, and no animals are collected, kept or handled beyond a gentle touch. Snorkeling owns in-water observation; Aquarium Keeping owns keeping marine animals; the Marine Biology field ladder above it owns survey design, seawater science, collecting and handling within a permitted project (its rung 35 Safety Gate), and marine research. The top rung meets every can-do of Marine Biology rung 20 for a rocky shore.'
+rungs:
+- slug: first-tide-pools
+  name: First Tide Pools
+- slug: tides-and-zones
+  name: Tides and Zones
+- slug: field-guide-and-adaptations
+  name: Field Guide and Adaptations
+- slug: shore-watcher
+  name: Shore Watcher
+counts_toward:
+- ladder: marine-biology
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - marine-biology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Tidepooling 101
+  publisher: California Academy of Sciences
+  url: https://calacademy.org/community-science/californias-tidepools/tidepooling-101
+  used_for: the range of beginner tide pooling (daytime low tides, footwear, never turning your back on the ocean, leaving organisms, rocks and seaweed in place, protected area rules, the main organism groups, iNaturalist and seasonal tidepool bioblitzes) behind rungs 1 to 4; cited, never copied
+- title: Tidepooling etiquette and safety
+  publisher: NOAA Olympic Coast National Marine Sanctuary
+  url: https://olympiccoast.noaa.gov/visitor/thingstodo/tidepooling.html
+  used_for: etiquette (step on bare rock, do not force an animal off a rock, put rocks back as found, no collecting for bait) and safety (returning tide, sneaker waves, slippery algae, sturdy shoes, no jumping between rocks) on rungs 1 to 4
+- title: Tidepool Activities on the Coast of Olympic National Park
+  publisher: National Park Service
+  url: https://www.nps.gov/olym/planyourvisit/tidepool-activities.htm
+  used_for: planning a visit around a low or minus tide from a tide chart, arriving before the lowest tide and leaving before a path is cut off, footing and children kept close (rungs 2 and 4)
+- title: Top 10 tips for visiting the Cabrillo tidepools
+  publisher: National Park Service (Cabrillo National Monument)
+  url: https://www.nps.gov/articles/000/cabr-tidepools-top-10-tips.htm
+  used_for: look without handling, closed-toe shoes with grip, never turning your back on the waves, visiting around the low-tide peak, staying on trails in a protected park (rungs 1 and 2)
+- title: LiMPETS (Long-term Monitoring Program and Experiential Training for Students)
+  publisher: LiMPETS network, with the National Marine Sanctuaries
+  url: https://limpets.org/
+  used_for: a student community science program in which middle and high school classes and volunteer groups count and measure rocky intertidal and sandy beach organisms for sanctuary managers (rung 4)
+- title: Tides and Currents
+  publisher: NOAA Center for Operational Oceanographic Products and Services
+  url: https://tidesandcurrents.noaa.gov/
+  used_for: official tide predictions for planning visits (rungs 2 and 4), as on Marine Biology rung 20
+- title: Marine life viewing guidelines
+  publisher: NOAA Fisheries
+  url: https://www.fisheries.noaa.gov/topic/marine-life-viewing-guidelines
+  used_for: distances from seals, sea lions and sea turtles, no touching or feeding, reporting stranded animals (rungs 1 and 4), as on Marine Biology rung 20
+- title: Ocean literacy
+  publisher: NOAA Ocean Service
+  url: https://oceanservice.noaa.gov/education/literacy.html
+  used_for: the ideas behind tides, zones and adaptations (rungs 1 to 3), as on Marine Biology rungs 0 to 30
+license: CC-BY-4.0

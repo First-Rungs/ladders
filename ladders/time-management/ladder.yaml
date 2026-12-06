@@ -1,0 +1,56 @@
+id: time-management
+name: Time Management
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: planning-a-service-project
+summary: Using time well for what matters, from following a daily routine and planning a day to planning a whole week around fixed commitments and taking charge of long assignments, rest and screen time.
+why_it_matters: School, clubs, chores, friends and rest all compete for the same hours. Learning to plan and check one's own time lowers stress, makes work less rushed and builds the habit every project, job and household depends on. Apps can remind a learner of things, but only the learner can decide what matters most and notice when a plan is not working.
+scope: 'Managing one''s own time: routines, estimating how long things take, daily and weekly plans, priorities, breaking big tasks into dated steps, tracking plan against what happened, balancing work, rest and screens, and saying no when overloaded. Running projects with others belongs to Project Management; events to Planning an Event; money to Budgeting.'
+rungs:
+- slug: daily-routine
+  name: Daily Routine
+- slug: plan-the-day
+  name: Plan the Day
+- slug: plan-the-week
+  name: Plan the Week
+- slug: own-my-time
+  name: Own My Time
+counts_toward:
+- ladder: project-management
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - project-management
+  - planning-an-event
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Visual supports for routines, schedules and transitions
+  publisher: National Center for Pyramid Model Innovations (NCPMI)
+  url: https://www.challengingbehavior.org/document/visual-supports-for-routines-schedules-and-transitions/
+  used_for: picture schedules and routine cards for young learners (rung 1)
+- title: Time management as a teen wellness tool
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://healthychildren.org/English/family-life/family-dynamics/Pages/time-management-as-a-teen-wellness-tool-less-stress-more-balance.aspx
+  used_for: choosing one's own planning tools, priorities, breaking big goals into steps, building one's own reminders and limiting screens (rungs 2 to 4)
+- title: Personal Management merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/personal-management
+  used_for: the youth bar for a prioritised to-do list, a week's schedule and a diary of plan against what happened (rungs 3 and 4; cited, never copied)
+- title: Family Media Plan
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx
+  used_for: agreeing screen time with a family (rung 4)
+- title: Project Management field ladder, rung 10
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/project-management/
+  used_for: calibration; Plan the Week meets every can-do of the field's rung 10
+license: CC-BY-4.0

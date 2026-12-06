@@ -34,11 +34,18 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
 
 ## Money and accounts
-- **Stripe account for the $1 eleven-page report** (branch `site/parent-questionnaire`). Everything else is built; the Pay $1 button stays hidden until this is done, and sharing still unlocks the report. Steps: (1) at https://dashboard.stripe.com/register create an account in First Rungs' name with your personal details (not Patrol Family's), business type "Individual / sole proprietor", statement descriptor `FIRSTRUNGS.ORG`; (2) Developers → API keys → copy the Secret key; (3) Vercel → project `ladders` → Settings → Environment Variables → add `STRIPE_SECRET_KEY` = that key, for Production → Save → Redeploy. Notes: Stripe's fee on $1 is about 33 cents (2.9% + 30¢), so each sale nets about 67 cents; selling a digital report may bring sales tax duties in some states (for legal review).
 - **Research storage** (same branch): responses go to `research/questionnaire/` in the private First-Rungs/intake repo using the existing `GITHUB_TOKEN`. If that token was made with Issues permission only, add Contents: Read and write on First-Rungs/intake (GitHub → Settings → Developer settings → Fine-grained tokens → the token → Repository permissions → Contents → Read and write → Update). Until then research sends fail quietly and nothing else breaks.
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
 - **The First Rungs app, later (nothing to do yet):** publishing the web app at firstrungs.org/app/ needs your go-ahead and a legal review first (COPPA and similar laws, the privacy notice). Store builds need an Apple Developer Program account and a Google Play Console account in First Rungs' name; steps will come when the web app is ready. See docs/FAMILY-APP.md section 11.
 - **Create the mailbox conduct@firstrungs.org** (Code of Conduct reporting address) before announcing the repo.
+- **Turn on the contributor thank-you email (Resend account; recommended: yes, free plan).** The forms now send one thank-you message, with the maintainer orientation video, to every contributor who gives an email (code in `api/_thanks.js`). It stays off until two settings exist in Vercel. Options: **A (recommended) Resend, free plan** (3,000 emails a month, 100 a day; the forms already cap themselves at 100 a day; Pro is $20 a month if ever needed). B Postmark. C Amazon SES (cheapest at volume, more setup). Steps for A, on your personal accounts, the same ones that hold the First Rungs Vercel and GitHub:
+  1. Go to resend.com/signup and sign up with your personal email.
+  2. In Resend: Domains → Add Domain → type `firstrungs.org` → Add. Resend shows three or four DNS records.
+  3. In a second tab: namecheap.com → Domain List → Manage next to firstrungs.org → Advanced DNS → Add New Record, once for each record Resend shows (same Type, Host and Value; leave TTL Automatic) → the green tick to save each. Back in Resend, press Verify DNS Records; it can take a few minutes.
+  4. In Resend: API Keys → Create API Key → name `firstrungs-forms`, permission Sending access, domain firstrungs.org → Add → copy the key (shown once).
+  5. vercel.com → project `ladders` → Settings → Environment Variables. Add `RESEND_API_KEY` = the key you copied (tick Sensitive), Environment Production. Add `THANKS_FROM` = `First Rungs <thanks@firstrungs.org>`, Environment Production. Save.
+  6. Deployments → the ⋯ menu on the newest Production deployment → Redeploy.
+  Replies go nowhere until a firstrungs.org mailbox exists; once conduct@ or another mailbox is set up, add `THANKS_REPLY_TO` with that address the same way.
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).
 
 ## Safety Gates

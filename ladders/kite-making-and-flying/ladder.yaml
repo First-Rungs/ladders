@@ -1,0 +1,104 @@
+id: kite-making-and-flying
+name: Kite Making and Flying
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Flying, building and tuning kites, from a first ready-made kite launched
+  with a helper, through reading the wind, building a sled or diamond kite
+  and trimming its bridle and tail by fair test, to steering a two-line kite
+  through the wind window, always on a safe site in safe weather.
+why_it_matters: >
+  A kite is an aircraft held in place by its line, so it shows lift, drag,
+  weight and the angle of attack on any windy afternoon. Reading the wind,
+  building to a plan and changing one thing at a time are habits that
+  engineers, pilots and weather observers use every day.
+scope: >
+  Single-line kites flown and landed, the wind and weather as a flyer reads
+  them, sled and diamond kites built from a plan, bridles, tails and the
+  forces on a kite tested by fair test and logged, and two-line (dual-line)
+  sport kites steered through the wind window. Left out: power kites and
+  traction kiting (kite buggies, kite boarding and kitesurfing), which pull a
+  person and need certified instruction; kite fighting with cutting line;
+  kite aerial photography and lifting payloads; paper airplanes and gliders
+  (Paper Airplanes); model rockets (Aerospace Engineering 15 and Model
+  Rocketry); weather science (Weather Observing and Meteorology).
+  Counting: field rungs are cumulative (the Brick Building and RC Cars
+  reviews). The kite rungs meet the Aerospace Engineering rung 10 can-dos on
+  the four forces and on hobby knife and glue use, but not the paper planes
+  and balloon rockets of rungs 0 and 5, the elevator, rudder and ailerons
+  shown on a model, or the kit glider of rung 10. Rather than repeat Paper
+  Airplanes, rung 5 lists Aerospace Engineering rung 10 as a prerequisite,
+  reached for example through Paper Airplanes, as RC Cars lists Mechanical
+  Engineering 20 on its top rung. Finishing this ladder with that
+  prerequisite counts toward Aerospace Engineering rung 10. Rungs 1 to 4 are
+  open to any learner. No higher field rung is met: rung 15 is model
+  rocketry. Mapping in the dossier.
+  Safety: an adult checks every flying site with the learner and stays
+  nearby whenever the learner flies, at every rung; no flying near overhead
+  power lines, roads or airports, or when thunder is heard; no wire,
+  metal-coated, carbon or glass-coated line; small kites only, well under the
+  five-pound weight at which the operating limits, notice and marking rules
+  for kites in 14 CFR Part 101 begin (its rule against flying in a way that
+  endangers people or property covers kites of any weight); gloves and a
+  clear line area for two-line kites.
+rungs:
+  - slug: first-flights
+    name: First Flights
+  - slug: reading-the-wind
+    name: Reading the Wind
+  - slug: building-a-kite
+    name: Building a Kite
+  - slug: bridles-tails-and-forces
+    name: Bridles, Tails and the Four Forces
+  - slug: two-line-kites
+    name: Two-Line Kites
+counts_toward:
+  - ladder: aerospace-engineering
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - paper-airplanes
+  feeds:
+    - aerospace-engineering
+    - weather-observing
+    - meteorology
+    - engineering-design-process
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Kites (Beginner's Guide to Aeronautics)
+    publisher: NASA Glenn Research Center
+    url: https://www.grc.nasa.gov/www/k-12/airplane/kite1.html
+    used_for: the forces on a kite, which are the forces on an airplane except thrust (rungs 1 and 4; cited, never copied)
+  - title: Kite Safety (Beginner's Guide to Aeronautics)
+    publisher: NASA Glenn Research Center
+    url: https://www.grc.nasa.gov/www/k-12/airplane/kitesafe.html
+    used_for: power lines, roads, trees and houses, open fields (rungs 1 and 2)
+  - title: Kite Safety
+    publisher: American Kitefliers Association
+    url: https://www.kite.org/about-kites/kite-safety/
+    used_for: no wire or metallic line, dry line and no stormy weather, airports, gloves for larger kites, lines away from bystanders (rungs 1, 2, 3 and 5)
+  - title: 14 CFR Part 101, Moored Balloons, Kites, Amateur Rockets and Unmanned Free Balloons
+    publisher: US Federal Aviation Administration (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-101
+    used_for: the five-pound threshold (101.1(a)(2)), hazardous operations, which apply to kites of any weight (101.7), and the limits, notice and marking rules for kites above it (101.13 to 101.17); the airport and height rules of the safety notes
+  - title: Beaufort Wind Scale
+    publisher: National Weather Service (NOAA), Miami office
+    url: https://www.weather.gov/mfl/beaufort
+    used_for: estimating wind strength from leaves, twigs and flags (rung 2)
+  - title: Lightning Safety
+    publisher: National Weather Service (NOAA)
+    url: https://www.weather.gov/safety/lightning
+    used_for: going indoors at the first thunder (rungs 1 and 2)
+  - title: Aerospace Engineering (field ladder), rungs 0 to 20
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/aerospace-engineering
+    used_for: choosing counts_toward (rung 10) and the cumulative check
+license: CC-BY-4.0
