@@ -16,11 +16,12 @@ why_it_matters: >
   the same.
 who_masters:
   summary: >
-    People who master software development tend to try new approaches, dig
-    into why code behaves as it does, and make progress on problems that start
-    out unclear. The work is investigative and orderly, building and testing
-    systems with care, and it rewards achievement and the freedom to work
-    independently. Each of these habits grows with practice on the rungs.
+    People who master software development tend to look for a cleaner way to
+    build each feature, trace a bug to its cause rather than guess, and make
+    progress on problems that start out unclear. The work is investigative and
+    orderly, building and testing systems with care, and it rewards
+    achievement and the freedom to work independently. Each of these habits
+    grows with practice on the rungs.
   habits:
     - habit: Trying new ways
       work_style: 1.D.1.a
@@ -30,7 +31,7 @@ who_masters:
       how_it_grows: "At rung 30 the learner reads error messages to find the cause, and at rung 80 diagnoses problems in a live service from data."
     - habit: Working without a full answer
       work_style: 1.D.1.d
-      how_it_grows: "At rung 60 the learner fixes bugs in code other people wrote, and at rung 90 plans large, unclear projects so value lands early."
+      how_it_grows: "At rung 60 the learner turns a vague request into written requirements and confirms them with the person asking, and at rung 90 plans large, unclear projects so value lands early."
     - habit: Attention to detail
       work_style: 1.D.3.b
       how_it_grows: "From rung 40 the learner protects a project with automated tests, and at rung 70 reviews other people's code well."

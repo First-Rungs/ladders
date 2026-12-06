@@ -17,16 +17,16 @@ why_it_matters: >
   safe.
 who_masters:
   summary: >
-    People who master mechanical engineering tend to try new designs, dig into
-    how machines behave, and hold their work to a high standard. The work is
-    hands-on and investigative, building, measuring and analysing real
-    machines, and it rewards safe, well-supported work and the chance to work
-    independently. Each of these habits grows with practice on the rungs, from
-    the first simple machine on.
+    People who master mechanical engineering tend to look for better ways to
+    make a machine do its job, measure and analyse how it behaves, and hold
+    their work to a high standard. The work is hands-on and investigative,
+    building, measuring and analysing real machines, and it rewards steady,
+    well-supported work and the chance to work independently. Each of these
+    habits grows with practice on the rungs, from the first simple machine on.
   habits:
     - habit: Trying new ways
       work_style: 1.D.1.a
-      how_it_grows: "At rung 5 the learner tries again after a build fails, and at rung 30 takes an original device from a stated problem to a tested, improved prototype."
+      how_it_grows: "At rung 5 the learner changes one part of a model to make it do something new, and at rung 30 takes an original device from a stated problem to a tested, improved prototype."
     - habit: Digging deeper
       work_style: 1.D.1.c
       how_it_grows: "At rung 20 the learner measures a throwing machine one variable at a time to explain how it behaves, and at rung 25 takes apart, repairs and tunes a real small machine."

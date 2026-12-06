@@ -16,12 +16,12 @@ why_it_matters: >
   everyone else's work.
 who_masters:
   summary: >
-    People who master artificial intelligence tend to try new approaches, dig
-    into why a model behaves as it does, and keep working when the data is
-    messy and the answer is unclear. The days are spent investigating and
-    testing, with careful and orderly records, and the work rewards results
-    that can be shown to hold up. Each of these habits grows on the rungs
-    through practice.
+    People who master artificial intelligence tend to experiment with new ways
+    to train and test a model, look into why it behaves as it does, and keep
+    working when the data is messy and the answer is unclear. The days are
+    spent investigating and testing, with careful and orderly records, and the
+    work rewards results that can be shown to hold up. Each of these habits
+    grows on the rungs through practice.
   habits:
     - habit: Trying new ways
       work_style: 1.D.1.a
@@ -31,13 +31,13 @@ who_masters:
       how_it_grows: "At rung 20 the learner learns how machines take in the world as numbers, and at rung 60 follows neural networks down to the math instead of treating them as a black box."
     - habit: Working without a full answer
       work_style: 1.D.1.d
-      how_it_grows: "From rung 50 the learner works with real, messy data and says plainly where a model falls short, and at rung 70 watches a model in use for drift as conditions change."
+      how_it_grows: "From rung 50 the learner works with real, messy data and says plainly where a model falls short, and at rung 70 puts a model into use and explains how they would notice the real data drifting from the training data."
     - habit: Attention to detail
       work_style: 1.D.3.b
-      how_it_grows: "From rung 0 the learner checks what an AI tool says, and at rung 40 keeps test data separate and reads each mistake the model makes."
+      how_it_grows: "From rung 0 the learner checks what an AI tool says, and at rung 40 keeps test data separate and looks for the pattern in the mistakes the model makes."
     - habit: Honesty in the work
       work_style: 1.D.3.d
-      how_it_grows: "At rung 50 the learner beats a baseline honestly, and at rung 80 measures unfair gaps and says \"not yet\" when the evidence calls for it."
+      how_it_grows: "At rung 50 the learner writes an honest note of what their model cannot do, and at rung 80 measures unfair gaps without hiding the trade-off and recommends holding back a system the evidence says is not safe enough."
   basis:
     method: onet-careers
     onet_release: "31.0"

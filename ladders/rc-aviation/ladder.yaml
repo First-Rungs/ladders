@@ -18,31 +18,29 @@ why_it_matters: >
 who_masters:
   summary: >
     People who master radio-controlled aviation tend to think before acting,
-    attend to every detail of setup and flight, and keep composed when a
-    flight goes wrong. The work is hands-on, building and flying real
-    aircraft, and it rewards good support from coaches and the freedom to work
-    on one's own designs. These habits are built on the rungs through
-    practice, from the first trimmed glider on.
+    attend to every detail of setup and trim, and keep composed when a flight
+    goes wrong. The field is hands-on, joining design and building at the bench
+    with flying at a club field and in contests, and it rewards people who test
+    their ideas in the air and learn from each crash. These habits are built on
+    the rungs through practice, from the first trimmed glider on.
   habits:
     - habit: Thinking before acting
       work_style: 1.D.3.a
-      how_it_grows: "At rung 30 the learner checks the aircraft before every flight and knows what to do when something fails, and at rung 70 calls a stop when something is unsafe."
+      how_it_grows: "At rung 30 the learner checks the aircraft before every flight and knows what to do when something fails, and at rung 70 stops a flight or test that looks unsafe, even when the team is pressing to go."
     - habit: Attention to detail
       work_style: 1.D.3.b
-      how_it_grows: "At rung 10 the learner trims a glider one change at a time, and at rung 40 sets a plane up to its plan."
+      how_it_grows: "At rung 10 the learner trims a glider with small adjustments until it glides straight, and at rung 40 sets a plane's balance point, control throws and rates as the plan calls for."
     - habit: Trusting practised skill
       work_style: 1.D.1.g
       how_it_grows: "After flying with a coach on the buddy box at rung 20, the learner solos a trainer at rung 30 on the strength of that practice, and at rung 50 flies a first contest."
     - habit: Keeping composure
       work_style: 1.D.4.b
-      how_it_grows: "At rung 40 the learner treats each crash as something to learn from, and at rung 70 writes and defends a design report under questions."
+      how_it_grows: "At rung 20 the learner hands control back to the coach the moment they are asked, without arguing, and at rung 40 finds the real cause of a crash and fixes it before flying again."
     - habit: Steady under pressure
       work_style: 1.D.4.a
-      how_it_grows: "From rung 50 the learner flies a sequence or task in front of a judge, and at rung 80 flies in a top national class."
+      how_it_grows: "From rung 50 the learner flies a contest sequence or soaring task in a sanctioned contest, and at rung 80 flies in a top national class."
   basis:
-    method: onet-careers
-    onet_release: "31.0"
-    careers: [53-2012.00, 49-3011.00, 17-2011.00, 17-3021.00, 53-2021.00, 17-1022.00]
+    method: authored
 scope: >
   Radio-controlled fixed-wing aircraft and gliders, with helicopters and
   multirotors where the same design, setup and flying skills apply: design,

@@ -21,9 +21,9 @@ who_masters:
     People who master cybersecurity tend to act with integrity, dig into how
     systems can fail, try new approaches, and keep working when the picture is
     incomplete. The work is investigative and exact, often following set
-    procedures and careful records, and it rewards steady, secure work that
-    protects other people. Each of these habits is practised and built on the
-    rungs, from the first strong passphrase on.
+    procedures and careful records, and it offers steady, secure employment
+    and a sense of accomplishment. Each of these habits is practised and built
+    on the rungs, from the first strong passphrase on.
   habits:
     - habit: Honesty in the work
       work_style: 1.D.3.d
@@ -39,7 +39,7 @@ who_masters:
       how_it_grows: "At rung 40 the learner hardens computers against a checklist, and at rung 60 checks what automated tools and AI assistants conclude against the evidence."
     - habit: Working without a full answer
       work_style: 1.D.1.d
-      how_it_grows: "At rung 60 the learner follows an incident from a first alert, before its cause is known, through to lessons learned, and at rung 80 leads a response."
+      how_it_grows: "At rung 60 the learner defends a live practice network and hunts an intruder whose path is not yet known, and at rung 80 leads an authorized assessment or a response."
   basis:
     method: onet-careers
     onet_release: "31.0"

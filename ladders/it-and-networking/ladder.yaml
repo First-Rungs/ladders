@@ -10,10 +10,10 @@ who_masters:
   summary: >
     People who master IT and networking tend to dig into how systems connect,
     start useful work before being asked, and keep careful records so others
-    can rely on what they build. The work is hands-on, orderly and procedure-
-    based, solving real problems for the people who depend on the systems, and
-    it rewards steady, secure conditions and seeing a problem fixed. Each of
-    these habits is built on the rungs through practice.
+    can rely on what they build. The work is hands-on, orderly and based on
+    procedures, solving real problems for the people who depend on the
+    systems, and it rewards steady, secure conditions and seeing a problem
+    fixed. Each of these habits is built on the rungs through practice.
   habits:
     - habit: Digging deeper
       work_style: 1.D.1.c
@@ -26,7 +26,7 @@ who_masters:
       how_it_grows: "At rung 20 the learner keeps notes on what fixed each problem, and at rung 60 plans addresses and documents every part of a small network."
     - habit: Following through
       work_style: 1.D.3.c
-      how_it_grows: "At rung 40 the learner works through a ticket list for a group of users, and at rung 50 knows when to escalate a problem rather than leave it."
+      how_it_grows: "At rung 40 the learner works through a ticket list for a group of users, and at rung 50 escalates a problem outside their authority rather than guessing."
     - habit: Honesty in the work
       work_style: 1.D.3.d
       how_it_grows: "From rung 40 the learner respects the privacy of other people's accounts, and at rung 70 owns their mistakes openly."

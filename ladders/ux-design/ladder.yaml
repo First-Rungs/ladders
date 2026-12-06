@@ -32,13 +32,13 @@ who_masters:
       how_it_grows: "From rung 0 the learner watches people closely to see where a design confuses them, and at rung 20 interviews people and writes down what they actually said."
     - habit: Adjusting to change
       work_style: 1.D.1.f
-      how_it_grows: "At rung 10 the learner changes a paper prototype when it does not work, and at rung 60 measures whether a change helped."
+      how_it_grows: "At rung 10 the learner changes a paper prototype when it does not work, and at rung 30 turns test findings into changes and tests the design again."
     - habit: Working without a full answer
       work_style: 1.D.1.d
       how_it_grows: "At rung 50 the learner takes a project for a real client from research to handoff, and at rung 100 leads teams on open problems."
     - habit: Attention to detail
       work_style: 1.D.3.b
-      how_it_grows: "At rung 30 the learner checks a design against known heuristics and basic accessibility, and at rung 70 makes accessibility part of every release."
+      how_it_grows: "At rung 30 the learner checks a design against known heuristics and basic accessibility, and at rung 70 reviews a product flow with keyboard, screen reader and zoom and works with engineers to fix what fails."
   basis:
     method: onet-careers
     onet_release: "31.0"
