@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Ladder Factory: Aviation Maintenance 1.0.0 (branch ladder/aviation-maintenance)
+- Queue empty of unclaimed items, so the Factory took the next catalog priority-2 ladder not reserved by ops/parallel-200: aviation-maintenance (queue item 66). 14 rungs (finer 25, 35, 75), 67 can-dos; FAA A&P certificate at 75, CAET at 60, CAET-Advanced, A&P apprenticeship and EASA Part-66 B1/B2 at 80, Part-66 C at 90, Inspection Authorization judgment at 100. First job at 50 (helper, apprentice). Existing icon used. field-interests row (RCI) and three careers added.
+- Independent Review (docs/reviews/aviation-maintenance.md): FIX AND RESUBMIT (stale AET credential, ungated rung 70 test-range can-do, missing Safety Gates item), fixed once, then PASS. Nine Safety Gates added to ops/FOR-JORDAN.md for Jordan.
+- Web use: about 20 content fetches and 3 searches across drafting and review, plus scripted status checks on cited links.
+
 ## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
 
 - Every running-text block (ledes, steps, notes, founder note, search box and results, quiz panels, videos, charts, dialogs, the climb card) now stops at one measure, `--layout-measure` (680px). The old 560, 640 and 720 widths and the home measure token are gone; diagrams and stat lines use the content column.
