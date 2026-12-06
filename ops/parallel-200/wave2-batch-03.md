@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [x] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife) — [#449](https://github.com/First-Rungs/ladders/pull/449), review PASS WITH FIXES
 5. [x] `tide-pooling` Tide Pooling (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** tides and waves; leave animals in place) — [#467](https://github.com/First-Rungs/ladders/pull/467), review PASS WITH FIXES
 6. [x] `aquarium-keeping` Aquarium Keeping (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** electricity and water) — [#483](https://github.com/First-Rungs/ladders/pull/483), review PASS WITH FIXES
-7. [ ] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest)
+7. [x] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest) — [#497](https://github.com/First-Rungs/ladders/pull/497), review PASS WITH FIXES
 8. [ ] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs)
 9. [ ] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law)
 10. [ ] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals)
@@ -59,6 +59,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `aquarium-keeping`: ICON-MAP row `aquarium-keeping,aquarium-keeping`; add it to `related_ladders.feeds` on marine-biology. Once the test-kit ruling is made, align marine-biology rung 15 safety note.
 
+- `snorkeling`: ICON-MAP row `snorkeling,snorkeling`; add it to `related_ladders.feeds` on marine-biology.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -72,3 +74,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `tide-pooling`: [#467](https://github.com/First-Rungs/ladders/pull/467), PASS WITH FIXES; counts toward marine-biology 20; no new Safety Gate; 12 web calls
 
 - `aquarium-keeping`: [#483](https://github.com/First-Rungs/ladders/pull/483), PASS WITH FIXES; counts toward marine-biology 15; test-kit consistency ruling held; 11 web calls
+
+- `snorkeling`: [#497](https://github.com/First-Rungs/ladders/pull/497), PASS WITH FIXES; counts toward marine-biology 20 (aquatics not fully met, dropped); entry prerequisite swimming deep-water-swimmer; no new Safety Gate; 12 web calls
