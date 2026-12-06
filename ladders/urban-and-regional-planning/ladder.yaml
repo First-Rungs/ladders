@@ -1,0 +1,193 @@
+id: urban-and-regional-planning
+name: Urban and Regional Planning
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: urban-and-regional-planning
+summary: >
+  Planning how towns, cities and regions use land and move people: from
+  mapping one's own neighborhood and checking a walk to school with a parent,
+  to following a planning meeting, making GIS maps from public data, working
+  in a planning office, and, at master level, framing, defending and carrying
+  out a comprehensive, regional or transportation plan the way a top graduate
+  of an accredited master's program in planning does.
+why_it_matters: >
+  Where homes, schools, shops, parks and roads go shapes daily life for
+  decades. Software now drafts maps, checks site plans against codes and
+  summarizes public comments; young people who can judge that work, hear
+  every part of a community fairly and weigh the trade-offs are needed to
+  direct it.
+who_masters:
+  summary: >
+    People who master planning tend to be comfortable starting work before
+    every fact is in, to look for new ways to solve old problems in a place
+    and to keep asking why it works as it does. They usually check details
+    closely, are honest about what their data shows, and work well with the
+    many people a plan affects. The rungs build each of these habits through
+    practice, from a walk audit with a parent to a plan for a whole region.
+  habits:
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: The learner says what a map's data cannot show at 30, writes the limits of a projection at 60 and states the uncertainties of each scenario at 90.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: The learner designs a park around what others want at 20, offers three options for a route study at 40 and frames a city's problem afresh at 100.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks why the shops sit on one street at 15, reads the staff summary behind an agenda item at 25 and analyzes a past land-use case from public records at 60.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner reports every side of a meeting fairly at 25, keeps unwelcome survey answers in the summary at 40 and holds to a professional judgment under pressure at 100.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner marks each problem on a walk audit at 10, cites every source on a staff map at 50 and checks automated code reviews against the code at 80.
+  basis: {method: onet-careers, onet_release: "31.0", careers: [19-3051.00, 19-3099.01, 53-6041.00]}
+workforce_entry:
+  rung: 70
+  roles: ["planning technician", "planning assistant"]
+  basis:
+    method: job-data
+    note: "Rung 70 is the work of a strong graduate of an accredited bachelor's program in planning, which can lead to a first job as a planning technician, though many planner posts ask for a master's degree. Working as an assistant planner who reviews applications and drafts plans is rung 80."
+    sources:
+      - title: "19-3051.00 - Urban and Regional Planners"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-3051.00
+scope: >
+  Urban and regional planning as a field: land use and zoning, comprehensive
+  (general) plans and their tools (zoning ordinances, subdivision rules,
+  capital improvement programs), transportation planning, housing and
+  community development, regional planning and metropolitan planning
+  organizations, environmental and hazard planning as it shapes land use,
+  planning history, theory, law and ethics, public engagement and
+  facilitation, planning data, GIS and analysis, and implementation and
+  funding. The low rungs use real things a learner can do at home, at school,
+  in a club or on a visit: mapping their own neighborhood, a walk audit with
+  a parent, noticing land uses and finding the zoning map, planning a park,
+  following a planning meeting with a parent, a first GIS map from public
+  data, and team work through the Future City Competition or a youth advisory
+  council. The middle and top rungs follow accredited bachelor's and master's
+  programs in planning (the Planning Accreditation Board's knowledge, skills
+  and values areas) and the American Planning Association's AICP pathway.
+  Neighbouring ladders: Civics and Government owns how government works and
+  public meetings in general (its rung 40), and this ladder adds the
+  land-use case and its records; Civil Engineering owns the design of roads,
+  water systems and structures and also uses Future City (its rung 40), so
+  rung 40 here points to the same competition from the planning side;
+  Architecture owns the design of buildings; Environmental Science owns
+  environmental measurement and its science; Map and Compass is a skill
+  ladder for reading maps outdoors. Geography, GIS and Mapping, Surveying,
+  Landscape Architecture, Public Administration and Real Estate are
+  catalogued fields this ladder points toward; GIS here is a planning tool,
+  not the whole of GIS.
+  Political neutrality: no can-do favours any party, position or outcome on a
+  land-use or transportation question. Mentors judge accuracy, fairness,
+  method and conduct, never the side taken.
+  Safety and privacy: on rungs 0 to 30 every walk and street count happens
+  with a parent, from the sidewalk; photographs show streets and buildings,
+  not people; home maps are the family's own and are not posted. Online GIS
+  follows each platform's own account rules (the approved Esports and Game
+  Development pattern): school- or parent-managed accounts, or software that
+  needs no account; Esri's no-cost public accounts are for adults. No map
+  shows where any child lives, studies or travels, the
+  learner's own included. Public comment is never required, and a parent
+  agrees first while the learner is a minor. Surveys at rung 40 are
+  anonymous and run through an adult-led group (Entrepreneurship rung 30).
+  Rung 50 is a Safety Gate for the first fieldwork in the public
+  right-of-way and the first handling of residents' information, as a
+  supervised intern or program student. The ladder gives no legal advice.
+  Placement: most U.S. states do not license planners (New Jersey does,
+  through its own board). Anyone who is a member of the American Planning
+  Association may take the AICP exam and become an AICP Candidate; full AICP
+  certification then needs professional planning experience, two years after
+  a PAB-accredited master's degree, three after a PAB-accredited bachelor's,
+  and more with other degrees. So the accredited bachelor's sits at 70, AICP
+  Candidate at 90 and the accredited master's at 100.
+  Beyond 100 (a note, not a rung): full AICP certification, the New Jersey
+  professional planner license, directing a city or
+  regional planning agency, and doctoral research and teaching in planning.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [civics-and-government, map-and-compass]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Future City Competition, competing team member
+    issuer: Future City (a National Engineers Week program)
+    rung: 40
+    url: https://futurecity.org/
+    note: A team designs a city of the future, researches one problem and builds a scale model; the same credential sits at rung 40 of Civil Engineering. Signals the team planning can-dos at 40 here. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in planning from a PAB-accredited program
+    issuer: Planning Accreditation Board (accredits the program)
+    rung: 70
+    url: https://www.planningaccreditationboard.org/accredited-programs/all/
+    note: Knowledge depth for rung 70; the rung also needs the studio and internship on its page. A PAB-accredited bachelor's shortens the experience full AICP needs to three years. Proposal until a maintainer confirms.
+  - credential: AICP Candidate (passed the AICP exam)
+    issuer: American Institute of Certified Planners (American Planning Association)
+    rung: 90
+    url: https://www.planning.org/certification
+    note: APA membership is the only requirement to sit the exam, so students may take it; passing makes the member an AICP Candidate while they gain experience. Signals the knowledge can-dos of rungs 80 and 90, not the project work. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in planning from a PAB-accredited program (MUP, MCP, MURP or similar)
+    issuer: Planning Accreditation Board (accredits the program)
+    rung: 100
+    url: https://www.planningaccreditationboard.org/accredited-programs/all/
+    note: Rung 100 also needs the demonstrated work on its page. Full AICP certification needs two years of professional planning experience after a PAB-accredited master's degree, so it sits past 100. Proposal until a maintainer confirms.
+sources:
+  - title: One Path to AICP
+    publisher: American Planning Association
+    url: https://www.planning.org/certification
+    used_for: the AICP exam, AICP Candidate status and the experience assessment (rungs 80 to 100 and past 100); no wording reused
+  - title: AICP eligibility
+    publisher: American Planning Association
+    url: https://planning.org/certification/eligible
+    used_for: placing AICP Candidate at 90 and full AICP past 100 (experience years by degree)
+  - title: About the Planning Accreditation Board
+    publisher: Planning Accreditation Board
+    url: https://www.planningaccreditationboard.org/about-us/
+    used_for: accredited bachelor's and master's programs (rungs 70 and 100); PAB's sponsors (ACSP, APA, AICP)
+  - title: PAB knowledge components (as summarized by a PAB-accredited program)
+    publisher: San Jose State University, Urban and Regional Planning
+    url: https://sjsu.edu/urbanplanning/graduate-programs/masters-in-urban-planning/pab-knowledge.php
+    used_for: defining rungs 60 to 100 (general planning knowledge, planning skills, values and ethics areas); no wording reused
+  - title: Urban and Regional Planners, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm
+    used_for: entry education (master's or accredited bachelor's), internships at 50 and 70, and the New Jersey license note
+  - title: Walkability checklist
+    publisher: U.S. National Highway Traffic Safety Administration (host)
+    url: https://www.nhtsa.gov/sites/nhtsa.gov/files/8015-walkabilitychecklistforyouth.pdf
+    used_for: the walk audit at rung 10 (room to walk, crossings, driver behavior, pleasantness)
+  - title: Mapping software for K-12 instruction
+    publisher: Esri
+    url: https://www.esri.com/en-us/industries/k-12-education/schools-software
+    used_for: school-managed GIS accounts at rung 30 and the note that its no-cost public accounts are for adults
+  - title: Lincoln Institute of Land Policy
+    publisher: Lincoln Institute of Land Policy
+    url: https://www.lincolninst.edu/
+    used_for: land policy, land value and fiscal topics at rungs 60 to 100 (pointer only)
+  - title: Future City Competition
+    publisher: Future City, a National Engineers Week program (DiscoverE)
+    url: https://futurecity.org/
+    used_for: team planning at rung 40 (shared with Civil Engineering rung 40)
+  - title: Urban and Regional Planners; Transportation Planners
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-3051.00
+    used_for: the catalog careers and calibration of rungs 50 to 100
+  - title: Civics and Government field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/civics-and-government/
+    used_for: the boundary on public meetings and political neutrality (its rung 40 and scope)
+  - title: Civil Engineering field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/civil-engineering/
+    used_for: Future City placement and the traffic and site-visit safety notes followed at rungs 10 and 50
+  - title: "merit badge: Citizenship in the Community"
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-community/
+    used_for: a youth program that includes attending a public meeting, cited as a source only
+license: CC-BY-4.0

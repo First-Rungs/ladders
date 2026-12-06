@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [15-1254.00, 15-1255.00, 15-1252.00, 15-1253.00, 15-1212.00, 15-1242.00]
+workforce_entry:
+  rung: 60
+  roles: ["junior web developer", "apprentice web developer"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the level of readiness for a first web developer job or apprenticeship. Shipping production web features as a professional on a team is rung 70."
 scope: >
   Building for the web platform: HTML, CSS and JavaScript in the browser, how
   the web works (HTTP, browsers, servers), responsive layout, front-end

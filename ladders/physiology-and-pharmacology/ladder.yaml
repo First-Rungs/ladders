@@ -7,6 +7,16 @@ version: 1.0.0
 icon: biology
 summary: How the living body works and how medicines and other chemicals act on it, from noticing a heartbeat and staying safe around medicines to measuring the body, designing experiments, reading the research and leading original studies in physiology, pharmacology or toxicology at master level.
 why_it_matters: Every medicine, vaccine and safety limit on a chemical rests on people who study how organs, cells and molecules work together and what happens when a drug or a poison enters the body. AI tools now screen molecules and summarise papers at great speed, so the field rewards people who can design a fair experiment, judge evidence and risk honestly, respect the people and animals in research and explain what the results mean.
+workforce_entry:
+  rung: 70
+  roles: ["research technician", "laboratory technician", "research assistant"]
+  basis:
+    method: job-data
+    note: "Rung 70 is a degree-level grasp of physiology, pharmacology and toxicology with a completed final-year project, which is what entry laboratory technician jobs most often ask for, so a typical first hire starts here. Leading a study as a graduate researcher is rung 80."
+    sources:
+      - title: "Biological Technicians (19-4021.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-4021.00
 scope: 'Physiology (how cells, tissues, organs and systems work and keep the body in balance), pharmacology (how drugs act on the body and how the body handles drugs: receptors, dose and response, absorption to excretion, drug discovery and development) and toxicology (how chemicals cause harm and how safe limits are set), as research sciences. It covers measuring the body, experimental design, lab and data skills, reading and writing research, and the ethics of work with people and animals. It never teaches a dose, a prescription or how to give a medicine. Treating patients belongs to Medicine, Nursing and the other health ladders; dispensing medicines to Pharmacy; the wider life sciences to Biology; chemical lab work in depth to Chemistry.'
 rungs:
 - 0
