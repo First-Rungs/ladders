@@ -17,7 +17,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [x] `fashion-design` Fashion Design (field, authored; Arts; parent of: fashion-sketching, tie-dye, cosplay; youth sources: 4-H: Sewing) — [PR #473](https://github.com/First-Rungs/ladders/pull/473), review: PASS WITH FIXES
 6. [x] `fashion-sketching` Fashion Sketching (skill, authored; Arts; counts toward: fashion-design (this batch)) — [PR #493](https://github.com/First-Rungs/ladders/pull/493), review: PASS WITH FIXES
 7. [x] `tie-dye` Tie-Dye and Fabric Dyeing (skill, authored; Arts; counts toward: fashion-design (this batch), fiber-arts; **likely Safety Gate:** dyes and fixers; gloves) — [PR #514](https://github.com/First-Rungs/ladders/pull/514), review: PASS WITH FIXES
-8. [~] `cosplay` Cosplay (skill, authored; Arts; counts toward: fashion-design (this batch); **likely Safety Gate:** hot glue and foam tools; events with strangers) — PR #538
+8. [x] `cosplay` Cosplay (skill, authored; Arts; counts toward: fashion-design (this batch); **likely Safety Gate:** hot glue and foam tools; events with strangers) — [PR #538](https://github.com/First-Rungs/ladders/pull/538), review: PASS WITH FIXES
 9. [ ] `embroidery` Embroidery and Cross-Stitch (skill, authored; Arts; counts toward: fiber-arts)
 10. [ ] `jewelry-making` Jewelry Making (field, authored; Trades & making; parent of: friendship-bracelets, beading; **likely Safety Gate:** torches and soldering at higher rungs)
 11. [ ] `friendship-bracelets` Friendship Bracelets (skill, authored; Trades & making; counts toward: jewelry-making (this batch), fiber-arts)
