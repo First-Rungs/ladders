@@ -75,6 +75,19 @@ export const FORMS = {
       expertise: { label: 'Your connection to this credential', type: 'textarea', required: true, max: 3000, hint: 'For example "I run this program". Published with your mapping.' },
     },
   },
+  youtube: {
+    path: 'youtube',
+    title: 'Be featured on the First Rungs YouTube channel',
+    lede: 'First Rungs plans short videos in which practitioners explain what it takes to reach master level in their field. Tell us you would like to take part. Nothing is recorded or published without your agreement, and no date is promised yet.',
+    issueTitle: (d) => `[YouTube feature] ${d.ladderName}`,
+    labels: ['youtube-feature'],
+    fields: {
+      ladder: { label: 'Your field', type: 'ladder', required: true, hint: 'The ladder closest to the field you practice.' },
+      work: { label: 'Your work in this field', type: 'textarea', required: true, max: 3000, hint: 'Work, training, credentials, years doing or teaching it. Plain words are fine. Published with your note.' },
+      topic: { label: 'What you could explain or show on camera', type: 'textarea', required: true, max: 3000, hint: 'For example what separates a beginner from a master, or a task the field\'s first jobs no longer teach.' },
+      profile_url: { label: 'A public professional page', type: 'url', max: 500, private: true, hint: 'Such as a LinkedIn profile or your firm\'s page, starting with https://. Kept private.' },
+    },
+  },
   adopt: {
     path: 'adopt',
     page: 'adopt',

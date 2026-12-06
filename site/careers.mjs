@@ -54,7 +54,17 @@ const singularTitle = (t) => {
   return [parts.map((p, i) => (i ? (job[i] && job[i - 1] ? ' or ' : ' and ') : '') + (job[i] ? sing(p) : p)).join('') + tail, ...rest].join(', ');
 };
 
+// One computation per build: the home page (Field of the week), /contribute/ (needs ranking) and the career pages share it.
+const PROFILES = new WeakMap();
 export function careerProfiles({ root, byId }) {
+  const key = PROFILES.get(byId);
+  if (key && key.root === root) return key.data;
+  const data = careerProfilesOnce({ root, byId });
+  PROFILES.set(byId, { root, data });
+  return data;
+}
+
+function careerProfilesOnce({ root, byId }) {
   const dir = path.join(root, 'catalog', 'career-profiles');
   if (!fs.existsSync(path.join(dir, 'pilot.json'))) return null;
   const pilot = JSON.parse(fs.readFileSync(path.join(dir, 'pilot.json'), 'utf8'));

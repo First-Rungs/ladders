@@ -2,6 +2,8 @@
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import { ladderNeeds, needsTable } from './needs-contributors.mjs';
+import { readFow, currentFow, fowSection } from './field-of-week.mjs';
+import { careerProfiles } from './careers.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -618,6 +620,19 @@ const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" ar
 <p class="hint">${ADOPTERS_HINT}</p>
 <p><a href="/apps/">See the apps built on First Rungs</a></p></section>`;
 
+// Ladders needing contributors (site/needs-contributors.mjs), used by the Field of the week and /contribute/.
+const NEEDS = ladderNeeds({ root, ladders, byId });
+// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv, docs/GROWTH.md): the row whose week has started.
+const fowBand = (() => {
+  const f = path.join(root, 'catalog', 'field-of-week.csv');
+  if (!fs.existsSync(f)) return '';
+  const entry = currentFow(readFow(fs.readFileSync(f, 'utf8')), new Date().toISOString().slice(0, 10));
+  const ladder = entry && byId[entry.ladder_id];
+  if (!ladder) return '';
+  const careers = ((careerProfiles({ root, byId }) || {}).careers || []).filter((c) => c.primary === ladder.id).map((c) => ({ slug: c.slug, name: c.name }));
+  return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui });
+})();
+
 write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
 <p class="eyebrow">${HERO_EYEBROW}</p>
@@ -646,6 +661,8 @@ ${familyTiles('/ladders/', shownFamilies)}
 ${trustBand()}
 
 ${madeBand()}
+
+${fowBand}
 
 ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
@@ -1212,7 +1229,6 @@ write(FORMS.app.page, page({ title: 'Submit an app', desc: 'For app makers: how 
 ${formHtml('app', FORMS.app)}` }));
 
 // Ladders needing contributors (site/needs-contributors.mjs): ranked by career pages that list them; top ten on /contribute/.
-const NEEDS = ladderNeeds({ root, ladders, byId });
 const NEEDS_PATH = '/contribute/ladders-needing-contributors/';
 const needsHow = 'A ladder is listed when it is not yet Expert reviewed, has no named Ladder Maintainer, or both. Ladders are ranked by how many career pages list them, as the main field ladder, a Foundations or Life Skills ladder, or a supporting ladder. Ties are ordered by category, then by name.';
 write('contribute/ladders-needing-contributors', page({ title: 'Ladders needing contributors', desc: 'Every First Rungs ladder that needs an expert review or a Ladder Maintainer, ranked by how many career pages list it.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
@@ -1243,12 +1259,33 @@ ${needsTable(NEEDS.slice(0, 10), { esc, ui, caption: 'Top ten ladders needing co
 <h2 id="spread">Get the word out</h2>
 <ul class="waysto">
 <li id="host">${ui('kind-audio', 28)}<span><a href="${FOUNDER_LINKEDIN}" rel="noopener"><b>Host or write about First Rungs</b></a> Run a podcast, a YouTube channel or a publication? Host Jordan Clive, the founder, or write about First Rungs. The link opens his LinkedIn profile.</span></li>
+<li id="connect">${ui('nominate', 28)}<span><a href="/contribute/connect/"><b>Bring in an expert (Connectors)</b></a> Ask practitioners you know to review a ladder in their field. When a review you brought in is accepted, you are credited as its Connector.</span></li>
+<li id="youtube">${ui('kind-video', 28)}<span><a href="/contribute/youtube/"><b>Be featured on the First Rungs YouTube channel</b></a> Practice a field at a high level? Offer to explain on camera what reaching master level takes.</span></li>
 <li id="share">${ui('external-link', 28)}<span><b class="wtitle">Share First Rungs</b> Tell the parents, mentors and experts you know.<span class="sharerow"><button type="button" class="btn secondary" data-share-copy>Copy the link</button><a class="btn secondary" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SITE_URL)}" rel="noopener">Share on LinkedIn</a><a class="btn secondary" href="mailto:?subject=${encodeURIComponent('First Rungs')}&amp;body=${encodeURIComponent(`${SHARE_TEXT} ${SITE_URL}`)}">Email it</a><button type="button" class="btn secondary" data-share-native hidden>More ways to share</button></span><span class="hint" role="status" data-share-status></span></span></li>
 </ul>
 <h2 id="maintain">${ui('nominate', 24)}Become a Ladder Maintainer</h2><p>Already reviewed a ladder, and practice the field at master's level? Ladder Maintainers look after the ladders of one field and keep them accurate and safe. <a href="/contribute/maintain/">How reviewers become Ladder Maintainers</a>.</p>
 ${creditSection()}
 <h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to the Ladder Maintainers of that ladder once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <script>${PICK_JS}${SHARE_JS}</script>` }));
+
+// Connectors (docs/GROWTH.md): people who bring practitioners in to review; credited when the review is accepted.
+write('contribute/connect', page({ title: 'Bring in an expert', desc: 'How Connectors ask practitioners they know to review a First Rungs ladder, and how Connectors are credited.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+<h1>Bring in an expert</h1><p class="lede">A Connector asks practitioners they know to review a ladder in their field, and is credited by name when the review is accepted.</p>
+<h2>How to do it</h2>
+<ol class="steps">
+<li><b>Choose a ladder.</b> Pick a field where you know people who practice it well. The <a href="/#field-of-the-week">Field of the week</a> and the <a href="/contribute/ladders-needing-contributors/">ladders needing contributors</a> are good places to start.</li>
+<li><b>Send its review link.</b> Every ladder has one: firstrungs.org/ladders/<i>ladder</i>/review/. Add a short note in your own words on why their view matters. A review takes about ten minutes to an hour, needs no account, and can be as small as one suggested change.</li>
+<li><b>Ask them to name you.</b> In the review's last box, "Overall", they write "Introduced by" and your name. That is how First Rungs knows who to credit.</li>
+<li><b>Or nominate them.</b> If they would rather be invited by a Ladder Maintainer, <a href="/contribute/nominate/">nominate them</a> with their agreement.</li>
+</ol>
+<h2>How Connectors are credited</h2><p>When a review you brought in is accepted, First Rungs credits you by name as its Connector, alongside the reviewer. A review is accepted when the First Rungs team, or the ladder's Ladder Maintainers, work it into the ladder.</p>
+<h2>Ask well</h2>
+<ul>
+<li>Ask adults who practice, teach or examine the field. Write to them as you would about any professional favor.</li>
+<li>Ask each person once. If they say no, or do not answer, leave it there.</li>
+<li>Never promise anything on behalf of First Rungs, and never share anything about a child.</li>
+</ul>
+<p>Read the <a href="/contribute/guide/">contributing guide</a> and the <a href="/conduct/">code of conduct</a>.</p>` }));
 
 write('contribute/maintain', page({ title: 'Become a Ladder Maintainer', desc: 'How an expert reviewer becomes one of a field\'s Ladder Maintainers.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
 <h1>Become a Ladder Maintainer</h1><p class="lede">You have reviewed a ladder. If you practice the field at master's level, you can help look after it.</p>

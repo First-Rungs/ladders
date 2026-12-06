@@ -618,3 +618,7 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .needs thead th{border-bottom:var(--border-thick) solid var(--border-strong);white-space:nowrap;font-size:var(--font-size-xs);color:var(--text-muted)}
 .needs tbody th{font-weight:var(--font-weight-bold)}.needs td.num{text-align:right;font-variant-numeric:tabular-nums}
 .needs-b .kchip{margin:0 var(--space-1) var(--space-1) 0}
+/* Field of the week (home page; site/field-of-week.mjs) */
+.fow .eyebrow{margin:0 0 var(--space-2)}.fow>h2{margin-bottom:var(--space-3)}
+.fow-who{color:var(--text)}.fow-asks{max-width:var(--layout-measure);margin:0 0 var(--space-4)}
+.fow-asks li>span{min-width:0;overflow-wrap:anywhere}
