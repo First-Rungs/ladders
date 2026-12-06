@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: cello-3-hands-2
     why: "Strings are under high tension and can snap. The learner tunes with the fine tuners only, slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked."
+    tier: note
   - can_do: cello-3-hands-1
-    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Suzuki Association of the Americas guidance on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Department of Education, Western Australia, on cello size and endpin length; Suzuki Association of the Americas on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    tier: note
 credentials:
   - credential: "ABRSM Initial Grade (Cello)"
     issuer: "ABRSM"
@@ -82,7 +84,7 @@ Plays the tunes only from memory and stalls at a new page; reads bass clef notes
 
 ## Safety
 - `cello-3-hands-2`: Strings are under high tension and can snap. The learner tunes with the fine tuners only, slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked.
-- `cello-3-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Suzuki Association of the Americas guidance on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players).
+- `cello-3-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Department of Education, Western Australia, on cello size and endpin length; Suzuki Association of the Americas on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players).
 
 ## Credentials
 - ABRSM Initial Grade (Cello) (ABRSM), about this rung; see Evidence.

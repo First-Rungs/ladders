@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Ask for the scale, then play a slightly flat note and ask the learner to find and fix the same note on their own cello."
   - id: cello-4-hands-3
     facet: hands
-    text: "Can make up a short musical answer on the cello to a phrase the teacher plays, in the same key and beat."
+    text: "Can answer a short phrase the teacher plays with a phrase of their own on the G and D strings, in the same key and beat, ending on the home note."
     mentor_check: "Play two short phrases and listen for an answer that keeps the key and the beat."
   - id: cello-4-heart-1
     facet: heart
@@ -32,9 +32,11 @@ next:
     rung: playing-with-others
 safety:
   - can_do: cello-4-hands-1
-    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Suzuki Association of the Americas guidance on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Department of Education, Western Australia, on cello size and endpin length; Suzuki Association of the Americas on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    tier: note
   - can_do: cello-4-heart-1
     why: "Recordings of the learner stay with the family or are shared only through a parent-managed account."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool
@@ -71,7 +73,7 @@ Makes loud by pressing until the bow crunches; plays every note with the same bo
 - `cello-4-heart-1`: Listen to a recording together and ask what to fix; ask when the learner trusts the ear over the app, and why.
 
 ## Safety
-- `cello-4-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Suzuki Association of the Americas guidance on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players).
+- `cello-4-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Department of Education, Western Australia, on cello size and endpin length; Suzuki Association of the Americas on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players).
 - `cello-4-heart-1`: Recordings of the learner stay with the family or are shared only through a parent-managed account.
 
 ## Credentials

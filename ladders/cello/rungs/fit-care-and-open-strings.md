@@ -6,7 +6,7 @@ title: "Fit, Care and the Open Strings"
 can_dos:
   - id: cello-1-head-1
     facet: head
-    text: "Can name the parts of the cello and bow (scroll, pegs, fine tuners, strings, fingerboard, bridge, f-holes, endpin; stick, hair, frog and screw) and explain that the sound starts when rosined bow hair pulls a string and the large wooden body makes it louder."
+    text: "Can name the parts of the cello and bow (scroll, pegs, fine tuners, strings, fingerboard, bridge, f-holes, endpin; stick, hair, frog and screw) and explain how the sound is made: rosin lets the bow hair grip a string and set it vibrating, the bridge and the sound post carry the vibration into the large body, and the body makes it deep and loud."
     mentor_check: "Point to each part and ask its name, then ask how the sound starts and grows."
   - id: cello-1-head-2
     facet: head
@@ -14,15 +14,15 @@ can_dos:
     mentor_check: "Ask the learner to sit with the cello and show what the teacher checks, and say why the family rents or borrows rather than buys."
   - id: cello-1-hands-1
     facet: hands
-    text: "Can sit at the front of a chair of the right height with both feet flat, set the endpin into an endpin stop, lean the cello against the chest, and hold the bow with a bent thumb and curved, relaxed fingers."
+    text: "Can sit at the front of a chair of the right height with both feet flat, set the endpin into an endpin stop, lean the cello against the chest, and hold the bow with the thumb bent where the frog meets the stick and the fingers hanging loosely over the stick."
     mentor_check: "Watch the learner set up from the case to playing position and check the seat, the cello angle and the bow hold from the side."
   - id: cello-1-hands-2
     facet: hands
-    text: "Can draw a clear, steady sound on each open string (C, G, D and A) with the bow straight and between the bridge and the fingerboard, using the weight of the arm rather than pressing, in long and short bows, and pluck each open string pizzicato."
+    text: "Can play each open string (C, G, D and A) in long and short bows with a full, steady sound, letting the weight of the arm sink into the string rather than pressing and keeping the bow parallel to the bridge, then pluck each one pizzicato."
     mentor_check: "Ask for each open string in long and short bows and pizzicato, and listen for a full sound with no scratch or skate."
   - id: cello-1-heart-1
     facet: heart
-    text: "Can practice a few minutes most days with a reminder and put the cello away with care: endpin in, bow hair loosened, rosin dust wiped from the strings and body, the case closed and latched and kept out of hot cars and away from heaters and cold."
+    text: "Can keep up short practice on most days with a reminder from home, and pack the cello away with care: endpin pushed in and locked, bow hair slackened, rosin dust wiped off, the case zipped or latched, and the case never left in a hot car or beside a heater."
     mentor_check: "Ask a parent or caregiver how often practice happens, and watch the learner pack the cello away."
 prerequisites: []
 next:
@@ -30,14 +30,20 @@ next:
     rung: first-fingers-and-tunes
 safety:
   - can_do: cello-1-hands-1
-    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Suzuki Association of the Americas guidance on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Department of Education, Western Australia, on cello size and endpin length; Suzuki Association of the Americas on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    tier: note
   - can_do: cello-1-heart-1
     why: "The endpin is a metal spike. The learner pulls it out and sets it only when seated and ready to play, places it in an endpin stop or strap so the cello cannot slide, and pushes it back in before standing up or packing away. The cello is carried in its case, by the handle and with the endpin in, never by the neck alone, with a second person or a trolley where it is heavy, on stairs or in a crowd."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article
-    title: "One Size Fits All? Navigating the Physical and Psychological Aspects of Instrument Sizing (Suzuki Association of the Americas)"
+    title: "One Size Fits All? Navigating the Physical and Psychological Aspects of Instrument Sizing (Suzuki Association of the Americas; written for the violin, the same rules of thumb apply)"
     url: https://suzukiassociation.org/news/one-size-fits-all-navigating-physical-psychological
+    sponsor: false
+  - kind: website
+    title: "Strings: violin, viola, cello (Department of Education, Western Australia, instrumental music): cello size and endpin length, ask the teacher"
+    url: https://www.education.wa.edu.au/instrumental-music/strings-violin-viola-cello
     sponsor: false
   - kind: program
     title: "Suzuki Association of the Americas (teachers, group classes and early lessons)"
@@ -73,7 +79,7 @@ Sits back in the chair with the cello upright and the knees gripping it; lets th
 - `cello-1-heart-1`: Ask a parent or caregiver how often practice happens, and watch the learner pack the cello away.
 
 ## Safety
-- `cello-1-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Suzuki Association of the Americas guidance on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players).
+- `cello-1-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Department of Education, Western Australia, on cello size and endpin length; Suzuki Association of the Americas on sizing), sits on a chair of the right height with both feet flat, keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players).
 - `cello-1-heart-1`: The endpin is a metal spike. The learner pulls it out and sets it only when seated and ready to play, places it in an endpin stop or strap so the cello cannot slide, and pushes it back in before standing up or packing away. The cello is carried in its case, by the handle and with the endpin in, never by the neck alone, with a second person or a trolley where it is heavy, on stairs or in a crowd.
 
 ## Credentials

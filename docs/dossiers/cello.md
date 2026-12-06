@@ -51,3 +51,7 @@ Kinds per rung: rung 1 article, program, article, video; rung 2 tool, website, v
 
 ## Held for Jordan
 None. No new Safety Gate; the string and carrying safety notes follow Violin and Strings and String Orchestra Playing.
+
+## Independent Review (6 Dec 2026)
+PASS WITH FIXES; see docs/reviews/cello.md. The sizing note no longer rests only on the violin-focused Suzuki article: the Department of Education, Western Australia's instrumental music page (cello sized to avoid discomfort, endpin long enough to sit comfortably, larger sizes as the learner grows, ask the teacher) is added as a source and a rung 1 way to learn; the seated checks in 1-head-2 remain common teaching practice, not stated by a teaching body. Rung 1 and rung 5 can-dos that closely followed String Orchestra Playing were reworded; 2-hands-3 and 4-hands-3 made cello-specific; safety entries tiered as notes. counts_toward unchanged: Violin and Strings 20, Music Performance 20.
+
