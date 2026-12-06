@@ -56,14 +56,14 @@ ${confirm}
 
 Thank you for ${what}. It is now with the First Rungs team, who review every contribution in the open.${follow}
 
-Every rung is checked by people who know the field. Your time helps young people see what mastery takes.
+Every rung is checked by people who know the field. Your time helps young people get past the first rungs of your field before their first job.
 ${confirmText}
 Become a maintainer
 If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new reviewers. A two-minute video explains the role and the path:
 ${VIDEO_PAGE}
 
 First Rungs
-Climb the first rungs early. Explore every field, master one.
+Past the first rungs before the first job. Choose a field. Climb past entry level.
 ${SITE}
 
 You received this one message because you gave your email address on a form at firstrungs.org. It does not add you to a mailing list. Your address is seen only by maintainers, who use it only for a follow-up question about your contribution. If you did not send this form, you can ignore this message.
@@ -81,7 +81,7 @@ You received this one message because you gave your email address on a form at f
 <tr><td>
 ${p('Hello,')}
 ${p(`Thank you for ${esc(what)}. It is now with the First Rungs team, who review every contribution in the open.${url ? ` You can ${a(url, 'follow it on GitHub')} (no account is needed to read it).` : ''}`)}
-${p('Every rung is checked by people who know the field. Your time helps young people see what mastery takes.')}
+${p('Every rung is checked by people who know the field. Your time helps young people get past the first rungs of your field before their first job.')}
 ${confirm ? `<h2 style="font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif;margin:32px 0 8px;font-size:20px;line-height:1.3;color:${COLORS.ink}">Count it toward your name</h2>
 ${p('So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. You must be 18 or older to be credited.')}
 ${p(a(confirm, 'Confirm that I sent it'))}` : ''}
@@ -91,7 +91,7 @@ ${p("If you practise your field at master level, you can help look after its lad
 ${p(a(VIDEO_PAGE, 'Watch the video: Become a maintainer'), 'margin-top:12px')}
 </td></tr>
 <tr><td style="padding:24px 0 0;border-top:1px solid ${COLORS.rule}">
-${p(`<b>First Rungs</b><br>Climb the first rungs early. Explore every field, master one.<br>${a(SITE, 'firstrungs.org')}`, `font-size:14px;color:${COLORS.muted}`)}
+${p(`<b>First Rungs</b><br>Past the first rungs before the first job. Choose a field. Climb past entry level.<br>${a(SITE, 'firstrungs.org')}`, `font-size:14px;color:${COLORS.muted}`)}
 ${p('You received this one message because you gave your email address on a form at firstrungs.org. It does not add you to a mailing list. Your address is seen only by maintainers, who use it only for a follow-up question about your contribution. If you did not send this form, you can ignore this message.', `font-size:13px;color:${COLORS.muted}`)}
 </td></tr></table></td></tr></table></body></html>`;
   return { subject, text, html };
