@@ -65,7 +65,8 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     p.drawLine({ start: { x: M, y: 58 }, end: { x: W - M, y: 58 }, thickness: 0.75, color: C.border });
     text(p, left, M, 44, { size: 8.5, color: C.accent });
     if (total > 1) right(p, `Page ${n} of ${total}`, W - M, 44, { size: 8.5, color: C.muted });
-    text(p, 'Careers information from O*NET OnLine by USDOL/ETA, used under CC BY 4.0. Ladders CC BY 4.0, First Rungs. A starting point for exploring, not a test.', M, 32, { size: 6.5, color: C.muted });
+    text(p, 'Includes information from the O*NET 31.0 and 30.2 Databases by USDOL/ETA, used under CC BY 4.0; selected, summarized and reworded by First Rungs, not endorsed by USDOL/ETA.', M, 32, { size: 6, color: C.muted });
+    text(p, 'O*NET is a trademark of USDOL/ETA. Ladders CC BY 4.0, First Rungs. A starting point for exploring, not a test.', M, 24, { size: 6, color: C.muted });
   };
   const total = full ? 1 + picks.length : 1;
   const HOW_TO_USE = 'Try the first rungs, 0 to 30, of several of these fields with your child. Keep what lights them up and let the rest go. Explore every field, master one.';
@@ -128,7 +129,9 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
   // start with, where to meet people, then the careers: how hard to get in, pay, outlook, training.
   const money = (n, hourly) => (!Number.isFinite(n) ? null : hourly ? `$${n.toFixed(2)}/hr` : `$${Math.round(n / 1000)}k`);
   const payLine = (pay) => { const lo = money(pay.p10, pay.hourly); const hi = money(pay.p90, pay.hourly); const mid = money(pay.median, pay.hourly); if (!mid) return null; return lo && hi ? `Pay: ${lo} to ${hi}, middle ${mid}` : `Pay: middle ${mid}`; };
-  const ZONE = ['', 'little or no preparation', 'some preparation', 'medium preparation', 'considerable preparation', 'extensive preparation'];
+  // O*NET 31.0 merged Job Zones 1 and 2 into one, stored as 2.
+  const ZONE = ['', 'little or no preparation', 'very little to some preparation', 'medium preparation', 'considerable preparation', 'extensive preparation'];
+  const zoneNum = (z) => (z === 2 ? '1 to 2' : String(z));
   if (full) picks.forEach((pk, i) => {
     const f = pk.field;
     const p = doc.addPage([W, H]);
@@ -182,26 +185,43 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       y -= 16;
       para(p, 'For pay, outlook and the training each career takes, see O*NET OnLine (onetonline.org).', M, y, { size: 8.5, color: C.muted });
     } else {
-      // A full card needs about 88 pt (a two-line title about 98). When the sections above run long, show four careers, not six.
-      const rows = (y - 84) / 3 - 8 >= 88 ? 3 : 2;
-      const cardH = Math.max(60, Math.min(rows === 3 ? 104 : 118, (y - 84) / rows - 8));
-      cards.slice(0, rows * 2).forEach((c, k) => {
+      // Card height follows what the cards hold: about 102 pt with every fact and a one-line title.
+      // When the sections above run long, show four careers, not six.
+      const has = (k, list = cards) => list.some((c) => (k === 'zone' ? ZONE[c.zone] : k === 'pay' ? c.pay && payLine(c.pay) : k === 'outlook' ? c.outlook && Number.isFinite(c.outlook.pct) : c[k] && c[k].length));
+      const need = 30 + (cards.some((c) => wrap(c.title, bold, 9.5, colW - 16).length > 1) ? 11.4 : 0) + (has('zone') ? 19.5 : 0) + (has('pay') ? 11 : 0) + (has('outlook') ? 10 : 0) + (has('automation') ? 10 : 0) + (has('styles') ? 10 : 0) + (has('values') ? 10 : 0);
+      const srcFor = (shown) => [
+        has('pay', shown) && 'Pay: lowest tenth to highest tenth of U.S. workers, and the middle (median), from BLS OEWS.',
+        has('outlook', shown) && 'Outlook: BLS Employment Projections.',
+        has('automation', shown) && 'Exposure means current AI or robots can already do or speed up much of a job\'s work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first. Automation exposure: First Rungs bands from OpenAI and UPenn (GPTs are GPTs), Microsoft Research (Working with AI) and Anthropic (robot exposure index); method at docs/AUTOMATION-EXPOSURE.md.',
+        has('zone', shown) && 'How hard to get in: O*NET Job Zone.',
+        has('styles', shown) && 'People who do well: O*NET Work Styles.',
+        has('values', shown) && 'Rewards: O*NET Work Values.',
+        !has('pay', shown) && 'Pay and outlook for each career: O*NET OnLine (onetonline.org).',
+      ].filter(Boolean).join(' ');
+      // Room for the source line under the cards, measured before the cards are sized.
+      const floor = 64 + wrap(srcFor(cards), reg, 6.5, INNER).length * 6.5 * 1.25;
+      const rows = (y - floor) / 3 - 8 >= Math.min(need, 88) - 12 ? 3 : 2; // a short card drops its last line before a career is dropped
+      const cardH = Math.max(60, Math.min(need, rows === 3 ? 104 : 118, (y - floor) / rows - 8));
+      const shown = cards.slice(0, rows * 2);
+      shown.forEach((c, k) => {
         const cx = k % 2 ? xr : M; const cy = y - Math.floor(k / 2) * (cardH + 8) - 4;
         p.drawRectangle({ x: cx, y: cy - cardH, width: colW, height: cardH, color: C.sunken, borderColor: C.border, borderWidth: 0.5 });
         let ty = cy - 14; const tx = cx + 8; const tw = colW - 16;
         const fits = () => ty > cy - cardH + 6; // the last lines (rewards first) give way on a short card
         ty = para(p, c.title, tx, ty, { size: 9.5, font: bold, width: tw, max: 2, lead: 1.2 }) - 2;
         if (ZONE[c.zone]) {
-          text(p, `How hard to get in: ${c.zone} of 5, ${ZONE[c.zone]}`, tx, ty, { size: 8, font: bold }); ty -= 10;
+          text(p, `How hard to get in: ${zoneNum(c.zone)} of 5, ${ZONE[c.zone]}`, tx, ty, { size: 8, font: bold }); ty -= 10;
           if (c.zoneNote) ty = para(p, c.zoneNote, tx, ty, { size: 7.5, color: C.muted, width: tw, max: 1, lead: 1.25 });
         }
         if (c.pay && payLine(c.pay)) { text(p, payLine(c.pay), tx, ty - 1, { size: 8, font: bold }); ty -= 11; }
         if (c.outlook && Number.isFinite(c.outlook.pct) && fits()) { text(p, `Outlook ${c.outlook.period}: ${c.outlook.pct > 0 ? '+' : ''}${c.outlook.pct}%${c.outlook.openings ? `, about ${Math.round(c.outlook.openings).toLocaleString('en-US')} openings a year` : ''}`, tx, ty, { size: 8 }); ty -= 10; }
+        if (c.automation && fits()) { text(p, `AI and robots: ${c.automation} exposure`, tx, ty, { size: 8 }); ty -= 10; }
         if (c.styles && c.styles.length && fits()) ty = para(p, `People who do well: ${c.styles.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8, width: tw, max: 1, lead: 1.25 });
         if (c.values && c.values.length && fits()) { text(p, `Rewards: ${c.values.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8 }); ty -= 10; }
       });
       y = y - rows * (cardH + 8) - 6;
-      para(p, 'Pay: lowest tenth to highest tenth of U.S. workers, and the middle (median), from BLS OEWS. Outlook: BLS Employment Projections. How hard to get in: O*NET Job Zone. People who do well: O*NET Work Styles. Rewards: O*NET Work Values.', M, y, { size: 6.5, color: C.muted, lead: 1.25 });
+
+      para(p, srcFor(shown), M, y, { size: 6.5, color: C.muted, lead: 1.25 });
     }
     footer(p, `${site}/ladders/${f.id}/`, i + 2, total);
   });
