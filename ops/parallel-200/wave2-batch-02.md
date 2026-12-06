@@ -27,7 +27,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 15. [x] `bmx-riding` BMX Riding (skill, authored; Athletics; counts toward: cycling, skateboarding (this batch); **likely Safety Gate:** helmet; jumps only in a park) · PR https://github.com/First-Rungs/ladders/pull/480 · review: PASS WITH FIXES
 16. [x] `cheerleading` Cheerleading (field, authored; Athletics; parent of: cheer-stunting, cheer-jumps-and-motions; **likely Safety Gate:** stunting and pyramids (USA Cheer and NFHS rules), certified coach) · PR https://github.com/First-Rungs/ladders/pull/439 · review: PASS WITH FIXES
 17. [x] `cheer-stunting` Cheer Stunting (skill, authored; Athletics; counts toward: cheerleading (this batch); **likely Safety Gate:** spotters, mats, certified coach) · PR https://github.com/First-Rungs/ladders/pull/462 · review: PASS WITH FIXES
-18. [ ] `cheer-jumps-and-motions` Cheer Jumps and Motions (skill, authored; Athletics; counts toward: cheerleading (this batch))
+18. [x] `cheer-jumps-and-motions` Cheer Jumps and Motions (skill, authored; Athletics; counts toward: cheerleading (this batch)) · PR https://github.com/First-Rungs/ladders/pull/485 · review: PASS WITH FIXES
 19. [x] `yoga` Yoga (skill, authored; Athletics; counts toward: fitness-and-strength) · PR https://github.com/First-Rungs/ladders/pull/321 · review: PASS WITH FIXES
 20. [x] `jump-rope` Jump Rope (skill, authored; Athletics; counts toward: fitness-and-strength) · PR https://github.com/First-Rungs/ladders/pull/368 · review: PASS WITH FIXES
 
@@ -97,6 +97,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `bmx-riding`: add to `feeds` on cycling and skateboarding; ICON-MAP row `bmx-riding,bmx-riding`; institutions.csv rows for USA BMX and the UCI if missing; expert check on whether the grind belongs on a ladder most race-track riders climb.
 
+- `cheer-jumps-and-motions`: add to `feeds` on cheerleading; ICON-MAP row `cheer-jumps-and-motions,cheerleading`; institutions.csv rows for Nemours KidsHealth and NIDCD if missing; replace the USASF age-grid link (season in its file name) on this ladder, Cheerleading and Cheer Stunting.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -136,3 +138,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `cheer-stunting`: PR #462, PASS WITH FIXES, skill, 25 can-dos, counts toward cheerleading 30 (stunting strand); covered by the Cheerleading 25 gate
 
 - `bmx-riding`: PR #480, PASS WITH FIXES, skill, 30 can-dos, counts toward skateboarding 25 and cycling 10; covered by the Skateboarding 25 gate
+
+- `cheer-jumps-and-motions`: PR #485, PASS WITH FIXES, skill, 25 can-dos, counts toward cheerleading 30 (jumps-and-motions strand)
