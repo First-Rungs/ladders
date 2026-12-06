@@ -1,0 +1,99 @@
+id: hurdles
+name: Hurdles
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: running-and-athletics
+summary: >
+  Sprint hurdling as a young athlete learns it in a recreational or club
+  track program: running and stepping over low barriers in games, the lead
+  leg and trail leg, an even rhythm of steps between hurdles, a start to the
+  first hurdle, and a hurdles race at a meet over hurdles set for the
+  learner's division.
+why_it_matters: >
+  Hurdling joins speed, rhythm and courage, and it is run at nearly every
+  school and club meet. Keeping rhythm when a hurdle is clipped, and
+  choosing to attack the next one, is the hurdler's own judgment.
+scope: >
+  Sprint hurdles over low and then division-height barriers, learned in a
+  recreational or club program or a school team with a coach: hurdling
+  games, lead and trail leg drills, rhythm between hurdles, the start to
+  the first hurdle and a first hurdles race. Long hurdles (the 300 and 400
+  metre hurdles), steeplechase, hurdle training plans and coaching belong
+  to the Running and Track and Field field ladder at rung 20 and above.
+  First Rungs gives no hurdle heights, spacings, times or step counts: the
+  coach sets the barriers and the meet's rules set the race. A soft-ball
+  toss, a relay game, an easy warm-up run, a standing and a running jump
+  and a foam-ball throw are in because every multi-event beginner program
+  mixes them in and the field ladder's rungs 0 to 10 ask for them; they
+  stay on rungs 1 and 2, and rungs 3 and 4 are hurdles only. Counts toward
+  Running and Track and Field rung 10: together the four rungs fully meet
+  every can-do of rungs 0, 5 and 10, with no entry prerequisite. Rung 15 is
+  not met, because it asks for a relay leg at a meet, which belongs to the
+  Sprinting and Relays ladder. USA Track & Field's RunJumpThrow and youth
+  programs, World Athletics' "Kids' Athletics", Athletics Ireland's hurdles
+  coaching manual and the NFHS track and field rules are used as labels and
+  for the order of skills only; First Rungs copies none of their text, and
+  the rules are pointed to, never restated. Beginners hurdle low, soft or
+  collapsible barriers on a dry surface; hurdles are set facing the
+  direction the coach sets so they tip over if struck. Heat follows the
+  Korey Stringer Institute's guidance and concussion recognition follows
+  CDC HEADS UP.
+rungs:
+  - slug: running-games-and-low-barriers
+    name: Running Games and Low Barriers
+  - slug: first-hurdles-and-a-station-day
+    name: First Hurdles and a Station Day
+  - slug: lead-leg-trail-leg-and-rhythm
+    name: Lead Leg, Trail Leg and Rhythm
+  - slug: a-hurdles-race-at-a-meet
+    name: A Hurdles Race at a Meet
+counts_toward:
+  - ladder: running-and-athletics
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - running-and-athletics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: AAi Coach Hurdles (e-coaching manual)
+    publisher: Athletics Ireland
+    url: https://athleticsireland.ie/wp-content/uploads/legacy/downloads/other/Hurdles-V4.pdf
+    used_for: starting on low or mini hurdles and soft, flexible barriers, rhythm before technique, lead leg and trail leg as separate drill families, and hurdling competence before racing (rungs 1 to 4; topic order only, no drill text copied)
+  - title: Simplified coaching in the sprint hurdles
+    publisher: NFHS
+    url: https://nfhs.org/stories/simplified-coaching-in-the-sprint-hurdles
+    used_for: training over shortened spacing and lower hurdles, with larger reductions for novices, adding hurdles one at a time (rungs 2 and 3)
+  - title: USATF RunJumpThrow, about the program
+    publisher: USA Track & Field
+    url: https://usatf.org/runjumpthrow-new/home/about-us
+    used_for: the multi-event beginner program that mixes running, jumping and throwing (rungs 1 and 2; cited by the live Sprinting and Relays ladder, not reopened)
+  - title: Youth programs
+    publisher: USA Track & Field
+    url: https://www.usatf.org/youth
+    used_for: youth club and Junior Olympic meets where a first hurdles race happens (rung 4; cited by the live Sprinting and Relays ladder, not reopened)
+  - title: Track and field and cross country rules changes
+    publisher: NFHS
+    url: https://www.nfhs.org/resources/sports/track-and-field-cross-country-rules-changes
+    used_for: where school rules for hurdle races are found (rungs 2 and 4; pointed to, never restated; cited by the live Sprinting and Relays ladder, not reopened)
+  - title: Sprinting, running and relay (teaching athletics film and activity cards)
+    publisher: World Athletics
+    url: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay
+    used_for: games-based running and relay activities for beginners (rung 1; cited by the live Sprinting and Relays ladder, not reopened; the "Kids' Athletics" hurdles page could not be opened)
+  - title: Korey Stringer Institute
+    publisher: University of Connecticut
+    url: https://koreystringer.institute.uconn.edu/
+    used_for: heat and hydration at every rung (cited by the live Running and Track and Field ladder; not reopened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: a fall with a blow to the head at rungs 3 and 4 (cited by the live Running and Track and Field ladder; not reopened)
+license: CC-BY-4.0
