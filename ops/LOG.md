@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Intelligence and National Security 1.0.0 draft (branch parallel-03/intelligence-and-national-security)
-- Field ladder, 14 rungs, 52 can-dos, first job at 70 (entry-level intelligence analyst), master's-level practice at 100, CICA at or beyond 100; public, lawful routes only (degrees, ROTC, academies, student programs, cleared civil service), no tradecraft, no surveillance of people, open sources about public matters only below the adult rungs. New Safety Gate at 60 held for Jordan. needs review: #PRNUM (no reviewer subagent in this run). Web: about 12 pages read, about 45 URL checks.
+- Field ladder, 14 rungs, 52 can-dos, first job at 70 (entry-level intelligence analyst), master's-level practice at 100, CICA at or beyond 100; public, lawful routes only (degrees, ROTC, academies, student programs, cleared civil service), no tradecraft, no surveillance of people, open sources about public matters only below the adult rungs. New Safety Gate at 60 held for Jordan. needs review: #759 (no reviewer subagent in this run). Web: about 12 pages read, about 45 URL checks.
 
 ## Sun 6 Dec 2026 — Parallel 09 (wave three): Engineering Science 1.0.0 draft (branch parallel-09/engineering-science)
 - Independent Review PASS WITH FIXES (docs/reviews/engineering-science.md): PE license beyond 100 confirmed against NCEES (accredited degree, FE, about four years of experience, PE exam); scope note names the steps.
