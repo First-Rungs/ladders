@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Law Enforcement 1.0.0 (branch parallel-09/law-enforcement, PR #723)
+- Draft field ladder, 15 rungs, 68 can-dos; first job at 60 (academy recruit), base license at 70. No tactics or weapon handling below 60. Seven new Safety Gates held for Jordan (batch file and FOR-JORDAN).
+- needs review: #723 (no separate Independent Review subagent in this run; not merged). Web use: about 16 searches and fetches, curl link checks.
+
 ## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Community Volunteering 1.0.0 (branch parallel-09/community-volunteering, PR #736)
 - Draft skill ladder, four rungs, 17 can-dos; counts toward Leadership 20. Safety Gates at rungs 2 and 3 (adults outside the family at an organization) held for Jordan.
 - needs review: #736 (no separate Independent Review subagent in this run; not merged). Web use: about 8 fetches, curl link checks.
