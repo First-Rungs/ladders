@@ -11,8 +11,9 @@ summary: >
   case from report to release, watching courts at work and studying why crime
   happens and what reduces it, to working as a qualified practitioner in
   courts, corrections, community supervision or victim services, and, at
-  master level, designing, leading and evaluating justice programs the way a
-  top graduate of a master's program in criminal justice or criminology does.
+  master level, working as a recognised master practitioner who designs,
+  leads and evaluates justice programs across agencies with the depth of a
+  master's degree in criminal justice or criminology.
 why_it_matters: >
   Courts, jails, prisons, probation and victim services touch millions of
   people, and each decision shapes a life and a community. Risk scores and
@@ -42,8 +43,10 @@ scope: >
   and services at the same rungs. Jobs inside jails, prisons, detention and
   supervision are adult roles under each agency's hiring rules; before them
   the learner keeps to observation, simulation and supervised programs.
-  Master level: 100 is a top master's graduate in criminal justice or
-  criminology who designs, leads and evaluates programs across agencies.
+  Master level: 100 is a recognised master practitioner, a senior
+  practitioner who designs, leads and evaluates programs across agencies,
+  with the knowledge depth of a master's degree in criminal justice or
+  criminology (the degree is a label at 100, not a requirement).
   Beyond 100 (a note, not a rung): directing a corrections department,
   probation service or statewide victim services program, a doctorate and a
   research career in criminology, and national standard-setting work.
@@ -131,7 +134,7 @@ credential_crosswalk:
     rung: 90
     url: https://www.onetonline.org/link/localcert/33-3012.00
     note: About this rung. Proposal until a maintainer confirms.
-  - credential: Master's degree in criminal justice or criminology
+  - credential: Master's degree in criminal justice, criminology or a related field
     issuer: Colleges and universities
     rung: 100
     url: https://acjs.org/academic-program-review
@@ -175,6 +178,10 @@ sources:
     publisher: Bureau of Labor Statistics, Occupational Outlook Handbook
     url: https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm
     used_for: rungs 60 and 70 (bachelor's degree, agency training, certification tests, trainee period, agency minimum ages)
+  - title: Juvenile awareness programs (Scared Straight) (practice profile)
+    publisher: CrimeSolutions, National Institute of Justice
+    url: https://crimesolutions.ojp.gov/ratedpractices/juvenile-awareness-programs-scared-straight
+    used_for: rung 50 (deterrence visits to adult prisons rated ineffective and found to raise offending; why the ladder never uses them as a learning setting)
   - title: Teen courts (practice profile)
     publisher: CrimeSolutions, National Institute of Justice
     url: https://crimesolutions.ojp.gov/ratedpractices/109
