@@ -14,6 +14,33 @@ why_it_matters: >
   crew and care for other people afloat. A young person who learns it in order,
   with certified instructors, gains a lifelong sport, a first job teaching or
   crewing, and a path to a captain's license.
+who_masters:
+  summary: >
+    People who master sailing tend to take charge of a crew, change the plan
+    as wind and weather change, and stay steady when something goes wrong on
+    the water. The work is outdoors and hands-on, often far from help, and
+    it rewards independence, a crew that trusts one another and the sense of
+    a passage well made. These habits are built on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 35 the learner briefs a crew calmly and shares the jobs, at rung 40 skippers a keelboat on a day trip, and at rung 80 builds a crew that trusts each other on a coastal passage.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: From rung 25 the learner reduces sail and heads in as the wind builds, at rung 30 changes the race plan for shifts and puffs, and at rung 90 changes the plan on honest feedback from crew.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner learns what to do in a capsize at rung 15 and practises a person-overboard drill at rung 35, and at rung 70 holds passengers' trust in bad conditions by saying no when it is not safe.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner ties each knot right and leaves every line coiled, and at rung 50 keeps the log and plots positions on a coastal cruise.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps working at a knot until it is right, and at rung 15 tries a move again after a mistake.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [53-5011.00, 53-5021.00, 17-2121.00, 39-7012.00, 27-2022.00, 53-5022.00]
 scope: >
   Sailing small boats and keelboats, from a first lesson to instructor training,
   captain licensing, offshore passage making and elite racing and passage

@@ -6,6 +6,31 @@ status: draft
 version: 1.0.0
 summary: Making things with computer-controlled machines, from noticing how objects are made and designing a first shape on screen to running 3D printers, laser cutters and CNC routers safely, designing for each process and leading research or production at master level.
 why_it_matters: Makerspaces, libraries and schools now put 3D printers and laser cutters within reach of beginners, and industry uses the same methods for medical devices, aircraft parts and tooling. AI tools can generate shapes, so the field rewards people who understand materials, machines and tolerances, can judge whether a part will work and can run machines safely for others.
+who_masters:
+  summary: >
+    People who master 3D fabrication tend to try a second design after the
+    first one works, ask why a part or a machine behaves as it does, and
+    check every part against its measurements. The work is hands-on and
+    practical, with a steady share of careful, rule-based checking, and it
+    rewards an employer that backs its staff and room to work on one's own.
+    These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: From rung 20 the learner tests a part and makes an improved version, at rung 70 redesigns a part for additive manufacturing, and at rung 80 builds or modifies a fabrication machine for a new task.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 0 the learner keeps looking when how something was made is not obvious, and at rung 60 traces bad parts back to calibration, wear or material.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner sets a design's size to a real measurement, at rung 20 designs to caliper readings, and at rung 50 checks parts against stated tolerances and records the results.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 25 the learner checks a space's material list and asks before trying anything new, at rung 30 stays with a laser cutter the whole time it runs, and at rung 50 stops work when unsure about a resin.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-4061.00, 51-9162.00, 51-9161.00, 51-4041.00, 17-2141.00, 27-1021.00]
 scope: 'Digital fabrication: computer-aided design for making, 3D printing (material extrusion, resin and powder processes), laser and vinyl cutting, CNC routing and milling, 3D scanning, moulding and casting, post-processing, machine care and safety, design for additive manufacturing, and running a fab lab or production cell. Product design belongs to Industrial and Product Design; metal machining as a trade to Machining; electronics to Electronics. 3D Modeling and 3D Printing are skill ladders that count toward rungs here.'
 rungs:
 - 0
