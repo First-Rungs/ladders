@@ -1,0 +1,80 @@
+id: rhythmic-gymnastics
+name: Rhythmic Gymnastics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: gymnastics
+summary: >
+  Rhythmic gymnastics as a beginner learns it in a recreational or club
+  class: body shapes, jumps and leaps, balances and pivots, handling the
+  five hand apparatus (rope, hoop, ball, clubs and ribbon), and a short
+  routine to music performed from memory at a club show or first meet.
+why_it_matters: >
+  Rhythmic gymnastics builds balance, coordination, flexibility and poise,
+  and joins sport with music and performance. Deciding how to show a
+  routine, and going on after a dropped apparatus, is the gymnast's own
+  judgment.
+scope: >
+  Rhythmic gymnastics in a recreational class, a pre-team group or a first
+  Xcel season, with a qualified coach: body shapes and dance steps, jumps
+  and leaps, balances, pivots, apparatus handling with rope, hoop, ball,
+  clubs and ribbon, apparatus care, and a short routine to music.
+  Acrobatic elements (rolls, cartwheels and walkovers) are learned on the
+  Tumbling skill ladder under its coach and mats and are not taught here;
+  flight elements, group routines with exchanges, the Development Program's
+  compulsory routines, elite difficulty and judging belong to a future
+  rhythmic column of the Gymnastics field ladder. First Rungs gives no
+  scores, degrees of flexibility or body targets, and teaches no technique
+  in detail. Counts toward Gymnastics rung 5, the recreational class before
+  any level, which the field ladder describes in general terms; the coach
+  confirms the fit. Rungs 10 and above of the Gymnastics field ladder follow
+  the artistic program's levels, so no higher rung is claimed until that
+  ladder maps the rhythmic program. USA Gymnastics' rhythmic programs (its
+  Development Program levels and its Xcel divisions) and its guide to
+  starting a rhythmic program are used as labels and for the order of
+  skills only; First Rungs copies none of their text, and the Code of
+  Points and program rules are pointed to, never restated. Flexibility is
+  built gradually and only as the coach leads; nobody presses another
+  gymnast into a stretch.
+rungs:
+  - slug: first-rhythmic-class
+    name: First Rhythmic Class
+  - slug: leaps-balances-pivots-ball-and-hoop
+    name: Leaps, Balances, Pivots, Ball and Hoop
+  - slug: rope-clubs-and-ribbon
+    name: Rope, Clubs and Ribbon
+  - slug: a-routine-to-music
+    name: A Routine to Music
+counts_toward:
+  - ladder: gymnastics
+    rung: 5
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - gymnastics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: How to start a rhythmic gymnastics program
+    publisher: USA Gymnastics
+    url: https://members.usagym.org/PDFs/Home/Publications/HowToStart/howtostart_rhythmic.pdf
+    used_for: the five apparatus (rope, hoop, ball, clubs, ribbon), alternative apparatus for the youngest, preschool and recreational classes before pre-competitive levels, basic body positions and apparatus skills taught through progressions and games, and safety first in a curriculum (scope, rungs 1 and 2)
+  - title: Rhythmic Xcel program handbook (updated July 2026)
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/Rhythmic/xcel/handbook.pdf
+    used_for: the Xcel division names as labels, floor and apparatus routines, the body element groups (jumps and leaps, balances, pivots), the limit on acrobatic elements for safety, apparatus size guidelines and attire (rungs 2 to 4; labels and topic order only, nothing copied)
+  - title: Rhythmic (programs page)
+    publisher: USA Gymnastics
+    url: https://usagym.org/rhythmic/
+    used_for: the rhythmic programs (Development, Xcel, elite) and the club finder (rungs 1 and 4)
+  - title: Development Program update (women's)
+    publisher: USA Gymnastics
+    url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
+    used_for: why rungs 10 and above of the Gymnastics field ladder are not claimed (they follow the artistic levels; cited by the live Gymnastics ladder, not reopened)
+license: CC-BY-4.0
