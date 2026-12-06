@@ -3,7 +3,7 @@ name: Fitness and Strength Training
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: fitness-and-strength
 summary: >
   Moving well, getting stronger and recovering, from first active play and
@@ -102,12 +102,12 @@ credential_crosswalk:
   - credential: Level 1 Coaching Certification
     issuer: USA Weightlifting
     rung: 60
-    url: https://www.usaweightlifting.org/coaching-education
+    url: https://www.usaweightlifting.org/usaw-coach-development
     note: About this rung for the coaching path (teaching progressions for the main strength exercises, beginner programming, technique correction). Proposal until a maintainer confirms.
   - credential: Level 2 Coaching Certification
     issuer: USA Weightlifting
     rung: 70
-    url: https://www.usaweightlifting.org/coaching-education
+    url: https://www.usaweightlifting.org/usaw-coach-development
     note: About this rung (biomechanics, coaching at competitions, programming for advanced athletes). USA Weightlifting's higher coach ranks, earned through athletes' results, sit at 90 to past 100. Proposal until a maintainer confirms.
   - credential: ACSM Certified Exercise Physiologist (ACSM-EP)
     issuer: American College of Sports Medicine
@@ -142,7 +142,7 @@ sources:
     used_for: rungs 70 and 100 (assessment and exercise plans for healthy people and those with medically controlled conditions; bachelor's degree entry)
   - title: Coaching education (Level 1 and Level 2 coaching certifications)
     publisher: USA Weightlifting
-    url: https://www.usaweightlifting.org/coaching-education
+    url: https://www.usaweightlifting.org/usaw-coach-development
     used_for: rungs 35, 60 and 70 (teaching progressions, beginner programming, technique correction; biomechanics, competition coaching and advanced programming)
   - title: Certified Personal Trainer
     publisher: American Council on Exercise
