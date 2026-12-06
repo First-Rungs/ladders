@@ -42,7 +42,7 @@ who_masters:
       how_it_grows: The learner accepts a no to touch at rung 5, invites peers to sit out of a practice at rung 30, stops a session the moment a client withdraws consent at rung 60 and raises a client's worrying sign with their physician at rung 80.
     - habit: Working well with others
       work_style: 1.D.2.d
-      how_it_grows: The learner asks a practitioner how they decide to refer at rung 30, works under licensed staff at rung 50, treats clients inside an integrative team at rung 80 and manages complex clients with physicians at rung 100.
+      how_it_grows: The learner asks a practitioner how they decide to refer at rung 30, works under licensed staff at rung 50, treats clients inside an integrative team at rung 80 and cares for clients with complex health conditions alongside their physicians at rung 100.
     - habit: Digging deeper
       work_style: 1.D.1.c
       how_it_grows: The learner asks how people know a claim is true at rung 15, reads a systematic review summary at rung 40 and appraises trials and their sham controls at rung 90.
@@ -61,7 +61,7 @@ scope: >
   sham controls); consent, boundaries and scope of practice; and the
   accreditation, exams and licensing of each profession (COMTA-accredited or
   state-approved massage programs and the MBLEx; ACAHM-accredited acupuncture
-  programs and NCCAOM certification; CNME-accredited naturopathic programs and
+  programs and NCBAHM (formerly NCCAOM) certification; CNME-accredited naturopathic programs and
   NPLEX). Licensing differs by state, and the learner checks their own state's
   rules. This ladder says what a learner can do and points to the programs and
   boards that teach and check it; it never teaches a technique, a herb, a
@@ -109,8 +109,8 @@ credential_crosswalk:
     rung: 70
     url: https://fsmtb.org/mblex-faqs/
     note: The MBLEx is open to students and graduates of a state-approved massage program and leads to a license from the state board; most states regulate massage therapy. The field's base license, at the low end of the licensed-field band. Proposal until a maintainer confirms.
-  - credential: NCCAOM examination modules (Foundations of Oriental Medicine, Acupuncture with Point Location, Biomedicine)
-    issuer: National Certification Commission for Acupuncture and Oriental Medicine
+  - credential: NCBAHM examination modules (Foundations of Oriental Medicine, Acupuncture with Point Location, Biomedicine)
+    issuer: National Certification Board for Acupuncture and Herbal Medicine (NCBAHM, formerly NCCAOM)
     rung: 80
     url: https://onetonline.org/link/certinfo/0338-A
     note: Usually taken near the end of an ACAHM-accredited acupuncture program. Proposal until a maintainer confirms.
@@ -119,11 +119,11 @@ credential_crosswalk:
     rung: 80
     url: https://cnme.org/accredited-programs/
     note: A four-year doctoral program, usually after a bachelor's degree; online programs are not accredited and do not lead to licensure. NPLEX and the license sit past 100. Proposal until a maintainer confirms. Readiness, not requirement.
-  - credential: Diplomate in Acupuncture (Dipl.Ac.) and a state acupuncture license
-    issuer: National Certification Commission for Acupuncture and Oriental Medicine and state boards
+  - credential: National certification in acupuncture (Diplomate in Acupuncture, Dipl.Ac.) and a state acupuncture license
+    issuer: National Certification Board for Acupuncture and Herbal Medicine (NCBAHM, formerly NCCAOM) and state boards
     rung: 100
     url: https://onetonline.org/link/certinfo/0338-A
-    note: Most states that regulate acupuncture require NCCAOM certification, and many require graduation from an ACAHM-accredited program. Proposal until a maintainer confirms.
+    note: Most states that regulate acupuncture require this national certification, and many require graduation from an ACAHM-accredited program. NCCAOM became NCBAHM on 2 January 2026; certificates issued before then keep their earlier name. Proposal until a maintainer confirms.
   - credential: Master's degree in acupuncture from an ACAHM-accredited program
     issuer: Accredited schools (Accreditation Commission for Acupuncture and Herbal Medicine)
     rung: 100
@@ -155,6 +155,18 @@ sources:
     publisher: NCCIH, NIH
     url: https://www.nccih.nih.gov/health/acupuncture-effectiveness-and-safety
     used_for: where evidence suggests benefit, where acupuncture does no better than sham, nonspecific effects, sterile single-use needles and state licensing (rungs 25, 60, 70 and 90)
+  - title: "Traditional Chinese medicine: what you need to know"
+    publisher: NCCIH, NIH
+    url: https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know
+    used_for: Chinese herbal products as subjects of safety, not advice (poor-quality studies, contaminated or mislabelled products), never replacing or delaying conventional care, and national certification in state acupuncture licensing (scope, rungs 25 and 70)
+  - title: "Chronic pain and complementary health approaches: usefulness and safety"
+    publisher: NCCIH, NIH
+    url: https://www.nccih.nih.gov/health/chronic-pain-and-complementary-health-approaches-usefulness-and-safety
+    used_for: what the evidence does and does not show for acupuncture, massage, yoga, tai chi, mindfulness and supplements in chronic pain, and NCCIH's advice not to use an unproven approach to delay care (rungs 70 to 100)
+  - title: "Acupuncture for the prevention of episodic migraine (Cochrane review, 2016) and Massage for low-back pain (Cochrane review, 2015)"
+    publisher: Cochrane
+    url: https://www.cochrane.org/CD001218/SYMPT_acupuncture-prevention-episodic-migraine
+    used_for: the worked examples at rungs 40 and 90 (massage for low-back pain, very low to low certainty with short-term effects only; acupuncture for migraine prevention, moderate certainty, a clear benefit over usual care and a small one over sham)
   - title: Cochrane Complementary Medicine
     publisher: Cochrane
     url: https://cam.cochrane.org/
@@ -162,11 +174,11 @@ sources:
   - title: Frequently asked questions
     publisher: Accreditation Commission for Acupuncture and Herbal Medicine (ACAHM, formerly ACAOM)
     url: https://www.acahm.org/faqs
-    used_for: accreditation of master's and doctoral acupuncture programs and the role of NCCAOM certification in state licensure (rungs 50, 80 and 100)
+    used_for: accreditation of master's and doctoral acupuncture programs and the role of national (NCBAHM, formerly NCCAOM) certification in state licensure (rungs 50, 80 and 100)
   - title: Diplomate in Acupuncture (certification record)
     publisher: CareerOneStop certification finder on O*NET OnLine, U.S. Department of Labor
     url: https://onetonline.org/link/certinfo/0338-A
-    used_for: the NCCAOM Diplomate in Acupuncture, its exam and renewal (rungs 80 and 100)
+    used_for: the Diplomate in Acupuncture issued by NCBAHM (formerly NCCAOM), its routes of eligibility and renewal (rungs 80 and 100)
   - title: MBLEx frequently asked questions
     publisher: Federation of State Massage Therapy Boards
     url: https://fsmtb.org/mblex-faqs/
@@ -183,8 +195,12 @@ sources:
     publisher: University of Arizona
     url: https://awcim.arizona.edu/education/fellowship/
     used_for: integrative medicine fellowships as a path beyond 100 for licensed clinicians
+  - title: Comprehensive Standards and Criteria (reference copy, February 2024)
+    publisher: Accreditation Commission for Acupuncture and Herbal Medicine
+    url: https://acahm.org/s/240220-Standards-Reference-Copy.pdf
+    used_for: master's admission after at least two years of undergraduate study, a professional master's of at least three academic years and its clinical training hours (calibration of rungs 60 to 100)
   - title: Master of Acupuncture
     publisher: Bastyr University
     url: https://bastyr.edu/academics/acupuncture-east-asian-medicine/master-acupuncture
-    used_for: the shape of a master's in acupuncture (about three years, science prerequisites, CPR before clinic, several hundred supervised clinic hours, preparation for NCCAOM and licensure) when defining rungs 80 to 100; the page said it was not accepting applications when opened
+    used_for: the shape of a master's in acupuncture (about three years, science prerequisites, CPR before clinic, about eight hundred supervised clinic hours, preparation for NCCAOM and licensure) when defining rungs 80 to 100; the page said it was not accepting applications when opened
 license: CC-BY-4.0
