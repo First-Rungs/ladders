@@ -2,6 +2,13 @@
 
 First Rungs is run in the open by the people who maintain its ladders.
 
+## Founder and Lead Maintainer
+
+- Jordan Clive, who founded First Rungs, is its **Founder and Lead Maintainer** (ruled 6 Dec 2026).
+- The Lead Maintainer is responsible for recruiting Ladder Maintainers, and for keeping each ladder in the hands of the most qualified people in its field.
+- The Lead Maintainer is not a Ladder Maintainer of any one field and does not outrank a field's Ladder Maintainers in decisions about their ladders.
+- When First Rungs has its own legal home, this role becomes **President**.
+
 ## Ladder Maintainers
 
 - Each field has **2 to 3 Ladder Maintainers** who are peers: no one Ladder Maintainer outranks another.
@@ -21,7 +28,7 @@ Emeritus Ladder Maintainers keep their credit and are thanked by name. They no l
 ## Steering group
 
 - A small steering group (3 to 5 people) looks after First Rungs as a whole: the file format and checks, new fields, disputes Ladder Maintainers cannot settle, the Code of Conduct, and the trademark.
-- The founding Ladder Maintainer sets up the first steering group. After that, members serve one-year terms and are chosen by the Ladder Maintainers of all fields.
+- The Founder and Lead Maintainer sets up the first steering group. After that, members serve one-year terms and are chosen by the Ladder Maintainers of all fields.
 - The steering group decides by majority. Its decisions on disputes are final.
 - Sponsors never hold a seat because of their sponsorship and never control content.
 

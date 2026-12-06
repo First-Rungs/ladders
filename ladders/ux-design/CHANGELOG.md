@@ -1,5 +1,9 @@
 # Changelog — User Experience Design
 
+## 2.0.1 — 6 Dec 2026
+
+- Jordan Clive is no longer this ladder's maintainer. As Founder and Lead Maintainer of First Rungs, he recruits its Ladder Maintainers. His expert review credit stays.
+
 ## 2.0.0 — 6 Dec 2026
 
 - Expert review by Jordan Clive ([issue 563](https://github.com/First-Rungs/ladders/issues/563)): 56 can-dos kept, 1 removed.

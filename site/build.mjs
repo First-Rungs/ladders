@@ -14,7 +14,7 @@ import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
-import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS } from '../tools/contributors.mjs';
+import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -477,7 +477,7 @@ const FOUNDER_OPENING = `I'm a dad of four, an Eagle Scout, a former Lead Design
 const FOUNDER_NOTE = `<p>${FOUNDER_OPENING}</p>
 <p>AI and robots now do much of the beginner work that used to teach people a trade or a profession. I believe every child was born to do something, and deserves a clear way to find it and start early. My hope is that by 18 a young person can stand at master level in one thing they love, and know the next rung in several more.</p>
 <p>First Rungs is my attempt to write that rubric down in the open, rung by rung, point to the people who already set the bar in each field, and give the ladders away for anyone to use.</p>`;
-const FOUNDER_SIG = `<p class="sig">Jordan Clive, founder and Ladder Maintainer</p>`;
+const FOUNDER_SIG = `<p class="sig">${LEAD_MAINTAINER.name}, ${LEAD_MAINTAINER.title}</p>`;
 
 const HERO_ICONS = ['skiing', 'dance', 'robotics', 'carpentry', 'chess', 'photography', 'culinary-arts', 'swimming', 'music-performance'].filter((id) => byId[id]);
 const n = (x) => x.toLocaleString('en-US');
@@ -554,7 +554,7 @@ const statLine = (lines, reviewed) => {
   return parts.length ? `<span class="pstat">${parts.join(' · ')}</span>` : '';
 };
 // A Ladder Maintainer's card lists the ladders they maintain under "Maintainer of:". The founder's
-// card says "(Founder)" beside the name in place of the headline, to leave that list more room.
+// card shows the title "Founder and Lead Maintainer" in place of the headline (ruled 6 Dec 2026).
 const founderKeys = new Set(FOUNDERS.map(nameKey));
 const maintOf = new Map(domainMaintainers(ladders).map((m) => [nameKey(m.name), m.ladders]));
 const maintList = (p) => {
@@ -564,7 +564,7 @@ const maintList = (p) => {
 const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
   const founder = founderKeys.has(nameKey(p.name));
-  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><span class="pnamerow"><b class="pname">${esc(p.name)}</b>${founder ? ' <span class="pfounder">(Founder)</span>' : ''}</span>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${p.headline && !founder ? `<span class="phead">${esc(p.headline)}</span>` : ''}${maintList(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><span class="pnamerow"><b class="pname">${esc(p.name)}</b></span>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${founder ? `<span class="phead">${esc(LEAD_MAINTAINER.title)}</span>` : (p.headline ? `<span class="phead">${esc(p.headline)}</span>` : '')}${maintList(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
 };
 // Expert reviewers: a lighter row than a maintainer's card: name, headline and can-dos reviewed.
 const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
@@ -816,7 +816,7 @@ const tellSection = (l, r) => {
 // Maintainers and expert reviewers of one ladder: consented people credited on it or with
 // hand-written lines in its files. Maintainers get cards; expert reviewers get lighter rows.
 const ladderPeople = (l) => {
-  const lm = new Set(maintainerNames([l]).map(nameKey));
+  const lm = new Set(maintainerNames([l], { founders: [] }).map(nameKey));
   const lr = new Set(expertReviewerNames([l]).map(nameKey));
   const credited = new Set(contributorNames([l], { founders: [] }).map(nameKey));
   const list = ranked.map((p) => ({ p, here: p.ladders[l.id] || 0, rev: p.reviewedOn[l.id] || 0 }))
@@ -830,6 +830,9 @@ const ladderPeople = (l) => {
 ${ms.length ? `<h3 class="subhead">Ladder Maintainers</h3><ul class="pgrid">${ms.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : ''}
 ${rs.length ? `<h3 class="subhead">Expert reviewers</h3><ul class="rvlist">${rs.map(({ p, here, rev }) => reviewerItem(p, { lines: here, reviewed: rev })).join('')}</ul>` : ''}`;
 };
+// Founder and Lead Maintainer (ruled 6 Dec 2026): one short line on every ladder page, linking to /about.
+const LEAD_DUTY = 'recruits the Ladder Maintainers of every field and keeps each ladder in the hands of the field\'s most qualified people';
+const LEAD_LINE = `<p class="hint leadline">${ui('nominate', 16)}<span>Lead Maintainer: <a href="/about/#lead-maintainer">${esc(LEAD_MAINTAINER.name)}</a>, who recruits this ladder's maintainers.</span></p>`;
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
 for (const l of ladders) {
   const rs = l.rungsData;
@@ -864,6 +867,7 @@ ${sources.length ? `<details class="about"><summary>Sources consulted <span clas
 <h2 id="cite">Cite this ladder</h2><p class="cite">${esc(citation(l))}</p>
 <p class="hint">Cite the version you used. Can-do IDs do not change within a major version; see <a href="/glossary/#version">versions</a> and <a href="/how-it-works/#programs">For schools and programs</a>.</p>
 <h2>Help improve it</h2><p class="helprow"><a href="/ladders/${l.id}/review/">${ui('contribute', 20)}Review this ladder</a><a href="/contribute/suggest/?ladder=${l.id}">${ui('contribute', 20)}Suggest a change</a><a href="/contribute/nominate/?ladder=${l.id}">${ui('nominate', 20)}Nominate an expert</a></p>
+${LEAD_LINE}
 ${ladderPeople(l)}
 <script>${RUNG_JS}</script>` }));
 
@@ -1408,6 +1412,8 @@ ${rankedMaint.length ? `<ul class="pgrid">${rankedMaint.map((p) => personCard(p,
 
 write('maintainers', page({ title: 'Ladder Maintainers', crumbs: HOME, body: `
 <h1>Ladder Maintainers</h1><p class="lede">Each field has two or three Ladder Maintainers, who are peers. Being a Ladder Maintainer is a status kept by staying active.</p>
+<h2 id="lead">${esc(LEAD_MAINTAINER.title)}</h2><p><a href="/about/#lead-maintainer">${esc(LEAD_MAINTAINER.name)}</a> is the ${esc(LEAD_MAINTAINER.title)}. He ${LEAD_DUTY}. <a href="/governance/">How First Rungs is run</a></p>
+<h2 id="by-ladder">Ladder Maintainers by ladder</h2>
 <table><tr><th>Ladder</th><th>Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>
 <p>Emeritus Ladder Maintainers are thanked here by name once there are any. Read <a href="/governance/">how Ladder Maintainers are chosen</a>, or <a href="/contribute/maintain/">become a Ladder Maintainer</a>.</p>` }));
 
@@ -1419,6 +1425,9 @@ write('about', page({ title: 'About', crumbs: HOME, body: `
 <p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts, and nothing that identifies a child, are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
 <h2 id="who">Who we are</h2>
 <p>First Rungs is reviewed in the open by experts in each field and run by the people who maintain its ladders. Each field is to have two or three Ladder Maintainers: experts in the field who keep its ladders accurate and safe and approve every change. <a href="/governance/">How Ladder Maintainers are chosen</a></p>
+<h3 id="lead-maintainer">${esc(LEAD_MAINTAINER.title)}</h3>
+<p>${esc(LEAD_MAINTAINER.name)} founded First Rungs and is its ${esc(LEAD_MAINTAINER.title)}. He ${LEAD_DUTY}. <a href="/governance/">How First Rungs is run</a></p>
+<ul class="pgrid">${personCard({ ...(personOf(LEAD_MAINTAINER.name) || {}), name: LEAD_MAINTAINER.name })}</ul>
 <h3 id="domain-maintainers">Ladder Maintainers</h3>
 ${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ ...(personOf(m.name) || {}), name: m.name })).join('')}</ul>` : `<p>The first Ladder Maintainers are being appointed now. Know an expert, or are you one? <a href="/contribute/nominate/">Nominate an expert</a>.</p>`}
 <h2 id="founder">A note from the founder</h2>
