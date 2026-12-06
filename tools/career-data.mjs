@@ -27,8 +27,8 @@ for (const r of parse(fs.readFileSync(path.join(root, 'catalog', 'field-interest
 
 // How hard to get in: O*NET Job Zone, with First Rungs' own one-line note on what each zone usually takes.
 const ZONE_NOTE = {
-  1: 'Little or no training; many start straight from high school.',
-  2: 'Usually a high school diploma and some on-the-job training.',
+  // O*NET 31.0 merged zones 1 and 2 into one zone, stored as 2.
+  2: 'Many start with little or no training; some need a high school diploma and on-the-job training.',
   3: 'Usually career training, an associate degree or an apprenticeship.',
   4: 'Usually a bachelor\'s degree and a few years of related work.',
   5: 'Usually a graduate degree and years of experience.',
@@ -38,16 +38,20 @@ const zone = Object.fromEntries(tsv(jz.file).map((r) => [r['O*NET-SOC Code'], Nu
 // A broad code with no zone of its own takes the zone its detailed codes share, if they agree.
 const zoneOf = (c) => {
   if (zone[c]) return zone[c];
-  const kids = [...new Set(Object.keys(zone).filter((k) => k.slice(0, 7) === c.slice(0, 7)).map((k) => zone[k]))];
-  return kids.length === 1 ? kids[0] : null;
+  const detailed = [...new Set(Object.keys(zone).filter((k) => k.slice(0, 7) === c.slice(0, 7)).map((k) => zone[k]))];
+  return detailed.length === 1 ? detailed[0] : null;
 };
 
-// What the work rewards: the two highest O*NET Work Values (extent), in plain words.
+// What the work rewards: the two highest O*NET Work Values (extent), in plain words. On a tie, the value
+// that is lower on average across all occupations wins, since it says more about this career.
 const VALUE_WORDS = { Achievement: 'Achievement', 'Working Conditions': 'Good working conditions', Recognition: 'Recognition', Relationships: 'Working with others', Support: 'A supportive employer', Independence: 'Independence' };
 const wv = find('Work Values.txt');
 const vals = {};
 for (const r of tsv(wv.file)) if (r['Scale ID'] === 'EX' && VALUE_WORDS[r['Element Name']]) (vals[r['O*NET-SOC Code']] ||= []).push([VALUE_WORDS[r['Element Name']], Number(r['Data Value'])]);
-const topValues = (c) => (vals[c] || []).sort((a, b) => b[1] - a[1]).slice(0, 2).map((v) => v[0]).join(';');
+const mean = {};
+for (const list of Object.values(vals)) for (const [k, v] of list) { (mean[k] ||= [0, 0])[0] += v; mean[k][1] += 1; }
+const avg = (k) => mean[k][0] / mean[k][1];
+const topValues = (c) => (vals[c] || []).sort((a, b) => b[1] - a[1] || avg(a[0]) - avg(b[0])).slice(0, 2).map((v) => v[0]).join(';');
 
 const cols = ['onet_soc', 'job_zone', 'zone_note', 'education', 'experience', 'training', 'wage_p10', 'wage_median', 'wage_p90', 'wage_year', 'wage_hourly', 'outlook_pct', 'outlook_period', 'openings', 'values'];
 const q = (v) => (/[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
