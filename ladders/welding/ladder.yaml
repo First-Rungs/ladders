@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [51-4121.00, 51-4122.00, 47-2221.00, 51-2041.00, 47-2152.00, 51-4041.00]
+workforce_entry:
+  rung: 50
+  roles: ["apprentice welder", "welder helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level at which a learner is ready to apply for a welding program or apprenticeship, which is where a first welding job as an apprentice or helper begins. Welding to a procedure as an entry-level welder or first-year apprentice is rung 60."
 scope: >
   Arc welding (stick, MIG, flux-core and TIG), oxy-fuel and plasma cutting,
   metal preparation and fit-up, drawings and welding symbols, metals and

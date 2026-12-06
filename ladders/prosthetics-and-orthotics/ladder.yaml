@@ -19,6 +19,12 @@ why_it_matters: >
   and 3D printing now make some parts faster, so what counts is clinical
   judgement: assessing a person, choosing and aligning a device, and being
   honest about what it can do.
+workforce_entry:
+  rung: 60
+  roles: ["prosthetics lab aide", "orthotics lab aide"]
+  basis:
+    method: rung-text
+    note: "Rung 60 includes fabricating components as a lab aide under a certified technician, the first paid work in the field before any credential. Fabricating complete devices as a certified technician is rung 70."
 scope: >
   Orthotics and prosthetics: movement and anatomy, assistive devices and
   respect for the people who use them, joints, levers and gait, measurement
