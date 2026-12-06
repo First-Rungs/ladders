@@ -34,6 +34,8 @@ prerequisites:
 next:
 - ladder: personal-finance
   rung: 30
+- ladder: economics
+  rung: 15
 safety: []
 credentials:
 - credential: 4-H Consumer Education and Money Management project (University of Minnesota Extension, one example of many state 4-H programs)
@@ -76,8 +78,8 @@ Spends everything as it comes in, drops the split after a week, cannot say what 
 
 ## Safety
 
-None for this rung. A parent or guardian opens and oversees any bank or credit union account in the learner's name; the learner never opens one alone or signs up for any payment app or card. Deposits are made with a parent there. Passwords, codes and account details stay private, and any message asking for them or for money goes straight to a parent.
+None for this rung. A parent or guardian opens and oversees any bank or credit union account in the learner's name; the learner never opens one alone or signs up for any payment app or card. Deposits are made with a parent there, and gifts of money to a cause are made with a parent, online only through a parent's own account; giving time happens with a parent or another trusted adult present. Passwords, codes and account details stay private, and any message asking for them or for money goes straight to a parent.
 
 ## Next
 
-Personal Finance rung 30 (a monthly budget and a bank account), with the Budgeting and Saving and Investing skill ladders alongside. The Economics field ladder starts from the same ideas of money, work and prices.
+Personal Finance rung 30 (a monthly budget and a bank account), with the Budgeting and Saving and Investing skill ladders alongside. Economics rung 15 (producers, resources and working together), since this ladder already meets Economics rung 10.

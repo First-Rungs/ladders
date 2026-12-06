@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Give them names or pictures of eight things, such as a winter coat, a toy, rent and a snack, and ask them to sort and explain two.
 - id: money-basics-3-hands-1
   facet: hands
-  text: Can compare the same kind of item in two shops, ads or websites with an adult, on price and on how well it is made, choose one, and give one reason the prices might differ.
+  text: Can compare the same kind of item in two shops, ads or websites with an adult, on price and on how well it is made, choose one and say why, and give one reason the prices might differ.
   mentor_check: Ask them to show the two items they compared, which they chose and why, and why one cost more.
 - id: money-basics-3-hands-2
   facet: hands
