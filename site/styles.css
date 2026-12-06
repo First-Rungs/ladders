@@ -461,12 +461,24 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 .qsaved ul{padding-left:var(--space-5)}
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--link);text-decoration:underline;text-underline-offset:var(--space-0-5);cursor:pointer}
 .linkbtn:hover{color:var(--link-hover)}
+/* Mentor guide: /ladders/<id>/mentor-guide/, one printable checklist per ladder */
+.mg-how,.mg-rung{max-width:var(--layout-measure)}
+.mg-rung h2 a{color:inherit;text-decoration:none}.mg-rung h2 a:hover{text-decoration:underline}
+.mg-list{list-style:none;padding:0;margin:0}
+.mg-item{display:flex;gap:var(--space-3);padding:var(--space-3) 0;border-top:var(--border-hairline) solid var(--border)}
+.mg-item:target{background:var(--accent-soft)}
+.mg-box{flex:none;width:var(--size-icon-md);height:var(--size-icon-md);border:var(--border-thick) solid var(--text);border-radius:var(--radius-sm);margin-top:var(--space-0-5)}
+.mg-body{min-width:0;flex:1}.mg-body p{margin:0 0 var(--space-1-5)}
+.mg-check{display:flex;gap:var(--space-2);align-items:flex-start;font-size:var(--font-size-sm)}.mg-check svg{flex:none}
+.mg-id{font-size:var(--font-size-xs);color:var(--text-muted)}.mg-id code{overflow-wrap:anywhere}
 @media print{
   header.site,footer,.skip,.theme-toggle,.showall,.cid,.helpline,.pn,script{display:none!important}
   details>summary{list-style:none}
   details:not([open])>*:not(summary){display:block}
   details::details-content{content-visibility:visible;display:block}
-  .cando{break-inside:avoid}
+  .cando,.mg-item{break-inside:avoid}
+  [data-print],.mg-tools{display:none!important}
+  .mg-rung h2{break-after:avoid}
 }
 
 @media (max-width: token(breakpoint.lg)){.famgrid{grid-template-columns:1fr 1fr}.made{grid-template-columns:1fr 1fr}.paths{grid-template-columns:1fr 1fr}.hero2{grid-template-columns:1fr;gap:var(--space-4)}.hero-art{display:none}}
