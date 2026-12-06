@@ -26,9 +26,7 @@ prerequisites:
 next:
   - ladder: oral-health
     rung: protecting-teeth
-safety:
-  - can_do: oral-health-3-head-2
-    why: "Whether to take radiographs, and how, is the dentist's decision; the learner never handles dental tools or equipment."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

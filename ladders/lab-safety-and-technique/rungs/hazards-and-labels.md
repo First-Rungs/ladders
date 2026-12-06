@@ -34,9 +34,7 @@ prerequisites:
 next:
 - ladder: lab-safety-and-technique
   rung: technique-under-watch
-safety:
-- can_do: lab-safety-and-technique-3-hands-1
-  why: This rung is reading and sorting labels, not handling the chemicals behind them. Practice uses printed labels, empty rinsed containers or sealed stock the teacher keeps hold of.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

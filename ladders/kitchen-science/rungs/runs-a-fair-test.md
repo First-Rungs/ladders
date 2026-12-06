@@ -35,10 +35,9 @@ next:
   - ladder: kitchen-science
     rung: heat-yeast-and-change
 safety:
-  - can_do: kitchen-science-2-hands-1
-    why: An adult does any cutting until the learner has met the Culinary Arts rung 15 knife gate. Treatments are food ingredients only (lemon juice, salt water, plain water), never cleaning products.
   - can_do: kitchen-science-2-hands-2
     why: Making the indicator needs very hot water and a knife or grater, so an adult makes it. Only food and food ingredients are tested. Some indicator activities also test bleach or other cleaners; this ladder never does, because cleaners can burn skin and eyes and some give off harmful gases when mixed. Tested liquids are poured away, not drunk.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

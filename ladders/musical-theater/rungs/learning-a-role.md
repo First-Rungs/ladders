@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: musical-theater-3-hands-2
     why: "Blocking on a real stage brings edges, steps, platforms and dark wings. The adult responsible for the stage checks them before the learner uses them, keeps learners off fly rails, catwalks and ladders, and the learner moves scenery only when an adult directs it, as the Theater Acting and Technical Theater ladders require. Any slap, push, fall or fight, even a pretend one, is left out unless a qualified fight director stages it."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

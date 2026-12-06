@@ -31,12 +31,12 @@ next:
   - ladder: animal-training-and-care
     rung: 30
 safety:
-  - can_do: dog-care-5-head-2
-    why: "Clinic and shelter visits are arranged by an adult and follow the host's rules; the learner touches animals there only when staff invite it and an adult is beside them."
   - can_do: dog-care-5-heart-1
     why: "Fear, guarding and aggression are handled by an adult with a qualified trainer or behavior consultant and the dog's veterinarian, because pain or illness often lies behind them. The learner never uses pain, fear, force or aversive collars."
+    tier: note
   - can_do: dog-care-5-hands-2
     why: "Family dog only, with an adult present, as at First Cues with Rewards; walks keep the rules of the Leash Walks and Manners Safety Gate."
+    tier: gate
 credentials:
   - credential: "Dog Care merit badge"
     issuer: "Scouting America"

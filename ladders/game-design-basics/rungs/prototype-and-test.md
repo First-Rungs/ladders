@@ -27,6 +27,7 @@ next: []
 safety:
 - can_do: game-design-basics-4-hands-2
   why: Blind tests bring in players from outside the family; they run in a group setting, such as a club or class, with a known adult present, never alone with adults the learner does not know.
+  tier: note
 credentials:
 - credential: Game Design merit badge
   issuer: Scouting America

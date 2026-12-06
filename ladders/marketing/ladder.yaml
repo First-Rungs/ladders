@@ -3,7 +3,7 @@ name: Marketing
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: marketing
 summary: >
   Understanding customers and bringing the right offering to them honestly:
@@ -45,6 +45,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [11-2021.00, 13-1161.00]
+workforce_entry:
+  rung: 70
+  roles: ["marketing coordinator", "marketing assistant"]
+  basis:
+    method: job-data
+    note: "Market research and marketing work usually calls for a four-year degree in business, market research or a related subject, so a first marketing job starts at rung 70, the completed degree with work for real clients. Running campaigns with a budget of one's own as a marketing specialist is rung 80."
+    sources:
+      - title: "Market Research Analysts: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm#tab-4
 scope: >
   Marketing as a field: advertising literacy, customers and needs, the four Ps
   (product, price, place, promotion), segments, targeting and positioning,

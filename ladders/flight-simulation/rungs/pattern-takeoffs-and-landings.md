@@ -26,9 +26,7 @@ can_dos:
     mentor_check: After a poor landing, ask the learner what went wrong and what they will change on the next approach.
 prerequisites: [{ladder: flight-simulation, rung: climbs-turns-and-checklists}]
 next: [{ladder: flight-simulation, rung: charts-weather-and-radio}]
-safety:
-  - can_do: flight-simulation-3-hands-3
-    why: Radio calls are practised aloud in the room, with a partner or on an online network's simulated frequencies only; nothing is ever transmitted on a real aviation frequency.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

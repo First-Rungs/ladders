@@ -26,9 +26,7 @@ can_dos:
     mentor_check: Ask the adult in charge about a promise the learner made and what happened to it.
 prerequisites: [{ladder: customer-service, rung: handles-a-complaint-calmly}]
 next: [{ladder: customer-service, rung: leads-a-service-shift}]
-safety:
-  - can_do: customer-service-4-hands-2
-    why: 'The log holds requests, not people: no names, contact details, photos or descriptions of any customer, and nothing about any child. Any contact details a follow-up needs stay with the adult in charge in the organization''s own system. Any follow-up call or message to a customer is made by the adult in charge or through the organization''s adult-managed account (Digital Content Creation rung 20); the learner never contacts or visits a customer on their own.'
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

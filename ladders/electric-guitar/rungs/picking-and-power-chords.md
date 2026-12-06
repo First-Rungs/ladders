@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: electric-guitar-2-hands-3
     why: "Mains-powered gear can shock or start a fire. An adult checks cords, plugs and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and never chains power strips together. Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video

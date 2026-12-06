@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: bread-baking-4-hands-2
     why: "Melting butter in a pan on the stovetop follows the Culinary Arts rung 15 stove gate: a qualified adult is in the kitchen until a mentor has watched the learner use the stovetop safely, on low heat with the handle turned in, several times. Melting it in short microwave bursts in a microwave-safe bowl, lifted out with dry mitts, needs no gate."
+    tier: gate
   - can_do: bread-baking-4-hands-3
     why: "A very hot oven, a baking stone and a hot skillet cause burns. Oven work follows the Baking and Pastry rung 15 Safety Gate the learner met on rung 2. Cooking on the stovetop follows the Culinary Arts rung 15 stove gate: a qualified adult is in the kitchen until a mentor has watched the learner cook on the stovetop safely, with the handle turned in, several times."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

@@ -29,6 +29,7 @@ next: [{ladder: starting-a-small-business, rung: runs-an-ongoing-business}]
 safety:
   - can_do: starting-a-small-business-3-head-2
     why: A parent or guardian approves any AI tool or website the learner uses for the plan, and the learner does not enter personal details or family information into it.
+    tier: note
 credentials:
   - credential: Entrepreneurship merit badge
     issuer: Scouting America

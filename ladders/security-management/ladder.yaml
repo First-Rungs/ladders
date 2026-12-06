@@ -44,6 +44,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [11-3013.00, 25-1111.00, 33-1012.00, 33-1091.00, 33-3052.00, 33-9031.00, 33-9032.00, 33-9091.00, 33-9093.00, 33-9094.00]
+workforce_entry:
+  rung: 50
+  roles: ["security officer", "loss prevention associate"]
+  basis:
+    method: job-data
+    note: "Rung 50 is the licensed security officer who has finished the employer's training and works a post, the usual first job in the field, which most employers open to people with a high school education. Leading a shift is rung 60."
+    sources:
+      - title: "33-9032.00 - Security Guards"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/33-9032.00
 scope: >
   Physical and organizational security as a profession: observing and
   reporting, security surveys and designing places to discourage crime, risk

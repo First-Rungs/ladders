@@ -26,9 +26,7 @@ can_dos:
     mentor_check: "Ask how they learned the dance, how they introduce it to others, and whether any part of it is not theirs to share."
 prerequisites: [{ladder: folk-and-social-dance, rung: partners-and-the-floor}]
 next: [{ladder: folk-and-social-dance, rung: teaching-and-calling}]
-safety:
-  - can_do: folk-and-social-dance-4-hands-2
-    why: "The performance space is checked by the program's responsible adult (edges, steps, floor surface and room for the formation), and the group dances only figures rehearsed with the teacher; no lifts or acrobatic tricks."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: statistics-basics-1-hands-1
   why: The learner asks only family members or a class, with a parent's, caregiver's or teacher's agreement, and writes no names next to the answers.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

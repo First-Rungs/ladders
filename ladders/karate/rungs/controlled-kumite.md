@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: karate-5-hands-2
     why: "Safety Gate (the Martial Arts field ladder's rung 25 gate, applied to kumite; no separate gate): this is the first rung with kumite against a resisting partner. It happens only in a class or club run by a certified or governing-body-registered instructor, who decides when the learner is ready, matches partners by size, experience and skill, sets the contact level and stops rounds at once. Fitted protective gear is worn as the school's or event's rules require, with a mouth guard at all times. Head contact is discouraged, following the American Academy of Pediatrics' advice that children avoid blows to the head; where the learner's division rules allow any, the instructor keeps it light and controlled. Anyone with signs of a concussion stops and does not return until a doctor clears them. A parent or guardian knows when kumite begins and can watch. Kumite happens only in class or club sessions under that instructor, never at home or with friends."
+    tier: gate
   - can_do: karate-5-hands-1
     why: "Gear is fitted and checked by the instructor; worn or poorly fitting gear is replaced before kumite."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

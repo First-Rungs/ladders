@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: rc-cars-2-hands-1
   why: 'Safety Gate. LiPo and other lithium packs can catch fire and burn very hot if charged wrongly, run too low, damaged or shorted. At this ladder an adult charges and stores packs with the matching charger, in a fire-safe bag or box on a non-flammable surface, never unattended. The learner charges alone only after a mentor signs off on Mechanical Engineering rung 35 (the Robotics rung 35 pattern).'
+  tier: gate
 - can_do: rc-cars-2-heart-1
   why: 'A pack from a hard crash is moved somewhere safe, away from anything that burns, and watched by an adult before anyone handles or charges it again. A swollen, punctured or leaking pack is never charged again and is taken to a battery recycling drop-off.'
+  tier: gate
 - can_do: rc-cars-2-hands-2
   why: 'The battery is unplugged before anyone works on the car, so the wheels cannot spin up on fingers.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

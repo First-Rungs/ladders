@@ -35,12 +35,10 @@ next: []
 safety:
 - can_do: water-skiing-and-wakeboarding-4-hands-1
   why: Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. The swimmer test comes first. A spotter other than the driver is always aboard, and the boat keeps clear of shore, docks, swimmers and other boats as the instructor sets. The learner never drives the towing boat on this ladder; a qualified adult drives. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  tier: gate
 - can_do: water-skiing-and-wakeboarding-4-hands-3
   why: A rider returns to the boat only after the engine is off and the spotter has called all clear; the learner never swims to a boat with a running engine.
-- can_do: water-skiing-and-wakeboarding-4-head-1
-  why: Kneeboarding and tubing follow the same life jacket, spotter and engine-off rules; a tube rider is a passenger on a towed seat, and the instructor sets the speed and the route.
-- can_do: water-skiing-and-wakeboarding-4-head-2
-  why: State law decides who may drive a boat that tows a rider; the learner and adult check it with the state boating agency.
+  tier: gate
 credentials:
 - credential: Water Sports merit badge
   issuer: Scouting America

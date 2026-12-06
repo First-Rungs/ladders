@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: bike-repair-2-hands-1
   why: A wheel that is not properly closed can come out while riding. An adult checks every brake, wheel, seatpost and torque job the learner does before anyone rides the bike, at every rung of this skill. Test rides are in a car-free lot, in a fitted helmet; riding on roads follows the Cycling rung 35 Safety Gate.
+  tier: gate
 - can_do: bike-repair-2-hands-2
   why: 'Glass, thorns and wire in a tire cut fingers, so the learner runs a cloth, not bare fingers, around the inside of the tire. A tire that is not seated can blow off when pumped: the learner checks the bead before pumping to full pressure and keeps their face away from the tire.'
-- can_do: bike-repair-2-hands-3
-  why: A seatpost above its line can snap. An adult checks the height and the bolt before anyone rides.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

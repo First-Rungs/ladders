@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: logo-and-poster-design-5-head-2
   why: AI tools. The learner uses an AI image or layout tool only where the tool's own rules allow it for young users and a parent or teacher agrees, through an account the adult controls. They do not upload photos of real people or other designers' work to it. A mentor may supply the AI-made example, so the learner never has to use an AI tool to meet this rung.
+  tier: note
 - can_do: logo-and-poster-design-5-hands-1
   why: Posting and printing. A parent or caregiver agrees to each site or place where a poster or logo is shared, and the learner keeps their full name, school, face, location and contact details off the work and its captions while a minor. Trimming prints uses scissors or a hand trimmer with the blade guard down; paper guillotines and print shop machines wait for Graphic Design rung 40, with a qualified adult.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

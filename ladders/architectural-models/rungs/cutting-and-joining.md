@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: architectural-models-2-hands-1
   why: Hobby knives are sharp; an adult is present for the first sessions and confirms the learner cuts on a mat, away from the body and fingers, with a fresh blade and a closed cap or holder between cuts (Model Building pattern).
+  tier: gate
 - can_do: architectural-models-2-hands-2
   why: A hot glue gun burns skin; an adult shows the learner first, the gun is a low-temperature one used on a heat-safe surface and set back on its stand, fingers stay away from the nozzle and fresh glue, and solvent or foam glues are used with the room ventilated.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

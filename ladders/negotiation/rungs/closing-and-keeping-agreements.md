@@ -33,10 +33,7 @@ next: [{ladder: sales, rung: 20}]
 safety:
   - can_do: negotiation-4-hands-1
     why: 'While a minor, any negotiation over money or valuables with an adult outside the family or with a stranger happens with a parent present, or with a parent''s agreement before it starts for a neighbor the family knows. The learner meets people only in public or at home with a parent there, never goes into a stranger''s home, and hands money to the adult in charge. No deals are made online with strangers: online listings, messages and payments are left out of this ladder (Federal Trade Commission scam guidance; Sales rung 25 covers them with a parent).'
-  - can_do: negotiation-4-heart-2
-    why: 'No deal is made under pressure. A learner who is rushed, threatened, offered something to keep a deal secret or made to feel unsafe stops, says no and tells a parent or trusted adult.'
-  - can_do: negotiation-4-head-2
-    why: 'Before any paid job, a parent checks the work against federal and state youth employment rules (U.S. Department of Labor, YouthRules).'
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

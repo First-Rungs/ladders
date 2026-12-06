@@ -27,8 +27,7 @@ next:
 safety:
 - can_do: telescope-observing-1-hands-1
   why: Night observing is done with a parent, caregiver or other trusted adult, or at a club or school event with adults in charge. Dress for the cold and keep away from roads, water and drop-offs in the dark.
-- can_do: telescope-observing-1-heart-1
-  why: Looking straight at the Sun can damage the eyes, and the damage does not heal. The Sun is watched only with eclipse glasses that meet ISO 12312-2, checked and used with an adult, or by pinhole projection.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: kayaking-4-hands-1
   why: Stroke and edging practice stays on calm, sheltered water on a course the instructor sets, with a group and the instructor afloat, life jackets fastened, never alone, and never past the point where the learner feels safe.
+  tier: gate
 - can_do: kayaking-4-hands-2
   why: 'Safety Gate: assisted rescues, deep-water re-entry and a paddle float or other self-rescue gear are practised only in a course with a certified instructor, a rescue boat or lifeguard, warm water and fastened life jackets. Spray skirts are not part of this rung; leaving a kayak with a spray skirt fastened is learned only in a later certified course. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.'
+  tier: gate
 - can_do: kayaking-4-hands-3
   why: Rescue-bag throws are practised from shore or a dock at a target or a willing swimmer in guarded water, with the instructor in charge. The thrower stays on land and never ties the rope to themselves.
+  tier: gate
 credentials:
 - credential: Kayaking merit badge
   issuer: Scouting America

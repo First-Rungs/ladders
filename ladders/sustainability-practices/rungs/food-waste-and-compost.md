@@ -35,12 +35,12 @@ next:
   - ladder: sustainability-practices
     rung: plan-track-and-lead
 safety:
-  - can_do: sustainability-practices-4-head-1
-    why: Batteries, paint, chemicals, fluorescent bulbs, electronics and sharps never go in the household bins. The learner finds out where they go; an adult takes them to the drop-off. Damaged, swollen or hot batteries are not touched; an adult handles them.
   - can_do: sustainability-practices-4-hands-1
     why: An adult checks a bag before it is sorted. The learner wears gloves, never sorts bags that may hold sharps, glass or chemicals, and washes hands afterwards.
+    tier: note
   - can_do: sustainability-practices-4-hands-2
     why: Compost is handled with gloves and hands are washed afterwards. Meat, dairy and pet or human waste stay out, which keeps out pests and germs. Anyone with asthma or mould allergies turns compost only with a parent's agreement.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

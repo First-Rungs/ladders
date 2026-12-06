@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: mountain-biking-3-hands-3
   why: Blue-rated trails only with a coach or qualified adult who has ridden them, and only sections the coach signs off. A fitted helmet, gloves and eye protection on every ride.
+  tier: gate
 - can_do: mountain-biking-3-hands-2
   why: Small features are rolled, never jumped, and are chosen by the coach. Jumps, and drops bigger than a small step the wheels can roll off, are not part of this ladder. They are taught only by a certified coach (a NICA-licensed coach, or a PMBIA or BICP certified instructor) in a bike park or skills area built for them. Lift-served downhill riding is out of scope.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

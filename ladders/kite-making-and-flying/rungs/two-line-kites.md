@@ -31,8 +31,10 @@ next:
 safety:
   - can_do: kite-making-and-flying-5-hands-1
     why: "Two-line kites move fast and pull hard. The learner flies only a kite sized for the day's wind and their own strength, an adult is nearby, and power kites that can lift or drag a person are left to certified instruction outside this ladder."
+    tier: gate
   - can_do: kite-making-and-flying-5-heart-1
     why: "A fast kite can strike a person, and taut lines moving under load burn and cut skin. Lines stay clear of bystanders, pets and roads, gloves are worn for kites that pull hard, and the kite is landed before anyone comes near. The site rules of rung 1 still hold: an adult checks the site, and there are no power lines, roads, storms or nearby airports."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

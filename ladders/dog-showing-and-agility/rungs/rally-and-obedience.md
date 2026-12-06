@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: dog-showing-and-agility-3-hands-2
     why: "Off-leash exercises such as the recall and the stays are practised only in a fenced ring or yard an adult has checked, with no loose dogs nearby; at an event, off-leash work happens only in the ring the rules allow. Where a class practises group stays, they are done with dogs the club leader knows are calm, a dog's length apart or more, with the leader present."
+    tier: gate
   - can_do: dog-showing-and-agility-3-heart-1
     why: "Training is reward-based only. The learner never uses pain, fear, force, leash jerks or shock, prong or choke collars, as veterinary behavior organizations advise; a dog that refuses or worries is given an easier step or a rest, and lasting problems go to an adult and a qualified trainer."
+    tier: note
 credentials:
   - credential: "AKC Rally Novice title (earned by the dog with its handler)"
     issuer: "American Kennel Club"

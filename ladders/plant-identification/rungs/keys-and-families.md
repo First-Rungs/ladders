@@ -31,10 +31,9 @@ next:
 - ladder: plant-identification
   rung: local-plants-for-science
 safety:
-- can_do: plant-identification-3-head-2
-  why: Poison hemlock and water hemlock, both deadly if eaten, look much like wild carrot and other members of the carrot family, and giant hogweed's sap burns skin in sunlight. Carrot family plants in the wild are keyed from photographs or at a distance, never handled bare-handed or tasted.
 - can_do: plant-identification-3-hands-2
   why: Removing invasive plants is done only at an organized event with an adult in charge and with gloves; the learner does not mix or apply any herbicide.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

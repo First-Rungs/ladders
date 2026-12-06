@@ -28,11 +28,7 @@ prerequisites: []
 next:
 - ladder: plant-identification
   rung: leaves-flowers-and-a-hand-lens
-safety:
-- can_do: plant-identification-1-heart-1
-  why: Many common garden, house and wild plants are poisonous, and some berries look like food. Nothing is tasted. If the learner may have eaten any part of a plant, an adult calls the poison center at once (in the United States, 1-800-222-1222).
-- can_do: plant-identification-1-hands-2
-  why: Outdoors with an adult who knows where the learner is. Plants are looked at before they are touched, because some cause rashes or stings.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: program

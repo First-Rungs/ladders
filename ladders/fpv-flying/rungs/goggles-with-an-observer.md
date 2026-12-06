@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: fpv-flying-3-hands-1
   why: 'Under FAA rules a recreational flyer keeps the drone in visual line of sight or uses a visual observer who is next to them and in direct contact; a pilot in goggles needs that observer for the whole flight, and the AMA FPV guidance (document 550) calls for a spotter beside the pilot. A qualified adult is present for the first goggles flights, and the learner never flies goggles-on alone.'
+  tier: gate
 - can_do: fpv-flying-3-head-2
   why: 'In the US, most analog FPV video transmitters send in the 5.8 GHz amateur band and are not certified for license-free use, so transmitting with one lawfully needs an amateur radio license (Technician class or higher) and channels inside the amateur band. Certified license-free systems are used only in the settings they are certified for; their higher-power modes may need a license. A parent or mentor confirms the setup before the first goggles flight. Rules differ in other countries.'
+  tier: note
 credentials:
 - credential: Amateur radio license, Technician class or higher (when the video system needs it)
   issuer: Federal Communications Commission

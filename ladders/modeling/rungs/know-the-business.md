@@ -24,11 +24,7 @@ prerequisites:
 - ladder: modeling
   rung: plan-a-shoot
 next: []
-safety:
-- can_do: modeling-4-hands-1
-  why: Contracts are read with a parent and are practice only; the learner signs nothing, and any real agency contact goes through a parent.
-- can_do: modeling-4-heart-1
-  why: Health and body image questions go to a parent, doctor or counsellor; the ladder never asks a learner to change their body.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

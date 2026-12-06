@@ -26,7 +26,8 @@ next:
   rung: poses-and-garments
 safety:
 - can_do: fashion-sketching-1-heart-1
-  why: Not a Safety Gate. Fashion images can affect how a young person feels about their own body. If a parent or mentor notices the learner dieting, hiding their body, or speaking harshly about it, they talk with the learner and with the family doctor, a school counselor or a therapist; this ladder does not diagnose or treat. Drawing uses pencils, erasers and AP-sealed markers or a digital program.
+  why: Fashion images can affect how a young person feels about their own body. If a parent or mentor notices the learner dieting, hiding their body, or speaking harshly about it, they talk with the learner and with the family doctor, a school counselor or a therapist; this ladder does not diagnose or treat. Drawing uses pencils, erasers and AP-sealed markers or a digital program.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

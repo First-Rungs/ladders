@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: trampoline-3-hands-1
   why: 'A front drop that lands on the knees or the face can hurt the back or the head; it is learned low under a qualified coach.'
+  tier: gate
 - can_do: trampoline-3-hands-2
   why: 'A back drop that lands too low or too high, or with the head thrown back, can hurt the neck; it is learned with a qualified coach spotting or from a standing start, and done from a bounce only when the coach says so. Never on a home or backyard trampoline.'
+  tier: gate
 - can_do: trampoline-3-hands-3
   why: 'Twisting adds speed and makes it easier to drift; twists are learned from a low bounce under a qualified coach, and twists in somersaults are outside this ladder.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

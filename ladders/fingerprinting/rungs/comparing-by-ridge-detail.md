@@ -34,13 +34,7 @@ prerequisites:
 next:
   - ladder: forensic-science
     rung: 25
-safety:
-  - can_do: fingerprinting-4-hands-2
-    why: "The portfolio lift uses only household powders such as cocoa or cornstarch, with an adult present and the brush used gently so powder does not go into the air. Commercial fingerprint powders, magnetic powders, fuming methods and chemical developers wait for the Forensic Science rung 25 Safety Gate and are used only in a school or program lab under a qualified adult."
-  - can_do: fingerprinting-4-hands-1
-    why: "Known cards come only from the learner and from people who agreed to give prints (and, for a child, whose parent agreed), or from practice sets a teacher or program supplies. Comparisons are practice puzzles; no print is compared with a real case."
-  - can_do: fingerprinting-4-heart-1
-    why: "Fingerprints are taken only from the learner, or from a person who agrees (and, for a child, whose parent agrees); records of other people are kept private and returned or destroyed when the activity ends. Prints are never used to identify a real person, never matched to a real crime, and never posted or put into apps or online tools. A learner who finds what looks like a real crime scene keeps away, touches nothing and tells a trusted adult."
+safety: []
 credentials:
   - credential: "Fingerprinting merit badge"
     issuer: "Scouting America"

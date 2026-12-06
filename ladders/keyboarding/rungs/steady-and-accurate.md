@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: keyboarding-3-heart-1
   why: Long sessions with bent wrists, a low screen or no breaks can cause aches in hands, neck and eyes. Pain that lasts after rest is a reason to see a doctor, not to type through it.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

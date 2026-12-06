@@ -33,6 +33,7 @@ next: [{ladder: theater-acting, rung: 40}]
 safety:
   - can_do: acting-basics-4-hands-3
     why: "The scene is performed on a stage the program's responsible adult has checked (edges, steps, platforms, wings), with the adult director present. Contact stays as agreed in rehearsal (a handshake, a hand on a shoulder); no slaps, pushes, falls, lifts or fights, which need a qualified fight director."
+    tier: note
 credentials:
   - credential: LAMDA Graded Examination in Acting, Grades 1 to 3 (RQF Level 1), solo or duologue
     issuer: London Academy of Music and Dramatic Art (LAMDA)

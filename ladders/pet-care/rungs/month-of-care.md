@@ -33,10 +33,9 @@ next:
   - ladder: veterinary-medicine
     rung: 30
 safety:
-  - can_do: pet-care-5-head-2
-    why: "The learner never gives a pet medicine, flea or worm treatment, human or animal, unless an adult who got it from the veterinarian gives it with them. Many human medicines poison pets, and some dog flea products (those with permethrin) are deadly to cats."
   - can_do: pet-care-5-hands-2
     why: "An adult checks each enrichment item for parts a pet could swallow, chew into or get caught in, and the pet is watched the first few times it uses something new."
+    tier: note
 credentials:
   - credential: "Pets merit badge"
     issuer: "Scouting America"

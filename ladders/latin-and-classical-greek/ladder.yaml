@@ -43,6 +43,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [25-1124.00, 19-3093.00, 19-3091.00, 25-4012.00, 27-3091.00, 23-1011.00]
+workforce_entry:
+  rung: 80
+  roles: ["Latin teacher"]
+  basis:
+    method: job-data
+    note: "Schools that hire Latin teachers usually look for a graduate who majored in the subject, which matches the strong classics undergraduate at rung 80; public schools also require a state teaching license, which this ladder does not cover."
+    sources:
+      - title: "High School Teachers: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm#tab-4
 scope: >
   Reading, understanding, translating and, at the higher rungs, composing and
   teaching classical Latin and Ancient Greek (Attic and Homeric), with the

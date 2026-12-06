@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: railroading-4-hands-1
   why: The learner wires track and accessories only to the low-voltage output of a commercial, listed power pack or controller, and never opens the pack or wires anything to a wall outlet; mains wiring waits for the mains voltage Safety Gate at Electronics rung 45. Hobby knives, saws and soldering irons are used with an adult present.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: geocaching-3-hands-3
   why: 'Caching hikes at this rung are with an adult. Heat, cold and dehydration come on fast: carry more water than seems needed, turn back early, and know the way back to the trailhead without the device. Check for ticks after every search in grass or woods.'
+  tier: gate
 - can_do: geocaching-3-hands-2
   why: An app's straight line ignores streams, drop-offs, roads and fences. Stay on trails and bridges; never cross water, climb or leave the trail to reach a cache. A cache rated for high terrain is a reason to skip it at this rung.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article
