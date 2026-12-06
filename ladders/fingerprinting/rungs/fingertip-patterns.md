@@ -24,11 +24,7 @@ prerequisites: []
 next:
   - ladder: fingerprinting
     rung: ten-print-card
-safety:
-  - can_do: fingerprinting-1-hands-2
-    why: "Only washable ink pads, soft pencil, paper and clear tape are used, and hands are washed afterwards. Commercial fingerprint ink, powders and chemicals are not used at home."
-  - can_do: fingerprinting-1-heart-1
-    why: "Fingerprints are taken only from the learner, or from a person who agrees (and, for a child, whose parent agrees); records of other people are kept private and returned or destroyed when the activity ends."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program

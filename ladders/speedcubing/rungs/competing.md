@@ -27,6 +27,7 @@ can_dos:
 safety:
 - can_do: speedcubing-5-hands-1
   why: Official competitions need a parent's or guardian's consent for competitors under 18, and the WCA treats each competitor's name, country, gender and results as public information. A parent registers the learner, agrees to the publication, and goes with them or arranges a known adult on the day.
+  tier: note
 prerequisites:
 - ladder: speedcubing
   rung: timing-and-practice

@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: hand-tool-basics-4-hands-1
     why: 'Every step of this project is done with hand tools. Holes drilled with a drill/driver are made by an adult, or by a learner who holds the Carpentry rung 15 sign-off. The Carpentry rung 15 entry applies, word for word: Drills can grab and spin small pieces and catch loose clothing or hair. A qualified adult stays beside the learner until a mentor has watched them clamp the work, tie back loose things and change bits with the power off, several times. Power sanding is done by an adult, or by a learner who holds the same sign-off, and the Carpentry rung 15 sander entry applies, word for word: Sanders throw dust and can catch fingers. Eye, ear and dust protection go on every time; an adult is in the room until the mentor signs off. Cuts with a power saw are made by an adult, or by a learner who holds the Carpentry rung 35 sign-off. The Carpentry rung 35 entry applies, word for word: Blade power tools cause amputations and kickback injuries. The learner uses them only with a qualified adult beside them until a mentor has watched safe set-up, stance and cuts several times. Table saws, routers, jointers and planers stay with a qualified adult every time at this rung. Federal youth-labor rules keep minors out of most paid work with power-driven woodworking machines and saws, on or about roofs, in trenches and on most power-driven lifts, with narrow exemptions for registered apprentices and student-learners on some of them (none for lifts); they do not cover home or school projects, where the safety entries here still apply. For a jigsaw the Carpentry rung 35 jigsaw entry also applies, word for word: Jigsaws cut whatever is under the work. The learner checks the space below and clamps the work every time, with an adult present until the mentor signs off.'
+    tier: gate
   - can_do: hand-tool-basics-4-hands-2
     why: Fixes are ones the learner can reach from the floor, beside an adult. Before anything goes into a wall, the adult checks for hidden wires and pipes and keeps clear of outlets, switches and fixtures; anything wired or plumbed stays with Electrical Trade, whose rung 45 gate applies, and Plumbing. Work that needs a ladder waits for an adult or for the Carpentry rung 40 ladder sign-off.
+    tier: gate
   - can_do: hand-tool-basics-4-hands-3
     why: Used knife blades go straight into a closed blade container or a taped-up can kept by an adult, never loose in the bin. Sharp tools are stored with edges covered and points away from where hands reach, out of reach of younger children.
+    tier: gate
 credentials:
   - credential: 4-H Woodworking, Measuring Up (Level 1)
     issuer: 4-H (Colorado State University Extension example)
