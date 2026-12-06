@@ -43,7 +43,7 @@ export function weekStartOn(date) {
 
 export const reviewHref = (id) => `/ladders/${id}/review/`;
 export const YOUTUBE_PATH = '/contribute/youtube/';
-export const CONNECT_PATH = '/contribute/connect/';
+export const CONNECT_PATH = '/contribute/connectors/';
 export const MAINTAIN_PATH = '/contribute/maintain/';
 export const careerFixHref = (id) => `/contribute/suggest/?ladder=${encodeURIComponent(id)}&amp;rung=${encodeURIComponent('Career page')}`;
 

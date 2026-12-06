@@ -58,7 +58,7 @@ test('the section states who is sought and the five contributions, each as a lin
   const ladder = { ...byId[entry.ladder_id], rungsData: byId[entry.ladder_id].rungs || [] };
   const html = fowSection({ entry, ladder, careers: [{ slug: 'editor', name: 'Editor' }], need: { review: true, maintainer: true }, esc, ui: () => '' });
   assert.ok(html.includes(esc(entry.who_we_seek)));
-  for (const href of [`/ladders/${ladder.id}/review/`, '/contribute/maintain/', `/contribute/youtube/?ladder=${ladder.id}`, '/contribute/connect/', `/contribute/suggest/?ladder=${ladder.id}&amp;rung=Career%20page`, '/careers/editor/']) {
+  for (const href of [`/ladders/${ladder.id}/review/`, '/contribute/maintain/', `/contribute/youtube/?ladder=${ladder.id}`, '/contribute/connectors/', `/contribute/suggest/?ladder=${ladder.id}&amp;rung=Career%20page`, '/careers/editor/']) {
     assert.ok(html.includes(`href="${href}"`), href);
   }
   assert.equal(FORMS.youtube.path, 'youtube');

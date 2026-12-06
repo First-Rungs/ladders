@@ -564,6 +564,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 .rv .avatar{flex:none;display:inline-flex;align-items:center;justify-content:center;width:var(--size-icon-xl);height:var(--size-icon-xl);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--accent);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold)}
 .rv img.avatar{object-fit:cover;background:var(--surface-sunken)}
 .rv .rvmeta{flex-basis:100%;color:var(--text-muted);font-size:var(--font-size-xs)}.rv .rvmeta>span{white-space:nowrap}
+.rv.cn>span:last-child{min-width:0}.rv.cn .rvmeta>span{white-space:normal}
 .rvstar{display:inline-flex;color:var(--accent-icon)}
 .rv.join .avatar{background:transparent;border:var(--border-hairline) dashed var(--border)}
 

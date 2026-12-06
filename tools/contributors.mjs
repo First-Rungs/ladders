@@ -13,6 +13,10 @@ import YAML from 'yaml';
 
 // The founding maintainer, credited in README.md and on /about.
 export const FOUNDERS = ['Jordan Clive'];
+// The Founder and Lead Maintainer (ruled by Jordan Clive, 6 Dec 2026): recruits each field's
+// Ladder Maintainers and keeps each ladder in the hands of the field's most qualified people.
+// The title becomes "President" once First Rungs has its own legal home (GOVERNANCE.md).
+export const LEAD_MAINTAINER = { name: 'Jordan Clive', title: 'Founder and Lead Maintainer' };
 // Credits that name the project or no one, not a person.
 export const NOT_PEOPLE = ['first rungs', 'anonymous', 'unknown', ''];
 
