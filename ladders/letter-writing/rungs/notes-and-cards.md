@@ -11,7 +11,7 @@ can_dos:
 - id: letter-writing-1-hands-1
   facet: hands
   text: Can write a thank-you note or card to a real person, starting sentences with capital letters and ending them with periods or question marks, and send it.
-  mentor_check: Read the note before it is sent.
+  mentor_check: Read the note as the learner wrote it, with no corrections, before it is sent.
 - id: letter-writing-1-hands-2
   facet: hands
   text: Can address an envelope with the recipient's address and a return address, add a stamp and post it.

@@ -33,21 +33,17 @@ ways_to_learn:
   title: Basic business letters (Purdue Online Writing Lab)
   url: https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/basic_business_letters/index.html
   sponsor: false
-- kind: website
+- kind: article
   title: Email etiquette (Purdue Online Writing Lab)
   url: https://owl.purdue.edu/owl/general_writing/email_etiquette/index.html
   sponsor: false
 - kind: website
-  title: Letters of Note (a collection of remarkable letters, edited by Shaun Usher)
-  url: https://lettersofnote.com/
+  title: Letters of Note (a newsletter of letters from history, by Shaun Usher; some letters are for older readers, so a parent or mentor picks them)
+  url: https://news.lettersofnote.com/
   sponsor: false
 - kind: tool
-  title: Find your elected officials (USA.gov)
+  title: Find and contact elected officials (USAGov)
   url: https://www.usa.gov/elected-officials
-  sponsor: false
-- kind: article
-  title: E-pals Around the World (ReadWriteThink lesson)
-  url: https://readwritethink.org/classroom-resources/lesson-plans/pals-around-world
   sponsor: false
 ---
 

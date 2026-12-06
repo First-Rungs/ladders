@@ -33,10 +33,6 @@ ways_to_learn:
   title: Curriculum guides on mail and letters (Smithsonian National Postal Museum)
   url: https://postalmuseum.si.edu/curriculum-guides
   sponsor: false
-- kind: website
-  title: Letters of Note (a collection of remarkable letters, edited by Shaun Usher)
-  url: https://lettersofnote.com/
-  sponsor: false
 - kind: tool
   title: ZIP Code lookup (United States Postal Service)
   url: https://tools.usps.com/zip-code-lookup.htm
