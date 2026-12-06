@@ -85,6 +85,8 @@ export function siteSvg({ tagline, descriptor, line }) {
   const head = fit(tagline, [84, 78, 72], 700, maxW, 2);
   const headY = 250;
   const headBottom = headY + Math.round(head.size * 1.08) * (head.lines.length - 1);
+  // The descriptor wraps to two lines; the site line stays in the alt text, not the picture.
+  const desc = fit(descriptor, [40, 36, 32], 700, maxW, 2);
   // A tall ladder on the right: rails, two filled green rungs at the bottom, the rest open.
   const lx = 870; const top = 70; const bot = 560; const rw = 190;
   const rungs = [];
@@ -95,8 +97,7 @@ export function siteSvg({ tagline, descriptor, line }) {
   }
   return svgDoc(`${wordmark(x, 72)}
 <text x="${x}" y="${headY}" font-size="${head.size}" font-weight="700" fill="${C.ink}">${tspans(head.lines, x, head.size, 1.08)}</text>
-<text x="${x}" y="${headBottom + 80}" font-size="44" font-weight="700" fill="${C.green}">${esc(descriptor)}</text>
-<text x="${x}" y="${headBottom + 150}" font-size="28" fill="${C.muted}">${tspans(wrap(line, 28, 400, maxW, 2), x, 28, 1.3)}</text>
+<text x="${x}" y="${headBottom + 78}" font-size="${desc.size}" font-weight="700" fill="${C.green}">${tspans(desc.lines, x, desc.size, 1.2)}</text>
 <text x="${x}" y="566" font-size="30" font-weight="700" fill="${C.ink}">firstrungs.org</text>
 <g fill="none" stroke-linecap="round"><path d="M${lx} ${top}V${bot}M${lx + rw} ${top}V${bot}" stroke="${C.ink}" stroke-width="14"/>${rungs.join('')}</g>`);
 }
@@ -140,7 +141,7 @@ ${tile}
 <text x="${textX}" y="${nameY}" font-size="${name.size}" font-weight="700" fill="${C.ink}">${tspans(name.lines, textX, name.size, 1.08)}</text>
 <text x="${textX}" y="${nameBottom + 56}" font-size="30" fill="${C.muted}">${tspans(sub, textX, 30, 1.3)}</text>
 ${scale}
-<text x="${x}" y="580" font-size="26" fill="${C.ink}"><tspan font-weight="700">${esc(tagline)}</tspan> <tspan fill="${C.green}" font-weight="700">${esc(descriptor)}</tspan></text>
+<text x="${x}" y="580" font-size="26" fill="${C.ink}"><tspan font-weight="700">${esc(tagline)}</tspan></text>
 <text x="${OG_W - 80}" y="580" text-anchor="end" font-size="26" font-weight="700" fill="${C.ink}">firstrungs.org</text>`);
 }
 
