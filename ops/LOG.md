@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Italian 0.1.0 reference field ladder (Job 18)
+- CILS A1–QUATTRO-C2, CELI Impatto–5 (CELI adolescenti), PLIDA A1–C2 (Juniores), CEFR, ACTFL (spine), AP Italian at 60 per the College Board CED range; rung 100 against Bologna's master's in Interpreting; catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #777. Web: about 8 fetches.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Building Maintenance, Cleaning and Facility Services 1.0.0 draft (branch parallel-03/building-maintenance-and-services)
 - Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md): youth-labor wording at 40 and 50 matched to 29 CFR 570; rung 100 recalibrated to a complex site; SMA link fixed. Merged as Draft, gates at 25 to 60 held for Jordan.
 - Field ladder, 14 rungs, 51 can-dos, first job at 40 (custodian, housekeeping attendant), maintenance technician at 50, facility manager at 80, master's-level facility management at 100, IFMA CFM at or beyond 100. New Safety Gates at 25, 30, 40, 50 and 60 held for Jordan. needs review: #760 (no reviewer subagent in this run). Web: about 10 pages read (2 searches, 2 fetches), about 45 URL checks.
