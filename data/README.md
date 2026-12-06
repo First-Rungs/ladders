@@ -1,14 +1,16 @@
 # Career sources (fetched 2026-12-06)
 
-Unchanged public files for the questionnaire's field reports, fetched by
-.github/workflows/career-sources.yml. Do not edit by hand.
+Public source files for First Rungs' career facts, fetched by .github/workflows/career-sources.yml.
+Do not edit by hand.
 
-- data/onet/31.0/: O*NET 31.0 database, text files. O*NET 30.2 Work Values in data/onet/30.2/
-  (dropped after 30.2; O*NET advises using 30.2's). O*NET is a trademark of USDOL/ETA. Includes
-  information from the O*NET Database by the U.S. Department of Labor, Employment and Training
-  Administration (USDOL/ETA), used under the CC BY 4.0 license. https://www.onetcenter.org/database.html
-- data/bls/oews-national-may20.xlsx: BLS Occupational Employment and Wage Statistics, national,
-  May 20. Public domain. https://www.bls.gov/oes/
-- data/bls/ep-occupation.xlsx and ep-onet-crosswalk.xlsx: BLS Employment Projections occupational
-  tables and O*NET-SOC crosswalk. Public domain. https://www.bls.gov/emp/
+- data/onet/31.0/: Includes information from the O*NET 31.0 Database by the U.S. Department of Labor,
+  Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET is a trademark
+  of USDOL/ETA. https://www.onetcenter.org/database.html . Work Values from O*NET 30.2 in data/onet/30.2/
+  (O*NET dropped Work Values after 30.2 and advises using 30.2's). FILES.txt lists the full release.
+- data/gss/satjob-by-occ10.csv: counts of answers to the job satisfaction question (SATJOB) by occupation
+  (OCC10, Census 2010 codes), survey years 2010 on, tabulated from the GSS cumulative file. The General
+  Social Survey (GSS) is a project of the independent research organization NORC at the University of Chicago.
+  Davern, Bautista, Freese, Herd and Morgan, General Social Survey 1972-2024, NORC. https://gss.norc.org/
+- data/census/occ-2018-crosswalk.xlsx: U.S. Census Bureau 2018 occupation code list and crosswalk
+  (Census 2010 codes to SOC 2018). Public domain. https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html
 - *.csv beside each workbook: each sheet as CSV, converted by the workflow.
