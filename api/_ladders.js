@@ -549,6 +549,7 @@ export const LADDER_IDS = new Set([
   'technical-sketching',
   'technical-theater',
   'technical-writing',
+  'telecommunications',
   'telescope-observing',
   'tennis',
   'tennis-strokes',
