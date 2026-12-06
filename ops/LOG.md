@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: token check covers every markup file (branch site/token-check-coverage)
+- tools/check-tokens.mjs now scans inline styles in either quote style in site/design-system.mjs, site/questionnaire.mjs and site/app/app.js as well as site/build.mjs (all pass today). brand/DESIGN-RULES.md records the icon-ink rule: source SVGs keep the two brand inks for standalone use and are always inlined through `themeSvg()`. From the design-system audit, item 3 and 4.
+- Web use: none.
+
 ## Sun 6 Dec 2026 — Site & Repo: design-system audit, invisible fixes (branch site/ds-invisible-fixes)
 - From the design-system audit (Jordan, 6 Dec): fixed sideways scroll on phones (home 399px, /design-system/ 412px; the `.vh` label was unanchored), added a reduced-motion rule, removed three components' own focus outlines so one ring applies everywhere, renamed the app's `kid`/`kidhead`/`kidcard` classes to `child`/`childhead`/`childcard`. New brand/DESIGN-RULES.md (focus, accessibility, dark mode, motion, print, banner vs notice vs pop-up) renders as a Rules section on /design-system/; a test keeps the CSS to the checkable rules. Six look changes from the audit wait on Jordan.
 - Independent Review (docs/reviews/ds-invisible-fixes.md): PASS WITH FIXES (file-picker scroll with the anchored `.vh`; two wording corrections in DESIGN-RULES.md); all applied.
