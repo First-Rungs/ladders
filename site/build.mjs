@@ -1278,7 +1278,7 @@ ${field('parent_email', { ...VP.fields.parent_email })}${field('age_band', VP.fi
     ['Specialized careers', 'ages 15 to 16 and 17 to 18', 'What it takes to reach master level in a specialized career, and how to get past its first rungs before the first job.'],
   ];
   write(VJ.page, page({ title: 'Interview videos: sign up', desc: 'Draft, pending legal review. How parents can sign up a child to ask questions in a First Rungs interview video.',
-    head: '\n<meta name="robots" content="noindex, nofollow">', crumbs: HOME, body: `
+    head: '\n<meta name="robots" content="noindex, nofollow">', crumbs: `${HOME} / Interview videos`, body: `
 <div class="banner"><strong>Draft — pending legal review.</strong> This page and its form are not open yet. The filming plan and the parent release are being reviewed by a lawyer before any sign-up is accepted.</div>
 <h1>Interview videos: sign up your child</h1><p class="lede">First Rungs is making short interview videos. In each one, Jordan Clive interviews one expert in a field, and two children or teens ask the expert their own questions.</p>
 <h2 id="what">What the episodes are</h2><p>Each episode has one expert, who works at or near master level in the field. Jordan leads the interview. Two young people of neighboring age bands ask the questions they care about most: what the work is really like, how the expert started, and what someone their age can do now. The episodes are published on the First Rungs YouTube channel.</p>
