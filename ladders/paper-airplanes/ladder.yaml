@@ -1,0 +1,98 @@
+id: paper-airplanes
+name: Paper Airplanes
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: aerospace-engineering
+summary: >
+  Folding, flying, trimming and testing paper airplanes, from a first dart
+  folded to a pattern, through the four forces and bent elevators and
+  rudders, to fair distance and time-aloft tests, a logged design of the
+  learner's own, and a kit glider trimmed to glide straight and smooth.
+why_it_matters: >
+  A sheet of paper is the cheapest flying machine there is, and every fold
+  can be tested the same afternoon. Changing one thing, measuring honestly
+  and writing down what happened is how aircraft designers and pilots work,
+  and a young person can start this week.
+scope: >
+  Paper airplanes folded to patterns and to the learner's own designs, the
+  four forces of flight, trim with bent elevators, rudder and ailerons,
+  fair distance and time-aloft tests with a design log, and hand-launched
+  balsa or foam kit gliders. A balloon or straw rocket appears once, to show
+  thrust. Left out: model rockets (Aerospace Engineering 15 and the Model
+  Rocketry skill ladder), radio-controlled models (RC Aviation and RC Airplane
+  Flying), kites (Kite Making and Flying), simulators (Flight Simulation) and
+  flying real aircraft (Aviation (Piloting)). Finishing this ladder counts
+  toward Aerospace Engineering rung 10 (Trims a glider and names the four
+  forces): the top rung meets every rung 10 can-do with the rungs below it,
+  and because field rungs are cumulative, the ladder also meets the field's
+  rungs 0 and 5 (mapping in the dossier). It does not count toward a rung of
+  Aviation (Piloting): that field's rungs 5 and 10 are flights in a real
+  aircraft and rung 15 adds charts, weather and airports, so no rung is met
+  whole. The four forces and control surfaces taught here are part of what
+  Aviation (Piloting) rung 15 expects.
+rungs:
+  - slug: first-folds
+    name: First Folds
+  - slug: four-forces
+    name: The Four Forces
+  - slug: trimming
+    name: Trimming for Straight Flight
+  - slug: fair-tests-and-flight-logs
+    name: Fair Tests and Flight Logs
+  - slug: gliders
+    name: Gliders
+counts_toward:
+  - ladder: aerospace-engineering
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - aerospace-engineering
+    - aviation-piloting
+    - kite-making-and-flying
+    - flight-simulation
+    - rc-aviation
+    - engineering-design-process
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Beginner's Guide to Aeronautics
+    publisher: NASA Glenn Research Center
+    url: https://www.grc.nasa.gov/www/k-12/airplane/
+    used_for: parts of an airplane, gliding flight, control surfaces and trim as a learner meets them (rungs 1, 3 and 5; cited, never copied)
+  - title: Four Forces on an Airplane
+    publisher: NASA Glenn Research Center
+    url: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/
+    used_for: lift, weight, thrust and drag (rung 2)
+  - title: Fold 'N Fly, paper airplane folding instructions
+    publisher: Fold 'N Fly
+    url: https://www.foldnfly.com/
+    used_for: folding to a published pattern (rung 1); named as one example, not an endorsement
+  - title: Variables in your science fair project
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/science-fair-projects/science-fair/variables
+    used_for: changing one variable and keeping the rest the same (rung 4)
+  - title: Engineering design notebook
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/science-fair-projects/engineering-design-process/engineering-design-notebook
+    used_for: the design log (rung 4)
+  - title: 4-H Aerospace and Rocketry project (one example)
+    publisher: South Dakota State University Extension
+    url: https://extension.sdstate.edu/4-h-aerospace-rocketry-project
+    used_for: placing gliders and aerospace projects in a youth program (rung 5)
+  - title: Aerospace Engineering (field ladder), rungs 0 to 15
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/aerospace-engineering
+    used_for: choosing counts_toward (rung 10) and checking that rungs 0, 5 and 10 are met whole
+  - title: Aviation (Piloting) (reference field ladder, draft, pull request 424), rungs 0 to 15
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/pull/424
+    used_for: checking whether any rung is met whole (none is; see scope)
+license: CC-BY-4.0
