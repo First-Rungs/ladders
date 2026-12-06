@@ -1,0 +1,113 @@
+id: advertising-and-promotion
+name: Advertising and Promotion
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Reading ads with a clear head and making honest ones: from telling an ad
+  from a show and naming the tricks it uses, to checking claims, targeting and
+  paid endorsements, to writing a slogan, a flyer and a short ad script, and
+  promoting a real school event or stand with a plan whose results are
+  counted without collecting anything about people.
+why_it_matters: >
+  Young people meet more advertising than any generation before them, much of
+  it aimed at them on purpose. AI tools now write ad copy and make ad images in
+  seconds; what stays human is judging whether an ad is honest, fair to its
+  audience and worth running, and that judgment starts with reading ads well
+  and making a few honest ones.
+scope: >
+  Advertising literacy and first promotion work: telling ads from content
+  (sponsored posts, product placement, in-game ads), persuasion techniques,
+  who an ad targets and how online ads are chosen, honest claims and the
+  Federal Trade Commission's truth-in-advertising principle, endorsement
+  disclosure, why ads aimed at children have extra rules (the Children's
+  Advertising Review Unit of BBB National Programs, children's privacy under
+  COPPA), slogans, flyers and posters, a short ad script read aloud or
+  recorded, a one-page promotion plan for a school event, club sale or stand,
+  and measuring whether it worked with simple counts. It counts toward
+  Marketing rung 20. Neighbouring ladders: the craft of layout, type and logos
+  belongs to Logo and Poster Design and Graphic Design; filming, editing and
+  publishing belong to Online Video Making and Digital Content Creation;
+  talking with a buyer and asking for the sale belong to Selling and Sales;
+  running a stand of one's own belongs to Starting a Small Business;
+  segments, positioning, surveys and campaigns belong to Marketing. This
+  ladder links to them rather than repeating them.
+  Safety and privacy: posters and flyers go up in school or public places only
+  with the permission of whoever runs the space; anything posted online
+  follows Digital Content Creation rung 20 (parent-managed, supervised or
+  organization account, a parent or adviser approves each piece, no personal
+  details); people appear in an ad only with their agreement; selling at an
+  event follows Sales rung 10 and Entrepreneurship rung 10. Results are
+  measured with counts of things, never with names, contact details, photos
+  or answers about people, and no rung runs a survey (surveys belong to
+  Marketing rung 25 and its Safety Gate). The ladder never recommends a
+  product, platform or company; brand names appear only as examples.
+rungs:
+  - slug: spots-the-ad
+    name: Spots the Ad
+  - slug: reads-claims-and-targeting
+    name: Reads Claims and Targeting
+  - slug: makes-an-honest-ad
+    name: Makes an Honest Ad
+  - slug: runs-a-promotion
+    name: Runs a Promotion
+counts_toward:
+  - ladder: marketing
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [marketing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Admongo, advertising literacy for teachers
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/Admongo/teachers.html
+    used_for: rung 1 (questioning an ad by who is behind it, what it says and what it wants the viewer to do); idea pointed to, no wording reused
+  - title: Truth In Advertising
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/news-events/topics/truth-advertising
+    used_for: rungs 2 to 4 (claims must be truthful, not misleading and backed by evidence); reused from live ladders, restated in First Rungs' own words
+  - title: Advertising and Marketing Basics
+    publisher: Federal Trade Commission
+    url: https://ftc.gov/business-guidance/advertising-marketing/advertising-marketing-basics
+    used_for: rungs 2 and 3 (evidence behind claims, clear disclosures); reused from the Marketing draft
+  - title: Disclosures 101 for Social Media Influencers
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers
+    used_for: rung 2 (disclosing paid or free-gift endorsements); reused from live ladders
+  - title: Children's Advertising Review Unit (CARU)
+    publisher: BBB National Programs
+    url: "https://bbbprograms.org/programs/all-programs/children's-advertising-review-unit"
+    used_for: rungs 2 and 4 (self-regulatory guidelines that keep advertising to children under thirteen from being deceptive, unfair or inappropriate, and its COPPA safe harbor); no wording reused
+  - title: Children's privacy
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy
+    used_for: rung 2 (COPPA as the reason online ads aimed at children may not be built from their personal data); reused from live ladders
+  - title: How kids can resist advertising and be smart consumers
+    publisher: Common Sense Media
+    url: https://www.commonsensemedia.org/articles/how-kids-can-resist-advertising-and-be-smart-consumers
+    used_for: rungs 1 and 2 (ads blended into entertainment, celebrity and peer pressure, data collected from clicks and location-based ads); no wording reused
+  - title: Digital citizenship curriculum
+    publisher: Common Sense Education
+    url: https://www.commonsense.org/education/digital-citizenship
+    used_for: rungs 1 and 2 (media and advertising literacy lessons as a way to learn); reused from live ladders
+  - title: Checkology virtual classroom
+    publisher: News Literacy Project
+    url: https://newslit.org/checkology/
+    used_for: rungs 1 and 2 (free lessons on judging information and sources, as a way to learn; the page does not name advertising as a topic)
+  - title: DECA high school competitive events
+    publisher: DECA
+    url: https://www.deca.org/compete
+    used_for: rung 4 next steps (marketing and promotion events for high school members); reused from the Marketing draft
+  - title: Principles of Marketing
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/details/books/principles-marketing
+    used_for: rungs 3 and 4 (promotion as one of the four Ps; free textbook as a way to learn); reused from the Marketing draft
+license: CC-BY-4.0
