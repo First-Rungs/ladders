@@ -25,13 +25,7 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 
 ## Rulings
 
-- **Does First Rungs need an app at all?** (raised by Jordan 6 Dec 2026, 3:49 AM, when he approved the name "First Rungs"). App store builds are on hold. The open question is the minimal web reference app at firstrungs.org/app/, whose job is to show the protocols (Ladders, Mentor Checks, the Climb Card) working end to end; it works on a preview today. Options:
-  A. Publish the minimal web reference app at /app/ once a legal review is done (legal review is parked for now), web only, no store builds.
-  B. No First Rungs app: keep the protocols, the printable mentor guides and the /apps/ directory, and leave every app to adopters; the preview code stays in the repo as a reference for app makers.
-  C. Keep it on hold and decide later.
-  Recommendation: A, web only. It proves the protocols work without an account or a server, and it costs nothing in stores; B is the right choice if you want First Rungs to stay a standard with no product of its own.
 
-- **First job marker on unpaid-calling ladders (raised by Parenting, unpaid callings U1).** docs/FIRST-JOB.md says to leave `workforce_entry` unset where a field has no paid entry role of its own and not to borrow another ladder's career. Parenting itself is unpaid, but under ruling 8b its upper rungs are the paid work of supporting parents (family support workers, parenting group facilitators, parent educators), so the draft sets the marker at rung 70 (family support worker, parent group assistant). The same question will come up for the other 49 unpaid callings. Options: A. set the marker where the calling's own paid support work starts, as drafted (Parenting 70); B. leave it unset on every unpaid calling and say why; C. decide ladder by ladder in review. Recommendation: A. It is honest about where paid work in the calling begins and does not borrow another field's job; callings with no paid support role (for example grandparenting) would still leave it unset.
 
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.

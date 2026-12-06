@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026, 9:35 AM — Rulings recorded by the Coordinator
+- First Rungs app: Jordan answered "Yes" (9:25 AM) to the recommendation of a web reference app only, with no App Store or Google Play builds. Its job is to show Mentor Checks and the Climb Card working in a browser.
+- First job marker on unpaid-calling ladders: decided by the Coordinator under the existing rule in ops/PACKET.md (place `workforce_entry` where the field's own paid, supervised work begins): option A. Each calling sets the marker where its own paid support work starts (Parenting 70); leave it unset only where no such paid role exists, and say why. Easy to undo; Jordan may overrule.
+- Mentorships: Jordan chose (9:35 AM) to facilitate mentorships through organization-issued mentor credentials in Mentor Checks (v0.2 draft) and "Find a mentor program" pages, without First Rungs running sign-ups, matching or background checks. Drafts for his look.
+
 ## Sun 6 Dec 2026 — Coordinator: rung 0 and rung 100 titles (branch ladders/rung-titles)
 - **Jordan ruled (6 Dec 2026, 8:46 AM): rename the 31 generic rung titles per the rung-titles proposal, with its recommendations on every open question.** 17 rung 0 pages ("Not started" to "Before the first ___") and 14 rung 100 pages ("Master level" to the field's master-level work, such as "Spanish for translation and interpreting", "Concert stage and teaching studio", "Sets the standards for data systems"); Chess keeps the US Chess Federation's Expert and Master. Titles only: no IDs, can-dos or placements change; a patch version and CHANGELOG line on each of the 18 ladders. ops/PACKET.md gains the title rule so new ladders never use the generic titles. needs review: #765.
 
