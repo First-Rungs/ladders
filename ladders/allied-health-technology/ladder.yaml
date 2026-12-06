@@ -19,6 +19,12 @@ why_it_matters: >
   technologist or therapist who sets up the equipment, checks what it says and
   keeps the patient safe. The habits start early and at home: count carefully,
   keep things clean, check the machine and speak up.
+workforce_entry:
+  rung: 50
+  roles: ["EKG technician", "sterile processing technician"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the first supervised work with patients or instruments, holding an entry credential such as ECG technician or sterile processing technician, which is how a typical first hire enters the field. Clinical rotation in an accredited technologist or therapist program is rung 60."
 scope: >
   The technologist and therapist roles that run diagnostic and therapeutic
   equipment beside clinicians: respiratory therapy and pulmonary function;

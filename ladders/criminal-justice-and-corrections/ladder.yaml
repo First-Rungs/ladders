@@ -20,6 +20,12 @@ why_it_matters: >
   case software now inform many of those decisions, so the field needs young
   people who know the rights at stake, read evidence carefully, judge the
   tools and treat everyone the system touches with the same respect.
+workforce_entry:
+  rung: 60
+  roles: ["correctional officer", "court clerk"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is where the learner has completed entry training for a first role in courts, corrections, community supervision or victim services, such as a corrections academy or a court clerk's training. Working as a qualified practitioner such as a probation officer is rung 70."
 scope: >
   How the justice system fits together after a crime is reported: criminal
   law and the rights of accused people, prosecution, defense and the courts,
