@@ -10,7 +10,8 @@
 #   banner     (optional) a 3:1 banner image it supplied, in its own brand,
 #              saved as site/public/orgs/<file> (webp, png or jpg, at least
 #              1200 by 400 pixels); without one the card shows a plain band
-#   banner_alt (optional) the banner's alternative text; defaults to "<name> banner"
+#   banner_alt (optional) alternative text, only when the banner carries words that matter;
+#              otherwise the banner is decorative (the name follows it)
 #   role       (required) adopter, backer, or "adopter and backer"
 #   relation   (optional) any tie to First Rungs a reader should know,
 #              for example "Founding supporter" (disclosed on the card)

@@ -519,14 +519,14 @@ ${videoBlock('contributor', 'Review a ladder: a short orientation')}
 ${madeLine()}
 ${STAT_LINE}
 ${peopleStrip()}</section>`;
-// Adopters and backers (Jordan, 6 Dec 2026): organizations from community/adopters.yaml, drawn in First Rungs' own style
-// (initials in Rung Green unless the organization supplied a logo), then the call to adopt, styled like "Join them".
+// Adopters and backers (Jordan, 6 Dec 2026): organizations from community/adopters.yaml as organization cards (orgCard below),
+// then the call to adopt, styled like "Join them".
 const ADOPTER_ROLE_LABEL = { adopter: 'Adopter', backer: 'Backer', 'adopter and backer': 'Adopter and backer' };
 // Organization card (Jordan, 6 Dec 2026): a distinct component from contributor cards. The banner shows the organization's
 // own brand (an image it supplied, site/public/orgs/<file>, 3:1); the name, tagline and link rows are its own words.
 // The frame, type and layout stay First Rungs'. Without a banner, a plain First Rungs band with the initials.
 const urlLabel = (o) => o.url_label || String(o.url).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-const orgCard = (o, { meta = '', extra = '', link = true } = {}) => `<li class="orgcard">${o.banner ? `<img class="orgbanner" src="/orgs/${esc(o.banner)}" alt="${esc(o.banner_alt || `${o.name} banner`)}" width="600" height="200" loading="lazy" decoding="async">` : `<span class="orgbanner plain" aria-hidden="true">${o.bannerHtml || esc(initials(o.name))}</span>`}<div class="orgbody">${meta ? `<span class="orgmeta">${meta}</span>` : ''}<b class="orgname">${esc(o.name)}</b>${o.tagline ? `<span class="orgtag">${esc(o.tagline)}</span>` : ''}${extra}${link && o.url ? `<a class="orgurl" href="${esc(o.url)}" rel="noopener">${esc(urlLabel(o))}${vh(`, website of ${esc(o.name)}`)}</a>` : ''}</div></li>`;
+const orgCard = (o, { meta = '', extra = '', link = true } = {}) => `<li class="orgcard">${o.banner ? `<img class="orgbanner" src="/orgs/${esc(o.banner)}" alt="${esc(o.banner_alt || '')}" width="600" height="200" loading="lazy" decoding="async">` : `<span class="orgbanner plain" aria-hidden="true">${o.bannerHtml || esc(initials(o.name))}</span>`}<div class="orgbody">${meta ? `<span class="orgmeta">${meta}</span>` : ''}<b class="orgname">${esc(o.name)}</b>${o.tagline ? `<span class="orgtag">${esc(o.tagline)}</span>` : ''}${extra}${link && o.url ? `<a class="orgurl" href="${esc(o.url)}" rel="noopener">${esc(urlLabel(o))}${o.url_label ? '' : vh(`, website of ${esc(o.name)}`)}</a>` : ''}</div></li>`;
 const adopterCard = (a) => orgCard(a, { meta: esc(ADOPTER_ROLE_LABEL[a.role]) + (a.relation ? ` · ${esc(a.relation)}` : '') });
 const adoptCard = `<li class="orgcard join"><span class="orgbanner plain" aria-hidden="true">+</span><div class="orgbody"><b class="orgname">Adopt First Rungs</b><span class="orgtag">Use the ladders in your school, program or app. Free and open, with no permission needed.</span><a class="orgurl" href="/adopt/">How to adopt</a></div></li>`;
 const ADOPTERS_HINT = 'A listing is credit only. Adopters and backers have no say in what the ladders contain, and First Rungs has not reviewed or endorsed their programs.';
