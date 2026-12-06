@@ -33,6 +33,7 @@ export const LADDER_IDS = new Set([
   'archives-and-records',
   'art-history',
   'artificial-intelligence',
+  'artistic-swimming',
   'arts-and-entertainment-management',
   'asl-basics',
   'astronomy',
