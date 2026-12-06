@@ -60,4 +60,4 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 ## Text width
 
-- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos, charts and dialogs stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. No component sets a width of its own.
+- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
