@@ -1,0 +1,129 @@
+id: ukulele
+name: Ukulele
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: guitar
+summary: >
+  Playing the soprano or concert ukulele: holding it and tuning it to
+  re-entrant G, C, E, A with a tuner, the first chords and clean changes on
+  the beat, strumming patterns including the island strum, reading chord
+  diagrams, ukulele tab and simple notes on the staff, singing while
+  strumming, picking out a melody, and, at the top, a first moveable chord
+  shape and playing in a ukulele club, class or group.
+why_it_matters: >
+  The ukulele is small, quiet and quick to learn, so many young people meet
+  their first chords on it in a school music room. A few chords, a steady
+  strum and a voice are enough to lead a song, and the rhythm, ear and
+  reading it builds carry over to the guitar and to every other instrument.
+scope: >
+  The soprano and concert ukulele in standard re-entrant tuning (G, C, E, A,
+  with the G string tuned above the C); the tenor ukulele in the same tuning
+  is included, and low-G tuning is mentioned only as an option. The parts of
+  the ukulele; holding it and strumming with the fingers; tuning with a
+  clip-on tuner or tuner app; the first chords (C, A minor, F, G, G7, E
+  minor, D and their neighbours) and clean changes on the beat; strumming
+  patterns, including the island strum; reading chord diagrams, song sheets,
+  ukulele tab and the treble clef staff in first position; singing while
+  strumming; picking a simple melody and a fingerpicking pattern; a first
+  moveable (barred) chord shape; playing in a ukulele club, class or group;
+  changing strings and caring for the instrument. The baritone ukulele
+  (tuned like the top four strings of a guitar), the banjo ukulele, chord
+  melody arranging, scales and arpeggios for graded exams and solo
+  performance at a higher level belong to the Guitar field ladder, which
+  this ladder counts toward, and to Music Performance. The guitar has its
+  own skill ladders: Guitar Chords and Strumming, Electric Guitar and Bass
+  Guitar. Apps that write chord sheets or tab appear only as tools the
+  learner checks and corrects by ear. Safety: no can-do needs a qualified
+  adult; the learner rests sore fingertips and stops for pain that does
+  not settle. No Safety Gate.
+rungs:
+  - slug: holding-and-tuning
+    name: Holding, Tuning and First Chords
+  - slug: chords-and-changes
+    name: First Chords and Clean Changes
+  - slug: strumming-and-singing
+    name: Strumming Patterns, Tab and Singing
+  - slug: melody-and-reading
+    name: Picking a Melody and Reading the Staff
+  - slug: moveable-shapes-and-groups
+    name: A Moveable Shape and Playing in a Group
+counts_toward:
+  - ladder: guitar
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [guitar, music-performance, songwriting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: RSL Rockschool Ukulele Grade 1
+    issuer: RSL Awards (Rockschool)
+    rung: 5
+    url: https://www.rslawards.com/learn-ukulele/
+    note: >
+      Mapped by level name only, as the Guitar ladder places RSL Grade 1 at
+      its rung 20, the rung this ladder counts toward. RSL Ukulele Debut sits
+      a level lower (Guitar 10 by the same reading), at about rung 3 or 4 here. The
+      exams also ask for scales, arpeggios, ear tests and musicianship
+      questions that this ladder does not teach in full, and Grade 1 names
+      chords (such as B minor, E and D7) not taught here, so a pass is read
+      alongside a mentor's check of the top rung. A proposal until a
+      maintainer confirms.
+sources:
+  - title: Guitar (reference ladder), rungs 10, 20 and 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/guitar
+    used_for: choosing counts_toward (rung 20, read by its summary as the Guitar scope directs for ukulele, a sibling instrument with graded syllabi of its own that Guitar does not map) and the top rung's next step (rung 30)
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that every can-do of rungs 0, 10 and 20 is met, and that rung 30 is not
+  - title: Guitar Chords and Strumming and Bass Guitar (skill ladders) and their reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/guitar-chords
+    used_for: structure, calibration and the accepted reasoning for counting a sibling instrument toward Guitar by the rung summary
+  - title: Ukulele (graded exams, Premiere and Debut to Grade 8)
+    publisher: RSL Awards (Rockschool)
+    url: https://www.rslawards.com/learn-ukulele/
+    used_for: confirming that RSL examines the ukulele, its level names, and what Debut and Grade 1 ask (pieces, technical work, sight reading or improvising, ear tests, musicianship questions on the staff and tab), used to calibrate rungs 4 and 5; level names and headings only, never copied
+  - title: Ukulele exams
+    publisher: London College of Music Examinations, University of West London
+    url: https://lcme.uwl.ac.uk/our-exams/guitar-ukulele/ukulele
+    used_for: confirming a second graded ukulele system (Steps 1 and 2, Grades 1 to 8, recital grades), listed as a program; not mapped
+  - title: Our story (Ukulele in the Classroom)
+    publisher: Ukulele in the Classroom (James Hill and J. Chalmers Doane)
+    url: https://www.ukuleleintheclassroom.org/our-story
+    used_for: the school ukulele method that grew from the Canadian school program begun in Halifax, which teaches singing, picking, strumming, ear training and sight-reading together; support for adding staff reading on rung 4
+  - title: James Hill Ukulele Initiative (JHUI)
+    publisher: Uketropolis (James Hill)
+    url: https://www.uketropolis.com/jhui
+    used_for: confirming the James Hill Ukulele Initiative is a paid teacher-training and certification program, built on Ukulele in the Classroom, that covers teaching note reading on the staff; listed for teachers and parents, not as a learner's course
+  - title: Ukulele Beginner Course
+    publisher: JustinGuitar (Justin Sandercoe)
+    url: https://justinguitar.com/modules/ukulele-beginner-course
+    used_for: a beginner video course of eight lessons (tuning, open chords, two strumming grooves, notes on the fretboard, a first movable chord shape), listed under ways to learn; the course page shows no price, and the JustinGuitar home page offers its lessons free with optional donations
+  - title: Fender Play
+    publisher: Fender Musical Instruments
+    url: https://www.fender.com/en-US/fender-play.html
+    used_for: a paid subscription lesson app with a free trial that includes ukulele; listed and labeled as paid
+  - title: Music Will
+    publisher: Music Will
+    url: https://musicwill.org/
+    used_for: a nonprofit Modern Band program in public schools, built on popular songs, reused from the live guitar ladders; listed as a school route where offered; the home page does not mention the ukulele, so the listings say to ask the school whether its class plays one
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: online lessons and exercises on the staff, the treble clef and note values, listed for rung 4
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: a youth program a learner may use while climbing (cited as Scouting America's; not a title of this ladder)
+license: CC-BY-4.0

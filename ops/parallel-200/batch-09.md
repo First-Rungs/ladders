@@ -24,7 +24,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `welding-basics` Welding Basics (skill, authored; Trades & making; counts toward: welding (this batch); youth sources: merit badge: Welding; **likely Safety Gate:** hot work, fumes, UV) — PR #364, review PASS WITH FIXES
 17. [x] `civics-and-government` Civics and Government (field, authored; Leadership & service; parent of: citizenship, running-a-meeting; youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; 4-H: Service; **wording:** the catalog cites "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only) — PR #379, review PASS WITH FIXES
 18. [x] `citizenship` Citizenship (skill, authored; Leadership & service; counts toward: civics-and-government (this batch); youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; **wording:** catalog source lists "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only) — PR #398, review PASS WITH FIXES
-19. [ ] `running-a-meeting` Running a Meeting (skill, authored; Leadership & service; counts toward: leadership, civics-and-government (this batch); youth sources: 4-H: Leadership Development)
+19. [x] `running-a-meeting` Running a Meeting (skill, authored; Leadership & service; counts toward: leadership, civics-and-government (this batch); youth sources: 4-H: Leadership Development) — PR #415, review PASS WITH FIXES
 20. [ ] `fire-safety` Fire Safety (skill, authored; Leadership & service; counts toward: family-life (this batch); youth sources: merit badge: Fire Safety; **likely Safety Gate:** no live-fire training)
 
 ## Held for Jordan
@@ -104,6 +104,8 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - Citizenship: ICON-MAP row `citizenship,civics-and-government`. Catalog: remove "merit badge: Citizenship in Society" from the citizenship row. Planning a Service Project, Running a Meeting and Debate and Rhetoric could add back-links. institutions.csv candidates: Annenberg Public Policy Center, U.S. National Archives, UN DESA.
 
+- Running a Meeting: ICON-MAP row `running-a-meeting,running-a-meeting` if missing. Leadership could add running-a-meeting to `feeds`. institutions.csv if wanted: National Association of Parliamentarians, Robert's Rules Association. Link the national FFA Conduct of Chapter Meetings page in a later version once it loads.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -143,3 +145,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - civics-and-government: PR #379, PASS WITH FIXES, 24 drafting fetches, about 6 review fetches.
 
 - citizenship: PR #398, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.
+
+- running-a-meeting: PR #415, PASS WITH FIXES, 10 drafting fetches, 5 review fetches.

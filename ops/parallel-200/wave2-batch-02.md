@@ -21,7 +21,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [ ] `wrestling` Wrestling (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** weight cutting never; skin infections)
 10. [ ] `self-defense-basics` Self-Defense Basics (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** partner drills and strikes)
 11. [x] `ice-hockey` Ice Hockey (field, authored; Athletics; parent of: hockey-skills; **likely Safety Gate:** body checking age rules (USA Hockey), full gear) · PR https://github.com/First-Rungs/ladders/pull/388 · review: PASS WITH FIXES
-12. [ ] `hockey-skills` Hockey Stickhandling and Shooting (skill, authored; Athletics; counts toward: ice-hockey (this batch); **likely Safety Gate:** helmet with cage)
+12. [x] `hockey-skills` Hockey Stickhandling and Shooting (skill, authored; Athletics; counts toward: ice-hockey (this batch); **likely Safety Gate:** helmet with cage) · PR https://github.com/First-Rungs/ladders/pull/412 · review: PASS WITH FIXES
 13. [ ] `skateboarding` Skateboarding and Wheel Sports (field, authored; Athletics; parent of: roller-skating, bmx-riding; **likely Safety Gate:** helmet and pads; traffic; skatepark rules)
 14. [ ] `roller-skating` Roller and Inline Skating (skill, authored; Athletics; counts toward: skateboarding (this batch); **likely Safety Gate:** helmet and pads)
 15. [ ] `bmx-riding` BMX Riding (skill, authored; Athletics; counts toward: cycling, skateboarding (this batch); **likely Safety Gate:** helmet; jumps only in a park)
@@ -73,6 +73,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `judo`: add `judo` to `feeds` on martial-arts; ICON-MAP row `judo,judo`; institutions.csv rows for USJF, USA Judo, the IJF and British Judo if missing; at the Martial Arts gate's next revision consider "a mouth guard where the art's rules or the instructor require one" and naming each art's youth limits.
 
+- `hockey-skills`: add `hockey-skills` to `feeds` on ice-hockey; ICON-MAP row `hockey-skills,ice-hockey`; a hockey coach to confirm the stick-fit rule of thumb; a Goaltending skill ladder is an option for a later wave.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -96,3 +98,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `parkour`: PR #402, PASS WITH FIXES, skill, 23 can-dos, counts toward gymnastics 5 and fitness-and-strength 10; Safety Gate held
 
 - `judo`: PR #407, PASS WITH FIXES, skill, 30 can-dos, counts toward martial-arts 25; mouth guard ruling held
+
+- `hockey-skills`: PR #412, PASS WITH FIXES, skill, 23 can-dos, counts toward ice-hockey 30 (puck-skills strand, skaters)
