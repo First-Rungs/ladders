@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `chiropractic-and-osteopathy` Chiropractic and Osteopathy (field, authored; Health & care; new-ladders row 28; hands-on practice on other people) · merged: [#542](https://github.com/First-Rungs/ladders/pull/542) · review: PASS WITH FIXES
 4. [x] `modeling` Modeling (skill, authored; Arts; counts toward: fashion-design; new-ladders row 38; **likely Safety Gate:** agencies, contracts and photo shoots with minors) · merged: [#553](https://github.com/First-Rungs/ladders/pull/553) · review: PASS WITH FIXES
 5. [ ] `gaming-and-recreation-operations` Gaming, Amusement and Recreation Operations (field, authored; Business & money; new-ladders row 48; **likely Safety Gate:** gambling content and minors)
-6. [ ] `precision-instruments-and-horology` Precision Instruments, Watches and Clocks (field, authored; Trades & making; new-ladders row 58)
+6. [x] `precision-instruments-and-horology` Precision Instruments, Watches and Clocks (field, authored; Trades & making; new-ladders row 58) · merged: [#579](https://github.com/First-Rungs/ladders/pull/579) · review: PASS WITH FIXES
 7. [ ] `sign-making` Sign Making and Graphics Installation (field, authored; Trades & making; new-ladders row 68; **likely Safety Gate:** ladders and working at height)
 8. [ ] `hunting-and-game-management` Hunting and Game Management (field, authored; Outdoors; new-ladders row 78; **likely Safety Gate:** firearms and hunting, Shooting Sports pattern)
 
@@ -31,9 +31,11 @@ Shared-file changes this batch needs (back-links on live ladders, ICON-MAP rows,
 - `optometry-and-vision-care`: catalog/breadth.csv and catalog/field-interests.csv rows; rebuild field-traits so 29-1041.00 appears; feeds back-links on biology and physics, builds_on on medicine; ICON-MAP row (shares medicine); read side by side with dentistry and medicine on where the license sits.
 - `chiropractic-and-osteopathy`: catalog/breadth.csv and catalog/field-interests.csv rows; add 29-1011.00 to careers and rebuild trait tables; ICON-MAP row (shares medicine).
 - `modeling`: counts toward Fashion Design 5 (changed from 10); fashion-design and photography could list modeling in related ladders.
+- `precision-instruments-and-horology`: field-interests, breadth and field-traits rows; career-traits rows for 49-9064.00 and 49-9061.00; back-link on machining; ICON-MAP row (shares machining); institutions rows for AWCI, BHI, NAWCC, ASQ.
 
 ## Log
 - `physiology-and-pharmacology`: [#517](https://github.com/First-Rungs/ladders/pull/517), review PASS WITH FIXES, 5 web fetches.
 - `optometry-and-vision-care`: [#534](https://github.com/First-Rungs/ladders/pull/534), review PASS WITH FIXES, 5 web fetches.
 - `chiropractic-and-osteopathy`: [#542](https://github.com/First-Rungs/ladders/pull/542), review PASS WITH FIXES, 4 web fetches.
 - `modeling`: [#553](https://github.com/First-Rungs/ladders/pull/553), review PASS WITH FIXES, 4 web fetches.
+- `precision-instruments-and-horology`: [#579](https://github.com/First-Rungs/ladders/pull/579), review PASS WITH FIXES, 5 web fetches.
