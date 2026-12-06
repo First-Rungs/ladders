@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `physiology-and-pharmacology` Physiology and Pharmacology (field, authored; Sciences & math; new-ladders row 8; **likely Safety Gate:** lab work with animals and chemicals) · merged: [#517](https://github.com/First-Rungs/ladders/pull/517) · review: PASS WITH FIXES
-2. [ ] `optometry-and-vision-care` Optometry and Vision Care (field, authored; Health & care; new-ladders row 18)
+2. [x] `optometry-and-vision-care` Optometry and Vision Care (field, authored; Health & care; new-ladders row 18) · merged: [#534](https://github.com/First-Rungs/ladders/pull/534) · review: PASS WITH FIXES
 3. [ ] `chiropractic-and-osteopathy` Chiropractic and Osteopathy (field, authored; Health & care; new-ladders row 28; hands-on practice on other people)
 4. [ ] `modeling` Modeling (skill, authored; Arts; counts toward: fashion-design; new-ladders row 38; **likely Safety Gate:** agencies, contracts and photo shoots with minors)
 5. [ ] `gaming-and-recreation-operations` Gaming, Amusement and Recreation Operations (field, authored; Business & money; new-ladders row 48; **likely Safety Gate:** gambling content and minors)
@@ -27,6 +27,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Shared-file changes this batch needs (back-links on live ladders, ICON-MAP rows, catalog wording, trait tables). The coordinator applies them in the consolidation pass.
 - `physiology-and-pharmacology`: catalog/breadth.csv and catalog/field-interests.csv rows; feeds back-links on biology and chemistry, builds_on on medicine, pharmacy, veterinary-medicine; ICON-MAP row (shares biology); Biology 35 and Chemistry 25 could list Physiology and Pharmacology 40 as next.
+- `optometry-and-vision-care`: catalog/breadth.csv and catalog/field-interests.csv rows; rebuild field-traits so 29-1041.00 appears; feeds back-links on biology and physics, builds_on on medicine; ICON-MAP row (shares medicine); read side by side with dentistry and medicine on where the license sits.
 
 ## Log
 - `physiology-and-pharmacology`: [#517](https://github.com/First-Rungs/ladders/pull/517), review PASS WITH FIXES, 5 web fetches.
+- `optometry-and-vision-care`: [#534](https://github.com/First-Rungs/ladders/pull/534), review PASS WITH FIXES, 5 web fetches.
