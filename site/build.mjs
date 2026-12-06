@@ -438,17 +438,9 @@ fs.rmSync(out, { recursive: true, force: true });
   }
 }
 
-// "See a rung": one real rung, rendered from its file.
-// A high rung on a field ladder, on its full 0–100 track, so the first thing a visitor sees is the climb toward mastery.
+// A real field ladder and a high rung on it, used as examples in the design system.
 const demoLadder = byId['culinary-arts'] || ladders.find((l) => l.size === 'field');
 const demoRung = demoLadder.rungsData.find((r) => r.rung === 80) || demoLadder.rungsData[demoLadder.rungsData.length - 2];
-const demoChecks = [...new Set((demoRung.can_dos || []).map((c) => c.mentor_check).filter(Boolean))];
-const seeARung = `<div class="rungdemo">
-<div class="rd-head"><span class="tile">${iconImg(demoLadder, 40)}</span><div><p class="eyebrow">${esc(demoLadder.name)} · ${demoLadder.size === 'skill' ? `rung ${demoRung.order} of ${demoLadder.rungsData.length}` : `rung ${demoRung.rung} of 100 · ${zoneOf(demoRung.rung)}`}</p><h3>${esc(demoRung.title)}</h3><p>${esc(summaryOf(demoRung))}</p></div></div>
-${demoLadder.size === 'field' ? `<div class="rd-track">${rungTrack(demoLadder, demoRung.rung)}</div>` : ''}
-<div class="facets">${['head', 'hands', 'heart'].map((f) => { const cds = (demoRung.can_dos || []).filter((c) => c.facet === f); const more = cds.length - 1; return `<div class="facet-col"><h4>${ui(`facet-${f}`, 24)}<span><b>${FACET[f]}</b> ${FACET_LONG[f]}</span></h4>${cds.length ? `<p>${inline(cds[0].text)}</p>` : ''}${more > 0 ? `<a class="fmore" href="/ladders/${demoLadder.id}/${demoRung.key}/#${esc(cds[1].id)}">+${more} more<span class="vh"> ${FACET[f].toLowerCase()} can-dos</span></a>` : ''}</div>`; }).join('')}</div>
-<details class="check"><summary>${ui('mentor-check', 20)}How a mentor checks it</summary>${demoChecks.length === 1 ? `<p>${inline(demoChecks[0])}</p>` : `<ul>${(demoRung.can_dos || []).filter((c) => c.mentor_check).map((c) => `<li>${inline(c.mentor_check)}</li>`).join('')}</ul>`}<p class="hint">Yes or not yet. No points, no grades.</p></details>
-<p class="more"><a href="/ladders/${demoLadder.id}/${demoRung.key}/">See the whole rung</a></p></div>`;
 
 const FOUNDER_OPENING = `I'm a dad of four, an Eagle Scout, a former Lead Designer at the Linux Foundation, and an entrepreneur. I started First Rungs because the first rungs of many careers are disappearing, and children can't wait until their twenties to start climbing toward mastery. We parents need to know what mastery takes in the things our children love, and willing mentors need a clear rubric to work from.`;
 const FOUNDER_NOTE = `<p>${FOUNDER_OPENING}</p>
@@ -611,10 +603,6 @@ write('', page({ wide: true, desc: SITE_LINE, body: `
 ${VIDEOS.visitor ? `<section class="hsec" aria-labelledby="welcome-h"><h2 id="welcome-h">New here? Start with this</h2>
 <p class="sub">What First Rungs is for, and how the site is organized.</p>
 ${videoBlock('visitor', 'Welcome to First Rungs: a short orientation', 'full')}</section>` : ''}
-
-<section class="hsec" aria-labelledby="see-rung"><h2 id="see-rung">See a rung</h2>
-<p class="sub">Rung ${demoRung.rung} of ${esc(demoLadder.name)}, on the climb toward master level. Each can-do is something a mentor can watch and say yes or not yet.</p>
-${seeARung}</section>
 
 <section class="hsec" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
