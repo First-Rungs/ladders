@@ -46,6 +46,16 @@ who_masters:
       how_it_grows: The learner leaves protected fossils in place from rung 10, reports mistakes and damage as a volunteer at rung 40, keeps results that do not fit at rung 30, and gives credit and shares data at rungs 60 and 100.
   basis:
     method: authored
+workforce_entry:
+  rung: 80
+  roles: ["fossil preparator", "paleontological monitor"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree with a paleontology emphasis, the degree most entry geoscience jobs ask for, so a typical first paid role in fossil preparation or field monitoring starts here. Graduate research is rung 90."
+    sources:
+      - title: "Geoscientists, Except Hydrologists and Geographers (19-2042.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-2042.00
 scope: >
   Five strands run through every rung: fossils and how they form (preservation,
   taphonomy and the gaps in the record), the history of life (evolution,

@@ -43,6 +43,19 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-3011.00]
+workforce_entry:
+  rung: 70
+  roles: ["research assistant", "economic analyst"]
+  basis:
+    method: job-data
+    note: "Most economist posts ask for a graduate degree, but some entry roles, chiefly in government and research support, open to a bachelor's graduate with strong economics, statistics and mathematics, which is rung 70. The analyst work done in such a role, forecasts and briefs for decision-makers, is rung 80."
+    sources:
+      - title: "Economists: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm#tab-4
+      - title: "19-3011.00 - Economists"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-3011.00
 scope: >
   The economy and economic reasoning: scarcity, choice and opportunity cost,
   incentives, producers and consumers, specialization and trade, markets,

@@ -1,0 +1,34 @@
+# Review: Beading 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review subagent (did not write the draft). Pull request #604, branch `parallel-05/beading`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (0 failures), `npm run check` (459 ladders, all pass), `node site/build.mjs` (459 ladders, 3616 rung pages) pass before and after the fixes. The diff touches only `ladders/beading/`, `docs/dossiers/beading.md`, `docs/reviews/beading.md`, `icons/beading.svg` and `ops/parallel-200/wave2-batch-05.md`.
+2. **Sources.** Five new URLs, all opened in review: Utah State University Extension 4-H Craft Beading Club (wooden and pony beads, cord and floral wire, projects as gifts or to donate, Perler beads baked in an oven: confirmed); Illinois State Museum loom beading lesson (grades 5 to 7, one more warp thread than beads in a row, needle under the warp and back over, graph-paper chart, ends finished, glass beads from the seventeenth century, "Native American-inspired" student work: confirmed); William and Mary Henderson Beadwork Collection, Context (shell, stone, antler, bone, tooth, native copper and dyed quills before glass; trade beads worked into existing designs; designs differ by tribe, some sacred motifs abstracted: confirmed); Fire Mountain Gems and Beads, All About Peyote Stitch (#8 seed beads to learn, optional stop bead, first rows hardest, beading needle, tails woven in: confirmed; covers even and odd count); Open Library OL822102W (Creative Bead Weaving, Lark Books 1998; no author shown on the record, as the dossier says). Reused URLs from merged ladders count as checked; the FDA teething page was reopened and confirmed. 6 URLs opened, 0 unverified, no dead links.
+3. **Originality.** Can-dos repeat Jewelry Making rungs 0 to 15 on purpose (First Rungs' own text, for the by-ID match); everything drawn from outside sources is in First Rungs' own words. No merit badge title; institutions are credited.
+4. **Template and rules.** 4 named rungs, 21 can-dos (6, 5, 4, 6), head, hands and heart on every rung, every can-do starts "Can" with a mentor check, IDs use the order number, every rung has three or more ways-to-learn kinds, required headings present. Voice: formal, "the learner", no kid/kids, ages, percentages, hype or Patrol Family words.
+5. **Calibration.** Rung 1 = Jewelry Making 0 and 5; rung 2 = Jewelry Making 10 plus simple loops; rung 3 = the wire part of Jewelry Making 15 plus peyote; rung 4 = loom, design, chart judging and honest labels (near Jewelry Making 20 heart-1). Well stepped. No gated rung is skipped: the only gate below 30 on the parent is rung 25, above the claim.
+6. **Safety.** Small beads, magnetic clasps and button batteries (closed containers, out of reach, floor checked, medical help at once), no bead jewelry for babies or toddlers, needles cased and counted, flush cutters with safety glasses and the short end held, memory-wire shears, no melting thread ends, glue under the Drawing and Painting 25 solvents rule; torch, bench and kiln work out of scope and tied to the Jewelry Making 25 gate and Ceramics 25; selling and posting tied to Jewelry Making 50 and the Comics and Cartooning 25 gate. All four referenced gates exist on main. No new Safety Gate is needed: the batch line's "likely small-parts gate" is handled as ordinary care, exactly as the merged Jewelry Making rungs 0 and 5 do.
+7. **Automation check and icon.** Rung 4 head-2 (judge and correct an app-made bead chart, with a non-app stand-in) is sound; the Illinois State Museum lesson itself points to online pattern makers. Icon follows brand/ICONS.md: ink lines, one green idea (the beads), two shapes, reads at small size, own icon justified because Jewelry Making's icon is not beads.
+
+## Points checked hardest
+- **counts_toward Jewelry Making 15, by ID.** Checked every ID against `ladders/jewelry-making/rungs/000.md` to `020.md`. 00-head-1 (rung 1 head-1, beaded pieces), 00-hands-1 (rung 1 hands-1 and hands-2), 00-heart-1 (identical), 05-head-1, 05-hands-1 (square or surgeon's knot), 05-hands-2, 05-heart-1, 10-head-1, 10-head-2, 10-hands-1 and 10-heart-1 (rung 2, near word for word) are honestly met. 15-head-1 (gauge and work-hardening) is an explanation can-do and met at rung 3, with the mentor handing over a work-hardened piece; the learner does not hammer here, which the head can-do does not require. 15-hands-1 (wrapped loop, spiral and jump ring from round wire with pliers, joined into a pendant or earrings) is plier wirework that beaders do as a matter of course, and rung 3 hands-1 asks for exactly it. 15-heart-1 is met. 15-hands-2 (stamping a blank and riveting) is metalwork, rightly not claimed and listed as unmet. 20-heart-1 is met but rung 20 is rightly not claimed. The claim is honest under the batch 05 "part of a rung" reading; under a strict "fully meets" reading (ops/parallel-200/README.md) it would be rung 10. Kept at 15 for consistency with the merged batch 05 ladders and flagged for the Coordinator.
+- **Fire Mountain Gems and Beads.** Labelled in sources as "a bead retailer; not a sponsor", in ways to learn as "a bead retailer", `sponsor: false`, and in the dossier as a how-to, not an authority. Correct; no endorsement.
+
+## Findings, ranked
+1. **"Part of a rung" reading described as settled (fixed).** Scope and dossier said the reading was "set out" in the Knitting and Crochet review, which in fact left it open. Both now say it is the batch 05 reading and still open for the Coordinator; a note with the fallback (rung 10, fully met) is added under Follow-ups in wave2-batch-05.md.
+2. **Selling rule pointed vaguely to "Jewelry Making" (fixed).** Rung 4 Safety and the dossier now name the Jewelry Making rung 50 selling note and the events and online parts of the Comics and Cartooning rung 25 Safety Gate.
+3. **FDA source note overstated slightly (fixed).** The page is about teething jewelry; the used_for and dossier now say so.
+4. **Bundled heart can-dos (minor, not changed).** Rung 1 heart-2 and rung 4 heart-2 join two or three observable acts; each is checkable, and an expert may split them later.
+5. **Cheap metal charms and lead (minor, not changed).** The "nothing in the mouth" rule covers the main risk; a hand-washing note with a CPSC source could be added in a minor version.
+
+## Fixes made
+- `ladders/beading/ladder.yaml`: scope wording on the counts_toward reading; FDA used_for.
+- `ladders/beading/rungs/loom-design-and-honest-labels.md`: selling and posting rule made exact.
+- `docs/dossiers/beading.md`: counts_toward reading, selling rule, FDA note, Open Library note.
+- `ops/parallel-200/wave2-batch-05.md`: Coordinator note under Follow-ups; review line under Log.
+
+## Ready to merge
+Yes, as a Draft. No new Safety Gate. The counts_toward reading is for the Coordinator, not blocking.

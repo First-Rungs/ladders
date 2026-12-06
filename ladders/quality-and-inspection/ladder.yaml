@@ -21,6 +21,16 @@ why_it_matters: >
   do much of the routine measuring, so what counts is knowing whether a
   measurement can be trusted, finding the cause of a problem, and the
   integrity to stop a shipment when it is wrong.
+workforce_entry:
+  rung: 50
+  roles: ["quality control inspector", "quality inspector"]
+  basis:
+    method: job-data
+    note: "Rung 50 is where the learner measures parts against a specification and also charts a process over time, the skill base of a new inspector, and entry inspection jobs most often ask for a high school diploma with training on the job, so a typical first hire starts here. Inspecting as a certified professional is rung 70."
+    sources:
+      - title: "Inspectors, Testers, Sorters, Samplers, and Weighers (51-9061.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/51-9061.00
 scope: >
   Quality assurance, inspection and testing of products and processes:
   comparison and sorting, measurement and units, checklists and recalls, fair

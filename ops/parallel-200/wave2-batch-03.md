@@ -23,7 +23,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 11. [x] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals) — [#555](https://github.com/First-Rungs/ladders/pull/555), review PASS WITH FIXES
 12. [x] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making) — [#572](https://github.com/First-Rungs/ladders/pull/572), review PASS WITH FIXES
 13. [x] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#586](https://github.com/First-Rungs/ladders/pull/586), review PASS WITH FIXES
-14. [ ] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch))
+14. [x] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#603](https://github.com/First-Rungs/ladders/pull/603), review PASS WITH FIXES
 15. [ ] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics)
 16. [ ] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics)
 17. [ ] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics)
@@ -77,6 +77,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - world-geography: the CIA World Factbook was sunset (CIA notice); check every live ladder that cites it or National Geographic MapMaker: geography ; consider a UNGEGN institutions row; expert note on 'seven continents' teaching conventions.
 
+- map-making: ICON-MAP row `map-making,geography`; replace the National Geographic MapMaker link on geography rung 20 (now redirects); Map and Compass scope could name Map Making.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -104,3 +106,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `geography`: [#572](https://github.com/First-Rungs/ladders/pull/572), geography drafted in two passes (usage-limit cut-off; 18 web calls total) and independently reviewed (8); who_masters from O*NET 19-3092.00; no new gate
 
 - `world-geography`: [#586](https://github.com/First-Rungs/ladders/pull/586), world-geography drafted (6 web calls) and independently reviewed (6); counts toward Geography 15; no gate
+
+- `map-making`: [#603](https://github.com/First-Rungs/ladders/pull/603), map-making drafted (6 web calls) and independently reviewed (6); counts toward Geography 20; no gate

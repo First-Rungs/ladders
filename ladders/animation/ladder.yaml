@@ -45,6 +45,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-1014.00, 15-1255.01, 27-1024.00, 27-1013.00, 27-4032.00, 27-1011.00]
+workforce_entry:
+  rung: 80
+  roles: ["junior animator", "animator"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the level of a strong graduate of a bachelor's program in animation with work at studio standard in one specialty, which is what studios usually ask of a new animator along with a reel. Animating shots to a director's notes on a student team film is rung 70."
+    sources:
+      - title: "Special Effects Artists and Animators (27-1014.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/27-1014.00
 scope: >
   Animation in three main techniques, hand-drawn and digital 2D, stop-motion,
   and 3D computer animation, plus experimental forms. It covers the classic

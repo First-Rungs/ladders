@@ -1,5 +1,12 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — First job markers: 54 more field ladders from O*NET, BLS, professional bodies and rung text
+- Four research drafters placed the first job from published entry requirements (method job-data or credential, sources cited); four separate reviewers opened every source and checked rungs and scope (docs/reviews/first-job-researched.md): PASS WITH FIXES in all four (Cycling to cycling instructor; Wilderness Skills and Geography to unset, their careers belong to other ladders; History back to research; notes reworded where they echoed sources).
+- Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
+- Unset fields with no paid entry role of their own (languages, several instruments and sports, hobby crafts) go to Jordan as one ruling. Web use: about 60 fetches across drafting and review.
+
+## Sun 6 Dec 2026 — Site & Repo: interest profiles for 32 field ladders (branch site/field-interest-rows)
+- Main's questionnaire test failed: 34 of 168 field ladders had no row in catalog/field-interests.csv. Added rows for the 32 still missing. Careers: the ladder's own catalog O*NET codes, topped up to six by judgment where it listed fewer (basis `authored`), every code checked against O*NET 31.0. Holland codes computed from O*NET 31.0 Career Interest Types (OI scores averaged over the six careers, top three). 64 new careers added to catalog/careers.csv and catalog/career-data.csv.
 ## Sun 6 Dec 2026 — Site & Repo: 44px tap targets (branch site/tap-targets)
 - Jordan approved the six look changes from the design-system audit (6 Dec). First: header links, the logo, breadcrumbs, kind chips, rung-track dots, sort buttons, copy buttons, family and home pills and card links now answer to a 44px tap area through an invisible ::before hit area, so nothing moves (screenshot diff on /, /institutions/ and a rung page: no change beyond sub-pixel anti-aliasing). Rule in brand/DESIGN-RULES.md, test in tests/design-system.test.mjs.
 - Independent Review (docs/reviews/tap-targets.md): PASS WITH FIXES (rung-track dot hit areas overlapped at 390px; now 44px tall only, every dot center resolves to its own link at 390 and 1440).

@@ -45,6 +45,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-2042.00, 27-2041.00, 25-1121.00, 29-1129.02, 27-4014.00, 49-9063.00]
+workforce_entry:
+  rung: 80
+  roles: ["freelance musician", "private music teacher"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the depth of a strong graduate of a bachelor's degree in performance who plays in many settings and teaches students of their own, the preparation most paid performing work expects, so paid entry work in the field typically starts about here. Being called to play with working ensembles is rung 90."
+    sources:
+      - title: "Musicians and Singers (27-2042.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/27-2042.00
 scope: >
   Performing music on any instrument or with the voice, in any tradition,
   across five strands: technique, musicianship (reading and ear), repertoire
