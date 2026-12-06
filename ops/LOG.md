@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Health Informatics 1.0.0 draft (branch parallel-03/health-informatics)
+- Field ladder, 14 rungs, 52 can-dos, first job at 50 (medical records specialist, medical coder), RHIT/RHIA/CCS at 70, master's practice at 100. One gate held for Jordan (rung 50, real patient records). needs review: no reviewer subagent in this run. Web: about 65 URL checks, 2 page reads.
+
 ## Sun 6 Dec 2026 — Site & Repo: mentor guide per ladder (branch site/mentor-guide, PR #682)
 - /ladders/<id>/mentor-guide/ for 478 authored ladders: every can-do with its check, ID, Safety Gates and parent notes, tick boxes, who checks each rung (parent ceiling, docs/LEARNER-RECORD.md section 3), printable. Linked from ladder and rung pages; test and DESIGN-RULES print line. Site order item (c) done; next (d) /ladders browse by family with filters and "coming" ladders.
 - Website review #563 triaged: queue item 67 (UI/UX scope), draft reply in FOR-JORDAN (recommend no reply; reviewer is Jordan).

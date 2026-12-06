@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [ ] `special-education` Special Education (field, authored; Education; new-ladders row 3; licensed field: the initial special education teaching license near 70; **likely Safety Gate:** working with children with disabilities, including physical assistance, under a licensed teacher)
-2. [ ] `health-informatics` Health Informatics (field, authored; Technology; new-ladders row 13; health information management, medical coding and clinical informatics; sits beside health-administration; **likely Safety Gate:** none expected; patient privacy rules as notes)
+2. [~] `health-informatics` Health Informatics (field, authored; Technology; new-ladders row 13; health information management, medical coding and clinical informatics; sits beside health-administration; **likely Safety Gate:** none expected; patient privacy rules as notes)
 3. [ ] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals)
 4. [ ] `intelligence-and-national-security` Intelligence and National Security (field, authored; Public safety & law; new-ladders row 33; analysis from open sources only below adult rungs; **likely Safety Gate:** none expected; legal limits on collecting information about people)
 5. [ ] `building-maintenance-and-services` Building Maintenance, Cleaning and Facility Services (field, authored; Trades & making; new-ladders row 43; **likely Safety Gate:** cleaning chemicals, ladders, power equipment, youth-labor rules)
@@ -23,6 +23,10 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format.
 
+- **Safety Gate: Health Informatics (draft, field ladder, branch parallel-03/health-informatics), rung 50: first access to real patient records (legal risk). Pattern: Health Administration rung 50.** Should first access to real patients' records wait until the learner holds a paid or training role, after the employer's HIPAA privacy and security training, with the access that role grants and a supervisor who audits the work, and with nothing put into a personal device, account or AI tool? Rungs 0 to 40 use only the learner's own logs, invented people and public data. Options: (a) approve as written; (b) note tier instead of gate, since the hazard is legal, not physical; (c) as (a), and also require a signed confidentiality agreement at rung 50. Recommendation: (a). It matches Health Administration 50, and the tier rules list real legal risk as a gate. (Independent Review: not yet run.)
+
 ## Follow-ups for the consolidation pass
+
+- `health-informatics`: ICON-MAP row `health-informatics,health-informatics`; `feeds: [health-informatics]` on data-science; Health Administration's scope could point here for coding, standards and informatics depth, and Allied Health Technology's health information strand likewise; institutions: AHIMA, AAPC, CAHIIM, HL7 International, AMIA, HIMSS.
 
 ## Log
