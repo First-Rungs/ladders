@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `neuroscience` Neuroscience (field, authored; Sciences & math; new-ladders row 9; brain and nervous system from molecules to behavior, between biology, psychology and physiology-and-pharmacology; **likely Safety Gate:** dissection tools, lab chemicals, research with human participants and animals)
+1. [x] `neuroscience` Neuroscience (field, authored; Sciences & math; new-ladders row 9; brain and nervous system from molecules to behavior, between biology, psychology and physiology-and-pharmacology; Safety Gates reuse approved Biology and Physiology and Pharmacology gates) · PR #751, Independent Review PASS (rung 40 kit confirmed a parent note; docs/reviews/neuroscience.md)
 2. [ ] `engineering-science` Engineering Science (field, authored; Technology; new-ladders row 19; general and integrated engineering across the discipline ladders; the FE exam as a pointer, not a license rung; **likely Safety Gate:** workshop and power tools, mains electricity, lab work)
 3. [ ] `podiatry` Podiatry (field, authored; Health & care; new-ladders row 29; licensed doctoral profession (DPM); doctoral exception applied by precedent: 100 is the graduating podiatric physician, school entry at 70, license past 100; Safety Gates reuse the Medicine rungs 40 to 100 gates)
 4. [ ] `process-plant-operations` Process and Plant Operations (field, authored; Trades & making; new-ladders row 39; chemical, power, gas and water process operators; **likely Safety Gate:** plant visits, pressure, heat, hazardous chemicals, youth-labor rules)
@@ -26,6 +26,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - None open. The Podiatry scale question was applied by precedent of the 6 Dec doctoral-fields ruling (option A; Coordinator, 6 Dec 2026; Jordan may overrule); see ops/LOG.md.
 
 ## Follow-ups for the consolidation pass
+
+- `neuroscience`: ICON-MAP row `neuroscience,neuroscience` (a brain with a green stem); `feeds: [neuroscience]` back-links on biology, psychology and physiology-and-pharmacology; Psychology's and Biology's scope could name this ladder for the nervous system; institutions.csv rows if missing: Society for Neuroscience (BrainFacts.org), International Brain Bee, Dana Foundation, CITI Program, AALAS, ABRET, Neuromatch, Allen Institute.
 
 ## Log
 

@@ -1,0 +1,142 @@
+id: neuroscience
+name: Neuroscience
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: neuroscience
+summary: >
+  Understanding how the brain and nervous system work, from molecules and
+  single neurons to circuits, thought and behaviour: from noticing the senses
+  and testing a reflex, through a supervised brain dissection, the Brain Bee
+  and research in a university lab, to the top of the field: a master
+  neuroscientist at master's level who leads studies across methods, keeps
+  automated analysis honest and protects participants, animals and the record.
+why_it_matters: >
+  Sleep, learning, memory, mood and many diseases all run through the nervous
+  system, and the questions are far from answered. The habits start with
+  noticing one's own senses and asking how they work.
+workforce_entry:
+  rung: 70
+  roles: ["research technician", "laboratory technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is a bachelor's degree in neuroscience or a related science with an independent project, and its can-dos describe the work of a research technician, the typical first paid role in the field. Paid student research assistant work during the degree is rung 60, and designing studies as an experienced researcher is rung 80."
+scope: >
+  Neuroscience as a research science: the nervous system from molecules and
+  cells to circuits, systems, cognition and behaviour, with its methods
+  (electrophysiology, imaging, behaviour, genetics and computation), research
+  design, data analysis and the ethics of research with people and animals.
+  Neighbours: living things in general belong to Biology; mind and behaviour
+  studied without the nervous system, and all counselling and therapy, belong to
+  Psychology; how drugs and organ systems work belongs to Physiology and
+  Pharmacology; diagnosing and treating patients (neurology, neurosurgery,
+  psychiatry) belongs to Medicine and the other health ladders. No rung
+  diagnoses, treats or tests anyone for a brain or nerve condition. The rungs
+  follow US institutions and credentials; other countries have their own.
+  Neuroscience is not a licensed field. Master level: a bachelor's degree and
+  work as a research technician at 70; an experienced researcher or master's
+  student at 80; graduate research at 90; and 100 is master's-level practice.
+  Beyond 100 (a note, not a rung): a doctorate, postdoctoral research and
+  leading an independent lab.
+who_masters:
+  summary: >
+    People who master neuroscience tend to be curious, inventive and exact.
+    They keep asking how the brain produces what people feel and do, try new
+    methods, record results exactly as they are and stay with questions that
+    take years. They tend to enjoy investigative work in the lab and at the
+    computer, with careful procedures and room to work on their own, and the
+    rungs build each of these habits by practice.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Asking how a reflex works at rung 10, questioning brain myths at 20 and placing a project in the literature at 90 grow the habit of asking why.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: Designing a fair reaction-time test at rung 20, recording real signals with a kit at 40 and building a shared analysis pipeline at 80 practise new methods.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: Recording every ruler catch at rung 5, following the dissection guide at 25 and keeping a notebook others can follow at 50 make careful work routine.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: Reporting a result against the hypothesis at rung 30, admitting a data mistake at 60 and protecting the record against a hoped-for result at 100 build honest science.
+    - habit: Living with open questions
+      work_style: 1.D.1.d
+      how_it_grows: Saying what an open dataset cannot show at rung 40 and explaining a study's limits to the public at 90 teach the learner to work with questions the field has not answered.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1042.00, 19-1029.04, 19-1029.02, 19-4021.00, 25-1042.00, 17-2031.00]
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Local or national Brain Bee
+    issuer: International Brain Bee
+    rung: 30
+    url: https://www.thebrainbee.org/
+    note: A neuroscience competition for teens, run in tiers from local Brain Bees to national ones and a world championship. Taking part fits this rung; placing at a national Brain Bee is past it. Proposal until the issuer or a maintainer confirms.
+  - credential: Human subjects research training
+    issuer: CITI Program
+    rung: 60
+    url: https://about.citiprogram.org/
+    note: Online training most US institutions require before anyone works with human participants. About this rung; programs may require it at rung 50.
+  - credential: Laboratory animal technician certification (ALAT)
+    issuer: American Association for Laboratory Animal Science
+    rung: 70
+    url: https://www.aalas.org/certification
+    note: For technicians who care for research animals; eligibility combines education and work experience (unverified from this network). About this rung, for learners on the animal research route.
+  - credential: Registered EEG technologist (R. EEG T.)
+    issuer: ABRET
+    rung: 70
+    url: https://www.abret.org/
+    note: A clinical neurodiagnostic credential, a neighbouring route into hospital work rather than research. About this rung; eligibility unverified from this network.
+sources:
+  - title: Neuroscience Core Concepts
+    publisher: Society for Neuroscience (BrainFacts.org)
+    url: https://www.brainfacts.org/core-concepts
+    used_for: the shape of rungs 10 to 40
+  - title: Neuroscience for Kids
+    publisher: Eric Chudler, University of Washington
+    url: https://faculty.washington.edu/chudler/neurok.html
+    used_for: rungs 0 to 15
+  - title: International Brain Bee
+    publisher: International Brain Bee
+    url: https://www.thebrainbee.org/
+    used_for: rung 30
+  - title: Sheep brain dissection guide
+    publisher: BrainFacts.org
+    url: https://www.brainfacts.org/brain-anatomy-and-function/anatomy/2012/sheep-brain-dissection
+    used_for: rung 25
+  - title: Backyard Brains
+    publisher: Backyard Brains
+    url: https://backyardbrains.com/
+    used_for: rung 40
+  - title: Introduction to Neuroscience 9.01
+    publisher: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/
+    used_for: rungs 40 and 60
+  - title: Principles of Neural Science, Kandel and others
+    publisher: McGraw Hill
+    url: https://www.mheducation.com/highered/product/principles-of-neural-science-sixth-edition-kandel-koester/9781259642234.html
+    used_for: the shape of rungs 60 to 100 (the standard graduate text)
+  - title: Neuromatch Academy
+    publisher: Neuromatch
+    url: https://neuromatch.io/
+    used_for: rungs 50 to 100 (computational methods)
+  - title: Human subjects research training
+    publisher: CITI Program
+    url: https://about.citiprogram.org/
+    used_for: rungs 50 and 60
+  - title: Society for Neuroscience
+    publisher: Society for Neuroscience
+    url: https://www.sfn.org/
+    used_for: rungs 70 to 100
+license: CC-BY-4.0
