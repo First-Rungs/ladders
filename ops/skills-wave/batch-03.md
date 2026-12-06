@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `saxophone` Saxophone (skill, authored; Arts; counts toward: wind-and-brass, music-performance)
+1. [x] `saxophone` Saxophone (skill, authored; Arts; counts toward: wind-and-brass, music-performance) · PR https://github.com/First-Rungs/ladders/pull/686 · review: PASS WITH FIXES
 2. [ ] `trombone` Trombone (skill, authored; Arts; counts toward: wind-and-brass, music-performance)
 3. [ ] `viola` Viola (skill, authored; Arts; counts toward: violin-and-strings, music-performance)
 4. [ ] `double-bass` Double Bass (skill, authored; Arts; counts toward: violin-and-strings, music-performance)
