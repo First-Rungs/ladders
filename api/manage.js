@@ -47,7 +47,7 @@ export default async function handler(req, res) {
     if (!found) return sendPage(res, 400, 'Link not valid', EXPIRED);
     const { person, contributions } = found;
     const rows = contributions.map((c) => `<tr><td>${esc(KIND_WORDS[c.kind] || c.kind)}</td><td>${c.ladder ? esc(c.ladder) : ''}</td><td>${c.issue ? `<a href="https://github.com/First-Rungs/ladders/issues/${Number(c.issue)}">${Number(c.issue)}</a>` : ''}</td><td>${esc(STATUS[c.status] || c.status)}</td></tr>`).join('');
-    return sendPage(res, 200, 'Manage how you are credited', `<p>Contributions confirmed from your address. Each counts toward your name once a maintainer accepts it.</p>
+    return sendPage(res, 200, 'Manage how you are credited', `<p>Contributions confirmed from your address. Each counts toward your name once a Ladder Maintainer accepts it.</p>
 <table><tr><th>What</th><th>Ladder</th><th>Issue</th><th>Status</th></tr>${rows}</table>
 <form method="post" action="/api/manage/"><input type="hidden" name="t" value="${esc(t)}"><input type="hidden" name="action" value="save">
 <label for="n">Name to credit</label><input id="n" type="text" name="name" maxlength="120" value="${esc(person.name)}">

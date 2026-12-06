@@ -36,4 +36,4 @@ body:
     id: credit_email
     attributes:
       label: Your email (optional)
-      description: Only so a maintainer can ask a follow-up question. Never shown publicly.
+      description: Only so a Ladder Maintainer can ask a follow-up question. Never shown publicly.

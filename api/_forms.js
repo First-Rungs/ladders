@@ -32,12 +32,12 @@ export const FORMS = {
   nominate: {
     path: 'nominate',
     title: 'Nominate an expert',
-    lede: "Nominate someone who should review or help maintain a ladder. You may nominate yourself. Maintainers make the invitation; no one is added without being asked.",
+    lede: "Nominate someone who should review or help maintain a ladder. You may nominate yourself. Ladder Maintainers make the invitation; no one is added without being asked.",
     issueTitle: (d) => `[Nomination] An expert for ${d.ladderName}`,
     labels: ['nomination'],
     fields: {
       ladder: { label: 'Ladder', type: 'ladder', required: true },
-      expert_name: { label: "Expert's name", type: 'text', required: true, max: 160, private: true, hint: 'Kept private: only maintainers see it.' },
+      expert_name: { label: "Expert's name", type: 'text', required: true, max: 160, private: true, hint: 'Kept private: only Ladder Maintainers see it.' },
       why: { label: 'Why they are a leading expert in this field', type: 'textarea', required: true, max: 3000, hint: 'Their work, credentials, years of experience. This part is published, without their name.' },
       how_to_reach: { label: 'How to reach them', type: 'text', required: true, max: 300, private: true, hint: 'A public professional page, or a contact route they have agreed to. Kept private.' },
       relationship: { label: 'How you know them', type: 'text', max: 200, private: true, hint: 'Kept private.' },
