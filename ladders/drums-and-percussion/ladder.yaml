@@ -19,6 +19,33 @@ why_it_matters: >
   percussionists who matter most are the ones who listen and lock in with
   other players live, shape the feel of a performance, choose the right sound
   for the music, and teach.
+who_masters:
+  summary: >
+    People who master drums and percussion tend to try new grooves and fills,
+    play closely with other musicians, and return to hard passages until they
+    hold steady. The work is artistic and practical, much of it in bands,
+    sections and teaching rooms, and it rewards achievement and good working
+    relationships. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner plays a first short improvised passage, and at rung 50 plays longer improvised solos with a sure feel in several styles.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 50 the learner can take a seat in an honor band, jazz band or drum line by audition, and at rung 80 locks in with other players across a full set or recital.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner reads short pieces accurately from notation, and at rung 40 controls dynamics and feel around the whole kit or across the section.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: From rung 20 to rung 60 the learner meets rudiments and pieces at steadier tempos and harder grades, and reaches each by returning to the hard passages.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 60 the learner plays a full audition program, and at rung 70 a recital or set, on the strength of what practice has made secure.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2042.00, 27-2041.00, 25-1121.00, 29-1129.02, 27-4014.00, 49-9063.00]
 scope: >
   Drum kit and percussion playing as the graded systems examine it, in two
   traditions side by side: rock and pop drum kit (Trinity College London Rock
