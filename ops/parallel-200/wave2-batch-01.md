@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `fielding` Fielding and Catching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch)) · PR #739 · review: PASS WITH FIXES
 11. [x] `american-football` Football (flag and tackle) (field, authored; Athletics; parent of: flag-football, throwing-and-catching; **likely Safety Gate:** tackle contact, concussion protocol, heat) · PR #740 · review: PASS WITH FIXES
 12. [ ] `flag-football` Flag Football (skill, authored; Athletics; counts toward: american-football (this batch))
-13. [!] `throwing-and-catching` Throwing and Catching (skill, authored; Athletics; counts toward: american-football (this batch), baseball-and-softball (this batch)) · PR #748 · needs review: #748 (no reviewer subagent in this run; not merged)
+13. [x] `throwing-and-catching` Throwing and Catching (skill, authored; Athletics; counts toward: american-football (this batch), baseball-and-softball (this batch)) · PR #748 · review: PASS (gates held for Jordan)
 14. [ ] `volleyball` Volleyball (field, authored; Athletics; parent of: volleyball-passing-and-setting, volleyball-serving, sports-officiating)
 15. [ ] `volleyball-passing-and-setting` Volleyball Passing and Setting (skill, authored; Athletics; counts toward: volleyball (this batch))
 16. [ ] `volleyball-serving` Volleyball Serving (skill, authored; Athletics; counts toward: volleyball (this batch))
@@ -79,4 +79,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - hitting · PR #737 · PASS WITH FIXES · web use shared across the four ladders of this run: about 30 fetches and 3 searches in all
 - baseball-and-softball · PR #701 · PASS WITH FIXES · 12 web fetches (10 opened, 2 failed; plus 6 searches)
 - american-football · PR #740 · PASS WITH FIXES · web use shared across the four ladders of this run: about 30 fetches and 3 searches in all
-- throwing-and-catching · PR #748 · needs review: #748 · about 7 web fetches and 1 search
+- throwing-and-catching · PR #748 · PASS · about 7 web fetches and 1 search
