@@ -600,7 +600,7 @@ const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
 const joinReviewer = `<li class="rv join"><span class="avatar" aria-hidden="true">+</span><span><b><a href="/contribute/nominate/">Become an expert reviewer</a></b><span class="rvmeta">Know a field well? Review a ladder rung by rung and be credited by name.</span></span></li>`;
 // Connectors: one row per connector, most experts referred first (tools/connectors.mjs).
 const expertsLine = (c) => `${n(c.count)} ${c.count === 1 ? 'expert' : 'experts'} referred whose ${c.count === 1 ? 'review was' : 'reviews were'} accepted`;
-const connectorItem = (c) => { const p = personOf(c.name) || { name: c.name }; return `<li class="rv">${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(c.name)}</b><span class="rvmeta"><span>${expertsLine(c)}</span>${c.experts.length ? ` · <span>Referred ${esc(c.experts.join(', '))}</span>` : ''}</span></span></li>`; };
+const connectorItem = (c) => { const p = personOf(c.name) || { name: c.name }; return `<li class="rv cn">${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(c.name)}</b><span class="rvmeta"><span>${expertsLine(c)}</span>${c.experts.length ? ` · <span>Referred ${esc(c.experts.join(', '))}</span>` : ''}</span></span></li>`; };
 const CONNECTOR_WHAT = 'A connector introduces an expert in their network to review the ladder for that expert\'s field. When the expert\'s review is accepted, the connector is credited by name.';
 const connectorsBand = () => `<section class="hsec" aria-labelledby="connectors-h"><h2 id="connectors-h">Connectors</h2>
 <p class="sub">${CONNECTOR_WHAT}</p>
