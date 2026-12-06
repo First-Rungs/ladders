@@ -77,4 +77,5 @@ Items 4–23 come from the catalog's first pass; items 24–43 from the second p
 ## Protocol work
 
 1. [~] **The First Rungs app (parent and mentor sides):** spec docs/FAMILY-APP.md, learner record and parent checks docs/LEARNER-RECORD.md (Jordan, 5 Dec). Order of work in docs/FAMILY-APP.md section 10. Claimed by the app thread.
+   - Next for the app (from Independent Review, docs/reviews/app-web.md): QR codes; Climb Cards from the app; the optional lock; rung track on the Child screen and highest rung on Children cards; pick can-dos when asking a mentor; withdraw, extend and expire requests; merge asks which nickname to keep and sets aside differing copies; rescale_map migration; share protocol code with the Climb Card viewer; privacy notice draft.
 1. [ ] **Mentor Checks v0.2:** bind checks to the family app key (Jordan ruled 4 Dec); align records with Open Badges 3.0 / W3C VC 2.0. Direction in docs/MENTOR-CHECKS.md section 17.

@@ -1,0 +1,96 @@
+id: cake-decorating
+name: Cake Decorating
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: cake-decorating
+summary: >
+  Decorating baked cakes and cupcakes well and safely, from frosting cupcakes
+  with an adult nearby, to baking, levelling, filling and smoothly frosting a
+  layer cake, to piping, fondant and a small stacked cake designed from a
+  sketch for an event, labelled for allergens and ready to be judged.
+why_it_matters: >
+  A decorated cake marks birthdays, weddings and fairs, and making one teaches
+  patience, planning and a steady hand. Machines and apps can print images and
+  suggest designs, so the decorator who lasts is the one who can judge a
+  design, build it so it stands, and keep it safe to eat.
+scope: >
+  Decorating cakes and cupcakes at home and for 4-H and county fair exhibits:
+  cooling, levelling and torting with a serrated knife, filling, crumb coat and
+  smooth frosting, buttercream consistency, colouring, piping bags and tips
+  (borders, stars, rosettes, writing), royal icing made with meringue powder,
+  fondant and simple modelling, stacking a small two-tier cake on boards and
+  supports, a design sketch carried through to a finished cake, allergen
+  labels, and keeping perishable fillings and frostings cold. The cakes are
+  baked with the Baking and Pastry rung 15 oven, mixer and knife gate, met on
+  rungs 2 and 3 here. Cookies and cookie decorating belong to the Cookie
+  Baking skill ladder; breads to Bread Baking; pies, pastry and the field as a
+  whole to Baking and Pastry. Cooked sugar, isomalt, pulled or blown sugar and
+  cooked-syrup buttercreams are outside this ladder: they wait for the
+  supervised sugar work of Baking and Pastry rung 70. Tall tiered and carved
+  cakes and paid cake orders also belong to Baking and Pastry (rungs 50 to
+  70). Home kitchens only; bakery work and commercial mixers fall under
+  federal youth-labor rules, as on Baking and Pastry.
+rungs:
+  - slug: frosts-cupcakes
+    name: Frosts and Sprinkles Cupcakes, With Help
+  - slug: bakes-and-pipes
+    name: Bakes Cupcakes and Pipes a Swirl
+  - slug: layer-cake
+    name: Levels, Fills and Smoothly Frosts a Layer Cake
+  - slug: piping-and-fondant
+    name: Borders, Rosettes, Writing and Fondant
+  - slug: designed-cake
+    name: A Designed Cake for an Event
+counts_toward:
+  - ladder: baking-and-pastry
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [baking-and-pastry]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Cake Decorating project rules (Dubois County 4-H, Indiana)
+    publisher: Purdue University Extension
+    url: https://extension.purdue.edu/county/dubois/4-h-project-rules/4-H-Project-Rules/cake-decorating.html
+    used_for: the youth exhibit path (beginner, intermediate and advanced divisions, a skills sheet for the judge, a diagram for cut or tiered cakes, dowels and plates for stacked tiers, fondant and gum paste at the advanced level, a foam or other solid form under every exhibited cake, and why buttercream softens on display); rungs 4 and 5
+  - title: 4-H Cooking project curriculum (Cooking 101 to 401)
+    publisher: Wisconsin 4-H, UW–Madison Division of Extension
+    url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
+    used_for: the youth baking progression (measuring and doneness in 101; cakes in 401); rungs 1 to 3
+  - title: How (and why) to crumb coat a cake
+    publisher: King Arthur Baking Company
+    url: https://www.kingarthurbaking.com/blog/2019/08/19/how-and-why-to-crumb-coat-a-cake
+    used_for: checking the rung 3 sequence (cool layers completely, brush off crumbs, a thin crumb coat, chill, then the final coat); no wording reused
+  - title: FDA advises home and commercial bakers to avoid the use of non-edible food decorative products
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/food-additives-petitions/fda-advises-home-and-commercial-bakers-avoid-use-non-edible-food-decorative-products
+    used_for: the edible-decorations can-dos on rungs 1, 4 and 5 (glitters and dusts sold as "non-toxic" or "for decorative purposes only" with no ingredient list are not food; look for "edible" and an ingredient list; remove non-edible decorations before serving)
+  - title: Cake decorating luster dust associated with toxic metal poisonings, Rhode Island and Missouri, 2018–2019 (MMWR)
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/mmwr/volumes/70/wr/mm7043a2.htm
+    used_for: why the dust and glitter check matters (copper and lead poisonings from non-edible dusts on cakes; "non-toxic" does not mean edible); rung 4 safety note
+  - title: Royal Icing Made Safe (AnswerLine)
+    publisher: Iowa State University Extension and Outreach
+    url: https://blogs.extension.iastate.edu/answerline/2024/12/17/royal-icing-made-safe/
+    used_for: royal icing without raw egg whites (Salmonella risk; meringue powder, dried or pasteurized egg whites instead); rung 4
+  - title: 4 Steps to Food Safety (clean, separate, cook, chill)
+    publisher: FoodSafety.gov (U.S. Department of Health and Human Services)
+    url: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+    used_for: keeping cream cheese, whipped cream and custard fillings and frostings cold, and the two-hour limit at room temperature; rungs 3 and 5
+  - title: Food Allergies, What You Need to Know
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
+    used_for: the major food allergens and reading labels; the allergen card at rung 5 (as on Baking and Pastry 30 and 40)
+  - title: Fact Sheet #58, youth-labor rules for cooking and baking
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
+    used_for: the scope note that this ladder covers home decorating only; bakery work and commercial mixers fall under youth-labor rules (Baking and Pastry rungs 15 and 50)
+license: CC-BY-4.0
