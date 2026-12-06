@@ -94,7 +94,7 @@ credential_crosswalk:
 - credential: Basic peace officer certification (state POST or equivalent)
   issuer: Each state's Peace Officer Standards and Training commission or equivalent
   rung: 70
-  url: https://www.iadlest.org/our-services/model-standards
+  url: https://www.iadlest.org/main/model-standards
   note: 'The base license for a sworn officer, at the bottom of the 70 to 80 band for licensed fields. States differ: some certify on academy graduation, others after field training. IADLEST publishes model standards for POST commissions. Proposal until a maintainer confirms.'
 - credential: Crisis Intervention Team (CIT) training
   issuer: Local CIT programs, often with state POST approval
@@ -113,12 +113,12 @@ sources:
   used_for: rungs 50 to 90 (education from a high school diploma to a degree, the agency academy and its subjects, the usual minimum age, cadet programs, detectives starting as officers, promotion after probation by exam and performance); workforce_entry
 - title: Model Standards for POST Administration (2022)
   publisher: International Association of Directors of Law Enforcement Standards and Training (IADLEST)
-  url: https://www.iadlest.org/our-services/model-standards
+  url: https://www.iadlest.org/main/model-standards
   used_for: rungs 60 and 70 (basic academy standards from a job task analysis, field training before certification, certification and decertification for dishonesty and serious crimes); no wording reused
 - title: Law Enforcement Exploring
   publisher: Exploring (Learning for Life)
   url: https://www.exploring.org/law-enforcement/
-  used_for: rungs 35 and 40 (posts sponsored by agencies for young people from after sixth grade up to their early twenties, classroom training, ride-alongs, community service, support roles); its page also lists pistol shooting, which this ladder leaves out for minors
+  used_for: rungs 35 and 40 (posts sponsored by agencies for young people who have completed sixth grade, through age twenty, classroom training, ride-alongs, community service, support roles); its page also lists pistol shooting, which this ladder leaves out for minors
 - title: Crime Prevention merit badge
   publisher: Scouting America
   url: https://www.scouting.org/merit-badges/crime-prevention/
