@@ -1,0 +1,240 @@
+id: metal-production
+name: Metal Casting, Forming and Finishing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: metal-production
+summary: >
+  Making metal parts in plants and shops: from sorting cans with a magnet,
+  casting plaster and building a mould for a pewter pour, through setting up
+  and running moulding lines, presses, heat-treating furnaces and plating
+  lines, to master-level work as a process lead who launches new castings and
+  forgings, keeps the whole process in control and teaches the trade.
+why_it_matters: >
+  Engine blocks, wrenches, wire, cans, rails and almost every machine start as
+  metal that someone cast, forged, rolled, drawn or stamped, then heat-treated
+  and coated. Robot pouring, automated moulding and press lines now do much of
+  the routine work, so the people who climb are the ones who can set up a
+  process, judge when it drifts, find the cause of a defect and keep everyone
+  around hot metal and heavy machines safe.
+who_masters:
+  summary: >
+    People who master metal production tend to think before acting around
+    hot metal and heavy machines, see a job through, check every part
+    against the specification and stay steady when a furnace, press or line
+    misbehaves. The work is hands-on and practical, done to procedures, and
+    it rewards an employer that backs its people and a crew that works well
+    together. The rungs grow each of these habits through practice.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner keeps moulds and tools dry before an adult pours at 25, dresses out and checks the pour path before every pour at 35 and locks out every machine before changing tooling at 60.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner sorts the household recycling every week for a month at 5, runs a production step through a full shift at 50 and proves a fix held over weeks of data at 80.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner measures castings against a drawing at 30, plots part measurements on a control chart at 50 and runs first-article inspection on a new job at 70.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner holds their place calmly during a pour at 25, calls a stop when someone is in the pour path at 35 and stands by a stop-work call when production is behind at 80.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: The learner uses a log to improve each pour and plating run at 40, brings a drifting bath back into control at 70 and qualifies a better process at 100.
+  basis: {method: onet-careers, onet_release: "31.0", careers: [51-4072.00, 51-4071.00, 51-4052.00, 51-4022.00, 51-4191.00, 51-4193.00, 51-4021.00, 51-4023.00, 51-4051.00]}
+workforce_entry:
+  rung: 50
+  roles: ["production helper", "apprentice molder", "heat treat operator"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner has finished a career and technical or pre-apprenticeship program, holds the first safety and measurement credentials and runs an assigned production step through a shift under supervision, the point at which plants hire helpers and apprentices. Setting up and running a machine as a first-year apprentice is rung 60."
+scope: >
+  Metal production as a trade: foundry and casting (patterns, sand and
+  permanent moulds, cores, melting and pouring, die casting and finishing
+  castings); forming (forging, rolling, extrusion, wire and tube drawing,
+  stamping and press brake work); heat treating (hardening, tempering,
+  annealing and case hardening); and plating and surface finishing
+  (electroplating, coating and inspection); and setting up, running and
+  improving the machines and lines that do this work. The bottom rungs use
+  magnets, recycling, melt-free casting in plaster, soap or chocolate with an
+  adult heating, clay models of forming, a rust test, guided plant tours and
+  Manufacturing Day, and a pewter casting in a school or club shop with a
+  qualified adult pouring; the middle rungs follow school and college metals
+  shops, SkillsUSA, ASM Materials Camps, NIMS credentials and pre-apprenticeship
+  programs; the top rungs follow registered apprenticeships (molder,
+  coremaker, heat treater, die setter, forging-press operator), NIMS and
+  Precision Metalforming Association metalforming credentials, NASF surface
+  finishing certification and metalcasting study at Foundry Educational
+  Foundation partner schools with American Foundry Society student chapters.
+  Neighbouring ladders, linked and not repeated: cutting metal to a drawing
+  on machine tools belongs to Machining and CNC; joining metal to Welding;
+  hand forging and art metal to Blacksmithing and Metalsmithing (catalogued);
+  small-scale casting and fabrication of jewelry to Jewelry Making; running
+  and improving automated production in general to Manufacturing Technology
+  (catalogued); inspection as a career to Quality and Inspection; laboratory
+  chemistry to Chemistry; the science and design of materials to Materials
+  Engineering (catalogued).
+  Safety: rungs 0 to 20 involve no molten metal and no powered tools; an adult
+  does all heating of soap or chocolate (the Culinary Arts rung 15 pattern).
+  At rung 25 a qualified adult melts and pours lead-free pewter while the
+  learner builds the mould and finishes the casting, the Jewelry Making rung
+  50 casting rule. Rung 35 is a Safety Gate: shop power tools reuse the
+  Machining rung 25 gate, torch and oven heat reuse the Jewelry Making rung 25
+  torch rule, and the learner's own first pour of molten metal is a new rule
+  held for the maintainer's ruling. Plating solutions follow the Chemistry
+  rung 25 gate; cyanide, chromic acid and strong acids are never handled by a
+  minor. Power presses, press brakes, power shears and forging hammers are
+  operated by a minor only within the apprentice and student-learner
+  exemptions of the federal Hazardous Occupations Orders (U.S. Department of
+  Labor), named as pointers only; the ladder states no ages. No molten metal,
+  furnace, heat-treating, press or plating work happens at home at any rung
+  while the learner is a minor.
+  Placement: the first registered apprenticeship year sits at 60 and its
+  completion (journeyworker) at 80, as on Machining and Welding; 100 is a
+  highly capable master craftsperson or process lead across the field.
+  Beyond 100 (a note, not a rung): running a plant's metallurgy or
+  operations, a graduate degree in metallurgical or materials engineering,
+  and writing the procedures and standards others work to.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [jewelry-making, machining, chemistry]
+  feeds: [welding, quality-and-inspection]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "merit badge: Metalwork (founder option)"
+    issuer: Scouting America
+    rung: 25
+    url: https://www.scouting.org/merit-badges/metalwork/
+    note: About this rung for the founder option (lead-free pewter cast in moulds) and the badge's topics on metals and safety; Jewelry Making places the badge at 30 and Machining at 20. On this ladder a qualified adult pours while the learner is a minor until the rung 35 gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA chapter member, manufacturing or metalworking contest entry
+    issuer: SkillsUSA
+    rung: 40
+    url: https://www.skillsusa.org/
+    note: About this rung for a project or contest entry built in a school shop; the contest shows skill on the day, not shop work over time. Proposal until a maintainer confirms.
+  - credential: NIMS Measurement, Materials & Safety
+    issuer: National Institute for Metalworking Skills
+    rung: 50
+    url: https://www.nims-skills.org/credentials
+    note: About this rung (a foundational NIMS credential; Machining places it at 40, where the machining skills are already further along). Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: Occupational Safety and Health Administration (Outreach Training Program)
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: About this rung, as on Welding. Awareness training, not a license. Proposal until a maintainer confirms.
+  - credential: NIMS metalforming operator credentials (Stamping Operator, Press Brake Operator, Rollforming Operator, Slideforming Operator or Spinning Operator)
+    issuer: National Institute for Metalworking Skills, with the Precision Metalforming Association
+    rung: 60
+    url: https://www.pma.org/?p=819
+    note: About this rung for a learner who runs a forming station. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, first year (for example Molder, Coremaker, Heat Treater, Caster or Forging-Press Operator)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung. Titles from the DOL list of apprenticeable occupations; programs vary by state and employer. Proposal until a maintainer confirms.
+  - credential: NIMS Die Setting Technician, Rollforming, Slideforming or Spinning Technician
+    issuer: National Institute for Metalworking Skills, with the Precision Metalforming Association
+    rung: 70
+    url: https://www.pma.org/?p=819
+    note: About this rung (set-up level). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Electroplater-Finisher (CEF)
+    issuer: NASF and AESF Foundation
+    rung: 70
+    url: https://nasf.org/education/certification-criteria/
+    note: About this rung for knowledge of electroplating and surface finishing (two exam parts); it does not show plant experience. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship completed (journeyworker), for example Molder, Coremaker, Heat Treater, Die Setter or Forging-Press Operator
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung on completion, as on Machining and Welding. Proposal until a maintainer confirms.
+  - credential: NIMS Die Setting Specialist, Press Brake Specialist, Rollforming, Slideforming or Spinning Specialist
+    issuer: National Institute for Metalworking Skills, with the Precision Metalforming Association
+    rung: 80
+    url: https://www.pma.org/?p=819
+    note: About this rung (the highest metalforming level the PMA page lists). Proposal until the issuer or a maintainer confirms.
+  - credential: Master Surface Finisher (MSF)
+    issuer: NASF and AESF Foundation
+    rung: 90
+    url: https://nasf.org/education/certification-criteria/
+    note: About this rung for surface finishing knowledge (six exams across primary, core and secondary topics). Rung 90 also asks for leading a process in a plant. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in materials, metallurgical or manufacturing engineering or technology with metalcasting courses (Foundry Educational Foundation partner school)
+    issuer: Accredited universities (FEF partner schools)
+    rung: 90
+    url: https://fefinc.org/about
+    note: About rungs 80 to 90 for knowledge depth on a different route from apprenticeship; rung 90 also asks for launching parts in a plant, which internships and early jobs build. Proposal until a maintainer confirms.
+sources:
+  - title: About the Foundry Educational Foundation
+    publisher: Foundry Educational Foundation
+    url: https://fefinc.org/about
+    used_for: rungs 80 to 100 and the scope (partner colleges with a key professor, scholarships, internships and co-ops, the College Industry Conference); no wording reused
+  - title: Student chapters
+    publisher: American Foundry Society
+    url: https://www.afsinc.org/student-chapters-0
+    used_for: rungs 80 to 100 (college chapters that make castings, run outreach and enter casting competitions)
+  - title: PMA and NIMS metalforming credentials
+    publisher: Precision Metalforming Association
+    url: https://www.pma.org/?p=819
+    used_for: rungs 60 to 80 (die setting, press brake, rollforming, slideforming, spinning and stamping credentials at operator, technician and specialist levels)
+  - title: NIMS credentials
+    publisher: National Institute for Metalworking Skills
+    url: https://www.nims-skills.org/credentials
+    used_for: rung 50 (Measurement, Materials & Safety); already cited by Machining, not reopened
+  - title: Certification criteria
+    publisher: NASF and AESF Foundation
+    url: https://nasf.org/education/certification-criteria/
+    used_for: rungs 70 and 90 (CEF by two exam parts; Master Surface Finisher by six exams across primary, core and secondary topics)
+  - title: ASM Materials Camp (high school program at Drexel University with the ASM International Philadelphia Chapter)
+    publisher: Drexel University
+    url: https://drexel.edu/engineering/academics/high-school-programs/materials-camp
+    used_for: rung 40 (a free week of materials labs, including heat treating and tensile testing, for rising high school juniors and seniors); one example of ASM camps held at many universities
+  - title: Manufacturing Day
+    publisher: National Institute of Standards and Technology, Manufacturing Extension Partnership
+    url: https://www.nist.gov/mep/manufacturing-day
+    used_for: rung 20 (manufacturers open their doors to students each October; tours and demonstrations)
+  - title: Apprenticeship occupations
+    publisher: Apprenticeship.gov (U.S. Department of Labor)
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    used_for: rungs 60 and 80; titles Molder, Coremaker, Caster, Heat Treater I and Forging-Press Operator I from catalog/coverage/apprenticeship-coverage.csv (DOL list); not reopened
+  - title: Child labor provisions for nonagricultural occupations (Fact Sheet #43)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: youth-labor pointers at rungs 35 to 60 (power-driven metal forming, punching and shearing machines; apprentice and student-learner exemptions); already cited by Machining, not reopened
+  - title: "29 CFR 570.59, power-driven metal forming, punching and shearing machines"
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.59
+    used_for: which machines the youth-labor rule covers (presses, press brakes, shears, forging hammers) at rungs 35 and 60; already cited by Machining, not reopened
+  - title: Crystalline silica
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/silica-crystalline
+    used_for: foundry sand dust at rung 35; already cited elsewhere in the standard
+  - title: OSHA Outreach Training Program
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/training/outreach
+    used_for: the rung 50 crosswalk
+  - title: "merit badge: Metalwork"
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/metalwork/
+    used_for: a youth program touching rungs 20 and 25 (metals, heat treating a punch, founder option with lead-free pewter), cited as a source only, never as a title here; already cited by Jewelry Making and Machining
+  - title: SkillsUSA
+    publisher: SkillsUSA
+    url: https://www.skillsusa.org/
+    used_for: rungs 30 and 40 (chapters and contests)
+  - title: Foundry Mold and Coremakers (51-4071.00), Heat Treating Equipment Setters (51-4191.00), Plating Machine Setters (51-4193.00), Forging Machine Setters (51-4022.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-4071.00
+    used_for: the field's careers and who_masters (through catalog/field-traits.csv, O*NET 31.0 over nine careers); not reopened
+  - title: Jewelry Making field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/jewelry-making/
+    used_for: the reused casting rule (rung 50) at rung 25 and torch rule (rung 25) at rung 35
+  - title: Machining and CNC field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/machining/
+    used_for: the reused shop-tool gate (rung 25) at rung 35, the youth-labor notes and the apprenticeship placements (60 and 80)
+license: CC-BY-4.0
