@@ -39,6 +39,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [53-2012.00, 17-1022.00, 17-3031.00, 27-4021.00, 19-4012.01, 19-2099.01]
+workforce_entry:
+  rung: 50
+  roles: ["drone pilot", "remote pilot"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the FAA Remote Pilot Certificate, the license required to fly paid work, so a first drone job starts here. Delivering mapping and inspection data a professional can trust is rung 60."
 scope: >
   Small uncrewed aircraft (multirotor, fixed-wing and VTOL drones) flown for
   recreation and for work, in the United States first: flying skills,

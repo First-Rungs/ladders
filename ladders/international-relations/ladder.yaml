@@ -47,6 +47,12 @@ who_masters:
       how_it_grows: The learner practises staying calm and courteous in Model UN debate at rungs 30 to 60, in negotiation simulations at rung 80, and in real negotiations and briefings at rungs 90 and 100.
   basis:
     method: authored
+workforce_entry:
+  rung: 70
+  roles: ["research assistant", "program assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70, Works as a strong graduate or intern in international affairs, is where the learner writes briefs a supervisor can use, the work of a first paid post in the field. The core work of a junior diplomat, analyst or program officer is rung 80."
 scope: >
   How states, international organizations, and peoples deal with one
   another: countries, sovereignty and borders; diplomacy and negotiation;

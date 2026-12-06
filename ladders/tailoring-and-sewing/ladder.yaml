@@ -43,6 +43,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [51-6052.00, 51-6051.00, 27-1022.00, 51-6031.00, 39-3092.00, 51-6041.00]
+workforce_entry:
+  rung: 60
+  roles: ["apprentice tailor", "alterations assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 60 describes work in a real alterations room, the first year of a registered tailoring apprenticeship. Working alone as a journeyperson tailor is rung 80."
 scope: >
   Garment sewing, fitting, alteration, pattern drafting and draping, and
   tailoring (canvassed jackets, trousers, waistcoats, coats, dresses), from

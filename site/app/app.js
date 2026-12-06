@@ -187,7 +187,7 @@ async function children() {
     const lid = c.learner.learner_id;
     const fields = idx ? (c.exploring || []).map((id) => idx.ladders.find((l) => l.id === id)).filter(Boolean) : [];
     const rows = (await Promise.all(fields.map((e) => fieldSummary(c, e)))).join('');
-    return `<section class="kid"><h2 class="kidhead"><a href="#/child/${h(lid)}"><span class="avatar" aria-hidden="true">${h([...c.learner.nickname][0].toUpperCase())}</span>${h(c.learner.nickname)}</a></h2>
+    return `<section class="child"><h2 class="childhead"><a href="#/child/${h(lid)}"><span class="avatar" aria-hidden="true">${h([...c.learner.nickname][0].toUpperCase())}</span>${h(c.learner.nickname)}</a></h2>
 ${rows ? `<ul class="stack">${rows}</ul>` : `<p class="hint">${(c.exploring || []).length ? `Exploring ${(c.exploring || []).length} ${(c.exploring || []).length === 1 ? 'field' : 'fields'}. Open once online to see progress.` : 'No fields yet.'}</p>`}
 <p><a class="btn secondary sm" href="#/child/${h(lid)}/explore">Explore a field</a></p></section>`;
   }));
