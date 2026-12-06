@@ -7,6 +7,7 @@
 - Two h2 levels (section, band: `.hsec`, `.band`, `.rungs-sec` share one rule) and one h3. Dropped `h2.h-sm` and the size overrides on rung accordions, dialogs, `.trust`, `.fblock` and the rung demo.
 - Rule in brand/DESIGN-RULES.md ("Page tops and headings"); test checks every built page.
 - Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
+- Independent Review (docs/reviews/page-tops.md): PASS WITH FIXES (heading label classes, missing ledes on opportunities pages, rule text, stronger test; fixed)
 
 ## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
 
