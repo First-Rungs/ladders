@@ -232,8 +232,21 @@ const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.loc
   .filter((f) => f.ladders.length);
 // Foundations (Jordan, 6 Dec 2026): the field ladders every career page draws on, shown as a category first on the homepage
 // and on /ladders. Each also stays in its own category, so it appears twice; the copy carries data-dup and is not counted twice.
-const FOUNDATION_IDS = ['leadership', 'writing', 'public-speaking', 'reading', 'entrepreneurship', 'personal-finance'];
-const foundations = (() => { const fields = FOUNDATION_IDS.map(liveField).filter(Boolean); return { name: 'Foundation ladders', slug: 'foundations', fields, loose: [], skillCount: 0, ladders: fields, foundation: true }; })();
+// Foundations & life skills (Jordan, 6 Dec 2026): catalog/foundations.csv (id, group foundation|life-skill, reason) is the one list;
+// career pages read it too. Shown first on the homepage and /ladders; each ladder also stays in its own category.
+const foundationRows = (() => {
+  const f = path.join(root, 'catalog', 'foundations.csv');
+  if (!fs.existsSync(f)) return [];
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = splitCsvRow(head);
+  return rows.filter(Boolean).map((r) => Object.fromEntries(splitCsvRow(r).map((v, i) => [cols[i], v]))).filter((r) => byId[r.id]);
+})();
+const foundations = (() => {
+  const pick = (g) => foundationRows.filter((r) => r.group === g).map((r) => byId[r.id]);
+  const found = pick('foundation'); const life = pick('life-skill');
+  const all = [...found, ...life];
+  return { name: 'Foundations & life skills', slug: 'foundations', found, life, fields: all.filter((l) => l.size === 'field'), loose: all.filter((l) => l.size === 'skill'), skillCount: all.filter((l) => l.size === 'skill').length, ladders: all, foundation: true };
+})();
 const shownFamilies = foundations.fields.length ? [foundations, ...families] : families;
 const familyIcon = (f) => fs.existsSync(path.join(iconDir, `family-${f.slug}.svg`)) ? `family-${f.slug}` : 'ladder';
 const familyImg = (f, size) => svgIcon(`${familyIcon(f)}.svg`, size);
@@ -364,7 +377,8 @@ const fieldCard = (f) => {
 <span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span></a>`;
 };
 const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
-const familyBody = (f) => f.foundation ? `<p class="hint">These ladders are prerequisites, to some degree, for a successful career in any field. Each one also appears in its own category.</p><ul class="fgroups">${f.fields.map((x) => `<li class="fgroup" data-fgroup data-dup>${fieldCard(x)}</li>`).join('')}</ul>` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
+const foundationPart = (title, list) => { const fl = list.filter((l) => l.size === 'field'); const sk = list.filter((l) => l.size === 'skill'); return `<div data-group data-dup><p class="subhead">${title}</p>${fl.length ? `<ul class="fgroups">${fl.map((x) => `<li class="fgroup" data-fgroup>${fieldCard(x)}</li>`).join('')}</ul>` : ''}${sk.length ? `<div data-fgroup><ul class="chips loose">${sk.map((x) => `<li data-item>${skillChip(x)}</li>`).join('')}</ul></div>` : ''}</div>`; };
+const familyBody = (f) => f.foundation ? `<p class="hint">Foundations are prerequisites, to some degree, for a successful career in any field. Life skills are the ones everyone needs. Each ladder here also appears in its own category.</p>${foundationPart('Foundations', f.found)}${foundationPart('Life skills', f.life)}` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
 // First job (workforce_entry, docs/FIRST-JOB.md): the rung where a typical entry-level hire in the field stands.
 const firstJob = (l) => (l.size === 'field' && l.workforce_entry && l.rungsData.some((r) => r.rung === l.workforce_entry.rung) ? l.workforce_entry : null);
 const isFirstJob = (l, n) => Number.isInteger(n) && firstJob(l)?.rung === n;
@@ -628,7 +642,7 @@ ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
-<p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued. The foundation ladders come first and also appear in their own categories.</p>
+<p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued. Foundations and life skills come first, and each also appears in its own category.</p>
 <p class="legend">${kindChip({ size: 'field' })} From knowing nothing, past entry level, to master level: 0 to 100. ${kindChip({ size: 'skill' })} One skill within a field. Counts toward a rung of its field ladder.</p>
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true, alt: 'skill-az' })}
 <nav class="famjump" aria-label="Categories" data-hide-flat>${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
@@ -1242,7 +1256,7 @@ docPage('governance', 'GOVERNANCE.md', 'Governance', HOME);
 write('developers', page({ title: 'Developers', crumbs: HOME, body: `
 <h1>Developers</h1><p class="lede">Every ladder is plain files in an open repository, licensed for reuse. Mentor Checks are an open protocol on top.</p>
 <p>Each ladder is a folder with a <code>ladder.yaml</code> header and one Markdown page per rung, checked against open JSON Schemas on every change. Ladders are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. Can-do IDs are permanent within a major version, so apps and programs can rely on them.</p>
-<h2>Keep your app in sync</h2><p>Every published ladder is available as JSON at <a href="/feed/v1/index.json">/feed/v1/index.json</a>, rebuilt whenever a ladder changes. Poll it daily, compare each ladder's <code>content_hash</code>, and follow the version contract: patch is wording, minor adds can-dos or rungs, major re-scales and ships a map from old can-do IDs to new ones so you can move earned credit. <a href="${REPO}/blob/main/docs/FEED.md">Read the feed guide</a>.</p>
+<h2>Keep your app in sync</h2><p>Every published ladder is available as JSON at <a href="/feed/v1/index.json">/feed/v1/index.json</a>, rebuilt whenever a ladder changes. Poll it daily, compare each ladder's <code>content_hash</code>, and follow the version contract: patch is wording, minor adds can-dos or rungs, major re-scales and ships a map from old can-do IDs to new ones so you can move earned credit. Changes to the feed's format are announced in public at least 30 days ahead. <a href="${REPO}/blob/main/docs/FEED.md">Read the feed guide</a>.</p>
 <h2>Mentor Checks</h2><p>An open protocol lets any app ask a trusted adult to check can-dos and get back a signed record the family keeps. First Rungs holds nothing that identifies a child and runs no server in between.</p>
 <p class="helprow"><a href="/developers/mentor-checks/">${ui('next', 20)}Adopt Mentor Checks in your product</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the spec (Draft v0.1)</a><a href="/mentor-checks/">${ui('mentor-check', 20)}How it works for families</a></p>
 <p>Climb Cards show a child's mentor-checked rungs anywhere, with one script tag. <a href="/card/demo/">Demo and widget</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display">Spec</a>.</p>
