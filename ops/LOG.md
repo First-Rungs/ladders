@@ -880,3 +880,4 @@
 
 - 6 Dec 2026: Index tidy per Jordan (10:32): no draft banners on /careers/ and /compare/, one-line intros on /ladders/ and /careers/, Compare ladders button; PR #783. needs review: #783 (Jordan-directed; ships after review).
 - 6 Dec: Jordan ruled 1A, draft the kids' video sign-up pending legal review; pages held from production until VIDEO_SIGNUP_OPEN after legal review.
+- 6 Dec 2026: Interview video sign-up held from production until VIDEO_SIGNUP_OPEN (ruling 1A), branch videos/hold-signup. needs review: #789
