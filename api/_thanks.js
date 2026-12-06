@@ -1,4 +1,4 @@
-// The thank-you email for website contributors who give their email address
+// The thank-you email for website reviewers who give their email address
 // (api/review.js and api/submit.js). One short message, sent once the
 // contribution is filed, with a link to its public issue and to the maintainer
 // orientation video. Files starting with "_" are not Vercel functions.
@@ -48,7 +48,7 @@ export function buildThanks(kind, issueUrl, confirmUrl = '') {
   const confirm = CONFIRM.test(String(confirmUrl || '')) ? confirmUrl : '';
   const confirmText = confirm ? `
 Count it toward your name
-So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. Contributors must be 18 or older.
+So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. You must be 18 or older to be credited.
 ${confirm}
 ` : '';
 
@@ -59,7 +59,7 @@ Thank you for ${what}. It is now with the First Rungs team, who review every con
 Every rung is checked by people who know the field. Your time helps young people see what mastery takes.
 ${confirmText}
 Become a maintainer
-If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new contributors. A two-minute video explains the role and the path:
+If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new reviewers. A two-minute video explains the role and the path:
 ${VIDEO_PAGE}
 
 First Rungs
@@ -74,7 +74,7 @@ You received this one message because you gave your email address on a form at f
   const html = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(subject)}</title></head>
 <body style="margin:0;padding:0;background:${COLORS.white}">
-<div style="display:none;max-height:0;overflow:hidden">Thank you for ${esc(what)}. A two-minute video explains how contributors become maintainers.</div>
+<div style="display:none;max-height:0;overflow:hidden">Thank you for ${esc(what)}. A two-minute video explains how expert reviewers become maintainers.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${COLORS.white}"><tr><td align="center" style="padding:32px 16px">
 <table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:560px;font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif">
 <tr><td style="padding:0 0 24px;font-size:18px;font-weight:700;color:${COLORS.ink}">first rungs</td></tr>
@@ -83,10 +83,10 @@ ${p('Hello,')}
 ${p(`Thank you for ${esc(what)}. It is now with the First Rungs team, who review every contribution in the open.${url ? ` You can ${a(url, 'follow it on GitHub')} (no account is needed to read it).` : ''}`)}
 ${p('Every rung is checked by people who know the field. Your time helps young people see what mastery takes.')}
 ${confirm ? `<h2 style="font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif;margin:32px 0 8px;font-size:20px;line-height:1.3;color:${COLORS.ink}">Count it toward your name</h2>
-${p('So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. Contributors must be 18 or older.')}
+${p('So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. You must be 18 or older to be credited.')}
 ${p(a(confirm, 'Confirm that I sent it'))}` : ''}
 <h2 style="font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif;margin:32px 0 8px;font-size:20px;line-height:1.3;color:${COLORS.ink}">Become a maintainer</h2>
-${p("If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new contributors. This two-minute video explains the role and the path.")}
+${p("If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new reviewers. This two-minute video explains the role and the path.")}
 <a href="${esc(VIDEO_PAGE)}" style="display:block;text-decoration:none"><img src="${esc(VIDEO_THUMB)}" width="560" height="315" alt="Play the video: Become a maintainer, a two-minute orientation" style="display:block;width:100%;max-width:560px;height:auto;border:1px solid ${COLORS.rule};border-radius:8px"></a>
 ${p(a(VIDEO_PAGE, 'Watch the video: Become a maintainer'), 'margin-top:12px')}
 </td></tr>
@@ -143,14 +143,14 @@ export async function sendThanks({ email, kind, issueUrl, issueNumber, confirmUr
 }
 
 // The manage link (api/manage.js): a short message with a link that lets a
-// contributor change how they are credited, or delete what is held about them.
+// reviewer change how they are credited, or delete what is held about them.
 // Sent only to an address that has already confirmed a contribution. Never throws.
 const MANAGE = /^https:\/\/firstrungs\.org\/api\/manage\/\?t=[A-Za-z0-9_.%-]+$/;
 export async function sendManageLink({ email, url }) {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.THANKS_FROM;
   if (!apiKey || !from || !email || !MANAGE.test(String(url || ''))) return false;
-  const subject = 'Your First Rungs contributor link';
+  const subject = 'Your First Rungs reviewer link';
   const text = `Hello,
 
 Use this link to change the name you are credited under, choose not to be named, or delete everything First Rungs holds about you. It works for one hour.
