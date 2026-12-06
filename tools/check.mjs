@@ -196,7 +196,7 @@ export const VOICE_BANNED = [
 export const VOICE_ALLOW = [
   /\bski patrol\w*/gi, /\bNational Ski Patrol\b/g, /\b(?:ski )?patrol director\b/gi, /\bSenior and Certified Patroller\b/g, /\bYoung Adult Patroller\b/g,
   /\b(?:senior )?patrol leader(?:, Scouts BSA)?/gi, /\bScouts BSA patrols\b/g, /\bTroop leadership positions\b/g,
-  /\bAdventure Cycling Association\b/g, /\bSuper Intelligence\b/g,
+  /\bAdventure Cycling Association\b/g, /\bSuper Intelligence\b/g, /\bPowerful Tools for Caregivers\b/g,
   /America's Test Kitchen Kids/g, /\bCrash Course Kids\b/g, /\bSafe Kids Worldwide\b/g, /\bSciShow Kids\b/g, /\bTate Kids\b/g,
   /\bArt for Kids Hub\b/g, /\bPBS KIDS\b/g, /\bKids Eat Right\b/g, /\bMachine Learning for Kids\b/g, /\bKids Workshops\b/g,
   /\bWoodshop for Kids\b/g, /\bPublic Speaking for Kids\b/g, /\bSwim Lessons for Kids\b/g, /\bKids sewing projects\b/g,
