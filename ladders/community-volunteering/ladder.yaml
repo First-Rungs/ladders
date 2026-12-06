@@ -1,0 +1,76 @@
+id: community-volunteering
+name: Community Volunteering
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: community-volunteering
+summary: >-
+  Giving time to a community organization: from helping beside a parent, to finding a trustworthy place to serve, keeping commitments as a regular volunteer, respecting the dignity and privacy of the people served, and bringing friends along and leading a few newer volunteers under the organization's coordinator.
+why_it_matters: >-
+  Volunteering teaches a young person to show up when promised, serve where they are needed rather than where it is fun, and treat everyone they serve with respect. Those are the first habits of Leadership, and they are learned only by doing them for real people.
+scope: >-
+  Volunteering in roles that established organizations offer to young people: food banks, libraries, animal shelters, parks, places of worship, community events, hospitals and care homes where they take youth volunteers. Finding a trustworthy organization, its youth rules and forms, orientation, keeping commitments, logging service, understanding the organization's purpose, respecting the people served, recruiting friends and leading a few newer volunteers under the coordinator. Designing and running a whole project belongs to Planning a Service Project; caring for patients belongs to the health ladders; disaster response belongs to Emergency Management. Faith-based service is welcome and is described in neutral terms. First Rungs does not endorse any organization; the ones named are examples.
+rungs:
+- slug: helping-beside-a-parent
+  name: Helping Beside a Parent
+- slug: finding-the-right-place-to-serve
+  name: Finding the Right Place to Serve
+- slug: a-regular-volunteer
+  name: A Regular Volunteer
+- slug: bringing-others-along
+  name: Bringing Others Along
+counts_toward:
+- ladder: leadership
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - leadership
+  - planning-a-service-project
+  - civics-and-government
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Leadership field ladder, rungs 0 to 30
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/leadership/
+  used_for: the counts_toward placement (rungs 0, 10 and 20 met whole; rung 30 needs planning and running a whole activity for four or more peers, which belongs to Planning a Service Project)
+- title: Planning a Service Project skill ladder
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/planning-a-service-project/
+  used_for: the boundary with project planning and the safety wording for adult leaders on site and money held by adults
+- title: Youth Service America
+  publisher: Youth Service America
+  url: https://ysa.org/
+  used_for: national days of youth service (Global Youth Service Day, MLK Day of Service), youth service toolkits and grants (rungs 2 and 4)
+- title: VolunteerMatch (now part of Idealist)
+  publisher: Idealist
+  url: https://www.idealist.org/volunteermatch
+  used_for: searching volunteer opportunities by place and cause (rung 2)
+- title: '211'
+  publisher: United Way Worldwide
+  url: https://211.org/
+  used_for: finding local community services and the organizations behind them (rung 2)
+- title: Volunteer at a food bank
+  publisher: Feeding America
+  url: https://www.feedingamerica.org/take-action/volunteer
+  used_for: an example of a national network that lists local volunteer shifts (rungs 1 to 3)
+- title: Become a Volunteer
+  publisher: American Red Cross
+  url: https://www.redcross.org/volunteer/become-a-volunteer.html
+  used_for: an example of an organization with applications, orientation and roles for volunteers (rungs 2 and 3)
+- title: Points of Light
+  publisher: Points of Light
+  url: https://www.pointsoflight.org/
+  used_for: civic engagement and volunteer resources (rungs 3 and 4)
+- title: DoSomething.org
+  publisher: DoSomething.org
+  url: https://dosomething.org/
+  used_for: youth-led campaigns and toolkits for young volunteers (rung 4); it also offers scholarships tied to campaigns
+license: CC-BY-4.0
