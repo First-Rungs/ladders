@@ -484,7 +484,7 @@ const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contrib
 // Orientation videos: video/<name>.json is the script, tools/video/render.py renders it into site/public/video/
 // (mp4, captions, poster) and writes video/<name>.timing.json, which gives the transcript and length here.
 // preload="none": nothing downloads until someone presses play. No third-party player or script.
-const VIDEOS = Object.fromEntries(['visitor', 'contributor', 'maintainer'].map((v) => {
+const VIDEOS = Object.fromEntries(['visitor', 'reviewer', 'maintainer'].map((v) => {
   const t = path.join(root, 'video', `${v}.timing.json`);
   return [v, fs.existsSync(t) && fs.existsSync(path.join(here, 'public', 'video', `${v}.mp4`)) ? JSON.parse(fs.readFileSync(t, 'utf8')) : null];
 }));
@@ -499,7 +499,7 @@ const videoBlock = (v, label, size = '') => {
 // How every ladder is made: its own homepage section, at the same level as the trust band.
 const madeBand = () => `<section class="hsec made-sec" aria-labelledby="made-h"><h2 id="made-h">How every ladder is made</h2>
 <p class="sub">${REVIEW_LINE}</p>
-${videoBlock('contributor', 'Review a ladder: a short orientation')}
+${videoBlock('reviewer', 'Review a ladder: a short orientation')}
 ${madeLine()}
 ${STAT_LINE}
 ${peopleStrip()}</section>`;
@@ -959,7 +959,7 @@ const PICK_JS = `(function(){var f=document.getElementById('pick');if(!f)return;
 write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
 <h1>Help build First Rungs</h1><p class="lede">Everything is public and open, every contributor is credited by name, and you don't need an account for any of it.</p>
 <h2 id="review">${ui('contribute', 24)}Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward a ladder becoming Expert reviewed. Helping can take as little as five minutes, such as a suggested change to one rung.</p>
-${videoBlock('contributor', 'Review a ladder: a short orientation')}
+${videoBlock('reviewer', 'Review a ladder: a short orientation')}
 <form id="pick" class="pick" hidden><label class="f" for="pick-ladder">Pick a ladder to review</label><div class="sbox"><select class="f" id="pick-ladder" name="ladder"><option value="">Choose a ladder</option>${ladderOpts}</select><button type="submit">Start review</button></div></form>
 <details class="about"><summary>All ${ladders.length} ladders</summary><ul class="picklist">${ladders.slice().sort(byName).map((l) => `<li><a href="/ladders/${l.id}/review/">${esc(l.name)}</a> <span class="hint">${l.rungsData.length} rungs · about ${Math.max(10, l.rungsData.length * 4)} min</span></li>`).join('')}</ul></details>
 <h2>More ways to help</h2>
@@ -975,7 +975,7 @@ ${creditSection()}
 <h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to that ladder's maintainers once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <script>${PICK_JS}</script>` }));
 
-write('contribute/maintain', page({ title: 'Become a maintainer', desc: 'How a contributor who has reviewed a ladder becomes one of its maintainers.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+write('contribute/maintain', page({ title: 'Become a maintainer', desc: 'How an expert reviewer becomes one of the maintainers of a field.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
 <h1>Become a maintainer</h1><p class="lede">You have reviewed a ladder. If you practice the field at master's level, you can help look after it.</p>
 ${videoBlock('maintainer', 'Become a maintainer: a short orientation')}
 <h2>What maintainers do</h2><p>Maintainers approve changes to the ladders of one field, never their own. They keep its Safety Gates in place, check every rung, link and named credential once a year, and welcome and credit new contributors. Each field has two or three maintainers, who are peers.</p>
