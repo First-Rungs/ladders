@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Sun 6 Dec 2026, 9:35 AM — Rulings recorded by the Coordinator
-- First Rungs app: Jordan answered "Yes" (9:25 AM) to the recommendation of a web reference app only, with no App Store or Google Play builds. Its job is to show Mentor Checks and the Climb Card working in a browser.
+- First Rungs app: Jordan answered "Yes" (9:25 AM) to the recommendation of a web reference app only, with no App Store or Google Play builds. Its job is to show Mentor Checks and the Climb Card working in a browser. Publishing it at /app/ still waits for the legal review, which is parked.
 - First job marker on unpaid-calling ladders: decided by the Coordinator under the existing rule in ops/PACKET.md (place `workforce_entry` where the field's own paid, supervised work begins): option A. Each calling sets the marker where its own paid support work starts (Parenting 70); leave it unset only where no such paid role exists, and say why. Easy to undo; Jordan may overrule.
 - Mentorships: Jordan chose (9:35 AM) to facilitate mentorships through organization-issued mentor credentials in Mentor Checks (v0.2 draft) and "Find a mentor program" pages, without First Rungs running sign-ups, matching or background checks. Drafts for his look.
 
