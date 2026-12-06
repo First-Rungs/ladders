@@ -132,7 +132,7 @@ export const FIXED_TRAIT_BANNED = [
   { re: /\btalent(?:ed|s)?\b/i, why: '"talent" (name the habit and how it grows instead)' },
 ];
 // Set to true once every field ladder has who_masters; a field ladder without it then fails.
-export const WHO_MASTERS_REQUIRED = false;
+export const WHO_MASTERS_REQUIRED = true;
 let _wsIds;
 function workStyleIds() {
   if (_wsIds !== undefined) return _wsIds;

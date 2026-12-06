@@ -142,3 +142,14 @@ test('catalog/work-styles.csv names all 21 O*NET work styles once', () => {
   assert.equal(new Set(rows.map((r) => r.element_id)).size, 21);
   for (const r of rows) assert.ok(r.habit && r.grows_by && /^1\.D\.\d\.[a-z]$/.test(r.element_id), r.element_id);
 });
+
+test('check 10 fires when a field ladder has no who_masters block', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-'));
+  fs.cpSync(path.join(HERE, 'fixtures', 'valid'), path.join(dir, 'ladders'), { recursive: true });
+  const f = path.join(dir, 'ladders', 'example-field', 'ladder.yaml');
+  const h = YAML.parse(fs.readFileSync(f, 'utf8'));
+  delete h.who_masters;
+  fs.writeFileSync(f, YAML.stringify(h));
+  const { errors } = runChecks(path.join(dir, 'ladders'));
+  assert.ok(errors.some((e) => e.check === 10 && /needs who_masters/.test(e.msg)));
+});
