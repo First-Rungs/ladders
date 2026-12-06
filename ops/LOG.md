@@ -4,6 +4,14 @@
 - Draft skill ladder, four rungs, 17 can-dos; counts toward Leadership 20. Safety Gates at rungs 2 and 3 (adults outside the family at an organization) held for Jordan.
 - needs review: #736 (no separate Independent Review subagent in this run; not merged). Web use: about 8 fetches, curl link checks.
 
+## Sun 6 Dec 2026 — Coordinator: unpaid callings approved; Family & home category (PR #525, branch catalog/unpaid-callings)
+- Jordan's rulings (6 Dec 2026): build all 50 callings (8a: B); for adult callings, 100 is a master practitioner who trains others, at any age (8b: A, now in ops/PACKET.md and catalog/coverage/UNPAID-CALLINGS.md); a Family & home category (8c: A).
+- Family & home added to the catalog: family-life moves in from Leadership & service; questionnaire FAMILIES list and docs say seventeen categories; new family icon. The proposal's twelve family and home rows now carry the Family & home category.
+- All 50 callings queued in ops/QUEUE.md (U1 to U50, rank order). Web use: none.
+
+## Sun 6 Dec 2026 — Catalog & Taxonomy: unpaid and volunteer callings (branch catalog/unpaid-callings)
+- Jordan asked for a researched list of unpaid callings and volunteer roles (parenting, caregiving, homeschooling, faith, mentoring and more). `catalog/coverage/unpaid-callings.csv` ranks 50: 39 new, 3 broaden an existing ladder (religious-ministry, coaching, firefighting), 8 already catalogued. Built from the CEV, ATUS, ILO/ICATUS and ICNPO classifications; three research subagents; independent review before merge. Nothing drafted; the Ladder Factory queues rows after Jordan picks. Two rulings raised in `UNPAID-CALLINGS.md`.
+
 ## Sun 6 Dec 2026 — Skills wave: Rhythmic Gymnastics 1.0.0 draft (branch skills-wave/rhythmic-gymnastics)
 - Four-rung authored skill ladder, counts toward Gymnastics 5 (the reference ladder maps no rhythmic levels yet); no Safety Gate (notes only). Dossier docs/dossiers/rhythmic-gymnastics.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
 
