@@ -1,6 +1,6 @@
-label,value,highlight,low10,high10,soc,source
-Construction managers,114990,1,69690,189440,11-9021,BLS OOH Construction Managers (Pay; May 2025)
-Construction and building inspectors,74690,1,47140,114200,47-4011,BLS OOH Construction and Building Inspectors (Pay; May 2025)
-"Plumbers, pipefitters and steamfitters",63800,1,44150,108420,47-2152,"BLS OOH Plumbers, Pipefitters, and Steamfitters (Pay; May 2025)"
-Water and wastewater treatment plant and system operators,60020,1,39110,91060,51-8031,BLS OOH Water and Wastewater Treatment Plant and System Operators (Pay; May 2025)
-All jobs in the US,50980,0,,,,"BLS OOH Plumbers, Pipefitters, and Steamfitters (Pay; median for all occupations May 2025)"
+label,value,highlight,low10,high10,soc,onet_soc,source
+Construction managers,114990,1,69690,189440,11-9021,11-9021.00,BLS OOH Construction Managers (Pay; May 2025)
+Construction and building inspectors,74690,1,47140,114200,47-4011,47-4011.00,BLS OOH Construction and Building Inspectors (Pay; May 2025)
+"Plumbers, pipefitters and steamfitters",63800,1,44150,108420,47-2152,47-2152.00,"BLS OOH Plumbers, Pipefitters, and Steamfitters (Pay; May 2025)"
+Water and wastewater treatment plant and system operators,60020,1,39110,91060,51-8031,51-8031.00,BLS OOH Water and Wastewater Treatment Plant and System Operators (Pay; May 2025)
+All jobs in the US,50980,0,,,,,"BLS OOH Plumbers, Pipefitters, and Steamfitters (Pay; median for all occupations May 2025)"

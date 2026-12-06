@@ -1,5 +1,5 @@
-label,value,highlight,low10,high10,soc,source
-Fashion designers,80960,1,39490,146870,27-1022,BLS OOH Fashion Designers (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS Employment Projections (shared number; median for all occupations May 2025)
-"Tailors, dressmakers and custom sewers",41640,1,,,51-6052,"O*NET OnLine 51-6052.00 summary (BLS 2025 wage data)"
-Sewing machine operators,36670,1,,,51-6031,O*NET OnLine 51-6031.00 summary (BLS 2025 wage data)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Fashion designers,80960,1,39490,146870,27-1022,27-1022.00,BLS OOH Fashion Designers (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS Employment Projections (shared number; median for all occupations May 2025)
+"Tailors, dressmakers and custom sewers",41640,1,,,51-6052,51-6052.00,O*NET OnLine 51-6052.00 summary (BLS 2025 wage data)
+Sewing machine operators,36670,1,,,51-6031,51-6031.00,O*NET OnLine 51-6031.00 summary (BLS 2025 wage data)
