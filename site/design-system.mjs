@@ -315,6 +315,21 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-people', 'Contributor strip', 'peopleStrip()', h.peopleStrip());
   comp('c-stats', 'Stats strip', 'STAT_LINE', h.STAT_LINE);
   comp('c-steps', 'Step strips', 'madeLine() · checkSteps()', `${h.madeLine()}${h.checkSteps()}`);
+  {
+    // The First Rungs app (site/app/, site/app.css, docs/FAMILY-APP.md): the components it adds to the system.
+    const appIcon = (n) => ui(n, 20);
+    const row = (text, facet, state) => `<li class="checkrow"><p class="cdtext"><span class="facet ${facet}">${appIcon(`facet-${facet}`)}<span class="vh">${facet}: </span></span>${esc(text)}</p>${state}</li>`;
+    comp('c-app-switch', 'App: side switch', 'site/app.css .sideswitch', '<div class="sideswitch" role="group" aria-label="Side"><button type="button" aria-pressed="true">Parent</button><button type="button" aria-pressed="false">Mentor</button></div>', 'Shown in the app header when a parent has also turned on the mentor side.');
+    comp('c-app-check', 'App: check rows', 'site/app.css .checklist .checkrow .state', `<ul class="checklist">${[
+      row('Can say back in their own words what a familiar adult just told them.', 'head', '<div class="acts"><button class="btn primary sm" type="button">Yes, I\'ve seen this</button><button class="btn secondary sm" type="button">Not yet</button></div>'),
+      row('Can tell a familiar person what happened, loud enough to be heard.', 'hands', `<span class="state parent">${appIcon('can-dos')}Checked by you</span>`),
+      row('Can give a researched talk of about ten minutes that holds a group\'s attention.', 'hands', `<span class="state mentor">${appIcon('mentor-check')}Mentor-checked by Ms. Okafor</span>`),
+      row('Can go on with a talk even when anxious.', 'heart', `<span class="state notyet">${appIcon('not-yet')}Not yet</span>`),
+    ].join('')}</ul>`, 'Parent checks and mentor checks never look the same (docs/LEARNER-RECORD.md section 5).');
+    comp('c-app-child', 'App: child card', 'site/app.css .kidcard', `<ul class="stack"><li><a class="card kidcard" href="#c-app-child"><span class="avatar" aria-hidden="true">W</span><span><b>Wren</b><small>Public Speaking, Robotics, Piano</small></span>${appIcon('chevron-right')}</a></li></ul>`, 'A nickname only, never a real name or photo.');
+    comp('c-app-handoff', 'App: hand-off panel', 'site/app.css .handoff', '<div class="handoff"><p><b>Rung 40: Speaks prepared and off the cuff</b><br><span class="hint">6 can-dos · open until 19 Dec 2026</span></p><p class="acts"><button class="btn primary" type="button">Share the link</button><button class="btn secondary" type="button">Copy</button><button class="btn secondary" type="button">Save as a file</button></p></div>', 'How a request goes to a mentor, and a record comes back, with no server in between.');
+    comp('c-app-tabs', 'App: tab bar', 'site/app.css .tabs', `<nav class="tabs" aria-label="App demo"><a href="#c-app-tabs" aria-current="page">${appIcon('can-dos')}<span>Children</span></a><a href="#c-app-tabs">${appIcon('evidence')}<span>Inbox <b class="count">1</b></span></a><a href="#c-app-tabs">${appIcon('mentor-check')}<span>Mentors</span></a><a href="#c-app-tabs">${appIcon('menu')}<span>Settings</span></a></nav>`, 'Fixed to the bottom of the screen in the app.');
+  }
   comp('c-climb', 'Climb Card tile states', 'site/public/js/climb-card.js with docs/examples/*.example.json', `<span class="ds-label">Verified card, field and skill tiles</span><div class="ds-climb" data-ds-card="demo"></div><span class="ds-label">Partly verified: a check made for another nickname</span><div class="ds-climb" data-ds-card="mismatched"></div>
 <script type="application/json" id="ds-card-demo">${JSON.stringify(h.cardExample).replace(/</g, '\\u003c')}</script><script type="application/json" id="ds-card-mismatched">${JSON.stringify(h.cardMismatched).replace(/</g, '\\u003c')}</script>`, 'Rendered by the real widget, checked in the browser. Tile states: Verified, Partly verified, Not checked, Expired; dots: empty, part, on.');
   const components = `
