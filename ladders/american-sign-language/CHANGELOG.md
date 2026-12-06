@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first signs"; rung 100 "Master level" is now "Interpreting between ASL and English". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.0 (5 Dec 2026)
 - First draft. The fourth reference ladder, built to the same structure as Spanish, French and Mandarin Chinese: it maps three standards side by side onto 0 to 100 and authors no can-dos.
 - The ASLPI (Gallaudet University, 0 to 5 with plus levels), the SLPI:ASL (NTID, No Functional Skills to Superior Plus) and the ACTFL Proficiency Guidelines 2024 (Novice Low to Distinguished), each level named and linked to its publisher, never its descriptor text.
