@@ -35,16 +35,16 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
-- credential: AP Biology exam
+- credential: AP Biology exam, score of 4 or 5
   issuer: College Board
-  rung: 40
+  rung: 50
   url: https://apstudents.collegeboard.org/courses/ap-biology
-  note: First-year college biology, including organ systems and cell signalling. Proposal until a maintainer confirms. Readiness, not requirement.
+  note: First-year college biology, including organ systems and cell signalling; about the start of this rung (the Biology ladder maps it at its rung 60). Proposal until a maintainer confirms. Readiness, not requirement.
 - credential: Diplomate of the American Board of Toxicology (DABT)
   issuer: American Board of Toxicology
   rung: 100
   url: https://www.onetonline.org/link/certinfo/5369-B
-  note: Board certification for toxicologists that needs a degree plus years of toxicology work; rung 100 is about the knowledge it checks, and the certificate itself usually comes later. Proposal until a maintainer confirms.
+  note: Board certification for toxicologists that needs a degree plus years of toxicology work; rung 100 is about the knowledge it checks, and the certificate itself usually comes after rung 100. Proposal until a maintainer confirms.
 sources:
 - title: Outreach resources and publications (Physiology Understanding Week)
   publisher: American Physiological Society
@@ -89,10 +89,10 @@ who_masters:
     how_it_grows: The learner leaves medicines to trusted adults at rungs 0 and 10, writes a risk assessment before lab work at rung 40 and plans ethics approval before any study with people or animals at rung 70.
   - habit: Trying new ways
     work_style: 1.D.1.a
-    how_it_grows: The learner designs a fair test of their own at rung 30, improves a lab method at rung 60 and proposes an original question at rungs 90 and 100.
+    how_it_grows: The learner designs a fair test of their own at rung 30, plans and runs their own experiments in a research lab at rung 60 and proposes an original question at rungs 90 and 100.
   - habit: Honesty in the work
     work_style: 1.D.3.d
-    how_it_grows: Results are reported as they happened, including the ones that did not fit, from the first pulse chart at rung 20 to the defended study at rung 100.
+    how_it_grows: Results are reported as they happened, including the ones that did not fit, from the first pulse chart at rung 10 to the defended study at rung 100.
   basis:
     method: onet-careers
     onet_release: '31.0'
