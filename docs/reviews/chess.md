@@ -7,7 +7,7 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 ## Checks
 1. **Build and tests.** `npm ci`, `npm test` (42 pass, 0 fail), `node tools/check.mjs` (all pass, 42 ladders) and `node site/build.mjs` (42 ladders, 411 rung pages) pass before and after the fixes.
 2. **Structure matches Mandarin and Spanish.** `kind: reference`, `external_standard` as a list, light rung pages (Summary, Evidence; credentials and ways to learn in front matter), no `can_dos` on any rung, every rung 0 to 100 has a file. Version 0.1.0, status draft: right for a first reference draft.
-3. **Format.** No ages, percentages, points or "children" in rung text (the dossier's "24-year-old" and "1.9 percent" are working notes, not rung text). No Patrol Family words, no kid data. No physical risk, so no safety section; the dossier points to US Chess's Safe Play policy.
+3. **Format.** No ages, percentages, points or "children" in rung text (the dossier's "24-year-old" and "1.9 percent" are working notes, not rung text). No borrowed brand words, no kid data. No physical risk, so no safety section; the dossier points to US Chess's Safe Play policy.
 4. **Nothing copied.** Only class and title names, rating numbers and links. Rung summaries are short and our own.
 5. **Icon.** `icons/chess.svg` is a knight on a base: 48 canvas, ink 2.25 stroke, the knight is the one green idea, base in ink, no text. Contact sheet rendered at 64 and 24 px; reads as a knight at 24 px, not confusable with any existing icon or family icon. A game piece, not a weapon. Paired in `brand/ICON-MAP.csv`.
 6. **Links.** Every URL returns 200 with a browser user agent except scouting.org (403 to scripts, known) and the US Chess rating specifications PDF (404; fixed, finding 2).

@@ -1,0 +1,168 @@
+id: health-informatics
+name: Health Informatics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: health-informatics
+summary: >
+  Keeping health information accurate, private and useful: from knowing why
+  health care writes things down and keeping a careful log, through coding real
+  records as a credentialed entry professional and a registry credential in
+  health information, to the top of the field: a master health informatician who
+  designs and governs how health information flows, leads system change with
+  measured results and sets the rules for AI in care.
+why_it_matters: >
+  Every visit, test and treatment becomes data that decides care, payment and
+  public health. People who keep that data right, private and connected protect
+  patients they never meet. The habits start early: label clearly, check twice
+  and keep other people's information private.
+workforce_entry:
+  rung: 50
+  roles: ["medical records specialist", "medical coder"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the first paid work with real health records, holding an entry credential such as a coding certificate, which is how a typical first hire enters the field. The associate-level RHIT sits at rung 60; the RHIA and CCS sit at rung 70."
+scope: >
+  Health information management (the health record across its life: capture,
+  coding and classification, data quality, release of information, retention
+  and privacy), medical coding (ICD-10-CM and ICD-10-PCS, CPT and HCPCS), and
+  health and clinical informatics (electronic health record design and
+  configuration, clinical decision support, interoperability through HL7 FHIR
+  and standard terminologies such as SNOMED CT and LOINC, health data analytics,
+  and the safe use of AI with health information). The rungs follow US law,
+  code sets and credentials; other countries use their own. Neighbours: Health
+  Administration covers health information management as one department of a
+  health organization, beside scheduling, finance, quality and management, and
+  shares the RHIT and RHIA credentials with this ladder; this ladder goes deeper
+  into the information itself (coding, standards, interoperability, system
+  design, analytics and AI) and leaves running health organizations to Health
+  Administration. The health information strand of Allied Health Technology
+  stops at the entry and registry credentials and points here for depth; general
+  analytics and machine learning belong to Data Science; protecting systems from
+  attack belongs to Cybersecurity; physicians' clinical informatics
+  subspecialty sits with Medicine, past this ladder's top. Master level: the
+  associate-level RHIT at 60 (as on Health Administration), the bachelor's-level
+  RHIA or the Certified Coding Specialist at 70, an
+  experienced professional with a specialty credential at 80, master's study
+  and project leadership at 90, and 100 is master's-level practice in health
+  informatics or health information management with organization-wide
+  leadership. Beyond 100 (a note, not a rung): advanced informatics
+  certification after years of practice, a doctorate and research, and leading
+  information for a health system as its chief information or data officer.
+who_masters:
+  summary: >
+    People who master health informatics tend to be exact, honest and curious.
+    They check every code and number against its source, keep data truthful
+    when there is pressure to bend it, and keep asking how a system could work
+    better. They tend to enjoy orderly, investigative work with clear rules and
+    room to work on their own, and the rungs build each of these habits by
+    practice.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: Labeling a table so others can read it at rung 5, catching data-entry errors at 15, checking codes against the tabular list at 40 and passing the employer's audit at 50 make checking every entry a habit.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner reports their own data mistake at rung 15, states the limits of a finding at 25, speaks up when numbers look wrong at 60 and refuses to change codes for money at 70.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Asking why standard codes exist at rung 20, finding the causes behind an error rate at 60 and learning how AI tools fail at 80 grow the habit of asking why before moving on.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: Code sets, standards and systems change every year; the learner keeps up through coursework at 40, leads a documentation change at 70 and carries a department through a new system at 90.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: Keeping a week-long log at rung 0, finishing a database with clean keys at 30 and leading a project to a measured result at 70 teach the learner to finish what was promised.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-1211.01, 29-9021.00, 29-2072.00, 15-2051.02, 11-9111.00, 15-1211.00]
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [data-science]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Certified Coding Associate (CCA)
+    issuer: AHIMA
+    rung: 50
+    url: https://www.ahima.org/certification-careers/certifications-overview/cca/
+    note: Entry coding credential. One route through the rung 50 credential can-do.
+  - credential: Certified Professional Coder (CPC)
+    issuer: AAPC
+    rung: 50
+    url: https://www.aapc.com/certifications/cpc
+    note: Physician-office and outpatient coding credential; new holders without work experience may carry an apprentice designation until they have it. One route through the rung 50 credential can-do.
+  - credential: Registered Health Information Technician (RHIT)
+    issuer: AHIMA
+    rung: 60
+    url: https://www.ahima.org/certification-careers/certifications-overview/rhit/
+    note: After an associate program accredited by CAHIIM. Associate-level, so it sits at 60 here, the same rung Health Administration gives it; signals the audit and data quality can-dos at 60.
+  - credential: Registered Health Information Administrator (RHIA)
+    issuer: AHIMA
+    rung: 70
+    url: https://www.ahima.org/certification-careers/certifications-overview/rhia/
+    note: After a bachelor's or post-baccalaureate certificate program accredited by CAHIIM.
+  - credential: Certified Coding Specialist (CCS)
+    issuer: AHIMA
+    rung: 70
+    url: https://www.ahima.org/certification-careers/certifications-overview/ccs/
+    note: Advanced hospital coding credential.
+  - credential: Certified Health Data Analyst (CHDA)
+    issuer: AHIMA
+    rung: 80
+    url: https://www.ahima.org/certification-careers/certifications-overview/chda/
+    note: Health data analytics; eligibility combines education and experience.
+  - credential: Certified in Healthcare Privacy and Security (CHPS)
+    issuer: AHIMA
+    rung: 80
+    url: https://www.ahima.org/certification-careers/certifications-overview/chps/
+    note: Privacy and security specialty; eligibility combines education and experience.
+sources:
+  - title: Certifications overview (CCA, CCS, RHIT, RHIA, CHDA, CHPS)
+    publisher: AHIMA
+    url: https://www.ahima.org/certification-careers/certifications-overview/
+    used_for: rungs 50, 70 and 80
+  - title: Certified Professional Coder
+    publisher: AAPC
+    url: https://www.aapc.com/certifications/cpc
+    used_for: rung 50
+  - title: Health information management and health informatics accreditation
+    publisher: CAHIIM
+    url: https://www.cahiim.org/accreditation/health-informatics
+    used_for: defining rungs 60, 90 and 100 (accredited associate, bachelor's and master's programs)
+  - title: HL7 FHIR specification
+    publisher: HL7 International
+    url: https://hl7.org/fhir/
+    used_for: rungs 40 and 100
+  - title: Interoperability and the Interoperability Standards Platform
+    publisher: Assistant Secretary for Technology Policy (HealthIT.gov)
+    url: https://www.healthit.gov/topic/interoperability
+    used_for: rungs 40 to 100
+  - title: ICD-10 codes
+    publisher: Centers for Medicare and Medicaid Services
+    url: https://www.cms.gov/medicare/coding-billing/icd-10-codes
+    used_for: rungs 20 and 40
+  - title: International Classification of Diseases
+    publisher: World Health Organization
+    url: https://www.who.int/standards/classifications/classification-of-diseases
+    used_for: rung 20
+  - title: HIPAA for individuals
+    publisher: US Department of Health and Human Services
+    url: https://www.hhs.gov/hipaa/for-individuals/index.html
+    used_for: rungs 20 and 50 (link already used in the repository; bot-blocked from this network)
+  - title: HOSA competitive events guidelines
+    publisher: HOSA-Future Health Professionals
+    url: https://hosa.org/guidelines/
+    used_for: rung 30
+  - title: Biomedical Informatics, Shortliffe and Cimino
+    publisher: Springer
+    url: https://link.springer.com/book/10.1007/978-3-030-58721-5
+    used_for: shape of rungs 80 to 100 (page behind a bot check from this network; unverified)
+license: CC-BY-4.0
