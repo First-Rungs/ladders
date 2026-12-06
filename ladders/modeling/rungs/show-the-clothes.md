@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: modeling-2-hands-1
   why: A trusted adult the family knows is backstage for the whole show; outfits, music and walks are suitable for a young person and the learner can refuse any outfit or direction.
+  tier: gate
 - can_do: modeling-2-hands-2
   why: The learner changes alone in a private area, over a base layer, and is never alone with an adult; an agreed dresser helps only with fastenings. Fittings before the show follow the fitting rules on Fashion Design 25 (close-fitting clothing, never underwear alone, an open room with a parent or another adult present, asking before touching, no comment on weight or size, measurements kept private).
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

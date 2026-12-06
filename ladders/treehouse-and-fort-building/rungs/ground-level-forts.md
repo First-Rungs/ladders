@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: treehouse-and-fort-building-2-hands-1
     why: An adult agrees the spot first, away from roads, water, steep banks and power lines, and checks it for poison ivy, stinging insects and ticks. Forts stay at ground level and are low enough to sit in; no one digs a cave or tunnel into snow, sand or an earth bank, which can collapse, and no heavy log is lifted overhead. The learner takes the fort down or leaves the site as they found it when asked.
+    tier: note
   - can_do: treehouse-and-fort-building-2-hands-3
     why: 'The Construction Management rung 5 entry applies, word for word: An adult does any cutting with a saw or knife and keeps sharp tools out of reach; the learner works with kit parts, glue, tape and a hammer beside the adult. The Carpentry rung 0 entry also applies, word for word: Even helping, a learner stays out of the line of a saw blade and a swinging hammer. An adult does all cutting and stays beside them.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

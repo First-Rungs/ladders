@@ -33,6 +33,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Held for Jordan
 
+Ruled by Jordan 6 Dec 2026: every held Safety Gate and ruling below is approved as recommended (items the Safety Gate tiers already settle are closed). Record: `ops/ratified/held-safety-gates-2026-12-06.csv`.
+
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
 - **Safety Gate: Psychology (draft, field ladder), rung 25, research with people. Pattern: Chemistry 25 / Biology 35 sign-off, with the Society for Science human participants rules as the rule source.** Should a learner who is a minor run surveys, interviews or simple experiments with people once a teacher has approved the plan, the parental permission and assent forms and the full question list, plus an institutional review board where the school or fair requires one? As written: no deception, no sensitive questions, no diagnosing or advice, data kept private; a focus or study log kept for personal learning needs no approval, but a study of oneself entered in a fair goes to the fair's review board first. Every rung that touches wellbeing points parents to the pediatrician, the school counselor, a licensed mental health professional, or 988 (911 in an emergency). Options: (a) approve as written; (b) require a review board for every study; (c) minors survey only adults until rung 50. Recommendation: (a); it follows the rules science fairs already enforce and keeps simple classroom surveys possible. (Independent Review agrees with (a).)
