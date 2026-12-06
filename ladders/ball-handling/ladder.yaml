@@ -1,0 +1,110 @@
+id: ball-handling
+name: Dribbling and Ball Handling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: basketball
+summary: >
+  Keeping control of a basketball: first ball-control games and a steady
+  dribble in place with each hand, dribbling the length of the court with
+  either hand, changes of hand, direction and pace, protecting the ball
+  from a defender and passing off the dribble, and bringing the ball up and
+  choosing when to keep it or give it up in real games.
+why_it_matters: >
+  Every player who gets the ball has to keep it, and a learner who can
+  dribble with either hand without looking down can join any game. Deciding
+  in a moment whether to keep dribbling or pass, and owning an honest count
+  of turnovers, is judgment no machine makes for the player.
+scope: >
+  Ball-control warm-ups, stationary and moving dribbles with each hand,
+  changes of hand, direction and pace, retreat dribbles, keeping the ball
+  from a defender, passing off the dribble and bringing the ball up in
+  games, learned in a recreational, school or club program with a coach and
+  practiced at home only where a parent agrees. Dribble moves are named as
+  outcomes "as the coach teaches"; First Rungs describes no hand or body
+  technique. To count toward the field honestly, the ladder also carries
+  the parts of early basketball a ball handler needs in every game: shoes
+  and the hoop rule, the court lines, the ball-handling violations, out of
+  bounds and fouls, finishing a drive with a layup, a close shot or free
+  throws, guarding a dribbler without contact, spacing, concussion and heat
+  signs, and sharing the ball. Counts toward Basketball rung 15: together
+  the five rungs fully meet every can-do of Basketball rungs 0, 5, 10 and
+  15, with no entry prerequisite, so a beginner can start here. Full-court
+  pressure, full-speed handling against an active defender in games,
+  either-hand layups at game speed, screens, rebounding position and
+  drawing a charge belong to the Basketball field ladder from rung 20; no
+  can-do here asks for any deliberate fall or collision. Rules are pointed
+  to in the program's or league's current rulebook (the NFHS rules for
+  school basketball) and never restated. The Jr. NBA practice plans and
+  their skills checklists and the NBA and USA Basketball Youth Basketball
+  Guidelines are used as labels and for the order of skills only; First
+  Rungs copies none of their text. Heat and concussion guidance follow the
+  Korey Stringer Institute and CDC HEADS UP.
+rungs:
+  - slug: ball-control-and-stationary-dribbling
+    name: Ball Control and Stationary Dribbling
+  - slug: dribbling-on-the-move
+    name: Dribbling on the Move with Either Hand
+  - slug: changes-of-direction-and-pace
+    name: Changes of Direction and Pace
+  - slug: protecting-the-ball-and-passing
+    name: Protecting the Ball under Pressure and Passing
+  - slug: handling-in-games
+    name: Handling in Games
+counts_toward:
+  - ladder: basketball
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - basketball
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Rookie practice plans (drills, some with videos, and the Rookie Level Skills Checklist)
+    publisher: Jr. NBA (NBA)
+    url: https://jr.nba.com/basketball-practice-plans/rookie
+    used_for: ball-control taps and wraps, stationary dribbles at different heights, crossovers and changes of direction as the order of skills at rungs 1 to 3 (video ways to learn; no text copied)
+  - title: Starter practice plan 2 (triple threat, retreat dribble, shield steal and pass and cut drills with videos)
+    publisher: Jr. NBA (NBA)
+    url: https://jr.nba.com/basketball-practice-plans/starter/page/2/
+    used_for: retreat dribbles, protecting the ball in a small square and passing off the dribble at rungs 3 and 4 (video ways to learn; no text copied)
+  - title: Basketball Skills & Drills, 4th edition (Jerry V. Krause and Craig Nelson)
+    publisher: Human Kinetics
+    url: https://us.humankinetics.com/products/basketball-skills-drills-4th-edition-with-hkpropel-online-video
+    used_for: a coaching book with a ballhandling chapter (passing, catching and dribbling), named as a book way to learn at rungs 2, 3 and 5; contents not copied
+  - title: Basketball rules publications (rules book, case book, NFHS Digital)
+    publisher: NFHS
+    url: https://nfhs.org/sports/basketball/rules
+    used_for: where the learner finds the current rules at rungs 3 and 5 (pointed to, never restated; cited by the live Basketball Shooting ladder; not reopened)
+  - title: Basketball resources (rules interpretations, signal chart, court diagram)
+    publisher: NFHS
+    url: https://nfhs.org/sports/basketball/resources
+    used_for: the court diagram and signals at rungs 3 and 5 (cited by the live Basketball ladder; not reopened)
+  - title: Youth Basketball Guidelines
+    publisher: NBA and USA Basketball
+    url: https://youthguidelines.nba.com
+    used_for: player groups, playing standards and rest at rungs 1 to 5 (pointed to, never restated; cited by the live Basketball ladder; not reopened)
+  - title: What is USA Basketball
+    publisher: Jr. NBA (NBA)
+    url: https://jr.nba.com/what-is-usa-basketball
+    used_for: recreational and clinic programs where the rungs are learned (cited by the live Basketball ladder; not reopened)
+  - title: Goalsetter wall-mounted basketball goals recall
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/Recalls/2023/Goalsetter-Recalls-Wall-Mounted-Basketball-Goals-Due-to-Serious-Impact-Injury-Hazard-and-Risk-of-Death-One-Fatality-Reported
+    used_for: the hazard example behind the hoop rule at rung 1 (cited by the live Basketball ladder; not reopened)
+  - title: Heat acclimatization
+    publisher: Korey Stringer Institute
+    url: https://koreystringer.institute.uconn.edu/heat-acclimatization/
+    used_for: heat and hydration at rungs 2, 4 and 5 (cited by the live Basketball ladder; not reopened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line at rungs 4 and 5 (cited by the live Basketball ladder; not reopened)'
+license: CC-BY-4.0
