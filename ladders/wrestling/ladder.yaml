@@ -1,0 +1,101 @@
+id: wrestling
+name: Wrestling
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: wrestling
+summary: >
+  Wrestling as a beginner learns it on a youth club or school team: the
+  rules of the wrestling room and skin checks, stance and motion, the level
+  change and penetration step, safe falls, single-leg and double-leg
+  takedowns and the sprawl, escapes, reversals and pinning combinations from
+  the referee's position, the rules and banned holds, and first live
+  wrestling under a certified coach, with weight never cut.
+why_it_matters: >
+  Wrestling teaches young people balance, hard work, control of their own
+  body and respect for a partner who is trying just as hard. Matching
+  partners, judging when a wrestler is ready to go live and keeping weight
+  decisions healthy stay human work for a coach, a parent and a health
+  professional.
+scope: >
+  Wrestling at the beginner and early intermediate stage, on a youth club or
+  school team: room rules and hygiene, stance and motion, level change,
+  penetration step, safe falls, single-leg and double-leg takedowns and the
+  sprawl with a cooperative partner, escapes, reversals, breakdowns and
+  pinning combinations from the referee's position, scoring and the banned
+  and potentially dangerous holds, and first live wrestling. Folkstyle (the
+  style of school wrestling under NFHS rules and of much youth wrestling)
+  and freestyle and Greco-Roman (the Olympic styles, run in the United
+  States by USA Wrestling) are named as labels only; First Rungs teaches no
+  technique, and every fall, takedown, pin and live round is learned from
+  and checked by a qualified coach. Illegal and potentially dangerous holds,
+  slams and lifts with force are learned only as things to avoid. No rung
+  sets a weight or body-shape target and weight cutting is never part of
+  the ladder; weight classes in school wrestling follow the state
+  association's weight management program (hydration test, body fat
+  assessment, monitored descent plan), named as a label. Matches,
+  tournaments, a season on a team, coaching and officiating belong to the
+  Martial Arts field ladder from rung 30 up. The top rung, First Live
+  Wrestling, sits under the Martial Arts field ladder's Safety Gate at rung
+  25 (applied to live wrestling; no separate gate). Counts toward Martial
+  Arts rung 25 (see the dossier).
+rungs:
+  - slug: first-practices-and-the-wrestling-room
+    name: First Practices and the Wrestling Room
+  - slug: stance-motion-and-safe-falls
+    name: Stance, Motion and Safe Falls
+  - slug: shots-takedowns-and-the-sprawl
+    name: Shots, Takedowns and the Sprawl
+  - slug: escapes-reversals-and-pins
+    name: Escapes, Reversals and Pins
+  - slug: first-live-wrestling
+    name: First Live Wrestling
+counts_toward:
+  - ladder: martial-arts
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - martial-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Martial arts (parent guidance handout)
+    publisher: American Academy of Pediatrics
+    url: https://www.aap.org/globalassets/publications/coya/martial-arts.1.0.pdf
+    used_for: concussion return only after a doctor and instruction suited to the child (rungs 2, 4 and 5); already cited on the Martial Arts field ladder, not refetched
+  - title: Rules in place to guard against weight cutting in wrestling
+    publisher: National Federation of State High School Associations
+    url: https://nfhs.org/stories/rules-in-place-to-guard-against-weight-cutting-in-wrestling
+    used_for: the weight management program named as a label on rung 5 (minimum weight set before the season by a health professional through a hydration test, body fat assessment and a monitored descent plan, with the wrestler, parents and coach; weight checked by someone other than the coach; sweatsuits, hot rooms and food and fluid restriction prohibited)
+  - title: "Cutting weight: a major problem in wrestling"
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/healthy-living/sports/Pages/Cutting-Weight-A-Major-Problem-in-Wrestling.aspx
+    used_for: why weight is never cut (rapid fluid loss can be life-threatening; quick weight-loss methods banned in school wrestling) on rung 5
+  - title: Rule book and guide (freestyle, Greco-Roman, folkstyle modifications)
+    publisher: USA Wrestling
+    url: https://www.usawmembership.com/usa_wrestling_rule_book
+    used_for: style names and how Greco-Roman differs (rung 4); illegal holds and the referee's duty to stop pressure on the head, neck or joints (rungs 4 and 5); skin screening before weigh-ins; drastic weight reduction banned; headgear recommended in USA Wrestling events; never copied
+  - title: Wrestling points of emphasis (dangerous maneuvers and holds, referee's duties)
+    publisher: National Federation of State High School Associations
+    url: https://nfhs.org/resources/sports/wrestling-points-of-emphasis-2024-25
+    used_for: dangerous maneuvers and holds kept out of school wrestling and referees' pre-match skin checks (rungs 4 and 5)
+  - title: Wrestling rules changes
+    publisher: National Federation of State High School Associations
+    url: https://nfhs.org/resources/sports/wrestling-rules-changes-2025-26
+    used_for: confirming that NFHS rules keep a list of illegal holds and maneuvers that is revised over time, so the ladder names kinds of banned action and leaves the list to the current rules (rung 4); dossier only
+  - title: Necessary protocol to reduce skin infections in wrestling
+    publisher: National Federation of State High School Associations
+    url: https://nfhs.org/stories/necessary-protocol-to-reduce-skin-infections-in-wrestling
+    used_for: skin checks and a doctor's clearance on rungs 1 and 5; already cited on the Martial Arts field ladder
+  - title: How to become a coach
+    publisher: USA Wrestling
+    url: https://themat.com/how-to-become-a-coach
+    used_for: what a certified club coach holds (leader membership, SafeSport, background check, coaching certification) for the Safety Gate on rung 5; already cited on the Martial Arts field ladder
+license: CC-BY-4.0
