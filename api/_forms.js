@@ -55,7 +55,7 @@ export const FORMS = {
     fields: {
       field: { label: 'Field or skill', type: 'text', required: true, max: 120, hint: 'For example "Welding" or "Knife skills".' },
       size: { label: 'Size', type: 'select', required: true, options: ['Field ladder (a working life, 0 to 100)', 'Skill ladder (short, 3 to 5 named rungs)', 'Not sure'] },
-      whats_missing: { label: 'Why it needs a ladder', type: 'textarea', required: true, max: 4000, hint: 'What would mastery look like at the top?' },
+      whats_missing: { label: 'Why it needs a ladder', type: 'textarea', required: true, max: 4000, hint: 'What would mastery look like at the top? Where does a first job start in this field, and which entry tasks are AI or robots taking over?' },
       proposed: { label: 'First ideas', type: 'textarea', max: 4000, hint: 'Scope, rungs, or the leading standards and programs in this field.' },
       expertise: { label: 'Your experience in this field', type: 'textarea', required: true, max: 3000, hint: 'Plain words are fine. Published with your proposal.' },
     },

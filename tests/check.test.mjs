@@ -274,3 +274,12 @@ test('apps directory: consented entries with known protocol parts, a data line, 
     if (a.banner) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.banner)), `${a.name}: banner file exists`);
   }
 });
+
+test('check 9 flags the retired lockup and sampling as the goal (ruled 6 Dec 2026)', () => {
+  for (const bad of ['Climb the first rungs early.', 'Explore every field, master one.', 'Young people explore many fields early.', 'Help your child explore widely.', 'This is the top of the Explore zone.', 'A skill ladder is a short taste of a field.', 'Skill ladders are tasters.']) {
+    assert.ok(voiceProblems(bad).length, `should flag: ${bad}`);
+  }
+  for (const ok of ['Past the first rungs before the first job.', 'Choose a field. Climb past entry level.', 'Check every taster\'s allergies before sharing.', 'This is the top of the Foundations zone.']) {
+    assert.deepEqual(voiceProblems(ok), [], `should pass: ${ok}`);
+  }
+});

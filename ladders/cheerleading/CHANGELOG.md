@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (6 Dec 2026)
+
+- Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.
+
 ## 1.0.0
 - First draft at master level: 100 = a highly capable athlete at the start of a working life who competes as a Premier national-team athlete, in the highest all star division or in a leading college program, and can lead, choreograph and coach a team safely.
 - Fourteen rungs (0 to 100 by tens, plus finer rungs 5, 15 and 25), 64 can-dos. Most of the detail sits at 0 to 30: first class, motions and a chant, first sideline cheer, jump and coach-led stunt, prep-level stunts, crowd leading, the extended-stunt Safety Gate and a first full routine.

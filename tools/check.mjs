@@ -182,6 +182,15 @@ export const VOICE_BANNED = [
   { re: /\bbold agency\b/i, why: 'Patrol Family idiom "bold agency"' },
   { re: /\b(?:powerful|amazing|game-changing|epic|awesome)\b/i, why: 'a hype word' },
   { re: /\bsuper\b/, why: 'a hype word ("super")' },
+  // The purpose (Jordan, 6 Dec 2026): young people start work already past the first rungs of the field they choose.
+  // Never present sampling many fields, or the low rungs, as the goal. See brand/VOICE.md, "The purpose (ruled)".
+  { re: /\bClimb the first rungs early\b/i, why: 'the retired tagline (say "Past the first rungs before the first job.")' },
+  { re: /\bExplore every field\b/i, why: 'the retired descriptor (say "Choose a field. Climb past entry level.")' },
+  { re: /\b(?:explore|explores|exploring|try|trying|sample|sampling) (?:many|several|lots of|a lot of) fields\b/i, why: 'sampling many fields as the goal (the aim is to climb past the first rungs of one chosen field)' },
+  { re: /\bexplore widely\b/i, why: 'sampling as the goal (say "choose a field early")' },
+  { re: /\bExplore zone\b/, why: 'the retired zone name (rungs 0 to 50 are the Foundations zone)' },
+  { re: /\btaste of (?:a|the|this|that) field\b/i, why: 'a skill ladder as a sample (say "one skill within a field")' },
+  { re: /\bskill ladders? (?:is|are) (?:a )?(?:short )?tasters?\b/i, why: 'a skill ladder as a taster (say it counts toward a rung of a field ladder)' },
 ];
 // Proper names and credential titles that contain a word above. Quote anything else.
 export const VOICE_ALLOW = [
@@ -199,6 +208,8 @@ export const VOICE_ALLOW = [
 export const VOICE_FILE_ALLOW = {
   'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: Patrol Family\b/g],
   'site/build.mjs': [/\bPatrol Family\b/g, /patrolfamily\.com/g],
+  // The narration of the videos as last rendered. The video re-cut with the new tagline and purpose lines removes these.
+  'docs/VIDEOS.md': [/explore many fields(?: early| on the lower rungs)/g, /Skill ladders are short tasters/g, /Explore every field[,.]? [Mm]aster one\./g],
 };
 export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
   let t = String(text ?? '')
@@ -238,7 +249,9 @@ export function checkVoiceFiles(repoRoot = process.cwd(), files = VOICE_FILES) {
   for (const [kind, patterns] of Object.entries(files)) {
     for (const rel of [...new Set(patterns.flatMap((p) => expand(repoRoot, p)))].sort()) {
       const lines = fs.readFileSync(path.join(repoRoot, rel), 'utf8').split('\n');
-      const allow = VOICE_FILE_ALLOW[rel.split(path.sep).join('/')] || [];
+      const key = rel.split(path.sep).join('/');
+      // A changelog records what a ladder said before, so the retired zone name may appear in past entries.
+      const allow = [...(VOICE_FILE_ALLOW[key] || []), ...(/(^|\/)CHANGELOG\.md$/.test(key) ? [/\bExplore zone\b/g] : [])];
       lines.forEach((ln, i) => { for (const w of voiceProblems(ln, { kind, allow })) errs.push({ file: `${rel}:${i + 1}`, check: 9, msg: `contains ${w}` }); });
     }
   }
