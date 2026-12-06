@@ -17,6 +17,34 @@ why_it_matters: >
   and decision software now do much of the routine work; the farmers and
   agronomists who can direct those tools, check them against the field and
   run a sound business are the ones who keep land productive and healthy.
+who_masters:
+  summary: >
+    People who master crop farming tend to make sound calls without a full
+    answer, stick with a crop through a whole season, try new ways to farm the
+    land, think before acting around machines and chemicals and keep careful
+    records. The work is outdoors and hands-on, and it rewards independence
+    and the achievement of a crop brought in well. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner decides from scouting counts and an Extension threshold whether a pest is worth treating, and at rung 80 diagnoses a field problem from scouting, tests and field history.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps caring for a row through the season without being reminded, and at rung 30 carries a crop project through the full year, including what went wrong.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 60 the learner writes a conservation plan built on soil health principles, and at rung 90 designs replicated on-farm trials and analyses the results.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 35 the learner reads a pesticide label before any use and refuses to run or ride a machine with a missing shield or an unfastened belt.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 25 the learner keeps an accurate farm notebook for a month, and at rung 50 calibrates a sprayer with water and checks a planter's seed drop.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-9013.00, 45-2092.00, 19-4012.01, 19-1013.00, 45-2091.00, 13-1021.00]
 scope: >
   Crop farming and agronomy at farm scale: field crops and grains, and
   vegetables and fruit grown as farm crops. Covers soils and fertility, crop
