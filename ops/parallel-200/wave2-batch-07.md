@@ -27,7 +27,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `bridge-building` Model Bridge Building (skill, authored; Technology; counts toward: civil-engineering (this batch); **likely Safety Gate:** hot glue, cutting tools) — merged: [#400](https://github.com/First-Rungs/ladders/pull/400), review PASS WITH FIXES
 13. [x] `engineering-design-process` Engineering Design Process (skill, authored; Technology; counts toward: mechanical-engineering (this batch), civil-engineering (this batch)) — merged: [#404](https://github.com/First-Rungs/ladders/pull/404), review PASS WITH FIXES
 14. [x] `aviation-piloting` Aviation (Piloting) (field, reference; Technology; parent of: paper-airplanes, flight-simulation; reference: map FAA Airman Certification Standards side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Aviation; **likely Safety Gate:** flight with certificated instructors only; age minimums set by the FAA) — merged: [#424](https://github.com/First-Rungs/ladders/pull/424), review PASS WITH FIXES
-15. [ ] `paper-airplanes` Paper Airplanes (skill, authored; Technology; counts toward: aviation-piloting (this batch), aerospace-engineering)
+15. [x] `paper-airplanes` Paper Airplanes (skill, authored; Technology; counts toward: aviation-piloting (this batch), aerospace-engineering) — merged: [#432](https://github.com/First-Rungs/ladders/pull/432), review PASS WITH FIXES
 16. [ ] `kite-making-and-flying` Kite Making and Flying (skill, authored; Technology; counts toward: aerospace-engineering; **likely Safety Gate:** power lines, storms, airports)
 17. [ ] `flight-simulation` Flight Simulation (skill, authored; Technology; counts toward: aviation-piloting (this batch))
 18. [ ] `firefighting` Firefighting (field, authored; Leadership & service; parent of: fire-extinguisher-use, home-escape-planning; youth sources: merit badge: Fire Safety; **likely Safety Gate:** Safety Gate field: live fire, SCBA, apparatus; youth programs only)
@@ -84,6 +84,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Ground School could gain `counts_toward: aviation-piloting 30` (its top is the knowledge test, placed at 30 here).
 - Aerospace Engineering should state why it places the Aviation merit badge at 30 (this ladder places it at 15 for piloting).
 - institutions.csv: CAP (US Air Force Auxiliary), if missing.
+- Add `paper-airplanes` back-link in `feeds` on aerospace-engineering (and aviation-piloting).
+- Aviation (Piloting) scope calls Paper Airplanes a planned skill for its early rungs; reword, since no aviation-piloting rung is met and the catalog parent should be dropped or explained.
 
 ## Log
 - mechanical-engineering: drafted (15 rungs, 0 to 100 with 5, 15, 25, 35), Independent Review PASS WITH FIXES (rung 35 band saw contradiction, RECF title, FE discipline confirmed), merged as #300.
@@ -101,3 +103,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - bridge-building (Model Bridge Building): drafted (5 rungs, counts toward civil-engineering 20, covering civil 0 to 15 in bridge terms), Independent Review PASS WITH FIXES (water tower added for civil rung 0, wire-mesh cut-end safety), merged as #400.
 - engineering-design-process: drafted (5 rungs, counts toward mechanical-engineering 30 and civil-engineering 30, with ME 25 or CE 25 as alternative prerequisites), Independent Review PASS WITH FIXES (alternative prerequisites made explicit, NASA citations replaced with pages that load, rung 3 tool rule), merged as #404.
 - aviation-piloting: drafted as a reference ladder 0.1.0 (rungs 0 to 100 mapping FAA certificates, ACS and PTS; the first drafter was cut off by the usage limit and a second finished it), Independent Review PASS WITH FIXES (CAP naming, instructor medical class under 61.23, Remote Pilot Certificate moved to builds_on, BasicMed noted), merged as #424.
+- paper-airplanes: drafted (5 rungs, counts toward aerospace-engineering 10; not toward aviation-piloting, whose lower rungs are real flights), Independent Review PASS WITH FIXES (aircraft-uses can-do for field rung 0, power-line rule: never touched, utility called; glider wording), merged as #432.
