@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: pet-sitting-2-hands-2
     why: "This rung carries out the Animal Training and Care rung 35 Safety Gate. A parent is present on every visit at this rung, and a mentor or qualified adult watches the learner meet, leash, walk and return a calm dog that is not their own, and care for another family's pet, several times, before the learner visits without an adult beside them. Only calm, healthy pets with current vaccines whose owners report no bite history. The learner walks one dog at a time, never a dog strong enough to pull them over, on a fixed-length leash on a flat collar or harness, never wrapped around the hand or wrist and never a retractable leash near roads. A parent knows where, for whom and when, and agrees to each new owner (Entrepreneurship rung 20). Keys or door codes are handed over and returned with the parent there, and are never labeled with the owner's address."
+    tier: gate
   - can_do: pet-sitting-2-hands-1
     why: "Only with the owner's agreement and the learner's own adult beside them. Dogs that are tied up, behind a fence or eating are never greeted."
+    tier: gate
   - can_do: pet-sitting-2-hands-3
     why: "Practised as a drill with an adult, never by going toward a loose dog. The learner never touches strays, wildlife or bats, and tells an adult about any loose animal."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

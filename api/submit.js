@@ -1,5 +1,6 @@
 // Vercel serverless function for the website contribution forms (suggest a
-// change, nominate an expert, propose a new ladder, map a credential), so no one
+// change, nominate an expert, propose a new ladder, map a credential, tell us
+// you have adopted First Rungs), so no one
 // needs a GitHub account. Each submission becomes a public issue on
 // First-Rungs/ladders; anything private (email, a nominee's name and contact)
 // goes only to the private intake repo, linked to the public issue.

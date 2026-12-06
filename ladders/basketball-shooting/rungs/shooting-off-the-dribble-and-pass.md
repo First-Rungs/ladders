@@ -31,14 +31,9 @@ next:
   - ladder: basketball-shooting
     rung: game-shooting-and-shot-selection
 safety:
-  - can_do: basketball-shooting-4-head-1
-    why: "A player who shows any sign of a possible concussion after a blow to the head or body, a fall to the floor or a collision stops playing for the day and tells the coach or a parent at once: when in doubt, sit them out (CDC HEADS UP). The player returns to basketball only after a licensed health professional clears it and through the step-by-step return the program sets. Heat illness is prevented by the adults who run the session: water breaks, shade or a cool gym, and stopping play when it is too hot, following the program's heat policy and the Korey Stringer Institute's heat guidance. The learner drinks at every break and tells an adult at once about dizziness, headache, nausea or cramps."
-  - can_do: basketball-shooting-4-hands-1
-    why: "Shooting happens in drills the coach sets up. Players waiting for a turn stand behind the line the coach marks, out of the path of balls coming off the rim, and nobody walks under the basket to fetch a ball while others are still shooting at it."
   - can_do: basketball-shooting-4-hands-2
     why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor under and around the basket is dry and clear of loose balls before shooting starts."
-  - can_do: basketball-shooting-4-heart-1
-    why: "A player who shows any sign of a possible concussion after a blow to the head or body, a fall to the floor or a collision stops playing for the day and tells the coach or a parent at once: when in doubt, sit them out (CDC HEADS UP). The player returns to basketball only after a licensed health professional clears it and through the step-by-step return the program sets."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: course
