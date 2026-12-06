@@ -5,6 +5,13 @@
 - Rung pages open with the rung number, large, beside the title. How to tell, Safety, Credentials and Ways to learn fold into accordions (a link to #safety, #ways and so on opens its section). Ways to learn links open in a new tab and say so.
 - Skill ladder pages gain a Ways to learn accordion, gathered once each from their rungs (the links were always on the rung pages; ladder pages never showed them). New tokens: rung-card, rung-head, accordion. Design system: rung heading, rung list and accordion entries.
 - Independent Review: PASS WITH FIXES (reference-ladder intro wording, a hint when Safety notes sit inside the closed section, case-safe de-duplication, hash reveal on ladder pages), all applied. No web use.
+
+## Sun 6 Dec 2026 — Site & Repo: lessons from the first outside review (Hiking, #418)
+- The review form preselected Keep on every can-do, so a review with no can-do answers read as "23 kept". Can-dos now start blank; blanks are sent and reported as "not reviewed", and a note with no choice counts as a suggested change. Before sending, the form says once how many can-dos are blank and that there is no email, then sends on a second press.
+- Email is now "recommended" on the review and contribute forms, with the reason: so we can thank the reviewer and ask a follow-up question.
+- New "Rungs, not ages" entry on /glossary/#rungs-not-ages, a matching section on /safety/#rungs-not-ages, and a link from every review page. The reviewer had asked for an age prerequisite on Hiking.
+- ops/THREADS.md: Site & Repo triages `from-website` issues first in every run, queues fixes and drafts replies for Jordan to approve (no comments posted by threads).
+
 ## Sat 5 Dec 2026 — App thread: spec for the two-sided First Rungs app
 - Jordan asked for a free app with a parent side (check can-dos for a child in any field up to rung 30; beyond 30, ask a mentor) and a mentor side (one or two fields of earned mastery), switchable in one app, with the child as the core data object and an open way for other apps to use it.
 - docs/FAMILY-APP.md (product spec, order of work), docs/LEARNER-RECORD.md (parent checks within a rung-30 ceiling, and the learner record: the family's file for one child, verified and merged by any app), schema/parent-check.schema.json, schema/learner-record.schema.json, signed examples (tools/learner-record-example.mjs), tests/learner-record.test.mjs.

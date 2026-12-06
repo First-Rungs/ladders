@@ -11,6 +11,8 @@
 #   photo     (optional) a square photo they supplied for the site, saved as
 #             site/public/people/<file>.webp (168 by 168 pixels); without one the
 #             card shows their initials
+#   github    (optional) their GitHub login, so commits made under another name
+#             still count toward their contributions on /contributors/
 #   consent   (required) true only once they have agreed to this entry; anything
 #             else keeps them off the site
 #
@@ -24,4 +26,5 @@ contributors:
     summary: Father of four, Eagle Scout, former Lead Designer at the Linux Foundation, and entrepreneur.
     linkedin: https://www.linkedin.com/in/jordanclive/
     photo: jordan-clive.webp
+    github: jordancclive
     consent: true
