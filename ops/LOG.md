@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Degree coverage matrix (CIP 2020, HECoS, ISCED-F)
+- Every CIP 2020 program (2,325), HECoS subject (1,092) and ISCED-F 2013 detailed field (91) mapped to catalog ladders in catalog/coverage/. 2,291 of 2,295 real CIP programs already map to a catalogued ladder; only funeral service has none. Gaps: five ladders to broaden and 38 proposed new ladders in priority order (catalog/coverage/new-ladders.csv, shared with the occupation-coverage work). Independent review: fix-before-use, all fixes applied and HECoS remapped subject by subject. Web: NCES and HESA hosts unreachable; public GitHub copies of the official files used.
+
 ## Sun 6 Dec 2026 — Ruling: a parent does not mentor their own child above rung 30
 - Jordan chose A: the First Rungs app refuses a request from its own parent side, so every check above rung 30 comes from an adult outside the family (as built). Recorded in docs/FAMILY-APP.md section 3 and docs/LEARNER-RECORD.md open question 4.
 
