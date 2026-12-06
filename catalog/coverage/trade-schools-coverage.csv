@@ -1,0 +1,152 @@
+key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,source
+accounting-clerk,Accounting and Bookkeeping,covered,accounting,direct,,,,,JC
+advanced-automotive-service,Advanced Automobile Service Technology,covered,automotive-technology,direct,,,,,JC;UTI;LT
+agricultural-technology,Agricultural Technology,covered,crop-farming,direct,,,,,ABC;UTI
+appliance-repair,Appliance Repair,new,electronics,partial,,appliance-and-equipment-repair,,,LT;JC
+architectural-sheet-metal,Architectural Sheet Metal,planned,,none,sheet-metal,,,,NABTU
+asbestos-and-hazmat-abatement,Asbestos and Hazardous Materials Abatement,new,,none,,waste-and-hazardous-materials,,,NABTU
+automotive-electric-and-hybrid,Electric and Hybrid Vehicle Technology,covered,automotive-technology;electronics,direct,,,,,UTI;LT
+automotive-parts-and-service,Automotive Parts and Service Management,planned,automotive-technology,partial,retail-and-customer-service,,,,LT;UTI
+automotive-technology,Automotive Technology,covered,automotive-technology,direct,,,,,JC;UTI;LT;HBI
+aviation-maintenance,Aviation Maintenance (Airframe and Powerplant),planned,,none,aviation-maintenance,,,,LT;UTI
+avionics,Avionics Technology,planned,electronics,partial,aviation-maintenance,,,,LT
+baking-and-pastry,Baking and Pastry,covered,baking-and-pastry,direct,,,,,LT;JC
+barbering,Barbering,planned,,none,cosmetology,,,,LT
+blacksmithing,Blacksmithing and Forging,planned,,none,blacksmithing-and-metalsmithing,,,,NABTU
+boilermaking,Boilermaking,planned,welding,partial,boilermaking,,,,NABTU;ABC
+building-information-modeling,Building Information Modeling (BIM),covered,cad-and-drafting,direct,,,,,ABC;HBI
+building-inspection,Building Inspection,planned,,none,building-inspection,,,,ABC;HBI
+business-and-office-administration,Office Administration,planned,,none,office-administration,,,,JC;LT
+cabinetmaking,Cabinetmaking and Millwork,covered,cabinetmaking-and-furniture,direct,,,,,JC;HBI;ABC;NABTU
+carpentry,Carpentry,covered,carpentry,direct,,,,,JC;NABTU;HBI;ABC;LT
+cement-masonry,Cement Masonry and Concrete Finishing,planned,,none,concrete-finishing,,,,JC;NABTU;HBI;ABC
+child-development,Child Development,covered,early-childhood-and-childcare,direct,,,,,JC
+collision-repair,Collision Repair and Refinishing,planned,automotive-technology,partial,collision-repair,,,,JC;UTI;LT
+computer-programming,Computer Programming,covered,software-development,direct,,,,,LT
+computer-technician,Computer Technician,covered,it-and-networking,direct,,,,,JC;LT
+concrete-forming,Concrete Forming,covered,carpentry,direct,,,,,NABTU;ABC;HBI
+construction-estimating,Construction Estimating,planned,,none,construction-management,,,,ABC;HBI
+construction-safety,Construction Site Safety,covered,occupational-safety,direct,,,,,ABC;NABTU
+construction-supervision,Construction Supervision and Management,planned,project-management,partial,construction-management,,,,ABC;HBI
+cosmetology,Cosmetology,planned,,none,cosmetology,,,,LT
+culinary-arts,Culinary Arts,covered,culinary-arts,direct,,,,,JC;LT;UTI
+cybersecurity-technology,Cybersecurity Technology,covered,cybersecurity,direct,,,,,LT
+demolition,Demolition,new,,none,,general-construction,,,NABTU;ABC
+dental-assisting,Dental Assisting,covered,dentistry,direct,,,,,JC;LT
+diesel-technology,Diesel Technology,planned,automotive-technology,partial,diesel-and-heavy-equipment-mechanics,,,,JC;UTI;LT
+digital-media-and-audio,Audio and Video Production Technology,covered,audio-production;filmmaking,direct,,,,,LT
+drafting,CAD Drafting and Design,covered,cad-and-drafting,direct,,,,,LT;ABC;HBI
+drywall-finishing,Drywall Installation and Finishing,planned,,none,drywall-and-plaster,,,,NABTU;HBI;ABC
+drywall-taping,Drywall Taping,planned,,none,drywall-and-plaster,,,,NABTU
+electrical,Electrical Wiring (Inside Wireman),covered,electrical-trade,direct,,,,,JC;LT;NABTU;HBI;ABC
+electrocardiograph-and-cardiovascular-tech,EKG Technician,planned,,none,medical-imaging,,,,LT
+electronics-technology,Electronics Technology,covered,electronics,direct,,,,,LT;UTI
+elevator-installation,"Elevator and Escalator Installation, Maintenance",planned,electrical-trade;electronics,partial,industrial-maintenance,,,,NABTU
+energy-and-power-plant-technology,Power Plant and Energy Technology,planned,electrical-trade,partial,energy-systems,,,,LT;UTI
+environmental-technology,Environmental and Hazardous Waste Technology,new,environmental-science,partial,,waste-and-hazardous-materials,,,JC;LT
+esthetics,Esthetics and Skin Care,planned,,none,cosmetology,,,,LT
+facilities-maintenance,Facilities Maintenance,new,,none,,building-maintenance-and-services,,,JC;HBI;ABC
+fence-and-deck-building,Fence and Deck Building,covered,carpentry,direct,,,,,HBI
+finish-carpentry-and-trim,Finish Carpentry and Trim,covered,carpentry,direct,,,,,HBI;ABC
+fire-alarm-and-security-systems,Fire Alarm and Security Systems Technician,new,electronics;electrical-trade,partial,,telecommunications,,,NABTU;ABC
+firefighting,Firefighting,planned,,none,firefighting,,,,JC
+firestopping,Firestopping,new,,none,,flooring-and-insulation,,,NABTU
+floor-covering-installation,Floor Covering Installation,new,carpentry,partial,,flooring-and-insulation,,,NABTU;HBI
+forestry-conservation,Forestry and Conservation Work,covered,forestry;conservation-and-natural-resources,direct,,,,,JC
+general-labor-construction,Construction Craft Laborer,new,,none,,general-construction,,,JC;NABTU;HBI;ABC
+glazing,Glazier and Architectural Glass,planned,,none,glazing,,,,NABTU;ABC
+green-building,Green Building and Energy Auditing,planned,,none,energy-systems,,,,HBI
+hardscape-and-paving,Hardscape and Paving,covered,landscaping,direct,,,,,ABC;HBI
+heavy-equipment-mechanics,Heavy Equipment Mechanics,planned,automotive-technology,partial,diesel-and-heavy-equipment-mechanics,,,,JC;ABC;UTI
+heavy-equipment-operation,Heavy Equipment Operation,planned,,none,heavy-equipment-operation,,,,JC;NABTU;HBI;ABC;UTI
+heavy-haul-and-material-hauling,Material Handling and Forklift Operation,planned,,none,supply-chain-and-logistics,,,,JC;NABTU
+home-inspection,Home Inspection,planned,,none,building-inspection,,,,HBI
+hotel-and-lodging,Hotel and Lodging Operations,planned,,none,hospitality-management,,,,JC
+hvac-refrigeration,HVAC and Refrigeration,planned,,none,hvac-refrigeration,,,,JC;UTI;LT;HBI;ABC;NABTU
+industrial-coatings,Industrial Coatings and Blasting,planned,,none,painting-and-finishing,,,,NABTU;ABC
+industrial-electrical,Industrial Electrical and Instrumentation,covered,electrical-trade;electronics,direct,,,,,ABC;NABTU;LT
+industrial-maintenance,Industrial Maintenance,planned,,none,industrial-maintenance,,,,JC;LT;ABC
+instrumentation-and-controls,Instrumentation and Process Control,planned,electronics,partial,mechatronics,,,,ABC
+insulation,Heat and Frost Insulation,new,,none,,flooring-and-insulation,,,NABTU;HBI;ABC
+ironworking-structural,Structural Ironworking,planned,,none,ironworking,,,,NABTU;ABC
+irrigation,Irrigation Technology,covered,landscaping;horticulture-and-gardening,direct,,,,,ABC;HBI
+landscaping,Landscaping and Grounds,covered,landscaping;horticulture-and-gardening,direct,,,,,JC;HBI;ABC
+lineworker,Electrical Lineworker,planned,electrical-trade,partial,power-line-work,,,,JC;NABTU;ABC
+locksmithing,Locksmithing and Security Hardware,planned,,none,locksmithing,,,,LT
+machining,Machining and CNC,planned,3d-fabrication,partial,machining,,,,JC;LT;UTI;HBI;ABC
+manufacturing-technology,Manufacturing Technology,planned,,none,manufacturing-technology,,,,JC;UTI;ABC
+marine-technology,Marine Technology (Outboard and Boat Engines),planned,automotive-technology;seamanship-and-boating,partial,small-engine-repair,,,,UTI
+masonry-bricklaying,Bricklaying and Masonry,planned,,none,masonry,,,,JC;NABTU;HBI;ABC
+massage-therapy,Massage Therapy,new,,none,,complementary-and-integrative-health,,,LT
+mechatronics,Mechatronics and Automation,planned,robotics;electronics,partial,mechatronics,,,,LT;UTI;ABC
+medical-assisting,Medical Assisting,planned,nursing,partial,medical-assisting,,,,JC;LT
+medical-gas-installation,Medical Gas Installation,covered,plumbing,direct,,,,,NABTU
+medical-office-support,Medical Office Support and Billing,planned,,none,medical-assisting,,,,JC;LT
+millwright,Millwright and Industrial Maintenance,planned,,none,industrial-maintenance,,,,NABTU;ABC;LT
+mobile-crane-operation,Mobile Crane Operation,planned,,none,heavy-equipment-operation,,,,NABTU;ABC
+motorcycle-technology,Motorcycle and Powersports Technology,planned,automotive-technology,partial,small-engine-repair,,,,UTI;LT
+nail-technology,Nail Technology,planned,,none,cosmetology,,,,LT
+nascar-and-high-performance,High-Performance Engine and Motorsports Technology,covered,automotive-technology,direct,,,,,UTI
+network-administration,Network Administration,covered,it-and-networking,direct,,,,,JC;LT
+nuclear-technology,Nuclear Technology,planned,,none,nuclear-engineering,,,,NABTU
+nursing-assistant,Nursing Assistant,planned,nursing,partial,medical-assisting,,,,JC;LT
+oil-and-gas-technology,Oil and Gas Field Technology,new,,none,,mining-and-extraction,,,UTI;ABC;LT
+optician,Optician and Optical Technology,new,,none,,photonics-and-optics,,,JC
+ornamental-ironwork,Ornamental Ironwork,planned,,none,ironworking,,,,NABTU
+outside-lineman-underground-distribution,Underground Electrical Distribution,planned,electrical-trade,partial,power-line-work,,,,JC;NABTU
+painting-and-decorating,Painting and Decorating,planned,,none,painting-and-finishing,,,,JC;NABTU;HBI;ABC
+patient-care-technology,Patient Care Technician,planned,nursing,partial,medical-assisting,,,,LT
+pharmacy-technician,Pharmacy Technician,planned,,none,pharmacy,,,,JC;LT
+phlebotomy,Phlebotomy and Clinical Lab Support,planned,,none,medical-laboratory-science,,,,LT
+pile-driving-and-diving,Pile Driving and Commercial Diving,planned,,none,scuba-and-diving,,,,NABTU
+pipe-welding,Pipe Welding,covered,welding;plumbing,direct,,,,,TWS;NABTU;ABC
+pipefitting,Pipefitting,covered,plumbing,direct,,,,,NABTU;ABC
+pipeline-construction,Pipeline Construction,new,welding;plumbing,partial,,general-construction,,,NABTU;ABC
+plastering,Plastering,planned,,none,drywall-and-plaster,,,,NABTU;HBI;ABC
+plumbing,Plumbing,covered,plumbing,direct,,,,,JC;LT;NABTU;HBI;ABC
+power-plant-operations,Power Plant Operations,planned,,none,energy-systems,,,,NABTU
+practical-nursing,Licensed Practical Nursing,covered,nursing,direct,,,,,JC;LT
+printing,Printing and Bookbinding,planned,,none,printing-and-bookbinding,,,,JC
+property-maintenance,Property Maintenance,new,,none,,building-maintenance-and-services,,,HBI
+reinforcing-ironworking,Reinforcing Ironworking (Rebar),planned,,none,ironworking,,,,NABTU;ABC
+residential-construction,Residential Construction and Framing,covered,carpentry,direct,,,,,JC;HBI
+residential-electrical,Residential Electrical,covered,electrical-trade,direct,,,,,JC;HBI;ABC
+restaurant-management,Restaurant and Food Service Management,planned,,none,hospitality-management,,,,LT;JC
+retail-sales,Retail Sales,planned,sales,partial,retail-and-customer-service,,,,JC
+rigging-and-signaling,Rigging and Signal Person,new,,none,,general-construction,,,NABTU;ABC
+road-construction-and-asphalt,Road Construction and Asphalt Paving,planned,,none,heavy-equipment-operation,,,,NABTU;ABC
+robotics-technology,Robotics Technology,covered,robotics,direct,,,,,UTI;LT
+roofing,Roofing,planned,,none,roofing,,,,NABTU;HBI;ABC
+scaffold-building,Scaffold Building,new,occupational-safety,none,,general-construction,,,NABTU;ABC
+security-and-protective-services,Security and Protective Services,planned,,none,law-enforcement,,,,JC
+service-technician-ua,Service Technician (HVAC and Refrigeration Service),planned,plumbing,partial,hvac-refrigeration,,,,NABTU
+sewing-and-apparel,Sewing and Apparel Production,covered,tailoring-and-sewing,direct,,,,,JC
+sheet-metal,Sheet Metal Fabrication and Installation,planned,,none,sheet-metal,,,,NABTU;HBI;ABC
+shipbuilding,Shipbuilding and Ship Repair,planned,welding,partial,marine-engineering,,,,NABTU;LT
+sign-making,Sign Fabrication and Installation,new,,none,,sign-making,,,ABC
+small-engine-repair,Small Engine Repair,planned,,none,small-engine-repair,,,,UTI;LT
+solar-installation,Solar Installation,planned,electrical-trade,partial,solar-installation,,,,JC;ABC;NABTU;HBI
+sound-and-communication-installation,Sound and Communication Installation,new,electronics;electrical-trade,partial,,telecommunications,,,NABTU
+sprinkler-fitting,Sprinkler Fitting,covered,plumbing,direct,,,,,NABTU;ABC
+steamfitting,Steamfitting,covered,plumbing,direct,,,,,NABTU
+stone-masonry,Stone Masonry,planned,,none,masonry,,,,NABTU;HBI
+surveying,Surveying,planned,,none,surveying,,,,ABC;NABTU
+tab-testing-adjusting-balancing,"Testing, Adjusting and Balancing (TAB)",planned,,none,hvac-refrigeration,,,,NABTU
+teamster-truck-driving,Commercial Truck Driving (CDL),new,,none,,ground-transportation-operations,,,JC;NABTU;UTI
+telecommunications-installation,Telecommunications and Low-Voltage Installation (Cable Installer),new,electronics;electrical-trade,partial,,telecommunications,,,JC;NABTU;ABC
+terrazzo-and-marble-finishing,Terrazzo and Marble Finishing,planned,,none,tile-and-stone-setting,,,,NABTU
+tile-setting,Tile Setting,planned,,none,tile-and-stone-setting,,,,NABTU;HBI;ABC
+tool-and-die,Tool and Die Making,planned,,none,machining,,,,ABC;LT
+tower-crane-operation,Tower Crane Operation,planned,,none,heavy-equipment-operation,,,,NABTU
+trade-show-and-stage-carpentry,Stagecraft and Exhibit Installation,covered,technical-theater,direct,,,,,NABTU
+tunnel-and-mining-work,Tunneling and Mine Construction,new,,none,,general-construction,,,NABTU
+upholstery,Upholstery,planned,tailoring-and-sewing,partial,upholstery,,,,HBI;JC
+urban-forestry,Urban Forestry and Arboriculture,covered,forestry,direct,,,,,JC;ABC
+visual-communications,Visual Communications and Graphic Design,covered,graphic-design,direct,,,,,JC
+wallcovering,Wallcovering Installation,planned,,none,painting-and-finishing,,,,NABTU
+water-and-wastewater-treatment,Water and Wastewater Treatment,new,,none,,water-and-wastewater-treatment,,,ABC
+waterproofing,Waterproofing,planned,,none,roofing,,,,NABTU
+weatherization,Weatherization and Energy Efficiency,planned,,none,energy-systems,,,,HBI;ABC;JC
+welding,Welding,covered,welding,direct,,,,,JC;UTI;LT;TWS;NABTU;HBI;ABC
+welding-inspection,Welding Inspection and NDT,new,welding,partial,,quality-and-inspection,NDT: inspection methods beyond welding,,TWS;ABC
+wind-turbine-technology,Wind Turbine Technology,planned,electrical-trade,partial,wind-turbine-technology,,,,UTI;ABC
