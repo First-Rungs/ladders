@@ -79,14 +79,14 @@ function svgDoc(inner) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${OG_W}" height="${OG_H}" viewBox="0 0 ${OG_W} ${OG_H}" font-family="${FAMILY}"><rect width="${OG_W}" height="${OG_H}" fill="${C.bg}"/>${inner}${footer()}</svg>`;
 }
 
-// The site image: the ruled lockup (tagline and descriptor together) beside a large ladder.
+// The site image: the ruled share headline and green line beside a large ladder.
 export function siteSvg({ tagline, descriptor, line }) {
   const x = 80; const maxW = 700;
-  const head = fit(tagline, [84, 78, 72], 700, maxW, 2);
-  const headY = 250;
+  const head = fit(tagline, [76, 70, 64], 700, maxW, 3);
+  const headY = head.lines.length > 2 ? 205 : 250;
   const headBottom = headY + Math.round(head.size * 1.08) * (head.lines.length - 1);
   // The descriptor wraps to two lines; the site line stays in the alt text, not the picture.
-  const desc = fit(descriptor, [40, 36, 32], 700, maxW, 2);
+  const desc = fit(descriptor, [38, 34, 32], 700, maxW, 2);
   // A tall ladder on the right: rails, two filled green rungs at the bottom, the rest open.
   const lx = 870; const top = 70; const bot = 560; const rw = 190;
   const rungs = [];
@@ -97,7 +97,7 @@ export function siteSvg({ tagline, descriptor, line }) {
   }
   return svgDoc(`${wordmark(x, 72)}
 <text x="${x}" y="${headY}" font-size="${head.size}" font-weight="700" fill="${C.ink}">${tspans(head.lines, x, head.size, 1.08)}</text>
-<text x="${x}" y="${headBottom + 78}" font-size="${desc.size}" font-weight="700" fill="${C.green}">${tspans(desc.lines, x, desc.size, 1.2)}</text>
+<text x="${x}" y="${headBottom + 72}" font-size="${desc.size}" font-weight="700" fill="${C.green}">${tspans(desc.lines, x, desc.size, 1.2)}</text>
 <text x="${x}" y="566" font-size="30" font-weight="700" fill="${C.ink}">firstrungs.org</text>
 <g fill="none" stroke-linecap="round"><path d="M${lx} ${top}V${bot}M${lx + rw} ${top}V${bot}" stroke="${C.ink}" stroke-width="14"/>${rungs.join('')}</g>`);
 }

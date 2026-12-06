@@ -6,7 +6,7 @@ The four pages already carry their main copy in `site/build.mjs`. This file supp
 
 ## Fixed lines (from VOICE.md, word for word)
 
-- Lockup: first rungs · Past the first rungs before the first job. · Experiment and then choose a field. Climb past entry level job-readiness.
+- Lockup: first rungs · Automation is taking out the first career rungs. · Prepare your young ones early to go beyond them.
 - Purpose line: AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
 - Headline: What was your child born to do?
 - Rallying line (About page only): Find what you were born to do.

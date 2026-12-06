@@ -10,18 +10,19 @@ Use them word for word.
 
 - **Wordmark:** first rungs (lowercase, in the mark only). In sentences it is First Rungs.
 - **Headline (ruled):** What was your child born to do?
-- **Tagline (ruled 6 Dec 2026):** Past the first rungs before the first job.
-- **Descriptor (ruled 6 Dec 2026):** Experiment and then choose a field. Climb past entry level job-readiness.
+- **Tagline (ruled 6 Dec 2026, revised):** Automation is taking out the first career rungs.
+- **Descriptor (ruled 6 Dec 2026, revised):** Prepare your young ones early to go beyond them.
+- **Homepage title (ruled 6 Dec 2026):** First Rungs · Explore fields extra young, then commit to early mastery.
 - **Purpose line (ruled 6 Dec 2026):** AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
 - **Rallying line:** Find what you were born to do. (About page only; never added to the lockup.)
 
-The lockup is: first rungs · Past the first rungs before the first job. · Experiment and then choose a field. Climb past entry level job-readiness. The tagline and descriptor travel together. They replace "Climb the first rungs early." and "Explore every field, master one." (retired 6 Dec 2026).
+The lockup is: first rungs · Automation is taking out the first career rungs. · Prepare your young ones early to go beyond them. The tagline and descriptor travel together. They replace "Past the first rungs before the first job." with "Experiment and then choose a field. Climb past entry level job-readiness." and, before that, "Climb the first rungs early." and "Explore every field, master one." (all retired 6 Dec 2026).
 
 ## The purpose (ruled)
 
 Wherever copy says why First Rungs exists, it states the outcome: young people start work already past the first rungs of the field they choose, because AI and robots are taking over entry-level work. Ruled by Jordan Clive, 6 Dec 2026.
 
-- **Experimenting comes before choosing, and is not the goal.** A young person may try things before choosing a field (the descriptor says "Experiment and then choose a field", ruled 6 Dec 2026), but copy never presents sampling many fields, or the low rungs, as the goal. Not "explore every field", "try many fields", "explore widely" or "climb the first rungs early". "Explore" may describe a family reading ladders, never a zone or the purpose.
+- **Experimenting comes before choosing, and is not the goal.** A young person may try things before choosing a field (the homepage title says "Explore fields extra young, then commit to early mastery", ruled 6 Dec 2026), but copy never presents sampling many fields, or the low rungs, as the goal. Not "explore every field", "try many fields", "explore widely" or "climb the first rungs early". "Explore" may describe a family reading ladders, or appear in the ruled homepage title, never as a zone name or as the purpose itself.
 - **Rungs 0 to 50 are the Foundations zone**: the knowledge and habits the chosen field rests on. Then Commit (50 to 80) and Master (90 to 100).
 - **A skill ladder is a step, not a taster.** It covers one skill within a field and counts toward a rung of that field's ladder.
 - **The parent is the child's first mentor.** A master's time is a significant favor. Most masters are glad to take on a mentee who is self-driven and persistent, so a young person earns that time by showing real, self-driven progress in the field first. Copy never suggests asking an expert to mentor a child who is not yet moving on their own.
@@ -98,7 +99,8 @@ Specifications (docs/MENTOR-CHECKS.md, docs/FEED.md) use MUST, MUST NOT, SHOULD,
 | For a troop meeting they research the history of their town's railroad. | For a club meeting they research the history of their town's railroad. |
 | A young Level 3 instructor ... patrols on weekends with their OEC card. | A young Level 3 instructor ... works ski patrol on weekends with their OEC card. |
 | A skill ladder is a short, merit-badge-sized taste of a field. | A skill ladder covers one skill within a field, about the size of a single badge or course. |
-| Climb the first rungs early. Explore every field, master one. | Past the first rungs before the first job. Experiment and then choose a field. Climb past entry level job-readiness. |
+| Climb the first rungs early. Explore every field, master one. | Automation is taking out the first career rungs. Prepare your young ones early to go beyond them. |
+| Past the first rungs before the first job. Experiment and then choose a field. Climb past entry level job-readiness. | Automation is taking out the first career rungs. Prepare your young ones early to go beyond them. |
 | Try the first rungs, 0 to 30, of several of these fields. Keep what lights them up and let the rest go. | Read each field's higher rungs with your child and choose the one to climb. |
 | Any app may implement the protocol. | Any app MAY implement the protocol. |
 
