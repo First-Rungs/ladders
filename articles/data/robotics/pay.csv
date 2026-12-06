@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Software developers,135980,1,82460,214670,15-1252,BLS OOH Software Developers (Pay; May 2025)
-"Electronics engineers, except computer",130220,1,81840,206960,17-2072,BLS OOH Electrical and Electronics Engineers (Pay; May 2025)
-Electrical engineers,120630,1,76550,184300,17-2071,BLS OOH Electrical and Electronics Engineers (Pay; May 2025)
-Mechanical engineers,104110,1,73990,164340,17-2141,BLS OOH Mechanical Engineers (Pay; May 2025)
-Electro-mechanical and mechatronics technicians,73900,1,47840,109890,17-3024,BLS OOH Electro-mechanical and Mechatronics Technologists and Technicians (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Software Developers (Pay; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Software developers,135980,1,82460,214670,15-1252,15-1252.00,BLS OOH Software Developers (Pay; May 2025)
+"Electronics engineers, except computer",130220,1,81840,206960,17-2072,17-2072.00,BLS OOH Electrical and Electronics Engineers (Pay; May 2025)
+Electrical engineers,120630,1,76550,184300,17-2071,17-2071.00,BLS OOH Electrical and Electronics Engineers (Pay; May 2025)
+Mechanical engineers,104110,1,73990,164340,17-2141,17-2141.00,BLS OOH Mechanical Engineers (Pay; May 2025)
+Electro-mechanical and mechatronics technicians,73900,1,47840,109890,17-3024,17-3024.00,BLS OOH Electro-mechanical and Mechatronics Technologists and Technicians (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Software Developers (Pay; May 2025)
