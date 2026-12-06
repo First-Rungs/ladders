@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Read the comic and check the main character and one setting on every page.
 - id: comic-making-5-hands-2
   facet: hands
-  text: Can produce a printed minicomic or folded zine with a cover, pages in the right order and their pen name, folding, trimming and stapling the copies, and make them available at a club, library or school fair.
+  text: Can produce a printed minicomic or zine with a cover, pages in the right order and their pen name, folding and stapling the copies and trimming them with a craft knife on a cutting mat or a paper trimmer while a mentor watches, and make them available at a club, library or school fair.
   mentor_check: Watch them fold, trim and staple a run of copies over several sessions, then hold a copy, check the cover, page order and credit, and ask where the copies went.
 - id: comic-making-5-hands-3
   facet: hands
@@ -36,7 +36,7 @@ next:
   rung: 30
 safety:
 - can_do: comic-making-5-hands-2
-  why: 'Craft knives and paper trimmers follow the Comics and Cartooning rung 25 Safety Gate, which ties to Drawing and Painting rung 25: a mentor shows safe cutting first and watches several sessions before the learner cuts without an adult beside them; cuts are made on a cutting mat, away from the body, and the blade is covered or retracted every time it is put down; a guillotine trimmer''s arm is lowered and locked after each cut. Scissors are fine for one-sheet zines.'
+  why: 'Craft knives and paper trimmers follow the Comics and Cartooning rung 25 Safety Gate, which ties to Drawing and Painting rung 25: a mentor shows safe cutting first and watches several sessions before the learner cuts without an adult beside them; cuts are made on a cutting mat, away from the body, and the blade is covered or retracted every time it is put down; a guillotine trimmer''s arm is lowered and locked after each cut. Scissors are fine for practice one-sheet zines; this can-do asks for the knife or trimmer, as Comics and Cartooning rung 25 does.'
 - can_do: comic-making-5-hands-3
   why: 'Publishing comics online while a minor follows the Comics and Cartooning rung 25 Safety Gate, which ties to Digital Content Creation rung 20: accounts are made within each platform''s own sign-up rules; below its minimum, comics go out only through a class, school or parent-managed account; a parent sets privacy, comment, message and spending controls and agrees to each page before it goes public; no personal details (full name, school, address, location, face where the family chooses) appear in the comic, the profile or its files; comments are off or go to a parent; there are no private messages or off-platform chats; and the learner never meets anyone from online in person.'
 - can_do: comic-making-5-heart-2
@@ -48,7 +48,7 @@ ways_to_learn:
   url: https://www.cartoonstudies.org/wp-content/uploads/2014/06/MakingAMinicomics.pdf
   sponsor: false
 - kind: article
-  title: How to fold a mini comic book from one sheet (City of San Diego library handout)
+  title: How to fold a mini comic book from one sheet (City of San Diego handout)
   url: https://www.sandiego.gov/sites/default/files/how_to_fold_a_mini_comic_book_0.pdf
   sponsor: false
 - kind: course
@@ -86,11 +86,11 @@ Pages print out of order; the main character changes look from page to page; lea
 - `comic-making-5-heart-2`: Ask what they would do if a stranger at a fair asked them to meet later, then ask the parent whether they have done it in practice.
 
 ## Safety
-- `comic-making-5-hands-2`: Craft knives and paper trimmers follow the Comics and Cartooning rung 25 Safety Gate, which ties to Drawing and Painting rung 25: a mentor shows safe cutting first and watches several sessions before the learner cuts without an adult beside them; cuts are made on a cutting mat, away from the body, and the blade is covered or retracted every time it is put down; a guillotine trimmer's arm is lowered and locked after each cut. Scissors are fine for one-sheet zines.
+- `comic-making-5-hands-2`: Craft knives and paper trimmers follow the Comics and Cartooning rung 25 Safety Gate, which ties to Drawing and Painting rung 25: a mentor shows safe cutting first and watches several sessions before the learner cuts without an adult beside them; cuts are made on a cutting mat, away from the body, and the blade is covered or retracted every time it is put down; a guillotine trimmer's arm is lowered and locked after each cut. Scissors are fine for practice one-sheet zines; this can-do asks for the knife or trimmer, as Comics and Cartooning rung 25 does.
 - `comic-making-5-hands-3`: Publishing comics online while a minor follows the Comics and Cartooning rung 25 Safety Gate, which ties to Digital Content Creation rung 20: accounts are made within each platform's own sign-up rules; below its minimum, comics go out only through a class, school or parent-managed account; a parent sets privacy, comment, message and spending controls and agrees to each page before it goes public; no personal details (full name, school, address, location, face where the family chooses) appear in the comic, the profile or its files; comments are off or go to a parent; there are no private messages or off-platform chats; and the learner never meets anyone from online in person.
 - `comic-making-5-heart-2`: Sharing comics at events open to the public (school and library fairs, small-press fairs, comic conventions) follows the Comics and Cartooning rung 25 events rule: while a minor, a parent, guardian or adult they name stays at the table or beside the learner for the whole event; money and any card reader are handled with that adult; the badge, table sign and books carry a pen name only; the learner does not go anywhere with, or leave with, a person met at the event, and agrees a meeting point and a check-in time with the adult before walking the floor alone.
 
 This rung raises no new Safety Gate. It ties to the Comics and Cartooning rung 25 gate, held for a ruling in ops/parallel-200/wave2-batch-05.md.
 
 ## Credentials
-None at this rung. Finishing this ladder counts toward Comics and Cartooning rung 30 as the comic-making part of that rung. Met: every can-do of field rungs 5, 10, 20, 25 and 30 and the comics jam at rung 15 (`comics-and-cartooning-15-heart-1`). Not met here: `comics-and-cartooning-15-head-1`, `comics-and-cartooning-15-hands-1` and `comics-and-cartooning-15-hands-2` (cartoon simplification, an expression sheet and action poses), which are climbed on the field ladder or on Character Design.
+None at this rung. Finishing this ladder counts toward Comics and Cartooning rung 30 as the comic-making part of that rung. Met: every can-do of field rungs 5, 10, 20, 25 and 30 and the comics jam at rung 15 (`comics-and-cartooning-15-heart-1`). Not met here: `comics-and-cartooning-00-hands-1` (a happy face and a sad face), `comics-and-cartooning-15-head-1`, `comics-and-cartooning-15-hands-1` and `comics-and-cartooning-15-hands-2` (cartoon simplification, an expression sheet and action poses), which are climbed on the field ladder or on Character Design.
