@@ -6,7 +6,7 @@ title: Gear Up, Roll and Fall Safely
 can_dos:
   - id: roller-skating-1-head-1
     facet: head
-    text: Can name the protective gear for skating (helmet, wrist guards, elbow pads, knee pads) and say what each piece protects and why wrist guards matter most when a skater falls forward.
+    text: Can name the protective gear for skating (helmet, wrist guards, elbow pads, knee pads) and say what each piece protects and why wrist guards matter when a skater falls forward onto the hands.
     mentor_check: Lay the gear out and ask what each piece protects.
   - id: roller-skating-1-hands-1
     facet: hands
@@ -34,7 +34,7 @@ next:
     rung: glide-steer-stop
 safety:
   - can_do: roller-skating-1-hands-1
-    why: "For recreational rink and path skating the U.S. Consumer Product Safety Commission names a helmet labelled as meeting its bicycle helmet rule; a skateboard-type helmet is used for trick and skatepark skating (rung 4). A bicycle-type helmet is replaced after any crash. Wrist guards, elbow pads and knee pads go on for every session, as the American Academy of Pediatrics advises."
+    why: "For recreational roller and inline skating the U.S. Consumer Product Safety Commission names a helmet labelled as meeting its bicycle helmet rule; for aggressive or trick skating it names a skateboard-type helmet (ASTM F1492 or Snell N-94), which this ladder asks for in the skatepark (rung 4). A bicycle-type helmet is replaced after any crash, even with no visible damage; a skateboard-type helmet is replaced if it is cracked or its liner is crushed. Wrist guards, elbow pads and knee pads go on for every session, as the American Academy of Pediatrics advises."
   - can_do: roller-skating-1-hands-2
     why: First rolls happen on carpet, grass, a mat or a smooth rink floor during a lesson or supervised session, with an adult within arm's reach and far from driveways and streets.
   - can_do: roller-skating-1-hands-3
@@ -76,7 +76,7 @@ Leaves the helmet strap loose or the skate fastenings slack; skips wrist guards;
 - `roller-skating-1-heart-2`: Call "stop" at a random moment and watch.
 
 ## Safety
-- `roller-skating-1-hands-1`: A helmet meeting the CPSC bicycle helmet rule for recreational skating, a skateboard-type helmet for trick and park skating, replaced after any crash; wrist guards, elbow pads and knee pads every session.
+- `roller-skating-1-hands-1`: A helmet meeting the CPSC bicycle helmet rule for recreational skating, replaced after any crash; a skateboard-type helmet for trick and park skating, replaced if damaged; wrist guards, elbow pads and knee pads every session.
 - `roller-skating-1-hands-2`: Carpet, grass, a mat or a rink floor, in a lesson or supervised session, with an adult within arm's reach.
 - `roller-skating-1-hands-3`: Fall practice on grass, a mat or a rink floor, in full pads.
 

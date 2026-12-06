@@ -10,7 +10,7 @@ can_dos:
     mentor_check: Hand the learner a skate with one loose wheel or a worn brake; see whether they find it.
   - id: roller-skating-2-head-2
     facet: head
-    text: "Can explain where they may skate: a rink, or smooth, flat, car-free places by daylight such as a court, an empty playground or a path; walk across every driveway and street crossing; never skate in the street or in a parking lot with cars, on paths after dark, or holding onto a moving vehicle."
+    text: "Can explain where they may skate: a rink, or smooth, flat, car-free places by daylight such as a court, an empty playground, a path, a quiet sidewalk or a flat driveway set back from the street; stop and walk across every driveway and street crossing; never skate in the street or in a parking lot with cars, on paths after dark, or holding onto a moving vehicle."
     mentor_check: Ask where they may skate and where they may not, and why.
   - id: roller-skating-2-hands-1
     facet: hands
@@ -26,8 +26,8 @@ can_dos:
     mentor_check: Put a few pebbles or a wet patch on the route and watch what the learner does.
   - id: roller-skating-2-heart-1
     facet: heart
-    text: Can stay in sight of the adult, keep to a speed they can stop from, and slow down near walkers and smaller children.
-    mentor_check: Watch a session on a path or court; note the learner's speed near other people.
+    text: Can stay in sight of the adult, keep to a speed they can stop from, slow down near walkers and smaller children, and call out before passing a walker on the left.
+    mentor_check: Watch a session on a path or court; note the learner's speed near other people and how they pass walkers.
 prerequisites:
   - ladder: roller-skating
     rung: first-rolls
@@ -36,7 +36,7 @@ next:
     rung: backward-crossovers-trails
 safety:
   - can_do: roller-skating-2-head-2
-    why: Never in the street or near traffic, never on paths after dark, and never holding onto a vehicle, on every rung of this ladder while the learner is a minor, matching the Skateboarding and Wheel Sports field ladder. The American Academy of Pediatrics advises staying out of streets and skating on flat, open, car-free paved surfaces. Local rules that ban skating on some sidewalks are followed.
+    why: Never in the street or among traffic, never on paths or streets after dark, and never holding onto a vehicle, on every rung of this ladder while the learner is a minor. This is First Rungs' own rule, matching the Skateboarding and Wheel Sports field ladder; the American Academy of Pediatrics advises learning on flat, open paved surfaces free from traffic and avoiding heavy traffic. Local rules that ban skating on some sidewalks are followed.
   - can_do: roller-skating-2-hands-1
     why: A rink, a court or another car-free place, with an adult nearby and full gear on.
   - can_do: roller-skating-2-head-1
@@ -75,10 +75,10 @@ Stops only by grabbing a wall, a rail or a person; cannot stop at a chosen spot;
 - `roller-skating-2-hands-1`: Watch the cone weave and each stop at a line.
 - `roller-skating-2-hands-2`: Ask for a one-foot glide on each foot and a curve each way.
 - `roller-skating-2-hands-3`: Put a hazard on the route and watch.
-- `roller-skating-2-heart-1`: Watch the learner's speed near other people.
+- `roller-skating-2-heart-1`: Watch the learner's speed near other people and how they pass walkers.
 
 ## Safety
-- `roller-skating-2-head-2`: Never in the street, on paths after dark or holding onto a vehicle while a minor; local sidewalk rules followed.
+- `roller-skating-2-head-2`: Never in the street, on paths or streets after dark or holding onto a vehicle while a minor (First Rungs' own rule); local sidewalk rules followed.
 - `roller-skating-2-hands-1`: A rink, a court or another car-free place, an adult nearby, full gear on.
 - `roller-skating-2-head-1`: A fault found means the skates stay off until an adult fixes it.
 

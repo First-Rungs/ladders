@@ -6,7 +6,7 @@ title: First Skatepark Sessions
 can_dos:
   - id: roller-skating-4-head-1
     facet: head
-    text: "Can read the rules posted at their local skatepark and explain each, along with park etiquette: look before rolling in, take turns, never cut in on another rider's turn, never sit or stand on a feature, and clear the landing after a fall."
+    text: "Can read the rules posted at their local skatepark and explain each, along with park etiquette: look and signal before rolling in, take turns, never cut in on another rider's turn, never sit or stand on a feature, and clear the landing after a fall."
     mentor_check: Stand at the park sign with the learner and ask them to explain each rule and what they do before they roll in and after they fall.
   - id: roller-skating-4-head-2
     facet: head
@@ -38,7 +38,7 @@ safety:
   - can_do: roller-skating-4-heart-1
     why: First skatepark visits happen with an adult, at quiet times, following the park's posted rules, including its helmet and pad rules. Never alone at the park while a minor.
   - can_do: roller-skating-4-hands-1
-    why: "Low banks and small quarter pipes, rolled up from the flat only. No drop-ins, airs, grinds or rails at this rung: those are first tried only in a coached session with a qualified coach (a USA Roller Sports certified coach, a certified skateboard educator, or a skatepark program's trained coach), under the Safety Gate at rung 25 of the Skateboarding and Wheel Sports field ladder. For park skating the U.S. Consumer Product Safety Commission names a skateboard-type helmet; wrist guards, elbow pads and knee pads on every run."
+    why: "Low banks and small quarter pipes, rolled up from the flat only and turned back below the coping. No drop-ins, airs, grinds or rails at this rung: those are first tried only in a coached session with a qualified coach (a USA Roller Sports certified coach, a certified skateboard educator, or a skatepark program's trained coach), under the Safety Gate at rung 25 of the Skateboarding and Wheel Sports field ladder. In the park the learner wears a skateboard-type helmet, the type the U.S. Consumer Product Safety Commission names for aggressive or trick skating; wrist guards, elbow pads and knee pads on every run."
   - can_do: roller-skating-4-hands-3
     why: An adult watches tool work and checks every wheel and axle nut before the skates are worn.
 credentials: []
@@ -83,7 +83,7 @@ Rolls in front of others mid-run; heads for the big bowl or the rails; tries to 
 
 ## Safety
 - `roller-skating-4-heart-1`: First park visits with an adult, at quiet times, following posted rules; never alone at the park while a minor.
-- `roller-skating-4-hands-1`: Low features rolled up from the flat only. Drop-ins, airs, grinds and rails come next, first tried only in a coached session under the Skateboarding and Wheel Sports field ladder's rung 25 Safety Gate. Skateboard-type helmet and full pads in the park.
+- `roller-skating-4-hands-1`: Low features rolled up from the flat only, turned back below the coping. Drop-ins, airs, grinds and rails come next, first tried only in a coached session under the Skateboarding and Wheel Sports field ladder's rung 25 Safety Gate. Skateboard-type helmet and full pads in the park.
 - `roller-skating-4-hands-3`: An adult checks the tool work before the skates are worn.
 
 ## Credentials
