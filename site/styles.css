@@ -486,6 +486,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 
 /* Orientation videos (contribute, home, become a maintainer) */
 .vid{margin:var(--space-4) 0 var(--space-6);max-width:var(--max-width-prose)}
+.vid.full{max-width:none}
 .vid video{display:block;width:100%;height:auto;border-radius:var(--radius-xl);border:var(--border-hairline) solid var(--border);background:var(--surface-sunken)}
 .vid figcaption{margin-top:var(--space-2);font-size:var(--font-size-sm);color:var(--text-muted)}
 .vid details{margin-top:var(--space-1)}
