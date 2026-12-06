@@ -1,0 +1,166 @@
+id: law
+name: Law
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: law
+summary: >
+  Understanding and practising law: from knowing that fair rules apply to
+  everyone, reading a simple set of rules and taking a role in a mock trial,
+  to briefing cases, doing supervised legal work, earning the law license and
+  practising independently, and, at master level, shaping how the law
+  develops the way an appellate judge, a leading scholar or the head of a
+  major legal institution does.
+why_it_matters: >
+  Every family, business and community lives under rules that someone has to
+  write, read, argue and apply fairly. AI tools now draft documents and
+  summarize cases in seconds, and they also invent citations, so the field
+  needs people who reason carefully, check every source and keep faith with
+  clients and courts.
+who_masters:
+  summary: >
+    People who master law tend to dig into how a rule really works, hold
+    themselves to strict honesty with clients and courts, and check every
+    detail before it leaves their hands. The work blends organizing, persuading
+    and investigating, and it rewards achievement and the respect of peers.
+    These habits grow through practice on the rungs, not as gifts.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 15 the learner reads a set of rules for what it requires and forbids, at rung 40 briefs a court opinion and finds the statute behind it, and at rung 60 reads a line of cases to find the rule that controls.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 5 the learner owns up to breaking a rule, at rung 40 never invents or alters a citation, and at rung 70 tells a supervising lawyer at once about a mistake or a possible conflict.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner reads a short agreement for who promises what, and from rung 70 checks every citation and quotation in AI-assisted drafts against the original source.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 50 the learner competes in mock trial under the rules of evidence, and at rung 60 rewrites a memo after sharp critique until it meets a professor's or supervising lawyer's standard.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner declines to give a friend legal advice and points to real help, and at rung 50 flags every point that needs a lawyer's judgment instead of guessing.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [23-1011.00, 23-2011.00]
+workforce_entry:
+  rung: 50
+  roles: [legal assistant, paralegal]
+  basis:
+    method: rung-text
+    note: Rung 50 describes the core work of a new legal assistant or paralegal (organizing case files, building timelines and drafting routine documents under a lawyer's supervision) and places the entry-level paralegal certificate and exam there. Practising as a lawyer waits for the law degree and bar admission at rung 70.
+    sources: []
+scope: >
+  Law as a body of rules and as a profession: rules and fairness, how laws are
+  made, the courts, reading rules, agreements and contracts, evidence and
+  argument, rights and duties, civil discourse, legal research and writing,
+  supervised legal work as a legal assistant or paralegal, legal education,
+  the law license, practice, judging and legal scholarship. United States law
+  comes first, because this is a US-centred standard; learners elsewhere use
+  their own country's courts, legal education and admission rules at the same
+  rungs.
+  This ladder teaches about the law and never gives legal advice. No rung
+  asks the learner to advise anyone on a real legal problem before they are
+  licensed; a family with a real legal question goes to a licensed lawyer, a
+  legal aid office or the state bar's lawyer referral service. No can-do
+  favours a party, ideology or side of a contested legal question; mentors
+  judge reasoning, accuracy and conduct, never the side taken.
+  Neighbouring ladders: Civics and Government (how government works and how
+  citizens take part), Criminal Justice and Corrections (policing, courts and
+  corrections as a system and career), Debate and Rhetoric (competitive
+  argument), Mock Trial and Knowing Your Rights (skill ladders that count
+  toward this one).
+  Beyond 100 (a note, not a rung): a lifetime of judicial or scholarly
+  leadership, such as long service on a high court or founding a field of
+  legal study.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [civics-and-government]
+  feeds: [mock-trial, know-your-rights, civics-and-government, criminal-justice-and-corrections, debate-and-rhetoric]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Law merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/law/
+    note: About this rung (how laws and courts work, rights, a court visit or interview, careers in law). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Paralegal CORE Competency Exam (PCCE), CORE Registered Paralegal (CRP)
+    issuer: National Federation of Paralegal Associations (NFPA)
+    rung: 50
+    url: https://www.paralegals.org/page/pace-pcce
+    note: NFPA's exam for early-career and entry-level paralegals, with education and experience requirements; entry-level paralegal knowledge at rung 50. Not a law license. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Paralegal (CP)
+    issuer: NALA, The Paralegal Association
+    rung: 60
+    url: https://nala.org/certification/
+    note: The paralegal path at about rung 60; it does not license anyone to give legal advice. Proposal until the issuer or a maintainer confirms.
+  - credential: LSAT (score competitive for an ABA-approved law school)
+    issuer: Law School Admission Council (LSAC)
+    rung: 60
+    url: https://www.lsac.org/lsat
+    note: Reasoning and reading readiness for law school. Proposal until the issuer or a maintainer confirms.
+  - credential: Paralegal Advanced Competency Exam (PACE), Registered Paralegal
+    issuer: National Federation of Paralegal Associations (NFPA)
+    rung: 70
+    url: https://www.paralegals.org/page/pace-pcce
+    note: NFPA's exam for experienced paralegals with a full paralegal education and years of practice; equal in depth on its own path to rung 70, but not a law license. Proposal until the issuer or a maintainer confirms.
+  - credential: Juris Doctor (JD) from an ABA-approved law school
+    issuer: Accredited law schools (approval by the ABA Section of Legal Education and Admissions to the Bar)
+    rung: 70
+    url: https://www.americanbar.org/groups/legal_education/
+    note: Knowledge depth for rung 70; the rung also needs bar admission. Most states require a JD from an ABA-approved school to sit the bar exam; a few accept other routes, such as state-accredited schools or supervised study in a law office. Proposal until a maintainer confirms.
+  - credential: Multistate Professional Responsibility Examination (MPRE)
+    issuer: National Conference of Bar Examiners (NCBE)
+    rung: 70
+    url: https://www.ncbex.org/exams
+    note: The ethics exam nearly every US jurisdiction requires for admission. Proposal until the issuer or a maintainer confirms.
+  - credential: Bar exam passed and admission to a state bar (the state's own bar exam, the Uniform Bar Examination in most jurisdictions, or the NextGen bar exam where adopted)
+    issuer: Each jurisdiction's bar admission authority, most using NCBE exams
+    rung: 70
+    url: https://www.ncbex.org/exams
+    note: The base license, at the bottom of the 70 to 80 band for licensed fields; independent practice is rung 80. Jurisdictions are moving to the NextGen bar exam over several years. Proposal until a maintainer confirms.
+sources:
+  - title: Section of Legal Education and Admissions to the Bar
+    publisher: American Bar Association
+    url: https://www.americanbar.org/groups/legal_education/
+    used_for: rungs 70 to 100 (the JD from an ABA-approved school as the route to the license; legal education as the frame for 60 and 70); no wording reused
+  - title: Exams (MBE, MEE, MPT, UBE, MPRE, NextGen bar exam)
+    publisher: National Conference of Bar Examiners
+    url: https://www.ncbex.org/exams
+    used_for: rung 70 (bar exam and ethics exam as the base license; NextGen framed around the work of newly licensed lawyers)
+  - title: The LSAT
+    publisher: Law School Admission Council
+    url: https://www.lsac.org/lsat
+    used_for: rung 60 (law school admission test; argumentative writing)
+  - title: PACE and PCCE Information
+    publisher: National Federation of Paralegal Associations
+    url: https://www.paralegals.org/page/pace-pcce
+    used_for: rungs 50 (PCCE, CRP, for early-career and entry-level paralegals) and 70 (PACE, RP, for experienced paralegals)
+  - title: Certification
+    publisher: NALA, The Paralegal Association
+    url: https://nala.org/certification/
+    used_for: rung 60 (Certified Paralegal) and the paralegal path
+  - title: Law merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/law/
+    used_for: rungs 25 and 30 (mock trial, talking with people who work in law, law as a career)
+  - title: Street Law, Inc.
+    publisher: Street Law, Inc.
+    url: https://streetlaw.org/
+    used_for: rungs 25 to 50 (practical law and civic education for young people)
+  - title: iCivics
+    publisher: iCivics
+    url: https://www.icivics.org/
+    used_for: rungs 0 to 25 (nonpartisan games and lessons on rules, rights and courts)
+  - title: Courtroom and classroom visits (educational outreach)
+    publisher: Federal Judiciary (United States Courts)
+    url: https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/requesting-civics-education
+    used_for: rungs 20 and 30 (watching courts at work)
+license: CC-BY-4.0
