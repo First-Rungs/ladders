@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Independent Review: Growth strategy and Field of the week (#779)
+- PASS WITH FIXES (docs/reviews/field-of-the-week.md): inline links in the home section no longer break one per line; YouTube channel worded as not open yet; Connectors list ranked by accepted reviews; newsletter left to Jordan (Kit), FOR-JORDAN entry cut to one line on the YouTube channel. npm test 286/286.
+
 ## Sun 6 Dec 2026 — Job 23: Growth strategy and Field of the week (branch site/field-of-the-week)
 - docs/GROWTH.md (crowdsourcing experts field by field); home-page Field of the week from catalog/field-of-week.csv (first pick Writing, top of the needs ranking), tools/field-of-week.mjs, /contribute/connect/ (Connector how-to), YouTube feature form (/contribute/youtube/), tests/field-of-week.test.mjs. Built on site/needs-contributors (#770); merge #770 first. needs review: #779 (no reviewer subagent in this run). Web: none.
 
