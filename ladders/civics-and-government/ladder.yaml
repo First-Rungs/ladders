@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [11-1031.00, 19-3094.00, 23-1011.00, 11-9151.00, 27-3031.00, 19-3011.00]
+workforce_entry:
+  rung: 70
+  roles: ["legislative aide", "policy assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is entry-level public-service work at the level of a political science or public policy graduate, or an intern or junior staff member in a legislature or agency. The core work of a policy analyst or public administrator is rung 80."
 scope: >
   How government and public institutions work and how people take part in
   them: rules and laws, rights and responsibilities, the branches and levels

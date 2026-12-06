@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Occupational Outlook Handbook, May 2025 wages."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct0", "note": "Projected percent change in the number of jobs; the Handbook rounds to whole percents. Source: BLS Occupational Outlook Handbook and Employment Projections 2025–35 (released 27 Aug 2026)."},
+  {"id": "survival", "data": "survival.csv", "title": "Of every 1,000 new business establishments opened in 2013, how many were still operating each March", "format": "num", "note": "Private-sector establishments born in March 2013; BLS survival rates multiplied by 10. Source: BLS Business Employment Dynamics, The Economics Daily, 12 Jan 2024."}
+]

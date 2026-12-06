@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [47-2111.00, 49-9051.00, 47-2231.00, 49-2098.00, 47-4011.00, 49-9081.00]
+workforce_entry:
+  rung: 50
+  roles: ["apprentice electrician"]
+  basis:
+    method: rung-text
+    note: "Rung 50 holds the knowledge and hand skills of a strong pre-apprenticeship student ready to apply to an apprenticeship, which is where an electrical apprenticeship begins. Working as an early apprentice on real jobs is rung 60."
 scope: >
   Building wiring for homes and commercial buildings: electrical theory,
   safety, the National Electrical Code, plans, wiring methods, services and
