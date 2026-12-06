@@ -2,7 +2,8 @@
   "title": "Welcome to First Rungs: a short orientation",
   "voice": "af_heart",
   "page": "visitor.html",
-  "poster": "categories",
+  "poster": "ladders",
+  "poster_at": 2.2,
   "pronounce": {
     "can-dos": "can-do's"
   },
@@ -11,7 +12,7 @@
       "id": "hook",
       "lines": [
         "What was your child born to do?",
-        "First Rungs is the reference tool that parents and caregivers can use to explore early with our young ones."
+        "First Rungs is the reference tool parents and caregivers use to help a young person climb past the first rungs of a field before their first job."
       ]
     },
     {
@@ -19,14 +20,15 @@
       "lines": [
         "AI and robots are taking the first rungs of many careers.",
         "The work that is left rewards real mastery.",
-        "So young people explore many fields early, then commit to one and climb toward mastery."
+        "So young people should reach their first job already past the first rungs of the field they chose."
       ]
     },
     {
       "id": "categories",
       "lines": [
-        "The site is a library of ladders.",
-        "Each ladder describes what mastery takes in one field, and the ladders are grouped into categories, from the arts and athletics to technology and the trades.",
+        "The site is a library of ladders. Each ladder describes what mastery takes in one field.",
+        "The foundation ladders come first, like reading, writing and personal finance. Career pages draw on them.",
+        "Then the ladders are grouped into categories, from the arts and athletics to education, technology and the trades.",
         "Search by name, or browse a category."
       ]
     },
@@ -37,7 +39,7 @@
           "text": "A field ladder runs from 0, knowing nothing, to 100, master level.",
           "say": "A field ladder runs from zero, knowing nothing, to one hundred, master level."
         },
-        "Skill ladders are short tasters that count toward a field."
+        "Skill ladders are short ladders for one skill that count toward a field."
       ]
     },
     {
@@ -64,8 +66,7 @@
           "say": "Start with a field your child loves. Find a ladder at first rungs dot org."
         },
         {
-          "text": "Explore every field, master one.",
-          "say": "Explore every field. Master one."
+          "text": "Automation is taking out the first career rungs. Prepare your young ones early to go beyond them."
         }
       ]
     }

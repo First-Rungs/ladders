@@ -184,8 +184,8 @@ export const VOICE_BANNED = [
   { re: /\bsuper\b/, why: 'a hype word ("super")' },
   // The purpose (Jordan, 6 Dec 2026): young people start work already past the first rungs of the field they choose.
   // Never present sampling many fields, or the low rungs, as the goal. See brand/VOICE.md, "The purpose (ruled)".
-  { re: /\bClimb the first rungs early\b/i, why: 'the retired tagline (say "Past the first rungs before the first job.")' },
-  { re: /\bExplore every field\b/i, why: 'the retired descriptor (say "Choose a field. Climb past entry level.")' },
+  { re: /\bClimb the first rungs early\b/i, why: 'the retired tagline (say "Automation is taking out the first career rungs.")' },
+  { re: /\bExplore every field\b/i, why: 'the retired descriptor (say "Prepare your young ones early to go beyond them.")' },
   { re: /\b(?:explore|explores|exploring|try|trying|sample|sampling) (?:many|several|lots of|a lot of) fields\b/i, why: 'sampling many fields as the goal (the aim is to climb past the first rungs of one chosen field)' },
   { re: /\bexplore widely\b/i, why: 'sampling as the goal (say "choose a field early")' },
   { re: /\bExplore zone\b/, why: 'the retired zone name (rungs 0 to 50 are the Foundations zone)' },
@@ -208,8 +208,6 @@ export const VOICE_ALLOW = [
 export const VOICE_FILE_ALLOW = {
   'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: Patrol Family\b/g],
   'site/build.mjs': [/\bPatrol Family\b/g, /patrolfamily\.com/g],
-  // The narration of the videos as last rendered. The video re-cut with the new tagline and purpose lines removes these.
-  'docs/VIDEOS.md': [/explore many fields(?: early| on the lower rungs)/g, /Skill ladders are short tasters/g, /Explore every field[,.]? [Mm]aster one\./g],
 };
 export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
   let t = String(text ?? '')
@@ -223,7 +221,7 @@ export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
 // Copy outside ladders/ that speaks for First Rungs. brand/VOICE.md is exempt: it lists the words to avoid.
 export const VOICE_FILES = {
   prose: ['README.md', 'CONTRIBUTING.md', 'GOVERNANCE.md', 'CODE_OF_CONDUCT.md', 'docs/*.md', 'docs/dossiers/*.md', 'articles/*.md', 'templates/**', 'ladders/README.md', 'ladders/*/CHANGELOG.md'],
-  code: ['site/build.mjs', 'site/design-system.mjs', 'site/questionnaire.mjs', 'api/_forms.js', 'site/public/js/*.js', 'schema/*.json'],
+  code: ['site/build.mjs', 'site/careers.mjs', 'site/design-system.mjs', 'site/questionnaire.mjs', 'api/_forms.js', 'site/public/js/*.js', 'schema/*.json'],
 };
 function expand(repoRoot, pattern) {
   const parts = pattern.split('/');

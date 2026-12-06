@@ -5,6 +5,23 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 ## Replies to website contributors
 Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) post as written; (b) edit the wording; (c) don't reply.
 
+- **#563, review of User Experience Design (reviewer: Jordan Clive, i.e. you).** Draft: "Thank you for reviewing all 57 can-dos. We removed ux-design-70-heart-1 as you suggested (PR #625, version 2.0.0) and added a new heart can-do at rung 70 so every rung keeps head, hands and heart. Your idea of one UI/UX field ladder is now queue item 67 for a scope decision." Recommendation: (c) no reply, since the review is yours; PR #625 already says "Closes #563".
+
+## To send in your name
+
+- **Launch announcement (draft, not sent; Brand, 6 Dec 2026).** About 150 words, for a post or email from you once the repo is announced (the conduct@firstrungs.org mailbox under Money and accounts comes first). Counts are as of 6 Dec 2026; update them on the day you send. Options: (a) send as written; (b) edit the wording; (c) hold. Recommendation: (b), add one sentence in your own voice about why you started it.
+
+  > **First Rungs is open.**
+  >
+  > AI and robotics are taking over the entry-level work that used to be the first rungs of a career. I started First Rungs so that young people can climb past those rungs in the field they choose, and start work already past entry level.
+  >
+  > First Rungs is an open standard of capability ladders. Each field ladder runs from 0 (knows nothing) to 100 (master level), rung by rung, and points to the institutions that already set the bar in that field. Shorter skill ladders count toward a rung of a field. As of 6 Dec 2026 there are 509 ladders (201 field, 308 skill). Every one is a Draft until named experts in its field review it.
+  >
+  > A young person chooses a field, a mentor the family trusts confirms each rung, and the family keeps the record. The ladders are free to use under CC BY 4.0.
+  >
+  > If you are an expert in a field, please review its ladder: firstrungs.org/contribute/
+  >
+  > Jordan Clive
 
 ## Rulings
 
@@ -48,3 +65,4 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 
 ## Safety Gates
 - None open. Every held Safety Gate and ruling (274 items: this list and the batch files' "Held for Jordan" sections) was approved as recommended by Jordan on 6 Dec 2026; record in `ops/ratified/held-safety-gates-2026-12-06.csv`. Skiing/Snowboarding gates were ratified earlier with the ladders.
+- **Aviation Maintenance (draft, field ladder, branch ladder/aviation-maintenance): nine Safety Gate entries from rung 25 to 80.** Rungs 0 to 20 are hand tools and models only. Rung 25 (finer rung, first gate): a power drill and an air-driven rivet gun on aluminum practice panels, each first used beside a qualified instructor in a school, training or EAA chapter shop until the instructor has watched several sessions and signs off; eye and hearing protection, work clamped, the rivet gun never triggered off the work; while the learner is a minor, power tools at home only with a qualified adult present who knows the tool. Rung 35 (finer rung, second gate): first work on and around a real aircraft (removing panels, cleaning; fuel and vapour, fluids under pressure, solvents, batteries, stands and ladders) only on tasks a certificated mechanic or instructor assigns and watches before signing off; and wing walking during a supervised aircraft move under a person trained to direct it, never driving a tug or riding on the aircraft. Later single gates: corrosion-removal chemicals with ventilation and protective equipment set up by the instructor or mechanic (50); aircraft wheel and tyre assemblies and aircraft on jacks, following the manufacturer's data under a certificated mechanic (60); at 70, the tasks in the range of the FAA practical test (engine start and shutdown, fuel-system work, oxygen servicing, pressurized systems), done only as a certificated mechanic or instructor assigns, briefs, stands beside and signs off (gated after Independent Review rather than leaving engine starting out of the can-do), and helping at someone else's engine ground run in an assigned role such as fire guard; running engines, taxiing or towing only where the employer has trained and authorized the learner (80). Rungs 35 and 60 carry the federal and state youth-labor line (power-driven hoists and driving on the job; younger teens and power-driven machinery; jobs, not school shops), without ages. No rung teaches a maintenance procedure; upper rungs defer to the manufacturer's current data, FAA regulations and the person in charge. Question: approve these gates as written? Options: (a) approve as written; (b) also hold engine starting (70 hands-1) until rung 75, so a learner only helps at engine runs before holding the certificate, and the 70 gate covers fuel, oxygen and pressurized-system work only; (c) move riveting from the rung 25 gate to rung 30, so the first gate covers the drill alone. Recommendation: (a). Engine start and shutdown is part of the FAA practical test a test-ready learner must practise, and the 70 gate keeps a certificated mechanic or instructor beside them for it; riveting at 25 is what school and EAA chapter workshops already teach with the drill. (b) is the cautious choice if you prefer no engine starting before the license.
