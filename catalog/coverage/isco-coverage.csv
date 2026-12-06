@@ -1,0 +1,437 @@
+isco,title,esco_occupations,covered,planned,new,partial_only,status,top_ladders
+0110,Commissioned armed forces officers,12,0,12,0,0,uncovered,
+0210,Non-commissioned armed forces officers,4,0,4,0,0,uncovered,
+0310,"Armed forces occupations, other ranks",5,1,4,0,0,partly-covered,aviation-piloting
+1111,Legislators,7,0,7,0,0,uncovered,
+1112,Senior government officials,9,0,9,0,0,uncovered,
+1113,Traditional chiefs and heads of village,0,0,0,0,0,no-esco-occupations,
+1114,Senior officials of special-interest organisations,1,0,1,0,0,uncovered,
+1120,Managing directors and chief executives,6,1,4,1,0,partly-covered,animal-science;animal-training-and-care
+1211,Finance managers,5,5,0,0,0,covered,accounting;finance-and-investing
+1212,Human resource managers,6,0,6,0,0,uncovered,
+1213,Policy and planning managers,13,4,8,1,0,partly-covered,cybersecurity;project-management;leadership
+1219,Business services and administration managers not elsewhere classified,14,1,7,6,0,partly-covered,project-management;leadership
+1221,Sales and marketing managers,16,3,11,2,0,partly-covered,finance-and-investing;accounting;sales
+1222,Advertising and public relations managers,3,0,3,0,0,uncovered,
+1223,Research and development managers,12,0,10,2,0,uncovered,
+1311,Agricultural and forestry production managers,1,1,0,0,0,covered,forestry
+1312,Aquaculture and fisheries production managers,3,0,0,3,0,uncovered,
+1321,Manufacturing managers,21,0,7,14,0,uncovered,
+1322,Mining managers,4,0,4,0,0,uncovered,
+1323,Construction managers,3,0,3,0,0,uncovered,
+1324,"Supply, distribution and related managers",91,0,86,5,0,uncovered,
+1330,Information and communications technology service managers,13,1,10,2,0,partly-covered,project-management;leadership
+1341,Child care services managers,3,0,3,0,0,uncovered,
+1342,Health services managers,2,0,0,2,0,uncovered,
+1343,Aged care services managers,1,0,1,0,0,uncovered,
+1344,Social welfare managers,4,0,4,0,0,uncovered,
+1345,Education managers,11,0,11,0,0,uncovered,
+1346,Financial and insurance services branch managers,6,3,3,0,0,partly-covered,finance-and-investing;accounting
+1349,Professional services managers not elsewhere classified,24,2,16,6,0,partly-covered,archives-and-records;animal-training-and-care;animal-science
+1411,Hotel managers,3,0,3,0,0,uncovered,
+1412,Restaurant managers,1,0,1,0,0,uncovered,
+1420,Retail and wholesale trade managers,49,1,48,0,0,partly-covered,sales
+1431,"Sports, recreation and cultural centre managers",11,1,6,4,0,partly-covered,ecology-and-wildlife-biology;animal-science;animal-training-and-care
+1439,Services managers not elsewhere classified,8,0,4,4,0,uncovered,
+2111,Physicists and astronomers,3,3,0,0,0,covered,astronomy;physics
+2112,Meteorologists,5,5,0,0,0,covered,meteorology;physics;chemistry
+2113,Chemists,8,8,0,0,0,covered,chemistry;food-science
+2114,Geologists and geophysicists,13,9,4,0,0,partly-covered,earth-science-and-geology;environmental-science;chemistry
+2120,"Mathematicians, actuaries and statisticians",7,5,2,0,0,partly-covered,mathematics;data-science;game-development
+2131,"Biologists, botanists, zoologists and related professionals",19,12,4,3,0,partly-covered,biology;animal-science;botany-and-plant-science
+2132,"Farming, forestry and fisheries advisers",6,4,0,2,0,partly-covered,crop-farming;animal-science;forestry
+2133,Environmental protection professionals,15,13,1,1,0,partly-covered,environmental-science;conservation-and-natural-resources;earth-science-and-geology
+2141,Industrial and production engineers,15,1,10,4,0,partly-covered,mechanical-engineering;automotive-technology
+2142,Civil engineers,11,10,1,0,0,partly-covered,civil-engineering;earth-science-and-geology;mechanical-engineering
+2143,Environmental engineers,6,1,4,1,0,partly-covered,environmental-science
+2144,Mechanical engineers,26,18,6,2,0,partly-covered,mechanical-engineering;aerospace-engineering;automotive-technology
+2145,Chemical engineers,12,1,7,4,0,partly-covered,food-science
+2146,"Mining engineers, metallurgists and related professionals",13,0,13,0,0,uncovered,
+2149,Engineering professionals not elsewhere classified,41,8,29,4,0,partly-covered,mechanical-engineering;physics;robotics
+2151,Electrical engineers,10,8,2,0,0,partly-covered,electrical-engineering;physics;mechanical-engineering
+2152,Electronics engineers,17,6,10,1,0,partly-covered,electronics;electrical-engineering;aerospace-engineering
+2153,Telecommunications engineers,2,2,0,0,0,covered,it-and-networking;electrical-engineering
+2161,Building architects,2,1,1,0,0,partly-covered,architecture
+2162,Landscape architects,2,0,2,0,0,uncovered,
+2163,Product and garment designers,15,4,7,4,0,partly-covered,industrial-design;cabinetmaking-and-furniture;3d-fabrication
+2164,Town and traffic planners,5,0,0,5,0,uncovered,
+2165,Cartographers and surveyors,6,0,6,0,0,uncovered,
+2166,Graphic and multimedia designers,16,16,0,0,0,covered,animation;graphic-design;illustration
+2211,Generalist medical practitioners,1,1,0,0,0,covered,medicine
+2212,Specialist medical practitioners,1,1,0,0,0,covered,medicine
+2221,Nursing professionals,3,3,0,0,0,covered,nursing
+2222,Midwifery professionals,1,0,0,1,0,uncovered,
+2230,Traditional and complementary medicine professionals,5,0,0,5,0,uncovered,
+2240,Paramedical practitioners,0,0,0,0,0,no-esco-occupations,
+2250,Veterinarians,11,4,0,7,0,partly-covered,veterinary-medicine;biology
+2261,Dentists,4,3,0,1,0,partly-covered,dentistry
+2262,Pharmacists,6,0,6,0,0,uncovered,
+2263,Environmental and occupational health and hygiene professionals,5,5,0,0,0,covered,occupational-safety;emergency-management;food-science
+2264,Physiotherapists,2,0,2,0,0,uncovered,
+2265,Dieticians and nutritionists,2,2,0,0,0,covered,nutrition;food-science
+2266,Audiologists and speech therapists,2,0,1,1,0,uncovered,
+2267,Optometrists and ophthalmic opticians,2,0,0,2,0,uncovered,
+2269,Health professionals not elsewhere classified,23,0,18,5,0,uncovered,
+2310,University and higher education teachers,45,32,11,2,0,partly-covered,teaching;nursing;medicine
+2320,Vocational education teachers,25,11,9,5,0,partly-covered,teaching;crop-farming;electrical-trade
+2330,Secondary education teachers,19,16,3,0,0,partly-covered,teaching;physics;biology
+2341,Primary school teachers,2,2,0,0,0,covered,teaching;reading;mathematics
+2342,Early childhood educators,3,3,0,0,0,covered,early-childhood-and-childcare;teaching
+2351,Education methods specialists,4,0,0,4,0,uncovered,
+2352,Special needs teachers,8,2,0,6,0,partly-covered,teaching;reading
+2353,Other language teachers,2,2,0,0,0,covered,teaching;english-as-an-additional-language;american-sign-language
+2354,Other music teachers,1,1,0,0,0,covered,music-performance;teaching
+2355,Other arts teachers,6,4,0,2,0,partly-covered,teaching;dance;theater-acting
+2356,Information technology trainers,2,2,0,0,0,covered,it-and-networking;teaching
+2359,Teaching professionals not elsewhere classified,14,5,3,6,0,partly-covered,teaching;public-speaking;debate-and-rhetoric
+2411,Accountants,13,11,2,0,0,partly-covered,accounting;finance-and-investing
+2412,Financial and investment advisers,16,12,4,0,0,partly-covered,finance-and-investing;personal-finance;accounting
+2413,Financial analysts,6,5,1,0,0,partly-covered,finance-and-investing;accounting
+2421,Management and organisation analysts,8,1,7,0,0,partly-covered,data-science
+2422,Policy administration professionals,33,4,28,1,0,partly-covered,civics-and-government
+2423,Personnel and careers professionals,7,0,7,0,0,uncovered,
+2424,Training and staff development professionals,2,1,1,0,0,partly-covered,teaching
+2431,Advertising and marketing professionals,21,4,17,0,0,partly-covered,sales;writing;creative-writing
+2432,Public relations professionals,11,6,5,0,0,partly-covered,civics-and-government;public-speaking;sales
+2433,Technical and medical sales professionals (excluding ICT),13,11,2,0,0,partly-covered,sales
+2434,Information and communications technology sales professionals,4,4,0,0,0,covered,sales;computer-science
+2511,Systems analysts,21,21,0,0,0,covered,software-development;computer-science;it-and-networking
+2512,Software developers,10,10,0,0,0,covered,software-development;it-and-networking;web-development
+2513,Web and multimedia developers,5,4,1,0,0,partly-covered,web-development;game-development;ux-design
+2514,Applications programmers,7,6,1,0,0,partly-covered,software-development;cybersecurity;it-and-networking
+2519,Software and applications developers and analysts not elsewhere classified,12,12,0,0,0,covered,software-development;it-and-networking;cybersecurity
+2521,Database designers and administrators,5,5,0,0,0,covered,software-development;data-science
+2522,Systems administrators,3,3,0,0,0,covered,it-and-networking
+2523,Computer network professionals,3,3,0,0,0,covered,it-and-networking
+2529,Database and network professionals not elsewhere classified,9,8,1,0,0,partly-covered,cybersecurity;electronics;artificial-intelligence
+2611,Lawyers,3,0,3,0,0,uncovered,
+2612,Judges,2,0,2,0,0,uncovered,
+2619,Legal professionals not elsewhere classified,12,1,11,0,0,partly-covered,civics-and-government
+2621,Archivists and curators,9,8,1,0,0,partly-covered,museum-curation;archives-and-records;animal-science
+2622,Librarians and related information professionals,2,1,1,0,0,partly-covered,archives-and-records
+2631,Economists,6,6,0,0,0,covered,economics;accounting
+2632,"Sociologists, anthropologists and related professionals",10,2,6,2,0,partly-covered,archaeology;psychology
+2633,"Philosophers, historians and political scientists",4,3,1,0,0,partly-covered,history;family-history;civics-and-government
+2634,Psychologists,6,5,1,0,0,partly-covered,psychology
+2635,Social work and counselling professionals,36,0,36,0,0,uncovered,
+2636,Religious professionals,4,0,4,0,0,uncovered,
+2641,Authors and related writers,9,6,3,0,0,partly-covered,creative-writing;writing;literature
+2642,Journalists,18,13,5,0,0,partly-covered,journalism;writing;digital-content-creation
+2643,"Translators, interpreters and other linguists",9,0,9,0,0,uncovered,
+2651,Visual artists,11,7,4,0,0,partly-covered,drawing-and-painting;illustration;animation
+2652,"Musicians, singers and composers",10,8,0,2,0,partly-covered,music-performance;music-composition;voice-singing
+2653,Dancers and choreographers,4,4,0,0,0,covered,dance;piano
+2654,"Film, stage and related directors and producers",17,15,1,1,0,partly-covered,filmmaking;technical-theater;audio-production
+2655,Actors,2,2,0,0,0,covered,theater-acting;voice-singing
+2656,"Announcers on radio, television and other media",3,2,1,0,0,partly-covered,broadcasting-and-podcasting;journalism;public-speaking
+2659,Creative and performing artists not elsewhere classified,9,3,1,5,0,partly-covered,theater-acting;dance;technical-theater
+3111,Chemical and physical science technicians,14,7,6,1,0,partly-covered,chemistry;earth-science-and-geology;physics
+3112,Civil engineering technicians,24,7,14,3,0,partly-covered,civil-engineering;occupational-safety;plumbing
+3113,Electrical engineering technicians,6,1,5,0,0,partly-covered,electrical-engineering;electrical-trade
+3114,Electronics engineering technicians,11,3,8,0,0,partly-covered,electronics;electrical-engineering
+3115,Mechanical engineering technicians,25,7,17,1,0,partly-covered,automotive-technology;mechanical-engineering;aerospace-engineering
+3116,Chemical engineering technicians,5,2,2,1,0,partly-covered,chemistry
+3117,Mining and metallurgical technicians,5,1,3,1,0,partly-covered,earth-science-and-geology;civil-engineering
+3118,Draughtspersons,17,16,1,0,0,partly-covered,cad-and-drafting;electrical-engineering;electronics
+3119,Physical and engineering science technicians not elsewhere classified,26,3,13,10,0,partly-covered,mechanical-engineering;industrial-design;robotics
+3121,Mining supervisors,2,0,2,0,0,uncovered,
+3122,Manufacturing supervisors,29,0,21,8,0,uncovered,
+3123,Construction supervisors,28,3,25,0,0,partly-covered,electrical-trade;plumbing;carpentry
+3131,Power production plant operators,12,0,5,7,0,uncovered,
+3132,Incinerator and water treatment plant operators,7,0,0,7,0,uncovered,
+3133,Chemical processing plant controllers,6,0,2,4,0,uncovered,
+3134,Petroleum and natural gas refining plant operators,5,0,0,5,0,uncovered,
+3135,Metal production process controllers,1,0,0,1,0,uncovered,
+3139,Process control technicians not elsewhere classified,4,1,2,1,0,partly-covered,robotics
+3141,Life science technicians (excluding medical),7,6,1,0,0,partly-covered,biology;chemistry;botany-and-plant-science
+3142,Agricultural technicians,4,2,0,2,0,partly-covered,crop-farming;livestock-and-ranching;horticulture-and-gardening
+3143,Forestry technicians,1,1,0,0,0,covered,forestry
+3151,Ships’ engineers,4,0,3,1,0,uncovered,
+3152,Ships' deck officers and pilots,6,6,0,0,0,covered,seamanship-and-boating;sailing
+3153,Aircraft pilots and related associate professionals,11,10,1,0,0,partly-covered,aviation-piloting;teaching;seamanship-and-boating
+3154,Air traffic controllers,6,0,1,5,0,uncovered,
+3155,Air traffic safety electronics technicians,1,0,0,1,0,uncovered,
+3211,Medical imaging and therapeutic equipment technicians,2,0,1,1,0,uncovered,
+3212,Medical and pathology laboratory technicians,1,0,1,0,0,uncovered,
+3213,Pharmaceutical technicians and assistants,2,0,2,0,0,uncovered,
+3214,Medical and dental prosthetic technicians,2,0,1,1,0,uncovered,
+3221,Nursing associate professionals,0,0,0,0,0,no-esco-occupations,
+3222,Midwifery associate professionals,1,1,0,0,0,covered,nursing
+3230,Traditional and complementary medicine associate professionals,1,0,0,1,0,uncovered,
+3240,Veterinary technicians and assistants,6,4,0,2,0,partly-covered,veterinary-medicine;animal-science;nursing
+3251,Dental assistants and therapists,1,1,0,0,0,covered,dentistry
+3252,Medical records and health information technicians,5,0,1,4,0,uncovered,
+3253,Community health workers,2,1,1,0,0,partly-covered,emergency-medical-services;teaching
+3254,Dispensing opticians,2,0,0,2,0,uncovered,
+3255,Physiotherapy technicians and assistants,4,0,1,3,0,uncovered,
+3256,Medical assistants,1,0,1,0,0,uncovered,
+3257,Environmental and occupational health inspectors and associates,10,2,1,7,0,partly-covered,occupational-safety
+3258,Ambulance workers,2,2,0,0,0,covered,emergency-medical-services
+3259,Health associate professionals not elsewhere classified,7,1,4,2,0,partly-covered,nutrition
+3311,Securities and finance dealers and brokers,13,13,0,0,0,covered,finance-and-investing
+3312,Credit and loans officers,9,8,1,0,0,partly-covered,finance-and-investing;accounting
+3313,Accounting associate professionals,3,2,1,0,0,partly-covered,accounting
+3314,"Statistical, mathematical and related associate professionals",2,1,1,0,0,partly-covered,data-science;mathematics
+3315,Valuers and loss assessors,8,0,8,0,0,uncovered,
+3321,Insurance representatives,4,0,4,0,0,uncovered,
+3322,Commercial sales representatives,3,3,0,0,0,covered,sales
+3323,Buyers,9,1,8,0,0,partly-covered,sales
+3324,Trade brokers,41,37,3,1,0,partly-covered,sales;entrepreneurship;finance-and-investing
+3331,Clearing and forwarding agents,40,0,40,0,0,uncovered,
+3332,Conference and event planners,5,0,5,0,0,uncovered,
+3333,Employment agents and contractors,1,0,1,0,0,uncovered,
+3334,Real estate agents and property managers,8,0,8,0,0,uncovered,
+3339,Business services agents not elsewhere classified,8,1,5,2,0,partly-covered,sales
+3341,Office supervisors,7,0,7,0,0,uncovered,
+3342,Legal secretaries,2,0,2,0,0,uncovered,
+3343,Administrative and executive secretaries,12,0,10,2,0,uncovered,
+3344,Medical secretaries,3,0,2,1,0,uncovered,
+3351,Customs and border inspectors,3,0,2,1,0,uncovered,
+3352,Government tax and excise officials,2,0,2,0,0,uncovered,
+3353,Government social benefits officials,3,0,3,0,0,uncovered,
+3354,Government licensing officials,3,0,3,0,0,uncovered,
+3355,Police inspectors and detectives,3,0,3,0,0,uncovered,
+3359,Regulatory government associate professionals not elsewhere classified,8,0,5,3,0,uncovered,
+3411,Legal and related associate professionals,10,0,10,0,0,uncovered,
+3412,Social work associate professionals,18,4,14,0,0,partly-covered,nursing
+3413,Religious associate professionals,2,0,2,0,0,uncovered,
+3421,Athletes and sports players,1,0,1,0,0,uncovered,
+3422,"Sports coaches, instructors and officials",13,7,6,0,0,partly-covered,aquatics;soccer;martial-arts
+3423,Fitness and recreation instructors and program leaders,14,12,1,1,0,partly-covered,outdoor-leadership-and-guiding;wilderness-skills;fitness-and-strength
+3431,Photographers,2,2,0,0,0,covered,photography
+3432,Interior designers and decorators,8,4,4,0,0,partly-covered,technical-theater;3d-fabrication;carpentry
+3433,"Gallery, museum and library technicians",3,1,1,1,0,partly-covered,museum-curation
+3434,Chefs,5,5,0,0,0,covered,culinary-arts;baking-and-pastry
+3435,Other artistic and cultural associate professionals,32,21,5,6,0,partly-covered,technical-theater;heritage-crafts;filmmaking
+3511,Information and communications technology operations technicians,1,1,0,0,0,covered,it-and-networking
+3512,Information and communications technology user support technicians,4,4,0,0,0,covered,it-and-networking;cybersecurity
+3513,Computer network and systems technicians,2,2,0,0,0,covered,it-and-networking
+3514,Web technicians,1,1,0,0,0,covered,web-development
+3521,Broadcasting and audiovisual technicians,13,13,0,0,0,covered,audio-production;technical-theater;filmmaking
+3522,Telecommunications engineering technicians,1,0,0,1,0,uncovered,
+4110,General office clerks,2,0,2,0,0,uncovered,
+4120,Secretaries (general),1,0,1,0,0,uncovered,
+4131,Typists and word processing operators,1,0,1,0,0,uncovered,
+4132,Data entry clerks,1,0,1,0,0,uncovered,
+4211,Bank tellers and related clerks,2,0,1,1,0,uncovered,
+4212,"Bookmakers, croupiers and related gaming workers",9,0,0,9,0,uncovered,
+4213,Pawnbrokers and money-lenders,1,1,0,0,0,covered,finance-and-investing
+4214,Debt-collectors and related workers,2,1,1,0,0,partly-covered,finance-and-investing;sales
+4221,Travel consultants and clerks,9,0,1,8,0,uncovered,
+4222,Contact centre information clerks,2,0,2,0,0,uncovered,
+4223,Telephone switchboard operators,2,0,1,1,0,uncovered,
+4224,Hotel receptionists,3,0,2,1,0,uncovered,
+4225,Enquiry clerks,1,0,1,0,0,uncovered,
+4226,Receptionists (general),3,0,3,0,0,uncovered,
+4227,Survey and market research interviewers,2,0,2,0,0,uncovered,
+4229,Client information workers not elsewhere classified,1,0,1,0,0,uncovered,
+4311,Accounting and bookkeeping clerks,2,1,1,0,0,partly-covered,accounting
+4312,"Statistical, finance and insurance clerks",8,5,3,0,0,partly-covered,finance-and-investing;accounting
+4313,Payroll clerks,1,1,0,0,0,covered,accounting
+4321,Stock clerks,6,0,6,0,0,uncovered,
+4322,Production clerks,1,0,1,0,0,uncovered,
+4323,Transport clerks,21,0,7,14,0,uncovered,
+4411,Library clerks,1,0,1,0,0,uncovered,
+4412,Mail carriers and sorting clerks,2,0,0,2,0,uncovered,
+4413,"Coding, proof-reading and related clerks",1,0,1,0,0,uncovered,
+4414,Scribes and related workers,0,0,0,0,0,no-esco-occupations,
+4415,Filing and copying clerks,1,0,1,0,0,uncovered,
+4416,Personnel clerks,1,0,1,0,0,uncovered,
+4419,Clerical support workers not elsewhere classified,2,0,2,0,0,uncovered,
+5111,Travel attendants and travel stewards,5,0,0,5,0,uncovered,
+5112,Transport conductors,4,0,0,4,0,uncovered,
+5113,Travel guides,4,1,0,3,0,partly-covered,outdoor-leadership-and-guiding;ecology-and-wildlife-biology;conservation-and-natural-resources
+5120,Cooks,5,5,0,0,0,covered,culinary-arts;nutrition
+5131,Waiters,7,0,0,7,0,uncovered,
+5132,Bartenders,3,0,0,3,0,uncovered,
+5141,Hairdressers,5,0,5,0,0,uncovered,
+5142,Beauticians and related workers,12,1,10,1,0,partly-covered,nutrition
+5151,"Cleaning and housekeeping supervisors in offices, hotels and other establishments",2,0,2,0,0,uncovered,
+5152,Domestic housekeepers,3,0,1,2,0,uncovered,
+5153,Building caretakers,3,0,1,2,0,uncovered,
+5161,"Astrologers, fortune-tellers and related workers",4,0,4,0,0,uncovered,
+5162,Companions and valets,1,0,0,1,0,uncovered,
+5163,Undertakers and embalmers,4,0,0,4,0,uncovered,
+5164,Pet groomers and animal care workers,15,15,0,0,0,covered,animal-training-and-care;animal-science;equestrian
+5165,Driving instructors,6,0,0,6,0,uncovered,
+5169,Personal services workers not elsewhere classified,3,0,0,3,0,uncovered,
+5211,Stall and market salespersons,1,1,0,0,0,covered,sales
+5212,Street food salespersons,1,0,0,1,0,uncovered,
+5221,Shop keepers,1,1,0,0,0,covered,entrepreneurship;sales
+5222,Shop supervisors,2,0,2,0,0,uncovered,
+5223,Shop sales assistants,44,43,1,0,0,partly-covered,sales
+5230,Cashiers and ticket clerks,3,0,3,0,0,uncovered,
+5241,Fashion and other models,2,0,0,2,0,uncovered,
+5242,Sales demonstrators,1,1,0,0,0,covered,sales
+5243,Door to door salespersons,1,1,0,0,0,covered,sales
+5244,Contact centre salespersons,1,0,1,0,0,uncovered,
+5245,Service station attendants,1,1,0,0,0,covered,sales
+5246,Food service counter attendants,3,0,0,3,0,uncovered,
+5249,Sales workers not elsewhere classified,14,4,10,0,0,partly-covered,sales
+5311,Child care workers,6,5,0,1,0,partly-covered,early-childhood-and-childcare
+5312,Teachers’ aides,5,4,1,0,0,partly-covered,early-childhood-and-childcare;teaching
+5321,Health care assistants,2,2,0,0,0,covered,nursing
+5322,Home-based personal care workers,1,1,0,0,0,covered,nursing
+5329,Personal care workers in health services not elsewhere classified,3,0,2,1,0,uncovered,
+5411,Fire-fighters,5,0,4,1,0,uncovered,
+5412,Police officers,1,0,1,0,0,uncovered,
+5413,Prison guards,2,0,2,0,0,uncovered,
+5414,Security guards,10,0,0,10,0,uncovered,
+5419,Protective services workers not elsewhere classified,10,2,5,3,0,partly-covered,emergency-management;emergency-medical-services;aquatics
+6111,Field crop and vegetable growers,1,1,0,0,0,covered,crop-farming
+6112,Tree and shrub crop growers,7,4,0,3,0,partly-covered,crop-farming;horticulture-and-gardening;forestry
+6113,"Gardeners, horticultural and nursery growers",6,6,0,0,0,covered,horticulture-and-gardening;forestry
+6114,Mixed crop growers,1,1,0,0,0,covered,crop-farming
+6121,Livestock and dairy producers,6,6,0,0,0,covered,livestock-and-ranching;animal-science;equestrian
+6122,Poultry producers,2,2,0,0,0,covered,livestock-and-ranching;animal-science
+6123,Apiarists and sericulturists,1,0,0,1,0,uncovered,
+6129,Animal producers not elsewhere classified,1,1,0,0,0,covered,livestock-and-ranching;animal-science
+6130,Mixed crop and animal producers,2,2,0,0,0,covered,livestock-and-ranching;crop-farming
+6210,Forestry and related workers,1,1,0,0,0,covered,forestry;conservation-and-natural-resources
+6221,Aquaculture workers,11,0,0,11,0,uncovered,
+6222,Inland and coastal waters fishery workers,1,0,0,1,0,uncovered,
+6223,Deep-sea fishery workers,3,1,0,2,0,partly-covered,seamanship-and-boating;fishing-and-angling
+6224,Hunters and trappers,1,0,0,1,0,uncovered,
+6310,Subsistence crop farmers,0,0,0,0,0,no-esco-occupations,
+6320,Subsistence livestock farmers,0,0,0,0,0,no-esco-occupations,
+6330,Subsistence mixed crop and livestock farmers,0,0,0,0,0,no-esco-occupations,
+6340,"Subsistence fishers, hunters, trappers and gatherers",0,0,0,0,0,no-esco-occupations,
+7111,House builders,1,1,0,0,0,covered,carpentry
+7112,Bricklayers and related workers,1,0,1,0,0,uncovered,
+7113,"Stonemasons, stone cutters, splitters and carvers",2,0,2,0,0,uncovered,
+7114,"Concrete placers, concrete finishers and related workers",2,0,2,0,0,uncovered,
+7115,Carpenters and joiners,7,6,1,0,0,partly-covered,carpentry;cabinetmaking-and-furniture
+7119,Building frame and related trades workers not elsewhere classified,5,1,0,4,0,partly-covered,carpentry
+7121,Roofers,1,0,1,0,0,uncovered,
+7122,Floor layers and tile setters,4,0,1,3,0,uncovered,
+7123,Plasterers,2,0,2,0,0,uncovered,
+7124,Insulation workers,1,0,0,1,0,uncovered,
+7125,Glaziers,2,0,2,0,0,uncovered,
+7126,Plumbers and pipe fitters,14,5,2,7,0,partly-covered,plumbing;landscaping;horticulture-and-gardening
+7127,Air conditioning and refrigeration mechanics,1,0,1,0,0,uncovered,
+7131,Painters and related workers,3,0,3,0,0,uncovered,
+7132,Spray painters and varnishers,3,0,3,0,0,uncovered,
+7133,Building structure cleaners,5,0,0,5,0,uncovered,
+7211,Metal moulders and coremakers,4,0,1,3,0,uncovered,
+7212,Welders and flamecutters,8,8,0,0,0,covered,welding;electronics
+7213,Sheet-metal workers,4,0,4,0,0,uncovered,
+7214,Structural-metal preparers and erectors,4,0,2,2,0,uncovered,
+7215,Riggers and cable splicers,7,1,0,6,0,partly-covered,technical-theater
+7221,"Blacksmiths, hammersmiths and forging press workers",5,0,2,3,0,uncovered,
+7222,Toolmakers and related workers,5,0,3,2,0,uncovered,
+7223,Metal working machine tool setters and operators,34,2,30,2,0,partly-covered,welding;3d-fabrication
+7224,"Metal polishers, wheel grinders and tool sharpeners",2,0,2,0,0,uncovered,
+7231,Motor vehicle mechanics and repairers,10,8,2,0,0,partly-covered,automotive-technology
+7232,Aircraft engine mechanics and repairers,5,0,5,0,0,uncovered,
+7233,Agricultural and industrial machinery mechanics and repairers,17,0,17,0,0,uncovered,
+7234,Bicycle and related repairers,1,1,0,0,0,covered,bicycle-mechanics
+7311,Precision-instrument makers and repairers,6,0,0,6,0,uncovered,
+7312,Musical instrument makers and tuners,13,0,13,0,0,uncovered,
+7313,Jewellery and precious-metal workers,10,0,10,0,0,uncovered,
+7314,Potters and related workers,3,2,1,0,0,partly-covered,ceramics
+7315,"Glass makers, cutters, grinders and finishers",2,0,2,0,0,uncovered,
+7316,"Sign writers, decorative painters, engravers and etchers",8,2,5,1,0,partly-covered,ceramics
+7317,"Handicraft workers in wood, basketry and related materials",6,6,0,0,0,covered,heritage-crafts
+7318,"Handicraft workers in textile, leather and related materials",6,5,1,0,0,partly-covered,fiber-arts
+7319,Handicraft workers not elsewhere classified,2,1,0,1,0,partly-covered,heritage-crafts
+7321,Pre-press technicians,7,0,7,0,0,uncovered,
+7322,Printers,10,0,9,1,0,uncovered,
+7323,Print finishing and binding workers,4,0,4,0,0,uncovered,
+7411,Building and related electricians,7,5,2,0,0,partly-covered,electrical-trade
+7412,Electrical mechanics and fitters,13,6,3,4,0,partly-covered,electrical-trade;automotive-technology
+7413,Electrical line installers and repairers,4,1,3,0,0,partly-covered,electrical-trade
+7421,Electronics mechanics and servicers,9,6,3,0,0,partly-covered,electronics;electrical-trade;automotive-technology
+7422,Information and communications technology installers and servicers,9,3,0,6,0,partly-covered,electronics;it-and-networking
+7511,"Butchers, fishmongers and related food preparers",10,0,10,0,0,uncovered,
+7512,"Bakers, pastry-cooks and confectionery makers",5,5,0,0,0,covered,baking-and-pastry;culinary-arts
+7513,Dairy-products makers,2,0,0,2,0,uncovered,
+7514,"Fruit, vegetable and related preservers",2,0,0,2,0,uncovered,
+7515,Food and beverage tasters and graders,5,0,0,5,0,uncovered,
+7516,Tobacco preparers and tobacco products makers,3,0,0,3,0,uncovered,
+7521,Wood treaters,2,0,0,2,0,uncovered,
+7522,Cabinet-makers and related workers,6,6,0,0,0,covered,cabinetmaking-and-furniture;heritage-crafts
+7523,Woodworking-machine tool setters and operators,6,1,0,5,0,partly-covered,cabinetmaking-and-furniture
+7531,"Tailors, dressmakers, furriers and hatters",6,4,1,1,0,partly-covered,tailoring-and-sewing
+7532,Garment and related pattern-makers and cutters,7,4,3,0,0,partly-covered,tailoring-and-sewing
+7533,"Sewing, embroidery and related workers",5,4,0,1,0,partly-covered,tailoring-and-sewing;fiber-arts
+7534,Upholsterers and related workers,7,0,7,0,0,uncovered,
+7535,"Pelt dressers, tanners and fellmongers",2,0,0,2,0,uncovered,
+7536,Shoemakers and related workers,13,0,9,4,0,uncovered,
+7541,Underwater divers,3,0,3,0,0,uncovered,
+7542,Shotfirers and blasters,1,0,0,1,0,uncovered,
+7543,Product graders and testers (excluding foods and beverages),28,1,7,20,0,partly-covered,electronics
+7544,Fumigators and other pest and weed controllers,2,1,0,1,0,partly-covered,crop-farming
+7549,Craft and related workers not elsewhere classified,0,0,0,0,0,no-esco-occupations,
+8111,Miners and quarriers,5,0,3,2,0,uncovered,
+8112,Mineral and stone processing plant operators,4,0,2,2,0,uncovered,
+8113,Well drillers and borers and related workers,9,0,1,8,0,uncovered,
+8114,"Cement, stone and other mineral products machine operators",8,0,7,1,0,uncovered,
+8121,Metal processing plant operators,7,0,0,7,0,uncovered,
+8122,"Metal finishing, plating and coating machine operators",12,0,5,7,0,uncovered,
+8131,Chemical products plant and machine operators,30,0,0,30,0,uncovered,
+8132,Photographic products machine operators,2,2,0,0,0,covered,photography
+8141,Rubber products machine operators,12,0,0,12,0,uncovered,
+8142,Plastic products machine operators,15,0,4,11,0,uncovered,
+8143,Paper products machine operators,8,0,0,8,0,uncovered,
+8151,"Fibre preparing, spinning and winding machine operators",7,0,0,7,0,uncovered,
+8152,Weaving and knitting machine operators,8,0,0,8,0,uncovered,
+8153,Sewing machine operators,6,5,0,1,0,partly-covered,tailoring-and-sewing
+8154,"Bleaching, dyeing and fabric cleaning machine operators",4,0,0,4,0,uncovered,
+8155,Fur and leather preparing machine operators,3,0,0,3,0,uncovered,
+8156,Shoemaking and related machine operators,11,0,0,11,0,uncovered,
+8157,Laundry machine operators,3,0,0,3,0,uncovered,
+8159,"Textile, fur and leather products machine operators not elsewhere classified",8,1,0,7,0,partly-covered,tailoring-and-sewing
+8160,Food and related products machine operators,55,1,1,53,0,partly-covered,baking-and-pastry
+8171,Pulp and papermaking plant operators,8,0,0,8,0,uncovered,
+8172,Wood processing plant operators,11,0,0,11,0,uncovered,
+8181,Glass and ceramics plant operators,12,0,2,10,0,uncovered,
+8182,Steam engine and boiler operators,2,0,0,2,0,uncovered,
+8183,"Packing, bottling and labelling machine operators",7,0,0,7,0,uncovered,
+8189,Stationary plant and machine operators not elsewhere classified,2,0,0,2,0,uncovered,
+8211,Mechanical machinery assemblers,11,0,11,0,0,uncovered,
+8212,Electrical and electronic equipment assemblers,14,4,10,0,0,partly-covered,electronics
+8219,Assemblers not elsewhere classified,11,0,6,5,0,uncovered,
+8311,Locomotive engine drivers,1,0,0,1,0,uncovered,
+8312,"Railway brake, signal and switch operators",5,0,0,5,0,uncovered,
+8321,Motorcycle drivers,1,0,0,1,0,uncovered,
+8322,"Car, taxi and van drivers",7,0,0,7,0,uncovered,
+8331,Bus and tram drivers,3,0,0,3,0,uncovered,
+8332,Heavy truck and lorry drivers,9,0,1,8,0,uncovered,
+8341,Mobile farm and forestry plant operators,3,0,2,1,0,uncovered,
+8342,Earthmoving and related plant operators,10,0,10,0,0,uncovered,
+8343,"Crane, hoist and related plant operators",5,0,4,1,0,uncovered,
+8344,Lifting truck operators,1,0,1,0,0,uncovered,
+8350,Ships’ deck crews and related workers,7,6,1,0,0,partly-covered,seamanship-and-boating;fishing-and-angling
+9111,Domestic cleaners and helpers,1,0,0,1,0,uncovered,
+9112,"Cleaners and helpers in offices, hotels and other establishments",6,0,0,6,0,uncovered,
+9121,Hand launderers and pressers,2,0,0,2,0,uncovered,
+9122,Vehicle cleaners,1,0,0,1,0,uncovered,
+9123,Window cleaners,1,0,0,1,0,uncovered,
+9129,Other cleaning workers,4,1,0,3,0,partly-covered,aquatics
+9211,Crop farm labourers,2,2,0,0,0,covered,crop-farming;horticulture-and-gardening
+9212,Livestock farm labourers,4,4,0,0,0,covered,livestock-and-ranching;equestrian
+9213,Mixed crop and livestock farm labourers,1,1,0,0,0,covered,crop-farming
+9214,Garden and horticultural labourers,2,2,0,0,0,covered,horticulture-and-gardening
+9215,Forestry labourers,1,1,0,0,0,covered,forestry
+9216,Fishery and aquaculture labourers,4,0,0,4,0,uncovered,
+9311,Mining and quarrying labourers,1,0,0,1,0,uncovered,
+9312,Civil engineering labourers,7,0,0,7,0,uncovered,
+9313,Building construction labourers,1,0,0,1,0,uncovered,
+9321,Hand packers,2,0,0,2,0,uncovered,
+9329,Manufacturing labourers not elsewhere classified,2,0,1,1,0,uncovered,
+9331,Hand and pedal vehicle drivers,1,0,0,1,0,uncovered,
+9332,Drivers of animal-drawn vehicles and machinery,1,1,0,0,0,covered,equestrian
+9333,Freight handlers,9,0,6,3,0,uncovered,
+9334,Shelf fillers,1,0,1,0,0,uncovered,
+9411,Fast food preparers,2,1,0,1,0,partly-covered,culinary-arts
+9412,Kitchen helpers,2,1,0,1,0,partly-covered,culinary-arts
+9510,Street and related service workers,1,0,1,0,0,uncovered,
+9520,Street vendors (excluding food),1,0,1,0,0,uncovered,
+9611,Garbage and recycling collectors,1,0,0,1,0,uncovered,
+9612,Refuse sorters,2,0,0,2,0,uncovered,
+9613,Sweepers and related labourers,1,0,0,1,0,uncovered,
+9621,"Messengers, package deliverers and luggage porters",2,0,2,0,0,uncovered,
+9622,Odd job persons,1,0,0,1,0,uncovered,
+9623,Meter readers and vending-machine collectors,2,0,1,1,0,uncovered,
+9624,Water and firewood collectors,0,0,0,0,0,no-esco-occupations,
+9629,Elementary workers not elsewhere classified,7,0,2,5,0,uncovered,

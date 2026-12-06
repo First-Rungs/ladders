@@ -217,7 +217,7 @@ form.search{margin:0 0 var(--space-4);max-width:var(--max-width-prose)}form.sear
 
 /* icons and shared bits */
 svg.ui{display:inline-block;flex-shrink:0;vertical-align:middle;color:var(--ink-icon)}
-.vh{position:absolute!important;width:var(--border-hairline);height:var(--border-hairline);padding:0;margin:calc(var(--border-hairline) * -1);overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.vh{position:absolute!important;top:0;left:0;width:var(--border-hairline);height:var(--border-hairline);padding:0;margin:calc(var(--border-hairline) * -1);overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}input.vh{top:auto;left:auto}
 .kchip{display:inline-flex;align-items:center;gap:var(--space-1-5);font-size:var(--kind-chip-font-size);font-weight:var(--font-weight-bold);line-height:var(--font-line-height-snug);color:var(--kind-chip-text);background:var(--kind-chip-bg);border:var(--border-hairline) solid var(--kind-chip-border);border-radius:var(--kind-chip-radius);padding:var(--space-0-5) var(--space-2-5) var(--space-0-5) var(--space-1-5);text-decoration:none;white-space:nowrap}
 a.kchip:hover{border-color:var(--accent);color:var(--kind-chip-text)}
 .kchip.field{background:var(--kind-chip-field-bg);border-color:var(--kind-chip-field-border)}
@@ -406,7 +406,7 @@ pre.code code{font-size:inherit}
 .insttable .muted{color:var(--text-muted)}.insttable tbody tr:hover{background:var(--surface)}
 .sortbtn{font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:center;gap:var(--space-1)}
 .sortbtn::after{content:"\2195";opacity:.5}[aria-sort=ascending] .sortbtn::after{content:"\2191";opacity:1}[aria-sort=descending] .sortbtn::after{content:"\2193";opacity:1}
-.sortbtn:focus-visible{outline:var(--border-thick) solid var(--border-focus);outline-offset:var(--space-0-5)}
+
 .lads details summary{cursor:pointer;color:var(--link);list-style:revert}.lads ul{margin:var(--space-1) 0 0;padding-left:var(--space-4)}.lads li{margin:0}
 .instsort{display:none;margin:var(--space-2) 0 0}.instsort label{display:inline;font-weight:var(--font-weight-bold);margin-right:var(--space-1-5)}.instsort select{font:inherit;color:var(--input-text);background:var(--input-bg);border:var(--border-hairline) solid var(--input-border);border-radius:var(--radius-md);padding:var(--space-1) var(--space-2)}
 .inst a{color:inherit;text-decoration:none}.inst a:hover{text-decoration:underline}
@@ -492,7 +492,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 .gloss dt{font-weight:var(--font-weight-bold);font-size:var(--font-size-lg);margin:0 0 var(--space-1)}
 .gloss dd{margin:0}
 /* Contributor strip (homepage) and maintainer cards (/about): community/contributors.yaml */
-.pstrip{overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 var(--space-4);padding:var(--space-1) 0 var(--space-3)}.pstrip:focus-visible{outline:var(--border-thick) solid var(--border-focus);outline-offset:var(--space-1)}
+.pstrip{overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 var(--space-4);padding:var(--space-1) 0 var(--space-3)}
 .pstrip ul{list-style:none;margin:0;padding:0;display:flex;gap:var(--space-4)}
 .pstrip .pcard{flex:0 0 var(--size-grid-card);scroll-snap-align:start}
 .pgrid{list-style:none;margin:0 0 var(--space-6);padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-card),1fr));gap:var(--space-4)}
@@ -515,3 +515,14 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 .vid details{margin-top:var(--space-1)}
 .vid details p{color:var(--text);max-width:var(--max-width-prose)}
 a>svg.external-link{margin-left:var(--space-0-5);vertical-align:middle;color:currentColor}
+/* first job (workforce_entry, docs/FIRST-JOB.md): a tick below the track at the rung where a typical entry-level hire stands */
+.track ol.has-job{margin-bottom:var(--space-16)}
+.track li .fj{position:absolute;top:calc(100% + var(--space-10));left:50%;transform:translateX(-50%);font-style:normal;font-size:var(--rung-track-label-size);font-weight:var(--font-weight-bold);color:var(--rung-track-fill);white-space:nowrap}
+.track li .fj::before{content:"";position:absolute;bottom:calc(100% + var(--space-0-5));left:50%;width:var(--border-thick);height:var(--space-3);background:var(--rung-track-fill)}
+.track li.job a{border-color:var(--rung-track-fill)}
+.fjtag{display:inline-flex;align-items:center;gap:var(--space-1);margin-left:var(--space-1-5);vertical-align:middle;font-size:var(--font-size-2xs);font-weight:var(--font-weight-bold);color:var(--accent);white-space:nowrap}
+.firstjob{display:flex;gap:var(--space-2);align-items:flex-start;margin:var(--space-2) 0 var(--space-3);color:var(--text)}
+.firstjob .ui{flex:none;margin-top:var(--space-0-5)}
+
+/* Reduced motion: people who ask their device for less motion get no transitions or animations, and no smooth scrolling. */
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

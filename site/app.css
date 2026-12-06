@@ -11,7 +11,7 @@ body.app #app:focus{outline:none}
 .sideswitch{display:inline-flex;border:var(--border-hairline) solid var(--border-strong);border-radius:var(--radius-pill);padding:var(--space-0-5);background:var(--surface)}
 .sideswitch button{font:inherit;font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);border:0;background:none;color:var(--text-muted);border-radius:var(--radius-pill);padding:var(--space-1-5) var(--space-3-5);min-height:var(--size-touch);cursor:pointer}
 .sideswitch button[aria-pressed=true]{background:var(--button-primary-bg);color:var(--button-primary-text)}
-.sideswitch button:focus-visible{outline:var(--border-focus) solid var(--focus-ring);outline-offset:var(--border-hairline)}
+
 
 /* Bottom tab bar */
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:var(--z-menu);display:flex;justify-content:center;background:var(--header-bg);border-top:var(--border-hairline) solid var(--header-border);padding-bottom:env(safe-area-inset-bottom)}
@@ -30,11 +30,11 @@ body.app #app:focus{outline:none}
 
 /* Lists of children, fields and mentors */
 .stack{list-style:none;margin:0 0 var(--space-5);padding:0;display:grid;gap:var(--space-2-5)}
-.kidcard,.fieldrow,.mrow{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4)}
-.kidcard>span:nth-child(2),.fieldrow>span:nth-child(2),.mrow>span:first-child{flex:1;min-width:0}
-.kidcard b,.fieldrow b,.mrow b{display:block;font-size:var(--font-size-lg);line-height:var(--font-line-height-snug)}
-.kidcard small,.fieldrow small,.mrow small{display:block;color:var(--text-muted);font-size:var(--font-size-xs)}
-.kidcard .avatar,.fieldrow .avatar{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold);font-size:var(--font-size-xl)}
+.childcard,.fieldrow,.mrow{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4)}
+.childcard>span:nth-child(2),.fieldrow>span:nth-child(2),.mrow>span:first-child{flex:1;min-width:0}
+.childcard b,.fieldrow b,.mrow b{display:block;font-size:var(--font-size-lg);line-height:var(--font-line-height-snug)}
+.childcard small,.fieldrow small,.mrow small{display:block;color:var(--text-muted);font-size:var(--font-size-xs)}
+.childcard .avatar,.fieldrow .avatar{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold);font-size:var(--font-size-xl)}
 .fieldrow .tile,.lhead .tile{margin:0;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm)}
 .fieldrow .tile img,.lhead .tile img{width:var(--size-icon-lg);height:var(--size-icon-lg)}
 input.search{width:100%;font:inherit;font-size:var(--input-font-size);background:var(--input-bg);color:var(--input-text);border:var(--border-hairline) solid var(--input-border);border-radius:var(--input-radius);padding:var(--space-3) var(--space-4);margin:0 0 var(--space-3)}
@@ -100,10 +100,10 @@ dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--sp
 [data-theme=dark] .fieldrow .tile img,[data-theme=dark] .lhead .tile img{filter:invert(1) hue-rotate(180deg)}
 .fieldrow .badge{display:inline-block;margin-top:var(--space-1);max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:top;padding:var(--space-0-5) var(--space-2);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);white-space:nowrap}
 /* Home: each child, each field's progress and next step, requests waiting on a mentor */
-.kid{margin:var(--space-6) 0 0}
-.kidhead{margin:0 0 var(--space-3);font-size:var(--font-size-xl)}
-.kidhead a{display:inline-flex;align-items:center;gap:var(--space-3);color:var(--text);text-decoration:none}
-.kidhead .avatar{display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold)}
+.child{margin:var(--space-6) 0 0}
+.childhead{margin:0 0 var(--space-3);font-size:var(--font-size-xl)}
+.childhead a{display:inline-flex;align-items:center;gap:var(--space-3);color:var(--text);text-decoration:none}
+.childhead .avatar{display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold)}
 .fieldsum{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4)}
 .fieldsum>span:nth-child(2){flex:1;min-width:0}
 .fieldsum b{display:block;font-size:var(--font-size-lg);line-height:var(--font-line-height-snug)}
@@ -124,3 +124,16 @@ dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--sp
 .askcta p{margin:0 0 var(--space-3)}
 .askcta p:last-child{margin:0}
 .askcta .btn svg{width:var(--size-icon-sm);height:var(--size-icon-sm)}
+/* Invite a mentor (parent) and Share with a family (mentor) */
+.invitecard{margin:var(--space-4) 0;padding:var(--space-4);border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);background:var(--accent-soft)}
+.invitecard p{margin:0 0 var(--space-3)}
+.invitecard p:last-child{margin:0}
+.invitecard b{display:block;font-size:var(--font-size-lg);margin-bottom:var(--space-1)}
+.invitecard .btn svg{width:var(--size-icon-sm);height:var(--size-icon-sm)}
+.invrow{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4)}
+.invrow>span{flex:1 1 0;min-width:0}
+.invrow b{display:block;font-size:var(--font-size-lg)}
+.invrow small{display:block;color:var(--text-muted);font-size:var(--font-size-xs)}
+.invrow .tile{margin:0;flex:0 0 var(--size-tile-sm);width:var(--size-tile-sm);height:var(--size-tile-sm)}
+.invrow .tile img{width:var(--size-icon-lg);height:var(--size-icon-lg)}
+.invrow .btn{flex:1 0 100%;justify-content:center}

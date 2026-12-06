@@ -72,3 +72,14 @@ test('every page puts its header, body and footer in the same container', () => 
   assert.ok(!/\.wrap\.[\w-]+\{/.test(css), 'no width variants of .wrap');
   assert.match(html, /<section class="ds-sec" id="layout"/);
 });
+
+// brand/DESIGN-RULES.md: the written rules appear on /design-system/, and the CSS keeps the ones a test can see.
+test('design rules are rendered and the CSS keeps them', () => {
+  const rules = fs.readFileSync(path.join(ROOT, 'brand', 'DESIGN-RULES.md'), 'utf8');
+  for (const m of rules.matchAll(/^## (.+)$/gm)) assert.ok(html.includes(`<h3>${m[1].trim().replace(/&/g, '&amp;')}</h3>`), `rule section "${m[1]}" on /design-system/`);
+  const sheets = ['styles.css', 'climb-card.css', 'app.css', 'design-system.css'].map((f) => fs.readFileSync(path.join(ROOT, 'site', f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, ''));
+  assert.match(sheets[0], /@media \(prefers-reduced-motion: reduce\)/, 'reduced motion switches transitions off');
+  const ownRings = sheets.flatMap((c) => [...c.matchAll(/([^{}]+):focus-visible\{[^}]*outline:/g)].map((m) => m[1].trim())).filter((s) => s !== '' && !/^(\*|:root|html)$/.test(s));
+  assert.deepEqual(ownRings, [], 'components do not draw their own focus outline');
+  assert.ok(!sheets.some((c) => /\.kid[\w-]*/.test(c)), 'no "kid" class names');
+});

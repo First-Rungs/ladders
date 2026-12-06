@@ -43,6 +43,12 @@ who_masters:
       work_style: 1.D.1.i
       how_it_grows: The learner proposes a change to a clinic visit from their own map at 15, runs an internship improvement project at 70 and designs and evaluates a service change at 100.
   basis: {method: onet-careers, onet_release: "31.0", careers: [11-9111.00, 29-9021.00, 29-2072.00, 43-6013.00, 13-1041.00, 43-1011.00]}
+workforce_entry:
+  rung: 50
+  roles: ["medical receptionist", "patient access representative", "medical records clerk"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Works a supervised front desk or records role, is the first time the learner handles real patient information as a trained employee under supervision, which is where a first job in health administration begins. Coding and auditing health data as an early technician is rung 60."
 scope: >
   Health administration as a field: how health services are organized,
   scheduled, staffed, paid for and improved; the medical office and front desk

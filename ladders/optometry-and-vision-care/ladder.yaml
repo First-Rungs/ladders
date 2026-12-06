@@ -7,6 +7,12 @@ version: 1.0.0
 icon: medicine
 summary: Caring for sight and the health of the eyes, from protecting one's own eyes and understanding how seeing works to the optics of lenses, eye disease, the work of opticians and ophthalmic technicians, and the licensed practice and advanced care of an optometrist.
 why_it_matters: Most people need help with their sight at some point, many eye diseases cause no symptoms until vision is lost, and a young person who cannot see the board clearly can fall behind without anyone knowing why. AI tools can now flag disease in retinal photographs, so the field rewards people who understand the eye and optics deeply, examine carefully, judge what a tool's result means for one patient and explain it kindly.
+workforce_entry:
+  rung: 50
+  roles: ["optometric assistant", "ophthalmic assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner holds an entry eye care certification and takes measurements and checks lenses under supervision, the paid assistant role open long before the optometry license. The Doctor of Optometry and license is rung 80."
 scope: 'Sight and eye health as optometrists, opticians and ophthalmic assistants and technicians care for it: how the eye and vision work, the optics of lenses, eye protection, common vision problems and eye diseases, vision screening as a concept, making and fitting glasses and contact lenses, the eye examination, low vision, and the education, exams and licenses for each role. This ladder says what a learner can do and points to the programs that teach it; it never teaches a clinical procedure, a drug or a dose. Hands-on patient care happens only inside an accredited training program or a licensed practice. Eye surgery and medical eye care in depth belong to Medicine (ophthalmology); light and lenses as physics belong to Physics.'
 rungs:
 - 0

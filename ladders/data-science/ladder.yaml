@@ -34,6 +34,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [15-2051.00, 15-2051.01, 15-2041.00, 15-2031.00, 13-1161.00, 15-2051.02]
+workforce_entry:
+  rung: 50
+  roles: ["junior data analyst", "data analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is readiness for entry analytics work: framing questions, querying and cleaning data and building clear reports, so a first analyst job starts here. Building and validating predictive models is rung 60."
 scope: Statistical thinking, data collection, cleaning, visualization, statistical inference, programming for analysis, machine learning as a tool for prediction, experiments and causal reasoning, communication and data ethics. Building AI systems belongs to Artificial Intelligence; general programming to Software Development; mathematical statistics at research depth to Mathematics. Data and Statistics Basics (statistics-basics) is a planned skill ladder that will count toward a rung here.
 rungs:
 - 0
