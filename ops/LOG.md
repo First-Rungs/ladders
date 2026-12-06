@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
+- Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
+- Independent Review (docs/reviews/one-search-box.md): PASS.
+- Web use: none.
+
 ## Sun 6 Dec 2026 — First job markers: 54 more field ladders from O*NET, BLS, professional bodies and rung text
 - Four research drafters placed the first job from published entry requirements (method job-data or credential, sources cited); four separate reviewers opened every source and checked rungs and scope (docs/reviews/first-job-researched.md): PASS WITH FIXES in all four (Cycling to cycling instructor; Wilderness Skills and Geography to unset, their careers belong to other ladders; History back to research; notes reworded where they echoed sources).
 - Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
