@@ -1,0 +1,117 @@
+id: origami
+name: Origami
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: origami
+summary: >
+  Folding paper into small sculptures: precise valley and mountain folds,
+  squares made from any sheet, traditional models, reading diagram symbols,
+  the classic bases, boxes that stack and models that stand, modular
+  polyhedra and simple tessellations, the geometry inside a crease pattern,
+  a model of intermediate difficulty from diagrams, a variation of the
+  learner's own, and a small labelled show that credits every designer.
+why_it_matters: >
+  Origami turns one sheet of paper into a form with a front, a back and
+  sides, with no glue, blade or heat. It teaches patience, careful hands,
+  reading a diagram and seeing geometry, and the same ideas now fold solar
+  panels and star shades for spacecraft. Image generators can picture an
+  origami model in seconds, often one that no sheet could fold; the folder
+  who can judge such a picture, fold what is possible and credit the people
+  whose designs they fold keeps the craft honest.
+scope: >
+  Paper folding at home, in a club, a class or a library: valley and mountain
+  folds, squares from rectangles, traditional models, diagram symbols, the
+  kite, fish, preliminary (square) and waterbomb bases, boxes, standing
+  models, modular units and polyhedra, simple twist and pleat tessellations,
+  the geometry of folding (symmetry, halving angles, squares and triangles in
+  a crease pattern), wet-folding with water only, models rated intermediate
+  from published diagrams, variations and first original designs, judging a
+  design (including a picture from an image generator) before folding it,
+  showing work, and who owns an origami design. Traditional models belong to
+  everyone; published designs and their diagrams belong to their designers
+  and diagrammers, so this ladder describes skills and points to the
+  societies and books that teach models, and it reproduces no diagram or
+  model instruction. Origami societies are credited for teaching guidance
+  only: OrigamiUSA (the American national society) and the British Origami
+  Society. Cut-paper, pop-up and papercraft with glue belong to Paper Crafts;
+  paper aircraft to Paper Airplanes; the mathematics of folding in depth to
+  Mathematics, which no rung here claims, because its early rungs are number
+  work that origami does not teach.
+  Finishing counts toward Sculpture rung 15 (Looks at sculpture and makes a
+  relief) as that rung's folded-form and looking part, the "part of a rung"
+  reading used across batch 05 since Knitting and Crochet
+  (docs/reviews/knitting-and-crochet.md), which is still an open question for
+  the Coordinator. Met: sculpture-00-head-1, -00-hands-2, -05-head-1,
+  -05-hands-2, -05-heart-1, -10-head-1, -15-head-1, -15-head-2 and
+  -15-heart-1 (and -20-heart-1, though rung 20 is not claimed). Not taught
+  here, and climbed on the field ladder: sculpture-00-hands-1 (dough and clay
+  shapes), -00-heart-1 (dough and clay kept on the mat), -05-hands-1 (a
+  cardboard and tape form), -10-hands-1 (a modeled clay figure), -10-hands-2
+  (soap carving), -10-hands-3 (a found-object assemblage), -10-heart-1 (clay
+  covered and tools cleaned) and -15-hands-1 (a clay relief tile). If partial
+  rungs are ruled out, the claim falls to none, since rung 0's clay
+  can-dos are unmet. The Sculpture rung 25 Safety Gate is not taught or
+  claimed.
+rungs:
+  - slug: first-folds-and-a-square
+    name: First Folds and a Square
+  - slug: bases-symbols-and-standing-forms
+    name: Bases, Symbols and Standing Forms
+  - slug: modular-forms-tessellations-and-geometry
+    name: Modular Forms, Tessellations and Geometry
+  - slug: designs-credit-and-a-show
+    name: Designs, Credit and a Show
+counts_toward:
+  - ladder: sculpture
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - sculpture
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Sculpture field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/sculpture
+    used_for: the counts_toward placement, the can-do by can-do match on rung 4 and the rung 25 Safety Gate this ladder stops below
+  - title: British Origami Society home page and resources
+    publisher: British Origami Society (a registered charity)
+    url: https://britishorigami.org/
+    used_for: the youth and community setting (members teach in schools, hospitals and youth clubs), free beginner diagrams and videos, conventions and mini-meetings
+  - title: Bases
+    publisher: British Origami Society
+    url: https://www.britishorigami.org/resources/bases/
+    used_for: rung 2 (the kite, fish, preliminary and waterbomb bases as the foundation worth learning by heart, with short video lessons for each)
+  - title: Teaching tips
+    publisher: OrigamiUSA
+    url: https://origamiusa.org/teaching-tips
+    used_for: rungs 1 and 2 (paper large enough to see and handle, each move shown twice and watched before trying, folds named by landmarks, waiting until everyone finishes a step, simple models first and a challenge without frustration) and the rule that a teacher introduces each model and its creator
+  - title: Copyright
+    publisher: OrigamiUSA
+    url: https://origamiusa.org/copyright
+    used_for: rung 4 head-1 (traditional models are in the public domain; most published designs are recent and may not be published or used commercially without permission from the creator or diagrammer; ask first; not legal advice)
+  - title: Copyright
+    publisher: Robert J. Lang Origami (a designer's own policy, cited as one example)
+    url: https://langorigami.com/copyright/
+    used_for: rung 4 head-1 (folding a published design for personal use and informal teaching welcome; commercial use, publication and web posting of a design or its instructions need permission; variations and reverse-engineered copies count as derivative works; models labelled traditional free to use; not legal advice)
+  - title: Origami by Children
+    publisher: OrigamiUSA
+    url: https://origamiusa.org/obc
+    used_for: rung 4 Evidence and Credentials (an annual exhibition of children's origami that travels to schools, libraries and museums; classic origami with no glue, tape, drawing or cutting; own designs or models from others' directions)
+  - title: 'Space origami: make your own starshade'
+    publisher: NASA Jet Propulsion Laboratory, Education
+    url: https://www.jpl.nasa.gov/edu/learn/project/space-origami-make-your-own-starshade/
+    used_for: rung 3 (folding a large structure small enough to launch and unfurling it; scissors and a stylus or empty ballpoint pen for scoring, which is why rung 3 names scoring tools) and the why_it_matters line on spacecraft
+  - title: Drawing and Painting rung 25 and Comics and Cartooning rung 25 Safety Gates
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/drawing-and-painting
+    used_for: the craft-knife link for trimming paper and scoring folds (Drawing and Painting 25), and the online and events links for posting and showing work (Comics and Cartooning 25)
+license: CC-BY-4.0
