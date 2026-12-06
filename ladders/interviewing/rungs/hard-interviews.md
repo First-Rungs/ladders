@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: interviewing-4-hands-1
   why: While a minor, an accountability interview is planned with an adult adviser, who knows when and where it takes place, and the rung 2 rules for meeting sources continue. A story that could harm someone's reputation is published only through that adviser, with legal review when the adviser asks for it, as at Journalism rung 50.
+  tier: gate
 - can_do: interviewing-4-hands-2
   why: While a minor, interviews with people who have been through trauma are done through a school, club or program with an adult adviser, who helps choose the subject and is reachable during the interview. If the person tells of harm or danger to anyone, the learner stops and tells that adult; the learner does not handle it alone.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

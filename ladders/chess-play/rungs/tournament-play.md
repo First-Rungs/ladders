@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: chess-play-5-heart-1
   why: Online chess sites put the learner in games and chat with adults they do not know. Any account is made within the site's own sign-up rules, with privacy, chat, message and spending settings chosen with a parent or caregiver; the profile carries no personal details, talk with strangers stays out of private messages and off-site chats, and the learner never meets an online player in person.
+  tier: note
 credentials:
 - credential: First US Chess rating
   issuer: US Chess Federation

@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: swimming-2-hands-1
   why: 'Deep water is entered only with a lifeguard on duty or a qualified adult in or at the water and ready to help. The water competency sequence is learned in a lesson, never tried alone.'
+  tier: gate
 - can_do: swimming-2-hands-3
   why: 'Jumps go only into water a lifeguard or instructor has checked for depth and clear of other swimmers, with that adult watching.'
-- can_do: swimming-2-head-1
-  why: 'Learners are taught to help from the side and get an adult. Swimming out to someone in trouble drowns many would-be rescuers.'
+  tier: gate
 credentials:
 - credential: Learn-to-Swim Level 3
   issuer: American Red Cross

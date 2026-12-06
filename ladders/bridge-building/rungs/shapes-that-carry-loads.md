@@ -29,6 +29,7 @@ next:
 safety:
   - can_do: bridge-building-3-hands-1
     why: "Loaded models can snap and drop the load. The load hangs or sits low over a box or a soft surface, never over feet, and everyone near a model that may snap wears eye protection."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

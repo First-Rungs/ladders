@@ -252,6 +252,7 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 29-1126.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
 29-1127.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
 29-1128.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
+29-1129.00,,,,,,,,,,,,,,
 29-1129.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
 29-1129.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
 29-1131.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
@@ -266,7 +267,9 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 29-1218.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
 29-1221.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
 29-1241.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
+29-1291.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
 29-1292.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
+29-1299.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
 29-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Independence
 29-2012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
 29-2031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
@@ -283,6 +286,7 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 29-2092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions
 29-9021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
 29-9091.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Working with others
+29-9099.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,
 31-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions
 31-9011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence
 31-9091.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
@@ -407,6 +411,7 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 51-4191.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 51-4193.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 51-5111.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
+51-5112.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement
 51-6031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 51-6041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement
 51-6051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
@@ -421,17 +426,20 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 51-7021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 51-7042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
 51-8031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
+51-9012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions
 51-9061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 51-9071.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Achievement
 51-9071.06,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
 51-9081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
 51-9082.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
 51-9083.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
+51-9111.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 51-9123.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Recognition
 51-9151.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
 51-9161.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
 51-9162.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
 51-9195.05,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Working with others
+51-9196.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 53-1042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
 53-1044.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
 53-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;A supportive employer

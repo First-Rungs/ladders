@@ -35,7 +35,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
   const C = Object.fromEntries(Object.entries(colors).map(([k, v]) => [k, hexRgb(PDFLib, v)]));
   const white = PDFLib.rgb(1, 1, 1);
   const childLabel = `Child ${child.number}${child.ageLabel ? ` · age ${child.ageLabel}` : ''}`;
-  doc.setTitle(`Top ten fields to explore · ${childLabel}`);
+  doc.setTitle(`Ten fields that fit · ${childLabel}`);
   doc.setAuthor('First Rungs');
   doc.setSubject('First Rungs parent questionnaire report');
   doc.setCreator(site);
@@ -69,15 +69,15 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     text(p, 'O*NET is a trademark of USDOL/ETA. Ladders CC BY 4.0, First Rungs. A starting point for exploring, not a test.', M, 24, { size: 6, color: C.muted });
   };
   const total = full ? 1 + picks.length : 1;
-  const HOW_TO_USE = 'Try the first rungs, 0 to 30, of several of these fields with your child. Keep what lights them up and let the rest go. Explore every field, master one.';
-  const MORE = `The eleven-page report adds a page for each field, with the first rungs to try and the careers it leads to: ${site}/questionnaire/`;
+  const HOW_TO_USE = 'Read each field\'s higher rungs with your child and choose the one to climb. The aim is for your child to be past the first rungs of that field by the time they start work.';
+  const MORE = `The eleven-page report adds a page for each field, with where the climb starts and the careers it leads to: ${site}/questionnaire/`;
 
   // ---------- page 1: the top ten ----------
   {
     const p = doc.addPage([W, H]);
     header(p, `${site} · ${monthYear}`);
     let y = H - M - 62;
-    text(p, 'Top ten fields to explore', M, y, { size: 24, font: bold });
+    text(p, 'Ten fields that fit', M, y, { size: 24, font: bold });
     y -= 18;
     text(p, childLabel, M, y, { size: 10, color: C.muted });
     y -= 26;
@@ -94,7 +94,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       p.drawRectangle({ x: bx, y: yy - 1, width: Math.max(2, barW * ((profile.scores[t.key] - 1) / 4)), height: 7, color: top ? C.accent : C.commit });
     });
     y -= 3 * 15 + 18;
-    text(p, 'Ten fields worth trying first', M, y, { size: 11, font: bold });
+    text(p, 'Ten fields that fit your child', M, y, { size: 11, font: bold });
     y -= 20;
     // Fit the list and the box above the footer: when every "why" line wraps to two lines
     // (categories ticked), tighten the gap between fields instead of running into the footer.
@@ -148,7 +148,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
 
     // Left column: first rungs. Right column: credentials and where to meet people.
     const colW = (INNER - 20) / 2; const xr = M + colW + 20; const top = y;
-    text(p, 'First rungs to try', M, y, { size: 10.5, font: bold });
+    text(p, 'Where the climb starts', M, y, { size: 10.5, font: bold });
     y -= 14;
     for (const r of f.first || []) {
       text(p, String(r.rung), M, y, { size: 9, font: bold, color: C.accent });

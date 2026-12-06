@@ -25,6 +25,7 @@ next: [{ladder: advertising-and-promotion, rung: reads-claims-and-targeting}]
 safety:
   - can_do: advertising-and-promotion-1-hands-1
     why: Ads are collected from media already in the home or chosen with a parent; the learner does not click on online ads, enter contests or fill in forms to find them.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

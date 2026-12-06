@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: rc-aircraft-building-5-hands-2
   why: Soldering irons burn and flux fumes should not be breathed. Connector soldering is done only after the Soldering skill's Rework and Repair rung, with no pack connected to the leads being soldered, ventilation, eye protection and the iron in its stand (the Electronics rung 20 pattern). A reversed or shorted connector on a lithium pack can start a fire, so polarity is checked with a meter before first power-up.
+  tier: gate
 - can_do: rc-aircraft-building-5-head-2
   why: A watt meter test runs the motor at full power with the propeller on. The model is restrained, eye protection is worn, everyone stands behind the propeller arc and the test is short, with a mentor present until they have seen the learner do it safely.
+  tier: gate
 - can_do: rc-aircraft-building-5-hands-1
   why: The first flight of a scratch-built model is made by an experienced pilot, or by the learner only after a club solo sign-off (RC Airplane Flying, Solo Pilot), at a field where model flying is allowed.
+  tier: gate
 credentials:
 - credential: Model Design and Building merit badge (related, not equivalent)
   issuer: Scouting America

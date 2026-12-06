@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: cheer-jumps-and-motions-5-hands-1
     why: "Repeated jumps load the knees, hips and back. The coach sets how many jump repetitions a practice holds, after a full warm-up, on mats, a sprung floor or another surface the coach chooses, never on concrete or a wet floor. Pain that lasts is reported to the coach and checked by a health professional before jumping again."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

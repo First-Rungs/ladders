@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: map-and-compass-5-hands-1
   why: 'Safety Gate: this is the first rung where a learner may navigate off-trail without a qualified adult along, and only after doing their first fog and after-dark off-trail routes with one. While the learner is a minor, a parent or guardian and a qualified adult who knows their skills approve each route plan first, the learner never goes alone (a party of at least two, and three is better), carries a way to call for help that works where they are going, and leaves the route, turn-back time and return time with someone at home. Below this rung, off-trail navigation is always done with a qualified adult. This gate covers day routes; an overnight trip also needs the Wilderness Skills rung 60 gate, and this gate follows whatever is ruled there.'
+  tier: gate
 - can_do: map-and-compass-5-head-1
   why: Snow cover does not make a route safe. Do not travel on or below avalanche slopes on the strength of this ladder; take an avalanche course and travel with trained partners.
+  tier: note
 - can_do: map-and-compass-5-hands-3
   why: Set courses only where the landowner allows it, away from cliffs, roads and water, and walk every control before beginners run it.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

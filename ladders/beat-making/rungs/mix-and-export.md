@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: beat-making-4-hands-1
   why: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance).
+  tier: note
 - can_do: beat-making-4-hands-2
   why: AI music tools and sample sites are online services. Accounts are made within each service's own sign-up rules, a parent sets privacy, contact and spending controls, and while the learner is younger than the service allows it is used only through a parent-managed account. The learner uploads no personal details and no one else's voice or music without permission.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

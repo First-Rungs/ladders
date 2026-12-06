@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: cookie-baking-4-hands-3
     why: "Icing made with raw egg whites can carry germs; royal icing here is made with meringue powder or pasteurized egg whites. Fillings made with cream, cream cheese or custard are kept cold. Only decorations labelled edible, with an ingredient list, go on cookies."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

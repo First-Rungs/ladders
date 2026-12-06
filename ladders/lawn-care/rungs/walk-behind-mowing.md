@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: lawn-care-3-hands-1
     why: Safety Gate. The learner meets the minimum the American Academy of Pediatrics advises for walk-behind mowers first. A mentor or qualified adult then watches the learner check, start, mow, stop and clear a walk-behind mower several times before the learner mows without an adult present. Younger children stay indoors or well away while anyone mows. Riding mowers, zero-turn and stand-on mowers are not part of this gate. This is the Landscaping and Grounds rung 25 gate; a learner signed off there has met it.
+    tier: gate
   - can_do: lawn-care-3-hands-2
     why: Steep slopes, wet grass, banks near water or drops, storms and poor light stay with an adult. Starting and refuelling are done outdoors with the engine off and cool, never in a garage or shed. If the mower hits something, the engine goes off and an adult checks it before it runs again.
+    tier: gate
   - can_do: lawn-care-3-hands-3
     why: The spark plug wire is pulled, or the key or battery removed, every time before hands go near the deck. Sharpening, changing or adjusting the blade is done by an adult; the cutting-height levers are moved only with the engine off. Paid work is stricter than yard work at home. In non-farm jobs, federal rules bar hired younger teens from running any power-driven mower, trimmer, edger or cutter, and bar every hired minor from operating, helping on, setting up or cleaning chain saws and wood chippers, with narrow exemptions for registered apprentices and student-learners. Farm and nursery work follows separate farm rules. State rules can be stricter still.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

@@ -27,10 +27,9 @@ next:
 - ladder: plant-identification
   rung: keys-and-families
 safety:
-- can_do: plant-identification-2-heart-1
-  why: Poison ivy, oak and sumac cause rashes, and smoke from burning them harms the lungs; the sap of giant hogweed and some of its relatives can cause severe burns and blisters in sunlight. These plants are identified by sight and never handled or burned. Skin that touches them is washed and an adult is told; a sighting of giant hogweed is reported to an adult, who can report it to the state.
 - can_do: plant-identification-2-hands-2
   why: An app's name is never a reason to touch, pick or taste a plant. Any app account is set up by a parent within the service's own rules, and saved observations do not show the learner's home location.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

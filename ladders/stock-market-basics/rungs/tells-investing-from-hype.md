@@ -35,6 +35,7 @@ next:
 safety:
   - can_do: stock-market-basics-4-hands-1
     why: Sample posts only. The learner studies posts a mentor collects or screenshots, does not reply to, follow, join or send money or personal details to the account behind any real offer, and tells a trusted adult about any offer that reaches them directly.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

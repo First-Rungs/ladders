@@ -33,10 +33,13 @@ next:
 safety:
   - can_do: soccer-skills-2-heart-1
     why: "Practices and games follow the heat and weather guidance of the governing body or league (U.S. Soccer publishes heat, lightning and cold weather guidelines through Recognize to Recover). The coach sets water breaks, shade and a gradual start to hot-weather training. A player who feels dizzy, sick, confused or very hot tells an adult at once and stops; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling. Play stops for thunder or lightning and starts again only when the league's waiting time has passed."
+    tier: gate
   - can_do: soccer-skills-2-hands-3
     why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears shin guards covered by socks and the other gear the league's current rules require (the learner and a parent check the league's rules and the current Laws of the Game), with soccer shoes or flat athletic shoes and no jewelry. Gear is refitted as the learner grows. This ladder has no heading at all. The ball is played with the feet, thighs and chest only, and a ball that drops toward the head is let fall or taken on the chest. Heading belongs to the Soccer field ladder at rung 25, where a licensed coach introduces it only within U.S. Soccer's current heading guidance and the league's rules."
+    tier: gate
   - can_do: soccer-skills-2-hands-1
     why: "Home practice happens only in a spot a parent agrees to: a yard, park or wall area away from the street, windows, cars and other people, with a parent or another adult at home. The learner never chases a ball into the street; an adult fetches it. Home practice is never required to complete a rung."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: video

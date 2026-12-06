@@ -45,13 +45,15 @@ rungs:
 counts_toward:
   - ladder: carpentry
     rung: 10
+  - ladder: construction-management
+    rung: 10
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [carpentry]
+  feeds: [carpentry, construction-management]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []

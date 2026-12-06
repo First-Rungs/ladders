@@ -33,10 +33,10 @@ next:
 safety:
 - can_do: snorkeling-2-hands-1
   why: Finning in water over the head happens only in a pool's deep end or calm, guarded water, with a buddy and an adult or lifeguard watching. A snorkel vest or life jacket is worn in open water.
+  tier: gate
 - can_do: snorkeling-2-hands-2
   why: Mask and snorkel clearing is learned at the surface from an instructor or a qualified adult. No rung asks for breath-hold dives; skin diving is taught only in an instructor-led course. No fast breathing before a breath-hold.
-- can_do: snorkeling-2-heart-1
-  why: Cold and tiredness come on quickly in water; the adult in charge ends the session when anyone in the group needs it.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

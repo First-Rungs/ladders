@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: safe-driving-2-hands-2
     why: "The car is parked off the road with the engine off and the parking brake set, and the adult keeps the key. The learner does not start the engine or move the car at this rung."
+    tier: note
   - can_do: safe-driving-2-heart-1
     why: "Riding a bike on roads with traffic without an adult alongside follows the Cycling ladder's rung 35 Safety Gate: a parent and a mentor ride behind the rider on real routes first and agree the rider is ready. This rung asks for no riding in traffic."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

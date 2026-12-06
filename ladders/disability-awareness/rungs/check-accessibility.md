@@ -27,10 +27,9 @@ next:
 - ladder: disability-awareness
   rung: include-and-advocate
 safety:
-- can_do: disability-awareness-3-hands-1
-  why: Checks happen in public places with a parent or leader, without photographing people.
 - can_do: disability-awareness-3-hands-2
   why: Messages to organizations are sent with a parent's agreement.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

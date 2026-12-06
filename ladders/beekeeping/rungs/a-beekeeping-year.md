@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: beekeeping-5-hands-1
   why: The rung 3 Safety Gate holds at the hive. An adult lifts full supers and runs any heated uncapping knife or motorized extractor. Honey is given away or sold only with an adult involved and under the state's food rules.
+  tier: gate
 - can_do: beekeeping-5-hands-2
   why: Mite treatments and other hive products are chosen and applied by an adult beekeeper, exactly as the label says. The learner plans and records; the learner does not handle the products.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

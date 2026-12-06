@@ -34,9 +34,7 @@ prerequisites:
 next:
   - ladder: brick-building
     rung: gears-and-mechanisms
-safety:
-  - can_do: brick-building-4-hands-2
-    why: Loads stay small and are never lifted over anyone; the pulley hangs from a secure point an adult has checked.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

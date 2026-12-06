@@ -35,12 +35,9 @@ next:
   - ladder: sustainability-practices
     rung: food-waste-and-compost
 safety:
-  - can_do: sustainability-practices-3-hands-1
-    why: An adult reads any meter inside an electrical panel, a locked box, a basement corner or a high place. The learner never opens an electrical panel or touches wiring, outlets or the meter itself.
-  - can_do: sustainability-practices-3-hands-2
-    why: The walk-through stays in living spaces with an adult. The learner does not climb ladders, enter attics or crawl spaces, go onto roofs or open panels, furnaces or water heaters; an adult does any of that, or a qualified technician does.
   - can_do: sustainability-practices-3-head-2
     why: A parent decides whether a walking or cycling route is safe for the learner to use, and the learner wears a helmet when cycling.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

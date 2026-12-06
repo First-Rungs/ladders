@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: microscopy-4-hands-1
   why: Behind the existing lab Safety Gate (Lab Safety and Technique rung 5, the same gate as Biology rung 35). Iodine and methylene blue stain skin and clothing and irritate the eyes. A qualified science teacher chooses the stain and the specimen and is in the room; stains are not used at home. Any blade for a thin section is used only after the gate, on a tray, as the teacher directs. Whether animal cells come from the learner's own body is the school's decision; a prepared slide is always an option.
+  tier: gate
 - can_do: microscopy-4-heart-1
   why: Slides, cover slips and blades go in the sharps or glass container, never the bin. Stains and specimens never leave the lab.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

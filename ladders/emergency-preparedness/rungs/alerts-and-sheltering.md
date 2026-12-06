@@ -30,11 +30,7 @@ prerequisites:
 next:
 - ladder: emergency-preparedness
   rung: family-emergency-plan
-safety:
-- can_do: emergency-preparedness-3-head-2
-  why: The learner finds and points out shutoffs only. An adult operates the water valve and the electrical panel, and only an adult or the gas company touches the gas shutoff; once gas is off, the gas company restores it.
-- can_do: emergency-preparedness-3-hands-2
-  why: Practices happen in fair weather. In a real warning the learner follows the adult in charge and never goes out to look at storms or flood water.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

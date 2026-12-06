@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: using-ai-tools-1-hands-1
   why: AI services have their own sign-up rules and store what is typed; a parent or teacher sets up the tool, chooses its settings and stays beside the learner.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

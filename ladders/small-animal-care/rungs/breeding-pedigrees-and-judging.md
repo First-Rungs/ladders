@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: small-animal-care-5-hands-2
     why: "Breeding is planned and led by an experienced adult. Bucks and does are put together only under the adult's watch and never left fighting, a doe with a new litter is disturbed only for the adult's checks, and the adult decides about any weak or dead young and calls the veterinarian. A cavy sow's first breeding is timed by the adult following the breeder's or veterinarian's advice, because a late first litter can make birth dangerous. Hands are washed after every litter check."
+    tier: gate
   - can_do: small-animal-care-5-heart-2
     why: "Any culling, sale for meat, processing or euthanasia is decided and done by a qualified adult or the veterinarian under the project's rules; the learner takes no part unless the adult and the project allow it, and no rung here teaches it."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

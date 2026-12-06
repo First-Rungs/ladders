@@ -35,12 +35,12 @@ next:
 - ladder: gardening
   rung: gardeners-season
 safety:
-- can_do: gardening-2-hands-3
-  why: Hand tools only. Anything with an engine or a long sharp blade is for adults; power equipment is outside this skill ladder. Gloves for thorny plants and rough soil, and closed shoes in the garden.
 - can_do: gardening-2-heart-1
   why: "Sun and heat: a hat, sunscreen, water to drink and garden time in the cooler part of the day, with an adult nearby."
+  tier: note
 - can_do: gardening-2-hands-1
   why: An adult handles all fertilizer and every weed or bug spray, organic ones included, and checks any raised bed edge, hose reel or step stool the learner uses.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

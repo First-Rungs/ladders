@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: small-animal-care-2-hands-2
     why: "Rabbits overheat easily and can die of heat stroke, and cavies suffer in heat too, so housing is kept in shade with airflow and hot days are planned for by the adult, who decides on cooling and when the veterinarian is called. Cleaning is done away from the kitchen, with gloves over any cut, and hands are washed afterwards."
-  - can_do: small-animal-care-2-heart-1
-    why: "A sudden change of food can upset a rabbit's gut. The adult decides any change of feed, and new foods are added slowly from a list the adult or the project's Extension guide gives."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

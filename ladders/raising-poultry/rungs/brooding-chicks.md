@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: raising-poultry-2-hands-1
     why: "Safety Gate. Heat lamps start barn and garage fires. An adult chooses, installs and checks the heat source: a radiant heat plate or brooder made for chicks where possible; a heat lamp only in a guarded fixture rated for it, hung by a chain or wire and clamped so it cannot fall, never hung by its cord, well clear of bedding, walls and cardboard, on a cord and outlet the adult has checked. The learner never moves, rehangs or plugs in the heat source. A mentor watches the learner do the brooder check several times, including reading the heat from the chicks and reporting a problem without touching the lamp, before the learner does checks without an adult beside them; an adult stays responsible for the brooder and checks it daily. Brooders stay out of living areas and the kitchen."
+    tier: gate
   - can_do: raising-poultry-2-hands-2
     why: "The youngest learners watch chicks, ducklings and other poultry but do not touch or hold them, as the CDC advises. The learner holds chicks only when an adult agrees, keeps them away from the face, never kisses or snuggles them, and washes hands at once afterwards."
-  - can_do: raising-poultry-2-head-2
-    why: "The learner reads the heat and reports; an adult makes every change to the heat source. A bulb that is hot to touch burns skin, so the learner keeps hands away from the lamp."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

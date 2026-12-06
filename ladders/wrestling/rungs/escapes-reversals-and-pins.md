@@ -37,8 +37,7 @@ next:
 safety:
   - can_do: wrestling-4-hands-1
     why: "Escapes, reversals and pinning combinations are learned from the coach with a cooperative partner of similar size and weight. Pins are kept within the rules: weight stays off the partner's face and throat, no hold bends the neck or twists a joint past where the rules allow, and the hold is let go at once on a whistle or stop call."
-  - can_do: wrestling-4-head-2
-    why: "Banned and potentially dangerous holds are learned only as things to avoid; they are never practiced."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website
