@@ -710,7 +710,20 @@ const ladderWays = (l) => { const seen = new Set(); return l.rungsData.flatMap((
 // Secondary sections fold into accordions so the can-dos and the rung list lead. The heading stays a real h2.
 const accordion = (id, icon, text, body, meta = '') => `<details class="acc" id="${id}"><summary><h2 id="${id}-h">${ui(icon, 24)}<span>${text}</span></h2>${meta ? `<span class="acc-meta">${meta}</span>` : ''}</summary><div class="acc-body">${body}</div></details>`;
 // The rung list on a ladder page: each rung is one whole-row link card beside its number.
-const rungList = (l) => `<ol class="ladderviz">${l.rungsData.map((r) => `<li><span class="rnum" aria-hidden="true">${rungLabel(l, r)}</span><a class="rcard" href="/ladders/${l.id}/${r.key}/"><span class="rbody"><b class="rtitle">${vh(`${rungPos(l, r)}: `)}${esc(r.title)}${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}${isFirstJob(l, r.rung) ? ` ${FIRST_JOB_TAG}` : ''}</b><span class="sum">${esc(summaryOf(r))}</span></span>${ui('chevron-right', 20)}</a></li>`).join('')}</ol>`;
+// Rung list on a ladder page, drawn as a ladder: the top rung first, down to the first. A marker sits under the first-job rung: job ready from there up.
+const rungList = (l) => {
+  const rs = [...l.rungsData].reverse();
+  const job = firstJob(l);
+  return `<ol class="ladderviz">${rs.map((r) => `<li id="rung-${r.key}"><span class="rnum" aria-hidden="true">${rungLabel(l, r)}</span><a class="rcard" href="/ladders/${l.id}/${r.key}/"><span class="rbody"><b class="rtitle">${vh(`${rungPos(l, r)}: `)}${esc(r.title)}${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}${isFirstJob(l, r.rung) ? ` ${FIRST_JOB_TAG}` : ''}</b><span class="sum">${esc(summaryOf(r))}</span></span>${ui('chevron-right', 20)}</a></li>${job && r.rung === job.rung ? `<li class="jobmark"><span class="jmtext">${ui('first-job', 16)}Job ready from about rung ${job.rung} up</span></li>` : ''}`).join('')}</ol>`;
+};
+// Jump links above the rung list, for long lists on phones: the top rung, the first-job rung, the first rung.
+const rungJump = (l) => {
+  const rs = l.rungsData;
+  if (rs.length < 6) return '';
+  const top = rs[rs.length - 1], first = rs[0], job = firstJob(l);
+  const link = (href, text) => `<a href="${href}">${text}</a>`;
+  return `<nav class="rjump" aria-label="Jump to a rung">${link(`#rung-${top.key}`, `${ui('star', 16)}Top: ${rungPos(l, top)}`)}${job ? link(`#rung-${rs.find((r) => r.rung === job.rung).key}`, `${ui('first-job', 16)}First job: Rung ${job.rung}`) : ''}${link(`#rung-${first.key}`, `${ui('chevron-down', 16)}Start: ${rungPos(l, first)}`)}</nav>`;
+};
 // The top of a rung page: the rung number, big, with the ladder's own icon in a circle on its corner, beside the title.
 const rungHead = (l, r, tag = 'h1') => `<div class="rhead"><span class="rmark" aria-hidden="true"><span class="rbig${String(rungLabel(l, r)).length > 2 ? ' wide' : ''}">${rungLabel(l, r)}</span><span class="rico">${iconImg(l, 30)}</span></span><div><p class="rpos">${ui(l.size === 'skill' ? 'ladder-skill' : 'ladder-field', 20)}<span>${l.size === 'skill' ? `Rung ${r.order} of ${l.rungsData.length}` : `Rung ${r.rung} of 100 · ${zoneOf(r.rung)}`}</span>${draftChip(l)}</p>
 <${tag}>${esc(r.title)}</${tag}></div></div>`;
@@ -834,9 +847,9 @@ ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><s
 ${expertCta(l)}${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
 <p class="hint lver">Version ${esc(l.version)}${updated ? ` · Last updated ${esc(updated)}` : ''} · <a href="#cite">Cite this ladder</a></p>
 <section class="rungs-sec" aria-labelledby="rungs-h"><h2 id="rungs-h">The rungs</h2>
-<p class="rungs-intro">${l.size === 'skill' ? `${rs.length} named rungs, in order.` : `${rs.length} rungs from 0 to 100.`} Open a rung to see ${l.kind === 'reference' ? `the standards placed there${ladderWays(l).length ? ' and ways to learn' : ''}` : (ladderWays(l).length ? 'its can-dos, how a mentor checks each one and ways to learn' : 'its can-dos and how a mentor checks each one')}.</p>
+<p class="rungs-intro">${l.size === 'skill' ? `${rs.length} named rungs, the top rung first.` : `${rs.length} rungs, from 100, master level, down to 0.`} Open a rung to see ${l.kind === 'reference' ? `the standards placed there${ladderWays(l).length ? ' and ways to learn' : ''}` : (ladderWays(l).length ? 'its can-dos, how a mentor checks each one and ways to learn' : 'its can-dos and how a mentor checks each one')}.</p>
 ${gatedRungs.length ? `<p class="safety-line">${ui('safety', 20)}<span>Rungs marked ${ui('safety-gate', 16)}${vh('with the Safety Gate icon')} have a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a></span></p>` : ''}
-${rungList(l)}
+${rungJump(l)}${rungList(l)}
 ${hasGuide(l) ? `<p class="hint">${ui('mentor-check', 16)}Mentors: <a href="/ladders/${l.id}/mentor-guide/">the mentor guide</a> puts every can-do and its check on one printable page.</p>` : ''}
 ${hasCreds ? `<p class="hint">${ui('credentials', 16)}Credentials named on the rungs are proposals until the issuer or a Ladder Maintainer confirms them.</p>` : ''}</section>
 ${l.size === 'field' ? rungTrack(l) : ''}${masteryBlock(l)}${whoMastersBlock(l)}${refNote}${standardsTable(l)}
@@ -1411,11 +1424,9 @@ ${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ 
 <h2 id="founder">A note from the founder</h2>
 <div class="founder">${FOUNDER_NOTE}${FOUNDER_SIG}</div>
 
-<h2 id="origins">Origins</h2>
-<p>First Rungs began as capability ladders Jordan developed at Patrol Family, his family company, and was opened up in December 2026 as a free, neutral standard anyone can use or build on.</p>
 <h2 id="supporters">Supporters</h2>
-<p><a href="https://patrolfamily.com">Patrol Family</a>: founding supporter (in kind: the founding work and hosting costs).</p>
-<p>Supporters get credit, never a say in what the ladders contain. Patrol Family uses the same public feed and suggestion forms as every adopter.</p>
+<p>Patrol Family: founding supporter.</p>
+<p>Supporters get credit, never a say in what the ladders contain.</p>
 <p><a href="/governance/">Governance</a> · <a href="/maintainers/">Maintainers</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></p>` }));
 
 // ---------- /institutions/: every institution that issues a credential our ladders point to ----------
@@ -1750,7 +1761,7 @@ self.addEventListener('fetch', (e) => {
   const { body } = designSystemBody({
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
-    rungNav, rungHead, rungList, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
+    rungNav, rungHead, rungList, rungJump, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
     citation, term, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });

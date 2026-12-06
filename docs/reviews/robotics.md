@@ -7,7 +7,7 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 ## Checks
 1. **Build and tests.** origin/main merged in first (it brought `npm run calibration`); the only conflict was ops/LOG.md, and both sides are kept. `npm ci`, `npm test` (42/42), `node tools/check.mjs` (all pass) and `node site/build.mjs` pass before and after the fixes. No conflict markers are left.
 2. **Format.** Twelve rungs (0 to 100 by tens plus 35). There were 60 can-dos and there are now 59 (3/4/4/5/5/5/5/6/5/6/6/5). Every rung has head, hands and heart, and every can-do starts with "Can" and has a mentor check. IDs follow the pattern. This is a new ladder, so 1.0.0 is correct, and renumbering inside rung 100 breaks no published ID. There are no ages, percentages or points, and "children" never appears. Credits read "First Rungs, founding maintainer (drafted with AI)". There is no kid data.
-3. **Patrol Family words.** No rung text used any. The ladder.yaml source notes and the dossier said "missions" (FIRST LEGO League's own word) and VEX "bands". Both are now reworded (see fixes).
+3. **borrowed brand words.** No rung text used any. The ladder.yaml source notes and the dossier said "missions" (FIRST LEGO League's own word) and a VEX term. Both are now reworded (see fixes).
 4. **Sources spot-checked.**
    - FIRST Robotics Competition (firstinspires.org): grades 9 to 12, a kit of parts, industrial-sized robots, three-team alliances, guided by adult mentors. This matches the dossier and rung 50.
    - FIRST LEGO League (firstinspires.org): grades K to 8. The 2026-27 season is the last of the current program, with a Founders Edition on SPIKE (Challenge robots finish set tasks on their own in two-and-a-half-minute matches) and a Future Edition on LEGO's new Computer Science and AI kits. This matches the dossier, and the ladder names no kit in rung text.
@@ -25,13 +25,13 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 
 ## Findings, ranked
 1. **Duplicate can-do at 100 (fixed).** It repeated 90's safety sign-off, and its mentoring can-do repeated 80's youth-team mentoring.
-2. **"Missions" and "bands" in source notes (fixed).** These are Patrol Family-sensitive words, now "set tasks" and "competitions".
+2. **"Missions" and another borrowed term in source notes (fixed).** These are borrowed brand words, now "set tasks" and "competitions".
 3. **FTC facts unconfirmed (not blocking).** Re-open https://www.firstinspires.org/robotics/ftc when a fetch is approved, and correct the dossier if FIRST has changed grades, team size or platform.
 4. **Electrical Trade, Drone Operations and Manufacturing Technology are not yet drafted (not blocking).** The related_ladders links will resolve once those ladders land.
 
 ## Fixes made
 - `rungs/100.md`: removed the duplicate safety can-do, renumbered heart-2 to heart-1, made the mentoring can-do distinct from 80's, and adjusted the summary.
-- `ladder.yaml` and `docs/dossiers/robotics.md`: "missions" and "bands" reworded. The dossier records the FTC status and the FRC and FLL facts confirmed in review.
+- `ladder.yaml` and `docs/dossiers/robotics.md`: "missions" and a borrowed term reworded. The dossier records the FTC status and the FRC and FLL facts confirmed in review.
 - `CHANGELOG.md`: 59 can-dos.
 - `ops/FOR-JORDAN.md`: added review agreement to the Robotics gate. `ops/LOG.md` and `ops/QUEUE.md` now carry the verdict.
 
