@@ -1,0 +1,227 @@
+id: double-bass
+name: Double Bass
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: violin-and-strings
+summary: >
+  Starting the double bass: a rented or borrowed bass and bow sized by a
+  teacher, played standing or seated on a stool with the endpin set to fit,
+  carried and laid down safely, a full sound on the open strings with the
+  bow and pizzicato, the first-position hand frame and tunes by ear,
+  reading the bass clef with the first scales, bowings and tone, a first
+  shift and a first plucked walking line, and playing the bass part with
+  others in a beginning string orchestra, school jazz band, group class or
+  recital.
+why_it_matters: >
+  The double bass is the foundation under the orchestra and the time-keeper
+  beside the drums in a jazz band, and groups of every kind look for a
+  reliable bassist. Its first rungs teach careful listening, steady time,
+  daily practice, and the care a large, costly instrument needs. Tuners and
+  play-along apps can now check a pitch or play a backing, so what counts is
+  a player who keeps the time and the harmony steady by ear and plays well
+  with a group.
+scope: >
+  The double bass as a first instrument, from the first lesson to about the
+  level of a beginning school string orchestra or jazz band, or an ABRSM,
+  RCM or Trinity Grade or Level 1 to 2: renting or borrowing a bass and bow
+  sized by a teacher (fractional sizes) and trading up as the learner
+  grows; standing or sitting on a stool as the teacher decides, with the
+  endpin set to fit; the French or German bow as the teacher chooses;
+  carrying, laying down and standing the bass safely; the parts, the tuning
+  in fourths and the octave transposition; open strings arco and
+  pizzicato; the first-position frame with the first, second and fourth
+  fingers, and half position; tunes and bass lines by memory and by ear;
+  reading the bass clef from the open E, key signatures of G and D major,
+  and arco and pizz. marks; tuning with the machine heads; separate bows,
+  slurs, stopped bows and dynamics; a first shift to third position; a
+  made-up answer and a plucked walking line on roots and fifths over a slow
+  blues; practice to a plan; and playing the bass part with others and for
+  an audience. Higher positions, thumb position, vibrato, jazz
+  improvisation beyond a first walking line, the electric bass guitar
+  (Bass Guitar), solo repertoire and graded exam preparation belong to
+  Violin and Strings, Bass Guitar or later ladders. Playing in a full
+  string section under a conductor is String Orchestra Playing; this
+  ladder leads into it and overlaps its first rungs on purpose.
+  Instrument-neutral performance as a whole belongs to Music Performance;
+  Violin and Cello have their own ladders, and Viola is drafted in the same
+  batch; instrument making and repair belong to their own ladders. Leading
+  institutions are cited, never copied: ABRSM, The Royal Conservatory of
+  Music, Trinity College London, the Suzuki Association of the Americas,
+  the American String Teachers Association, the International Society of
+  Bassists and the National Association for Music Education. Safety, as on
+  Cello, Violin and Strings and String Orchestra Playing: an instrument and
+  stool or endpin set by a teacher, posture with rests and stopping when
+  playing hurts (Eastman School of Music guidance for string players);
+  pizzicato built up slowly to spare the fingers; the endpin set only when
+  in place to play; carrying with adult help on stairs and in crowds, and
+  the bass laid on its side or in a stand, never leaned alone; strings
+  under tension and string changes left to an adult; performances only at
+  lessons, group classes, recitals and school, youth or community concerts
+  with a responsible adult in charge, with any pickup or amplifier run by
+  adults; hearing in a loud jazz band (NIDCD, NIOSH and World Health
+  Organization safe listening guidance); recordings kept in the family or
+  shared through a parent-managed account. No can-do needs a qualified
+  adult beyond the learner's own teacher, so there is no Safety Gate.
+rungs:
+  - slug: size-stance-and-open-strings
+    name: Size, Stance and the Open Strings
+  - slug: first-fingers-and-pizzicato
+    name: First Fingers, Pizzicato and Tunes by Ear
+  - slug: bass-clef-and-first-scales
+    name: Reading the Bass Clef and the First Scales
+  - slug: bowing-tone-and-walking-lines
+    name: Bowing, Tone and the First Walking Lines
+  - slug: playing-in-orchestra-or-jazz-band
+    name: Playing in an Orchestra or Jazz Band
+counts_toward:
+  - ladder: violin-and-strings
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [violin-and-strings, string-orchestra, music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: ABRSM Initial Grade (Double Bass)
+    issuer: ABRSM
+    rung: 3
+    url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+    note: >
+      Mapped by level name only. Violin and Strings places ABRSM Initial
+      Grade, offered for all four bowed strings, at its rung 10, which this
+      ladder passes by rung 3. The exam also has set pieces and other tests
+      that this ladder does not teach in full, so a pass is read alongside a
+      mentor's check. A proposal until a maintainer confirms.
+  - credential: Trinity College London Initial (Double Bass)
+    issuer: Trinity College London
+    rung: 3
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/strings
+    note: >
+      Mapped by level name only, as for ABRSM Initial Grade above; Violin and
+      Strings places Trinity Initial at its rung 10 and records double bass
+      among Trinity's strings. Read alongside a mentor's check. A proposal
+      until a maintainer confirms.
+  - credential: RCM Introductory Grade (Double Bass)
+    issuer: The Royal Conservatory of Music
+    rung: 3
+    url: https://files.rcmusic.com/sites/default/files/files/DoubleBassSyl_rev2011_Secure.pdf
+    note: >
+      Mapped by level name only. The RCM Double Bass Syllabus, 2004 Edition
+      runs from an Introductory Grade through Grades 1 to 10 to the ARCT;
+      Violin and Strings has not yet mapped it, and places RCM Preparatory at
+      its rung 10 for violin and cello, so the Introductory Grade is placed
+      the same way. Read alongside a mentor's check. A proposal until a
+      maintainer confirms.
+  - credential: ABRSM Grade 1 or 2 (Double Bass)
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+    note: >
+      Mapped by level name only. Violin and Strings places ABRSM Grades 1 and
+      2 at its rung 20, the rung this ladder counts toward. The exams also ask
+      for set scales and arpeggios, sight-reading and aural tests that this
+      ladder does not teach in full, so a pass is read alongside a mentor's
+      check of the top rung. A proposal until a maintainer confirms.
+  - credential: Trinity College London Grade 1 or 2 (Double Bass)
+    issuer: Trinity College London
+    rung: 5
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/strings
+    note: >
+      Mapped by level name only, as for ABRSM above; Violin and Strings places
+      Trinity Grades 1 and 2 at its rung 20. Read alongside a mentor's check.
+      A proposal until a maintainer confirms.
+  - credential: RCM Grade 1 or 2 (Double Bass)
+    issuer: The Royal Conservatory of Music
+    rung: 5
+    url: https://files.rcmusic.com/sites/default/files/files/DoubleBassSyl_rev2011_Secure.pdf
+    note: >
+      Mapped by level name only, in step with Violin and Strings' placement
+      of RCM Levels 1 and 2 at its rung 20 for violin and cello (the 2004
+      double bass syllabus calls them Grades). Read alongside a mentor's
+      check. A proposal until a maintainer confirms.
+sources:
+  - title: Violin and Strings (reference field ladder), scope and rungs 10 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/violin-and-strings
+    used_for: choosing counts_toward (rung 20, where ABRSM, RCM and Trinity Grades or Levels 1 and 2 sit, short first-position pieces in a few keys with clean string crossings, simple bowings and a steady pulse read from notation, and a seat in a beginning string orchestra named as evidence), double bass examined by ABRSM and Trinity from Initial, showing why rung 30 is not met, the safety wording and the icon
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Cello, Violin, String Orchestra Playing and Bass Guitar (skill ladders) and their reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/cello
+    used_for: the shape, depth and calibration of a bowed-string skill ladder, the endpin and carrying wording, the boundary with Bass Guitar, and the review fixes to avoid
+  - title: Bowed Strings Practical Grades Syllabus from 2024
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+    used_for: double bass examined from Initial Grade to Grade 8 (as recorded on Violin and Strings); level names only, no syllabus text used
+  - title: Strings grade exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/strings
+    used_for: double bass examined from Initial to Grade 8 (as recorded on Violin and Strings); level names only
+  - title: Double Bass Syllabus, 2004 Edition
+    publisher: The Royal Conservatory of Music
+    url: https://files.rcmusic.com/sites/default/files/files/DoubleBassSyl_rev2011_Secure.pdf
+    used_for: the span of the RCM double bass syllabus (Introductory Grade, Grades 1 to 10, ARCT); level names only, no syllabus text used
+  - title: Considerations When Teaching Beginners (Peter Tambroni)
+    publisher: Double Bass Blog
+    url: https://doublebassblog.org/2008/09/considerations-when-teaching-beginners.html
+    used_for: sitting on a stool of the right height or standing, and the teacher and the student's hand deciding between the French and German bow; no text used. Unverified, as the page no longer loads (404, 6 Dec 2026), so it is no longer listed under ways to learn; the same points are in Pacific University's manual below
+  - title: "String Pedagogy for Music Educators: Teaching Foundations (Dijana Ihas)"
+    publisher: Pacific University
+    url: https://communities.pacificu.edu/stringpedagogyandrepertoire/wp-content/uploads/sites/1020/2024/08/STRING-PEDAGOGY-FOR-MUSIC-EDUCATORS-Teaching-Foundations-LONG-VERSION.pdf
+    used_for: standing and seated positions for the bass, an endpin height checked by the teacher, and the French and German bow holds; copyrighted, free to read, no text used
+  - title: Young Bassists
+    publisher: International Society of Bassists
+    url: https://isbworldoffice.com/young-bassists.asp
+    used_for: the international society for bassists (teacher directory, rental library, scholarships, competitions), listed under rung 1
+  - title: Suzuki Association of the Americas
+    publisher: Suzuki Association of the Americas
+    url: https://suzukiassociation.org/
+    used_for: bass teachers, group classes and early lessons, listed under rung 1
+  - title: American String Teachers Association and the ASTA Certificate Advancement Program (ASTACAP)
+    publisher: American String Teachers Association (ASTA)
+    url: https://www.astastrings.org/
+    used_for: the national string teachers association, listed under rung 2 (its former Learn Strings student page no longer loads, checked 6 Dec 2026), and a non-competitive assessment program (rung 5, at https://www.astastrings.org/site/astacap); ASTACAP levels are not mapped
+  - title: 2014 Music Standards, Ensemble Strand
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: calibrating rung 5 against the Novice ensemble performance standards (as on String Orchestra Playing)
+  - title: Link Up
+    publisher: Carnegie Hall, Weill Music Institute
+    url: https://carnegiehall.org/Education/Programs/Link-Up
+    used_for: an orchestra program for elementary classrooms, listed under rung 5
+  - title: String Players and Health (Polyphonic archive)
+    publisher: Eastman School of Music, Institute for Music Leadership
+    url: https://iml.esm.rochester.edu/polyphonic-archive/article/string-players-and-health/index.html
+    used_for: the posture, rest and pain notes in the safety entries (as on Violin and Strings)
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIDCD)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: the hearing note for jazz band playing on rung 5 (as on Marching Band and Drum Kit Basics)
+  - title: "The Orchestral String Section: An Introduction (film)"
+    publisher: Philharmonia Orchestra
+    url: https://philharmonia.co.uk/the-orchestral-string-section-an-introduction
+    used_for: a film on the string section, listed under rungs 1 and 2
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on rhythm and the bass clef (reused from live ladders)
+  - title: IMSLP Petrucci Music Library
+    publisher: Project Petrucci
+    url: https://imslp.org/
+    used_for: free public-domain scores, bass parts included (reused from live ladders)
+  - title: Fundamentals of Music Theory
+    publisher: University of Edinburgh (Coursera)
+    url: https://www.coursera.org/learn/edinburgh-music-theory
+    used_for: a free-to-enroll course on reading notation (reused from Violin and Strings)
+license: CC-BY-4.0

@@ -1,0 +1,95 @@
+id: diving
+name: Springboard Diving
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: swimming
+summary: >
+  Springboard diving from the first feet-first jump to a first meet: reading
+  a pool's depth and diving areas, safe headfirst entries from the deck in
+  deep water, first jumps and dives from the one-metre board, the approach,
+  hurdle and back takeoffs, and a short coached dive list at a novice club or
+  school meet.
+why_it_matters: >
+  Diving teaches a young person to judge water, height and their own
+  readiness before every attempt, and the habit of checking depth before
+  going in headfirst prevents some of the most serious injuries in the
+  water. Choosing to climb down from the board, and saying why, is a
+  judgment only the diver can make.
+scope: >
+  Springboard diving at the one-metre board in a diving program's pool, with
+  a diving coach on deck, after the learner has passed the Swimming ladder's
+  Deep-Water Swimmer rung (the entry prerequisite). Feet-first entries, the
+  deck progression into headfirst entries in deep water, forward jumps and
+  dives, the forward approach and hurdle, back takeoffs, clean entries, the
+  dive groups and positions, the dive sheet and how dives are scored, and a
+  first novice club meet or school dual meet. Three-metre springboard,
+  platform diving, twisting and reverse dives, somersaults beyond what the
+  coach confirms, dry-land trampoline training as a skill, high diving and
+  cliff diving are outside this ladder, as are scuba and skin diving (Scuba
+  and Diving, Snorkeling) and racing starts (Swimming). First Rungs teaches
+  no technique in detail: can-dos say what the learner can do and who shows
+  them. USA Diving's membership levels and its club and championship
+  pathway, the NFHS swimming and diving rules for school meets and the
+  American Red Cross safe-entry guidance are used as labels and pointers
+  only; rules and facility depths are never restated, and the learner finds
+  the current rule the program follows. Counts toward Aquatics rung 20,
+  with the entry prerequisite carrying Aquatics rungs 0 and 10 and the swim
+  test. Safety: every entry is into water marked deep enough under the
+  governing body's or pool code's standard, first entries are feet first,
+  never headfirst into shallow water, unknown depth or natural water, boards
+  only under a diving coach, and head and neck injuries stop the session
+  (CDC HEADS UP). The diving gates are held for Jordan in the dossier.
+rungs:
+  - slug: feet-first-and-pool-depth
+    name: Feet-First Entries and Reading the Pool
+  - slug: headfirst-from-the-deck
+    name: Headfirst Entries from the Deck
+  - slug: first-dives-from-the-board
+    name: First Dives from the One-Metre Board
+  - slug: approach-hurdle-and-back-takeoffs
+    name: Approach, Hurdle and Back Takeoffs
+  - slug: first-diving-meet
+    name: First Diving Meet
+counts_toward:
+  - ladder: aquatics
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [swimming]
+  feeds: [aquatics]
+entry_prerequisites:
+  - ladder: swimming
+    rung: deep-water-swimmer
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Athlete membership
+    publisher: USA Diving
+    url: https://usadiving.org/membership/types-of-membership/athlete-membership
+    used_for: the introductory, athlete and competition membership levels and the club, association, regional, zone and national championship pathway named at rungs 3 to 5 (no prices or text copied)
+  - title: Coach membership
+    publisher: USA Diving
+    url: https://usadiving.org/membership/types-of-membership/coach-membership
+    used_for: what a USA Diving coach member completes (concussion awareness, SafeSport, background screening, a judging course), named in the board gate at rungs 3 and 4
+  - title: Safety training for swim coaches (supplement, PDF)
+    publisher: American Red Cross
+    url: https://www.redcross.org/content/dam/redcross/atg/PDF_s/Health___Safety_Services/Training/TrainingforSwimCoaches.pdf
+    used_for: arms overhead on headfirst entries, a progression from sitting to standing, feet first when depth is unknown, never over lane lines or blocks, depth standards varying by governing body and stricter local codes, where spinal injuries happen and keeping a suspected spinal injury still, at rungs 1 and 2 (no text copied)
+  - title: Swimming and diving rules changes, 2025-26
+    publisher: NFHS
+    url: https://nfhs.org/resources/sports/swimming-and-diving-rules-changes-2025-26
+    used_for: school swimming and diving rules adopted by state associations, and the NFHS point of emphasis on diving education, at rung 5 (pointed to, never restated)
+  - title: Swim safety
+    publisher: American Red Cross
+    url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety/swim-safety.html
+    used_for: general swim safety as a way to learn at rungs 1 and 2 (cited by live water ladders; not reopened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line at rungs 2 to 5 (cited by live sport ladders; not reopened)'
+license: CC-BY-4.0
