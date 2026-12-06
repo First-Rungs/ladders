@@ -12,7 +12,8 @@
 //   2 rung coverage   field: 0, 100 and every multiple of 10, one file per rung;
 //                     skill: 3-5 rungs, one file per rung
 //   3 can-do set      3-6 can-dos, head, hands and heart each present
-//   4 can-do IDs      pattern, unique, match ladder/rung/facet; stable vs BASE_REF
+//   4 can-do IDs      pattern, unique, match ladder/rung/facet; stable vs BASE_REF (a renamed ladder passes with
+//                     a full rescale-map.csv, a major bump and a permanent redirect in vercel.json)
 //   5 wording         "Can ..." openers; no percentages, points, ages
 //   6 ways to learn   (offline part) 3+ distinct kinds, https only.
 //                     Whether links resolve is tools/linkcheck.mjs (nightly).
@@ -445,6 +446,42 @@ function readLadderAtRef(ref, repoRelDir, cwd) {
 
 const major = (v) => (typeof v === 'string' && /^\d+\./.test(v) ? parseInt(v, 10) : null);
 
+// A ladder renamed from oldId passes check 4 when a current ladder (1) has a rescale-map.csv whose old_id column
+// covers every can-do ID oldId had on the base ref, (2) maps each to an ID it really has, (3) went up a major
+// version, and (4) vercel.json permanently redirects /ladders/<oldId>/ to /ladders/<newId>/.
+const canDoIds = (l) => new Set(l.rungFiles.flatMap((rf) => (Array.isArray(rf.data.can_dos) ? rf.data.can_dos : []).map((c) => c && c.id).filter(Boolean)));
+function readRescaleMap(dir) {
+  const f = path.join(dir, 'rescale-map.csv');
+  if (!fs.existsSync(f)) return null;
+  const split = (r) => [...r.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map((m) => (m[1] !== undefined ? m[1].replace(/""/g, '"') : m[2]));
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = split(head).map((c) => c.trim());
+  const oi = cols.indexOf('old_id'), ni = cols.indexOf('new_id');
+  if (oi < 0 || ni < 0) return null;
+  return new Map(rows.filter(Boolean).map(split).map((v) => [String(v[oi] || '').trim(), String(v[ni] || '').trim()]));
+}
+function renamedLadder(oldId, base, ladders, top) {
+  // Candidates map at least one of the old ladder's exact IDs; prefer one that maps them all.
+  const cands = ladders.map((l) => [l, readRescaleMap(l.dir)]).filter(([, m]) => m && [...base.ids].some((x) => m.has(x)));
+  cands.sort(([, a], [, b]) => [...base.ids].filter((x) => b.has(x)).length - [...base.ids].filter((x) => a.has(x)).length);
+  for (const [l, map] of cands.slice(0, 1)) {
+    const problems = [];
+    const missing = [...base.ids].filter((x) => !map.has(x));
+    if (missing.length) problems.push(`ladder renamed to ${l.id}: ladders/${l.id}/rescale-map.csv does not map ${missing.join(', ')}`);
+    const have = canDoIds(l);
+    const dangling = [...base.ids].filter((x) => map.has(x) && !have.has(map.get(x)));
+    if (dangling.length) problems.push(`ladder renamed to ${l.id}: rescale-map.csv maps ${dangling.map((x) => `${x} -> ${map.get(x)}`).join(', ')}, which ${l.id} does not have`);
+    if (!(major(l.header?.version) !== null && major(base.header?.version) !== null && major(l.header.version) > major(base.header.version)))
+      problems.push(`ladder renamed to ${l.id}: a rename moves every can-do ID, so the major version must go up (${base.header?.version ?? '?'} -> ${l.header?.version ?? '?'})`);
+    let redirects = [];
+    try { redirects = JSON.parse(fs.readFileSync(path.join(top, 'vercel.json'), 'utf8')).redirects || []; } catch { /* no vercel.json */ }
+    const ok = redirects.some((r) => r && r.permanent === true && String(r.source || '').startsWith(`/ladders/${oldId}/`) && String(r.destination || '').startsWith(`/ladders/${l.id}/`));
+    if (!ok) problems.push(`ladder renamed to ${l.id}: vercel.json needs a permanent redirect from /ladders/${oldId}/:path* to /ladders/${l.id}/:path*`);
+    return { to: l.id, ok: problems.length === 0, problems };
+  }
+  return { to: null, ok: false, problems: [] };
+}
+
 export function checkAgainstBase(root, ladders, baseRef, cwd = process.cwd()) {
   const errs = [];
   const top = git(['rev-parse', '--show-toplevel'], cwd).trim();
@@ -460,7 +497,13 @@ export function checkAgainstBase(root, ladders, baseRef, cwd = process.cwd()) {
     const id = path.posix.basename(baseDir);
     const base = readLadderAtRef(baseRef, baseDir, top);
     if (!base || base.ids.size === 0) continue;
-    const cur = current.get(id);
+    let cur = current.get(id);
+    if (!cur) {
+      // A renamed ladder: its old folder is gone, and a current ladder's rescale-map.csv maps every old ID.
+      const renamed = renamedLadder(id, base, ladders, top);
+      if (renamed.ok) continue;
+      if (renamed.to) { for (const msg of renamed.problems) errs.push({ file: `${baseDir}/`, check: 4, msg }); continue; }
+    }
     const curIds = new Set();
     for (const rf of cur ? cur.rungFiles : []) for (const c of Array.isArray(rf.data.can_dos) ? rf.data.can_dos : []) if (c && c.id) curIds.add(c.id);
     const bumped = cur && major(cur.header?.version) !== null && major(base.header?.version) !== null && major(cur.header.version) > major(base.header.version);

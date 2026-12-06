@@ -3,6 +3,9 @@
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)
 - Second approved look change from the design-system audit. The ladder, institution and review-picker search boxes now use the standard field (hairline border, field corner and type size) and the primary pill button; every field is at least 44px tall. The app's search fields match. Rule added to brand/DESIGN-RULES.md (Fields), with a test.
 - Independent Review (docs/reviews/one-search-box.md): PASS.
+## Sun 6 Dec 2026 — Site & Repo: check 4 accepts a renamed ladder (branch tools/check-renamed-ladders)
+- For the Chain-Reaction Machines rename (PR 610): check 4 read a renamed folder as a deleted ladder. A ladder whose old folder is gone now passes when a current ladder's rescale-map.csv maps every old can-do ID to an ID it has, its major version went up, and vercel.json permanently redirects /ladders/<old>/ to /ladders/<new>/. Anything short of that names what is missing. Tested on fixtures and on PR 610 merged with main (check passes; without the change, 23 problems).
+- Independent Review (docs/reviews/check-renamed-ladders.md): PASS WITH FIXES (prefix match on old IDs; now exact IDs, quote-aware CSV, extra test).
 - Web use: none.
 
 ## Sun 6 Dec 2026 — First job markers: 54 more field ladders from O*NET, BLS, professional bodies and rung text
