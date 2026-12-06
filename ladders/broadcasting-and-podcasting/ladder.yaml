@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-3011.00, 27-3023.00, 27-2012.00, 27-4012.00, 27-4014.00, 27-3031.00]
+workforce_entry:
+  rung: 70
+  roles: ["associate producer", "assistant producer"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner works as an entry-level producer under an editor, at about the level of a strong graduate of a broadcast or audio program. Leading a series and editing other producers is rung 80."
 scope: >
   Radio and audio broadcasting and podcasting: planning, scripting for the
   ear, voice and hosting, interviewing, recording and editing, sound design,

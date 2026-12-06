@@ -19,12 +19,12 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 7. [x] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest) — [#497](https://github.com/First-Rungs/ladders/pull/497), review PASS WITH FIXES
 8. [x] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs) — [#523](https://github.com/First-Rungs/ladders/pull/523), review PASS WITH FIXES
 9. [x] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law) — [#537](https://github.com/First-Rungs/ladders/pull/537), review PASS WITH FIXES
-10. [ ] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals)
-11. [ ] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals)
-12. [ ] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making)
-13. [ ] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch))
-14. [ ] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch))
-15. [ ] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics)
+10. [x] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals) — [#547](https://github.com/First-Rungs/ladders/pull/547), review PASS WITH FIXES
+11. [x] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals) — [#555](https://github.com/First-Rungs/ladders/pull/555), review PASS WITH FIXES
+12. [x] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making) — [#572](https://github.com/First-Rungs/ladders/pull/572), review PASS WITH FIXES
+13. [x] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#586](https://github.com/First-Rungs/ladders/pull/586), review PASS WITH FIXES
+14. [x] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch)) — [#603](https://github.com/First-Rungs/ladders/pull/603), review PASS WITH FIXES
+15. [x] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics) — [#614](https://github.com/First-Rungs/ladders/pull/614), review PASS WITH FIXES
 16. [ ] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics)
 17. [ ] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics)
 18. [ ] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics)
@@ -44,6 +44,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - **Ruling: water test kits at home (Aquarium Keeping, Marine Biology 15, Environmental Science). Pattern: Chemistry 25 / Environmental Science 25.** Marine Biology 15 allows reagent test kits "with an adult nearby"; Environmental Science allows only pH and dip test strips at home while the learner is a minor. Aquarium Keeping follows the stricter rule: strips and a thermometer at home with an adult present; heaters and filters on a GFCI outlet with drip loops, unplugged before hands go in the tank, electrics set up by an adult (Robotics 35 pattern); handwashing and gloves over cuts (CDC); animals and plants never released or flushed. Options: (a) strips and a thermometer only at home while a minor, everywhere (as Aquarium Keeping does now); (b) allow liquid reagent kits at home with an adult nearby, as Marine Biology 15 says; (c) (a) at home, plus reagent kits under a trained adult at school or a club. Recommendation: (a) now and (c) as the standing rule; strips read every value these rungs ask for, and Marine Biology 15's note should then be aligned. (Independent Review agrees.)
 
 - **Safety Gate: Paleontology 35 (digs, field tools, prep lab).** Should a minor use a rock hammer and splitting tools, and clean fossils with hand tools in a prep lab, without the supervising adult beside them, once that adult has watched several sessions and signed off? (a) Approve as written: power tools, acids and solvents stay preparator-only while a minor and never at home; shore sites below cliffs only on a falling tide; abandoned mines never entered. (b) As (a), but all prep-lab work with the preparator beside a minor. (c) As (a), but hammer work always with an adult within arm's reach. Recommend (a), following the Geology 35 pattern; the Independent Review agrees.
+
+- **Safety Gate: Forensic Science 25 (forensic lab and mock scenes).** Should a minor use fingerprint powders, solvents and reagents, and work staged mock scenes in a school lab after a teacher signs off (fuming only in a closed chamber or fume hood the teacher sets up and runs)? Real crime scenes, real evidence and other people's body fluids stay ruled out at every rung, and anyone's prints or samples need their consent. (a) Approve as written. (b) Commercial powders and fuming wait until rung 40. (c) While a minor, the learner uses only their own prints. Recommend (a), following the Chemistry 25 / Biology 35 lab gate; the Independent Review agrees.
 
 ## Follow-ups
 
@@ -67,6 +69,17 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - fossil-hunting: add `fossil-hunting` to paleontology `feeds`; ICON-MAP row `fossil-hunting,paleontology`.
 
+- forensic-science: ICON-MAP row `forensic-science,forensic-science`; add a catalog/field-interests.csv row; institutions rows for FEPAC/AAFS and the American Board of Criminalistics; consider a better rung-25 link than Crime Prevention. Also paleontology: switch who_masters basis to onet-careers (19-2042.00) now that catalog/field-traits.csv has its row.
+
+- fingerprinting: add `fingerprinting` to forensic-science `feeds`; ICON-MAP row `fingerprinting,forensic-science`; consider splitting the bundled top-rung can-do 4-hands-2 later.
+
+- geography: ICON-MAP row `geography,geography`; add a catalog/field-interests.csv row.
+
+- world-geography: the CIA World Factbook was sunset (CIA notice); check every live ladder that cites it or National Geographic MapMaker: geography ; consider a UNGEGN institutions row; expert note on 'seven continents' teaching conventions.
+
+- map-making: ICON-MAP row `map-making,geography`; replace the National Geographic MapMaker link on geography rung 20 (now redirects); Map and Compass scope could name Map Making.
+- speedcubing: ICON-MAP row `speedcubing,speedcubing`; consider adding `speedcubing` to mathematics `feeds`. Ruling (same as the partial-mapping ruling held in wave one): speedcubing counts toward no Mathematics rung under the strict rule.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -86,3 +99,14 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `paleontology`: [#523](https://github.com/First-Rungs/ladders/pull/523), paleontology drafted (12 web calls) and independently reviewed (8); Safety Gate at 35 held
 
 - `fossil-hunting`: [#537](https://github.com/First-Rungs/ladders/pull/537), fossil-hunting drafted (5 web calls) and independently reviewed (6); counts toward Paleontology 20; no new gate (stays under Paleontology 35)
+
+- `forensic-science`: [#547](https://github.com/First-Rungs/ladders/pull/547), forensic-science drafted (12 web calls) and independently reviewed (8); who_masters from O*NET 19-4092.00; Safety Gate at 25 held
+
+- `fingerprinting`: [#555](https://github.com/First-Rungs/ladders/pull/555), fingerprinting drafted (6 web calls) and independently reviewed (5); top rung widened to meet Forensic Science 20 by itself; no new gate (stays under Forensic Science 25)
+
+- `geography`: [#572](https://github.com/First-Rungs/ladders/pull/572), geography drafted in two passes (usage-limit cut-off; 18 web calls total) and independently reviewed (8); who_masters from O*NET 19-3092.00; no new gate
+
+- `world-geography`: [#586](https://github.com/First-Rungs/ladders/pull/586), world-geography drafted (6 web calls) and independently reviewed (6); counts toward Geography 15; no gate
+
+- `map-making`: [#603](https://github.com/First-Rungs/ladders/pull/603), map-making drafted (6 web calls) and independently reviewed (6); counts toward Geography 20; no gate
+- `speedcubing`: [#614](https://github.com/First-Rungs/ladders/pull/614), speedcubing drafted (7 web calls, one over cap) and independently reviewed (6); counts_toward [] under the strict rule, partial overlap named in scope; no gate
