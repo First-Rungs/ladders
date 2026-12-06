@@ -3,6 +3,9 @@
 ## Sun 6 Dec 2026 — Site & Repo: one button (branch site/one-button)
 - Third approved look change from the design-system audit. `.btn` is the one button (pill, thick border, 44px tall) in two styles (primary, secondary) and two sizes (regular, `.btn.sm`, moved from app.css with `.btn.danger`). Form submit buttons now match the primary button's border and padding; "Show all mentor checks" is the small secondary button. Rule in brand/DESIGN-RULES.md (Buttons), with a test.
 - Independent Review (docs/reviews/one-button.md): PASS (empty lines left in app.css removed).
+## Sun 6 Dec 2026 — Site & Repo: two cards only (branch site/two-cards)
+- Fourth approved look change from the design-system audit. Every card now uses the card tokens (radius 14px, padding 20px, 16px on phones) or the field-card tokens (radius 18px): the homepage rung example (was 18px corners, 32px padding), the founder note (was a borderless wash), paths, people cards, review rungs, family tiles, the app's choices (thick border to hairline) and prompts, the homepage rung track and the Climb Card's ladder tiles. Insets (code, citations, notices, fieldsets) are panels at 12px. Rule in brand/DESIGN-RULES.md (Cards), with a test.
+- Independent Review (docs/reviews/two-cards.md): PASS WITH FIXES (.pcard phone padding lost to rule order; fixed).
 - Web use: none.
 
 ## Sun 6 Dec 2026 — Site & Repo: one search box (branch site/one-search-box)

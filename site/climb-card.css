@@ -15,7 +15,7 @@ svg{display:block;flex-shrink:0}
 .cc-banner.err{background:var(--error-bg);border:var(--border-hairline) solid var(--error-border);color:var(--error-text)}
 .cc-banner.warn{background:var(--draft-bg);border:var(--border-hairline) solid var(--draft-border);color:var(--draft-text)}
 .cc-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-3)}
-.lt{background:var(--field-card-bg);border:var(--border-hairline) solid var(--field-card-border);border-radius:var(--radius-3xl);padding:var(--space-4)}
+.lt{background:var(--field-card-bg);border:var(--border-hairline) solid var(--field-card-border);border-radius:var(--field-card-radius);padding:var(--space-4)}
 .lt-top{display:flex;gap:var(--space-3);align-items:center}
 .lt-tile{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--tile-radius);background:var(--tile-bg);border:var(--border-hairline) solid var(--tile-border);color:var(--ink-icon)}
 .lt-tile svg{width:var(--size-icon-md);height:var(--size-icon-md)}
