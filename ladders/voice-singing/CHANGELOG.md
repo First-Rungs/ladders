@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first songs"; rung 100 "Master level" is now "Recital stage and voice studio". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.0 (6 Dec 2026)
 - First draft. A reference ladder built to the same structure as Piano, Guitar and Drums and Percussion: it maps five graded singing systems side by side onto 0 to 100 and authors no can-dos.
 - The Royal Conservatory Certificate Program for voice (Preparatory, Levels 1 to 10, Associate Diploma (ARCT) in Voice, Performer), ABRSM Singing (Grades 1 to 8, no Initial Grade; then ARSM, LRSM and FRSM), Trinity College London Singing (Initial, Grades 1 to 8), Trinity College London Rock & Pop for vocals (Initial, Grades 1 to 8, Rock & Pop ATCL, LTCL and FTCL) and RSL Rockschool for vocals (Debut, Grades 1 to 8), each level named and linked to its publisher, never its syllabus text.

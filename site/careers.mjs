@@ -3,7 +3,7 @@
 // (catalog/coverage/soc-coverage.csv).
 // Each page shows a career's primary field ladder with its first job, decisive target bands on
 // supporting and foundation ladders computed from O*NET importance ratings, and ways to build
-// experience before anyone hires the learner. Career pages are noindex and linked from nowhere else.
+// experience before anyone hires the learner. Public since 6 Dec 2026 (Jordan): indexed, in the sitemap, and in the main navigation.
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseCsv } from './questionnaire.mjs';
@@ -116,7 +116,6 @@ export function careerPages(ctx) {
   const csv = (f) => { const p = path.join(root, 'catalog', f); return fs.existsSync(p) ? parseCsv(fs.readFileSync(p, 'utf8')) : []; };
   const by = (rows) => Object.fromEntries(rows.map((r) => [r.onet_soc, r]));
   const facts = by(csv('career-data.csv')), traits = by(csv('career-traits.csv')), auto = by(csv('automation-exposure.csv'));
-  const NOINDEX = '\n<meta name="robots" content="noindex, nofollow">';
   const rungAt = (l, n) => l.rungsData.find((r) => r.rung === n) || [...l.rungsData].reverse().find((r) => r.rung < n);
   const rungLink = (l, n) => { const r = l.rungsData.find((x) => x.rung === n); return r ? `<a href="/ladders/${l.id}/${r.key}/">rung ${n}</a>` : `rung ${n}`; };
   const css = `
@@ -249,7 +248,7 @@ ${c.experience.length ? `<p>Ways to earn real experience before anyone hires you
 <h2 id="method">How the targets are set</h2>
 <p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
 <p class="cp-basis">${ONET_CREDIT(c.onet_soc)}${BLS_CREDIT(f)} Automation bands: First Rungs' method (ae1) from published research.</p>`;
-    write(`careers/${c.slug}`, page({ title: `${c.name} (${c.generated ? 'draft' : 'pilot'})`, desc: c.role ? `The First Rungs ladders that best prepare a young person to work as ${c.role}, and ways to build experience before the first job.` : `${c.name}: the First Rungs ladders that best prepare a young person for this career, and how far up each to climb.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', head: NOINDEX, css: css + CAREER_CSS_ALL, body }));
+    write(`careers/${c.slug}`, page({ title: `${c.name} (${c.generated ? 'draft' : 'pilot'})`, desc: c.role ? `The First Rungs ladders that best prepare a young person to work as ${c.role}, and ways to build experience before the first job.` : `${c.name}: the First Rungs ladders that best prepare a young person for this career, and how far up each to climb.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', css: css + CAREER_CSS_ALL, body }));
   }
 
   // ---------- /careers/: the index, laid out like /ladders/ ----------
@@ -317,6 +316,6 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 </ol>
 <p class="cp-basis">Career list and ratings from the <a href="https://www.onetcenter.org/database.html">O*NET&reg; Database</a> by USDOL/ETA, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs grouped the careers under its ladders; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.</p>
 <script>${CAREER_JS}</script>`;
-  write('careers', page({ wide: true, title: 'Careers (preview)', desc: 'Careers grouped under the First Rungs field ladder each one climbs, each with a draft career page.', crumbs: '<a href="/">Home</a>', head: NOINDEX, css: css + CAREER_CSS + '\n.cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr))}', body: idx }));
+  write('careers', page({ wide: true, title: 'Careers (preview)', desc: 'Careers grouped under the First Rungs field ladder each one climbs, each with a draft career page.', crumbs: '<a href="/">Home</a>', css: css + CAREER_CSS + '\n.cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr))}', body: idx }));
   return data.careers.length;
 }
