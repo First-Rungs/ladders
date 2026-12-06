@@ -61,6 +61,12 @@
 ## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
 - Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
 
+## Sun 6 Dec 2026 — Site & Repo: rung page icon, current-section menu, Ladders filter
+- Jordan asked that rung pages not look generic. The big rung number now carries the ladder's own icon in a circle on its lower right corner (borrowed icons and the fallback ladder icon follow iconFor). Three-digit numbers get room so the circle never covers a digit. New tokens: rung-head icon-circle, icon-circle-sm, icon-bg, icon-border, num-size-sm-wide.
+- The header menu now marks the current section (Ladders, How it works, Contribute, About): green, bold and underlined, with aria-current="page" on the section page and "true" on its sub-pages, in the desktop bar and the phone menu.
+- /ladders/ gains a filter: All ladders (default), Field ladders, Skill ladders. It combines with search and the category links, and the choice is kept in the address (?kind=field or ?kind=skill, with ?q=). On phones the small ladder icon in the rung-position line is hidden, since the big number now carries the ladder's icon.
+- Independent Review: PASS WITH FIXES (log wording, fresh screenshots), applied.
+
 ## Sun 6 Dec 2026 — Site & Repo: rung links lead every ladder page
 - Two prospective contributors scrolled past the rung links on ladder pages. The rung list now comes straight after the ladder heading, each rung a whole-row link card; the 0 to 100 track, mastery block and standards follow it, and "Why it matters" joins the About disclosures.
 - Rung pages open with the rung number, large, beside the title. How to tell, Safety, Credentials and Ways to learn fold into accordions (a link to #safety, #ways and so on opens its section). Ways to learn links open in a new tab and say so.

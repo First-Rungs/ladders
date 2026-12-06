@@ -118,6 +118,16 @@
       "source": "/nominate/",
       "destination": "/contribute/nominate/",
       "permanent": false
+    },
+    {
+      "source": "/contributors",
+      "destination": "/reviewers/",
+      "permanent": true
+    },
+    {
+      "source": "/contributors/",
+      "destination": "/reviewers/",
+      "permanent": true
     }
   ]
 }

@@ -67,7 +67,7 @@ export default async function handler(req, res) {
   const credit = Boolean(name) && d.credit !== false;
   const ladderName = titleSafe(d.ladderName || values.ladder || '', 80);
 
-  const publicParts = [`**From:** ${credit ? safe(name, 120) : 'A contributor (not named)'}`];
+  const publicParts = [`**From:** ${credit ? safe(name, 120) : 'Someone (not named)'}`];
   const privateParts = [];
   for (const [key, f] of Object.entries(form.fields)) {
     const v = values[key];
