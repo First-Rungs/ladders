@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Sun 6 Dec 2026 — Job 12: questionnaire scoring fixes q2 (branch questionnaire/scoring-fixes)
-- Six fixes approved by Jordan (6 Dec): O*NET 31.0 six-score profile per field (catalog/field-riasec.csv, tools/field-riasec.mjs; 28 fields derived from listed careers, noted), correlation matching, ties by answer hash not alphabet, related-field cap (at most three closely related together), confidence level, parent adjustments, optional teen version (sends nothing), one "why" line naming the answers. Fields that can reach a top ten: 152 of 197 before (20,000 random answer sets), 196 after by random answers and all 197 by answers shaped to each field.
+- Six fixes approved by Jordan (6 Dec): O*NET 31.0 six-score profile per field (catalog/field-riasec.csv, tools/field-riasec.mjs; 28 fields derived from listed careers, noted), correlation matching, ties by answer hash not alphabet, related-field cap (at most three closely related together), confidence level, parent adjustments, optional teen version (sends nothing), one "why" line naming the answers. Fields that can reach a top ten (199 fields): 154 before over 20,000 random answer sets, 198 after, and all 199 with answers shaped to each field.
 - needs review: #743. This run had no Agent tool, so no separate Independent Review subagent could run; not merged. Review brief: scoring logic, O*NET data sourcing, privacy (no new requests, teen version and adjustments never sent), phone at 375 px.
 
 ## Sun 6 Dec 2026 — Opportunity Research: Cosmetology and Barbering article (PR #742)
