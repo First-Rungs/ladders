@@ -6,8 +6,8 @@ title: Works with a photographer on a planned shoot
 can_dos:
 - id: modeling-3-head-1
   facet: head
-  text: Can explain the mood board for a shoot and how expression, angle and movement give each picture the right feeling.
-  mentor_check: Ask them to explain the mood board.
+  text: Can explain the mood board for a shoot, which colours, shapes and patterns were chosen for each look to match or stand out, and how expression, angle and movement give each picture the right feeling.
+  mentor_check: Ask them to explain the mood board and why each look's colours were chosen.
 - id: modeling-3-hands-1
   facet: hands
   text: Can plan and take part in a shoot with a student or family photographer and a stylist, taking direction and offering pose ideas.
@@ -28,7 +28,7 @@ next:
   rung: know-the-business
 safety:
 - can_do: modeling-3-hands-1
-  why: A parent is present at every shoot, which takes place in a public or family place, with people the family knows; no shoot involves swimwear, underwear or anything the learner does not want to wear.
+  why: A parent is present at every shoot, which takes place in a public or family place, with people the family knows; no shoot involves swimwear, underwear, revealing outfits or adult-style poses, and the learner can refuse any outfit, pose, makeup or location.
 - can_do: modeling-3-hands-2
   why: The portfolio is held by a parent; any sharing online follows the approved online pattern and no personal details or location are shared.
 - can_do: modeling-3-heart-1
@@ -62,10 +62,10 @@ The mood board, the portfolio and a mentor's conversation (mentor-attested).
 Cannot explain what the picture should feel like; poses the same way in every shot; would pay to be scouted.
 
 ## How a mentor checks it
-- `modeling-3-head-1`: Ask them to explain the mood board.
+- `modeling-3-head-1`: Ask them to explain the mood board and why each look's colours were chosen.
 - `modeling-3-hands-1`: Ask the photographer how they worked together.
 - `modeling-3-hands-2`: Look at the portfolio and ask why each picture is in it.
 - `modeling-3-heart-1`: Give them a sample offer and ask what is wrong with it.
 
 ## Safety
-A parent is at every shoot, which happens in a public or family place with people the family knows. The learner can say no to any outfit, pose or location. Photos belong to a portfolio a parent manages; sharing online follows the approved pattern (accounts within each platform's sign-up rules, a parent sets privacy, contact and spending controls, no personal details or location shared). Every offer goes to a parent first, and the learner never sends photos to, or meets, anyone who contacts them about modeling.
+A parent is at every shoot, which happens in a public or family place with people the family knows. Outfits, poses and makeup are suitable for a young person: no swimwear, underwear, revealing outfits or adult-style poses. The learner can say no to any outfit, pose, makeup or location, and the shoot stops when they do. Photos belong to a portfolio a parent manages; sharing online follows the approved pattern (accounts within each platform's sign-up rules, a parent sets privacy, contact and spending controls, no personal details or location shared, and a parent-managed account while the learner is under the platform's minimum age; a parent removes location data from photos before any are shared). Every offer goes to a parent first, and the learner never sends photos to, or meets, anyone who contacts them about modeling.

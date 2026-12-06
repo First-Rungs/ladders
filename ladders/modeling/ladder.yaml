@@ -7,7 +7,7 @@ version: 1.0.0
 icon: fashion-design
 summary: Showing clothes and ideas with the body and face, from standing tall and walking with confidence to walking in a school or community fashion show, working with a photographer on a planned shoot and understanding how the modeling business works, its rights, its risks and how to stay safe.
 why_it_matters: Designers, photographers and brands need people who can show how a garment moves and what a picture should feel like. Modeling also builds poise, teamwork with a crew, care for one's own health and a clear head about scams and pressure, which help in any job that faces the public.
-scope: Posture, walking and posing; runway work in school, community and charity shows; working with photographers, stylists and designers on planned shoots; a portfolio a parent manages; the modeling business, its contracts, rights and scams; health and body image. Designing and making clothes is Fashion Design; taking photographs is Photography; acting on stage or screen belongs to the theater and film ladders. This ladder never asks a learner to change their body to fit an industry standard.
+scope: Posture, walking and posing; runway work in school, community and charity shows; working with photographers, stylists and designers on planned shoots; a portfolio a parent manages; the modeling business, its contracts, rights and scams; health and body image. Designing and making clothes is Fashion Design; taking photographs is Photography; acting on stage or screen belongs to the theater and film ladders. This ladder never asks a learner to change their body to fit an industry standard, never asks for swimwear, underwear or revealing outfits or poses, and stops short of professional paid work while the learner is a minor.
 rungs:
 - slug: walk-and-pose
   name: Walk and pose
@@ -19,7 +19,7 @@ rungs:
   name: Know the business
 counts_toward:
 - ladder: fashion-design
-  rung: 10
+  rung: 5
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -33,6 +33,10 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
+- title: Fashion Design field ladder, rungs 0 to 25 and its rung 25 fitting rules
+  publisher: First Rungs
+  url: https://github.com/First-Rungs/ladders/tree/main/ladders/fashion-design
+  used_for: the counts_toward placement (rung 5) and the fitting, changing and photo rules rungs 2 and 3 tie to
 - title: Modeling scams
   publisher: U.S. Federal Trade Commission
   url: https://consumer.ftc.gov/articles/modeling-scams

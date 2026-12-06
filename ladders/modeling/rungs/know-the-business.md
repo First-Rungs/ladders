@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Give them a sample contract and ask them to mark these parts.
 - id: modeling-4-heart-1
   facet: heart
-  text: Can explain their right to say no to anything unsafe or uncomfortable, look after their health and body image under pressure, and know where to get help.
+  text: Can explain their right to say no to anything unsafe or uncomfortable, including any request to change their body, and name the people and services they would go to for help.
   mentor_check: Ask what they would do if asked to lose weight for a job.
 prerequisites:
 - ladder: modeling
@@ -72,4 +72,4 @@ Thinks agencies charge to sign models; does not know their state has rules; woul
 - `modeling-4-heart-1`: Ask what they would do if asked to lose weight for a job.
 
 ## Safety
-This rung studies the business; it does not ask the learner to seek paid work. Any contact with an agency, casting or paid job goes through a parent and follows the state's child labour and entertainment rules. The learner never signs a contract, and a parent is present at any meeting. If pressure about weight or looks causes worry, talk with a parent, doctor or counsellor.
+This rung studies the business; it does not ask the learner to seek paid work. Professional modeling while a minor (agencies, castings, paid shoots) is held as a Safety Gate for a ruling and is outside this ladder until then. Any contact with an agency, casting or paid job goes through a parent and follows the state's child labour and entertainment rules. The learner never signs a contract, and a parent is present at any meeting. If pressure about weight or looks causes worry, talk with a parent, doctor or counsellor.

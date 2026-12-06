@@ -26,7 +26,7 @@ next:
   rung: show-the-clothes
 safety:
 - can_do: modeling-1-hands-2
-  why: Practice photos are taken by a parent and stay private; nothing is posted.
+  why: Practice photos are taken by a parent or trusted adult, in everyday clothes, and stay private; nothing is posted.
 credentials: []
 ways_to_learn:
 - kind: article
@@ -34,8 +34,8 @@ ways_to_learn:
   url: https://kidshealth.org/en/teens/body-image.html
   sponsor: false
 - kind: video
-  title: Posture and movement videos chosen with an adult, such as a dance or theater warm-up (SciShow Kids)
-  url: https://www.youtube.com/@scishowkids
+  title: GoNoodle (free movement and dance videos, for practising posture and moving to music)
+  url: https://www.gonoodle.com/
   sponsor: false
 - kind: program
   title: A school or community drama or dance class, for posture, movement and stage presence (National Dance Education Organization)

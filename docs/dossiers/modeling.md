@@ -4,7 +4,7 @@
 
 **Sources.** FTC consumer advice on modeling scams (no legitimate agency charges to sign a model). Model Alliance's resources for child models (cited, never copied). The New York State Department of Labor's child model FAQ as an example of state rules (permits, hours, trust accounts). The U.S. Department of Labor's table of state child entertainment laws for finding one's own state's rules. KidsHealth on body image and stage fright. 4-H clothing programs, which often include a fashion revue.
 
-**Boundaries.** Designing and making clothes is Fashion Design; photography is Photography; stage and screen acting are the theater and film ladders. Counts toward Fashion Design 10 as a first proposal, to be checked in review.
+**Boundaries.** Designing and making clothes is Fashion Design; photography is Photography; stage and screen acting are the theater and film ladders. Counts toward Fashion Design 5 (first proposed at 10; moved to 5 in Independent Review, because rung 10 asks for fabric knowledge, garment sketches and a swatch page that this ladder does not teach).
 
 **Automation check.** Virtual models and AI-generated images are replacing some catalogue work; the ladder centres on live presence, teamwork with a crew, judgement about offers and rights over one's own image.
 
