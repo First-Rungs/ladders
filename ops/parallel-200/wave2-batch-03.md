@@ -19,7 +19,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 7. [x] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest) — [#497](https://github.com/First-Rungs/ladders/pull/497), review PASS WITH FIXES
 8. [x] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs) — [#523](https://github.com/First-Rungs/ladders/pull/523), review PASS WITH FIXES
 9. [x] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law) — [#537](https://github.com/First-Rungs/ladders/pull/537), review PASS WITH FIXES
-10. [ ] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals)
+10. [x] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals) — [#547](https://github.com/First-Rungs/ladders/pull/547), review PASS WITH FIXES
 11. [ ] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals)
 12. [ ] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making)
 13. [ ] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch))
@@ -45,6 +45,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Safety Gate: Paleontology 35 (digs, field tools, prep lab).** Should a minor use a rock hammer and splitting tools, and clean fossils with hand tools in a prep lab, without the supervising adult beside them, once that adult has watched several sessions and signed off? (a) Approve as written: power tools, acids and solvents stay preparator-only while a minor and never at home; shore sites below cliffs only on a falling tide; abandoned mines never entered. (b) As (a), but all prep-lab work with the preparator beside a minor. (c) As (a), but hammer work always with an adult within arm's reach. Recommend (a), following the Geology 35 pattern; the Independent Review agrees.
 
+- **Safety Gate: Forensic Science 25 (forensic lab and mock scenes).** Should a minor use fingerprint powders, solvents and reagents, and work staged mock scenes in a school lab after a teacher signs off (fuming only in a closed chamber or fume hood the teacher sets up and runs)? Real crime scenes, real evidence and other people's body fluids stay ruled out at every rung, and anyone's prints or samples need their consent. (a) Approve as written. (b) Commercial powders and fuming wait until rung 40. (c) While a minor, the learner uses only their own prints. Recommend (a), following the Chemistry 25 / Biology 35 lab gate; the Independent Review agrees.
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
@@ -67,6 +69,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - fossil-hunting: add `fossil-hunting` to paleontology `feeds`; ICON-MAP row `fossil-hunting,paleontology`.
 
+- forensic-science: ICON-MAP row `forensic-science,forensic-science`; add a catalog/field-interests.csv row; institutions rows for FEPAC/AAFS and the American Board of Criminalistics; consider a better rung-25 link than Crime Prevention. Also paleontology: switch who_masters basis to onet-careers (19-2042.00) now that catalog/field-traits.csv has its row.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -86,3 +90,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `paleontology`: [#523](https://github.com/First-Rungs/ladders/pull/523), paleontology drafted (12 web calls) and independently reviewed (8); Safety Gate at 35 held
 
 - `fossil-hunting`: [#537](https://github.com/First-Rungs/ladders/pull/537), fossil-hunting drafted (5 web calls) and independently reviewed (6); counts toward Paleontology 20; no new gate (stays under Paleontology 35)
+
+- `forensic-science`: [#547](https://github.com/First-Rungs/ladders/pull/547), forensic-science drafted (12 web calls) and independently reviewed (8); who_masters from O*NET 19-4092.00; Safety Gate at 25 held
