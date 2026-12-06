@@ -1,0 +1,97 @@
+id: artistic-swimming
+name: Artistic Swimming
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: swimming
+summary: >
+  Artistic swimming as a beginner learns it in a club or recreational
+  program: sculling and floating shapes, the eggbeater kick, the basic
+  body positions, first figures, safe breath control under water, and a
+  short duet or team routine to music performed in time with others.
+why_it_matters: >
+  Artistic swimming joins swimming strength, breath control, flexibility
+  and music, and asks every swimmer to move exactly with a team. Counting
+  the music and keeping the pattern under water is each swimmer's own
+  judgment.
+scope: >
+  Artistic swimming in a recreational or novice club program with a coach
+  on deck and a lifeguard or a coach who holds a current lifeguard or water
+  safety certificate the program accepts, after the learner has passed the
+  Swimming ladder's Deep-Water Swimmer rung (the entry prerequisite): kit
+  and the nose clip, sculling, floating shapes, the eggbeater kick, basic
+  positions such as the back layout, ballet leg and tuck, two or three
+  basic figures, breath control within the program's safety rules, and a
+  short routine to music. Lifts, throws and other acrobatic movements,
+  advanced figures, technical and free routines at age-group level,
+  judging and coaching are outside this ladder, as are diving (Springboard
+  Diving) and racing (Swimming). First Rungs teaches no technique in
+  detail. USA Artistic Swimming's Grade Level Program and club resources,
+  Canada Artistic Swimming's AquaGO! and Swim England's introduction to
+  artistic swimming are used as labels and for the order of skills only;
+  First Rungs copies none of their text, and competition rules are pointed
+  to, never restated. Counts toward Aquatics rung 20, with the entry
+  prerequisite carrying Aquatics rungs 0 and 10 and the deep-water swim
+  test, as for Water Polo. Safety: the Swimming and Aquatics water pattern
+  for all deep-water work, beginners starting in shallow water as USA
+  Artistic Swimming advises, and the American Red Cross, YMCA of the USA
+  and USA Swimming joint statement on hypoxic blackout for every breath-hold:
+  no hyperventilating, no breath-holding contests, one breath for each
+  underwater skill, and a coach watching every swimmer under water.
+rungs:
+  - slug: sculling-and-floating-shapes
+    name: Sculling and Floating Shapes
+  - slug: eggbeater-and-basic-positions
+    name: Eggbeater and Basic Positions
+  - slug: first-figures-and-breath-control
+    name: First Figures and Breath Control
+  - slug: a-routine-in-time-with-others
+    name: A Routine in Time with Others
+counts_toward:
+  - ladder: aquatics
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - swimming
+  feeds:
+    - aquatics
+entry_prerequisites:
+  - ladder: swimming
+    rung: deep-water-swimmer
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Starting a Club resource guide
+    publisher: USA Artistic Swimming
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt84c05aa816e23a46/69b9996ef64ab4b21cbe170d/USAAS_Starting_a_Club.pdf.pdf
+    used_for: recreational, novice, intermediate and age-group programs as labels; beginners starting in shallow water with the coach's hands-on help; swimming, sculling, eggbeater, ballet leg and basic figures as the first skills; a risk-management protocol for safety and concussion (scope, rungs 1 to 3)
+  - title: Athlete development (Grade Level Program)
+    publisher: USA Artistic Swimming
+    url: https://www.usaartisticswim.org/athlete-development
+    used_for: the Grade Level Program and its grade manual as the national pathway (labels only; the manual was not opened), and the club's safety pages on concussion and blackout (scope)
+  - title: AquaGO! (grassroots program)
+    publisher: Canada Artistic Swimming
+    url: https://artisticswimming.ca/?p=8255
+    used_for: a first program built on artistic swimming skills, swimming fundamentals, athletic abilities and flexibility, led by certified instructors (rungs 1 and 2; structure only)
+  - title: Introduction to artistic swimming
+    publisher: Swim England
+    url: https://www.swimming.org/artistic-swimming/introduction-to-artistic-swimming/
+    used_for: routines to music, solo, duet and team events, figures competitions, not touching the pool bottom, and no jewelry (rungs 3 and 4)
+  - title: Joint statement on hypoxic blackout (November 2022)
+    publisher: American Red Cross, USA Swimming and YMCA of the USA
+    url: https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2022%20Hypoxic%20Blackout%20-%20Joint%20Statement%20-%20Red%20Cross%20Y%20USA%20Swimming%2010-31-2022.pdf
+    used_for: hyperventilation and prolonged breath-holding as dangerous, one inhalation for each submersion, limits on underwater activities and supervisors watching for breath-holding (Safety Gates at rungs 2 to 4)
+  - title: Swim lessons for children
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+    used_for: learn-to-swim lessons that lead to the Deep-Water Swimmer prerequisite (cited by the live Swimming and Aquatics ladders; not reopened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: a kick or knock to the head in a pattern at rung 4 (cited by live sport ladders; not reopened)
+license: CC-BY-4.0
