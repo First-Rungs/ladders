@@ -46,6 +46,12 @@ who_masters:
       how_it_grows: At rung 35 the learner follows every range command and correction, at rung 50 works under an instructor's sign-off, and at rung 100 trains the gunsmiths who come next.
   basis:
     method: authored
+workforce_entry:
+  rung: 50
+  roles: ["gunsmith apprentice", "gunsmith trainee"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner begins formal training or work under a licensed gunsmith, cleaning and inspecting real firearms and refinishing a wooden stock under supervision, the work a new trainee in a gunsmithing shop starts with. Diagnosing and repairing common faults with a licensed gunsmith signing off is rung 60."
 scope: >
   Gunsmithing as a precision metal and wood trade with its law and safety:
   measuring, hand tools, fitting, wood and metal finishing, reading mechanisms,

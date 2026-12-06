@@ -41,6 +41,12 @@ who_masters:
       how_it_grows: At rung 20 the learner recovers from a drop in front of an audience without breaking character, and at rung 90 keeps a featured act consistent through a long run.
   basis:
     method: authored
+workforce_entry:
+  rung: 80
+  roles: ["circus performer", "stunt performer"]
+  basis:
+    method: rung-text
+    note: "Rung 80 is where the learner begins a professional career, performing an act of their own in paid shows or doing stunt work on a production under a stunt coordinator, after the full professional training of rungs 60 and 70. A featured place in a major company or on a stunt team is rung 90."
 scope: >
   Circus arts (juggling and object manipulation, balance and equilibristics
   such as wire, stilts, unicycle and rolling board, acrobatics and partner

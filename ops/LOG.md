@@ -1,7 +1,8 @@
 # Operations log (newest first)
 
-## Sun 6 Dec 2026 — First job markers: 48 more field ladders from O*NET, BLS and professional bodies
+## Sun 6 Dec 2026 — First job markers: 54 more field ladders from O*NET, BLS, professional bodies and rung text
 - Four research drafters placed the first job from published entry requirements (method job-data or credential, sources cited); four separate reviewers opened every source and checked rungs and scope (docs/reviews/first-job-researched.md): PASS WITH FIXES in all four (Cycling to cycling instructor; Wilderness Skills and Geography to unset, their careers belong to other ladders; History back to research; notes reworded where they echoed sources).
+- Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
 - Unset fields with no paid entry role of their own (languages, several instruments and sports, hobby crafts) go to Jordan as one ruling. Web use: about 60 fetches across drafting and review.
 
 ## Sun 6 Dec 2026 — First job markers: schema and site (PR #575), 91 field ladders from rung text

@@ -112,3 +112,25 @@ Sources: 13 verified, 0 unverified (all 13 URLs opened once; each exists, comes 
 - violin-and-strings: agree. Consistent with guitar; paid work belongs to Music Performance.
 - voice-singing: agree. Same reasoning.
 - wind-and-brass: agree. Same reasoning.
+
+## Batch 5 (ladders added since the first batches)
+
+### Research batch 5: independent review
+
+**Verdict: PASS WITH FIXES**
+
+Sources: 2 verified, 0 unverified (both O*NET OnLine pages opened once; each exists, comes from the named publisher and supports the stated entry requirement). Four entries use method rung-text with no sources; each was checked against its rung text.
+
+## Changes
+- gaming-and-recreation-operations: note reworded. O*NET (Job Zone 1-2) gives a high school diploma or less and on-the-job training of a few days up to a year, so "a short period of training" was narrower than the source. Rung 40 kept: its title and can-dos describe attendant work (safety procedures, queues, cash drawer); rung 30 is guest greeting at a desk, which is not the field's core work.
+- gunsmithing: note narrowed from "refinishing real firearms" to "refinishing a wooden stock". Rung 50 covers stock refinishing only; metal refinishing comes later. Rung 50 kept: its summary names work under a licensed gunsmith as the entry step, and rung 60 is supervised repair.
+- All fill entries: "reasoning" removed.
+
+## Kept as drafted
+- agricultural-and-biosystems-engineering 70: the rung holds the ABET degree, FE exam and internship, which makes it the ready rung. Rung 80 already works as an engineer in training. O*NET Job Zone Four, with a bachelor's degree as the most common requirement for new hires, supports the note.
+- jewelry-making 60: the rung's title is "Works like an entry-level bench jeweler" and its can-dos (sizing, prong setting, customer intake) describe the work of a new hire. Rung 50 is a studio body of work, not shop work.
+- mining-and-extraction 50: the rung's title is "Ready for a first job in mining or the oil field", and the scope's placement ruling puts the ready-to-be-hired adult at 50 and the first year on a crew at 60.
+- stunt-and-circus-performance 80: the rung's title and can-dos name paid shows and stunt work under a coordinator. Rung 70 is still professional training and does not say the learner is ready to be hired, so 80 stands.
+
+## None entries
+- None in this batch.

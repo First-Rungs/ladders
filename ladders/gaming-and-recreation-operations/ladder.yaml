@@ -7,6 +7,16 @@ version: 1.0.0
 icon: tourism-recreation-and-sport-management
 summary: Running the places people go for fun, such as amusement parks, family entertainment centres, bowling centres, recreation facilities, sports venues and, for adults, casinos, from taking turns and helping at a school fair to guest service, ride and attraction safety, cash handling, supervising shifts and leading whole operations at master level.
 why_it_matters: Parks, venues and recreation centres employ large numbers of people, often in a first job, and every visit depends on someone keeping guests safe, money accurate and lines moving. Gambling in particular carries real harm, so the field needs people who follow the rules exactly, protect guests and staff and treat responsible gaming as part of the job. Scheduling, ticketing and fraud tools are increasingly automated, which rewards people who lead teams, stay calm with crowds and judge what the data shows.
+workforce_entry:
+  rung: 40
+  roles: ["amusement park attendant", "ride attendant", "recreation attendant"]
+  basis:
+    method: job-data
+    note: "Amusement and recreation attendants need little formal preparation, usually a high school diploma or less and training on the job, and rung 40 is where the learner follows an attraction's safety and emergency procedures, guides queues and balances a ticket or cash drawer, which is the core of that work. Leading a shift or entering licensed gaming work is rung 50."
+    sources:
+      - title: "Amusement and Recreation Attendants (39-3091.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/39-3091.00
 scope: 'Operating amusement parks and attractions, family entertainment centres, arcades, bowling and skating centres, recreation and community facilities, sports and event venues, and licensed gaming venues such as casinos: guest service, queues and ticketing, ride and attraction safety as an operator sees it, cash handling, accessibility, crowd and incident management, staffing and scheduling, budgets and revenue, regulations and compliance, and responsible gaming. For learners who are minors, gambling appears only as mathematics (probability and the house edge) and harm awareness; work on a gaming floor begins only when the learner reaches the threshold set by state gaming law and holds a gaming license. Designing and engineering rides is Mechanical Engineering; food and lodging is Hospitality and Food Service Management; event planning is Event Planning; coaching is Coaching; planning parks, sport and tourism programs is Tourism, Recreation and Sport Management.'
 rungs:
 - 0
