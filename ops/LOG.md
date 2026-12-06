@@ -8,6 +8,9 @@
 ## Sun 6 Dec 2026 — Catalog & Taxonomy: unpaid and volunteer callings (branch catalog/unpaid-callings)
 - Jordan asked for a researched list of unpaid callings and volunteer roles (parenting, caregiving, homeschooling, faith, mentoring and more). `catalog/coverage/unpaid-callings.csv` ranks 50: 39 new, 3 broaden an existing ladder (religious-ministry, coaching, firefighting), 8 already catalogued. Built from the CEV, ATUS, ILO/ICATUS and ICNPO classifications; three research subagents; independent review before merge. Nothing drafted; the Ladder Factory queues rows after Jordan picks. Two rulings raised in `UNPAID-CALLINGS.md`.
 
+## Sun 6 Dec 2026 — Skills wave: Rhythmic Gymnastics 1.0.0 draft (branch skills-wave/rhythmic-gymnastics)
+- Four-rung authored skill ladder, counts toward Gymnastics 5 (the reference ladder maps no rhythmic levels yet); no Safety Gate (notes only). Dossier docs/dossiers/rhythmic-gymnastics.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
 ## Sun 6 Dec 2026 — Site & Repo: Conducting icon (branch site/conducting-icon)
 - The Conducting field ladder gets its own drawn icon (a conductor with a raised baton) in place of the generic ladder icon, in the icon style guide's stroke and accent colors.
 - Icons batch 4 (#718) then merged a different Conducting drawing (a baton and a note). This branch keeps the conductor figure, so the PR is a choice between the two drawings for Jordan.
