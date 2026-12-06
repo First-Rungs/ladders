@@ -14,7 +14,7 @@ numbers_as_of: December 2026
 ## The big picture
 
 - **How many jobs.** In 2025 about 181,000 people worked as producers and directors, 172,100 as meeting, convention and event planners, 140,900 as fundraisers and 48,800 as fundraising managers, across all kinds of organizations (BLS Occupational Outlook Handbook pages linked in the table below).
-- **Growth.** BLS expects each of these jobs to grow 4% to 10% from 2025 to 2035, compared with 3.5% for all jobs (pages linked in the table below; [BLS Employment Projections news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm)).
+- **Growth.** BLS expects each of these jobs to grow 4% to 6% from 2025 to 2035, and agents and business managers of artists, performers and athletes 10%, compared with 3.5% for all jobs (pages linked in the table below; [BLS Employment Projections news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm)).
 - **Openings.** About 16,800 openings a year are expected for event planners, 12,100 for producers and directors and 10,000 for fundraisers (Handbook pages linked in the table below).
 - **Pay.** The middle (median) yearly wage was $125,470 for fundraising managers and $90,360 for producers and directors in May 2025. For all U.S. jobs it was $50,980 (pages linked in the table below; [BLS Employment Projections, Table 1.2](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm)).
 

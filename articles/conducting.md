@@ -9,7 +9,7 @@ numbers_as_of: December 2026
 
 **Draft — numbers as of December 2026.** Pay figures are for May 2025 and job forecasts cover 2025 to 2035, the newest the U.S. Bureau of Labor Statistics (BLS) had published when this was written. Every number links to where it came from. This is a picture of the work, not career advice.
 
-[Rung 100 on the Conducting ladder](/ladders/conducting/100/) is master level: someone who can plan a season around a clear artistic idea, prepare and conduct a demanding public concert, step in for another conductor at short notice and mentor student and volunteer conductors, at the depth of a strong graduate of a Master of Music in conducting. Government statistics count conductors as *music directors and composers*, a job that also includes people who write and arrange music. Many conductors earn much of their living teaching, in schools and colleges, and many lead community, church and youth ensembles alongside other work.
+[Rung 100 on the Conducting ladder](/ladders/conducting/100/) is master level: someone who can plan a season around a clear artistic idea, prepare and conduct a demanding public concert, step in for another conductor at short notice and mentor student and volunteer conductors, at the depth of a strong graduate of a Master of Music in conducting. Government statistics count conductors as *music directors and composers*, a job that also includes people who write and arrange music. Many conductors also teach in schools and colleges, and many lead community, church and youth ensembles alongside other work.
 
 ## The big picture
 

@@ -48,7 +48,7 @@ BLS expects about 15,200 more amusement and recreation attendant jobs, 15,000 mo
 
 ## How people get there
 
-- **Gaming work takes a state license.** BLS says all gaming services workers must be licensed by a state regulatory agency. Applicants must provide photo identification and pay a fee, and typically pass a background check and drug test; age requirements vary by state ([BLS Handbook, Gaming Services Workers](https://www.bls.gov/ooh/personal-care-and-service/gaming-services-occupations.htm)).
+- **Gaming work takes a state license.** BLS says gambling services workers must be licensed by a state regulatory agency. Applicants must provide photo identification and pay a fee, and typically pass a background check and drug test; age requirements vary by state ([BLS Handbook, Gaming Services Workers](https://www.bls.gov/ooh/personal-care-and-service/gaming-services-occupations.htm)).
 - **Dealers and supervisors usually start with a high school diploma.** BLS says dealers and supervisors typically need a high school diploma or equivalent, and that new dealers may attend a gambling school for a few weeks. Requirements for gambling managers vary, and some employers want a college degree ([same page](https://www.bls.gov/ooh/personal-care-and-service/gaming-services-occupations.htm)).
 - **Recreation workers usually start with a high school diploma.** BLS lists a high school diploma and on-the-job training. It says some employers prefer a bachelor's degree in recreation and fitness or a related field for some recreation jobs, and that some require CPR or first aid certification ([BLS Handbook, Recreation Workers](https://www.bls.gov/ooh/personal-care-and-service/recreation-workers.htm)).
 
