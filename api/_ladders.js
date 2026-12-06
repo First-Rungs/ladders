@@ -494,6 +494,7 @@ export const LADDER_IDS = new Set([
   'sculpture',
   'seamanship-and-boating',
   'search-and-rescue-basics',
+  'security-management',
   'self-defense-basics',
   'selling',
   'semiconductor-technology',
