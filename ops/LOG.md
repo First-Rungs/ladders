@@ -3,6 +3,11 @@
 ## Sun 6 Dec 2026 — Site & Repo: interest profiles for 32 field ladders (branch site/field-interest-rows)
 - Main's questionnaire test failed: 34 of 168 field ladders had no row in catalog/field-interests.csv. Added rows for the 32 still missing. Careers: the ladder's own catalog O*NET codes, topped up to six by judgment where it listed fewer (basis `authored`), every code checked against O*NET 31.0. Holland codes computed from O*NET 31.0 Career Interest Types (OI scores averaged over the six careers, top three). 64 new careers added to catalog/careers.csv and catalog/career-data.csv.
 
+## Sun 6 Dec 2026 — Site & Repo: design-system audit, invisible fixes (branch site/ds-invisible-fixes)
+- From the design-system audit (Jordan, 6 Dec): fixed sideways scroll on phones (home 399px, /design-system/ 412px; the `.vh` label was unanchored), added a reduced-motion rule, removed three components' own focus outlines so one ring applies everywhere, renamed the app's `kid`/`kidhead`/`kidcard` classes to `child`/`childhead`/`childcard`. New brand/DESIGN-RULES.md (focus, accessibility, dark mode, motion, print, banner vs notice vs pop-up) renders as a Rules section on /design-system/; a test keeps the CSS to the checkable rules. Six look changes from the audit wait on Jordan.
+- Independent Review (docs/reviews/ds-invisible-fixes.md): PASS WITH FIXES (file-picker scroll with the anchored `.vh`; two wording corrections in DESIGN-RULES.md); all applied.
+- Web use: none.
+
 ## Sun 6 Dec 2026 — Site & Repo: one layout standard for every page (branch site/layout-standard)
 - Jordan: header and body widths differed from page to page. New `component.layout` tokens (container 1120px, content 880px, measure 680px, gutter 20px / 18px at sm) and a Layout section on /design-system/ with the rule. Every page, the app included, now puts its header, body and footer in one container; page bodies sit in a left-aligned content column; grid pages (home, Ladders, Institutions, design system) use the whole container. Phone menu pads by the gutter. New test holds every built page to one container.
 - Independent Review (docs/reviews/layout-standard.md): PASS WITH FIXES (unclosed `.col` div; fixed, with a div-balance test).
