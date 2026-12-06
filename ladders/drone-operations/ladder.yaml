@@ -14,6 +14,31 @@ why_it_matters: >
   search for missing people. Much of the flying is becoming automated, so the
   people who plan the work, judge the data, keep operations lawful and safe, and
   earn the public's trust are the ones the field needs.
+who_masters:
+  summary: >
+    People who master drone operations tend to check every detail before a
+    flight, look for new ways to put drones to work, and think through risks
+    before taking off. The work is hands-on with aircraft, sensors and maps,
+    and it rewards working independently and seeing a job done well. These
+    habits are built on the rungs through practice, from the first indoor
+    hover on.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "From rung 20 the learner checks the aircraft, the site and the weather before every flight and keeps an honest log."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 80 the learner judges new aircraft and payloads against a program's needs, and at rung 90 directs autonomous and beyond-visual-line-of-sight work at the edge of current practice."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 40 the learner writes a risk check before flying, at rung 50 says no when a client asks for too much, and at rung 80 stops operations when safety requires it."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 25 the learner shares nothing that someone asked to keep private, and at rung 60 delivers maps and reports that are honest about their error."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [53-2012.00, 17-1022.00, 17-3031.00, 27-4021.00, 19-4012.01, 19-2099.01]
 scope: >
   Small uncrewed aircraft (multirotor, fixed-wing and VTOL drones) flown for
   recreation and for work, in the United States first: flying skills,

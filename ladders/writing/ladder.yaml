@@ -15,6 +15,35 @@ why_it_matters: >
   ordinary text in seconds, so the writers who matter are the ones with
   something true to say, a voice of their own, and the judgment to tell good
   writing from text that only sounds right.
+who_masters:
+  summary: >
+    People who master writing tend to choose the form and tone that fit
+    each reader, check their sources before they make a claim, seek out
+    readers who will push back without waiting to be told, and check each
+    draft line by line before it goes out. The work rewards achievement
+    and independence and fills the day with drafting, researching,
+    revising and editing other writers' work. These habits are built on
+    the rungs through practice, not given at the start.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner chooses the form, tone and length that fit a purpose, and by rung 90 writes at a high level in a second form different from their main one.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner writes a report from two or more sources at rung 30, checks sources for credibility in a research paper at rung 50, and brings disagreeing sources into one argument at rung 60.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: The learner chooses to make a note or card for someone at rung 0, seeks out a reader likely to disagree before finishing an argument at rung 60, and gets a piece accepted by an editor outside school at rung 70.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 40 the learner proofreads their own piece, and at rung 80 copy edits a long document to a style guide and fact-checks a piece claim by claim.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner meets a real deadline someone is counting on, at rung 70 sends revised work out again after a rejection, and at rung 90 finishes a book-length work.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-3043.00, 27-3041.00, 27-3042.00, 27-3023.00, 27-3031.00, 23-1011.00]
 scope: >
   Writing as a craft across forms: early writing, narrative, explanation,
   argument, research writing, reporting, writing at work, creative writing,

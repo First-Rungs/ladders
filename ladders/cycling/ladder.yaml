@@ -15,6 +15,34 @@ why_it_matters: >
   rider who can read traffic, fix their own machine and look after a group is
   trusted with real responsibility. The judgment on the road, the feel in the
   hands and the coaching of other riders stay human work.
+who_masters:
+  summary: >
+    People who master cycling tend to reach out to other riders, stick with
+    problems on the road and in the workshop, work smoothly in a group, take
+    the lead on rides and look after every detail of the bike. The work is
+    active and practical, and it rewards time with other riders and the
+    freedom to plan one's own routes and training. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 50 the learner drops back to ride with a newer rider who cannot keep up, and at rung 100 builds a team, club or program that welcomes new riders.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner keeps practising a skill that keeps going wrong, such as starting uphill, and at rung 60 tracks down a noise or a poor shift by testing one part at a time.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 30 the learner rides with a buddy and keeps checking on them, and at rung 50 takes turns at the front of a paceline and points out hazards.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 70 the learner leads a group ride, manages the pace and handles a crash or breakdown, and at rung 80 runs a team's practices as head coach.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 10 the learner checks tires, brakes and chain before riding, and at rung 60 builds a wheel and assembles a complete bike so it rides safely.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-3091.00, 27-2021.00, 27-2022.00, 39-9031.00, 39-7012.00, 43-5021.00]
 scope: >
   Six strands run through every rung: riding skills (on road, path and trail),
   traffic safety, maintenance and repair, fitness and training (never weight
