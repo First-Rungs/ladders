@@ -6,3 +6,4 @@
 - ABRSM is the spine. Levels and grades sit at the same rungs as on Piano, Guitar and Drums and Percussion and in Music Performance's crosswalk (Grade 8 and RCM Level 10 at 60, first diplomas at 70, the LRSM at 80); the FRSM sits at 90 and reaches up to 100, where a master's degree in string performance sits.
 - Every rung has a page with a summary, the standards at that rung, evidence, credentials, ways to learn and a Safety section (posture and a relaxed hold, rest for sore fingers, strings under tension, stopping to tell a teacher about pain). No can-dos, so no Safety Gate.
 - New icon `icons/violin-and-strings.svg` (a violin with a green bow).
+- Independent Review: the Safety notes checked against the Eastman School of Music's guidance for string players, now cited in the sources.
