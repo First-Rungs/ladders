@@ -134,11 +134,12 @@ external_standard:
     publisher: Società Dante Alighieri
     url: https://plida.dante.global/it
     note: >
-      Certificates named for the CEFR levels A1 to C2. PLIDA Juniores, for ages
-      13 to 18, comes at A1, A2, B1 and B2 and sits where its level sits. B1
+      Certificates named for the CEFR levels: PLIDA for adults at A2 to C2,
+      and PLIDA Juniores, for ages 13 to 18, at A1, A2, B1 and B2, each
+      placed where its level sits. A1 is offered only as PLIDA Juniores. B1
       and B2 each span two rungs (First Rungs' placement).
     level_mapping:
-      - external_level: PLIDA A1 (also PLIDA Juniores A1)
+      - external_level: PLIDA Juniores A1
         rung: 20
       - external_level: PLIDA A2 (also PLIDA Juniores A2)
         rung: 30
@@ -280,7 +281,7 @@ sources:
   - title: PLIDA
     publisher: Società Dante Alighieri
     url: https://plida.dante.global/it
-    used_for: PLIDA levels A1 to C2 and PLIDA Juniores (ages 13 to 18, A1 to B2)
+    used_for: PLIDA levels A2 to C2 for adults and PLIDA Juniores (ages 13 to 18, A1 to B2)
   - title: AP Italian Language and Culture Course and Exam Description
     publisher: College Board
     url: https://apcentral.collegeboard.org/media/pdf/ap-italian-language-and-culture-course-and-exam-description.pdf
