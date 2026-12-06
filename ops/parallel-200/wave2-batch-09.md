@@ -18,7 +18,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 6. [x] `small-engine-basics` Small Engine Basics (skill, authored; Trades & making; counts toward: small-engine-repair (this batch); **likely Safety Gate:** fuel and blades; spark plug off) — PR #560, review PASS WITH FIXES
 7. [x] `go-kart-building` Go-Kart Building (skill, authored; Trades & making; counts toward: small-engine-repair (this batch), automotive-technology; **likely Safety Gate:** driving only on closed tracks with helmets) — PR #574, review PASS WITH FIXES
 8. [ ] `construction-management` Construction Management (field, authored; Trades & making; parent of: hand-tool-basics, treehouse-and-fort-building, painting-a-room; **likely Safety Gate:** site safety (OSHA 10 pattern))
-9. [ ] `hand-tool-basics` Hand Tool Basics (skill, authored; Trades & making; counts toward: construction-management (this batch), carpentry; **likely Safety Gate:** eye protection, sharp tools)
+9. [x] `hand-tool-basics` Hand Tool Basics (skill, authored; Trades & making; counts toward: construction-management (this batch), carpentry; **likely Safety Gate:** eye protection, sharp tools) — PR #612, review PASS WITH FIXES
 10. [ ] `treehouse-and-fort-building` Treehouse and Fort Building (skill, authored; Trades & making; counts toward: construction-management (this batch), carpentry; **likely Safety Gate:** heights, ladders, power tools)
 11. [ ] `painting-a-room` Painting a Room (skill, authored; Trades & making; counts toward: construction-management (this batch); **likely Safety Gate:** ladders, old lead paint)
 12. [ ] `car-detailing` Car Washing and Detailing (skill, authored; Trades & making; counts toward: automotive-technology)
@@ -90,6 +90,12 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Go-Kart Building: automotive-technology is NOT claimed: Automotive Technology rung 0 (the parts of a car and dashboard warning lights) is car work no kart ladder meets. Fix the catalog row's parent_field from `small-engine-repair;automotive-technology` to `small-engine-repair` and the batch line wording (or keep Automotive Technology only as a related neighbour).
 - Go-Kart Building: institutions.csv candidates International Soap Box Derby, Snell Memorial Foundation, World Karting Association (if absent).
 
+- Hand Tool Basics: once Construction Management (parallel-09/construction-management) merges, add `{ladder: construction-management, rung: 10}` to `counts_toward` in ladders/hand-tool-basics/ladder.yaml and `construction-management` to `related_ladders.feeds`. By the strict rule (docs/reviews/lawn-care.md) the ladder meets CM 0, 5 and 10 whole, can-do by can-do (mapping in docs/dossiers/hand-tool-basics.md); CM 15 fails on the drill/driver gate, first aid, hazard walk and one-page plan. Confirmed by the Independent Review. Recheck if CM's rung 0 to 10 wording changes before merge.
+- Hand Tool Basics: brand/ICON-MAP.csv row `hand-tool-basics,carpentry` (shares the existing Carpentry icon; no new SVG).
+- Hand Tool Basics: add `hand-tool-basics` to `related_ladders.feeds` on Carpentry (live parent), and on Construction Management once it merges.
+- Hand Tool Basics: no new Safety Gate. Rung 3 carries the Carpentry rung 10 handsaw entry word for word; rung 4 quotes the Carpentry rung 15 drill and sander entries and the rung 35 blade power tool and jigsaw entries word for word as pointers (CM rung 20 pattern; sander and jigsaw added by the Independent Review). held09.md left empty.
+- Hand Tool Basics: institutions.csv may want a row for the Canadian Centre for Occupational Health and Safety (CCOHS) if not already present.
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
@@ -105,3 +111,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - small-engine-basics: PR #560, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.
 
 - go-kart-building: PR #574, PASS WITH FIXES, Fetched: Snell standards index, International Soap Box Derby getting started, World Karting Association.
+
+- hand-tool-basics: PR #612, PASS WITH FIXES, Fetched: CCOHS hand tool safety, Colorado 4-H Woodworking, OSHA Hand and Power Tools.
