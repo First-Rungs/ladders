@@ -71,3 +71,17 @@ test('summary omits "not reviewed" when every can-do has an answer', async () =>
   const pub = (await call(base)).calls[0].body.body;
   assert.ok(!pub.includes('not reviewed'));
 });
+
+test('"Who referred you?" is kept private with the contact details, never in the public issue', async () => {
+  const r = await call({ ...base, referredBy: '  Jordan   Clive ' });
+  assert.equal(r.calls.length, 2);
+  assert.ok(!r.calls[0].body.body.includes('Jordan'), 'referrer not in the public issue');
+  assert.ok(!r.calls[0].body.title.includes('Jordan'));
+  assert.match(r.calls[1].body.body, /Referred by: Jordan Clive/);
+  const noEmail = await call({ ...base, email: '', referredBy: 'Jordan Clive' });
+  assert.equal(noEmail.calls.length, 2, 'a referral alone still goes to the private intake');
+  assert.match(noEmail.calls[1].body.body, /Referred by: Jordan Clive/);
+  const none = await call({ ...base, referredBy: { x: 1 } });
+  assert.match(none.calls[1].body.body, /Referred by: \(none given\)/, 'odd shapes are ignored');
+  assert.equal((await call({ ...base, email: '' })).calls.length, 1, 'no email, credited, no referral: public issue only');
+});

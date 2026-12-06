@@ -243,3 +243,14 @@ test('"How credit works" describes the confirm step only when it is switched on'
   assert.ok(privacyForms(true).includes('/api/manage/'));
   for (const t of creditItems(true)) assert.ok(!/\bkids?\b|!/i.test(t), t);
 });
+
+test('a pending contribution keeps who referred the reviewer, privately', async () => {
+  await withEnv(ON, async () => {
+    const s = memoryStore();
+    await P.recordPending(s, { email: 'r@example.org', name: 'Rae', credit: true, referredBy: ' Jordan  Clive ', kind: 'review', ladder: 'hiking', issue: 9 }, T0);
+    await P.recordPending(s, { email: 'q@example.org', name: 'Quin', credit: true, kind: 'review', ladder: 'hiking', issue: 10 }, T0);
+    const cs = Object.values(s._peek().contributions);
+    assert.equal(cs.find((c) => c.email === 'r@example.org').referred_by, 'Jordan Clive');
+    assert.ok(!('referred_by' in cs.find((c) => c.email === 'q@example.org')), 'absent when not given');
+  });
+});

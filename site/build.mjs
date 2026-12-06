@@ -561,15 +561,17 @@ const maintList = (p) => {
   const ls = maintOf.get(nameKey(p.name)) || [];
   return ls.length ? `<span class="pmaint"><b>Maintainer of:</b> ${ls.map((l) => `<a href="/ladders/${l.id}/">${esc(l.name)}</a>`).join(', ')}</span>` : '';
 };
+// "Referred by <name>": loadPeople keeps referred_by only when both people consented to be named.
+const referredBy = (p) => (p.referred_by ? `<span class="pstat pref">Referred by ${esc(p.referred_by)}</span>` : '');
 const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
   const founder = founderKeys.has(nameKey(p.name));
-  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><span class="pnamerow"><b class="pname">${esc(p.name)}</b>${founder ? ' <span class="pfounder">(Founder)</span>' : ''}</span>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${p.headline && !founder ? `<span class="phead">${esc(p.headline)}</span>` : ''}${maintList(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><span class="pnamerow"><b class="pname">${esc(p.name)}</b>${founder ? ' <span class="pfounder">(Founder)</span>' : ''}</span>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${p.headline && !founder ? `<span class="phead">${esc(p.headline)}</span>` : ''}${referredBy(p)}${maintList(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
 };
 // Expert reviewers: a lighter row than a maintainer's card: name, headline and can-dos reviewed.
 const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
-  const meta = [p.headline ? esc(p.headline) : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : '', lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : ''].filter(Boolean).map((x) => `<span>${x}</span>`).join(' · ');
+  const meta = [p.headline ? esc(p.headline) : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : '', lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : '', p.referred_by ? `Referred by ${esc(p.referred_by)}` : ''].filter(Boolean).map((x) => `<span>${x}</span>`).join(' · ');
   return `<li class="rv"${attrs}>${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(p.name)}</b>${top ? `<span class="rvstar" title="Most active 10%">${ui('star', 16)}<span class="vh">Most active 10%</span></span>` : ''}${meta ? `<span class="rvmeta">${meta}</span>` : ''}${p.linkedin ? ` <a href="${esc(p.linkedin)}" rel="noopener">LinkedIn${vh(` profile of ${esc(p.name)}`)}</a>` : ''}</span></li>`;
 };
 const joinReviewer = `<li class="rv join"><span class="avatar" aria-hidden="true">+</span><span><b><a href="/contribute/nominate/">Become an expert reviewer</a></b><span class="rvmeta">Know a field well? Review a ladder rung by rung and be credited by name.</span></span></li>`;
@@ -1013,7 +1015,7 @@ const REVIEW_JS = `
       return {label:r.dataset.label,title:r.dataset.title,pitch:fd.get('pitch-'+k)||'',missing:fd.get('missing-'+k)||'',
         canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'',note:fd.get('n-'+id)||''}})};
     });
-    var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',
+    var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',referredBy:fd.get('referredBy')||'',
       credit:!!fd.get('credit'),overall:fd.get('overall')||'',website:fd.get('website')||'',elapsedSeconds:Math.round((Date.now()-t0)/1000),rungs:rungs};
     btn.disabled=true;msg.className='notice';msg.textContent='Sending…';
     fetch('/api/review/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
@@ -1044,6 +1046,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
 <label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
 <label class="f" for="rv-email">Your email <span class="hint opt">(recommended)</span></label><p class="hint">Never published. Only so we can thank you and ask a follow-up question.</p><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
+<label class="f" for="rv-ref">Who referred you? <span class="hint opt">(optional)</span></label><p class="hint">The name of the person who asked you to review. Kept private with your contact details; shown beside your credit only if both of you agree to be named.</p><input id="rv-ref" type="text" name="referredBy" maxlength="120" autocomplete="off">
 <label class="check"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <h2>The rungs</h2>${rungHtml}
