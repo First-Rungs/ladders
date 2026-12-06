@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: woodturning-5-hands-1
   why: Fine sanding dust harms the lungs, and some woods irritate skin and airways. A dust mask or respirator goes on for sanding, and dust collection or air cleaning runs where the shop has it. This rung uses only lathe work the learner has been signed off for at rungs 1 and 3. A larger or new kind of piece, such as a heavier blank or a lidded vessel, is turned with a qualified adult beside the learner until the mentor signs it off. The same federal youth-labor note as rung 1 applies.
+  tier: gate
 - can_do: woodturning-5-heart-1
   why: The learner explains and demonstrates; they do not supervise a beginner at a running lathe. A qualified adult stays beside the beginner as the rung 1 gate requires.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

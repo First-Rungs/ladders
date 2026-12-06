@@ -31,6 +31,7 @@ next:
 safety:
   - can_do: planning-a-service-project-1-hands-1
     why: An adult project leader is in charge and on site. Hand tools only as that adult shows; power tools follow the Carpentry rung 15 and 35 gates and garden power tools and products the Horticulture and Gardening rung 35 gate. Gloves, closed shoes and sun and weather protection as the leader asks.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

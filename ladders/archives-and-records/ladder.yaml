@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [25-4011.00, 25-4022.00, 25-4012.00, 25-4013.00, 19-3093.00, 15-1242.00]
+workforce_entry:
+  rung: 70
+  roles: ["archives technician", "archives assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner works as an archives technician or assistant, processing collections and giving reference service in a paid or internship role. Practising as a newly qualified archivist with a master's degree is rung 80."
 scope: >
   Personal, family, community and institutional records in paper and digital
   form: handling and storage, inventories, digitisation and file naming, using

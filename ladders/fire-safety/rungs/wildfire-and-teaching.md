@@ -41,10 +41,13 @@ next:
 safety:
 - can_do: fire-safety-5-hands-1
   why: Ladders onto roofs, power tools for clearing brush, chainsaws and any burning of debris belong to adults; the learner rakes and carries by hand with gloves, from the ground. Wildfire work is never done while a fire is near or during an evacuation warning.
+  tier: gate
 - can_do: fire-safety-5-hands-2
   why: The learner teaches with a teacher or leader in charge and uses no flame, matches, lighters or extinguishers in the lesson. A smoke alarm check of other homes is done with the adult in charge present, following the program's own rules for home visits.
+  tier: note
 - can_do: fire-safety-5-hands-3
   why: Volunteer and paid work in fire service settings follows the program's own rules and federal youth-labor rules; young people do not fight fires or enter burning buildings. Fire service youth programs set their own limits, and the learner keeps to them.
+  tier: note
 credentials:
 - credential: Fire Safety merit badge
   issuer: Scouting America

@@ -35,12 +35,9 @@ next:
   - ladder: livestock-and-ranching
     rung: 25
 safety:
-  - can_do: raising-poultry-5-head-2
-    why: "The adult makes any report and follows the veterinarian's or animal health official's instructions. If avian influenza is suspected, the learner stays out of the coop and keeps away from sick or dead birds."
   - can_do: raising-poultry-5-hands-1
     why: "An adult checks in daily and makes every health decision. The learner gives no medicine; a sick bird is reported to the adult, who decides whether to call a veterinarian. Heated waterers and any electrical equipment in the coop are installed and checked by an adult."
-  - can_do: raising-poultry-5-heart-2
-    why: "Culling, euthanasia and processing birds are not part of this ladder. They are done by a veterinarian or an experienced adult; the learner's part is the plan and the conversation."
+    tier: note
 credentials:
   - credential: "4-H poultry project (first-year raising project with records)"
     issuer: "Penn State Extension, Pennsylvania 4-H (one example of state 4-H poultry projects)"

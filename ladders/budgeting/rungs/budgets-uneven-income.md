@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: budgeting-4-hands-3
   why: A parent or guardian decides whether any budgeting app may connect to a bank or card account in the learner's name, and oversees that connection; a spreadsheet or an app with entries typed by hand needs no account link.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

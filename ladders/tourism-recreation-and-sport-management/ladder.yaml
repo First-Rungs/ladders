@@ -19,6 +19,16 @@ why_it_matters: >
   the residents and places that host them. Booking and scheduling tools now do
   much of the routine work, so what counts is judgement: reading a crowd and
   the weather, weighing visitors against residents, and leading people.
+workforce_entry:
+  rung: 40
+  roles: ["recreation aide", "camp counselor"]
+  basis:
+    method: job-data
+    note: "Rung 40 is where the learner can help run a program for younger children under a supervisor, the work of a recreation aide, a role that usually asks for a high school education and short training after hire. Leading a program day on their own is rung 50."
+    sources:
+      - title: "Recreation Workers: How to Become a Recreation Worker"
+        publisher: "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+        url: https://www.bls.gov/ooh/personal-care-and-service/recreation-workers.htm#tab-4
 scope: >
   Managing recreation, parks, sport and tourism: games and programs for
   younger children, trip planning, events and tournaments, visitor experience,

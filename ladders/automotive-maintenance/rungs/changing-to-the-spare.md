@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: automotive-maintenance-3-hands-2
     why: "Safety Gate: a car can fall off a jack without warning and crush anyone under it. A mentor or qualified adult stands beside the learner, every time, until they have watched safe set-up, lifting, stand placement and lowering several times, and signs off. From this gate on, at every rung: no part of anyone's body goes under a car held only by a jack; the car rests on rated jack stands at the maker's support points (or on drive-on ramps) on firm, level ground with the wheels chocked, and is pushed gently to check it is steady before anyone goes under; and someone else is nearby whenever the learner is under a car. An adult checks the wheel nuts before the car is driven. This is the Automotive Technology rung 15 gate; a learner signed off there has met it."
+    tier: gate
   - can_do: automotive-maintenance-3-hands-1
     why: "A car that rolls can knock someone down or pull off its stands. Chocks go on before the jack touches the car and stay until the car is back on the ground. The learner practises in a driveway or yard, never beside a road; a flat at the roadside is handled by the adult driver or a roadside service."
+    tier: gate
   - can_do: automotive-maintenance-3-head-1
     why: "Brake dust on the hub and inside the wheel can hold harmful fibres and metals. The learner never blows it off with compressed air or brushes it dry; gloves are worn and the wheel is wiped with a damp cloth. Tires on multi-piece or split rims are never taken apart, and the learner does not dismount or mount tires on rims at any rung of this skill."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

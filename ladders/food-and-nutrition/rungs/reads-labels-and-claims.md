@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: food-and-nutrition-3-heart-1
   why: The learner listens and tells a trusted adult; the learner does not try to diagnose or treat a friend. Worries about disordered eating go to a parent or caregiver and from there to a doctor.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

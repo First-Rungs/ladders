@@ -43,6 +43,12 @@ who_masters:
       work_style: 1.D.3.d
       how_it_grows: The learner names what each teammate contributed at 15, reports a short till count the same day at 50 and stands by an ethical choice when it costs something at 100.
   basis: {method: onet-careers, onet_release: "31.0", careers: [11-1021.00]}
+workforce_entry:
+  rung: 60
+  roles: ["shift supervisor", "team lead"]
+  basis:
+    method: rung-text
+    note: "Rung 60, Supervises people at work, is the first paid supervisory role, leading a few people under a manager. A first management role, backed by a business degree, is rung 70."
 scope: >
   Management as a field: organizing and dividing work, plans and timelines for
   work that repeats, checklists and handovers, delegation and follow-up,

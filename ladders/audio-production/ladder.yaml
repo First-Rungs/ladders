@@ -47,6 +47,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-4014.00, 27-4011.00, 27-2041.00, 27-4012.00, 27-3011.00, 27-2012.00]
+workforce_entry:
+  rung: 60
+  roles: ["assistant audio engineer", "live sound technician"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is where the learner is ready for a first job or internship as an assistant engineer, supporting studio sessions and mixing under a crew chief. In-depth training in recording, live sound or sound for media is rung 70."
 scope: >
   Six strands: listening, acoustics and the science of sound; recording and
   signal flow; editing; mixing and mastering; live sound reinforcement; and

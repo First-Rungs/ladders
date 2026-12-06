@@ -26,9 +26,7 @@ prerequisites:
 next:
   - ladder: paper-airplanes
     rung: fair-tests-and-flight-logs
-safety:
-  - can_do: paper-airplanes-3-hands-1
-    why: "Test throws go across open space away from faces and roads, as on rung 1; indoors, a long hallway or gym with no one in the flight path works well."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

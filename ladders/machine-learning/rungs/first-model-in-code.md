@@ -35,6 +35,7 @@ next:
 safety:
 - can_do: machine-learning-2-hands-1
   why: Free browser notebook services need an account, and many limit who may hold one in their terms. While the learner is a minor, a parent or caregiver sets up any account within the service's own rules, and the learner adds no paid compute, paid plan or API key without the parent's agreement.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

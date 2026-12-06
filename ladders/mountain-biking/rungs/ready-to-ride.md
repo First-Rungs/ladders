@@ -31,10 +31,10 @@ next:
 safety:
 - can_do: mountain-biking-1-hands-1
   why: A fitted helmet goes on for every ride, checked by an adult until the learner gets the fit right every time. Gloves and eye protection on every trail ride.
+  tier: note
 - can_do: mountain-biking-1-hands-2
   why: Practice happens on grass, an empty lot or a smooth, wide dirt path with no cars, and an adult beside the learner.
-- can_do: mountain-biking-1-head-2
-  why: If the tires, brakes, chain or wheels fail the check, the bike stays parked until an adult or a bike shop fixes it.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

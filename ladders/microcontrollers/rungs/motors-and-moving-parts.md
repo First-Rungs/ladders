@@ -41,10 +41,13 @@ next:
 safety:
 - can_do: microcontrollers-4-hands-1
   why: Motors are driven through a driver with their own alkaline or nickel-metal-hydride battery pack, never from a board pin. Lithium packs are charged by an adult until the learner passes Electrical Engineering rung 35 (the Robotics rung 35 pattern). Nothing connects to the wall supply.
+  tier: gate
 - can_do: microcontrollers-4-hands-2
   why: Loading is brief and gentle, through a wheel or pulley, never by gripping a bare shaft; long stalls overheat the motor, the driver and the battery.
+  tier: gate
 - can_do: microcontrollers-4-heart-2
   why: Turning shafts, wheels and gears can catch hair and pinch fingers, and a program can start a motor without warning. An adult is nearby for the first motor tests, the motor is clamped or the wheels are off the ground on the bench, and the battery is unhooked before wiring changes.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: tool

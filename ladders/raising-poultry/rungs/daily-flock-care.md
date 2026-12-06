@@ -35,12 +35,12 @@ next:
   - ladder: raising-poultry
     rung: a-season-with-the-flock
 safety:
-  - can_do: raising-poultry-4-head-1
-    why: "The learner reports and never treats: diagnosis, medicine and any decision to cull a bird belong to the adult and the flock's veterinarian. Sick or dead birds are not handled bare-handed; the learner tells an adult, who wears gloves and decides what happens next. Several sick birds, many deaths or the signs of avian influenza are reported by the adult to a veterinarian or the state animal health official, as USDA advises."
   - can_do: raising-poultry-4-hands-2
     why: "Eggs from the flock are refrigerated promptly and cooked until the white and yolk are firm. Eggs leave the family, by gift or sale, only with an adult and under the state's egg rules."
+    tier: note
   - can_do: raising-poultry-4-hands-3
     why: "Coop dust and droppings carry germs. Gloves on, dust kept low, clean-out done outdoors or with the coop open, and hands washed afterwards. The learner does not use disinfectants or pest products; an adult does, by the label."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

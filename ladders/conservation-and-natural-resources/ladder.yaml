@@ -46,6 +46,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-1031.00, 19-1031.03, 33-3031.00, 19-2041.00, 45-4011.00, 19-1032.00]
+workforce_entry:
+  rung: 70
+  roles: ["conservation technician", "seasonal field technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner works as a seasonal conservation technician, collecting professional-grade data through a season under a qualified lead, the usual first paid role in the field. Readiness for professional conservation work at bachelor's level is rung 80."
 scope: >
   Soil and water conservation, watersheds, rangeland management, fish and
   wildlife management as applied practice, invasive species and habitat

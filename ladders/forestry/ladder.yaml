@@ -46,6 +46,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-1032.00, 45-4011.00, 19-4071.00, 33-2022.00, 37-3013.00, 19-1031.00]
+workforce_entry:
+  rung: 60
+  roles: ["forestry technician", "forestry aide"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is work as a member of a forestry crew collecting data and marking timber under qualified leads, the usual first job in forestry. Working as a skilled forest or urban forestry technician is rung 70."
 scope: >
   Forest science as practised (tree identification, tree growth and forest
   change), forest measurement and timber cruising, silviculture and forest

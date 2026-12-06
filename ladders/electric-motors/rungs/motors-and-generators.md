@@ -39,8 +39,10 @@ next:
 safety:
   - can_do: electric-motors-3-hands-1
     why: The coil is close to a short circuit across the battery and heats fast. Use one alkaline C or D cell, run it a few seconds at a time, unhook between tries and have an adult present for the first builds. Ceramic or strong magnets pinch fingers and are kept from younger children, who must never swallow them.
+    tier: gate
   - can_do: electric-motors-3-hands-3
     why: Only battery-powered toys, with the batteries taken out first, and with an adult. Never open anything that plugs into the wall, even when unplugged; some appliances hold a dangerous charge. Small magnets come loose and are kept from younger children; casing edges and springs can be sharp.
+    tier: gate
 credentials:
   - credential: Electricity merit badge (partial overlap only; does not award the badge)
     issuer: Scouting America

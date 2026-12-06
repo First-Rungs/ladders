@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: musical-theater-4-hands-1
     why: "Dance after a warm-up the teacher or choreographer leads, in a clear space, on a floor that is not slippery (no socks on smooth floors), with jumps on a sprung or wooden floor rather than concrete or tile over concrete. No one presses a dancer into splits, turnout or a stretch. Lifts, aerials, flips, cartwheels and other acrobatic tricks are outside every rung of this ladder: acrobatic tricks are learned only from a qualified teacher with mats and spotting (Dance field ladder, rung 30), and lifts and partnering only from a qualified teacher, with spotters, on a sprung floor (Dance field ladder, rung 50). Pain means stopping and telling the adult in charge."
+    tier: note
   - can_do: musical-theater-4-hands-3
     why: "Group numbers are staged on a floor or stage the program's responsible adult has checked (edges, steps, platforms, room for the formation). Spacing marks keep dancers apart; no one is pulled, carried or lifted."
+    tier: note
 credentials:
   - credential: "Trinity College London Musical Theatre, Initial (solo)"
     issuer: "Trinity College London"

@@ -31,8 +31,10 @@ next: []
 safety:
 - can_do: first-aid-4-hands-1
   why: Wilderness assessment and care are taught and judged by the certifying course's instructor, not by this ladder. On a real trip a learner reports to the adult leader, and the leader, not the learner, decides on care beyond the course, evacuation and calling rescuers.
+  tier: gate
 - can_do: first-aid-4-hands-2
   why: Medicines in a group kit are chosen and handed out by the adult leader under the group's rules and each family's consent.
+  tier: note
 credentials:
 - credential: Wilderness First Aid certification
   issuer: NOLS

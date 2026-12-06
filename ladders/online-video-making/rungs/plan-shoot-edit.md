@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: online-video-making-2-hands-1
   why: 'Tripods and stands in walkways trip people, and work lights can get hot enough to burn. An adult sets up any hot lights; tripod legs stay out of paths; filming near roads needs an adult spotter and never happens in the roadway.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

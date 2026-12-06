@@ -41,8 +41,10 @@ next:
 safety:
 - can_do: scientific-investigation-5-hands-1
   why: An adult approves the plan before any test begins. The investigation uses household materials and does no harm to people or animals. Any project with people as subjects, backboned animals, microbes, lab chemicals or other hazards needs a qualified adult and the prior review that science fair rules require, and lab work waits for the Chemistry rung 25 and Biology rung 35 Safety Gates.
+  tier: note
 - can_do: scientific-investigation-5-hands-3
   why: A parent or guardian sets up or approves any community science account. The learner shares no full name, school, home location or photos of faces, and turns off exact location for observations made at home.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

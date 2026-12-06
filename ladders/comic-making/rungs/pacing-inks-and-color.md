@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: comic-making-4-hands-2
   why: 'Dip pens and India ink follow the Comics and Cartooning rung 25 Safety Gate: nibs are sharp, so they are capped or put in a holder whenever they are set down; use inks and markers with the AP seal of the Art and Creative Materials Institute, keep ink off skin and out of the mouth, and use any spray fixative or solvent-based product only under the Drawing and Painting rung 25 rules. A mentor watches a full session before the learner inks with a dip pen alone.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

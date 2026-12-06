@@ -27,6 +27,7 @@ next: []
 safety:
 - can_do: floor-plan-drawing-4-hands-1
   why: Online CAD tools need an account. Accounts follow each service's own sign-up rules, a parent or school approves the account and sets its privacy and sharing controls, and until the learner meets a service's own sign-up rules, the work is shared only through a parent-managed or school-managed account.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

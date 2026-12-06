@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: book-reviewing-4-hands-1
   why: 'Reviews shared beyond the family go first to a class, school paper, library program or school-run blog. Posting online follows the Digital Content Creation rung 20 rules: an account made within the site''s own sign-up rules, or a parent-managed account below its minimum sign-up requirement; a parent sets privacy, comment and message controls and agrees to each review before it goes public; no personal details (full name, school, address, location); comments off or going to a parent or teacher, with no private messages or off-site chats; and the learner never meets anyone from online in person.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: trampoline-4-hands-1
   why: 'Routines are performed in a class, showcase or meet under a qualified coach, one person on the trampoline at a time. A routine with no somersaults is the top of this ladder; somersaults are learned only under a qualified trampoline coach.'
+  tier: gate
 - can_do: trampoline-4-heart-1
   why: 'Learners never spot each other or share the bed; spotting takes training, and two jumpers on one bed is a common cause of injury.'
+  tier: note
 credentials:
 - credential: Trampoline and Tumbling Development Program, trampoline event, Level 1 and Level 2
   issuer: USA Gymnastics

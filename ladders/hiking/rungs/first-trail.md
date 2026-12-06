@@ -32,9 +32,7 @@ prerequisites: []
 next:
   - ladder: hiking
     rung: prepared-day-hiker
-safety:
-  - can_do: hiking-1-hands-1
-    why: Every walk at this rung is with an adult, on an easy marked trail, and stays back from water, cliff edges and roads. Teach the whistle and the stop-and-stay-put rule before the walk, not after a learner is lost.
+safety: []
 credentials:
   - credential: Junior Ranger (National Park Service)
     issuer: National Park Service

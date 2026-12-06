@@ -35,6 +35,7 @@ next: []
 safety:
 - can_do: python-basics-4-heart-1
   why: AI coding tools and code-sharing sites have their own sign-up rules and store what is typed; a parent or caregiver chooses the tools and no private information goes into them.
+  tier: note
 credentials:
 - credential: PCEP Certified Entry-Level Python Programmer
   issuer: Python Institute (OpenEDG)
