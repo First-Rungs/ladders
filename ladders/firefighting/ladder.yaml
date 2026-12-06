@@ -33,8 +33,9 @@ scope: >
   qualified trainer in charge. Rung 35 is a Safety Gate: youth fire service
   work happens only as a registered member of a recognized program, under its
   qualified instructors, within the department's procedures, state law and
-  federal child labor rules (29 CFR 570, whose hazardous occupations orders
-  bar minors from forest firefighting and most driving on public roads); live
+  federal child labor rules where they apply (29 CFR 570, whose hazardous
+  occupations orders bar the employment of minors in forest firefighting and
+  in most driving on public roads); live
   fire, breathing apparatus in a hazardous atmosphere, apparatus driving and
   entry into burning buildings come only with adult certification in
   certified training and as a member of a department. Household fire safety in
@@ -116,7 +117,7 @@ credential_crosswalk:
     issuer: National Wildfire Coordinating Group
     rung: 60
     url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
-    note: Optional for departments with wildland response. Federal hazardous occupations orders bar minors from forest firefighting.
+    note: Optional for departments with wildland response. Federal hazardous occupations orders bar the employment of minors in forest firefighting.
   - credential: Driver/Operator, Pumper (NFPA 1010)
     issuer: State fire training agencies (nationally accredited certification programs)
     rung: 70
@@ -126,7 +127,7 @@ credential_crosswalk:
     issuer: State fire training agencies (nationally accredited certification programs)
     rung: 80
     url: https://webstore.ansi.org/standards/nfpa/nfpa10202025
-    note: NFPA 1020 holds the Fire and Emergency Services Instructor, Fire Officer and EMS Officer professional qualifications (formerly separate standards). Required at this rung.
+    note: NFPA 1020 holds the Fire and Emergency Services Instructor, Fire Officer and EMS Officer professional qualifications; it consolidated NFPA 1041 (instructor) and NFPA 1021 (fire officer). Required at this rung.
   - credential: Associate degree in fire science or fire technology
     issuer: Colleges
     rung: 80
