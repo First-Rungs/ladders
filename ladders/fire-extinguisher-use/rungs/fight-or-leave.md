@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Ask what they would do if the toaster caught fire while they were home with a younger sibling.
 - id: fire-extinguisher-use-3-hands-1
   facet: hands
-  text: Can hold an extinguisher or an empty training unit with a mentor, find the pin, nozzle and handle, and talk through the PASS steps (pull, aim low, squeeze, sweep), the starting distance printed on the label and where to stand, without pulling the pin or discharging it.
+  text: Can hold an extinguisher or an empty training unit with a mentor, find the pin, nozzle and handle, and talk through the PASS steps (pull, aim low, squeeze, sweep), the starting distance the label gives, where it gives one, and where to stand, without pulling the pin or discharging it.
   mentor_check: Watch them pick up the unit, point to each part and talk through the steps, and check the pin stays in.
 - id: fire-extinguisher-use-3-hands-2
   facet: hands

@@ -34,7 +34,7 @@ next:
   rung: 30
 safety:
 - can_do: fire-extinguisher-use-4-hands-1
-  why: 'Safety Gate. Discharge practice happens only on a water-only training extinguisher or a digital or laser simulator run by a fire department or a qualified fire safety trainer, who stays in charge; never at a real fire and never on a live-fire or burn-pan prop outside a certified training program. Dry-chemical and carbon dioxide extinguishers are not discharged for practice: the powder irritates eyes and lungs and the carbon dioxide horn gets cold enough to freeze skin. Same gate as Fire Safety rung 4 and Firefighting rung 25.'
+  why: 'Safety Gate. Discharge practice happens only on a water-only training extinguisher or a digital or laser simulator run by a fire department or a qualified fire safety trainer, who stays in charge; never at a real fire. No live-fire or burn-pan prop is part of this ladder; programs that use one run it under their own certified rules and instructors. Dry-chemical and carbon dioxide extinguishers are not discharged for practice: the powder irritates eyes and lungs and the carbon dioxide horn gets cold enough to freeze skin. Same gate as Fire Safety rung 4 and Firefighting rung 25.'
 - can_do: fire-extinguisher-use-4-hands-2
   why: Part of the same trainer-run session, with the trainer in charge; nothing is lit.
 credentials:
@@ -80,7 +80,7 @@ Aims at the top of the flames; walks forward while sweeping; turns and walks awa
 - `fire-extinguisher-use-4-heart-1`: Ask the trainer how the learner behaved while others were practising.
 
 ## Safety
-- `fire-extinguisher-use-4-hands-1`: **Safety Gate.** Discharge practice happens only on a water-only training extinguisher or a digital or laser simulator run by a fire department or a qualified fire safety trainer, who stays in charge; never at a real fire and never on a live-fire or burn-pan prop outside a certified training program. Dry-chemical and carbon dioxide extinguishers are not discharged for practice: the powder irritates eyes and lungs and the carbon dioxide horn gets cold enough to freeze skin. Same gate as Fire Safety rung 4 and Firefighting rung 25.
+- `fire-extinguisher-use-4-hands-1`: **Safety Gate.** Discharge practice happens only on a water-only training extinguisher or a digital or laser simulator run by a fire department or a qualified fire safety trainer, who stays in charge; never at a real fire. No live-fire or burn-pan prop is part of this ladder; programs that use one run it under their own certified rules and instructors. Dry-chemical and carbon dioxide extinguishers are not discharged for practice: the powder irritates eyes and lungs and the carbon dioxide horn gets cold enough to freeze skin. Same gate as Fire Safety rung 4 and Firefighting rung 25.
 - `fire-extinguisher-use-4-hands-2`: Part of the same trainer-run session, with the trainer in charge; nothing is lit.
 In a real fire the learner gets out, warns others, stays out and calls the emergency number.
 

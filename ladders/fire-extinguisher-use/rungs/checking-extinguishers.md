@@ -6,11 +6,11 @@ title: Checking Extinguishers and Building Safety
 can_dos:
 - id: fire-extinguisher-use-2-hands-1
   facet: hands
-  text: Can find every extinguisher at home and at school and, with an adult and without unhooking it, check that it is in plain sight and unblocked, the gauge needle is in the green, the pin and tamper seal are in place, and the hose, nozzle and body are undamaged.
+  text: Can find every extinguisher at home and at school and, with an adult and without unhooking it, check that it is in plain sight and unblocked, the gauge needle is in the green (carbon dioxide units have no gauge and are weighed at service), the pin and tamper seal are in place, and the hose, nozzle and body are undamaged.
   mentor_check: Walk to two extinguishers together and ask them to talk through each check out loud.
 - id: fire-extinguisher-use-2-head-1
   facet: head
-  text: Can read an inspection tag and explain the difference between the monthly visual check anyone can do and the yearly maintenance a certified service technician does, why a used or partly used extinguisher is recharged or replaced, and that workplaces follow OSHA rules for inspection and staff training.
+  text: Can read an inspection tag and explain the difference between the monthly visual check the household or building staff do and the yearly maintenance a certified service technician does, why a used or partly used extinguisher is recharged or replaced, and that workplaces follow OSHA rules for monthly inspection, yearly maintenance with a record, and staff training.
   mentor_check: Hand them a tag or a photo of one and ask when the unit was last serviced and who may service it.
 - id: fire-extinguisher-use-2-head-2
   facet: head

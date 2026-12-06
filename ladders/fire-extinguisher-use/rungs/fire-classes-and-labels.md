@@ -6,7 +6,7 @@ title: Fire Classes and Extinguisher Labels
 can_dos:
 - id: fire-extinguisher-use-1-head-1
   facet: head
-  text: Can name the classes of fire (A for ordinary materials such as paper, wood and cloth; B for flammable liquids and gases; C for electrical equipment that is plugged in; D for burning metals; K for cooking oils and fats) and give a household example of each class that a home is likely to have.
+  text: Can name the classes of fire (A for ordinary materials such as paper, wood and cloth; B for flammable liquids and gases; C for electrical equipment that is plugged in; D for burning metals; K for cooking oils and fats) and give a household example of classes A, B, C and K (most homes hold nothing that makes a class D fire).
   mentor_check: Name five things that could burn, such as a cardboard box, a pan of oil, a toaster, gasoline and a curtain, and ask which class each one is.
 - id: fire-extinguisher-use-1-head-2
   facet: head
