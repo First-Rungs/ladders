@@ -1,7 +1,7 @@
 # first rungs
 
 **Automation is taking out the first career rungs.**
-Prepare your young ones early to go beyond them.
+Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.
 
 ---
 

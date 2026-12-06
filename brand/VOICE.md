@@ -11,13 +11,13 @@ Use them word for word.
 - **Wordmark:** first rungs (lowercase, in the mark only). In sentences it is First Rungs.
 - **Headline (ruled):** What was your child born to do?
 - **Tagline (ruled 6 Dec 2026, revised):** Automation is taking out the first career rungs.
-- **Descriptor (ruled 6 Dec 2026, revised):** Prepare your young ones early to go beyond them.
+- **Descriptor (ruled 6 Dec 2026, 10:45 AM; also the homepage hero line):** Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.
 - **Homepage hero eyebrow (ruled 6 Dec 2026):** Get past the first rungs before the first job
 - **Homepage title (ruled 6 Dec 2026):** First Rungs · Explore fields extra young, then commit to early mastery.
 - **Purpose line (ruled 6 Dec 2026):** AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
 - **Rallying line:** Find what you were born to do. (About page only; never added to the lockup.)
 
-The lockup is: first rungs · Automation is taking out the first career rungs. · Prepare your young ones early to go beyond them. The tagline and descriptor travel together. They replace "Past the first rungs before the first job." with "Experiment and then choose a field. Climb past entry level job-readiness." and, before that, "Climb the first rungs early." and "Explore every field, master one." (all retired 6 Dec 2026).
+The lockup is: first rungs · Automation is taking out the first career rungs. · Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery. The tagline and descriptor travel together. The descriptor replaces the earlier 6 Dec descriptor (retired 6 Dec 2026, 10:45 AM). Together they replace "Past the first rungs before the first job." with "Experiment and then choose a field. Climb past entry level job-readiness." and, before that, "Climb the first rungs early." and "Explore every field, master one." (all retired 6 Dec 2026).
 
 ## The purpose (ruled)
 
@@ -100,8 +100,8 @@ Specifications (docs/MENTOR-CHECKS.md, docs/FEED.md) use MUST, MUST NOT, SHOULD,
 | For a troop meeting they research the history of their town's railroad. | For a club meeting they research the history of their town's railroad. |
 | A young Level 3 instructor ... patrols on weekends with their OEC card. | A young Level 3 instructor ... works ski patrol on weekends with their OEC card. |
 | A skill ladder is a short, merit-badge-sized taste of a field. | A skill ladder covers one skill within a field, about the size of a single badge or course. |
-| Climb the first rungs early. Explore every field, master one. | Automation is taking out the first career rungs. Prepare your young ones early to go beyond them. |
-| Past the first rungs before the first job. Experiment and then choose a field. Climb past entry level job-readiness. | Automation is taking out the first career rungs. Prepare your young ones early to go beyond them. |
+| Climb the first rungs early. Explore every field, master one. | Automation is taking out the first career rungs. Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery. |
+| Past the first rungs before the first job. Experiment and then choose a field. Climb past entry level job-readiness. | Automation is taking out the first career rungs. Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery. |
 | Try the first rungs, 0 to 30, of several of these fields. Keep what lights them up and let the rest go. | Read each field's higher rungs with your child and choose the one to climb. |
 | Any app may implement the protocol. | Any app MAY implement the protocol. |
 

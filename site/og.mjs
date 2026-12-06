@@ -85,8 +85,9 @@ export function siteSvg({ tagline, descriptor, line }) {
   const head = fit(tagline, [76, 70, 64], 700, maxW, 3);
   const headY = head.lines.length > 2 ? 205 : 250;
   const headBottom = headY + Math.round(head.size * 1.08) * (head.lines.length - 1);
-  // The descriptor wraps to two lines; the site line stays in the alt text, not the picture.
-  const desc = fit(descriptor, [38, 34, 32], 700, maxW, 2);
+  // The descriptor (ruled 6 Dec, 10:45 AM) is a long line: it wraps to up to three lines at 34px, which
+  // clears firstrungs.org below a three-line headline. The site line stays in the alt text, not the picture.
+  const desc = fit(descriptor, [38, 34, 32, 30], 700, maxW, 3);
   // A tall ladder on the right: rails, two filled green rungs at the bottom, the rest open.
   const lx = 870; const top = 70; const bot = 560; const rw = 190;
   const rungs = [];
@@ -97,7 +98,7 @@ export function siteSvg({ tagline, descriptor, line }) {
   }
   return svgDoc(`${wordmark(x, 72)}
 <text x="${x}" y="${headY}" font-size="${head.size}" font-weight="700" fill="${C.ink}">${tspans(head.lines, x, head.size, 1.08)}</text>
-<text x="${x}" y="${headBottom + 72}" font-size="${desc.size}" font-weight="700" fill="${C.green}">${tspans(desc.lines, x, desc.size, 1.2)}</text>
+<text x="${x}" y="${headBottom + 64}" font-size="${desc.size}" font-weight="700" fill="${C.green}">${tspans(desc.lines, x, desc.size, 1.2)}</text>
 <text x="${x}" y="566" font-size="30" font-weight="700" fill="${C.ink}">firstrungs.org</text>
 <g fill="none" stroke-linecap="round"><path d="M${lx} ${top}V${bot}M${lx + rw} ${top}V${bot}" stroke="${C.ink}" stroke-width="14"/>${rungs.join('')}</g>`);
 }
