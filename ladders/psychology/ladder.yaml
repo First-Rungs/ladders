@@ -1,0 +1,138 @@
+id: psychology
+name: Psychology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: psychology
+summary: >
+  The science of mind and behaviour, from naming feelings and noticing how
+  attention, memory and stress work, to running small approved studies with
+  people, judging psychological evidence and statistics, and carrying out and
+  defending original psychological research at the depth of a master's degree
+  in psychology.
+why_it_matters: >
+  Every field that works with people, from teaching and medicine to design,
+  business and public policy, rests on what psychology has learned about how
+  people think, learn, feel and decide. AI tools now write fluent summaries of
+  that research and run analyses in seconds; the psychologists who matter are
+  the ones who design fair studies, protect the people in them, and can tell
+  a sound finding from a confident but wrong one.
+scope: >
+  Psychological science. Five strands run through every rung: mind and brain
+  (the nervous system, sensation, perception, attention, memory, cognition),
+  development, learning and emotion (how people grow, learn and handle feelings
+  and stress), social behaviour, personality and culture, research methods and
+  statistics (measuring behaviour, experiments and surveys, statistics,
+  replication), and research ethics and wellbeing literacy (consent, privacy,
+  talking about mental health accurately and knowing who helps). The ladder
+  follows the pillars of the APA National Standards for High School Psychology
+  Curricula and the five goals of the APA Guidelines for the Undergraduate
+  Psychology Major 3.0. Wellbeing rule: no rung diagnoses, treats or gives
+  clinical advice, and the learner never diagnoses or treats themselves or
+  anyone else; mental health appears as knowledge, and the rungs that touch it
+  say where a parent or caregiver goes for professional help (the child's
+  pediatrician or family doctor, the school counselor, a licensed mental health
+  professional, and in the US the 988 Suicide and Crisis Lifeline). Rungs 0 to
+  30 have finer rungs at 5, 15 and 25 because most learners are there. Rung 10
+  (attention, feelings and stress) is the target of the Mindfulness and Focus
+  skill ladder and rung 15 (memory and learning) of the Memory Techniques skill
+  ladder. Rung 25 is a Safety Gate before any survey, interview, test or
+  experiment with people (consent, parental permission and the learner's
+  assent, privacy, no deception or distress, approval by a teacher and, where
+  required, a review board, following the Society for Science human
+  participants rules). Neighbouring ladders: Biology owns cells, bodies and
+  the biology of the nervous system in depth; Medicine and Nursing own clinical
+  care, including psychiatric care; Counseling and Social Work (catalogued)
+  owns helping people as a practice; Statistics Basics, Data Science and
+  Mathematics own the mathematics used here; Teaching owns how to teach.
+  Beyond 100 (a note, not a rung): licensure as a psychologist (a doctoral
+  degree, an internship and supervised experience, and a state license);
+  licensure as a professional counselor or a marriage and family therapist (a
+  master's degree in that field plus supervised hours and a state license);
+  doctoral research that opens a new question; and leading a lab or program.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, mathematics, statistics-basics]
+  feeds: [medicine, nursing, teaching, data-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Local Brain Bee competitor
+    issuer: International Brain Bee
+    rung: 40
+    url: https://www.thebrainbee.org/
+    note: A neuroscience competition for teens that runs from local Brain Bees to national Brain Bees and a world championship (home page opened; it does not give eligibility or exam content, so the placement rests on the competition being for high school students studying brain science). Taking part at a local Brain Bee fits high school depth. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF-affiliated fair award, Behavioral and Social Sciences category
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    note: The same rung Biology, Botany and Plant Science, Ecology and Wildlife Biology and Bioinformatics give an affiliated fair award in their categories. Studies with people follow the Society for Science human participants rules (opened). A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: AP Psychology, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-psychology
+    note: Five units (biological bases of behaviour, cognition, development and learning, social psychology and personality, mental and physical health) with science practices in concept application, research methods and design, data interpretation and argumentation (course page opened). Matches AP Biology, AP Chemistry and AP Environmental Science at 60. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: National Brain Bee competitor
+    issuer: International Brain Bee
+    rung: 60
+    url: https://www.thebrainbee.org/
+    note: Top local performers go on to their country's national Brain Bee (home page opened). Placed with AP-level work. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF finalist, Behavioral and Social Sciences category
+    issuer: Society for Science
+    rung: 70
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    note: The same rung the science ladders give an ISEF finalist. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in psychology (judged against the APA Guidelines for the Undergraduate Psychology Major 3.0)
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.apa.org/ed/precollege/undergrad/guidelines-psychology-major.pdf
+    note: The guidelines (opened; approved by the APA Council of Representatives in 2023) set five goals for the major, from content knowledge and scientific inquiry to values, communication and professional development. With a senior thesis or capstone. Matches the bachelor's at 80 on Biology, Chemistry, Physics and Environmental Science. A proposal until a maintainer confirms.
+  - credential: Master's degree in psychology, research (thesis) track (example learning outcomes, Hunter College)
+    issuer: Accredited universities
+    rung: 100
+    url: https://hunter.cuny.edu/psychology/graduate/program-learning-outcomes/masters-in-general-psychology-program-learning-outcomes
+    note: One example of master's outcomes (opened; knowledge across applied, social, cognitive, developmental and biological psychology, research and statistics, ethics, APA-style writing, a thesis on original empirical research and conference presentations). A master's alone does not license anyone to practise psychology. A proposal until a maintainer confirms.
+sources:
+  - title: MA in General Psychology, program learning outcomes
+    publisher: Hunter College, City University of New York
+    url: https://hunter.cuny.edu/psychology/graduate/program-learning-outcomes/masters-in-general-psychology-program-learning-outcomes
+    used_for: rungs 90 and 100, as one worked example of master's outcomes; cited, never copied
+  - title: APA Guidelines for the Undergraduate Psychology Major, version 3.0
+    publisher: American Psychological Association
+    url: https://www.apa.org/ed/precollege/undergrad/guidelines-psychology-major.pdf
+    used_for: rungs 70 and 80 (the five goals of the major); cited, never copied
+  - title: APA Guidelines for the Undergraduate Psychology Major (policy page)
+    publisher: American Psychological Association
+    url: https://www.apa.org/about/policy/undergraduate-psychology-major
+    used_for: status and approval of the guidelines
+  - title: National Standards for High School Psychology Curricula
+    publisher: American Psychological Association
+    url: https://www.apa.org/education-career/k12/national-standards
+    used_for: rungs 20 to 50 (a scientific inquiry foundation and five pillars, namely biological, cognition, development and learning, social and personality, mental and physical health; the integrative themes)
+  - title: AP Psychology
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-psychology
+    used_for: rungs 40 to 60 (the five units and four science practices)
+  - title: Human participants rules
+    publisher: Society for Science (Regeneron ISEF)
+    url: https://www.societyforscience.org/isef/international-rules/human-participants/
+    used_for: the rung 25 Safety Gate and safety entries at 20, 30 and 50 (review board approval before recruiting, consent, parental permission and assent, privacy, no diagnosing or advice, exempt public observation)
+  - title: International Brain Bee
+    publisher: International Brain Bee
+    url: https://www.thebrainbee.org/
+    used_for: credentials at rungs 40 and 60
+  - title: Psychologists, Occupational Outlook Handbook
+    publisher: US Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm
+    used_for: the Beyond 100 note (doctoral degrees for clinical and counseling psychologists, supervised experience and state licensure)
+  - title: 988 Suicide and Crisis Lifeline
+    publisher: 988 Suicide and Crisis Lifeline
+    url: https://988lifeline.org/
+    used_for: the help line named on every wellbeing safety entry (call, text or chat; free and confidential; also for someone worried about another person)
+license: CC-BY-4.0

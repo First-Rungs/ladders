@@ -480,3 +480,10 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 .pcard .pmaint{font-size:var(--font-size-sm)}.pcard .plink{margin-top:auto;font-size:var(--font-size-sm)}
 .pcard img.avatar{object-fit:cover;background:var(--surface-sunken)}
 .pcard.join{border-style:dashed;background:transparent}
+
+/* Orientation videos (contribute, home, become a maintainer) */
+.vid{margin:var(--space-4) 0 var(--space-6);max-width:var(--max-width-prose)}
+.vid video{display:block;width:100%;height:auto;border-radius:var(--radius-xl);border:var(--border-hairline) solid var(--border);background:var(--surface-sunken)}
+.vid figcaption{margin-top:var(--space-2);font-size:var(--font-size-sm);color:var(--text-muted)}
+.vid details{margin-top:var(--space-1)}
+.vid details p{color:var(--text);max-width:var(--max-width-prose)}
