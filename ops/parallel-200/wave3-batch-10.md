@@ -7,7 +7,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `tourism-recreation-and-sport-management` Tourism, Recreation and Sport Management (field; Business & money) · [#499](https://github.com/First-Rungs/ladders/pull/499), PASS WITH FIXES
-2. [ ] `arts-and-entertainment-management` Arts and Entertainment Management (field; Business & money)
+2. [~] `arts-and-entertainment-management` Arts and Entertainment Management (field; Business & money)
 3. [ ] `prosthetics-and-orthotics` Prosthetics and Orthotics (field; Health & care)
 4. [ ] `quality-and-inspection` Quality Assurance, Inspection and Testing (field; Trades & making)
 5. [ ] `flooring-and-insulation` Flooring, Insulation and Building Envelope (field; Trades & making)

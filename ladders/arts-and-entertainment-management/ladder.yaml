@@ -1,0 +1,99 @@
+id: arts-and-entertainment-management
+name: Arts and Entertainment Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: arts-and-entertainment-management
+summary: >
+  Running the business side of the arts: from being a good audience and
+  helping put on a home show, to front of house and the box office for school
+  productions, running small festivals and grant applications, budgeting a
+  season, managing productions, venue days and emerging artists, and leading a
+  department of an arts organisation at the level of a highly capable young
+  professional with a master's degree in arts administration.
+why_it_matters: >
+  Every concert, play, exhibition and festival needs someone to book it, pay
+  for it, sell it, keep the audience safe and treat the artists fairly. Small
+  arts groups live or die by that work. Ticketing and marketing software now
+  handles much of the routine, so what counts is judgement about artists,
+  audiences, money and safety, and the trust of a community.
+scope: >
+  Managing the arts and live entertainment: audiences, running orders and
+  programs, box office and ticketing, promotion, rights and royalties,
+  accessibility, front of house and crowd safety, small events and festivals,
+  grants and fundraising, budgets, contracts and the law, production and tour
+  management, venue operations, programming, artist management, community
+  engagement, cultural policy and strategy. Siblings with their own ladders:
+  Theater and Acting and Technical Theater (making and staging shows), Event
+  Planning (events in general), Tourism, Recreation and Sport Management (sport
+  and leisure), Marketing and Nonprofit and Community Service. This ladder does
+  not repeat their can-dos.
+  Beyond 100 (a note, not a rung): directing an arts organisation or major
+  venue, IAVM's Certified Venue Executive (five years in the top two tiers of
+  a venue's leadership), and leading national arts policy.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - theater-acting
+  - technical-theater
+  - event-planning
+  - marketing
+  - nonprofit-and-community-service
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Venue Professional
+  issuer: International Association of Venue Managers
+  rung: 100
+  url: https://iavm.org/cvp/
+who_masters:
+  summary: >
+    People who master this field tend to work well with many kinds of
+    people, keep track of the details that make a show run, and keep going
+    when money is short. They usually care about artists and audiences
+    alike. The rungs build each habit, from crediting every helper in a
+    program to leading a department.
+  habits:
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: The learner works with performers, helpers and teachers from rung 20, artists at 50, crews at 70 and boards at 90.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Correct programs at rung 20, matched takings at 30, budgets at 40 and 60, and settlement sheets at 70 train an eye for the numbers and names that must be right.
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: Upset audience members at rung 30, access changes at 40 and fair treatment of artists at 50 and 80 ask the learner to see the show from other people's side.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Grant drafts at rung 50, fundraising at 60 and major campaigns at 90 ask the learner to keep going after a no.
+  basis:
+    method: authored
+sources:
+- title: Graduate Standards in Arts Administration Education
+  publisher: Association of Arts Administration Educators
+  url: https://artsadministration.org/new-aaae-graduate-standards/
+  used_for: the subject areas of arts administration degrees, from financial management to cultural policy (rungs 60 to 100)
+- title: Certified Venue Professional
+  publisher: International Association of Venue Managers
+  url: https://iavm.org/cvp/
+  used_for: venue management competencies and the CVP (rung 100)
+- title: Certified Venue Executive
+  publisher: International Association of Venue Managers
+  url: https://iavm.org/cve/
+  used_for: the senior venue credential, beyond 100
+- title: International Thespian Society
+  publisher: Educational Theatre Association
+  url: https://schooltheatre.org/international-thespian-society/
+  used_for: school theatre programs where learners run front of house (rungs 10 to 40)
+- title: Copyright basics (Circular 1)
+  publisher: U.S. Copyright Office
+  url: https://www.copyright.gov/circs/circ01.pdf
+  used_for: what copyright protects, behind licensing and royalties (rung 40)
+license: CC-BY-4.0
