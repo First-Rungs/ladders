@@ -17,8 +17,9 @@ import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
-import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS } from '../tools/contributors.mjs';
+import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
+import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests } from '../tools/request-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -325,6 +326,8 @@ const rankedMaint = ranked.filter(isMaint);
 const revKeys = new Set(expertReviewerNames(ladders).map(nameKey));
 const rankedRev = ranked.filter((p) => !isMaint(p) && revKeys.has(nameKey(p.name)));
 const maintainers = domainMaintainers(ladders);
+// Connectors (ruled 6 Dec 2026): ranked by experts referred whose reviews were accepted; consented names only.
+const connectors = rankConnectors(reviewerRecords(people, ladders), { consented: people.map((p) => p.name) });
 // community/adopters.yaml: organizations that use or back First Rungs and agreed to be listed (consent: true).
 const ADOPTER_ROLES = ['adopter', 'backer', 'adopter and backer'];
 const adopters = (YAML.parse(fs.readFileSync(path.join(root, 'community', 'adopters.yaml'), 'utf8'))?.adopters || [])
@@ -521,7 +524,7 @@ const FOUNDER_OPENING = `I'm a dad of four, an Eagle Scout, a former Lead Design
 const FOUNDER_NOTE = `<p>${FOUNDER_OPENING}</p>
 <p>AI and robots now do much of the beginner work that used to teach people a trade or a profession. I believe every child was born to do something, and deserves a clear way to find it and start early. My hope is that by 18 a young person can stand at master level in one thing they love, and know the next rung in several more.</p>
 <p>First Rungs is my attempt to write that rubric down in the open, rung by rung, point to the people who already set the bar in each field, and give the ladders away for anyone to use.</p>`;
-const FOUNDER_SIG = `<p class="sig">Jordan Clive, founder and Ladder Maintainer</p>`;
+const FOUNDER_SIG = `<p class="sig">${LEAD_MAINTAINER.name}, ${LEAD_MAINTAINER.title}</p>`;
 
 const HERO_ICONS = ['skiing', 'dance', 'robotics', 'carpentry', 'chess', 'photography', 'culinary-arts', 'swimming', 'music-performance'].filter((id) => byId[id]);
 const n = (x) => x.toLocaleString('en-US');
@@ -598,7 +601,7 @@ const statLine = (lines, reviewed) => {
   return parts.length ? `<span class="pstat">${parts.join(' · ')}</span>` : '';
 };
 // A Ladder Maintainer's card lists the ladders they maintain under "Maintainer of:". The founder's
-// card says "(Founder)" beside the name in place of the headline, to leave that list more room.
+// card shows the title "Founder and Lead Maintainer" in place of the headline (ruled 6 Dec 2026).
 const founderKeys = new Set(FOUNDERS.map(nameKey));
 const maintOf = new Map(domainMaintainers(ladders).map((m) => [nameKey(m.name), m.ladders]));
 const maintList = (p) => {
@@ -610,7 +613,7 @@ const referredBy = (p) => (p.referred_by ? `<span class="pstat pref">Referred by
 const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
   const founder = founderKeys.has(nameKey(p.name));
-  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><span class="pnamerow"><b class="pname">${esc(p.name)}</b>${founder ? ' <span class="pfounder">(Founder)</span>' : ''}</span>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${p.headline && !founder ? `<span class="phead">${esc(p.headline)}</span>` : ''}${referredBy(p)}${maintList(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><span class="pnamerow"><b class="pname">${esc(p.name)}</b></span>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${founder ? `<span class="phead">${esc(LEAD_MAINTAINER.title)}</span>` : (p.headline ? `<span class="phead">${esc(p.headline)}</span>` : '')}${referredBy(p)}${maintList(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
 };
 // Expert reviewers: a lighter row than a maintainer's card: name, headline and can-dos reviewed.
 const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
@@ -619,6 +622,15 @@ const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
   return `<li class="rv"${attrs}>${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(p.name)}</b>${top ? `<span class="rvstar" title="Most active 10%">${ui('star', 16)}<span class="vh">Most active 10%</span></span>` : ''}${meta ? `<span class="rvmeta">${meta}</span>` : ''}${p.linkedin ? ` <a href="${esc(p.linkedin)}" rel="noopener">LinkedIn${vh(` profile of ${esc(p.name)}`)}</a>` : ''}</span></li>`;
 };
 const joinReviewer = `<li class="rv join"><span class="avatar" aria-hidden="true">+</span><span><b><a href="/contribute/nominate/">Become an expert reviewer</a></b><span class="rvmeta">Know a field well? Review a ladder rung by rung and be credited by name.</span></span></li>`;
+// Connectors: one row per connector, most experts referred first (tools/connectors.mjs).
+const expertsLine = (c) => `${n(c.count)} ${c.count === 1 ? 'expert' : 'experts'} referred whose ${c.count === 1 ? 'review was' : 'reviews were'} accepted`;
+const connectorItem = (c) => { const p = personOf(c.name) || { name: c.name }; return `<li class="rv cn">${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(c.name)}</b><span class="rvmeta"><span>${expertsLine(c)}</span>${c.experts.length ? ` · <span>Referred ${esc(c.experts.join(', '))}</span>` : ''}</span></span></li>`; };
+const CONNECTOR_WHAT = 'A connector introduces an expert in their network to review the ladder for that expert\'s field. When the expert\'s review is accepted, the connector is credited by name.';
+const connectorsBand = () => `<section class="hsec" aria-labelledby="connectors-h"><h2 id="connectors-h">Connectors</h2>
+<p class="sub">${CONNECTOR_WHAT}</p>
+${connectors.length ? `<ol class="rvlist">${connectors.slice(0, 5).map(connectorItem).join('')}</ol>` : ''}
+<p class="actions"><a class="btn primary" href="/contribute/connectors/#how">Become a connector for First Rungs</a></p>
+<p><a href="/contribute/connectors/">See all connectors</a></p></section>`;
 const peopleStrip = () => `<h3 class="subhead">Ladder Maintainers</h3>
 <div class="pstrip" role="region" aria-label="Ladder Maintainers" tabindex="0"><ul>${rankedMaint.map((p) => personCard(p)).join('')}</ul></div>
 <h3 class="subhead">Expert reviewers</h3>
@@ -704,6 +716,7 @@ ${familyTiles('/ladders/', shownFamilies)}
 ${trustBand()}
 
 ${madeBand()}
+${connectorsBand()}
 
 ${fowBand}
 
@@ -878,7 +891,7 @@ const tellSection = (l, r) => {
 // Maintainers and expert reviewers of one ladder: consented people credited on it or with
 // hand-written lines in its files. Maintainers get cards; expert reviewers get lighter rows.
 const ladderPeople = (l) => {
-  const lm = new Set(maintainerNames([l]).map(nameKey));
+  const lm = new Set(maintainerNames([l], { founders: [] }).map(nameKey));
   const lr = new Set(expertReviewerNames([l]).map(nameKey));
   const credited = new Set(contributorNames([l], { founders: [] }).map(nameKey));
   const list = ranked.map((p) => ({ p, here: p.ladders[l.id] || 0, rev: p.reviewedOn[l.id] || 0 }))
@@ -892,6 +905,9 @@ const ladderPeople = (l) => {
 ${ms.length ? `<h3 class="subhead">Ladder Maintainers</h3><ul class="pgrid">${ms.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : ''}
 ${rs.length ? `<h3 class="subhead">Expert reviewers</h3><ul class="rvlist">${rs.map(({ p, here, rev }) => reviewerItem(p, { lines: here, reviewed: rev })).join('')}</ul>` : ''}`;
 };
+// Founder and Lead Maintainer (ruled 6 Dec 2026): one short line on every ladder page, linking to /about.
+const LEAD_DUTY = 'recruits the Ladder Maintainers of every field and keeps each ladder in the hands of the field\'s most qualified people';
+const LEAD_LINE = `<p class="hint leadline">${ui('nominate', 16)}<span>Lead Maintainer: <a href="/about/#lead-maintainer">${esc(LEAD_MAINTAINER.name)}</a>, who recruits this ladder's maintainers.</span></p>`;
 const mentorProgramsBlock = (l) => {
   const fam = families.find((f) => f.name === l.family);
   if (!fam || !mentorPrograms.length) return '';
@@ -937,6 +953,7 @@ ${sources.length ? `<details class="about"><summary>Sources consulted <span clas
 <h2 id="cite">Cite this ladder</h2><p class="cite">${esc(citation(l))}</p>
 <p class="hint">Cite the version you used. Can-do IDs do not change within a major version; see <a href="/glossary/#version">versions</a> and <a href="/how-it-works/#programs">For schools and programs</a>.</p>
 <h2>Help improve it</h2><p class="helprow"><a href="/ladders/${l.id}/review/">${ui('contribute', 20)}Review this ladder</a><a href="/contribute/suggest/?ladder=${l.id}">${ui('contribute', 20)}Suggest a change</a><a href="/contribute/nominate/?ladder=${l.id}">${ui('nominate', 20)}Nominate an expert</a></p>
+${LEAD_LINE}
 ${ladderPeople(l)}
 <script>${RUNG_JS}</script>${l.size === 'field' ? `<script>${REQUEST_JS}</script>` : ''}` }));
 
@@ -1381,7 +1398,7 @@ ${needsTable(NEEDS.slice(0, 10), { esc, ui, caption: 'Top ten ladders needing co
 <h2 id="spread">Get the word out</h2>
 <ul class="waysto">
 <li id="host">${ui('kind-audio', 28)}<span><a href="${FOUNDER_LINKEDIN}" rel="noopener"><b>Host or write about First Rungs</b></a> Run a podcast, a YouTube channel or a publication? Host Jordan Clive, the founder, or write about First Rungs. The link opens his LinkedIn profile.</span></li>
-<li id="connect">${ui('nominate', 28)}<span><a href="/contribute/connect/"><b>Bring in an expert (Connectors)</b></a> Ask practitioners you know to review a ladder in their field. When a review you brought in is accepted, you are credited as its Connector.</span></li>
+<li id="connect">${ui('nominate', 28)}<span><a href="/contribute/connectors/"><b>Become a connector</b></a> Introduce an expert you know to their field's ladder. You are credited when their review is accepted.</span></li>
 <li id="youtube">${ui('kind-video', 28)}<span><a href="/contribute/youtube/"><b>Offer to appear on the First Rungs YouTube channel</b></a> Practice a field at a high level? Offer to explain on camera what reaching master level takes. The channel is not open yet.</span></li>
 <li id="share">${ui('external-link', 28)}<span><b class="wtitle">Share First Rungs</b> Tell the parents, mentors and experts you know.<span class="sharerow"><button type="button" class="btn secondary" data-share-copy>Copy the link</button><a class="btn secondary" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SITE_URL)}" rel="noopener">Share on LinkedIn</a><a class="btn secondary" href="mailto:?subject=${encodeURIComponent('First Rungs')}&amp;body=${encodeURIComponent(`${SHARE_TEXT} ${SITE_URL}`)}">Email it</a><button type="button" class="btn secondary" data-share-native hidden>More ways to share</button></span><span class="hint" role="status" data-share-status></span></span></li>
 </ul>
@@ -1390,25 +1407,27 @@ ${creditSection()}
 <h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to the Ladder Maintainers of that ladder once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <script>${PICK_JS}${SHARE_JS}</script>` }));
 
-// Connectors (docs/GROWTH.md): people who bring practitioners in to review; credited when the review is accepted.
-write('contribute/connect', page({ title: 'Bring in an expert', desc: 'How Connectors ask practitioners they know to review a First Rungs ladder, and how Connectors are credited.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
-<h1>Bring in an expert</h1><p class="lede">A Connector asks practitioners they know to review a ladder in their field, and is credited by name when the review is accepted.</p>
-<h2>How to do it</h2>
-<ol class="steps">
-<li><b>Choose a ladder.</b> Pick a field where you know people who practice it well. The <a href="/#field-of-the-week">Field of the week</a> and the <a href="/contribute/ladders-needing-contributors/">ladders needing contributors</a> are good places to start.</li>
-<li><b>Send its review link.</b> Every ladder has one: firstrungs.org/ladders/<i>ladder</i>/review/. Add a short note in your own words on why their view matters. A review takes about ten minutes to an hour, needs no account, and can be as small as one suggested change.</li>
-<li><b>Ask them to name you.</b> In the review's last box, "Overall", they write "Introduced by" and your name. That is how First Rungs knows who to credit.</li>
-<li><b>Or nominate them.</b> If they would rather be invited by a Ladder Maintainer, <a href="/contribute/nominate/">nominate them</a> with their agreement.</li>
+write('contribute/connectors', page({ title: 'Connectors', desc: 'Connectors introduce experts in their network to review the ladder for their field, and are credited when the review is accepted.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+<h1>Connectors</h1><p class="lede">${CONNECTOR_WHAT}</p>
+<p>Every ladder needs experts in its field to review it before the Draft label comes off. Many of those experts are reached through someone who knows them. Connectors are listed from most to least experts referred whose reviews were accepted. Only people who agreed to be listed appear here.</p>
+<h2 id="list">Connectors</h2>
+${connectors.length ? `<ol class="rvlist">${connectors.map(connectorItem).join('')}</ol>` : '<p>None listed yet.</p>'}
+<h2 id="how">How to become a connector</h2>
+<ol>
+<li><b>Choose an expert you know.</b> Someone who works, or has worked, near the top of a field. Browse <a href="/ladders/">the ladders</a> to find their field.</li>
+<li><b>Share the field's ladder.</b> Send them the ladder's link with a short note that you referred them. For example: "I thought of you as a reviewer for the Hiking ladder on First Rungs: ${SITE_URL}/ladders/hiking/. If you review it, you can give my name under 'Who referred you?'." Each ladder page says about how long its review takes. No account is needed.</li>
+<li><b>They name you on the review form.</b> The review form has an optional field, "Who referred you?". Your name there is kept privately with their contact details.</li>
+<li><b>You are credited when the review is accepted.</b> Once a Ladder Maintainer accepts the review, the referral counts toward your place in this list. Your name, and "Referred by" beside the expert's credit, are shown only if both of you agree to be named.</li>
 </ol>
-<h2>How Connectors are credited</h2><p>When a review you brought in is accepted, First Rungs credits you by name as its Connector, alongside the reviewer. A review is accepted when the First Rungs team, or the ladder's Ladder Maintainers, work it into the ladder.</p>
-<h2>Ask well</h2>
+<h2 id="ask-well">Ask well</h2>
 <ul>
 <li>Ask adults who practice, teach or examine the field. Write to them as you would about any professional favor.</li>
 <li>Ask each person once. If they say no, or do not answer, leave it there.</li>
 <li>Never promise anything on behalf of First Rungs, and never share anything about a child.</li>
 </ul>
-<p>Read the <a href="/contribute/guide/">contributing guide</a> and the <a href="/conduct/">code of conduct</a>.</p>` }));
-
+<p>The decision to review is the expert's own. A referral counts once for each expert, however many ladders they review.</p>
+<p class="actions"><a class="btn primary" href="/ladders/">Find a field's ladder to share</a> <a class="btn secondary" href="/contribute/nominate/">Nominate an expert instead</a></p>
+<p class="hint">Prefer not to reach out yourself? <a href="/contribute/nominate/">Nominate an expert</a>, and a Ladder Maintainer makes the invitation. Read <a href="/contribute/#credit">how credit works</a>.</p>` }));
 write('contribute/maintain', page({ title: 'Become a Ladder Maintainer', desc: 'How an expert reviewer becomes one of a field\'s Ladder Maintainers.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
 <h1>Become a Ladder Maintainer</h1><p class="lede">You have reviewed a ladder. If you practice the field at master's level, you can help look after it.</p>
 ${videoBlock('maintainer', 'Become a Ladder Maintainer: a short orientation')}
@@ -1610,6 +1629,8 @@ ${rankedMaint.length ? `<ul class="pgrid">${rankedMaint.map((p) => personCard(p,
 
 write('maintainers', page({ title: 'Ladder Maintainers', crumbs: HOME, body: `
 <h1>Ladder Maintainers</h1><p class="lede">Each field has two or three Ladder Maintainers, who are peers. Being a Ladder Maintainer is a status kept by staying active.</p>
+<h2 id="lead">${esc(LEAD_MAINTAINER.title)}</h2><p><a href="/about/#lead-maintainer">${esc(LEAD_MAINTAINER.name)}</a> is the ${esc(LEAD_MAINTAINER.title)}. He ${LEAD_DUTY}. <a href="/governance/">How First Rungs is run</a></p>
+<h2 id="by-ladder">Ladder Maintainers by ladder</h2>
 <table><tr><th>Ladder</th><th>Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>
 <p>Emeritus Ladder Maintainers are thanked here by name once there are any. Read <a href="/governance/">how Ladder Maintainers are chosen</a>, or <a href="/contribute/maintain/">become a Ladder Maintainer</a>.</p>` }));
 
@@ -1621,6 +1642,9 @@ write('about', page({ title: 'About', crumbs: HOME, body: `
 <p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts, and nothing that identifies a child, are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
 <h2 id="who">Who we are</h2>
 <p>First Rungs is reviewed in the open by experts in each field and run by the people who maintain its ladders. Each field is to have two or three Ladder Maintainers: experts in the field who keep its ladders accurate and safe and approve every change. <a href="/governance/">How Ladder Maintainers are chosen</a></p>
+<h3 id="lead-maintainer">${esc(LEAD_MAINTAINER.title)}</h3>
+<p>${esc(LEAD_MAINTAINER.name)} founded First Rungs and is its ${esc(LEAD_MAINTAINER.title)}. He ${LEAD_DUTY}. <a href="/governance/">How First Rungs is run</a></p>
+<ul class="pgrid">${personCard({ ...(personOf(LEAD_MAINTAINER.name) || {}), name: LEAD_MAINTAINER.name })}</ul>
 <h3 id="domain-maintainers">Ladder Maintainers</h3>
 ${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ ...(personOf(m.name) || {}), name: m.name })).join('')}</ul>` : `<p>The first Ladder Maintainers are being appointed now. Know an expert, or are you one? <a href="/contribute/nominate/">Nominate an expert</a>.</p>`}
 <h2 id="founder">A note from the founder</h2>

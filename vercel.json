@@ -181,6 +181,16 @@
       "source": "/contributors/",
       "destination": "/reviewers/",
       "permanent": true
+    },
+    {
+      "source": "/contribute/connect",
+      "destination": "/contribute/connectors/",
+      "permanent": false
+    },
+    {
+      "source": "/contribute/connect/",
+      "destination": "/contribute/connectors/",
+      "permanent": false
     }
   ],
   "crons": [

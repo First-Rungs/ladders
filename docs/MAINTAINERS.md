@@ -20,8 +20,10 @@ Every ladder is drafted, checked and reviewed before anyone relies on it. The la
 |---|---|---|
 | **Contributor** | Anyone | Suggests a change, maps a credential, proposes a ladder, or nominates an expert through the forms on firstrungs.org or on GitHub |
 | **Reviewer** | A practitioner in the field | Reviews a whole ladder rung by rung: keep, change or remove each can-do |
+| **Connector** | Anyone | Introduces an expert in their network to review their field's ladder; credited by name on [/contribute/connectors/](https://firstrungs.org/contribute/connectors/) for each referred expert whose review is accepted, once both have agreed to be named (`referred_by` in community/contributors.yaml) |
 | **Maintainer** | An expert added under this page | Approves changes to the ladders of one field and keeps them accurate and safe |
 | **Emeritus** | A former maintainer | Keeps credit and thanks by name; no longer approves changes |
+| **Founder and Lead Maintainer** | Jordan Clive, the founder (becomes President when First Rungs has its own legal home) | Recruits Ladder Maintainers and keeps each ladder in the hands of the field's most qualified people; see [GOVERNANCE.md](../GOVERNANCE.md) |
 
 A person MAY hold different roles on different ladders.
 

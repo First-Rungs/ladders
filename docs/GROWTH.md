@@ -33,13 +33,13 @@ The badge credits an adult's professional work on an open standard. It is not so
 
 ### 3. Connectors
 
-**Built**: the how-to. **To build**: Connector credit on ladder pages and the Connectors list.
+**Built**: the how-to and the Connectors list (/contribute/connectors/, featured on the home page).
 
 Many experts will hear about First Rungs from someone they know. A Connector is a person who introduces practitioners to a ladder in their field.
 
-- The how-to is at /contribute/connect/. The Connector sends the ladder's review link with a note in their own words, and the expert writes "Introduced by" and the Connector's name in the review's Overall box. Connectors may also nominate experts, with their agreement, through /contribute/nominate/.
+- The how-to is at /contribute/connectors/ (/contribute/connect/ redirects there). The Connector sends the ladder's link with a note in their own words, and the expert gives the Connector's name in the review form's optional "Who referred you?" field. Connectors may also nominate experts, with their agreement, through /contribute/nominate/.
 - When a review a Connector brought in is accepted, the Connector is credited by name alongside the reviewer.
-- The Connectors list: every Connector with at least one accepted review, ranked by the number of accepted reviews they brought in, featured on the home page. Only names are shown, never contact details.
+- The Connectors list: every consenting Connector with at least one accepted review, ranked by the number of distinct experts referred whose reviews were accepted (tools/connectors.mjs), featured on the home page. Only names are shown, never contact details.
 
 ### 4. A visible person
 
@@ -62,7 +62,7 @@ The home page features one field each week, from `catalog/field-of-week.csv`. Th
 1. **Review the ladder**, and its skill ladders: links to each review form.
 2. **Become a Ladder Maintainer**: links to the maintainer path (/contribute/maintain/).
 3. **Offer to appear on the First Rungs YouTube channel**: a short interest form (/contribute/youtube/), a contribution form of the "YouTube feature" type. The channel is not set up yet; the form gathers offers, nothing is recorded or published without the person's agreement, and no date is promised.
-4. **Ask others in the field to review**: the Connector how-to (/contribute/connect/).
+4. **Ask others in the field to review**: the Connector how-to (/contribute/connectors/).
 5. **Weigh in on the field's career pages**: links to the career pages whose main ladder it is, and the Suggest a change form, set to that ladder with "Career page" in the Rung box.
 
 The weekly ask (element 1) and the newsletter (element 5) point to the same field and the same section.

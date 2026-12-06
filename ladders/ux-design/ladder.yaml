@@ -3,7 +3,7 @@ name: User Experience Design
 kind: authored
 size: field
 status: draft
-version: 2.0.0
+version: 2.0.1
 icon: ux-design
 summary: >
   Understanding the people a product or service is for, and designing how it
@@ -67,10 +67,7 @@ scope: >
   design and accessibility, and advancing human-computer interaction research.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
-maintainers:
-  - name: Jordan Clive
-    github: jordancclive
-    role: founding maintainer
+maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
