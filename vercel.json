@@ -138,6 +138,16 @@
       "source": "/og/ladders/rube-goldberg-machines.png",
       "destination": "/og/ladders/chain-reaction-machines.png",
       "permanent": true
+    },
+    {
+      "source": "/contributors",
+      "destination": "/reviewers/",
+      "permanent": true
+    },
+    {
+      "source": "/contributors/",
+      "destination": "/reviewers/",
+      "permanent": true
     }
   ]
 }

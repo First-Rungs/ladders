@@ -218,7 +218,7 @@
       .replace('<svg', '<svg aria-hidden="true" focusable="false"');
   }
   // Zones on every 0 to 100 field track, as on the site: explore 0 to 50, commit 50 to 80, master 90 to 100.
-  var zoneOf = function (n) { n = Number(n); return n >= 90 ? 'Master' : n >= 50 ? 'Commit' : 'Explore'; };
+  var zoneOf = function (n) { n = Number(n); return n >= 90 ? 'Master' : n >= 50 ? 'Commit' : 'Foundations'; };
   function rungLine(view) {
     var r = view.calc.reached, field = view.size === 'field';
     if (!view.feed) return view.summary.rung_reached ? 'Rung ' + esc(view.summary.rung_reached) : 'No rung fully checked yet';
