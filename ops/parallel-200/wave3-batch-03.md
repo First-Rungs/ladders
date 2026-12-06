@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [ ] `special-education` Special Education (field, authored; Education; new-ladders row 3; licensed field: the initial special education teaching license near 70; **likely Safety Gate:** working with children with disabilities, including physical assistance, under a licensed teacher)
 2. [ ] `health-informatics` Health Informatics (field, authored; Technology; new-ladders row 13; health information management, medical coding and clinical informatics; sits beside health-administration; **likely Safety Gate:** none expected; patient privacy rules as notes)
-3. [ ] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals)
+3. [~] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals)
 4. [ ] `intelligence-and-national-security` Intelligence and National Security (field, authored; Public safety & law; new-ladders row 33; analysis from open sources only below adult rungs; **likely Safety Gate:** none expected; legal limits on collecting information about people)
 5. [ ] `building-maintenance-and-services` Building Maintenance, Cleaning and Facility Services (field, authored; Trades & making; new-ladders row 43; **likely Safety Gate:** cleaning chemicals, ladders, power equipment, youth-labor rules)
 6. [ ] `rail-operations` Rail Operations (field, authored; Transportation & logistics; new-ladders row 53; **likely Safety Gate:** railroad property and track, Operation Lifesaver rules)
@@ -23,6 +23,10 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format.
 
+- **Safety Gate: Soil Science (draft, field ladder, branch parallel-03/soil-science), rungs 25 (soil pits), 40 (lab chemicals) and 50 (paid field and lab work). Patterns: Chemistry 25 and Biology 35 (labs), Crop Farming and Occupational Safety for youth farm work, excavation safety for pits.** Should a learner who is a minor dig and describe soil pits only with an adult present, after an adult has called the utility locating service (811) for any hole deeper than a spade's blade, and never climb into a pit deeper than knee height unless a qualified instructor has sloped or shored its sides (25)? Lab analyses only in a school or college lab under the instructor (40). Paid field work only under the employer's training, with machinery, ATVs and power probes as trained and allowed by federal and state youth employment rules (including the agricultural hazardous occupations rules), and no unprotected trenches (50). Options: (a) approve as written; (b) no entering any pit while a minor, describing from the edge only; (c) as (a), and also require a qualified adult (instructor, soil scientist or agency staff), not just any adult, at every pit dig at 25. Recommendation: (a). Knee height is the shallow limit soil judging events already work within, and the utility call and no-entry rule cover the real hazards; (c) is the cautious choice if adopters expect home pits. (Independent Review: not yet run.)
+
 ## Follow-ups for the consolidation pass
+
+- `soil-science`: ICON-MAP row `soil-science,soil-science`; `feeds: [soil-science]` on earth-science-and-geology; consider composting `counts_toward` soil-science rung 10 or 20; Crop Farming could name this boundary; calibration: APSS at 70 here and 80 in Conservation and Natural Resources; institutions: Soil Science Society of America, American Society of Agronomy, USDA NRCS, GLOBE, ISRIC.
 
 ## Log

@@ -1,0 +1,146 @@
+id: soil-science
+name: Soil Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: soil-science
+summary: >
+  Understanding, mapping and caring for soil: from noticing what soil is made
+  of and feeling its texture, through describing a profile in the field, soil
+  judging and paid work as a soil technician, to the top of the field: a master
+  soil scientist with a master's degree who leads soil survey, soil health or
+  restoration programs, advises at the scale of a watershed or region and keeps
+  automated soil predictions honest with field checks.
+why_it_matters: >
+  Food, clean water, building sites and much of the carbon on land depend on
+  soil, and soil lost to erosion takes centuries to rebuild. The habits start in
+  a garden: look closely, measure, and leave the ground better than it was.
+workforce_entry:
+  rung: 50
+  roles: ["soil technician", "agricultural technician"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the first paid work in the field: sampling soil to protocol and running routine soil tests for a lab, agency or crop consultant. The entry professional soil scientist, with a bachelor's degree and the fundamentals exam, is rung 70."
+scope: >
+  Soil science and the soil side of agronomy: soil formation and the
+  soil-forming factors, soil description and classification (US Soil
+  Taxonomy), soil survey and mapping (including digital soil mapping), soil
+  physics, chemistry, fertility and biology, soil testing and nutrient
+  management, soil health and conservation, and land-use interpretations such as
+  septic suitability, hydric soils and erosion control. The rungs follow US
+  institutions and credentials; other countries have their own. Neighbours:
+  rocks, landforms and earth processes belong to Earth Science and Geology;
+  growing and selling crops, including the soil management a farmer does,
+  belongs to Crop Farming, while this ladder goes deeper into the soil itself; forests, rangelands and wildlife belong to
+  Conservation and Natural Resources; pollution and environmental systems belong
+  to Environmental Science; composting is a skill ladder. Master level: a
+  bachelor's degree and a passed Fundamentals of Soil Science exam (the route
+  to the Associate Professional Soil Scientist credential) at 70; an
+  experienced soil scientist or Certified Crop Adviser at 80; graduate research
+  at 90; and 100 is master's-level practice. Beyond 100 (a note, not a rung):
+  the Certified Professional Soil Scientist credential and state soil scientist
+  licenses where they exist, which ask for several years of experience after the
+  degree, a doctorate and research, and leading a national or international
+  soil program.
+who_masters:
+  summary: >
+    People who master soil science tend to be curious, inventive and exact.
+    They keep asking why a soil is the way it is, try new ways to measure and
+    map it, record what they find exactly as it is and stay with slow,
+    seasons-long questions. They tend to enjoy investigative, hands-on work
+    outdoors and in the lab with room to work on their own, and the rungs build
+    each of these habits by practice.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Asking why two soils differ at rung 0, explaining how climate, life, landscape, rock and time made a profile at 25 and running a research question at 90 grow the habit of asking why.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: The learner invents a can test for water soaking in at rung 10, compares a lab with a home kit at 20, and builds and tests digital soil maps at 80 and 90.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: Reading a jar test carefully at rung 5, recording depth, color and texture for each layer at 25 and keeping the chain of custody at 50 make careful observation routine.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: Saying what does not match the map at rung 15, keeping failed runs in the notebook at 40, reporting a sample mix-up at 50 and refusing to soften a site finding at 70 build honest records.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: Waiting a day for the jar at rung 5 and running a trial across several seasons at 90 teach the learner that soil answers come slowly.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1013.00, 19-4012.00, 19-4012.01, 25-1041.00, 19-1031.00, 19-2041.00]
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [earth-science-and-geology]
+  feeds: [crop-farming]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Soil and Water Conservation merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/soil-and-water-conservation/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Associate Professional Soil Scientist (APSS)
+    issuer: Soil Science Society of America
+    rung: 70
+    url: https://soils.org/certifications/become-certified
+    note: A bachelor's degree with set soils coursework and a passed Fundamentals of Soil Science exam. Conservation and Natural Resources places it at 80 because soil is one strand of that broader field; here it is the field's own entry credential. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Crop Adviser (CCA)
+    issuer: American Society of Agronomy
+    rung: 80
+    url: https://www.certifiedcropadviser.org/
+    note: Exams plus years of crop advising experience, fewer with a degree. About this rung.
+  - credential: Certified Professional Soil Scientist (CPSS)
+    issuer: Soil Science Society of America
+    rung: 100
+    url: https://soils.org/certifications/become-certified
+    note: At or beyond this rung. It asks for the fundamentals exam, a professional practice exam and several years of experience after a degree, so most holders are past 100 (same placement as Conservation and Natural Resources).
+sources:
+  - title: Professional certification (APSS and CPSS)
+    publisher: Soil Science Society of America
+    url: https://soils.org/certifications/become-certified
+    used_for: placing rungs 70 and 100 (bot-blocked from this network; the same link and placement are used by Conservation and Natural Resources)
+  - title: Certified Crop Adviser program
+    publisher: American Society of Agronomy
+    url: https://www.certifiedcropadviser.org/
+    used_for: rung 80
+  - title: Soils 4 Kids and Soils 4 Teachers
+    publisher: Soil Science Society of America
+    url: https://www.soils4teachers.org/
+    used_for: rungs 0 to 30
+  - title: GLOBE soil investigations
+    publisher: The GLOBE Program
+    url: https://www.globe.gov/web/soil
+    used_for: rungs 0 to 15
+  - title: Web Soil Survey
+    publisher: USDA Natural Resources Conservation Service
+    url: https://websoilsurvey.nrcs.usda.gov/
+    used_for: rungs 15, 25 and 70
+  - title: Agronomy Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/agronomy/
+    used_for: rung 30
+  - title: Envirothon
+    publisher: National Conservation Foundation Envirothon
+    url: https://envirothon.org/
+    used_for: rungs 25 and 30
+  - title: The Nature and Properties of Soils, Weil and Brady
+    publisher: Pearson
+    url: https://www.pearson.com/en-us/subject-catalog/p/nature-and-properties-of-soils-the/P200000006432
+    used_for: the shape of rungs 40 to 90 (the standard university text)
+  - title: Building Soils for Better Crops
+    publisher: Sustainable Agriculture Research and Education (SARE)
+    url: https://www.sare.org/resources/building-soils-for-better-crops/
+    used_for: rungs 20, 40 and 80
+  - title: Global Soil Partnership
+    publisher: Food and Agriculture Organization of the United Nations
+    url: https://www.fao.org/global-soil-partnership/en/
+    used_for: rungs 90 and 100
+license: CC-BY-4.0
