@@ -160,6 +160,10 @@ export function run({ onetDir = newestRelease(), root_ = root, write = true } = 
   // Interest scores run 1 to 7; a career or field with none is left blank, never written as zeros.
   const riasec = (m) => (Object.keys(m).length ? Object.values(INTEREST_KEYS).map((k) => `${k}:${round(m[k] ?? 0)}`).join(';') : '');
   const fields = fieldCareers(root_);
+  // Baseline: each style's mean impact over every occupation in the release, so a field's distinctive styles stand out.
+  const base = {};
+  for (const c of careers.values()) for (const [k, s] of Object.entries(c.styles)) (base[k] ||= []).push(s.v);
+  const baseline = Object.fromEntries(Object.entries(base).map(([k, vs]) => [k, vs.reduce((a, b) => a + b, 0) / vs.length]));
   const wanted = new Set([...fields.values()].flat());
   const careerRows = [...wanted].sort().map((code) => {
     const c = careers.get(code);
@@ -174,10 +178,12 @@ export function run({ onetDir = newestRelease(), root_ = root, write = true } = 
   });
   const fieldRows = [...fields.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([id, codes]) => {
     const t = fieldTraits(codes, careers);
-    if (!t) return { id, onet_release: release, values_release: valuesRelease, careers: '', styles: '', interests: '', values: '', note: 'no O*NET career data: write who_masters with basis.method authored' };
+    if (!t) return { id, onet_release: release, distinctive: '', values_release: valuesRelease, careers: '', styles: '', interests: '', values: '', note: 'no O*NET career data: write who_masters with basis.method authored' };
     return {
       id, onet_release: release, values_release: valuesRelease, careers: t.used.join(';'),
       styles: t.styles.slice(0, 7).map((s) => `${s.id} ${s.name}:${s.v}`).join(';'),
+      distinctive: t.styles.map((s) => ({ ...s, lift: round(s.v - (baseline[s.name] ?? 0)) })).filter((s) => s.lift > 0)
+        .sort((a, b) => b.lift - a.lift || a.name.localeCompare(b.name)).slice(0, 5).map((s) => `${s.id} ${s.name}:+${s.lift}`).join(';'),
       interests: riasec(t.interests),
       values: t.values.slice(0, 3).map((v) => `${v.name}:${v.v}`).join(';'),
       note: t.used.length < codes.length ? `${codes.length - t.used.length} listed career(s) have no data in this release` : '',
@@ -185,7 +191,7 @@ export function run({ onetDir = newestRelease(), root_ = root, write = true } = 
   });
   if (write) {
     fs.writeFileSync(path.join(root_, 'catalog', 'career-traits.csv'), toCsv(['onet_soc', 'title', 'onet_release', 'values_release', 'styles', 'interests', 'values', 'note'], careerRows));
-    fs.writeFileSync(path.join(root_, 'catalog', 'field-traits.csv'), toCsv(['id', 'onet_release', 'values_release', 'careers', 'styles', 'interests', 'values', 'note'], fieldRows));
+    fs.writeFileSync(path.join(root_, 'catalog', 'field-traits.csv'), toCsv(['id', 'onet_release', 'values_release', 'careers', 'styles', 'distinctive', 'interests', 'values', 'note'], fieldRows));
   }
   return { release, careerRows, fieldRows };
 }
