@@ -37,7 +37,9 @@ scope: >
   Entrepreneurship rung 20 ("keeps customers coming back") and, through its
   first rungs, Animal Training and Care rung 15. Visits to other people's
   pets follow the Animal Training and Care rung 35 Safety Gate, which this
-  ladder's rung 2 carries out.
+  ladder's rung 2 carries out. Entering another family's home while the
+  owner is away carries its own Safety Gate on rung 4, held for a ruling,
+  which applies to every visit without an adult beside the learner.
 icon: pet-sitting
 rungs:
   - slug: family-pet-first
@@ -81,7 +83,7 @@ sources:
   - title: Healthy Pets, Healthy People
     publisher: Centers for Disease Control and Prevention
     url: https://www.cdc.gov/healthy-pets/
-    used_for: germs that pass between pets and people, handwashing and bite care (rungs 1 to 3); cited, never copied
+    used_for: hub for germs that pass between pets and people and how to stay healthy around pets (rungs 1 to 3); bite first aid follows Animal Training and Care rung 35; cited, never copied
   - title: Emergency care for pet owners
     publisher: American Veterinary Medical Association
     url: https://www.avma.org/resources/pet-owners/emergencycare
@@ -93,7 +95,15 @@ sources:
   - title: General pet care
     publisher: ASPCA
     url: https://www.aspca.org/pet-care/general-pet-care
-    used_for: daily care, foods that harm pets and never giving medicine without a veterinarian (rungs 1 and 2)
+    used_for: background reading, an index of ASPCA daily-care guides for owners
+  - title: People foods to avoid feeding your pets
+    publisher: ASPCA
+    url: https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets
+    used_for: foods people eat that can harm pets (rung 1); cited, never copied
+  - title: Hygiene practices around animals
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/hygiene/about/hygiene-practices-around-animals.html
+    used_for: handwashing after touching or feeding animals, handling their supplies and cleaning up waste (rungs 1 and 2); cited, never copied
   - title: Animal Poison Control
     publisher: ASPCA
     url: https://www.aspca.org/pet-care/aspca-poison-control

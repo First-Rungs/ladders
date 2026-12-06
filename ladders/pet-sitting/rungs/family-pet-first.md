@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask the learner to talk through the pet's day and name three foods that must stay out of its reach."
   - id: pet-sitting-1-head-2
     facet: head
-    text: "Can describe how the family pet looks and acts when it is well, in its eating, drinking, droppings, movement and mood, and name body signs that it wants more space, such as a stiff body, a tucked tail, ears pinned back, a hard stare, growling or hissing."
+    text: "Can describe how the family pet looks and acts when it is well, in its eating, drinking, droppings, movement and mood, and name body signs that it wants more space, such as a stiff body, a tucked tail, ears pinned back, a hard stare, growling or hissing, and explain why a pet that is eating, sleeping, hurt, chewing a toy or caring for young is left alone."
     mentor_check: "Ask what is normal for this pet and what the learner would notice first if it were unwell or uneasy."
   - id: pet-sitting-1-hands-1
     facet: hands
@@ -46,8 +46,8 @@ ways_to_learn:
     url: https://www.cdc.gov/healthy-pets/
     sponsor: false
   - kind: website
-    title: "General pet care (ASPCA)"
-    url: https://www.aspca.org/pet-care/general-pet-care
+    title: "People foods to avoid feeding your pets (ASPCA)"
+    url: https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets
     sponsor: false
   - kind: program
     title: "4-H companion animal projects (National 4-H Council)"

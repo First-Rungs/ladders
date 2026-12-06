@@ -32,7 +32,7 @@ next:
     rung: a-reliable-season
 safety:
   - can_do: pet-sitting-4-hands-1
-    why: "Working at other people's homes: a parent knows where, for whom and when, agrees to each new owner, and signs each agreement (Entrepreneurship rung 20). Owners are people the family already knows. The parent holds the keys or door codes between visits and returns them with the learner. The learner visits only when the owner is away or the visit was arranged with the owner; if anyone unexpected is in the home, the learner does not go in, leaves and calls their parent. Visits happen in daylight unless a parent comes along, and the learner tells their parent when they arrive and when they leave."
+    why: "Safety Gate (held for a ruling): entering another family's home while the owner is away. A parent knows where, for whom and when, agrees to each new owner, and signs each agreement (Entrepreneurship rung 20). Owners are people the family already knows. The parent holds the keys or door codes between visits and returns them with the learner. The learner goes in only at the times the agreement sets. If a door is open that should be shut, anything looks broken or disturbed, or anyone unexpected is in the home, the learner does not go in, leaves and calls their parent. Inside, the learner uses only the rooms and supplies the instructions name and brings no friends. Visits happen in daylight unless a parent comes along, the learner tells their parent when they arrive and when they leave, and there are no overnight stays alone. These rules apply to every visit without an adult beside the learner, from rung 3 on."
   - can_do: pet-sitting-4-hands-2
     why: "Paid work by a minor follows federal and state rules; the U.S. Department of Labor's YouthRules site is where families check them. A parent helps keep the money and any account."
   - can_do: pet-sitting-4-head-2
@@ -70,6 +70,6 @@ A service sheet, a signed agreement and the money count for one paid job (parent
 Picks a price without knowing what it covers; promises things the service sheet rules out; starts a job with no agreement; leaves the key with no one knowing where it is; is short with an owner who books someone else.
 
 ## Safety
-- `pet-sitting-4-hands-1`: A parent knows and agrees to every owner and signs every agreement; the parent holds the keys; owners the family already knows; no entry if someone unexpected is there; arrival and leaving reported to the parent.
+- `pet-sitting-4-hands-1`: Safety Gate (held for a ruling), entering another family's home while the owner is away: a parent knows and agrees to every owner and signs every agreement; the parent holds the keys; owners the family already knows; no entry if a door is open, anything looks disturbed or someone unexpected is there; only the rooms the instructions name and no friends brought along; daylight visits unless a parent comes; arrival and leaving reported to the parent; no overnight stays alone. Applies to every visit without an adult beside the learner, from rung 3 on.
 - `pet-sitting-4-hands-2`: Paid work rules: see the U.S. Department of Labor's YouthRules site.
 - `pet-sitting-4-head-2`: The service limits are safety limits and are not traded away for a higher price.

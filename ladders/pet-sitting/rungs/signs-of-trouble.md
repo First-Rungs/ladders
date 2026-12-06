@@ -38,7 +38,7 @@ safety:
   - can_do: pet-sitting-3-head-1
     why: "Noticing is the learner's job; deciding is not. In an emergency the learner calls their own adult first, who decides whether to call the veterinarian or a poison line and takes the animal for care. The learner never gives medicine, food or home remedies to treat a pet, and never moves a badly hurt animal alone. Pets that need medicine while the owner is away are cared for by an adult who got it from the veterinarian, or the job is turned down."
   - can_do: pet-sitting-3-hands-1
-    why: "The emergency card stays with the learner's adult or in the owner's home, not posted or photographed online. Animal poison lines may charge a fee, so an adult makes that call."
+    why: "The emergency card stays with the learner's adult or in the owner's home, not posted or photographed online. Animal poison lines may charge a fee, so an adult makes that call. Any visit at this rung without an adult beside the learner follows the home-entry rules on rung 4 (A Simple Service with Prices and an Agreement): the parent holds the keys, owners the family already knows, no entry if anything looks wrong or anyone unexpected is in the home, daylight visits, arrival and leaving reported to the parent."
   - can_do: pet-sitting-3-hands-3
     why: "First aid for a bite goes no further than washing and telling an adult. The adult decides on medical care and on any report to animal control or the health department. A bite or scratch from an animal whose vaccines are unknown is told to an adult the same day, because rabies must be treated before signs appear."
   - can_do: pet-sitting-3-head-2
@@ -77,7 +77,7 @@ Waits a day to mention that the pet stopped eating; keeps no numbers to hand; tr
 
 ## Safety
 - `pet-sitting-3-head-1`: The learner notices and calls; an adult decides and takes the animal for care. No medicine, food or home remedies to treat a pet.
-- `pet-sitting-3-hands-1`: Emergency cards are never posted online; an adult makes poison-line calls.
+- `pet-sitting-3-hands-1`: Emergency cards are never posted online; an adult makes poison-line calls. Visits without an adult beside the learner follow the home-entry rules on rung 4.
 - `pet-sitting-3-hands-3`: Bite first aid is washing and telling an adult; the adult decides on care and reports.
 - `pet-sitting-3-head-2`: Stop and give space at the first signs of stress; leave and call if the visit cannot be finished safely.
 
