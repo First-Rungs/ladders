@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site: thank-you email for contributors
+- Contributors who give an email on the review or contribution forms now get one thank-you message linking their public issue and the maintainer orientation video (thumbnail with a play button, linked to /contribute/maintain/). `api/_thanks.js`, sent through Resend; off until Jordan adds the account and two Vercel settings (ops/FOR-JORDAN.md, Money and accounts). The message carries none of the sender's words, so a form cannot be used to email someone else arbitrary text. Email hints, the review form and /terms now say one thank-you is sent and there is no mailing list.
+
 ## Sat 5 Dec 2026 — App thread: spec for the two-sided First Rungs app
 - Jordan asked for a free app with a parent side (check can-dos for a child in any field up to rung 30; beyond 30, ask a mentor) and a mentor side (one or two fields of earned mastery), switchable in one app, with the child as the core data object and an open way for other apps to use it.
 - docs/FAMILY-APP.md (product spec, order of work), docs/LEARNER-RECORD.md (parent checks within a rung-30 ceiling, and the learner record: the family's file for one child, verified and merged by any app), schema/parent-check.schema.json, schema/learner-record.schema.json, signed examples (tools/learner-record-example.mjs), tests/learner-record.test.mjs.

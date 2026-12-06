@@ -35,6 +35,14 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
 - **The First Rungs app, later (nothing to do yet):** publishing the web app at firstrungs.org/app/ needs your go-ahead and a legal review first (COPPA and similar laws, the privacy notice). Store builds need an Apple Developer Program account and a Google Play Console account in First Rungs' name; steps will come when the web app is ready. See docs/FAMILY-APP.md section 11.
 - **Create the mailbox conduct@firstrungs.org** (Code of Conduct reporting address) before announcing the repo.
+- **Turn on the contributor thank-you email (Resend account; recommended: yes, free plan).** The forms now send one thank-you message, with the maintainer orientation video, to every contributor who gives an email (code in `api/_thanks.js`). It stays off until two settings exist in Vercel. Options: **A (recommended) Resend, free plan** (3,000 emails a month, 100 a day; the forms already cap themselves at 100 a day; Pro is $20 a month if ever needed). B Postmark. C Amazon SES (cheapest at volume, more setup). Steps for A, on your personal accounts, the same ones that hold the First Rungs Vercel and GitHub:
+  1. Go to resend.com/signup and sign up with your personal email.
+  2. In Resend: Domains → Add Domain → type `firstrungs.org` → Add. Resend shows three or four DNS records.
+  3. In a second tab: namecheap.com → Domain List → Manage next to firstrungs.org → Advanced DNS → Add New Record, once for each record Resend shows (same Type, Host and Value; leave TTL Automatic) → the green tick to save each. Back in Resend, press Verify DNS Records; it can take a few minutes.
+  4. In Resend: API Keys → Create API Key → name `firstrungs-forms`, permission Sending access, domain firstrungs.org → Add → copy the key (shown once).
+  5. vercel.com → project `ladders` → Settings → Environment Variables. Add `RESEND_API_KEY` = the key you copied (tick Sensitive), Environment Production. Add `THANKS_FROM` = `First Rungs <thanks@firstrungs.org>`, Environment Production. Save.
+  6. Deployments → the ⋯ menu on the newest Production deployment → Redeploy.
+  Replies go nowhere until a firstrungs.org mailbox exists; once conduct@ or another mailbox is set up, add `THANKS_REPLY_TO` with that address the same way.
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).
 
 ## Safety Gates

@@ -3,9 +3,10 @@
 // needs a GitHub account. Each submission becomes a public issue on
 // First-Rungs/ladders; anything private (email, a nominee's name and contact)
 // goes only to the private intake repo, linked to the public issue.
-// Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake).
+// Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake); the thank-you email's settings are in api/_thanks.js.
 // Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist). Apache-2.0.
 import { FORMS, COMMON } from './_forms.js';
+import { sendThanks } from './_thanks.js';
 import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
 
 const PUBLIC_REPO = 'First-Rungs/ladders';
@@ -109,5 +110,6 @@ export default async function handler(req, res) {
       }
     }
   }
+  if (email) await sendThanks({ email, kind: d.kind, issueUrl: issue.html_url, issueNumber: issue.number });
   return res.status(200).json({ ok: true, url: issue.html_url });
 }
