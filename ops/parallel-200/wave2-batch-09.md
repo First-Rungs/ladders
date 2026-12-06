@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `treehouse-and-fort-building` Treehouse and Fort Building (skill, authored; Trades & making; counts toward: construction-management (this batch), carpentry; **likely Safety Gate:** heights, ladders, power tools) — PR #620, review PASS WITH FIXES
 11. [x] `painting-a-room` Painting a Room (skill, authored; Trades & making; counts toward: construction-management (this batch); **likely Safety Gate:** ladders, old lead paint) — PR #638, review PASS WITH FIXES
 12. [x] `car-detailing` Car Washing and Detailing (skill, authored; Trades & making; counts toward: automotive-technology) — PR #657, review PASS WITH FIXES
-13. [x] `law` Law (field, authored; Leadership & service; parent of: mock-trial, know-your-rights; youth sources: merit badge: Law) — PR #Automatic merge failed; fix conflicts and then commit the result., review PASS WITH FIXES
+13. [x] `law` Law (field, authored; Leadership & service; parent of: mock-trial, know-your-rights; youth sources: merit badge: Law) — PR #666, review PASS WITH FIXES
 14. [ ] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch))
 15. [ ] `know-your-rights` Knowing Your Rights (skill, authored; Leadership & service; counts toward: law (this batch), civics-and-government)
 16. [ ] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers)
@@ -161,4 +161,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - car-detailing: PR #657, PASS WITH FIXES, Fetched: EPA stormwater and nonpoint-source pages, eCFR 29 CFR 570.34.
 
-- law: PR #Automatic merge failed; fix conflicts and then commit the result., PASS WITH FIXES, Fetched: Law merit badge, Street Law, NCBE, LSAC, ABA, NALA, NFPA PACE/PCCE.
+- law: PR #666, PASS WITH FIXES, Fetched: Law merit badge, Street Law, NCBE, LSAC, ABA, NALA, NFPA PACE/PCCE.
