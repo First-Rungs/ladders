@@ -1,0 +1,110 @@
+id: optometry-and-vision-care
+name: Optometry and Vision Care
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: medicine
+summary: Caring for sight and the health of the eyes, from protecting one's own eyes and understanding how seeing works to the optics of lenses, eye disease, the work of opticians and ophthalmic technicians, and the licensed practice and advanced care of an optometrist.
+why_it_matters: Most people need help with their sight at some point, many eye diseases cause no symptoms until vision is lost, and a learner who cannot see the board clearly can fall behind without anyone knowing why. AI tools can now flag disease in retinal photographs, so the field rewards people who understand the eye and optics deeply, examine carefully, judge what a tool's result means for one patient and explain it kindly.
+scope: 'Sight and eye health as optometrists, opticians and ophthalmic assistants and technicians care for it: how the eye and vision work, the optics of lenses, eye protection, common vision problems and eye diseases, vision screening as a concept, making and fitting glasses and contact lenses, the eye examination, low vision, and the education, exams and licenses for each role. This ladder says what a learner can do and points to the programs that teach it; it never teaches a clinical procedure, a drug or a dose. Hands-on patient care happens only inside an accredited training program or a licensed practice. Eye surgery and medical eye care in depth belong to Medicine (ophthalmology); light and lenses as physics belong to Physics.'
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - biology
+  - physics
+  feeds:
+  - medicine
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Ophthalmic Assistant (COA)
+  issuer: IJCAHPO
+  rung: 50
+  url: https://www.jcahpo.org/certification/certifications/certified-ophthalmic-assistant/
+  note: Entry certification for ophthalmic assistants. Proposal until a maintainer confirms. Readiness, not requirement.
+- credential: ABO Basic Certification
+  issuer: American Board of Opticianry and National Contact Lens Examiners (ABO-NCLE)
+  rung: 50
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Basic-Certification.aspx
+  note: Entry certification for opticians who fit and dispense eyeglasses; some states license opticians separately. Proposal until a maintainer confirms.
+- credential: NBEO Part I, Applied Basic Science
+  issuer: National Board of Examiners in Optometry
+  rung: 60
+  url: https://www.optometry.org/exams
+  note: Taken during optometry school. Proposal until a maintainer confirms.
+- credential: NBEO Parts II and III and a state optometry license
+  issuer: National Board of Examiners in Optometry and state boards of optometry
+  rung: 80
+  url: https://www.optometry.org/exams
+  note: The base license to practise as a Doctor of Optometry. Proposal until a maintainer confirms.
+- credential: Diplomate, American Board of Optometry
+  issuer: American Board of Optometry
+  rung: 100
+  url: https://www.onetonline.org/link/certinfo/9147-B
+  note: Board certification for licensed optometrists; usually comes after rung 100. Proposal until a maintainer confirms.
+sources:
+- title: Optometry careers and paraoptometric roles
+  publisher: American Optometric Association
+  url: https://www.aoa.org/practice/patient-and-community-education-downloads/optometry-careers
+  used_for: the roles on the eye care team (rungs 30 to 50)
+- title: Association of Schools and Colleges of Optometry
+  publisher: ASCO
+  url: https://optometriceducation.org/
+  used_for: the path into optometry school (rungs 40 to 60)
+- title: Exam information
+  publisher: National Board of Examiners in Optometry
+  url: https://www.optometry.org/exams
+  used_for: the national exams for licensure (rungs 60 to 80)
+- title: ABO-NCLE Basic Certification
+  publisher: American Board of Opticianry and National Contact Lens Examiners
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Basic-Certification.aspx
+  used_for: the optician's entry bar (rung 50)
+- title: Certified Ophthalmic Assistant
+  publisher: IJCAHPO
+  url: https://www.jcahpo.org/certification/certifications/certified-ophthalmic-assistant/
+  used_for: the ophthalmic assistant's entry bar (rung 50)
+- title: Eye health resources
+  publisher: National Eye Institute
+  url: https://www.nei.nih.gov/learn-about-eye-health
+  used_for: how the eye works and common eye conditions (rungs 10 to 40)
+- title: O*NET OnLine, Optometrists (29-1041.00)
+  publisher: U.S. Department of Labor, Employment and Training Administration
+  url: https://www.onetonline.org/link/summary/29-1041.00
+  used_for: professional tasks at the top rungs and the who masters block (O*NET 31.0)
+license: CC-BY-4.0
+who_masters:
+  summary: People who master optometry and vision care tend to be curious about how the eye and light work, cautious with anything that could harm a patient's sight and careful with small measurements. They are usually honest and exact in what they record and tell patients. The rungs below grow each habit, from wearing safety glasses to examining patients under supervision.
+  habits:
+  - habit: Digging deeper
+    work_style: 1.D.1.c
+    how_it_grows: The learner tests how lenses bend light at rung 20, works out why glasses correct short and long sight at rung 30 and reasons from findings to a likely cause at rungs 70 and 80.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Eye protection becomes a habit at rungs 0 to 20, eclipse and laser safety are planned at rung 30 and every clinical step at rungs 60 to 80 is done only under supervision and after checking for risks.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: The learner records what they measured rather than what they expected at rung 30 and explains findings plainly to patients, including uncertain ones, from rung 70.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Lens measurements are checked against the order at rung 50 and examination records are complete and exact at rungs 60 to 80.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 29-1041.00
