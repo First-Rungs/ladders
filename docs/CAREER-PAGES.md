@@ -53,7 +53,7 @@ Written in First Rungs' own words. Each names the institution that runs the prog
 
 Every career in `catalog/coverage/soc-coverage.csv` whose live ladders include a field ladder gets a page, built by the same template and method as the pilot. A generated page differs from a pilot page in four ways:
 
-- Its title is the O*NET title (often plural, such as "Electrical Engineers"), and it names no single role.
+- Its title is the O*NET title made singular where that is mechanical ("Electrical Engineers" becomes "Electrical Engineer", "Accountants and Auditors" becomes "Accountant or Auditor"). Titles that are lists or catch-alls ("Claims Adjusters, Examiners, and Investigators", "Engineers, All Other") keep O*NET's wording. It names no single role.
 - It has no "definitely job ready" rung and no separate entry rung; those are set by hand per career in pilot.json.
 - Its experience section says "Coming" and points to the main ladder's rung pages, until experience items are written. Write them per field rather than per career where careers share a field.
 - Careers O*NET has not rated for skills and knowledge say so, and set no targets.

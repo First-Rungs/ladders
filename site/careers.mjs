@@ -19,6 +19,35 @@ const MAX_SUPPORT = 6;
 const MAX_GAPS = 6; // gaps shown on a page, highest first; the rest are counted
 export const careerSlug = (t) => t.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+// Singular job title from an O*NET title where the change is mechanical ("Electrical Engineers" to
+// "Electrical Engineer", "Accountants and Auditors" to "Accountant or Auditor"); otherwise the title as O*NET gives it.
+const NOT_PLURAL = /(ss|us|is)$|^(sales|arts|sciences|services|operations|relations|communications|systems|goods|products|materials|parts|records|sports|games|foods|grounds|funds|customs|logistics|athletics|economics|physics|mathematics|graphics|electronics|robotics|mechatronics|genetics|news|mass|gas|promotions|benefits|activities|resources|utilities|industries|studies|humanities|technologies|forces|arms|lands|waters|wetlands|grounds|weights|means|series|species)$/i;
+const one = (w) => {
+  if (NOT_PLURAL.test(w) || !/s$/.test(w)) return null;
+  if (/wives$/i.test(w)) return w.slice(0, -3) + 'fe';
+  if (/[^aeiou]ies$/i.test(w)) return w.slice(0, -3) + 'y';
+  if (/(sses|ches|shes|xes|zzes)$/i.test(w)) return w.slice(0, -2);
+  return w.slice(0, -1);
+};
+// An earlier part of "X and Y Workers" is a job of its own only when it names people ("Hunters and Trappers").
+const PERSON = /(ers|ors|ists|ysts|ants|ents|ians|ives|aries|mechanics|eons|chefs|cooks|clerks|pilots|guards|aides|judges|coaches|nurses|models|athletes|architects|paralegals|postmasters|superintendents)$/i;
+const singularTitle = (t) => {
+  if (/--/.test(t) || /,\s*(and|or)\s|\ball other\b/i.test(t)) return t;
+  const [head, ...rest] = t.split(', ');
+  if (/\b(of|in|for|to|on|with|except|by|from)\b/i.test(head)) return t;
+  const parts = head.split(' and ');
+  const last = (p) => p.split(/[ -]/).pop();
+  // "Engineers/Architects": each side of the slash is singular too (sing() handles it).
+  const sing = (p) => { const w = last(p); return p.slice(0, p.length - w.length) + w.split('/').map((x) => one(x) || x).join('/'); };
+  if (!one(last(parts[parts.length - 1]))) return t;
+  // Unclear cases stay as O*NET gives them: a list after the comma ("Examiners, Investigators and Analysts"),
+  // or an earlier part that looks plural but is not a person ("Cooks and Bakers" is fine; "Lands and Waters" is not).
+  if (rest.some((r) => !/^(Including|Except)\b/.test(r) && PERSON.test(last(r)))) return t;
+  if (parts.slice(0, -1).some((p) => one(last(p)) !== null && !PERSON.test(last(p)))) return t;
+  const job = parts.map((p, i) => one(last(p)) !== null && (i === parts.length - 1 || PERSON.test(last(p))));
+  return [parts.map((p, i) => (i ? (job[i] && job[i - 1] ? ' or ' : ' and ') : '') + (job[i] ? sing(p) : p)).join(''), ...rest].join(', ');
+};
+
 export function careerProfiles({ root, byId }) {
   const dir = path.join(root, 'catalog', 'career-profiles');
   if (!fs.existsSync(path.join(dir, 'pilot.json'))) return null;
@@ -34,10 +63,11 @@ export function careerProfiles({ root, byId }) {
   for (const r of cov) {
     const primary = (r.live_ladders || '').split(';').find((id) => byId[id]?.size === 'field');
     if (!primary || inPilot.has(r.key)) continue;
-    let slug = careerSlug(r.title);
+    const name = singularTitle(r.title); // one job title, as the pilot pages use ("Electrical Engineer")
+    let slug = careerSlug(name);
     if (slugs.has(slug)) slug = `${slug}-${r.key.replace(/\D/g, '')}`;
     slugs.add(slug);
-    generated.push({ onet_soc: r.key, slug, title: r.title, name: r.title, role: '', primary, fit: r.fit, generated: true, overrides: {}, experience: [] });
+    generated.push({ onet_soc: r.key, slug, title: r.title, name, role: '', primary, fit: r.fit, generated: true, overrides: {}, experience: [] });
   }
   const careers = [...pilot.careers, ...generated].map((c) => {
     const rows = imp.filter((r) => r.onet_soc === c.onet_soc).map((r) => ({ ...r, importance: Number(r.importance) }));
@@ -206,7 +236,7 @@ ${c.experience.length ? `<p>Ways to earn real experience before anyone hires you
 <h2 id="method">How the targets are set</h2>
 <p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
 <p class="cp-basis">${ONET_CREDIT(c.onet_soc)}${BLS_CREDIT(f)} Automation bands: First Rungs' method (ae1) from published research.</p>`;
-    write(`careers/${c.slug}`, page({ title: `${c.name} (${c.generated ? 'draft' : 'pilot'})`, desc: c.role ? `The First Rungs ladders that best prepare a young person to work as ${c.role}, and ways to build experience before the first job.` : `The First Rungs ladders that best prepare a young person for work as ${c.name.toLowerCase()}, and how far up each to climb.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', head: NOINDEX, css: css + CAREER_CSS_ALL, body }));
+    write(`careers/${c.slug}`, page({ title: `${c.name} (${c.generated ? 'draft' : 'pilot'})`, desc: c.role ? `The First Rungs ladders that best prepare a young person to work as ${c.role}, and ways to build experience before the first job.` : `${c.name}: the First Rungs ladders that best prepare a young person for this career, and how far up each to climb.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', head: NOINDEX, css: css + CAREER_CSS_ALL, body }));
   }
 
   // ---------- /careers/: the index, laid out like /ladders/ ----------

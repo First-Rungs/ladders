@@ -192,7 +192,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       // Release years from the data itself (catalog/career-data.csv: wage_year, outlook_period); left out while blank.
       const releaseOf = (list, get, fmt) => { const v = [...new Set(list.map(get).filter(Boolean).map(String))]; return v.length === 1 ? fmt(v[0]) : ''; };
       const srcFor = (shown) => [
-        has('pay', shown) && `Pay: lowest tenth to highest tenth of U.S. workers, and the middle (median), from BLS Occupational Employment and Wage Statistics (OEWS)${releaseOf(shown, (c) => c.pay && c.pay.year, (y) => `, May ${y}`)}.`,
+        has('pay', shown) && `Pay: ${shown.some((c) => c.pay && Number.isFinite(c.pay.p10) && Number.isFinite(c.pay.p90)) ? 'lowest tenth to highest tenth of U.S. workers, and the middle (median)' : 'the middle (median) annual pay of U.S. workers'}, from BLS Occupational Employment and Wage Statistics (OEWS)${releaseOf(shown, (c) => c.pay && c.pay.year, (y) => `, May ${y}`)}.`,
         has('outlook', shown) && `Outlook: BLS Employment Projections${releaseOf(shown, (c) => c.outlook && c.outlook.period, (x) => ` ${x.replace('-', '–')}`)}.`,
         has('automation', shown) && 'Exposure means current AI or robots can already do or speed up much of a job\'s work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first. Automation exposure: First Rungs bands from OpenAI and UPenn (GPTs are GPTs), Microsoft Research (Working with AI) and Anthropic (robot exposure index); method at docs/AUTOMATION-EXPOSURE.md.',
         has('zone', shown) && 'How hard to get in: O*NET Job Zone.',
