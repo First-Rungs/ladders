@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Sun 6 Dec 2026 — Site & Repo: career pages public (branch site/careers-public)
-- Jordan said yes (6 Dec, 8:46 AM): /careers/ and all 676 career pages lose noindex, the build now writes /sitemap.xml (every page without noindex, careers included; the site had none) and robots.txt pointing to it, and "Careers" sits after "Ladders" in the main navigation on desktop and in the phone menu, blue when current. Page content unchanged; "Coming" tiles left as they are. Checked at 375 and 1100 px with Playwright: no sideways scroll. needs review: #PR (no reviewer subagent in this run; not merged). Web: none.
+- Jordan said yes (6 Dec, 8:46 AM): /careers/ and all 676 career pages lose noindex, the build now writes /sitemap.xml (every page without noindex, careers included; the site had none) and robots.txt pointing to it, and "Careers" sits after "Ladders" in the main navigation on desktop and in the phone menu, blue when current. Page content unchanged; "Coming" tiles left as they are. Checked at 375 and 1100 px with Playwright: no sideways scroll. needs review: #763 (no reviewer subagent in this run; not merged). Web: none.
 
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Building Maintenance, Cleaning and Facility Services 1.0.0 draft (branch parallel-03/building-maintenance-and-services)
 - Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md): youth-labor wording at 40 and 50 matched to 29 CFR 570; rung 100 recalibrated to a complex site; SMA link fixed. Merged as Draft, gates at 25 to 60 held for Jordan.
