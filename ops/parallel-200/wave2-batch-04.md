@@ -27,7 +27,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 15. [x] `stock-market-basics` Stock Market Basics (skill, authored; Business & money; counts toward: economics (this batch), personal-finance; **likely Safety Gate:** no real trading accounts for minors without a parent) · merged: [PR #465](https://github.com/First-Rungs/ladders/pull/465), review: PASS WITH FIXES
 16. [x] `marketing` Marketing (field, authored; Business & money; parent of: advertising-and-promotion) · merged: [PR #475](https://github.com/First-Rungs/ladders/pull/475), review: PASS WITH FIXES
 17. [x] `advertising-and-promotion` Advertising and Promotion (skill, authored; Business & money; counts toward: marketing (this batch)) · merged: [PR #490](https://github.com/First-Rungs/ladders/pull/490), review: PASS WITH FIXES
-18. [ ] `management` Management (field, authored; Business & money; parent of: customer-service)
+18. [x] `management` Management (field, authored; Business & money; parent of: customer-service) · merged: [PR #502](https://github.com/First-Rungs/ladders/pull/502), review: PASS WITH FIXES
 19. [ ] `customer-service` Customer Service (skill, authored; Business & money; counts toward: management (this batch))
 20. [ ] `pet-sitting` Pet Sitting (skill, authored; Business & money; counts toward: entrepreneurship; **likely Safety Gate:** working in other homes; parent agreement)
 
@@ -129,6 +129,13 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - advertising-and-promotion: ICON-MAP row `advertising-and-promotion,advertising-and-promotion` (own icon: a megaphone with green sound arcs; distinct from Marketing's target rings).
 - advertising-and-promotion: consider adding it to the related ladders of `logo-and-poster-design`, `online-video-making` and `selling`, whose work it links to.
 - advertising-and-promotion: institutions.csv rows if missing: News Literacy Project and Common Sense Media (pointed to as ways to learn), BBB National Programs (CARU), as already noted for Marketing.
+- None for Management (draft, PR #502). No new Safety Gate: selling at a stand (rung 20) reuses Entrepreneurship 10; members' and volunteers' personal details (25, 40) reuse the Running a Meeting skill ladder and the school's own rules; online sign-ups (40) reuse Digital Content Creation 20 (Esports and Game Development pattern); bullying, harassment and safety concerns go to the adult in charge at once (30); paid work and supervising workers who are minors (50, 60, 80) are pointers to U.S. Department of Labor YouthRules and the employer's policies, with no legal advice; no hiring, discipline or dismissal by the learner before 60, and then only with a manager and human resources. (Independent Review agrees: each item reuses a live pattern (Entrepreneurship 10, Running a Meeting, Digital Content Creation 20) or defers to the school, the employer and YouthRules without legal advice; no new gate.)
+- management: ICON-MAP row `management,management` (own icon: an organization chart, green top box over three ink boxes, middle one at .55; distinct from Leadership's flag, Entrepreneurship's shop front, Marketing's target and the Business & money family's bar chart). Customer Service (line 19) should draw its own icon (a counter or a speech bubble) rather than share this one.
+- management: `feeds` back-links: Leadership, Entrepreneurship and Sales already list `management` in `feeds` (so they sit in builds_on here); add `management` to `related_ladders.feeds` of `ladders/project-management/ladder.yaml` (listed in builds_on here). Optionally note on Project Management's PMP entry that Management places the PMP at 80 for its experience rule.
+- management: `catalog/field-interests.csv` has no row for management (the build leaves it out of questionnaire matches); suggested Holland code ECS with careers such as 11-1021.00 General and Operations Managers (in catalog.csv), 11-3121.00 Human Resources Managers, 11-9051.00 Food Service Managers and 41-1011.00 First-Line Supervisors of Retail Sales Workers (check titles in careers.csv).
+- management: institutions.csv rows if missing: SHRM (SHRM-CP at 70, SHRM-SCP at 90), American Management Association (AMA-CPM at 80), Project Management Institute (CAPM, PMP; may already exist from Project Management). DECA, FBLA and Junior Achievement already have rows.
+- management: when customer-service merges, it is already listed in Management's `feeds`; Customer Service should set `counts_toward: [{ladder: management, rung: 20}]` (15 if its top rung stops short of running a shift).
+- management: `who_masters` now uses `basis: onet-careers` on the one catalog career (11-1021.00). When the field-interests row above lands, rerun `node tools/who-masters.mjs` and check whether the field's row (and so the habits) shifts with the added careers.
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
@@ -148,3 +155,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - stock-market-basics: PR #465, review PASS WITH FIXES, 16 web fetches (draft and review).
 - marketing: PR #475, review PASS WITH FIXES, 24 web fetches (draft and review).
 - advertising-and-promotion: PR #490, review PASS WITH FIXES, 14 web fetches (draft and review).
+- management: PR #502, review PASS WITH FIXES, 23 web fetches (draft and review).
