@@ -1,0 +1,95 @@
+id: bmx-riding
+name: BMX Riding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: bmx-riding
+summary: >
+  Riding a BMX bike with control and care, from gearing up and checking the
+  bike, through standing pedalling, pump tracks, berms, manuals, bunny hops
+  and gate-start drills, to a first roll-in, a first small jump and a first
+  grind in a coached session at a BMX track or skatepark.
+why_it_matters: >
+  BMX tracks and skateparks are shared places where young people learn to
+  take turns, fall and get up, and set their own next step with a coach. The
+  balance, timing and judgment a rider builds here carry into every kind of
+  cycling and every wheel sport.
+scope: >
+  Riding a 20-inch BMX bike on flat car-free ground, pump tracks, BMX race
+  tracks and the beginner areas of a skatepark: gear (helmet, gloves, long
+  sleeves and long pants, pads), bike fit and the pre-ride check, the ready
+  position and standing pedalling, falling, pumping rollers, riding berms,
+  manuals, bunny hops, gate-start drills on the flat, simple adjustments with
+  tools, track and park rules and etiquette, and, at the top rung, a first
+  roll-in or drop-in, a first small jump and a first grind, each tried first
+  only in a coached session under the Safety Gate shared with the
+  Skateboarding and Wheel Sports field ladder (rung 25). BMX racing (USA BMX
+  tracks; UCI BMX Racing) and BMX freestyle (USA Cycling and UCI BMX
+  Freestyle Park, street, flatland and dirt) are named as labels only.
+  Jumps and ramps happen only at a BMX track, pump track or skatepark, never
+  on ramps built in a street, driveway or yard. Racing, road riding and
+  traffic belong to the Cycling field ladder; bigger park features, contests
+  and inverted tricks to the Skateboarding and Wheel Sports field ladder;
+  trail riding to the Mountain Biking skill ladder. Riding in the street is
+  out of scope on every rung.
+rungs:
+  - slug: gear-fit-and-check
+    name: Gear, Fit and Bike Check
+  - slug: standing-pedalling-and-control
+    name: Standing, Pedalling and Control
+  - slug: pump-track-and-berms
+    name: Pump Track and Berms
+  - slug: manuals-hops-and-gate-starts
+    name: Manuals, Bunny Hops and Gate Starts
+  - slug: first-jumps-with-a-coach
+    name: First Jumps and Park Features with a Coach
+counts_toward:
+  - ladder: cycling
+    rung: 10
+  - ladder: skateboarding
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [cycling, skateboarding]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Gear
+    publisher: USA BMX
+    url: https://www.usabmx.com/about/gear
+    used_for: rungs 1 and 5 (an approved helmet, a long-sleeved shirt and long pants as the gear needed to start at a track; a helmet meeting CPSC standards, with a full-face helmet strongly recommended; flat-soled shoes for new riders; gloves recommended; race pants with knee, hip and shin protection recommended); cited by topic, never copied
+  - title: Try BMX
+    publisher: USA Cycling
+    url: https://usacycling.org/try-bmx
+    used_for: rungs 3 to 5 (track practice nights, clinics, beginner days and Try BMX events where coaches and volunteers teach the basics; long sleeves, long pants and closed-toe shoes required; no clipless pedals for beginners; a full-face helmet and elbow and knee pads as a rider progresses)
+  - title: Which helmet for which activity
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/s3fs-public/349-WhichHelmetBrochure_5-13-22_WEB_508.pdf
+    used_for: rung 1 (BMX helmets labelled to ASTM F2032; bicycle helmets meeting the CPSC rule; level, snug fit with the chin strap fastened; replace a helmet after a crash even with no visible damage)
+  - title: "BMX: one sport, two amazing worlds"
+    publisher: Union Cycliste Internationale (UCI)
+    url: https://www.uci.org/article/bmx-one-sport-two-amazing-worlds/52W7c8tq3oNrD54Cie8Moq
+    used_for: rungs 1 and 5 (BMX Racing as a sprint from the start hill over jumps, rollers and banked turns; single-gear 20-inch bikes with a rear brake; freestyle bikes tougher and often brakeless; Park and Flatland as the freestyle disciplines the UCI governs); labels only
+  - title: BMX Freestyle, Team USA
+    publisher: USA Cycling
+    url: https://usacycling.org/team-usa/bmx-freestyle
+    used_for: rung 5 (BMX park as the Olympic freestyle discipline; label only; already cited by the Skateboarding and Wheel Sports field ladder)
+  - title: Coaches certification
+    publisher: USA Skateboarding
+    url: https://usaskateboarding.com/pages/coaches-certification
+    used_for: rung 5 (skatepark programs and certified educators as places for the coached session; already cited by the Skateboarding and Wheel Sports field ladder)
+  - title: Bike safety tips
+    publisher: Safe Kids Worldwide
+    url: https://www.safekids.org/tip/bike-safety-tips
+    used_for: rungs 1 and 2 (helmet fit and adult supervision; already cited by the Cycling field ladder)
+  - title: Repair Help
+    publisher: Park Tool
+    url: https://www.parktool.com/en-us/blog/repair-help
+    used_for: rungs 1 and 4 (pre-ride check, saddle and handlebar adjustment, brake adjustment; already cited by the Cycling field ladder)
+license: CC-BY-4.0
