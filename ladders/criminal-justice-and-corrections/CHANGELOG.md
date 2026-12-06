@@ -1,0 +1,4 @@
+# Changelog — Criminal Justice and Corrections
+
+## 1.0.0
+- First draft, fourteen rungs (0, 5, 10, 15, 20, 25, 30, then every ten to 100), with finer rungs 5, 15 and 25 for the early climb. 100 is anchored to a top master's graduate in criminal justice or criminology who designs, leads and evaluates justice programs (ACJS master's degree standards); entry training at 60, a qualified practitioner at 70, professional certification (ACA, American Jail Association, National Sheriffs' Association, NOVA NACP) at 80 to 100. Low rungs are about fairness, rights and how the system works, never graphic content. Policing and forensic laboratory work are left to the Law Enforcement and Forensic Science ladders. Includes who_masters from O*NET careers. Drafted with AI; status draft until a criminal justice educator and a corrections or community supervision practitioner review it. Draws its own icon.

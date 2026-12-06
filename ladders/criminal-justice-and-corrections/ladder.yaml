@@ -1,0 +1,194 @@
+id: criminal-justice-and-corrections
+name: Criminal Justice and Corrections
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: criminal-justice-and-corrections
+summary: >
+  Understanding and serving the justice system as a whole: from knowing that
+  rules should be fair and that everyone gets a fair hearing, to following a
+  case from report to release, watching courts at work and studying why crime
+  happens and what reduces it, to working as a qualified practitioner in
+  courts, corrections, community supervision or victim services, and, at
+  master level, designing, leading and evaluating justice programs the way a
+  top graduate of a master's program in criminal justice or criminology does.
+why_it_matters: >
+  Courts, jails, prisons, probation and victim services touch millions of
+  people, and each decision shapes a life and a community. Risk scores and
+  case software now inform many of those decisions, so the field needs young
+  people who know the rights at stake, read evidence carefully, judge the
+  tools and treat everyone the system touches with the same respect.
+scope: >
+  How the justice system fits together after a crime is reported: criminal
+  law and the rights of accused people, prosecution, defense and the courts,
+  juvenile justice, sentencing, jails and prisons, probation and parole,
+  victims' rights and victim services, reentry, crime prevention, and
+  criminology research and program evaluation. Practice roles covered are
+  court staff, corrections and detention officers, probation and parole
+  officers, correctional treatment and reentry staff, victim advocates,
+  criminal justice researchers and teachers, and the supervisors and
+  managers who lead them. Neighbouring ladders: Law Enforcement (policing and
+  criminal investigation; catalog row, not yet drafted) and Forensic
+  Science (crime laboratory and scene work; catalog row, not yet drafted)
+  are separate, and this ladder does not duplicate them; Law (legal practice
+  as a lawyer or paralegal) is separate too. Civics and Government covers
+  courts as one branch of government; Psychology covers the study of
+  behavior in general. Low rungs are about civics, fairness, rights and how
+  the system works, never graphic content about crime or harm. Contested
+  questions (sentencing, bail, the death penalty, policing) are judged on
+  accuracy, evidence and fairness, never on the side the learner takes. US
+  institutions come first; learners elsewhere use their own country's courts
+  and services at the same rungs. Jobs inside jails, prisons, detention and
+  supervision are adult roles under each agency's hiring rules; before them
+  the learner keeps to observation, simulation and supervised programs.
+  Master level: 100 is a top master's graduate in criminal justice or
+  criminology who designs, leads and evaluates programs across agencies.
+  Beyond 100 (a note, not a rung): directing a corrections department,
+  probation service or statewide victim services program, a doctorate and a
+  research career in criminology, and national standard-setting work.
+who_masters:
+  summary: >
+    People who master criminal justice and corrections tend to be honest when
+    it costs them, steady and composed under strain, and ready to take the
+    lead when a situation needs order. They usually work well with rules and
+    records, care about the people they serve, and are comfortable acting
+    before every fact is known. The rungs build each of these habits through
+    practice, from fair hearings and court visits to leading a unit.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner practises it by keeping real people's stories private at 25 and 40, writing factual reports that separate what was seen from what was told at 60, and building a unit where staff report errors without fear at 90.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner grows it from holding a role in a mock trial at 25 and youth court at 40, to coaching newer staff at 80, leading a unit through incidents at 90 and leading programs across agencies at 100.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner practises it by following court rules on a visit at 25, staying in role under questioning at 40, calming tense conversations in training at 60 and testifying and recovering after hard incidents at 80.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: The learner grows it by listening to both sides before deciding at 5 and 10, treating everyone in the system with the same respect at 50 and 70, and keeping professional boundaries at 60.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: The learner practises it by reading crime figures for what they cannot show at 40, weighing mixed evaluation results at 50, and checking and overriding assessment-tool scores with recorded reasons at 70.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3041.00, 19-4092.00, 21-1021.00, 25-1111.00, 33-1011.00, 33-1012.00, 33-3012.00, 33-3021.00, 33-3051.00]
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [civics-and-government]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Crime Prevention merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://scouting.org/merit-badges/crime-prevention
+    note: About this rung (laws and society, the groups that prevent crime including courts and corrections, reporting crime, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NACP Provisional credential
+    issuer: National Organization for Victim Assistance
+    rung: 60
+    url: https://trynova.org/credentialing/nacp/
+    note: Needs an NACP pre-approved victim services training and no direct service experience; one example of entry training for the victim services path at this rung.
+  - credential: Corrections academy, court clerk training or probation officer entry training
+    issuer: State and local agencies
+    rung: 60
+    url: https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm
+    note: Agency-run entry training; requirements, tests and minimum ages vary by agency and state. Required for the practice can-dos at this rung.
+  - credential: Bachelor's degree in criminal justice, criminology or a related social science
+    issuer: Colleges and universities
+    rung: 70
+    url: https://acjs.org/academic-program-review
+    note: Usual for probation and parole officers and many court and victim services roles (BLS). ACJS sets quality standards and endorses programs at associate, bachelor's and master's levels. About this rung, with the practice on its page.
+  - credential: NACP Basic credential
+    issuer: National Organization for Victim Assistance
+    rung: 70
+    url: https://trynova.org/credentialing/nacp/
+    note: Pre-approved training plus about two years of full-time direct service with victims and survivors.
+  - credential: Certified Corrections Officer (Adult or Juvenile)
+    issuer: American Correctional Association
+    rung: 80
+    url: https://www.onetonline.org/link/localcert/33-3012.00
+    note: Part of ACA's Corrections Certification Program. About this rung. Proposal until a maintainer confirms.
+  - credential: Certified Jail Officer
+    issuer: American Jail Association; National Sheriffs' Association
+    rung: 80
+    url: https://www.onetonline.org/link/localcert/33-3012.00
+    note: Each body offers its own jail officer certification. About this rung. Proposal until a maintainer confirms.
+  - credential: NACP Intermediate credential
+    issuer: National Organization for Victim Assistance
+    rung: 80
+    url: https://trynova.org/credentialing/nacp/
+    note: Pre-approved training plus about four years of full-time direct service.
+  - credential: Certified Corrections Supervisor; Certified Jail Supervisor
+    issuer: American Correctional Association; National Sheriffs' Association
+    rung: 90
+    url: https://www.onetonline.org/link/localcert/33-3012.00
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Master's degree in criminal justice or criminology
+    issuer: Colleges and universities
+    rung: 100
+    url: https://acjs.org/academic-program-review
+    note: ACJS publishes master's degree standards and endorses programs. Knowledge depth for rung 100; the rung also needs the demonstrated practice on its page.
+  - credential: Certified Corrections Manager; Certified Corrections Executive; Certified Jail Executive
+    issuer: American Correctional Association; National Sheriffs' Association
+    rung: 100
+    url: https://www.onetonline.org/link/localcert/33-3012.00
+    note: Manager certification at about this rung; executive certifications often come at or after it. Not required.
+  - credential: NACP Advanced credential
+    issuer: National Organization for Victim Assistance
+    rung: 100
+    url: https://trynova.org/credentialing/nacp/
+    note: Pre-approved training plus about eight years of full-time direct service, so it often comes at or after this rung. Not required.
+sources:
+  - title: Quality standards for academic programs and ACJS program endorsement
+    publisher: Academy of Criminal Justice Sciences
+    url: https://acjs.org/academic-program-review
+    used_for: defining rungs 70 and 100 (associate, bachelor's and master's degree standards; endorsement replaced certification); no wording reused
+  - title: The justice system (sequence of events in the criminal justice system)
+    publisher: Bureau of Justice Statistics, U.S. Department of Justice
+    url: https://bjs.ojp.gov/justice-system
+    used_for: rungs 15 to 40 (stages from entry to corrections, the juvenile system, where cases stop or turn) and the scope
+  - title: Crime Prevention merit badge
+    publisher: Scouting America
+    url: https://scouting.org/merit-badges/crime-prevention
+    used_for: rung 30 (laws and society, groups that prevent crime, reporting, careers); no wording reused
+  - title: Corrections Certification Program
+    publisher: American Correctional Association
+    url: https://www.aca.org/certifications-and-accreditation/correctional-certification
+    used_for: rungs 80 to 100 (professional certification for corrections staff at all levels)
+  - title: National certifications, Correctional Officers and Jailers (33-3012.00)
+    publisher: O*NET OnLine, U.S. Department of Labor
+    url: https://www.onetonline.org/link/localcert/33-3012.00
+    used_for: rungs 80 to 100 (names and issuers of ACA, American Jail Association and National Sheriffs' Association certifications)
+  - title: National Advocate Credentialing Program
+    publisher: National Organization for Victim Assistance
+    url: https://trynova.org/credentialing/nacp/
+    used_for: rungs 60 to 100 (four credential levels for victim service providers by training and direct service hours)
+  - title: Probation officers and correctional treatment specialists, How to Become One
+    publisher: Bureau of Labor Statistics, Occupational Outlook Handbook
+    url: https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm
+    used_for: rungs 60 and 70 (bachelor's degree, agency training, certification tests, trainee period, agency minimum ages)
+  - title: Teen courts (practice profile)
+    publisher: CrimeSolutions, National Institute of Justice
+    url: https://crimesolutions.ojp.gov/ratedpractices/109
+    used_for: rungs 40 and 50 (youth courts as a learning setting; an example of a well-meant program whose evaluations found no effect on reoffending)
+  - title: Requesting civics education (courtroom and classroom visits)
+    publisher: Administrative Office of the U.S. Courts
+    url: https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/requesting-civics-education
+    used_for: rung 25 (teacher-arranged courtroom visits for high school classes)
+  - title: Youth employment rules
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: rung 60 (paid work by minors, hazardous occupations orders); cited by live ladders
+  - title: Constitution and Bill of Rights
+    publisher: National Archives
+    url: https://www.archives.gov/founding-docs
+    used_for: rung 20 (rights of accused people); cited by live ladders
+license: CC-BY-4.0
