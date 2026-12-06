@@ -9,9 +9,9 @@ summary: >
   Taking emergency calls and sending help: from knowing how to get help and
   when to call 911, to clear reports and locations, radio procedure and
   family emergency plans, running communications at drills and events,
-  observing a 911 centre, training and working as a telecommunicator and
-  dispatcher, training others and reviewing quality, leading a shift, and
-  improving a centre at the level of a highly capable young professional in
+  observing a 911 center, training and working as a telecommunicator and
+  dispatcher, training others and reviewing quality, working every position,
+  and improving the center's practice at the level of a highly capable young professional in
   emergency communications.
 why_it_matters: >
   Every police car, fire engine and ambulance that arrives in time was sent
@@ -24,16 +24,18 @@ scope: >
   Emergency communications: getting help, calling 911, reports and
   locations, radio procedure, family emergency plans, incident command,
   communications posts and logs, privacy, the 911 call flow and next
-  generation 911, centre observation and exercises, the law and protocols of
+  generation 911, center observation and exercises, the law and protocols of
   call-taking, computer-aided dispatch, pre-arrival instructions, unit
   tracking, wellbeing and peer support, quality review, training, major
-  incidents, shift supervision, after-action reviews and centre
-  improvement. Siblings with their own ladders: Emergency Management,
+  incidents, senior telecommunicator work, team debriefs, scenario training
+  and center improvement. Siblings with their own ladders: Emergency Management,
   Emergency Medical Services, Firefighting, Law Enforcement, Amateur Radio
   and First Aid. This ladder does not repeat their can-dos.
-  Beyond 100 (a note, not a rung): NENA's Emergency Number Professional
-  (three years in the field and further points), directing a 911 centre or
-  a regional 911 authority, and national 911 policy.
+  Beyond 100 (a note, not a rung): supervising shifts and managing a
+  center, with the supervisory and management courses and credentials that
+  go with them; NENA's Emergency Number Professional (three years in the
+  field and further points); directing a 911 center or a regional 911
+  authority; and national 911 policy.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -53,17 +55,19 @@ credential_crosswalk:
   issuer: American Heart Association
   rung: 50
   url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-cpr-aed-training
+  note: Meets the rung 50 CPR card can-do; any equivalent CPR and AED course card also meets it.
 - credential: Emergency Medical Dispatcher
   issuer: International Academies of Emergency Dispatch
   rung: 70
   url: https://www.emergencydispatch.org/certification
+  note: Many centers require it before a dispatcher works alone; the BLS handbook names it as a common certification. IAED's own requirements were not verified in review.
 who_masters:
   summary: >
     People who master this field tend to stay steady under pressure, keep
     their composure with frightened callers, and follow through with
     accurate, honest information that crews can rely on. They usually work
     closely with others and adjust fast. The rungs build each habit, from a
-    role-played call to running a shift through an outage.
+    role-played call to steadying the floor through an outage.
   habits:
   - habit: Steady under pressure
     work_style: 1.D.4.a
@@ -97,7 +101,11 @@ sources:
 - title: Public Safety Telecommunicator 1
   publisher: APCO International
   url: https://www.apcointl.org/apco_course_category/pst/
-  used_for: entry telecommunicator training (rung 60)
+  used_for: entry telecommunicator training, a 40-hour course with a final exam for new hires (rung 60)
+- title: Police, fire and ambulance dispatchers (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/office-and-administrative-support/police-fire-and-ambulance-dispatchers.htm
+  used_for: on-the-job training and probation, Emergency Medical Dispatcher certification, advancement to senior dispatcher and supervisor (rungs 60 to 90, beyond 100)
 - title: IS-100.C Introduction to the Incident Command System
   publisher: FEMA Emergency Management Institute
   url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
