@@ -1,0 +1,7 @@
+# Changelog
+
+## 1.0.0 (6 Dec 2026)
+- First draft (unpaid callings queue item U1). Field ladder, Family & home, rungs 0 to 100 with a finer rung at 25 for caring for a baby alone.
+- Calibrated under the adult-callings ruling (6 Dec 2026, 8b): 100 is a master practitioner who trains others in parenting education, at any stage of life; the lower rungs cover what a young person can do now, and no rung is tied to an age.
+- Rungs 20 and 25 match the Babysitting skill ladder's Certified Babysitter and Trusted Sitter rungs and reuse their approved Safety Gates. New Safety Gates at rungs 50, 70 and 80 are held for review.
+- First job marker at rung 70 (family support worker, parent group assistant); who masters it from the O*NET careers in `catalog/field-traits.csv`.

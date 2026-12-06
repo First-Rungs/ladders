@@ -1,0 +1,273 @@
+id: parenting
+name: Parenting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: parenting
+summary: >
+  Raising children well, in every family form: from being gentle with a baby
+  and helping with a younger child at home, through trusted babysitting and
+  taking full charge of a child's daily care with evidence-based methods, to
+  supporting other parents, leading evidence-based parenting programs, and
+  training the people who lead them.
+why_it_matters: >
+  How children are cared for shapes their health, learning and relationships
+  for the rest of their lives, and most people raise or help raise a child at
+  some point. The methods that work are well tested and can be learned, long
+  before a person becomes a parent, and a community needs people who can teach
+  them to others.
+who_masters:
+  summary: >
+    People who master parenting as a calling tend to notice what children and
+    parents need, say plainly what is happening, stay hopeful through hard
+    stretches, work well with the other adults in a child's life and keep
+    their commitments. The work is social above all, full of helping and
+    teaching, and it rewards close relationships. Each of these habits is
+    practised on the rungs, from a first game with a baby to training other
+    parent educators, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 25 the learner reads a crying baby's needs and keeps the baby safe, at rung 40 helps a child through a strong feeling, and at rung 70 supports other parents toward their own goals.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 20 the learner tells parents honestly about the evening, including what went wrong, and at rung 60 explains the reason behind a rule to a teenager.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 40 the learner repairs after losing patience with a child, and at rung 50 keeps warm, steady routines through a tiring stretch and asks for help in time.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 60 the learner agrees rules with the other adults in a child's life, and at rung 90 coaches newer facilitators until their sessions meet the program's standard.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner keeps to the rules the adult in charge set, even when a younger child argues, and at rung 80 keeps every session's records so a trainer can review them.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [21-1093.00, 25-9021.00, 21-1021.00, 39-9011.00, 21-1094.00, 21-1013.00]
+workforce_entry:
+  rung: 70
+  roles: ["family support worker", "parent group assistant"]
+  basis:
+    method: rung-text
+    note: "Raising one's own child is unpaid, but the field has paid work of its own: supporting other parents. Rung 70 is paraprofessional work in a parenting group, family resource center or home visiting program under a trained facilitator or supervisor, which is where a first paid job supporting parents starts. Leading an evidence-based program as an accredited facilitator is rung 80."
+scope: >
+  Caring for and raising children from birth through the teenage years, and
+  helping other parents do it: child development, everyday care and safety,
+  the methods that tested parenting programs share, working with the other
+  adults in a child's life, knowing when a family needs outside help, and,
+  from rung 70, parent education as a calling and a profession (family support
+  work, facilitating evidence-based parenting programs, family life education).
+  Written for every family form: single parents, two parents, step and blended
+  families, grandparents and other kin raising children, foster and adoptive
+  families, and parents of any gender. The ladder never says what a family
+  should be, never takes a side on contested parenting philosophies, and bases
+  its rungs on developmental science and evidence-based programs (rated by the
+  California Evidence-Based Clearinghouse for Child Welfare). It gives no
+  medical, legal or clinical advice and never teaches a procedure: the
+  American Academy of Pediatrics, the CDC, a child's doctor and the courses
+  named on each rung do. No evidence asks a learner to share private details
+  about a child or family, and nothing recorded identifies a child.
+  Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): Parenting is
+  climbed mostly as an adult, so 100 is a master practitioner who trains others
+  in the calling, at any stage of life: a parent educator who leads
+  evidence-based parenting programs, coaches and mentors other facilitators,
+  and has the depth of a Certified Family Life Educator with a master's in
+  family education or family science. The lower rungs cover what a young
+  person can do now (helping with a younger child, babysitting, caring for a
+  baby, understanding how children grow), and no rung is tied to an age. Rungs
+  40 to 60 can be reached by raising a child or by long, regular care of a
+  child in the learner's family.
+  Neighbours: babysitting other families' children is the Babysitting skill
+  ladder (its Certified Babysitter and Trusted Sitter rungs match rungs 20 and
+  25 here); first aid and CPR are the First Aid skill ladder; childcare and
+  early education as a career are Early Childhood and Childcare; running a
+  household and family and consumer sciences teaching are Family Life and Home
+  Management; counseling, family therapy and child welfare casework are
+  Counseling and Social Work. Becoming a mother and becoming a father are
+  skill ladders under this one (queued); foster and adoptive parenting, family
+  caregiving and grandparenting have their own queued ladders.
+  Beyond 100 (a note, not a rung): a doctorate in family science or human
+  development, developing parenting programs and testing them in trials,
+  training trainers for a program nationally, and shaping family policy.
+rungs: [0, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [babysitting, first-aid]
+  feeds: [early-childhood-and-childcare, family-life, counseling-and-social-work, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Babysitting Basics (online) or Babysitter's Training
+    issuer: American Red Cross
+    rung: 20
+    url: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-preparation/babysitting-basics
+    note: Meets the course can-do at this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Safe Sitter Essentials (the Safe Sitter Babysitting Course)
+    issuer: Safe Sitter
+    rung: 20
+    url: https://safesitter.org/course/safe-sitter-essentials/
+    note: Meets the course can-do at this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Babysitting skill ladder, Trusted Sitter rung
+    issuer: First Rungs
+    rung: 25
+    url: https://firstrungs.org/ladders/babysitting/
+    note: Covers this rung in full (care of a baby alone, safe sleep, a current pediatric first aid and CPR certificate).
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 25
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Must be current and cover babies. Required at this rung and at rung 50.
+  - credential: Completion of an evidence-based parenting program as a participant (for example Triple P levels 2 to 4)
+    issuer: Program providers (Triple P International example)
+    rung: 50
+    url: https://www.triplep.net/glo-en/find-out-about-triple-p/triple-p-in-a-nutshell/
+    note: About this rung for the course can-do; a high school or college child development course also meets it. Proposal until a maintainer confirms.
+  - credential: Triple P practitioner accreditation (for example Group Triple P, level 4)
+    issuer: Triple P International
+    rung: 80
+    url: https://www.triplep.net/glo-en/the-triple-p-system-at-work/training-and-delivery/
+    note: About this rung (practitioner training, a pre-accreditation day and a skills-based accreditation). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Incredible Years certified group leader (parent programs)
+    issuer: The Incredible Years
+    rung: 80
+    url: https://www.incredibleyears.com/training/certification
+    note: About this rung (two completed groups, a trainer's video review and participant evaluations). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Circle of Security Parenting registered facilitator
+    issuer: Circle of Security International
+    rung: 80
+    url: https://www.circleofsecurityinternational.com/pages/cosp-facilitator-training
+    note: About this rung for the facilitation can-do (a facilitator training of about four days for professionals who work with families). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Family Life Educator, Provisional
+    issuer: National Council on Family Relations
+    rung: 80
+    url: https://www.ncfr.org/cfle-certification/frequently-asked-questions
+    note: About this rung for the content can-do (a bachelor's degree and a passed exam or an approved program, before the work experience for full status). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Family Life Educator (CFLE), full
+    issuer: National Council on Family Relations
+    rung: 90
+    url: https://www.ncfr.org/cfle-certification/frequently-asked-questions
+    note: About this rung (content knowledge plus documented family life education experience). Proposal until the issuer or a maintainer confirms.
+  - credential: Incredible Years peer coach
+    issuer: The Incredible Years
+    rung: 90
+    url: https://www.incredibleyears.com/training/certification
+    note: About this rung (a certified group leader who has led several groups and coaches others). Proposal until the issuer or a maintainer confirms.
+  - credential: Incredible Years certified mentor or trainer
+    issuer: The Incredible Years
+    rung: 100
+    url: https://www.incredibleyears.com/training/certification/ctm
+    note: About this rung for training others; rung 100 also asks for master's-depth knowledge. Proposal until the issuer or a maintainer confirms.
+  - credential: M.Ed. in family education with parent education licensure (University of Minnesota, example)
+    issuer: University of Minnesota
+    rung: 100
+    url: https://fsos.umn.edu/academics/parent-ed/family-ed-license
+    note: About this rung on completion together with experience training other facilitators; any comparable master's in family education, family science or human development fits. Proposal until a maintainer confirms.
+  - credential: Teacher of parent and family education license (Minnesota)
+    issuer: Minnesota Professional Educator Licensing and Standards Board
+    rung: 100
+    url: https://www.revisor.mn.gov/rules/8710.3100/
+    note: About this rung for knowledge depth (standards in families, parent-child relationships, child development and adult learning, with supervised practice); only Minnesota licenses parent educators this way. Proposal until a maintainer confirms.
+sources:
+  - title: Certified Family Life Educator, frequently asked questions
+    publisher: National Council on Family Relations
+    url: https://www.ncfr.org/cfle-certification/frequently-asked-questions
+    used_for: rungs 80 to 100 (degree, exam or approved program, Provisional and full status, ten content areas)
+  - title: Certified Family Life Education
+    publisher: University of Georgia, Department of Human Development and Family Science
+    url: https://fcs.uga.edu/hdfs/certified-family-life-education
+    used_for: rungs 80 to 100 (family life education content areas, the approved-program route, Provisional to full CFLE)
+  - title: Parenting Educator Competencies (professional and paraprofessional)
+    publisher: National Parenting Education Network
+    url: https://npen.org/Professional-Parenting-Educator-Competencies
+    used_for: rungs 70 to 100 (separate professional and paraprofessional competencies; the full framework was not opened, so no can-do rests on its wording)
+  - title: Incredible Years certification (group leader, peer coach, mentor, trainer)
+    publisher: The Incredible Years
+    url: https://www.incredibleyears.com/training/certification
+    used_for: defining rungs 80, 90 and 100 (certified group leader, then peer coach, then mentor and trainer)
+  - title: Incredible Years certified trainers and mentors
+    publisher: The Incredible Years
+    url: https://www.incredibleyears.com/training/certification/ctm
+    used_for: defining rung 100 (training and mentoring new group leaders)
+  - title: Triple P in a nutshell
+    publisher: Triple P International
+    url: https://www.triplep.net/glo-en/find-out-about-triple-p/triple-p-in-a-nutshell/
+    used_for: rungs 50 and 80 (a system of programs for parents of children and teenagers, with specialist programs)
+  - title: Triple P (evidence review)
+    publisher: NSW Department of Communities and Justice, Evidence Portal
+    url: https://evidenceportal.dcj.nsw.gov.au/our-evidence-reviews/preventing-child-maltreatment/evidence-informed-programs/triple-p.html
+    used_for: rungs 50 and 90 (Triple P levels 1 to 5, from media campaigns to an enhanced program)
+  - title: Triple P practitioner information sheet, Group Triple P
+    publisher: Maine Department of Health and Human Services
+    url: https://www1.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/Triple%20P%20Practitioner%20Info%20Sheet_Group.pdf
+    used_for: rung 80 (practitioner training, pre-accreditation and a skills-based accreditation)
+  - title: Circle of Security Parenting facilitator training
+    publisher: Circle of Security International
+    url: https://www.circleofsecurityinternational.com/pages/cosp-facilitator-training
+    used_for: rung 80 (who facilitates, training length, delivery to groups or individuals); rupture and repair at rung 40 is described in First Rungs' own words
+  - title: Parent Training Programs that Address Behavior Problems in Children and Adolescents
+    publisher: California Evidence-Based Clearinghouse for Child Welfare
+    url: https://www.cebc4cw.org/topic-area/parent-training-programs-behavior-problems/
+    used_for: the evidence base for rungs 40 to 100 (rating scale; well-supported programs include Triple P level 4, Parent-Child Interaction Therapy and GenerationPMTO)
+  - title: Parenting Matters, Supporting Parents of Children Ages 0-8
+    publisher: National Academies of Sciences, Engineering, and Medicine (NCBI Bookshelf)
+    url: https://www.ncbi.nlm.nih.gov/books/NBK402028/
+    used_for: rungs 30 to 70 (parenting knowledge, attitudes and practices linked to good outcomes for children); cited, never copied
+  - title: Essentials for Parenting Toddlers and Preschoolers
+    publisher: CDC
+    url: https://www.cdc.gov/parenting-toddlers/about/index.html
+    used_for: rung 40 (emotion coaching, communicating, routines and rules, responding to behavior)
+  - title: Positive Parenting Tips
+    publisher: CDC
+    url: https://www.cdc.gov/child-development/positive-parenting-tips/index.html
+    used_for: rungs 10 and 30 (what children need at each stage)
+  - title: Developmental Milestones Matter (Learn the Signs. Act Early.)
+    publisher: CDC
+    url: https://www.cdc.gov/act-early/families/milestones-matter.html
+    used_for: rungs 10, 30 and 60 (milestones, the Milestone Tracker app, talking with the child's doctor about a concern)
+  - title: "How-to: 5 Steps for Brain-Building Serve and Return"
+    publisher: Harvard University, Center on the Developing Child
+    url: https://developingchild.harvard.edu/resources/5-steps-for-brain-building-serve-and-return
+    used_for: rungs 0 to 30 (responsive back-and-forth interaction)
+  - title: A Parent's Guide to Safe Sleep
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx
+    used_for: the rung 25 Safety Gate
+  - title: Car Seats, Information for Families
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx
+    used_for: the rung 50 car seat can-do and Safety Gate
+  - title: National Child Passenger Safety Certification
+    publisher: Safe Kids Worldwide
+    url: https://cert.safekids.org/
+    used_for: the rung 50 car seat Safety Gate (certified technicians check installations)
+  - title: What's the Best Way to Discipline My Child?
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx
+    used_for: rungs 20 and 40 (positive discipline; no physical punishment or shaming)
+  - title: Family Media Plan
+    publisher: American Academy of Pediatrics
+    url: https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx
+    used_for: rung 60
+  - title: Mandated Reporting
+    publisher: Child Welfare Information Gateway
+    url: https://www.childwelfare.gov/topics/safety-and-risk/mandated-reporting/
+    used_for: rung 70 (reporting duties differ by state)
+  - title: How to become a parent educator in the state of Minnesota
+    publisher: University of Minnesota, Department of Family Social Science
+    url: https://fsos.umn.edu/how-become-parent-educator-state-minnesota
+    used_for: defining rung 100 (bachelor's degree, graduate coursework in parent and family education and child development, student teaching, licensure)
+  - title: Minnesota Rules 8710.3100, Teachers of parent and family education
+    publisher: Minnesota Office of the Revisor of Statutes
+    url: https://www.revisor.mn.gov/rules/8710.3100/
+    used_for: rungs 90 and 100 (standards in families, parent-child relationships, child development and adult learning; supervised clinical hours)
+  - title: Babysitting Basics (online)
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-preparation/babysitting-basics
+    used_for: rung 20
+license: CC-BY-4.0
