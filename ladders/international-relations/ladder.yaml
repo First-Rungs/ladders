@@ -1,0 +1,184 @@
+id: international-relations
+name: International Relations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Understanding how countries and peoples deal with one another, and doing
+  that work well: from knowing that the world has many countries that talk,
+  trade and sometimes quarrel, to following world news, representing a
+  country in Model UN and analyzing a conflict, to writing policy briefs,
+  supporting negotiations and, at master level, analyzing, advising and
+  negotiating on international questions the way a top graduate of a
+  master's program in international affairs, diplomacy, or security and
+  peace studies does.
+why_it_matters: >
+  Trade, migration, climate, health, technology and conflict all cross
+  borders, and AI tools now summarize world news and draft analysis in
+  seconds. A young person who can check the facts, see a dispute from every
+  side, work across languages and cultures, and help people settle
+  differences without violence is needed in government, business and civil
+  society alike.
+who_masters:
+  summary: >
+    People who master international relations tend to dig into history,
+    data and sources before they judge, and to see a question the way each
+    party to it sees it. They usually work comfortably with incomplete and
+    changing information, and they keep their composure in tense rooms
+    where words carry weight. The rungs build each of these habits through
+    practice.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner traces world stories to their sources at rungs 25 and 40, researches an assigned country's position at rung 30, and builds full conflict analyses and policy briefs from rung 60 up.
+    - habit: Seeing a question from each side
+      work_style: 1.D.2.c
+      how_it_grows: Starting with hearing a classmate's side at rung 10, the learner states each country's view of a dispute at rung 20, represents an assigned position faithfully at rung 30, and briefs parties who distrust one another at rung 90.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 50 the learner writes recommendations under real uncertainty, and from rung 80 gives judgments with a stated level of confidence and updates them as facts change.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: The learner practises staying calm and courteous in Model UN debate at rungs 30 to 60, in negotiation simulations at rung 80, and in real negotiations and briefings at rungs 90 and 100.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: Crisis committees at rung 60 and fast-moving events at rungs 80 and 90 ask the learner to revise a plan calmly when a new development overturns it.
+  basis:
+    method: authored
+scope: >
+  How states, international organizations, and peoples deal with one
+  another: countries, sovereignty and borders; diplomacy and negotiation;
+  treaties and international law, including the laws of war and human
+  rights law as studied, not practised; international organizations such
+  as the United Nations; world politics and comparative government as they
+  bear on relations between countries; international political economy
+  (trade, aid, sanctions, development); strategic and security studies as
+  analysis (alliances, deterrence, arms control, terrorism, cyber and
+  space); peace and conflict studies (conflict analysis, mediation,
+  peacebuilding, peace operations, humanitarian action); and the analyst's,
+  diplomat's and program officer's craft (research, policy briefs,
+  briefings, working across languages and cultures).
+  Strict neutrality: no can-do favours any country, party, alliance,
+  ideology or side in a conflict, and no rung asks the learner to hold or
+  share a view. Where a learner argues a position, it is assigned or chosen
+  by the learner, and mentors judge accuracy, fairness, reasoning and
+  conduct, never the side taken. Examples in rung text use settled history
+  or neutral cases.
+  Security studies here is analysis only: no can-do handles weapons, and
+  service in the armed forces belongs to Military Service and Leadership.
+  Neighbouring ladders: Civics and Government (how one country governs
+  itself), History, Economics, Law (legal practice, including international
+  legal practice), Military Service and Leadership, Emergency Management,
+  Journalism (reporting), Negotiation (a skill ladder), Debate and Rhetoric,
+  and the language ladders (Spanish, French, Mandarin Chinese and others),
+  which this ladder asks for at its middle and upper rungs but does not
+  measure.
+  Beyond 100 (a note, not a rung): senior practice built over many years,
+  such as serving as an ambassador, leading a major mediation, directing a
+  research institute or an international organization's department.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [civics-and-government, history]
+  feeds: [model-un, negotiation, debate-and-rhetoric, economics, law, journalism, military-service, emergency-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Citizenship in the World merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-world/
+    note: About this rung (government types, international organizations, diplomacy, world events). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Academic WorldQuest (team competitor at a local World Affairs Council contest)
+    issuer: World Affairs Councils of America
+    rung: 40
+    url: https://www.worldaffairscouncils.org/academic-worldquest/
+    note: Knowledge of world affairs, geography, global economics, history and cultures (head can-dos at rungs 25 to 40); a team result, not an individual credential. Proposal until a maintainer confirms.
+  - credential: AP Comparative Government and Politics exam (passing score)
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-comparative-government-and-politics
+    note: Head can-dos at rung 50. Proposal until the issuer or a maintainer confirms.
+  - credential: National Security Language Initiative for Youth (completed program)
+    issuer: U.S. Department of State (NSLI-Y)
+    rung: 60
+    url: https://www.nsliforyouth.org/
+    note: Signals language study and life abroad, one strand of rungs 50 to 70; it does not test international relations knowledge. Proposal until a maintainer confirms.
+  - credential: Certificates of completion from the Gandhi-King Global Academy (negotiation, mediation, conflict analysis courses)
+    issuer: United States Institute of Peace
+    rung: 70
+    url: https://www.usip.org/academy
+    note: Course completion supports the conflict-analysis and negotiation can-dos at rungs 60 to 80; not an assessed credential. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in international relations, international affairs, political science or a related field
+    issuer: Accredited universities
+    rung: 70
+    url: https://www.apsia.org/
+    note: Knowledge depth for rung 70; the rung also needs the practice on its page. Proposal until a maintainer confirms.
+  - credential: Foreign Service Officer selection (passed the full selection process)
+    issuer: U.S. Department of State
+    rung: 80
+    url: https://careers.state.gov/
+    note: Entry into a professional diplomatic service, about this rung. Other countries' diplomatic services sit at the same rung. Proposal until a maintainer confirms.
+  - credential: Master's degree in international affairs, diplomacy, security studies or peace and conflict studies (for example from an APSIA member school)
+    issuer: Accredited universities (APSIA lists professional schools of international affairs)
+    rung: 100
+    url: https://www.apsia.org/
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Association of Professional Schools of International Affairs (APSIA), home page
+    publisher: APSIA
+    url: https://www.apsia.org/
+    used_for: defining rung 100 (master's graduates in international affairs who lead, work in multicultural teams and communicate in-depth analysis clearly and briefly); no wording reused
+  - title: APSIA career guide
+    publisher: APSIA
+    url: https://apsia.org/careers/career-guide/
+    used_for: rungs 70 to 100 (public, multilateral, non-governmental and private sectors; security, development, human rights and law, conflict resolution, trade and research work)
+  - title: Careers at the U.S. Department of State
+    publisher: U.S. Department of State
+    url: https://careers.state.gov/
+    used_for: rungs 70 and 80 (Foreign Service work in political affairs, public diplomacy and consular service; internships and fellowships)
+  - title: AP Comparative Government and Politics, course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-comparative-government-and-politics
+    used_for: rung 50 (five units on regimes, institutions, culture and participation, parties and elections, and change and development; skills of concept application, country comparison, data analysis, source analysis and argument)
+  - title: Gandhi-King Global Academy, online peacebuilding courses
+    publisher: United States Institute of Peace
+    url: https://www.usip.org/academy
+    used_for: rungs 60 to 90 (conflict analysis, negotiation, mediation and nonviolent action as practitioner skills)
+  - title: CFR Education, free nonpartisan global affairs resources and simulations
+    publisher: Council on Foreign Relations
+    url: https://www.cfr.org/education
+    used_for: rungs 25 to 60 (readings on diplomacy, simulations of policy decisions)
+  - title: Academic WorldQuest
+    publisher: World Affairs Councils of America
+    url: https://www.worldaffairscouncils.org/academic-worldquest/
+    used_for: rung 40 (team knowledge competition on international politics, geography, global economics, history and cultures)
+  - title: Model UN
+    publisher: United Nations Association of the USA
+    url: https://unausa.org/programs/students/model-un/
+    used_for: rungs 30 to 60 (representing an assigned country, position papers, committee negotiation, chairing)
+  - title: Citizenship in the World merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-world/
+    used_for: rung 30 (government types, international organizations, diplomacy, world events)
+  - title: National Security Language Initiative for Youth
+    publisher: U.S. Department of State
+    url: https://www.nsliforyouth.org/
+    used_for: rungs 50 and 60 (language study and life abroad for high school students)
+  - title: Paul D. Coverdell World Wise Schools Global Connections
+    publisher: Peace Corps
+    url: https://www.peacecorps.gov/educators/
+    used_for: rungs 10 to 25 (intercultural learning with returned volunteers; lessons for K to 12)
+  - title: National Geographic Education resource library
+    publisher: National Geographic Society
+    url: https://education.nationalgeographic.org/search/resources/
+    used_for: rungs 0 to 20 (maps, countries and regions for young learners)
+  - title: The Sustainable Development Goals
+    publisher: United Nations
+    url: https://sdgs.un.org/goals
+    used_for: rungs 15 and 25 (shared goals the world's governments agreed)
+license: CC-BY-4.0

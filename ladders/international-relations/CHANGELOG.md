@@ -1,0 +1,4 @@
+# Changelog — International Relations
+
+## 1.0.0 — 6 Dec 2026
+- First draft, fourteen rungs (0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100), with finer rungs 5, 15 and 25 for the early climb. 100 is anchored to master's practice in international affairs, diplomacy, and security and peace studies (APSIA member schools); 80 to entry into a professional diplomatic service or analyst role; 50 to AP Comparative Government and Politics with Model UN committee work; 30 to a first Model UN conference and the Citizenship in the World merit badge. Strictly neutral: no rung favours a country, party, alliance or side in a conflict, and security studies is analysis only. Carries `who_masters` with an authored basis (no catalog/field-traits.csv row yet). Draws its own icon. Drafted with AI; status draft until an international affairs educator and a practitioner review it. Added for ops/parallel-200 wave three batch 07.
