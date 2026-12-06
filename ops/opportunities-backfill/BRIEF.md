@@ -2,7 +2,7 @@
 
 Every field ladder gets an opportunities article at `/ladders/<id>/opportunities/`: what reaching rung 100 opens up. Leadership and Reading are done and are the pattern. This backfill writes the other field ladders in parallel batches, one pull request per batch, each independently reviewed.
 
-**Claims.** The ladder ids in `claims.csv` (column `batch`) are reserved for this backfill. The daily Opportunity Research run skips them. New field ladders that land after this list was made are added in a later wave.
+**Claims.** The ladder ids in `claims.csv` (column `batch`) are reserved for this backfill. The daily Opportunity Research run skips them. New field ladders that land after this list was made are added in a later wave; the batches named `w2-…` are the 60 that landed on 6 Dec 2026 after the first list.
 
 ## Read first
 
