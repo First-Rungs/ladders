@@ -1,0 +1,142 @@
+id: fisheries-and-aquaculture
+name: Fisheries and Aquaculture
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: fisheries-and-aquaculture
+summary: >
+  The science and practice of wild fisheries and fish farming: from knowing
+  that fish live and breathe in water and helping care for them, to testing
+  water, raising fish through a growing cycle, counting fish the way
+  biologists do, working safely on hatchery and survey crews, managing a
+  production unit, analysing survey data, leading a crew and running stock
+  assessment and production models at the level of a highly capable young
+  professional with a master's degree.
+why_it_matters: >
+  Fish and shellfish feed billions of people, and a large and growing share
+  of the seafood people eat now comes from farms. Keeping wild stocks healthy and farms clean
+  and humane takes people who can count what cannot be seen, read water and
+  fish, and weigh food, jobs and ecosystems fairly. Sensors, feeders and
+  models now do much routine work, so what counts is judging their output and
+  leading the people and decisions around it.
+who_masters:
+  summary: >
+    People who master this field tend to follow through on daily care and
+    long field seasons, stick with cold, wet and slow work, and think about
+    risk before they act. They usually measure carefully and keep asking why a
+    population or a farm behaves as it does. The rungs build each of these
+    habits, from feeding a classroom fish to defending a stock assessment.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Feeding at rung 5, keeping a care schedule through holidays at 25 and completing a full field season at 60 ask the learner to finish what fish and crews depend on.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: A growing cycle with losses at rung 25, a crew season at 40 and graduate research at 90 ask the learner to keep going when fish die, nets come up empty or models do not fit.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: The rung 35 Safety Gate, biosecurity at 40 and crew safety briefings at 80 build the habit of checking water, boats, chemicals and disease risk first.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Water tests at rung 15, measuring fish at 20, checked data at 40 and estimates with their uncertainty at 70 ask for exact, honest records.
+  - habit: Digging deeper
+    work_style: 1.D.1.c
+    how_it_grows: Counting methods at rung 30, an original study at 50 and stock assessment models at 80 to 100 ask the learner to find out why a population or farm behaves as it does.
+  basis:
+    method: authored
+scope: >
+  Fisheries science and management and aquaculture production: fish biology
+  and life cycles, water quality, fish health and biosecurity, fishing and
+  sampling gear, population counting and stock assessment, management tools
+  and the agencies and councils that use them, hatcheries, fish and shellfish
+  farms and recirculating and aquaponics systems, feed and growth, production
+  records and costs, commercial fishing as work, and the people who depend on
+  fisheries and farms. Rungs 0 to 35 are where most learners will be, so the
+  ladder has finer rungs at 5, 15, 25 and 35; rung 35 is a Safety Gate before
+  the learner helps at a hatchery, farm or survey crew without an adult beside
+  them (water, boats, cold water, nets, hooks and knives, hatchery chemicals).
+  Neighbouring ladders: Fishing and Angling and the Fishing and Fly Fishing
+  skill ladders (recreational angling, guiding and chartering; this ladder
+  uses angling only to meet fish and the rules); Marine Biology (ocean life
+  and marine research as a whole); Ecology and Wildlife Biology and
+  Conservation and Natural Resources (wildlife and habitat management on
+  land and in fresh water); Animal Science (farm animal science on land);
+  Aquarium Keeping (home and classroom tanks, which fits rung 15 here);
+  Seamanship and Boating (running boats and the Coast Guard licenses); Swimming
+  and Aquatics (swimming and water rescue); Food Science and Food Handling
+  (seafood processing and safety). Rescue skills, boat handling, fish drugs
+  and doses and electrofishing procedures are never taught here; each is
+  learned in a certifying course or from the employer's trained staff.
+  Fishing license and youth-labor rules differ by state; this ladder names no
+  ages and points to the agency that sets each rule.
+  Beyond 100 (a note, not a rung): the American Fisheries Society's Certified
+  Fisheries Professional after the qualifying years of experience; the AFS
+  Fish Health Section's certifications for fish pathologists and aquatic
+  animal health inspectors; leading a state hatchery system or a commercial
+  farm; serving on a fishery council's scientific committee; a doctorate and
+  a research career; a captain's license for a commercial fishing vessel.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - aquatics
+  feeds:
+  - fishing-and-angling
+  - marine-biology
+  - conservation-and-natural-resources
+  - animal-science
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Associate Fisheries Professional
+  issuer: American Fisheries Society
+  rung: 70
+  url: https://fisheries.org/membership/afs-certification/
+  note: A bachelor's degree with the required coursework and little or no experience. The Certified Fisheries Professional adds years of qualifying experience and professional development and sits beyond 100.
+sources:
+- title: AFS certification
+  publisher: American Fisheries Society
+  url: https://fisheries.org/membership/afs-certification/
+  used_for: Associate Fisheries Professional at rung 70 and the Certified Fisheries Professional beyond 100
+- title: Fisheries, Aquaculture, and Aquatic Sciences, MAq, MS and PhD
+  publisher: Auburn University Graduate School
+  url: https://bulletin.auburn.edu/thegraduateschool/graduatedegreesoffered/fisheriesandalliedaquaculturesmagmsphd_major
+  used_for: defining rungs 90 and 100 (thesis master's in aquaculture, fisheries biology and management)
+- title: Understanding Population Assessments
+  publisher: NOAA Fisheries
+  url: https://www.fisheries.noaa.gov/insight/understanding-population-assessments
+  used_for: stock assessment data and purpose (rungs 30, 60, 80 and 90)
+- title: Aquaculture
+  publisher: NOAA Fisheries
+  url: https://www.fisheries.noaa.gov/topic/aquaculture
+  used_for: marine aquaculture species and systems in the United States (rungs 10, 60 and 100)
+- title: Code of Conduct for Responsible Fisheries
+  publisher: Food and Agriculture Organization of the United Nations
+  url: https://www.fao.org/iuu-fishing/international-framework/code-of-conduct-for-responsible-fisheries/en
+  used_for: the outside standard named at rungs 60, 80 and 100
+- title: 'Your Future in Aquaculture: Testing the Waters'
+  publisher: University of Maine Cooperative Extension (4-H)
+  url: https://extension.umaine.edu/4h/stem-toolkits/your-future-in-aquaculture-testing-the-waters/
+  used_for: water quality and farm design activities for teen learners (rungs 15 to 50)
+- title: Growing Fish for an SAE
+  publisher: National FFA Organization
+  url: https://www.ffa.org/ffa-in-the-usa/growing-fish-for-an-sae/
+  used_for: a student fish-raising project with water monitoring (rung 25)
+- title: Safety Guidelines, Falls Overboard
+  publisher: CDC, National Institute for Occupational Safety and Health
+  url: https://cdc.gov/niosh/fishing/falls-overboard
+  used_for: life jackets, drills and cold water in commercial fishing (rungs 35 and 60)
+- title: Certification
+  publisher: American Fisheries Society, Fish Health Section
+  url: https://fhs.fisheries.org/?p=35896
+  used_for: fish health certifications beyond 100
+- title: Oceanography merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/oceanography/
+  used_for: placing an outside youth program near rung 30
+license: CC-BY-4.0
