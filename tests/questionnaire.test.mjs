@@ -180,9 +180,10 @@ test('reports: one page free, eleven pages unlocked', async () => {
   }
 });
 
-test('the twelve categories match the site', () => {
+test('the questionnaire lists exactly the site categories', () => {
   const fams = new Set(parseCsv(fs.readFileSync(path.join(root, 'catalog', 'catalog.csv'), 'utf8')).map((r) => r.family).filter(Boolean));
   for (const f of FAMILIES) assert.ok(fams.has(f), f);
+  for (const f of fams) assert.ok(FAMILIES.includes(f), `catalog family ${f} is missing from FAMILIES`);
 });
 
 test('career facts: every listed career has a row, zones 1 to 5, values in plain words', async () => {
