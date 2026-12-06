@@ -30,7 +30,7 @@ Careers come from [O*NET OnLine](https://www.onetonline.org/) by the U.S. Depart
 
 ## Privacy
 
-No names. The page asks for an age band, never a birth date. A parent may number children (Child 1, Child 2) to keep track; the numbers and answers stay in the browser on that device. If, and only if, the parent ticks the research box, the answers are sent without the child's number, with the age band and the month, and stored for research on how children's interests relate to fields. Full notice: [firstrungs.org/privacy](/privacy/).
+No names. The page asks for an age band, never a birth date. A parent may number children (Child 1, Child 2) to keep track; the numbers and answers stay in the browser on that device. Unless the parent unticks the research box (it starts ticked, ruled by Jordan 6 Dec 2026), the answers are sent without the child's number, with the age band and the month, and stored for research on how children's interests relate to fields. Full notice: [firstrungs.org/privacy](/privacy/).
 
 ## Reports
 

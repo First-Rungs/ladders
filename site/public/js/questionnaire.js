@@ -16,7 +16,7 @@ const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 const load = () => { try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.children) return s; } catch {} return { children: {} }; };
 const save = (s) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
 let state = load();
-const childOf = (n) => (state.children[n] ||= { age: null, answers: {}, families: [], research: false, done: false, unlocked: false, sent: false });
+const childOf = (n) => (state.children[n] ||= { age: null, answers: {}, families: [], research: true, done: false, unlocked: false, sent: false });
 
 const form = $('#qz');
 const results = $('#qresults');
@@ -37,7 +37,7 @@ function fill(n) {
   $$('input[name=family]', form).forEach((i) => { i.checked = c.families.includes(i.value); });
   if (c.age) { const a = $(`input[name=age][value="${c.age}"]`, form); if (a) a.checked = true; }
   for (const [id, v] of Object.entries(c.answers)) { const r = $(`input[name="${id}"][value="${v}"]`, form); if (r) r.checked = true; }
-  $('#q-research').checked = Boolean(c.research);
+  $('#q-research').checked = c.research !== false; // on by default (ruled by Jordan, 6 Dec 2026)
 }
 
 function readInto(n) {

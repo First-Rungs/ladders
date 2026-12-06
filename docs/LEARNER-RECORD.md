@@ -15,7 +15,7 @@ This document defines:
 - **Parent checks** (`parent-attested`): a parent confirms can-dos up to the parent ceiling (section 3).
 - **The learner record**: the family's own file for one learner, holding parent checks, mentor check records, the requests that produced them, the mentors the family trusts and the cards it has shared. It is the data object everything else attaches to, and the way other apps read and write a family's data (section 6).
 
-First Rungs still holds no data about children. Learner records live on the family's devices and travel only as files the parent chooses to send.
+First Rungs still holds nothing that identifies a child. Learner records live on the family's devices and travel only as files the parent chooses to send.
 
 ## 2. Principles
 
