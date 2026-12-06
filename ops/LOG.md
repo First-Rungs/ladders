@@ -1,6 +1,7 @@
 # Operations log (newest first)
 
 ## Sun 6 Dec 2026, 3:49 AM Mountain — Jordan's rulings (branch coordinator/rulings-6dec-0349)
+- needs review: #730, #115, #741, #525 (Job 11 had no Agent tool for a separate Independent Review, so it opened or refreshed them and did not merge; the next run that can start a review subagent reviews and lands them).
 - **Where 100 sits for Medicine, Veterinary Medicine and Dentistry: A.** 100 is the graduating doctor (a graduating medical student ready for residency, a graduating veterinarian, a graduating dentist); entry to the doctoral school sits at 70; the full license sits past 100. Written into the licensed-fields rule in ops/PACKET.md as the one exception; the three scope notes now say so (Medicine, Veterinary Medicine and Dentistry 1.0.1, no change to rungs or can-dos).
 - **Reference ladder rung pages: B,** the light rung page, as live. Recorded in ops/PACKET.md.
 - **Reading vs Literature: A.** A minor version of Reading trims its scope to reading for meaning, reading widely and the first steps of literary study, and its rungs 70 to 100 name Literature as the fuller ladder for advanced literary study; every rung, can-do ID and credential placement stays (separate PR).
