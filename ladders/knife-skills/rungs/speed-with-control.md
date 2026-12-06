@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: knife-skills-5-hands-1
   why: The dish uses the chef's knife. The Chef's Knife Gate (rung 3) still applies, and the learner works at the pace that keeps the cuts even.
+  tier: gate
 - can_do: knife-skills-5-hands-2
   why: Speed is where cuts happen. The learner adds speed only once the cuts are even at a slow pace, and slows down again on a new food or a new cut.
+  tier: gate
 - can_do: knife-skills-5-heart-1
   why: A beginner is learning from the learner, not from an adult. The beginner's parent or a qualified adult is in the kitchen, and the beginner uses only the first-cuts tools and foods of rung 1.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

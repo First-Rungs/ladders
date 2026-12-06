@@ -37,8 +37,10 @@ next: []
 safety:
 - can_do: rowing-4-hands-1
   why: 'Safety Gate: learn-to-row work on the water happens only through a club or program with a coach in a launch and a written safety plan, after the club''s swim test (which US Rowing''s safety guidelines ask a lifeguard to run), in a life jacket or the flotation the plan requires, in calm conditions and never alone. Any capsize, flip or swim drill the club runs happens only with a coach or instructor in a safety launch, warm calm water and a lifeguard or rescuer ready. No swim test standard and no drill is taught in this standard. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.'
+  tier: gate
 - can_do: rowing-4-hands-2
   why: Throws are practised from a dock or shore with the instructor or coach in charge; nobody goes into the water to fetch the line, and anyone on the receiving end in the water is in a fastened life jacket inside the course's guarded drill. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.
+  tier: gate
 credentials:
 - credential: Rowing merit badge
   issuer: Scouting America

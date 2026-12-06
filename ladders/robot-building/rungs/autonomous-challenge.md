@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: robot-building-4-heart-1
   why: Robot arms, gears and drivetrains pinch and can move without warning. The learner never reaches into a robot that is switched on, and a mentor confirms they disable robots reliably before they work without one (the Robotics rung 35 pattern).
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

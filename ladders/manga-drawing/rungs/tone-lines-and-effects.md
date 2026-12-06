@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: manga-drawing-3-hands-2
   why: Printed tone sheets cut with a craft knife follow the Drawing and Painting rung 25 Safety Gate (a mentor shows safe cutting on a mat and watches several sessions). Hand-drawn tone, scissors and digital tone need no gate.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

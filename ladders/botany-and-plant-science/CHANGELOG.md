@@ -1,5 +1,9 @@
 # Changelog — Botany and Plant Science
 
+## 1.0.1 (6 Dec 2026)
+
+- Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Botany and Plant Science field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 (where most learners are) and 35 (a Safety Gate for plant lab, greenhouse and field work, following the Biology rung 35 pattern). 72 can-dos. 100 is a highly capable plant biologist at research master's depth who designs, runs and defends original plant research. Status draft until a working botanist and an experienced science educator review it.

@@ -28,9 +28,7 @@ prerequisites:
 - ladder: ground-school
   rung: planning-a-flight
 next: []
-safety:
-- can_do: ground-school-4-hands-1
-  why: The FAA knowledge test itself needs an instructor's endorsement or a completed home-study course and is taken only at an FAA-approved testing center, under the FAA's eligibility rules. Flight training after it happens only with a certificated flight instructor.
+safety: []
 credentials:
 - credential: Private Pilot Airplane (PAR) airman knowledge test, passed
   issuer: Federal Aviation Administration

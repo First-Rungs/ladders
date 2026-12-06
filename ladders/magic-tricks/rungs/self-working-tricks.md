@@ -31,6 +31,7 @@ next:
 safety:
   - can_do: magic-tricks-1-hands-2
     why: Coins, rubber bands, beads and other small props are choking hazards; they are counted out and put away after practice and kept away from younger children.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

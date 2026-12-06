@@ -149,7 +149,7 @@
     var rungs = (feedLadder && feedLadder.rungs) || [];
     var field = feedLadder && feedLadder.ladder && feedLadder.ladder.size === 'field';
     return rungs.map(function (r, i) {
-      return { key: String(r.key), title: r.title, number: field ? r.rung : i + 1, ids: (r.can_dos || []).map(function (c) { return c.id; }), gated: (r.safety || []).map(function (s) { return s.can_do; }) };
+      return { key: String(r.key), title: r.title, number: field ? r.rung : i + 1, ids: (r.can_dos || []).map(function (c) { return c.id; }), gated: (r.safety || []).filter(function (s) { return (s.tier || 'gate') === 'gate'; }).map(function (s) { return s.can_do; }) };
     });
   }
   // summary: one card.ladders entry; records: [{ record, sig }]; feedLadder: ladders/<id>.json or null.
@@ -218,7 +218,7 @@
       .replace('<svg', '<svg aria-hidden="true" focusable="false"');
   }
   // Zones on every 0 to 100 field track, as on the site: explore 0 to 50, commit 50 to 80, master 90 to 100.
-  var zoneOf = function (n) { n = Number(n); return n >= 90 ? 'Master' : n >= 50 ? 'Commit' : 'Explore'; };
+  var zoneOf = function (n) { n = Number(n); return n >= 90 ? 'Master' : n >= 50 ? 'Commit' : 'Foundations'; };
   function rungLine(view) {
     var r = view.calc.reached, field = view.size === 'field';
     if (!view.feed) return view.summary.rung_reached ? 'Rung ' + esc(view.summary.rung_reached) : 'No rung fully checked yet';

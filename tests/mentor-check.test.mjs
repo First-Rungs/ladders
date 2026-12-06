@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import YAML from 'yaml';
 import { fileURLToPath } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
@@ -121,8 +122,9 @@ const gatedOn = (ladderId) => {
   const dir = path.join(ROOT, 'ladders', ladderId, 'rungs');
   const ids = new Set();
   for (const f of fs.readdirSync(dir)) {
-    const fm = fs.readFileSync(path.join(dir, f), 'utf8').split(/^---$/m)[1] || '';
-    for (const m of fm.matchAll(/^\s*-?\s*can_do:\s*['"]?([a-z0-9-]+)/gm)) ids.add(m[1]);
+    const fm = YAML.parse(fs.readFileSync(path.join(dir, f), 'utf8').split(/^---$/m)[1] || '') || {};
+    // Only Safety Gates (tier "gate", or no tier) are gated; parent notes are not.
+    for (const s of fm.safety || []) if ((s.tier || 'gate') === 'gate') ids.add(s.can_do);
   }
   return ids;
 };

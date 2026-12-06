@@ -29,8 +29,10 @@ next: [{ladder: home-recording, rung: multitrack-and-overdubs}]
 safety:
   - can_do: home-recording-3-hands-1
     why: "Mains-powered gear can shock or start a fire. An adult checks cords, plugs, power adapters and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and never chains power strips together. Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance)."
+    tier: gate
   - can_do: home-recording-3-heart-1
     why: "Mains-powered gear can shock or start a fire. An adult checks cords, plugs, power adapters and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and never chains power strips together."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: course

@@ -35,6 +35,7 @@ next:
 safety:
 - can_do: wood-carving-1-hands-2
   why: No carving knife is used at this rung. Rasps and files are used with a handle fitted, the work held in a clamp or vise rather than in the hand, and both hands on the tool. Sanding dust is kept down by sanding outdoors or over a damp cloth, and a dust mask is worn for long sanding.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

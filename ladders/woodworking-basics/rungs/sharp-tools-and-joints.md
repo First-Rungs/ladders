@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: woodworking-basics-4-hands-2
   why: Sharp chisels and plane irons cause deep cuts. Both hands stay behind the edge and the work is clamped; an adult watches sharpening and paring until a mentor signs off.
+  tier: gate
 - can_do: woodworking-basics-4-hands-3
   why: Chisel work for joints is done with the work clamped and the chisel pushed away from the body, never toward the holding hand. An adult watches the first joints.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

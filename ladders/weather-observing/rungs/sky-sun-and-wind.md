@@ -28,11 +28,7 @@ prerequisites: []
 next:
 - ladder: weather-observing
   rung: instruments-and-a-weather-record
-safety:
-- can_do: weather-observing-1-hands-1
-  why: While a minor, the learner reads instruments outdoors only with an adult's agreement and never while thunder can be heard or a warning is in effect for their location. Instruments are never mounted on a roof, a ladder or a tall mast by the learner; an adult places any mast well away from power lines.
-- can_do: weather-observing-1-heart-1
-  why: Lightning can strike well away from the storm, and no place outdoors is safe while thunder can be heard. The learner goes indoors to a building with plumbing and wiring, or a hard-topped car, as soon as thunder is heard, and waits until no thunder has been heard for a full half hour before going back out.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

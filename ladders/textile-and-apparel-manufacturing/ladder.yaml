@@ -45,6 +45,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [51-6021.00, 51-6031.00, 51-6061.00, 51-6062.00, 51-6063.00, 51-6064.00, 51-6091.00]
+workforce_entry:
+  rung: 50
+  roles: ["sewing machine operator"]
+  basis:
+    method: job-data
+    note: "Rung 50 is where the learner can set up and run industrial lockstitch and overlock machines to a written standard, the core skill of a new sewing machine operator, a role employers fill with little formal education and on-the-job training. Working as a textile technologist or shift supervisor is rung 70."
+    sources:
+      - title: "51-6031.00 - Sewing Machine Operators"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/51-6031.00
 scope: >
   How fiber becomes yarn, fabric and finished goods at production scale:
   natural and manufactured fibers and fiber extrusion; spinning, winding and

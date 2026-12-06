@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: wrestling-1-hands-1
     why: "Practices at this rung are run by the coach. A parent or guardian signs the club's or school's forms (school teams also ask for a sports physical), tells the coach about any health condition and stays nearby for the first practices. A learner with a suspicious rash or sore stays off the mat until a doctor clears them, as school and governing-body rules require, because skin infections spread on shared mats."
+    tier: note
   - can_do: wrestling-1-hands-2
     why: "Rolls and bridges are led by the coach on proper mats. Bridges rest on the shoulders and feet and are never pushed onto the top of the head."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

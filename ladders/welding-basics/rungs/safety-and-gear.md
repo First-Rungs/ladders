@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: welding-basics-2-hands-1
     why: "Dressing out is practice for later rungs. The learner does no welding, cutting or grinding at this rung."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

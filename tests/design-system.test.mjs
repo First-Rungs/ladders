@@ -83,3 +83,55 @@ test('design rules are rendered and the CSS keeps them', () => {
   assert.deepEqual(ownRings, [], 'components do not draw their own focus outline');
   assert.ok(!sheets.some((c) => /\.kid[\w-]*/.test(c)), 'no "kid" class names');
 });
+
+// Tap targets (brand/DESIGN-RULES.md): small controls get an invisible 44px hit area.
+test('small controls carry the 44px hit area', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  const m = css.match(/([^{}]+)\{content:"";position:absolute;left:50%;top:50%;width:max\(100%,var\(--size-touch\)\);height:max\(100%,var\(--size-touch\)\)/);
+  assert.ok(m, 'hit-area rule present');
+  assert.match(css, /\.track li a::before\{[^}]*height:max\(100%,var\(--size-touch\)\)/, 'rung-track dots get a 44px-tall hit area');
+  for (const sel of ['nav.top a', '.crumbs a', 'a.kchip', '.sortbtn', '.cid']) assert.ok(m[1].split(',').map((x) => x.trim()).includes(`${sel}::before`), `${sel} has a hit area`);
+});
+
+// Fields (brand/DESIGN-RULES.md): the search box is the standard field plus the primary button.
+test('the search box uses the standard field and button', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  const own = [...css.matchAll(/\.sbox input\{([^}]*)\}/g)].map((m) => m[1]).join(';');
+  assert.ok(!/border|radius|padding|font-size/.test(own), '.sbox input has no border, corner, padding or type size of its own');
+  assert.match(css, /input\[type=search\][^{]*\{[^}]*min-height:var\(--size-touch\)/);
+  assert.match(css, /\.sbox button\{[^}]*var\(--button-primary-bg\)[^}]*var\(--button-radius\)/);
+});
+
+// Buttons (brand/DESIGN-RULES.md): one button in two sizes and two styles; the variants use the button tokens.
+test('every button is the one button', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  const app = fs.readFileSync(path.join(ROOT, 'site', 'app.css'), 'utf8');
+  const rule = (sel) => (css.match(new RegExp(`(?:^|[}\\n])${sel.replace(/[.*]/g, (c) => `\\${c}`)}\\{([^}]*)\\}`)) || [])[1] || '';
+  assert.match(rule('.btn'), /min-height:var\(--size-touch\)/);
+  assert.ok(rule('.btn.sm') && !/\.btn\.sm\{/.test(app), '.btn.sm lives in site/styles.css');
+  for (const sel of ['button.send', '.showall']) {
+    const r = rule(sel);
+    assert.match(r, /border-radius:var\(--button-radius\)/, `${sel} uses the button radius`);
+    assert.match(r, /border:var\(--border-thick\) solid var\(--button-/, `${sel} uses the button border`);
+    assert.match(r, /min-height:var\(--size-touch\)/, `${sel} is 44px tall`);
+  }
+});
+
+// Cards (brand/DESIGN-RULES.md): every card uses the card or field-card radius.
+test('cards use one of the two card radii', () => {
+  const sheets = ['styles.css', 'climb-card.css', 'app.css'].map((f) => fs.readFileSync(path.join(ROOT, 'site', f), 'utf8')).join('\n');
+  for (const sel of ['.card', '.rv-rung', '.fam', '.made li', '.path', '.pcard', '.rungdemo', '.founder', '.askcta', '.invitecard', '.choice', '.fcard', '.rd-track', '.lt']) {
+    const m = sheets.match(new RegExp(`(?:^|[}\\n])${sel.replace(/[.]/g, '\\.')}\\{([^}]*)\\}`));
+    assert.ok(m, `${sel} rule found`);
+    assert.match(m[1], /border-radius:var\(--(card|field-card)-radius\)/, `${sel} uses a card radius`);
+  }
+});
+
+// Text width (brand/DESIGN-RULES.md): one measure; every max-width is a layout width or a grid size.
+test('text widths use the one measure', () => {
+  const sheets = ['styles.css', 'climb-card.css', 'app.css', 'design-system.css'].map((f) => fs.readFileSync(path.join(ROOT, 'site', f), 'utf8')).join('\n');
+  const widths = [...sheets.matchAll(/max-width:var\((--[a-z0-9-]+)\)/g)].map((m) => m[1]);
+  assert.ok(widths.includes('--layout-measure'));
+  for (const w of widths) assert.match(w, /^--(layout-(container|content|measure)|size-grid-[a-z]+|size-chart)$/, `${w} is a layout width`);
+  assert.doesNotMatch(sheets, /max-width:(?!\s*(?:none|100%|var\(|token\())/, 'no literal max-width');
+});

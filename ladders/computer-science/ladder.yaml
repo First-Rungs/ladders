@@ -34,6 +34,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [15-1221.00, 15-1252.00, 15-1211.00, 15-1243.00, 15-2051.00, 25-1021.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior software engineer", "software developer"]
+  basis:
+    method: job-data
+    note: "Rung 70 is the breadth of a bachelor's degree in computer science with a team-built system, and a bachelor's degree is what most employers ask of a new software developer. Working at the edge of one area of computing is rung 80."
+    sources:
+      - title: "Software Developers (15-1252.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/15-1252.00
 scope: 'Computational thinking, algorithms and their efficiency, data structures, data representation, programming as a way to express computation, discrete mathematics and proof for computing, computer systems and networks, the theory of computation, and the impact of computing on people. Building and shipping software for users belongs to Software Development; security work to Cybersecurity; machine learning systems to Artificial Intelligence; analysis of data to Data Science. Skill ladders that count toward rungs here: Block Coding, Python Basics, Codes and Ciphers, App Making and Competitive Programming.'
 rungs:
 - 0

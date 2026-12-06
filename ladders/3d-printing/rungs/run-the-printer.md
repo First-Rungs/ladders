@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: 3d-printing-3-hands-1
   why: 'Safety Gate. First rung where the learner runs the printer: only after the space''s own induction and after a supervisor has watched the learner run it several times, with a supervisor present every time while the learner is a minor.'
+  tier: gate
 - can_do: 3d-printing-3-hands-2
   why: Clogs are cleared only with the printer turned off and the nozzle left to cool, as NIOSH advises; nothing is reached into while the printer runs.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: course

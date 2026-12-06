@@ -37,18 +37,12 @@ next:
 - ladder: biology
   rung: 40
 safety:
-- can_do: lab-safety-and-technique-5-head-1
-  why: Lab chemicals, stains, alcohols and disinfectants included, irritate, burn or poison. A qualified science teacher or lab supervisor chooses which chemicals the learner uses and keeps the rest locked away.
-- can_do: lab-safety-and-technique-5-head-2
-  why: Learners never work at biosafety level 3 or 4. Level 1 work happens in a lab under a trained supervisor; level 2 work only in a level 2 lab with a qualified scientist and committee approval. No culturing at home, and a dish of unknown microbes is never opened except for disposal under supervision.
-- can_do: lab-safety-and-technique-5-hands-1
-  why: Safety Gate. A qualified science teacher or lab supervisor walks the learner through the lab's safety equipment and confirms they know when each is used before any lab chemicals are handled.
 - can_do: lab-safety-and-technique-5-hands-2
   why: Safety Gate. Goggles stay on for the whole session. A qualified science teacher watches the learner set up, handle glassware, heat and chemicals, and clean up over several sessions and signs off before the learner works at the bench without close watching; a qualified adult stays in the room for all lab work while the learner is a minor.
+  tier: gate
 - can_do: lab-safety-and-technique-5-hands-3
   why: Scalpels, needles and broken glass cut. A qualified adult shows the learner how to use and dispose of each one and watches until they sign off.
-- can_do: lab-safety-and-technique-5-heart-1
-  why: Unassigned experiments and chemicals or cultures taken out of the lab fall outside every safety check the teacher has set up. No lab chemicals or cultures are used at home at any rung while a minor.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: technical-sketching-4-hands-1
   why: Interviews or observation of people outside the family are arranged with a parent's permission, with a known adult present, and never through private online messages with strangers.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

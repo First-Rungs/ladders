@@ -26,11 +26,7 @@ can_dos:
     mentor_check: Ask the adult in charge how the learner behaved with a rude customer and whether they reported it.
 prerequisites: [{ladder: customer-service, rung: answers-and-knows-when-to-ask}]
 next: [{ladder: customer-service, rung: serves-every-customer}]
-safety:
-  - can_do: customer-service-3-hands-1
-    why: 'The learner settles only what the adult''s rule allows and never handles money for a refund alone; an adult counts and hands back any cash.'
-  - can_do: customer-service-3-hands-2
-    why: 'The learner never handles a conflict alone. With a shouting, threatening or aggressive customer, the learner stops, steps away and gets the adult in charge; the learner never blocks, follows, argues with or physically stops anyone, including someone taking goods without paying.'
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

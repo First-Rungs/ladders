@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: map-and-compass-4-hands-1
   why: Off-trail navigation at this rung is always done with a qualified adult on the route, never alone, with the route and return time left with someone at home. Fog and dark come at the next rung.
+  tier: gate
 - can_do: map-and-compass-4-hands-3
   why: Advanced courses are run inside the event's boundaries with a whistle, and the learner checks in at the finish by the time limit even if they have not finished. While at this rung, a buddy or an adult is on the course with them.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

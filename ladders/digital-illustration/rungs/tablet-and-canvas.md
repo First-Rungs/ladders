@@ -31,6 +31,7 @@ next:
 safety:
 - can_do: digital-illustration-1-hands-1
   why: Posture and screen breaks. A parent or mentor helps the learner set up a seat, screen and tablet so the wrists stay straight, the shoulders relaxed and the screen at or a little below eye level, and the learner stands, stretches and looks away from the screen every so often, following the neutral-posture advice in OSHA's computer workstation guidance. Family limits on screen time come first.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

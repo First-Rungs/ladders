@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: pet-sitting-5-hands-2
     why: "Every visit follows the Animal Training and Care rung 35 Safety Gate and the agreement a parent signed. Paid pet sitting while a minor has a parent or guardian involved in each arrangement and a known adult the learner can call. A new kind of animal, a second dog at once or a dog that has bitten is a new job that goes back to the parent and a mentor first."
+    tier: gate
   - can_do: pet-sitting-5-heart-2
     why: "Owners' details and travel dates tell others when a home is empty. They are never posted, shared in group chats or put into online tools. Photos of a pet go only to its owner, through a channel the parent approves, and never show the house, the street or the owner's family. The record holds nothing about the owners' children. Any online listing of the service follows the platform's own rules on who may sign up and is made through a parent-managed account."
-  - can_do: pet-sitting-5-hands-1
-    why: "Paid work by a minor follows federal and state rules; the U.S. Department of Labor's YouthRules site is where families check them."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

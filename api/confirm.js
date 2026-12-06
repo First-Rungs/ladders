@@ -16,7 +16,7 @@ export default async function handler(req, res) {
   if (req.method === 'GET') {
     const t = str(queryOf(req).t);
     if (!verifyToken(t, 'c')) return sendPage(res, 400, 'Link not valid', EXPIRED);
-    return sendPage(res, 200, 'Confirm your contribution', `<p>Confirm that you sent this contribution, so that it counts toward your name. It counts once a maintainer accepts it.</p>
+    return sendPage(res, 200, 'Confirm your contribution', `<p>Confirm that you sent this contribution, so that it counts toward your name. It counts once a Ladder Maintainer accepts it.</p>
 <form method="post" action="/api/confirm/"><input type="hidden" name="t" value="${esc(t)}">
 <label><input type="checkbox" name="adult" value="yes" required> I sent this contribution, and I am 18 or older.</label>
 <button type="submit">Confirm</button></form>
@@ -44,7 +44,7 @@ export default async function handler(req, res) {
   const manage = r.already ? '/api/manage/' : manageUrl(signToken({ p: 'm', u: r.person.id, x: Date.now() + MANAGE_MINUTES * 60000 }));
   const what = KIND_WORDS[r.contribution.kind] || 'Contribution';
   const credited = r.person.credit && r.person.name
-    ? `It will be credited to <b>${esc(r.person.name)}</b> once a maintainer accepts it.`
+    ? `It will be credited to <b>${esc(r.person.name)}</b> once a Ladder Maintainer accepts it.`
     : 'You chose not to be named, so it will count only in the totals.';
   return sendPage(res, 200, r.already ? 'Already confirmed' : 'Thank you', `<p>${esc(what)}${r.contribution.issue ? ` (issue ${r.contribution.issue})` : ''} is confirmed as yours. ${credited}</p>
 <p><a href="${esc(manage)}">Change how you are credited, or delete your details</a>${r.already ? '' : ' (this link works for one hour)'}.</p>`);

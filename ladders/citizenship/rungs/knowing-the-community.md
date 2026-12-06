@@ -27,8 +27,10 @@ next:
 safety:
   - can_do: citizenship-1-hands-1
     why: Visits to public buildings happen with a parent, teacher or youth leader. The learner's map stays private to the family or group; it is not posted online with their home marked on it.
+    tier: note
   - can_do: citizenship-1-heart-1
     why: Clean-ups happen with an adult who chooses the spot; the learner wears gloves and leaves sharp objects, needles or broken glass for the adult.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

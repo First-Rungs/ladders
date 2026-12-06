@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: watercolor-2-hands-1
   why: Choosing paints. Below Drawing and Painting rung 25, the learner mixes only AP-sealed student paints. Artist-grade watercolor sets often include cadmium reds, oranges and yellows and cobalt blues, violets and greens, which carry health warnings; an adult chooses the set and keeps these colors back until the learner has passed the Drawing and Painting rung 25 Safety Gate.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

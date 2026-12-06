@@ -31,8 +31,10 @@ next: []
 safety:
 - can_do: inventing-4-hands-1
   why: Craft knives, hot glue guns and hand saws are used only after a mentor has shown the learner and watched several uses, with work clamped, cuts away from the body and eye protection when sawing.
+  tier: gate
 - can_do: inventing-4-hands-2
   why: User tests with people outside the family are arranged with a parent's permission, with a known adult present, and never through private online messages with strangers.
+  tier: note
 credentials:
 - credential: Inventing merit badge
   issuer: Scouting America

@@ -35,12 +35,9 @@ next:
 - ladder: cosplay
   rung: foam-props-and-wigs
 safety:
-- can_do: cosplay-3-hands-2
-  why: 'Needles, pins and scissors follow the Needle and Button rung of Sewing Basics: pins go in a pincushion, never in the mouth; scissors are passed closed, handles first.'
-- can_do: cosplay-3-hands-1
-  why: Fabric paints and markers carry the AP seal of the Art and Creative Materials Institute. Heat-setting with an iron is done by an adult until the learner has passed the Sewing Basics machine and iron gate.
 - can_do: cosplay-3-heart-1
   why: 'Safety Gate, the same one as the Machine Basics rung of Sewing Basics and rung 20 of Fashion Design: a parent or mentor watches the learner sew at the machine and press with a hot iron before they use either alone. The machine is switched off before hands go near the needle or bobbin, and fingers stay beside the presser foot, never in front of the needle. Rotary cutters, steamers and fitting a costume on another person follow the Fashion Design rung 25 Safety Gate and are not needed on this ladder: the learner fits their own costume, or a parent helps.'
+  tier: gate
 credentials:
 - credential: 4-H Sewing project, beginner level
   issuer: 4-H (Wisconsin 4-H example)
