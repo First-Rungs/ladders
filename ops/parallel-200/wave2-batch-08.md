@@ -27,7 +27,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 15. [x] `floor-plan-drawing` Floor Plan Drawing (skill, authored; Arts; counts toward: architecture (this batch), cad-and-drafting (this batch)) · merged: [#395](https://github.com/First-Rungs/ladders/pull/395) · review: PASS WITH FIXES
 16. [x] `architectural-models` Architectural Models (skill, authored; Arts; counts toward: architecture (this batch); **likely Safety Gate:** hobby knives) · merged: [#405](https://github.com/First-Rungs/ladders/pull/405) · review: PASS WITH FIXES
 17. [x] `room-design` Room Design (skill, authored; Arts; counts toward: architecture (this batch)) · merged: [#413](https://github.com/First-Rungs/ladders/pull/413) · review: PASS WITH FIXES
-18. [ ] `project-management` Project Management (field, authored; Business & money; parent of: planning-an-event, time-management)
+18. [x] `project-management` Project Management (field, authored; Business & money; parent of: planning-an-event, time-management) · merged: [#428](https://github.com/First-Rungs/ladders/pull/428) · review: PASS WITH FIXES
 19. [ ] `planning-an-event` Planning an Event (skill, authored; Business & money; counts toward: project-management (this batch))
 20. [ ] `time-management` Time Management (skill, authored; Business & money; counts toward: project-management (this batch))
 
@@ -54,6 +54,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `floor-plan-drawing`: architecture and cad-and-drafting could list floor-plan-drawing in related ladders.
 - `architectural-models`: architecture could list architectural-models; ICON-MAP row architectural-models,architecture; model-building could list it in related ladders.
 - `room-design`: Room Design: add to Interior Design feeds and reconsider counts_toward when that field is drafted; confirm Painting a Room back-link when it merges.
+- `project-management`: Project Management: own icon (ICON-MAP row; borrows planning-a-service-project); feeds construction-management not yet a ladder.
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
@@ -73,3 +74,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `floor-plan-drawing`: [#395](https://github.com/First-Rungs/ladders/pull/395), review PASS WITH FIXES, 4 web fetches.
 - `architectural-models`: [#405](https://github.com/First-Rungs/ladders/pull/405), review PASS WITH FIXES, 3 web fetches.
 - `room-design`: [#413](https://github.com/First-Rungs/ladders/pull/413), review PASS WITH FIXES, 4 web fetches.
+- `project-management`: [#428](https://github.com/First-Rungs/ladders/pull/428), review PASS WITH FIXES, 5 web fetches.

@@ -1,0 +1,127 @@
+id: cheerleading
+name: Cheerleading
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: cheerleading
+summary: >
+  Cheer as a sport and as a school role: leading crowds, motions, jumps,
+  stunts, pyramids, tumbling and dance, from a first class to competing at
+  national-team, top all star or leading college level and coaching and
+  choreographing safely.
+why_it_matters: >
+  Cheer teaches young people to trust a group with their safety, to speak
+  up, to lead a crowd and to train hard in a sport where every athlete
+  matters. Judging when a stunt group is ready, keeping a team safe and
+  leading a crowd stay human work.
+scope: >
+  School and game-day cheer, youth recreation cheer, all star (club) cheer,
+  college spirit squads and national-team cheer, with competition, coaching,
+  choreography and safety paths. First Rungs never teaches stunts or
+  tumbling; every lift, stunt, pyramid, toss and tumbling pass is learned
+  from and checked by a coach trained in cheer safety, on proper mats, with
+  spotters, and only at the levels the governing rules allow. Rule and level
+  names are labels from the bodies that write them, used only as examples:
+  the NFHS and USA Cheer rule book for school cheer, the U.S. All Star
+  Federation (USASF) tiers and levels for all star cheer, USA Cheer for
+  school, college and the US National Team, and the International Cheer
+  Union (ICU) for international competition. At rungs 10 to 30 each rung
+  holds a stunting strand and a jumps-and-motions strand plus shared
+  can-dos, so that the Cheer Stunting and Cheer Jumps and Motions skill
+  ladders can each fully meet those rungs through one strand. The finer rung
+  25 holds the Safety Gate for extended stunts and pyramids; basket tosses
+  and inversions are tied to the governing rules at rung 40. Tumbling
+  technique belongs to Gymnastics and the Tumbling skill ladder; dance
+  styles to Dance; coaching as a career across sports to a Coaching ladder.
+  Officiating sits beside the coaching path: state-association rules
+  interpreters and all star judges are placed about 70 to 90, pending an
+  expert's view. No rung sets a weight or body-shape target. Rung 100 is a
+  highly capable athlete at the start of a working life: a national-team
+  (Premier) athlete, a top-placing athlete in the highest all star division
+  or a leading college athlete, who can also lead, choreograph and coach a
+  team safely. Beyond 100 (a note, not a rung): world titles, head coaching
+  of national teams and senior judging and rules roles.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [gymnastics, dance, fitness-and-strength]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: CPR classes
+    issuer: American Red Cross
+    rung: 50
+    url: https://www.redcross.org/take-a-class/cpr
+    note: About this rung, when the learner first helps run practice. Other recognized CPR providers count equally. Proposal until a maintainer confirms.
+  - credential: Cheer and Dance Safety Certification
+    issuer: NFHS and USA Cheer
+    rung: 60
+    url: https://nfhslearn.com/courses/cheer-and-dance-safety-certification
+    note: About this rung. A course for coaches on safety programs, readiness and progressions for tumbling, stunts and pyramids; many state associations, districts and schools require USA Cheer safety training of school coaches. Proposal until a maintainer confirms.
+  - credential: Risk Management course
+    issuer: USA Cheer
+    rung: 60
+    url: https://usacheer.org/safety/safety-training
+    note: About this rung; an equal alternative to the NFHS course. Proposal until a maintainer confirms.
+  - credential: School cheer rules course (comprehensive)
+    issuer: USA Cheer, based on the NFHS spirit rules
+    rung: 60
+    url: https://usacheer.org/safety/high-school-nfhs-rules
+    note: About this rung; completion is valid for one season. Proposal until a maintainer confirms.
+  - credential: Coach Credential (building and tumbling levels)
+    issuer: U.S. All Star Federation
+    rung: 70
+    url: https://www.usasf.net/coach-credentialing
+    note: About this rung, for all star coaching. Coaches test building and tumbling level by level, up to the level they coach, and renew by retesting; USASF requires it of cheer coaches at its world championship event. Proposal until a maintainer confirms.
+  - credential: US National Team selection
+    issuer: USA Cheer
+    rung: 90
+    url: https://usacheer.org/us-national-team-events
+    note: About rungs 90 to 100. Premier teams compete at the International Cheer Union's world championships; Junior and Youth teams sit lower. Proposal until a maintainer confirms.
+sources:
+  - title: High school cheer (programs, rules and safety)
+    publisher: USA Cheer
+    url: https://usacheer.org/high-school-cheer
+    used_for: rungs 0 to 30 (school and game-day role, crowd leading, the shared NFHS and USA Cheer rule book, state-association oversight)
+  - title: Safety training
+    publisher: USA Cheer
+    url: https://usacheer.org/safety/safety-training
+    used_for: coach safety training and credentials at 25 and 60 to 70; concussion and athlete-protection resources
+  - title: School cheer rules courses (NFHS spirit rules)
+    publisher: USA Cheer
+    url: https://usacheer.org/safety/high-school-nfhs-rules
+    used_for: rules course credential at 60; rule book at 20, 40 and 50
+  - title: Cheer and Dance Safety Certification
+    publisher: National Federation of State High School Associations (NFHS) with USA Cheer
+    url: https://nfhslearn.com/courses/cheer-and-dance-safety-certification
+    used_for: Safety Gate at 25; coach duties at 60
+  - title: Cheer age grid (tiers, levels and divisions)
+    publisher: U.S. All Star Federation
+    url: https://www.usasf.net/files/USASF_Cheer_Age_Grid_25-26.pdf
+    used_for: all star level labels at 30 to 70 (Novice and Prep tiers, Elite Levels 1 to 6, international Level 7)
+  - title: Coach Credentialing
+    publisher: U.S. All Star Federation
+    url: https://www.usasf.net/coach-credentialing
+    used_for: all star coach credential at 70 and in the Safety Gate at 25
+  - title: US National Team events
+    publisher: USA Cheer
+    url: https://usacheer.org/us-national-team-events
+    used_for: defining rungs 80 to 100 (national team categories and selection)
+  - title: World cheerleading championships report
+    publisher: International Cheer Union
+    url: https://cheerunion.org/icu-2026-junior-world-world-cheerleading-championships/
+    used_for: ICU as the world governing body; premier divisions at 90 and 100
+  - title: Safety protections for cheerleaders
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://healthychildren.org/English/news/Pages/safety-protections-for-cheerleaders-AAP-updates-policy-recommendations.aspx
+    used_for: Safety Gate at 25 and tosses at 40 (certified coaches, surfaces for basket tosses, spotters, concussion awareness, yearly physicals)
+  - title: Cheerleading safety handout
+    publisher: National Athletic Trainers' Association
+    url: https://www.nata.org/sites/default/files/cheerleading-safety-handout.pdf
+    used_for: safety entries (coach certification, spotters, surfaces, ground-first progressions, access to medical care)
+license: CC-BY-4.0
