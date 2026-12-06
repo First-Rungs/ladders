@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Automation exposure extended to every O*NET occupation
+- catalog/automation-exposure.csv now covers all 1,016 O*NET 30.0 occupations (catalog/onet-occupations.csv) plus every listed career: 1,017 codes, 422 higher, 460 some, 66 lower, 69 unrated (68 All Other and military codes with no task statements, plus 25-9011.00). Unrated rows are marked `unrated`; pages show "not rated".
+
 ## Sun 6 Dec 2026 — Jordan's ruling: automation exposure bands approved as drafted
 - Method `ae1` and wording approved for the site: card line "AI and robots: higher, some or lower exposure" plus the sentence that exposure is not job loss (docs/AUTOMATION-EXPOSURE.md). Questionnaire cards and opportunities articles may now read catalog/automation-exposure.csv.
 
