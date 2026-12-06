@@ -180,10 +180,18 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
   const ONET_CREDIT = (soc) => `Includes information from the <a href="https://www.onetcenter.org/database.html">O*NET 31.0 Database</a> (importance of Skills and Knowledge, shown 0 to 100 as <a href="https://www.onetonline.org/link/details/${esc(soc)}">O*NET OnLine</a> shows it) by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs mapped the ratings to its ladders and set the bands; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.`;
 
   // Pay and outlook come from BLS (catalog/career-data.csv); until those files land, the tiles say they are coming.
+  // Employment Projections rows (data/bls): a career with no row of its own takes its group's figures (code ending in 0),
+  // and a blank median is a dash in the BLS table: BLS publishes no yearly median for that job.
+  const epFile = path.join(root, 'data', 'bls', 'ep-occupational-projections-2025-35.csv');
+  const ep = fs.existsSync(epFile) ? Object.fromEntries(parseCsv(fs.readFileSync(epFile, 'utf8').replace(/\r/g, '')).map((r) => [r.soc_code, r])) : {};
+  const EP_GROUP = { '13-1020': 'Buyers and purchasing agents', '13-2020': 'Property appraisers and assessors', '29-2010': 'Clinical laboratory technologists and technicians', '31-1120': 'Home health and personal care aides', '39-7010': 'Tour and travel guides', '47-4090': 'Miscellaneous construction and related workers', '51-2090': 'Miscellaneous assemblers and fabricators' };
+  const blsGroup = (soc) => { const s = soc.slice(0, 7), g = s.slice(0, 6) + '0'; return !ep[s] && ep[g] && EP_GROUP[g] ? EP_GROUP[g] : ''; };
+  const noMedian = (soc) => { const r = ep[soc.slice(0, 7)]; return !!r && r.median_annual_wage_2025 === ''; };
   const money = (v, hourly) => { const x = Number(v); return v === '' || !Number.isFinite(x) ? '' : hourly ? `$${x.toFixed(2)} an hour` : `$${n(Math.round(x))} a year`; };
-  const payTile = (f) => {
+  const payTile = (f, soc) => {
     const hourly = f.wage_hourly === 'y';
     const mid = money(f.wage_median ?? '', hourly);
+    if (!mid && noMedian(soc)) return `<li><b>Pay (BLS)</b>BLS does not publish a yearly median for this job. Any hourly figure it publishes will appear when the BLS wage data is added.</li>`;
     if (!mid) return `<li class="cp-coming"><b>Pay (BLS)</b>Coming. Pay figures will appear when the BLS data is added.</li>`;
     const lo = money(f.wage_p10 ?? '', hourly), hi = money(f.wage_p90 ?? '', hourly);
     return `<li><b>Pay${f.wage_year ? ` (BLS OEWS, May ${esc(f.wage_year)})` : ' (BLS OEWS)'}</b>Middle ${mid}${lo && hi ? `; lowest tenth ${lo}, highest tenth ${hi}${f.wage_topcoded === 'y' ? ' or more' : ''}` : ''}</li>`;
@@ -219,8 +227,8 @@ ${f.zone_note ? `<li><b>Typical preparation (O*NET job zone ${esc(f.job_zone)})<
 ${a.overall_band ? `<li><b>${term('Automation Risk', AUTO_DEF)}</b>${esc(AUTO_RISK[a.overall_band] || a.overall_band)}</li>` : ''}
 ${t.styles ? `<li><b>Work habits O*NET rates highest</b>${esc(t.styles.split(';').join(', '))}</li>` : ''}
 ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', '))}</li>` : ''}
-${payTile(f)}
-${outlookTile(f)}
+${payTile(f, c.onet_soc)}
+${outlookTile(f)}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
 </ul>
 <h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
 <p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
