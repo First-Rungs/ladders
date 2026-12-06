@@ -13,7 +13,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `soccer` Soccer (field, authored; Athletics; parent of: soccer-skills, goalkeeping, sports-officiating; **likely Safety Gate:** heading the ball (age limits set by US Soccer)) · PR #438 · review: PASS WITH FIXES
 2. [x] `soccer-skills` Soccer Ball Skills (skill, authored; Athletics; counts toward: soccer (this batch)) · PR #466 · review: PASS WITH FIXES
 3. [x] `goalkeeping` Goalkeeping (skill, authored; Athletics; counts toward: soccer (this batch); **likely Safety Gate:** diving, collisions) · PR #486 · review: PASS WITH FIXES
-4. [~] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating)
+4. [~] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating) · PR #512 · review: pending
 5. [ ] `basketball-shooting` Basketball Shooting (skill, authored; Athletics; counts toward: basketball (this batch))
 6. [ ] `ball-handling` Dribbling and Ball Handling (skill, authored; Athletics; counts toward: basketball (this batch))
 7. [ ] `baseball-and-softball` Baseball and Softball (field, authored; Athletics; parent of: hitting, pitching, fielding, throwing-and-catching; **likely Safety Gate:** pitch counts and rest (Pitch Smart), batting helmets)
@@ -53,4 +53,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - soccer · PR #438 · PASS WITH FIXES · 13 web fetches (plus 8 searches)
 - soccer-skills · PR #466 · PASS WITH FIXES · 6 web fetches (plus 4 searches)
 - goalkeeping · PR #486 · PASS WITH FIXES · 4 web fetches (plus 3 searches)
-- basketball · PR #TBD · review pending · 12 web fetches (plus 6 searches and 1 redirect)
+- basketball · PR #512 · review pending · 12 web fetches (plus 6 searches and 1 redirect)
