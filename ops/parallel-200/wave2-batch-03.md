@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `psychology` Psychology (field, authored; Sciences & math; parent of: memory-techniques, mindfulness; **likely Safety Gate:** no diagnosing; research with people needs consent) — [#401](https://github.com/First-Rungs/ladders/pull/401), review PASS WITH FIXES
-2. [~] `memory-techniques` Memory Techniques (skill, authored; Sciences & math; counts toward: psychology (this batch)) — PR pending
+2. [x] `memory-techniques` Memory Techniques (skill, authored; Sciences & math; counts toward: psychology (this batch)) — [#419](https://github.com/First-Rungs/ladders/pull/419), review PASS WITH FIXES
 3. [ ] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress)
 4. [ ] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife)
 5. [ ] `tide-pooling` Tide Pooling (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** tides and waves; leave animals in place)
@@ -37,12 +37,18 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Safety Gate: Psychology (draft, field ladder), rung 25, research with people. Pattern: Chemistry 25 / Biology 35 sign-off, with the Society for Science human participants rules as the rule source.** Should a learner who is a minor run surveys, interviews or simple experiments with people once a teacher has approved the plan, the parental permission and assent forms and the full question list, plus an institutional review board where the school or fair requires one? As written: no deception, no sensitive questions, no diagnosing or advice, data kept private; a focus or study log kept for personal learning needs no approval, but a study of oneself entered in a fair goes to the fair's review board first. Every rung that touches wellbeing points parents to the pediatrician, the school counselor, a licensed mental health professional, or 988 (911 in an emergency). Options: (a) approve as written; (b) require a review board for every study; (c) minors survey only adults until rung 50. Recommendation: (a); it follows the rules science fairs already enforce and keeps simple classroom surveys possible. (Independent Review agrees with (a).)
 
+- **Ruling: should a wellbeing pointer be a `safety:` entry, which shows as a Safety Gate badge? (Psychology, Memory Techniques, and later Mindfulness and Focus.)** The wave-two wellbeing rule asks every wellbeing-adjacent rung to say where a parent goes for professional help (pediatrician or family doctor, school counselor, licensed mental health professional, 988 or 911). Psychology puts this pointer in a `safety:` entry, so the site shows those rungs with a Safety Gate badge although there is no physical hazard. Independent Review moved Memory Techniques' pointer into the same form so the skill and its parent rung match. Options: (a) keep it as a `safety:` entry everywhere (as now); (b) move wellbeing pointers into a separate field or body section that does not show a Safety Gate badge (a small schema and site change for the Site and Repo thread), then update Psychology, Memory Techniques and Mindfulness together; (c) keep pointers in body text only. Recommendation: (b); the Safety Gate badge should keep meaning a real hazard needing a qualified adult, and families still see the referral line.
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
 - `psychology`: uses its existing icon (row already in ICON-MAP). Back-links worth adding: biology, medicine, nursing, teaching, data-science. institutions.csv candidates: International Brain Bee; American Psychological Association (TOPSS). Rung 60 covers mental health but carries no wellbeing safety entry; a patch could add the standard referral line.
 
+- `memory-techniques`: ICON-MAP row `memory-techniques,memory-techniques`; tutoring could add it to `builds_on`; add it to `related_ladders.feeds` on psychology.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
+
+- `memory-techniques`: [#419](https://github.com/First-Rungs/ladders/pull/419), PASS WITH FIXES; counts toward psychology 15; wellbeing pointer as a safety entry (ruling held); 10 web calls; review interrupted by the usage limit and finished on resume
