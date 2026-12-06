@@ -1,0 +1,190 @@
+id: sculpture
+name: Sculpture
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: sculpture
+summary: >
+  Making art in three dimensions: from first squeezed, stacked and built forms,
+  to modeling, carving, assembling and casting with safe studio habits, to a
+  sustained body of work in wood, stone, clay, metal, cast and found materials,
+  to an original practice at the depth of an MFA in sculpture, with command of
+  modeling, carving, casting and fabrication and the judgment to direct
+  fabricators and machines.
+why_it_matters: >
+  Sculpture teaches a young person to think in space, plan before building,
+  respect materials and tools, and keep going when a form will not stand.
+  Scanners, CNC mills, 3D printers and AI design tools now produce forms on
+  demand, so the sculptors who matter decide what is worth making, judge and
+  correct what machines and fabricators return, and make work that holds up
+  in the real world.
+who_masters:
+  summary: >
+    People who master sculpture tend to try new forms and materials, start
+    work before every answer is known, ask why a piece succeeds or fails, and
+    set their own next project without waiting to be told. The work is
+    strongly artistic and hands-on, and it rewards achievement and the freedom
+    to run one's own studio. These habits are built on the rungs through
+    practice, not given at the start.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 10 the learner tries modeling, carving and assembling, at rung 40 works a series across two or more methods, and at rung 100 chooses among all the main processes for each idea.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 20 the learner adds wire when a figure droops and tries again, and at rung 50 lets a driving question change course from piece to piece.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 15 the learner describes real sculpture in terms of form, space, texture and material, at rung 40 studies sculptors past and present, and at rung 80 places their own work in that history in writing.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 50 the learner builds a year-long body of work around their own question, and at rung 60 keeps a shared studio safe and in order without being asked.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 20 the learner judges a piece against their own plan, at rung 70 works to another artist's standard, and at rung 90 rejects fabricated or machine-made parts that fall short.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1013.00]
+workforce_entry:
+  rung: 70
+  roles: ["sculpture studio assistant", "art fabrication assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner can be paid to help a working sculptor or an art fabrication shop, building armatures, molds, casts and parts to another artist's specification and keeping a shop's hours and safety rules. Leading commissions and directing fabricators is rung 90."
+    sources: []
+scope: >
+  Sculpture as studio art: modeling in clay, wax and other soft materials;
+  carving in soap, wood and soft stone; assembling and constructing from found,
+  natural and fabricated parts; armatures; mold-making and casting in plaster,
+  rubber, wax, resin and, with qualified adults running the metal, bronze and
+  aluminum; fabrication in wood and metal, with welding taught under the
+  Welding ladder's Safety Gates; relief and sculpture in the round;
+  installation and public art; digital tools (3D modeling, scanning, printing
+  and CNC) as means the sculptor directs and judges; looking at and writing
+  about sculpture; and studio safety. Fired clay and the kiln belong to
+  Ceramics and Pottery, whose rung 25 rules this ladder follows for clay dust
+  and firing; knife and gouge technique in depth to Wood Carving and Heritage
+  Crafts; welding as a trade to Welding; wearable metal to Jewelry Making;
+  glass to Glassworking; the history of sculpture in depth to Art History.
+  Polymer Clay, Origami, Paper Crafts and Candle Making are skill ladders that
+  count toward this one.
+  Beyond 100 (a note, not a rung): decades of exhibitions and work in museum
+  collections and public places, major fellowships and prizes, leading a
+  graduate sculpture program, and training assistants and students to master
+  level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Sculpting units of a 4-H Visual Arts project, judged at a county fair
+    issuer: 4-H (Cooperative Extension; example, Colorado State University Extension)
+    rung: 20
+    url: https://co4h.colostate.edu/4h-project/4-h-visual-arts-project
+    note: About rungs 15 to 30, depending on the unit and the judging (Colorado's Sketchbook Crossroads covers sculpting beside drawing and fiber arts; fair judges score design, technique, creativity and difficulty for the member's experience). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Sculpture merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/sculpture
+    note: About this rung (tool and material safety; two of a small model of an animal or person with a life-size head in clay, a plaster mold and cast of a fruit or vegetable, or a visit to a museum, gallery or studio; and a career or hobby study), placed just past the rung 25 Safety Gate because the plaster option needs it. The life-size head is fully met at rung 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP 3-D Art and Design portfolio exam
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-3-d-art-and-design
+    note: About rungs 50 to 60 (an introductory college-level 3-D design course; Selected Works and a Sustained Investigation assessed on making through practice, experimentation and revision, and on communication). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Sculpture (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    note: About rungs 55 to 65; a national medal reads closer to 70. The same placement as on Ceramics and Pottery. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: YoungArts award in Visual Arts (sculpture)
+    issuer: National YoungArts Foundation
+    rung: 70
+    url: https://youngarts.org/discipline/visual-arts/
+    note: About this rung, the same placement as on Drawing and Painting and Ceramics and Pottery. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Outstanding Student Achievement in Contemporary Sculpture Award
+    issuer: International Sculpture Center
+    rung: 80
+    url: https://bustler.net/competitions/9902/2025-outstanding-student-achievement-in-contemporary-sculpture-awards
+    note: About this rung (a national award for students nominated through member universities, with work featured in Sculpture magazine and a group exhibition); the link is a published call, as the center's own page was not opened. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: BFA in sculpture, with a degree project and thesis
+    issuer: Accredited art schools (example, Rhode Island School of Design)
+    rung: 80
+    url: https://www.risd.edu/academics/sculpture/bachelors-program
+    note: About this rung on completion (wood, metal and casting in the second year, a personal voice in the third, a self-directed degree project, public exhibition and thesis in the fourth). Proposal until a maintainer confirms.
+  - credential: MFA in sculpture
+    issuer: Accredited art schools (examples, Cranbrook Academy of Art; Rhode Island School of Design)
+    rung: 100
+    url: https://cranbrookart.edu/programs/sculpture/
+    note: About this rung on completion (two years of intensive studio research and critique with visiting artists, writing that places the practice in its culture, a graduate degree exhibition and, at RISD, a written thesis and a chance to teach). Proposal until a maintainer confirms.
+sources:
+  - title: Sculpture (MFA)
+    publisher: Cranbrook Academy of Art
+    url: https://cranbrookart.edu/programs/sculpture/
+    used_for: defining rung 100 (an intense, self-directed studio practice with no fixed aesthetic; writing about one's own work, then placing it in wider culture; visiting critics; a graduate degree exhibition)
+  - title: Sculpture master's program
+    publisher: Rhode Island School of Design
+    url: https://www.risd.edu/academics/sculpture/masters-program
+    used_for: rungs 90 and 100 (two years of research and making, critique with faculty, peers and visiting artists, a written thesis and thesis exhibition, a course designed and taught by the student; foundry, wood and metal shops)
+  - title: Sculpture bachelor's program
+    publisher: Rhode Island School of Design
+    url: https://www.risd.edu/academics/sculpture/bachelors-program
+    used_for: rungs 60 to 80 (wood, metal and casting foundations, then a personal voice, then a self-directed degree project with public exhibition and thesis; bronze and aluminum foundry, rubber mold-making and patina)
+  - title: AP 3-D Art and Design
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-3-d-art-and-design
+    used_for: rung 50 (Sustained Investigation and Selected Works; inquiry, making through practice, experimentation and revision, and communication)
+  - title: Sculpture merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/sculpture
+    used_for: rungs 15 to 40 and the crosswalk at 30 (tool and material safety; a small model and a life-size head in clay; a plaster mold and cast; a museum or studio visit; careers); cited, never copied
+  - title: 4-H Visual Arts project
+    publisher: Colorado State University Extension
+    url: https://co4h.colostate.edu/4h-project/4-h-visual-arts-project
+    used_for: rungs 0 to 30 (sculpting as one of three media in Sketchbook Crossroads; fair judging on design, technique, creativity and difficulty)
+  - title: 4-H Visual Arts, Metal project
+    publisher: University of Illinois Extension
+    url: https://4h.extension.illinois.edu/ways-participate/projects/visual-arts-metal
+    used_for: rungs 20 and 50 (wire shaping at beginner, wire-frame and kinetic sculpture at advanced, welding left to older and experienced members)
+  - title: Sculpture safety
+    publisher: University of Massachusetts Amherst, Environmental Health and Safety
+    url: https://www.umass.edu/ehs/sculpture-safety-arts
+    used_for: rungs 25 and 60 (plaster dust and plaster bandage rather than plaster for body casts; silica and possible asbestos in stone; wood dust; epoxies and resins as sensitizers; welding fumes and light)
+  - title: Stone sculpting fact sheet
+    publisher: Clemson University, Office of Environmental Safety
+    url: https://media.clemson.edu/research/oes/industhygiene/IH%20Programs/arts/Stone%20Sculpting%20Fact%20Sheet.pdf
+    used_for: rung 25 (silica in stone, asbestos in some serpentine and soapstone, misting stone to keep dust down, no dry sweeping, hands behind the edge)
+  - title: Health and safety, plaster of Paris
+    publisher: National Society for Education in Art and Design (NSEAD)
+    url: https://nsead.org/resources/health-safety/h-s-materials/hs-plaster-of-paris
+    used_for: rungs 25 and 30 (severe burns from body parts held in setting plaster; powder into cold water; dust kept down by careful scooping)
+  - title: Respirable crystalline silica
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/silica-crystalline
+    used_for: rung 25 (silica's health effects)
+  - title: Craft and fine artists, how to become one
+    publisher: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook
+    url: https://www.bls.gov/ooh/arts-and-design/craft-and-fine-artists.htm
+    used_for: rungs 70 and 90 (what sculptors do; a bachelor's degree is common; learning on the job from experienced artists; portfolios; studio dust and fumes)
+  - title: Outstanding Student Achievement in Contemporary Sculpture Awards (call)
+    publisher: Bustler, for the International Sculpture Center
+    url: https://bustler.net/competitions/9902/2025-outstanding-student-achievement-in-contemporary-sculpture-awards
+    used_for: the crosswalk at 80 (nomination through member universities; Sculpture magazine feature and exhibition)
+  - title: Scholastic Art & Writing Awards categories
+    publisher: Alliance for Young Artists & Writers
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    used_for: the crosswalk at 60 (Sculpture category)
+  - title: YoungArts, Visual Arts
+    publisher: National YoungArts Foundation
+    url: https://youngarts.org/discipline/visual-arts/
+    used_for: the crosswalk at 70
+license: CC-BY-4.0
