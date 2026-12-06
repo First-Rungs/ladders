@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 13. [x] `law` Law (field, authored; Leadership & service; parent of: mock-trial, know-your-rights; youth sources: merit badge: Law) — PR #666, review PASS WITH FIXES
 14. [x] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch)) — PR #677, review PASS WITH FIXES
 15. [x] `know-your-rights` Knowing Your Rights (skill, authored; Leadership & service; counts toward: law (this batch), civics-and-government) — PR #685, review PASS WITH FIXES
-16. [ ] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers)
+16. [x] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers) — PR #703, review PASS WITH FIXES
 17. [ ] `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership)
 18. [ ] `law-enforcement` Law Enforcement (field, authored; Leadership & service; youth sources: merit badge: Crime Prevention; **likely Safety Gate:** ride-alongs and Explorer posts; no weapons)
 19. [ ] `personal-safety` Personal Safety and Crime Prevention (skill, authored; Leadership & service; counts toward: family-life; youth sources: merit badge: Crime Prevention)
@@ -151,6 +151,12 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Knowing Your Rights: a maintainer may add one neutral police-stop source beside the ACLU link (a state bar's or state court's guide for young people) once a stable, checked URL is found; the review could not open one within its fetch budget.
 - Knowing Your Rights: the Independent Review kept counts_toward at Law 10 and Civics and Government 5 (strict rule re-checked can-do by can-do; `civics-and-government-00-hands-1` tightened by naming a show-of-hands vote in 3-heart-1).
 
+- Model United Nations: add `model-un` to `feeds` on the live Civics and Government and Debate and Rhetoric ladders (International Relations already lists it).
+- Model United Nations: add `model-un,model-un` to brand/ICON-MAP.csv (new icon icons/model-un.svg).
+- Model United Nations: consider institutions.csv rows for National Model United Nations (https://www.nmun.org/) and Best Delegate (https://bestdelegate.com/, informational source that also sells camps), if not already present; UNA-USA is already cited by live ladders.
+- Model United Nations: overnight conferences settled in review. Rungs 3 and 5 now carry the ratified Civics and Government rung 50 Safety Gate word for word (`tier: gate`), with a sentence that a sign-off there counts and the parent note on consent forms, travel and rooming; no new gate. Mock Trial still uses a parent note for tournament travel; the coordinator may align it to the same Civics 50 gate at consolidation.
+- Model United Nations: the Independent Review opened nmun.org (confirmed: university level, conferences in New York, Washington, Barcelona and Wellington, position paper guidance, chair applications); un.org Main Bodies (client error) and unausa.org (robots refused) still could not be opened, and hmun.org was not retried. The UN facts in rung 1 are standard Charter facts; the link check will cover the URLs.
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
@@ -182,3 +188,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - mock-trial: PR #677, PASS WITH FIXES, Fetched: National High School Mock Trial Championship, AMTA/collegemocktrial.org, Cornell LII FRE, Teach Democracy.
 
 - know-your-rights: PR #685, PASS WITH FIXES, Fetched: ACLU stop page, LSC legal-help finder, iCivics, National Archives Bill of Rights, FTC Cooling-Off Rule.
+
+- model-un: PR #703, PASS WITH FIXES, Fetched: NMUN, Best Delegate (UN Main Bodies and UNA-USA refused; reused links marked unverified).

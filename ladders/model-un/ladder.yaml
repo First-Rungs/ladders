@@ -1,0 +1,90 @@
+id: model-un
+name: Model United Nations
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Representing an assigned country in a simulated United Nations committee:
+  from knowing what the United Nations is and researching a country's
+  position, to writing a position paper, working under rules of procedure,
+  giving speeches, negotiating in caucus, drafting resolutions, keeping to
+  diplomatic manners, and chairing a committee and helping lead a conference.
+why_it_matters: >
+  Model United Nations asks a young person to speak for a country whose view
+  may not be their own, find common ground with people who disagree and put
+  agreement into writing. Those are first habits of Civics and Government and
+  of Debate and Rhetoric, and they are hard to hand to an AI tool.
+scope: >
+  School, club and conference Model United Nations for beginners: the United
+  Nations and its main organs, researching an assigned country, position
+  papers, rules of procedure (roll call, motions, moderated and unmoderated
+  caucus, voting), speeches, negotiating and caucusing, drafting resolutions
+  with preambulatory and operative clauses, sponsors and signatories,
+  diplomacy and respect, chairing a committee and helping organize a
+  conference. Each conference publishes its own rules and guides; the learner
+  studies those and this ladder never copies them. The activity is named
+  generically. First Rungs has no affiliation with the United Nations or with
+  any conference organizer. The ladder is politically neutral: the learner
+  represents the assigned country's view, not their own, and no can-do takes
+  a side on a contested political question. How governments work belongs to
+  Civics and Government; debate formats and the study of argument belong to
+  Debate and Rhetoric and Debate; diplomacy and foreign policy as a career
+  belong to International Relations; running ordinary meetings belongs to
+  Running a Meeting.
+rungs:
+  - slug: the-un-and-an-assigned-country
+    name: The United Nations and an Assigned Country
+  - slug: position-papers-and-rules-of-procedure
+    name: Position Papers and Rules of Procedure
+  - slug: speeches-negotiating-and-caucusing
+    name: Speeches, Negotiating and Caucusing
+  - slug: resolutions-and-diplomacy
+    name: Resolutions and Diplomacy
+  - slug: chairing-and-leading-a-conference
+    name: Chairing and Leading a Conference
+counts_toward:
+  - ladder: civics-and-government
+    rung: 5
+  - ladder: debate-and-rhetoric
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [civics-and-government, debate-and-rhetoric]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Civics and Government field ladder, rungs 0 to 50
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/civics-and-government/
+    used_for: the counts_toward placement (rungs 0 and 5 met whole; rung 10 needs local, state and national leaders' titles, a public place paid for by taxes and caring for a shared public space), the United Nations can-do at rung 40, where Model UN sits in the field (rung 50) and the rung 50 Safety Gate for in-person and overnight conferences, carried word for word on rungs 3 and 5
+  - title: Debate and Rhetoric field ladder, rungs 0 to 40
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/debate-and-rhetoric/
+    used_for: the counts_toward placement (rungs 0, 10, 20 and 30 met whole; rung 40 needs a written case for each side of a resolution, flowing a debate and claim, warrant and impact)
+  - title: Model UN for students
+    publisher: United Nations Association of the USA
+    url: https://unausa.org/programs/students/model-un/
+    used_for: a national organizer of Model UN conferences and materials for students and teachers (rungs 1, 3 and 5); reused unchanged from the reviewed Civics and Government and International Relations ladders; not opened in this draft (the site refused the fetch tool)
+  - title: National Model United Nations (NMUN)
+    publisher: National Model United Nations
+    url: https://www.nmun.org/
+    used_for: a long-running university-level Model UN organizer with conferences in several countries, a position paper and committee preparation section for each conference, and chair applications (rungs 2, 4 and 5); pointed to only
+  - title: Best Delegate
+    publisher: Best Delegate
+    url: https://bestdelegate.com/
+    used_for: an informational source with free beginner guides on getting started, opening speeches, resolution writing and running a mini simulation; it also sells camps, tutoring and clubs (rungs 2 to 5); pointed to only, never copied
+  - title: Main Bodies (United Nations)
+    publisher: United Nations
+    url: https://www.un.org/en/about-us/main-bodies
+    used_for: the six main organs named in rung 1 (General Assembly, Security Council, Economic and Social Council, Trusteeship Council, International Court of Justice, Secretariat); and the basic voting facts on the General Assembly (one vote per member, resolutions are recommendations) and the Security Council (fifteen members, five permanent with a veto, decisions binding on members) in rung 1; not opened in this draft or the review (the fetch tool got a client error), so the rung states only widely known Charter facts
+  - title: Harvard Model United Nations and other student-run university conferences
+    publisher: Harvard International Relations Council
+    url: https://www.hmun.org/
+    used_for: an example of a large student-run university conference for high school delegates (background for rung 5 and the dossier); pointed to only; not opened (the site refused the fetch tool)
+license: CC-BY-4.0
