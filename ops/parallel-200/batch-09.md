@@ -25,7 +25,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `civics-and-government` Civics and Government (field, authored; Leadership & service; parent of: citizenship, running-a-meeting; youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; 4-H: Service; **wording:** the catalog cites "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only) — PR #379, review PASS WITH FIXES
 18. [x] `citizenship` Citizenship (skill, authored; Leadership & service; counts toward: civics-and-government (this batch); youth sources: merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; **wording:** catalog source lists "Citizenship in Society", which Scouting America discontinued; cite Community, Nation and World only) — PR #398, review PASS WITH FIXES
 19. [x] `running-a-meeting` Running a Meeting (skill, authored; Leadership & service; counts toward: leadership, civics-and-government (this batch); youth sources: 4-H: Leadership Development) — PR #415, review PASS WITH FIXES
-20. [ ] `fire-safety` Fire Safety (skill, authored; Leadership & service; counts toward: family-life (this batch); youth sources: merit badge: Fire Safety; **likely Safety Gate:** no live-fire training)
+20. [x] `fire-safety` Fire Safety (skill, authored; Leadership & service; counts toward: family-life (this batch); youth sources: merit badge: Fire Safety; **likely Safety Gate:** no live-fire training) — PR #435, review PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -63,6 +63,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - **Welding (draft, field ladder, PR #352): metal-prep power tools (25), first arc welding (35), oxy-fuel and plasma cutting (45).** Rungs 0 to 30 involve no heat: watching from behind a screen with an adult (5), cold metalwork, hazards, drawings, station set-up with the power off. Rung 25: angle grinder, drill press and band saw only with a qualified adult beside the learner until a mentor has watched several times and signs off; cut-off wheels and abrasive chop saws with a qualified adult beside the learner every time until rung 40. Rung 35: first arc welding only in a school or training shop with a qualified welding instructor beside the learner (a welding teacher, an AWS Certified Welding Educator or a qualified welder who teaches in the program), who watches dress-out, set-up, welding and shut-down several times before signing off and is then in the shop every session; clean mild steel only (no galvanized, coated, painted or stainless metal, no containers), fume extraction or good ventilation, a fire watch. Rung 45: oxy-fuel and plasma cutting under the same instructor rule, cylinders chained upright, a fire watch. While the learner is a minor there is no welding or cutting at home, with no exception; all of it happens in a school or training shop with an instructor there. Later entries: stainless, manganese and galvanized fumes only from rung 60 with extraction or respiratory protection under the employer's program; confined spaces, purge gases and heights under site permits (60 to 80); crews with young workers follow youth-labor rules (90). Federal youth-labor notes on 25 to 80. Options: (a) approve as written; (b) also keep oxy-fuel cutting with the instructor beside the learner every time until rung 50; (c) merge 35 and 45 into one hot-work gate. Recommendation: (a); (b) is a reasonable stricter choice for adopters. Independent Review agrees. Pattern: Carpentry 15/35, Plumbing 35, Automotive Technology 35.
 
 - **Welding Basics (draft, skill ladder, PR #364): metal-prep power tools at rung 4 and first arc welding at rung 5.** The same gates as Welding 25 and 35 (grinder, drill press and band saw with a qualified adult beside the learner until signed off; first welds only in a school or training shop with a qualified welding instructor beside the learner until signed off and then in the shop every session; clean mild steel only; no welding or cutting at home while a minor, no exception). Oxy-fuel and plasma cutting, cut-off wheels and abrasive chop saws are out of scope. Options: (a) approve as written, ruled with Welding 25 and 35; (b) keep the grinder with a qualified adult beside the learner every time on this taster; (c) no-heat only, counting toward Welding 20. Recommendation: (a). Independent Review agrees. Pattern: via Welding 25 and 35 (Carpentry 15/35, Plumbing 35).
+
+- **Fire Safety (draft, skill ladder, PR #435): no-live-fire gate at rung 4.** The learner never fights a fire, never lights one and never takes part in live-fire training. PASS practice only on a trainer-run simulator, a water-only training extinguisher, or at a demonstration run by a fire department or qualified fire safety trainer, with that person in charge; dry-chemical and CO2 units are never discharged for practice. Matches, lighters and candles adult-only (1); alarm batteries with an adult (2); role-played emergency calls (2); pan-fire response at a cold stove with an unlit pan (3). Live demonstrations in outside programs (the merit badge's match, candle, campfire and extinguisher items) run under that program and are outside the ladder. Options: (a) approve as written; (b) also allow a supervised live-fire extinguisher session at a fire department training ground; (c) drop hands-on PASS entirely (explanation only). Recommendation: (a). Pattern: Culinary Arts 15 (pan fire), First Aid 1 (role-play calls), Home Repairs 1 (alarm batteries).
 
 ## Follow-ups for the consolidation pass
 
@@ -106,6 +108,12 @@ Changes this batch needed in shared files but must not make: `feeds` back-links 
 
 - Running a Meeting: ICON-MAP row `running-a-meeting,running-a-meeting` if missing. Leadership could add running-a-meeting to `feeds`. institutions.csv if wanted: National Association of Parliamentarians, Robert's Rules Association. Link the national FFA Conduct of Chapter Meetings page in a later version once it loads.
 
+- Fire Safety: add `fire-safety,fire-safety` to brand/ICON-MAP.csv (new icon, smoke alarm).
+- Fire Safety: back-links could be added on family-life, occupational-safety and fire-building (`feeds`/`builds_on`).
+- Fire Safety: Family Life 0 made the entry prerequisite because rung 0's general items are not taught here. Home Repairs (merged) counts toward Family Life 5 with the same unmet rung 0; add an entry prerequisite there too, or rule that general rung 0 items need not be met.
+- Fire Safety: one can-do applying the order of controls to fire hazards would let it count toward Occupational Safety.
+- Fire Safety: possible institutions.csv rows NFPA, US Fire Administration, CAL FIRE.
+
 ## Log
 
 One line per ladder: id, PR, review verdict, web fetches used.
@@ -147,3 +155,5 @@ One line per ladder: id, PR, review verdict, web fetches used.
 - citizenship: PR #398, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.
 
 - running-a-meeting: PR #415, PASS WITH FIXES, 10 drafting fetches, 5 review fetches.
+
+- fire-safety: PR #435, PASS WITH FIXES, 6 drafting fetches, 6 review fetches.
