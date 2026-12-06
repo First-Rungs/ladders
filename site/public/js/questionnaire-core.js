@@ -91,7 +91,7 @@ export const TOP_N = 10;
 const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
 const validAnswer = (v) => Number.isInteger(v) && v >= 1 && v <= 5;
 
-// answers: { itemId: 0..5 }. Returns { scores: {R..C}, centered: {R..C}, answered, top: ['I','R','A'] }.
+// answers: { itemId: 0..5 }. Returns { scores: {R..C}, centered: {R..C}, answered, top: up to three types above the child's average, strongest first }.
 export function profile(answers = {}) {
   const scores = {};
   let answered = 0;
@@ -105,7 +105,10 @@ export function profile(answers = {}) {
   }
   const avg = mean(TYPE_KEYS.map((t) => scores[t]));
   const centered = Object.fromEntries(TYPE_KEYS.map((t) => [t, Math.round((scores[t] - avg) * 1000) / 1000]));
-  const top = [...TYPE_KEYS].sort((a, b) => scores[b] - scores[a] || TYPE_KEYS.indexOf(a) - TYPE_KEYS.indexOf(b)).slice(0, 3);
+  // Only types above the child's own average count as strongest, so a flat profile (every answer
+  // the same, or all "Not sure") names no strongest interests instead of R, I and A by default.
+  const top = [...TYPE_KEYS].filter((t) => centered[t] > 0)
+    .sort((a, b) => scores[b] - scores[a] || TYPE_KEYS.indexOf(a) - TYPE_KEYS.indexOf(b)).slice(0, 3);
   return { scores, centered, answered, top };
 }
 
@@ -134,7 +137,7 @@ export function recommend(fields, answers, families = [], { n = TOP_N, maxPerFam
     if (picks.length >= n) break;
     if ((perFamily[r.field.family] || 0) >= maxPerFamily) continue;
     perFamily[r.field.family] = (perFamily[r.field.family] || 0) + 1;
-    picks.push({ ...r, shared: sharedTypes(r.field, prof), familyPicked: families.includes(r.field.family) });
+    picks.push({ ...r, shared: sharedTypes(r.field, prof), familyPicked: families.includes(r.field.family), flat: prof.top.length === 0 });
   }
   return { profile: prof, picks };
 }
@@ -146,6 +149,7 @@ export function whyLine(pick) {
   const parts = [];
   if (pick.shared.length === 2) parts.push(`Fits your child's two strongest interests: ${typeName(pick.shared[0]).toLowerCase()} and ${typeName(pick.shared[1]).toLowerCase()}.`);
   else if (pick.shared.length === 1) parts.push(`Fits one of your child's strongest interests: ${typeName(pick.shared[0]).toLowerCase()}.`);
+  else if (pick.flat) parts.push('The answers show no clear leaning yet, so this is part of a broad first list to try.');
   else parts.push('Widens the list beyond your child\'s strongest interests, so there is more to explore.');
   if (pick.familyPicked) parts.push(`Your child already returns to ${pick.field.family.toLowerCase()} on their own.`);
   return parts.join(' ');

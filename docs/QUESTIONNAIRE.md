@@ -9,11 +9,11 @@ A parent or caregiver answers 24 short questions about one child, plus which are
 ## How it works
 
 - **Six interest types.** The questions follow John Holland's six interest types, known as RIASEC: Realistic, Investigative, Artistic, Social, Enterprising and Conventional (Holland, *Making Vocational Choices*, 3rd ed., 1997). The U.S. Department of Labor's [O*NET](https://www.onetcenter.org/) describes every occupation with the same six types, which is what lets a child's answers be compared with a field's careers. The page uses plain names for parents: building and doing, figuring things out, creating, helping and teaching, leading and persuading, organizing.
-- **What the child chooses to do (18 questions).** Three observable behaviors for each type. Children's interests do show the RIASEC structure, measured with activity questions, from the upper elementary years (Tracey and Ward, "The structure of children's interests and competence perceptions," *Journal of Counseling Psychology*, 1998). The wording is First Rungs' own. It does not reuse items from the O*NET Interest Profiler or any published inventory.
+- **What the child chooses to do (18 questions).** Three observable behaviors for each type. Children's interests can be measured with activity questions on the six types, but the six-type structure holds less well for younger children and grows clearer with age, through the middle-school years (Tracey and Ward, "The structure of children's interests and competence perceptions," *Journal of Counseling Psychology*, 1998). For the youngest age bands the profile is a rough guide. The wording is First Rungs' own. It does not reuse items from the O*NET Interest Profiler or any published inventory.
 - **What the child picks up quickly (6 questions).** One question per type on how readily the child learns it. Research measures interest and competence apart because they are related but different (Tracey and Ward, 1998). Interest counts for three quarters of each type's score and quickness for one quarter.
 - **Areas the child already returns to.** Ticking one of the site's twelve categories adds a small amount to every field in it.
-- **Matching.** Each field ladder carries a three-letter interest code (`catalog/field-interests.csv`). A field's score adds the child's above-average or below-average strength in each of its three letters, weighted 3, 2 and 1 so the first letter counts most, an approach that follows Iachan's congruence index for three-letter codes (Iachan, "A measure of agreement for use with the Holland classification system," *Journal of Vocational Behavior*, 1984). The top ten keep at most three fields from one category, so the list spans fields to explore.
-- **Answers of "Not sure"** are left out. A type with no answers counts as average.
+- **Matching.** Each field ladder carries a three-letter interest code (`catalog/field-interests.csv`). A field's score adds the child's above-average or below-average strength in each of its three letters, weighted 3, 2 and 1 so the first letter counts most, a position weighting in the spirit of Iachan's congruence index for three-letter codes (Iachan, "A measure of agreement for use with the Holland classification system," *Journal of Vocational Behavior*, 1984). The top ten keep at most three fields from one category, so the list spans fields to explore.
+- **Answers of "Not sure"** are left out. A type with no answers counts as average. The child's strongest interests are the types above the child's own average, at most three; when every type is level, the page names none and says the answers show no clear leaning yet.
 
 ## Field profiles and careers
 
@@ -23,7 +23,7 @@ Careers come from [O*NET OnLine](https://www.onetonline.org/) by the U.S. Depart
 
 ## Limits, said plainly
 
-- **Interests change.** They become steadily more stable from early adolescence into adulthood, and are least stable in childhood ([Low, Yoon, Roberts and Rounds, *Psychological Bulletin*, 2005](https://pubmed.ncbi.nlm.nih.gov/16187855/)). For young children especially, the list is a set of fields worth trying, not a forecast.
+- **Interests change.** They become steadily more stable from early adolescence, the youngest age studied, into adulthood ([Low, Yoon, Roberts and Rounds, *Psychological Bulletin*, 2005](https://pubmed.ncbi.nlm.nih.gov/16187855/)). For young children especially, the list is a set of fields worth trying, not a forecast.
 - **A parent sees part of the picture.** Parents and children often rate a child's interests differently. Teens can answer alongside their parent.
 - **Interest matters, and so does trying.** Interest fit predicts later performance and persistence at work and in study ([Nye, Su, Rounds and Drasgow, *Perspectives on Psychological Science*, 2012](https://doi.org/10.1177/1745691612449021)), but nothing replaces a child trying the first rungs of a field and seeing what lights them up.
 - **The field profiles are Draft.** See above.
@@ -35,7 +35,7 @@ No names. The page asks for an age band, never a birth date. A parent may number
 ## Reports
 
 - **One-page report (free).** The child's six interest strengths and the ten fields, each with one line on why it is on the list and its link.
-- **Eleven-page report.** The one-page report plus one page per field: what the field is, why it is on the list, the Explore, Commit and Master zones, the first rungs to try, and six careers it leads to, with their O*NET-SOC codes and a pointer to O*NET OnLine for pay, outlook and training. It is unlocked by paying $1 or by sharing firstrungs.org. First Rungs cannot see whether someone shared, so sharing works on trust.
+- **Eleven-page report.** The one-page report plus one page per field: what the field is, why it is on the list, the Explore, Commit and Master zones, the first rungs to try, and six careers it leads to, with their O*NET-SOC codes and a pointer to O*NET OnLine for pay, outlook and training. It is available to anyone who pays $1 or shares firstrungs.org. First Rungs cannot see whether someone shared, so sharing works on trust.
 - Reports are made in the browser. Nothing is uploaded to make them.
 
 ## Changing the method

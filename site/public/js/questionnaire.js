@@ -50,14 +50,15 @@ function readInto(n) {
   save(state);
 }
 
-function show(n) {
+function show(n, focus = true) {
   step = n;
   panes.forEach((p, i) => { p.hidden = i !== n; });
   $('[data-back]', form).hidden = n === 0;
   $('[data-next]', form).hidden = n === panes.length - 1;
   $('[data-finish]', form).hidden = n !== panes.length - 1;
   err.textContent = '';
-  const h = $('h2', panes[n]); if (h && n > 0) { h.setAttribute('tabindex', '-1'); h.focus(); }
+  // Focus follows the step, step 1 included: the Back button hides there, so focus would otherwise be lost.
+  const h = $('h2', panes[n]); if (h && focus) { h.setAttribute('tabindex', '-1'); h.focus(); }
 }
 
 function missingOnStep(n) {
@@ -137,7 +138,7 @@ async function showResults(n) {
   results.innerHTML = `<h2 id="qr-h" tabindex="-1">Top ten fields for Child ${esc(n)}</h2>
 <p class="hint">Age ${esc(ageLabel(c.age))}. Saved on this device only.</p>
 <h3>What your child chooses to do</h3>
-<ul class="qbars">${TYPES.map((t) => `<li class="${profile.top.includes(t.key) ? 'top' : ''}"><span>${esc(t.name)}</span><i style="--fill:${Math.round(((profile.scores[t.key] - 1) / 4) * 100)}%"></i></li>`).join('')}</ul>
+<ul class="qbars">${TYPES.map((t) => `<li class="${profile.top.includes(t.key) ? 'top' : ''}"><span>${esc(t.name)}<span class="vh">: ${profile.scores[t.key].toFixed(1)} out of 5${profile.top.includes(t.key) ? ', one of the three strongest' : ''}</span></span><i aria-hidden="true" style="--fill:${Math.round(((profile.scores[t.key] - 1) / 4) * 100)}%"></i></li>`).join('')}</ul>
 <h3>Ten fields worth trying first</h3>
 <ol class="qtop">${picks.map((p) => `<li><a href="/ladders/${esc(p.field.id)}/"><b>${esc(p.field.name)}</b></a> <small>${esc(p.field.family)}</small><p>${esc(p.why)}</p></li>`).join('')}</ol>
 <p class="hint">Try the first rungs, 0 to 30, of several of these fields with your child. Keep what lights them up and let the rest go.</p>
@@ -149,7 +150,7 @@ ${c.unlocked ? `<p><button type="button" class="btn primary" data-pdf="11">Downl
 ${enabled ? `<p><button type="button" class="btn primary" data-pay>Pay $1</button></p>` : ''}
 <p><b>Share First Rungs</b></p>
 <p class="qshare">${shareLinks().map(([name, href]) => `<a class="btn secondary" href="${esc(href)}" target="_blank" rel="noopener" data-share>${esc(name)}</a>`).join('')}${navigator.share ? '<button type="button" class="btn secondary" data-native>More ways to share</button>' : ''}<button type="button" class="btn secondary" data-copy>Copy link</button></p>
-<div class="qshared" hidden><p>Thank you. We can't see your post, so we take your word for it.</p><p><button type="button" class="btn primary" data-unlock>I shared it: get the eleven-page report</button></p></div>
+<div class="qshared" hidden><p>Thank you. First Rungs cannot see your post, so it takes your word for it.</p><p><button type="button" class="btn primary" data-unlock>I shared it: get the eleven-page report</button></p></div>
 </div>`}
 <p class="qerr" role="alert" aria-live="assertive"></p>
 </div>
@@ -216,19 +217,28 @@ async function pay(n, button, rerr) {
     rerr.textContent = 'Payment could not start. Please try again, or share First Rungs instead.';
   }
 }
+// The session id is kept on this device until Stripe's answer arrives, so a check that fails
+// (network, a slow Stripe) is tried again on the next visit instead of losing a paid unlock.
+let payNote = '';
 async function returnFromPayment() {
   const q = new URLSearchParams(location.search);
-  const sid = q.get('paid'); const cancelled = q.has('cancelled');
-  if (!sid && !cancelled) return null;
-  history.replaceState(null, '', location.pathname);
-  const n = state.pending; delete state.pending; save(state);
-  if (!n || !state.children[n]) return null;
-  if (sid) {
-    try {
-      const r = await fetch(`/api/checkout?session_id=${encodeURIComponent(sid)}`);
-      const d = await r.json();
-      if (d.paid) { state.children[n].unlocked = true; save(state); }
-    } catch {}
+  if (q.has('paid') || q.has('cancelled')) history.replaceState(null, '', location.pathname);
+  if (q.get('paid')) state.paidSession = q.get('paid');
+  else if (q.has('cancelled')) delete state.paidSession;
+  else if (!state.paidSession) return null;
+  const n = state.pending; const sid = state.paidSession;
+  const clear = () => { delete state.pending; delete state.paidSession; save(state); };
+  if (!n || !state.children[n]) { clear(); return null; }
+  if (!sid) { clear(); return n; }
+  save(state);
+  try {
+    const r = await fetch(`/api/checkout?session_id=${encodeURIComponent(sid)}`);
+    if (r.status === 502 || r.status >= 504) throw new Error('check'); // Stripe or the network: try again later
+    const d = await r.json();
+    if (d.paid) state.children[n].unlocked = true;
+    clear();
+  } catch {
+    payNote = 'The payment could not be checked just now. Reload this page in a minute to try again.';
   }
   return n;
 }
@@ -257,8 +267,9 @@ saved.addEventListener('click', async (e) => {
   const first = back || Object.keys(state.children).find((k) => !state.children[k].done) || '1';
   $('#q-child').value = first;
   fill(first);
-  show(0);
+  show(0, false);
   renderSaved();
   if (back && state.children[back].done) { $('#q-child').value = back; await showResults(back); }
+  if (payNote) { const e = $('.qerr', results.hidden ? form : results); if (e) e.textContent = payNote; }
   loadFields().catch(() => {});
 })();

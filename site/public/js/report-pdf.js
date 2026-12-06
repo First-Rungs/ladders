@@ -68,6 +68,8 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     text(p, 'Careers information from O*NET OnLine by USDOL/ETA, used under CC BY 4.0. Ladders CC BY 4.0, First Rungs. A starting point for exploring, not a test.', M, 32, { size: 6.5, color: C.muted });
   };
   const total = full ? 1 + picks.length : 1;
+  const HOW_TO_USE = 'Try the first rungs, 0 to 30, of several of these fields with your child. Keep what lights them up and let the rest go. Explore every field, master one.';
+  const MORE = `The eleven-page report adds a page for each field, with the first rungs to try and the careers it leads to: ${site}/questionnaire/`;
 
   // ---------- page 1: the top ten ----------
   {
@@ -93,6 +95,15 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     y -= 3 * 15 + 18;
     text(p, 'Ten fields worth trying first', M, y, { size: 11, font: bold });
     y -= 20;
+    // Fit the list and the box above the footer: when every "why" line wraps to two lines
+    // (categories ticked), tighten the gap between fields instead of running into the footer.
+    const whyLead = 8.5 * 1.35;
+    const whyLines = picks.map((pk) => clip(wrap(`${pk.field.family}. ${pk.why}`, reg, 8.5, INNER - 26), 2).length);
+    const boxLines = [wrap(HOW_TO_USE, reg, 9, INNER - 24).length, full ? 0 : wrap(MORE, reg, 8.5, INNER - 24).length];
+    const boxH = 34 + boxLines[0] * 9 * 1.35 + (boxLines[1] ? 2 + boxLines[1] * 8.5 * 1.35 : 0);
+    const listH = whyLines.reduce((s, n) => s + 12 + n * whyLead, 0) + 4;
+    const room = y - 66 - boxH - listH; // 66: just above the footer rule
+    const gap = Math.max(3, Math.min(9, room / Math.max(1, picks.length)));
     picks.forEach((pk, i) => {
       p.drawCircle({ x: M + 9, y: y + 3.5, size: 9, color: C.accent });
       const num = String(i + 1);
@@ -101,14 +112,14 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       right(p, `${site}/ladders/${pk.field.id}/`, W - M, y, { size: 8, color: C.accent });
       y -= 12;
       y = para(p, `${pk.field.family}. ${pk.why}`, M + 26, y, { size: 8.5, color: C.muted, width: INNER - 26, max: 2 });
-      y -= 9;
+      y -= gap;
     });
     y -= 4;
-    const boxTop = y; const boxH = full ? 54 : 66;
+    const boxTop = y;
     p.drawRectangle({ x: M, y: boxTop - boxH, width: INNER, height: boxH, color: C.sunken, borderColor: C.border, borderWidth: 0.5 });
     text(p, 'How to use this list', M + 12, boxTop - 16, { size: 10, font: bold });
-    let by = para(p, 'Try the first rungs, 0 to 30, of several of these fields with your child. Keep what lights them up and let the rest go. Explore every field, master one.', M + 12, boxTop - 30, { size: 9, width: INNER - 24 });
-    if (!full) para(p, `The eleven-page report adds a page for each field, with the first rungs to try and the careers it leads to: ${site}/questionnaire/`, M + 12, by - 2, { size: 8.5, color: C.muted, width: INNER - 24 });
+    const by = para(p, HOW_TO_USE, M + 12, boxTop - 30, { size: 9, width: INNER - 24 });
+    if (!full) para(p, MORE, M + 12, by - 2, { size: 8.5, color: C.muted, width: INNER - 24 });
     footer(p, `How the matching works: ${site}/questionnaire/method/`, 1, total);
   }
 

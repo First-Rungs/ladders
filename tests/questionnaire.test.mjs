@@ -35,6 +35,14 @@ test('profile: strongest type first, "Not sure" left out, no answers is average'
   assert.deepEqual(Object.values(profile({}).centered), [0, 0, 0, 0, 0, 0]);
 });
 
+test('a flat profile names no strongest interests and claims no fit', () => {
+  for (const a of [{}, all(0), all(4)]) {
+    assert.deepEqual(profile(a).top, []);
+    const { picks } = recommend(fields, a);
+    assert.ok(picks.every((p) => p.shared.length === 0 && !/strongest/.test(whyLine(p))));
+  }
+});
+
 test('recommend: ten fields, at most three per category, fits the child', () => {
   for (const t of ['R', 'I', 'A', 'S', 'E', 'C']) {
     const { picks } = recommend(fields, leaning(t));
