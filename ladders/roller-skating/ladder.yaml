@@ -1,0 +1,80 @@
+id: roller-skating
+name: Roller and Inline Skating
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: skateboarding
+summary: >
+  Roller and inline skating with control and care, from gearing up and a
+  first safe fall, through gliding, steering and stopping, to skating
+  backward, crossing over, sharing a rink or trail courteously, and riding
+  the beginner areas of a skatepark with an adult.
+why_it_matters: >
+  Skating builds balance, strength and the habit of getting up and trying
+  again, and the rink, the trail and the skatepark are shared places where
+  young people learn to look out for others. It is a first step into
+  artistic and speed skating, roller derby, inline hockey and park skating.
+scope: >
+  Recreational skating on quad (four-wheel) roller skates or inline skates
+  at a rink, on car-free paths and trails, and in the beginner areas of a
+  skatepark: gear and fit, falling and getting up, stride and glide,
+  steering, stops (plough stop, heel brake or toe stop, T-stop), backward
+  skating, crossovers, speed control on gentle slopes, rink and trail
+  etiquette, skatepark rules and etiquette, rolling up a low bank, a first
+  hop, and simple skate care. Counts toward the Skateboarding and Wheel
+  Sports field ladder (skateboarding) at rung 20. Drop-ins, airs, grinds and
+  every larger park feature belong to that field ladder from rung 25, first
+  tried only in a coached session. Artistic skating, speed skating, roller
+  derby and rink or inline hockey are disciplines beyond this ladder,
+  learned in clubs and programs under USA Roller Sports. Ice skating belongs
+  to the Ice Skating ladder. Skating in the street is out of scope on every
+  rung.
+rungs:
+  - slug: first-rolls
+    name: Gear Up, Roll and Fall Safely
+  - slug: glide-steer-stop
+    name: Glide, Steer and Stop
+  - slug: backward-crossovers-trails
+    name: Backward, Crossovers and the Trail
+  - slug: first-skatepark-sessions
+    name: First Skatepark Sessions
+counts_toward:
+  - ladder: skateboarding
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [skateboarding]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: In-line skates safety
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/at-play/pages/In-Line-Skates-Safety.aspx
+    used_for: rungs 1 to 3 and the safety entries (helmet, wrist guards, elbow and knee pads as standard gear; skates that fit and support the ankle; flat, open, car-free paved surfaces; staying out of streets; keeping right and passing left on paths; yielding to walkers; learning technique slowly and adding speed only with control; parents setting rules for when and where); cited by topic, never copied
+  - title: Which helmet for which activity
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/s3fs-public/349-WhichHelmetBrochure_5-13-22_WEB_508.pdf
+    used_for: helmet choice and fit on rungs 1 and 4 (a helmet meeting the CPSC bicycle helmet rule for recreational roller and inline skating; a skateboard-type helmet for trick and skatepark skating; level, snug fit; replacing a bicycle-type helmet after any crash)
+  - title: Learn to Skate program
+    publisher: Roller Skating Association International
+    url: https://rollerskating.com/learn-to-skate-program.html
+    used_for: rink lessons taught by certified Learn to Skate instructors as the main place a learner takes lessons (ways to learn on rungs 1 to 3); level names not used because the page opened did not list them
+  - title: Sport disciplines
+    publisher: USA Roller Sports
+    url: https://www.usarollersports.org/sport-discipline
+    used_for: the disciplines beyond this ladder (artistic figure skating, speed skating, roller derby, inline and rink hockey, slalom and freestyle) named on rungs 3 and 4 as labels only
+  - title: Coaches and officials certification requirements
+    publisher: USA Roller Sports
+    url: https://www.usarollersports.org/certification-requirements
+    used_for: USA Roller Sports certified coaches as qualified coaches for the coached sessions that follow rung 4 (already cited by the Skateboarding and Wheel Sports field ladder)
+  - title: Coaches certification
+    publisher: USA Skateboarding
+    url: https://usaskateboarding.com/pages/coaches-certification
+    used_for: skatepark programs and certified educators as a place to learn park skating on rung 4 (already cited by the Skateboarding and Wheel Sports field ladder)
+license: CC-BY-4.0
