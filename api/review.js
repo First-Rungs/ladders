@@ -103,7 +103,7 @@ export default async function handler(req, res) {
     `**Summary:** ${kept} kept, ${changed} to change, ${removed} to remove${unreviewed ? `, ${unreviewed} not reviewed (left blank)` : ''}.`,
     sections.length ? `## By rung\n\n${sections.join('\n\n')}` : '_No rung-level changes suggested._',
     overall ? `## Overall\n\n${quote(overall)}` : '',
-    `---\nSent through the review form on firstrungs.org. Maintainers: reply here; the reviewer's contact details, if they left any, are in the private intake repo. ${credit ? 'They agreed to be credited by name.' : 'Do not credit them by name.'}`,
+    `---\nSent through the review form on firstrungs.org. Ladder Maintainers: reply here; the reviewer's contact details, if they left any, are in the private intake repo. ${credit ? 'They agreed to be credited by name.' : 'Do not credit them by name.'}`,
   ].filter(Boolean).join('\n\n');
 
   // Counted only once the request is valid, so a mistake in the form doesn't use up a visitor's sends.
