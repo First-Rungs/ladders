@@ -35,7 +35,7 @@ next:
 safety:
 - can_do: food-and-nutrition-4-hands-1
   why: Any sharp-knife, stove or oven step in a demonstration or challenge follows the Culinary Arts rung 15 Safety Gate, or a qualified adult is beside the learner. In the 4-H Food Challenge the team's adult Team Captains or a 4-H leader supervise, and electric burners are used only as the contest's rules allow.
-  tier: note
+  tier: gate
 - can_do: food-and-nutrition-4-hands-2
   why: Serving food to the public can spread illness and allergens. The learner serves only under an adult organizer who follows the event's and the local health department's rules.
   tier: note

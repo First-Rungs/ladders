@@ -40,7 +40,7 @@ safety:
     tier: gate
   - can_do: bmx-riding-3-hands-3
     why: Gentle slopes and low banks only, with no traffic at the bottom and an adult watching.
-    tier: note
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

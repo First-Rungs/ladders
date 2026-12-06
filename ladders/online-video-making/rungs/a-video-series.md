@@ -34,7 +34,7 @@ next:
   rung: 40
 safety:
 - can_do: online-video-making-4-hands-1
-  why: 'Safety Gate, publishing while a minor (as Digital Content Creation rungs 20 and 30): only through a school, club, parent-managed or supervised account made within the platform''s own sign-up rules, and below its minimum sign-up requirement only through a school, club or parent-managed account; an adult sets privacy, comment, message and spending controls, and a parent or the adult running the account agrees to each video before it goes public; no personal details are posted; another minor appears only with their own parent''s agreement; comments are off or go to an adult, with no private messages or off-platform chats with viewers; the learner never meets anyone from online in person.'
+  why: 'Publishing while a minor (as Digital Content Creation rungs 20 and 30): only through a school, club, parent-managed or supervised account made within the platform''s own sign-up rules, and below its minimum sign-up requirement only through a school, club or parent-managed account; an adult sets privacy, comment, message and spending controls, and a parent or the adult running the account agrees to each video before it goes public; no personal details are posted; another minor appears only with their own parent''s agreement; comments are off or go to an adult, with no private messages or off-platform chats with viewers; the learner never meets anyone from online in person.'
   tier: note
 - can_do: online-video-making-4-hands-2
   why: Teammates are classmates, club members or people the family knows; the team works through the school, club or a channel a parent can see, never in private chats with people known only online.

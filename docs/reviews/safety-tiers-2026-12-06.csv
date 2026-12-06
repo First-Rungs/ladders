@@ -17,18 +17,18 @@ automotive-technology,,automotive-technology-20-hands-2,gate,Hot parts and exhau
 automotive-technology,,automotive-technology-20-heart-1,note,Used oil handling; gloves and hand washing,clear call
 automotive-technology,,automotive-technology-25-hands-2,gate,Battery can explode; spark and acid,clear call
 automotive-technology,,automotive-technology-25-hands-1,gate,Battery work with acid and short risk,clear call
-automotive-technology,,automotive-technology-25-heart-1,remove,Learner stops and avoids high voltage,clear call
+automotive-technology,,automotive-technology-25-heart-1,gate,Learner stops and avoids high voltage,rung is a Safety Gate rung; kept
 automotive-technology,,automotive-technology-30-hands-1,gate,Inspection of car raised on ramps or stands,clear call
 automotive-technology,,automotive-technology-30-head-2,remove,Reading codes only; licensed adult drives,clear call
 automotive-technology,,automotive-technology-35-hands-1,gate,Car lift; falling car can kill,clear call
 automotive-technology,,automotive-technology-35-hands-2,gate,Brake repair; safety-critical hands-on work,clear call
 automotive-technology,,automotive-technology-35-hands-3,gate,Grinder and air tools; power machinery,clear call
-automotive-technology,,automotive-technology-35-head-1,remove,Written test and explaining shop rules,clear call
+automotive-technology,,automotive-technology-35-head-1,gate,Written test and explaining shop rules,rung is a Safety Gate rung; kept
 automotive-technology,,automotive-technology-40-hands-2,gate,Suspension and steering repair; spring force,clear call
 automotive-technology,,automotive-technology-40-hands-3,gate,Power tire machines; tire burst risk,clear call
 automotive-technology,,automotive-technology-45-hands-1,gate,Customer vehicles and shop hazards; youth-labor rules,clear call
-automotive-technology,,automotive-technology-45-head-1,remove,Explaining labor rules only,clear call
-automotive-technology,,automotive-technology-45-head-2,remove,Explaining refrigerant rules only,clear call
+automotive-technology,,automotive-technology-45-head-1,gate,Explaining labor rules only,rung is a Safety Gate rung; kept
+automotive-technology,,automotive-technology-45-head-2,gate,Explaining refrigerant rules only,rung is a Safety Gate rung; kept
 automotive-technology,,automotive-technology-50-hands-1,gate,Full repair jobs incl brakes and wheels,clear call
 automotive-technology,,automotive-technology-50-head-2,remove,Explaining hybrid service only,clear call
 automotive-technology,,automotive-technology-60-hands-2,gate,Refrigerant recovery; frostbite and certification,clear call
@@ -262,7 +262,7 @@ livestock-and-ranching,,livestock-and-ranching-30-hands-1,gate,Large project ani
 livestock-and-ranching,,livestock-and-ranching-30-heart-1,note,Fair biosecurity and hygiene,both passes agree
 livestock-and-ranching,,livestock-and-ranching-30-head-1,remove,Explaining withdrawal times,clear call
 livestock-and-ranching,,livestock-and-ranching-35-hands-1,gate,Moving large livestock,clear call
-livestock-and-ranching,,livestock-and-ranching-35-head-2,remove,Naming limits only,clear call
+livestock-and-ranching,,livestock-and-ranching-35-head-2,gate,Naming limits only,rung is a Safety Gate rung; kept
 livestock-and-ranching,,livestock-and-ranching-35-hands-2,gate,Handling large animals,clear call
 livestock-and-ranching,,livestock-and-ranching-40-hands-1,gate,Herd work; births and large animals,clear call
 livestock-and-ranching,,livestock-and-ranching-40-hands-2,gate,Electric fence energizer,clear call
@@ -275,7 +275,7 @@ livestock-and-ranching,,livestock-and-ranching-90-hands-1,gate,Business manageme
 livestock-and-ranching,,livestock-and-ranching-100-hands-2,remove,Business management,both passes agree
 marketing,,marketing-15-hands-1,note,Posting signs with permission; selling rules,passes split; stricter kept
 marketing,,marketing-20-hands-1,note,Selling and cash with adult in charge,passes split; stricter kept
-marketing,,marketing-25-hands-1,note,Surveying people outside household; approval needed,both passes agree
+marketing,,marketing-25-hands-1,gate,Surveying people outside household; approval needed,raised to gate in review
 marketing,,marketing-30-hands-1,remove,Writing a plan,both passes agree
 marketing,,marketing-40-hands-1,note,Online posting under parent rules,clear call
 marketing,,marketing-50-hands-1,note,Online posting and campaign rules,both passes agree
@@ -312,7 +312,7 @@ psychology,,psychology-10-hands-1,note,Breathing practice is not treatment,both 
 psychology,,psychology-15-head-1,note,Medical questions go to doctor,passes split; stricter kept
 psychology,,psychology-20-hands-2,note,Public observation; parent knows location,passes split; stricter kept
 psychology,,psychology-20-heart-1,note,Wellbeing; no diagnosis or labels,both passes agree
-psychology,,psychology-25-hands-1,note,Human participants research; approval needed,both passes agree
+psychology,,psychology-25-hands-1,gate,Human participants research; approval needed,raised to gate in review
 psychology,,psychology-25-head-2,note,Wellbeing; research ethics,passes split; stricter kept
 psychology,,psychology-25-heart-1,note,Stop session; tell supervising adult,both passes agree
 psychology,,psychology-25-hands-2,note,Participant data privacy,both passes agree
@@ -440,11 +440,11 @@ audio-production,,audio-production-15-hands-1,note,safe listening volume,clear c
 audio-production,,audio-production-20-hands-1,note,safe listening volume,clear call
 audio-production,,audio-production-25-hands-1,gate,mains-powered gear plus hearing,passes split; stricter kept
 audio-production,,audio-production-30-hands-1,note,software mixing; volume advice,both passes agree
-audio-production,,audio-production-35-head-2,remove,hazard naming; adult in charge,both passes agree
+audio-production,,audio-production-35-head-2,gate,hazard naming; adult in charge,rung is a Safety Gate rung; kept
 audio-production,,audio-production-35-hands-1,gate,PA setup mains power heavy speakers,clear call
 audio-production,,audio-production-35-hands-2,gate,heavy speakers and cable trip hazards,clear call
 audio-production,,audio-production-35-heart-1,note,sound level monitoring,clear call
-audio-production,,audio-production-40-hands-1,note,mixing at desk with adult in charge,both passes agree
+audio-production,,audio-production-40-hands-1,gate,mixing at desk with adult in charge,raised to gate in review
 audio-production,,audio-production-50-hands-2,gate,sound design with adult approval,passes split; stricter kept
 audio-production,,audio-production-60-hands-2,note,mixing under crew chief,both passes agree
 audio-production,,audio-production-70-hands-1,note,hearing volume,clear call
@@ -567,14 +567,14 @@ electrical-engineering,,electrical-engineering-20-heart-1,note,never look at sun
 electrical-engineering,,electrical-engineering-25-hands-1,gate,spinning motor parts and batteries,passes split; stricter kept
 electrical-engineering,,electrical-engineering-25-hands-2,gate,stalled motor overheating,passes split; stricter kept
 electrical-engineering,,electrical-engineering-30-hands-1,gate,design documents; low-voltage only,passes split; stricter kept
-electrical-engineering,,electrical-engineering-35-head-1,remove,explaining energy hazards,clear call
+electrical-engineering,,electrical-engineering-35-head-1,gate,explaining energy hazards,rung is a Safety Gate rung; kept
 electrical-engineering,,electrical-engineering-35-hands-1,gate,lithium pack charging fire,clear call
 electrical-engineering,,electrical-engineering-35-hands-2,gate,soldering iron and fumes,clear call
 electrical-engineering,,electrical-engineering-35-hands-3,gate,bench supply plugged into wall,both passes agree
 electrical-engineering,,electrical-engineering-40-hands-2,gate,robot batteries and power system,clear call
 electrical-engineering,,electrical-engineering-40-head-2,remove,explaining AC; lab source only,clear call
-electrical-engineering,,electrical-engineering-45-head-1,remove,explaining mains hazards,clear call
-electrical-engineering,,electrical-engineering-45-head-2,remove,explaining lockout tagout,clear call
+electrical-engineering,,electrical-engineering-45-head-1,gate,explaining mains hazards,rung is a Safety Gate rung; kept
+electrical-engineering,,electrical-engineering-45-head-2,gate,explaining lockout tagout,rung is a Safety Gate rung; kept
 electrical-engineering,,electrical-engineering-50-hands-1,gate,robot electrical system batteries,both passes agree
 electrical-engineering,,electrical-engineering-60-hands-1,gate,university lab electronics,passes split; stricter kept
 electrical-engineering,,electrical-engineering-70-hands-2,gate,power lab tests on motors,clear call
@@ -660,7 +660,7 @@ knife-skills,paring-and-serrated,knife-skills-2-hands-1,gate,serrated knife,clea
 knife-skills,paring-and-serrated,knife-skills-2-hands-2,gate,paring knife,clear call
 knife-skills,chefs-knife,knife-skills-3-hands-1,gate,chef knife,clear call
 knife-skills,chefs-knife,knife-skills-3-hands-2,gate,chef knife on hard foods,clear call
-knife-skills,chefs-knife,knife-skills-3-hands-3,remove,first aid for small cut,both passes agree
+knife-skills,chefs-knife,knife-skills-3-hands-3,gate,first aid for small cut,rung is a Safety Gate rung; kept
 knife-skills,basic-cuts,knife-skills-4-hands-1,gate,chef knife dicing,clear call
 knife-skills,basic-cuts,knife-skills-4-hands-2,gate,mincing and julienne with knife,clear call
 knife-skills,basic-cuts,knife-skills-4-hands-3,gate,honing knife on steel,clear call
@@ -798,15 +798,15 @@ technical-sketching,concept-sketches,technical-sketching-4-hands-1,note,intervie
 technical-theater,,technical-theater-00-hands-1,remove,battery flashlight only,both passes agree
 technical-theater,,technical-theater-10-hands-2,remove,battery lamps; hot stage lamps,both passes agree
 technical-theater,,technical-theater-20-hands-1,note,hand tools; low-temperature glue gun,both passes agree
-technical-theater,,technical-theater-25-head-1,remove,explaining power tool rules,both passes agree
+technical-theater,,technical-theater-25-head-1,gate,explaining power tool rules,rung is a Safety Gate rung; kept
 technical-theater,,technical-theater-25-hands-1,gate,drill driver,clear call
 technical-theater,,technical-theater-25-hands-2,gate,ladder climbing,clear call
 technical-theater,,technical-theater-30-hands-2,note,scene change with adult checks,passes split; stricter kept
 technical-theater,,technical-theater-40-hands-1,remove,console work; adults hang lights,both passes agree
 technical-theater,,technical-theater-40-hands-2,gate,circular miter and table saws,clear call
-technical-theater,,technical-theater-45-head-1,remove,explaining height hazards,clear call
-technical-theater,,technical-theater-45-head-2,remove,explaining who handles stage power,clear call
-technical-theater,,technical-theater-45-head-3,remove,explaining youth-labor limits,clear call
+technical-theater,,technical-theater-45-head-1,gate,explaining height hazards,rung is a Safety Gate rung; kept
+technical-theater,,technical-theater-45-head-2,gate,explaining who handles stage power,rung is a Safety Gate rung; kept
+technical-theater,,technical-theater-45-head-3,gate,explaining youth-labor limits,rung is a Safety Gate rung; kept
 technical-theater,,technical-theater-45-hands-1,gate,lights at height from ladder,clear call
 technical-theater,,technical-theater-50-heart-1,gate,leading crew under gates,both passes agree
 technical-theater,,technical-theater-55-hands-1,gate,flying line sets rigging,clear call
@@ -852,7 +852,7 @@ automotive-maintenance,tires-fluids-and-lights,automotive-maintenance-2-hands-3,
 automotive-maintenance,tires-fluids-and-lights,automotive-maintenance-2-hands-1,note,tire gauge check on parked car,passes split; stricter kept
 automotive-maintenance,changing-to-the-spare,automotive-maintenance-3-hands-2,gate,jack and car lifting crush risk,clear call
 automotive-maintenance,changing-to-the-spare,automotive-maintenance-3-hands-1,gate,preparing a car for lifting,clear call
-automotive-maintenance,changing-to-the-spare,automotive-maintenance-3-head-1,remove,finding points and explaining; talk only,both passes agree
+automotive-maintenance,changing-to-the-spare,automotive-maintenance-3-head-1,gate,finding points and explaining; talk only,rung is a Safety Gate rung; kept
 automotive-maintenance,oil-filters-and-records,automotive-maintenance-4-hands-1,gate,hot oil exhaust and working under car,clear call
 automotive-maintenance,oil-filters-and-records,automotive-maintenance-4-heart-1,note,used oil disposal with gloves and hygiene,both passes agree
 automotive-maintenance,battery-care,automotive-maintenance-5-hands-2,gate,battery explosion and jump-start,clear call
@@ -925,7 +925,7 @@ ceramics,,ceramics-15-hands-2,note,ready-made glaze; adult runs kiln,both passes
 ceramics,,ceramics-25-hands-1,gate,silica dust and respirator in ceramics,passes split; stricter kept
 ceramics,,ceramics-25-hands-2,gate,potter's wheel machine hazards,both passes agree
 ceramics,,ceramics-25-hands-3,gate,kiln loading and firing,clear call
-ceramics,,ceramics-25-head-2,remove,reading labels and data sheets,both passes agree
+ceramics,,ceramics-25-head-2,gate,reading labels and data sheets,rung is a Safety Gate rung; kept
 ceramics,,ceramics-30-hands-1,gate,wheel plus sharp trimming tools,both passes agree
 ceramics,,ceramics-40-hands-1,gate,dry glaze powders and respirator,clear call
 ceramics,,ceramics-40-hands-2,gate,hot kiln firing; eye protection,passes split; stricter kept
@@ -998,7 +998,7 @@ equestrian,,equestrian-25-hands-2,gate,emergency dismount,clear call
 equestrian,,equestrian-30-hands-1,gate,riding and jumping,clear call
 equestrian,,equestrian-30-hands-2,gate,horse shows and trailers,both passes agree
 equestrian,,equestrian-35-hands-1,gate,catching and handling horses,clear call
-equestrian,,equestrian-35-head-2,remove,naming which horses to avoid,both passes agree
+equestrian,,equestrian-35-head-2,gate,naming which horses to avoid,rung is a Safety Gate rung; kept
 equestrian,,equestrian-35-heart-1,note,refusing a task; attitude and rules,passes split; stricter kept
 equestrian,,equestrian-40-hands-1,gate,riding jumps and trails,clear call
 equestrian,,equestrian-40-hands-2,gate,bathing and handling horse for shows,both passes agree
@@ -1021,11 +1021,11 @@ farm-mechanics,repairs-and-lockout,farm-mechanics-4-hands-2,gate,mower blade and
 farm-mechanics,repairs-and-lockout,farm-mechanics-4-heart-1,gate,machine lockout before reaching in,both passes agree
 farm-mechanics,repairs-and-lockout,farm-mechanics-4-hands-1,gate,hot oil and machine work,clear call
 farm-mechanics,repairs-and-lockout,farm-mechanics-4-hands-3,gate,belt battery and tire repairs,clear call
-farm-mechanics,repairs-and-lockout,farm-mechanics-4-head-2,remove,reading warning lights in manual,both passes agree
+farm-mechanics,repairs-and-lockout,farm-mechanics-4-head-2,gate,reading warning lights in manual,rung is a Safety Gate rung; kept
 farm-mechanics,tractor-gate,farm-mechanics-5-hands-1,gate,tractor operation,clear call
 farm-mechanics,tractor-gate,farm-mechanics-5-hands-2,gate,hitching implement to tractor,clear call
-farm-mechanics,tractor-gate,farm-mechanics-5-head-2,remove,reading a pesticide label only,clear call
-farm-mechanics,tractor-gate,farm-mechanics-5-heart-1,remove,refusing unsafe machine; attitude,both passes agree
+farm-mechanics,tractor-gate,farm-mechanics-5-head-2,gate,reading a pesticide label only,rung is a Safety Gate rung; kept
+farm-mechanics,tractor-gate,farm-mechanics-5-heart-1,gate,refusing unsafe machine; attitude,rung is a Safety Gate rung; kept
 forestry,,forestry-00-hands-1,note,plants and hygiene outdoors,passes split; stricter kept
 forestry,,forestry-05-heart-1,note,staying on trail and explaining fire rule,passes split; stricter kept
 forestry,,forestry-10-hands-1,remove,planting a seedling with adult,both passes agree
@@ -1046,7 +1046,7 @@ forestry,,forestry-70-hands-2,gate,layout near active harvesting,both passes agr
 forestry,,forestry-80-hands-2,remove,sale administration,both passes agree
 forestry,,forestry-90-hands-1,note,planning only,passes split; stricter kept
 forestry,,forestry-100-hands-1,remove,planning and management,clear call
-industrial-design,,industrial-design-15-hands-1,note,interviewing people outside family with parent permission,both passes agree
+industrial-design,,industrial-design-15-hands-1,gate,interviewing people outside family with parent permission,raised to gate in review
 industrial-design,,industrial-design-20-hands-1,gate,craft knife and hot glue,clear call
 industrial-design,,industrial-design-30-hands-2,gate,3D printers and laser cutters,clear call
 interviewing,interview-for-a-story,interviewing-2-hands-1,gate,meeting people outside family in person,both passes agree
@@ -1243,7 +1243,7 @@ veterinary-medicine,,veterinary-medicine-30-head-2,remove,explaining zoonosis,bo
 veterinary-medicine,,veterinary-medicine-30-hands-1,gate,large animals and project handling,clear call
 veterinary-medicine,,veterinary-medicine-40-hands-1,gate,shelter animals and bite risk,clear call
 veterinary-medicine,,veterinary-medicine-40-hands-2,gate,clinical setting with radiographs,passes split; stricter kept
-veterinary-medicine,,veterinary-medicine-50-head-2,remove,explaining clinic risks,both passes agree
+veterinary-medicine,,veterinary-medicine-50-head-2,gate,explaining clinic risks,rung is a Safety Gate rung; kept
 veterinary-medicine,,veterinary-medicine-50-hands-1,gate,veterinary hands-on animal work,clear call
 veterinary-medicine,,veterinary-medicine-50-hands-2,gate,handling patients in veterinary setting,clear call
 veterinary-medicine,,veterinary-medicine-60-hands-1,gate,clinical veterinary experience,clear call
@@ -1583,7 +1583,7 @@ sales,,sales-05-hands-2,remove,Handling cash box with adult,clear call
 sales,,sales-10-hands-1,gate,Door-to-door selling to neighbours,passes split; stricter kept
 sales,,sales-15-hands-1,gate,Selling at fair with adult nearby,passes split; stricter kept
 sales,,sales-20-hands-1,gate,Record keeping for sales,passes split; stricter kept
-sales,,sales-25-head-2,remove,Explaining child labor rules,clear call
+sales,,sales-25-head-2,gate,Explaining child labor rules,rung is a Safety Gate rung; kept
 sales,,sales-25-hands-1,gate,Meeting online buyers in person,clear call
 sales,,sales-25-hands-2,note,Payment safety and scams; parent approval,both passes agree
 sales,,sales-25-heart-1,gate,Pushy strangers in person sales,both passes agree
@@ -1738,7 +1738,7 @@ dentistry,,dentistry-30-hands-1,remove,certificate shown; course teaches skills,
 dentistry,,dentistry-30-hands-2,note,parent arranges interview,clear call
 dentistry,,dentistry-40-hands-1,note,shadowing only; no patient contact,both passes agree
 dentistry,,dentistry-40-hands-2,note,non-clinical volunteer role; nothing in mouths,both passes agree
-dentistry,,dentistry-50-head-1,remove,explains rules only,clear call
+dentistry,,dentistry-50-head-1,gate,explains rules only,rung is a Safety Gate rung; kept
 dentistry,,dentistry-50-hands-1,gate,explicit gate; patient settings,clear call
 dentistry,,dentistry-50-hands-2,gate,chairside work; sharps and infection control,clear call
 dentistry,,dentistry-60-hands-1,gate,clinical tasks under dentist,both passes agree
@@ -2134,7 +2134,7 @@ bicycle-mechanics,,bicycle-mechanics-30-hands-3,gate,full tune-up; test ride ris
 bicycle-mechanics,,bicycle-mechanics-30-hands-1,note,sharp cable ends; minor,both passes agree
 bicycle-mechanics,,bicycle-mechanics-35-hands-2,gate,works on bikes others ride; shop hazards,clear call
 bicycle-mechanics,,bicycle-mechanics-35-hands-1,gate,bench grinder and shop compressor,clear call
-bicycle-mechanics,,bicycle-mechanics-35-head-2,remove,reads labels only,clear call
+bicycle-mechanics,,bicycle-mechanics-35-head-2,gate,reads labels only,rung is a Safety Gate rung; kept
 bicycle-mechanics,,bicycle-mechanics-40-hands-2,gate,brake fluid chemicals,clear call
 bicycle-mechanics,,bicycle-mechanics-40-hands-3,gate,compressor tire seating explosive pop,passes split; stricter kept
 bicycle-mechanics,,bicycle-mechanics-50-hands-3,gate,lithium e-bike battery,clear call
@@ -2154,8 +2154,8 @@ bmx-riding,standing-pedalling-and-control,bmx-riding-2-hands-1,note,car-free rid
 bmx-riding,standing-pedalling-and-control,bmx-riding-2-hands-3,gate,deliberate falls; impact,both passes agree
 bmx-riding,pump-track-and-berms,bmx-riding-3-hands-2,gate,pump track riding,passes split; stricter kept
 bmx-riding,pump-track-and-berms,bmx-riding-3-heart-1,remove,waiting turn; etiquette,clear call
-bmx-riding,pump-track-and-berms,bmx-riding-3-hands-3,note,gentle slope car-free,passes split; stricter kept
-bmx-riding,manuals-hops-and-gate-starts,bmx-riding-4-hands-1,note,flat-ground hop over soft object,passes split; stricter kept
+bmx-riding,pump-track-and-berms,bmx-riding-3-hands-3,gate,gentle slope car-free,raised to gate in review
+bmx-riding,manuals-hops-and-gate-starts,bmx-riding-4-hands-1,gate,flat-ground hop over soft object,raised to gate in review
 bmx-riding,manuals-hops-and-gate-starts,bmx-riding-4-hands-3,gate,flat-ground start drill,passes split; stricter kept
 bmx-riding,manuals-hops-and-gate-starts,bmx-riding-4-hands-4,note,brake and bolt adjustment; adult checks,both passes agree
 bmx-riding,first-jumps-with-a-coach,bmx-riding-5-hands-1,gate,drop-ins and jumps,clear call
@@ -2267,11 +2267,11 @@ food-preservation,freezing-and-fridge-pickles,food-preservation-1-hands-2,note,r
 food-preservation,drying,food-preservation-2-hands-1,gate,knife slicing and heated dehydrator,passes split; stricter kept
 food-preservation,water-bath-gate,food-preservation-3-hands-1,gate,hot jars and scalding,clear call
 food-preservation,water-bath-gate,food-preservation-3-hands-2,gate,boiling water canner,clear call
-food-preservation,water-bath-gate,food-preservation-3-hands-3,remove,small burn first aid; talks,both passes agree
+food-preservation,water-bath-gate,food-preservation-3-hands-3,gate,small burn first aid; talks,rung is a Safety Gate rung; kept
 food-preservation,preserving-the-harvest,food-preservation-4-hands-1,gate,boiling water blanching,clear call
 food-preservation,preserving-the-harvest,food-preservation-4-head-1,remove,explains botulism rule; no tasting,clear call
 food-preservation,pressure-canning-gate,food-preservation-5-hands-1,gate,pressure canning,clear call
-food-preservation,pressure-canning-gate,food-preservation-5-head-2,remove,explains gauges,clear call
+food-preservation,pressure-canning-gate,food-preservation-5-head-2,gate,explains gauges,rung is a Safety Gate rung; kept
 hand-percussion,the-drum-and-first-sounds,hand-percussion-1-hands-1,note,hand strain; stop on pain,passes split; stricter kept
 hand-percussion,the-drum-and-first-sounds,hand-percussion-1-heart-1,remove,removes rings; tells adult,clear call
 hand-percussion,bass-tone-and-slap,hand-percussion-2-hands-1,remove,ordinary hand strain,both passes agree
@@ -2533,7 +2533,7 @@ animal-training-and-care,,animal-training-and-care-25-hands-2,gate,dog walking; 
 animal-training-and-care,,animal-training-and-care-30-hands-1,gate,handling project animals at shows,passes split; stricter kept
 animal-training-and-care,,animal-training-and-care-30-heart-1,remove,asking adult for help,clear call
 animal-training-and-care,,animal-training-and-care-35-hands-1,gate,explicit gate; caring for others' animals,clear call
-animal-training-and-care,,animal-training-and-care-35-head-1,remove,explaining zoonoses only,clear call
+animal-training-and-care,,animal-training-and-care-35-head-1,gate,explaining zoonoses only,rung is a Safety Gate rung; kept
 animal-training-and-care,,animal-training-and-care-35-hands-2,note,washing and telling adult,passes split; stricter kept
 animal-training-and-care,,animal-training-and-care-40-hands-1,gate,shelter animals; bites,clear call
 animal-training-and-care,,animal-training-and-care-40-hands-3,gate,nail trimming and bathing dogs,passes split; stricter kept
@@ -2629,8 +2629,8 @@ electrical-trade,,electrical-trade-20-hands-1,note,battery circuits only,passes 
 electrical-trade,,electrical-trade-30-hands-1,gate,soldering iron heat and fumes,clear call
 electrical-trade,,electrical-trade-30-hands-2,gate,home panel mains; adult switches,both passes agree
 electrical-trade,,electrical-trade-40-hands-1,gate,mains wiring practice,clear call
-electrical-trade,,electrical-trade-45-head-1,remove,explaining lockout only,clear call
-electrical-trade,,electrical-trade-45-head-2,remove,knowing labor rules,clear call
+electrical-trade,,electrical-trade-45-head-1,gate,explaining lockout only,rung is a Safety Gate rung; kept
+electrical-trade,,electrical-trade-45-head-2,gate,knowing labor rules,rung is a Safety Gate rung; kept
 electrical-trade,,electrical-trade-50-hands-1,gate,building wiring on training wall,both passes agree
 electrical-trade,,electrical-trade-50-hands-2,gate,conduit bending; saws,clear call
 electrical-trade,,electrical-trade-60-hands-1,gate,house wiring,clear call
@@ -2692,7 +2692,7 @@ fire-safety,wildfire-and-teaching,fire-safety-5-hands-2,note,teaching with leade
 fire-safety,wildfire-and-teaching,fire-safety-5-hands-3,note,project with adult in charge,both passes agree
 first-aid,call-for-help,first-aid-1-hands-1,remove,role-play call,clear call
 first-aid,call-for-help,first-aid-1-hands-2,note,first aid with adult beside,passes split; stricter kept
-first-aid,everyday-first-aid,first-aid-2-hands-2,note,minor first aid; tell adult,both passes agree
+first-aid,everyday-first-aid,first-aid-2-hands-2,gate,minor first aid; tell adult,raised to gate in review
 first-aid,everyday-first-aid,first-aid-2-hands-3,note,CPR on manikin only,passes split; stricter kept
 first-aid,certified-first-aid-cpr-aed,first-aid-3-hands-1,note,CPR on manikin with instructor,passes split; stricter kept
 first-aid,certified-first-aid-cpr-aed,first-aid-3-hands-2,note,practice scenario on manikins,both passes agree
@@ -2814,7 +2814,7 @@ occupational-safety,,occupational-safety-25-heart-1,remove,refusing unsafe task,
 occupational-safety,,occupational-safety-30-hands-1,note,adult approves safety project,both passes agree
 occupational-safety,,occupational-safety-40-hands-1,note,looking and writing only,passes split; stricter kept
 occupational-safety,,occupational-safety-45-hands-1,gate,working site visit; explicit gate,clear call
-occupational-safety,,occupational-safety-45-hands-2,remove,writing notes,clear call
+occupational-safety,,occupational-safety-45-hands-2,gate,writing notes,rung is a Safety Gate rung; kept
 occupational-safety,,occupational-safety-50-hands-2,remove,supervisor-led investigation,both passes agree
 occupational-safety,,occupational-safety-50-heart-1,remove,listening in committee,clear call
 occupational-safety,,occupational-safety-60-hands-1,gate,noise and heat surveys at workplaces,passes split; stricter kept
@@ -2969,8 +2969,8 @@ animal-science,,animal-science-30-hands-1,gate,Large project animals handling,cl
 animal-science,,animal-science-30-hands-2,remove,Observation study without touching animals,clear call
 animal-science,,animal-science-35-hands-1,gate,Stated Safety Gate; livestock data collection,clear call
 animal-science,,animal-science-35-hands-2,gate,Lab bench blades and chemicals,clear call
-animal-science,,animal-science-35-head-1,remove,Naming germs; knowledge only,both passes agree
-animal-science,,animal-science-35-head-2,remove,Explaining approval rules; knowledge only,clear call
+animal-science,,animal-science-35-head-1,gate,Naming germs; knowledge only,rung is a Safety Gate rung; kept
+animal-science,,animal-science-35-head-2,gate,Explaining approval rules; knowledge only,rung is a Safety Gate rung; kept
 animal-science,,animal-science-40-hands-1,gate,Studies handling live vertebrate animals,passes split; stricter kept
 animal-science,,animal-science-50-hands-1,gate,Research facility animal work,passes split; stricter kept
 animal-science,,animal-science-70-hands-1,gate,Lab analyses with chemicals,clear call
@@ -3123,8 +3123,8 @@ electronics,,electronics-25-hands-2,gate,Lithium charging fire risk,clear call
 electronics,,electronics-25-hands-1,note,Low-voltage microcontroller wiring,passes split; stricter kept
 electronics,,electronics-35-hands-1,gate,Bench supply and oscilloscope mains-powered,both passes agree
 electronics,,electronics-40-hands-1,gate,Mains-powered test gear,passes split; stricter kept
-electronics,,electronics-45-head-1,remove,Explaining mains dangers,both passes agree
-electronics,,electronics-45-head-2,remove,Naming off-limits mains work,both passes agree
+electronics,,electronics-45-head-1,gate,Explaining mains dangers,rung is a Safety Gate rung; kept
+electronics,,electronics-45-head-2,gate,Naming off-limits mains work,rung is a Safety Gate rung; kept
 electronics,,electronics-50-hands-1,gate,Board repair near mains equipment,both passes agree
 electronics,,electronics-60-hands-2,gate,Power-up testing fire and heat risk,clear call
 electronics,,electronics-80-hands-1,gate,Energized mains equipment testing,both passes agree
@@ -3136,17 +3136,17 @@ fire-building,first-fire-with-an-adult,fire-building-2-hands-2,gate,Matches and 
 fire-building,first-fire-with-an-adult,fire-building-2-head-2,remove,Naming what never goes in a fire,both passes agree
 fire-building,first-fire-with-an-adult,fire-building-2-hands-3,gate,Putting out fires; hot coals,clear call
 fire-building,tends-a-fire,fire-building-3-hands-1,gate,Stated Safety Gate; campfire,clear call
-fire-building,tends-a-fire,fire-building-3-head-2,remove,Explaining match storage and reporting,both passes agree
+fire-building,tends-a-fire,fire-building-3-head-2,gate,Explaining match storage and reporting,rung is a Safety Gate rung; kept
 fire-building,tends-a-fire,fire-building-3-hands-2,gate,Extinguishing fires,clear call
 fire-building,fire-in-hard-conditions,fire-building-4-hands-1,gate,Lighting fire in wind,clear call
 fire-building,fire-in-hard-conditions,fire-building-4-hands-2,gate,Fire pan and hot ash,clear call
 fire-building,teaches-fire-safety,fire-building-5-hands-1,gate,Spark-throwing fire starters,clear call
 fire-building,teaches-fire-safety,fire-building-5-hands-2,gate,Teaching fire lighting,clear call
-food-and-nutrition,prepares-simple-dishes-safely,food-and-nutrition-2-hands-1,note,No stove; soft foods with table knife,both passes agree
+food-and-nutrition,prepares-simple-dishes-safely,food-and-nutrition-2-hands-1,gate,No stove; soft foods with table knife,raised to gate in review
 food-and-nutrition,prepares-simple-dishes-safely,food-and-nutrition-2-hands-2,note,Food hygiene with raw meat and eggs,clear call
 food-and-nutrition,prepares-simple-dishes-safely,food-and-nutrition-2-heart-1,remove,Asking about allergies,both passes agree
 food-and-nutrition,reads-labels-and-claims,food-and-nutrition-3-heart-1,note,Wellbeing; no diagnosis or treatment,both passes agree
-food-and-nutrition,shares-food-knowledge,food-and-nutrition-4-hands-1,note,Presenting a dish; hazards covered elsewhere,passes split; stricter kept
+food-and-nutrition,shares-food-knowledge,food-and-nutrition-4-hands-1,gate,Presenting a dish; hazards covered elsewhere,raised to gate in review
 food-and-nutrition,shares-food-knowledge,food-and-nutrition-4-hands-2,note,Serving samples; hygiene and allergens,both passes agree
 food-and-nutrition,shares-food-knowledge,food-and-nutrition-4-heart-1,note,Helping at food pantry under supervision,passes split; stricter kept
 fpv-flying,line-of-sight-pilot,fpv-flying-2-hands-2,gate,Fast FPV drone flying,clear call
@@ -3157,7 +3157,7 @@ fpv-flying,repairs-and-tuning,fpv-flying-4-hands-1,gate,Drone motors and propell
 fpv-flying,repairs-and-tuning,fpv-flying-4-hands-2,gate,Settings can arm motors,passes split; stricter kept
 fpv-flying,race-and-freestyle-pilot,fpv-flying-5-hands-1,gate,Drone racing,clear call
 fpv-flying,race-and-freestyle-pilot,fpv-flying-5-hands-2,gate,Freestyle drone flying,clear call
-game-development,,game-development-20-hands-2,note,Testing with outside players in group setting,both passes agree
+game-development,,game-development-20-hands-2,gate,Testing with outside players in group setting,raised to gate in review
 game-development,,game-development-30-heart-1,note,Publishing online with parent approval,clear call
 game-development,,game-development-40-hands-1,note,Online contact with unknown adults in jams,both passes agree
 game-development,,game-development-40-hands-2,note,Publishing online with parent approval,clear call
@@ -3263,9 +3263,9 @@ plumbing,,plumbing-35-hands-1,gate,Open flame soldering,clear call
 plumbing,,plumbing-35-hands-2,gate,Torch and fuel cylinders,clear call
 plumbing,,plumbing-40-head-3,remove,Explaining water heaters,both passes agree
 plumbing,,plumbing-40-hands-1,gate,Cutting and soldering mock-up,both passes agree
-plumbing,,plumbing-45-head-1,remove,Explaining licensed gas work,both passes agree
-plumbing,,plumbing-45-head-2,remove,Naming youth-labor limits,both passes agree
-plumbing,,plumbing-45-head-3,remove,Naming job-site hazards,both passes agree
+plumbing,,plumbing-45-head-1,gate,Explaining licensed gas work,rung is a Safety Gate rung; kept
+plumbing,,plumbing-45-head-2,gate,Naming youth-labor limits,rung is a Safety Gate rung; kept
+plumbing,,plumbing-45-head-3,gate,Naming job-site hazards,rung is a Safety Gate rung; kept
 plumbing,,plumbing-50-hands-1,gate,Heavy cast iron; cutters and torches,clear call
 plumbing,,plumbing-50-hands-2,gate,Power pipe threader,clear call
 plumbing,,plumbing-60-head-2,remove,Explaining fuel gas system,both passes agree
@@ -3354,3 +3354,7 @@ woodworking-basics,sharp-tools-and-joints,woodworking-basics-4-hands-2,gate,Shar
 woodworking-basics,sharp-tools-and-joints,woodworking-basics-4-hands-3,gate,Chisel work for joints,clear call
 woodworking-basics,design-your-own,woodworking-basics-5-hands-1,gate,Hand tools and power tools build,clear call
 woodworking-basics,design-your-own,woodworking-basics-5-heart-1,gate,Teaching others to saw,both passes agree
+electrical-engineering,45,electrical-engineering-45-hands-1,gate,new gate on the hands-on can-do,added in review
+electronics,45,electronics-45-hands-1,gate,new gate on the hands-on can-do,added in review
+electrical-trade,45,electrical-trade-45-hands-1,gate,new gate on the hands-on can-do,added in review
+plumbing,45,plumbing-45-hands-1,gate,new gate on the hands-on can-do,added in review

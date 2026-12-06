@@ -37,6 +37,9 @@ safety:
 - can_do: knife-skills-3-hands-2
   why: Round and hard foods roll and wedge the blade. A qualified adult stays beside the learner until a mentor has watched them make a flat side first, every time, on onions, carrots and potatoes.
   tier: gate
+- can_do: knife-skills-3-hands-3
+  why: First aid here covers small cuts only. A deep cut, a cut that will not stop bleeding, or a cut that may need stitches goes to an adult and medical care at once.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

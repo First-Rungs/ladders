@@ -37,6 +37,12 @@ safety:
 - can_do: farm-mechanics-5-hands-2
   why: Hitching is part of the same gate. The tractor is shut down before anyone steps between it and the implement, and the instructor or another adult guides the backing with hand signals from the side, never from between the machines. Hired farm work is stricter than this gate. Federal hazardous farm task rules bar hired younger teens from driving larger tractors, hitching implements to them and running many powered machines unless they hold a 4-H or vocational agriculture tractor and machinery certificate for the equipment they were trained on, except on a farm their parents own or run. Those certificates never cover grain storage, manure pits, Danger- or Warning-labelled chemicals or anhydrous ammonia. State rules can be stricter still.
   tier: gate
+- can_do: farm-mechanics-5-head-2
+  why: Reading a label is not permission to use the product. Learners never handle restricted use pesticides or products labelled Danger or Warning, and never mix, load or clean out a sprayer. Products labelled Caution are used only by an adult or with an adult's hands-on supervision, exactly as the label says.
+  tier: gate
+- can_do: farm-mechanics-5-heart-1
+  why: Grain bins, silos, manure pits and grain wagons are outside every gate on this ladder. Flowing grain can bury a person in seconds.
+  tier: gate
 credentials:
 - credential: National Safe Tractor and Machinery Operation Program certificate
   issuer: Penn State Extension (national program; tested by high school agriculture teachers and county Extension educators)

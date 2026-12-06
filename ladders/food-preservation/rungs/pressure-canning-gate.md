@@ -36,6 +36,9 @@ safety:
 - can_do: food-preservation-5-hands-1
   why: A pressure canner holds steam far hotter than boiling water, and under-processed low-acid food can carry botulism toxin, which can kill. A qualified adult who has pressure canned before stands beside the learner for every batch at this rung; the learner never opens a canner that still holds pressure, and the adult signs off only after watching several full batches.
   tier: gate
+- can_do: food-preservation-5-head-2
+  why: An untested or faulty dial gauge can read wrong and leave food under-processed. A dial gauge is tested at least once a year before use, often free or at low cost through a local extension office, and again if it has been dropped or looks damaged; a gauge that reads more than 2 pounds off is replaced.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

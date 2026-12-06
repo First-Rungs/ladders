@@ -26,7 +26,7 @@ Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of
 
 ### Safety tiers (proposed 6 Dec 2026; pending Jordan's ruling)
 
-Mark a can-do in `safety` only when it needs one, and give every entry a `tier`:
+Mark a can-do in `safety` only when it needs one, and give every entry a `tier` (`npm run check` fails an entry without one):
 
 - **`tier: gate` — a Safety Gate.** Only for real physical or serious risk in what the learner does with their hands: water (swimming, boats, wading, pool chemicals), fire, heat and hot tools, blades and sharp or power tools, heights, vehicles and traffic, animals that bite or kick, chemicals and lab work, mains electricity, high voltage, lithium batteries, lasers, contact sport and impact, firearms and archery, backcountry and overnight trips, meeting people outside the family in person or working for clients, patient care, and real legal risk such as testing other people's systems. A qualified adult teaches it, watches it done and confirms it; a Mentor Check needs an affirmed gate.
 - **`tier: note` — a parent note.** Something a parent should know or set up, with no hands-on danger: setting up a device, app or account; app settings; privacy and location; posting or publishing online; contact with people only online; screen time, volume, posture and eye strain; asking before using family equipment; wellbeing and medical disclaimers. Shown with the can-do; never gated or confirmed.

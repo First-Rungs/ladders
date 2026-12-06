@@ -41,6 +41,9 @@ safety:
   - can_do: automotive-maintenance-3-hands-1
     why: "A car that rolls can knock someone down or pull off its stands. Chocks go on before the jack touches the car and stay until the car is back on the ground. The learner practises in a driveway or yard, never beside a road; a flat at the roadside is handled by the adult driver or a roadside service."
     tier: gate
+  - can_do: automotive-maintenance-3-head-1
+    why: "Brake dust on the hub and inside the wheel can hold harmful fibres and metals. The learner never blows it off with compressed air or brushes it dry; gloves are worn and the wheel is wiped with a damp cloth. Tires on multi-piece or split rims are never taken apart, and the learner does not dismount or mount tires on rims at any rung of this skill."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

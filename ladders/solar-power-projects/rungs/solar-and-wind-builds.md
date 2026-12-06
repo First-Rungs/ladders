@@ -34,7 +34,7 @@ next:
     rung: 25
 safety:
   - can_do: solar-power-projects-4-hands-1
-    why: "Safety Gate. Energy storage at this rung is a small capacitor, kept from short circuits, or nickel-metal-hydride cells charged through a ready-made solar charging circuit. Lithium packs, lead-acid batteries and soldering wait for the Electrical Engineering rung 35 Safety Gate (the Robotics rung 35 pattern). If anything gets hot, swells or smells, the learner disconnects the panel and tells an adult."
+    why: "Energy storage at this rung is a small capacitor, kept from short circuits, or nickel-metal-hydride cells charged through a ready-made solar charging circuit. Lithium packs, lead-acid batteries and soldering wait for the Electrical Engineering rung 35 Safety Gate (the Robotics rung 35 pattern). If anything gets hot, swells or smells, the learner disconnects the panel and tells an adult."
     tier: note
   - can_do: solar-power-projects-4-hands-2
     why: "Spinning blades can cut and fling parts. Blades are light, the learner stands to the side of the turbine, and a box fan used as wind is set up and switched by an adult, with eye protection on for everyone close by."
