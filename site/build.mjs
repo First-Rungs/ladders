@@ -33,6 +33,10 @@ const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Past the first rungs before the first job.';
 const DESCRIPTOR = 'Experiment and then choose a field. Climb past entry level job-readiness.';
+// The site's share preview (ruled 6 Dec): its own headline, green line and title.
+const SHARE_HEADLINE = 'Automation is taking out the first career rungs.';
+const SHARE_LINE = 'Prepare your young ones early to go beyond them.';
+const HOME_TITLE = 'First Rungs · Explore fields extra young, then commit to early mastery.';
 // Zones on every 0–100 field track (Jordan, 4 Dec 2026; Explore renamed Foundations, 6 Dec 2026): build the foundations of the chosen field,
 // commit to it, climb to master level. The key 'explore' stays as the CSS and token name.
 const ZONES = [['explore', 'Foundations', 0, 50], ['commit', 'Commit', 50, 80], ['master', 'Master', 90, 100]];
@@ -299,12 +303,12 @@ const HOME = '<a href="/">Home</a>';
 const shareText = (s) => { const t = String(s).replace(/\s+/g, ' ').trim(); return t.length <= 200 ? t : `${t.slice(0, 197).replace(/\s+\S*$/, '').replace(/[,;:.]+$/, '')}…`; };
 function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE.replace(/\.$/, '')}`)}</title>
+<title>${esc(title ? `${title} · First Rungs` : HOME_TITLE.replace(/\.$/, ''))}</title>
 <meta name="description" content="${esc(desc || SITE_LINE)}">
 <meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website">
-<meta property="og:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}">
+<meta property="og:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}">
 <meta property="og:description" content="${esc(shareText(desc || SITE_LINE))}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
@@ -433,7 +437,7 @@ fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(ogDir, { recursive: true });
   const crypto = await import('node:crypto');
   const save = (key, file, png, alt) => { fs.writeFileSync(file, png); ogImages.set(key, { alt, v: crypto.createHash('sha256').update(png).digest('hex').slice(0, 10) }); };
-  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })), `First Rungs. ${TAGLINE} ${SITE_LINE}`);
+  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: SHARE_HEADLINE, descriptor: SHARE_LINE, line: SITE_LINE })), `First Rungs. ${SHARE_HEADLINE} ${SHARE_LINE}`);
   for (const l of ladders) {
     const kind = `${l.kind === 'reference' ? 'reference ' : ''}${l.size === 'skill' ? 'skill' : 'field'} ladder`;
     const kindLabel = `${kind.charAt(0).toUpperCase()}${kind.slice(1)}${l.size === 'skill' ? '' : ' · 0 to 100'}`;
