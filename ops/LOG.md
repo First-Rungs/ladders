@@ -1,7 +1,7 @@
 # Operations log (newest first)
 
 ## Sun 6 Dec 2026 — Parallel drafting 09: wave three batch file (branch parallel-09/wave3-batch-file)
-- Created ops/parallel-200/wave3-batch-09.md from coverage rows 9, 19, 29, 39, 49, 59, 69 and 79, with the eight catalog and breadth rows and api/_ladders.js regenerated. One ruling for Jordan before drafting (whether the doctoral exception covers Podiatry). Web use: none.
+- Created ops/parallel-200/wave3-batch-09.md from coverage rows 9, 19, 29, 39, 49, 59, 69 and 79, with the eight catalog and breadth rows and api/_ladders.js regenerated. One ruling for Jordan before drafting (whether the doctoral exception covers Podiatry). needs review: #747 (no reviewer subagent in this run). Web use: none.
 
 ## Sun 6 Dec 2026 — Skills wave: Rhythmic Gymnastics 1.0.0 draft (branch skills-wave/rhythmic-gymnastics)
 - Four-rung authored skill ladder, counts toward Gymnastics 5 (the reference ladder maps no rhythmic levels yet); no Safety Gate (notes only). Dossier docs/dossiers/rhythmic-gymnastics.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
