@@ -15,6 +15,34 @@ why_it_matters: >
   warehouses, farms and hospitals. The people who design, build, test and
   direct those robots, and who keep the humans around them safe, are the ones
   who shape where that work goes.
+who_masters:
+  summary: >
+    People who master robotics tend to try new designs, dig into the maths and
+    physics behind a robot's behaviour, and keep working when the world a
+    robot meets is uncertain. The work is strongly hands-on and investigative,
+    building, programming and testing machines, often with a team, and it
+    rewards independent work and results that hold up in the field. These
+    habits are practised and built on the rungs; they are not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 20 the learner designs, tests and improves attachments, and at rung 30 designs a robot of their own for a task they choose."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 50 the learner sizes mechanisms with real calculations, and at rung 60 uses the maths of frames and estimation behind a robot's sense of where it is."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 80 the learner builds perception that knows its own limits and makes vehicles drive themselves outdoors, and at rung 90 tests robots in the field."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 40 the learner wires a robot cleanly and keeps records a teammate can use, and at rung 60 tests against written requirements."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At the Safety Gate of rung 35 the learner shows a mentor safe handling of tools and batteries and switches robots off before reaching in, and at rung 80 designs a vehicle's safety systems."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2199.08, 17-3024.01, 17-3024.00, 17-2141.00, 17-2071.00, 15-1252.00]
 scope: >
   Four strands run through every rung: mechanical design (mechanisms, gearing,
   CAD and fabrication, manipulation), electrical (circuits, wiring, batteries,

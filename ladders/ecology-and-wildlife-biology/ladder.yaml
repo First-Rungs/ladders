@@ -17,6 +17,34 @@ why_it_matters: >
   drafts the analysis code; the people who design honest field studies, judge
   those results, work safely and ethically with animals and help landowners
   and agencies decide what to do are the ones the field needs.
+who_masters:
+  summary: >
+    People who master ecology and wildlife biology tend to dig into how
+    animals live in their habitats, try new ways to study them, and keep at
+    field work reliably through long seasons. The work is investigative and
+    largely outdoors, and it rewards achievement and the independence of
+    studying wild places. These habits are built on the rungs, from a first
+    wildlife journal to research that guides management, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 15 the learner explains why some animals are seen only in some seasons, and at rung 90 reviews the literature on a question to show where knowledge is missing.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner plans and carries out a field study of a question, and at rung 50 designs a study with a testable hypothesis, replicates and controls.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 10 the learner writes "not sure" instead of guessing a name, and at rung 40 reports survey results honestly, including zero counts and uncertain identifications.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 60 the learner gives a season of volunteer work and is relied on to show up and follow protocols, and at rung 70 carries out a full season of field work as a technician on a permitted project.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 30 the learner chooses study methods that do not harm or stress the animals, and at rung 50 gets approval before any study that involves backboned animals.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1023.00, 19-1031.00, 19-2041.00, 33-3031.00, 19-4021.00, 19-1029.04]
 scope: >
   Wild animals and their ecology: identification and natural history of animal
   groups, habitat, food webs and seasons, community science, field survey

@@ -18,6 +18,35 @@ why_it_matters: >
   satellites, sensors and AI tools take over routine mapping and data
   processing, the geoscientists who matter are the ones who read real rock,
   judge whether a model or map can be trusted and explain risk honestly.
+who_masters:
+  summary: >
+    People who master earth science and geology tend to dig into how the
+    ground beneath them formed, work calmly with evidence that is never
+    complete, and record what they find in the field with care. The work is
+    investigative and hands-on, outdoors at outcrops and in the lab, and it
+    rewards achievement and the independence of planning one's own field work.
+    These habits are built on the rungs, from sorting pebbles to defending
+    original geoscience research, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 10 the learner reads rock layers and fossils for what they show about the past, and at rung 50 reconstructs the history of an unfamiliar region from its geologic map and cross-section.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 30 the learner explains why hazard forecasts give likelihoods rather than certainties, and at rung 80 explains geologic risk to the public or a client, saying what is known and what is uncertain.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner labels every specimen with its name, type, place and date, and at rung 40 keeps a field notebook with sketches to scale, rock descriptions and measured layers.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 35 the learner names the hazards of field work, wears safety glasses around a rock hammer and turns back when a slope or the weather makes a site unsafe, and at rung 90 writes the safety plan for a field or lab campaign.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 90 the learner plans and leads a small field or lab campaign and teaches a lab or field section to undergraduates clearly, fairly and safely.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2042.00, 19-4043.00, 19-2043.00, 17-2151.00, 19-2041.00, 17-2081.00]
 scope: >
   Five strands run through every rung: Earth materials (rocks, minerals and
   soils), Earth processes (plate tectonics, earthquakes, volcanoes, weathering,

@@ -16,6 +16,33 @@ why_it_matters: >
   made. AI tools now produce layouts and images in seconds, so the designers
   who matter are the ones who understand the people a design is for, judge what
   works, make it accessible and honest, and lead the system the work lives in.
+who_masters:
+  summary: >
+    People who master graphic design tend to try new ways of making a message
+    clear, work from rough ideas toward an answer, and check every line, color
+    and file before it goes out. The work joins art with orderly, careful
+    production, and it rewards independence and the achievement of work that
+    people read and use. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 60 the learner develops one design question through a series of experiments, and at rung 90 directs AI tools to explore options before choosing and finishing the work.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner shows rough ideas to a real client and revises from feedback, and at rung 60 researches a problem with the people it is for before writing the brief.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner prepares print-ready files with the right size, bleed and color mode, and at rung 50 sets body text with care for size, spacing and line length.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 40 the learner delivers to a real person by the agreed date, and at rung 70 hands off production files that meet a printer's or developer's specs the first time.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 70 the learner fixes the biggest problems a usability test finds, and at rung 90 changes course for good reasons while holding firm on accessibility.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1024.00, 27-1011.00, 15-1255.00, 27-1021.00, 27-1014.00, 51-5111.00]
 scope: >
   Graphic and communication design for print and screen: typography, layout
   and grids, color, image-making for design, visual identity and branding,
