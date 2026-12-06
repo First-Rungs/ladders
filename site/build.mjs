@@ -26,13 +26,13 @@ const SITE_URL = 'https://firstrungs.org';
 // The one-line description of First Rungs (also the GitHub repo description): the homepage and the site share image.
 const SITE_LINE = 'Open capability ladders from 0 to 100, so young people start work already past the first rungs of the field they choose.';
 // The purpose line (Jordan, 6 Dec 2026): used word for word wherever copy says why First Rungs exists.
-const PURPOSE = 'AI is taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.';
+const PURPOSE = 'AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.';
 // Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
 writeLadderIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Past the first rungs before the first job.';
-const DESCRIPTOR = 'Choose a field. Climb past entry level.';
+const DESCRIPTOR = 'Experiment and then choose a field. Climb past entry level job-readiness.';
 // Zones on every 0–100 field track (Jordan, 4 Dec 2026; Explore renamed Foundations, 6 Dec 2026): build the foundations of the chosen field,
 // commit to it, climb to master level. The key 'explore' stays as the CSS and token name.
 const ZONES = [['explore', 'Foundations', 0, 50], ['commit', 'Commit', 50, 80], ['master', 'Master', 90, 100]];
@@ -497,11 +497,11 @@ const AUDIENCES = [
   ['feed', 'Schools and programs', 'One open standard for ladders and Mentor Checks, free to adopt, cite and build on. Records stay with the family.', '/how-it-works/#programs'],
 ];
 
-// Why First Rungs (Jordan, 6 Dec 2026): the aim is to start work already past the first rungs.
+// Why First Rungs (Jordan, 6 Dec 2026): the aim is to begin a career already past the first rungs.
 const WHY_POINTS = [
   ['AI and robots are taking the first rungs.', 'The beginner work that used to teach a trade or a profession is going first.'],
   ['The work left rewards real mastery.', 'Judging, directing and improving what machines do takes deep skill, not a first try.'],
-  ['The aim is to start work already past the first rungs.', 'A young person who chooses a field early and climbs it with mentors the family trusts can start work past entry level.'],
+  ['The aim is to begin a career already past the first rungs.', 'A young person who chooses a field early and climbs it with mentors the family trusts can start work past entry level.'],
 ];
 
 const FOUNDER_QUOTE = 'The first rungs of many careers are disappearing, and children can\'t wait until their twenties to start climbing toward mastery.';
@@ -510,7 +510,7 @@ const madeLine = () => `<ol class="madeline">${MADE_STEPS.map(([icon, label]) =>
 // Homepage pieces, shared with /design-system/.
 const resultItem = (l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`;
 const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a class="people" href="/reviewers/" aria-label="${n(reviewerCount)} expert ${reviewerCount === 1 ? 'reviewer' : 'reviewers'}: see who reviews the ladders">${ui('nominate', 20)}<span><b>${n(reviewerCount)}</b> expert ${reviewerCount === 1 ? 'reviewer' : 'reviewers'}</span></a><a href="/how-it-works/#made">How we make them</a></p>`;
-const FOUNDER_FIGURE = `<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></figcaption></figure>`;
+const FOUNDER_FIGURE = `<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption><img class="avatar fq-photo" src="/people/jordan-clive.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></span></figcaption></figure>`;
 const trustBand = () => `<section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
 <p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
 <ul class="inst">${homeInst.map((i) => `<li><a href="${esc(i.url)}">${esc(i.name)}</a></li>`).join('')}<li class="instmore"><a href="/institutions/">and ${n(institutions.length - homeInst.length)} more</a></li></ul>
@@ -594,7 +594,7 @@ write('', page({ wide: true, desc: SITE_LINE, body: `
 <p class="eyebrow">${TAGLINE.replace(/\.$/, '')}</p>
 <h1>What was your child born to do?</h1>
 <p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">AI is taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
+<p class="lede">AI and robotics are taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
 <p class="hint">Free. About five minutes. No names. <a href="/how-it-works/#zones">Foundations, commit, master</a></p>
