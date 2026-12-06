@@ -14,12 +14,12 @@ can_dos:
   mentor_check: Read the screenplay.
 - id: screenwriting-4-hands-2
   facet: hands
-  text: Can see their script filmed by a school or club film group, or enter it in a youth screenwriting contest or festival.
+  text: Can take their script into production with a school or club film group, or submit it to a youth screenwriting contest or festival.
   mentor_check: Ask about the production or entry.
 - id: screenwriting-4-heart-1
   facet: heart
   text: Can accept changes a director or actors make, credit everyone who helped, and say how any AI tools were used.
-  mentor_check: Ask about a change they accepted and how they credited others.
+  mentor_check: Ask about a change they accepted, check the credits, and ask how any AI tools were used.
 prerequisites:
 - ladder: screenwriting
   rung: rewrites-and-table-reads
@@ -42,10 +42,6 @@ ways_to_learn:
 - kind: tool
   title: Trelby (free, open source screenwriting software)
   url: https://www.trelby.org/
-  sponsor: false
-- kind: video
-  title: Intro to Screenwriting tutorials (StudioBinder)
-  url: https://www.studiobinder.com/tutorials/write/intro-to-screenwriting/
   sponsor: false
 ---
 

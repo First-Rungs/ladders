@@ -33,12 +33,12 @@ ways_to_learn:
   title: Trelby (free, open source screenwriting software)
   url: https://www.trelby.org/
   sponsor: false
-- kind: website
-  title: Screenplay format guide (StudioBinder)
+- kind: article
+  title: How to Format a Script (StudioBinder; scene headings, action, character cues and dialogue, with shortcuts for its own software)
   url: https://www.studiobinder.com/blog/screenplay-format/
   sponsor: false
 - kind: website
-  title: Where to find scripts online (Writers Guild Foundation)
+  title: Where to Read Film and TV Scripts Online (Writers Guild Foundation; many scripts are for adult audiences, so a parent or mentor picks them)
   url: https://wgfoundation.org/web-resources-where-to-find-scripts-online
   sponsor: false
 - kind: course

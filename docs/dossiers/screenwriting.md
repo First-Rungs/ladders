@@ -17,4 +17,6 @@
 ## Sources opened
 - Searches confirmed the StudioBinder format guide and tutorials and the Writers Guild Foundation script list. Pixar in a Box, Into Film and the Moviemaking merit badge are live in other ladders. Trelby was not opened.
 
-Web use: two searches while drafting.
+- Opened in Independent Review: the StudioBinder page is titled "How to Format a Script" and explains scene headings, action, character cues and dialogue, alongside shortcuts for StudioBinder's own software. The StudioBinder "Intro to Screenwriting" course teaches its own screenwriting software (creating, importing, syncing and exporting scripts), not the craft, so it was removed. The Writers Guild Foundation page is titled "Where to Read Film and TV Scripts Online", is run by an independent nonprofit separate from the Writers Guild of America West, and gives no content ratings, so a parent or mentor picks the scripts. Trelby's site describes it as free, multiplatform screenwriting software under the GPL; it gives no release date.
+
+Web use: two searches while drafting; four pages opened in review.

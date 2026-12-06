@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Read the scene and check the parts.
 - id: screenwriting-1-heart-1
   facet: heart
-  text: Can read their scene aloud with friends taking the parts, and listen to how it sounds.
-  mentor_check: Watch the reading.
+  text: Can have friends read their scene aloud, one part each, and name a line they would change after hearing it.
+  mentor_check: Watch the reading and ask which line they would change and why.
 prerequisites: []
 next:
 - ladder: screenwriting
@@ -23,8 +23,8 @@ next:
 safety: []
 credentials: []
 ways_to_learn:
-- kind: website
-  title: Screenplay format guide (StudioBinder)
+- kind: article
+  title: How to Format a Script (StudioBinder; scene headings, action, character cues and dialogue, with shortcuts for its own software)
   url: https://www.studiobinder.com/blog/screenplay-format/
   sponsor: false
 - kind: course
@@ -38,10 +38,6 @@ ways_to_learn:
 - kind: tool
   title: Trelby (free, open source screenwriting software)
   url: https://www.trelby.org/
-  sponsor: false
-- kind: video
-  title: Intro to Screenwriting tutorials (StudioBinder)
-  url: https://www.studiobinder.com/tutorials/write/intro-to-screenwriting/
   sponsor: false
 ---
 

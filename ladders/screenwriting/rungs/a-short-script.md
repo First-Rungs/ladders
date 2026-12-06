@@ -11,7 +11,7 @@ can_dos:
 - id: screenwriting-2-hands-1
   facet: hands
   text: Can write a three- to five-page short script based on a true event from their own life, told through scenes and details, not a list of what happened.
-  mentor_check: Read the script.
+  mentor_check: Read the script and ask where they slowed down to show a moment.
 - id: screenwriting-2-hands-2
   facet: hands
   text: Can show what characters feel through action and what they see, not only through dialogue.
@@ -33,16 +33,12 @@ ways_to_learn:
   title: 'Pixar in a Box: The Art of Storytelling (Khan Academy and Pixar)'
   url: https://www.khanacademy.org/computing/pixar/storytelling
   sponsor: false
-- kind: video
-  title: Intro to Screenwriting tutorials (StudioBinder)
-  url: https://www.studiobinder.com/tutorials/write/intro-to-screenwriting/
-  sponsor: false
 - kind: website
-  title: Where to find scripts online (Writers Guild Foundation)
+  title: Where to Read Film and TV Scripts Online (Writers Guild Foundation; many scripts are for adult audiences, so a parent or mentor picks them)
   url: https://wgfoundation.org/web-resources-where-to-find-scripts-online
   sponsor: false
-- kind: website
-  title: Screenplay format guide (StudioBinder)
+- kind: article
+  title: How to Format a Script (StudioBinder; scene headings, action, character cues and dialogue, with shortcuts for its own software)
   url: https://www.studiobinder.com/blog/screenplay-format/
   sponsor: false
 ---
