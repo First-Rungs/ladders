@@ -22,25 +22,25 @@ why_it_matters: >
   results for the people it affects.
 who_masters:
   summary: >
-    People who master information systems tend to notice what users need,
-    ask why a process works the way it does, and check the details that keep
+    People who master information systems tend to ask why a process works
+    the way it does, notice what users need, and check the details that keep
     data right. They usually work closely with others across an organization
     and are honest about what a system can and cannot do. The rungs build each
     of these habits through practice, from a family list to leading a
     transformation.
   habits:
-    - habit: Noticing what others need
-      work_style: 1.D.2.c
-      how_it_grows: The learner builds a tracker from what a user asks for at rung 15, interviews users at 20 and 40, and checks that no one is left out of a new system at rung 40.
     - habit: Digging deeper
       work_style: 1.D.1.c
       how_it_grows: Tracing how a lunch order moves at rung 10, mapping where a process slows down at 20 and framing an organization's problem across people, processes, data and technology at 100 ask the learner to look past the surface.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner builds a tracker from what a user asks for at rung 15, interviews users at 20 and 40, and checks that no one is left out of a new system at rung 40.
     - habit: Attention to detail
       work_style: 1.D.3.b
       how_it_grows: Cleaning a list at rung 15, linking tables at 25, testing a system before it goes live at 50 and checking joined queries at 60 build the habit of getting data right.
     - habit: Working well with others
       work_style: 1.D.2.d
-      how_it_grows: Team design work at rung 60, settling conflicts between users at 60 and ranking projects with leaders at 90 ask the learner to reach decisions with other people.
+      how_it_grows: Team design work at rung 60, settling conflicts between users at 60 and ranking an area's projects with its leaders at 90 ask the learner to reach decisions with other people.
     - habit: Honesty in the work
       work_style: 1.D.3.d
       how_it_grows: Pushing back on data the organization should not hold at rung 50, raising privacy concerns at 70 and bringing bad news early at 80 build the habit of saying plainly what is true.
@@ -107,7 +107,7 @@ credential_crosswalk:
   - credential: CompTIA Tech+
     issuer: CompTIA
     rung: 30
-    url: https://www.comptia.org/en-au/certifications/tech/
+    url: https://www.comptia.org/en-us/certifications/tech/
     note: Entry certification with no experience required, covering infrastructure, applications, software development concepts, data and databases, and security. Supports the head can-dos to about this rung. Proposal until a maintainer confirms.
   - credential: FBLA Management Information Systems event (competed)
     issuer: Future Business Leaders of America
@@ -163,7 +163,7 @@ sources:
   - title: Computer Systems Analysts (15-1211.00)
     publisher: O*NET OnLine, U.S. Department of Labor
     url: https://www.onetonline.org/link/summary/15-1211.00
-    used_for: the tasks and usual preparation of systems analysis work (rungs 60 to 80)
+    used_for: the tasks and usual preparation of systems analysis work (rungs 60 to 80); Job Zone Four
   - title: FBLA high school competitive events
     publisher: Future Business Leaders of America
     url: https://www.fbla.org/high-school/competitive-events/
@@ -174,6 +174,6 @@ sources:
     used_for: the people, processes, data and technology view of an information system, and business processes and systems development (rungs 20 to 50; cited, never copied)
   - title: CompTIA Tech+
     publisher: CompTIA
-    url: https://www.comptia.org/en-au/certifications/tech/
+    url: https://www.comptia.org/en-us/certifications/tech/
     used_for: the entry bar for technology and data basics with no experience required (rung 30)
 license: CC-BY-4.0
