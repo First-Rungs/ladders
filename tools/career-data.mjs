@@ -86,9 +86,11 @@ if (oewsFile) {
     const code = at(r, 'OCC_CODE'); const group = at(r, 'O_GROUP').toLowerCase();
     if (!/^\d\d-\d{4}$/.test(code) || (group && !['detailed', 'broad'].includes(group))) continue;
     if (pay[code] && group === 'broad') continue;
-    const hourlyOnly = at(r, 'HOURLY') === 'TRUE' || at(r, 'HOURLY') === '1' || (n(at(r, 'A_MEDIAN')) === null && n(at(r, 'H_MEDIAN')) !== null);
+    const hourlyOnly = /^(true|1)$/i.test(at(r, 'HOURLY')) || (n(at(r, 'A_MEDIAN')) === null && n(at(r, 'H_MEDIAN')) !== null);
     const k = hourlyOnly ? 'H' : 'A';
-    const p = { p10: n(at(r, `${k}_PCT10`)), median: n(at(r, `${k}_MEDIAN`)), p90: n(at(r, `${k}_PCT90`)), hourly: hourlyOnly };
+    // "#" means at or above BLS's top-coded value; keep the row and record the top code in place of the figure.
+    const top = (v, kk) => (v === '#' ? (kk === 'A' ? 239200 : 115) : n(v));
+    const p = { p10: top(at(r, `${k}_PCT10`), k), median: top(at(r, `${k}_MEDIAN`), k), p90: top(at(r, `${k}_PCT90`), k), hourly: hourlyOnly, topcoded: [`${k}_MEDIAN`, `${k}_PCT90`].some((x) => at(r, x) === '#') };
     if (p.median !== null) pay[code] = p;
   }
 }
@@ -101,15 +103,16 @@ if (epFile) {
   const head = rows[hi].map(clean);
   const col = (re) => head.findIndex((h) => re.test(h));
   const cCode = col(/code/i); const cType = col(/type/i);
-  const cPct = col(/percent/i); const cOpen = col(/openings/i);
-  const years = head.join(' ').match(/20\d\d/g) || [];
-  outlookPeriod = years.length >= 2 ? `${years[0]}-${years[years.length - 1].slice(2)}` : '';
+  const cPct = col(/change,\s*percent/i); const cOpen = col(/openings/i);
+  const span = (head[cPct] || '').match(/(20\d\d)\s*[–-]\s*(?:20)?(\d\d)/);
+  outlookPeriod = span ? `${span[1]}-${span[2]}` : '';
   for (const r of rows.slice(hi + 1)) {
     const code = clean(r[cCode]);
     if (!/^\d\d-\d{4}$/.test(code)) continue;
     if (cType >= 0 && !/line item/i.test(clean(r[cType]))) continue;
-    const pct = Number(clean(r[cPct])); const op = Number(clean(r[cOpen]));
-    if (Number.isFinite(pct)) outlook[code] = { pct: Math.round(pct * 10) / 10, openings: Number.isFinite(op) ? Math.round(op * 1000) : '' };
+    const num = (v) => (/^-?[\d.,]+$/.test(clean(v)) ? Number(clean(v).replace(/,/g, '')) : null);
+    const pct = num(r[cPct]); const op = num(r[cOpen]);
+    if (pct !== null) outlook[code] = { pct: Math.round(pct * 10) / 10, openings: op !== null ? Math.round(op * 1000) : '' };
   }
 }
 // Satisfaction: GSS (General Social Survey, NORC at the University of Chicago), "On the whole, how satisfied
@@ -119,44 +122,74 @@ if (epFile) {
 const gssFile = path.join(dataDir, 'gss', 'satjob-by-occ10.csv');
 const cwFile = fs.existsSync(path.join(dataDir, 'census')) ? fs.readdirSync(path.join(dataDir, 'census')).find((f) => /2010-to-2018-Crosswalk\.csv$/.test(f)) : null;
 const sat = {}; let satYears = '';
-const SAT_K = 30; const SAT_MIN_N = 10; const SAT_GAP = 0.07;
-if (fs.existsSync(gssFile) && cwFile) {
-  const cw = csvRows(fs.readFileSync(path.join(dataDir, 'census', cwFile), 'utf8'));
+// A band needs at least SAT_MIN_N answers, and "higher" or "lower" only when the 90% interval (allowing for the
+// GSS's weighting, design effect SAT_DEFF) is clear of all workers' share; otherwise "typical".
+const SAT_MIN_N = 30; const SAT_DEFF = 1.5; const SAT_Z = 1.645;
+const currentSoc = new Set([...codes].map(soc7));
+const census2010ToSoc = (cw) => {
+  // Each 2010 Census occupation's own 2010 SOC code is the anchor. Codes unchanged in SOC 2018 map directly; a broad
+  // code (ending 0) maps to its detailed codes; a code that changed takes the SOC 2018 codes the Census Bureau lists
+  // for it (its own row, the continuation lines below it, or the merged 2018 row just above it); an "XX" residual
+  // code maps to the codes in its range that no other Census occupation claims.
   const hi = cw.findIndex((r) => r.some((c) => /2010 Census Code/i.test(c)));
-  const h = cw[hi].map(clean); const c10 = h.findIndex((x) => /2010 Census Code/i.test(x)); const s18 = h.findIndex((x) => /2018 SOC Code/i.test(x));
-  const occToSoc = {}; let last = null;
-  for (const r of cw.slice(hi + 1)) {
-    const a = clean(r[c10]); const b = clean(r[s18]);
-    if (/^\d{3,4}$/.test(a)) last = String(Number(a));
-    if (last && /^\d\d-[\dX]{4}$/.test(b)) (occToSoc[last] ||= new Set()).add(b);
+  const rows = cw.slice(hi + 1).map((r) => r.map(clean));
+  const paren = (t) => [...String(t).matchAll(/\((\d\d-\d{4})\)/g)].map((m) => m[1]);
+  const map = {}; const claimed = new Set(); const residual = [];
+  rows.forEach((r, i) => {
+    const [soc10, occ, , soc18, occ18, title18] = r;
+    if (!/^\d{3,4}$/.test(occ)) return;
+    const key = String(Number(occ)); let t = [];
+    if (/^\d\d-\d{4}$/.test(soc10) && currentSoc.has(soc10)) t = [soc10];
+    else if (/^\d\d-\d{3}0$/.test(soc10) && [...currentSoc].some((c) => c.slice(0, 6) === soc10.slice(0, 6))) t = [...currentSoc].filter((c) => c.slice(0, 6) === soc10.slice(0, 6));
+    else {
+      // Its own row and the lines under it, up to the next 2010 occupation, list the SOC 2018 codes it became.
+      const xs = (c) => (/X/.test(c) ? [...currentSoc].filter((k) => new RegExp(`^${c.replace(/X/g, '\\d')}$`).test(k)) : [c]);
+      if (/^\d\d-[\dX]{4}$/.test(soc18)) t.push(...xs(soc18));
+      t.push(...paren(title18));
+      for (let j = i + 1; j < rows.length && !/^\d{3,4}$/.test(rows[j][1]); j++) { if (/^\d\d-[\dX]{4}$/.test(rows[j][3])) t.push(...xs(rows[j][3])); t.push(...paren(rows[j][5])); }
+      t = t.filter((c) => currentSoc.has(c));
+      if (!t.length && /X/.test(soc10)) { residual.push([key, soc10]); return; }
+      if (!t.length) for (let j = i - 1; j >= 0; j--) { if (rows[j][1]) { if (/^\d{3,4}$/.test(rows[j][1]) && rows[j][3]) break; continue; } if (/^\d\d-\d{4}$/.test(rows[j][3])) { t.push(rows[j][3]); break; } }
+      t = [...new Set(t.filter((c) => currentSoc.has(c)))];
+    }
+    if (t.length) { map[key] = t; t.forEach((c) => claimed.add(c)); }
+  });
+  for (const [key, pat] of residual) {
+    const re = new RegExp(`^${pat.replace(/X/g, '\\d')}$`);
+    const t = [...currentSoc].filter((c) => re.test(c) && !claimed.has(c));
+    if (t.length) map[key] = t;
   }
+  return map;
+};
+if (fs.existsSync(gssFile) && cwFile) {
+  const occToSoc = census2010ToSoc(csvRows(fs.readFileSync(path.join(dataDir, 'census', cwFile), 'utf8')));
   const gr = csvRows(fs.readFileSync(gssFile, 'utf8')).filter((r) => r.length > 1);
   const g = gr.slice(1).map((r) => Object.fromEntries(gr[0].map((k, i) => [clean(k), clean(r[i])])));
-  const W = (r) => ({ very: Number(r.very_satisfied_w), all: ['very_satisfied_w', 'moderately_satisfied_w', 'a_little_dissatisfied_w', 'very_dissatisfied_w'].reduce((t, k) => t + Number(r[k]), 0), n: Number(r.n) });
-  const bySoc = {}; let tv = 0; let ta = 0; const yrs = [];
+  const KS = ['very_satisfied_w', 'moderately_satisfied_w', 'a_little_dissatisfied_w', 'very_dissatisfied_w'];
+  const bySoc = {}; const byMinor = {}; let tv = 0; let ta = 0; const yrs = []; const unmapped = [];
   for (const r of g) {
-    const w = W(r); tv += w.very; ta += w.all; yrs.push(...r.years.split('-'));
-    const socs = [...(occToSoc[String(Number(r.occ10))] || [])];
-    for (const s of socs) { const t = (bySoc[s] ||= { very: 0, all: 0, n: 0 }); t.very += w.very / socs.length; t.all += w.all / socs.length; t.n += w.n / socs.length; }
+    const very = Number(r.very_satisfied_w); const all = KS.reduce((t, k) => t + Number(r[k]), 0); const n = Number(r.n);
+    tv += very; ta += all; yrs.push(...r.years.split('-').map(Number));
+    const socs = occToSoc[String(Number(r.occ10))];
+    if (!socs) { if (n >= 10) unmapped.push(`${r.occ10} (n=${n})`); continue; }
+    // GSS cannot tell these careers apart, so each SOC code takes the whole Census occupation's answers (shared).
+    for (const c of socs) { const t = (bySoc[c] ||= { very: 0, all: 0, n: 0, occs: new Set() }); if (t.occs.has(r.occ10)) continue; t.occs.add(r.occ10); t.very += very; t.all += all; t.n += n; }
+    for (const c of socs) { const m = (byMinor[c.slice(0, 4)] ||= { very: 0, all: 0, n: 0, occs: new Set() }); if (m.occs.has(r.occ10)) continue; m.occs.add(r.occ10); m.very += very; m.all += all; m.n += n; }
   }
-  satYears = `${Math.min(...yrs.map(Number))}-${Math.max(...yrs.map(Number))}`;
-  const overall = tv / ta;
-  const match = (pattern, code) => [...pattern].every((ch, i) => ch === 'X' || ch === code[i]) || (pattern.endsWith('0') && pattern.slice(0, 6) === code.slice(0, 6));
-  const pool = (pred) => Object.entries(bySoc).filter(([s]) => pred(s)).reduce((t, [, v]) => ({ very: t.very + v.very, all: t.all + v.all, n: t.n + v.n }), { very: 0, all: 0, n: 0 });
-  sat._overall = overall;
+  if (unmapped.length) console.warn(`GSS occupations with 10+ answers and no SOC 2018 match: ${unmapped.join(', ')}`);
+  satYears = `${Math.min(...yrs)}-${Math.max(...yrs)}`;
+  const overall = tv / ta; sat._overall = overall;
+  // A career with fewer than SAT_MIN_N answers of its own takes its SOC minor group's result, marked scope=group.
+  const judge = (t) => { const p = t.very / t.all; const se = Math.sqrt((SAT_DEFF * p * (1 - p)) / t.n); return { pct: Math.round(p * 100), n: Math.floor(t.n), band: p - SAT_Z * se > overall ? 'higher' : p + SAT_Z * se < overall ? 'lower' : 'typical' }; };
   for (const c of codes) {
-    const s = soc7(c);
-    const own = pool((p) => match(p, s));
-    const minor = pool((p) => p.slice(0, 4) === s.slice(0, 4));
-    const prior = minor.all > 0 ? minor.very / minor.all : overall;
-    if (own.n < SAT_MIN_N) { sat[c] = { n: Math.round(own.n) }; continue; }
-    const p = own.very / own.all;
-    const est = (own.n * p + SAT_K * prior) / (own.n + SAT_K);
-    sat[c] = { n: Math.round(own.n), pct: Math.round(est * 100), band: est >= overall + SAT_GAP ? 'higher' : est <= overall - SAT_GAP ? 'lower' : 'typical' };
+    const own = bySoc[soc7(c)]; const grp = byMinor[c.slice(0, 4)];
+    if (own && own.n >= SAT_MIN_N) sat[c] = { ...judge(own), scope: 'career' };
+    else if (grp && grp.n >= SAT_MIN_N) sat[c] = { ...judge(grp), scope: 'group' };
+    else sat[c] = { n: own ? Math.floor(own.n) : 0 };
   }
 }
 
-const cols = ['onet_soc', 'job_zone', 'zone_note', 'education', 'experience', 'training', 'wage_p10', 'wage_median', 'wage_p90', 'wage_year', 'wage_hourly', 'outlook_pct', 'outlook_period', 'openings', 'values', 'satisfaction_band', 'satisfaction_pct', 'satisfaction_n', 'satisfaction_years'];
+const cols = ['onet_soc', 'job_zone', 'zone_note', 'education', 'experience', 'training', 'wage_p10', 'wage_median', 'wage_p90', 'wage_year', 'wage_hourly', 'outlook_pct', 'outlook_period', 'openings', 'values', 'wage_topcoded', 'satisfaction_band', 'satisfaction_scope', 'satisfaction_pct', 'satisfaction_n', 'satisfaction_years'];
 const q = (v) => (/[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
 const out = [cols.join(',')];
 let noZone = 0; let noValues = 0;
@@ -165,11 +198,11 @@ for (const c of [...codes].sort()) {
   const v = topValues(c); if (!v) noValues++;
   const row = { onet_soc: c, job_zone: z || '', zone_note: z ? ZONE_NOTE[z] : '', values: v };
   const p = pay[soc7(c)];
-  if (p) Object.assign(row, { wage_p10: p.p10 ?? '', wage_median: p.median, wage_p90: p.p90 ?? '', wage_year: payYear, wage_hourly: p.hourly ? 'y' : '' });
+  if (p) Object.assign(row, { wage_p10: p.p10 ?? '', wage_median: p.median, wage_p90: p.p90 ?? '', wage_year: payYear, wage_hourly: p.hourly ? 'y' : '', wage_topcoded: p.topcoded ? 'y' : '' });
   const o = outlook[soc7(c)];
   if (o) Object.assign(row, { outlook_pct: o.pct, outlook_period: outlookPeriod, openings: o.openings });
   const st = sat[c];
-  if (st && st.band) Object.assign(row, { satisfaction_band: st.band, satisfaction_pct: st.pct, satisfaction_n: st.n, satisfaction_years: satYears });
+  if (st && st.band) Object.assign(row, { satisfaction_band: st.band, satisfaction_scope: st.scope, satisfaction_pct: st.pct, satisfaction_n: st.n, satisfaction_years: satYears });
   out.push(cols.map((k) => q(row[k] ?? '')).join(','));
 }
 fs.writeFileSync(path.join(root, 'catalog', 'career-data.csv'), `${out.join('\n')}\n`);
@@ -185,7 +218,7 @@ for (const [domain, name] of impFiles) {
   for (const r of tsv(f.file)) {
     if (r['Scale ID'] !== 'IM' || r['Recommend Suppress'] === 'Y') continue;
     const k = `${r['O*NET-SOC Code']}|${domain}|${r['Element Name']}`; if (seen.has(k)) continue; seen.add(k);
-    imp.push([r['O*NET-SOC Code'], domain, q(r['Element Name']), Math.round(((Number(r['Data Value']) - 1) / 4) * 100)].join(','));
+    imp.push([r['O*NET-SOC Code'], domain, q(r['Element Name']), Math.round((Math.round(Number(r['Data Value']) * 100) - 100) / 4)].join(','));
   }
 }
 if (imp.length > 1) {
