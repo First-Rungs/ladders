@@ -54,6 +54,9 @@ const singularTitle = (t) => {
   return [parts.map((p, i) => (i ? (job[i] && job[i - 1] ? ' or ' : ' and ') : '') + (job[i] ? sing(p) : p)).join('') + tail, ...rest].join(', ');
 };
 
+// The skill ladders a career page lists under its main field ladder (at most eight, by name). Shared with site/needs-contributors.mjs.
+export const skillLaddersFor = (byId, fieldId) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === fieldId)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
+
 export function careerProfiles({ root, byId }) {
   const dir = path.join(root, 'catalog', 'career-profiles');
   if (!fs.existsSync(path.join(dir, 'pilot.json'))) return null;
@@ -154,7 +157,7 @@ export function careerPages(ctx) {
 .vlad .vnote{margin:var(--space-1) 0 0 calc(var(--size-num-min) + var(--space-3));font-size:var(--font-size-sm);color:var(--text-muted)}
 .cp-kind{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}`;
   const CAREER_CSS_ALL = `\nbody{--accent:var(--career-accent);--accent-soft:var(--career-accent-soft);--accent-border:var(--career-accent-border);--accent-icon:var(--career-accent);--link:var(--career-accent);--link-hover:var(--career-accent);--eyebrow:var(--career-accent);--focus-ring:var(--career-accent);--track-fill:var(--career-accent);--rung-track-fill:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--card-border-hover:var(--career-accent);--zone-commit:var(--career-accent-border);--rung-track-zone-commit:var(--career-accent-border);--zone-master:var(--career-accent);--rung-track-zone-master:var(--career-accent);--field-ladder-bg:var(--career-accent-soft);--field-ladder-border:var(--career-accent-border);--field-ladder-accent:var(--career-accent)}`;
-  const skillsFor = (f) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === f.id)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
+  const skillsFor = (f) => skillLaddersFor(byId, f.id);
   // Vertical ladder of the main field ladder, master level at the top; markers for first job, entry and job ready.
   const vLadder = (l, fj, entry, jr) => {
     const marks = (n) => [fj && fj.rung === n ? 'First job' : '', entry && entry.rung === n ? `Entry as ${entry.roles[0]}` : '', jr && jr.rung === n ? 'Definitely job ready' : ''].filter(Boolean);
