@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Watch the learner spot on a problem the qualified adult chose."
   - id: bouldering-5-heart-1
     facet: heart
-    text: "Can follow Leave No Trace and the Climber's Pact at the boulders: stay on trails, keep pads on durable ground, pack out everything and brush off chalk and tick marks."
+    text: "Can leave a boulder field as it was found, following Leave No Trace and the Access Fund's Climber's Pact: walk the existing trails, set pads and packs on durable ground, carry out all trash and brush off chalk and tick marks."
     mentor_check: "At the end of the day, look at the landing area and ask the learner what was done to leave it as found."
 prerequisites:
   - ladder: bouldering
@@ -29,10 +29,10 @@ next:
 safety:
   - can_do: bouldering-5-hands-1
     why: "Outdoor bouldering, while the learner is a minor, happens only with a qualified adult on site. For the learner's first outdoor bouldering days that is a certified climbing instructor or guide; after that it may be a certified instructor or another adult the parent approves who has bouldered outdoors on pads with trained spotters. The qualified adult checks the landing, the pads and the rock, decides which problems are suitable and whether the group climbs today, and someone trained in first aid is present. Crash pads cover every landing, spotters are in place for every attempt, nobody climbs on wet, loose or crumbling rock, and the group leaves before storms or lightning arrive. The learner never boulders outdoors alone or with only peers."
+    tier: gate
   - can_do: bouldering-5-hands-2
-    why: "Spotting is done only where the gym teaches and allows it, usually on low, steep or overhanging problems, and only after staff have shown the learner how. A spotter stands braced with hands up, aims to guide the falling climber's head and shoulders toward the mat, and never tries to catch the climber. Pads are moved only when no one is climbing above them. Where the gym's floor and rules do not call for spotting, the learner relies on falling technique and keeps the fall zone clear."
-  - can_do: bouldering-5-heart-1
-    why: "Outdoor bouldering follows Leave No Trace and the Access Fund's Climber's Pact: use existing trails and landings, keep pads and packs on durable ground, pack out everything, brush off chalk and tick marks, and follow any closures for nesting birds, cultural sites or wet rock."
+    why: "Safety Gate: outdoor spotting happens only under the qualified adult on site, who shows the learner where to stand for each problem and watches before the learner spots alone. A spotter stands braced with hands up, guides the falling climber's head and shoulders onto the pads and never tries to catch the climber; pads are shifted only when no one is above them. The qualified adult decides that a problem is too high or its landing too poor to protect, and then nobody climbs it."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article
@@ -73,7 +73,7 @@ Wants to climb before the pads are placed; climbs wet rock; jumps from the top i
 
 ## Safety
 - `bouldering-5-hands-1`: Outdoor bouldering, while the learner is a minor, happens only with a qualified adult on site. For the learner's first outdoor bouldering days that is a certified climbing instructor or guide; after that it may be a certified instructor or another adult the parent approves who has bouldered outdoors on pads with trained spotters. The qualified adult checks the landing, the pads and the rock, decides which problems are suitable and whether the group climbs today, and someone trained in first aid is present. Crash pads cover every landing, spotters are in place for every attempt, nobody climbs on wet, loose or crumbling rock, and the group leaves before storms or lightning arrive. The learner never boulders outdoors alone or with only peers.
-- `bouldering-5-hands-2`: Spotting is done only where the gym teaches and allows it, usually on low, steep or overhanging problems, and only after staff have shown the learner how. A spotter stands braced with hands up, aims to guide the falling climber's head and shoulders toward the mat, and never tries to catch the climber. Pads are moved only when no one is climbing above them. Where the gym's floor and rules do not call for spotting, the learner relies on falling technique and keeps the fall zone clear.
+- `bouldering-5-hands-2`: Safety Gate: outdoor spotting happens only under the qualified adult on site, who shows the learner where to stand for each problem and watches before the learner spots alone. A spotter stands braced with hands up, guides the falling climber's head and shoulders onto the pads and never tries to catch the climber; pads are shifted only when no one is above them. The qualified adult decides that a problem is too high or its landing too poor to protect, and then nobody climbs it.
 - `bouldering-5-heart-1`: Outdoor bouldering follows Leave No Trace and the Access Fund's Climber's Pact: use existing trails and landings, keep pads and packs on durable ground, pack out everything, brush off chalk and tick marks, and follow any closures for nesting birds, cultural sites or wet rock.
 
 ## Credentials

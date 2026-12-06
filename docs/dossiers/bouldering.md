@@ -30,6 +30,8 @@
 
 **Icon.** Shares `climbing` (the field's icon), as Rock Climbing Basics does.
 
+**Independent Review.** Five can-dos that repeated Rock Climbing Basics or Climbing wording closely (difflib up to 0.93, and one identical mentor check) were reworded; safety entries were tiered under the 6 Dec 2026 ruling; the outdoor spotting line was rewritten for outdoors. See docs/reviews/bouldering.md.
+
 **Calibration.** Depth and style follow Rock Climbing Basics (five rungs, four or five can-dos each, gym to first outdoor day) and the Climbing field ladder's rungs 0 to 30. Field-mapped can-dos at rung 1 are reworded from Climbing 0 in this ladder's terms.
 
 ## Sources opened

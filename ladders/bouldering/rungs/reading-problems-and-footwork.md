@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask the learner to choose a session's problems and talk through the moves of one before climbing it."
   - id: bouldering-3-hands-1
     facet: hands
-    text: "Can climb a range of easy and moderate problems using the feet and legs to move, placing each foot with care, not pulling only with the arms."
+    text: "Can climb a spread of easy and moderate problems by standing up on the feet and pushing with the legs, setting each foot quietly and precisely rather than hauling with the arms."
     mentor_check: "Watch several problems and look at how the learner places the feet."
   - id: bouldering-3-hands-2
     facet: hands
@@ -29,8 +29,10 @@ next:
 safety:
   - can_do: bouldering-3-hands-1
     why: "Falling and landing are learned in the gym's bouldering orientation, from low on the wall, with the fall zone clear: climbing down or stepping down where possible, and for a fall, landing on both feet with bent knees and rolling back, arms kept in and away from the mat behind. The learner chooses problems that end at a height the orientation allows, climbs down rather than jumping from the top where a climb-down exists, and stops for the day when tired, because most bouldering injuries happen when climbers come off the wall."
+    tier: gate
   - can_do: bouldering-3-heart-1
     why: "Pain in the fingers, wrists, elbows or shoulders that lasts after climbing is told to a parent and checked by a doctor or sports medicine professional, who decides what to do. Young climbers' growing fingers are easily hurt by small edges and repeated hard pulling, so finger-board and campus-board training are not part of this ladder. No weight, diet or body advice is given."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

@@ -29,8 +29,10 @@ next:
 safety:
   - can_do: bouldering-4-hands-1
     why: "Spotting is done only where the gym teaches and allows it, usually on low, steep or overhanging problems, and only after staff have shown the learner how. A spotter stands braced with hands up, aims to guide the falling climber's head and shoulders toward the mat, and never tries to catch the climber. Pads are moved only when no one is climbing above them. Where the gym's floor and rules do not call for spotting, the learner relies on falling technique and keeps the fall zone clear."
+    tier: gate
   - can_do: bouldering-4-hands-2
     why: "Falling and landing are learned in the gym's bouldering orientation, from low on the wall, with the fall zone clear: climbing down or stepping down where possible, and for a fall, landing on both feet with bent knees and rolling back, arms kept in and away from the mat behind. The learner chooses problems that end at a height the orientation allows, climbs down rather than jumping from the top where a climb-down exists, and stops for the day when tired, because most bouldering injuries happen when climbers come off the wall."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article
