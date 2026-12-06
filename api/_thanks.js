@@ -50,7 +50,7 @@ Thank you for ${what}. It is now with the First Rungs team, who review every con
 Every rung is checked by people who know the field. Your time helps young people see what mastery takes.
 
 Become a maintainer
-If you practice this field at master's level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new contributors. A two-minute video explains the role and the path:
+If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new contributors. A two-minute video explains the role and the path:
 ${VIDEO_PAGE}
 
 First Rungs
@@ -60,10 +60,10 @@ ${SITE}
 You received this one message because you gave your email address on a form at firstrungs.org. It does not add you to a mailing list. Your address is seen only by maintainers, who use it only for a follow-up question about your contribution. If you did not send this form, you can ignore this message.
 `;
 
-  const p = (inner, extra = '') => `<p style="margin:0 0 16px;font-size:16px;line-height:1.5;color:${COLORS.ink};${extra}">${inner}</p>`;
+  const p = (inner, extra = '') => `<p style="font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif;margin:0 0 16px;font-size:16px;line-height:1.5;color:${COLORS.ink};${extra}">${inner}</p>`;
   const a = (href, label) => `<a href="${esc(href)}" style="color:${COLORS.green};text-decoration:underline">${label}</a>`;
   const html = `<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(subject)}</title></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(subject)}</title></head>
 <body style="margin:0;padding:0;background:${COLORS.white}">
 <div style="display:none;max-height:0;overflow:hidden">Thank you for ${esc(what)}. A two-minute video explains how contributors become maintainers.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${COLORS.white}"><tr><td align="center" style="padding:32px 16px">
@@ -73,8 +73,8 @@ You received this one message because you gave your email address on a form at f
 ${p('Hello,')}
 ${p(`Thank you for ${esc(what)}. It is now with the First Rungs team, who review every contribution in the open.${url ? ` You can ${a(url, 'follow it on GitHub')} (no account is needed to read it).` : ''}`)}
 ${p('Every rung is checked by people who know the field. Your time helps young people see what mastery takes.')}
-<h2 style="margin:32px 0 8px;font-size:20px;line-height:1.3;color:${COLORS.ink}">Become a maintainer</h2>
-${p("If you practice this field at master's level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new contributors. This two-minute video explains the role and the path.")}
+<h2 style="font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif;margin:32px 0 8px;font-size:20px;line-height:1.3;color:${COLORS.ink}">Become a maintainer</h2>
+${p("If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new contributors. This two-minute video explains the role and the path.")}
 <a href="${esc(VIDEO_PAGE)}" style="display:block;text-decoration:none"><img src="${esc(VIDEO_THUMB)}" width="560" height="315" alt="Play the video: Become a maintainer, a two-minute orientation" style="display:block;width:100%;max-width:560px;height:auto;border:1px solid ${COLORS.rule};border-radius:8px"></a>
 ${p(a(VIDEO_PAGE, 'Watch the video: Become a maintainer'), 'margin-top:12px')}
 </td></tr>
@@ -114,9 +114,14 @@ export async function sendThanks({ email, kind, issueUrl, issueNumber }, now = D
         ...(issueNumber ? { 'Idempotency-Key': `thanks-${issueNumber}` } : {}),
       },
       body: JSON.stringify(body),
-      signal: AbortSignal.timeout(5000),
+      signal: AbortSignal.timeout(3000),
     });
-    if (!r.ok) throw new Error(`Resend ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    if (!r.ok) {
+      // Only the status and Resend's error name: its message could repeat the address.
+      let name = '';
+      try { name = String((await r.json()).name || '').replace(/[^a-z_]/gi, '').slice(0, 60); } catch {}
+      throw new Error(`Resend ${r.status} ${name}`.trim());
+    }
     return true;
   } catch (e) {
     console.error('thank-you email failed', e.message); // the address itself is never logged
