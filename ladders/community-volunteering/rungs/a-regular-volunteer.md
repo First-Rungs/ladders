@@ -34,9 +34,6 @@ safety:
 - can_do: community-volunteering-3-hands-1
   why: After the rung 2 sign-off, the learner may serve shifts without a parent on site only when the organization's youth policy allows it, the parent agrees and the coordinator or another named staff member is present for the whole shift. The rest of the rung 2 gate still applies.
   tier: gate
-- can_do: community-volunteering-3-heart-1
-  why: In hospitals, care homes and other places where people receive care, the learner follows that place's volunteer and privacy rules and serves only under staff, never alone with a patient or resident and in no care role, as in the approved Creative Arts Therapy rung 25 volunteering gate.
-  tier: note
 credentials: []
 ways_to_learn:
 - kind: website
@@ -78,4 +75,3 @@ Comes only when it suits them; needs to be shown the same job each week; posts p
 
 ## Safety
 - `community-volunteering-3-hands-1` (Safety Gate): After the rung 2 sign-off, the learner may serve shifts without a parent on site only when the organization's youth policy allows it, the parent agrees and the coordinator or another named staff member is present for the whole shift. The rest of the rung 2 gate still applies.
-- `community-volunteering-3-heart-1` (parent note): In hospitals, care homes and other places where people receive care, the learner follows that place's volunteer and privacy rules and serves only under staff, never alone with a patient or resident and in no care role, as in the approved Creative Arts Therapy rung 25 volunteering gate.
